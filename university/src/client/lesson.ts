@@ -1,0 +1,95 @@
+// The lesson studio: panels, focus mode, text size, section progress, notes, time on task, completion.
+import { state, save, today } from "./store";
+import { t, $, $$, paint, addCards, toast } from "./model";
+import { hydrateExercises, exerciseTally } from "./exercises";
+
+interface LessonData { course: string; id: string; key: string; title: string; module: number; minutes: number; exercises: { id: string; type: string; section: string }[]; cards: number; prev: string | null; next: string | null; courseTitle: string }
+
+export function initLesson(): void {
+  const studio = $(".studio[data-studio]");
+  const raw = $("#lesson-data")?.textContent;
+  if (!studio || !raw) return;
+  const L: LessonData = JSON.parse(raw);
+  const rec = (state.lessons[L.key] ??= {});
+  if (!rec.o) rec.o = today();
+  rec.t = `${L.course} ${L.module}.${+L.id.slice(3)} ${L.title}`;
+  state.last = L.key;
+  save(true);
+
+  // Panels. On a wide screen both are open unless the learner closed them; on a narrow one they open on demand.
+  const wide = matchMedia("(min-width: 1281px)");
+  const apply = (): void => { studio.classList.toggle("no-left", state.prefs.left === false); studio.classList.toggle("no-right", state.prefs.right === false); };
+  apply();
+  for (const b of $$<HTMLButtonElement>("[data-toggle]")) b.addEventListener("click", () => {
+    const side = b.dataset.toggle as "left" | "right";
+    const overlay = side === "right" ? !wide.matches : !matchMedia("(min-width: 901px)").matches;
+    if (overlay) { studio.classList.toggle("show-" + side); return; }
+    state.prefs[side] = state.prefs[side] === false; save(true); apply();
+  });
+  $(".st-main")?.addEventListener("click", () => studio.classList.remove("show-left", "show-right"));
+
+  // Focus: the lesson alone, as large as the screen allows.
+  const focusBtn = $<HTMLButtonElement>("[data-focus]");
+  const setFocus = (on: boolean): void => { document.documentElement.classList.toggle("focus", on); studio.classList.toggle("no-left", on || state.prefs.left === false); studio.classList.toggle("no-right", on || state.prefs.right === false); focusBtn?.setAttribute("aria-pressed", String(on)); };
+  focusBtn?.addEventListener("click", async () => {
+    const on = !document.documentElement.classList.contains("focus");
+    setFocus(on);
+    try { if (on && !document.fullscreenElement) await document.documentElement.requestFullscreen(); else if (!on && document.fullscreenElement) await document.exitFullscreen(); } catch { /* full screen is optional */ }
+  });
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) setFocus(false); });
+
+  for (const b of $$<HTMLButtonElement>("[data-size]")) b.addEventListener("click", () => { const cur = state.prefs.size || 19; const next = Math.min(28, Math.max(15, cur + Number(b.dataset.size))); state.prefs.size = next; document.documentElement.style.setProperty("--read-size", next + "px"); save(true); });
+
+  // Tabs of the right panel.
+  for (const tab of $$<HTMLButtonElement>(".tabs [data-tab]")) tab.addEventListener("click", () => { for (const x of $$(".tabs [data-tab]")) x.setAttribute("aria-selected", String(x === tab)); for (const p of $$("[data-pane]")) p.hidden = p.dataset.pane !== tab.dataset.tab; });
+  const notes = $<HTMLTextAreaElement>("[data-notes]");
+  if (notes) { notes.value = state.notes[L.key] || ""; notes.addEventListener("input", () => { if (notes.value.trim()) state.notes[L.key] = notes.value; else delete state.notes[L.key]; save(true); const s = $("[data-notes-saved]"); if (s) s.textContent = t("js.saved"); }); }
+  const tf = $<HTMLInputElement>("[data-terms-find]");
+  tf?.addEventListener("input", () => { const q = tf.value.toLowerCase(); for (const r of $$(".st-right .gl-row")) r.hidden = !!q && !r.textContent!.toLowerCase().includes(q); });
+  // A citation number opens the Sources tab.
+  for (const a of $$<HTMLAnchorElement>("a.cite")) a.addEventListener("click", () => { ($(".tabs [data-tab='sources']") as HTMLButtonElement | null)?.click(); });
+
+  // Which section is on screen, and which have been read.
+  const seen = new Set<string>();
+  const steps = new Map($$<HTMLAnchorElement>(".step[data-step]").map((a) => [a.dataset.step!, a]));
+  const outline = new Map($$<HTMLAnchorElement>(".lo a[data-step]").map((a) => [a.dataset.step!, a]));
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      const k = (e.target as HTMLElement).dataset.section!;
+      if (e.isIntersecting) { seen.add(k); for (const [key, a] of steps) { a.classList.toggle("now", key === k); a.classList.toggle("seen", seen.has(key)); } for (const [key, a] of outline) a.classList.toggle("now", key === k); steps.get(k)?.scrollIntoView({ block: "nearest", inline: "center" }); }
+    }
+  }, { rootMargin: "-30% 0px -60% 0px" });
+  for (const s of $$(".ls[data-section]")) io.observe(s);
+
+  // Exercises and the count in the bar.
+  const ids = L.exercises.map((e) => e.id);
+  const count = $("[data-ex-count]");
+  const tally = (): void => { const n = exerciseTally(L.key, ids); if (count) count.textContent = t("js.exDone", { n: n.done, m: n.total }); };
+  hydrateExercises(L.key, () => { tally(); });
+  tally();
+
+  // Completion: the learner decides; the cards then join the review.
+  const done = $<HTMLButtonElement>("[data-done]");
+  const drawDone = (): void => { if (!done) return; const on = !!rec.d; done.textContent = on ? "✓ " + done.dataset.on : done.dataset.off || ""; done.setAttribute("aria-pressed", String(on)); };
+  done?.addEventListener("click", () => {
+    if (rec.d) { delete rec.d; save(); drawDone(); paint(); return; }
+    rec.d = today();
+    const added = addCards(L.key, L.cards);
+    save(); drawDone(); paint();
+    toast(added ? t("js.addedCards", { n: added }) : t("js.lessonDone"));
+  });
+  drawDone();
+
+  // Time on task: counted only while the page is visible and the learner is active.
+  let last = Date.now(), idle = 0;
+  const bump = (): void => { idle = 0; };
+  for (const ev of ["scroll", "keydown", "pointerdown", "pointermove"]) addEventListener(ev, bump, { passive: true });
+  setInterval(() => {
+    const now = Date.now(); const dt = Math.min(30, Math.round((now - last) / 1000)); last = now;
+    if (document.visibilityState !== "visible" || ++idle > 12) return; // two minutes without input
+    state.days[today()] = (state.days[today()] || 0) + dt; rec.s = (rec.s || 0) + dt; save(true);
+  }, 10000);
+
+  // Keyboard: [ and ] for the previous and next lesson.
+  document.addEventListener("keydown", (e) => { if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement || e.ctrlKey || e.metaKey || e.altKey) return; if (e.key === "]" && L.next) location.href = L.next; if (e.key === "[" && L.prev) location.href = L.prev; });
+}

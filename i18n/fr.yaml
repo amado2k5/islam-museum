@@ -13800,3 +13800,13 @@ dive:
   lede: "Découvrez un monde d’histoire islamique sous la surface."
   go: "Commencer la plongée"
   note: "Aperçu préliminaire : certaines parties sont inachevées. S’ouvre sur dive.islam.museum et demande un navigateur de bureau récent avec WebGPU, comme Chrome ou Edge."
+
+# The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
+# open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are
+# read by the landing page only.
+university:
+  eyebrow: "Gratuit · Ouvert · À votre rythme"
+  title: "Apprenez comme un étudiant d’université"
+  lede: "Des cours ordonnés, des sources que vous pouvez vérifier, une pratique qui reste. Sans frais ni compte."
+  go: "Entrer à l’université"
+  note: "Un programme d’apprentissage ouvert et indépendant d’islam.museum. Il ne délivre ni diplôme ni crédit universitaire."

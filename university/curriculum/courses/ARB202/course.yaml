@@ -1,0 +1,275 @@
+id: ARB202
+kind: core
+title:
+  en: "Arabic IV: applied syntax, morphology and reading"
+  ar: "اللغة العربية ٤: النحو والصرف التطبيقيان والقراءة"
+short:
+  en: Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.
+  ar: القراءة بلا شكل. ما بقي من النحو مما يحتاجه القارئ، ثم قراءة الأحاديث والسيرة والمتون الفقهية غير مشكولة بالمعجم وكتاب النحو.
+domain: arabic
+domains: [arabic]
+year: 2
+semester: 4
+hours: 80
+requires: [ARB201]
+concurrent: []
+description:
+  en: >-
+    Classical Arabic books are printed without most of their vowels, because the writer trusts the reader to
+    supply them from grammar, pattern and sense. This course makes you that reader. You begin with a method: read
+    the skeleton, find the structure of the sentence, propose the pattern, check the dictionary, test the result
+    against the context. You then learn the pieces of grammar that ARB201 left for now and that unvowelled prose
+    uses constantly: relative clauses, conditional sentences, numbers, diptotes, the elative and the la of
+    absolute negation, with the broken plurals and the nouns of place, time and instrument. A module on words
+    that share one spelling trains you to choose between readings and to say why. The second half is reading:
+    reports from al-Nawawi's collections, narrative from the Sira of Ibn Hisham, and chapters you already know in
+    translation from the four legal primers. You learn to use Qatr al-nada of Ibn Hisham al-Ansari (d. 761/1360)
+    as a reference grammar in Arabic, and you finish with an annotated reading of your own.
+why:
+  en: >-
+    Year 3 reads its primary texts in Arabic. QUR301 and HAD301 name this course as a prerequisite, ARB301 builds
+    rhetoric on the syntax completed here, and USL301 and the fiqh courses expect you to follow a primer and a
+    line of commentary in the original with a dictionary beside you.
+outcomes:
+  - { id: ARB202.O1, level: apply, text: { en: "Read aloud with correct vowels and translate a passage of unvowelled or partly vowelled classical prose, using a root dictionary and a reference grammar and recording the tools used." } }
+  - { id: ARB202.O2, level: analyze, text: { en: "Resolve an ambiguous unvowelled word by syntax, pattern and context, and state the alternative readings considered and why each was rejected." } }
+  - { id: ARB202.O3, level: apply, text: { en: "Parse and translate relative clauses after definite and indefinite nouns, identifying the relative word, its clause and the returning pronoun." } }
+  - { id: ARB202.O4, level: apply, text: { en: "Parse and translate conditional sentences of the possible, the expected and the unreal, giving the mood of each verb and the reason for the fa' of the answer." } }
+  - { id: ARB202.O5, level: apply, text: { en: "Read and vowel numbers with their counted nouns, including ordinals and dates, in unvowelled text." } }
+  - { id: ARB202.O6, level: apply, text: { en: "Recognise and parse diptotes, the elative and the la of absolute negation, and vowel each correctly." } }
+  - { id: ARB202.O7, level: apply, text: { en: "Identify broken plurals and nouns of place, time and instrument by pattern and find the singular or the root in the dictionary." } }
+  - { id: ARB202.O8, level: understand, text: { en: "Describe the features of style of the three kinds of text read (reports, biography, legal primer) and explain how each feature guides the reading of unvowelled text." } }
+  - { id: ARB202.O9, level: apply, text: { en: "Look up a point of grammar in Qatr al-nada and in an English reference grammar, and restate the Arabic explanation in your own words." } }
+  - { id: ARB202.O10, level: evaluate, text: { en: "Annotate a reading: justify each vowelling and translation decision, judge between competing readings and record remaining doubt honestly." } }
+modules:
+  - n: 1
+    title: { en: "From vowelled to unvowelled: the method and the tools", ar: "من المشكول إلى غير المشكول: المنهج والأدوات" }
+    summary: { en: "Vowel signs do three jobs: they show the pattern of a word, its grammatical ending and its pronunciation. Take them away and the first two must come from you. You learn a fixed cycle for every sentence: read the consonants, find the verb and what depends on it, propose a pattern for each word, confirm doubtful words in the dictionary, and reread for sense. You see how editors vowel only what could be misread, and you start on reports from the Forty of al-Nawawi that you parsed with vowels in ARB201." }
+    outcomes: [ARB202.O1, ARB202.O2]
+    practice_minutes: 120
+    practice: { en: "Restore the vowels of twenty sentences already studied with vowels in ARB201; vowel eight partly vowelled passages and explain why the editor marked the words he did; apply the reading cycle in writing to six new sentences, recording each step." }
+    primary_source: { en: "Four reports from the Forty of al-Nawawi, parsed with vowels in ARB201 and given here without them: you restore every vowel and compare your text with the vowelled one." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "What the vowels were telling you", ar: "ماذا كانت الحركات تقول لك" }, objectives: ["Name the three jobs vowel signs do in a text", "Sort the vowels of a sentence into those of pattern and those of ending", "Predict the endings of a simple sentence from its structure alone"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The reading cycle", ar: "دورة القراءة: الرسم ثم التركيب ثم الوزن ثم المعجم ثم المعنى" }, objectives: ["State the five steps of the cycle in order", "Apply the cycle in writing to a sentence of ten words", "Explain why the verb and its agent are found before anything else"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Partly vowelled texts, and how editors vowel", ar: "النصوص المضبوطة جزئيًا وطريقة المحققين في الضبط" }, objectives: ["Explain why editors mark the passive, the doubled letter and rare names", "Read a partly vowelled passage and supply the rest", "Recognise the signs an edition uses besides the vowels"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Known reports with the vowels removed", ar: "أحاديث معروفة بلا شكل" }, objectives: ["Restore every vowel of four reports already studied", "Mark the words on which you hesitated and name the cause", "Compare your vowelling with the vowelled text and classify each error"] }
+  - n: 2
+    title: { en: "Relative clauses", ar: "الاسم الموصول وصلته وجملة الصفة" }
+    summary: { en: "Arabic prose builds long sentences by hanging clauses on nouns. After a definite noun the clause is introduced by alladhi or one of its family; after an indefinite noun it follows with no word of introduction at all. In both, a pronoun inside the clause points back to the noun, and finding that pronoun is how you find where the clause ends. The words man and ma serve as relatives without any noun before them. You learn the forms, the rules and the habit of bracketing each clause as you read." }
+    outcomes: [ARB202.O3, ARB202.O1]
+    practice_minutes: 120
+    practice: { en: "Bracket the relative clause and underline the returning pronoun in forty sentences; join twenty pairs of simple sentences into one with a relative; translate twenty unvowelled sentences with relatives; decide in fifteen sentences what kind of ma is used." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Alladhi and its family", ar: "الذي وأخواته" }, objectives: ["Give the forms of the relative for gender and number and say which are declined", "Identify the clause that completes the relative and its returning pronoun", "Translate relative clauses in which the returning pronoun is the object or follows a preposition"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Man and ma as relatives", ar: "مَن وما الموصولتان" }, objectives: ["Use man for persons and ma for things as relatives without an antecedent", "Parse a sentence whose subject or object is a clause introduced by man or ma", "Distinguish relative ma from negative and interrogative ma by the structure of the sentence"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "The clause that describes an indefinite noun", ar: "جملة الصفة بعد النكرة" }, objectives: ["Explain the rule that a clause after an indefinite noun is an adjective and after a definite noun a hal", "Find the end of a descriptive clause by its returning pronoun", "Translate descriptive clauses with an English relative"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Relative clauses in reports and in legal prose", ar: "الموصول في نصوص الحديث والفقه" }, objectives: ["Bracket every relative and descriptive clause in an unvowelled passage of eighty words", "Vowel the whole passage, including each returning pronoun", "Translate it so that each clause is attached to the right noun"] }
+  - n: 3
+    title: { en: "Conditional sentences", ar: "الجملة الشرطية" }
+    summary: { en: "ARB201 listed the conditional particles among the words that put a verb in the jussive and left the sentence itself for now. A conditional sentence has a particle, a condition and an answer. In and idha speak of what may or will happen, and the perfect verb after them does not mean the past. Law speaks of what did not happen, and lawla of what was prevented by something that exists. Nouns such as man and ma can carry a condition. The answer takes fa' when it cannot itself stand as a condition. Legal primers are written largely in these sentences." }
+    outcomes: [ARB202.O4, ARB202.O1]
+    practice_minutes: 120
+    practice: { en: "Mark particle, condition and answer in forty sentences; vowel thirty unvowelled conditional sentences and give the mood of each verb; supply or justify the fa' in twenty answers; translate twenty conditionals, choosing the English tense that fits each particle." }
+    primary_source: { en: "The list of the particles of the jussive in the Ajurrumiyya, read again, and a chapter of the Mukhtasar of al-Quduri written largely in conditional sentences: you sort the particles the list gives and mark each condition and answer in the chapter." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "In and idha: the possible and the expected", ar: "إنْ وإذا" }, objectives: ["Distinguish the uncertainty of in from the expectation of idha", "Explain why a perfect verb after either is translated as present or future", "Vowel the two verbs after in when they are imperfect"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Law and lawla: the unreal and the prevented", ar: "لو ولولا" }, objectives: ["Translate sentences with law as unreal conditions", "Recognise the la- that often opens the answer of law", "Parse the noun after lawla and explain its missing predicate"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Man, ma, mahma and the other conditional nouns", ar: "أسماء الشرط" }, objectives: ["Recognise the conditional nouns in the list of the Ajurrumiyya", "Distinguish conditional man and ma from relative man and ma by the mood of the verbs and the shape of the sentence", "Translate ten general conditions of the form whoever and whatever"] }
+      - { n: 4, kind: reading, minutes: 60, title: { en: "The answer, and its fa'", ar: "جواب الشرط واقترانه بالفاء" }, objectives: ["List the kinds of answer that require fa'", "Vowel the answer correctly when it is a nominal sentence or a command", "Read a chapter of a legal primer and mark every condition and answer"] }
+  - n: 4
+    title: { en: "Numbers", ar: "العدد والمعدود" }
+    summary: { en: "The numbers have the most intricate rules in Arabic grammar and appear on every page of history and law. From three to ten the number takes the gender opposite to its noun, and the noun is plural and genitive. From eleven to ninety-nine the noun is singular and accusative, which is the tamyiz you met in ARB201. Hundreds and thousands take a singular genitive. You learn the rules in bands, then the ordinals, then how years and quantities are written out in the texts you will read." }
+    outcomes: [ARB202.O5, ARB202.O1]
+    practice_minutes: 120
+    practice: { en: "Write out fifty number phrases in words with full vowels; correct twenty phrases with a wrong gender or case; read aloud twenty death dates written in words; vowel the number phrases in an unvowelled passage on the shares of zakat." }
+    primary_source: { en: "The letter of Abu Bakr on the zakat of livestock from the Sahih of al-Bukhari, read in translation in FIQ201, given here in unvowelled Arabic: you vowel every number and counted noun and state the rule behind each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "One to ten", ar: "الأعداد من واحد إلى عشرة" }, objectives: ["State the agreement of one and two with their noun", "Apply the reverse agreement of three to ten", "Vowel the counted noun after three to ten as a genitive plural"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Eleven to ninety-nine", ar: "الأعداد من أحد عشر إلى تسعة وتسعين" }, objectives: ["Form eleven to nineteen and explain why most are fixed on fatha", "Form the tens and the numbers joined to them with waw", "Vowel the counted noun as an accusative singular"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Hundreds, thousands and ordinals", ar: "المئات والألوف والأعداد الترتيبية" }, objectives: ["Form hundreds and thousands and vowel their counted noun", "Read a compound number of four parts in the classical order", "Form the ordinals from first to tenth and use them as adjectives"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Dates and quantities in historical and legal texts", ar: "التواريخ والمقادير في نصوص التاريخ والفقه" }, objectives: ["Read a year written out in words and convert it to figures", "Vowel the quantities in a legal passage", "Explain three abbreviations and conventions used for dates in biographical notices"] }
+  - n: 5
+    title: { en: "Diptotes, the elative and the la of absolute negation", ar: "الممنوع من الصرف واسم التفضيل ولا النافية للجنس" }
+    summary: { en: "Three topics that change the endings you supply. A diptote takes no tanwin and shows the genitive with fatha, until it is made definite or becomes the first term of an idafa; you learn which classes of noun behave so. The elative on the pattern af'al compares and, in idafa or with the article, gives the superlative. The la of absolute negation denies a whole kind, and its noun stands on fatha without tanwin. Each is easy to miss in unvowelled text and easy to recognise once known." }
+    outcomes: [ARB202.O6, ARB202.O1]
+    practice_minutes: 120
+    practice: { en: "Classify forty nouns as triptote or diptote with the reason; vowel thirty diptotes in sentences where some are definite or in idafa; translate twenty elatives as comparative or superlative; vowel and parse twenty sentences with la and decide which la it is." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Diptotes: which nouns, and why", ar: "الممنوع من الصرف وأسبابه" }, objectives: ["State the two marks of a diptote", "List the main classes: certain proper names, adjectives on af'al and fa'lan, plurals on the patterns of mafa'il, and nouns ending in the feminine alif", "Classify twenty nouns from a text"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "When a diptote takes kasra again", ar: "متى يُجَرّ الممنوع من الصرف بالكسرة" }, objectives: ["State the two conditions under which a diptote takes kasra in the genitive", "Vowel diptotes with the article and in idafa", "Vowel the names in a chain of transmitters"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "The elative", ar: "اسم التفضيل" }, objectives: ["Form the elative from a triliteral root and give its feminine", "Translate the elative with min as a comparative and in idafa or with the article as a superlative", "Recognise the two common elatives that have lost their initial hamza"] }
+      - { n: 4, kind: lesson, minutes: 60, title: { en: "The la of absolute negation", ar: "لا النافية للجنس" }, objectives: ["State the conditions under which la governs like inna", "Vowel its noun when single and when the first term of an idafa", "Distinguish it from the la that negates one thing and from the la of prohibition"] }
+  - n: 6
+    title: { en: "Broken plurals and the nouns of place, time and instrument", ar: "جموع التكسير وأسماء المكان والزمان والآلة" }
+    summary: { en: "Most Arabic nouns form their plural by changing shape, and an unvowelled plural can look like an unknown singular. You learn the commonest patterns, grouped as the grammarians group them into plurals of few and plurals of many, and the pairings of singular and plural that are regular enough to guess. Then the nouns that every root can form to name the place or time of an action and its instrument, and briefly the relative adjective and the diminutive. The aim throughout is to reach the dictionary entry quickly." }
+    outcomes: [ARB202.O7, ARB202.O1]
+    practice_minutes: 120
+    practice: { en: "Give the pattern and the probable singular of sixty broken plurals, then check each in the dictionary; form the noun of place and of instrument from twenty roots; find the root of forty derived nouns in unvowelled sentences; vowel a passage dense with plurals." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The common patterns of the broken plural", ar: "أشهر أوزان جمع التكسير" }, objectives: ["Recognise the four patterns of the plural of few", "Recognise twelve common patterns of the plural of many", "State which plural patterns are diptotes"] }
+      - { n: 2, kind: lab, minutes: 60, title: { en: "From plural to singular to dictionary", ar: "من الجمع إلى المفرد إلى المعجم" }, objectives: ["Propose the singular of a broken plural from the usual pairings", "Find the plural recorded under the singular in a dictionary entry", "Decide between two possible singulars by the sense of the sentence"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Nouns of place and time, nouns of instrument", ar: "اسم المكان واسم الزمان واسم الآلة" }, objectives: ["Form the noun of place and time from Form I and from the derived forms", "Form the noun of instrument on its three patterns", "Distinguish a noun of place of a derived form from its passive participle by context"] }
+      - { n: 4, kind: lesson, minutes: 60, title: { en: "The relative adjective and the diminutive in outline", ar: "النسب والتصغير بإيجاز" }, objectives: ["Form the relative adjective from a place or tribal name and read it in a scholar's name", "Recognise the main diminutive pattern in names and common nouns", "Find the base word of ten relative adjectives and diminutives"] }
+  - n: 7
+    title: { en: "One spelling, several readings", ar: "رسم واحد وقراءات محتملة" }
+    summary: { en: "Without vowels, four different particles are written with the same two letters, an active verb looks like its passive, and Forms I, II and IV of many roots look alike. A reader does not guess; he tests. Each of the look-alike particles needs a different thing after it. A passive verb has no object left. A Form IV verb has a different meaning and often a different preposition. You learn the tests, apply them one family at a time, and practise writing down the reading you rejected and the reason." }
+    outcomes: [ARB202.O2, ARB202.O10]
+    practice_minutes: 120
+    practice: { en: "Decide among the four readings of the alif-nun spelling in forty sentences and state the test used; classify the ma or la of forty sentences; vowel forty ambiguous verbs as active or passive and as Form I, II or IV; write a two-line justification for ten of the hardest." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "An, anna, in and inna", ar: "أنْ وأنَّ وإنْ وإنَّ" }, objectives: ["State what must follow each of the four", "Decide among them from the word that follows and the word that precedes", "Explain why inna follows the verb of saying and anna follows other verbs"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The many jobs of ma and la, and man beside min", ar: "وجوه ما ولا، ومَنْ ومِنْ" }, objectives: ["List six uses of ma and the mark of each", "List four uses of la and the mark of each", "Decide between man and min from what follows"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Active or passive? Form I, II or IV?", ar: "معلوم أم مجهول؟ مجرد أم مزيد؟" }, objectives: ["Test an unvowelled verb for the passive by looking for its object and its agent", "Decide among Forms I, II and IV by meaning, by the object and by the dictionary entry", "State when two readings are both sound and the text allows either"] }
+      - { n: 4, kind: lab, minutes: 60, title: { en: "Disambiguation drills on real sentences", ar: "تمارين الترجيح بين القراءات في جمل من النصوص" }, objectives: ["Resolve twenty ambiguous words in sentences taken from the reading texts", "Write for each the rejected reading and the reason", "Name the three ambiguities you still find hardest"] }
+  - n: 8
+    title: { en: "Reading reports", ar: "قراءة نصوص الحديث" }
+    summary: { en: "The first genre is the one you know best in translation. A report opens with a chain made of a few formulas and many names, and names bring diptotes, kunyas that decline and the word ibn in its several spellings. The text is usually speech inside speech, marked only by the verb qala. You learn to read chains fluently, to keep track of who is speaking, and then you read unvowelled reports of rising length from Riyad al-salihin. The course reads these reports as Arabic; it does not grade them." }
+    outcomes: [ARB202.O1, ARB202.O8, ARB202.O2]
+    practice_minutes: 120
+    practice: { en: "Vowel fifteen chains of transmitters; mark the speaker of every quoted sentence in ten reports; vowel and translate eight unvowelled reports of thirty to eighty words, each with five recorded decisions and the dictionary entries used." }
+    primary_source: { en: "Twelve reports from Riyad al-salihin of al-Nawawi, unvowelled, graded from short to long: you vowel, translate and annotate each, and check your reading against a vowelled edition." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The chain as a text: formulas and names", ar: "السند نصًّا: الصيغ والأسماء" }, objectives: ["Read the formulas of transmission aloud with correct vowels", "Vowel names with ibn, abu and their cases in a chain", "Explain when the alif of ibn is written and when it is dropped"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Speech within speech", ar: "القول ومقول القول" }, objectives: ["Mark the limits of each quotation in a report with three speakers", "Recognise the vocative, the oath and the question as signs that speech has begun", "Vowel the particle after the verb of saying"] }
+      - { n: 3, kind: reading, minutes: 60, title: { en: "Unvowelled reports: short texts", ar: "أحاديث غير مشكولة: نصوص قصيرة" }, objectives: ["Vowel and translate four reports of up to forty words", "Record the test used for each ambiguous word", "Look up the rare words and record the entries"] }
+      - { n: 4, kind: reading, minutes: 60, title: { en: "Unvowelled reports: longer texts with dialogue", ar: "أحاديث غير مشكولة: نصوص أطول فيها حوار" }, objectives: ["Vowel and translate two reports of about eighty words", "Follow the change of speakers without quotation marks", "Compare your reading with a vowelled edition and classify each difference"] }
+  - n: 9
+    title: { en: "Reading biography and narrative", ar: "قراءة نصوص السيرة" }
+    summary: { en: "Narrative prose moves through time, and Arabic marks the movement with a small set of words: fa for the next step, thumma for a later one, lamma for when, hatta for until, kana with an imperfect verb for what used to happen. Narratives are also full of people and places, with genealogies several names long. You learn these devices and then read two passages from the Sira of Ibn Hisham (d. 218/833) on events you studied in SIR101 and SIR102, so that knowledge of the story supports the reading of the language." }
+    outcomes: [ARB202.O1, ARB202.O8, ARB202.O3]
+    practice_minutes: 120
+    practice: { en: "Mark the narrative connectors in six passages and state the time relation each expresses; vowel ten genealogies; vowel and translate three unvowelled passages of about one hundred words from the Sira, recording eight decisions in each." }
+    primary_source: { en: "Two passages of the Sira of Ibn Hisham on events already studied in SIR101 and SIR102, unvowelled, with a glossary for rare words: you vowel, translate and annotate, and set your translation beside a published one." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Narrative tenses and connectors", ar: "أزمنة السرد وأدوات الربط" }, objectives: ["Translate kana with an imperfect and qad with a perfect correctly", "Distinguish fa, thumma, lamma, hatta and idh by the time relation each marks", "Mark the backbone of events in a narrative passage apart from its background"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Names, places and genealogies", ar: "الأسماء والأماكن والأنساب" }, objectives: ["Read a genealogy of five names with correct cases", "Recognise tribal and place names and vowel them from a reference", "Explain how the Sira introduces its transmitters"] }
+      - { n: 3, kind: reading, minutes: 60, title: { en: "A passage of the Sira: first reading", ar: "نص من السيرة: القراءة الأولى" }, objectives: ["Vowel and translate an unvowelled passage of about one hundred words", "Bracket each relative and conditional clause in it", "Record five decisions with the tool used for each"] }
+      - { n: 4, kind: reading, minutes: 60, title: { en: "A passage of the Sira: second reading, with a glossed line of verse", ar: "نص من السيرة: القراءة الثانية مع بيت شعر مشروح" }, objectives: ["Vowel and translate a second passage with less help", "Read a line of verse with its gloss and say why verse is harder than prose", "Compare your translation with a published one and explain two differences"] }
+  - n: 10
+    title: { en: "Reading the legal primers", ar: "قراءة المتون الفقهية" }
+    summary: { en: "A primer is written to be memorised, so it leaves out whatever a student can supply: subjects, verbs, even whole clauses. It lists, it stacks conditions, and it uses technical words in fixed senses. You already know the content of the chapters on purification, prayer, fasting and zakat from FIQ101 and FIQ201; now you read them in the original, in all four primers, and see how a commentary weaves its own words between the words of the text. The aim is reading. The course draws no ruling from these passages." }
+    outcomes: [ARB202.O1, ARB202.O8, ARB202.O4, ARB202.O5]
+    practice_minutes: 120
+    practice: { en: "Supply the omitted words in twenty clipped sentences from the primers; vowel and translate four chapters of sixty to one hundred words, one from each primer; separate the text from the commentary in two commented passages and vowel both layers." }
+    primary_source: { en: "One chapter on a subject already studied, read unvowelled in each of the four primers, and the same chapter of Abu Shuja' with the commentary of Ibn Qasim al-Ghazzi: you vowel, translate and mark what the commentary adds to each phrase." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "How a primer compresses", ar: "أسلوب المتون في الإيجاز" }, objectives: ["Identify an omitted subject, verb or predicate and supply it", "Read a numbered list in which the items share one opening word", "Recognise ten technical terms in their fixed legal sense"] }
+      - { n: 2, kind: reading, minutes: 60, title: { en: "One chapter in two primers: Abu Shuja' and al-Quduri", ar: "باب واحد في متنين: أبو شجاع والقدوري" }, objectives: ["Vowel and translate the same chapter in the two primers", "Compare how each orders and words the same material", "Record the grammatical point behind five differences of wording"] }
+      - { n: 3, kind: reading, minutes: 60, title: { en: "The Risala and the 'Umda: two more styles", ar: "الرسالة والعمدة: أسلوبان آخران" }, objectives: ["Vowel and translate a passage of the Risala of Ibn Abi Zayd", "Vowel and translate a passage of the 'Umda of Ibn Qudama, including the report it cites", "Describe one feature of style that sets each primer apart"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "From primer to commentary: reading a commented line", ar: "من المتن إلى الشرح: قراءة سطر مشروح" }, objectives: ["Separate the words of the text from the words of the commentary in a woven commentary", "Explain how the commentator completes the grammar of the text", "Vowel and translate a commented passage of sixty words"] }
+  - n: 11
+    title: { en: "Reading the grammarians: Qatr al-nada", ar: "قراءة كتب النحو: قطر الندى" }
+    summary: { en: "From now on your reference grammar can be an Arabic one. Qatr al-nada is a concise text by Ibn Hisham al-Ansari with his own commentary, fuller and more exact than the Ajurrumiyya and arranged in the same broad order. You learn its plan, the denser prose in which grammarians write, and how they cite a verse or a line of poetry as evidence. You read one chapter in full on a topic of this course, and you practise the real task: going from a difficulty in a text to the paragraph that resolves it." }
+    outcomes: [ARB202.O9, ARB202.O1]
+    practice_minutes: 120
+    practice: { en: "Match forty grammatical terms in Arabic to their English names; locate the chapter of Qatr al-nada for twenty points of grammar; vowel and translate two paragraphs of its commentary; resolve eight difficulties from the reading texts by citing the paragraph that explains each." }
+    primary_source: { en: "The chapter of Qatr al-nada on the la of absolute negation with Ibn Hisham's own commentary, partly vowelled: you read it in full, restate each rule and match it to what module 5 taught." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Ibn Hisham and the plan of Qatr al-nada", ar: "ابن هشام الأنصاري وخطة قطر الندى" }, objectives: ["State who Ibn Hisham al-Ansari was and name three of his works", "Outline the order of chapters of Qatr al-nada and compare it with the Ajurrumiyya", "Explain how the text and the author's commentary are printed together"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The Arabic of the grammarians", ar: "لغة النحاة وطريقتهم في الاستشهاد" }, objectives: ["Read the fixed phrases with which a grammarian states a rule, a condition and an exception", "Recognise how a verse of the Qur'an or a line of poetry is introduced as evidence", "Translate a paragraph of grammatical prose"] }
+      - { n: 3, kind: reading, minutes: 60, title: { en: "A chapter read in full", ar: "قراءة باب كامل من قطر الندى" }, objectives: ["Read the chapter on the la of absolute negation and translate it", "List its rules in order and the example given for each", "Note one point the chapter adds to what the course taught"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Looking it up: from a difficulty to the paragraph that resolves it", ar: "من الإشكال في النص إلى موضعه في كتاب النحو" }, objectives: ["Name the grammatical topic behind a difficulty in a text", "Find the topic in Qatr al-nada and in an English reference grammar", "Write a two-line note that cites the paragraph and applies it"] }
+  - n: 12
+    title: { en: "The annotated reading: integration and review", ar: "القراءة المشروحة: تطبيق جامع ومراجعة" }
+    summary: { en: "An annotated reading shows your work. It gives the text with its vowels, a translation, and notes that explain each decision a reader could question: why this ending, why this pattern, why this sense, what else was possible. You learn the form of a good note, prepare two guided readings in different genres, review your own work against a checklist, and then review the grammar of the whole course before taking the assignment on a passage you choose." }
+    outcomes: [ARB202.O10, ARB202.O1, ARB202.O2, ARB202.O9]
+    practice_minutes: 120
+    practice: { en: "Cumulative retrieval of the grammar of modules 2 to 7; then two full practice readings of about one hundred and twenty unvowelled words in two genres, each vowelled, translated and annotated with fifteen notes, and checked against a worked key." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "What an annotation is", ar: "ما التعليق على النص" }, objectives: ["Distinguish notes on vowelling, on grammar, on vocabulary and on alternatives", "Write a note that states the decision, the reason and the tool used", "Recognise a note that only restates the translation"] }
+      - { n: 2, kind: workshop, minutes: 60, title: { en: "A guided annotated reading", ar: "قراءة مشروحة بإرشاد" }, objectives: ["Vowel and translate an unvowelled passage of about one hundred and twenty words", "Write fifteen notes on it in the taught form", "List three places where two readings were possible"] }
+      - { n: 3, kind: workshop, minutes: 60, title: { en: "A second reading in another genre, and reviewing your own work", ar: "قراءة ثانية في فن آخر ومراجعة العمل" }, objectives: ["Annotate a passage of a different genre with less help", "Check the reading against the review checklist", "Correct it and record what each correction teaches"] }
+      - { n: 4, kind: review, minutes: 60, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the rules of relative clauses, conditionals, numbers, diptotes, the elative and la without notes", "Vowel a mixed set of thirty sentences", "Name your three weakest points and plan their review before year 3"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Hisham al-Ansari (d. 761/1360), Qatr al-nada wa-ball al-sada, with the author's own commentary.", note: { en: "The reference grammar of the course. Its plan is taught in module 11 and one chapter is read in full; other paragraphs are cited where a reading text needs them." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Ajurrum (d. 723/1323), al-Muqaddima al-Ajurrumiyya.", note: { en: "The primer completed in ARB201. Its list of conditional particles is reread in module 3." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya.", note: { en: "Reports parsed with vowels in ARB201, used without vowels in module 1." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), Riyad al-salihin.", note: { en: "The source of the graded unvowelled reports read in module 8." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Ibn Hisham (d. 218/833), al-Sira al-nabawiyya. English: The Life of Muhammad, trans. Alfred Guillaume (Oxford University Press, 1955).", note: { en: "Two passages on events already studied are read unvowelled in module 9. The published translation is for comparison after your own." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Abu Shuja' al-Isfahani (d. after 500/1107), Matn al-Ghaya wa-l-taqrib.", note: { en: "The Shafi'i primer, read in Arabic in module 10 with its commentary." } }
+  - { id: r7, kind: primary, access: onsite, cite: "al-Quduri (d. 428/1037), Mukhtasar al-Quduri.", note: { en: "The Hanafi primer, read in Arabic in modules 3 and 10." } }
+  - { id: r8, kind: primary, access: onsite, cite: "Ibn Abi Zayd al-Qayrawani (d. 386/996), al-Risala.", note: { en: "The Maliki primer, read in Arabic in module 10." } }
+  - { id: r9, kind: primary, access: onsite, cite: "Ibn Qudama (d. 620/1223), 'Umdat al-fiqh.", note: { en: "The Hanbali primer, read in Arabic in module 10." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "Ibn Qasim al-Ghazzi (d. 918/1512), Fath al-qarib al-mujib fi sharh alfaz al-Taqrib.", note: { en: "The standard short commentary on the primer of Abu Shuja'. One commented chapter is read in module 10 to show how text and commentary are woven." } }
+  - { id: r11, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), Sahih, Kitab al-Zakat: the letter of Abu Bakr on the zakat of livestock.", note: { en: "Read in translation in FIQ201; used here in module 4 as a text full of numbers." } }
+  - { id: r12, kind: reference, access: public-domain, cite: "W. Wright, A Grammar of the Arabic Language, 3rd ed., revised by W. Robertson Smith and M. J. de Goeje, 2 vols (Cambridge University Press, 1896 to 1898).", note: { en: "The full reference grammar in English. Volume 2 on syntax is the place to check a construction." } }
+  - { id: r13, kind: reference, access: purchase, cite: "Wolfdietrich Fischer, A Grammar of Classical Arabic, 3rd revised ed., trans. Jonathan Rodgers (Yale University Press, 2002).", note: { en: "A compact reference grammar with a good index, quick to consult while reading." } }
+  - { id: r14, kind: reference, access: purchase, cite: "Hans Wehr, A Dictionary of Modern Written Arabic, ed. J Milton Cowan, 4th ed. (Harrassowitz, 1979).", note: { en: "The everyday root dictionary. It records broken plurals under the singular." } }
+  - { id: r15, kind: reference, access: public-domain, cite: "Edward William Lane, An Arabic-English Lexicon, 8 parts (London: Williams and Norgate, 1863 to 1893).", note: { en: "For classical senses that a modern dictionary does not give." } }
+  - { id: r16, kind: reference, access: public-domain, cite: "Ahmad ibn Muhammad al-Fayyumi (d. c. 770/1368), al-Misbah al-munir fi gharib al-Sharh al-kabir.", note: { en: "A classical dictionary compiled to explain the vocabulary of a work of law. Useful for the technical words of the primers in module 10." } }
+  - { id: r17, kind: reference, access: public-domain, cite: "Majd al-Din Ibn al-Athir (d. 606/1210), al-Nihaya fi gharib al-hadith wa-l-athar.", note: { en: "The classical dictionary of rare words in reports. Consulted for the reports of module 8." } }
+  - { id: r18, kind: secondary, access: purchase, cite: "W. M. Thackston, An Introduction to Koranic and Classical Arabic: An Elementary Grammar of the Language (1994).", note: { en: "A textbook in English with graded classical readings. Optional further practice on the grammar of modules 2 to 5." } }
+terms:
+  - { term: dabt, ar: الضبط, gloss: { en: "Marking a text with the vowels and signs that fix its reading." } }
+  - { term: tashkil, ar: التشكيل, gloss: { en: "Vowelling: supplying the short vowels of a text." } }
+  - { term: ism mawsul, ar: الاسم الموصول, gloss: { en: "A relative noun such as alladhi, which needs a clause to complete it." } }
+  - { term: sila, ar: الصلة, gloss: { en: "The clause that completes a relative noun." } }
+  - { term: "'a'id", ar: العائد, gloss: { en: "The returning pronoun inside a relative clause that points back to the noun." } }
+  - { term: jumlat al-sifa, ar: جملة الصفة, gloss: { en: "A clause that describes an indefinite noun, with no relative word." } }
+  - { term: shart, ar: الشرط, gloss: { en: "The condition: the first clause of a conditional sentence." } }
+  - { term: jawab al-shart, ar: جواب الشرط, gloss: { en: "The answer: the clause that depends on the condition." } }
+  - { term: adat al-shart, ar: أداة الشرط, gloss: { en: "A conditional particle or noun, such as in, idha, law or man." } }
+  - { term: lawla, ar: لولا, gloss: { en: "Were it not for: a particle of what was prevented by something existing." } }
+  - { term: "'adad", ar: العدد, gloss: { en: "A number; the grammar of number words." } }
+  - { term: ma'dud, ar: المعدود, gloss: { en: "The counted noun that follows a number." } }
+  - { term: mamnu' min al-sarf, ar: الممنوع من الصرف, gloss: { en: "A diptote: a noun without tanwin whose genitive is shown by fatha." } }
+  - { term: ism al-tafdil, ar: اسم التفضيل, gloss: { en: "The elative: the pattern af'al used for more and most." } }
+  - { term: la al-nafiya lil-jins, ar: لا النافية للجنس, gloss: { en: "The la that denies a whole kind and governs its noun like inna." } }
+  - { term: jam' al-taksir, ar: جمع التكسير, gloss: { en: "The broken plural, formed by changing the shape of the singular." } }
+  - { term: jam' al-qilla, ar: جمع القلة, gloss: { en: "A plural of few, on one of four patterns, properly for three to ten." } }
+  - { term: jam' al-kathra, ar: جمع الكثرة, gloss: { en: "A plural of many, on any of the other broken patterns." } }
+  - { term: ism al-makan, ar: اسم المكان, gloss: { en: "A noun of place, formed from a verb to name where its action happens." } }
+  - { term: ism al-zaman, ar: اسم الزمان, gloss: { en: "A noun of time, on the same patterns as the noun of place." } }
+  - { term: ism al-ala, ar: اسم الآلة, gloss: { en: "A noun of instrument, naming the tool of an action." } }
+  - { term: nisba, ar: النسبة, gloss: { en: "The relative adjective in a doubled ya', showing belonging to a place, tribe or thing." } }
+  - { term: tasghir, ar: التصغير, gloss: { en: "The diminutive, formed on the pattern fu'ayl and its like." } }
+  - { term: ma al-masdariyya, ar: ما المصدرية, gloss: { en: "The ma that turns the following verb into the equivalent of a verbal noun." } }
+  - { term: mabni lil-majhul, ar: المبني للمجهول, gloss: { en: "The passive, which in unvowelled text looks like the active." } }
+  - { term: hadhf, ar: الحذف, gloss: { en: "Omission of a word that the reader is expected to supply." } }
+  - { term: taqdir, ar: التقدير, gloss: { en: "Supplying in the mind a word that is understood but not written." } }
+  - { term: siyaq, ar: السياق, gloss: { en: "Context: what comes before and after, used to decide between readings." } }
+  - { term: maqul al-qawl, ar: مقول القول, gloss: { en: "The words quoted after a verb of saying." } }
+  - { term: nasab, ar: النسب, gloss: { en: "Genealogy: the chain of ibn that names a person's forefathers." } }
+  - { term: kunya, ar: الكنية, gloss: { en: "A name formed with abu or umm, which declines in the three cases." } }
+  - { term: matn, ar: المتن, gloss: { en: "A concise base text written to be memorised and explained." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary on a base text." } }
+  - { term: sharh mamzuj, ar: الشرح الممزوج, gloss: { en: "A woven commentary, whose words run on from the words of the text." } }
+  - { term: shahid, ar: الشاهد, gloss: { en: "A verse or line of poetry cited by a grammarian as evidence for a rule." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier rules and closes with exercises that give feedback on each answer. Every module ends with a long mixed practice set of unvowelled sentences in which earlier grammar returns, and you keep a log of the words you misread and why. None of it is timed and all of it can be repeated with different sentences." }
+  authentic:
+    title: { en: "An annotated Arabic reading of an unvowelled passage" }
+    minutes: 300
+    brief: { en: "Choose one of three unvowelled passages of about one hundred and sixty words that were not read in the course: a group of reports, a narrative from the Sira, or a chapter of a legal primer. None contains a verse of the Qur'an. Produce four things. First, the passage fully vowelled. Second, a plain English translation. Third, at least twenty-five notes, each on one word or phrase a reader could question: the decision you took, the grammatical or lexical reason, and the tool you used, with the dictionary entry or the section of Qatr al-nada or of an English grammar. Fourth, a list of at least five places where two readings were possible, with the reading you rejected and your reason. Then check your work against the review checklist, correct it, and add a short statement of what you are still unsure of. The passage is an exercise in reading; draw no ruling and no grading from it." }
+    rubric:
+      - { criterion: "Accuracy of the vowelling", levels: ["Many patterns and endings are wrong", "Common words are right; endings after numbers, diptotes or particles are often wrong", "Nearly all vowels are right, including the constructions taught in the course", "Right throughout, including names, passives and rare patterns"] }
+      - { criterion: "Translation", levels: ["Clauses are attached to the wrong words or conditions are misread", "The sense is broadly right; some clauses or tenses are mistaken", "Accurate, with every clause and condition correctly placed", "Accurate and natural, and faithful to what the Arabic leaves open"] }
+      - { criterion: "Notes and use of tools", levels: ["Notes restate the translation", "Notes give reasons for some decisions; tools are not cited", "Each note gives decision, reason and the tool with a reference", "Notes choose the points that truly need comment and cite the Arabic grammar accurately"] }
+      - { criterion: "Alternatives and honesty about doubt", levels: ["No alternatives are considered", "Alternatives are listed without reasons", "Five real alternatives are weighed with reasons", "Alternatives are weighed, both readings are kept where the text allows both, and remaining doubt is stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: unvowelled sentences to vowel and parse on each construction of modules 2 to 7; ambiguous words to resolve with a stated reason; and one unseen unvowelled passage of about one hundred words to vowel, translate and annotate briefly with the dictionary and the reference grammar open. It is not timed and can be retaken with a different passage." }
+    blueprint:
+      - { outcome: ARB202.O1, weight: 22, demand: apply }
+      - { outcome: ARB202.O2, weight: 12, demand: analyze }
+      - { outcome: ARB202.O3, weight: 8, demand: apply }
+      - { outcome: ARB202.O4, weight: 10, demand: apply }
+      - { outcome: ARB202.O5, weight: 8, demand: apply }
+      - { outcome: ARB202.O6, weight: 8, demand: apply }
+      - { outcome: ARB202.O7, weight: 8, demand: apply }
+      - { outcome: ARB202.O8, weight: 6, demand: understand }
+      - { outcome: ARB202.O9, weight: 8, demand: apply }
+      - { outcome: ARB202.O10, weight: 10, demand: evaluate }
+labs: [arabic-parsing, translation-workshop]
+scope_notes:
+  en: >-
+    This course teaches reading. The reports are read as Arabic and are not graded; the legal chapters are read as
+    Arabic and no ruling is drawn from them or preferred among the schools. Poetry is met only in single glossed
+    lines. Rhetoric and the finer points of meaning belong to ARB301, and sustained difficult prose to ARB302. No
+    verse of the Qur'an is typed: where a grammarian cites one it is given by number. The course certifies no level
+    of proficiency.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

@@ -1,0 +1,273 @@
+id: ARB201
+kind: core
+title:
+  en: "Arabic III: intermediate grammar and regular and weak verbs"
+  ar: "اللغة العربية ٣: النحو المتوسط وتصريف الأفعال الصحيحة والمعتلة"
+short:
+  en: The rest of the Ajurrumiyya, the ten verb forms, the weak verbs and the root dictionary, practised until you can parse a vowelled passage and say why.
+  ar: بقية الآجرومية، وأوزان الفعل العشرة، والأفعال المعتلة، والمعجم المرتب على الجذور، مع التمرين حتى تعرب نصًا مشكولًا وتعلل إعرابك.
+domain: arabic
+domains: [arabic]
+year: 2
+semester: 3
+hours: 80
+requires: [ARB102]
+concurrent: []
+description:
+  en: >-
+    You arrive able to parse a simple nominal or verbal sentence. This course finishes the grammar of the primer
+    and opens the morphology of the verb. In the first half you complete the Ajurrumiyya of Ibn Ajurrum
+    (d. 723/1323): the signs of i'rab that are letters and not vowels, the three moods of the imperfect and the
+    particles that govern them, kana, inna, zanna and their sisters, the passive, the five objects, the
+    circumstantial and the specifying accusative, exception, the vocative and the followers. In the second half
+    you learn the scale of morphology, the derived verb forms II to X with the meanings each adds, the verbal
+    noun and the participles, and then the verbs that do not behave: doubled, hamzated, assimilated, hollow and
+    defective. Midway you learn to strip a word to its root and find it in a root-ordered dictionary. Every module
+    ends in parsing, and the course ends with an unseen vowelled passage that you parse, translate and justify.
+why:
+  en: >-
+    ARB202 takes away the vowels, and that is only possible for a reader who can predict them from grammar and
+    pattern. Every later course that reads Arabic (QUR301, HAD301, USL301, ARB301 and after) assumes that you can
+    name the role of a word, recognise a derived or weak verb and find its root in a dictionary.
+outcomes:
+  - { id: ARB201.O1, level: analyze, text: { en: "Parse a vowelled classical sentence in full: give each word's kind, role, case or mood and sign, name the governing particle, and identify the form and the type of every derived or weak verb." } }
+  - { id: ARB201.O2, level: remember, text: { en: "Recall the definitions and the lists of the Ajurrumiyya: the particles of the subjunctive and the jussive, the sisters of kana, inna and zanna, and the nouns in the nominative, the accusative and the genitive." } }
+  - { id: ARB201.O3, level: apply, text: { en: "Put an imperfect verb in the correct mood after a given particle, including the five verbs and verbs with a weak final radical, and show the sign of the mood." } }
+  - { id: ARB201.O4, level: apply, text: { en: "Apply kana, inna, zanna and their sisters to a nominal sentence, and turn an active sentence into the passive, stating the change of case each operation makes." } }
+  - { id: ARB201.O5, level: analyze, text: { en: "Distinguish in context the accusative roles (the five objects, hal, tamyiz, the excepted noun, the vocative) and the four followers, and give the test that decides each identification." } }
+  - { id: ARB201.O6, level: apply, text: { en: "Conjugate and recognise the derived forms II to X in the perfect, the imperfect and the imperative, active and passive, and state the meanings each form commonly adds to the root." } }
+  - { id: ARB201.O7, level: apply, text: { en: "Conjugate the doubled, hamzated, assimilated, hollow and defective verbs of Form I and recognise the same roots in the derived forms." } }
+  - { id: ARB201.O8, level: apply, text: { en: "Form and recognise the verbal noun and the active and passive participles of Form I and of the derived forms, from sound and from weak roots." } }
+  - { id: ARB201.O9, level: apply, text: { en: "Reduce a word to its root, find it in a root-ordered dictionary and choose the sense that fits the sentence." } }
+  - { id: ARB201.O10, level: evaluate, text: { en: "Justify a parsing or a translation choice in writing, state the alternative where one exists and explain why it was not chosen." } }
+modules:
+  - n: 1
+    title: { en: "The parsing routine and the signs that are letters", ar: "طريقة الإعراب وعلامات الإعراب الفرعية" }
+    summary: { en: "You begin by fixing the routine you will use all year: for every word, its kind, its role, its case or mood, and the sign that shows it. Then you finish the chapter of the Ajurrumiyya on the signs of i'rab that ARB102 left half open: the five nouns, the dual and the sound plurals seen again as a system, the five verbs, and the words whose sign is estimated because it cannot be pronounced. Everything later in the course is written in this vocabulary." }
+    outcomes: [ARB201.O1, ARB201.O2]
+    practice_minutes: 120
+    practice: { en: "Decline the five nouns in twelve short sentences; mark the sign of case or mood on forty words and say whether it is a vowel, a letter or a dropped letter; write the full i'rab of six sentences of four to six words in the fixed wording of the commentaries." }
+    primary_source: { en: "The Ajurrumiyya of Ibn Ajurrum, the chapter on knowing the signs of i'rab, read in vowelled Arabic with a facing translation; you turn its prose into a table of signs." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The parsing routine in four questions", ar: "طريقة الإعراب في أربعة أسئلة" }, objectives: ["State the four questions of the routine in order: kind of word, role, case or mood, sign", "Distinguish a declinable word from an indeclinable one and name three indeclinable classes", "Parse aloud a three-word nominal sentence and a three-word verbal sentence with the routine"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The five nouns, the dual and the sound plurals", ar: "الأسماء الخمسة والمثنى وجمعا السلامة" }, objectives: ["Decline the five nouns in the three cases and state the conditions under which they take letters as signs", "Identify the case of a dual and of a sound masculine plural from its ending", "Explain why the sound feminine plural takes kasra in the accusative"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "The five verbs", ar: "الأفعال الخمسة" }, objectives: ["List the five verbs of a given root", "Explain that the final nun is the sign of the indicative and its absence the sign of the other two moods", "Recognise the five verbs in a vowelled sentence and state their mood"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Estimated signs and a first full parse", ar: "الإعراب التقديري وأول إعراب كامل" }, objectives: ["Explain why a noun ending in alif shows no case vowel and a noun ending in ya' shows only the fatha", "Parse a sentence that contains an estimated sign in the wording of the commentaries", "Write the full i'rab of a five-word sentence without help"] }
+  - n: 2
+    title: { en: "The moods of the imperfect verb", ar: "إعراب الفعل المضارع: الرفع والنصب والجزم" }
+    summary: { en: "The Ajurrumiyya says the imperfect verb is always in the indicative until a particle of the subjunctive or the jussive comes before it, and it lists ten of the first and eighteen of the second. You learn the particles you will meet on every page (an, lan, kay, hatta, the lam of purpose; lam, lamma, the lam of command, the la of prohibition), what each means, and how the mood shows on a sound verb, on the five verbs and on a verb with a weak final letter. The conditional particles are met here only as jussive particles; ARB202 teaches the conditional sentence." }
+    outcomes: [ARB201.O2, ARB201.O3]
+    practice_minutes: 120
+    practice: { en: "Put thirty imperfect verbs in the mood a given particle requires and write the sign; correct ten sentences with a wrong mood; translate fifteen sentences that differ only in the particle; recite the two lists of the primer from memory." }
+    primary_source: { en: "The Ajurrumiyya, the chapter on verbs with its lists of the particles of the subjunctive and the jussive, read in Arabic; you sort the particles into those taught now and those left to ARB202." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The indicative, and what removes it", ar: "رفع المضارع وما يزيله" }, objectives: ["State the rule of the Ajurrumiyya for the mood of the imperfect", "Name the sign of each mood on a sound verb, on the five verbs and on a weak-final verb", "Identify the mood of ten vowelled verbs and the reason for it"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The particles of the subjunctive", ar: "نواصب الفعل المضارع" }, objectives: ["Use an, lan, kay, hatta and the lam of purpose with the correct mood", "Explain what an and its verb together stand for in the sentence", "Translate sentences of purpose, denial of the future and continuation up to a limit"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "The particles of the jussive", ar: "جوازم الفعل المضارع" }, objectives: ["Use lam, lamma, the lam of command and the la of prohibition with the correct mood", "Distinguish the la of prohibition from the la of negation by the mood of the verb", "Explain how lam turns an imperfect form into a past meaning"] }
+      - { n: 4, kind: reading, minutes: 60, title: { en: "Reading the chapter on verbs in the Ajurrumiyya", ar: "قراءة باب الأفعال من الآجرومية" }, objectives: ["Read the chapter aloud with correct vowels and translate it", "Recall the ten particles of the subjunctive and the eighteen of the jussive as Ibn Ajurrum counts them", "Point out the particles that govern two verbs and say where the programme treats them"] }
+  - n: 3
+    title: { en: "Kana, inna, zanna and their sisters", ar: "النواسخ: كان وإنّ وظنّ وأخواتها" }
+    summary: { en: "Three families of words enter the nominal sentence and change the case of its two parts. Kana and her sisters leave the subject in the nominative and put the predicate in the accusative. Inna and her sisters do the reverse. Zanna and her sisters make both parts objects. You learn the members of each family as the Ajurrumiyya lists them, the meaning each adds (time, becoming, negation, emphasis, wish, hope, belief), and how to recognise the subject and predicate when the order is changed." }
+    outcomes: [ARB201.O2, ARB201.O4]
+    practice_minutes: 120
+    practice: { en: "Transform twenty nominal sentences with a named word from each family and vowel the result; undo the operation on ten sentences to recover the original subject and predicate; parse eight sentences in which the predicate comes first." }
+    primary_source: { en: "The Ajurrumiyya, the chapter on the words that govern the subject and the predicate, read in Arabic; you copy its three lists and attach one vowelled example of your own to each member." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Kana and her sisters", ar: "كان وأخواتها" }, objectives: ["List the sisters of kana and group them by meaning", "Vowel the noun and the predicate of kana correctly", "Conjugate kana and laysa in the perfect with all persons"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Inna and her sisters", ar: "إنّ وأخواتها" }, objectives: ["List the six particles and state the meaning of each", "Vowel the noun and the predicate of inna correctly", "Recognise the noun of inna when it is an attached pronoun or comes after the predicate"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Zanna and her sisters", ar: "ظنّ وأخواتها" }, objectives: ["Explain why these verbs take two objects that were a subject and a predicate", "Group the verbs into verbs of certainty, of supposition and of making", "Parse a sentence with two objects after a verb of the heart"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Before and after: transforming sentences", ar: "قبل الناسخ وبعده: تحويل الجمل" }, objectives: ["Apply any member of the three families to a given nominal sentence", "Recover the underlying nominal sentence from a transformed one", "Explain in one sentence the change of meaning each transformation makes"] }
+  - n: 4
+    title: { en: "The passive and the five objects", ar: "المبني للمجهول والمفاعيل الخمسة" }
+    summary: { en: "The verbal sentence grows. First the passive: how the verb changes its vowels and how the object rises to take the place of the unnamed agent. Then the five nouns that the grammarians call objects: the direct object, the absolute object that repeats the verb's own verbal noun, the object of reason, the adverb of time or place, and the object of accompaniment. For each you learn the question it answers, so that you can tell them apart when all of them are simply nouns in the accusative." }
+    outcomes: [ARB201.O1, ARB201.O4, ARB201.O5]
+    practice_minutes: 120
+    practice: { en: "Turn fifteen active sentences into the passive and back; label the accusative nouns in thirty sentences by the question each answers; parse six sentences that contain two different objects; translate ten sentences with an absolute object naturally into English." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The passive verb and the deputy of the agent", ar: "الفعل المبني للمجهول ونائب الفاعل" }, objectives: ["Form the passive of a sound Form I verb in the perfect and the imperfect", "Identify the deputy of the agent and give its case", "State three reasons a writer leaves the agent unnamed"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The direct object and the object pronouns", ar: "المفعول به والضمائر المتصلة والمنفصلة" }, objectives: ["Identify the direct object when it comes before the subject or before the verb", "Attach the object pronouns to a verb and read the result", "Recognise the separate accusative pronouns built on iyya"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "The absolute object and the object of reason", ar: "المفعول المطلق والمفعول لأجله" }, objectives: ["Explain the three uses of the absolute object: emphasis, kind and number", "Identify an object of reason and restate it with a preposition", "Distinguish the two from a direct object in vowelled sentences"] }
+      - { n: 4, kind: lesson, minutes: 60, title: { en: "Adverbs of time and place, and the object of accompaniment", ar: "ظرف الزمان وظرف المكان والمفعول معه" }, objectives: ["List ten common adverbs of time and ten of place and use them in the accusative", "Distinguish the waw of accompaniment from the waw of coordination", "Parse a sentence that contains an adverb followed by a genitive"] }
+  - n: 5
+    title: { en: "Hal, tamyiz, exception and the vocative", ar: "الحال والتمييز والاستثناء والنداء" }
+    summary: { en: "Four more accusatives, each with its own logic. The hal describes the state of someone at the time of the action. The tamyiz removes a vagueness, after a measure, a number or a whole sentence. The excepted noun after illa is accusative in one kind of sentence and follows its neighbour in another. The vocative is a noun addressed, built on a single vowel in two of its five kinds and accusative in the other three. You learn the conditions the Ajurrumiyya gives for each and the tests that separate them." }
+    outcomes: [ARB201.O2, ARB201.O5]
+    practice_minutes: 120
+    practice: { en: "Sort forty accusative nouns into hal, tamyiz, excepted noun and one of the five objects, with the test used; vowel the excepted noun in twelve sentences of the three kinds; vowel fifteen vocatives and name the kind of each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The circumstantial accusative", ar: "الحال" }, objectives: ["State the conditions of the hal: indefinite, after a complete sentence, with a definite owner", "Identify the owner of the state in a sentence", "Recognise a hal that is a sentence introduced by waw"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The specifying accusative", ar: "التمييز" }, objectives: ["Explain what vagueness a tamyiz removes after a measure, a number and a sentence", "Distinguish a tamyiz from a hal by the test of in what respect against in what state", "Vowel the counted noun after eleven to ninety-nine as a first use of the rule"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Exception with illa, ghayr and siwa", ar: "الاستثناء بإلا وغير وسوى" }, objectives: ["Classify a sentence of exception as complete and affirmative, complete and negative, or incomplete", "Give the case of the noun after illa in each of the three", "Explain why the noun after ghayr and siwa is always genitive"] }
+      - { n: 4, kind: lesson, minutes: 60, title: { en: "The vocative", ar: "المنادى" }, objectives: ["Name the five kinds of vocative in the Ajurrumiyya", "Say which kinds are built on damma and which are accusative", "Vowel a vocative that is the first term of an idafa"] }
+  - n: 6
+    title: { en: "The followers, and the whole Ajurrumiyya on one page", ar: "التوابع وخلاصة الآجرومية" }
+    summary: { en: "Four kinds of word take their case from the word before them: the adjective you know from ARB102, the coordinated noun, the emphasis and the substitute. With these the primer is complete, and you gather it: seven kinds of noun in the nominative, fifteen in the accusative, three ways into the genitive. The module ends with a short report from the Forty of al-Nawawi parsed word by word, the first time you use the whole system on a real text." }
+    outcomes: [ARB201.O1, ARB201.O2, ARB201.O5]
+    practice_minutes: 120
+    practice: { en: "Identify the follower and what it follows in twenty-five sentences; rebuild from memory the chart of the nominatives, accusatives and genitives with one example each; write the complete i'rab of two short reports of about fifteen words." }
+    primary_source: { en: "Two short reports from the Forty of al-Nawawi, already read in translation in HAD101, given in vowelled Arabic: you parse every word and mark which chapter of the Ajurrumiyya explains it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Coordination and its particles", ar: "العطف وحروفه" }, objectives: ["List the ten particles of coordination in the Ajurrumiyya with the meaning of each", "Distinguish order with fa', delay with thumma and choice with aw", "Give the case of a coordinated noun from the noun it is joined to"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Emphasis and substitution", ar: "التوكيد والبدل" }, objectives: ["Use nafs, 'ayn, kull and ajma' as words of emphasis with the returning pronoun", "Name the four kinds of substitute and give an example of each", "Distinguish a substitute from an adjective"] }
+      - { n: 3, kind: review, minutes: 60, title: { en: "The chart of the nominatives, accusatives and genitives", ar: "جدول المرفوعات والمنصوبات والمخفوضات" }, objectives: ["Recall the seven nominatives and the fifteen accusatives as Ibn Ajurrum counts them", "State the three causes of the genitive", "Place any noun of a vowelled sentence in one cell of the chart"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Reading workshop: a report parsed in full", ar: "ورشة قراءة: إعراب حديث كاملًا" }, objectives: ["Parse every word of a fifteen-word report in writing", "Mark the words you cannot yet explain and say what is missing", "Translate the report so that every grammatical decision shows in the English"] }
+  - n: 7
+    title: { en: "Root, pattern and the forms II, III and IV", ar: "الجذر والوزن والمزيد بحرف واحد" }
+    summary: { en: "Morphology begins with one idea: most Arabic words are a root of three consonants set in a pattern, and the grammarians weigh every word against the letters fa', 'ayn and lam. A verb is bare when it has only its root letters and augmented when letters are added. You learn the three forms augmented by one letter: fa''ala, fa'ala and af'ala, the meanings each commonly adds (making, doing intensely, doing toward another, causing), their imperfect and imperative, and the vowel that marks them in the imperfect." }
+    outcomes: [ARB201.O6]
+    practice_minutes: 120
+    practice: { en: "Weigh forty words against the scale; conjugate six verbs of Forms II, III and IV in the perfect, imperfect and imperative; identify the form of fifty vowelled verbs; pair twenty Form I verbs with a derived form of the same root and state the change of meaning." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The scale of morphology", ar: "الميزان الصرفي" }, objectives: ["Weigh a word against fa', 'ayn and lam and write its pattern", "Distinguish root letters from added letters in ten words", "Explain the difference between a bare verb and an augmented verb"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Form II", ar: "وزن فعَّل" }, objectives: ["Conjugate a Form II verb in the perfect, the imperfect and the imperative", "State the common meanings of the form: making, intensity, attributing", "Tell Form II from Form I in a vowelled text by the doubled middle letter and the vowel of the prefix"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Forms III and IV", ar: "وزنا فاعَلَ وأفعَلَ" }, objectives: ["Conjugate a verb of Form III and of Form IV in the perfect, the imperfect and the imperative", "State the common meanings: acting toward another for Form III, causing for Form IV", "Explain why the hamza of Form IV disappears in the imperfect"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Recognising Forms I to IV in a vowelled text", ar: "تمييز الأوزان الأربعة الأولى في نص مشكول" }, objectives: ["Identify the form, tense and person of every verb in a passage of sixty words", "Give the root of each verb", "Propose a meaning from root and form before checking the glossary"] }
+  - n: 8
+    title: { en: "The forms V to X", ar: "المزيد بحرفين وبثلاثة أحرف" }
+    summary: { en: "The remaining forms come in families. Forms V and VI add ta' to Forms II and III and often give the reflexive or the mutual sense. Forms VII and VIII are built on Form I, the second with a ta' after the first radical that changes shape beside certain letters. Form IX is kept for colours and defects. Form X asks for the thing or counts something as having the quality. You finish with all ten forms on one chart and with the passive of the derived forms, so that any sound verb in a vowelled text can be named." }
+    outcomes: [ARB201.O1, ARB201.O6]
+    practice_minutes: 120
+    practice: { en: "Conjugate eight verbs of Forms V to X; complete from memory the chart of the ten forms in perfect, imperfect and imperative; identify the form of sixty vowelled verbs, twenty of them passive; undo the assimilation in fifteen Form VIII verbs to recover the root." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Forms V and VI", ar: "وزنا تفعَّل وتفاعَل" }, objectives: ["Derive Form V from Form II and Form VI from Form III", "State the reflexive and the mutual senses with an example of each", "Conjugate one verb of each form in the perfect, the imperfect and the imperative"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Forms VII and VIII", ar: "وزنا انفعل وافتعل" }, objectives: ["Conjugate a verb of Form VII and of Form VIII", "Explain the linking hamza at the head of both forms", "Recover the root of a Form VIII verb whose ta' has assimilated to a neighbouring letter"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "Forms IX and X", ar: "وزنا افعلَّ واستفعل" }, objectives: ["Conjugate a verb of Form X in the perfect, the imperfect and the imperative", "State the senses of asking and of considering in Form X with examples", "Recognise Form IX and say what kind of meaning it is kept for"] }
+      - { n: 4, kind: review, minutes: 60, title: { en: "The ten forms on one chart, active and passive", ar: "جدول الأوزان العشرة مبنيةً للمعلوم والمجهول" }, objectives: ["Write the perfect and the imperfect of all ten forms for one root", "Form the passive of a derived verb in the perfect and the imperfect", "Name the form of any sound verb in a vowelled passage within a few seconds"] }
+  - n: 9
+    title: { en: "Verbal nouns, participles and the root dictionary", ar: "المصدر واسما الفاعل والمفعول والمعجم" }
+    summary: { en: "From every verb come nouns: the verbal noun that names the action, the active participle that names the doer and the passive participle that names the one acted on. In Form I the verbal noun must be learned or looked up; in the derived forms it follows the form. With these patterns you can do what a reader of Arabic does all day: take a word, remove what was added, find the root, and open a dictionary arranged by roots. You learn how Hans Wehr and Lane are laid out, how a classical dictionary differs, and how to choose among the senses an entry offers." }
+    outcomes: [ARB201.O8, ARB201.O9]
+    practice_minutes: 120
+    practice: { en: "Give the verbal noun and both participles of twenty derived verbs; find the root of sixty words, half of them nouns from derived forms; look up twenty-five words in a root dictionary and record the entry, the form and the sense chosen for a given sentence." }
+    primary_source: { en: "One entry of the Mukhtar al-Sihah of al-Razi set beside the entry for the same root in Lane's Lexicon: you label the parts of each entry and list what Lane takes from the classical dictionaries." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The verbal noun", ar: "المصدر" }, objectives: ["Give the regular verbal noun of each derived form", "Explain why the verbal noun of Form I is found in the dictionary and not predicted", "Parse a verbal noun that governs an object of its own"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The active and the passive participle", ar: "اسم الفاعل واسم المفعول" }, objectives: ["Form both participles of Form I and of the derived forms", "Tell the two participles of a derived form apart by one vowel", "Translate a participle as a noun, an adjective or a verb as the sentence requires"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "How a root dictionary is arranged", ar: "ترتيب المعجم على الجذور" }, objectives: ["Describe the order of an entry in Hans Wehr: Form I with its vowel and verbal nouns, the derived forms by number, then the nouns", "Explain how classical dictionaries are ordered and why some order roots by the last letter", "Read the abbreviations and signs of an entry"] }
+      - { n: 4, kind: lab, minutes: 60, title: { en: "From word to root to entry", ar: "من الكلمة إلى الجذر إلى المادة المعجمية" }, objectives: ["Strip prefixes, suffixes and the letters of the pattern from a word to reach its root", "Find the right sub-entry for a derived verb or noun", "Choose and defend one sense for a word in a given sentence"] }
+  - n: 10
+    title: { en: "Verbs that are not fully sound: doubled, hamzated and assimilated", ar: "المضعَّف والمهموز والمثال" }
+    summary: { en: "The grammarians divide verbs by their root letters. A root with no weak letter is sound, but two kinds of sound root still cause changes: the doubled root, whose second and third letters merge or separate, and the root with a hamza, which changes its seat and sometimes drops. A root with waw or ya' is weak. This module takes the classification and the three easier types, ending with the assimilated verb, whose first radical falls in the imperfect. For each type you learn exactly where it departs from the sound verb and nowhere else." }
+    outcomes: [ARB201.O1, ARB201.O7]
+    practice_minutes: 120
+    practice: { en: "Classify fifty roots by type; conjugate four doubled, four hamzated and four assimilated verbs in the perfect, imperfect, jussive and imperative; recover the root of forty conjugated forms; find fifteen of them in the dictionary." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Sound and weak: the classification of roots", ar: "الصحيح والمعتل: أقسام الفعل" }, objectives: ["Define the fully sound, the doubled and the hamzated verb as kinds of sound verb", "Define the assimilated, the hollow, the defective and the doubly weak verb", "Classify twenty roots and predict where each will change"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The doubled verb", ar: "الفعل المضعَّف" }, objectives: ["Conjugate a doubled verb in the perfect and say where the two letters separate", "Conjugate it in the imperfect and give the forms allowed in the jussive and the imperative", "Recover the root from a merged form"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "The hamzated verb", ar: "الفعل المهموز" }, objectives: ["Conjugate verbs with hamza as first, second and third radical", "Explain the imperatives of the three common verbs that drop their hamza", "Read the hamza correctly on each of its seats"] }
+      - { n: 4, kind: lesson, minutes: 60, title: { en: "The assimilated verb", ar: "الفعل المثال" }, objectives: ["Conjugate an assimilated verb with waw in the perfect, the imperfect and the imperative", "Recognise its verbal noun that has lost the waw and gained a final ta'", "Recover the root of a Form VIII verb built on an assimilated root"] }
+  - n: 11
+    title: { en: "Hollow, defective and doubly weak verbs", ar: "الأجوف والناقص واللفيف" }
+    summary: { en: "The two types that change most. The hollow verb has a weak middle letter that becomes a long vowel, shortens when the last letter loses its vowel, and takes one of three vowel patterns. The defective verb has a weak last letter that changes with every ending and drops in the jussive and the imperative. You learn both in Form I through the commonest verbs of the language, then see what the same roots do in the derived forms, in the passive and in the participles, and how to find them in a dictionary when one root letter is not on the page." }
+    outcomes: [ARB201.O1, ARB201.O7, ARB201.O8, ARB201.O9]
+    practice_minutes: 120
+    practice: { en: "Conjugate six hollow and six defective verbs in full; give the jussive and the imperative of thirty weak verbs; recover the root and the form of sixty conjugated weak verbs and participles; look up twenty of them and record the entry." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The hollow verb in the perfect and the imperfect", ar: "الفعل الأجوف في الماضي والمضارع" }, objectives: ["Conjugate hollow verbs of the three patterns in the perfect, showing where the long vowel shortens", "Conjugate them in the imperfect and say which long vowel each takes", "Decide from the imperfect whether the middle radical is waw or ya'"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "The hollow verb in the jussive, the imperative, the passive and the participles", ar: "الأجوف في الجزم والأمر والمجهول والمشتقات" }, objectives: ["Form the jussive and the imperative of a hollow verb and explain the short vowel", "Form the passive of a hollow verb in the perfect and the imperfect", "Form the active participle with its hamza and the passive participle of waw and ya' roots"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "The defective verb", ar: "الفعل الناقص" }, objectives: ["Conjugate defective verbs of the three patterns in the perfect and the imperfect", "Form the jussive and the imperative by dropping the weak letter", "Decline the active participle of a defective verb as a noun with a weak ending"] }
+      - { n: 4, kind: lab, minutes: 60, title: { en: "Doubly weak verbs, weak roots in the derived forms, and the dictionary", ar: "اللفيف والمعتل في الأوزان المزيدة وفي المعجم" }, objectives: ["Recognise the two kinds of doubly weak verb and conjugate one common example of each", "Identify hollow and defective roots in Forms IV, VIII and X", "Find a weak verb in the dictionary by testing both waw and ya' as the hidden radical"] }
+  - n: 12
+    title: { en: "The unseen passage: integration and review", ar: "النص غير المنظور: تطبيق جامع ومراجعة" }
+    summary: { en: "The course ends where reading begins. You learn to write a rationale: a short, ordered statement of what a word is, what makes it so, and what else it could have been. Then you work two unseen vowelled passages with guidance, one of narrative prose and one of reports, with the dictionary open. The last lesson is cumulative: the lists of the Ajurrumiyya, the chart of the ten forms and the five weak types, recalled without notes, before you take the assignment alone." }
+    outcomes: [ARB201.O1, ARB201.O2, ARB201.O9, ARB201.O10]
+    practice_minutes: 120
+    practice: { en: "Cumulative retrieval across the eleven earlier modules: the lists, the chart of forms and the weak paradigms from memory; then two further unseen passages of about eighty words, each parsed in selected words, translated and justified, with a self-check against a worked key." }
+    primary_source: { en: "A vowelled fable from Kalila wa-Dimna in the Arabic of Ibn al-Muqaffa' and three reports from the Forty of al-Nawawi not parsed earlier: you parse the marked words, find the roots and translate." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "How to write a rationale", ar: "كيف تكتب تعليل الإعراب" }, objectives: ["Write a rationale for one word in three parts: identification, cause, alternative rejected", "Recognise a rationale that restates the answer without giving a cause", "State honestly when two analyses are both possible"] }
+      - { n: 2, kind: workshop, minutes: 60, title: { en: "Guided unseen passage: narrative prose", ar: "نص غير منظور بإرشاد: نثر قصصي" }, objectives: ["Parse fifteen marked words of an unseen narrative passage", "Identify the form and the type of every verb in the passage", "Translate the passage and mark two places where another rendering is possible"] }
+      - { n: 3, kind: workshop, minutes: 60, title: { en: "Guided unseen passage: reports with weak and derived verbs", ar: "نص غير منظور بإرشاد: أحاديث فيها أفعال معتلة ومزيدة" }, objectives: ["Recover the root of every weak verb in three unseen reports", "Look up five unknown words and record the entry and the sense chosen", "Write a rationale for five decisions in the passage"] }
+      - { n: 4, kind: review, minutes: 60, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the lists of the Ajurrumiyya without notes", "Write the chart of the ten forms and one paradigm of each weak type from memory", "Name your three weakest points and plan their review before ARB202"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Ajurrum (d. 723/1323), al-Muqaddima al-Ajurrumiyya.", note: { en: "The primer of the course. The chapters left unread in ARB102 are read here in full, in vowelled Arabic with a facing translation." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Khalid al-Azhari (d. 905/1499), Sharh al-Muqaddima al-Ajurrumiyya.", note: { en: "A short classical commentary on the primer. Selected lines are shown where the primer is too brief to understand alone." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Hasan al-Kafrawi (d. 1202/1788), Sharh al-Kafrawi 'ala matn al-Ajurrumiyya.", note: { en: "A commentary that parses every example of the primer in full. It is the model for the fixed wording of i'rab used in this course." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "'Izz al-Din al-Zanjani (d. 655/1257), Tasrif al-'Izzi.", note: { en: "A classical primer of morphology. Its order of the verb types is followed in modules 7 to 11." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya.", note: { en: "Reports already known in translation from HAD101, used here as vowelled Arabic for parsing in modules 6 and 12." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Ibn al-Muqaffa' (d. c. 139/756), Kalila wa-Dimna.", note: { en: "Short fables in early Arabic prose, given fully vowelled as narrative reading passages in modules 8, 11 and 12." } }
+  - { id: r7, kind: secondary, access: library, cite: "Muhammad Muhyi al-Din 'Abd al-Hamid (d. 1392/1972), al-Tuhfa al-saniyya bi-sharh al-Muqaddima al-Ajurrumiyya.", note: { en: "The standard modern teaching commentary on the primer, in simple Arabic with exercises. Optional further practice for a learner who wants more." } }
+  - { id: r8, kind: secondary, access: public-domain, cite: "Ahmad al-Hamalawi (d. 1351/1932), Shadha al-'arf fi fann al-sarf.", note: { en: "A clear manual of morphology in Arabic. Consulted for the meanings of the derived forms and the rules of the weak verbs." } }
+  - { id: r9, kind: reference, access: public-domain, cite: "W. Wright, A Grammar of the Arabic Language, 3rd ed., revised by W. Robertson Smith and M. J. de Goeje, 2 vols (Cambridge University Press, 1896 to 1898).", note: { en: "The full reference grammar in English. Use the paradigms of the derived and weak verbs in volume 1 to check your own tables." } }
+  - { id: r10, kind: reference, access: purchase, cite: "Wolfdietrich Fischer, A Grammar of Classical Arabic, 3rd revised ed., trans. Jonathan Rodgers (Yale University Press, 2002).", note: { en: "A compact modern reference grammar of the classical language, useful for looking up one point quickly." } }
+  - { id: r11, kind: reference, access: purchase, cite: "Hans Wehr, A Dictionary of Modern Written Arabic, ed. J Milton Cowan, 4th ed. (Harrassowitz, 1979).", note: { en: "The root-ordered dictionary whose layout module 9 teaches. Modern in its vocabulary, so check classical senses against Lane." } }
+  - { id: r12, kind: reference, access: public-domain, cite: "Edward William Lane, An Arabic-English Lexicon, 8 parts (London: Williams and Norgate, 1863 to 1893).", note: { en: "The great dictionary of classical Arabic in English, compiled from the classical lexicons. Used in module 9 and whenever a classical sense is in doubt." } }
+  - { id: r13, kind: reference, access: public-domain, cite: "Muhammad ibn Abi Bakr al-Razi (d. after 666/1268), Mukhtar al-Sihah.", note: { en: "A short classical dictionary abridged from the Sihah of al-Jawhari. One entry is read in module 9 to show how a classical entry is built." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "J. A. Haywood and H. M. Nahmad, A New Arabic Grammar of the Written Language (Lund Humphries, 1962).", note: { en: "A traditional textbook in English with many exercises on the derived and weak verbs. Optional extra drill." } }
+terms:
+  - { term: i'rab, ar: الإعراب, gloss: { en: "The change at the end of a word caused by what governs it; also the act of parsing a sentence." } }
+  - { term: mabni, ar: المبني, gloss: { en: "Indeclinable: a word whose ending stays the same in every position." } }
+  - { term: al-asma' al-khamsa, ar: الأسماء الخمسة, gloss: { en: "The five nouns that show case by waw, alif and ya' when in idafa." } }
+  - { term: al-af'al al-khamsa, ar: الأفعال الخمسة, gloss: { en: "The five imperfect forms that show the indicative by a final nun." } }
+  - { term: i'rab taqdiri, ar: الإعراب التقديري, gloss: { en: "A case or mood sign that is assumed because it cannot be pronounced on the word." } }
+  - { term: nasb, ar: النصب, gloss: { en: "The accusative of nouns and the subjunctive of the imperfect verb." } }
+  - { term: jazm, ar: الجزم, gloss: { en: "The jussive mood of the imperfect, shown by sukun or by dropping a letter." } }
+  - { term: nasikh, ar: الناسخ, gloss: { en: "A word that enters the nominal sentence and changes the case of its parts." } }
+  - { term: kana wa-akhawatuha, ar: كان وأخواتها, gloss: { en: "Kana and her sisters: they keep the subject nominative and make the predicate accusative." } }
+  - { term: inna wa-akhawatuha, ar: إنّ وأخواتها, gloss: { en: "Inna and her sisters: they make the subject accusative and keep the predicate nominative." } }
+  - { term: zanna wa-akhawatuha, ar: ظنّ وأخواتها, gloss: { en: "Verbs of thinking and making that take a former subject and predicate as two objects." } }
+  - { term: mabni lil-majhul, ar: المبني للمجهول, gloss: { en: "The passive: a verb whose agent is not named." } }
+  - { term: na'ib al-fa'il, ar: نائب الفاعل, gloss: { en: "The deputy of the agent: the noun that takes the agent's place and case with a passive verb." } }
+  - { term: maf'ul bih, ar: المفعول به, gloss: { en: "The direct object, on which the action falls." } }
+  - { term: maf'ul mutlaq, ar: المفعول المطلق, gloss: { en: "The absolute object: the verb's own verbal noun, used for emphasis, kind or number." } }
+  - { term: maf'ul li-ajlih, ar: المفعول لأجله, gloss: { en: "The object of reason: a verbal noun that says why the action was done." } }
+  - { term: zarf, ar: الظرف, gloss: { en: "An adverb of time or place in the accusative; also called maf'ul fih." } }
+  - { term: maf'ul ma'ah, ar: المفعول معه, gloss: { en: "The object of accompaniment, after a waw that means with." } }
+  - { term: hal, ar: الحال, gloss: { en: "The circumstantial accusative: an indefinite word describing a state during the action." } }
+  - { term: tamyiz, ar: التمييز, gloss: { en: "The specifying accusative: an indefinite noun that removes a vagueness." } }
+  - { term: istithna', ar: الاستثناء, gloss: { en: "Exception: taking something out of a general statement with illa or its like." } }
+  - { term: munada, ar: المنادى, gloss: { en: "The vocative: the noun that is called or addressed." } }
+  - { term: tawabi', ar: التوابع, gloss: { en: "The followers: adjective, coordinated noun, emphasis and substitute, which take the case of what precedes." } }
+  - { term: "'atf", ar: العطف, gloss: { en: "Coordination: joining a word to another by a particle so that it shares its case." } }
+  - { term: tawkid, ar: التوكيد, gloss: { en: "Emphasis: a follower that confirms the word before it." } }
+  - { term: badal, ar: البدل, gloss: { en: "Substitute: a follower that is itself the thing intended by the statement." } }
+  - { term: jadhr, ar: الجذر, gloss: { en: "The root: the consonants, usually three, that carry the core meaning of a word." } }
+  - { term: al-mizan al-sarfi, ar: الميزان الصرفي, gloss: { en: "The scale of morphology: weighing a word against the letters fa', 'ayn and lam." } }
+  - { term: wazn, ar: الوزن, gloss: { en: "The pattern of a word, written with the letters of the scale." } }
+  - { term: mujarrad, ar: المجرد, gloss: { en: "Bare: a verb made of its root letters only." } }
+  - { term: mazid, ar: المزيد, gloss: { en: "Augmented: a verb with one, two or three letters added to its root." } }
+  - { term: masdar, ar: المصدر, gloss: { en: "The verbal noun, which names the action without time or doer." } }
+  - { term: ism al-fa'il, ar: اسم الفاعل, gloss: { en: "The active participle, which names the one who does the action." } }
+  - { term: ism al-maf'ul, ar: اسم المفعول, gloss: { en: "The passive participle, which names the one on whom the action falls." } }
+  - { term: sahih, ar: الصحيح, gloss: { en: "A sound verb: one whose root has no waw or ya'." } }
+  - { term: mu'tall, ar: المعتل, gloss: { en: "A weak verb: one whose root contains waw or ya'." } }
+  - { term: muda''af, ar: المضعَّف, gloss: { en: "A doubled verb: one whose second and third root letters are the same." } }
+  - { term: mahmuz, ar: المهموز, gloss: { en: "A hamzated verb: one with hamza among its root letters." } }
+  - { term: mithal, ar: المثال, gloss: { en: "An assimilated verb: one whose first root letter is waw or ya'." } }
+  - { term: ajwaf and naqis, ar: الأجوف والناقص, gloss: { en: "The hollow verb, weak in its middle letter, and the defective verb, weak in its last." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier paradigms and lists and closes with exercises that give feedback on each answer. Every module ends with a long mixed practice set in which earlier material returns. None of it is timed and all of it can be repeated; later attempts draw different sentences." }
+  authentic:
+    title: { en: "An unseen vowelled passage, parsed and translated, with a rationale" }
+    minutes: 300
+    brief: { en: "You receive a fully vowelled passage of classical prose of about one hundred words that you have not seen before. It contains no verse of the Qur'an. Do four things. First, translate it into plain English. Second, write the full i'rab of twenty-five marked words in the fixed wording taught in the course. Third, for every verb in the passage give the root, the form, the type of root, the tense or mood and the person. Fourth, choose ten of your decisions and write a rationale for each: what the word is, what in the sentence makes it so, and what other analysis you considered and why you set it aside. You may use a root dictionary and your own notes. Record each dictionary entry you used. Say plainly where you remain unsure." }
+    rubric:
+      - { criterion: "Accuracy of the parsing", levels: ["Many roles or cases are wrong", "Common roles are right; the rarer accusatives and followers are often confused", "Almost every marked word is correctly parsed with its sign", "All are correct, in exact wording, including estimated signs"] }
+      - { criterion: "Identification of verbs", levels: ["Roots or forms are often wrong", "Sound verbs are right; weak or derived verbs are often missed", "Root, form and type are right for nearly every verb", "All are right, including assimilated letters and hidden weak radicals"] }
+      - { criterion: "Rationale", levels: ["Restates the answer without a cause", "Gives a cause for some decisions; no alternatives", "Gives the cause and a rejected alternative for each decision", "Causes are exact, alternatives are real ones, and remaining doubt is stated honestly"] }
+      - { criterion: "Translation and use of the dictionary", levels: ["The translation ignores the grammar found", "Mostly follows the parsing; some senses are guessed", "Follows the parsing; every looked-up word has a recorded entry", "Accurate and natural, with the sense chosen from the entry and defended"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: recall of the lists and paradigms; transformation of sentences (moods, the three families, the passive); identification of the form, type and root of verbs and derived nouns in vowelled sentences; and the parsing and translation of a short unseen passage with the dictionary. It is not timed and can be retaken after review, with different sentences." }
+    blueprint:
+      - { outcome: ARB201.O1, weight: 20, demand: analyze }
+      - { outcome: ARB201.O2, weight: 8, demand: remember }
+      - { outcome: ARB201.O3, weight: 8, demand: apply }
+      - { outcome: ARB201.O4, weight: 8, demand: apply }
+      - { outcome: ARB201.O5, weight: 12, demand: analyze }
+      - { outcome: ARB201.O6, weight: 12, demand: apply }
+      - { outcome: ARB201.O7, weight: 12, demand: apply }
+      - { outcome: ARB201.O8, weight: 6, demand: apply }
+      - { outcome: ARB201.O9, weight: 8, demand: apply }
+      - { outcome: ARB201.O10, weight: 6, demand: evaluate }
+labs: [arabic-parsing, translation-workshop]
+scope_notes:
+  en: >-
+    This course teaches grammar and morphology on vowelled prose. It does not read unvowelled text, treat the
+    conditional sentence, the relative clause, the numbers in full, diptotes or the la of absolute negation: these
+    belong to ARB202. Rhetoric belongs to ARB301. Verses of the Qur'an are cited by number as examples and never
+    typed, and the course teaches no interpretation of them. It certifies no level of proficiency.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

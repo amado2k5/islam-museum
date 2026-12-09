@@ -12020,3 +12020,13 @@ dive:
   lede: "اكتشف عالمًا من التاريخ الإسلامي تحت سطح الماء."
   go: "ابدأ الغوص"
   note: "نسخة أولية لم تكتمل أجزاؤها بعد. تُفتح على dive.islam.museum، وتحتاج إلى متصفّح حديث على الحاسوب يدعم WebGPU مثل Chrome أو Edge."
+
+# The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
+# open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are
+# read by the landing page only.
+university:
+  eyebrow: "مجاني · مفتوح · بحسب وقتك"
+  title: "تعلّم كطالب جامعي"
+  lede: "مقررات مرتبة، ومصادر تراجعها بنفسك، وتدريب يثبّت ما تعلمت. بلا رسوم ولا حساب."
+  go: "ادخل الجامعة"
+  note: "برنامج تعليمي مفتوح ومستقل من islam.museum. لا يمنح شهادة جامعية ولا ساعات معتمدة."

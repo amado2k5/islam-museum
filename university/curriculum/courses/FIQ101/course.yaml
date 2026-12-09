@@ -1,0 +1,285 @@
+id: FIQ101
+kind: core
+title:
+  en: "Fiqh I: worship, purification and prayer"
+  ar: "الفقه ١: العبادات، الطهارة والصلاة"
+short:
+  en: Purification and prayer as the four Sunni schools describe them, read from one primer of each school, with the vocabulary and the reasons given and with every position attributed.
+  ar: الطهارة والصلاة كما تصفها المذاهب السنية الأربعة، من متن معتمد في كل مذهب، مع المصطلحات والأدلة ونسبة كل قول إلى أصحابه.
+domain: fiqh
+domains: [fiqh]
+year: 1
+semester: 2
+hours: 80
+requires: [ISL101]
+concurrent: []
+description:
+  en: >-
+    This is the first course in fiqh, and it begins where every book of fiqh begins: with purification and
+    prayer. You read the chapters on them in four primers, one from each Sunni school, that students have
+    read first for centuries: the Mukhtasar of al-Quduri (d. 428/1037) for the Hanafi school, the Risala of
+    Ibn Abi Zayd (d. 386/996) for the Maliki, the short text of Abu Shuja' (d. after 500/1107) for the Shafi'i
+    and the 'Umda of Ibn Qudama (d. 620/1223) for the Hanbali. You first learn to read such a book: its order,
+    its vocabulary of legal values, and the words condition, pillar and invalidator. You then follow the
+    chapters in turn, from water and wudu' to the times, conditions and description of the prayer, its
+    repair, the congregation, the Friday prayer, travel and the other prayers. On each question you set the
+    four primers side by side, say where they agree and where they differ, and report the reasons that named
+    scholars give for a difference. Other Muslim traditions are described accurately beside them. The course
+    describes the law. It gives no rulings, and every case you work on is plainly fictional.
+why:
+  en: >-
+    Fasting, zakat and pilgrimage in FIQ201 are read from the same four primers by the same method, so the
+    habits formed here carry the whole fiqh sequence. FIQ202 studies the schools and the causes of their
+    disagreements, and the legal theory courses study the reasoning itself; both assume that you have already
+    seen the schools at work on familiar ground.
+outcomes:
+  - { id: FIQ101.O1, level: understand, text: { en: "Explain the positions of the four Sunni schools on the main questions of purification and prayer, each attributed to a named primer, using the technical vocabulary of the chapter correctly." } }
+  - { id: FIQ101.O2, level: remember, text: { en: "Name the four primers with their authors, death dates and schools, and recall the order of the chapters of purification and prayer." } }
+  - { id: FIQ101.O3, level: understand, text: { en: "Explain the legal values and the terms condition, pillar, obligation, sunna and invalidator, including the distinctions that are particular to one school." } }
+  - { id: FIQ101.O4, level: apply, text: { en: "Locate a question in each of the four primers and state the position found there in a sentence that names the school, the book and the chapter." } }
+  - { id: FIQ101.O5, level: apply, text: { en: "Describe wudu', ghusl, tayammum and the prayer act by act in order, and classify each act as a named school classifies it." } }
+  - { id: FIQ101.O6, level: analyze, text: { en: "Compare the positions of the schools on a question in a table that separates agreement from difference and records the evidence and the cause of difference as a named author reports them." } }
+  - { id: FIQ101.O7, level: understand, text: { en: "Describe selected positions of the Ja'fari, Zaydi and Ibadi schools on purification and prayer from their own books and in terms their own scholars would accept." } }
+  - { id: FIQ101.O8, level: analyze, text: { en: "Analyse a plainly fictional case: identify the legal questions in it, the chapter and terms that apply, and the position of each school, without giving a ruling." } }
+  - { id: FIQ101.O9, level: evaluate, text: { en: "Review a case comparison against a checklist for accurate attribution, completeness and the absence of ruling or ranking, and revise it." } }
+modules:
+  - n: 1
+    title: { en: "Reading a book of fiqh", ar: "كيف يُقرأ كتاب الفقه" }
+    summary: { en: "ISL101 said what fiqh is and named the schools. Here you learn to read its books. You meet the four primers and their authors, learn how a primer is arranged and why it opens with purification, and learn the vocabulary of legal values, including the Hanafi distinction between fard and wajib. You learn the words condition, pillar and invalidator, and you practise the sentence this course requires everywhere: school, book, chapter, position. The theory of the legal value is studied in USL301." }
+    outcomes: [FIQ101.O2, FIQ101.O3, FIQ101.O4]
+    practice_minutes: 80
+    practice: { en: "Matching the four primers to author, date and school; finding eight named chapters in the tables of contents of all four; classifying fifteen statements by legal value; rewriting ten unattributed statements as attributed sentences." }
+    primary_source: { en: "The opening lines of the book of purification in each of the four primers, in Arabic with a facing translation: you record the subject with which each author begins and the first technical terms he uses." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Four schools, four primers", ar: "أربعة مذاهب وأربعة متون" }, objectives: ["State the author, death date and school of each of the four primers", "Explain what a matn is and why it states positions briefly and mostly without evidence", "Explain the difference between what a primer says and the whole teaching of its school"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "How a primer is arranged", ar: "ترتيب المتن الفقهي" }, objectives: ["List in order the main chapters of purification and prayer in one primer", "Find a named chapter in each of the four primers", "Report the reason jurists give for placing purification first"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The legal values", ar: "الأحكام التكليفية" }, objectives: ["Define the five legal values with the Arabic term for each", "Explain the Hanafi distinction between fard and wajib and between two degrees of the disliked", "Classify ten statements from the primers by the value each expresses"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Condition, pillar, invalidator, and the attributed sentence", ar: "الشرط والركن والمبطل وصياغة القول المنسوب" }, objectives: ["Define condition, pillar and invalidator and give one example of each from the chapter on prayer", "Write a sentence that attributes a position to a school by book and chapter", "Explain why this course never writes 'the ruling is' without naming whose ruling it is"] }
+  - n: 2
+    title: { en: "Water and purity", ar: "المياه والطهارة" }
+    summary: { en: "Purification has two objects: a state of the person, called hadath, and filth on body, clothing or place. You learn the two and their Arabic names. You study water, which the primers classify by whether it is pure and whether it purifies, and the substances that each school counts as filth and how each is removed. In a first workshop with the comparison lab you build the kind of table that the rest of the course will use." }
+    outcomes: [FIQ101.O1, FIQ101.O4, FIQ101.O6]
+    practice_minutes: 80
+    practice: { en: "Sorting twenty situations into minor hadath, major hadath and filth; a four-column table of the kinds of water with references; attributed sentences on three substances about which the schools differ; a self-check of each sentence against the primers." }
+    primary_source: { en: "The chapter on water in the text of Abu Shuja' and in the 'Umda of Ibn Qudama, in Arabic with a facing translation: you list the kinds of water each author names and set the two lists side by side." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Two kinds of purity", ar: "الطهارة من الحدث والطهارة من الخبث" }, objectives: ["Distinguish hadath from filth and minor hadath from major", "Name the purification that removes each", "List what each primer says a person in minor hadath may not do"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Water and its kinds in the four primers", ar: "أقسام المياه في المتون الأربعة" }, objectives: ["List the kinds of water as Abu Shuja' classifies them", "Compare the classification in the other three primers", "Attribute to each school its position on water already used for purification"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Filth and its removal", ar: "النجاسات وإزالتها" }, objectives: ["List the substances that all four primers count as filth", "Identify two substances on which the schools differ and attribute each position", "Describe how filth is removed and what small amounts a school excuses"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A first comparison table", ar: "أول جدول مقارنة" }, objectives: ["Build a four-column table on one question with a reference in every cell", "Mark the cells that agree and the cells that differ", "Check the table against the primers and correct one error of attribution"] }
+  - n: 3
+    title: { en: "Wudu'", ar: "الوضوء" }
+    summary: { en: "The lesser purification rests on one verse, Qur'an 5:6, and all four schools take from it the same four limbs. They differ on what else is obligatory: intention, order, continuity, rubbing, and how much of the head is wiped. You read the chapter in each primer, see with Ibn Rushd how a point of grammar in the verse becomes a difference of law, and study the recommended acts and what ends the state of wudu'." }
+    outcomes: [FIQ101.O1, FIQ101.O5, FIQ101.O6]
+    practice_minutes: 80
+    practice: { en: "A table of the obligatory acts of wudu' in the four primers; an ordered description of a complete wudu' with each act classified for one named school; attributed sentences on five nullifiers about which the schools differ." }
+    primary_source: { en: "Qur'an 5:6, displayed by the site, and the chapter on wudu' in each of the four primers, in Arabic with a facing translation: you list the obligatory acts each author gives and mark those that the verse names." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The verse of wudu' and the obligatory acts", ar: "آية الوضوء وفرائضه" }, objectives: ["Cite Qur'an 5:6 by reference and name the four limbs it mentions", "List the obligatory acts of wudu' as each of the four primers gives them", "Identify the acts on which all four agree"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Where the schools differ, and why", ar: "مواضع الخلاف وأسبابه" }, objectives: ["Attribute to each school its position on intention, order and continuity", "Attribute to each school its position on how much of the head is wiped", "Summarise Ibn Rushd's account of how the wording of the verse gives rise to one of these differences"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A complete wudu' described", ar: "صفة الوضوء الكامل" }, objectives: ["Read the description of a complete wudu' in one primer", "Classify each act as obligatory or recommended according to that primer", "Note two acts that another primer classifies differently"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "What ends the state of wudu'", ar: "نواقض الوضوء" }, objectives: ["List the nullifiers on which the four primers agree", "Attribute the positions on touching, bleeding and sleep", "State that a personal question about one's own purification is taken to a qualified scholar"] }
+  - n: 4
+    title: { en: "Ghusl, tayammum and the related chapters", ar: "الغسل والتيمم وما يتصل بهما" }
+    summary: { en: "You complete the book of purification. You study the full bath: what makes it obligatory and how it is performed. You study tayammum, the purification with clean earth that Qur'an 4:43 and 5:6 allow when water cannot be used, and the wiping over leather footgear and over a bandage. The chapters on menstruation and related bleeding are read in outline, for their terms and structure, with the detailed questions left to qualified teachers." }
+    outcomes: [FIQ101.O1, FIQ101.O5, FIQ101.O4]
+    practice_minutes: 80
+    practice: { en: "A table of the causes and obligatory acts of ghusl in the four primers; ten situations sorted by whether a named primer allows tayammum; attributed sentences on the period of wiping over footgear; definitions of three terms for bleeding." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ghusl: causes and description", ar: "الغسل: موجباته وصفته" }, objectives: ["List what makes ghusl obligatory in the four primers", "List the obligatory acts of ghusl as each primer gives them", "Describe the recommended complete form from one primer"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Tayammum", ar: "التيمم" }, objectives: ["Cite by reference the two verses that establish tayammum", "State when each primer allows it and with what it is performed", "Attribute the positions on how it is performed and on how long it remains valid"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Wiping over footgear and bandages", ar: "المسح على الخفين والجبيرة" }, objectives: ["State the conditions that the primers set for wiping over leather footgear", "Attribute the positions on the period allowed to a resident and to a traveller", "Explain what the primers say of a wound or a bandage"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Menstruation and related chapters in outline", ar: "الحيض والنفاس والاستحاضة: نظرة إجمالية" }, objectives: ["Define hayd, nifas and istihada", "State what the primers say these states suspend", "Report that the schools differ on the shortest and longest periods, and explain why detailed questions belong with a qualified teacher"] }
+  - n: 5
+    title: { en: "The prayer: times, adhan and iqama", ar: "الصلاة: المواقيت والأذان والإقامة" }
+    summary: { en: "You open the book of prayer. You learn on whom the five prayers are obligatory and how many units each has. You learn the times as the primers describe them, by the sun and the shadow, and the report in which Jibril led the prayer on two days to mark their limits. You study the call to prayer and the call to stand. A workshop shows how printed timetables turn these signs into clock times and why two timetables can differ." }
+    outcomes: [FIQ101.O1, FIQ101.O4, FIQ101.O6]
+    practice_minutes: 80
+    practice: { en: "A diagram of the five times against the course of the sun with the terms in Arabic; attributed sentences on the start of the afternoon prayer; a table of the wording of the adhan and iqama in the four primers; two timetables compared." }
+    primary_source: { en: "The report of Jibril leading the prayer on two days, from the Sunan of Abu Dawud and of al-Tirmidhi, in Arabic with a facing translation: you mark the beginning and end of each time as the report gives them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The five prayers and those they bind", ar: "الصلوات الخمس ومن تجب عليه" }, objectives: ["Name the five prayers with the number of units in each", "State the conditions under which prayer is obligatory on a person as the primers give them", "Cite by reference one verse and one report on the standing of prayer"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The times", ar: "مواقيت الصلاة" }, objectives: ["Describe the beginning and end of each time as the primers describe it", "Attribute the two positions on when the time of the afternoon prayer begins", "List the times at which the primers say prayer is disliked"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Adhan and iqama", ar: "الأذان والإقامة" }, objectives: ["Read the wording of the adhan and the iqama in each primer", "Describe the differences among the schools in the number of phrases", "Attribute to each school the legal value it gives the adhan"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "From the sun to the timetable", ar: "من حركة الشمس إلى جدول المواقيت" }, objectives: ["Explain how a timetable calculates the times from the position of the sun", "Identify which position on the afternoon prayer a given timetable follows", "State why the question of very high latitudes is referred to contemporary scholars and their published resolutions"] }
+  - n: 6
+    title: { en: "The conditions of prayer", ar: "شروط الصلاة" }
+    summary: { en: "A condition is what must be in place before the prayer and throughout it. You study the conditions the primers list: purity of body, clothing and place, covering, facing the qibla, the entry of the time, and intention. You see how the schools define what must be covered and what they say when the direction is unknown. Intention gives a first example of how one requirement can be called a condition in one school and a pillar in another." }
+    outcomes: [FIQ101.O1, FIQ101.O3, FIQ101.O4]
+    practice_minutes: 80
+    practice: { en: "A table of the conditions of prayer in the four primers; ten short fictional situations each matched to the condition it concerns and to the chapter that treats it; attributed sentences on the definition of what must be covered." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Purity of body, clothing and place", ar: "طهارة البدن والثوب والمكان" }, objectives: ["List the conditions of prayer as each primer gives them", "Explain how the chapters on purification serve this condition", "State what a named primer says of filth noticed after the prayer"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Covering", ar: "ستر العورة" }, objectives: ["Define the term 'awra as the jurists use it", "Attribute to each primer its definition for a man and for a woman in prayer", "Distinguish the rule for prayer from the wider questions of dress, which this course does not treat"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Facing the qibla", ar: "استقبال القبلة" }, objectives: ["Cite Qur'an 2:144 by reference as the basis of the condition", "Distinguish facing the Ka'ba itself from facing its direction", "State what the primers say of one who cannot determine the direction and of prayer on a mount or vehicle"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Intention: condition or pillar", ar: "النية: شرط أم ركن" }, objectives: ["State where each school places intention and what it must include", "Explain what difference the label of condition or pillar makes", "Classify ten requirements of prayer as condition or pillar for a named school"] }
+  - n: 7
+    title: { en: "The description of prayer I: the acts and their classification", ar: "صفة الصلاة ١: الأفعال وتصنيفها" }
+    summary: { en: "You study the prayer itself from the opening takbir to the closing salam. First you learn the sequence with the Arabic name of each posture and saying, and the two reports on which the jurists lean most. Then you learn how each school sorts the acts into levels: what cannot be left out, what is made good by a prostration, and what is recommended. You read the chapter in all four primers and build one table." }
+    outcomes: [FIQ101.O5, FIQ101.O1, FIQ101.O3]
+    practice_minutes: 80
+    practice: { en: "An ordered list of the acts of a two-unit prayer with the Arabic terms; a table that classifies twenty acts for each of the four schools; ten statements to attribute to the primer they come from." }
+    primary_source: { en: "The chapter on the description of the prayer in each of the four primers, and the report of the man who was told to repeat his prayer, from the Sahih of al-Bukhari and of Muslim, in Arabic with a facing translation: you list the acts the report requires." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From the opening takbir to the salam", ar: "من تكبيرة الإحرام إلى التسليم" }, objectives: ["Describe in order the acts of one unit and of a two-unit prayer", "Name each posture and saying with its Arabic term", "Report the two hadith most cited for the description of prayer, with their collections"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How each school classifies the acts", ar: "كيف يصنف كل مذهب أفعال الصلاة" }, objectives: ["State the levels into which each of the four schools sorts the acts of prayer, with their Arabic names", "Explain what follows in each school when an act of each level is omitted", "Classify the recitation of the opening sura for each school"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The chapter in al-Quduri and Abu Shuja'", ar: "الباب عند القدوري وأبي شجاع" }, objectives: ["Read the description of the prayer in the two primers", "List the acts each author counts as essential", "Record three points at which the two descriptions differ"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "The chapter in the Risala and the 'Umda", ar: "الباب في الرسالة والعمدة" }, objectives: ["Read the description of the prayer in the two primers", "List the acts each author counts as essential", "Complete a four-column table of the classification of twenty acts"] }
+  - n: 8
+    title: { en: "The description of prayer II: recognised differences", ar: "صفة الصلاة ٢: مواضع الخلاف المعتبر" }
+    summary: { en: "Muslims who pray side by side do not all pray alike, and the differences are old, documented and recognised. You study the best known: the recitation, the raising and placing of the hands, the wording of the tashahhud, the qunut and the closing salam. For each you record every school's position and the evidence it cites. With Ibn Rushd you learn the kinds of cause behind such differences. No position is ranked; FIQ202 studies the causes in depth." }
+    outcomes: [FIQ101.O6, FIQ101.O1, FIQ101.O4]
+    practice_minutes: 80
+    practice: { en: "A comparison table on eight questions with position and evidence for each school; a summary of one section of Ibn Rushd in ten lines; eight descriptions of a person praying, each matched to the schools whose description it fits." }
+    primary_source: { en: "The section of Ibn Rushd's Bidayat al-mujtahid on raising the hands in prayer, in translation: you list the positions he reports, the reports each side cites and the cause of difference he names." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Recitation", ar: "القراءة في الصلاة" }, objectives: ["Attribute the positions on the basmala before the opening sura", "Attribute the positions on reciting behind an imam", "Record the evidence each school cites for one of these positions"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Hands, movements and sitting", ar: "اليدان والحركات وهيئة الجلوس" }, objectives: ["Attribute the positions on raising the hands at bowing and rising", "Attribute the positions on where the hands rest while standing", "Describe the two ways of sitting and which school prefers each in which sitting"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Words: tashahhud, qunut, amin and the salam", ar: "الأذكار: التشهد والقنوت والتأمين والتسليم" }, objectives: ["Name the Companion from whom each school takes its preferred wording of the tashahhud", "Attribute the positions on when the qunut is said", "Attribute the positions on saying amin aloud and on the number of closing salams"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Why they differ: Ibn Rushd on the causes", ar: "لماذا اختلفوا: ابن رشد وأسباب الخلاف" }, objectives: ["Read one section of Bidayat al-mujtahid in translation and list the positions it reports", "Classify the cause of difference he names: reports that conflict, a report against practice or analogy, or the wording of a text", "Explain why this programme presents recognised differences without ranking them"] }
+  - n: 9
+    title: { en: "When prayer goes wrong: invalidators, forgetfulness and making up", ar: "ما يعرض للصلاة: المبطلات والسهو والقضاء" }
+    summary: { en: "People forget, doubt and miss prayers, and the jurists wrote chapters for each. You study what invalidates a prayer and what is only disliked in it. You study the prostration of forgetfulness: what calls for it and whether it comes before or after the salam, with the two reports from which the positions arise. You see how the primers treat doubt, and what they say of making up a missed prayer." }
+    outcomes: [FIQ101.O1, FIQ101.O6, FIQ101.O8]
+    practice_minutes: 80
+    practice: { en: "Sorting twenty acts into invalidating, disliked and neither for a named primer; a table of the prostration of forgetfulness in the four schools with the report each cites; six short fictional scenes matched to chapter and term." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What invalidates and what is disliked", ar: "مبطلات الصلاة ومكروهاتها" }, objectives: ["List the invalidators of prayer as each primer gives them", "Distinguish an invalidator from a disliked act with two examples", "Attribute one difference among the schools on speech or movement in prayer"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The prostration of forgetfulness", ar: "سجود السهو" }, objectives: ["State what calls for the prostration in each school, using that school's classification of the acts", "Attribute the positions on whether it is performed before or after the salam", "Report the two hadith, of Dhu al-Yadayn and of Ibn Buhayna, with their collections"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Doubt", ar: "الشك في الصلاة" }, objectives: ["State what the primers say of one who doubts the number of units prayed", "Report the hadith on building upon what is certain, with its collection", "State that the maxim on certainty and doubt is studied in USL302, and what jurists say of habitual doubt"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Missed prayers and the prostration of recitation", ar: "قضاء الفوائت وسجود التلاوة" }, objectives: ["State what the primers say of making up a prayer missed through sleep or forgetfulness", "Attribute the positions on keeping the order of missed prayers", "Describe the prostration of recitation and the value each school gives it"] }
+  - n: 10
+    title: { en: "Praying together and on the road", ar: "صلاة الجماعة والجمعة وصلاة المسافر" }
+    summary: { en: "You study the prayers that depend on others and on circumstance. You learn the value each school gives to prayer in congregation, who leads, and how one who arrives late completes the prayer. You study the Friday prayer and its conditions, the shortening and combining of prayers on a journey, and the prayer of the sick. You also see that a primer's wording and the later preferred view of its school are not always the same." }
+    outcomes: [FIQ101.O1, FIQ101.O6, FIQ101.O8]
+    practice_minutes: 80
+    practice: { en: "A table of the value of congregational prayer and the conditions of the Friday prayer in the four primers; attributed sentences on shortening and on combining; five fictional travellers and latecomers analysed by question, chapter and term." }
+    primary_source: { en: "The chapters on the Friday prayer and on the traveller's prayer in al-Quduri and in Abu Shuja', in Arabic with a facing translation: you list the conditions each author sets and mark the points at which the two differ." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Prayer in congregation", ar: "صلاة الجماعة" }, objectives: ["Report the value each primer gives to prayer in congregation", "Give one example of a school in which later authorities preferred a view other than the primer's wording", "State how a latecomer completes the prayer according to a named primer"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Friday prayer", ar: "صلاة الجمعة" }, objectives: ["State on whom the Friday prayer is obligatory in the primers", "List its conditions as each primer gives them", "Attribute the positions on the least number of people required"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The traveller: shortening and combining", ar: "صلاة المسافر: القصر والجمع" }, objectives: ["Cite Qur'an 4:101 by reference and state which prayers are shortened", "Attribute the positions on whether shortening is required or a concession, and on the distance of travel", "Attribute the positions on combining two prayers"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Sickness, hardship and fear", ar: "صلاة المريض وصلاة الخوف" }, objectives: ["Describe how the primers say a sick person prays who cannot stand", "Report the hadith on praying standing, sitting or lying, with its collection", "Describe the prayer of fear in outline, with Qur'an 4:102 cited by reference"] }
+  - n: 11
+    title: { en: "The other prayers", ar: "الصلوات الأخرى: السنن والوتر والعيدان والجنازة" }
+    summary: { en: "Beside the five prayers stand many others. You study the regular sunna prayers and the witr, whose legal value the schools state differently. You study the night prayer of Ramadan and the prayers of occasion: the eclipse, the prayer for rain and the prayer for guidance. You study the two 'Id prayers and the funeral prayer, a duty that falls on the community as a whole, with what precedes it in outline." }
+    outcomes: [FIQ101.O1, FIQ101.O5, FIQ101.O4]
+    practice_minutes: 80
+    practice: { en: "A table of the regular sunna prayers in the four primers; attributed sentences on the value and form of the witr and of the 'Id prayer; an ordered description of the funeral prayer from a named primer." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The regular sunna prayers and the witr", ar: "السنن الرواتب والوتر" }, objectives: ["List the sunna prayers attached to the five prayers as each primer gives them", "Attribute the positions on the legal value of the witr", "Describe the form of the witr in two primers"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Night prayer, tarawih and prayers of occasion", ar: "قيام الليل والتراويح وصلوات المناسبات" }, objectives: ["State what each primer says of the tarawih prayer and its number of units", "Describe the eclipse prayer and the prayer for rain in outline", "Report the hadith on the prayer for guidance, with its collection"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The two 'Id prayers", ar: "صلاة العيدين" }, objectives: ["Attribute to each school the legal value it gives the 'Id prayer", "Describe its form and the additional takbirs as two primers give them", "State where the sermon stands in relation to the prayer and how this differs from Friday"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The funeral prayer", ar: "صلاة الجنازة" }, objectives: ["Explain the term communal obligation with the funeral prayer as the example", "Describe the funeral prayer and what is said after each takbir according to a named primer", "List in outline what the primers require before it: washing, shrouding and burial"] }
+  - n: 12
+    title: { en: "Beyond the four, the case comparisons and review", ar: "المذاهب الأخرى ومقارنة الحالات والمراجعة" }
+    summary: { en: "The four Sunni schools are not the whole of Muslim law. You read how the Ja'fari, Zaydi and Ibadi schools treat selected questions of purification and prayer, from their own books. You then learn the method of the assignment on a worked fictional case: question, chapter, terms, each school's position, and no ruling. In the review studio you check a comparison against a checklist and revise it. A cumulative review closes the course." }
+    outcomes: [FIQ101.O7, FIQ101.O8, FIQ101.O9, FIQ101.O1, FIQ101.O2]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: terms, legal values, the order of chapters, and the positions of each school on twenty questions; a checklist review and revision of one draft case comparison." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ja'fari, Zaydi and Ibadi positions", ar: "أقوال الجعفرية والزيدية والإباضية" }, objectives: ["Name one standard law book of each of the three schools with its author and date", "Describe from a Ja'fari source three points of wudu' and prayer on which that school differs from the four", "Describe one position of the Zaydi school and one of the Ibadi school in terms their own scholars would accept"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Working a fictional case", ar: "تحليل حالة افتراضية" }, objectives: ["Identify the legal questions contained in a fictional case", "Locate the chapter in each primer and state each school's position with a reference", "Close the analysis with what remains unknown, without telling the person in the case what to do"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Review studio: checking and revising a comparison", ar: "مرسم المراجعة: فحص المقارنة وتنقيحها" }, objectives: ["Check a comparison against the checklist: attribution, completeness, terms, no ruling and no ranking", "Compare it with the model analysis and list the differences", "Write a revision note and a revised version"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the terms, the legal values and the order of chapters without notes", "State each school's position on ten questions drawn at random, with book and chapter", "State what FIQ201 and FIQ202 will add"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site wherever a lesson cites a verse, among them 5:6, 4:43, 2:144 and 4:101 to 102. The Arabic is displayed unaltered and is never retyped." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Quduri (d. 428/1037), Mukhtasar al-Quduri, the books of purification and prayer. English: The Mukhtasar al-Quduri: A Manual of Islamic Law According to the Hanafi School, trans. Tahir Mahmood Kiani (London: Ta-Ha Publishers, 2010).", note: { en: "The Hanafi primer of the course. The lessons give its chapters in Arabic with a facing translation of our own." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Ibn Abi Zayd al-Qayrawani (d. 386/996), al-Risala, the chapters on purification and prayer. English translation by Aisha Bewley.", note: { en: "The Maliki primer of the course. Its opening statement of creed was met in THE101; here its legal chapters are read." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Abu Shuja' al-Isfahani (d. after 500/1107), Matn al-Ghaya wa-l-taqrib, known as Matn Abi Shuja', the books of purification and prayer. English: The Ultimate Conspectus, trans. Musa Furber.", note: { en: "The Shafi'i primer of the course, and the shortest of the four." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Ibn Qudama al-Maqdisi (d. 620/1223), 'Umdat al-fiqh, the books of purification and prayer. English: The Mainstay Concerning Jurisprudence, trans. Muhtar Holland.", note: { en: "The Hanbali primer of the course. Its author says in his preface that he gives one position only and supports it with hadith from the sound collections." } }
+  - { id: r6, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, 2 vols (Reading: Garnet, 1994 to 1996).", note: { en: "The classic account of where the jurists differ and why. Short sections are read in modules 3 and 8; it is the backbone of FIQ202." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Bulugh al-maram min adillat al-ahkam, the books of purification and prayer.", note: { en: "A collection of the hadith that jurists cite as evidence, each with its sources. Used to find the reports named in the lessons." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Shurunbulali (d. 1069/1659), Nur al-idah wa-najat al-arwah.", note: { en: "A later Hanafi primer devoted to worship, fuller than al-Quduri on purification and prayer. Further reading for the Hanafi column." } }
+  - { id: r9, kind: primary, access: library, cite: "Ibn Juzayy al-Kalbi (d. 741/1340), al-Qawanin al-fiqhiyya.", note: { en: "A Maliki work that states the positions of the other schools beside its own on each question. Useful for checking a comparison." } }
+  - { id: r10, kind: primary, access: purchase, cite: "Ahmad b. al-Naqib al-Misri (d. 769/1368), 'Umdat al-salik. English: Reliance of the Traveller, ed. and trans. Nuh Ha Mim Keller, rev. ed. (Beltsville: Amana Publications, 1994).", note: { en: "A fuller Shafi'i manual with the Arabic and an English translation on facing pages. Further reading for the Shafi'i column." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn Qudama al-Maqdisi (d. 620/1223), al-Mughni.", note: { en: "The great Hanbali work of comparative law by the author of the 'Umda. For readers of Arabic who want the evidence behind a position." } }
+  - { id: r12, kind: primary, access: library, cite: "al-Nawawi (d. 676/1277), al-Majmu' sharh al-Muhadhdhab.", note: { en: "A Shafi'i work that reports the positions of the schools and their evidence at length. For readers of Arabic." } }
+  - { id: r13, kind: primary, access: library, cite: "al-Muhaqqiq al-Hilli (d. 676/1277), Shara'i' al-Islam fi masa'il al-halal wa-l-haram.", note: { en: "A standard law book of the Ja'fari school. Its chapters on purification and prayer are the source for module 12." } }
+  - { id: r14, kind: primary, access: library, cite: "Ahmad b. Yahya al-Murtada (d. 840/1437), Kitab al-Azhar fi fiqh al-a'imma al-athar.", note: { en: "The standard primer of the Zaydi school. Consulted in module 12." } }
+  - { id: r15, kind: primary, access: library, cite: "'Abd al-'Aziz al-Thamini (d. 1223/1808), Kitab al-Nil wa-shifa' al-'alil.", note: { en: "A standard law book of the Ibadi school. Consulted in module 12." } }
+  - { id: r16, kind: secondary, access: library, cite: "'Abd al-Rahman al-Jaziri, al-Fiqh 'ala al-madhahib al-arba'a. English: Islamic Jurisprudence According to the Four Sunni Schools, vol. 1: Acts of Worship, trans. Nancy Roberts (Louisville: Fons Vitae, 2009).", note: { en: "A modern work that sets the four schools side by side on every question of worship. A second witness for your tables." } }
+  - { id: r17, kind: secondary, access: library, cite: "Muhammad Jawad Mughniyya, al-Fiqh 'ala al-madhahib al-khamsa.", note: { en: "A comparison of the four Sunni schools and the Ja'fari school by a Ja'fari scholar. Used in module 12." } }
+  - { id: r18, kind: secondary, access: library, cite: "Wahba al-Zuhayli, al-Fiqh al-islami wa-adillatuh (Damascus: Dar al-Fikr).", note: { en: "A large modern comparative work with the evidence for each position. For readers of Arabic." } }
+  - { id: r19, kind: secondary, access: purchase, cite: "Wael B. Hallaq, An Introduction to Islamic Law (Cambridge: Cambridge University Press, 2009).", note: { en: "A short academic introduction to what Islamic law is and how its schools and jurists worked. Background for module 1." } }
+  - { id: r20, kind: secondary, access: library, cite: "Marion Holmes Katz, Prayer in Islamic Thought and Practice (Cambridge: Cambridge University Press, 2013).", note: { en: "An academic study of the prayer in law, devotion and social life. Further reading for modules 5 to 11." } }
+  - { id: r21, kind: secondary, access: library, cite: "Marion Holmes Katz, Body of Text: The Emergence of the Sunni Law of Ritual Purity (Albany: State University of New York Press, 2002).", note: { en: "An academic history of how the law of purity took shape. Demanding; for readers who want the historical debate behind modules 2 to 4." } }
+  - { id: r22, kind: reference, access: library, cite: "al-Mawsu'a al-fiqhiyya, 45 vols (Kuwait: Wizarat al-Awqaf wa-l-Shu'un al-Islamiyya).", note: { en: "The Kuwaiti encyclopaedia of fiqh, arranged alphabetically by term, with the positions of the four schools under each entry." } }
+terms:
+  - { term: fiqh, ar: الفقه, gloss: { en: "The discipline that derives and sets out the practical rulings of the law." } }
+  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law; also the position a school holds on a question." } }
+  - { term: matn, ar: المتن, gloss: { en: "A short teaching text that states a school's positions briefly." } }
+  - { term: hukm, ar: الحكم, gloss: { en: "A legal ruling or the legal value of an act." } }
+  - { term: fard, ar: الفرض, gloss: { en: "Obligatory; in Hanafi usage, obligatory on decisive evidence." } }
+  - { term: wajib, ar: الواجب, gloss: { en: "Obligatory; in Hanafi usage, a degree just below fard." } }
+  - { term: sunna, ar: السنة, gloss: { en: "In the jurists' usage, a recommended act that is not obligatory." } }
+  - { term: mandub, ar: المندوب, gloss: { en: "Recommended: rewarded if done, not blamed if left." } }
+  - { term: mubah, ar: المباح, gloss: { en: "Permitted: neither commanded nor discouraged." } }
+  - { term: makruh, ar: المكروه, gloss: { en: "Disliked: better left, though not forbidden." } }
+  - { term: haram, ar: الحرام, gloss: { en: "Forbidden by the law." } }
+  - { term: shart, ar: الشرط, gloss: { en: "A condition: required for validity and standing outside the act itself." } }
+  - { term: rukn, ar: الركن, gloss: { en: "A pillar: an essential part of the act itself." } }
+  - { term: mubtil, ar: المبطل, gloss: { en: "An invalidator: what makes an act of worship void." } }
+  - { term: tahara, ar: الطهارة, gloss: { en: "Purification, and the state of being pure for worship." } }
+  - { term: hadath, ar: الحدث, gloss: { en: "A state of the person that prevents prayer until wudu' or ghusl." } }
+  - { term: najasa, ar: النجاسة, gloss: { en: "Filth: a substance the law requires to be removed for prayer." } }
+  - { term: wudu', ar: الوضوء, gloss: { en: "The lesser purification with water of face, arms, head and feet." } }
+  - { term: ghusl, ar: الغسل, gloss: { en: "The full bath that removes major hadath." } }
+  - { term: tayammum, ar: التيمم, gloss: { en: "Purification with clean earth when water cannot be used." } }
+  - { term: mash 'ala al-khuffayn, ar: المسح على الخفين, gloss: { en: "Wiping over leather footgear in place of washing the feet." } }
+  - { term: hayd, ar: الحيض, gloss: { en: "Menstruation, as a legal state with its own chapter." } }
+  - { term: niyya, ar: النية, gloss: { en: "Intention: the resolve of the heart to perform a named act." } }
+  - { term: salat, ar: الصلاة, gloss: { en: "The ritual prayer, with its set words and movements." } }
+  - { term: adhan, ar: الأذان, gloss: { en: "The call that announces the time of prayer." } }
+  - { term: iqama, ar: الإقامة, gloss: { en: "The call to stand, made just before the prayer begins." } }
+  - { term: qibla, ar: القبلة, gloss: { en: "The direction of prayer, toward the Ka'ba in Makka." } }
+  - { term: "'awra", ar: العورة, gloss: { en: "What must be covered, in prayer and before others." } }
+  - { term: takbirat al-ihram, ar: تكبيرة الإحرام, gloss: { en: "The opening takbir with which the prayer is entered." } }
+  - { term: ruku', ar: الركوع, gloss: { en: "The bowing in each unit of prayer." } }
+  - { term: sujud, ar: السجود, gloss: { en: "The prostration, performed twice in each unit." } }
+  - { term: tashahhud, ar: التشهد, gloss: { en: "The words of witness said while sitting in prayer." } }
+  - { term: taslim, ar: التسليم, gloss: { en: "The closing greeting that ends the prayer." } }
+  - { term: sujud al-sahw, ar: سجود السهو, gloss: { en: "The prostration of forgetfulness that repairs certain omissions and additions." } }
+  - { term: qada', ar: القضاء, gloss: { en: "Making up an act of worship after its time." } }
+  - { term: jama'a, ar: الجماعة, gloss: { en: "Prayer in congregation behind an imam." } }
+  - { term: qasr, ar: القصر, gloss: { en: "Shortening the four-unit prayers to two on a journey." } }
+  - { term: jam', ar: الجمع, gloss: { en: "Combining two prayers in the time of one." } }
+  - { term: witr, ar: الوتر, gloss: { en: "The odd-numbered prayer that closes the night." } }
+  - { term: khilaf, ar: الخلاف, gloss: { en: "Recognised difference of position among qualified jurists." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on terms and positions from earlier lessons, and closes with statements to attribute or acts to classify, each with feedback and a reference to the primer. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different questions." }
+  authentic:
+    title: { en: "Four reviewed comparisons of fictional cases" }
+    minutes: 300
+    brief: { en: "You are given four short cases, each about an invented person in an invented situation and marked as fictional: for example a traveller with very little water, a worshipper unsure how many units he has prayed, a latecomer to a congregation, and a stain found on clothing after a prayer. For each case, name the legal questions it contains and the chapter and terms that apply. State the position of each of the four schools from its primer, with book and chapter, in a table. Say where the schools agree and where they differ, and report the evidence or the cause of difference where a named author gives one. Close with what the case leaves unknown. Do not say what the person should do. Then review your four comparisons against the checklist and the model analyses in the review studio, and submit a revision note of 200 to 300 words with your revised versions." }
+    rubric:
+      - { criterion: "Identifying the question", levels: ["The case is retold without a legal question", "A question is named; the chapter or the terms are missing or wrong", "Each question is named with its chapter and the correct terms", "As before, and a second question hidden in the case is found and treated"] }
+      - { criterion: "Attributed positions", levels: ["Positions are given without school or source", "Schools are named; references are missing or some positions are misattributed", "Every school's position is stated correctly with book and chapter", "As before, and a primer's wording is distinguished from a later preferred view where the lessons showed one"] }
+      - { criterion: "Comparison and reasons", levels: ["The positions are listed one after another", "Agreement and difference are noted without reasons", "Agreement and difference are set out and the reported evidence or cause is attributed to a named author", "As before, with the kind of cause identified and no position ranked"] }
+      - { criterion: "Scope and self-review", levels: ["The analysis tells the person what to do, or no review is made", "A review is made but changes nothing, or a ruling remains in the text", "No ruling is given, the checklist is applied and the revision note records real corrections", "As before, and the note states precisely what the cases leave unknown and who would decide"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of terms, legal values, primers and the order of chapters; positions to attribute and acts to classify across purification and prayer, with unseen extracts from the primers to locate and explain; and one unseen fictional case to analyse, followed by the review of a flawed comparison. It is not timed. It can be retaken after review, with different questions and cases." }
+    blueprint:
+      - { outcome: FIQ101.O1, weight: 20, demand: understand }
+      - { outcome: FIQ101.O2, weight: 5, demand: remember }
+      - { outcome: FIQ101.O3, weight: 10, demand: understand }
+      - { outcome: FIQ101.O4, weight: 15, demand: apply }
+      - { outcome: FIQ101.O5, weight: 15, demand: apply }
+      - { outcome: FIQ101.O6, weight: 15, demand: analyze }
+      - { outcome: FIQ101.O7, weight: 5, demand: understand }
+      - { outcome: FIQ101.O8, weight: 10, demand: analyze }
+      - { outcome: FIQ101.O9, weight: 5, demand: evaluate }
+labs: [fiqh-comparison, review-studio]
+scope_notes:
+  en: >-
+    This course describes what the schools hold and attributes every position to a book. It gives no rulings and
+    no advice on any person's worship; a learner with a question about his or her own practice is told to ask a
+    qualified scholar. Every case is invented and marked as fictional. No school or tradition is ranked above
+    another, and recognised differences are presented as such. A primer states one position briefly, and the
+    lessons say so wherever the later preferred view of a school differs. The chapters on menstruation are read
+    in outline only. The Arabic text of the Qur'an is shown by the site and is never typed.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

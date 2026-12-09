@@ -1,0 +1,280 @@
+id: RES402
+kind: core
+title:
+  en: "Research methods II: quantitative and computational humanities"
+  ar: "مناهج البحث ٢: المناهج الكمية والحاسوبية في العلوم الإنسانية"
+short:
+  en: "Building a dataset from historical sources, counting honestly, documenting bias, and leaving a notebook that someone else can rerun."
+  ar: "بناء مجموعة بيانات من المصادر التاريخية، والعدّ بأمانة، وتوثيق التحيّز، وإعداد دفتر عمل يستطيع غيرك أن يعيد تشغيله."
+domain: research
+domains: [research, history]
+year: 4
+semester: 8
+hours: 80
+requires: [RES401]
+concurrent: []
+description:
+  en: >-
+    RES401 taught you to turn sources into evidence by reading. This course teaches you to count, and to say
+    honestly what a count can and cannot show. It is written for a humanities learner with no programming:
+    everything can be done in a spreadsheet, in the browser or on your own computer, and an optional route shows
+    the same steps in Python with pandas for those who want it. You begin by hand, turning thirty entries of a
+    biographical dictionary into a table, and you learn from the difficulties: what is a row, what is a variable,
+    what to do with a missing death date. You then learn to describe a dataset with frequencies, proportions and
+    simple charts, and to ask who is missing from it and why. The second half turns to text as data, using the
+    OpenITI corpus of premodern Arabic texts: counting words, reading a concordance, understanding what text-reuse
+    detection shows; and then to places, timelines and networks. The thread through every module is
+    reproducibility: a codebook, a log of steps, a data statement about bias, and a notebook that another person
+    can rerun to reach your results.
+why:
+  en: >-
+    CAP501 requires this course, and a reproducible computational study is one of the capstone formats. RES501
+    builds on its data statements and its first treatment of licences. The dossiers of HAD401 and the catalogue
+    records of HER401 are datasets of the kind taught here. The education and computational humanities track
+    continues with DSP510 on corpus and graph methods, and the hadith, history, science and manuscripts tracks list
+    this course as foundation or as useful preparation.
+outcomes:
+  - { id: RES402.O1, level: create, text: { en: "Construct a documented dataset from historical sources, with a codebook and a data statement that describes its bias, and reproduce simple analyses of it from a written record of steps." } }
+  - { id: RES402.O2, level: apply, text: { en: "Model source information as a table: define rows and variables, use controlled vocabularies, and record uncertainty and missing values explicitly." } }
+  - { id: RES402.O3, level: apply, text: { en: "Compute and report frequencies, proportions, measures of centre and spread, and cross-tabulations in a spreadsheet, and choose a chart that does not mislead." } }
+  - { id: RES402.O4, level: analyze, text: { en: "Identify selection, survival and coding bias in a dataset built from historical sources, and state how each limits the conclusions that can be drawn." } }
+  - { id: RES402.O5, level: understand, text: { en: "Explain how a digital text corpus is made (source edition, digitisation, encoding, metadata) and how each stage affects what can be counted." } }
+  - { id: RES402.O6, level: apply, text: { en: "Carry out simple corpus analyses of Arabic text (word frequency, keyword in context, pattern search, dispersion) with the normalisation choices stated." } }
+  - { id: RES402.O7, level: analyze, text: { en: "Represent places, dates and relations as maps, timelines and networks, and interpret basic measures of each without overclaiming." } }
+  - { id: RES402.O8, level: evaluate, text: { en: "Evaluate a published quantitative or computational claim about Islamic history or texts by examining its data, method, bias and inference." } }
+modules:
+  - n: 1
+    title: { en: "From thirty biographies to a table", ar: "من ثلاثين ترجمة إلى جدول" }
+    summary: { en: "You begin with your hands. Thirty entries from Ibn Khallikan's biographical dictionary, which you learned to read in RES401, become a spreadsheet: one person per row, one fact per cell, a reference for every row. The trouble starts at once: two death dates, a birthplace not given, a man with three occupations. You record each difficulty instead of hiding it. By the end you have your first dataset and a list of the decisions it forced on you." }
+    outcomes: [RES402.O1, RES402.O2]
+    practice_minutes: 80
+    practice: { en: "Extract ten further entries from a second biographical dictionary into the same sheet and log every case that does not fit; explain in a paragraph how one of your rules, decided differently, would have changed three rows; sort six research questions into those that need counting and those that do not." }
+    primary_source: { en: "Thirty entries from Ibn Khallikan's Wafayat al-a'yan, supplied in Arabic with references: the learner extracts name, death year, places, school of law and occupations into a spreadsheet and logs every decision." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What counting can and cannot do for a historian", ar: "ما يستطيعه العدّ وما لا يستطيعه في عمل المؤرخ" }, objectives: ["Give two historical questions that need counting and two that counting cannot answer", "Describe Richard Bulliet's use of biographical dictionaries as an early example of quantitative history", "State the difference between a source and a dataset made from it"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Rows, columns, cells: setting up the sheet", ar: "الصفوف والأعمدة والخلايا: إعداد الجدول" }, objectives: ["Set up a spreadsheet with one row per person and named columns", "Enter ten entries with a source reference in every row", "Explain why each cell should hold one value of one kind"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The remaining twenty, and the trouble they cause", ar: "العشرون الباقية وما تثيره من إشكالات" }, objectives: ["Enter twenty further entries from the Arabic text", "Log each case where the source does not fit your columns", "Decide and record a rule for each kind of difficulty"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Your first decision log", ar: "سجل قراراتك الأول" }, objectives: ["Write a decision log with date, problem, rule and reason", "Explain how a different rule would have changed the table", "Save the file in an open format with a clear name and a date"] }
+  - n: 2
+    title: { en: "Modelling historical data", ar: "نمذجة البيانات التاريخية" }
+    summary: { en: "A table is a model: it says what kinds of things exist and what can be said about them. You learn to define variables and their types, to build controlled vocabularies for places, schools and occupations, to keep Hijri and Common Era years in separate columns with a note on conversion, to split a name into its parts, and to mark what is missing, uncertain or conflicting. You write a codebook. The principle of tidy data gives you a test for any table you meet." }
+    outcomes: [RES402.O1, RES402.O2]
+    practice_minutes: 80
+    practice: { en: "Restructure three untidy tables supplied by the course; build controlled lists for two variables and apply them to your own sheet; split twenty names into their parts; recode every blank cell as missing, not applicable, uncertain or conflicting, and complete the codebook." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Variables, types and tidy tables", ar: "المتغيرات وأنواعها والجداول المرتّبة" }, objectives: ["Classify variables as nominal, ordinal, count or date", "State Hadley Wickham's three rules of tidy data and test a table against them", "Restructure an untidy table so that each variable has its own column"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Controlled vocabularies and authority lists", ar: "المفردات المضبوطة وقوائم الإسناد" }, objectives: ["Build a controlled list for one variable and apply it with data validation", "Explain why variant spellings of one place must become one value", "Link a place name to an identifier in a gazetteer"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Dates, names, and what is missing or uncertain", ar: "التواريخ والأسماء والقيم المفقودة والمشكوك فيها" }, objectives: ["Record Hijri and Common Era years in separate columns and state the conversion used", "Split a name into ism, nasab, kunya, nisba and laqab", "Distinguish missing, not applicable, uncertain and conflicting values and code each explicitly"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing the codebook", ar: "كتابة دليل الترميز" }, objectives: ["Write a codebook entry for every column: name, meaning, type, allowed values, source", "Revise the table of module 1 to match the codebook", "Record the revision in the decision log"] }
+  - n: 3
+    title: { en: "Counting and describing", ar: "العدّ والوصف" }
+    summary: { en: "With a clean table you can describe. You learn frequency tables and pivot tables, proportions and percentages with their denominators, the mean and the median and when each misleads, range and quartiles, and the histogram of a set of death years. You learn to choose a chart for a purpose and to recognise the ways a chart deceives. Every figure you report carries its count and its denominator." }
+    outcomes: [RES402.O3]
+    practice_minutes: 80
+    practice: { en: "On a practice dataset of two hundred rows supplied by the course: build four frequency tables, compute six proportions with denominators stated, find mean, median and quartiles of death years, draw a histogram by quarter century, and repair three misleading charts." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Frequencies and pivot tables", ar: "التكرارات والجداول المحورية" }, objectives: ["Build a frequency table with a pivot table and with a counting formula", "Sort and filter a table without breaking its rows", "Report a count together with its total"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Proportions and their denominators", ar: "النسب ومقاماتها" }, objectives: ["Compute proportions and percentages and state the denominator of each", "Explain how missing values change a percentage", "Rewrite three misleading percentage claims"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Centre, spread and distribution", ar: "النزعة المركزية والتشتت والتوزيع" }, objectives: ["Compute mean, median, minimum, maximum and quartiles in a spreadsheet", "Draw a histogram of death years by quarter century", "Explain which measure of centre suits a skewed distribution"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Charts that do not mislead", ar: "رسوم بيانية لا تضلّل" }, objectives: ["Choose a bar chart, a histogram or a line chart for a given question", "Label axes, units, source and number of cases", "Identify four ways a chart can mislead and repair an example"] }
+  - n: 4
+    title: { en: "Who is missing? Bias and representativeness", ar: "من الغائب؟ التحيّز وتمثيل العيّنة" }
+    summary: { en: "A biographical dictionary is not a census. It records the people its author thought worth recording, from the sources he had, and it survives because later generations copied it. You learn to name the filters between the past and your table (who was recorded, what survived, what was edited and digitised, how you coded it) and to write a data statement that describes them. You study Bulliet's curve of conversion as a case: an ingenious use of names in biographical dictionaries, and a debate about what the curve measures." }
+    outcomes: [RES402.O1, RES402.O4, RES402.O8]
+    practice_minutes: 80
+    practice: { en: "For three described datasets name the filters at work and the likely direction of each bias; list the kinds of people a second compiler's preface excludes; write a 200-word evaluation of one published count; revise your own data statement after rereading your decision log." }
+    primary_source: { en: "The preface of a biographical dictionary used in the course, where the author states whom he includes and why, read in Arabic; with the tables of Richard Bulliet's Conversion to Islam in the Medieval Period examined as a published dataset and its stated assumptions listed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Four filters between the past and the table", ar: "أربعة مرشّحات بين الماضي والجدول" }, objectives: ["Name the filters of recording, survival, edition and coding", "Give an example of each from the dataset of module 1", "Explain why a larger dataset does not remove a bias"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "An author says whom he includes", ar: "مؤلف يبيّن شرطه في من يترجم لهم" }, objectives: ["Read a compiler's preface for his criteria of inclusion", "List the kinds of people his criteria leave out", "State what can and cannot be generalised from his book"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Bulliet's conversion curve and its critics", ar: "منحنى بوليت في اعتناق الإسلام ونقّاده" }, objectives: ["Describe Bulliet's method of dating conversion from the names in genealogies", "State two assumptions the method needs", "Summarise the main criticisms and what survives them"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing a data statement", ar: "كتابة بيان وصف البيانات" }, objectives: ["Write a data statement: source, coverage, known gaps, coding choices, suitable and unsuitable uses", "Estimate the direction of at least one bias", "Attach the statement to your dataset"] }
+  - n: 5
+    title: { en: "Comparing groups and reading relationships", ar: "مقارنة الفئات وقراءة العلاقات" }
+    summary: { en: "Most historical questions compare: jurists of one school and another, one century and the next, one city and its rival. You learn the cross-tabulation with row and column percentages, change over time, the scatter plot and the idea of association, and the difference between association and cause. With small numbers, chance matters: you learn to ask how different a result could have been, by simple reshuffling in a spreadsheet and not by formulas you cannot inspect. No test of significance is taught as a ritual." }
+    outcomes: [RES402.O3, RES402.O4]
+    practice_minutes: 80
+    practice: { en: "On the practice dataset: build three two-way tables and write one accurate sentence on each; plot counts and proportions by half century and say what the sources may be doing to the curve; propose a confounder for each of four associations; run the reshuffling exercise on one small difference." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Cross-tabulation", ar: "الجداول المتقاطعة" }, objectives: ["Build a two-way table with a pivot table", "Compute row and column percentages and say which question each answers", "Describe a pattern in a two-way table in one accurate sentence"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Change over time", ar: "التغيّر عبر الزمن" }, objectives: ["Group dated records into periods and plot counts and proportions over time", "Explain why a rising count may reflect the sources and not the past", "Compare two series on one chart with honest scales"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Association is not cause", ar: "الاقتران ليس سببية" }, objectives: ["Read a scatter plot and describe the direction and strength of an association", "Give three explanations of an association other than cause", "Identify a confounding variable in a historical example"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Small numbers and chance", ar: "الأعداد الصغيرة والمصادفة" }, objectives: ["Explain why a difference between two small groups may arise by chance", "Reshuffle a column in a spreadsheet to see how often a difference as large appears", "Report a result with a plain statement of its uncertainty"] }
+  - n: 6
+    title: { en: "Text as data I: how a corpus is made", ar: "النص بيانات ١: كيف تُصنع المدوّنة النصية" }
+    summary: { en: "A digital text is the last link of a chain: an author, manuscripts, a printed edition, a digitisation by typing or by optical recognition, an encoding, a record of metadata. You learn each link through the OpenITI corpus of premodern Arabic and Persian texts: how its files are named by the author's death year, the author, the title and the version; what its metadata record; and how its light markup shows structure. You learn why Arabic text must be normalised before counting, and what each normalisation costs." }
+    outcomes: [RES402.O5, RES402.O6]
+    practice_minutes: 80
+    practice: { en: "Decode ten corpus identifiers; find five works in the corpus metadata and record what is known of each file's source edition; normalise a paragraph by three different sets of rules and count the distinct words each time; write provenance notes for two further files." }
+    primary_source: { en: "One text file from the OpenITI corpus with its metadata record, for a work read earlier in the programme: the learner reads the file header, identifies the source edition, inspects the structural markup and writes a provenance note for the file." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From manuscript to file: the chain behind a digital text", ar: "من المخطوط إلى الملف: السلسلة التي وراء النص الرقمي" }, objectives: ["List the stages between an author's work and a digital text file", "Explain what errors typing and optical recognition each introduce", "State why the source edition of a digital text must be known and cited"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The OpenITI corpus: names, versions, metadata", ar: "مدوّنة OpenITI: التسمية والإصدارات والبيانات الوصفية" }, objectives: ["Read a corpus identifier and state the death year, author, title and version it names", "Find a text in the corpus metadata by author and by date", "State what the corpus contains, what it lacks, and how it is licensed and cited"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Arabic in Unicode, and normalisation", ar: "العربية في يونيكود وتوحيد الرسم" }, objectives: ["Explain what a character encoding is and why UTF-8 is used", "List common normalisations of Arabic (removing vowel marks, unifying forms of alif, of final ya' and of ta' marbuta) and what each loses", "Normalise a short passage by stated rules and count the difference"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A provenance note for one text", ar: "بطاقة مصدر لنص واحد" }, objectives: ["Open a corpus file in a plain-text editor and read its header and markup", "Write a provenance note: work, edition, digitisation, version, date of access", "Record what you could not establish"] }
+  - n: 7
+    title: { en: "Text as data II: counting words and reading in context", ar: "النص بيانات ٢: عدّ الكلمات والقراءة في السياق" }
+    summary: { en: "Now you count. You learn what a token and a type are, why Arabic's attached particles and pronouns complicate both, and how to make a frequency list, a keyword-in-context display and a dispersion plot. You work in a browser tool for text analysis such as Voyant Tools, or in a spreadsheet with one word per row; the optional route uses pandas. You learn simple pattern searches. Throughout, the count sends you back to the passages: counting is a way of deciding where to read closely, not a replacement for reading." }
+    outcomes: [RES402.O6, RES402.O8]
+    practice_minutes: 80
+    practice: { en: "Make frequency lists for two chapters with your normalisation and tokenisation rules stated; produce keyword-in-context displays for three terms and classify fifty hits of one by sense; plot the dispersion of two terms; choose three passages for close reading from the counts and justify each choice." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Tokens, types and the Arabic word", ar: "الكلمة المفردة والنوع والكلمة العربية" }, objectives: ["Define token, type and lemma", "Explain how attached particles and pronouns affect a word count in Arabic", "State the tokenisation rule you use and apply it consistently"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Frequency lists", ar: "قوائم التكرار" }, objectives: ["Produce a frequency list for a text in a browser tool or a spreadsheet", "Remove function words by a stated list and say what that changes", "Compare the fifty most frequent words of two texts as relative frequencies"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Keyword in context and pattern search", ar: "الكلمة في سياقها والبحث بالأنماط" }, objectives: ["Produce a keyword-in-context display for a term", "Write a simple search pattern that finds a word with its common prefixes", "Read fifty hits and classify them by sense"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Dispersion, and the return to the text", ar: "توزّع اللفظ في النص والعودة إلى القراءة" }, objectives: ["Plot where a term occurs across a text", "Explain why a frequent word is not thereby an important one", "Choose three passages for close reading from a count and justify the choice"] }
+  - n: 8
+    title: { en: "Text reuse and the comparison of texts", ar: "إعادة استعمال النصوص ومقارنتها" }
+    summary: { en: "Premodern Arabic authors built books from earlier books, with and without acknowledgement. Computational text-reuse detection, as practised by the KITAB project on the OpenITI corpus, finds passages shared between works across a whole corpus. You learn what the method does in principle, how to read an alignment of two passages, how to make a small comparison by hand in a spreadsheet, and what reuse data do not show: oral transmission, a lost common source, the direction of borrowing. RES401's question of dependence between sources returns with new evidence." }
+    outcomes: [RES402.O5, RES402.O8]
+    practice_minutes: 80
+    practice: { en: "Align three pairs of parallel passages by hand in two columns and count shared, changed and added words; read two supplied machine alignments and mark matches and gaps; for each pair write the relation in calibrated language with at least one alternative explanation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Books made from books", ar: "كتب صُنعت من كتب" }, objectives: ["Describe quotation, paraphrase, abridgement and compilation in Arabic authorship with examples from earlier courses", "Explain what text-reuse detection searches for", "State the difference between reuse detected and dependence proved"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How alignment works, in principle", ar: "كيف تعمل المحاذاة من حيث المبدأ" }, objectives: ["Explain in plain words how two texts are cut into chunks and compared", "Read an alignment and mark matches, insertions and omissions", "Explain how normalisation and recognition errors affect what is found"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "A hand comparison of two passages", ar: "مقارنة يدوية بين نصين" }, objectives: ["Align two parallel passages in two spreadsheet columns", "Count shared, changed and added words", "Describe the relation between the passages in calibrated language"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What reuse data do not show", ar: "ما لا تُظهره بيانات إعادة الاستعمال" }, objectives: ["List three explanations of a shared passage other than direct copying", "Explain why the absence of detected reuse is weak evidence", "Evaluate a claim of dependence that rests on reuse data"] }
+  - n: 9
+    title: { en: "Places and time", ar: "المكان والزمان" }
+    summary: { en: "Much historical data is about where and when. You learn what a gazetteer is and how gazetteers such as al-Thurayya and Pleiades give stable identifiers and coordinates to historical places, how to attach coordinates to the places in your table, how to make a simple map and a timeline, and how to show uncertainty in both. A nisba is not an address: you learn the limits of inferring where someone lived from a name." }
+    outcomes: [RES402.O2, RES402.O7]
+    practice_minutes: 80
+    practice: { en: "Look up fifteen places from your table in a gazetteer and record identifier and coordinates; map them with point size by count; plot the persons of your table on a timeline with ranges for uncertain dates; write a cautious rule for using nisbas and apply it to twenty names." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Gazetteers and identifiers", ar: "المعاجم الجغرافية الرقمية والمعرّفات" }, objectives: ["Explain what a gazetteer provides: names, variant names, coordinates, identifiers", "Look up five historical places and record identifier and coordinates", "Explain why a modern place name may mislead"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "From place names to a map", ar: "من أسماء الأماكن إلى خريطة" }, objectives: ["Add latitude and longitude columns to your table from a gazetteer", "Plot the points on a simple map in a spreadsheet or a browser tool", "Scale the points by count and add a legend, the source and the number of cases"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What a nisba does and does not tell you", ar: "ما تدل عليه النسبة وما لا تدل عليه" }, objectives: ["List what a nisba can refer to: birthplace, residence, ancestry, tribe, trade, school", "Explain why counting nisbas is not counting residents", "State a cautious rule for using nisbas as place data"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Timelines and uncertain dates", ar: "الخطوط الزمنية والتواريخ غير المؤكدة" }, objectives: ["Plot persons or works on a timeline by death year", "Represent an approximate or disputed date as a range", "Show place and period together in one display of small panels"] }
+  - n: 10
+    title: { en: "Networks", ar: "الشبكات" }
+    summary: { en: "Teachers and students, transmitters and auditors, authors and those they quote: relations make networks. You learn to record relations as a table of edges, to draw a small network, and to read the basic measures: degree, density, components, and the node that lies between others. You learn why a network drawing persuades more than it proves, and what a network built from chains of transmission can describe (who is recorded as narrating from whom) and what it cannot (whether a report is sound). The knowledge graph of HIS301 is the same idea at scale." }
+    outcomes: [RES402.O7, RES402.O8]
+    practice_minutes: 80
+    practice: { en: "Turn forty relation statements from biographical entries into an edge table; draw the network and compute each node's degree by counting; identify components; write what the picture shows, what the source's interests may have added, and what a missing edge means." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Nodes and edges: relations as a table", ar: "العُقد والروابط: العلاقات في جدول" }, objectives: ["Define node, edge, directed and undirected, and weight", "Convert twenty teacher-student statements from biographical entries into an edge table", "Explain what decision each edge records"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Research graph: drawing and reading a small network", ar: "مخطط البحث: رسم شبكة صغيرة وقراءتها" }, objectives: ["Load an edge table into the research graph lab, or a free network tool such as Gephi, and draw it", "Compute the degree of each node by counting in a spreadsheet", "Identify the components and the best-connected nodes"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Measures and their meaning", ar: "المقاييس ومعانيها" }, objectives: ["Explain degree, density and betweenness in plain words", "Explain why a central node in the data may reflect the interests of the source", "State what a missing edge means in a network built from texts"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Networks of transmitters: description, not grading", ar: "شبكات الرواة: وصف لا حكم" }, objectives: ["Describe what a network built from chains of transmission records", "Explain why position in a network says nothing about a narrator's reliability or a report's soundness", "Evaluate a published network claim for data, method and inference"] }
+  - n: 11
+    title: { en: "The reproducible notebook", ar: "دفتر العمل القابل لإعادة التشغيل" }
+    summary: { en: "A result that cannot be rerun is an anecdote. You learn what a notebook is: narrative, data and steps together and in order, so that a reader can start from the raw file and arrive at your table and chart. You build one as a spreadsheet workbook with a raw sheet that is never edited, a steps sheet and an output sheet. You also learn to read the same analysis as a Jupyter notebook in Python with pandas; running it is optional. You learn file naming, versions, the README, how to cite a dataset, and what licence your data can carry." }
+    outcomes: [RES402.O1, RES402.O3]
+    practice_minutes: 80
+    practice: { en: "Convert the analysis of module 3 into a workbook with raw, clean, analysis, output and steps sheets; delete the outputs and rebuild them from the steps sheet alone; annotate a supplied code notebook cell by cell in plain words; write a README and a citation for your dataset." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What makes an analysis reproducible", ar: "ما الذي يجعل التحليل قابلًا للإعادة" }, objectives: ["Distinguish rerunning an analysis on the same data from repeating a study on new data", "List what a reader needs: raw data, codebook, steps, software and versions, outputs", "Explain why raw data are never edited in place"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A notebook in a spreadsheet", ar: "دفتر عمل في جدول إلكتروني" }, objectives: ["Build a workbook with raw, clean, analysis and output sheets and a steps sheet", "Write each transformation as a formula or a logged step, never as a silent hand edit", "Rebuild the outputs from the raw sheet by following only the steps sheet"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Reading a code notebook: Python and pandas", ar: "قراءة دفتر برمجي: بايثون ومكتبة pandas" }, objectives: ["Read a short Jupyter notebook that loads a table, filters it, counts and plots, and annotate each cell in plain words", "Match each cell to the equivalent spreadsheet step", "Optionally run the notebook in a browser environment and change one parameter"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Names, versions, README, citation and licence", ar: "التسمية والإصدارات وملف التعريف والاستشهاد والترخيص" }, objectives: ["Name files so that order and version are clear", "Write a README that tells a stranger how to rerun the work", "Cite a dataset and state the licence of the source data and of your own table"] }
+  - n: 12
+    title: { en: "The notebook project and cumulative review", ar: "مشروع دفتر العمل والمراجعة الشاملة" }
+    summary: { en: "You pose a modest question, assemble the data, document them, analyse them and write up what you found and what you could not find. A review session applies the rerun test: start from the raw data, follow only your written steps, and see whether the same numbers come out. A cumulative review then returns to every module: tables and codebooks, description, bias, corpora, word counts, reuse, maps, networks and notebooks." }
+    outcomes: [RES402.O1, RES402.O4, RES402.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: repair an untidy table, compute and report statistics with denominators, name the biases of a described dataset, read a keyword-in-context display and an alignment, interpret a small network, and find what is missing from a sample notebook." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Question, data and plan", ar: "السؤال والبيانات والخطة" }, objectives: ["Pose a question that counting can help answer and say what would count as an answer", "Assemble at least sixty rows with sources, or draw a documented subset of an open dataset", "Write the codebook and a first data statement"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "Analysis and outputs", ar: "التحليل والمخرجات" }, objectives: ["Produce at least two tables and two charts with counts and denominators", "Log every step from raw data to output", "Write findings in calibrated language and a paragraph of limits"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Review studio: the rerun test", ar: "مختبر المراجعة: اختبار إعادة التشغيل" }, objectives: ["Rerun your analysis from the raw data by following only your written steps", "Record every point where the steps were incomplete and fix them", "Check the notebook against the rubric and revise the weakest part"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the key terms and procedures of every module without notes", "Explain for each method what it can show and what it cannot", "Name the later courses that build on this one and what each adds"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Khallikan (d. 681/1282), Wafayat al-a'yan wa-anba' abna' al-zaman: thirty entries supplied with references.", note: { en: "The source from which the first dataset is built in module 1. Known from RES401." } }
+  - { id: r2, kind: primary, access: open, cite: "Open Islamicate Texts Initiative, OpenITI: A Machine-Readable Corpus of Islamicate Texts (versioned public releases, with metadata).", note: { en: "The corpus studied in module 6 and used in modules 7 and 8. Each lesson names the release it uses; cite the release you worked with." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Dhahabi (d. 748/1348), Ta'rikh al-islam wa-wafayat al-mashahir wa-l-a'lam.", note: { en: "The largest biographical history in Arabic. Extracts and a derived practice table are used for worked examples of change over time in module 5 and of counting in modules 6 and 7." } }
+  - { id: r4, kind: secondary, access: library, cite: "Richard W. Bulliet, Conversion to Islam in the Medieval Period: An Essay in Quantitative History (Harvard University Press, 1979).", note: { en: "The case study of module 4: a pioneering count from biographical dictionaries, with assumptions that have been much debated." } }
+  - { id: r5, kind: secondary, access: library, cite: "Hayyim J. Cohen, 'The Economic Background and the Secular Occupations of Muslim Jurisprudents and Traditionists in the Classical Period of Islam', Journal of the Economic and Social History of the Orient 13 (1970).", note: { en: "An early count of scholars' occupations from biographical works. An example for modules 1 and 3 of what such counting can show." } }
+  - { id: r6, kind: secondary, access: library, cite: "Carl F. Petry, The Civilian Elite of Cairo in the Later Middle Ages (Princeton University Press, 1981).", note: { en: "A quantitative study of scholars and officials from Mamluk biographical dictionaries. An example for modules 3 to 5." } }
+  - { id: r7, kind: secondary, access: library, cite: "Monique Bernards and John Nawas, 'The Geographic Distribution of Muslim Jurists during the First Four Centuries AH', Islamic Law and Society 10 (2003).", note: { en: "A count of jurists by region and school from a purpose-built database. An example for modules 5 and 9." } }
+  - { id: r8, kind: secondary, access: library, cite: "Maxim Romanov, 'Computational Reading of Arabic Biographical Collections with Special Reference to Preaching in the Sunni World (661 to 1300 CE)', doctoral dissertation, University of Michigan, 2013.", note: { en: "A full-scale example of the methods of this course applied to al-Dhahabi's Ta'rikh al-islam. Read the introduction and the chapters on method." } }
+  - { id: r9, kind: secondary, access: library, cite: "Matthew Thomas Miller, Maxim G. Romanov and Sarah Bowen Savant, 'Digitizing the Textual Heritage of the Premodern Islamicate World: Principles and Plans', International Journal of Middle East Studies 50 (2018).", note: { en: "The founders of OpenITI on how the corpus is built and why. Companion to module 6." } }
+  - { id: r10, kind: secondary, access: library, cite: "Elias Muhanna (ed.), The Digital Humanities and Islamic and Middle East Studies (Berlin: De Gruyter, 2016).", note: { en: "Essays on digital methods in the field, including text reuse and biographical data. Further reading for modules 6 to 10." } }
+  - { id: r11, kind: secondary, access: open, cite: "Hadley Wickham, 'Tidy Data', Journal of Statistical Software 59, no. 10 (2014).", note: { en: "The source of the three rules of tidy data taught in module 2. The examples use a programming language; the principles do not depend on it." } }
+  - { id: r12, kind: secondary, access: open, cite: "Karl W. Broman and Kara H. Woo, 'Data Organization in Spreadsheets', The American Statistician 72 (2018).", note: { en: "Short practical rules for keeping data in a spreadsheet. The working guide for modules 1, 2 and 11." } }
+  - { id: r13, kind: secondary, access: open, cite: "Emily M. Bender and Batya Friedman, 'Data Statements for Natural Language Processing: Toward Mitigating System Bias and Enabling Better Science', Transactions of the Association for Computational Linguistics 6 (2018).", note: { en: "The origin of the data statement. Module 4 adapts its headings to historical data." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "David Spiegelhalter, The Art of Statistics: Learning from Data (London: Pelican, 2019).", note: { en: "A clear introduction to statistical thinking without heavy mathematics. Companion to modules 3 and 5." } }
+  - { id: r15, kind: secondary, access: purchase, cite: "Darrell Huff, How to Lie with Statistics (New York: Norton, 1954).", note: { en: "A short classic on misleading figures and charts. Further reading for module 3." } }
+  - { id: r16, kind: secondary, access: library, cite: "Franco Moretti, Graphs, Maps, Trees: Abstract Models for a Literary History (London: Verso, 2005).", note: { en: "A statement of the case for reading at a distance, discussed in module 7 together with objections to it." } }
+  - { id: r17, kind: reference, access: open, cite: "The Programming Historian: peer-reviewed, open-access lessons on digital tools and methods for historians.", note: { en: "Step-by-step lessons for those who take the optional Python route or want to go further with any tool of modules 6 to 11." } }
+  - { id: r18, kind: reference, access: open, cite: "KITAB project (Aga Khan University, Institute for the Study of Muslim Civilisations): documentation and text-reuse data for the OpenITI corpus.", note: { en: "The project whose method and data are described in module 8." } }
+  - { id: r19, kind: reference, access: open, cite: "al-Thurayya Gazetteer of the classical Islamic world; Pleiades: A Gazetteer of Past Places.", note: { en: "The two gazetteers used in module 9 to give places identifiers and coordinates." } }
+  - { id: r20, kind: reference, access: open, cite: "Documentation of the free software used in the course: LibreOffice Calc, Voyant Tools, Gephi, Project Jupyter and the pandas library.", note: { en: "Any current spreadsheet program will serve for the main route. The other tools are optional and each lesson says which is used." } }
+terms:
+  - { term: "dataset", gloss: { en: "A structured collection of records made for analysis, with its documentation." } }
+  - { term: "variable", gloss: { en: "One kind of fact recorded about every row, held in one column." } }
+  - { term: "codebook", gloss: { en: "The document that defines every variable, its type and its allowed values." } }
+  - { term: "controlled vocabulary", gloss: { en: "A fixed list of allowed values for a variable, so that one thing has one name." } }
+  - { term: "tidy data", gloss: { en: "A table in which each variable is a column, each observation a row and each value a cell." } }
+  - { term: "missing value", gloss: { en: "A value the source does not give; coded explicitly and never left as an unexplained blank." } }
+  - { term: "pivot table", gloss: { en: "A spreadsheet tool that counts or summarises rows by the values of chosen columns." } }
+  - { term: "frequency", gloss: { en: "The number of times a value occurs." } }
+  - { term: "proportion", gloss: { en: "A count divided by the total it is part of." } }
+  - { term: "denominator", gloss: { en: "The total by which a count is divided; a percentage means nothing without it." } }
+  - { term: "median", gloss: { en: "The middle value of an ordered set, less affected by extremes than the mean." } }
+  - { term: "histogram", gloss: { en: "A chart of how many cases fall into each of a series of equal ranges." } }
+  - { term: "cross-tabulation", gloss: { en: "A table that counts cases by two variables at once." } }
+  - { term: "correlation", gloss: { en: "The degree to which two quantities rise and fall together." } }
+  - { term: "confounding", gloss: { en: "A third factor that produces an association between two others." } }
+  - { term: "selection bias", gloss: { en: "Distortion that arises because the cases recorded are not typical of the whole." } }
+  - { term: "survival bias", gloss: { en: "Distortion that arises because only some sources or cases have come down to us." } }
+  - { term: "data statement", gloss: { en: "A short document describing where a dataset comes from, what it covers and omits, and what it should not be used for." } }
+  - { term: "corpus", gloss: { en: "A collection of texts assembled in digital form for study." } }
+  - { term: "metadata", gloss: { en: "Data about data: for a text, its author, title, date, edition and source." } }
+  - { term: "Unicode", gloss: { en: "The standard that assigns a number to every character of every script; UTF-8 is its usual encoding." } }
+  - { term: "normalisation", gloss: { en: "Reducing variant spellings and marks to one form before counting." } }
+  - { term: "token", gloss: { en: "One running word in a text, as defined by a stated rule." } }
+  - { term: "type", gloss: { en: "A distinct word form; many tokens may be of one type." } }
+  - { term: "keyword in context", gloss: { en: "A list of every occurrence of a word with the words around it; a concordance." } }
+  - { term: "distant reading", gloss: { en: "Studying many texts through counts and patterns instead of reading each closely." } }
+  - { term: "text reuse", gloss: { en: "The presence of the same passage, exactly or nearly, in more than one work." } }
+  - { term: "alignment", gloss: { en: "Two passages set side by side so that matching words correspond." } }
+  - { term: "optical character recognition", gloss: { en: "The conversion of page images into text by software, with a rate of error." } }
+  - { term: "gazetteer", gloss: { en: "A reference list of places with names, coordinates and stable identifiers." } }
+  - { term: "node", gloss: { en: "A point in a network: a person, a work or a place." } }
+  - { term: "edge", gloss: { en: "A link between two nodes that records a relation." } }
+  - { term: "degree", gloss: { en: "The number of edges that meet at a node." } }
+  - { term: "notebook", gloss: { en: "A document that holds narrative, data and the steps of an analysis together and in order." } }
+  - { term: "reproducibility", gloss: { en: "The property that another person can rerun the steps on the same data and reach the same results." } }
+  - { term: "README", gloss: { en: "The file that tells a stranger what a project contains and how to rerun it." } }
+  - { term: "CSV", gloss: { en: "Comma-separated values: a plain-text, open format for tables." } }
+  - { term: "nisba", ar: "النسبة", gloss: { en: "The part of a name that marks origin, residence, tribe, trade or school; ambiguous as place data." } }
+  - { term: "tarjama", ar: "الترجمة", gloss: { en: "A biographical entry, the unit from which prosopographical data are extracted." } }
+  - { term: "wafayat", ar: "الوفيات", gloss: { en: "Death notices; works arranged by or recording dates of death." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task on real data that gives feedback: a table to repair, a figure to compute and report, a bias to name, a display to read. Every module ends with a practice set on a dataset supplied by the course. None of it is timed and all of it can be repeated with different data." }
+  authentic:
+    title: { en: "A notebook with reproducible results" }
+    minutes: 360
+    brief: { en: "Pose one modest question that counting can help answer, about persons, works, places or words in sources you have used in this programme. Build a dataset of at least sixty rows from primary sources, or draw a documented subset from an open dataset such as the OpenITI metadata, and add at least one variable that you code yourself. Deliver a notebook, as a spreadsheet workbook or as a Jupyter notebook, that contains: the question; the raw data, unedited, with sources; a codebook; a data statement on coverage and bias; the steps from raw data to results, each one logged or written as a formula or code; at least two tables and two charts with counts and denominators; a paragraph of findings in calibrated language; and a paragraph of limits. Add a README. Then carry out the rerun test: start from the raw data alone, follow your own steps, and record whether you reach the same numbers. The work is assessed on documentation and honesty, not on the size of the finding. Either route earns the same credit." }
+    rubric:
+      - { criterion: "Dataset and codebook", levels: ["Untidy table; no codebook; sources missing", "Mostly tidy; codebook incomplete or values inconsistent", "Tidy table with sources, controlled values and a complete codebook", "As before, with uncertainty and missing values coded explicitly and consistently"] }
+      - { criterion: "Data statement and bias", levels: ["No account of where the data come from", "Source named; gaps and bias mentioned vaguely", "Coverage, gaps and coding choices described, with at least one bias and its direction", "A candid statement that ties each bias to a limit on specific conclusions"] }
+      - { criterion: "Analysis and presentation", levels: ["Figures without counts or denominators; misleading charts", "Correct figures; some charts unlabelled or ill chosen", "Correct tables and charts, each with counts, denominators and labels", "Well-chosen displays that answer the question directly and show uncertainty"] }
+      - { criterion: "Reproducibility", levels: ["Results cannot be traced to the data", "Some steps logged; hand edits remain", "Every step logged or coded; raw data untouched; README present", "The rerun test passed and reported, with any discrepancy explained"] }
+      - { criterion: "Interpretation and limits", levels: ["Claims beyond the data; cause asserted from association", "Cautious in places; limits generic", "Findings in calibrated language with specific limits", "Findings sent back to the sources for checking, with alternative explanations considered"] }
+  final:
+    minutes: 150
+    description: { en: "A cumulative assessment in three parts: a supplied table to tidy, describe and chart, with every figure reported correctly; a described dataset and a published claim to evaluate for bias and inference; and short tasks on corpus provenance, a keyword-in-context display, an alignment and a small network. A spreadsheet is open. It is not timed and can be retaken with different data." }
+    blueprint:
+      - { outcome: RES402.O1, weight: 15, demand: create }
+      - { outcome: RES402.O2, weight: 15, demand: apply }
+      - { outcome: RES402.O3, weight: 15, demand: apply }
+      - { outcome: RES402.O4, weight: 15, demand: analyze }
+      - { outcome: RES402.O5, weight: 10, demand: understand }
+      - { outcome: RES402.O6, weight: 10, demand: apply }
+      - { outcome: RES402.O7, weight: 10, demand: analyze }
+      - { outcome: RES402.O8, weight: 10, demand: evaluate }
+labs: [research-graph, timeline-atlas, evidence-inspector, review-studio]
+scope_notes:
+  en: >-
+    This course teaches counting, simple description, and elementary corpus, map and network methods for
+    historical sources. It does not teach programming: the Python route is optional and nothing is assessed on it.
+    It does not teach inferential statistics, statistical modelling, machine learning or the building of text
+    recognition systems; DSP510 and MSP511 go further in corpus, graph and recognition methods. It collects no data
+    from living people. A network of transmitters or a count of reports describes what the sources record; it
+    grades no hadith and no narrator. Word counts of the Qur'an are not used to draw interpretive conclusions, and
+    the Qur'an is never typed. Licences and research ethics are treated in full in RES501.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

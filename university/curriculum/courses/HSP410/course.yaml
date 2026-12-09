@@ -1,0 +1,277 @@
+id: HSP410
+kind: elective
+track: hadith-transmission
+elective_index: 1
+title:
+  en: "Collection methods: how the hadith compilers worked"
+  ar: "مناهج المحدثين في التصنيف"
+short:
+  en: "The method of each great compiler, read from his own preface, letter or chapter headings and from the scholars who studied him."
+  ar: "منهج كل إمام من أئمة التصنيف، يُقرأ من مقدمته أو رسالته أو تراجم أبوابه ومن كلام العلماء الذين درسوه."
+domain: hadith
+domains: [hadith, history]
+year: 4
+semester: 8
+hours: 80
+requires: [HAD202, HAD401]
+concurrent: []
+description:
+  en: >-
+    HAD202 told you how each of the great collections came to be. This course asks a finer question of each
+    compiler: what did he include, in what order, with what repetition, under what headings, with what comments,
+    and on what conditions? You answer it from the compilers' own words wherever they left any: the introduction
+    of Muslim, the letter of Abu Dawud to the people of Makka, the closing book of al-Tirmidhi's Jami', the preface
+    of Ibn Hibban, and for al-Bukhari, who left no preface, the chapter headings themselves and Ibn Hajar's Hady
+    al-sari. You begin with the genres of collection and with the works before the Six: the Muwatta' in its
+    recensions, the early topical compilations and the Musnad. You then take the Six one by one, go on to the
+    collections that claim soundness beyond the two Sahihs, to the compilers of the fourth and fifth centuries, and
+    to the later works that reorganise the earlier ones. Along the way you learn how each book was transmitted in
+    recensions and why a careful citation names the recension and the edition. The course reports what scholars
+    have said about each compiler's conditions; it grades nothing.
+why:
+  en: >-
+    This is the first course of the hadith and transmission track. Disambiguating narrators (HSP510) depends on
+    knowing each compiler's habits of naming; analysing variants (HSP511) depends on knowing how each compiler
+    arranges and abridges his routes; and the comparison of scholarly assessments in HSP512 must read every
+    assessment in the light of the collection it concerns.
+outcomes:
+  - { id: HSP410.O1, level: analyze, text: { en: "Describe a compiler's method from his own statements and from a sample chapter: what he selects, how he arranges and repeats, what terms he uses and what he comments on." } }
+  - { id: HSP410.O2, level: remember, text: { en: "Name the genres of hadith collection and the principal works of each with their compilers and death dates." } }
+  - { id: HSP410.O3, level: understand, text: { en: "Explain the conditions attributed to the compilers of the Six and to others, who formulated them, and what later scholars debated about them." } }
+  - { id: HSP410.O4, level: apply, text: { en: "Read a compiler's preface or letter and a chapter of his book in Arabic and mark its features: headings, suspended reports, supporting routes and comments." } }
+  - { id: HSP410.O5, level: analyze, text: { en: "Compare how three collections present the same report or topic and relate the differences to each compiler's method." } }
+  - { id: HSP410.O6, level: understand, text: { en: "Describe how the collections were transmitted in recensions and explain why a citation should name the recension and the edition." } }
+  - { id: HSP410.O7, level: evaluate, text: { en: "Assess a general claim about a collection against the compiler's own words and the documented discussion of the scholars." } }
+  - { id: HSP410.O8, level: create, text: { en: "Write a documented profile of one compiler's method in which every statement is tied to the compiler's text or to a named scholar." } }
+modules:
+  - n: 1
+    title: { en: "Method and genre", ar: "المنهج وأنواع المصنفات" }
+    summary: { en: "What it means to speak of a compiler's method, and where the evidence for it lies: prefaces and letters, the arrangement of the book, the works written on the conditions of the imams, and the introductions of the commentaries. You fix the genres with their definitions, from the topical compilation and the musnad to the supplement, the extraction and the single-topic booklet, using al-Kattani's bibliographic survey as a guide." }
+    outcomes: [HSP410.O1, HSP410.O2]
+    practice_minutes: 60
+    practice: { en: "Assign twenty-five titles to their genre from a description of each; list for six compilers the kind of evidence we have for their method; define ten genre terms from memory." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "What a compiler's method is", ar: "ما المراد بمنهج المصنِّف" }, objectives: ["List six things a description of method must cover: selection, arrangement, repetition, headings, terms and comments", "Distinguish what a compiler states from what later scholars infer about him", "Explain why method bears on how a report in the book is cited"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The genres of collection", ar: "أنواع كتب الحديث" }, objectives: ["Define the musannaf, the jami', the sunan, the musnad and the mu'jam", "Define the mustadrak, the mustakhraj, the juz' and the books of zawa'id and atraf", "Give one work of each genre with compiler and date"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Where the evidence lies", ar: "مصادر معرفة المناهج" }, objectives: ["Name the compilers who left a preface or a letter and those who did not", "Describe the works on the conditions of the imams by Ibn Tahir al-Maqdisi and al-Hazimi", "Explain what the introductions of the great commentaries add"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Using al-Kattani's survey", ar: "استعمال الرسالة المستطرفة" }, objectives: ["Find a given work in al-Risala al-mustatrafa and state its genre", "Record compiler, date and arrangement for ten works", "Check three entries against a second reference"] }
+  - n: 2
+    title: { en: "Before the Six: the Muwatta' and the early compilations", ar: "قبل الكتب الستة: الموطأ والمصنفات الأولى" }
+    summary: { en: "The second-century books join reports from the Prophet with the statements of Companions and Successors and with the compiler's own legal view. You study Malik's Muwatta' as a book that exists in recensions which differ in content and order, his use of reports without a full chain, and the place he gives to the practice of Madina. You then read from the compilations of 'Abd al-Razzaq and Ibn Abi Shayba and see how a chapter is built." }
+    outcomes: [HSP410.O1, HSP410.O4, HSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Compare one chapter of the Muwatta' in the recensions of Yahya b. Yahya and al-Shaybani and list the differences; classify the contents of a chapter of 'Abd al-Razzaq by kind of report; state what the scholars say about Malik's reports that lack a full chain." }
+    primary_source: { en: "Malik b. Anas, al-Muwatta', one chapter in the recension of Yahya b. Yahya al-Laythi and in that of Muhammad b. al-Hasan al-Shaybani: read in Arabic, with the differences of content, order and comment listed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Muwatta' and its recensions", ar: "الموطأ ورواياته" }, objectives: ["Name five transmitters of the Muwatta' with their death dates", "Explain why the recensions differ in content", "State which recension a printed edition follows"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "A chapter of the Muwatta' in two recensions", ar: "باب من الموطأ في روايتين" }, objectives: ["Read the chapter in both recensions in Arabic", "List what each has that the other lacks", "Identify al-Shaybani's own comments and how he marks them"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Malik's method: chains, practice and legal view", ar: "منهج مالك: الأسانيد والعمل والرأي" }, objectives: ["Distinguish Malik's connected reports from those without a full chain and from his reports of what reached him", "Report what Ibn 'Abd al-Barr did with the reports lacking a chain", "Explain the place of the practice of Madina in the book as Malik's school describes it"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "The early topical compilations: 'Abd al-Razzaq and Ibn Abi Shayba", ar: "المصنفات الأولى: عبد الرزاق وابن أبي شيبة" }, objectives: ["Read a chapter of each in Arabic and classify each report by its source", "Describe how each compilation was transmitted and edited", "Summarise how Motzki used the compilation of 'Abd al-Razzaq as a historical source"] }
+  - n: 3
+    title: { en: "The musnad: Ahmad b. Hanbal and others", ar: "المسانيد: مسند أحمد وغيره" }
+    summary: { en: "A musnad arranges reports under the Companion who narrated them, and so serves someone who seeks all that a Companion transmitted, not someone who seeks the reports on a legal question. You study Ahmad's Musnad: its arrangement, what his son 'Abd Allah and al-Qati'i added, what Ahmad is reported to have said of it, and what later scholars wrote about the standing of its contents. You then look at other works of the genre, including al-Bazzar's, which notes hidden defects." }
+    outcomes: [HSP410.O1, HSP410.O3, HSP410.O7]
+    practice_minutes: 60
+    practice: { en: "Find three reports in the Musnad from the name of their Companion and identify which are additions of 'Abd Allah; summarise two scholarly statements on the standing of the Musnad's contents with their sources; compare the arrangement of three works of the genre." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "How a musnad is arranged and used", ar: "ترتيب المسند وطريقة الانتفاع به" }, objectives: ["Describe the order of Companions in Ahmad's Musnad", "Find a report from the name of its Companion", "Explain what the arrangement makes easy and what it makes hard"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Ahmad, his son and al-Qati'i", ar: "أحمد وابنه عبد الله والقطيعي" }, objectives: ["Distinguish in a chain a report of Ahmad from an addition of his son", "Describe how the book was transmitted to al-Qati'i and beyond", "Summarise Melchert's account of how the Musnad was composed"] }
+      - { n: 3, kind: seminar, minutes: 75, title: { en: "What the scholars said of the Musnad's contents", ar: "كلام العلماء في أحاديث المسند" }, objectives: ["Report the statement attributed to Ahmad about the purpose of the Musnad", "Report the position of Ibn al-Jawzi and the reply of Ibn Hajar", "Assess the claim that the Musnad contains nothing baseless against these statements"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Other works of the genre", ar: "مسانيد أخرى" }, objectives: ["Name the collections of al-Tayalisi, al-Humaydi, al-Bazzar and Abu Ya'la with dates", "Explain what it means that al-Bazzar's collection notes defects", "Describe how the later books of additional reports draw on these works"] }
+  - n: 4
+    title: { en: "al-Bukhari I: the book, its conditions and its recensions", ar: "البخاري أولًا: الكتاب وشرطه ورواياته" }
+    summary: { en: "Al-Bukhari wrote no preface. What is said of his conditions is inferred from the full title of the book, from his practice and from the works of later scholars. You read the opening chapters of Hady al-sari on the subject and the conditions of the book, study how al-Hazimi illustrates those conditions by the ranks of one teacher's students, and follow the text from al-Firabri through its transmitters to al-Yunini's collated copy and the printed edition based on it." }
+    outcomes: [HSP410.O3, HSP410.O4, HSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Parse the full title of the Sahih word by word and say what each word implies for selection; place a named narrator in al-Hazimi's five ranks as he describes them; read the sigla on one page of the edition based on al-Yunini's copy." }
+    primary_source: { en: "Ibn Hajar, Hady al-sari, the first two chapters: read in Arabic, extracting what he says of the reason for the book, its subject and the conditions inferred for it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The title as a statement of method", ar: "عنوان الكتاب بيانًا لمنهجه" }, objectives: ["State the full title of al-Bukhari's book", "Explain what each term of the title implies", "Report the accounts of why and how he compiled it, with their sources"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Hady al-sari on the subject and conditions of the book", ar: "هدي الساري في موضوع الكتاب وشرطه" }, objectives: ["Read the two chapters in Arabic", "Summarise what Ibn Hajar infers of the conditions and on what evidence", "List the ten chapters of Hady al-sari and the purpose of each"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The conditions as later scholars formulated them", ar: "الشروط كما صاغها المتأخرون" }, objectives: ["Describe al-Hazimi's five ranks of a teacher's students and where he places al-Bukhari's choice", "Report al-Hakim's claim about two narrators at each level and the replies to it", "Explain the question of meeting between narrator and teacher as later scholars attribute it to al-Bukhari"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "From al-Firabri to al-Yunini", ar: "من الفربري إلى اليونيني" }, objectives: ["Name the chief transmitters from al-Firabri and the kind of difference among their copies", "Describe al-Yunini's collation and his sigla", "Explain what the edition printed at Bulaq from his copy preserves"] }
+  - n: 5
+    title: { en: "al-Bukhari II: headings, repetition and suspended reports", ar: "البخاري ثانيًا: التراجم والتكرار والتعليق" }
+    summary: { en: "The chapter headings of the Sahih carry its compiler's legal thought, and scholars wrote whole books to explain how each heading relates to the reports beneath it. You study the kinds of heading, why al-Bukhari cuts one report into parts and repeats it under several headings, and what a suspended report is: one given without its full chain, in a form of certainty or of doubt. You read the chapters of Hady al-sari on these matters and practise on a book of the Sahih." }
+    outcomes: [HSP410.O1, HSP410.O4, HSP410.O5]
+    practice_minutes: 60
+    practice: { en: "Classify the headings of one book of the Sahih by kind and state the link of each to its reports as a commentator explains it; follow one report through all its repetitions and note what changes; mark the suspended reports in two chapters and the form of each." }
+    primary_source: { en: "al-Bukhari, al-Jami' al-sahih, one short book with all its headings and suspended reports, read beside the third and fourth chapters of Ibn Hajar's Hady al-sari, in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The chapter headings and their kinds", ar: "التراجم وأنواعها" }, objectives: ["Distinguish a plain heading from one that needs inference", "Explain a heading with no report beneath it and a chapter with no heading", "Name two works written to explain the headings"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Cutting and repeating a report", ar: "تقطيع الحديث وتكراره" }, objectives: ["Read the chapter of Hady al-sari on cutting and repetition in Arabic", "State the reasons Ibn Hajar gives for repetition", "Trace one report through its repetitions and record the differences of chain and wording"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Suspended reports", ar: "المعلّقات" }, objectives: ["Read the chapter of Hady al-sari on suspended reports in Arabic", "Distinguish the form of certainty from the form of doubt and what scholars infer from each", "Describe the purpose of Ibn Hajar's Taghliq al-ta'liq"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "One book of the Sahih read for method", ar: "كتاب من الصحيح مقروءًا لاستخراج المنهج" }, objectives: ["Mark headings, suspended reports, repetitions and supporting routes in one book", "Record how al-Bukhari signals a supporting route", "Write half a page describing his method in that book from the evidence"] }
+  - n: 6
+    title: { en: "Muslim: the introduction and the arrangement of routes", ar: "مسلم: المقدمة وترتيب الطرق" }
+    summary: { en: "Muslim did write an introduction, and you read it in Arabic: his three classes of report and narrator, his warning against transmitting from the discredited, and his argument about chains that use the word 'from'. You then study what distinguishes his book: all the routes of a report gathered in one place, with exact notice of differences in wording, and no chapter headings from his own hand. The module closes with al-Daraqutni's criticism of a number of reports in the two Sahihs and the replies." }
+    outcomes: [HSP410.O3, HSP410.O4, HSP410.O5, HSP410.O7]
+    practice_minutes: 60
+    practice: { en: "Outline Muslim's introduction in ten points; set out the routes of one report as Muslim arranges them and mark his notes on wording; summarise one criticism by al-Daraqutni with the reply of al-Nawawi or Ibn Hajar, attributing each." }
+    primary_source: { en: "Muslim b. al-Hajjaj, the introduction to the Sahih: read in Arabic in full, outlining the three classes, the reports on caution in transmission and the argument about chains with 'from'." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "The introduction I: three classes", ar: "المقدمة أولًا: الأقسام الثلاثة" }, objectives: ["Read the first part of the introduction in Arabic", "State the three classes of report and narrator Muslim describes", "Report the scholars' discussion of whether he included the second class as he promised"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The introduction II: the chain with 'from'", ar: "المقدمة ثانيًا: الإسناد المعنعن" }, objectives: ["Read the closing argument of the introduction in Arabic", "State the position Muslim defends and the position he rejects", "Report who later scholars say held the rejected position, and the doubt about it"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Routes gathered in one place", ar: "جمع الطرق في موضع واحد" }, objectives: ["Describe how Muslim orders the routes of one report", "Read his devices for joining chains and for marking whose wording he gives", "Explain why the chapter headings in printed copies are attributed to al-Nawawi"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "al-Daraqutni's criticism and the replies", ar: "تتبّع الدارقطني والأجوبة عنه" }, objectives: ["Describe the aim and the scale of al-Daraqutni's criticism", "Summarise one criticism and one reply with their authors", "Explain what Brown argues the episode shows about the standing of the two books"] }
+  - n: 7
+    title: { en: "Abu Dawud and al-Nasa'i", ar: "أبو داود والنسائي" }
+    summary: { en: "Two collections of legal reports with different temperaments. Abu Dawud described his own book in a letter to the people of Makka, which you read in Arabic: how many reports he chose and from how many, what he did with weak reports, and what his silence about a report means. Scholars have debated that last sentence ever since. You then study al-Nasa'i: the large and the small Sunan, the question of who made the selection, and his care for hidden defects." }
+    outcomes: [HSP410.O3, HSP410.O4, HSP410.O6, HSP410.O7]
+    practice_minutes: 60
+    practice: { en: "Outline Abu Dawud's letter in eight points; set out three scholarly readings of his statement about silence, each with its author; compare one chapter in the large and the small Sunan of al-Nasa'i and list what was left out." }
+    primary_source: { en: "Abu Dawud, the letter to the people of Makka describing his Sunan: read in Arabic in full, extracting each statement he makes about selection, weak reports and silence." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "Abu Dawud's letter to the people of Makka", ar: "رسالة أبي داود إلى أهل مكة" }, objectives: ["Read the letter in Arabic", "List what Abu Dawud says about the number and choice of reports", "State his words on reports with severe weakness and on reports he passes in silence"] }
+      - { n: 2, kind: seminar, minutes: 75, title: { en: "What does his silence mean?", ar: "ما معنى سكوت أبي داود؟" }, objectives: ["State the readings of his statement by Ibn al-Salah, al-Nawawi and Ibn Hajar", "Explain how the difference among recensions of the Sunan bears on the question", "Assess the claim that every report he is silent on is sound, against these statements"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The recensions of Abu Dawud's Sunan", ar: "روايات سنن أبي داود" }, objectives: ["Name the recensions of al-Lu'lu'i, Ibn Dasa and Ibn al-A'rabi", "Describe the kind of difference among them", "State which recension the common printed text follows"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "al-Nasa'i: the large and the small Sunan", ar: "النسائي: السنن الكبرى والمجتبى" }, objectives: ["Describe the relation of the two works and the debate over who made the selection", "Explain how al-Nasa'i notes differences among narrators within his chapters", "Report what scholars said of his strictness in narrators"] }
+  - n: 8
+    title: { en: "al-Tirmidhi and Ibn Maja", ar: "الترمذي وابن ماجه" }
+    summary: { en: "Al-Tirmidhi's Jami' is the most explicit of the Six: after each report he gives a judgment in terms of his own, names other Companions who narrated on the subject and says what the jurists did with it. You read the book of defects that closes the Jami', where he explains his terms, and study Ibn Rajab's commentary on it. You then turn to Ibn Maja and to the history of how his book came to be counted as the sixth." }
+    outcomes: [HSP410.O1, HSP410.O3, HSP410.O4, HSP410.O7]
+    practice_minutes: 60
+    practice: { en: "Read ten of al-Tirmidhi's judgments and classify the terms he uses; set out three explanations scholars give of his compound term for a report that is both good and sound; list three books that different scholars counted as the sixth, with who counted each." }
+    primary_source: { en: "al-Tirmidhi, the book of defects at the end of the Jami': read in Arabic, extracting his definition of the good report and of the report he calls strange, and his statement on the reports acted upon." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The shape of a chapter in the Jami'", ar: "بنية الباب في جامع الترمذي" }, objectives: ["Identify the four parts of a typical chapter", "Explain the phrase by which he names other Companions on the subject", "Describe how he reports the practice of the jurists"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The closing book of defects", ar: "كتاب العلل في آخر الجامع" }, objectives: ["Read the closing book in Arabic", "State his definition of the good report in his own words", "Report his statement about the two reports not acted upon"] }
+      - { n: 3, kind: seminar, minutes: 75, title: { en: "al-Tirmidhi's terms and their interpreters", ar: "مصطلحات الترمذي وشرّاحها" }, objectives: ["Set out three explanations of his compound term given by later scholars", "Describe the aim of Ibn Rajab's commentary on the book of defects", "Explain why his terms cannot simply be read with later definitions"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Ibn Maja and the sixth book", ar: "ابن ماجه والكتاب السادس" }, objectives: ["Describe the arrangement of Ibn Maja's Sunan and its introduction", "Report who first counted it among the Six and which books others counted", "Describe al-Busiri's work on the reports found in it alone"] }
+  - n: 9
+    title: { en: "Soundness beyond the two Sahihs", ar: "الصحيح خارج الصحيحين" }
+    summary: { en: "Three compilers set out to gather sound reports outside the two Sahihs. You study Ibn Khuzayma, read Ibn Hibban's preface with its unusual arrangement by divisions and kinds and its stated conditions, and examine al-Hakim's Mustadrak with the long discussion of its reliability: al-Dhahabi's abridgement, and the explanations that scholars offered. You also meet the extraction, a book that re-narrates another through the extractor's own chains, and learn what Ibn al-Salah says it is good for." }
+    outcomes: [HSP410.O2, HSP410.O3, HSP410.O4, HSP410.O7]
+    practice_minutes: 60
+    practice: { en: "List Ibn Hibban's stated conditions for a narrator from his preface; for five reports of the Mustadrak record al-Hakim's claim and al-Dhahabi's note; list the benefits of the extraction as Ibn al-Salah gives them." }
+    primary_source: { en: "Ibn Hibban, the preface to his Sahih as preserved in Ibn Balban's rearrangement: read in Arabic, extracting his five divisions and his stated conditions for the narrators he accepts." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Ibn Khuzayma", ar: "ابن خزيمة" }, objectives: ["State the title and the stated condition of Ibn Khuzayma's book", "Describe how much of it survives", "Explain his habit of qualifying a chapter when he doubts a report"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn Hibban's preface: divisions, kinds and conditions", ar: "مقدمة ابن حبان: التقاسيم والأنواع والشروط" }, objectives: ["Read the preface in Arabic and name the five divisions", "List his conditions for a narrator", "Report the criticism later scholars made of his treatment of little-known narrators"] }
+      - { n: 3, kind: seminar, minutes: 75, title: { en: "al-Hakim's Mustadrak and its critics", ar: "مستدرك الحاكم ونقّاده" }, objectives: ["State what al-Hakim claims when he says a report meets the condition of the two shaykhs", "Describe al-Dhahabi's abridgement and report the debate over what his silence means", "Report the explanations scholars gave for al-Hakim's leniency"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "The extraction and its uses", ar: "المستخرجات وفوائدها" }, objectives: ["Define the extraction and name three with compilers and dates", "List the benefits Ibn al-Salah gives for it", "Explain why wording quoted from an extraction cannot be ascribed to the original book"] }
+  - n: 10
+    title: { en: "Compilers of the fourth and fifth centuries", ar: "مصنفو القرنين الرابع والخامس" }
+    summary: { en: "After the Six the aims of collection change. Al-Tabarani arranges two of his three lexicons by his own teachers and notes which reports are transmitted by one route only. Al-Daraqutni's Sunan gathers legal reports in order to show their defects. Al-Tahawi and al-Bayhaqi collect as jurists, each for his school's evidence. You also meet the small forms through which most reports circulated: the booklet, the dictation session and the list of a scholar's teachers." }
+    outcomes: [HSP410.O1, HSP410.O2, HSP410.O5]
+    practice_minutes: 60
+    practice: { en: "Read five entries of al-Tabarani's middle lexicon and record his note on each; read a chapter of al-Daraqutni's Sunan and list his comments on narrators; compare how al-Tahawi and al-Bayhaqi present one legal topic, attributing each school's view." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Tabarani's three lexicons", ar: "معاجم الطبراني الثلاثة" }, objectives: ["Describe the arrangement of each of the three lexicons", "Explain his notes on reports with a single route", "State what such a note does and does not say about a report"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Daraqutni's Sunan: collecting to show defects", ar: "سنن الدارقطني: الجمع لبيان العلل" }, objectives: ["Read one chapter in Arabic", "List his comments on narrators and routes", "Explain why inclusion in this book is no claim of soundness"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Jurists as collectors: al-Tahawi and al-Bayhaqi", ar: "الفقهاء المحدّثون: الطحاوي والبيهقي" }, objectives: ["Describe the aim and method of al-Tahawi's Sharh ma'ani al-athar", "Describe the aim and scale of al-Bayhaqi's large Sunan", "Compare how each presents the evidence of the other schools"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Booklets, dictations and lists of teachers", ar: "الأجزاء والأمالي والمشيخات" }, objectives: ["Define the booklet, the dictation and the list of teachers", "Explain why these small forms matter for the history of transmission", "Read the heading and the audition note of one booklet"] }
+  - n: 11
+    title: { en: "Reorganising the tradition: indexes, digests and ranks", ar: "إعادة ترتيب التراث: الأطراف والزوائد والجوامع ومراتب الكتب" }
+    summary: { en: "From the fifth century scholars built tools on top of the collections: indexes by the opening words of a report under each Companion, books of the additional reports found in one collection and not in the Six, digests that merge several books, and selections of legal reports for students. You learn what each tool is for and how to use it, and you read Shah Wali Allah's ranking of the hadith books into four levels, with Brown's account of how the two Sahihs became a canon." }
+    outcomes: [HSP410.O2, HSP410.O3, HSP410.O5, HSP410.O7]
+    practice_minutes: 60
+    practice: { en: "Find one report in al-Mizzi's index and list every collection and route it records; look up three reports in al-Haythami's book of additions and quote his note on each; place twelve collections in Shah Wali Allah's four levels as he does and state his criterion." }
+    primary_source: { en: "Shah Wali Allah, Hujjat Allah al-baligha, the chapter on the ranks of the books of hadith: read in Arabic, setting out his four levels, the books in each and his criteria." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "Indexes: al-Mizzi's Tuhfat al-ashraf", ar: "كتب الأطراف: تحفة الأشراف للمزي" }, objectives: ["Explain how the index is arranged by Companion and then by transmitter", "Find a report and read the sigla of the collections", "List the routes it records for that report"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Additions and digests", ar: "كتب الزوائد والجوامع" }, objectives: ["Define a book of additions and describe al-Haythami's Majma' al-zawa'id", "Describe the digests of Ibn al-Athir and al-Suyuti", "Explain why a note in a book of additions is one scholar's assessment to be attributed to him"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Selections for jurists and for readers", ar: "كتب أحاديث الأحكام والمختارات" }, objectives: ["Name four selections of legal reports with compilers and schools", "Describe the plan of the Mishkat al-masabih and its source", "Explain how a selection signals the source and standing of each report"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "Shah Wali Allah's four levels and the idea of a canon", ar: "طبقات كتب الحديث عند شاه ولي الله وفكرة الكتب المعتمدة" }, objectives: ["Read the chapter in Arabic and set out the four levels", "State his two criteria of soundness and fame", "Summarise Brown's account of how the two Sahihs came to function as a canon"] }
+  - n: 12
+    title: { en: "Synthesis: one topic in three collections", ar: "الخلاصة: موضوع واحد في ثلاثة مصنفات" }
+    summary: { en: "The course ends with comparison. You take one legal topic and read its chapter in al-Bukhari, in Muslim or Abu Dawud, and in al-Tirmidhi, and explain every difference of selection, order, heading and comment from what you now know of each compiler. In the chain explorer you set their routes side by side. You then plan the profile of a compiler that you will submit, and review the whole course." }
+    outcomes: [HSP410.O1, HSP410.O5, HSP410.O8]
+    practice_minutes: 60
+    practice: { en: "Cumulative retrieval of compilers, dates, genres and terms; a table comparing one topic in three collections under six headings of method; a first outline of the profile with the passages you will use." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "One topic in three collections", ar: "موضوع واحد في ثلاثة كتب" }, objectives: ["Read the chapter on one topic in three collections in Arabic", "Tabulate selection, order, headings, repetition, terms and comments", "Explain each difference from the compiler's stated or inferred method"] }
+      - { n: 2, kind: lab, minutes: 75, title: { en: "Chain explorer: the compilers' routes side by side", ar: "مستكشف الأسانيد: طرق المصنفين جنبًا إلى جنب" }, objectives: ["Enter the routes of one report from three collections in the chain explorer", "Identify where the routes meet", "Relate each compiler's choice of route to what is said of his conditions"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Planning the profile of a compiler", ar: "التخطيط لوصف منهج مصنِّف" }, objectives: ["Choose a compiler and the sample chapter", "List the compiler's own statements and the scholarly discussions you will cite", "Mark what you will not be able to establish"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and the road into the track", ar: "المراجعة والطريق إلى بقية المسار" }, objectives: ["Recall the method of each of the Six in five sentences without notes", "Explain how knowledge of method serves the study of narrators and variants", "List the recension and edition you use for each collection"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Muslim b. al-Hajjaj (d. 261/875), the introduction to al-Musnad al-sahih.", note: { en: "The only preface among the two Sahihs. Read in full in module 6." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Abu Dawud al-Sijistani (d. 275/889), Risalat Abi Dawud ila ahl Makka fi wasf Sunanih.", note: { en: "A compiler's own short description of his book. Read in full in module 7." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Tirmidhi (d. 279/892), Kitab al-'Ilal, the closing book of al-Jami'.", note: { en: "Where al-Tirmidhi explains his terms. Read in module 8." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Hady al-sari, the introduction to Fath al-bari.", note: { en: "The fullest classical study of al-Bukhari's method. Chapters 1 to 4 are read in modules 4 and 5." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih, in the edition printed at Bulaq, 1311 to 1313 AH, from the copy of al-Yunini (d. 701/1302).", note: { en: "One short book is read for method in module 5. The edition preserves the variants of the recensions in its margins." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Malik b. Anas (d. 179/795), al-Muwatta', in the recensions of Yahya b. Yahya al-Laythi (d. 234/848) and Muhammad b. al-Hasan al-Shaybani (d. 189/805).", note: { en: "One chapter is compared across the two recensions in module 2." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn Tahir al-Maqdisi (d. 507/1113), Shurut al-a'imma al-sitta, and al-Hazimi (d. 584/1188), Shurut al-a'imma al-khamsa.", note: { en: "The two classical treatises on the conditions of the compilers. Used in modules 1, 4 and 8." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, known as the Muqaddima.", note: { en: "For his statements on the Sahihs, on Abu Dawud's silence and on the extraction." } }
+  - { id: r9, kind: primary, access: library, cite: "al-Hakim al-Naysaburi (d. 405/1014), al-Madkhal ila kitab al-Iklil. English: An Introduction to the Science of Tradition, trans. James Robson (London: Royal Asiatic Society, 1953).", note: { en: "For al-Hakim's classes of sound report and his claim about the two shaykhs. Used in modules 4 and 9." } }
+  - { id: r10, kind: primary, access: library, cite: "Ibn Hibban (d. 354/965), the preface to al-Musnad al-sahih 'ala al-taqasim wa-l-anwa', as preserved in Ibn Balban (d. 739/1339), al-Ihsan fi taqrib Sahih Ibn Hibban.", note: { en: "A compiler's own statement of arrangement and conditions. Read in module 9." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn Rajab al-Hanbali (d. 795/1393), Sharh 'Ilal al-Tirmidhi.", note: { en: "The classical commentary on al-Tirmidhi's closing book. Used in module 8 and again in HSP511." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "Shah Wali Allah al-Dihlawi (d. 1176/1762), Hujjat Allah al-baligha, the chapter on the ranks of the books of hadith.", note: { en: "A ranking of the collections into four levels. Read in module 11." } }
+  - { id: r13, kind: reference, access: public-domain, cite: "Muhammad b. Ja'far al-Kattani (d. 1345/1927), al-Risala al-mustatrafa li-bayan mashhur kutub al-sunna al-musharrafa.", note: { en: "A survey of hadith books by genre. The working reference of module 1." } }
+  - { id: r14, kind: reference, access: library, cite: "al-Mizzi (d. 742/1341), Tuhfat al-ashraf bi-ma'rifat al-atraf.", note: { en: "The index to the Six by Companion and route. Used in module 11 and throughout the track." } }
+  - { id: r15, kind: secondary, access: library, cite: "Jonathan A. C. Brown, The Canonization of al-Bukhari and Muslim: The Formation and Function of the Sunni Hadith Canon (Brill, 2007).", note: { en: "On how the two Sahihs gained their standing. Used in modules 6 and 11." } }
+  - { id: r16, kind: secondary, access: library, cite: "Mohammad Fadel, 'Ibn Hajar's Hady al-Sari: A Medieval Interpretation of the Structure of al-Bukhari's al-Jami' al-Sahih: Introduction and Translation', Journal of Near Eastern Studies 54 (1995).", note: { en: "A translation and study of part of Hady al-sari. Support for modules 4 and 5." } }
+  - { id: r17, kind: secondary, access: library, cite: "Christopher Melchert, 'The Musnad of Ahmad ibn Hanbal: How It Was Composed and What Distinguishes It from the Six Books', Der Islam 82 (2005).", note: { en: "The study behind the account of the Musnad given in module 3." } }
+  - { id: r18, kind: secondary, access: library, cite: "Harald Motzki, The Origins of Islamic Jurisprudence: Meccan Fiqh before the Classical Schools (Brill, 2002).", note: { en: "Uses the compilation of 'Abd al-Razzaq as a source for the first two centuries. Background for module 2." } }
+  - { id: r19, kind: secondary, access: library, cite: "Rosemarie Quiring-Zoche, 'How al-Bukhari's Sahih Was Edited in the Middle Ages: 'Ali al-Yunini and His Rumuz', Bulletin d'etudes orientales 50 (1998).", note: { en: "On al-Yunini's collated copy and its sigla. Used in module 4." } }
+  - { id: r20, kind: secondary, access: library, cite: "James Robson, 'The Transmission of Muslim's Sahih', Journal of the Royal Asiatic Society (1949), with his companion articles on the transmission of the other collections.", note: { en: "Studies of the recensions of the collections. Used wherever recensions are discussed." } }
+  - { id: r21, kind: secondary, access: purchase, cite: "Muhammad Zubayr Siddiqi, Hadith Literature: Its Origin, Development and Special Features (Cambridge: Islamic Texts Society, 1993).", note: { en: "A clear English survey of the collections and their genres." } }
+  - { id: r22, kind: secondary, access: library, cite: "Nur al-Din 'Itr, al-Imam al-Tirmidhi wa-l-muwazana bayna Jami'ihi wa-bayna al-Sahihayn.", note: { en: "A modern Arabic study of al-Tirmidhi's method compared with the two Sahihs. Further reading for module 8." } }
+terms:
+  - { term: manhaj, ar: المنهج, gloss: { en: "A compiler's method of selecting, arranging and presenting reports." } }
+  - { term: shart, ar: الشرط, gloss: { en: "The condition a compiler set, or is said to have set, for including a report." } }
+  - { term: musannaf, ar: المصنَّف, gloss: { en: "A compilation arranged by topic that mixes Prophetic reports with those of Companions and Successors." } }
+  - { term: jami', ar: الجامع, gloss: { en: "A collection covering all the main subjects, not law alone." } }
+  - { term: sunan, ar: السنن, gloss: { en: "A collection of reports arranged by the chapters of law." } }
+  - { term: musnad, ar: المسند, gloss: { en: "A collection arranged under the Companion who narrated each report; also a report with a connected chain to the Prophet." } }
+  - { term: mu'jam, ar: المعجم, gloss: { en: "A collection arranged by the names of Companions or of the compiler's teachers." } }
+  - { term: mustadrak, ar: المستدرك, gloss: { en: "A supplement gathering reports said to meet an earlier compiler's conditions that he did not include." } }
+  - { term: mustakhraj, ar: المستخرج, gloss: { en: "An extraction: another book's reports re-narrated through the extractor's own chains." } }
+  - { term: juz', ar: الجزء, gloss: { en: "A booklet of reports on one subject or from one teacher." } }
+  - { term: amali, ar: الأمالي, gloss: { en: "Reports delivered at dictation sessions and recorded by those present." } }
+  - { term: zawa'id, ar: الزوائد, gloss: { en: "The reports found in one collection and absent from a set of others; the books that gather them." } }
+  - { term: atraf, ar: الأطراف, gloss: { en: "Indexes that cite the opening of each report and list its routes." } }
+  - { term: tarjama, ar: الترجمة, gloss: { en: "A chapter heading; elsewhere, a biographical entry." } }
+  - { term: mu'allaq, ar: المعلَّق, gloss: { en: "A suspended report: one whose chain is dropped at the compiler's end." } }
+  - { term: sighat al-jazm, ar: صيغة الجزم, gloss: { en: "The form of certainty used to introduce a suspended report." } }
+  - { term: sighat al-tamrid, ar: صيغة التمريض, gloss: { en: "The form of doubt used to introduce a suspended report." } }
+  - { term: taqti', ar: التقطيع, gloss: { en: "Cutting one report into parts placed under different headings." } }
+  - { term: mutaba'a, ar: المتابعة, gloss: { en: "A supporting route in which another narrator transmits the same report from the same source." } }
+  - { term: shahid, ar: الشاهد, gloss: { en: "A supporting report with the same sense from another Companion." } }
+  - { term: mu'an'an, ar: المعنعن, gloss: { en: "A chain in which a narrator says 'from' without stating how he received the report." } }
+  - { term: balagh, ar: البلاغ, gloss: { en: "A report Malik introduces by saying that it reached him, without a chain." } }
+  - { term: riwaya, ar: الرواية, gloss: { en: "Transmission; also a recension of a book through one transmitter." } }
+  - { term: rumuz, ar: الرموز, gloss: { en: "Sigla: the letters that mark a source or a recension in a copy or an index." } }
+  - { term: sama', ar: السماع, gloss: { en: "Hearing a text read; the note recording who heard a copy read." } }
+  - { term: "'illa", ar: العلة, gloss: { en: "A hidden defect in a report that appears sound on the surface." } }
+  - { term: hasan, ar: الحسن, gloss: { en: "Good: a grade defined by al-Tirmidhi in his own way and by later scholars otherwise." } }
+  - { term: gharib, ar: الغريب, gloss: { en: "A report transmitted by a single narrator at some point of its chain." } }
+  - { term: tafarrud, ar: التفرّد, gloss: { en: "A narrator's being alone in transmitting a report." } }
+  - { term: al-sahihan, ar: الصحيحان, gloss: { en: "The two Sahihs, of al-Bukhari and Muslim." } }
+  - { term: al-kutub al-sitta, ar: الكتب الستة, gloss: { en: "The Six Books: the two Sahihs and the four Sunan, with the sixth counted differently by some." } }
+  - { term: tabaqat kutub al-hadith, ar: طبقات كتب الحديث, gloss: { en: "The ranks into which scholars such as Shah Wali Allah ordered the hadith books." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on compilers, dates and terms and closes with practice on a real chapter or preface, with feedback on each answer. Every module ends with a practice set. Nothing is timed and everything can be repeated; later attempts draw different chapters." }
+  authentic:
+    title: { en: "A documented profile of one compiler's method" }
+    minutes: 300
+    brief: { en: "Choose one compiler studied in the course and one chapter of his book of at least ten reports. Read the chapter in Arabic and write 1,500 to 1,800 words describing his method under six headings: selection, arrangement, repetition, headings, terms and comments. Support each point first from the compiler's own words where he left any, then from the chapter, then from a named scholar who studied him. Compare his treatment of two of the reports with the way two other compilers present them. State the recension and the edition you used. Where scholars disagree about his conditions, report the disagreement with its parties. Do not grade any report yourself: where a grading is relevant, quote the scholar who gave it." }
+    rubric:
+      - { criterion: "Use of the compiler's own words", levels: ["The compiler's statements are not used", "They are quoted at second hand", "They are read in Arabic and cited accurately", "They are read closely and set against his practice in the chapter"] }
+      - { criterion: "Description of method from the chapter", levels: ["Fewer than three headings are covered", "All headings are covered, thinly", "Each heading is supported by examples from the chapter", "Each heading is supported, exceptions are noted and nothing is claimed beyond the sample"] }
+      - { criterion: "Comparison across collections", levels: ["No comparison is made", "Differences are listed without explanation", "Differences are explained from each compiler's method", "Differences are explained and the limits of the explanation are stated"] }
+      - { criterion: "Attribution and restraint", levels: ["Reports are graded on the writer's own authority", "Mostly attributed; some unsourced judgments", "Every judgment is attributed to a named scholar with a reference", "Fully attributed, disagreements among scholars are set out fairly, and recension and edition are stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of compilers, dates, genres and terms; reading and marking of an unseen chapter from one of the Six for its features of method; and an extended answer that tests a general claim about a collection against the compiler's words and the scholars' discussion. It is not timed and can be retaken after review, with different chapters." }
+    blueprint:
+      - { outcome: HSP410.O1, weight: 20, demand: analyze }
+      - { outcome: HSP410.O2, weight: 10, demand: remember }
+      - { outcome: HSP410.O3, weight: 15, demand: understand }
+      - { outcome: HSP410.O4, weight: 20, demand: apply }
+      - { outcome: HSP410.O5, weight: 10, demand: analyze }
+      - { outcome: HSP410.O6, weight: 10, demand: understand }
+      - { outcome: HSP410.O7, weight: 10, demand: evaluate }
+      - { outcome: HSP410.O8, weight: 5, demand: create }
+labs: [hadith-chain-explorer, source-comparison]
+scope_notes:
+  en: >-
+    This course describes how the compilers worked and reports what scholars have said about their conditions. It
+    does not grade any report and does not rule on any legal question that a chapter raises. Where the standing of
+    a collection or of a report is discussed, the assessments are those of named scholars, quoted with their
+    sources, and where scholars differ the difference is left standing. Modern academic accounts are reported
+    fairly beside the classical ones.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

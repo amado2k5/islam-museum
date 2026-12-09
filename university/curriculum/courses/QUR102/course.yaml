@@ -1,0 +1,274 @@
+id: QUR102
+kind: core
+title:
+  en: "Qur'an II: introductory tafsir and thematic reading"
+  ar: "القرآن الكريم ٢: مدخل إلى التفسير والقراءة الموضوعية"
+short:
+  en: What a commentary is and what it draws on, learned by reading the Jalalayn on chosen passages, with a first practice of reading by context and by theme.
+  ar: ما التفسير ومن أين يستمد، من خلال قراءة تفسير الجلالين في مواضع مختارة، مع تدرب أول على القراءة بالسياق وبحسب الموضوع.
+domain: quran
+domains: [quran]
+year: 1
+semester: 2
+hours: 80
+requires: [QUR101]
+concurrent: []
+description:
+  en: >-
+    Qur'an I taught you to find a verse and to read a translation as a translation. This course opens the
+    literature that explains the text. You begin with what commentary is, why a book that calls itself clear has
+    always been explained, and what a commentator draws on: the Qur'an itself, the Sunna, the Companions and
+    their students, the Arabic language and reasoned judgment. A first map sets the great commentaries in
+    their places. Then you read one of them: the Tafsir al-Jalalayn of al-Mahalli (d. 864/1459) and al-Suyuti
+    (d. 911/1505), the short commentary with which students have traditionally begun. You read it in
+    translation, with its key terms in Arabic, on the short suras, on a narrative, and on a verse of belief and
+    a passage of law, and you learn to say what kind of help each gloss gives. Beside it you meet the reports
+    of the occasions of revelation and a second and third commentary for comparison. The last part teaches two
+    disciplined ways of reading for yourself, by context and by theme, and their limits. You finish with a
+    dossier that compares readings of one passage.
+why:
+  en: >-
+    The sciences of the Qur'an in QUR201 and QUR202 study systematically what this course meets in practice: the
+    occasions of revelation, the kinds of commentary and the principles commentators follow. The tafsir seminar
+    (QUR301) reads al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi in Arabic and assumes you already know how a
+    commentary works from having read one.
+outcomes:
+  - { id: QUR102.O1, level: analyze, text: { en: "Distinguish in given extracts commentary that rests on transmitted reports from commentary that rests on language and reasoned judgment, and distinguish a reading of a verse in its context from a reading that ignores it." } }
+  - { id: QUR102.O2, level: remember, text: { en: "Name ten major commentaries with their authors, death dates and the kind of commentary each is known as." } }
+  - { id: QUR102.O3, level: understand, text: { en: "Explain what tafsir is, why it is needed, and the sources that commentators draw on, in the order classical authors give them." } }
+  - { id: QUR102.O4, level: apply, text: { en: "Read a passage of the Jalalayn in translation with its key terms in Arabic, and classify each gloss by the kind of help it gives." } }
+  - { id: QUR102.O5, level: understand, text: { en: "Explain what an occasion of revelation is, where such reports are found, how scholars assess them, and what does and does not follow from one." } }
+  - { id: QUR102.O6, level: apply, text: { en: "Establish the context of a verse before reading it: its sentence, its passage, its sura, its period and any reported occasion." } }
+  - { id: QUR102.O7, level: apply, text: { en: "Collect the verses on a theme with a concordance, an index and the word explorer, and read each in its own context before drawing them together." } }
+  - { id: QUR102.O8, level: analyze, text: { en: "Compare two or three commentaries on one passage, and identify what each adds, the evidence each uses and where they differ." } }
+  - { id: QUR102.O9, level: evaluate, text: { en: "Judge the limits of a reading: separate what a commentator says from your own inference, and identify a use of a verse that ignores its context." } }
+modules:
+  - n: 1
+    title: { en: "What commentary is", ar: "ما التفسير" }
+    summary: { en: "You begin with two words, tafsir and ta'wil, and with a question: why has a book that calls itself clear been explained in every generation? You learn the reasons classical authors give, meet the first interpreters among the Companions and their students, and practise the distinction on which the course rests: the words of the Qur'an, the words of a translator, the words of a commentator, and your own inference are four different things." }
+    outcomes: [QUR102.O3, QUR102.O9]
+    practice_minutes: 80
+    practice: { en: "Sorting twenty sentences about a displayed verse into text, translation, commentary and personal inference; matching eight early interpreters to their city and teacher; a 150-word answer to why commentary is needed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Tafsir and ta'wil: the words", ar: "التفسير والتأويل: دلالة اللفظين" }, objectives: ["Give the lexical meaning of tafsir and of ta'wil", "Report two ways in which scholars have distinguished the two terms", "Explain how the title of al-Tabari's commentary uses the word ta'wil"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Why a clear book is explained", ar: "لماذا يحتاج الكتاب المبين إلى بيان" }, objectives: ["Give four reasons a later reader needs commentary: language, allusion, brevity and law", "Report the four aspects of commentary that al-Tabari transmits from Ibn 'Abbas", "Explain what the fourth aspect, known to God alone, implies for the limits of commentary"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The first interpreters", ar: "المفسرون الأوائل" }, objectives: ["Give one example, with its collection, of the Prophet explaining a verse by another verse", "Name four Companions and four of their students known for commentary, with death dates", "Describe the early centres of commentary at Makka, Madina and Kufa"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Four voices kept apart", ar: "أربعة أصوات لا تختلط" }, objectives: ["Label each sentence on a displayed page as text, translation, commentary or inference", "Rewrite an unattributed statement about a verse so that its voice is clear", "State the rule this course follows when you write about a verse"] }
+  - n: 2
+    title: { en: "What a commentator draws on", ar: "مصادر المفسر" }
+    summary: { en: "A commentator does not explain from nothing. You study the sources in the order classical authors give them: the Qur'an explaining itself, the Sunna, the statements of the Companions and their students, the Arabic language with its poetry, and reasoned judgment. You then meet the familiar division of commentary into that by transmission and that by opinion, the warnings attached to opinion without knowledge, and the reasons some scholars find the division too simple." }
+    outcomes: [QUR102.O3, QUR102.O1]
+    practice_minutes: 80
+    practice: { en: "Classifying twenty short glosses by the source each draws on; finding by reference three verses that explain other verses; attributing four statements on commentary by opinion to their authors." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Qur'an explains the Qur'an", ar: "تفسير القرآن بالقرآن" }, objectives: ["Explain the principle that what is brief in one place is detailed in another", "Give by reference three pairs of verses in which commentators read one by the other", "Find a parallel passage for a given verse with an index"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Sunna, Companions and Successors", ar: "السنة وأقوال الصحابة والتابعين" }, objectives: ["Describe the book of commentary inside the Sahih of al-Bukhari and what it contains", "Explain why the statements of the Companions carry weight with commentators", "Report how scholars differ on the weight of the Successors' statements"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Language, poetry and reasoned judgment", ar: "اللغة والشعر والنظر" }, objectives: ["Explain why early commentators cited pre-Islamic verse for rare words", "Define gharib al-Qur'an as a genre and name one work in it", "Give an example of a gloss that rests on grammar and one that rests on reasoning from context"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "By transmission and by opinion: a division and its limits", ar: "المأثور والرأي: تقسيم وحدوده" }, objectives: ["Define commentary by transmission and commentary by opinion as the textbooks use the terms", "Report the hadith that warns against speaking of the Qur'an by mere opinion, with its collection and the gradings scholars give it", "Explain the distinction between praiseworthy and blameworthy opinion, and why some scholars question the twofold division", "Define Isra'iliyyat as the commentators use the term"] }
+  - n: 3
+    title: { en: "A first map of the commentaries", ar: "خريطة أولى لكتب التفسير" }
+    summary: { en: "Before reading one commentary you place it among the others. You meet the great works in four groups: those that gather and sift transmitted reports, those that work through language and argument, those that centre on law or on spiritual allusion, and the modern ones. Each is described by author, date, school and method, with the commentaries of other Muslim traditions labelled accurately. The history of the schools of commentary is studied in depth in QUR202." }
+    outcomes: [QUR102.O2, QUR102.O1]
+    practice_minutes: 80
+    practice: { en: "A timeline of twelve commentators from their death dates; matching each commentary to its usual description; five-line descriptions of three commentaries; identifying from a short extract which kind of commentary it comes from." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Tabari and Ibn Kathir: reports gathered and sifted", ar: "الطبري وابن كثير: جمع المأثور وتمحيصه" }, objectives: ["Describe how al-Tabari presents the views on a verse with their chains and then states his preference", "Describe how Ibn Kathir explains a verse by other verses and by graded reports", "Recognise an extract of each from its form"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Al-Zamakhshari, al-Razi, al-Baydawi: language and argument", ar: "الزمخشري والرازي والبيضاوي: اللغة والنظر" }, objectives: ["State the strength for which al-Zamakhshari's commentary is used and label his theological school accurately", "Describe the method of questions and answers in al-Razi's commentary", "Explain how al-Baydawi's short commentary relates to the two before it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Law, allusion and other traditions", ar: "تفاسير الأحكام والتفسير الإشاري وتفاسير المذاهب الأخرى" }, objectives: ["Describe al-Qurtubi's commentary and the genre of commentaries on the legal verses", "Describe Sufi commentary by allusion and name one work of it", "Name one Twelver Shi'i commentary with its author and date and describe it in terms its tradition would accept"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Modern commentaries, and how to describe any commentary", ar: "التفاسير الحديثة وكيف تصف أي تفسير" }, objectives: ["Name three commentaries of the last 150 years with their authors and aims", "Write a five-line description of a commentary: author, date, school, method and sources", "Explain why describing a commentary comes before quoting it"] }
+  - n: 4
+    title: { en: "Meeting the Jalalayn", ar: "التعرف على تفسير الجلالين" }
+    summary: { en: "The commentary of the two Jalals is hardly longer than the Qur'an itself, which is why it has served so long as a first commentary. You learn who its two authors were and which part each wrote, read al-Suyuti's own statement of the method, and learn to read a gloss that is woven into the verse it explains. You then return to the opening sura, first seen in QUR101, and read its commentary closely." }
+    outcomes: [QUR102.O4, QUR102.O2]
+    practice_minutes: 80
+    practice: { en: "Marking on three displayed pages which words are the verse and which the gloss; stating for ten suras which of the two authors wrote the commentary; restating al-Suyuti's four aims in your own words; classifying the glosses on the opening sura." }
+    primary_source: { en: "Al-Suyuti's statement of method in the Tafsir al-Jalalayn and the commentary on Qur'an 1:1-7, in translation with key terms in Arabic: you list the aims the author sets himself and check each against the commentary on the opening sura." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Two authors, one book", ar: "مؤلفان وكتاب واحد" }, objectives: ["State who al-Mahalli and al-Suyuti were, with their death dates and their city", "State which part of the commentary each wrote and why", "Explain why the book became a standard first commentary"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The method as al-Suyuti states it", ar: "المنهج كما بينه السيوطي" }, objectives: ["List the aims al-Suyuti gives: brevity, the preferred view, needed points of grammar and notes on well-known readings", "Explain what it means for a short commentary to give one view where others exist", "Predict what kinds of gloss the book will and will not contain"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reading a gloss woven into the text", ar: "كيف يُقرأ تفسير ممزوج بالنص" }, objectives: ["Separate verse from gloss on a displayed page", "Recognise the common ways a gloss is introduced, such as 'that is' and 'meaning'", "Read a verse with its gloss aloud in translation so that the two voices stay distinct"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "The opening sura with the Jalalayn, read closely", ar: "سورة الفاتحة عند الجلالين: قراءة متأنية" }, objectives: ["Read the commentary on the seven verses", "Say for each gloss whether it explains a word, the grammar, a reference or a point of belief", "Compare two of the glosses with the wording of two translations"] }
+  - n: 5
+    title: { en: "Reading the Jalalayn: the short suras", ar: "قراءة الجلالين: قصار السور" }
+    summary: { en: "You read the commentary on the last twenty-two suras of the copy, many of which you read with translations in QUR101. First you learn six kinds of gloss, so that for every note you can say what kind of help it gives. Then you read steadily, sura by sura, keeping a record. By the end the form of a classical gloss is familiar, and you have seen how much a few added words can settle or assume." }
+    outcomes: [QUR102.O4, QUR102.O1]
+    practice_minutes: 80
+    practice: { en: "A reading record for each of the twenty-two suras: three glosses quoted and classified; a tally of the kinds of gloss across the whole set; ten glosses compared with the rendering of a named translation." }
+    primary_source: { en: "The Tafsir al-Jalalayn on Qur'an 93 to 114, in translation with key terms in Arabic: you classify the glosses on each sura by kind and note each place where the commentary names a person, an event or a reading." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Six kinds of gloss", ar: "ستة أنواع من الشرح" }, objectives: ["Define six kinds of gloss: the meaning of a word, a point of grammar, who or what is meant, an occasion, a point of law or belief, and a variant reading", "Classify fifteen sample glosses", "Explain which kinds a translation can show and which it cannot"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Suras 108 to 114 with the Jalalayn", ar: "من سورة الكوثر إلى سورة الناس عند الجلالين" }, objectives: ["Read the commentary on the seven suras", "Classify at least three glosses on each", "Note where the commentary names a person or an event that the verse does not name"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Suras 100 to 107 with the Jalalayn", ar: "من سورة العاديات إلى سورة الماعون عند الجلالين" }, objectives: ["Read the commentary on the eight suras", "Identify the glosses that explain an oath or a rare word", "Record one place where the commentary reports more than one view"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Suras 93 to 99 with the Jalalayn", ar: "من سورة الضحى إلى سورة الزلزلة عند الجلالين" }, objectives: ["Read the commentary on the seven suras", "Identify the glosses that rest on a report about the life of the Prophet", "Summarise what the commentary adds to a plain translation of sura 97"] }
+  - n: 6
+    title: { en: "Occasions of revelation at first sight", ar: "أسباب النزول: نظرة أولى" }
+    summary: { en: "Some of the glosses you have read say that a verse came down about a person or after an event. Such a statement is a report, with a chain and a grading like any other. You learn what counts as an occasion, read entries from the book of al-Wahidi, see how one verse may have several reported occasions, and meet the maxim that the wording is general though the cause was particular. The science of the occasions is studied in QUR201." }
+    outcomes: [QUR102.O5, QUR102.O6, QUR102.O1]
+    practice_minutes: 80
+    practice: { en: "Finding the reported occasion of six passages in al-Wahidi and recording its chain and source; sorting ten statements into occasion and later application; an attributed summary of two differing reports for one verse." }
+    primary_source: { en: "The entries of al-Wahidi's Asbab al-nuzul on suras 93 and 111 and on the opening of sura 80, in translation: you record for each the report, the Companion who narrates it and the collection in which it is also found." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What an occasion is", ar: "ما سبب النزول" }, objectives: ["Define an occasion of revelation and distinguish it from a later application of a verse", "Recognise the two usual wordings: 'it came down about' and an explicit narrative of cause", "Explain why most verses have no reported occasion"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Wahidi and al-Suyuti: the books of occasions", ar: "الواحدي والسيوطي: كتب أسباب النزول" }, objectives: ["Describe how al-Wahidi's book is arranged and what an entry contains", "Read three entries and identify the narrator and the event", "State what al-Suyuti's later book set out to add"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "An occasion is a report", ar: "سبب النزول خبر من الأخبار" }, objectives: ["Explain why an occasion is accepted only on the strength of its transmission", "Report a scholar's grading of an occasion report with the scholar named, without grading it yourself", "Describe two ways commentators handle several reports for one verse"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Particular cause, general wording", ar: "خصوص السبب وعموم اللفظ" }, objectives: ["State the maxim that weight lies with the generality of the wording, and report that most legal theorists hold it", "Show with one example what the occasion adds to understanding and what it does not restrict", "State what this topic leaves to QUR201"] }
+  - n: 7
+    title: { en: "Reading the Jalalayn: a narrative", ar: "قراءة الجلالين: نص قصصي" }
+    summary: { en: "The Qur'an tells its stories briefly and commentators fill them in. You read the account of Musa and the servant of God in Qur'an 18:60-82, first in translation and then with the Jalalayn, and you trace where the added names and details come from. Some rest on a long report in the Sahih of al-Bukhari. Others come from the older lore that scholars call Isra'iliyyat, and you learn how critical commentators sorted such material." }
+    outcomes: [QUR102.O4, QUR102.O8, QUR102.O9]
+    practice_minutes: 80
+    practice: { en: "A table of every detail the commentary adds to the passage, with its origin marked as verse, sound report, other report or unstated; a comparison of five such details with the hadith in al-Bukhari; a 200-word note on one detail." }
+    primary_source: { en: "Qur'an 18:60-82 with the Tafsir al-Jalalayn, and the report of Ubayy b. Ka'b on the same story in the Sahih of al-Bukhari, in translation: you tabulate what the commentary adds to the verses and mark which additions the report supports." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The passage in translation: Qur'an 18:60-82", ar: "النص مترجمًا: قصة موسى والعبد الصالح" }, objectives: ["Summarise the passage in ten sentences from a named translation", "List what the passage leaves unnamed: persons, places and times", "Write a context note that places the passage in its sura"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Jalalayn on the passage", ar: "الجلالان في تفسير القصة" }, objectives: ["Read the commentary on the passage", "List every name and detail it supplies", "Classify the glosses by kind"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Where the details come from: report and Isra'iliyyat", ar: "من أين تأتي التفاصيل: الحديث والإسرائيليات" }, objectives: ["Match details of the commentary to the report of Ubayy b. Ka'b in al-Bukhari", "Report the three classes into which Ibn Kathir sorts Isra'iliyyat and what he says may be done with each", "Identify a detail in the commentary that has no stated source"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Annotating a narrative commentary", ar: "التعليق على تفسير قصصي" }, objectives: ["Annotate a page of commentary, marking the origin of each addition", "Write a note that reports a detail with exactly the support it has", "State what remains unknown about the passage after the commentary is read"] }
+  - n: 8
+    title: { en: "Reading the Jalalayn: belief and law at first sight", ar: "قراءة الجلالين: آيات العقيدة والأحكام نظرة أولى" }
+    summary: { en: "A short commentary must choose, and on verses of belief and of law the choice matters. You read the Jalalayn on the Verse of the Throne and set Ibn Kathir beside it to see a commentary of transmission at work. You then read it on the verses of fasting, where each gloss compresses a legal discussion. You learn to notice the authors' school in their glosses and to report it. The rules of fasting are FIQ201; the debate on the attributes is THE201." }
+    outcomes: [QUR102.O4, QUR102.O8, QUR102.O1]
+    practice_minutes: 80
+    practice: { en: "A two-column comparison of the Jalalayn and Ibn Kathir on Qur'an 2:255, by kind of evidence; a list of the legal points that the glosses on 2:183-185 assume; four glosses attributed to the school whose view they reflect." }
+    primary_source: { en: "The Tafsir al-Jalalayn on Qur'an 2:255 and 2:183-185 and the commentary of Ibn Kathir on 2:255, in translation: you set the two side by side and record what kind of evidence each brings." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The Verse of the Throne with the Jalalayn", ar: "آية الكرسي عند الجلالين" }, objectives: ["Read the commentary on Qur'an 2:255", "Classify each gloss by kind", "Identify the glosses that state a point of belief and name the term each uses"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The same verse in Ibn Kathir", ar: "الآية نفسها عند ابن كثير" }, objectives: ["Read Ibn Kathir's commentary on the verse in translation", "List the reports he brings on the merit of the verse, with their collections", "Compare what the two commentaries do and explain the difference by their aims"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The verses of fasting with the Jalalayn", ar: "آيات الصيام عند الجلالين" }, objectives: ["Read the commentary on Qur'an 2:183-185", "List the legal points that the glosses state or assume", "State that the detailed positions of the schools are studied in FIQ201 and draw no ruling from the commentary"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "What brevity hides", ar: "ما يخفيه الإيجاز" }, objectives: ["Show from one gloss that the commentary has chosen one view among several", "Identify the legal and theological schools of the two authors and one gloss that reflects each", "Explain why a short commentary is a place to begin and not a place to stop"] }
+  - n: 9
+    title: { en: "Context", ar: "السياق" }
+    summary: { en: "The first discipline of reading for yourself is context. You learn four circles around any verse: its own sentence, its passage, its sura, and the Qur'an as a whole, together with its period and any reported occasion. You study verses that are often quoted in part and see how the full passage changes what is heard. You meet the classical study of the connection between verses and suras, and you produce a context sheet." }
+    outcomes: [QUR102.O6, QUR102.O9, QUR102.O1]
+    practice_minutes: 80
+    practice: { en: "Context sheets for six verses; five partial quotations to complete from the passage, each with a sentence on what the completion changes; a summary of how one classical author links two adjacent suras." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Four circles of context", ar: "أربع دوائر للسياق" }, objectives: ["Name the four circles of context and what each supplies", "Find for a given verse the limits of its passage", "Add the period and any reported occasion, each with its source"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Verses that are often cut short", ar: "آيات يكثر اجتزاؤها" }, objectives: ["Read Qur'an 107:4 with the verses that follow and state what the full sentence says", "Read Qur'an 2:190-193 as a passage and explain how commentators relate its parts", "Explain why a partial quotation is a misuse even when the words quoted are accurate"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The connection between verses and suras", ar: "المناسبة بين الآيات والسور" }, objectives: ["Define munasaba and name a classical work devoted to it", "Describe the modern study of the sura as a unity and name two scholars of it", "Report the reservation of scholars who think the search for connection can be forced"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A context sheet", ar: "ورقة السياق" }, objectives: ["Complete a context sheet for a verse: sentence, passage, sura, period, occasion", "Mark each entry as shown by the text or supplied by a named source", "State one thing the context does not settle"] }
+  - n: 10
+    title: { en: "Thematic reading: the method", ar: "القراءة الموضوعية: المنهج" }
+    summary: { en: "The second discipline is to read by theme: to gather what the Qur'an says on one subject across its suras. The practice has old roots and a modern name. You learn a method in steps: define the theme, collect the verses with tools, order them, read each in its context with a commentary, and only then draw them together. A workshop applies the steps to a first theme, patience." }
+    outcomes: [QUR102.O7, QUR102.O6]
+    practice_minutes: 80
+    practice: { en: "Collecting the verses on patience by root with the word explorer and a concordance; a table of twenty of them with sura, period and context in one line each; a comparison of the list with one drawn from an English keyword." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Reading by theme: old roots and a modern name", ar: "القراءة بحسب الموضوع: جذور قديمة واسم حديث" }, objectives: ["Name two classical genres that gather verses by subject", "Explain when and how thematic commentary came to be named as a method", "Distinguish commentary that follows the order of the copy from commentary by theme"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Collecting the verses", ar: "جمع الآيات" }, objectives: ["Collect the verses that contain a given root with the word explorer and a concordance", "Add verses that treat the theme without the word, using a subject index", "Explain why a search on an English word in a translation gives an unreliable list"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ordering the verses and reading each in context", ar: "ترتيب الآيات وقراءة كل آية في سياقها" }, objectives: ["Group collected verses by period and by the aspect of the theme they treat", "Write a one-line context note for each verse", "Consult a commentary on the verses that remain unclear and record what it says"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A first theme: patience", ar: "موضوع أول: الصبر" }, objectives: ["Apply the five steps to the theme of patience", "Group the verses under three or four aspects of the theme", "Write 200 words that report what the verses say, each statement with its reference"] }
+  - n: 11
+    title: { en: "Thematic reading: a worked theme and its limits", ar: "القراءة الموضوعية: موضوع تطبيقي وحدود المنهج" }
+    summary: { en: "You follow one theme, the orphan, from the early short suras to the long Madinan ones, reading what commentators say at each point. You see how two modern scholars have read the Qur'an by themes and by key words, and what each was criticised for. Then you face the limits honestly: what a reader who does not yet command Arabic may conclude from such an exercise, and what must be left to those who do." }
+    outcomes: [QUR102.O7, QUR102.O8, QUR102.O9]
+    practice_minutes: 80
+    practice: { en: "A table of the verses on the orphan with period, context and the gloss of the Jalalayn on each; a summary of one chapter of a modern thematic study; a thematic note of 300 words checked against a list of five common overstatements." }
+    primary_source: { en: "The verses on the orphan, among them Qur'an 93:6-10, 107:1-3, 89:17, 4:2-10 and 2:220, each with the Tafsir al-Jalalayn in translation: you record what the commentary adds at each place and how the treatment changes from the early suras to the later ones." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "A theme through the commentary: the orphan", ar: "موضوع في كتب التفسير: اليتيم" }, objectives: ["Read the verses on the orphan in their contexts", "Record the gloss of the Jalalayn on each", "Describe how the treatment moves from appeal and rebuke to rules, noting that the rules are studied in the fiqh courses"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How two modern scholars read by theme", ar: "كيف قرأ باحثان معاصران قراءة موضوعية" }, objectives: ["Summarise the approach of Fazlur Rahman's Major Themes of the Qur'an", "Summarise Izutsu's method of studying key terms through their relations", "Report one criticism that has been made of each approach"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What a reader without Arabic can and cannot conclude", ar: "ما يصح أن يستنتجه قارئ لا يتقن العربية وما لا يصح" }, objectives: ["List three kinds of statement you can support from translations and commentaries", "List three kinds of statement that need the Arabic, the legal tradition or both", "Rewrite an overreaching conclusion as a supported one"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing a thematic note", ar: "كتابة مذكرة موضوعية" }, objectives: ["Write a thematic note of 300 words with a reference for every statement", "Attribute every explanation to the commentary it comes from", "Mark your own inferences as your own"] }
+  - n: 12
+    title: { en: "The dossier and review", ar: "الملف المقارن والمراجعة" }
+    summary: { en: "You bring the course together on one passage. In the comparison lab you set three commentaries side by side, the Jalalayn, Ibn Kathir and al-Baydawi, and record what each does. You then build your dossier: context sheet, annotated glosses, comparison table, thematic links and a commentary of your own that keeps every voice apart. A cumulative review closes the course and points to the sciences of the Qur'an in year 2." }
+    outcomes: [QUR102.O8, QUR102.O1, QUR102.O9, QUR102.O2, QUR102.O3]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: terms, commentators and dates, sources of commentary, kinds of gloss and the steps of the two methods; a checklist review of the draft dossier for attribution and for separation of voices." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Three commentaries on one passage", ar: "ثلاثة تفاسير لمقطع واحد" }, objectives: ["Align the Jalalayn, Ibn Kathir and al-Baydawi on one passage in translation", "Record for each what it explains and what evidence it uses", "Describe where they differ without deciding between them"] }
+      - { n: 2, kind: project, minutes: 70, title: { en: "Building the dossier", ar: "بناء الملف المقارن" }, objectives: ["Choose a passage from the list and complete its context sheet", "Annotate the glosses of the Jalalayn by kind and draft the comparison table", "Collect three related verses and draft the thematic link"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Keeping the voices apart", ar: "الفصل بين الأصوات" }, objectives: ["Check every sentence of a draft for whose voice it carries", "Remove or mark any inference presented as commentary", "Check every reference and attribution against its source"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the commentators, their dates and their methods without notes", "Explain the sources of commentary and the two disciplines of reading", "State what QUR201 and QUR202 will study systematically"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site verse by verse wherever a lesson cites it. The Arabic is displayed unaltered and is never retyped." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Jalal al-Din al-Mahalli (d. 864/1459) and Jalal al-Din al-Suyuti (d. 911/1505), Tafsir al-Jalalayn. English: Tafsir al-Jalalayn, trans. Feras Hamza (Louisville: Fons Vitae, 2008).", note: { en: "The backbone of the course, read on selected passages in modules 4, 5, 7, 8 and 11. The lessons give the passages in a translation of our own with the key terms in Arabic." } }
+  - { id: r3, kind: primary, access: library, cite: "Ibn Kathir (d. 774/1373), Tafsir al-Qur'an al-'azim.", note: { en: "The best-known commentary by transmission. Its treatment of Qur'an 2:255 and its remarks on Isra'iliyyat are read in translation in modules 7 and 8." } }
+  - { id: r4, kind: primary, access: library, cite: "al-Tabari (d. 310/923), Jami' al-bayan 'an ta'wil ay al-Qur'an, the author's introduction. English: The Commentary on the Qur'an, vol. 1, abridged trans. J. Cooper (Oxford University Press, 1987).", note: { en: "The introduction discusses the kinds of commentary and transmits the saying of Ibn 'Abbas used in module 1." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Baydawi (d. c. 685/1286), Anwar al-tanzil wa-asrar al-ta'wil.", note: { en: "A short commentary of language and argument, set beside the Jalalayn and Ibn Kathir in the lab of module 12. It is read in Arabic in QUR301." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Wahidi (d. 468/1076), Asbab al-nuzul. English: Asbab al-Nuzul, trans. Mokrane Guezzou (Louisville: Fons Vitae, 2008).", note: { en: "The classic collection of occasions of revelation. Entries are read in module 6." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "al-Suyuti (d. 911/1505), Lubab al-nuqul fi asbab al-nuzul.", note: { en: "A later collection of occasions that adds sources and comments on reliability. Described in module 6." } }
+  - { id: r8, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih, Kitab al-tafsir, including the report of Ubayy b. Ka'b on Musa and al-Khidr.", note: { en: "The book of commentary within the Sahih. The report on Qur'an 18:60-82 is read beside the Jalalayn in module 7." } }
+  - { id: r9, kind: secondary, access: library, cite: "Muhammad Husayn al-Dhahabi, al-Tafsir wa-l-mufassirun.", note: { en: "The standard modern Arabic survey of commentators and their methods, and a main source of the division into transmission and opinion discussed in module 2." } }
+  - { id: r10, kind: secondary, access: library, cite: "'Abd al-Hayy al-Farmawi, al-Bidaya fi al-tafsir al-mawdu'i.", note: { en: "The work that set out thematic commentary as a method in steps. Module 10 adapts its steps." } }
+  - { id: r11, kind: secondary, access: purchase, cite: "Fazlur Rahman, Major Themes of the Qur'an, 2nd ed. (University of Chicago Press, 2009).", note: { en: "A modern reading of the Qur'an by themes. One chapter is summarised and discussed in module 11." } }
+  - { id: r12, kind: secondary, access: library, cite: "Toshihiko Izutsu, Ethico-Religious Concepts in the Qur'an (Montreal: McGill University Press, 1966).", note: { en: "A study of key terms through their relations to one another. Its method is described in module 11." } }
+  - { id: r13, kind: secondary, access: library, cite: "Mustansir Mir, Coherence in the Qur'an: A Study of Islahi's Concept of Nazm in Tadabbur-i Qur'an (Indianapolis: American Trust Publications, 1986).", note: { en: "An account in English of the modern study of the sura as a unity. Further reading for module 9." } }
+  - { id: r14, kind: secondary, access: library, cite: "Feras Hamza and Sajjad Rizvi, with Farhana Mayer (eds), An Anthology of Qur'anic Commentaries, vol. 1: On the Nature of the Divine (Oxford University Press in association with the Institute of Ismaili Studies, 2008).", note: { en: "Translated extracts from Sunni, Shi'i, Ibadi and Sufi commentaries on six verses, among them Qur'an 2:255. Ideal for comparison after module 8." } }
+  - { id: r15, kind: secondary, access: purchase, cite: "Seyyed Hossein Nasr (editor-in-chief), The Study Quran: A New Translation and Commentary (New York: HarperOne, 2015).", note: { en: "A translation with a running commentary that reports the views of many classical commentators by name. A useful second witness to what the commentaries say." } }
+  - { id: r16, kind: secondary, access: library, cite: "Mahmoud M. Ayoub, The Qur'an and Its Interpreters, vol. 1 (Albany: State University of New York Press, 1984).", note: { en: "Summaries of Sunni, Shi'i and Sufi commentary on the first two suras, verse by verse." } }
+  - { id: r17, kind: secondary, access: library, cite: "Ahmad von Denffer, 'Ulum al-Qur'an: An Introduction to the Sciences of the Qur'an (Leicester: The Islamic Foundation, 1983).", note: { en: "A short introduction to the occasions of revelation and the kinds of commentary. A bridge to QUR201." } }
+  - { id: r18, kind: secondary, access: library, cite: "Walid A. Saleh, The Formation of the Classical Tafsir Tradition: The Qur'an Commentary of al-Tha'labi (Leiden: Brill, 2004).", note: { en: "An academic study that questions the usual classification of commentaries. Background for the last lesson of module 2; demanding." } }
+  - { id: r19, kind: secondary, access: library, cite: "Andrew Rippin (ed.), Approaches to the History of the Interpretation of the Qur'an (Oxford: Clarendon Press, 1988).", note: { en: "Essays by specialists on the history of commentary. For readers who want the academic debate behind module 3." } }
+  - { id: r20, kind: reference, access: library, cite: "Hanna E. Kassis, A Concordance of the Qur'an (Berkeley: University of California Press, 1983).", note: { en: "A concordance by Arabic root keyed to an English translation. Used for collecting verses in modules 10 and 11." } }
+  - { id: r21, kind: reference, access: library, cite: "Jane Dammen McAuliffe (ed.), Encyclopaedia of the Qur'an, 6 vols (Leiden: Brill, 2001 to 2006).", note: { en: "The standard academic reference work. Consult its articles on exegesis, on the occasions of revelation and on individual themes." } }
+terms:
+  - { term: tafsir, ar: التفسير, gloss: { en: "Commentary on the Qur'an; uncovering the meaning of its words." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpretation; in early usage a synonym of tafsir, later often a reading beyond the plain sense." } }
+  - { term: mufassir, ar: المفسر, gloss: { en: "A commentator on the Qur'an." } }
+  - { term: tafsir bi-l-ma'thur, ar: التفسير بالمأثور, gloss: { en: "Commentary that rests on transmitted reports." } }
+  - { term: tafsir bi-l-ra'y, ar: التفسير بالرأي, gloss: { en: "Commentary that rests on language and reasoned judgment." } }
+  - { term: athar, ar: الأثر, gloss: { en: "A transmitted statement, especially of a Companion or Successor." } }
+  - { term: sahabi, ar: الصحابي, gloss: { en: "A Companion of the Prophet." } }
+  - { term: tabi'i, ar: التابعي, gloss: { en: "A Successor: one who learned from the Companions." } }
+  - { term: Isra'iliyyat, ar: الإسرائيليات, gloss: { en: "Narrative material from Jewish and Christian lore found in some commentaries." } }
+  - { term: gharib al-Qur'an, ar: غريب القرآن, gloss: { en: "The rare words of the Qur'an, and the genre that explains them." } }
+  - { term: i'rab, ar: الإعراب, gloss: { en: "Grammatical analysis of a word's role in its sentence." } }
+  - { term: qira'a, ar: القراءة, gloss: { en: "A transmitted reading, sometimes noted where it affects the sense." } }
+  - { term: sabab al-nuzul, ar: سبب النزول, gloss: { en: "The occasion of revelation: an event or question after which a verse came down." } }
+  - { term: siyaq, ar: السياق, gloss: { en: "Context: what surrounds a verse and bears on its meaning." } }
+  - { term: munasaba, ar: المناسبة, gloss: { en: "The connection between adjacent verses or suras." } }
+  - { term: nazm, ar: النظم, gloss: { en: "The ordered arrangement of the Qur'an; in modern use, the coherence of a sura." } }
+  - { term: tafsir tahlili, ar: التفسير التحليلي, gloss: { en: "Commentary that follows the order of the copy, verse by verse." } }
+  - { term: tafsir mawdu'i, ar: التفسير الموضوعي, gloss: { en: "Thematic commentary: gathering and reading the verses on one subject." } }
+  - { term: tafsir ishari, ar: التفسير الإشاري, gloss: { en: "Commentary by allusion, as written by Sufi authors." } }
+  - { term: ahkam al-Qur'an, ar: أحكام القرآن, gloss: { en: "The legal verses, and the commentaries devoted to them." } }
+  - { term: mamzuj, ar: التفسير الممزوج, gloss: { en: "A gloss woven into the text it explains, as in the Jalalayn." } }
+  - { term: mubham, ar: المبهم, gloss: { en: "A person or thing the Qur'an leaves unnamed." } }
+  - { term: mujmal, ar: المجمل, gloss: { en: "Brief wording that needs detail from elsewhere." } }
+  - { term: "'amm", ar: العام, gloss: { en: "General wording that covers all members of a class." } }
+  - { term: khass, ar: الخاص, gloss: { en: "Specific wording that covers a limited case." } }
+  - { term: tarjih, ar: الترجيح, gloss: { en: "A commentator's preference for one view over others." } }
+  - { term: istinbat, ar: الاستنباط, gloss: { en: "Drawing out a meaning or ruling not stated outright; the work of qualified scholars." } }
+  - { term: "'ulum al-Qur'an", ar: علوم القرآن, gloss: { en: "The sciences of the Qur'an, studied in QUR201 and QUR202." } }
+  - { term: tadabbur, ar: التدبر, gloss: { en: "Attentive reflection on the Qur'an." } }
+  - { term: mawdu', ar: الموضوع, gloss: { en: "A subject or theme traced through the Qur'an." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on terms, commentators and the passages read so far, and closes with glosses to classify or sentences to attribute, each with feedback. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different extracts." }
+  authentic:
+    title: { en: "A comparative reading dossier on one passage" }
+    minutes: 330
+    brief: { en: "Choose one passage of five to ten verses from the list provided. Build a dossier in five parts. One: a context sheet giving the sura, its label, the limits of the passage, what precedes and follows, and any reported occasion with its source. Two: the gloss of the Jalalayn on each verse, quoted in translation and annotated by kind. Three: the reading of one commentary by transmission and one commentary of language and argument, from the translated extracts supplied, with a table that records what each explains, what evidence each uses and where they differ. Four: three other verses on a theme of the passage, each with a one-line context note. Five: a commentary of 700 to 900 words in your own words that reports what the commentators say with attribution, marks every inference of your own as yours, and states what you cannot determine. Do not present a reading of your own as the meaning of the verse, and do not draw a ruling." }
+    rubric:
+      - { criterion: "Context", levels: ["The passage is read without its surroundings", "Surroundings are mentioned; period or occasion is missing or unsourced", "The context sheet is complete and every entry is sourced", "Complete and sourced, and the context is used in the commentary to explain a point"] }
+      - { criterion: "Reading of the Jalalayn", levels: ["Glosses are paraphrased without being distinguished from the verse", "Glosses are quoted; kinds are missing or often wrong", "Every gloss is quoted and correctly classified", "As before, and places where the gloss chooses one view among several are identified"] }
+      - { criterion: "Comparison of commentaries", levels: ["Commentaries are summarised one after another", "Some differences are noted without the evidence behind them", "The table records what each explains, its evidence and the differences", "As before, and each difference is related to the method of its commentary"] }
+      - { criterion: "Separation of voices and limits", levels: ["Personal views are presented as the meaning of the verse", "Attribution is uneven; some inferences are unmarked", "Every statement is attributed and every inference is marked as the learner's own", "As before, with a precise statement of what cannot be determined and why"] }
+  final:
+    minutes: 150
+    description: { en: "A cumulative assessment in three parts: recall of terms, commentators and the sources of commentary; classification of unseen glosses and extracts by kind and by method; and a short written comparison of two commentaries on an unseen passage with a context sheet. It is not timed. It can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: QUR102.O1, weight: 20, demand: analyze }
+      - { outcome: QUR102.O2, weight: 10, demand: remember }
+      - { outcome: QUR102.O3, weight: 10, demand: understand }
+      - { outcome: QUR102.O4, weight: 15, demand: apply }
+      - { outcome: QUR102.O5, weight: 10, demand: understand }
+      - { outcome: QUR102.O6, weight: 10, demand: apply }
+      - { outcome: QUR102.O7, weight: 5, demand: apply }
+      - { outcome: QUR102.O8, weight: 15, demand: analyze }
+      - { outcome: QUR102.O9, weight: 5, demand: evaluate }
+labs: [tafsir-comparison, quran-word-explorer]
+scope_notes:
+  en: >-
+    This course reads what commentators wrote and reports it with attribution. It produces no interpretation of
+    its own, ranks no commentary or tradition above another, and draws no ruling from a legal verse or from a
+    commentary on one. It reports how named scholars have graded a report of an occasion and does not grade any
+    report itself. The thematic notes are exercises in method, and the lessons say plainly what a reader who
+    does not yet command Arabic cannot conclude. The Arabic text of the Qur'an is shown by the site and is
+    never typed. The systematic study of the occasions, of abrogation and of the principles of commentary
+    belongs to QUR201 and QUR202.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

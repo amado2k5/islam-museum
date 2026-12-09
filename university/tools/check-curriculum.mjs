@@ -1,0 +1,74 @@
+#!/usr/bin/env node
+// Checks the programme as a whole: the sixty places, the order of prerequisites, the specializations,
+// the labs that courses name, and every course specification and lesson on disk.
+//   node tools/check-curriculum.mjs            report; missing specifications and lessons are listed, not errors
+//   node tools/check-curriculum.mjs --strict   every unit must have a specification that passes
+import fs from "node:fs";
+import path from "node:path";
+import { parse } from "yaml";
+import { UNI } from "./lib/lesson.mjs";
+import { loadCurriculum, coverage } from "./lib/curriculum.mjs";
+import { checkCourse, loadSpine } from "./check-course.mjs";
+
+const strict = process.argv.includes("--strict");
+const cur = loadCurriculum();
+const errors = [], notes = [];
+const err = (m) => errors.push(m);
+
+// 1. The sixty places.
+const slots = cur.slots;
+if (slots.length !== 60) err(`programme.yaml has ${slots.length} places, not 60`);
+for (let s = 1; s <= 10; s++) { const n = slots.filter((x) => x.semester === s).length; if (n !== 6) err(`semester ${s} has ${n} places, not 6`); }
+const codes = new Set(slots.map((s) => s.code));
+if (codes.size !== slots.length) err("a course code is used for two places");
+const strands = new Set(cur.programme.strands.map((s) => s.id));
+for (const s of slots) if (!strands.has(s.strand)) err(`${s.code}: unknown strand ${s.strand}`);
+const electiveSlots = slots.filter((s) => s.kind === "elective");
+if (electiveSlots.length !== 4) err(`there are ${electiveSlots.length} elective places, not 4`);
+
+// 2. Prerequisites: they exist, they come earlier, and nothing runs in a circle.
+const sem = new Map(slots.map((s) => [s.code, s.semester]));
+for (const s of slots) {
+  for (const r of s.requires || []) { if (!sem.has(r)) err(`${s.code} requires ${r}, which has no place`); else if (sem.get(r) >= s.semester) err(`${s.code} (semester ${s.semester}) requires ${r} (semester ${sem.get(r)}), which is not earlier`); }
+  for (const r of s.concurrent || []) { if (!sem.has(r)) err(`${s.code} is taken with ${r}, which has no place`); else if (sem.get(r) > s.semester) err(`${s.code} is taken with ${r}, which comes later`); }
+}
+for (const c of cur.courses.values()) if (c.ancestors.includes(c.code)) err(`${c.code} is its own prerequisite`);
+
+// 3. Specializations.
+if (cur.tracks.length !== 10) err(`there are ${cur.tracks.length} specializations, not 10`);
+const seenElective = new Set();
+for (const t of cur.tracks) {
+  if (t.courses.length !== 4) err(`track ${t.id} has ${t.courses.length} courses, not 4`);
+  for (const c of t.courses) { if (seenElective.has(c) || codes.has(c)) err(`track ${t.id}: ${c} is used twice`); seenElective.add(c); }
+  for (const c of [...(t.foundation || []), ...(t.also_useful || [])]) if (!codes.has(c)) err(`track ${t.id} names ${c}, which has no place`);
+  for (const c of t.courses) { const k = cur.courses.get(c); for (const r of k?.requires || []) if (!cur.courses.has(r)) err(`${c} requires ${r}, which does not exist`); else if ((cur.courses.get(r).semester || 0) >= k.semester && !t.courses.includes(r)) err(`${c} (semester ${k.semester}) requires ${r} (semester ${cur.courses.get(r).semester}), which is not earlier`); }
+}
+
+// 4. Labs that courses name must exist.
+const labs = new Set(parse(fs.readFileSync(path.join(UNI, "curriculum", "labs.yaml"), "utf8")).labs.map((l) => l.id));
+const openLabs = new Set([...labs].filter((l) => fs.existsSync(path.join(UNI, "src", "client", "labs", l + ".ts"))));
+const wanted = new Map();
+for (const c of cur.courses.values()) for (const l of c.spec?.labs || []) { if (!labs.has(l)) err(`${c.code} names the lab ${l}, which is not in labs.yaml`); else wanted.set(l, (wanted.get(l) || 0) + 1); }
+
+// 5. Every specification and every lesson.
+const spine = loadSpine();
+let specOk = 0, specBad = 0; const missing = [];
+for (const c of cur.courses.values()) {
+  if (!c.hasSpec) { missing.push(c.code); continue; }
+  const r = checkCourse(c.code, spine);
+  if (r.errors.length) { specBad++; for (const e of r.errors.slice(0, 6)) err(`${c.code}: ${e}`); } else specOk++;
+}
+let lessonBad = 0;
+for (const c of cur.courses.values()) for (const l of c.lessons) if (l.file && !l.written) { lessonBad++; for (const e of l.problems.slice(0, 4)) err(`${c.code}/${l.id}: ${e}`); }
+if (strict && missing.length) err(`${missing.length} units have no specification: ${missing.join(" ")}`);
+
+const cov = coverage(cur);
+const hours = slots.reduce((a, s) => a + (s.kind === "elective" ? 80 : cur.courses.get(s.code)?.hours || 80), 0);
+if (hours !== 4800) err(`the sixty places add up to ${hours} hours, not 4,800`);
+console.log(`places: ${slots.length} in 10 semesters, ${hours} hours; specializations: ${cur.tracks.length}`);
+console.log(`units: ${cov.courses}; specified: ${cov.specified} (${specOk} pass, ${specBad} fail); missing: ${missing.length ? missing.join(" ") : "none"}`);
+console.log(`lessons: ${cov.lessons} planned in the specifications on disk; ${cov.written} written and passing; ${lessonBad} failing; ${cov.words.toLocaleString("en")} words`);
+console.log(`labs: ${labs.size} named; open: ${[...openLabs].join(", ") || "none"}; most wanted and not yet open: ${[...wanted].filter(([l]) => !openLabs.has(l)).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([l, n]) => `${l} (${n})`).join(", ") || "none"}`);
+for (const n of notes) console.log("note: " + n);
+if (errors.length) { console.log(`\n${errors.length} problem${errors.length === 1 ? "" : "s"}:`); for (const e of errors.slice(0, 80)) console.log("  " + e); process.exit(1); }
+console.log("The curriculum is consistent.");

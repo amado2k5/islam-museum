@@ -1,0 +1,277 @@
+id: USL302
+kind: core
+title:
+  en: "Usul al-fiqh II: legal maxims, maqasid and disagreement"
+  ar: "أصول الفقه ٢: القواعد الفقهية والمقاصد والخلاف"
+short:
+  en: The five great maxims, al-Shatibi's purposes of the law, why jurists differ, and what ijtihad, taqlid and fatwa are, each studied with its limits.
+  ar: القواعد الخمس الكبرى، ومقاصد الشريعة عند الشاطبي، وأسباب اختلاف الفقهاء، وحقيقة الاجتهاد والتقليد والفتوى، مع بيان حدود كل منها.
+domain: usul
+domains: [usul, fiqh]
+year: 3
+semester: 6
+hours: 80
+requires: [USL301]
+concurrent: []
+description:
+  en: >-
+    USL301 studied the proofs one at a time. This course studies how jurists think across cases. It has four
+    parts. The first is the legal maxims: starting from rulings you already know, you see how jurists gathered
+    them under short general statements, and you study the five great maxims one by one with their sources, their
+    sub-maxims and their exceptions, reading al-Suyuti, Ibn Nujaym and the opening articles of the Majalla in
+    Arabic. The second is the purposes of the law: how the idea grew out of the theory of the effective cause in
+    al-Juwayni and al-Ghazali, what al-Shatibi built in the Muwafaqat, read in Arabic in selections, and how
+    modern writers have used and disputed it. The third is disagreement: its causes as Ibn Rushd, Ibn Taymiyya
+    and Shah Wali Allah list them, mapped onto the chapters of USL301, and the ethics the jurists developed for
+    living with it. The fourth is the jurist: ijtihad and its ranks, taqlid and its critics, the fatwa and the
+    conduct of the mufti. Each tool is studied together with its limits, and every position is attributed. You
+    write a comparative paper. You issue no ruling.
+why:
+  en: >-
+    ETH401 and SEM501 require this course: contemporary ethical questions and contemporary debates are argued in
+    the vocabulary of maxims, purposes and ijtihad taught here. In the fiqh and usul track FSP511 studies maxims
+    and maqasid in depth, and FSP512 analyses published resolutions of the fiqh academies with these tools.
+outcomes:
+  - { id: USL302.O1, level: analyze, text: { en: "Compare reasoning from legal maxims, from the purposes of the law and from specific proofs, stating the limits of each method and the differences of interpretation among those who use it." } }
+  - { id: USL302.O2, level: remember, text: { en: "State the five great maxims with their textual sources, three sub-maxims of each and a recognised exception." } }
+  - { id: USL302.O3, level: apply, text: { en: "Identify which maxim a jurist invokes in a published argument, and whether a given case falls within it or within one of its exceptions as a named work classifies it." } }
+  - { id: USL302.O4, level: understand, text: { en: "Explain the theory of the purposes of the law from al-Juwayni to al-Shatibi: the three levels, the five necessities and al-Shatibi's proof by induction." } }
+  - { id: USL302.O5, level: analyze, text: { en: "Classify a documented juristic disagreement by its cause, using the lists of Ibn Rushd, Ibn Taymiyya and Shah Wali Allah and the chapters of USL301." } }
+  - { id: USL302.O6, level: understand, text: { en: "Explain ijtihad, its conditions and ranks, taqlid and the positions on it, and the fatwa and how it differs from a judge's verdict and from study." } }
+  - { id: USL302.O7, level: evaluate, text: { en: "Assess an argument that appeals to a maxim or to a purpose: whether the appeal stays within the limits its own tradition sets, and what a critic from another approach would reply." } }
+  - { id: USL302.O8, level: create, text: { en: "Write an attributed comparative paper on one documented disagreement that sets out each side's proofs, maxims and appeals to purpose, and draws no ruling." } }
+modules:
+  - n: 1
+    title: { en: "From cases to maxims", ar: "من الفروع إلى القواعد" }
+    summary: { en: "You begin by doing what the jurists did: sorting rulings you already know until a common principle appears. Then the vocabulary is fixed. A legal maxim differs from a rule confined to one chapter and from a principle of legal theory. You survey the literature of maxims in the four schools and read in Arabic how al-Suyuti introduces the five great maxims." }
+    outcomes: [USL302.O2, USL302.O3]
+    practice_minutes: 70
+    practice: { en: "Group twenty rulings from the fiqh courses under unstated principles and word each principle yourself; sort fifteen statements into legal maxim, chapter rule and principle of legal theory; match ten works of maxims to author, school and century." }
+    primary_source: { en: "The passage of al-Suyuti's al-Ashbah wa-l-naza'ir that introduces the five great maxims, in Arabic with a glossary: you outline how he treats a maxim by wording, source, branches and exceptions." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Finding the common thread", ar: "البحث عن الجامع بين الفروع" }, objectives: ["Group fifteen rulings from FIQ101 to FIQ301 under five unstated principles", "State each principle in a sentence of your own and compare it with the classical wording", "Explain what is gained by stating the principle"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Maxim, chapter rule, principle of legal theory", ar: "القاعدة الفقهية والضابط والقاعدة الأصولية" }, objectives: ["Define the legal maxim and distinguish it from a rule confined to one chapter", "Distinguish a legal maxim from a principle of usul al-fiqh with two examples", "Explain why a maxim is said to hold for most cases and not all"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The literature of maxims in the four schools", ar: "كتب القواعد في المذاهب الأربعة" }, objectives: ["Name one major work of maxims from each school with its author and death date", "Describe the genres of similar cases and of distinctions", "Place ten works on a timeline from al-Karkhi to the Majalla"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "Reading the opening of al-Suyuti's al-Ashbah wa-l-naza'ir", ar: "قراءة فاتحة الأشباه والنظائر للسيوطي" }, objectives: ["Read in Arabic the passage in which al-Suyuti introduces the five maxims", "Report the tradition he cites that the Shafi'i school was traced back to four maxims, later five", "Outline how he treats a maxim: wording, source, branches, exceptions"] }
+  - n: 2
+    title: { en: "Purposes and certainty: the first two maxims", ar: "الأمور بمقاصدها، واليقين لا يزول بالشك" }
+    summary: { en: "The first great maxim says that matters are judged by their purposes; it rests on the report of intentions and reaches from worship to contracts. The second says that certainty is not removed by doubt; it is the practical face of the presumption of continuity studied in USL301. For each you learn the source, the sub-maxims and the exceptions, and a documented difference in how a school applies it." }
+    outcomes: [USL302.O2, USL302.O3]
+    practice_minutes: 70
+    practice: { en: "Assign twenty cases from the primers to one of the two maxims, to a named sub-maxim, or to an exception, citing al-Suyuti or Ibn Nujaym; state for five cases how a second school applies the maxim differently." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Matters are judged by their purposes", ar: "قاعدة الأمور بمقاصدها" }, objectives: ["State the maxim and its source in the report of intentions", "Explain what intention distinguishes: worship from habit, and one act of worship from another", "List the chapters of law in which the jurists apply it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Words or meanings? The maxim in contracts", ar: "العبرة في العقود: الألفاظ أم المعاني" }, objectives: ["State the sub-maxim on whether contracts are judged by intent and meaning or by wording and form", "Report how the schools differ in applying it, with the 'ina sale from FIQ301 as the example", "Identify what the jurists say intention cannot change"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Certainty is not removed by doubt", ar: "قاعدة اليقين لا يزول بالشك" }, objectives: ["State the maxim and the report cited for it", "Derive its sub-maxims: the original state continues, freedom from liability is the default, and an event is assigned to its nearest time", "Relate the maxim to the presumption of continuity from USL301"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: applying and excepting", ar: "ورشة: التطبيق والاستثناء" }, objectives: ["Assign twelve cases from the primers to one of the two maxims or to an exception, as al-Suyuti or Ibn Nujaym classifies them", "State the Maliki position on doubt about ritual purity as a documented difference in applying the second maxim", "Explain why an exception does not refute a maxim"] }
+  - n: 3
+    title: { en: "Hardship and harm: the third and fourth maxims", ar: "المشقة تجلب التيسير، والضرر يُزال" }
+    summary: { en: "Hardship brings ease, and harm is removed. These two maxims gather the concessions of the law and its rules for weighing one harm against another. They are also the maxims most easily misused, so the limits the jurists themselves set receive as much time as the maxims: which hardship counts, what necessity permits and how far, and who is qualified to say so." }
+    outcomes: [USL302.O2, USL302.O3, USL302.O7]
+    practice_minutes: 70
+    practice: { en: "Classify fifteen concessions from the worship chapters by cause and by kind; rank the harms in six fictional scenes as a named work would and state the sub-maxim applied; identify in eight arguments whether the appeal to necessity respects the stated limits." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Hardship brings ease", ar: "قاعدة المشقة تجلب التيسير" }, objectives: ["State the maxim and the verses cited for it by number, including Qur'an 2:185 and 22:78", "List the seven causes of concession al-Suyuti counts, from travel and illness to general hardship", "Classify concessions as dropping, reducing, replacing, advancing, delaying or permitting"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Which hardship counts", ar: "ضابط المشقة المعتبرة" }, objectives: ["Distinguish hardship inseparable from a duty from hardship beyond it", "State the levels of hardship the jurists distinguish", "State the limit the jurists set: ease is not derived against an explicit text"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Harm is removed", ar: "قاعدة الضرر يزال" }, objectives: ["State the maxim and its source in the report on harm traced in HAD301", "Derive its sub-maxims: harm is not removed by a like harm, the lesser harm is borne to avert the greater, and averting harm comes before gaining benefit", "Find the maxim at work in three chapters of FIQ301"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Necessity and need", ar: "الضرورة والحاجة" }, objectives: ["State the sub-maxims that necessity permits the prohibited and is measured by its extent", "Distinguish necessity from need and report the maxim that a need may be treated as a necessity", "State the limits the jurists set, and why judging necessity in a real case belongs to a qualified jurist and not to this course"] }
+  - n: 4
+    title: { en: "Custom, and the use of maxims", ar: "العادة محكّمة، واستعمال القواعد" }
+    summary: { en: "The fifth maxim gives custom legal weight where no text decides, and with it comes the question of rulings that change when custom changes. You then meet a handful of other broad maxims in the wording of the Majalla. The module closes with a seminar on the question that governs the whole first part: can a ruling be drawn from a maxim alone?" }
+    outcomes: [USL302.O2, USL302.O3, USL302.O7]
+    practice_minutes: 70
+    practice: { en: "Decide in ten fictional contract terms whether custom fills the gap and which condition of a valid custom applies; match twenty maxims from the Majalla to chapters of law; write 200 words on the limits of maxims, citing two classical authors." }
+    primary_source: { en: "Articles 2 to 100 of the Majallat al-ahkam al-'adliyya, the ninety-nine maxims, in Arabic with the English of the 1901 translation: you read twenty, group them under the five great maxims and note those that fit none." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Custom is given legal weight", ar: "قاعدة العادة محكّمة" }, objectives: ["State the maxim and the saying of Ibn Mas'ud cited for it", "State the conditions of a valid custom: prevailing, present at the time, and not contrary to a text", "Derive the sub-maxim that what is known by custom is like what is stipulated"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Rulings that change with custom", ar: "ما يتغيّر بتغيّر العرف" }, objectives: ["Summarise al-Qarafi's statement on rulings built on custom and Ibn 'Abidin's treatise on the subject", "Distinguish a ruling built on custom from a ruling built on a text", "State the Majalla's article that the change of rulings with the change of times is not denied, and the limits its commentators set"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Other broad maxims in the Majalla", ar: "قواعد كلية أخرى في المجلة" }, objectives: ["Read ten maxims from the opening of the Majalla in Arabic", "Explain six, including that giving effect to speech is better than neglecting it and that gain goes with liability for loss", "Match each to a chapter of law where it applies"] }
+      - { n: 4, kind: seminar, minutes: 80, title: { en: "Is a maxim a proof?", ar: "هل القاعدة الفقهية دليل؟" }, objectives: ["Report the positions on whether a ruling may be derived from a maxim alone", "Explain the difference between a maxim that restates a text and one induced from many rulings", "State three limits on the use of maxims that their own authors give"] }
+  - n: 5
+    title: { en: "The purposes of the law I: origins", ar: "مقاصد الشريعة ١: النشأة" }
+    summary: { en: "The theory of the purposes of the law did not begin as a separate subject. It grew inside the chapter on analogy, from the question of why an effective cause suits its ruling. You follow it from al-Juwayni's Burhan to al-Ghazali's definition of benefit and his five necessities, then to al-'Izz ibn 'Abd al-Salam's weighing of benefits and harms and al-Qarafi's ends and means." }
+    outcomes: [USL302.O1, USL302.O4]
+    practice_minutes: 70
+    practice: { en: "Assign fifteen rulings to a level (necessity, need, embellishment) and to one of the five necessities, citing an author who so classifies it; weigh benefit against harm in five fictional scenes by al-'Izz's stated rules; distinguish end from means in ten rulings." }
+    primary_source: { en: "The passage of al-Ghazali's Mustasfa that defines benefit as the preservation of the five purposes, in Arabic with a glossary: you list the five, the three levels and the conditions he sets." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From suitability to purpose", ar: "من المناسبة إلى المقصد" }, objectives: ["Recall suitability as a way of finding the effective cause, from USL301", "Show how asking why a cause suits its ruling leads to asking what the law aims at", "Distinguish the wisdom behind a ruling from its effective cause"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Juwayni and al-Ghazali", ar: "الجويني والغزالي" }, objectives: ["State al-Juwayni's division of the grounds of rulings in the Burhan", "State al-Ghazali's definition of benefit as preserving the purposes of the law, and his list of five", "Read the passage of the Mustasfa in Arabic"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Necessities, needs, embellishments", ar: "الضروريات والحاجيات والتحسينيات" }, objectives: ["Define the three levels with an example of each from the chapters of fiqh you know", "List the five necessities and report the proposal to add a sixth", "Explain the complement of each level and the rule of precedence among the levels"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Al-'Izz ibn 'Abd al-Salam and al-Qarafi", ar: "العز بن عبد السلام والقرافي" }, objectives: ["Summarise the thesis of Qawa'id al-ahkam that the law procures benefits and averts harms", "Describe his rules for weighing a benefit against a harm", "Describe al-Qarafi's distinction between ends and means"] }
+  - n: 6
+    title: { en: "The purposes of the law II: al-Shatibi", ar: "مقاصد الشريعة ٢: الشاطبي" }
+    summary: { en: "Al-Shatibi of Granada gave the purposes a whole part of his book on legal theory. You read the opening of that part in Arabic and learn its architecture: the Lawgiver's intent under four aspects, the intent of the person who acts, the claim that the universals of the law are known by induction, and the rules that keep universal and particular in balance. His own limits on the theory are part of the theory." }
+    outcomes: [USL302.O1, USL302.O4]
+    practice_minutes: 70
+    practice: { en: "Outline the Book of Purposes from its own headings; restate five of al-Shatibi's rules in your own words with his example; decide in six cases whether an act that keeps the form of a rule defeats its purpose, as he analyses stratagems." }
+    primary_source: { en: "The opening of the Book of Purposes in al-Shatibi's Muwafaqat, in Arabic with vowelling of hard phrases and a glossary: you state the four aspects of the Lawgiver's intent and the three levels in his words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Shatibi and the Muwafaqat", ar: "الشاطبي والموافقات" }, objectives: ["Place al-Shatibi in fourteenth-century Granada and in the Maliki school", "Outline the five parts of the Muwafaqat", "Explain why he presents the purposes inside legal theory and not as a separate source"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Reading the Book of Purposes: the Lawgiver's intent", ar: "قراءة كتاب المقاصد: قصد الشارع" }, objectives: ["Read in Arabic the opening of the Book of Purposes", "State the four aspects of the Lawgiver's intent that he distinguishes", "Summarise his statement of the three levels"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Induction as proof", ar: "الاستقراء دليلًا" }, objectives: ["Explain his claim that the universals of the law are established by induction from many particulars", "Relate this to the definitive and the probable from USL301", "Explain his rule that a universal is not overturned by a particular and a particular is not ignored for a universal"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The intent of the person who acts", ar: "قصد المكلَّف" }, objectives: ["State his principle that a person's intent in acting should accord with the Lawgiver's intent in legislating", "Explain his treatment of stratagems that defeat the purpose of a rule", "Compare this with the first maxim of module 2"] }
+  - n: 7
+    title: { en: "The purposes of the law III: modern uses and limits", ar: "مقاصد الشريعة ٣: الاستعمال الحديث وحدوده" }
+    summary: { en: "In the twentieth century the purposes became a field of their own. Ibn 'Ashur called for an independent science and added general purposes; later writers extended, systematised and criticised. The central dispute is whether an appeal to purpose can ever outweigh a specific text. You report each position as its holders state it and learn a checklist for testing any appeal to purpose." }
+    outcomes: [USL302.O1, USL302.O4, USL302.O7]
+    practice_minutes: 70
+    practice: { en: "Attribute twelve statements about the purposes to the author who made them; apply the checklist to six published arguments; write a fair two-sided summary of 250 words of the debate over purpose and text." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ibn 'Ashur", ar: "ابن عاشور" }, objectives: ["Describe Ibn 'Ashur's Maqasid al-shari'a al-islamiyya and its call for an independent science of purposes", "List the general purposes he discusses in his own terms", "Distinguish his general purposes from the purposes of particular chapters of law"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Later writers", ar: "الكتّاب اللاحقون" }, objectives: ["Describe the contributions of 'Allal al-Fasi and Ahmad al-Raysuni to the study of the purposes", "Describe Jasser Auda's proposal to read the purposes as a system", "Attribute each view precisely and do not merge them"] }
+      - { n: 3, kind: seminar, minutes: 80, title: { en: "Can a purpose outweigh a text? The debate", ar: "هل يُقدَّم المقصد على النص؟ الخلاف" }, objectives: ["State the position that purposes are known only through the texts and cannot set a text aside", "State the position that gives the purposes a wider role in new questions", "Report the view attributed to Najm al-Din al-Tufi on benefit and the replies to it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: testing an appeal to purpose", ar: "ورشة: اختبار الاستدلال بالمقاصد" }, objectives: ["Apply a checklist to six published arguments: which purpose, at which level, known how, set against what", "Say what al-Shatibi's own rules would allow in each", "Say what a critic of the argument would object"] }
+  - n: 8
+    title: { en: "Why jurists differ", ar: "أسباب اختلاف الفقهاء" }
+    summary: { en: "FIQ202 introduced the causes of disagreement from the side of legal history. With USL301 behind you, you can now map each cause onto a chapter of theory. Three classical accounts are compared: Ibn Rushd's six causes, read in Arabic, Ibn Taymiyya's defence of the imams, and Shah Wali Allah's historical narrative. A workshop classifies documented disagreements by cause." }
+    outcomes: [USL302.O1, USL302.O5]
+    practice_minutes: 70
+    practice: { en: "Classify fifteen disagreements documented in Bidayat al-mujtahid by cause and by chapter of USL301; compare the three classical lists in a table; identify three disagreements with more than one cause and explain each." }
+    primary_source: { en: "The introduction of Ibn Rushd's Bidayat al-mujtahid, in Arabic with a glossary: you list the six causes of disagreement and match each to a chapter of legal theory." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Ibn Rushd's six causes", ar: "أسباب الخلاف الستة عند ابن رشد" }, objectives: ["Read the introduction of Bidayat al-mujtahid in Arabic", "List the six causes of disagreement he gives", "Match each to a chapter of USL301"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Ibn Taymiyya's defence of the imams", ar: "رفع الملام عن الأئمة الأعلام" }, objectives: ["Summarise the three kinds of excuse and the ten reasons Ibn Taymiyya gives for a jurist's not acting on a report", "Explain the aim of the treatise: that no imam knowingly opposed a sound report", "Compare his list with Ibn Rushd's"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Shah Wali Allah's historical account", ar: "تفسير شاه ولي الله التاريخي للخلاف" }, objectives: ["Summarise the account in al-Insaf of how disagreement arose among the Companions and grew", "Describe his distinction between the people of hadith and the people of opinion", "State what a historical account adds to a list of causes"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: classifying disagreements", ar: "ورشة: تصنيف مسائل الخلاف" }, objectives: ["Classify ten disagreements documented in Bidayat al-mujtahid by cause", "Identify disagreements that have more than one cause", "State what FIQ202 said of these causes and what the theory now adds"] }
+  - n: 9
+    title: { en: "Living with disagreement", ar: "فقه الاختلاف وأدبه" }
+    summary: { en: "The jurists did more than explain disagreement. They asked whether every qualified effort is correct, when one may object to another's practice, and how to act when schools differ. You learn these doctrines with their holders, and the practical skill this whole programme depends on: reporting a position you do not hold in words its holders would accept." }
+    outcomes: [USL302.O1, USL302.O5, USL302.O7]
+    practice_minutes: 70
+    practice: { en: "Attribute ten statements on the correctness of the mujtahid to those who hold them; sort ten questions into matters of ijtihad and matters where the sources report objection; find and name the unfair move in eight paragraphs and rewrite two fairly." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Is every mujtahid right?", ar: "هل كل مجتهد مصيب؟" }, objectives: ["State the two positions, that the truth is one and that every qualified effort is correct, with those who hold each", "State the report of two rewards and one reward that both sides cite", "Explain what the question does and does not imply about the settled matters of the religion"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "No condemnation in matters of ijtihad", ar: "لا إنكار في مسائل الاجتهاد" }, objectives: ["State the principle in its usual wording", "Report the qualification of Ibn Taymiyya and Ibn al-Qayyim, who distinguish matters of disagreement from matters of ijtihad", "Give two examples of each as the sources give them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Taking account of disagreement", ar: "مراعاة الخلاف والخروج منه والتلفيق" }, objectives: ["Define the Maliki principle of taking account of another school's view", "Define the recommendation to step out of disagreement by caution, and its conditions", "Define talfiq and report the positions on it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: fairness in reporting", ar: "ورشة: الإنصاف في النقل" }, objectives: ["State a position in words its holders would accept", "Recognise six unfair moves: the weakest version, the missing condition, the wrong attribution, the loaded label, the false consensus and the silent ranking", "Rewrite an unfair paragraph fairly"] }
+  - n: 10
+    title: { en: "Ijtihad", ar: "الاجتهاد" }
+    summary: { en: "Who may derive rulings, and from where? You learn the definition and field of ijtihad, the conditions the manuals set for the mujtahid, the ranks of jurists within a school, and the questions of partial and collective ijtihad. A seminar examines the claim, once standard in Western scholarship, that the gate of ijtihad was closed, and the classical debate behind it." }
+    outcomes: [USL302.O6, USL302.O7]
+    practice_minutes: 70
+    practice: { en: "List the conditions of the mujtahid from two manuals and note the differences; place eight jurists met in the programme in the rank a named source gives them; summarise both sides of the debate on the closing of the gate in 250 words with references." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Definition and conditions", ar: "تعريف الاجتهاد وشروط المجتهد" }, objectives: ["Define ijtihad and its field: where there is no definitive text", "List the conditions of the mujtahid as al-Ghazali and later manuals give them", "State why completing this course makes no one a mujtahid"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Ranks of jurists", ar: "طبقات المجتهدين والفقهاء" }, objectives: ["Describe the ranks from the independent mujtahid to the follower as Ibn al-Salah and al-Nawawi give them", "Compare with the seven Hanafi ranks of Ibn Kamal Pasha", "Place five jurists you have read in a rank and give the source"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Partial ijtihad and collective ijtihad", ar: "تجزّؤ الاجتهاد والاجتهاد الجماعي" }, objectives: ["Report the positions on whether ijtihad can be divided by topic", "Describe the modern fiqh academies as bodies of collective ijtihad", "State what authority a collective resolution claims for itself"] }
+      - { n: 4, kind: seminar, minutes: 80, title: { en: "Was the gate closed?", ar: "هل أُغلق باب الاجتهاد؟" }, objectives: ["State the older scholarly account that ijtihad ceased around the fourth/tenth century", "Summarise Wael Hallaq's argument against it and name the responses", "Report the classical debate on whether an age can be without a mujtahid"] }
+  - n: 11
+    title: { en: "Taqlid and the fatwa", ar: "التقليد والفتوى" }
+    summary: { en: "Most Muslims in most ages have followed a qualified scholar. You learn how taqlid is defined, the mainstream position of the schools, and the criticisms made of it, each in its author's terms. Then the fatwa: who gives it, the conduct required of mufti and questioner, read from al-Nawawi in Arabic, and how it differs from a judge's verdict and from what this programme does." }
+    outcomes: [USL302.O6]
+    practice_minutes: 70
+    practice: { en: "Attribute ten statements on taqlid to their authors; sort twelve sentences into study of law, fatwa and judicial verdict; list from al-Nawawi the duties of the mufti and of the questioner and match eight short scenes to the duty at issue." }
+    primary_source: { en: "Passages of al-Nawawi's Adab al-fatwa wa-l-mufti wa-l-mustafti, in Arabic with a glossary: you list the qualifications and duties of the mufti and the duties of the questioner." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Taqlid and its critics", ar: "التقليد ومنتقدوه" }, objectives: ["Define taqlid, and distinguish it from ittiba' as some authors do", "State the mainstream position of the four schools on the layperson's duty to ask the qualified", "Report the criticisms of Ibn Hazm, Ibn 'Abd al-Barr, Ibn al-Qayyim and al-Shawkani, each in its own terms"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Following a school", ar: "التمذهب" }, objectives: ["Report the positions on whether a layperson must keep to one school", "Report the positions on moving between schools and on seeking out concessions", "Recall from FIQ202 how a school determines its relied-upon position"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "The conduct of the mufti and the questioner", ar: "أدب المفتي والمستفتي" }, objectives: ["Read passages of al-Nawawi's Adab al-fatwa in Arabic", "List the qualifications and duties of the mufti and the duties of the questioner", "Explain the weight the tradition gives to saying 'I do not know'"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Fatwa, verdict, study", ar: "الفتوى والقضاء والدرس" }, objectives: ["Distinguish a fatwa from a judge's verdict by bindingness and scope, following al-Qarafi", "Summarise Ibn al-Qayyim's chapter on the change of fatwa with time, place, condition and custom", "State the line this programme keeps: study and attribution, never a fatwa"] }
+  - n: 12
+    title: { en: "The comparative reasoning paper, and review", ar: "البحث المقارن والمراجعة" }
+    summary: { en: "A full juristic argument uses specific proofs, maxims and appeals to purpose together, and each checks the others. You take one documented disagreement, the liability of the craftsman for goods in his hands, and follow all three kinds of reasoning through each school's position. You then plan your own paper and review the two courses of legal theory as one whole." }
+    outcomes: [USL302.O1, USL302.O5, USL302.O8]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of the five maxims, the levels of purpose, the causes of disagreement and the ranks of jurists; one further documented disagreement to analyse for proofs, maxims and purposes; an outline of the final paper checked against the rubric." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Anatomy of a full argument", ar: "بنية الاستدلال الكامل" }, objectives: ["Identify in a published discussion the specific proofs, the maxims and the appeals to purpose", "Show how the three kinds of reasoning support or check one another", "State the limits of each"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "Worked example: the liability of the craftsman", ar: "مثال تطبيقي: تضمين الصنّاع" }, objectives: ["Set out each school's position on the liability of the common craftsman with its proofs", "Identify the maxim and the appeal to public benefit in the argument", "Locate the point of divergence and classify its cause"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Planning the paper", ar: "تخطيط البحث" }, objectives: ["Choose one of the set disagreements and gather each side's texts", "Outline the paper: positions, proofs, maxims, purposes, cause of disagreement, limits", "Check the outline for any sentence that ranks a school or issues a ruling"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review of legal theory", ar: "مراجعة شاملة لأصول الفقه" }, objectives: ["Recall the five maxims with source, sub-maxims and an exception, without notes", "Explain the three levels and the five necessities with examples", "Classify five unseen disagreements by cause and name the chapter of USL301 involved"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Suyuti, Jalal al-Din (d. 911/1505), al-Ashbah wa-l-naza'ir fi qawa'id wa-furu' fiqh al-Shafi'iyya.", note: { en: "The standard Shafi'i work on maxims. Its treatment of the five great maxims is the backbone of modules 1 to 4, read in Arabic in selections." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Ibn Nujaym, Zayn al-Din (d. 970/1563), al-Ashbah wa-l-naza'ir 'ala madhhab Abi Hanifa al-Nu'man.", note: { en: "The Hanafi counterpart, and a main source of the Majalla's maxims. Read beside al-Suyuti so that two schools speak for themselves." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Majallat al-ahkam al-'adliyya (Istanbul, 1869 to 1876), articles 2 to 100. English: The Mejelle, trans. C. R. Tyser, D. G. Demetriades and Ismail Haqqi Effendi (Nicosia, 1901).", note: { en: "The ninety-nine maxims that open the Ottoman code. Read in Arabic in module 4." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "al-Qarafi, Shihab al-Din (d. 684/1285), Anwar al-buruq fi anwa' al-furuq, known as al-Furuq.", note: { en: "A Maliki work on distinctions between rules that look alike. Source for custom, ends and means, and the difference between fatwa and verdict." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "Ibn Rajab al-Hanbali (d. 795/1393), Taqrir al-qawa'id wa-tahrir al-fawa'id.", note: { en: "The main Hanbali work on maxims. Consulted so that the Hanbali statement of a maxim comes from a Hanbali text." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "al-'Izz ibn 'Abd al-Salam (d. 660/1262), Qawa'id al-ahkam fi masalih al-anam.", note: { en: "The classic work on benefits and harms and how they are weighed. Summarised in module 5." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "al-Ghazali (d. 505/1111), al-Mustasfa min 'ilm al-usul, the section on benefit.", note: { en: "Defines benefit as preserving the five purposes and sets the conditions for relying on it. Read in Arabic in module 5." } }
+  - { id: r8, kind: primary, access: onsite, cite: "al-Shatibi, Abu Ishaq (d. 790/1388), al-Muwafaqat fi usul al-shari'a, ed. 'Abd Allah Diraz. English: The Reconciliation of the Fundamentals of Islamic Law, trans. Imran Ahsan Khan Nyazee, 2 vols (Reading: Garnet).", note: { en: "The backbone of module 6. The opening of the Book of Purposes is read in Arabic with support." } }
+  - { id: r9, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid, introduction. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, vol. 1 (Reading: Garnet, 1994).", note: { en: "The six causes of disagreement are read in Arabic in module 8; the body of the work supplies the disagreements you classify." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "Ibn Taymiyya (d. 728/1328), Raf' al-malam 'an al-a'imma al-a'lam.", note: { en: "A short treatise on why a qualified jurist may not have acted on a report. Summarised in module 8." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "Shah Wali Allah al-Dihlawi (d. 1176/1762), al-Insaf fi bayan sabab al-ikhtilaf.", note: { en: "A historical account of how juristic disagreement arose and grew. Summarised in module 8." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "al-Nawawi (d. 676/1277), Adab al-fatwa wa-l-mufti wa-l-mustafti, from the introduction to al-Majmu' sharh al-Muhadhdhab.", note: { en: "On the qualifications and conduct of the mufti and the questioner. Passages are read in Arabic in module 11." } }
+  - { id: r13, kind: primary, access: public-domain, cite: "Ibn Qayyim al-Jawziyya (d. 751/1350), I'lam al-muwaqqi'in 'an Rabb al-'alamin.", note: { en: "A large work on fatwa, taqlid, stratagems and blocking the means. Its chapter on the change of fatwa is summarised in module 11." } }
+  - { id: r14, kind: primary, access: library, cite: "Muhammad al-Tahir ibn 'Ashur (d. 1393/1973), Maqasid al-shari'a al-islamiyya. English: Treatise on Maqasid al-Shari'ah, trans. Mohamed El-Tahir El-Mesawi (International Institute of Islamic Thought, 2006).", note: { en: "The founding modern work on the purposes as an independent subject. Read for module 7." } }
+  - { id: r15, kind: secondary, access: library, cite: "Ahmad al-Zarqa (d. 1938), Sharh al-qawa'id al-fiqhiyya.", note: { en: "A commentary on the maxims of the Majalla, one by one, with examples and exceptions. A second explanation for modules 2 to 4." } }
+  - { id: r16, kind: secondary, access: purchase, cite: "Mohammad Hashim Kamali, Shari'ah Law: An Introduction (Oneworld, 2008).", note: { en: "Has clear English chapters on the maxims, the purposes, disagreement and ijtihad. Further reading for every part of the course." } }
+  - { id: r17, kind: secondary, access: library, cite: "Ahmad al-Raysuni, Imam al-Shatibi's Theory of the Higher Objectives and Intents of Islamic Law, trans. Nancy Roberts (International Institute of Islamic Thought, 2005).", note: { en: "A study of al-Shatibi's theory and its sources. Further reading for modules 5 and 6; also an example of the modern literature discussed in module 7." } }
+  - { id: r18, kind: secondary, access: library, cite: "Jasser Auda, Maqasid al-Shariah as Philosophy of Islamic Law: A Systems Approach (International Institute of Islamic Thought, 2008).", note: { en: "One contemporary proposal for widening the role of the purposes. Read for module 7 as a position to report, with its critics." } }
+  - { id: r19, kind: secondary, access: library, cite: "Felicitas Opwis, Maslaha and the Purpose of the Law: Islamic Discourse on Legal Change from the 4th/10th to 8th/14th Century (Brill, 2010).", note: { en: "A historical study of benefit from al-Ghazali to al-Shatibi, including al-Tufi. Further reading for modules 5 to 7." } }
+  - { id: r20, kind: secondary, access: library, cite: "Wael B. Hallaq, 'Was the Gate of Ijtihad Closed?', International Journal of Middle East Studies 16 (1984).", note: { en: "The article that reopened the question. Read for the seminar of module 10." } }
+  - { id: r21, kind: secondary, access: library, cite: "Muhammad Khalid Masud, Brinkley Messick and David S. Powers (eds), Islamic Legal Interpretation: Muftis and Their Fatwas (Harvard University Press, 1996).", note: { en: "Studies of fatwas as documents across periods and regions. Further reading for module 11." } }
+  - { id: r22, kind: secondary, access: library, cite: "Intisar A. Rabb, Doubt in Islamic Law: A History of Legal Maxims, Interpretation, and Islamic Criminal Law (Cambridge University Press, 2015).", note: { en: "A history of one maxim and of how maxims came to be used. Further reading for modules 1 and 4." } }
+terms:
+  - { term: "qa'ida fiqhiyya", ar: القاعدة الفقهية, gloss: { en: "A legal maxim: a short general statement that covers rulings from many chapters, with exceptions." } }
+  - { term: dabit, ar: الضابط, gloss: { en: "A rule that gathers the cases of a single chapter of law." } }
+  - { term: "al-ashbah wa-l-naza'ir", ar: الأشباه والنظائر, gloss: { en: "Similar cases; the name of a genre that groups rulings under maxims." } }
+  - { term: furuq, ar: الفروق, gloss: { en: "Distinctions: a genre that explains why cases that look alike are ruled differently." } }
+  - { term: niyya, ar: النية, gloss: { en: "Intention: the aim that gives an act its legal character." } }
+  - { term: yaqin, ar: اليقين, gloss: { en: "Certainty; the established state that doubt does not remove." } }
+  - { term: shakk, ar: الشك, gloss: { en: "Doubt: hesitation between two possibilities with no preponderance." } }
+  - { term: mashaqqa, ar: المشقة, gloss: { en: "Hardship, of the kind the law treats as a ground for ease." } }
+  - { term: rukhsa, ar: الرخصة, gloss: { en: "A concession from the strict rule on account of an excuse." } }
+  - { term: darar, ar: الضرر, gloss: { en: "Harm, which the law requires to be removed and not answered with harm." } }
+  - { term: darura, ar: الضرورة, gloss: { en: "Necessity: a state in which one of the essentials is in real danger." } }
+  - { term: haja, ar: الحاجة, gloss: { en: "Need: a difficulty short of necessity that the law may accommodate." } }
+  - { term: "'ada", ar: العادة, gloss: { en: "Custom or habit, given legal weight under conditions." } }
+  - { term: "maqasid al-shari'a", ar: مقاصد الشريعة, gloss: { en: "The purposes of the law: the ends its rulings are understood to serve." } }
+  - { term: maslaha, ar: المصلحة, gloss: { en: "Benefit; in al-Ghazali, the preservation of the purposes of the law." } }
+  - { term: mafsada, ar: المفسدة, gloss: { en: "Harm or corruption; the opposite of benefit." } }
+  - { term: daruriyyat, ar: الضروريات, gloss: { en: "The necessities: the level of purpose without which life and religion are ruined." } }
+  - { term: hajiyyat, ar: الحاجيات, gloss: { en: "The needs: the level that removes hardship and constraint." } }
+  - { term: tahsiniyyat, ar: التحسينيات, gloss: { en: "The embellishments: the level of refinement and good custom." } }
+  - { term: al-kulliyyat al-khams, ar: الكليات الخمس, gloss: { en: "The five universals: religion, life, intellect, lineage and property." } }
+  - { term: "istiqra'", ar: الاستقراء, gloss: { en: "Induction: establishing a general principle from many particular rulings." } }
+  - { term: hila, ar: الحيلة, gloss: { en: "A legal stratagem: keeping the form of a rule to reach an end the rule excludes." } }
+  - { term: ikhtilaf, ar: الاختلاف, gloss: { en: "Disagreement among qualified jurists." } }
+  - { term: sabab al-khilaf, ar: سبب الخلاف, gloss: { en: "The cause of a disagreement: the point of method from which it arises." } }
+  - { term: "mura'at al-khilaf", ar: مراعاة الخلاف, gloss: { en: "Taking account of another school's view in practice; a Maliki principle." } }
+  - { term: talfiq, ar: التلفيق, gloss: { en: "Combining the views of different schools within one act." } }
+  - { term: ijtihad, ar: الاجتهاد, gloss: { en: "A qualified jurist's utmost effort to reach a ruling where no definitive text decides." } }
+  - { term: mujtahid, ar: المجتهد, gloss: { en: "A jurist qualified for ijtihad, at one of several ranks." } }
+  - { term: musawwiba, ar: المصوِّبة, gloss: { en: "Those who hold that every qualified mujtahid is correct in matters of probable evidence." } }
+  - { term: taqlid, ar: التقليد, gloss: { en: "Following the view of a qualified scholar without knowing its detailed proof." } }
+  - { term: tamadhhub, ar: التمذهب, gloss: { en: "Adherence to one school of law." } }
+  - { term: fatwa, ar: الفتوى, gloss: { en: "A qualified jurist's non-binding answer to a particular question." } }
+  - { term: mufti, ar: المفتي, gloss: { en: "The one qualified to give a fatwa." } }
+  - { term: mustafti, ar: المستفتي, gloss: { en: "The one who asks for a fatwa." } }
+  - { term: "qada'", ar: القضاء, gloss: { en: "A judge's verdict, binding on the parties to a case." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on maxims, levels of purpose or causes of disagreement, and closes with cases or arguments to classify, with feedback that cites the classical work behind each answer. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated; later attempts draw different items." }
+  authentic:
+    title: { en: "An attributed comparative reasoning paper" }
+    minutes: 300
+    brief: { en: "Choose one of four documented disagreements: the 'ina sale; the exchange of endowed property that has fallen into ruin; paying zakat in value instead of in kind; or joining two prayers for a need without travel or rain. Write 1,500 to 1,800 words. Set out at least two positions, each with the school or scholar who holds it and a reference to a classical text. For each position give its specific proofs, any maxim it invokes and any appeal to the purposes of the law. Classify the cause or causes of the disagreement by the lists studied in module 8. For each appeal to a maxim or a purpose, say whether it stays within the limits its own tradition sets and what the other side replies. End with a statement of what a comparison of this kind cannot decide. Do not say which position is correct, and do not state a ruling for anyone." }
+    rubric:
+      - { criterion: "Accuracy and attribution of positions", levels: ["Positions are wrong, merged or unattributed", "Positions are right in outline; references are loose", "Each position is accurate and referenced to a classical text of its school", "As before, with variant views inside a school reported where the sources give them"] }
+      - { criterion: "Maxims", levels: ["Maxims are not identified or are misapplied", "A maxim is named without its source or limits", "Each maxim is stated with its source, and the case is shown to fall within it or an exception", "As before, with a classical authority cited for the classification"] }
+      - { criterion: "Purposes of the law", levels: ["Appeals to purpose are vague or anachronistic", "A purpose is named without its level or its basis", "Each appeal names the purpose, its level and how it is known", "As before, tested against al-Shatibi's rules, with the critic's reply stated"] }
+      - { criterion: "Cause of disagreement", levels: ["No cause is identified", "A cause is asserted without a link to theory", "The cause is classified by a classical list and tied to a chapter of USL301", "Multiple causes are separated and their relative weight discussed"] }
+      - { criterion: "Fairness and restraint", levels: ["A side is ranked or a ruling is issued", "Neutral in intent, with loaded wording", "Each side is stated as its holders would state it; no ruling", "Fair, exact, and explicit about what the comparison cannot decide"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: the five maxims with sources, sub-maxims and exceptions, and the levels of purpose; unseen cases and published arguments to classify by maxim, purpose and cause of disagreement; and one extended attributed answer on ijtihad, taqlid or fatwa, with one appeal to purpose to assess. It is not timed and can be retaken with different items." }
+    blueprint:
+      - { outcome: USL302.O1, weight: 20, demand: analyze }
+      - { outcome: USL302.O2, weight: 10, demand: remember }
+      - { outcome: USL302.O3, weight: 15, demand: apply }
+      - { outcome: USL302.O4, weight: 15, demand: understand }
+      - { outcome: USL302.O5, weight: 15, demand: analyze }
+      - { outcome: USL302.O6, weight: 10, demand: understand }
+      - { outcome: USL302.O7, weight: 10, demand: evaluate }
+      - { outcome: USL302.O8, weight: 5, demand: create }
+labs: [fiqh-comparison, argument-map, ethical-case-studio]
+scope_notes:
+  en: >-
+    This course studies how jurists reasoned with maxims and purposes and how they understood their own
+    disagreements. It issues no fatwa, applies no maxim or purpose to any person's real situation, and does not
+    judge when necessity exists: that belongs to qualified jurists. It ranks neither the schools nor the
+    positions on taqlid, on the correctness of the mujtahid or on the role of the purposes; each is reported as
+    its holders state it. Completing it qualifies no one for ijtihad or for giving fatwa. The maxims and the
+    purposes in depth belong to FSP511, and contemporary ethical questions to ETH401.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

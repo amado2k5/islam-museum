@@ -1,0 +1,280 @@
+id: SYN501
+kind: core
+title:
+  en: Integrative classical text seminar
+  ar: الحلقة التكاملية في قراءة النص التراثي
+short:
+  en: "One classical passage read slowly with every instrument at once: language, interpretation and the criticism of sources."
+  ar: "نص تراثي واحد يُقرأ على مهل بكل الأدوات معًا: اللغة والتفسير ونقد المصادر."
+domain: research
+domains: [research, quran, hadith, arabic]
+year: 5
+semester: 10
+hours: 80
+requires: [ARB401, QUR401, HAD401]
+concurrent: []
+description:
+  en: >-
+    For four years you have learned the instruments one at a time: Arabic, the reading of commentary, the tracing
+    and assessment of reports. This seminar uses them together on a single passage: al-Tabari's commentary on
+    Qur'an 2:238, the verse on guarding the prayers and the middle prayer. The passage is short enough to read
+    whole and rich enough to need everything. You place the verse in its sura, then examine its words and syntax
+    with the lexica and the grammarian commentators. You read al-Tabari's entry in Arabic: the opinions he
+    reports, the chains he gives for each, and how he weighs them. You trace his principal reports through
+    al-Bukhari, Muslim and the Muwatta, draw their chains, tabulate their wordings and report what the scholars
+    said of them. You study the reports about the codices of two of the Prophet's wives and what a non-canonical
+    reading can establish. You follow the question into later commentators and the schools of law. You finish by
+    writing an integrated analysis of a second passage on your own.
+why:
+  en: >-
+    This is the course in which the Arabic, Qur'an and hadith strands meet, and the year 5 milestone names it:
+    integrating language, interpretation and source criticism on one text. It prepares the close textual work of
+    the capstone and of the Qur'an, hadith, fiqh and Arabic specializations, and it is the natural rehearsal for
+    the fourth elective of each of those tracks.
+outcomes:
+  - { id: SYN501.O1, level: analyze, text: { en: "Connect language, interpretation and source evaluation in the reading of one classical passage, showing how a finding in one bears on the others." } }
+  - { id: SYN501.O2, level: apply, text: { en: "Parse the words and constructions of a classical passage and of the verse it explains, using the lexica and grammars, and state the alternatives the grammarians allow." } }
+  - { id: SYN501.O3, level: analyze, text: { en: "Set out a commentator's argument: the opinions he reports, the evidence for each, his method of weighing and his own preference." } }
+  - { id: SYN501.O4, level: apply, text: { en: "Trace the reports cited in a passage through the hadith collections, draw their chains and tabulate their variant wordings." } }
+  - { id: SYN501.O5, level: understand, text: { en: "Report the assessments that named scholars gave of a report, a chain or a narrator, with references, without issuing a grading of one's own." } }
+  - { id: SYN501.O6, level: understand, text: { en: "Explain what a reported non-canonical reading is, how it differs from a canonical reading, and what the scholars said it can and cannot establish." } }
+  - { id: SYN501.O7, level: evaluate, text: { en: "Compare how later commentators and the schools of law used the same evidence, attributing each position accurately and ranking none." } }
+  - { id: SYN501.O8, level: create, text: { en: "Write an integrated analysis of a classical passage with a reproducible source trail and a statement of what remains uncertain." } }
+modules:
+  - n: 1
+    title: { en: "One passage, three instruments", ar: "نص واحد وثلاث أدوات" }
+    summary: { en: "The seminar's method and its text. You learn why one passage read with every instrument teaches what many passages read with one cannot, meet al-Tabari and the editions of his commentary, read his whole entry on Qur'an 2:238 once in Arabic to see its plan, and set up the dossier in which every later finding will be filed with its reference." }
+    outcomes: [SYN501.O1, SYN501.O3]
+    practice_minutes: 80
+    practice: { en: "Outline the entry from a second, unaided reading and compare the outline with a model; locate ten cited passages in the edition you use and record volume and page; list the instruments each division of the entry will need." }
+    primary_source: { en: "Al-Tabari's entry on Qur'an 2:238 in Jami' al-bayan, read whole in Arabic in one sitting: the learner marks its divisions, lists the opinions in the author's order and finds the sentence in which he states his preference." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Why one passage for a whole course", ar: "لماذا نص واحد لمقرر كامل" }, objectives: ["Explain what is gained by reading one passage with several instruments instead of many passages with one", "Name the three instruments and the earlier courses that taught each", "State the limits of the seminar: it reports gradings and positions and issues none"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Al-Tabari, his commentary and its editions", ar: "الطبري وتفسيره وطبعاته" }, objectives: ["Outline the life of al-Tabari (d. 310/923) and the plan of his commentary", "Compare the Shakir edition and the Turki edition and say which you cite and why", "Locate the entry on Qur'an 2:238 in the edition you use"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "First reading: the plan of the entry on Qur'an 2:238", ar: "قراءة أولى: خطة كلام الطبري على الآية 238 من سورة البقرة" }, objectives: ["Read the whole entry in Arabic once and mark its divisions", "List the opinions al-Tabari reports in the order he gives them", "Identify the sentence in which he states his own preference"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Setting up the reading dossier", ar: "ورشة: إعداد ملف القراءة" }, objectives: ["Set up a dossier with sections for text, language, reports, chains, later commentators and open questions", "Record the edition, volume and page of every passage you cite", "Write five questions you expect the seminar to answer"] }
+  - n: 2
+    title: { en: "The verse in its place", ar: "الآية في موضعها" }
+    summary: { en: "Before the words, the setting. The verse on guarding the prayers stands among verses on marriage, divorce and widowhood, and is followed at once by the verse on prayer in fear. You study how commentators explain that placing, keeping an explanation of arrangement apart from a transmitted report of an occasion, and you write the context note that opens the dossier." }
+    outcomes: [SYN501.O1, SYN501.O7]
+    practice_minutes: 80
+    practice: { en: "Tabulate the subjects of Qur'an 2:221 to 2:242 verse by verse; summarise two commentators' explanations of the placing in 150 words each; sort eight statements into transmitted report, commentator's inference and reader's observation." }
+    primary_source: { en: "The comments of al-Razi in Mafatih al-ghayb and of Ibn 'Ashur in al-Tahrir wa-l-tanwir on the placing of Qur'an 2:238, read in Arabic: the learner summarises each explanation and says what kind of evidence it rests on." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The verse and its neighbours", ar: "الآية وما حولها من الآيات" }, objectives: ["Describe the subjects of the verses from Qur'an 2:221 to 2:242", "Show where the two verses on prayer fall among them", "State on what grounds this part of the sura is counted as Madinan"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Why here? The commentators on the placing of the verse", ar: "لماذا هنا؟ كلام المفسرين في مناسبة الآية" }, objectives: ["Summarise how al-Razi explains the placing of the verse", "Summarise how Ibn 'Ashur explains it", "Distinguish an explanation of arrangement from a report of an occasion of revelation"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reading the pair: Qur'an 2:238 and 2:239", ar: "قراءة الآيتين معًا: 238 و239 من سورة البقرة" }, objectives: ["Explain how Qur'an 2:239 continues the command of 2:238", "Describe in outline what the prayer in fear is, leaving its rulings to the fiqh courses", "State how the pairing bears on the meaning of guarding the prayers"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A context note for the dossier", ar: "ورشة: مذكرة السياق لملف القراءة" }, objectives: ["Write a context note of 300 words with references", "Mark each statement in it as transmitted report, commentator's inference or your own observation", "List what the context suggests but does not prove about the middle prayer"] }
+  - n: 3
+    title: { en: "Language I: the words", ar: "اللغة 1: المفردات" }
+    summary: { en: "Three words carry the verse: the verb of guarding, the adjective rendered middle, and the participle of standing in devotion. For each you work from the root through the form to the senses the lexicographers record, with the verses of poetry and the reports they cite as evidence. You see how two senses of one root, the middle and the best, open two lines of interpretation." }
+    outcomes: [SYN501.O2, SYN501.O1]
+    practice_minutes: 80
+    practice: { en: "Derive and gloss eight words of the two verses with root, form and dictionary reference; compare the entries for two roots in three dictionaries and record what evidence each gives; explain in a paragraph how one lexical choice changes the interpretation." }
+    primary_source: { en: "The entries for the roots w-s-t and q-n-t in Ibn Manzur's Lisan al-'Arab and in al-Raghib's Mufradat, read in Arabic beside Lane's Lexicon: the learner lists the senses recorded and the evidence cited for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The third verbal form and the sense of guarding", ar: "صيغة المفاعلة ومعنى المحافظة" }, objectives: ["Identify the form and the mood of the opening verb of the verse", "Explain what the third form can add to the sense of the first", "Compare two commentators' accounts of why this form is used here"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The root w-s-t: middle and best", ar: "مادة وسط: التوسط والخيار" }, objectives: ["Derive al-wusta as the feminine of the elative awsat", "Set out from the lexica the two senses of the root: the middle and the best", "Explain how each sense opens a different line of interpretation"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The root q-n-t and its range of meanings", ar: "مادة قنت واتساع معانيها" }, objectives: ["List from the lexica the senses of qunut: obedience, long standing, silence, humility and supplication", "Cite the evidence the lexicographers adduce for two of these senses", "State which senses fit the syntax of the verse"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Three dictionaries on two words", ar: "مختبر: ثلاثة معاجم وكلمتان" }, objectives: ["Look up two words in Lisan al-'Arab, in al-Raghib's Mufradat and in Lane's Lexicon", "Compare what each dictionary records and what evidence it gives", "Record the findings in the dossier with full references"] }
+  - n: 4
+    title: { en: "Language II: syntax and rhetoric", ar: "اللغة 2: التركيب والبلاغة" }
+    summary: { en: "You parse the verse word by word, then study the figure on which much of the debate turns: a particular thing joined by 'and' to the general class that already contains it. You read how al-Zamakhshari and Abu Hayyan treat the verse, and you draw a line that the rest of the seminar respects: what language settles, and what it leaves for reports to decide." }
+    outcomes: [SYN501.O2, SYN501.O1]
+    practice_minutes: 80
+    practice: { en: "Write a full parsing of Qur'an 2:238 and 2:239 and check it against a model; find and explain three other instances of the particular joined to the general, cited by verse number; list five questions about the verse and mark each as settled or not settled by language." }
+    primary_source: { en: "The comments of al-Zamakhshari in al-Kashshaf and of Abu Hayyan in al-Bahr al-muhit on Qur'an 2:238, read in Arabic: the learner summarises each, lists what Abu Hayyan adds or disputes, and records any reading of the phrase they report." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Parsing the verse", ar: "إعراب الآية" }, objectives: ["Parse every word of Qur'an 2:238 with its case or mood and its sign", "Identify the circumstantial accusative at the end of the verse and the verb that governs it", "State the function of the preposition and of the definite article where they occur"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The particular joined to the general", ar: "عطف الخاص على العام" }, objectives: ["Define the figure of joining the particular to the general and give two other examples by verse number", "Explain the purpose the rhetoricians assign to it", "State what the figure implies about whether the middle prayer is one of the five"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Al-Zamakhshari and Abu Hayyan on the verse", ar: "الزمخشري وأبو حيان في الآية" }, objectives: ["Read in Arabic al-Zamakhshari's comment on the verse and summarise it", "Read Abu Hayyan's fuller grammatical discussion and list the points he adds or disputes", "Record any reported reading of the phrase that either of them mentions"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "What language settles and what it leaves open", ar: "ورشة: ما تحسمه اللغة وما تتركه مفتوحًا" }, objectives: ["List the questions about the verse that grammar and lexicon settle", "List those they leave open and say what kind of evidence could settle them", "Write a language note of 300 words for the dossier"] }
+  - n: 5
+    title: { en: "Al-Tabari's argument I: the first opinion and its reports", ar: "استدلال الطبري 1: القول الأول ورواياته" }
+    summary: { en: "Now the entry itself, read closely. You learn how al-Tabari builds an entry and the formulae that mark its joints, then read in Arabic the reports he gives for the first opinion, that the middle prayer is the afternoon prayer. You separate chain from text in each, sort the reports by whether they go back to the Prophet, a Companion or a Successor, and build the table that later modules will use." }
+    outcomes: [SYN501.O3, SYN501.O4]
+    practice_minutes: 80
+    practice: { en: "Mark chain and text in fifteen reports of the entry; classify twenty reports as raised, halted or severed; complete the table of reports for the first opinion and identify every pair of reports that share a chain." }
+    primary_source: { en: "The first division of al-Tabari's entry on Qur'an 2:238, with the reports for the afternoon prayer, read in Arabic: the learner separates chain from text, groups the reports by final authority and tabulates their wordings." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How an entry in al-Tabari is built", ar: "كيف يبني الطبري كلامه على الآية" }, objectives: ["Recognise the formulae with which al-Tabari opens an entry, introduces an opinion and lists those who held it", "Explain his use of the word ta'wil", "Outline the entry on Qur'an 2:238 as a numbered plan"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The reports that name the afternoon prayer", ar: "الروايات التي تعيّنها صلاة العصر" }, objectives: ["Read in Arabic at least ten of the reports al-Tabari gives for the afternoon prayer", "Separate the chain from the text in each", "Group the reports by the Companion or Successor they go back to"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Raised, halted and severed reports", ar: "المرفوع والموقوف والمقطوع" }, objectives: ["Define the raised, the halted and the severed report", "Classify twenty reports of the entry under the three heads", "Explain why the distinction matters to al-Tabari's weighing"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A table of reports", ar: "ورشة: جدول الروايات" }, objectives: ["Enter each report for the first opinion in a table: al-Tabari's teacher, the chain, the final authority and the wording", "Mark the reports that share a chain", "Note the wordings that add or omit the identification of the prayer"] }
+  - n: 6
+    title: { en: "Al-Tabari's argument II: the other opinions and his weighing", ar: "استدلال الطبري 2: الأقوال الأخرى وترجيحه" }
+    summary: { en: "The rest of the entry. Al-Tabari reports other identifications, the noon, the sunset and the dawn prayer, and the view that the middle prayer was deliberately left unspecified, each with its holders and their reasons. Then he weighs. You study the formula with which he states the sounder view, the grounds he gives, and how he treats the opinions he sets aside, and you map the argument of the whole entry." }
+    outcomes: [SYN501.O3, SYN501.O7]
+    practice_minutes: 80
+    practice: { en: "Complete the table of reports for the remaining opinions; state in one sentence each the reason given for every opinion; draw the argument map of the entry and mark each piece of evidence by kind." }
+    primary_source: { en: "The remaining divisions of al-Tabari's entry on Qur'an 2:238 and his closing statement of preference, read in Arabic: the learner lists the grounds of his weighing and how he answers each opinion he does not adopt." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The noon, sunset and dawn opinions", ar: "أقوال الظهر والمغرب والفجر" }, objectives: ["Read in Arabic the reports for the noon, the sunset and the dawn prayer", "State the reason each report gives or implies for its identification", "Identify the Companions and Successors to whom each opinion is attributed"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The opinion that it was left unspecified", ar: "القول بأنها أُبهمت ولم تُعيَّن" }, objectives: ["Read the reports for the view that the middle prayer was left unspecified", "Explain the purpose its holders see in leaving it unspecified", "State how al-Tabari treats this view"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How al-Tabari weighs", ar: "كيف يرجّح الطبري" }, objectives: ["Identify the formula with which al-Tabari states the sounder view", "List the grounds he gives for his preference", "Describe how he answers the opinions he does not adopt"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Mapping the argument of the whole entry", ar: "خريطة الاستدلال في كلام الطبري كله" }, objectives: ["Draw an argument map of the entry: opinions, evidence and the author's conclusion", "Mark each piece of evidence by kind: raised report, Companion's statement, language or reasoning", "State in one paragraph what the argument rests on most"] }
+  - n: 7
+    title: { en: "Source criticism I: the report of the day of the Confederates", ar: "نقد المصادر 1: حديث يوم الأحزاب" }
+    summary: { en: "The weightiest evidence in the entry is a report from the day of the Confederates in which the Prophet speaks of being kept from the middle prayer. You trace it through al-Bukhari, Muslim and other collections with the tools of HAD301, draw its chains, tabulate its wordings, and read what Ibn Hajar and al-Nawawi wrote about it. You report their assessments; you add none." }
+    outcomes: [SYN501.O4, SYN501.O5]
+    practice_minutes: 80
+    practice: { en: "Record full references for the report in five collections; draw the chain tree and mark where the chains meet; tabulate the wordings and the narrators who carry each; summarise two commentators' conclusions with page references." }
+    primary_source: { en: "The report of the day of the Confederates as given in al-Bukhari's book of tafsir and in Muslim's book of mosques, read in Arabic with Ibn Hajar's and al-Nawawi's commentaries: the learner draws the chains, compares the wordings and reports the commentators' conclusions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Finding the report in the collections", ar: "تخريج الحديث من دواوينه" }, objectives: ["Locate the report of the day of the Confederates in al-Bukhari and in Muslim by book and chapter", "Find at least two further collections that carry it, using the tools of HAD301", "Record each reference with the edition and the numbering used"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Drawing the chains", ar: "مختبر: رسم شجرة الأسانيد" }, objectives: ["Draw the chains by which the report reaches al-Bukhari and Muslim", "Identify where the chains meet and where they branch", "Add al-Tabari's own chains for the same report to the tree"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Variant wordings and what they change", ar: "اختلاف الألفاظ وأثره" }, objectives: ["Tabulate the wordings: those that name the afternoon prayer and those that do not", "Identify which narrators carry each wording", "Report what the commentators said about whether the naming belongs to the report or to a narrator's explanation"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Ibn Hajar and al-Nawawi on the report", ar: "ابن حجر والنووي في شرح الحديث" }, objectives: ["Read in Arabic Ibn Hajar's commentary on the report in the book of tafsir", "Read al-Nawawi's commentary on the parallel in Muslim", "Report each commentator's conclusion with a reference and without adding a grading of your own"] }
+  - n: 8
+    title: { en: "Source criticism II: the two codices and the report of al-Bara'", ar: "نقد المصادر 2: خبر المصحفين وحديث البراء" }
+    summary: { en: "The Muwatta carries reports that two of the Prophet's wives had copies written with an added phrase naming the afternoon prayer after the middle prayer, and Muslim carries one of them. Another report in Muslim, from al-Bara', speaks of an earlier recitation later replaced. You read these reports, learn what a non-canonical reading is and what jurists said it can establish, and study the dispute over one conjunction: does it separate two prayers or explain one?" }
+    outcomes: [SYN501.O4, SYN501.O5, SYN501.O6]
+    practice_minutes: 80
+    practice: { en: "Compare the chains and wordings of the codex reports in a table; attribute four statements about non-canonical readings to the schools that hold them; write the two readings of the conjunction as parallel arguments, each attributed." }
+    primary_source: { en: "The reports about the copies written for 'A'isha and for Hafsa in Malik's Muwatta and the parallel and the report of al-Bara' in Muslim, read in Arabic: the learner states exactly what each report says and how commentators related them." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The reports of the two codices in the Muwatta and in Muslim", ar: "خبر المصحفين في الموطأ وصحيح مسلم" }, objectives: ["Read in Arabic the two reports in the Muwatta about the copies written for 'A'isha and for Hafsa", "Read the parallel in Muslim and compare its chain and wording", "State exactly what each report says was dictated"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Non-canonical readings and what they can establish", ar: "القراءة الشاذة وما يثبت بها" }, objectives: ["Define a non-canonical reading and distinguish it from the canonical readings studied in QUR202", "State the positions jurists took on whether such a reading counts as evidence, as USL301 set them out", "Explain why this wording is not recited as Qur'an"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The report of al-Bara': an earlier recitation", ar: "حديث البراء: تلاوة متقدمة" }, objectives: ["Read in Arabic the report of al-Bara' in Muslim", "Explain how commentators used it to account for the codex reports", "State what the report illustrates about abrogation of recitation as the tradition describes it"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Does the conjunction separate or explain?", ar: "هل الواو للمغايرة أم للتفسير؟" }, objectives: ["Set out the reading on which the conjunction distinguishes the middle prayer from the afternoon prayer", "Set out the reading on which it joins a description to the thing described", "Attribute each reading to scholars who held it and classify the disagreement"] }
+  - n: 9
+    title: { en: "Source criticism III: al-Tabari's chains of exegesis", ar: "نقد المصادر 3: أسانيد التفسير عند الطبري" }
+    summary: { en: "Most reports in the entry go back to Companions and Successors through chains that recur thousands of times in the commentary. You learn to recognise these families of chains, identify their narrators in the biographical dictionaries, and read what classical critics said about the routes from Ibn 'Abbas. You then meet modern scholarship on the chains of exegesis and state each position and its limits." }
+    outcomes: [SYN501.O4, SYN501.O5]
+    practice_minutes: 80
+    practice: { en: "Mark every occurrence of five recurring chains in the entry; write identification notes for six narrators with references to two biographical works; report the classical critics' assessment of three routes, each with its source." }
+    primary_source: { en: "Al-Suyuti's survey of the routes of commentary from Ibn 'Abbas in the chapter of al-Itqan on the generations of the commentators, read in Arabic: the learner lists the routes praised and faulted and applies the survey to three chains of the entry, reporting and not grading." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Recurring chains: recognising the families", ar: "الأسانيد المتكررة وتمييز طرقها" }, objectives: ["Recognise five chains that recur throughout al-Tabari's commentary", "Explain why a recurring chain may point to a written source", "Mark each occurrence of these chains in the entry"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Identifying the narrators", ar: "مختبر: تعيين الرواة" }, objectives: ["Identify six narrators of the entry in Ibn Hajar's Taqrib and in al-Mizzi's Tahdhib al-kamal", "Resolve one ambiguous name by teachers, students and generation", "Record what the critics said of each narrator, with references"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "What the critics said about the routes from Ibn 'Abbas", ar: "كلام النقاد في الطرق عن ابن عباس" }, objectives: ["Read in Arabic al-Suyuti's survey of the routes of commentary from Ibn 'Abbas", "List the routes the critics praised and those they faulted, with the reasons reported", "Apply the survey to three chains in the entry, reporting and not grading"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Modern scholarship on exegetical chains", ar: "الدراسات الحديثة في أسانيد التفسير" }, objectives: ["Summarise Berg's conclusion about the chains of exegesis attributed to Ibn 'Abbas and Motzki's reply", "State what each takes as evidence", "Explain what follows for a reader of al-Tabari and what does not"] }
+  - n: 10
+    title: { en: "The end of the verse: standing in devotion", ar: "آخر الآية: القنوت" }
+    summary: { en: "The last word of the verse has its own debate. Al-Tabari reports several meanings and prefers one. A report from Zayd ibn Arqam ties the verse to the prohibition of speech during prayer, and that raises a knot of chronology which Ibn Hajar works to untie. Here the three instruments are used on one word at once: lexicon, report and context each limit the others." }
+    outcomes: [SYN501.O1, SYN501.O2, SYN501.O3, SYN501.O4]
+    practice_minutes: 80
+    practice: { en: "Tabulate the meanings al-Tabari reports for the word against the senses in the lexica; record the references and wordings of the report of Zayd ibn Arqam in two collections; list the reconciliations Ibn Hajar reports and the ground of each." }
+    primary_source: { en: "Al-Tabari on the last words of Qur'an 2:238, the report of Zayd ibn Arqam in al-Bukhari and Muslim, and Ibn Hajar's discussion of it in Fath al-bari, read in Arabic: the learner sets lexicon, report and context side by side on one word." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Al-Tabari on the meanings of qunut", ar: "الطبري ومعاني القنوت" }, objectives: ["Read in Arabic the opinions al-Tabari reports on the meaning of standing in devotion", "Identify the meaning he prefers and his grounds", "Relate each opinion to a sense recorded in the lexica in module 3"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The report of Zayd ibn Arqam on speech in prayer", ar: "حديث زيد بن أرقم في الكلام في الصلاة" }, objectives: ["Locate the report of Zayd ibn Arqam in al-Bukhari and in Muslim by book and chapter", "State what it says about the occasion of the verse", "Compare its wording in the two collections"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A knot of chronology: Ibn Hajar on two reports", ar: "إشكال في التاريخ: ابن حجر والجمع بين حديثين" }, objectives: ["State the difficulty: a Madinan verse, and a report from Ibn Mas'ud that seems to place the prohibition of speech earlier", "Read in Arabic Ibn Hajar's discussion and list the reconciliations he reports", "Say which he prefers and on what ground, without adding your own"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Three instruments on one word", ar: "ورشة: ثلاث أدوات على كلمة واحدة" }, objectives: ["Write a note of 400 words on the last word of the verse that uses lexicon, report and context together", "Show one place where a report narrows what the lexicon allows", "Show one place where the lexicon limits what a report can mean"] }
+  - n: 11
+    title: { en: "The question in the later tradition", ar: "المسألة عند المتأخرين" }
+    summary: { en: "What later scholars did with the same evidence. Al-Qurtubi counts ten opinions and reads the verse as a jurist; Ibn Kathir weighs the reports as a hadith scholar; al-Razi sets out arguments for each view. The four schools reached different identifications, which you state with their sources and do not rank. The seminar asks where exactly readers of the same reports part company." }
+    outcomes: [SYN501.O7, SYN501.O5]
+    practice_minutes: 80
+    practice: { en: "List the opinions in al-Qurtubi that are absent from al-Tabari; compare three commentators' methods of weighing in a table; attribute a position to each of the four schools with a reference and write a neutral summary of 200 words." }
+    primary_source: { en: "The comments of al-Qurtubi, Ibn Kathir and al-Razi on Qur'an 2:238, read in Arabic in selections: the learner compares what each adds to al-Tabari, how each weighs, and where each stops." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Al-Qurtubi: ten opinions and a legal reading", ar: "القرطبي: عشرة أقوال وقراءة فقهية" }, objectives: ["Read in Arabic al-Qurtubi's list of opinions on the middle prayer", "Identify which opinions are not in al-Tabari", "Describe how a commentary on the legal verses arranges the same material differently"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn Kathir and al-Razi: two ways of weighing", ar: "ابن كثير والرازي: طريقتان في الترجيح" }, objectives: ["Summarise Ibn Kathir's weighing of the reports and his conclusion", "Summarise the arguments al-Razi sets out for the several opinions", "Compare the two methods with al-Tabari's"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The schools of law on the question", ar: "أقوال المذاهب في المسألة" }, objectives: ["State the position attributed to each of the four schools and its source", "Report what al-Nawawi says about the position of the Shafi'i school in the light of the reports", "Explain what, according to the jurists, does and does not turn on the identification in practice"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Same evidence, different conclusions", ar: "الدليل واحد والنتائج مختلفة" }, objectives: ["Identify the step at which commentators using the same reports reach different conclusions", "Classify the disagreement: over a report's soundness, over its meaning or over method", "Write a fair summary of the question in 300 words that ranks no school"] }
+  - n: 12
+    title: { en: "Integration", ar: "التكامل" }
+    summary: { en: "The dossier becomes an analysis. You plan a piece of writing in which each instrument answers a question raised by another, write the source trail that lets a reader find every text you used, and grade each of your conclusions by how firmly it stands. Then you turn to a second passage of al-Tabari, chosen from three, and begin on it the work you have practised on the first." }
+    outcomes: [SYN501.O1, SYN501.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval of the opinions, reports and terms of the seminar; a one-page plan of the integrated analysis of Qur'an 2:238 with three marked points of contact between the instruments; a first outline of your chosen second passage." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "From dossier to analysis", ar: "ورشة: من ملف القراءة إلى التحليل" }, objectives: ["Turn the dossier into a plan for an integrated analysis", "Order the analysis so that each instrument answers a question raised by another", "Identify three places where language, interpretation and source criticism meet"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The source trail and the statement of uncertainty", ar: "ورشة: مسار المصادر وبيان ما لم يُحسم" }, objectives: ["Write a source trail that lets a reader find every text you used", "Grade each of your conclusions as established, probable, disputed or unknown", "Check that every grading of a report is attributed to a named scholar"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Starting your own passage", ar: "مشروع: البدء في نصك" }, objectives: ["Choose one of the three passages set for the assignment", "Read it through in Arabic and outline it", "List the reports you will trace and the words you will examine"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review of the seminar", ar: "مراجعة الحلقة" }, objectives: ["Recall the opinions, the principal reports and the key terms of the seminar without notes", "Explain to a newcomer in 200 words how the three instruments worked together", "State what you would still need to learn to take the question further"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Tabari (d. 310/923), Jami' al-bayan 'an ta'wil ay al-Qur'an, on Qur'an 2:238 and 2:239. Editions: Mahmud Muhammad Shakir and Ahmad Muhammad Shakir (Cairo: Dar al-Ma'arif, 1954 to 1969, incomplete); 'Abd Allah ibn 'Abd al-Muhsin al-Turki (Cairo: Dar Hajr, 2001).", note: { en: "The passage of the seminar, read in full in Arabic. The text is in the public domain; the editors' notes are not, and are summarised only." } }
+  - { id: r2, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site wherever a lesson cites a verse. The Arabic is displayed unaltered and never retyped." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih: the chapter on Qur'an 2:238 in the book of tafsir, and the parallel reports elsewhere in the book.", note: { en: "The report of the day of the Confederates and the report of Zayd ibn Arqam, read in modules 7 and 10." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Muslim ibn al-Hajjaj (d. 261/875), Sahih, Kitab al-masajid wa-mawadi' al-salat: the chapters on the middle prayer and on the prohibition of speech in prayer.", note: { en: "Parallels to al-Bukhari, the codex report and the report of al-Bara'. Read in modules 7, 8 and 10." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Malik ibn Anas (d. 179/795), al-Muwatta', the chapter on the middle prayer.", note: { en: "The reports about the copies written for 'A'isha and Hafsa, and Malik's own preference. Read in module 8." } }
+  - { id: r6, kind: primary, access: library, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Fath al-bari bi-sharh Sahih al-Bukhari.", note: { en: "The commentary on the reports traced in modules 7 and 10, with its survey of the opinions." } }
+  - { id: r7, kind: primary, access: library, cite: "al-Nawawi (d. 676/1277), al-Minhaj sharh Sahih Muslim ibn al-Hajjaj.", note: { en: "The commentary on Muslim's chapters, read in modules 7, 8 and 11." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Qurtubi (d. 671/1273), al-Jami' li-ahkam al-Qur'an, on Qur'an 2:238.", note: { en: "A jurist's commentary that counts ten opinions. Read in module 11." } }
+  - { id: r9, kind: primary, access: library, cite: "Ibn Kathir (d. 774/1373), Tafsir al-Qur'an al-'azim, on Qur'an 2:238.", note: { en: "A hadith scholar's weighing of the reports. Read in module 11." } }
+  - { id: r10, kind: primary, access: library, cite: "al-Zamakhshari (d. 538/1144), al-Kashshaf 'an haqa'iq al-tanzil, on Qur'an 2:238.", note: { en: "The rhetorical and grammatical reading of the verse. Read in module 4." } }
+  - { id: r11, kind: primary, access: library, cite: "Fakhr al-Din al-Razi (d. 606/1210), Mafatih al-ghayb, on Qur'an 2:238.", note: { en: "On the placing of the verse and the arguments for each opinion. Read in modules 2 and 11." } }
+  - { id: r12, kind: primary, access: library, cite: "Abu Hayyan al-Andalusi (d. 745/1344), al-Bahr al-muhit, on Qur'an 2:238.", note: { en: "The fullest grammatical treatment of the verse. Read in module 4." } }
+  - { id: r13, kind: primary, access: library, cite: "Muhammad al-Tahir ibn 'Ashur (d. 1393/1973), al-Tahrir wa-l-tanwir (Tunis, 1984), on Qur'an 2:238.", note: { en: "A modern commentator's account of the verse's placing and language. Read in module 2." } }
+  - { id: r14, kind: primary, access: library, cite: "al-Suyuti (d. 911/1505), al-Itqan fi 'ulum al-Qur'an, the chapter on the generations of the commentators.", note: { en: "The survey of the routes of commentary from Ibn 'Abbas, read in module 9." } }
+  - { id: r15, kind: reference, access: library, cite: "Ibn Manzur (d. 711/1311), Lisan al-'Arab.", note: { en: "The large classical dictionary, used for the roots studied in module 3." } }
+  - { id: r16, kind: reference, access: library, cite: "al-Raghib al-Isfahani (d. c. 502/1108), Mufradat alfaz al-Qur'an.", note: { en: "The dictionary of Qur'anic vocabulary, used in module 3." } }
+  - { id: r17, kind: reference, access: public-domain, cite: "Edward William Lane, An Arabic-English Lexicon (London: Williams and Norgate, 1863 to 1893).", note: { en: "Built from the classical dictionaries; a check on your own reading of them in module 3." } }
+  - { id: r18, kind: reference, access: library, cite: "al-Mizzi (d. 742/1341), Tahdhib al-kamal fi asma' al-rijal; Ibn Hajar al-'Asqalani (d. 852/1449), Taqrib al-Tahdhib.", note: { en: "The narrator dictionaries used in module 9 to identify narrators and report what the critics said." } }
+  - { id: r19, kind: secondary, access: library, cite: "Franz Rosenthal, 'General Introduction', in The History of al-Tabari, vol. 1 (State University of New York Press, 1989).", note: { en: "The fullest account in English of al-Tabari's life and works. Background for module 1." } }
+  - { id: r20, kind: secondary, access: library, cite: "Herbert Berg, The Development of Exegesis in Early Islam: The Authenticity of Muslim Literature from the Formative Period (Curzon, 2000).", note: { en: "A study of the exegetical chains in al-Tabari. One of the two positions set out in module 9." } }
+  - { id: r21, kind: secondary, access: library, cite: "Harald Motzki, with Nicolet Boekhoff-van der Voort and Sean W. Anthony, Analysing Muslim Traditions: Studies in Legal, Exegetical and Maghazi Hadith (Brill, 2010).", note: { en: "Contains Motzki's reply on the origins of Muslim exegesis. The other position set out in module 9." } }
+  - { id: r22, kind: secondary, access: library, cite: "Shady Hekmat Nasser, The Transmission of the Variant Readings of the Qur'an: The Problem of Tawatur and the Emergence of Shawadhdh (Brill, 2013).", note: { en: "On how readings came to be classed as canonical or not. Further reading for module 8." } }
+terms:
+  - { term: tafsir, ar: التفسير, gloss: { en: "Commentary on the Qur'an; the discipline of explaining its meanings." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpretation; in al-Tabari's usage, simply the explanation of a verse." } }
+  - { term: tarjih, ar: الترجيح, gloss: { en: "Weighing: preferring one opinion or report over another on stated grounds." } }
+  - { term: athar, ar: الأثر, gloss: { en: "A transmitted report, especially one from a Companion or Successor." } }
+  - { term: marfu', ar: المرفوع, gloss: { en: "A raised report: one attributed to the Prophet." } }
+  - { term: mawquf, ar: الموقوف, gloss: { en: "A halted report: one attributed to a Companion." } }
+  - { term: maqtu', ar: المقطوع, gloss: { en: "A severed report: one attributed to a Successor." } }
+  - { term: isnad, ar: الإسناد, gloss: { en: "The chain of narrators through whom a report reached its compiler." } }
+  - { term: matn, ar: المتن, gloss: { en: "The text of a report, the thing reported." } }
+  - { term: takhrij, ar: التخريج, gloss: { en: "Tracing a report to the collections that carry it, with their chains." } }
+  - { term: madar, ar: مدار الإسناد, gloss: { en: "The narrator on whom the chains of a report converge." } }
+  - { term: mutaba'a, ar: المتابعة, gloss: { en: "A corroborating chain that joins another at some point." } }
+  - { term: shahid, ar: الشاهد, gloss: { en: "A supporting report with the same meaning from a different Companion." } }
+  - { term: lafz, ar: اللفظ, gloss: { en: "The exact wording of a report, as against its meaning." } }
+  - { term: idraj, ar: الإدراج, gloss: { en: "A narrator's explanatory words becoming joined to the text of a report." } }
+  - { term: jarh wa-ta'dil, ar: الجرح والتعديل, gloss: { en: "The criticism and accreditation of narrators by the hadith critics." } }
+  - { term: sahabi, ar: الصحابي, gloss: { en: "A Companion: one who met the Prophet as a believer." } }
+  - { term: tabi'i, ar: التابعي, gloss: { en: "A Successor: one who met a Companion." } }
+  - { term: qira'a shadhdha, ar: القراءة الشاذة, gloss: { en: "A reported reading outside the canonical readings; not recited as Qur'an." } }
+  - { term: mushaf, ar: المصحف, gloss: { en: "A written copy of the Qur'an between two covers." } }
+  - { term: naskh al-tilawa, ar: نسخ التلاوة, gloss: { en: "Abrogation of the recitation of a wording, as the tradition describes it." } }
+  - { term: sabab al-nuzul, ar: سبب النزول, gloss: { en: "A transmitted report of the occasion on which a verse was revealed." } }
+  - { term: munasaba, ar: المناسبة, gloss: { en: "The fitness of a verse to its place; the study of arrangement." } }
+  - { term: i'rab, ar: الإعراب, gloss: { en: "Grammatical parsing: the case or mood of each word and its sign." } }
+  - { term: hal, ar: الحال, gloss: { en: "The circumstantial accusative, describing the state of the doer or object." } }
+  - { term: mufa'ala, ar: المفاعلة, gloss: { en: "The verbal noun pattern of the third form, often of mutual or sustained action." } }
+  - { term: ism al-tafdil, ar: اسم التفضيل, gloss: { en: "The elative: the pattern for more or most of a quality." } }
+  - { term: "'atf al-khass 'ala al-'amm", ar: عطف الخاص على العام, gloss: { en: "Joining a particular thing to the general class that already includes it, for emphasis." } }
+  - { term: wusta, ar: الوسطى, gloss: { en: "Feminine elative from the root of middle and best; the word at the centre of the debate." } }
+  - { term: qunut, ar: القنوت, gloss: { en: "Devotion; the lexica record obedience, long standing, silence, humility and supplication." } }
+  - { term: jam', ar: الجمع بين الروايات, gloss: { en: "Reconciling reports that seem to conflict, before any is set aside." } }
+  - { term: khilaf, ar: الخلاف, gloss: { en: "Recognised disagreement among qualified scholars." } }
+  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law: a method and the tradition built on it." } }
+  - { term: source trail, gloss: { en: "A record that lets a reader find every text an analysis used." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on the opinions, reports and terms met so far and closes with practice on the passage itself. Each reading has guiding questions and a model answer in Arabic and English. The dossier is checked against a list at modules 4, 8 and 12. Nothing is timed; everything can be repeated." }
+  authentic:
+    title: { en: "An integrated text analysis" }
+    minutes: 300
+    brief: { en: "Choose one of three passages of al-Tabari's Jami' al-bayan: on Qur'an 5:6 (the two readings of the word for the feet), on Qur'an 2:228 (the meaning of the word for the waiting periods) or on Qur'an 4:43 (the meaning of touching). Write an analysis of 3,000 to 3,500 words in six parts. One: the passage, the edition and its plan. Two: language, with the disputed word or construction parsed and examined in at least two lexica and one grammarian commentator. Three: the commentator's argument, with the opinions, the evidence for each and his preference. Four: sources, with at least three reports traced through the collections, a chain diagram, a table of wordings and the assessments of named scholars with references. Five: the later tradition, with two other commentators and the positions attributed to the four schools. Six: integration, showing three places where one instrument changed what another could conclude, and a statement of what remains uncertain. Cite verses by number only. Issue no grading and no ruling of your own." }
+    rubric:
+      - { criterion: "Language", levels: ["Parsing or derivation is wrong or missing", "Mostly right, with little use of the lexica", "Accurate parsing and lexical work with references", "Accurate, with the alternatives the grammarians allow and their consequences stated"] }
+      - { criterion: "The commentator's argument", levels: ["The passage is paraphrased", "Opinions are listed but the weighing is not explained", "Opinions, evidence and the author's method of weighing are set out", "Set out precisely, with the kind and weight of each piece of evidence distinguished"] }
+      - { criterion: "Source tracing", levels: ["Reports are quoted without references", "References are given but chains and wordings are not compared", "Reports are traced, chains drawn and wordings tabulated", "Traced fully, with scholars' assessments reported accurately and nothing graded on the writer's authority"] }
+      - { criterion: "Integration", levels: ["Three separate essays", "Some cross-reference between the parts", "Three clear points where one instrument bears on another", "The whole analysis is ordered by the questions each instrument raises for the others"] }
+      - { criterion: "Attribution, fairness and uncertainty", levels: ["Positions are unattributed or ranked", "Mostly attributed; some conclusions overstated", "Every position is attributed and uncertainty is stated", "Attributed throughout, schools unranked, each conclusion graded by how firmly it stands"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts on unseen material of the same kind: parsing and lexical questions on a short verse and comment; analysis of a short unseen entry from al-Tabari with two of its reports to place and compare; and a short integrated answer. Dictionaries and the narrator works may be used. It is not timed and can be retaken with a different passage." }
+    blueprint:
+      - { outcome: SYN501.O1, weight: 20, demand: analyze }
+      - { outcome: SYN501.O2, weight: 15, demand: apply }
+      - { outcome: SYN501.O3, weight: 15, demand: analyze }
+      - { outcome: SYN501.O4, weight: 15, demand: apply }
+      - { outcome: SYN501.O5, weight: 10, demand: understand }
+      - { outcome: SYN501.O6, weight: 5, demand: understand }
+      - { outcome: SYN501.O7, weight: 10, demand: evaluate }
+      - { outcome: SYN501.O8, weight: 10, demand: create }
+labs: [quran-word-explorer, arabic-parsing, tafsir-comparison, hadith-chain-explorer, narrator-identity, argument-map]
+scope_notes:
+  en: >-
+    This seminar reads one passage; it is not a survey of tafsir or of hadith. It reports the gradings and
+    positions of named scholars and issues none of its own. It does not rule on which prayer is the middle
+    prayer and does not rank the schools of law. Non-canonical readings are studied as transmitted reports and
+    are never presented as Qur'an. The Qur'anic text is shown from the fixed copy and never retyped. Completing
+    the seminar is a record of study, not a degree, a credit, an ijaza or a licence to interpret or to rule.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

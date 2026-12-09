@@ -1,0 +1,89 @@
+id: person/danny-williams
+class: person
+label:
+  ar: داني ويليامز
+  en: Danny Williams
+  ur: ڈینی ولیمز
+  es: Danny Williams
+  fr: Danny Williams
+  tr: Danny Williams
+  id: Danny Williams
+summary:
+  ar: ملاكم بريطاني في الوزن الثقيل من بريكستون. نشأ مع أب مسيحي صارم، وبدأ يتساءل عن العقيدة المسيحية، ثم تأثر
+    بالأذان في تركيا واعتنق الإسلام سنة 1999 بعد بحث تدريجي.
+  en: British heavyweight boxer from Brixton. Raised with a strict Christian father, he questioned Christian doctrine,
+    was moved by the call to prayer in Turkey and embraced Islam in 1999 after a gradual search.
+  ur: برکسٹن سے تعلق رکھنے والے برطانوی ہیوی ویٹ باکسر۔ سخت مسیحی باپ کے سائے میں پلے، مسیحی عقیدے پر سوالات اٹھائے،
+    ترکی میں اذان سے متاثر ہوئے اور آہستہ آہستہ تحقیق کے بعد 1999 میں مسلمان ہوئے۔
+  es: Boxeador británico de peso pesado de Brixton. Criado con un padre cristiano estricto, cuestionó la doctrina
+    cristiana, se conmovió al oír la llamada a la oración en Turquía y abrazó el islam en 1999 tras una búsqueda
+    gradual.
+  fr: Boxeur britannique poids lourd originaire de Brixton. Élevé avec un père chrétien strict, il s’interrogea
+    sur la doctrine chrétienne, fut touché par l’appel à la prière en Turquie et embrassa l’islam en 1999 après
+    une recherche progressive.
+  tr: Brixton’lı İngiliz ağır sıklet boksör. Katı bir Hristiyan babayla büyüdü, Hristiyan öğretisini sorguladı,
+    Türkiye’de ezan sesinden etkilendi ve tedrici bir arayışın ardından 1999’da Müslüman oldu.
+  id: Petinju kelas berat Inggris dari Brixton. Dibesarkan dengan ayah Kristen yang tegas, ia mempertanyakan doktrin
+    Kristen, tersentuh oleh azan di Turki, dan masuk Islam pada 1999 setelah pencarian bertahap.
+names:
+- value: Danny Williams
+  kind: full
+- value: داني ويليامز
+  kind: full
+gender: male
+roles:
+- athlete
+wings:
+- people
+- living
+regions:
+- andalus-europe
+themes:
+- converts-and-leavers
+- muslim-minorities-under-non-muslim-rule
+- sport
+born:
+  edtf: 1973~
+  calendar: gregorian
+  precision: year
+  status: historical
+  derived: true
+  note: Approximate year inferred from the Guardian giving his age as thirty-one in August 2004; no exact date is
+    asserted here.
+  sources:
+  - source/guardian-danny-williams-lord-ring-2004
+story_roles:
+- role: convert
+  start:
+    edtf: '1999'
+    calendar: gregorian
+    precision: year
+    status: historical
+  note: Williams told The Revival that conversion in 1999 followed several years of reading and comparison; the
+    Guardian independently states that he converted to Islam in 1999.
+  sources:
+  - source/revival-danny-williams-interview-2006
+  - source/guardian-danny-williams-lord-ring-2004
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion to Islam is documented, but the cited interviews do not name a school or madhhab for him
+    personally.
+  sources:
+  - source/revival-danny-williams-interview-2006
+  - source/guardian-danny-williams-lord-ring-2004
+sources:
+- source/revival-danny-williams-interview-2006
+- source/guardian-danny-williams-lord-ring-2004
+provenance:
+  layer: own-research
+  source: Research captured from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited publisher,
+    institutional or reference pages read on 8 December 2026. The person was selected as a documented convert absent
+    from the graph; no existing person or stub matched the name.
+  generated_by: Devin
+  model: swe-2-flash-medium
+  run: dukhul-converts-batch-2
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin
