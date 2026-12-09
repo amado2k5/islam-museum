@@ -30,6 +30,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.1 — 2026-12-07
 
 ### Changed
+- Completed the truncated Spanish label of Hassan's satire of Abu Sufyan ibn al-Harith (the ellipsis that held it back last train), and added its page together with three more Hassan pages: 'Wa-Ghibna fa-Lam Nashhad', the wafir satire of Banu Abid, and 'Sail Quraysh wa-Ahlafaha'.
 - Three place pages rewritten from their sources: Gibraltar (the strait and Jabal Tariq, and al-Maqqari's Alexander account with its twin causeways), Muscat (the Omani capital and Yaqut's entries, with the correct 'Kisra Anushirwan' and 'Bab al-Abwab') and Gelibolu (its iDAI gazetteer record).
 - Four place pages rewritten from their sources: Yanbu (the Red Sea port and Yaqut's entries on Wadi Yanbu, Yalil and Jabal Yanbu), Safad (the Frankish fortress, Saladin, al-Mu'azzam Isa and the Mamluk province, plus Yaqut's description), Tokat and Manisa (their iDAI gazetteer records).
 - Two place pages rewritten from their sources: Khiwan (the fortress and its two pools, Yaqut's geography and the idol Yaghuth kept there) and Sarajevo (the Ottoman foundation and the Gazi Husrev-beg Mosque, with the iDAI gazetteer record).
@@ -45,6 +46,11 @@ open a new block on top with the new version and today's date.
 - Asim ibn Thabit's page is rewritten in native Arabic from its own sources: the correct name and nisba, the al-Raji' expedition and Hudhayl, his refusal of safe-conduct, and the wasp-and-flood protection of his body; the al-Basha section is preserved in clean Arabic.
 
 ### Added
+- Four person pages: Yunus Emre (the Turkish folk-Sufi poet), Haydar al-Amuli (the Twelver mystic-philosopher of Jami' al-Asrar, d. 1408), Ibn Shahrashub (the Imami hadith scholar of al-Manaqib, d. 1192) and Magtymguly Pyragy (the Turkmen poet), the unchecked cards carrying their own note.
+- Four person pages from the draft-card queue: Mahmud Pasha Angelović (Mehmed the Conqueror's grand vizier), Gazi Husrev-beg (the Bosnian sanjak-bey who endowed Sarajevo's waqfs, d. 1541), Minhaj-i Siraj Juzjani (the Tabaqat-i Nasiri historian) and Baki (Suleiman's Sultan of Poets), the unchecked cards carrying their own note.
+- Four Ottoman/Timurid person pages: Gawhar Shad (Shah Rukh's wife and the Mashhad mosque's patron), Hersekzade Ahmed Pasha (the Bosnian five-time grand vizier, d. 1517), Şehzade Mustafa (Suleiman's executed heir) and Devlet Hatun (Bayezid I's consort and Mehmed I's mother); each page carries the record's own note where a biography is not yet checked.
+- Four person pages from the draft-card queue: Jabir ibn Aflah (the Andalusian astronomer known to the Latins as Geber, author of Islah al-Majisti), Shams al-Din al-Samarqandi (Ashkal al-Ta'sis), al-Fazari (al-Mansur's astrologer) and John of Damascus.
+- Four Hassan pages: the tawil answer to a Qurayshi poet after Uhud recalling Badr's dead, the tawil boast of the seven Sa'ds of the Ansar, the kamil verses on Amr ibn Abd Wudd at the Trench, from the Uhud reply to the Trench verses.
 - Four Hassan pages: the kamil elegy for Uthman reproaching those who left him besieged, the basit satire of al-Harith ibn Ka'b and al-Najashi's clan, the kamil verses on al-Harith ibn Hisham's flight at Badr, and the kamil verses to Quraysh on their dead in the well, each satire page carrying the museum's note.
 - Four final work pages: Hassan's tawil 'Wa-Inna Amran Yumsi', two al-Muti'i books (Husn al-Bayan, Cairo 1314; Tawfiq al-Rahman, Cairo 1341) and the Tabari web-text record, which states plainly that its 14:28-114:6 summaries are an unchecked web copy, unlike the sixteen Shakir volumes read from the printed scan.
 - Four Hassan pages: the wafir satire of Banu Abd al-Dar at Uhud (with the museum's note), the mutaqarib poem 'Alam Tadhir al-Ayn', the kamil verses on Quraysh that the edition counts as pre-Islamic, and the wafir 'Laqad Alimat Quraysh'.
