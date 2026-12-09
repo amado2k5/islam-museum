@@ -16,7 +16,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { parse, stringify } from "yaml";
 import { UNI, parseLesson } from "./lib/lesson.mjs";
-import { APPROVALS, approvalProblems, envelope, fileHash, lessonSources, loadApprovals, loadTrust, sourcesHash } from "./lib/approvals.mjs";
+import { APPROVALS, isDay, approvalProblems, envelope, fileHash, lessonSources, loadApprovals, loadTrust, sourcesHash } from "./lib/approvals.mjs";
 
 const argv = process.argv.slice(2);
 const opt = (n, d) => { const i = argv.indexOf("--" + n); return i >= 0 ? argv[i + 1] : d; };
@@ -38,18 +38,23 @@ function filesOf(u) {
 if (cmd === "template" && arg1) {
   const x = filesOf(arg1);
   const { trust } = loadTrust(trustFile);
-  process.stdout.write(stringify({ unit: arg1, kind: x.kind, locale: "en", revision: 1, decision: "approved", rights: "cleared", content_sha256: fileHash(x.contentFile), sources_sha256: sourcesHash(x.sourceFiles), policy: trust.policy ?? 1, signatures: [], notes: "" }));
+  process.stdout.write(stringify({ unit: arg1, kind: x.kind, locale: "en", revision: 1, decision: "pending", rights: "pending", content_sha256: fileHash(x.contentFile), sources_sha256: sourcesHash(x.sourceFiles), policy: trust.policy ?? 1, signatures: [], notes: "" }));
+  console.error("decision and rights start as pending: the reviewers set them before anyone signs, and every signature covers them.");
 } else if (cmd === "keygen" && arg1) {
   if (fs.existsSync(arg1)) { console.error(`${arg1} exists; refusing to overwrite a key`); process.exit(1); }
   if (path.resolve(arg1).startsWith(path.resolve(UNI, ".."))) console.error("warning: the private key is inside the repository folder; move it somewhere only you can read");
   const { publicKey, privateKey } = crypto.generateKeyPairSync("ed25519");
-  fs.writeFileSync(arg1, privateKey.export({ type: "pkcs8", format: "pem" }), { mode: 0o600 });
+  fs.writeFileSync(arg1, privateKey.export({ type: "pkcs8", format: "pem" }), { mode: 0o600, flag: "wx" });
   console.log(`private key written to ${arg1}. Public key, for the trust root:\n${publicKey.export({ type: "spki", format: "der" }).toString("base64")}`);
 } else if (cmd === "sign" && arg1) {
   const rec = parse(fs.readFileSync(arg1, "utf8"));
   const sig = { reviewer: opt("reviewer"), role: opt("role"), date: opt("date") };
-  if (!sig.reviewer || !sig.role || !/^\d{4}-\d{2}-\d{2}$/.test(String(sig.date)) || !opt("key")) { console.error("sign needs --reviewer, --role, --date YYYY-MM-DD and --key"); process.exit(1); }
+  if (!sig.reviewer || !sig.role || !isDay(String(sig.date)) || !opt("key")) { console.error("sign needs --reviewer, --role, --date YYYY-MM-DD and --key"); process.exit(1); }
   const key = crypto.createPrivateKey(fs.readFileSync(opt("key")));
+  console.log(`about to sign ${rec.unit} (${rec.kind}, ${rec.locale}, revision ${rec.revision}): decision ${rec.decision}, rights ${rec.rights}
+  content ${rec.content_sha256}
+  sources ${rec.sources_sha256}`);
+  try { const x = filesOf(rec.unit); if (fileHash(x.contentFile) !== rec.content_sha256 || sourcesHash(x.sourceFiles) !== rec.sources_sha256) { console.error("refusing to sign: the record's hashes do not match the files as they stand; run template again and re-read the unit"); process.exit(1); } } catch (e) { console.error("refusing to sign: " + e.message); process.exit(1); }
   sig.signature = crypto.sign(null, Buffer.from(envelope(rec, sig)), key).toString("base64");
   rec.signatures = [...(rec.signatures || []).filter((s) => !(s.reviewer === sig.reviewer && s.role === sig.role)), sig];
   fs.writeFileSync(arg1, stringify(rec));
@@ -59,9 +64,10 @@ if (cmd === "template" && arg1) {
   const { trust, errors: te } = loadTrust(trustFile);
   for (const e of [...te, ...errors]) console.log(`ERR  ${e}`);
   console.log(`trust root: ${fs.existsSync(trustFile) ? trustFile : "none"}; ${trust.reviewers.size} enrolled reviewers`);
-  for (const [u, r] of records) { let p; try { const x = filesOf(u); p = approvalProblems(r, { ...x, trust }); } catch (e) { p = [String(e.message)]; } console.log(p.length ? `no   ${u}: ${p.join("; ")}` : `ok   ${u}`); }
-  console.log(`${records.size} records, ${errors.length + te.length} registry errors`);
-  process.exit(errors.length + te.length ? 1 : 0);
+  let invalid = 0;
+  for (const [u, r] of records) { let p; try { const x = filesOf(u); p = approvalProblems(r, { ...x, unit: u, trust }); } catch (e) { p = [String(e.message)]; } if (p.length) invalid++; console.log(p.length ? `no   ${u}: ${p.join("; ")}` : `ok   ${u}`); }
+  console.log(`${records.size} records, ${invalid} that do not approve their unit, ${errors.length + te.length} registry errors`);
+  process.exit(errors.length + te.length || invalid ? 1 : 0);
 } else {
   console.log("usage: node tools/approvals.mjs template <unit> | keygen <file> | sign <record> --reviewer --role --date --key | check");
   process.exit(1);

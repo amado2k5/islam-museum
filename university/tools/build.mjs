@@ -7,9 +7,13 @@
 //                                            staging folder that replaces it only when every gate passes; on any
 //                                            failure no release folder is left at all.
 //   options: --out <dir>  --approvals <registry dir>  --trust <trust root file> (or OIE_TRUST_ROOT)
+//   A release also needs OIE_TRUST_SHA256, the SHA-256 of the trust root, set by the protected release environment;
+//   the trust root must lie outside the repository. Neither is a defence against someone who controls the machine
+//   running the build: the protected release job must run this from a read-only checkout and verify the result.
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
+import { execFileSync } from "node:child_process";
 import { parse } from "yaml";
 import * as esbuild from "esbuild";
 import { UNI, REPO } from "./lib/lesson.mjs";
@@ -22,14 +26,22 @@ const arg = (name, def) => { const i = process.argv.indexOf("--" + name); return
 const target = arg("target", "preview");
 if (!["preview", "release"].includes(target)) { console.error("target must be preview or release"); process.exit(1); }
 const FINAL = path.resolve(UNI, arg("out", target === "release" ? "release" : "dist"));
-// A release is written to a staging folder and only moved into place once every gate has passed.
-const OUT = target === "release" ? FINAL + ".staging" : FINAL;
+// The output may not be a drive root, the home folder, the repository, or any folder that contains them.
+{ const home = path.resolve(process.env.HOME || process.env.USERPROFILE || "/"); const under = (a, b) => { const r = path.relative(a, b); return r === "" || (!r.startsWith("..") && !path.isAbsolute(r)); };
+  if (FINAL === path.parse(FINAL).root || [UNI, REPO, home].some((p) => under(FINAL, p))) { console.error(`refusing to write the site to ${FINAL}: it is or contains a protected folder`); process.exit(1); } }
+// A release is written to a staging folder of its own and only moved into place once every gate has passed. A lock
+// stops two release builds writing the same output at once.
+const OUT = target === "release" ? `${FINAL}.staging-${process.pid}-${crypto.randomBytes(4).toString("hex")}` : FINAL;
+const LOCK = FINAL + ".lock";
 const t0 = Date.now();
+let locked = false;
 /** Stop the release: remove the staging folder and any earlier release folder, so nothing stale can be uploaded. */
-const fail = (code, msg) => { console.error(msg); if (target === "release") { fs.rmSync(OUT, { recursive: true, force: true }); fs.rmSync(FINAL, { recursive: true, force: true }); } process.exit(code); };
+const fail = (code, msg) => { console.error(msg); if (target === "release") { try { fs.rmSync(OUT, { recursive: true, force: true }); fs.rmSync(FINAL, { recursive: true, force: true }); } catch (e) { console.error("release: could not clean up: " + e.message); } if (locked) fs.rmSync(LOCK, { force: true }); } process.exit(code); };
 if (target === "release") {
-  fs.rmSync(FINAL, { recursive: true, force: true });
   for (const ev of ["uncaughtException", "unhandledRejection"]) process.on(ev, (e) => fail(1, "release: the build failed, so nothing is published: " + (e?.stack || e)));
+  for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => fail(1, `release: stopped by ${sig}, so nothing is published`));
+  try { fs.writeFileSync(LOCK, String(process.pid), { flag: "wx" }); locked = true; } catch { console.error(`release: another release build holds ${LOCK}; if none is running, remove that file and try again`); process.exit(7); }
+  fs.rmSync(FINAL, { recursive: true, force: true });
 }
 
 // ---- interface text
@@ -45,15 +57,26 @@ const cur = loadCurriculum();
 // inside a unit's own file counts for nothing.
 const approval = applyApprovals(cur, { dir: path.resolve(UNI, arg("approvals", "approvals")), trustFile: arg("trust", process.env.OIE_TRUST_ROOT || path.join(path.resolve(UNI, arg("approvals", "approvals")), "trust.yaml")) });
 // Text from every lesson that will NOT be released, kept to search the finished output for leaks.
-const canaries = [];
+const canaries = [], noCanary = [];
 if (target === "release") {
   if (approval.errors.length) fail(3, "release: the approval registry has problems, so nothing is published:\n  " + approval.errors.join("\n  "));
   // A course is released whole or not at all: every lesson of an approved course must itself be approved.
   const partial = [...cur.courses.values()].filter((c) => c.approved && c.lessons.some((l) => !l.approved)).map((c) => { const no = c.lessons.filter((l) => !l.approved); return `${c.code} (${no.length} of ${c.lessons.length} lessons not approved)` + no.slice(0, 5).map((l) => `\n    ${l.id}: ${(l.approvalProblems || [l.file ? "fails its checks" : "not written"]).join("; ")}`).join(""); });
+  const empty = [...cur.courses.values()].filter((c) => c.approved && !c.lessons.length).map((c) => c.code);
+  if (empty.length) fail(5, "release: an approved course has no lessons, so it cannot be released: " + empty.join(", "));
   if (partial.length) fail(5, "release: an approved course must have every lesson approved; refusing a partial course:\n  " + partial.join("\n  "));
   if (approval.lessons === 0) fail(2, "release: nothing is approved yet, so there is nothing to publish.");
+  // The trust root must lie outside the repository and match the pin the protected release environment holds, so that
+  // enrolling a key in a file the authors can edit approves nothing.
+  const tf = path.resolve(approval.trustFile), rel = path.relative(REPO, tf);
+  if (!rel.startsWith("..") && !path.isAbsolute(rel)) fail(6, `release: the trust root ${rel} is inside the repository, where authors can edit it; a release needs one held outside it`);
+  const pin = process.env.OIE_TRUST_SHA256;
+  if (!pin || !/^[0-9a-f]{64}$/.test(pin)) fail(6, "release: OIE_TRUST_SHA256 is not set; a release needs the trust root's SHA-256 pinned by the protected release environment");
+  if (approval.trust.digest !== pin) fail(6, `release: the trust root's SHA-256 (${approval.trust.digest}) does not match the pinned value`);
   for (const c of cur.courses.values()) {
-    for (const l of c.lessons) if (l.file && !l.approved) { const m = /\n\n([^#\n>`|*-][^\n]{80,})/.exec(l.parsed?.prose || ""); if (m) canaries.push([`${c.code}/${l.id}`, m[1].slice(0, 60)]); }
+    // A canary: the first run of 60 or more plain letters, spaces and commas in the lesson's prose, so that HTML
+    // escaping cannot hide it. A lesson with no such run is counted, not silently skipped.
+    for (const l of c.lessons) if (l.file && !l.approved) { const m = /[A-Za-z][A-Za-z ,]{58,}[A-Za-z]/.exec((l.parsed?.prose || "").replace(/[*_`]/g, "")); if (m) canaries.push([`${c.code}/${l.id}`, m[0].slice(0, 100)]); else noCanary.push(`${c.code}/${l.id}`); }
     if (!c.approved) { c.spec = null; c.hasSpec = false; c.lessons = []; continue; }
     for (const l of c.lessons) if (!l.approved) l.written = false;
   }
@@ -161,7 +184,15 @@ if (target === "release") {
   // The release manifest: what was approved, by whose signatures, and the hash of every file shipped.
   const hashFile = (p) => crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
   const units = [...cur.courses.values()].filter((c) => c.approved).flatMap((c) => [c.code, ...c.lessons.filter((l) => l.approved).map((l) => `${c.code}/${l.id}`)]).concat(labs.filter((l) => l.status === "open").map((l) => `lab/${l.id}`));
-  fs.writeFileSync(path.join(OUT, "release-manifest.json"), JSON.stringify({ built: manifest.built, policy: "docs/authoring/review.md", units, canaries_checked: canaries.length, files: Object.fromEntries(files.map((p) => [path.relative(OUT, p).replace(/\\/g, "/"), hashFile(p)])) }, null, 1));
+  const git = (...a) => { try { return execFileSync("git", a, { cwd: UNI, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim(); } catch { return null; } };
+  const reg = approval.registry.records; const regHash = crypto.createHash("sha256").update([...reg.keys()].sort().map((u) => u + " " + JSON.stringify(reg.get(u))).join("\n")).digest("hex");
+  fs.writeFileSync(path.join(OUT, "release-manifest.json"), JSON.stringify({
+    built: manifest.built, commit: git("rev-parse", "HEAD"), working_tree_clean: git("status", "--porcelain") === "", policy: approval.trust.policy, trust_sha256: approval.trust.digest, registry_sha256: regHash,
+    units, canaries_checked: canaries.length, lessons_without_canary: noCanary,
+    note: "files lists every file of the release except this manifest. The manifest is not signed here: the protected release job verifies the build and signs this file before any deployment.",
+    files: Object.fromEntries(files.map((p) => [path.relative(OUT, p).replace(/\\/g, "/"), hashFile(p)])) }, null, 1));
+  fs.rmSync(FINAL, { recursive: true, force: true });
   fs.renameSync(OUT, FINAL);
-  console.log(`release: ${units.length} approved units, ${files.length} files, ${canaries.length} canaries absent -> ${path.relative(UNI, FINAL)}`);
+  fs.rmSync(LOCK, { force: true }); locked = false;
+  console.log(`release: ${units.length} approved units, ${files.length} files, ${canaries.length} canaries absent (${noCanary.length} unreleased lessons had none) -> ${path.relative(UNI, FINAL)}`);
 }

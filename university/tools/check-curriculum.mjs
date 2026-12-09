@@ -49,6 +49,21 @@ for (const t of cur.tracks) {
   for (const c of t.courses) { const k = cur.courses.get(c); for (const r of k?.requires || []) if (!cur.courses.has(r)) err(`${c} requires ${r}, which does not exist`); else if (t.courses.includes(r)) { const a = cur.courses.get(r); if (!(a.elective_index < k.elective_index)) err(`track ${t.id}: ${c} (place ${k.elective_index}) requires ${r} (place ${a.elective_index}), which does not come earlier in the specialization`); } else if ((cur.courses.get(r).semester || 0) >= k.semester) err(`${c} (semester ${k.semester}) requires ${r} (semester ${cur.courses.get(r).semester}), which is not earlier`); }
 }
 
+// 3b. Each specialization's effective route: the shared places plus its four courses. Everything any course of the route
+// requires or is taken with must itself be on the route, so no learner meets a prerequisite their route never offers;
+// and the route's hours are summed from the specifications, not assumed.
+const shared = slots.filter((s) => s.kind !== "elective").map((s) => s.code);
+for (const t of cur.tracks) {
+  const route = new Set([...shared, ...t.courses]);
+  if (route.size !== 60) err(`track ${t.id}: its route has ${route.size} courses, not 60`);
+  for (const c of route) {
+    const k = cur.courses.get(c), slot = slots.find((s) => s.code === c);
+    for (const r of [...(k?.requires || []), ...(slot?.requires || []), ...(slot?.concurrent || [])]) if (!route.has(r)) err(`track ${t.id}: ${c} needs ${r}, which is not on this route`);
+  }
+  const routeHours = [...route].reduce((a, c) => a + (cur.courses.get(c)?.hours ?? NaN), 0);
+  if (routeHours !== 4800) err(`track ${t.id}: its route's specifications add up to ${Number.isNaN(routeHours) ? "an unknown number of" : routeHours} hours, not 4,800`);
+}
+
 // 4. Labs that courses name must exist.
 const labs = new Set(parse(fs.readFileSync(path.join(UNI, "curriculum", "labs.yaml"), "utf8")).labs.map((l) => l.id));
 const openLabs = new Set([...labs].filter((l) => fs.existsSync(path.join(UNI, "src", "client", "labs", l + ".ts"))));
