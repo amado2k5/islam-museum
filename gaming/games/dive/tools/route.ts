@@ -9,10 +9,12 @@
  * 90 toward +x; pitch up), "ahead" (the way it swims) or "life" (the nearest animal before it). `speed` is metres a
  * second, `hold` the seconds stayed once there, `part` the name of the part of the route that begins here, and
  * `closing` marks where the route goes when time is short, so that the recording ends where it was meant to. A
- * measure of `to` left null keeps the diver's own ("straight up from here").
+ * measure of `to` left null keeps the diver's own ("straight up from here"). `tap` is a key the visitor taps once
+ * as the stretch begins (H: the card of controls, opened and then closed).
  */
 export interface Leg {
   part?: string;
+  tap?: string;
   to?: [number | null, number | null, number | null];
   look?: [number, number, number] | { yaw: number; pitch: number } | "ahead" | "life";
   speed?: number;
@@ -32,9 +34,10 @@ export const REVIEW: Route = {
   start: { x: 12, y: 1.2, z: 476, yaw: 330, pitch: -4 },
   closingSeconds: 16,
   legs: [
-    { part: "at the surface", hold: 3, look: { yaw: 330, pitch: -4 } },
+    // (the card of controls is open while the diver waits at the surface, as it is for a visitor's first seconds)
+    { part: "at the surface", tap: "KeyH", hold: 3, look: { yaw: 330, pitch: -4 } },
     { hold: 6, look: { yaw: 25, pitch: -7 } },
-    { part: "under the surface", to: [12, -1.7, 475], speed: 0.7, look: { yaw: 350, pitch: 12 } },
+    { part: "under the surface", tap: "KeyH", to: [12, -1.7, 475], speed: 0.7, look: { yaw: 350, pitch: 12 } },
     { hold: 7, look: { yaw: 200, pitch: 40 } },
     { part: "the descent", to: [11.2, -9.7, 467.5], speed: 1.0, look: [0.4, -8.5, 444] },
     { hold: 4, look: { yaw: 329, pitch: 2 } },

@@ -2,6 +2,8 @@
 // diver's body can swim.
 import { describe, expect, it } from "vitest";
 import { CRUISE } from "../src/ui/diver";
+import { GREETING } from "../src/ui/help";
+import { does } from "../src/ui/keys";
 import { planned, REVIEW } from "../tools/route";
 
 describe("the route of the review's recording (review of 8 December 2026, section 7)", () => {
@@ -32,6 +34,18 @@ describe("the route of the review's recording (review of 8 December 2026, sectio
     const seconds = planned(REVIEW);
     expect(seconds).toBeGreaterThan(180);
     expect(seconds).toBeLessThan(300 - REVIEW.closingSeconds);
+  });
+
+  it("opens the card of controls as it begins and closes it as the diver goes under, with the page's own key", () => {
+    const taps = REVIEW.legs.map((l, k) => [k, l.tap, l.part] as const).filter(([, tap]) => tap);
+    expect(taps).toEqual([
+      [0, "KeyH", "at the surface"],
+      [2, "KeyH", "under the surface"],
+    ]);
+    expect(does("help", "KeyH")).toBe(true);
+    // (open for the two stays at the surface: about as long as it stays for a visitor)
+    const open = (REVIEW.legs[0]!.hold ?? 0) + (REVIEW.legs[1]!.hold ?? 0);
+    expect(Math.abs(open - GREETING)).toBeLessThanOrEqual(1);
   });
 
   it("ends on one closing stretch, and the stretch after it waits for the end", () => {

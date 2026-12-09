@@ -10,6 +10,9 @@
 //   - The diver is moved by the page's own keys (W A S D, E and C), pressed in short taps by the script, so the
 //     diver's body, its glide and what is solid to it are the page's. The view is turned as a held mouse turns it.
 //     No hand held either: the turns are smoother and the stops more exact than a person's.
+//   - The card of controls, which opens by itself for a visitor's first ten seconds, is opened here by the route
+//     with the page's own key (H) as it begins and closed as the diver goes under: the page is opened with
+//     ?help=off so that the card's time does not depend on how long the capture took to begin.
 //   - The picture is the tab as Chrome shows it, taken by the browser's own capture of the tab; if the browser refuses
 //     that, the sea's canvas alone is taken and the report says so (`picture`). The sound is what the page sends to
 //     the loudspeakers, tapped before them, and the loudspeakers themselves are muted.
@@ -98,7 +101,9 @@ await page.exposeFunction("__chunk", (b64: string) => {
 
 const s = route.start;
 const tier = opt("q", "high");
-await page.goto(`${served.base}/games/dive/index.html?q=${tier}&x=${s.x}&y=${s.y}&z=${s.z}&yaw=${s.yaw}&pitch=${s.pitch}&${opt("query", "")}`);
+// (the card of controls does not open by itself here: how long the capture takes to begin is not the same twice,
+// so the route opens the card with its own key as it begins, and closes it as the diver goes under)
+await page.goto(`${served.base}/games/dive/index.html?q=${tier}&help=off&x=${s.x}&y=${s.y}&z=${s.z}&yaw=${s.yaw}&pitch=${s.pitch}&${opt("query", "")}`);
 await page.waitForFunction(() => { const d = (window as unknown as { __DV__?: { ready?: boolean; error?: string } }).__DV__; return d?.ready || d?.error; }, undefined, { timeout: 120000 });
 const failed = await page.evaluate(() => (window as unknown as { __DV__?: { error?: string } }).__DV__?.error);
 if (failed) {
@@ -224,6 +229,12 @@ const PILOT = `((route, seconds, at) => new Promise((finish) => {
     best = 1e9;
     bestAt = t;
     log.push({ t: r2(t), leg: k, part, phase, at: here() });
+    // a key the visitor taps once as the stretch begins (H: the card of controls)
+    if (L.tap) {
+      dispatchEvent(new KeyboardEvent("keydown", { code: L.tap }));
+      dispatchEvent(new KeyboardEvent("keyup", { code: L.tap }));
+      log.push({ t: r2(t), leg: k, tapped: L.tap, cardOfControlsOpen: window.__DV__.info().help });
+    }
   };
   const closing = route.legs.findIndex((L) => L.closing);
   const tick = (now) => {
