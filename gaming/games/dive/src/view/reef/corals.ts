@@ -13,6 +13,7 @@
 // thickets claims the rock round its first colony. Which species has the upper hand changes from one stretch of
 // reef to the next, so a diver passes from a staghorn garden into a field of domes. All of it from the seed.
 import * as THREE from "three/webgpu";
+import { farShape } from "./far";
 import { abs, attribute, cameraPosition, cameraWorldMatrix, cos, dot, float, max, mix, mx_fractal_noise_float, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, mx_worley_noise_float_2d, normalMap, normalWorld, positionGeometry, positionLocal, positionWorld, sin, smoothstep, sqrt, step, texture, transformDirection, transformNormalToView, uv, vec2, vec3 } from "three/tsl";
 import { REEF, type Terrain } from "../../data/terrain";
 import { bumped } from "../floor";
@@ -342,7 +343,11 @@ export function coralSet(scans: readonly Model[], m: Medium, seed: number): Cora
     // a pack built before the fourth fineness existed has three: then the third must do for the whole distance
     const four = model.first + model.lods.length > 3;
     // (a light level fetched only the coarser shapes: the first it has is drawn wherever a finer one would have been)
-    kinds.push(coarsened({ name: `coral:${model.id}`, lods: model.lods, material: scanMaterial(model, s.look), capacity: four ? [6, 60, 420, 7000] : [6, 70, 1200], near: four ? [2.3, 8, 24, 1e3] : [2.3, 8, 70], shadow: four ? [true, true, false, false] : [true, true, false] }, model.first));
+    // A fifth, far shape of a few dozen triangles, made here from the coarsest scanned one (far.ts), for a colony
+    // more than a hundred times its own size away: under about nine pixels tall in a picture 1080 pixels high.
+    // Before it, those colonies drew the coarsest scanned shape and were six tenths of every triangle in the sea.
+    const lods = four ? [...model.lods, farShape(model.lods[model.lods.length - 1]!)] : model.lods;
+    kinds.push(coarsened({ name: `coral:${model.id}`, lods, material: scanMaterial(model, s.look), capacity: four ? [6, 60, 420, 1500, 7000] : [6, 70, 1200], near: four ? [2.3, 8, 24, 100, 1e3] : [2.3, 8, 70], shadow: four ? [true, true, false, false, false] : [true, true, false] }, model.first));
     species.push({ ...s.species, palette: s.species.palette.map((c) => tissue(c)), name: model.info.scientific_name ?? model.id, kind: kinds.length - 1, unit: model.info.height_m });
   }
   // What is grown by rule is only what has stood alone in the test room (src/room.ts) and held: the sea fan, the

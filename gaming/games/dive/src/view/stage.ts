@@ -653,6 +653,23 @@ export class Stage {
    * the first time the diver turns toward them. (Measured on 9 December 2026: the court first coming into view cost
    * seven frames of 50 to 190 ms, its pictures and buffers being handed over as they were first drawn.)
    */
+  /** The same as `warm`, with the drawing pipelines first prepared by the browser without holding the page's thread
+   * (three.js's `compileAsync`): a start that compiled them inside one draw held the thread for seconds. */
+  async warmGently(): Promise<void> {
+    const left: THREE.Object3D[] = [];
+    this.scene.traverse((o) => {
+      if ((o as THREE.Mesh).isMesh && o.frustumCulled) {
+        o.frustumCulled = false;
+        left.push(o);
+      }
+    });
+    try {
+      await this.renderer.compileAsync(this.scene, this.camera);
+    } finally {
+      for (const o of left) o.frustumCulled = true;
+    }
+    this.warm();
+  }
   warm(): void {
     const left: THREE.Object3D[] = [];
     this.scene.traverse((o) => {
@@ -686,6 +703,18 @@ export class Stage {
   fillFloor(): void {
     for (let i = 0; i < 400 && this.floor.update(this.camera.position.x, this.camera.position.z, true); i++);
     this.floor.update(this.camera.position.x, this.camera.position.z, true);
+  }
+  /** The same, in slices of the page's time with a pause between them (the start: ui/boot.ts). */
+  async fillFloorGently(pause: () => Promise<void>, slice = 50): Promise<void> {
+    const { x, z } = this.camera.position;
+    let t0 = performance.now();
+    for (let i = 0; i < 400 && this.floor.update(x, z, true); i++) {
+      if (performance.now() - t0 >= slice) {
+        await pause();
+        t0 = performance.now();
+      }
+    }
+    this.floor.update(x, z, true);
   }
 
   info(): Record<string, unknown> {

@@ -47,6 +47,14 @@ export class Media {
   private readonly gltf = new GLTFLoader();
   /** what was asked for and could not be had */
   readonly missing: string[] = [];
+  /** how many files have been asked for and how many have come (or failed), for the loading screen's count */
+  readonly files = { asked: 0, done: 0 };
+  private counted<T>(p: Promise<T>): Promise<T> {
+    this.files.asked++;
+    return p.finally(() => {
+      this.files.done++;
+    });
+  }
   private infos: Record<"rock" | "coral", Record<string, ModelInfo>> = { rock: {}, coral: {} };
 
   private constructor(readonly base: string, readonly resolution: Resolution, private readonly anisotropy: number) {}
@@ -79,7 +87,7 @@ export class Media {
   }
 
   private async image(url: string, colour: boolean): Promise<THREE.Texture> {
-    const t = await this.textures.loadAsync(url);
+    const t = await this.counted(this.textures.loadAsync(url));
     t.colorSpace = colour ? THREE.SRGBColorSpace : THREE.NoColorSpace;
     t.wrapS = t.wrapT = THREE.RepeatWrapping;
     t.anisotropy = this.anisotropy;
@@ -123,7 +131,7 @@ export class Media {
           // (a level that draws nothing finer than a coarser shape does not fetch the finer ones: Low fetches a twentieth of the shapes)
           const from = Math.max(0, Math.min(first, info.triangles.length - 1));
           const wanted = info.triangles.map((_, l) => l).filter((l) => l >= from);
-          const [pair, ...scenes] = await Promise.all([this.loadPair(stem, resolution), ...wanted.map((l) => this.gltf.loadAsync(`${stem}.lod${l}.glb`))]);
+          const [pair, ...scenes] = await Promise.all([this.loadPair(stem, resolution), ...wanted.map((l) => this.counted(this.gltf.loadAsync(`${stem}.lod${l}.glb`)))]);
           const lods = scenes.map((g) => {
             let found: THREE.BufferGeometry | undefined;
             g.scene.traverse((o) => {
