@@ -311,3 +311,6 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-46` (4 event pages).** Ottoman risings and campaigns.
 - **9 Dec 2026, packet `deepseek-work-47` (4 event pages).** Battles from the twelfth to the twentieth century.
 - **9 Dec 2026, packet `deepseek-work-48` (4 event pages).** Two early-modern wars and two nineteenth/twentieth-century battles.
+- **9 Dec 2026, packet `deepseek-work-49` (4 event pages).** Colonial and Ottoman campaigns.
+- **9 Dec 2026, packet `deepseek-work-50` (4 event pages).** Early conquests and two later battles.
+- **9 Dec 2026, packet `deepseek-work-51` (4 event pages).** Two modern campaigns and two medieval battles.
