@@ -384,3 +384,211 @@ js:
   matchHint: "Select an item on the left, then its partner on the right."
   labelHint: "Choose a label for each part."
   classifyHint: "Choose where each item belongs."
+# The lesson studio (studio/<lesson>/, B2 of the fifth independent review). Interface only: the lesson's content is
+# English and is marked lang="en" on every page, whatever the interface language.
+studio:
+  kindLabel: Lesson studio, pilot prototype
+  lessonN: "Lesson {n}"
+  unreviewed: Draft, not reviewed by a qualified person
+  minutesTotal: "{n} minutes, no timer"
+  minutes: "{n} min"
+  step: "Step {n} of {of}"
+  steps: Steps of the lesson
+  uiLocale: Interface language
+  contentLocale: Lesson language
+  englishOnly: "This lesson is available in English only. The buttons and messages are in {ui}; the lesson text stays in English."
+  fixtureNote: "Test material: the source activity uses a fictional dictionary, because the real source is not yet cleared. Your progress stays in this browser and is never sent anywhere."
+  noScript: "The interactive parts of this lesson need JavaScript. Every step can still be read below; the practice answers are not printed, so that you can try them first."
+  outcomes: What you will be able to do
+  status: Status
+  reasonOptional: Your reason (optional)
+  start: Start the lesson
+  resume: Continue where you left off
+  continue: Continue
+  back: Back
+  check: Check my answer
+  tryAgain: Try again
+  anotherExample: Another example
+  skip: Skip for now
+  skipped: Skipped. You can come back to it at any time.
+  undo: Undo
+  correct: Correct.
+  notYet: Not quite.
+  tryIt: Try it
+  chooseWord: Choose a word
+  picked: "Chosen: {x}"
+  layerText: "{word}: the pattern {pattern} with the root letters {root} in the slots marked C."
+  advanced: Optional, more on the patterns
+  arabic: Arabic
+  translit: Transliteration
+  kind: Kind of word
+  pattern: Pattern
+  meaning: Meaning
+  wordsCaption: Five words built on one root
+  root: Root
+  claim: The claim
+  claimToTest: The claim to test
+  showEvidence: Show the evidence
+  s2pick: Which entries does the claim rely on?
+  s2pickLegend: Choose every entry the claim needs, and no other.
+  s2judge: How does each statement relate to the record?
+  s2judgeLede: Choose one label for each statement.
+  relationsKey: What the labels mean
+  relation: Relation to the source
+  relationWas: "The label that fits is: {r}."
+  scoreLine: "{n} of {of} right."
+  revised: A bounded version of the claim
+  evidence: Evidence
+  fullPage: Open as a full page
+  close: Close
+  version: Version
+  rights: Rights
+  limits: Limits
+  layers: Layers
+  entries: Entries
+  form: Form
+  annotation: Annotation in the record
+  authorNote: "Lesson author's note:"
+  locator: Where in the source
+  missingTitle: Source missing.
+  practiceNoCredit: Practice never counts as a score. You can try each activity as often as you like.
+  commitWriting: Commit my answer
+  model: A model answer
+  selfCheck: Check your answer against each point
+  saveSelfRating: Save my self-rating
+  selfRated: "Self-rated: {n} of {of} points met. This is your own rating, not a mark."
+  formNote: "Form {form} of the item bank ({v}). A draft: these questions have not been validated."
+  fictionalCard: Fictional card, made for practice
+  rubricShow: How this answer is rated
+  review: Review my answers
+  reviewTitle: Your answers, before you commit them
+  unanswered: Not answered
+  changeAnswers: Change my answers
+  commit: Commit my answers
+  commitAnyway: Commit with unanswered questions
+  submitted: Your answers are committed and saved in this browser.
+  feedbackWithheld: Feedback on this form is held back until you have taken its partner form.
+  retry: Try again
+  yourAnswer: Your answer
+  keyed: The expected answer
+  selfRateLegend: Rate your answer against the model, point by point. This rating is labelled as self-rated.
+  selfRatedScore: "Written answer, self-rated: {n} of {of}."
+  scoresTitle: What was checked
+  objectiveScore: "Choice questions, scored automatically: {n} of {of}."
+  writtenScore: "Written answer, self-rated: {n} of {of}."
+  writtenNotRated: "Written answer: not rated yet (out of {of})."
+  byOutcome: "Choice questions by outcome:"
+  noMastery: These scores show what you did on these few questions. They are not a grade, a credential or a measure of mastery.
+  whatNot: What does this not prove?
+  notTime: Does the source say when, or only what was so at one moment?
+  notScope: Does it speak of this case only, or of every case?
+  notWho: Does it say who did it, or who wrote it?
+  notTranslation: Does a count or a gloss settle how a word must be translated elsewhere?
+  notIndependent: Is there a second witness that does not depend on this one?
+  noteClaim: Your claim
+  noteSource: Source
+  noteLimit: What it does not show
+  saveNote: Save my note
+  noteSaved: Note saved in this browser.
+  summary: What you did in this lesson
+  sumEntry: "At the start you answered: {x}."
+  sumPractice: "Practice: {n} of {of} activities done, {a} answers committed."
+  sumAssessed: "Check: {n} of {of} choice questions right (automatic)."
+  sumWrittenSelf: "Written answer: {n} of {of}, self-rated."
+  sumWrittenNot: Written answer not rated yet.
+  sumNotAssessed: Check not taken yet.
+  sumNotes: "Notes kept: {n}."
+  sumRevisit: "Suggested revisits, worked out in this browser: {a} and {b}."
+  next: Next
+  progressLabel: Your progress
+  textMode: Text only
+  saveExit: Save and leave
+  leave: Back to the course
+  update: Update to this version
+  yourRecord: Your record
+  recordLede: Your record is kept in this browser only. You can save a copy, bring one back, or delete it.
+  exportJson: Save a copy (JSON)
+  exportText: Save a readable copy (text)
+  import: Bring back a copy
+  delete: Delete my record
+  deleteSure: Yes, delete it for good
+  offline: Use without a connection
+  offlineLede: The offline copy is kept by this browser until you remove it or the browser clears its storage. It holds this lesson in your interface language only.
+  download: "Download for offline use ({mb} MB)"
+  removeDownload: Remove the offline copy
+  testStates: Test states (preview only)
+  testStatesLede: Each link shows how the page behaves in one difficult situation. Test states run in memory and never touch your saved record.
+  av:
+    fixture_only: Test fixture only
+    draft: Draft
+    source_checked: Source checked
+    rights_cleared: Rights cleared
+    review_pending: Rights or review pending
+    eligible_for_private_pilot: Eligible for a private pilot
+  progress:
+    not_started: not started
+    in_progress: in progress
+    paused: paused
+    practice_complete: practice done
+    assessment_submitted: check committed
+    self_assessed: self-rated
+    human_scored: scored by a person
+    needs_revision: needs revision after an update
+  label:
+    progress: progress
+    step: step
+    practice: practice
+    revisit: revisit
+    note: note
+    limit: limit
+  state:
+    offline: Offline before downloading
+    interrupted: Download interrupted
+    pending-rights: Source available, rights pending
+    missing-source: Source missing
+    obsolete: Saved under an older version
+    unsupported: Browser not supported
+    no-storage: Storage not allowed
+    invalid-import: Invalid file brought back
+    translation: Lesson not available in the interface language
+  pack:
+    none: "Not downloaded. The offline copy is {mb} MB."
+    offlineNone: You are offline and this lesson has not been downloaded.
+    partial: "The download stopped after {n} of {of} files: {e}"
+    resume: Resume the download
+    update: Download the new version
+    stale: Your offline copy is of an older version. Download the new one to keep it current.
+    ready: "Ready to use offline: {mb} MB, version {v}."
+    progress: "Downloading: {n} of {of} files checked"
+    done: The lesson is saved for offline use. Every file was checked against its digest.
+    failed: The download did not finish. Nothing half-checked is used; you can resume it.
+    corrupt: "{f} did not match its digest, so it was not kept."
+    quota: There is not enough space in this browser for the offline copy.
+    removed: The offline copy is removed.
+    simulated: Simulated interruption (test state)
+    unsupported: This browser cannot keep an offline copy here. The lesson still works while you are online.
+  msg:
+    saveFailed: Your progress could not be saved in this browser. Save a copy before you leave.
+    noResponse: Choose an answer first.
+    answerAll: Answer every part first.
+    pickThree: Choose three letters first.
+    writeMore: Write a little more first.
+    unanswered: "Questions not answered: {n}. Commit anyway, and they will count as unanswered, or go back and change your answers."
+    keyOffline: Your answers are saved, but the feedback could not be loaded, because you are offline and this lesson has not been downloaded. It will appear when you are back online.
+    missingSource: "The source {id} is not in this lesson's packet. The claim cannot be checked, so the activity stops here instead of showing an empty citation."
+    noteFields: Fill in every field of the note first.
+    importBad: That file could not be brought back. Nothing was changed.
+    imported: Your copy is brought back and merged with this browser's record.
+    deleteWarn: This deletes your record of this lesson from this browser. It cannot be undone. Save a copy first if you want one.
+    deleted: Your record is deleted from this browser.
+    noStorage: This browser is not letting the page keep your progress. You can still study, but save a copy before you leave.
+    storeBad: The record kept in this browser could not be read, so the lesson starts afresh. The old record was not changed.
+    obsolete: "Your record was made under lesson version {old}; this is version {now}. Your earlier answers and scores keep their own version."
+    updated: Your record now follows this version. Earlier answers keep their old version.
+    offlineNotSaved: You are offline and this lesson is not downloaded. You can read what has loaded; the check's feedback needs a connection or a download.
+    offlineNoDownload: You are offline, so the lesson cannot be downloaded now.
+    manifestBad: The list of files for the offline copy could not be read.
+    paused: Your progress is saved. You can close this page; it will open where you left off.
+    resumeHint: Welcome back. You paused this lesson; it continues where you left off.
+    unsupported: This browser cannot run the interactive lesson. You can still read every step below.
+    testState: "Test state: {s}. It runs in memory and does not change your saved record."
