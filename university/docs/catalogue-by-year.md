@@ -75,7 +75,7 @@ This is the first course of the programme and the one every other course leans o
 
 #### QUR101: Qur'an I: text, structure, reading and translation
 
-core · 80 hours · 48 lessons, 32 written
+core · 80 hours · 48 lessons, 36 written
 
 *How the copy of the Qur'an is built, how to find and cite any verse, and how to read a translation as a translation.*
 
