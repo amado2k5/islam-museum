@@ -381,7 +381,7 @@ This course has two tasks and keeps them apart. The first is literacy: to descri
 
 #### HAD401: Advanced hadith research seminar
 
-core · 80 hours · 48 lessons, 20 written · requires HAD301, ARB301
+core · 80 hours · 48 lessons, 24 written · requires HAD301, ARB301
 
 *Editions and manuscripts of the collections, hidden defects, the great commentaries and modern scholarship on hadith, reported fairly and never graded.*
 
