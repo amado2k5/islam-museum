@@ -295,7 +295,7 @@ HIS201 and HIS202 told the history of states and societies. This course tells th
 
 #### QUR301: Tafsir seminar I: selected classical texts
 
-core · 80 hours · 48 lessons, 12 written · requires QUR202, ARB202
+core · 80 hours · 48 lessons, 16 written · requires QUR202, ARB202
 
 *Close reading in Arabic of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi on set passages, telling each commentator's argument apart.*
 
