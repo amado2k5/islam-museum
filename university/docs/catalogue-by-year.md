@@ -397,7 +397,7 @@ QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi close
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
-core · 80 hours · 48 lessons, 41 written · requires HIS301, SKL101
+core · 80 hours · 48 lessons, 40 written · requires HIS301, SKL101
 
 *How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 28 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 32 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 
