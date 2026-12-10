@@ -394,3 +394,20 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   856-column lead was checked again against official, academic and secondary pages and remains
   UNVERIFIED, so no Cordoba column-count record was written. Browser control remained
   unavailable, so verification was direct-web and direct-text rather than AI-browser leads.
+
+- 10 December 2026 (batch 22 written and validated; 248 figures locally) — the continuing
+  worker merged forward through origin/main and landed the verified GASTAT Hajj 1447/2026
+  statistics as the present-day umma batch. One new source record,
+  `source/gastat-hajj-statistics-2026`, defines the official publication: the Arabic press
+  release of 26 May 2026 was read directly and the English PDF was checked for the detailed
+  tables; the methodology is the Ministry of Interior's administrative records. Fourteen
+  volatile figure records carry `as_of: 2026-05-26` and the 1447 AH / 2026 scope: total
+  pilgrims 1,707,301; external 1,546,655; internal 160,646; men 893,396; women 813,905;
+  165 external-pilgrim nationalities; air arrivals 1,485,729, road 54,429 and sea 6,497;
+  Saudi internal pilgrims 111,715; non-Saudi resident internal pilgrims 48,931; Makkah Route
+  beneficiaries 388,694; workforce serving pilgrims 441,049; volunteers 26,701. Cite-check
+  passed 14/14. Full `npm run validate` exited 0: 95,243 entities, 455,474 prose files,
+  0 errors. `npm run graph && npm run coverage` exited 0 and regenerated `docs/coverage.md`
+  at 95,243 entities, 1,812 wanted stubs and **248 figure records**; `.cache/graph.json` was
+  deleted after coverage. The browser control surface remained unavailable ("workspace is not
+  on screen"), so verification was direct-web rather than a Gemini or ChatGPT round.
