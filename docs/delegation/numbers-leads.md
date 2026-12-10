@@ -465,3 +465,50 @@ that in a book comprising fifty specimens, and it is divided into six categories
 chronology gives completion in 1204 or 1206 by manuscript — landed as one record citing
 source/jazari-hill-1974. Cordoba's 856 columns remain UNVERIFIED: the official brochure and
 building pages found in round 5 do not expose the count in readable text; the lead stays open.
+
+## Batch 20 — seerah counts verified direct-web (10 December 2026)
+
+Twelve figure records and five new source records, researched without the browser surface
+(which again reported "workspace is not on screen"; no Gemini or ChatGPT tab was opened).
+Dar al-Ifta's Abyssinia, Ansar and Aqaba pages, its English first-four-years article, and
+Islamweb fatwa 31074 were each read directly before writing. Landed with variants, no verdict:
+
+- first migration to Abyssinia: twelve men in al-Raheeq al-Makhtum as quoted by Islamweb,
+  with Dar al-Ifta's eleven and Ibn Ishaq's ten first-named men in Ibn Hisham's recension
+  as cited variants (`figure/abyssinia-first-migration-men`); four women in the Raheeq and
+  Dar al-Ifta accounts (`figure/abyssinia-first-migration-women`).
+- second migration to Abyssinia: eighty-three men in Islamweb's sira-scholars transmission,
+  with Ibn Jarir's eighty-two apart from women and children as cited variant
+  (`figure/abyssinia-second-migration-men`); eighteen women with nineteen as variant
+  (`figure/abyssinia-second-migration-women`). Dar al-Ifta's looser note that Ibn Ishaq's
+  list "exceeded eighty" is recorded in the summary, not padded into a numeric variant.
+- first Ansar group: six in Ibn Ishaq's list, eight in Musa ibn Uqba's Maghazi as variant
+  (`figure/ansar-first-converts`); twelve men in the first Aqaba delegation
+  (`figure/first-aqaba-delegates`).
+- the Dar al-Ifta first-four-years article's own accounting of the early community after
+  six months: forty-five Muslims, twenty-seven men, eighteen women, thirty-four well-off,
+  eleven poor, sixteen tribes (`figure/early-muslims-forty-five`,
+  `figure/early-muslim-men`, `figure/early-muslim-women`, `figure/early-muslims-well-off`,
+  `figure/early-muslims-poor`, `figure/early-muslims-tribes`). The records explicitly say
+  the article gives no detailed counting method; these are its attributed counts, not a
+  claimed consensus of the sira books.
+
+## Batch 21 — wonders: stated spans and angels (10 December 2026)
+
+Four further figure records in the founder's wonders corner, all verified directly against
+the frozen Tanzil simple-clean text before writing (six numeric-phrase checks, six matches;
+no Qur'an text typed into the records): the stated angel reinforcements at Badr as one
+variants card — 3,000 in Al Imran 124 with 1,000 in al-Anfal 9 and 5,000 marked angels in the conditional promise of
+Al Imran 125 shown beside it, never summed or ranked (`figure/badr-angels-reinforcement`);
+Moses' forty appointed nights, composed of thirty plus ten (`figure/moses-appointed-nights`);
+and Joseph's seven plentiful and seven hard years of Egypt as two separate exact spans
+(`figure/egypt-seven-plenty-years`, `figure/egypt-seven-hard-years`).
+
+
+## Open-lead check — Cordoba columns (10 December 2026)
+
+A fresh direct-web check for the open Cordoba lead found the official Mosque-Cathedral
+site and brochure, Archnet's monument page, tourism pages and an Archivision record. The
+856-column number appears in secondary/tourism wording, while the official and academic
+pages checked do not state it in readable text. The lead therefore remains UNVERIFIED and
+no Cordoba column-count record was written in batches 20–21.
