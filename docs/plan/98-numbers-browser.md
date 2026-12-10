@@ -415,9 +415,10 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
 - 10 December 2026 (batch 23 written and validated; 254 figures locally) — the founder's
   civilization-measures item was taken first: six figure records now carry the transmitted army
   numbers of Qadisiyya and Yarmuk with their variants and no verdict. At Qadisiyya the Muslim
-  army opens with al-Baladhuri's 9,000–10,000 and carries Khalifa ibn Khayyat's 7,000–8,000,
-  40,000 and 6,000–7,000 transmissions plus al-Dinawari's about 20,000; the Sasanian army opens
-  with al-Baladhuri's 120,000 and carries Khalifa's 60,000 reports; the elephants open with 30
+  army opens with al-Baladhuri's 9,000–10,000 and carries Khalifa ibn Khayyat's overlapping
+  7,000–8,000, 6,000–7,000 and 8,000–9,000 transmissions plus al-Dinawari's about 20,000; the
+  Sasanian army opens with al-Baladhuri's 120,000 and carries Khalifa's 60,000 reports plus the
+  compressed 40,000 report immediately followed in the text by the seventy elephants; the elephants open with 30
   and carry the transmitted 70. At Yarmuk the Muslim army is al-Baladhuri's 24,000; the
   Byzantine army opens with his about 200,000 and carries Ibn Ishaq's 100,000 and Ibn
   al-Kalbi's 300,000 through Khalifa; the Byzantine dead are the transmitted about 70,000. The
@@ -429,4 +430,7 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   exposed only the lane's own malformed Hijri intervals; the Hijri scope was corrected to the
   quoted approximate year `0015~` with `status: debated`, and the rerun exited 0: 95,249
   entities, 455,474 prose files, 0 errors. Browser control remained unavailable, so no new AI
-  lead round was attempted.
+  lead round was attempted. After PR #10389 merged, a closer parallel reading of Khalifa and
+  al-Dhahabi caught that Khalid ibn Umayr's compressed 40,000 report belongs with the Sasanian
+  side, not the Muslim card; the correction is being landed separately rather than rewriting the
+  merged batch.
