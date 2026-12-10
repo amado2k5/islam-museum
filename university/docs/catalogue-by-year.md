@@ -47,7 +47,7 @@ This optional unit is for anyone who has never written an essay, has not written
 
 #### BRG006: Mathematical literacy for the labs
 
-bridge · 20 hours · 20 lessons, 4 written
+bridge · 20 hours · 20 lessons, 8 written
 
 *Fractions, ratios, angles and graphs, taken slowly, so that the inheritance and science labs hold no fear.*
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 41 written · requires HIS202
+core · 80 hours · 48 lessons, 43 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
@@ -587,7 +587,7 @@ ARB301 taught the three sciences of rhetoric at the level of the Talkhis. This c
 
 #### ASP511: Literature and poetry
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 4 written · requires ARB401, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 8 written · requires ARB401, ASP410
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
