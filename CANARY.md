@@ -198,6 +198,17 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, SIR102 (Seerah II: the Madinan period and the early community): the English text was corrected after two ChatGPT review rounds (136 findings: 30 high, 103 medium, 3 low). Fixes include:
+  - Dates now follow one convention: Julian dates by tabular conversion, a whole Hijri month given as a span, and disputed dates listed one by one.
+  - Numbers are attributed to the source that gives them, for example Ibn Ishaq's 314 at Badr as those present or credited with a share.
+  - Accounts are kept apart where they differ:
+    - the death of Abu Jahl, the Negus of the letters, and the sermons of the Farewell Pilgrimage;
+    - 'A'isha's account of the slander and of 2:158.
+  - On Banu Qurayza, the classical Sunni account comes first and the modern revisionist reading is labelled.
+  - Ghadir Khumm and the Twelver reading of it are labelled, with al-Tirmidhi's own grading.
+  - Hadith numbers are checked against the museum's records.
+  - Every model answer now reaches its own minimum length.
+  - The specification no longer promises translated extracts.
 - University, QUR102 (Qur'an II: introductory tafsir and thematic reading): the English text was corrected after two ChatGPT review rounds (117 findings: 23 high, 89 medium, 5 low). Fixes include:
   - Paraphrases are now labelled as the course's own, not as translations.
   - The Jalalayn's two views of the Kursi are given correctly.
