@@ -101,9 +101,9 @@ This course teaches the working habits that every other course takes for granted
 
 core · 80 hours · 48 lessons, 48 written
 
-*The articles of faith and the words of theology, learned by reading the creed of al-Tahawi from its first line to its last.*
+*The articles of faith and the words of theology, learned by reading the main passages of the creed of al-Tahawi in order, with an outline of the whole text.*
 
-This course teaches what Muslims believe by reading one short classical text in full: the creed of al-Tahawi (d. 321/933), which Sunni Muslims of every theological tradition have taught for a thousand years. You begin with the words: iman, 'aqida, tawhid, and the names of the discipline that studies them. You meet the author, the plan of his text and its commentators. Then you work through the articles of faith in order, each time reading what the creed says, finding the verses and reports it rests on, and learning the terms scholars use: the oneness of God, His names and attributes, the angels and the unseen, the books and the messengers, the Last Day, and the decree. You go on to what the creed says about faith itself, its link to worship, and the restraint it demands in judging other people, and to its statements about the Companions and the community. The course closes with a first sight of the three Sunni theological traditions, a comparison of four short creeds, and a concept explanation that you write with sources. You do not need to read Arabic. Every position is attributed to the text or scholar that holds it, and none is ranked.
+This course teaches what Muslims believe by reading one short classical text: the creed of al-Tahawi (d. 321/933), which Sunni Muslims of every theological tradition have taught for a thousand years. You begin with the words: iman, 'aqida, tawhid, and the names of the discipline that studies them. You meet the author, the plan of his text and its commentators. Then you work through the articles of faith in the creed's order, each time reading its main passages, finding the verses and reports they rest on, and learning the terms scholars use: the oneness of God, His names and attributes, the angels and the unseen, the books and the messengers, the Last Day, and the decree. You go on to what the creed says about faith itself, its link to worship, and the restraint it demands in judging other people, and to its statements about the Companions and the community. An outline places every passage; a few, such as the night ascent, the covenant, the Throne and the ten promised Paradise, are named but not read closely. The course closes with a first sight of the three Sunni theological traditions, a comparison of four short creeds, and a concept explanation that you write with sources. You do not need to read Arabic. Every position is attributed to the text or scholar that holds it, and none is ranked.
 
 ### Semester 2
 
@@ -185,7 +185,7 @@ In HAD101 you learned to tell a chain from a text, to find a report and to say w
 
 #### HIS201: Islamic history I: the caliphates and the histories of the regions
 
-core · 80 hours · 48 lessons, 44 written · requires SIR102
+core · 80 hours · 48 lessons, 48 written · requires SIR102
 
 *From the death of the Prophet to about the year 1000, told from the sources and with the sources compared, in the centre and in the regions.*
 
@@ -193,7 +193,7 @@ SIR102 ended in 11/632 with a community in Madina. This course follows what came
 
 #### LOG201: Logic I: argumentation and reasoning
 
-core · 80 hours · 48 lessons, 0 written · requires SKL101
+core · 80 hours · 48 lessons, 8 written · requires SKL101
 
 *How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.*
 
@@ -287,7 +287,7 @@ Takhrij is the craft of finding where a report is recorded and with which chains
 
 #### HIS301: Intellectual history: schools, libraries and transmission
 
-core · 80 hours · 48 lessons, 4 written · requires HIS202
+core · 80 hours · 48 lessons, 20 written · requires HIS202
 
 *How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.*
 
@@ -373,7 +373,7 @@ Six courses of Arabic have brought you to the point where you can translate a di
 
 #### CMP401: Comparative religion and interfaith literacy
 
-core · 80 hours · 48 lessons, 32 written · requires THE201
+core · 80 hours · 48 lessons, 48 written · requires THE201
 
 *Other religious traditions described as their own adherents would recognise them, and the classical Muslim writers on religions read as historical sources.*
 
@@ -553,7 +553,7 @@ The capstone is one project carried out over two courses and 160 hours. This fir
 
 #### HIS501: Global Islamic civilization: comparative synthesis
 
-core · 80 hours · 48 lessons, 44 written · requires HIS301, SOC301
+core · 80 hours · 48 lessons, 48 written · requires HIS301, SOC301
 
 *The early modern empires, Africa, Asia, Europe and the Americas, colonial rule and after, compared from sources.*
 
@@ -561,7 +561,7 @@ The earlier history courses ended in the fifteenth century. This one carries the
 
 #### RES501: Research ethics, open scholarship and reproducibility
 
-core · 80 hours · 48 lessons, 0 written · requires RES402, HER401
+core · 80 hours · 48 lessons, 12 written · requires RES402, HER401
 
 *How to make a piece of research honest, lawful to share and possible for someone else to check.*
 
