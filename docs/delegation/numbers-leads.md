@@ -512,3 +512,20 @@ site and brochure, Archnet's monument page, tourism pages and an Archivision rec
 856-column number appears in secondary/tourism wording, while the official and academic
 pages checked do not state it in readable text. The lead therefore remains UNVERIFIED and
 no Cordoba column-count record was written in batches 20–21.
+
+## Batch 22 — GASTAT Hajj 1447/2026 verified and written (10 December 2026)
+
+The round-3 Hajj lead was verified directly, not from the Gemini wording: the Arabic GASTAT
+press release (`https://www.stats.gov.sa/ar/w/news/194`, dated 26 May 2026) was read for the
+headline total, internal/external split, sex split and arrival modes, and the official English
+PDF `Hajj Statistics 2026` was read for the same figures plus the nationality count, the
+Saudi/non-Saudi internal split, Makkah Route beneficiaries, workforce and volunteers. The
+batch writes one new source record (`source/gastat-hajj-statistics-2026`) and fourteen volatile,
+as-of-26-May-2026 figure records: total pilgrims 1,707,301; external 1,546,655; internal
+160,646; men 893,396; women 813,905; 165 external-pilgrim nationalities; arrivals by air
+1,485,729, road 54,429 and sea 6,497; Saudi internal pilgrims 111,715; non-Saudi resident
+internal pilgrims 48,931; Makkah Route beneficiaries 388,694; workforce 441,049; volunteers
+26,701. Every record is scoped to 1447 AH / 2026 and cites GASTAT's Ministry-of-Interior
+administrative-records methodology through the new source. Cite-check passed 14/14. The Mac
+browser control surface again reported "workspace is not on screen", so verification used
+web_search/webfetch and the already extracted PDF text rather than an AI-browser tab.
