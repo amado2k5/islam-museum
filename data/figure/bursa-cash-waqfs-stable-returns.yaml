@@ -1,0 +1,59 @@
+id: "figure/bursa-cash-waqfs-stable-returns"
+class: "figure"
+label:
+  ar: "أوقاف بورصة النقدية ذات العائد المستقر"
+  en: "Bursa cash waqfs with steady returns"
+  ur: "بورصہ کے مستقر منافع والے نقد اوقاف"
+  fr: "Les waqfs en espèces de Bursa aux rendements stables"
+  es: "Los waqfs en efectivo de Bursa con rendimientos estables"
+  tr: "Bursa'nın istikrarlı getirili nakit vakıfları"
+  id: "Wakaf tunai Bursa dengan imbal hasil stabil"
+summary:
+  ar: "وجدت دراسة مراد جيزكجا أن 1,559 من 1,563 وقفًا نقديًا أُدخلت نسب ربحها إلى رأس مالها عن الفترة 1667–1805م أعطت عائدًا بين 9 و12 في المئة، بينما تذبذبت أربعة فقط تذبذبًا ملحوظًا."
+  en: "Murat Cizakca's study found that 1,559 of the 1,563 cash waqfs whose profit-to-capital ratios for 1667–1805 were entered for evaluation produced returns between 9 and 12 per cent; only four fluctuated significantly."
+  ur: "مراد چیزکجا کی تحقیق کے مطابق 1667–1805ء کے منافع و سرمائے کے تناسب درج کیے گئے 1,563 نقد اوقاف میں سے 1,559 نے 9 تا 12 فیصد منافع دیا؛ صرف چار میں نمایاں اتار چڑھاؤ تھا۔"
+  fr: "L'étude de Murat Cizakca a trouvé que 1 559 des 1 563 waqfs en espèces dont les ratios profit/capital de 1667–1805 avaient été saisis produisaient des rendements entre 9 et 12 pour cent ; quatre seulement fluctuaient sensiblement."
+  es: "El estudio de Murat Cizakca halló que 1.559 de los 1.563 waqfs en efectivo cuyas relaciones beneficio-capital de 1667–1805 fueron introducidas para evaluación produjeron rendimientos entre el 9 y el 12 por ciento; solo cuatro fluctuaron significativamente."
+  tr: "Murat Çizakça'nın çalışması, 1667–1805 dönemi kâr/sermaye oranları değerlendirmeye alınan 1.563 nakit vakfın 1.559'unun yüzde 9 ila 12 arasında getiri sağladığını buldu; yalnızca dördü önemli dalgalanma gösterdi."
+  id: "Kajian Murat Cizakca menemukan bahwa 1.559 dari 1.563 wakaf tunai yang rasio laba terhadap modalnya pada 1667–1805 dimasukkan untuk evaluasi menghasilkan imbal hasil antara 9 dan 12 persen; hanya empat yang berfluktuasi signifikan."
+unit:
+  ar: "وقف نقدي"
+  en: "cash waqfs"
+  ur: "نقد اوقاف"
+  fr: "waqfs en espèces"
+  es: "waqfs en efectivo"
+  tr: "nakit vakıf"
+  id: "wakaf tunai"
+nature: "enumeration"
+counted:
+  label:
+    ar: "الأوقاف النقدية ذات العائد بين 9 و12 في المئة"
+    en: "the cash waqfs returning between 9 and 12 per cent"
+    ur: "9 تا 12 فیصد منافع دینے والے نقد اوقاف"
+    fr: "les waqfs en espèces rapportant entre 9 et 12 pour cent"
+    es: "los waqfs en efectivo con rendimiento entre el 9 y el 12 por ciento"
+    tr: "yüzde 9 ila 12 getiri sağlayan nakit vakıflar"
+    id: "wakaf tunai dengan imbal hasil antara 9 dan 12 persen"
+  about:
+    - "place/bursa"
+tags:
+  - "numbers-browser"
+  - "numbers-civilization"
+sources:
+  - "source/cizakca-ottoman-cash-waqfs-bursa"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; Gemini round-4 lead verified directly against the defined source on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+scope:
+  date:
+    edtf: "1667/1805"
+    calendar: "gregorian"
+    precision: "year"
+    status: "historical"
+value: 1559
