@@ -389,7 +389,7 @@ HAD301 taught you to trace a report through the sources and to tabulate its vari
 
 #### QUR401: Advanced Qur'anic interpretation seminar
 
-core · 80 hours · 48 lessons, 16 written · requires QUR301, ARB301
+core · 80 hours · 48 lessons, 20 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
