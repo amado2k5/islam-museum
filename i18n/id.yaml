@@ -13665,32 +13665,29 @@ muqattaat:
   lede: Katalog museum dari empat belas pembuka huruf terputus dalam dua puluh sembilan surah dan upaya
     memahaminya — riwayat, retoris, esoteris, modern, akademik, dan numerik — masing-masing dengan atribusi
     dan tanpa vonis museum.
-  status: '{c} combinations · {s} surahs'
-  combinations_title: The fourteen combinations
-  surah_count: '{n} surah(s)'
-  method_title: Method
-  method: Occurrences are checked against the frozen Tanzil passage records. The verse text is never retyped
-    here; references link to the fixed passage records.
-  neutral: Interpretations are attributed to their authors and schools. Contested academic, esoteric and
-    numerical claims are labelled as such; the museum gives no verdict.
-  api: The machine-readable catalogue is available at
-  combination_label: Disjoined opening
-  occurrences_title: Occurrences
-  occurrences_note: 'Reference passages in the frozen mushaf data:'
-  interpretations_title: Interpretation attempts
+  status: "{c} kombinasi · {s} surah"
+  combinations_title: "Empat belas kombinasi"
+  surah_count: "Surah: {n}"
+  method_title: "Metode"
+  method: "Kemunculan dicocokkan dengan catatan ayat Tanzil yang dibekukan. Teks ayat tidak pernah diketik ulang di sini; rujukan ditautkan ke catatan ayat yang tetap."
+  neutral: "Tafsiran dinisbatkan kepada penulis dan mazhabnya. Klaim akademis, esoteris, dan numerik yang diperdebatkan diberi label demikian; museum tidak memberi putusan."
+  api: "Katalog yang dapat dibaca mesin tersedia di"
+  combination_label: "Pembukaan huruf terpisah"
+  occurrences_title: "Kemunculan"
+  occurrences_note: "Ayat rujukan dalam data mushaf yang dibekukan:"
+  interpretations_title: "Upaya penafsiran"
   interpretations_note: Katalog kronologis upaya-upaya yang diriwayatkan, klasik, sufi, Muslim modern, akademik, dan numerik. Laporan yang terkait dengan satu pembuka muncul lebih dulu pada halamannya; atribusi dan ketidakpastian adalah bagian dari katalog.
-  sources_label: 'Sources:'
-  record_title: Graph record
-  record_link: Open the canonical museum record
-  translation_note: Arabic and English prose are landed first; the remaining museum languages are recorded
-    translation debt under the founder's December 2026 relaxation.
+  sources_label: "Sumber:"
+  record_title: "Catatan graf"
+  record_link: "Buka catatan resmi museum"
+  translation_note: "Entri tafsiran ditulis lebih dulu dalam bahasa Arab dan Inggris; terjemahan ke bahasa lain menyusul."
   frames:
-    early: Early reports
-    classical: Classical tafsir and Qur'anic sciences
-    sufi: Sufi and letter-science traditions
-    modern-muslim: Modern Muslim writers
-    academic: Academic and textual-historical theories
-    numerical: Numerical claims
+    early: "Riwayat awal"
+    classical: "Tafsir klasik dan ilmu-ilmu Al-Qur'an"
+    sufi: "Tradisi sufi dan ilmu huruf"
+    modern-muslim: "Penulis Muslim modern"
+    academic: "Teori akademis dan historis-tekstual"
+    numerical: "Klaim numerik"
 
 # The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
 # open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are

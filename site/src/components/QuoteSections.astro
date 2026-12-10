@@ -33,7 +33,7 @@ const originalRtl = ARABIC_SCRIPT.includes(original.lang as Lang);
 
 <section aria-labelledby="quote-attribution">
   <h2 id="quote-attribution">{T.quote.attribution}</h2>
-  <div class="table-wrap"><table>
+  <div class="q-table-wrap"><table class="q-attr">
     <thead><tr><th>{T.wings.people.title}</th><th>{T.quote.attribution}</th><th>{T.entity.sources}</th></tr></thead>
     <tbody>
       {(d.attributions ?? []).map((a) => (
@@ -53,7 +53,7 @@ const originalRtl = ARABIC_SCRIPT.includes(original.lang as Lang);
 
 <section aria-labelledby="quote-circumstances">
   <h2 id="quote-circumstances">{T.quote.circumstances}</h2>
-  <dl class="facts">
+  <dl class="q-facts">
     <dt>{T.quote.when}</dt><dd>{date ?? T.quote.not_recorded}</dd>
     <dt>{T.quote.where}</dt><dd>{delivery.place ? <RefLink id={delivery.place} lang={lang} /> : T.quote.not_recorded}</dd>
     {delivery.event && <><dt>{T.quote.event}</dt><dd>{<RefLink id={delivery.event} lang={lang} />}</dd></>}
@@ -79,7 +79,7 @@ const originalRtl = ARABIC_SCRIPT.includes(original.lang as Lang);
 {(d.attestations ?? []).length > 0 && (
   <section aria-labelledby="quote-attestations">
     <h2 id="quote-attestations">{T.quote.attestations}</h2>
-    <ul class="attestations">
+    <ul class="q-attest">
       {d.attestations.map((a) => (
         <li>
           {<RefLink id={a.source} lang={lang} />}
@@ -105,3 +105,24 @@ const originalRtl = ARABIC_SCRIPT.includes(original.lang as Lang);
 )}
 
 {d.significance && <section><h2>{T.quote.significance}</h2><p>{local(d.significance)}</p></section>}
+
+{/* Inline, so these rules ship only on quote pages (EntityLayout imports this component for every entity page,
+    and a scoped style would join every entity page's stylesheet). Before this, the attribution table and the
+    circumstances list had no styles at all and their cells ran together. */}
+<style is:inline>
+  .q-table-wrap { overflow-x: auto; margin: .4rem 0 1rem; }
+  .q-attr { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  .q-attr th, .q-attr td { padding: 8px 12px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
+  .q-attr th { font-weight: 700; color: var(--muted, var(--fg)); border-bottom-width: 2px; }
+  .q-attr td p { margin: .3rem 0 0; font-size: .9rem; }
+  .q-facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: .4rem 0 1rem; }
+  .q-facts dt { font-weight: 700; color: var(--muted, var(--fg)); }
+  .q-facts dd { margin: 0; }
+  .q-attest { padding-inline-start: 1.2rem; }
+  .q-attest li { margin: 0 0 .6rem; }
+  @media (max-width: 560px) {
+    .q-attr thead { display: none; }
+    .q-attr tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .q-attr td { display: block; padding: 2px 0; border: 0; }
+  }
+</style>
