@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Botosani (1498, the Ottomans and Moldavia), Brest (1596, Habsburg Croatia and the Ottomans), Bulair (1913, the Bulgarian and Ottoman armies) and Bir Tabraz (1911, Italy and the Senussiyya).
 - Four event pages from the records' own sides and dates: Beilan (1832, the eyalet of Egypt and the Ottomans), Besalu (1285, Aragon and France), Bouqa (949, Byzantium and the Hamdanid emirate of Aleppo) and the Burbia river (791, Cordoba and Asturias).
 - University: FIQ201 module 8 (four lessons): the eight classes of recipients of Qur'an 9:60, who may not receive and spreading over the classes, intention, early payment and moving zakat, and a household workshop under named schools. AI drafts, unreviewed; all figures fictional.
 - Four event pages from the records' own sides and dates: Beersheba (1917, the British and Ottoman armies), Burmi (1903, the British Empire and the Sokoto Caliphate), Boudouaou (1837, Abd al-Qadir's army and the French army) and Beirut (1126, the Crusaders and the Fatimid Egyptian fleet).
