@@ -1,0 +1,1400 @@
+{
+ "course": "ARB101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 403,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T14:18:00Z",
+  "chat_ended": "2026-12-10T14:28:25Z",
+  "model": null,
+  "note": "The chat did not show a model name; its model picker read 'High'. ChatGPT reported reading all 403 pages and 48 lessons, and called its report a broad first-pass audit, not a line-by-line collation.",
+  "review_file": "reviews/ARB101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 46,
+   "medium": 100,
+   "low": 5
+  },
+  "total": 151,
+  "by_decision": {
+   "fixed": 142,
+   "rejected": 9,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ARB101-R001",
+   "severity": "high",
+   "location": "Course specification: hours and assessment",
+   "summary": "The 80-hour total is a nominal sum; deck work and recordings may exceed lesson times, and no pilot has been run.",
+   "decision": "fixed",
+   "reason": "Partial. Added a sentence to scope_notes saying the hours are planning estimates and a learner new to the script may need more time for the review deck and recordings. No minutes were changed, and a pilot with learners cannot be done by editing text.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R002",
+   "severity": "high",
+   "location": "O3, formative assessment, Module 2",
+   "summary": "The specification promised listening feedback and course audio, but the course has none; lessons 2.2 and 2.4 rely on a reader or a recorded course.",
+   "decision": "fixed",
+   "reason": "Partial. Confirmed that the course has no audio. The formative text, the module 2 practice, the module 12 primary source, portfolio item Three (the old 'course audio'), the final and the scope notes now say that sound comes from a reader or a recorded course. Producing native-speaker audio is outside the text and was not done.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R003",
+   "severity": "high",
+   "location": "O6, vocabulary sets 1 to 9",
+   "summary": "The nominal 400 counts repeated items (e.g. rahma appears in sets 3 and 9), so it is not 400 distinct headwords.",
+   "decision": "fixed",
+   "reason": "Confirmed (rahma is in 06-04 and 12-03). The short description, description, O6, the 12.4 objective and portfolio item Six now speak of about 400 vocabulary entries and note that a few words recur across sets. No canonical lemma register was built.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R004",
+   "severity": "medium",
+   "location": "O6 and vocabulary rubric",
+   "summary": "Recall from English to Arabic without context has several valid answers.",
+   "decision": "fixed",
+   "reason": "Partial. O6 now says recall runs from the course's English gloss to the Arabic, which ties the prompt to the gloss given. How individual exercises score answers lives in the lesson files, which are outside this group.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R005",
+   "severity": "high",
+   "location": "O8, transcription and assessment",
+   "summary": "Exact round-trip conversion is required with a plain transliteration that lesson 2.4 shows to be lossy.",
+   "decision": "fixed",
+   "reason": "O8, the 12.2 objective and portfolio item Four now require Arabic-to-Latin in the plain and precise spellings and Latin-to-Arabic only from the precise spelling, which lessons 2.4 and 12.2 already teach and use.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R006",
+   "severity": "medium",
+   "location": "Scope notes, description, Module 9",
+   "summary": "The claim that no grammatical category beyond noun, verb and particle is named, and no case ending explained, contradicts lessons that teach gender, number, pronouns and mention case endings.",
+   "decision": "fixed",
+   "reason": "Confirmed (09-01, 10-01 and 10-02 name case endings). The description and scope notes now say that gender, number, the article and the pronouns are introduced for recognition, and that case endings are pointed out but their system belongs to ARB102. The module 9 summary says the same.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R007",
+   "severity": "medium",
+   "location": "Scope notes; lesson 8.3",
+   "summary": "'Teaches no rule of tajwid' conflicts with teaching the heavy and light lam of the divine name.",
+   "decision": "fixed",
+   "reason": "The scope notes now say the course does not teach tajwid, describes a few features of careful Classical Arabic pronunciation that tajwid also treats (naming the lam of the divine name) as features of reading, and refers the full rules in recitation to a qualified teacher. The point about early Qur'anic reading signs was not verified and was not acted on.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R008",
+   "severity": "medium",
+   "location": "Module 3 summary",
+   "summary": "'Arabic is always written joined' is false as an absolute.",
+   "decision": "fixed",
+   "reason": "Now reads 'Arabic is a joined script: within a word, letters connect wherever their shapes allow', which fits the six non-joining letters in the next sentence.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R009",
+   "severity": "medium",
+   "location": "Lesson 2.3 objectives",
+   "summary": "In the rendered PDF, the sequence of bare Arabic letters in the emphatic-pair objective was ambiguous.",
+   "decision": "fixed",
+   "reason": "Each letter is now named in Latin with its glyph in an isolated parenthesis (e.g. sin ⁦(س)⁩ from sad ⁦(ص)⁩), so the pairs read correctly in either direction. The order of the pairs is unchanged.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R010",
+   "severity": "high",
+   "location": "Lesson 11.1 objectives; O7",
+   "summary": "Removing long vowels is not a general method of extracting roots; weak and doubled roots break it.",
+   "decision": "fixed",
+   "reason": "Partial. The 11.1 objective now limits the method to words with three sound root letters, adds the pattern's added consonants, and requires a check against a family of known words. The lesson body, which already warns that waw, ya' and hamza can be root letters, is outside this group.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R011",
+   "severity": "high",
+   "location": "Reading list and citations",
+   "summary": "Citations name books or chapters, not pages or editions, so they cannot back individual claims.",
+   "decision": "fixed",
+   "reason": "Partial. Softened the overclaim in r4 ('the reference for every rule' is now 'the main reference for the rules'). Adding page-level anchors, a register linking each claim to its source and a reviewer is outside the text. Page numbers cannot be added without checking the editions, so none were invented.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R012",
+   "severity": "high",
+   "location": "Assessment blueprint and final",
+   "summary": "The final is described, but no item bank, audio, keys or alternative forms exist.",
+   "decision": "fixed",
+   "reason": "Partial. The final's description now says that its listening parts need a reader or a recorded course, that retaking it with different passages is intended, and that the specification sets parts and weights but does not contain the items, keys or passages. Building the assessment package is outside the text.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R013",
+   "severity": "high",
+   "location": "Review metadata",
+   "summary": "Status is draft and asks for subject and pedagogy review; no human sign-off is shown.",
+   "decision": "rejected",
+   "reason": "On 10 December 2026 the founder decided that completed courses are released after this AI review without human review, and the release record states this truthfully. The review block was not edited.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R014",
+   "severity": "high",
+   "location": "Free access and optional resources (r5)",
+   "summary": "Alif Baa, a book that must be bought, is the only named recorded model, so a learner without money or a reader cannot do the listening work alone.",
+   "decision": "fixed",
+   "reason": "Partial. The r5 note now says the course has no audio of its own, that Alif Baa is the recorded model the lessons name most often, and that without it a learner needs a reader or must fall back on the weaker method of a delayed self-recording. Providing free, licensed audio is outside the text.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R015",
+   "severity": "medium",
+   "location": "Accessibility and self-paced learning",
+   "summary": "No equivalent route for blind, low-vision, Deaf or hard-of-hearing learners, and speed is treated as mastery.",
+   "decision": "fixed",
+   "reason": "Partial. The scope notes now say plainly that the course relies on sight and hearing and does not yet offer equivalent routes, and that speed targets are practice aims, not conditions of passing. Building accessible alternatives is outside the text.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R016",
+   "severity": "medium",
+   "location": "Portfolio and privacy",
+   "summary": "Recordings are required, but storage, upload and consent are not explained.",
+   "decision": "fixed",
+   "reason": "The portfolio brief now says learners make and keep every recording on their own device and that the course asks them to upload nothing. This is true: the site is static and has no upload or audio feature.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R017",
+   "severity": "medium",
+   "location": "Adult-learning tone and assessment across lessons",
+   "summary": "Long English self-reports can test English writing more than Arabic, and the models assume the learner made errors.",
+   "decision": "fixed",
+   "reason": "Partial. Portfolio item Seven is now a short note, which may be a list or table, and may record that no error recurred. The min_words settings of lesson exercises are in the lesson files, which are outside this group.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R018",
+   "severity": "medium",
+   "location": "Vocabulary provenance (short description)",
+   "summary": "The claim that these are the 400 words the rest of year 1 uses most has no frequency analysis behind it.",
+   "decision": "fixed",
+   "reason": "The short description now reads 'a core vocabulary of about 400 words chosen from the terms of the other year 1 courses', which describes a teaching selection and makes no frequency claim. The description already said the words were 'taken from' those courses.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R019",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.1: Five facts; Summary; review cards",
+   "summary": "'Twenty-eight letters, and they are consonants' contradicts alif (and waw, ya') writing long vowels.",
+   "decision": "fixed",
+   "reason": "01-01 now says the letters 'write consonants' and that alif, waw and ya' also write long vowels (Five facts and Summary). Not done: a course-wide consonant/phoneme/hamza inventory through Module 7, which is outside these files.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R020",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.1: Skeletons and dots; pre1; q6",
+   "summary": "'Eighteen isolated outlines' is a counting convention, not a font-independent fact.",
+   "decision": "fixed",
+   "reason": "The count (verified: 18 under the lesson's grouping) is now stated as 'in ordinary print and as this course counts them', with a note that other groupings and hands differ, in pre1, the Skeletons paragraph and q6.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R021",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.1: Alif; Summary; review card",
+   "summary": "Says initial alif carries hamza and the word starts with a 'clear, clean vowel'.",
+   "decision": "fixed",
+   "reason": "Now 'often carries' the hamza, the word begins with the catch then a vowel (not a bare vowel), and a preview notes words beginning with an unmarked alif (module 7). Summary and card changed to 'often'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R022",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1: Why this matters; Worked example",
+   "summary": "Unsupported claims that fluent readers use the three-step method and that memorisers confuse letters for months.",
+   "decision": "fixed",
+   "reason": "Reworded as a teaching device ('usually finds the look-alikes harder'; 'not a claim about how every fluent reader's eye works'); the worked example no longer says fluent readers do the same three things.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R023",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1: Writing the letters",
+   "summary": "'Dots always come last' and fixed strokes presented as invariant.",
+   "decision": "fixed",
+   "reason": "Dots-last is now 'the way beginners are usually taught', and the stroke table is introduced as one common beginner's model of naskh that teachers vary. Stroke-order diagrams or video cannot be produced by text editing and were not added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R024",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1: Read the source, Qur'an 106:3",
+   "summary": "Description assumes a particular rendering of the verse and verse marker.",
+   "decision": "rejected",
+   "reason": "Checked against data/passage/quran-106-3.yaml (Tanzil Uthmani text) and render.mjs: the verse number is rendered as a circled span after the text (far left), and the four words, the free alif endings of the first and third words, the dhal, the shadda on rabb, the dotted medial ba' and ya' of al-bayt and the kasra all match what the site shows.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R025",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.2: The heavy letters; Summary",
+   "summary": "'Four heavy letters' presented as if it were the whole of tafkhim.",
+   "decision": "fixed",
+   "reason": "Added a paragraph: the four are this course's grouping, the modern emphatics and the grammarians' 'covered' letters; recitation also speaks of seven 'raised' letters (adding kha', ghayn, qaf) and other heavy contexts, a different grouping not taught here. Summary and card scoped to 'of this course'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R026",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2: Fa' family; c2; Common mistakes",
+   "summary": "'One dot always fa', two always qaf' and 'inside a word only dots' overgeneralise.",
+   "decision": "fixed",
+   "reason": "Scoped to ordinary modern (eastern) print and to initial/medial position, with bodies returning at word end; the Maghribi note now says it is a living convention in some North and West African prints and is cross-referenced from Common mistakes; c2, Summary and card aligned.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R027",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2: Read the source, 38:1 and 50:1",
+   "summary": "Claims the basmala is not part of the displayed line, so the lesson's directions are layout-dependent.",
+   "decision": "rejected",
+   "reason": "data/passage/quran-38-1.yaml and quran-50-1.yaml include the basmala at the start of the verse-1 text, and render.mjs prints that text as one line, so the lesson's description (and its existing note that the English starts after the basmala) matches what the site shows.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R028",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2: Read the source, disconnected letters",
+   "summary": "'Many commentators say the meaning is known to God alone' is uncited.",
+   "decision": "fixed",
+   "reason": "Replaced 'many' with an attribution: Sunni commentators such as al-Tabari and Ibn Kathir, at the opening of sura 2, report several explanations, one being that the meaning is known to God alone; the course does not choose among them. No page numbers were added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R029",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3: Any letter in two seconds; q8",
+   "summary": "Two-second benchmark presented as a standard; q8 assumes errors.",
+   "decision": "fixed",
+   "reason": "Two seconds is now a personal target with accuracy first and extra time allowed; q8 prompt and rubric allow 'if you missed none, which were slowest'; Summary and card updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R030",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3: Alphabet table; sound categories; q2",
+   "summary": "18 familiar / 9 new sounds ignores accent variation.",
+   "decision": "fixed",
+   "reason": "Scoped to 'standard British or American English', called a rough guide, with Scottish kh, the tapped r and non-English first languages mentioned; q2 explain, Summary, card and 02-01 pre1 updated. Audio and IPA not added (cannot be produced here).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R031",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.3: Worked example, nun vs ba'",
+   "summary": "'Below would have made it ba'' ignores the bowl versus boat outline.",
+   "decision": "fixed",
+   "reason": "Now decided by the dot above and the deep bowl together; a shallow boat with its dot below would be ba'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R032",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4: Alphabetical order; q4; Common mistakes; Summary",
+   "summary": "Says every dictionary uses surface alphabetical order and never abjad; ignores root order and Kitab al-'Ayn.",
+   "decision": "fixed",
+   "reason": "Now: indexes, lists and some dictionaries order words as spelled, most Arabic dictionaries apply the order to roots, and a few early dictionaries (the one met in module 2) had their own order. q4 restricted to 'an index of words'; 'never' softened; Summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R033",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4: Abjad order",
+   "summary": "Says the last six letters are sounds Arabic 'needed in addition', oversimplifying inheritance.",
+   "decision": "fixed",
+   "reason": "Reworded: the abjad follows the older order 'in outline', sound correspondences are not always simple, and the six dotted letters write Arabic sounds the inherited alphabet had no letters for (the sounds existed). Summary aligned. No epigraphic citation added; the North African variant was already mentioned.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R034",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.4: Pen rules; q7; Read the source",
+   "summary": "'Three zones' but the table has four classes, applied to isolated forms only.",
+   "decision": "fixed",
+   "reason": "Rule 2 now names three zones and four classes of isolated letter and notes that joined forms and typefaces vary; table header, q7 prompt, worked example, Read the source and Summary use 'class' or 'standing alone'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R035",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4: Read the source, 96:3-5",
+   "summary": "Bukhari first-revelation report cited without number; scope of the report vs selected verses.",
+   "decision": "fixed",
+   "reason": "Now cites 'A'isha's report on the beginning of revelation in al-Bukhari's Sahih, no. 3 in the common numbering (matching data/passage/nuzul-iqra-bad-al-wahy.yaml), and says the verses belong to the opening passage of sura 96, the first part revealed.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R036",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1: Map; Summary",
+   "summary": "Table presented as Sibawayhi's though it drops alif from his 29-letter inventory.",
+   "decision": "fixed",
+   "reason": "Table introduced as 'adapted from' Sibawayhi for this course, excluding alif, which he lists with hamza and light ha' (29 letters); the 6+18+4 count is called a modern count not identical to his inventory; Summary updated. His own classification remains in the Read the source paraphrase.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R037",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.1: three questions; q1; q5; Summary; card",
+   "summary": "'Same place always differ in voice or stopping' fails for b/m and others.",
+   "decision": "fixed",
+   "reason": "Now 'differ in some other way', naming nasality (m vs b), lateral airflow (l) and heaviness, with the three questions called a first tool; q1 explain, q5 option, Summary and card updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R038",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1: Map and production table",
+   "summary": "Waw as two lips together and jim/shin/ya' at one point conflate makharij with modern phonetics.",
+   "decision": "fixed",
+   "reason": "Station 15 and the production table say lips closed for ba'/mim and rounded for waw; a note gives the modern view (waw rounded with the tongue back raised; jim and shin just behind the gum ridge, ya' at the hard palate) and calls the grammarians' stations broader regions; two cards updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R039",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1: Al-Khalil ordering",
+   "summary": "Later report on why 'ayn was chosen is unattributed.",
+   "decision": "fixed",
+   "reason": "Attributed to a report transmitted from al-Layth ibn al-Muzaffar and quoted by al-Azhari in the introduction to Tahdhib al-lugha, distinguished from the Kitab al-'Ayn introduction's own reason; the alif clause softened to 'a weak letter'. No edition or page given (none to hand).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R040",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.1: Producing consonants; q8",
+   "summary": "Self-drawn anatomy and comparison against written descriptions in place of a model.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says a check against written descriptions is provisional and unconfirmed until a model or reader hears it, and q8 rubric and model answer reflect that. Reviewed sagittal diagrams, model audio/video and a correction pathway cannot be produced by text editing and were not added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R041",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2: Key idea; card; Summary",
+   "summary": "'Alif is a shape; hamza is a sound' misdescribes both.",
+   "decision": "fixed",
+   "reason": "Key idea now separates the letter alif, the written hamza sign and the consonant sound; card and Summary aligned.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R042",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.2: 'Ayn production; table; Worked example; Common mistakes",
+   "summary": "Tells learners to strain as if lifting and to exaggerate force.",
+   "decision": "fixed",
+   "reason": "Replaced with a gentle narrowing (tongue root drawing back), 'work gently, stop if strained or sore', variation between speakers and a model as guide; holding 'ayn framed as a practice exercise; 'exaggerate' replaced with 'a little clearer, without straining'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R043",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2: kha'/ghayn contrast; Read the source",
+   "summary": "Equates Kitab al-'Ayn's 'hoarseness' with voicelessness as fact; 'one thing only' unqualified.",
+   "decision": "fixed",
+   "reason": "'Hoarseness' read as lack of voice is now labelled a modern interpretation (Read the source and Summary); the kha'/ghayn one-feature contrast is scoped to the pronunciation taught, with a note on speaker variation in place and strength; q3 cloze qualified.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R044",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2: kha'/ghayn table",
+   "summary": "ghamr glossed simply as 'flood'.",
+   "decision": "fixed",
+   "reason": "Gloss changed to 'abundant water, a flood', the standard dictionary sense. Full vowelling and a recorded source lemma were not added; the table deliberately prints separated letters with a transliteration.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R045",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.3: Why this matters",
+   "summary": "qalb/kalb grouped with emphatic pairs as 'a plain consonant and its deeper partner'.",
+   "decision": "fixed",
+   "reason": "The opening now says qalb/kalb is a contrast of place, and the other pairs are plain vs heavy at the same place.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R046",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.3: Dal and dad; Summary",
+   "summary": "Modern dad taught as 'the pronunciation to learn' without fencing it off from recitation.",
+   "decision": "fixed",
+   "reason": "Now 'the pronunciation this course teaches for modern formal Arabic'; recitation teachers describe dad by its classical point of articulation through their own teachers, the course claims no equivalence, and learners of recitation are pointed to a qualified teacher; a Summary line added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R047",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3: Vowel colour; Common mistakes; Summary; card",
+   "summary": "Bright 'cat' vs dark 'father' presented as a rigid universal rule.",
+   "decision": "fixed",
+   "reason": "English vowels called rough guides, variation by speaker and region noted, darkening a matter of degree, ra' and throat letters mentioned, 'tendencies not a rule'; Common mistakes, Summary and card softened. Audio and IPA not added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R048",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3: Qaf production; q6; also 01-02, 01-03, 02-01 tables",
+   "summary": "'Push back as far as you can' and 'shorter' as defining features of qaf.",
+   "decision": "fixed",
+   "reason": "Qaf described as a voiceless uvular stop vs velar kaf, with a small relaxed move back and no forced retraction; 'shorter' removed; 'as far back as you can' also replaced in 01-02, 01-03 and 02-01, and in q6, the q9 model, Summary and card.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R049",
+   "severity": "low",
+   "location": "Module 2, Lesson 2.3: Tip-of-tongue table",
+   "summary": "Says nine letters but the table holds ten with modern dad.",
+   "decision": "fixed",
+   "reason": "Now 'the nine letters of Sibawayhi's stations 11 to 13 ... with dad added where most speakers make it today', the addition labelled as the course's, ten in all.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R050",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.4: Transliteration; q8; Summary",
+   "summary": "Precise spelling claimed exact in both directions.",
+   "decision": "fixed",
+   "reason": "Added a transliteration vs transcription definition and what the spellings omit (silent letters, hamza seat, final alif/alif maqsura/ta' marbuta); an Adham example shows d+h ambiguity remains in the precise spelling; q8 explain and Summary no longer claim exactness in both directions.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R051",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4: Consonant table and examples",
+   "summary": "Precise initial hamza ʾ but Ibrāhīm, Isḥāq omit it.",
+   "decision": "fixed",
+   "reason": "Stated the convention: the module writes the opening ʾ when teaching the sound (ʾamal) and follows the usual scholarly and library habit of omitting it in names and cited words (Ibrāhīm, Isḥāq). No machine-readable convention published (outside these files).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R052",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.4: Listening test; Summary; card; q10",
+   "summary": "Ten-item visible-pair test presented as establishing mastery.",
+   "decision": "fixed",
+   "reason": "Called a practice test with a target, not a pass mark; limits stated (sampling, visible pairs, one voice), per-contrast note-keeping and several speakers suggested; Summary, card and q10 rubric/model use 'target'. Held-out multi-speaker audio trials cannot be produced here.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R053",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4: Pronunciation checklist",
+   "summary": "Heaviness 'only for them' and vowel-colour criteria conflict with qaf/kha'/ghayn.",
+   "decision": "fixed",
+   "reason": "Question 4 now applies only to the four heavy letters and their partners, with 'not tested' for others (qaf, kha', ghayn checked under place); question 5 allows darkening beside qaf, kha', ghayn and checks against the model; the routine allows 'not tested'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R054",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4: Read the source, Nawawi 32",
+   "summary": "Ibn Rajab's view cited without edition or pages.",
+   "decision": "fixed",
+   "reason": "Added source ibnrajab (Jami' al-'ulum wa-l-hikam, Dar Ibn Kathir 1429/2008, hadith 32, pp. 667 to 683, as recorded in data/passage/arbaun-32.yaml) with markers, and said the course translation is one interpretation, not a full definition. No Arabic passage quoted.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R055",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1: Head/tail rule; Summary; cards",
+   "summary": "'Head and dots always kept' and 'heavy ta' never changes' overgeneralise across fonts.",
+   "decision": "fixed",
+   "reason": "The key idea is framed as a model of ordinary print that preserves identifying features, with variation in dot placement, head drawing and ligatures noted; 'never changes'/'the same' softened to 'hardly changes'/'much the same' in text, cloze, Summary and card. No glyph samples added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R056",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2: Pieces and gaps; Read the source; exercises; Summary; card",
+   "summary": "Narrower gap inside a word presented as a reliable rule.",
+   "decision": "fixed",
+   "reason": "Width is now a hint in careful print, unreliable in justified text, some fonts, manuscripts and screen text, to be confirmed by the letters (gap after one of the six, a known word); c2, q7, q9, Common mistakes, Summary and card aligned.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R057",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2: Rule of six non-joiners",
+   "summary": "Piece-counting rule only works for the 28 basic letters.",
+   "decision": "fixed",
+   "reason": "Scoped the rules to the twenty-eight letters and named the exceptions taken up later (free-standing hamza, the special finals of lesson 4, lam-alif); Summary says the same.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R058",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.3: Read the source, Nawawi 34",
+   "summary": "Hadith on changing wrongdoing by hand used without context on scholarly conditions.",
+   "decision": "fixed",
+   "reason": "Kept the passage (it serves only as print) and added an attributed note: Sunni commentators, among them Ibn Rajab (new source entry, hadith 34, pp. 698 to 709), read hand/tongue/heart as grades by ability and discuss authority and avoiding greater harm; the lesson gives no ruling and does not present it as a mandate to act against others.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R059",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3: Joining shapes; Summary",
+   "summary": "Four shapes of ha' (and kaf forms) presented as fixed.",
+   "decision": "fixed",
+   "reason": "Added that the shapes are those of the naskh print model and that other typefaces, calligraphy and hands vary, especially joined ha' and kaf; Summary scoped. A second font chart was not added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R060",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.4: Read the source, Nawawi 3",
+   "summary": "Translation has 'His servant' where common editions of the Forty read 'Messenger of God'.",
+   "decision": "fixed",
+   "reason": "Did not remove the words: data/passage/arbaun-03.yaml, which the site shows, reads 'abduhu wa-rasuluhu' following Ibn Rajab's printed text, so the translation is faithful. Added a passage note on the wording (with a new ibnrajab source, hadith 3, pp. 121 to 130); the 22-word count matches the displayed line.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R061",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4: Special forms; Summary; Common mistakes",
+   "summary": "Undotted final ya' treated solely as alif maqsura.",
+   "decision": "fixed",
+   "reason": "The Careful callout now also names the printed Qur'an and manuscripts, says to use word, sound and context there, and scopes the rule to this course and most modern print; Summary and Common mistakes scoped likewise.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R062",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, history of vowel signs; source",
+   "summary": "Al-Dani account lacks edition/page; tradition vs manuscript evidence",
+   "decision": "rejected",
+   "reason": "Rejected as a change: No edition or page of al-Muhkam is recorded in the lesson's sources and none may be invented. The lesson already labels the account a transmitted tradition and a paraphrase, uses 'is credited with' throughout, and keeps the manuscript evidence (red dots, Versteegh) separate; adding a sourced edition/page is left for a later pass.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R063",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, vowel descriptions",
+   "summary": "English vowel analogies presented as if exact",
+   "decision": "fixed",
+   "reason": "Analogies now 'roughly as in', with a note that English vowels vary and Arabic short vowels shift with neighbouring consonants. Removed the claim that the script trainer plays sound (it cannot); points to a teacher or Alif Baa recordings. No audio or IPA added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R064",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.2, syllable types; summary; exercises",
+   "summary": "CV/CVC taught as the only syllables; no-two-sukuns rule absolute",
+   "decision": "fixed",
+   "reason": "Scoped to 'the two kinds met so far' with a pointer to long-vowel syllables in module 5; the two-sukun rule is now limited to ordinary vowelled print and its limits stated (pause, long vowel before a doubled consonant). Summary, cards, q4 and q5 aligned; 6.2 pre2 adjusted to match.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R065",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, exercise c2",
+   "summary": "Whole words classified as CVC",
+   "decision": "rejected",
+   "reason": "The c2 prompt already reads 'Is the first syllable of each word open or closed?' and its explain says to look at the second letter; the exercise classifies first syllables, not whole words.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R066",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, three-letter words",
+   "summary": "Three vowel templates presented as all simple past verbs",
+   "decision": "fixed",
+   "reason": "Scoped to sound three-consonant verbs of the simplest form (Form I), with weak, doubled and four-consonant verbs deferred to Arabic II; cloze q4, summary and card updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R067",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Read the source (Ajurrumiyya)",
+   "summary": "No edition named; 'by convention' only one reading of bi-l-wad'",
+   "decision": "fixed",
+   "reason": "Added a note that 'by convention' is the reading most commentators give and that some take bi-l-wad' as 'by intention', and stated honestly that the vowelling is the course's own and follows no named edition. No edition, editor or page was invented; collation with 9.1/12.2 not done (other agents' files).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R068",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, vocabulary and Read the source",
+   "summary": "'Every word readable' claim vs source extract with later marks",
+   "decision": "fixed",
+   "reason": "The claim is now limited to the four vocabulary sets, with an explicit note (and summary line) that the source passage is real print with later marks, read only for known words. No separate graded reading was written.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R069",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, source Abu Dawud 3641",
+   "summary": "Mid-report excerpt without full reference or boundary",
+   "decision": "fixed",
+   "reason": "Added the full reference (no. 3641, opening the Book of Knowledge, per the record's provenance), stated that the record keeps only the end and the translation covers exactly that extract, and added a neutral note that the chain and standing are discussed by hadith critics and the extract is reading practice, not a ruling. No grade given (none in the record or lesson sources); no link added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R070",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.4, note after Set 1a",
+   "summary": "qalam/khabar/sabab said to have fatha on every consonant",
+   "decision": "fixed",
+   "reason": "Now: fatha on the first and second consonants and no mark on the last as listed, pattern fa'al, explicitly distinguished from the verb shape fa'ala; summary line updated likewise.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R071",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, long vowels",
+   "summary": "'Matching letter has no mark' stated as universal",
+   "decision": "fixed",
+   "reason": "Scoped to the printing the course uses, noting the printer's sukun on the long-vowel letter as an accepted convention (lesson 5.2); key idea, test bullets and summary say 'no vowel of its own'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R072",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, vowel duration and emphatics",
+   "summary": "Two-beat ratio treated as fixed physical fact",
+   "decision": "fixed",
+   "reason": "Now 'roughly twice as long at the same pace', contrast-based, with the beat described as a learning aid and explicitly not the timing rules of Qur'anic recitation; summary, card and opening adjusted. References to hearing pairs in the script trainer replaced by teacher/recording (Alif Baa). No audio produced.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R073",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, source Abu Dawud 1134",
+   "summary": "Religious report used as linguistic authority; vowelling editorial",
+   "decision": "rejected",
+   "reason": "The lesson already uses the report only as reading practice and cites Wright and Haywood for the sound analysis; the vowels shown are those of the museum's vowelled record (hadith-api Arabic edition), not restored by the course.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R074",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, waw and ya' rule table",
+   "summary": "Mark-based test fails in partially vowelled print",
+   "decision": "fixed",
+   "reason": "Added a paragraph and a summary line restricting the test to fully vowelled print and stating that in partly vowelled print knowing the word or context decides (module 12).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R075",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3, small alif examples",
+   "summary": "Small alif vs full alif not aligned per word",
+   "decision": "fixed",
+   "reason": "Added a note that only the long a marked by the small alif is hidden, that the second a of hadha and ha'ula'i is a full alif and the i's of hadhihi plain kasras, with letter-by-letter alignment for hadha and hadhihi.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R076",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3, madda; summary",
+   "summary": "Madda presented as always hamza + long a",
+   "decision": "fixed",
+   "reason": "Scoped to ordinary spelling, with a paragraph separating the printed Qur'an's same-shaped lengthening sign (a recitation mark taught in the Qur'an course); cloze q3, q4 explain, Careful box, summary and card aligned.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R077",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4, Read the source, Abu Dawud 1582",
+   "summary": "Report with rulings presented without grade",
+   "decision": "fixed",
+   "reason": "Added a neutral note (5.4 and its reuse in 6.3) that hadith critics have discussed the chain and do not all grade it alike, that the museum's record gives no grade and the lesson does not grade it, and that nothing is offered as a ruling. No grade (e.g. al-Albani's) stated because neither the record nor the lesson sources give one; the passage was not replaced (record choice is outside these files). Worth a later decision on swapping the extract.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R078",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4, source rhythm table",
+   "summary": "al-i-ma-ni labelled as vowel lengths, conflating weight and length",
+   "decision": "fixed",
+   "reason": "Now 'syllable lengths': al is long because closed though its a is short; i and ma long vowels; ni short. Added that in the report the article's a drops in running speech (ta'ma l-imani).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R079",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, short and long syllables; summary",
+   "summary": "Binary labels omit superheavy syllables, blur syllable vs vowel length",
+   "decision": "fixed",
+   "reason": "Added that 'long' describes the syllable not its vowel, gave the light/heavy terms and the extra-heavy CVVC/CVCC kinds at a pause, stating that the course counts them as long; summary updated. Terminology of exercises kept (short/long) for continuity.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R080",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4, Set 2b",
+   "summary": "All ten words said to be fa'il and names/qualities of God",
+   "decision": "fixed",
+   "reason": "Set renamed; only rahim, karim, 'azim, hakim, 'alim described as fa'il adjectives occurring (with the article) among divine names studied in the belief course; yaqin marked as a fa'il noun; mizan (mif'al), sirat (fi'al), nur and nar marked as other shapes and not names of God. Key idea and summary softened to 'often'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R081",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, Set 2a and Adding set 2",
+   "summary": "salat/zakat spellings conflict with the pause rule for ta marbuta",
+   "decision": "fixed",
+   "reason": "Added a note that salat and zakat are conventional English spellings of the terms, read strictly as salah/zakah at a pause and salatu/zakatu running on, with the same short-long pattern. No audio added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R082",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1, tanwin and definiteness; summary",
+   "summary": "Tanwin taught as the mark of indefiniteness",
+   "decision": "fixed",
+   "reason": "Now 'usually goes with indefiniteness on ordinary nouns'; added recognition-level cases: names with tanwin (Muhammadun, Zaydun, 'Uqaylin), words without it ('Umaru, Ibrahimu), and the construct dropping it; corrected the old line saying names take no tanwin. q4, Common mistakes, summary, cards and 6.3 phrasing ('a definite word cannot have tanwin') aligned to 'a word with the article never carries tanwin'.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R083",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1, accusative tanwin spelling; exercises",
+   "summary": "Only two no-alif exceptions listed",
+   "decision": "fixed",
+   "reason": "Added final hamza on alif (malja'an) and words already ending in alif or alif maqsura, contrasted juz'an and shay'an which keep the alif, and noted typographic placement variants; key idea, c2 and q1 explain, cloze q1, summary, card and the 6.3 worked example updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R084",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, shadda; vowel positions",
+   "summary": "'Pronounced twice' may prompt two releases; kasra placement",
+   "decision": "fixed",
+   "reason": "Clarified one longer consonant with a single closure and single release for stops, no inserted vowel; key idea, summary and a Common-mistakes line updated. Both kasra placements were already shown. Script-trainer listening references replaced with teacher/recording. Title unchanged (not mine to change); no audio produced.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R085",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, doubling middle consonant",
+   "summary": "Causative/intensive stated too broadly; root doubling not distinguished",
+   "decision": "fixed",
+   "reason": "Stated as a tendency of one derived form, not a rule, and distinguished root doubling with madda 'he stretched'; summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R086",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, proofreading; summary",
+   "summary": "'Impossible syllables' too broad",
+   "decision": "fixed",
+   "reason": "Proofreading standard scoped to fully vowelled running text, noting that pause forms and the printed Qur'an's special marks are not faults; q5 option explanation and summary aligned.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R087",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, mark reading routine",
+   "summary": "Faulty lines without authoritative keys; reviewer validation",
+   "decision": "rejected",
+   "reason": "Every faulty form in the table, exercises and worked example already gives its corrected form and the rule broken, and the Careful box lists accepted variants; reviewer validation of distractors is a human process editing cannot supply.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R088",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, sunna gloss",
+   "summary": "Sunna gloss merges hadith and fiqh senses",
+   "decision": "fixed",
+   "reason": "Gloss now 'the Prophet's practice; in law, also a recommended act', with a paragraph labelling the hadith, usul and fiqh senses and stating the fiqh sense is one technical use; summary line added. No named authorities cited (none in lesson sources).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R089",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, care note on kufr, shirk, nifaq",
+   "summary": "Compact glosses for terms with Sunni distinctions",
+   "decision": "fixed",
+   "reason": "Care note extended: the belief course sets out the kinds and degrees Sunni scholars distinguish, glosses are reminders not definitions, and knowing a word's meaning is not a judgement on anyone's faith. No cross-link added (no approved target known in these files).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R090",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, summary; worship terms",
+   "summary": "Sadaqa as voluntary only, though it also covers zakat",
+   "decision": "fixed",
+   "reason": "Gloss now 'charity, usually voluntary giving'; added that the zakat/sadaqa contrast is the law course's technical convention and that [[quran:9:60]] uses sadaqat, read by Sunni commentators as the obligatory alms; q3 explain, summary and card attributed accordingly.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R091",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.4, Read the source, Nawawi 3",
+   "summary": "'His servant' said to be an unverified addition",
+   "decision": "fixed",
+   "reason": "Kept the translation, which is faithful to passage/arbaun-03 (Ibn Rajab's printed text: 'abduhu wa-rasuluhu'), and added a note on the wording: many editions of al-Nawawi's Forty and al-Bukhari's version read 'Muhammad is the Messenger of God'. Word-count line now says 'the record's twenty-two words'. The 3.4 occurrence is another agent's file.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R092",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, initial hamza",
+   "summary": "Initial-hamza rules read as universal without previewing the linking hamza.",
+   "decision": "fixed",
+   "reason": "Added a short section naming the cutting hamza and previewing the linking hamza (bare alif, drops after another word) with a pointer to 7.3; scoped the Summary line. Madda was already explained as a distinct written form.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R093",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, hamza seats",
+   "summary": "Vowel-strength ranking presented as near-universal.",
+   "decision": "fixed",
+   "reason": "Replaced the one-line caveat with a recognition table of common exceptions and variants (qiraa, musaala, hay'a, ra'uf, mas'ul) and said the ranking is a guide, not a law.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R094",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, exercise c2, ra'uf",
+   "summary": "ra'uf has spelling variants the exercise ignored.",
+   "decision": "fixed",
+   "reason": "The exercise feedback now names the modern target spelling with waw and the older and Qur'an-copy spelling with the hamza alone as correct in its tradition; the same variant is in the new table. The classification itself (waw by the rule) is unchanged.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R095",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3, helping vowel",
+   "summary": "u-rule missed the condition that the damma be the verb's own.",
+   "decision": "fixed",
+   "reason": "Rule now says the third letter must have a damma of its own, with the imshu contrast and a referral to Arabic II; table row, exercise q3 item and Summary updated to match.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R096",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, bi-smi",
+   "summary": "Did not mention the conventional basmala spelling without alif.",
+   "decision": "fixed",
+   "reason": "Added that the formula bi-smi llahi is written without the alif by convention, contrasted with bi-smi abihi where it is written; added a Summary line.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R097",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, where the linking hamza is found",
+   "summary": "Short noun list presented as exhaustive and as a test for unvowelled print.",
+   "decision": "fixed",
+   "reason": "Noun list relabelled as the common members of a small closed list (Wright for the rest); 'every other word' scoped to words outside the categories; added that unvowelled print needs a vowelled text or dictionary for unfamiliar words.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R098",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.4, ab/abu",
+   "summary": "Rule 'ab becomes abu before a pronoun or name' was wrong.",
+   "decision": "fixed",
+   "reason": "Now teaches abu/aba/abi by position as recognition, with ra'aytu abaka and marartu bi-abika, abi as 'my father', names cited with abu and 'an Abi Hurayra in chains, Arabic II referral; exercise q4, card, Common mistakes, Summary and q7 model updated. Also dropped an inaccurate locator ('in the section on the hamza') from the Wright pointer.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R099",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, ahl al-bayt / ahl al-kitab",
+   "summary": "Ahl al-bayt and ahl al-kitab glossed without noting scope differs.",
+   "decision": "fixed",
+   "reason": "Kept the lexical gloss; added that scope depends on the text, giving the common Sunni usage first and the Shi'i view labelled, with referral to the belief and hadith courses; ahl al-kitab now 'most often' Jews and Christians with the edges left to the law course.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R100",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, article and tanwin",
+   "summary": "Implied every indefinite noun has tanwin and every definite one lacks it.",
+   "decision": "fixed",
+   "reason": "Added that the rule runs one way: names like Muhammadun are definite with tanwin, some nouns never take tanwin (6.1), and construct phrases like rasulu llahi are definite with neither; pre2 explanation, card and Summary adjusted.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R101",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, article always written the same",
+   "summary": "Absolute spelling claim conflicts with li- + al-.",
+   "decision": "fixed",
+   "reason": "Scoped to the article standing in front of its noun and named the li- exception with a pointer to 8.3; q1 explanation and Summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R102",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, articulation explanation",
+   "summary": "Articulatory explanation presented as exact although shin and jim do not fit.",
+   "decision": "fixed",
+   "reason": "Explanation now 'broadly'; added that the classical grammarians place shin with jim and ya' yet shin is solar, so articulation is a memory aid and the traditional list the rule; jim note no longer contradicts the earlier 'middle of the palate'; c1, q2, q3, Summary and cards updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R103",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, article written in full",
+   "summary": "'Always written in full' ignores li- and edition variation in marks.",
+   "decision": "fixed",
+   "reason": "Restated as 'the lam is written even when not heard' with the li- alif exception noted; mark conventions now 'in most vowelled print' with a note that editions differ; q4 feedback, Common mistakes and Summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R104",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, shortening a long vowel",
+   "summary": "Says long-vowel shortening before the article is context-specific, not general.",
+   "decision": "rejected",
+   "reason": "Shortening a long vowel before the two consonants of a linked article is the general rule of connected Classical Arabic (Wright, Thackston), which is the course's target; the lesson already contrasts the start of speech with connected speech and already shows fi l-bayti.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R105",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, divine name",
+   "summary": "'Begins with the article' settles a disputed derivation.",
+   "decision": "fixed",
+   "reason": "Now says the name is written and read like a noun with the article, attributes the derivation from the article plus a word for god to many grammarians and the underived-name view to others, says the course does not decide, and frames the heavy/light lam as the reading rule taught in recitation.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R106",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, Makka / al-Madina",
+   "summary": "'al-Madina always has the article' overstated.",
+   "decision": "fixed",
+   "reason": "Now states conventional city names, distinguishes the common noun madina and construct names like madinatu r-rasuli; Common mistakes, Summary and card updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R107",
+   "severity": "low",
+   "location": "Module 8, Lesson 8.4, prayer-time vocabulary",
+   "summary": "Time-of-day words not distinguished from prayer names.",
+   "decision": "fixed",
+   "reason": "Added that the five words are ordinary time-of-day words that also name the prayer held then (salat al-fajr or al-fajr), with timing left to the law course; Summary line added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R108",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.4, Read the source, Abu Dawud 1173",
+   "summary": "Lesson presents a stray alif left from a removed honorific without calling it an error.",
+   "decision": "fixed",
+   "reason": "Checked data/passage/abudawud-api-1173.yaml: the text has '-ا -' after 'A'isha's name. The lesson now calls it a fragment and an error in the museum's copy, not a word, and tells the learner to pass over it and not take it as a model. The same honest wording is applied to the 'ما' run on to 'Umar's name (عُمَرَما) in bukhari-api-1042, used in 8.1 and 9.3. Not done: editing the records, an archival field, and an audit of api-imported hadith strings, which are outside lesson editing and need a data-lane task.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R109",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, Set 5d, dar",
+   "summary": "ad-dar al-akhira glossed as a construct phrase.",
+   "decision": "fixed",
+   "reason": "Now glossed as noun plus adjective, 'the last abode', meaning the hereafter, and contrasted with the construct dar al-akhira, 'the abode of the hereafter'; the simple lexical entry with the article is kept.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R110",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.1, verb signs and particle test",
+   "summary": "Present prefixes treated as verb signs; no printed sign treated as proof of particle.",
+   "decision": "fixed",
+   "reason": "Removed the prefixes from the sign table and recast them as a clue that fails on nouns like yawm, tamr, nur, ard (not in Ibn Ajurrum); the particle test now says 'cannot take' the signs, with counterexamples and a 'not enough to tell, look it up' answer; Key idea, method, Common mistakes, Summary and card updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R111",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, ism and the -i ending",
+   "summary": "-i after a preposition presented as the only genitive sign; ism vs English noun.",
+   "decision": "fixed",
+   "reason": "The sign is now 'the genitive ending, usually -i', with a note that many names take -a and duals/plurals have their own endings (Arabic II), echoed in the worked example ('A'isha), term table and Summary; added a line that ism is wider than the English noun. Listing numbers among nouns was kept: it is the standard classification.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R112",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, gender",
+   "summary": "Broad gender rules stated as unqualified majorities.",
+   "decision": "fixed",
+   "reason": "ة is now 'the commonest feminine ending' and 'a strong hint, not a proof' (Hamza, Talha, khalifa); the no-ending groups are labelled tendencies ('most' paired body parts, 'many' place names) with dictionaries as the authority; other endings pointed to Wright; cloze, Key idea, method, Summary and card updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R113",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, agreement",
+   "summary": "Agreement rule omitted nonhuman plural and verb-first agreement.",
+   "decision": "fixed",
+   "reason": "Scoped the lesson to singular nouns and previewed nonhuman-plural feminine singular agreement (with 9.3's example) and verb-first agreement, deferred to Arabic II; Summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R114",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, number",
+   "summary": "'Most nouns take a broken plural' unverified; plural defined as three or more.",
+   "decision": "fixed",
+   "reason": "Changed to 'many nouns, including most in this course's sets' in the Learn text, q4 and Summary. Not changed: 'plural = three or more' is the standard grammatical definition (more than two) and the lesson is about grammatical number.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R115",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, sound plural endings",
+   "summary": "Sound plural endings shown without case vowels or construct na-deletion.",
+   "decision": "fixed",
+   "reason": "Added construct deletion of -na (mu'allimu l-madrasati) and the case endings -atu/-ati/-atun/-atin of the feminine plural (pointing to ayati in the passage), framed as recognition; Summary line added.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R116",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, plural tables",
+   "summary": "Plurals presented as single sense-independent pairs.",
+   "decision": "fixed",
+   "reason": "Added that each pair is the plural for the sense given, with 'abd (ibad vs abid) and sunna/sunan as examples, and Wehr for sense-by-sense plurals; Summary line added. Not done: validation of all fifty keys by a lexicographer, which editing cannot supply.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R117",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, collective nouns",
+   "summary": "Singulative in ة generalized to all collectives.",
+   "decision": "fixed",
+   "reason": "Text, q4 explanation, Summary and card now say many collectives (plants, animals, natural things) form a single item with ة, not every collective.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R118",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Set 6a, tariq",
+   "summary": "tariq labelled only masculine though used as both.",
+   "decision": "fixed",
+   "reason": "Gender now 'm (also f)' with a note that Arabic treats tariq as either and the course counts it masculine; the q6 model answer that called a feminine reading an error now uses a different noun. No precise Lane/Wehr locator was added, to avoid an unverified citation.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R119",
+   "severity": "medium",
+   "location": "10.1 attached pronouns table and summary",
+   "summary": "'Twelve' counts distinct forms, not the fourteen traditional slots; -nī on verbs.",
+   "decision": "fixed",
+   "reason": "Added a 'Twelve or fourteen?' note: fourteen person/gender/number places, twelve distinct forms because the duals serve both genders, and -nī as 'me' on verbs; summary updated. Verb-object forms remain deferred to later lessons.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R120",
+   "severity": "medium",
+   "location": "10.1 -hu becomes -hi; ab/akh long forms",
+   "summary": "Rule omits ay (yā' sākin) contexts and the case dependence of abū/abā/abī.",
+   "decision": "fixed",
+   "reason": "Rule now reads 'after i, ī or the y of ay', with ʿalayhimā and ilayhim added to the table and summary; added that abū-/abā-/abī- follow the case (abūhu, abāhu, abīhi), explained in Arabic II.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R121",
+   "severity": "high",
+   "location": "10.2 common prepositions; summary",
+   "summary": "maʿa and ʿinda are adverbial nouns (ẓarf) in traditional grammar; ḥattā has several uses.",
+   "decision": "fixed",
+   "reason": "Moved maʿa and ʿinda to a separate table and added a note: ḥurūf al-jarr proper versus ẓarf nouns whose following noun is genitive by iḍāfa; ḥattā scoped to its prepositional 'until' use with other uses deferred. Summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R122",
+   "severity": "medium",
+   "location": "10.2 genitive endings",
+   "summary": "'Takes -i' is false for duals, plurals, diptotes.",
+   "decision": "fixed",
+   "reason": "Rephrased in all three places as genitive (majrūr), on an ordinary singular noun the -i ending, with other nouns showing it differently in Arabic II.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R123",
+   "severity": "medium",
+   "location": "10.3 demonstrative spelling notes",
+   "summary": "Spelling notes describe dagger alifs not shown; long vowels not encoded.",
+   "decision": "fixed",
+   "reason": "Spelling note now gives the full vowelled forms with dagger alif (هٰذَا، هٰذِهِ، هٰؤُلَاءِ، ذٰلِكَ، أُولٰئِكَ) and says where the long ā is read in each; the table keeps the plain print form as stated. A native reviewer pass is outside what editing can do.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R124",
+   "severity": "medium",
+   "location": "10.3 demonstratives and agreement",
+   "summary": "hāʾulāʾi/ulāʾika are mainly for human plurals; non-human plurals take hādhihi/tilka.",
+   "decision": "fixed",
+   "reason": "Added a short note contrasting هَؤُلَاءِ الطُّلَّابُ with هَذِهِ الْكُتُبُ, noting older exceptions and Arabic II; added a summary line.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R125",
+   "severity": "medium",
+   "location": "10.3 Making sentences; summary",
+   "summary": "'No is in the present' too broad; phrase/sentence test also context-dependent.",
+   "decision": "fixed",
+   "reason": "Scoped to simple affirmative present statements in the intro, Learn, cloze, summary, card and common mistakes, naming laysa and kāna as Arabic II; added that the tanwin/article test is a first rule and context can make hādhā l-kitābu a sentence.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R126",
+   "severity": "high",
+   "location": "10.4 vocabulary sets",
+   "summary": "laysa is a verb and many question/time words are nouns, not particles.",
+   "decision": "fixed",
+   "reason": "Added a 'Grouped by job, not by word class' paragraph classing the particles, the noun question words and idhā/ḥīna/ayḍan/hunā/al-ān, and laysa as a verb (lastu, laysat); laysa marked as a verb in the table, exercise, pre-check explanation and summary.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R127",
+   "severity": "medium",
+   "location": "10.4 idhā / in / law",
+   "summary": "Expected/possible/unreal stated as categorical.",
+   "decision": "fixed",
+   "reason": "Reworded as typical uses, noted law also expresses a wish and that each has further uses; summary, card and common mistakes aligned. No legal consequence is drawn in the lesson.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R128",
+   "severity": "high",
+   "location": "10.4 Read the source, Abu Dawud 1028",
+   "summary": "Report presented as the Prophet's instruction; Abu Dawud's critical note truncated; grade not given.",
+   "decision": "fixed",
+   "reason": "Lead-in now says 'an instruction attributed to the Prophet'; added an 'About the text' note that the record stops at Abu Dawud's comment, summarising that comment (not raised to the Prophet by 'Abd al-Wahid from Khusayf; others differed over wording), that its standing is discussed by hadith critics, and that the extract is reading practice, not a ruling. No grade stated because neither the record nor the lesson sources give one; the passage was not replaced (record-level choice).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R129",
+   "severity": "high",
+   "location": "11.1 finding the root",
+   "summary": "Algorithm wrongly strips possible radicals and undoes every shadda; fewer-than-three diagnosis too loose.",
+   "decision": "fixed",
+   "reason": "Scoped the routine to sound roots and to forming a guess confirmed in the dictionary; step 4 now warns m/t/hamza can be radicals (maṭar, tamr, amr); step 5 distinguishes pattern doubling (ʿallama) from doubled roots (ḥ-b-b, m-d-d); the Careful box adds weak roots (qāla q-w-l, bāʿa b-y-ʿ) deferred to Arabic II; order exercise and summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R130",
+   "severity": "medium",
+   "location": "11.1 set 8, q-r-ʾ family",
+   "summary": "Qurʾān given as a plain root example without noting the derivation discussion.",
+   "decision": "fixed",
+   "reason": "Kept the word in the set and added a note that most derive it from qaraʾa while it is also a proper name and al-Shafiʿi is reported to have held it underived; pointed to qaraʾa, qirāʾa, qāriʾ as the plain examples.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R131",
+   "severity": "high",
+   "location": "11.2 reading unseen words; summary",
+   "summary": "'Patterns supply the vowels' overstates; one spelling fits several patterns.",
+   "decision": "fixed",
+   "reason": "Changed to 'suggest' in the intro, Learn, worked example, summary and the 12.3 pre-check; added the علم ambiguity (ʿilm, ʿalima, ʿallama) and the instruction to treat the pattern as a hypothesis decided by sentence and dictionary.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R132",
+   "severity": "medium",
+   "location": "11.2 pattern descriptions",
+   "summary": "Pattern senses insufficient for lexicalised words and weak roots; mafʿal/mafʿil unpredictable.",
+   "decision": "fixed",
+   "reason": "Added that mafʿal vs mafʿil is not predictable from meaning, that words like maktab are lexicalised, and that weak roots reshape patterns (qāʾil from qāla); summary line added. The existing tendency disclaimer is kept; a separate verified lexical key is not something the lesson text can add beyond Wehr already cited.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R133",
+   "severity": "medium",
+   "location": "11.3 numerals",
+   "summary": "Ignores use of Western digits 0-9 in Arabic print.",
+   "decision": "fixed",
+   "reason": "Intro, Learn and summary now say Eastern Arabic digits are common especially in Middle Eastern print while North African and much digital print uses 0-9; Persian/Urdu variants and left-to-right order were already taught.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R134",
+   "severity": "medium",
+   "location": "11.3 number words",
+   "summary": "'Two forms each' misleading for ithnān/ithnatān; polarity depends on the singular.",
+   "decision": "fixed",
+   "reason": "Added that polarity follows the gender of the noun's singular (ʿashru sinīna from feminine sana) and that the rule is for counted nouns, not counting aloud; summary now says one and two agree, three to ten take the opposite gender of the singular, and notes ithnāni/ithnatāni differ internally.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R135",
+   "severity": "high",
+   "location": "11.4 pause rules; summary",
+   "summary": "Tanwin-fatḥa rule stated without the ta' marbuta and alif maqsura exceptions; register unclear.",
+   "decision": "fixed",
+   "reason": "Rule 3 now names both exceptions (raḥmatan to raḥmah, maʿnan to maʿnā); key idea rewritten as an ordered check with ة first; summary and card add the exception; added that the rules are those of formal reading of classical prose. Model audio rejected: the course provides no audio.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R136",
+   "severity": "medium",
+   "location": "11.4 pausing scope",
+   "summary": "Punctuation vs actual pause, running-speech effects, Qur'anic waqf transfer.",
+   "decision": "fixed",
+   "reason": "Added that linking changes still apply inside the phrase, that editors' punctuation is a guide and the rules apply where one actually stops, and that the rules should not be carried over to Qur'anic recitation as they stand; common mistake adjusted.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R137",
+   "severity": "high",
+   "location": "12.1 connected reading; summary",
+   "summary": "Only three of four reports vowelled; unvowelled records undermine the vowelled reading objective.",
+   "decision": "fixed",
+   "reason": "Added a fully vowelled version of report 1 with transliteration (matching the museum record's consonantal text), made the unvowelled records an optional challenge after the vowelled reading, and said this is practice, not unseen assessment. Free audio and a held-out O1 passage are rejected as outside the text (no course audio; assessment items are not part of the lesson).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R138",
+   "severity": "medium",
+   "location": "12.1 Nawawi 12, 13, 16, 1",
+   "summary": "No grade for no. 12, no edition, awkward 'for a world'.",
+   "decision": "fixed",
+   "reason": "Added al-Nawawi's own description of no. 12 as ḥasan from al-Tirmidhi and others, with its chain left to the hadith courses; stated that no edition is specified; rendered dunyā as 'something of this world' / 'worldly gain' in passage and gist. No edition or page was invented.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R139",
+   "severity": "medium",
+   "location": "12.1 'in one breath'",
+   "summary": "Single-breath reading is unnecessary and inaccessible.",
+   "decision": "fixed",
+   "reason": "Replaced with reading in a few comfortable breaths with pauses at natural phrase breaks, in the intro and summary.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R140",
+   "severity": "high",
+   "location": "12.2 Ajurrumiyya source edition",
+   "summary": "'Standard school edition' unidentified; no audio or key.",
+   "decision": "fixed",
+   "reason": "Partial: replaced the claim with an honest statement that the text and marks follow common school printings, are not from one named edition, and that the marks are the course's own. Naming an edition/page and supplying audio were not done: no edition is recorded in the lesson sources and the course has no audio.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R141",
+   "severity": "high",
+   "location": "12.2 transliteration vs IJMES",
+   "summary": "'Close to IJMES with one difference' is inaccurate; it is a pronunciation transcription.",
+   "decision": "fixed",
+   "reason": "Rewrote: letter values follow IJMES, but the precise spelling records pronunciation and differs in three ways (assimilated article, elided article vowel, case endings and pause forms), naming plain and precise forms; exercise explanation, summary and card updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R142",
+   "severity": "high",
+   "location": "12.2 back into Arabic",
+   "summary": "Four rules cannot reliably reconstruct spelling (ى, دعا, dagger alif, verb -a).",
+   "decision": "fixed",
+   "reason": "Qualified rules 1 and 3 with 'usually', added a paragraph with counterexamples (ʿalā, fatā with ى; daʿā with alif; hādhā with no letter; verb-final short a) and said to use the rules on known or checked words and accept variants; summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R143",
+   "severity": "medium",
+   "location": "12.3 Kufic",
+   "summary": "Earliest Qur'an copies assigned to Kufic; Hijazi omitted.",
+   "decision": "fixed",
+   "reason": "Now says the very earliest Qur'an manuscripts are mostly in the sloping Hijazi hand, Kufic is a later label for a family of angular hands of the eighth to tenth centuries, inscriptions and coins, with classification debated; cited Blair without an invented page; summary updated.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R144",
+   "severity": "medium",
+   "location": "12.3 script recognition",
+   "summary": "No images of the three hands.",
+   "decision": "rejected",
+   "reason": "Asks for verified images or font samples with licences, which text editing cannot produce; the lesson already defers visual practice to real examples (q7) and to Blair and Safadi's plates.",
+   "commit": null
+  },
+  {
+   "id": "ARB101-R145",
+   "severity": "medium",
+   "location": "12.3 Abu Dawud 3906",
+   "summary": "Excerpt starts mid-event; 'denier' and kufr kinds unexplained; no grade.",
+   "decision": "fixed",
+   "reason": "Added an 'About the excerpt' note (occasion at al-Hudaybiya, the record breaks off after 'that one is a denier' and the translation completes it, also in al-Bukhari and Muslim) and a note on kāfir: root sense, the two readings discussed by commentators such as al-Nawawi (disbelief vs ingratitude), and that the lesson labels no one; glossary gloss extended. No grade invented.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R146",
+   "severity": "medium",
+   "location": "12.3 vocabulary set 9",
+   "summary": "Set 9 duplicates earlier words; ism/ḥarf glosses technical.",
+   "decision": "fixed",
+   "reason": "Reframed set 9 as a cumulative reading glossary, naming several revised words, and explained the ordinary vs grammatical senses of ism and ḥarf; summary updated. An exact count of genuinely new lemmas was not given, as it would need an audit of all earlier sets.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R147",
+   "severity": "high",
+   "location": "12.4 portfolio",
+   "summary": "Recording schedule (4, 8) and contents conflict with course.yaml (6, 9, 12; seven pieces).",
+   "decision": "fixed",
+   "reason": "Portfolio table rewritten to the seven pieces of course.yaml (recordings at modules 6, 9, 12; two 40-word copies; two dictations; transliteration both ways; twenty-word analysis; vocabulary record on three dates; error note), with a line to list missing pieces; q6 now compares with module 6; q7 rubric and model, summary and card aligned. Templates and earlier modules' prompts are outside my files.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R148",
+   "severity": "high",
+   "location": "12.4 unseen passage, Abu Dawud 1237",
+   "summary": "Printed excerpt called 'unseen'; truncated; no model or key.",
+   "decision": "fixed",
+   "reason": "Partial: now a 'new passage' that is printed but not practised, read before studying the table; states the excerpt was cut by the record's import and the report continues in the Sunan, with the last full word named; says the course gives no model or key and points to the vowelled record text. Replacing the passage, held-out assessment and audio are not possible within the lesson.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R149",
+   "severity": "high",
+   "location": "12.4 annotation table",
+   "summary": "rakʿatan listed as tanwin-fatḥa pause example; it pauses as rakʿah.",
+   "decision": "fixed",
+   "reason": "Split the row: قَائِمًا at a pause qāʾimā versus رَكْعَةً at a pause rakʿah, not rakʿā, consistent with the corrected 11.4.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R150",
+   "severity": "medium",
+   "location": "12.4 checklist",
+   "summary": "Secure/mostly/not yet lacks calibration and error counting.",
+   "decision": "fixed",
+   "reason": "Added a 'How to count' paragraph: one error per word, acceptable variants (running on at a comma, soft a for ta' marbuta), rough thresholds for each mark, and that self-marks are not a certified level. Sample scored performances were not added (need recordings).",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  },
+  {
+   "id": "ARB101-R151",
+   "severity": "medium",
+   "location": "12.4 Abu Dawud 1237 record",
+   "summary": "Truncation is a property of the imported record, not the hadith.",
+   "decision": "fixed",
+   "reason": "The lesson now says the record is an excerpt cut by its import, breaking off at fa-ṣallā, and that the report continues in the Sunan. Replacing the record is rejected for this edit: museum records are read-only here.",
+   "commit": "0a01b20840fb46d90e60f7394fefa87952d54a0e"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

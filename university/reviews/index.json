@@ -1,0 +1,26 @@
+{
+ "about": "AI review and release of Open Islamic Education courses (docs/authoring/ai-review.md). English text only; no human review.",
+ "courses": [
+  {
+   "course": "ARB101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ARB101/review-log.json",
+   "review_file": "reviews/ARB101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 46,
+     "medium": 100,
+     "low": 5
+    },
+    "total": 151,
+    "by_decision": {
+     "fixed": 142,
+     "rejected": 9,
+     "deferred-low": 0
+    }
+   }
+  }
+ ]
+}
