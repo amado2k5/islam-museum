@@ -400,3 +400,49 @@ Taylor-Schechter collection page, Çizakça's Bursa cash-waqf article, and Karak
 `source/mwnf-discover-islamic-art` family. Still unwritten as separate figures from these leads:
 Sultan Hasan's 81.60 m south minaret and 48 m mausoleum dome, and the Roda nilometer's 873
 restoration date.
+
+## Batch 18 — verified and landing (10 December 2026)
+
+Twenty-five further exact-form enumerations over the frozen Tanzil simple-clean text,
+continuing batches 14–16. The primary value is the exact orthographic form standalone or
+with only the defined clitics wa/fa/bi/ka and their combinations when the exact spelling is
+preserved; the standalone-only count is carried explicitly as a variant on every record.
+The batch is orthographic only, never a claim about every derivative or semantic occurrence:
+al-nabi 31 (30 standalone), al-nubuwwa 5 (2), al-hikma 18 (5), al-kufr 15 (11),
+al-fasad 6 (6), al-sidq 3 (1), al-qalb 1 (1), al-ihsan 3 (2), al-qital 8 (8),
+al-shahada 13 (2), al-fitna 8 (6), al-dalal 4 (3), al-salam 7 (5), al-arsh 20 (20),
+al-qalam 2 (0), al-riba 7 (7), al-khamr 3 (3), al-maysir 3 (0), al-bahr 32 (23),
+al-jibal 31 (24), al-anhar 43 (43), al-nujum 9 (6), al-hadid 3 (3), al-dhahab 2 (2),
+al-fidda 2 (0).
+
+In-session verification before landing: every count was generated from
+`data/work/quran-source/tanzil-simple-clean-v1.1.txt`, recomputed by a second token-membership
+implementation (0 mismatches), and independently re-derived from the frozen `text_search`
+fields of the 6,236 ayah `data/passage/quran-*` records (82,826 tokens, 0 mismatches). The
+singular wording in `quran-qalb-named` and `quran-sidq-named` was corrected after generation.
+The Mac browser control surface again reported "workspace is not on screen", so no Gemini or
+ChatGPT tab was opened this round; no browser tab remains open from this lane.
+
+## Research round 5 — direct web fallback (10 December 2026)
+
+With the Mac browser surface inaccessible, a short direct-web round checked four queued topic
+areas. These remain LEADS; none is a museum fact until a source record is registered and the
+passage is re-read in that record's verification round.
+
+- Zamzam well: Saudipedia's answer page says 30 m deep, built part 12.80 m and drilled part
+  17.20 m, diameter 1.5–2.5 m, citing the General Authority and SPA; the Saudi Geological
+  Survey's Zamzam platform instead says 30.50 m deep and diameter 1.27–2.66 m, while its
+  archived research-centre page gives internal diameter 1.08–2.66 m, upper 13.5 m in alluvium
+  and lower 17.0 m in diorite. A strong variants card, but the exact official-source wording
+  and dates must be pinned before writing.
+- Hassan II Mosque: the mosque foundation's own minaret page says 200 m high on a 625 m²
+  surface, with a 15.5 m jamour of 3,700 kg and three balls 3.80/2.50/1.60 m; Casablanca's
+  official tourism council says 210 m, 25,000 worshippers inside and 80,000 outside. The
+  foundation/tourism height mismatch is exactly a variants card, never a choice by the museum.
+- Cordoba Mosque-Cathedral: the official brochure and building pages were found, but the
+  search snippets did not expose the claimed 856-column statement; the column count stays
+  unverified.
+- al-Jazari: Donald Hill's Springer encyclopaedia entry says the 1206 book has six categories,
+  the first four of ten chapters and the last two of five each (50 chapters/devices); Hill's
+  translation introduction quotes al-Jazari's own "fifty specimens" and notes completion in
+  1204 or 1206 by manuscript. Strong lead for a civilization/wonders card with the date variant.
