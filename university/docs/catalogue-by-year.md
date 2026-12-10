@@ -373,7 +373,7 @@ Six courses of Arabic have brought you to the point where you can translate a di
 
 #### CMP401: Comparative religion and interfaith literacy
 
-core · 80 hours · 48 lessons, 14 written · requires THE201
+core · 80 hours · 48 lessons, 12 written · requires THE201
 
 *Other religious traditions described as their own adherents would recognise them, and the classical Muslim writers on religions read as historical sources.*
 
@@ -553,7 +553,7 @@ The capstone is one project carried out over two courses and 160 hours. This fir
 
 #### HIS501: Global Islamic civilization: comparative synthesis
 
-core · 80 hours · 48 lessons, 16 written · requires HIS301, SOC301
+core · 80 hours · 48 lessons, 24 written · requires HIS301, SOC301
 
 *The early modern empires, Africa, Asia, Europe and the Americas, colonial rule and after, compared from sources.*
 
