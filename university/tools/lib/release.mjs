@@ -40,6 +40,35 @@ export function checkReview(review, E, { code } = {}) {
   for (const [k, v] of Object.entries(r)) if (typeof v === "string" && HUMAN_CLAIM.test(v)) E(`review.${k} must not claim a human review or approval`);
 }
 
+// The founder's decision of 10 December 2026 (university/docs/decisions.md, decision 11): every course signed off
+// through the AI review is released and public. A release build carries such a course when ALL of this holds; it is
+// not an approval in the signed registry and is recorded apart from it in release-manifest.json.
+export const AI_RELEASE_DECISION = "Founder's decision of 10 December 2026 (university/docs/decisions.md, decision 11): courses signed off by Claude (AI) after the ChatGPT review are released without human review.";
+
+/** Mark the AI-released courses of a loaded curriculum as releasable. Returns { courses, lessons, units, problems }. */
+export function applyAiReleases(cur, { uni } = {}) {
+  const out = { courses: [], lessons: 0, units: [], problems: [] };
+  for (const c of cur.courses.values()) {
+    const rv = c.spec?.review;
+    if (!c.hasSpec || rv?.status !== "released") continue;
+    const why = [];
+    checkReview(rv, (m) => why.push(m), { code: c.code });
+    const logFile = uni && path.join(uni, String(rv.log || ""));
+    let log = null;
+    try { log = logFile && JSON.parse(fs.readFileSync(logFile, "utf8")); } catch { why.push(`its review log ${rv.log} is missing or unreadable`); }
+    if (log && (log.course !== c.code || log.sign_off?.signed_off_by !== "Claude (AI)" || log.sign_off?.release_status !== "released" || log.sign_off?.human_review !== "none")) why.push("its review log does not record a Claude (AI) sign-off with no human review");
+    const notReady = c.lessons.filter((l) => !l.written || l.parsed?.meta?.review?.status !== "released").map((l) => l.id);
+    if (!c.lessons.length) why.push("it has no lessons");
+    if (notReady.length) why.push(`${notReady.length} lesson(s) are not written and released: ${notReady.slice(0, 5).join(", ")}`);
+    if (why.length) { out.problems.push(`${c.code}: ${why.join("; ")}`); continue; }
+    c.approved = true; c.releasedBy = "ai";
+    c.aiRelease = { course: c.code, released: rv.released, ai_review: rv.ai_review, revised_by: rv.revised_by, human_review: "none", scope: rv.scope, log: rv.log, signed_off_by: "Claude (AI)" };
+    for (const l of c.lessons) { l.approved = true; l.releasedBy = "ai"; out.units.push(`${c.code}/${l.id}`); }
+    out.courses.push(c.code); out.units.push(c.code); out.lessons += c.lessons.length;
+  }
+  return out;
+}
+
 /** The review status of an English lesson file, read from its frontmatter without a full parse. */
 export function lessonReviewStatus(file) {
   const raw = fs.readFileSync(file, "utf8");

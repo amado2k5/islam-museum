@@ -87,12 +87,18 @@ jobs:
         run: |
           set -euo pipefail
           if [ "$TARGET" = "release" ]; then
-            [ -n "$OIE_TRUST_YAML" ] || { echo "::error::A release build needs the trust root in the secret OIE_TRUST_YAML (university/docs/authoring/review.md)."; exit 1; }
-            [ -n "$OIE_TRUST_SHA256" ] || { echo "::error::A release build needs the trust root's SHA-256 in the variable OIE_TRUST_SHA256."; exit 1; }
-            # The trust root lives outside the repository, so the build reads it from the runner's own temporary folder.
-            trust="$RUNNER_TEMP/oie-trust.yaml"
-            printf '%s' "$OIE_TRUST_YAML" > "$trust"
-            npm run build -- --target release --trust "$trust"
+            # The trust root guards the signed approval registry. A release made only of courses released after the AI
+            # review (founder's decision of 10 December 2026, university/docs/decisions.md decision 11) needs none; the
+            # build itself refuses a release that rests on the registry without the trust root and its pin.
+            if [ -n "$OIE_TRUST_YAML" ]; then
+              [ -n "$OIE_TRUST_SHA256" ] || { echo "::error::The trust root is set but its SHA-256 pin, the variable OIE_TRUST_SHA256, is not."; exit 1; }
+              # The trust root lives outside the repository, so the build reads it from the runner's own temporary folder.
+              trust="$RUNNER_TEMP/oie-trust.yaml"
+              printf '%s' "$OIE_TRUST_YAML" > "$trust"
+              npm run build -- --target release --trust "$trust"
+            else
+              npm run build -- --target release --trust "$RUNNER_TEMP/no-trust-root.yaml"
+            fi
             echo "BUILT=release" >> "$GITHUB_ENV"
           else
             npm run build

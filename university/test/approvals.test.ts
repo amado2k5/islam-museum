@@ -161,7 +161,7 @@ describe("registry files (AUTH-05)", () => {
 // End to end: the real build, against a temporary registry. Each run takes a few seconds.
 describe("release build (R2-02, R2-03, R2-04, AUTH-10 to AUTH-13)", () => {
   /** The release build, with the trust root of the registry pinned as the protected environment would pin it. */
-  const build = (approvals: string, out: string, env: Record<string, string> = {}) => { const t = path.join(approvals, "trust.yaml"); return spawnSync(process.execPath, ["tools/build.mjs", "--target", "release", "--approvals", approvals, "--out", out], { cwd: UNI, encoding: "utf8", env: { ...process.env, OIE_TRUST_ROOT: "", OIE_TRUST_SHA256: fs.existsSync(t) ? bytesHash(t) : "", ...env } }); };
+  const build = (approvals: string, out: string, env: Record<string, string> = {}) => { const t = path.join(approvals, "trust.yaml"); return spawnSync(process.execPath, ["tools/build.mjs", "--target", "release", "--approvals", approvals, "--out", out], { cwd: UNI, encoding: "utf8", env: { ...process.env, OIE_TRUST_ROOT: "", OIE_TRUST_SHA256: fs.existsSync(t) ? bytesHash(t) : "", OIE_AI_RELEASES: "off", ...env } }); };
   const registry = (lessons: "all" | "some") => {
     const dir = tmp("oie-reg-");
     fs.copyFileSync(trustFile(), path.join(dir, "trust.yaml"));
@@ -254,6 +254,21 @@ describe("release build (R2-02, R2-03, R2-04, AUTH-10 to AUTH-13)", () => {
     const r = spawnSync(process.execPath, ["tools/build.mjs", "--target", "release", "--out", ".."], { cwd: UNI, encoding: "utf8" });
     expect(r.status).toBe(1); expect(r.stderr).toContain("refusing to write the site");
   }, 60_000);
+
+  it("AI release (founder's decision of 10 December 2026): AI-released courses build with no trust root, recorded apart from the registry", () => {
+    const out = path.join(tmp("oie-out-"), "release");
+    const r = build(tmp("oie-empty-"), out, { OIE_AI_RELEASES: "on", OIE_TRUST_SHA256: "" });
+    expect(r.status, r.stderr).toBe(0);
+    const m = JSON.parse(fs.readFileSync(path.join(out, "release-manifest.json"), "utf8"));
+    expect(m.trust_sha256).toBeNull();
+    expect(m.ai_release.human_review).toBe("none");
+    expect(m.units.length).toBeGreaterThan(0);
+    expect(m.units.every((u: string) => m.ai_release.units.includes(u))).toBe(true);
+    for (const c of m.ai_release.courses) { expect(c.signed_off_by).toBe("Claude (AI)"); expect(c.human_review).toBe("none"); }
+    // A released lesson page says how it was reviewed.
+    const [code, id] = m.units.find((u: string) => u.includes("/")).split("/");
+    expect(fs.readFileSync(path.join(out, "en", "courses", code, id, "index.html"), "utf8")).toContain("without human review");
+  }, 240_000);
 
   it("with nothing approved, refuses and leaves no folder", () => {
     const out = path.join(tmp("oie-out-"), "release");
