@@ -561,7 +561,7 @@ The earlier history courses ended in the fifteenth century. This one carries the
 
 #### RES501: Research ethics, open scholarship and reproducibility
 
-core · 80 hours · 48 lessons, 36 written · requires RES402, HER401
+core · 80 hours · 48 lessons, 40 written · requires RES402, HER401
 
 *How to make a piece of research honest, lawful to share and possible for someone else to check.*
 
