@@ -301,6 +301,14 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, HAD201 (Hadith II: terminology and the methods of transmission): the English text was corrected after two ChatGPT review rounds (95 findings: 11 high, 79 medium, 5 low; 94 fixed, 1 rejected). Fixes include:
+  - Definitions of the mursal, 'aziz, mashhur, mutawatir and maqtu' are now attributed to Ibn al-Salah, the Nukhba or the Bayquniyya, with the differences between them stated.
+  - Absolute slogans are qualified: "its chain is sound" and "a liar's report is forged".
+  - Muslim's two remarks on the "be silent" addition are kept apart.
+  - Al-Tirmidhi's "weakened on account of his memory" names the kind of fault, not its degree.
+  - The contagion reports are given as theological readings, not medical teaching.
+  - Truncated museum records are marked as such instead of being completed from memory.
+  - The specification says what is shown in Arabic and what is paraphrased, and marks the practice sets and the final as planned.
 - University, ARB201 (Arabic III: intermediate grammar and regular and weak verbs): the English text was corrected after two ChatGPT review rounds (115 findings: 32 high, 79 medium, 4 low). Fixes include:
   - Grammar rules now carry the qualifications of the classical grammars, or are attributed: the fixed imperfect, the complete use of kana, word order, the object of reason, adverbs of place, the hal, the exception and the conditions on a governing participle or verbal noun.
   - Weak-verb paradigms and explanations were corrected, with full tables where they were partial.
