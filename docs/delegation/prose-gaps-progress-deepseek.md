@@ -380,3 +380,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-115` (4 event pages).** The Iberian frontier and Transoxiana.
 - **9 Dec 2026, packet `deepseek-work-116` (4 event pages).** The final train of the 160-round budget.
 - **10 Dec 2026, packet `deepseek-work-117` (4 event pages).** Resumed after the harvest volume went offline; this packet was staged locally and its landed copy kept under packets-local.
+- **10 Dec 2026, packet `deepseek-work-118` (4 event pages).** Staged locally while the harvest volume is offline.
