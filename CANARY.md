@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- **Open Islamic Education: ARB101 module 11 written.** Four lessons: the three-letter root with vocabulary set 8 in fifteen root families and how root-ordered dictionaries work, five common patterns and what they signal, the numerals of Arabic print with the numbers one to ten and reading references, and the rules of pausing. AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: ARB101 module 10 written.** Four lessons: the attached pronouns on nouns, the one-letter words and the prepositions with their pronouns (and a routine for splitting long written words), the separate pronouns and demonstratives with the verbless sentence, and core vocabulary set 7 (forty-five particles, question words and connectors). AI drafts that no qualified person has reviewed.
 - Four event pages from the records' own sides and dates: Caesarea (781, the Abbasids and Byzantium), Castril (1438, Granada and Castile), Catalca (1912, the Bulgarian and Ottoman armies) and Chapakchur (1387, the Qara Qoyunlu and the Timurids).
 - **Open Islamic Education: ARB101 module 9 written.** Four lessons: noun, verb and particle with the opening of the Ajurrumiyya, masculine and feminine (with the feminine nouns that carry no ending), the dual and the sound and broken plurals, and core vocabulary set 6 (fifty nouns from the hadith, law and biography courses with their plurals and genders). AI drafts that no qualified person has reviewed.
