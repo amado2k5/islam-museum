@@ -21,6 +21,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "ISL101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ISL101/review-log.json",
+   "review_file": "reviews/ISL101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 58,
+     "medium": 203,
+     "low": 13
+    },
+    "total": 274,
+    "by_decision": {
+     "fixed": 268,
+     "rejected": 6,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
