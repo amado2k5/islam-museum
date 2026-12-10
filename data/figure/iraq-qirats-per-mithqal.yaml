@@ -1,0 +1,75 @@
+id: figure/iraq-qirats-per-mithqal
+class: figure
+label:
+  ar: عشرون قيراطًا في مثقال العراق
+  en: Twenty qirats in the Iraqi mithqal
+  ur: عراق کے مثقال میں بیس قیراط
+  fr: Vingt qirats dans le mithqal iraquien
+  es: Veinte qirats en el mithqal iraquí
+  tr: Irak miskalinde yirmi kırat
+  id: Dua puluh qirat dalam mithqal Iraq
+summary:
+  ar: عشرون قيراطًا في المثقال أو الدينار هي نسبة العراق كما يقرر مدخل القيراط في موسوعة TDV، وفي مكة ومصر والشام كان القيراط
+    جزءًا من أربعة وعشرين جزءًا من المثقال. فالاسم واحد والنسبة تختلف بالإقليم، والبطاقة تثبت النظام العراقي وتعرض الآخر بجواره.
+  en: Twenty qirats in the mithqal or dinar is the ratio of Iraq as stated by the TDV qirat entry; in Mecca, Egypt and Syria
+    the qirat was instead one twenty-fourth of the mithqal. The name is one while the ratio differs by region, so the card
+    records the Iraqi system and shows the other beside it.
+  ur: مثقال یا دینار میں بیس قیراط عراق کی نسبت ہے جیسا TDV کے قیراط اندراج میں ہے؛ مکہ، مصر اور شام میں قیراط مثقال کا چوبیسواں
+    حصہ تھا۔ نام ایک ہے مگر نسبت خطے کے ساتھ بدلتی ہے، اس لیے کارڈ عراقی نظام ثبت کرتا ہے اور دوسرے کو ساتھ دکھاتا ہے۔
+  fr: Vingt qirats dans le mithqal ou le dinar est le rapport d’Iraq selon l’article qirat de TDV ; à La Mecque, en Égypte
+    et en Syrie le qirat était au contraire un vingt-quatrième du mithqal. Le nom est le même mais le rapport varie selon
+    la région ; la carte enregistre le système iraquien et montre l’autre à côté.
+  es: Veinte qirats en el mithqal o dinar es la razón de Iraq según la entrada qirat de TDV; en La Meca, Egipto y Siria el
+    qirat era en cambio una veinticuatroava parte del mithqal. El nombre es el mismo pero la razón cambia por región; la tarjeta
+    registra el sistema iraquí y muestra el otro al lado.
+  tr: Miskal veya dinarda yirmi kırat, TDV kırat maddesine göre Irak oranıdır; Mekke, Mısır ve Suriye’de ise kırat miskalin
+    yirmi dörtte biriydi. İsim aynı, oran bölgeye göre değişir; kart Irak sistemini kaydeder ve diğerini yanında gösterir.
+  id: Dua puluh qirat dalam mithqal atau dinar ialah nisbah Iraq menurut entri qirat TDV; di Mekah, Mesir dan Syam pula qirat
+    ialah satu per dua puluh empat mithqal. Namanya sama tetapi nisbahnya berbeza mengikut wilayah; kad ini merekodkan sistem
+    Iraq dan memaparkan sistem lain di sampingnya.
+unit:
+  ar: قراريط
+  en: qirats
+  ur: قیراط
+  fr: qirats
+  es: qirats
+  tr: kırat
+  id: qirat
+nature: exact
+counted:
+  label:
+    ar: القراريط في المثقال الواحد في نظام العراق
+    en: the qirats in one mithqal in the Iraqi system
+    ur: عراقی نظام میں ایک مثقال کے قیراط
+    fr: les qirats d’un mithqal dans le système iraquien
+    es: los qirats de un mithqal en el sistema iraquí
+    tr: Irak sisteminde bir miskaldeki kıratlar
+    id: qirat dalam satu mithqal mengikut sistem Iraq
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/tdv-kirat
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch27-2026-12-10
+  source: numbers lane batch 27; TDV qirat article read through KÜRE llms.txt mirror and indexed TDV table text, 10 December
+    2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 20
+variants:
+- value: 24
+  note:
+    ar: نسبة مكة ومصر والشام
+    en: the Mecca, Egypt and Syria ratio
+    ur: مکہ، مصر اور شام کی نسبت
+    fr: le rapport de La Mecque, de l’Égypte et de la Syrie
+    es: la razón de La Meca, Egipto y Siria
+    tr: Mekke, Mısır ve Suriye oranı
+    id: nisbah Mekah, Mesir dan Syam
+  sources:
+  - source/tdv-kirat
