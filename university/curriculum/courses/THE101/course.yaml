@@ -274,6 +274,11 @@ scope_notes:
     believer, and gives no personal counsel on doubt or on any other matter. The learner's own belief is never
     asked for and never assessed.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/THE101/review-log.json"

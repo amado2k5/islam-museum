@@ -105,6 +105,27 @@
      "deferred-low": 2
     }
    }
+  },
+  {
+   "course": "THE101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/THE101/review-log.json",
+   "review_file": "reviews/THE101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 23,
+     "medium": 123,
+     "low": 7
+    },
+    "total": 153,
+    "by_decision": {
+     "fixed": 153,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
