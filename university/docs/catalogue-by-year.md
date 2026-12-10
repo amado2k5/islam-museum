@@ -61,9 +61,9 @@ This optional unit is for anyone who has not done mathematics since school, or w
 
 core · 80 hours · 48 lessons, 48 written
 
-*From the alphabet to reading fully vowelled text aloud, with the 400 words the rest of year 1 uses most.*
+*From the alphabet to reading fully vowelled text aloud, with a core vocabulary of about 400 words chosen from the terms of the other year 1 courses.*
 
-This course takes you from the alphabet to reading fully vowelled Arabic aloud, accurately and at a steady pace. It starts by consolidating the letters in families of shape and the sounds by their place in the mouth, so that the pairs a beginner confuses are told apart by ear and by tongue. You then learn how letters join, and you add the marks one layer at a time: short vowels and sukun, long vowels, tanwin and shadda, the hamza and its seats. With the marks in place you meet the definite article with the sun and moon letters, and the way words link and pause in reading. The last third of the course turns reading toward meaning: the three kinds of word, gender and number in outline, the attached pronouns and small words that recur on every line, and the root and pattern system that lets you recognise families of words. Throughout you build a core vocabulary of about 400 words taken from the terms of the other year 1 courses, and you keep a portfolio of reading and transcription. The course names no grammatical category beyond noun, verb and particle. The sentence belongs to Arabic II.
+This course takes you from the alphabet to reading fully vowelled Arabic aloud, accurately and at a steady pace. It starts by consolidating the letters in families of shape and the sounds by their place in the mouth, so that the pairs a beginner confuses are told apart by ear and by tongue. You then learn how letters join, and you add the marks one layer at a time: short vowels and sukun, long vowels, tanwin and shadda, the hamza and its seats. With the marks in place you meet the definite article with the sun and moon letters, and the way words link and pause in reading. The last third of the course turns reading toward meaning: the three kinds of word, gender and number in outline, the attached pronouns and small words that recur on every line, and the root and pattern system that lets you recognise families of words. Throughout you build a core vocabulary of about 400 entries chosen from the terms of the other year 1 courses (a few words recur in more than one set, for review), and you keep a portfolio of reading and transcription. Beyond noun, verb and particle, the grammar the course meets (gender, number, the article, the pronouns, a case ending seen in passing) is introduced for recognition in reading only. The sentence belongs to Arabic II.
 
 #### ISL101: Islamic literacy and the map of the disciplines
 
@@ -177,7 +177,7 @@ FIQ101 took you through purification and prayer in the four schools. This course
 
 #### HAD201: Hadith II: terminology and the methods of transmission
 
-core · 80 hours · 48 lessons, 32 written · requires HAD101
+core · 80 hours · 48 lessons, 36 written · requires HAD101
 
 *The vocabulary hadith scholars use to classify reports, learned from the Bayquniyya and the Nukhba, and used to compare what named scholars have said about a report.*
 
@@ -263,7 +263,7 @@ THE101 read one creed, that of al-Tahawi, and left its history aside. This cours
 
 #### ARB301: Arabic V: rhetoric, semantics and classical literature
 
-core · 80 hours · 48 lessons, 44 written · requires ARB202
+core · 80 hours · 48 lessons, 48 written · requires ARB202
 
 *The three sciences of Arabic rhetoric read from al-Qazwini's Talkhis, and how to say what a passage does without claiming more than it shows.*
 
@@ -271,7 +271,7 @@ Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence
 
 #### FIQ301: Fiqh IV: transactions, property and contracts
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ202
+core · 80 hours · 48 lessons, 4 written · requires FIQ202
 
 *Property, sale, riba, hire, partnership, security and endowment in the four schools, from their primers, with plainly fictional contracts. Study, not advice.*
 
