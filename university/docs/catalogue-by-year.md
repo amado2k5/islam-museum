@@ -141,7 +141,7 @@ This course teaches you to handle a hadith as scholars do: to see its two parts,
 
 #### QUR102: Qur'an II: introductory tafsir and thematic reading
 
-core · 80 hours · 48 lessons, 38 written · requires QUR101
+core · 80 hours · 48 lessons, 40 written · requires QUR101
 
 *What a commentary is and what it draws on, learned by reading the Jalalayn on chosen passages, with a first practice of reading by context and by theme.*
 
