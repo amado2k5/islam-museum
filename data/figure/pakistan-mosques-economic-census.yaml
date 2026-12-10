@@ -1,0 +1,64 @@
+id: figure/pakistan-mosques-economic-census
+class: figure
+label:
+  ar: مساجد باكستان في التعداد الاقتصادي ٢٠٢٣
+  en: Pakistan's mosques in the Economic Census 2023
+  ur: اقتصادی مردم شماری ۲۰۲۳ء میں پاکستان کی مساجد
+  fr: Les mosquées du Pakistan au recensement économique de 2023
+  es: Las mezquitas de Pakistán en el censo económico de 2023
+  tr: 2023 Ekonomik Sayımı'nda Pakistan'ın camileri
+  id: Masjid Pakistan dalam Banci Ekonomi 2023
+summary:
+  ar: ستمئة ألف وأربعمئة وثلاث مساجد حصرها التعداد الاقتصادي الباكستاني الأول من نوعه سنة ٢٠٢٣م ضمن التعداد السابع للسكان والمساكن، وأُعلنت نتائجه في أغسطس ٢٠٢٥م؛ فالمساجد أكبر فئات الوحدات في القطاع الاجتماعي في البلاد، وقد جاء الحصر من استمارة الترقيم التي سألت عن نوع استعمال كل وحدة في المباني.
+  en: Six hundred thousand four hundred and three mosques enumerated by Pakistan's first-ever economic census of 2023, conducted within the seventh Population and Housing Census with results released in August 2025; mosques are the largest unit-type category in the country's social sector, the count deriving from the listing questionnaire that asked the purpose of use of each unit in the buildings.
+  ur: چھ لاکھ چار سو تین مساجد، جو پاکستان کی پہلی اقتصادی مردم شماری ۲۰۲۳ء میں شمار ہوئیں، یہ ساتویں مردم شماری و خانہ شماری کا حصہ تھی اور نتائج اگست ۲۰۲۵ء میں جاری ہوئے؛ مساجد ملک کے سماجی شعبے میں اکائیاں کی سب سے بڑی قسم ہیں، اور یہ شمار اس ترقیم استفسار سے آیا جس نے عمارتوں کی ہر اکائی کے استعمال کی نوعیت پوچھی۔
+  fr: Six cent mille quatre cent trois mosquées recensées par le tout premier recensement économique du Pakistan en 2023, mené dans le cadre du septième recensement de la population et de l'habitat et publié en août 2025 ; les mosquées forment la plus grande catégorie d'unités du secteur social du pays, le décompte provenant du questionnaire de repérage qui demandait l'usage de chaque unité des bâtiments.
+  es: Seiscientas mil cuatrocientas tres mezquitas enumeradas por el primer censo económico de Pakistán en 2023, realizado dentro del séptimo censo de población y vivienda y publicado en agosto de 2025; las mezquitas son la mayor categoría de unidades del sector social del país, y el recuento procede del cuestionario de empadronamiento que preguntaba el uso de cada unidad de los edificios.
+  tr: Pakistan'ın 2023'teki ilk ekonomik sayımında sayılan altı yüz bin dört yüz üç cami; yedinci Nüfus ve Konut Sayımı kapsamında yapıldı ve sonuçlar Ağustos 2025'te açıklandı. Camiler ülkenin sosyal sektöründeki en büyük birim türüdür; sayım, binalardaki her birimin kullanım amacını soran listeleme anketinden gelir.
+  id: Enam ratus ribu empat ratus tiga masjid disenaraikan dalam banci ekonomi pertama Pakistan pada 2023, yang dijalankan dalam Banci Penduduk dan Perumahan ketujuh dengan keputusan diumumkan pada Ogos 2025; masjid ialah kategori unit terbesar dalam sektor sosial negara, dan bancian ini diperoleh daripada borang penyenaraian yang menanyakan tujuan penggunaan setiap unit dalam bangunan.
+unit:
+  ar: مساجد
+  en: mosques
+  ur: مساجد
+  fr: mosquées
+  es: mezquitas
+  tr: cami
+  id: masjid
+nature: enumeration
+volatile: true
+as_of: '2023'
+counted:
+  label:
+    ar: المساجد المحصاة في التعداد الاقتصادي الباكستاني
+    en: the mosques enumerated in Pakistan's economic census
+    ur: پاکستان کی اقتصادی مردم شماری میں شمار شدہ مساجد
+    fr: les mosquées recensées au recensement économique pakistanais
+    es: las mezquitas enumeradas en el censo económico pakistaní
+    tr: Pakistan ekonomik sayımında sayılan camiler
+    id: masjid yang disenaraikan dalam banci ekonomi Pakistan
+  about:
+  - place/pakistan
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/pbs-economic-census-2023
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch26-2026-12-10
+  source: numbers lane batch 26; PBS economic census page fetched and read 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 600403
+scope:
+  date:
+    edtf: '2023'
+    hijri: 1445~
+    calendar: gregorian
+    precision: year
+    status: historical
+  places:
+  - place/pakistan

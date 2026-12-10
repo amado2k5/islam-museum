@@ -485,3 +485,36 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   mosques including about 38,500 zawaya is on record in the press but awaits the written
   ministerial reply or a CAPMAS table read directly; leads are noted in
   docs/delegation/numbers-leads.md. The browser control surface remained unavailable.
+
+- 10 December 2026 (batch 26 written; umma-today mosque counts for Egypt, Pakistan,
+  Bangladesh and Iran, plus the first classical-sourced wonders card; 284 figures locally)
+  — the continuing worker took the founder's umma-today items in the same session, all by
+  direct verification without AI-browser leads. Egypt resolved properly: the CAPMAS annual
+  bulletin of social services statistics 2023-2024 was downloaded from moss.gov.eg and its
+  two mosque tables read visually page by page (the embedded Arabic extracts garbled, exactly
+  as the batch-25 lead feared) — table 5: 79,531 government mosques, 37,877 government
+  corners, 38,574 imams in 2024; table 6: 21,584 civil mosques, 17,276 civil corners, both
+  tables footnoted "according to the Ministry of Awqaf". Landed as three cards: the labelled
+  museum-summed 101,115 mosques, the summed 55,153 corners, and the 38,574 imams; the
+  minister's spoken parliamentary answer of 15 May 2025 (~160,000 mosques including ~38,500
+  zawaya, verbatim in al-Masry al-Youm) landed separately as two estimate cards, the summary
+  noting the CAPMAS total of mosques and corners (156,268) sits close to it, no verdict.
+  Pakistan: 600,403 mosques in the PBS Economic Census 2023 read verbatim off the Bureau's
+  own page. Bangladesh: the Islamic Foundation's undated round estimate of more than 300,000
+  as carried by Arab News 2021 (BBC 2016, Dhaka Tribune and DW 2020 concurring), honestly
+  labelled as no census. Iran: 78,661 in the province table of the National Cultural
+  Observatory's report no. 45 (summer 1402 SH / 2023), the Mosques Affairs Centre's 79,668
+  and the Endowment Organization's ~85,000 as cited variants, the unbounded figures (>70k,
+  >72k, >79k) and the February 2025 seminary figure of ~70,000 in the summary per the
+  unbounded-variant rule — a documented-discrepancy card with no preferred figure. And the
+  first classically-sourced wonders card: the ninety-nine names of the hadith of Abu Hurayra,
+  the matn verified in the museum's own scan-checked passage record passage/muslim-2677
+  (Sahih Muslim 2677), the card stating plainly that the sahih narration gives the count
+  without listing the names and that the enumeration literature is a chapter the card does
+  not settle. India stays open: no official count exists and the press figures are unsourced
+  round numbers. Corrections after generation, before landing: YAML plain-scalar colons in
+  the French, Spanish, Turkish and Indonesian summaries of several cards were replaced with
+  dashes (the validator's YAML parse), and the wonders card's quotation marks were converted
+  to Arabic guillemets. Cite-check passed 14/14. The browser control surface remained
+  unavailable this session, so no Gemini or ChatGPT lead round was attempted.
+

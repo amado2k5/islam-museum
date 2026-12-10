@@ -1,0 +1,64 @@
+id: figure/egypt-zawaya
+class: figure
+label:
+  ar: زوايا مصر على قول وزير الأوقاف ٢٠٢٥
+  en: Egypt's zawaya on the Awqaf minister's statement of 2025
+  ur: وزیر اوقاف کے ۲۰۲۵ء کے بیان پر مصر کے زوایاہ
+  fr: Les zawaya d'Égypte selon la déclaration du ministre des Waqfs de 2025
+  es: Las zawiyas de Egipto según la declaración del ministro de Awqaf de 2025
+  tr: Vakıflar Bakanı'nın 2025 açıklamasına göre Mısır'ın zaviyeleri
+  id: Zawiya Mesir mengikut kenyataan menteri Awqaf 2025
+summary:
+  ar: نحو ثمانية وثلاثين ألفًا وخمسمئة زاوية ضمن المئة والستين ألف مسجد التي ذكرها وزير الأوقاف أسامة الأزهري في جوابه بمجلس النواب يوم ١٥ مايو ٢٠٢٥م. الزاوية في الاستعمال المصري مصلّى صغير لا تقام فيه الجمعة غالبًا، والعدد تقريبي بلسان الوزير كما عدد المساجد الكلي.
+  en: About thirty-eight thousand five hundred zawaya within the one hundred and sixty thousand mosques the Awqaf minister Osama al-Azhari gave in his answer to the House of Representatives on 15 May 2025. A zawaya in Egyptian usage is a small prayer room where Friday prayer is mostly not held, and the count is an approximation in the minister's words, as is the total mosque figure.
+  ur: تقریباً اڑتیس ہزار پانچ سو زوایاہ، ان ایک لاکھ ساٹھ ہزار مساجد میں شامل جو وزیر اوقاف اسامہ ازہری نے ۱۵ مئی ۲۰۲۵ء کو ایوان نمائندگان میں اپنے جواب میں بتائیں۔ مصری استعمال میں زوایاہ ایک چھوٹا سا مصلیٰ ہے جہاں عموماً جمعہ نہیں ہوتا، اور یہ عدد بھی وزیر کی زبان کا تخمینہ ہے جیسے مساجد کا کل عدد۔
+  fr: Environ trente-huit mille cinq cents zawaya au sein des cent soixante mille mosquées que le ministre des Waqfs Osama al-Azhari a données dans sa réponse à la Chambre des représentants le 15 mai 2025. Une zawaya, dans l'usage égyptien, est une petite salle de prière où la prière du vendredi n'est le plus souvent pas célébrée ; le décompte est une approximation dans les termes du ministre, comme le chiffre total des mosquées.
+  es: Alrededor de treinta y ocho mil quinientas zawiyas dentro de las ciento sesenta mil mezquitas que el ministro de Awqaf Osama al-Azhari dio en su respuesta a la Cámara de Representantes el 15 de mayo de 2025. Una zawiya, en el uso egipcio, es una pequeña sala de oración donde por lo general no se celebra la oración del viernes; la cifra es una aproximación en palabras del ministro, como el total de mezquitas.
+  tr: Vakıflar Bakanı Usame el-Ezheri'nin 15 Mayıs 2025'te Temsilciler Meclisi'ne verdiği cevaptaki yüz altmış bin cami içinde yaklaşık otuz sekiz bin beş yüz zaviye. Mısır kullanımında zaviye, çoğunlukla cuma namazı kılınmayan küçük bir mescittir; toplam cami sayısı gibi bu sayı da bakanın ifadesiyle yaklaşıktır.
+  id: Kira-kira tiga puluh lapan ribu lima ratus zawiya dalam kalangan seratus enam puluh ribu masjid yang disebut menteri Awqaf Osama al-Azhari dalam jawapannya kepada Dewan Perwakilan pada 15 Mei 2025. Zawiya dalam penggunaan Mesir ialah bilik sembahyang kecil yang kebiasaannya tidak mengadakan solat Jumaat, dan bilangannya anggaran menurut kata-kata menteri, sebagaimana jumlah keseluruhan masjid.
+unit:
+  ar: زوايا
+  en: zawaya
+  ur: زوایاہ
+  fr: zawaya
+  es: zawiyas
+  tr: zaviye
+  id: zawiya
+nature: estimate
+volatile: true
+as_of: '2025-05-15'
+counted:
+  label:
+    ar: زوايا مصر ضمن مساجدها على قول الوزير
+    en: Egypt's zawaya within its mosques on the minister's statement
+    ur: وزیر کے بیان پر مساجد میں شامل مصر کے زوایاہ
+    fr: les zawaya d'Égypte parmi ses mosquées selon la déclaration du ministre
+    es: las zawiyas de Egipto dentro de sus mezquitas según la declaración del ministro
+    tr: bakanın açıklamasına göre camileri içindeki Mısır zaviyeleri
+    id: zawiya Mesir dalam kalangan masjidnya mengikut kenyataan menteri
+  about:
+  - place/misr
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/almasryalyoum-awqaf-mosques-2025
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch26-2026-12-10
+  source: numbers lane batch 26; al-Masry al-Youm article read 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 38500
+scope:
+  date:
+    edtf: '2025'
+    hijri: 1446~
+    calendar: gregorian
+    precision: year
+    status: historical
+  places:
+  - place/misr
