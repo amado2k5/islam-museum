@@ -279,7 +279,7 @@ The fiqh courses so far have dealt with worship. This one moves to the law of de
 
 #### HAD301: Hadith IV: takhrij and variant reports
 
-core · 80 hours · 48 lessons, 20 written · requires HAD202, ARB202
+core · 80 hours · 48 lessons, 28 written · requires HAD202, ARB202
 
 *Trace a report through the collections, draw its chains as a tree, set its wordings side by side, and report what named scholars said of it.*
 
@@ -373,7 +373,7 @@ Six courses of Arabic have brought you to the point where you can translate a di
 
 #### CMP401: Comparative religion and interfaith literacy
 
-core · 80 hours · 48 lessons, 11 written · requires THE201
+core · 80 hours · 48 lessons, 13 written · requires THE201
 
 *Other religious traditions described as their own adherents would recognise them, and the classical Muslim writers on religions read as historical sources.*
 
