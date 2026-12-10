@@ -31,7 +31,7 @@ This optional unit is for anyone who is unsure with a computer or a phone as a t
 
 #### BRG004: Orientation to Islamic terms
 
-bridge · 15 hours · 16 lessons, 12 written
+bridge · 15 hours · 16 lessons, 16 written
 
 *A calm first meeting with the words, names and dates you will see on every page of the programme.*
 
@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 8 written · requires ARB201
+core · 80 hours · 48 lessons, 12 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
