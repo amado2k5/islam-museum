@@ -4,7 +4,7 @@ Founder's instruction, 10 December 2026: lessons are translated into Arabic, Urd
 
 What this produces is **machine translation, checked by script against its English source, not read by a person.** Every translated file says so in its frontmatter (`machine: true`, `human_read: false`), keeps `review.status: draft`, and its page shows a notice that the English lesson is the reference.
 
-The pilot was HAD101 (48 lessons), done on 10 December 2026: 286 of the 288 lesson files were written and pass every check; two Arabic files are held (see "Held lessons").
+The pilot was HAD101 (48 lessons), done on 10 December 2026: 286 of the 288 lesson files were written and passed every check; two Arabic files were held (see "Held lessons"). The same day another session landed the Arabic of every written lesson through Word for Mac with its own tool, `tools/translate-word.mjs` (see "Two tools"); its Arabic is the one kept for HAD101, so this pilot adds Urdu, French, Spanish, Turkish and Indonesian (240 files).
 
 ## The file a translation lives in
 
@@ -46,9 +46,13 @@ The pane is a web view and is fussy. Single clicks are often ignored: a double c
 
 A translation is written only if: the frontmatter, less the `translation` block, equals the English; the section headings and the body's skeleton (every heading, list, table, callout, block and citation, with the text replaced by a mark) are the same; each block keeps its kind, ids, answers, correct marks, category membership, dates and references; a cloze has as many gaps as the English and its bank lost nothing and gained no duplicates; the exercise rules of the lesson checker hold, less the minimum word counts, which are measured in English words; no more than 15% of the longer English sentences come back untranslated; an Arabic or Urdu file is in Arabic script; there is no honorific, no ﴿ ﴾ and no run of five words that matches the Qur'an (`typedQuran`); and the museum's forbidden terms are absent. A translation whose English has changed since (the hash no longer matches) is reported as stale and should be translated again.
 
+## Two tools
+
+`tools/translate-word.mjs` (Word for Mac, the Arabic of all lessons and the course texts) and `tools/translate-docx.mjs` (Word for Windows, this page) were written in parallel on 10 December 2026 for the same instruction. They share the approach (one Word paragraph per piece of text, markers between records, the English as the only source, checks on import) and differ in detail: `translate-word.mjs` cuts every line around what must survive and sends only the pieces, and records `translation: { lang, from, engine, date, read_by_human: false }`; `translate-docx.mjs` sends whole sentences with formatting as Word runs, rebuilds the file from the English, and records the English hash so a stale translation can be found. Each checks only its own files (`check` and `test/translation.test.ts` skip files without `source_sha256`). They should become one tool before the next language is done at scale; until then, do not translate the same lesson into the same language with both.
+
 ## Held lessons
 
-Two Arabic files of the pilot are held by the Qur'an check: HAD101 04-04 and 11-04. Both quote hadith wordings with the testimony "that there is no god but God and that Muhammad is the Messenger of God". In Arabic this is «أنه لا إله إلا الله», which is also five words of 47:19, so the check reads it as typed Qur'an text. It is not, but the check was not loosened for it. Whether the testimony formula should be an allowed exception of `typedQuran` is a decision for the founder; until then those two lessons show their English on the Arabic site.
+Two Arabic files of this pilot were held by the Qur'an check: HAD101 04-04 and 11-04. Both quote hadith wordings with the testimony "that there is no god but God and that Muhammad is the Messenger of God". In Arabic this is «أنه لا إله إلا الله», which is also five words of 47:19, so the check reads it as typed Qur'an text. It is not, but the check was not loosened for it. Whether the testimony formula should be an allowed exception of `typedQuran` is a decision for the founder; The question remains for any tool that runs this check on Arabic; the Arabic now kept for HAD101 came from the other tool.
 
 ## Decisions taken for the pilot
 

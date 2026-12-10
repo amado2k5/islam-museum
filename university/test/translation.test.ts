@@ -23,7 +23,7 @@ for (const course of fs.readdirSync(COURSES).sort()) {
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".en.md")).sort())
     for (const lang of TARGETS as string[]) {
       const tr = path.join(dir, f.replace(/\.en\.md$/, `.${lang}.md`));
-      if (fs.existsSync(tr)) { pairs.push({ course, en: path.join(dir, f), tr, lang }); translated.add(path.join(dir, f)); }
+      if (fs.existsSync(tr) && /^  source_sha256: /m.test(fs.readFileSync(tr, "utf8"))) { pairs.push({ course, en: path.join(dir, f), tr, lang }); translated.add(path.join(dir, f)); }
     }
 }
 
@@ -49,6 +49,7 @@ describe("the translations on disk", () => {
     for (const p of pairs) {
       const en = read(p.en), tr = read(p.tr);
       const m = /source_sha256: (\w+)/.exec(tr);
+      if (!m) continue; // made by tools/translate-word.mjs, which checks its own files
       if (m && m[1] !== sha256(en)) { console.warn(`stale translation, retranslate: ${path.relative(COURSES, p.tr)}`); continue; }
       const r = await checkTranslation(en, tr, p.lang, { forbidden, typedQuran, checkExercise });
       if (r.errors.length) failures.push(`${path.relative(COURSES, p.tr)}: ${r.errors.join("; ")}`);

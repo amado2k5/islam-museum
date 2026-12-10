@@ -141,7 +141,7 @@ This course teaches you to handle a hadith as scholars do: to see its two parts,
 
 #### QUR102: Qur'an II: introductory tafsir and thematic reading
 
-core · 80 hours · 48 lessons, 32 written · requires QUR101
+core · 80 hours · 48 lessons, 38 written · requires QUR101
 
 *What a commentary is and what it draws on, learned by reading the Jalalayn on chosen passages, with a first practice of reading by context and by theme.*
 
@@ -169,7 +169,7 @@ You arrive able to parse a simple nominal or verbal sentence. This course finish
 
 #### FIQ201: Fiqh II: fasting, zakat and pilgrimage
 
-core · 80 hours · 48 lessons, 28 written · requires FIQ101
+core · 80 hours · 48 lessons, 36 written · requires FIQ101
 
 *The fast, the alms and the pilgrimage as the four Sunni schools set them out in their primers, with their exceptions, and zakat worked out on fictional figures.*
 

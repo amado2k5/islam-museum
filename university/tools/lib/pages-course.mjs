@@ -126,13 +126,13 @@ export function coursePage(site, lang, c) {
   const modules = (s.modules || []).map((m) => {
     const ls = c.lessons.filter((l) => l.module === m.n);
     const mm = ls.reduce((a, l) => a + l.minutes, 0) + (m.practice_minutes || 0);
-    return `<details class="mod" id="m${m.n}"${m.n === 1 ? " open" : ""}><summary><span class="mod-n">${m.n}</span><span class="mod-t"><b>${esc(bi(m.title, lang))}</b><small>${ls.length} ${esc(T("unit.lessons"))} · ${(mm / 60).toFixed(1)} ${esc(T("unit.h"))}</small></span><span class="bar bar-m"><i data-bar="module:${c.code}/${m.n}"></i></span></summary><div class="mod-in"><p class="mod-s">${esc(bi(m.summary, lang))}</p><ol class="les-list">${ls.map((l) => { const href = lessonHref(site, lang, c, l); const inner = `<i class="ms"></i><span class="les-n">${m.n}.${l.n}</span><span class="les-t">${esc(bi(l.title, lang))}</span><span class="tag tag-${l.kind}">${esc(T("kind." + l.kind))}</span><span class="les-m">${l.minutes} ${esc(T("unit.min"))}</span>${href ? (lang !== "en" && !l.tr?.[lang] ? `<span class="tag tag-en">${esc(T("course.english"))}</span>` : "") : `<span class="tag tag-pending">${esc(T("course.pending"))}</span>`}`; return `<li>${href ? `<a class="les" href="${href}" data-lesson="${c.code}/${l.id}">${inner}</a>` : `<span class="les les-pending">${inner}</span>`}<ul class="les-obj">${l.objectives.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></li>`; }).join("")}</ol><p class="mod-p"><b>${esc(T("course.practice"))}</b> (${m.practice_minutes} ${esc(T("unit.min"))}): ${esc(bi(m.practice, lang))}</p>${m.primary_source ? `<p class="mod-p"><b>${esc(T("course.source"))}:</b> ${esc(bi(m.primary_source, lang))}</p>` : ""}</div></details>`;
+    return `<details class="mod" id="m${m.n}"${m.n === 1 ? " open" : ""}><summary><span class="mod-n">${m.n}</span><span class="mod-t"><b>${esc(bi(m.title, lang))}</b><small>${ls.length} ${esc(T("unit.lessons"))} · ${(mm / 60).toFixed(1)} ${esc(T("unit.h"))}</small></span><span class="bar bar-m"><i data-bar="module:${c.code}/${m.n}"></i></span></summary><div class="mod-in"><p class="mod-s">${esc(bi(m.summary, lang))}</p><ol class="les-list">${ls.map((l) => { const href = lessonHref(site, lang, c, l); const inner = `<i class="ms"></i><span class="les-n">${m.n}.${l.n}</span><span class="les-t">${esc(bi(l.title, lang))}</span><span class="tag tag-${l.kind}">${esc(T("kind." + l.kind))}</span><span class="les-m">${l.minutes} ${esc(T("unit.min"))}</span>${href ? (lang !== "en" && !l.tr?.[lang] ? `<span class="tag tag-en">${esc(T("course.english"))}</span>` : "") : `<span class="tag tag-pending">${esc(T("course.pending"))}</span>`}`; return `<li>${href ? `<a class="les" href="${href}" data-lesson="${c.code}/${l.id}">${inner}</a>` : `<span class="les les-pending">${inner}</span>`}<ul class="les-obj">${(l.objectivesTr?.[lang] || l.objectives).map((o) => `<li>${esc(o)}</li>`).join("")}</ul></li>`; }).join("")}</ol><p class="mod-p"><b>${esc(T("course.practice"))}</b> (${m.practice_minutes} ${esc(T("unit.min"))}): ${esc(bi(m.practice, lang))}</p>${m.primary_source ? `<p class="mod-p"><b>${esc(T("course.source"))}:</b> ${esc(bi(m.primary_source, lang))}</p>` : ""}</div></details>`;
   }).join("");
   const outcomes = (s.outcomes || []).map((o) => `<li><span class="tag lv-${o.level}">${esc(T("level." + o.level))}</span><span>${esc(bi(o.text, lang))}</span><small>${o.id}</small></li>`).join("");
   const readings = ["primary", "secondary", "reference"].map((k) => { const list = (s.readings || []).filter((r) => r.kind === k); return list.length ? `<h3>${esc(T("kind." + k))}</h3><ul class="readings">${list.map((r) => `<li><span class="rd-c">${esc(r.cite)}</span> <span class="tag acc-${r.access}">${esc(T("access." + r.access))}</span><br><small>${esc(bi(r.note, lang))}</small></li>`).join("")}</ul>` : ""; }).join("");
   const terms = (s.terms || []).map((t) => `<div class="gl-row"><dt>${esc(t.term)}${t.ar ? ` <span lang="ar" dir="rtl" class="ar">${esc(t.ar)}</span>` : ""}</dt><dd>${esc(bi(t.gloss, lang))}</dd></div>`).join("");
   const a = s.assessment || {};
-  const rubric = a.authentic?.rubric?.length ? `<div class="table-wrap"><table class="rubric"><thead><tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody>${a.authentic.rubric.map((r) => `<tr><th scope="row">${esc(r.criterion)}</th>${r.levels.map((x) => `<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
+  const rubric = a.authentic?.rubric?.length ? `<div class="table-wrap"><table class="rubric"><thead><tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody>${a.authentic.rubric.map((r) => `<tr><th scope="row">${esc(r.tr?.[lang]?.criterion ?? r.criterion)}</th>${r.levels.map((x, j) => `<td>${esc(r.tr?.[lang]?.levels?.[j] ?? x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
   const blueprint = a.final?.blueprint?.length ? `<ul class="blueprint">${a.final.blueprint.map((b) => `<li><span class="bp-o">${esc(b.outcome)}</span><span class="bar bar-l"><i style="width:${Math.min(100, b.weight * 3)}%"></i></span><b>${b.weight}%</b><span class="tag lv-${b.demand}">${esc(T("level." + b.demand))}</span></li>`).join("")}</ul>` : "";
   const labs = (s.labs || []).map((id) => { const l = site.labs.find((x) => x.id === id); return l ? `<a class="chip" href="${u(lang, "labs", ...(l.status === "open" ? [id] : []))}">${esc(bi(l.title, lang))}</a>` : ""; }).join("");
   const body = `
@@ -150,17 +150,17 @@ export function coursePage(site, lang, c) {
 <nav class="jump"><a href="#overview">${esc(T("course.overview"))}</a><a href="#path">${esc(T("course.path"))}</a><a href="#modules">${esc(T("course.modules"))}</a><a href="#assessment">${esc(T("course.assessment"))}</a><a href="#readings">${esc(T("course.readings"))}</a><a href="#terms">${esc(T("course.terms"))}</a></nav>
 <div class="course-grid">
   <div class="course-main">
-    <section id="overview" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.overview"))}</h2><p>${esc(bi(s.description, lang))}</p><h3>${esc(T("course.why"))}</h3><p>${esc(bi(s.why, lang))}</p><h3>${esc(T("course.outcomes"))}</h3><ol class="outcomes">${outcomes}</ol></section>
-    <section id="modules" class="block"><h2>${esc(T("course.modules"))}</h2><div class="mods"${lang === "en" || lang === "ar" ? "" : ' lang="en" dir="ltr"'}>${modules}</div></section>
-    <section id="assessment" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.assessment"))}</h2><h3>${esc(T("course.formative"))}</h3><p>${esc(bi(a.formative, lang))}</p><h3>${esc(T("course.authentic"))}${colon(lang)} ${esc(bi(a.authentic?.title, lang))} <small>${Math.round((a.authentic?.minutes || 0) / 60)} ${esc(T("unit.h"))}</small></h3><p>${esc(bi(a.authentic?.brief, lang))}</p><h4>${esc(T("course.rubric"))}</h4>${rubric}<h3>${esc(T("course.final"))} <small>${a.final?.minutes || 0} ${esc(T("unit.min"))}</small></h3><p>${esc(bi(a.final?.description, lang))}</p><h4>${esc(T("course.blueprint"))}</h4>${blueprint}</section>
-    <section id="readings" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.readings"))}</h2>${readings}</section>
-    <section id="terms" class="block"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.terms"))}</h2><dl class="terms">${terms}</dl></section>
+    <section id="overview" class="block"${lang === "en" || c.trLangs?.includes(lang) ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.overview"))}</h2><p>${esc(bi(s.description, lang))}</p><h3>${esc(T("course.why"))}</h3><p>${esc(bi(s.why, lang))}</p><h3>${esc(T("course.outcomes"))}</h3><ol class="outcomes">${outcomes}</ol></section>
+    <section id="modules" class="block"><h2>${esc(T("course.modules"))}</h2><div class="mods"${lang === "en" || lang === "ar" || c.trLangs?.includes(lang) ? "" : ' lang="en" dir="ltr"'}>${modules}</div></section>
+    <section id="assessment" class="block"${lang === "en" || c.trLangs?.includes(lang) ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.assessment"))}</h2><h3>${esc(T("course.formative"))}</h3><p>${esc(bi(a.formative, lang))}</p><h3>${esc(T("course.authentic"))}${colon(lang)} ${esc(bi(a.authentic?.title, lang))} <small>${Math.round((a.authentic?.minutes || 0) / 60)} ${esc(T("unit.h"))}</small></h3><p>${esc(bi(a.authentic?.brief, lang))}</p><h4>${esc(T("course.rubric"))}</h4>${rubric}<h3>${esc(T("course.final"))} <small>${a.final?.minutes || 0} ${esc(T("unit.min"))}</small></h3><p>${esc(bi(a.final?.description, lang))}</p><h4>${esc(T("course.blueprint"))}</h4>${blueprint}</section>
+    <section id="readings" class="block"${lang === "en" || c.trLangs?.includes(lang) ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.readings"))}</h2>${readings}</section>
+    <section id="terms" class="block"${lang === "en" || c.trLangs?.includes(lang) ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.terms"))}</h2><dl class="terms">${terms}</dl></section>
   </div>
   <aside class="course-side">
     <div id="path">${pathBox}</div>
     <section class="side-box"><h2>${esc(T("course.workload"))}</h2><div class="wlbar">${wl}</div><p class="muted">${(total / 60).toFixed(1)} ${esc(T("unit.hours"))}</p></section>
     ${labs ? `<section class="side-box"><h2>${esc(T("course.labs"))}</h2><p class="chips">${labs}</p></section>` : ""}
-    <section class="side-box"${lang === "en" ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.scope"))}</h2><p>${esc(bi(s.scope_notes, lang))}</p></section>
+    <section class="side-box"${lang === "en" || c.trLangs?.includes(lang) ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.scope"))}</h2><p>${esc(bi(s.scope_notes, lang))}</p></section>
     <section class="side-box status-box"><h2>${esc(T("course.status"))}</h2><p>${esc(T("course.statusDraft", { by: s.review?.authored_by || "", needs: (s.review?.needs || []).join(", ") }))}</p></section>
   </aside>
 </div>`;
@@ -236,8 +236,8 @@ export function lessonPage(site, lang, c, l) {
       <p class="lh-meta"><span class="tag tag-${l.kind}">${esc(T("kind." + l.kind))}</span><span>${esc(T("lesson.time", { n: l.minutes }))}</span><span>${l.stats.words.toLocaleString("en-US")} ${esc(T("unit.words"))}</span><span class="state-pill" data-state="lesson:${c.code}/${l.id}"></span></p>
       ${site.target === "release" ? "" : `<p class="lh-draft">${esc(T("lesson.draft"))}</p>`}
       ${lang === "en" || tl ? "" : `<p class="lh-draft" lang="${lang}" dir="${dirOf(lang)}">${esc(T("lesson.english"))}</p>`}
-      ${tl?.meta?.translation?.machine ? `<p class="lh-draft">${esc(T("lesson.machine"))}</p>` : ""}
-      <div class="objectives"><h2>${esc(T("lesson.objectives"))}</h2><ul>${l.objectives.map((o) => `<li>${esc(o)}</li>`).join("")}</ul></div>
+      ${tl?.meta?.translation && (tl.meta.translation.machine === true || tl.meta.translation.read_by_human === false || tl.meta.translation.human_read === false) ? `<p class="lh-draft">${esc(T("lesson.machine"))}</p>` : ""}
+      <div class="objectives"><h2>${esc(T("lesson.objectives"))}</h2><ul>${(l.objectivesTr?.[lang] || l.objectives).map((o) => `<li>${esc(o)}</li>`).join("")}</ul></div>
     </header>
     <div class="lesson-body">${R.html}</div>
     <footer class="lf" dir="${dirOf(lang)}">
@@ -255,7 +255,7 @@ export function lessonPage(site, lang, c, l) {
     <div class="tab" data-pane="terms" hidden><input type="search" class="find" data-terms-find placeholder="${esc(T("gloss.filter"))}" aria-label="${esc(T("gloss.filter"))}"><dl class="terms">${terms}</dl></div>
   </aside>
 </div>`;
-  return shell(site, lang, { page: "lesson", title: `${bi(l.title, lang)} · ${c.code}`, desc: l.objectives.join(" "), body, rest: `courses/${c.code}/${l.id}/` });
+  return shell(site, lang, { page: "lesson", title: `${bi(l.title, lang)} · ${c.code}`, desc: (l.objectivesTr?.[lang] || l.objectives).join(" "), body, rest: `courses/${c.code}/${l.id}/` });
 }
 
 export { courseCard, md };

@@ -97,6 +97,8 @@ if (cmd === "export") {
   for (const code of codes) for (const f of lessonFiles(code)) for (const lang of langs) {
     const tf = f.file.replace(/\.en\.md$/, `.${lang}.md`);
     if (!fs.existsSync(tf)) continue;
+    // Only the files this tool made (they record the English hash); tools/translate-word.mjs checks its own.
+    if (!/^  source_sha256: /m.test(fs.readFileSync(tf, "utf8"))) continue;
     n++;
     const r = await checkTranslation(fs.readFileSync(f.file, "utf8"), fs.readFileSync(tf, "utf8"), lang, { forbidden, typedQuran, checkExercise });
     if (r.errors.length) { bad++; console.log(`FAIL ${code} ${path.basename(tf)}`); for (const e of r.errors) console.log(`   - ${e}`); }
