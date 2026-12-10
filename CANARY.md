@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: HAD101 module 2 (four lessons): al-Nawawi's life and works; the preface of the Forty and his rule of selection; reports 1 to 3 with summary cards; and the full chain of report 1 in al-Bukhari, solitary at four links. AI drafts, unreviewed.
 - University: HAD101 module 1 (four lessons): hadith, khabar and athar and the four kinds of report; sunna in three disciplines; al-Shafi'i's argument for the authority of the Sunna in the Risala; and whose words a report carries (hadith qudsi, marfu', mawquf, maqtu'). AI drafts, unreviewed.
 - University: FIQ101 module 12 (four lessons), completing the course: Ja'fari, Zaydi and Ibadi positions from their own books; the method of working a fictional case without ruling; a review studio checking a draft comparison against the checklist; and a cumulative review. AI drafts, unreviewed.
 - University: FIQ101 module 11 (four lessons): the regular sunnas and the value and form of the witr; the tarawih, eclipse prayer, prayer for rain and istikhara; the two 'Id prayers with their value, additional takbirs and sermon; and the funeral prayer as the example of a communal obligation, with washing, shrouding and burial. AI drafts, unreviewed.
