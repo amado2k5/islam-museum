@@ -273,6 +273,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "ARB201",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ARB201/review-log.json",
+   "review_file": "reviews/ARB201/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 32,
+     "medium": 79,
+     "low": 4
+    },
+    "total": 115,
+    "by_decision": {
+     "fixed": 115,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
