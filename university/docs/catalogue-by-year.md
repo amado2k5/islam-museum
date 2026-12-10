@@ -109,7 +109,7 @@ This course teaches what Muslims believe by reading one short classical text in 
 
 #### ARB102: Arabic II: introductory syntax and morphology
 
-core · 80 hours · 48 lessons, 20 written · requires ARB101
+core · 80 hours · 48 lessons, 24 written · requires ARB101
 
 *The Arabic sentence, nominal and verbal, parsed word by word with the first half of the Ajurrumiyya as the guide.*
 
