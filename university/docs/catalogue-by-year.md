@@ -111,9 +111,9 @@ This course teaches what Muslims believe by reading one short classical text: th
 
 core · 80 hours · 48 lessons, 48 written · requires ARB101
 
-*The Arabic sentence, nominal and verbal, parsed word by word with the first half of the Ajurrumiyya as the guide.*
+*The Arabic sentence, nominal and verbal, parsed word by word with selected chapters of the Ajurrumiyya as the guide.*
 
-Arabic I taught you to read a vowelled line aloud. This course teaches you why each word ends as it does. Its guide is the first half of the Ajurrumiyya of Ibn Ajurrum (d. 723/1323), the short primer with which students have begun grammar for seven centuries, and you read it chapter by chapter in Arabic with a facing translation. You start with its definition of speech and the signs by which noun, verb and particle are told apart, then its account of i'rab: the change at the end of a word that shows its role. On that base you build the nominal sentence, the genitive with prepositions and the idafa, the adjective and the conjunctions, and the endings of the dual, the sound plurals and the five nouns. The second half of the course is the verb: the perfect, the verbal sentence with its doer and its object, the imperfect in the indicative, the imperative, prohibition and questions. Every module ends in parsing short sentences aloud and on paper in the traditional formula, and in translating them. You finish by parsing and translating a connected vowelled passage. The moods of the imperfect, the derived and weak verbs and the remaining chapters of the primer belong to Arabic III.
+Arabic I taught you to read a vowelled line aloud. This course teaches you why each word ends as it does. Its guide is the Ajurrumiyya of Ibn Ajurrum (d. 723/1323), a short primer that has been widely studied as a first book of grammar for centuries. You read selected chapters of it in Arabic with a facing translation, in an order chosen for teaching rather than the primer's own; the scope notes list them in the primer's order. You start with its definition of speech and the signs by which noun, verb and particle are told apart, then its account of i'rab: the change at the end of a word that shows its role. On that base you build the nominal sentence, the genitive with prepositions and the idafa, the adjective and the conjunctions, and the endings of the dual, the sound plurals and the five nouns. The second half of the course is the verb: the perfect, the verbal sentence with its doer and its object, the imperfect in the indicative, the imperative, prohibition and questions. Every module ends in parsing short sentences aloud and on paper in the traditional formula, and in translating them. You finish by parsing and translating a short connected vowelled passage. The moods of the imperfect, the derived and weak verbs and the remaining chapters of the primer belong to Arabic III.
 
 #### ETH101: Ethics, character and spiritual literature
 
@@ -381,7 +381,7 @@ This course has two tasks and keeps them apart. The first is literacy: to descri
 
 #### HAD401: Advanced hadith research seminar
 
-core · 80 hours · 48 lessons, 0 written · requires HAD301, ARB301
+core · 80 hours · 48 lessons, 4 written · requires HAD301, ARB301
 
 *Editions and manuscripts of the collections, hidden defects, the great commentaries and modern scholarship on hadith, reported fairly and never graded.*
 
