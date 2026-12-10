@@ -262,6 +262,13 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, FIQ201 (Fiqh II: fasting, zakat and pilgrimage): the English text was corrected after two ChatGPT review rounds (110 findings: 27 high, 83 medium; 109 fixed, 1 rejected). Fixes include:
+  - School positions are now separated from their primers' wording and from the later relied-upon positions, for example the Hanbali pillars of hajj in the 'Umda against the later manuals.
+  - Hadith citations and gradings are attributed.
+  - English renderings of Qur'an verses that had been typed into lessons are replaced with references and descriptions.
+  - The money threshold and al-Qaradawi's 653 kg wheat figure are labelled as conventions.
+  - Worked zakat cases state their facts and treat each payer separately.
+  - The specification says what the lessons give, and marks the practice sets and the final as planned.
 - University, ARB201 (Arabic III: intermediate grammar and regular and weak verbs): the English text was corrected after two ChatGPT review rounds (115 findings: 32 high, 79 medium, 4 low). Fixes include:
   - Grammar rules now carry the qualifications of the classical grammars, or are attributed: the fixed imperfect, the complete use of kana, word order, the object of reason, adverbs of place, the hal, the exception and the conditions on a governing participle or verbal noun.
   - Weak-verb paradigms and explanations were corrected, with full tables where they were partial.
