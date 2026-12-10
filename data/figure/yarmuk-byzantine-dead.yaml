@@ -1,0 +1,68 @@
+id: figure/yarmuk-byzantine-dead
+class: figure
+label:
+  ar: قتلى الروم في اليرموك
+  en: The Byzantine dead at the Yarmuk
+  ur: یرموک میں رومی ہلاکتیں
+  fr: Les morts byzantins au Yarmouk
+  es: Los muertos bizantinos en el Yarmuk
+  tr: Yermuk’teki Bizans ölüleri
+  id: Korban tentera Byzantine di Yarmuk
+summary:
+  ar: يذكر البلاذري أنه قتل من الروم يوم اليرموك نحو سبعين ألفًا. الرقم منقول في خبر الفتح، لا إحصاء ميداني محسوم.
+  en: Al-Baladhuri reports that about seventy thousand of the Byzantines were killed at the Yarmuk. The number is transmitted
+    in the conquest report, not a settled field count.
+  ur: بلاذری کے مطابق یرموک میں تقریباً ستر ہزار رومی مارے گئے۔ یہ عدد فتح کی خبر میں منقول ہے، کوئی قطعی میدانی شمار نہیں۔
+  fr: Al-Baladhuri rapporte qu'environ soixante-dix mille Byzantins furent tués au Yarmouk. Ce nombre est transmis dans le
+    récit de la conquête, non un décompte de terrain tranché.
+  es: Al-Baladhuri refiere que unos setenta mil bizantinos murieron en el Yarmuk. La cifra es transmitida en el relato de
+    la conquista, no un recuento de campo resuelto.
+  tr: Belâzurî Yermuk’te yaklaşık yetmiş bin Bizanslının öldürüldüğünü rivayet eder. Bu sayı fetih rivayetinde nakledilmiştir,
+    kesinleşmiş bir meydan sayımı değildir.
+  id: Al-Baladhuri meriwayatkan bahawa kira-kira tujuh puluh ribu tentera Byzantine terbunuh di Yarmuk. Angka itu diriwayatkan
+    dalam berita penaklukan, bukan bilangan medan yang muktamad.
+unit:
+  ar: قتيل
+  en: dead
+  ur: ہلاک شدگان
+  fr: morts
+  es: muertos
+  tr: ölü
+  id: yang terbunuh
+nature: estimate
+counted:
+  label:
+    ar: من قتل من الروم في وقعة اليرموك
+    en: the Byzantines killed at the battle of the Yarmuk
+    ur: جنگ یرموک میں مارے گئے رومی
+    fr: les Byzantins tués à la bataille du Yarmouk
+    es: los bizantinos muertos en la batalla del Yarmuk
+    tr: Yermuk Muharebesi’nde öldürülen Bizanslılar
+    id: tentera Byzantine yang terbunuh dalam Pertempuran Yarmuk
+  about:
+  - event/battle-of-yarmuk
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/futuh-buldan-maarif-1407
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch23-2026-12-10
+  source: numbers lane batch 23; classical transmitted army figures verified in the museum corpus against al-Baladhuri, Khalifa
+    ibn Khayyat and al-Dinawari, with every transmitted variant carried and no verdict
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0634/0637'
+    hijri: '0015~'
+    calendar: julian
+    precision: year
+    status: debated
+  places:
+  - place/yarmuk
+value: 70000
