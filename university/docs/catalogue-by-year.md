@@ -117,7 +117,7 @@ Arabic I taught you to read a vowelled line aloud. This course teaches you why e
 
 #### ETH101: Ethics, character and spiritual literature
 
-core · 80 hours · 48 lessons, 0 written · requires THE101
+core · 80 hours · 48 lessons, 4 written · requires THE101
 
 *The literature on character and the inner life, read in three of its most widely taught books, with its concepts compared across writers and a method for reasoning about fictional cases.*
 
