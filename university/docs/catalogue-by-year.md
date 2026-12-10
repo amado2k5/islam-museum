@@ -31,7 +31,7 @@ This optional unit is for anyone who is unsure with a computer or a phone as a t
 
 #### BRG004: Orientation to Islamic terms
 
-bridge · 15 hours · 16 lessons, 12 written
+bridge · 15 hours · 16 lessons, 16 written
 
 *A calm first meeting with the words, names and dates you will see on every page of the programme.*
 
