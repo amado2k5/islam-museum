@@ -39,7 +39,7 @@ This optional unit is for a learner to whom most of the vocabulary of Islam is n
 
 #### BRG005: Academic writing
 
-bridge · 25 hours · 24 lessons, 12 written
+bridge · 25 hours · 24 lessons, 16 written
 
 *From a clear sentence to a short essay with honest references, one small step at a time.*
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 28 written · requires HIS202
+core · 80 hours · 48 lessons, 20 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
