@@ -114,6 +114,14 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, ARB102 (Arabic II: introductory syntax and morphology): the English text was corrected after two ChatGPT review rounds (143 findings: 10 high, 115 medium, 18 low). Fixes include:
+  - Grammar rules stated too broadly are scoped: tanwin and definiteness, definite predicates, diptotes, idafa in form only, agreement with non-human plurals, and the fixed imperfects.
+  - Parsing examples and answer keys now agree. Practice sets A and B in lesson 3.4 and the lesson 12.3 assignment have complete keys.
+  - Verb forms and roots in the hadith lessons are corrected (Form IV أَوْصِنِي, يُؤْمِنُ, يُحِبُّ; Form VIII يَطَّلِعُ).
+  - The grammarians' views are attributed to Ibn Malik, the Basrans or the Kufans as reported.
+  - The specification describes the primer's chapters as read selectively, and the assignment matches lesson 12.3.
+  - Lesson 10.4 no longer sets a speed target.
+  - Muhammad Muhyi al-Din 'Abd al-Hamid's death is given as 1392/1972.
 - University, THE101 (Islamic beliefs I: foundations and terminology): the English text was corrected after two ChatGPT review rounds (153 findings: 23 high, 123 medium, 7 low). Fixes include:
   - The course no longer claims to read al-Tahawi's creed in full. It names a reference edition and says which clauses are only outlined.
   - Al-Tahawi's sentence on not declaring the people of the qibla unbelievers now keeps its condition ("so long as he does not hold it lawful") everywhere it is quoted.

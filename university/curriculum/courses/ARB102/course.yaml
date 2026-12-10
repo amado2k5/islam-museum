@@ -4,7 +4,7 @@ title:
   en: "Arabic II: introductory syntax and morphology"
   ar: "اللغة العربية ٢: مدخل إلى النحو والصرف"
 short:
-  en: The Arabic sentence, nominal and verbal, parsed word by word with the first half of the Ajurrumiyya as the guide.
+  en: The Arabic sentence, nominal and verbal, parsed word by word with selected chapters of the Ajurrumiyya as the guide.
   ar: الجملة العربية اسميةً وفعليةً، تُعرب كلمة كلمة، والنصف الأول من الآجرومية دليلًا.
 domain: arabic
 domains: [arabic]
@@ -16,16 +16,16 @@ concurrent: []
 description:
   en: >-
     Arabic I taught you to read a vowelled line aloud. This course teaches you why each word ends as it does.
-    Its guide is the first half of the Ajurrumiyya of Ibn Ajurrum (d. 723/1323), the short primer with which
-    students have begun grammar for seven centuries, and you read it chapter by chapter in Arabic with a facing
-    translation. You start with its definition of speech and the signs by which noun, verb and particle are
+    Its guide is the Ajurrumiyya of Ibn Ajurrum (d. 723/1323), a short primer that has been widely studied as a
+    first book of grammar for centuries. You read selected chapters of it in Arabic with a facing translation, in an
+    order chosen for teaching rather than the primer's own; the scope notes list them in the primer's order. You start with its definition of speech and the signs by which noun, verb and particle are
     told apart, then its account of i'rab: the change at the end of a word that shows its role. On that base you
     build the nominal sentence, the genitive with prepositions and the idafa, the adjective and the
     conjunctions, and the endings of the dual, the sound plurals and the five nouns. The second half of the
     course is the verb: the perfect, the verbal sentence with its doer and its object, the imperfect in the
     indicative, the imperative, prohibition and questions. Every module ends in parsing short sentences aloud
     and on paper in the traditional formula, and in translating them. You finish by parsing and translating a
-    connected vowelled passage. The moods of the imperfect, the derived and weak verbs and the remaining
+    short connected vowelled passage. The moods of the imperfect, the derived and weak verbs and the remaining
     chapters of the primer belong to Arabic III.
 why:
   en: >-
@@ -34,11 +34,11 @@ why:
     passages in Arabic with support, and the commentaries they use explain meaning through exactly the
     categories learned here.
 outcomes:
-  - { id: ARB102.O1, level: analyze, text: { en: "Parse vowelled nominal and verbal sentences word by word, stating the function, the case or mood and its sign for each word, and identify every form of the sound simple verb by tense, person, number and gender." } }
+  - { id: ARB102.O1, level: analyze, text: { en: "Parse vowelled nominal and verbal sentences word by word, stating the function, the case or mood and its sign for each word, and identify the active perfect, the imperfect indicative and the imperative of the sound simple verb by kind, person, number and gender, naming every reading where a form is shared, as taktubu is by 'you' (masculine) and 'she'." } }
   - { id: ARB102.O2, level: remember, text: { en: "State from memory the definitions of the Ajurrumiyya for speech, its three parts, i'rab and its four kinds, the doer, the subject and the predicate." } }
   - { id: ARB102.O3, level: apply, text: { en: "Give the correct case ending of a noun in a given role, with primary signs on singulars and broken plurals and secondary signs on the dual, the sound plurals and the five nouns." } }
   - { id: ARB102.O4, level: apply, text: { en: "Build and transform nominal sentences, idafa constructions and noun-adjective phrases with correct agreement in case, definiteness, gender and number." } }
-  - { id: ARB102.O5, level: apply, text: { en: "Conjugate a sound simple verb in the perfect, the imperfect indicative and the imperative for every person, number and gender, and recognise any such form in a text." } }
+  - { id: ARB102.O5, level: apply, text: { en: "Conjugate a sound simple verb in the active voice in the perfect and the imperfect indicative for every person, number and gender and in the imperative for its five second-person forms, and recognise such forms in a text; the subjunctive and jussive endings are recognised only, and the passive and the energetic forms are left to later courses." } }
   - { id: ARB102.O6, level: understand, text: { en: "Explain the difference between the nominal and the verbal sentence and the rules by which predicate agrees with subject and verb with doer." } }
   - { id: ARB102.O7, level: apply, text: { en: "Translate short vowelled passages into accurate English, showing how each translation choice follows from the parse." } }
   - { id: ARB102.O8, level: evaluate, text: { en: "Check a given parse or translation, find its errors and justify each correction by the rule that applies." } }
@@ -51,13 +51,13 @@ modules:
     practice: { en: "Recitation of the first chapter from memory; classifying the words of thirty vowelled sentences as noun, verb or particle with the sign that proves it; testing ten doubtful words by trying each sign on them." }
     primary_source: { en: "The first chapter of the Ajurrumiyya, on speech and its parts, in Arabic with a facing translation and a short commentary: you read it aloud, memorise it and apply each sign it lists to given words." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 60, title: { en: "How a primer is studied: text, commentary, parsing", ar: "كيف يُدرس المتن: نص وشرح وإعراب" }, objectives: ["Describe the steps by which a chapter of a primer is studied", "Explain who Ibn Ajurrum was and why his primer became the usual first book of grammar", "Find a given chapter in the text and in a commentary on it"] }
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "How a primer is studied: text, commentary, parsing", ar: "كيف يُدرس المتن: نص وشرح وإعراب" }, objectives: ["Describe the steps by which a chapter of a primer is studied", "Explain who Ibn Ajurrum was and why his primer became widely studied as a first book of grammar", "Find a given chapter in the text and in a commentary on it"] }
       - { n: 2, kind: reading, minutes: 60, title: { en: "The definition of speech", ar: "تعريف الكلام" }, objectives: ["Read the primer's definition of speech aloud and translate it", "Explain the four conditions in the definition: uttered, composed, conveying sense, by convention", "Decide whether a given string of words counts as speech by the definition"] }
       - { n: 3, kind: lesson, minutes: 60, title: { en: "The signs of the noun", ar: "علامات الاسم" }, objectives: ["List the four signs of the noun that the primer gives: the genitive, tanwin, the article and the particles of the genitive", "Prove that a given word is a noun by one of the signs", "Explain why a word that takes the article cannot be a verb"] }
       - { n: 4, kind: lesson, minutes: 60, title: { en: "The signs of the verb, and the particle", ar: "علامات الفعل والحرف" }, objectives: ["List the signs of the verb that the primer gives: qad, sin, sawfa and the unvowelled feminine ta'", "Prove that a given word is a verb by one of the signs", "Explain the primer's statement that the particle is what accepts no sign of noun or verb"] }
   - n: 2
     title: { en: "I'rab: the change at the end of the word", ar: "الإعراب: تغير أواخر الكلم" }
-    summary: { en: "The central idea of Arabic grammar is that a word's ending shows its role, and that the ending is caused by another word that governs it. You read the primer's definition of i'rab and its four kinds, learn which belong to nouns and which to verbs, and meet the three cases of the noun with their basic signs. You also learn that some words never change, and how the definite and the indefinite noun differ in their endings." }
+    summary: { en: "The central idea of Arabic grammar is that a word's ending shows its role, and that the ending is caused by another word that governs it. You read the primer's definition of i'rab and its four kinds, learn which belong to nouns and which to verbs, and meet the three cases of the noun with their basic signs. You also learn that some words never change, and how a noun with the article differs in its ending from a noun with tanwin. Tanwin is a nunation with several kinds, not simply a mark of the indefinite: an ordinary indefinite noun carries it, but so does a definite name such as Zaydun, and some indefinite nouns, the diptotes of ARB202, refuse it." }
     outcomes: [ARB102.O2, ARB102.O3]
     practice_minutes: 120
     practice: { en: "Recitation of the chapter on i'rab; naming the case of sixty marked singular nouns from their endings; supplying the ending for a stated case, definite and indefinite; sorting forty words into those that change and those that are fixed." }
@@ -87,7 +87,7 @@ modules:
     practice: { en: "Adding the correct ending after each of ten prepositions; forming forty idafa pairs and chains of three; replacing the second term with an attached pronoun; parsing twenty sentences with phrase predicates; translation in both directions." }
     primary_source: { en: "The chapter of the Ajurrumiyya on the genitives of nouns, in Arabic with a facing translation: you list the three causes of the genitive that it names and the prepositions it counts." }
     lessons:
-      - { n: 1, kind: reading, minutes: 60, title: { en: "The chapter on the genitives", ar: "باب مخفوضات الأسماء" }, objectives: ["Read and translate the primer's division of the genitives into three kinds", "List the prepositions that the primer counts", "Explain the two names of this case, khafd and jarr, and which grammarians used each"] }
+      - { n: 1, kind: reading, minutes: 60, title: { en: "The chapter on the genitives", ar: "باب مخفوضات الأسماء" }, objectives: ["Read and translate the primer's division of the genitives into three kinds", "List the prepositions that the primer counts", "Explain the two names of this case, khafd and jarr, and which grammarians each is associated with"] }
       - { n: 2, kind: lesson, minutes: 60, title: { en: "The prepositions and their meanings", ar: "حروف الجر ومعانيها" }, objectives: ["Give the basic meaning of min, ila, 'an, 'ala, fi, bi, li and ka", "Put a noun in the genitive after each, definite and indefinite", "Parse a prepositional phrase as a particle and the noun it governs"] }
       - { n: 3, kind: lesson, minutes: 60, title: { en: "The idafa", ar: "الإضافة" }, objectives: ["Form an idafa: the first term without tanwin or article, the second in the genitive", "Decide whether an idafa as a whole is definite or indefinite", "Parse the two terms, and parse an attached pronoun as the second term"] }
       - { n: 4, kind: lesson, minutes: 60, title: { en: "The phrase as predicate", ar: "شبه الجملة في موضع الخبر" }, objectives: ["Use a prepositional phrase as the predicate of a nominal sentence", "Form and parse the pattern in which a phrase predicate comes before an indefinite subject", "Translate sentences of the type 'there is a book in the house' and 'the man has a son'"] }
@@ -129,7 +129,7 @@ modules:
       - { n: 4, kind: lesson, minutes: 60, title: { en: "Agreement of the verb with its doer", ar: "مطابقة الفعل لفاعله" }, objectives: ["Keep the verb singular before an explicit dual or plural doer", "Make the verb feminine where the rule requires it and say where it is optional", "Negate a perfect verb with ma and translate the result"] }
   - n: 8
     title: { en: "The object, word order and the two sentences compared", ar: "المفعول به وترتيب الجملة والمقارنة بين الجملتين" }
-    summary: { en: "A verbal sentence is complete with a doer, but most verbs also act on something. You meet the direct object, the first of the accusatives, and the attached pronouns that stand for it. You study the normal order of verb, doer and object and what may move. Then you set the two kinds of sentence side by side and see why a noun placed before its verb is parsed as a subject. The other accusatives belong to Arabic III." }
+    summary: { en: "A verbal sentence is complete with a doer, but most verbs also act on something. You meet the direct object, the first of the accusatives, and the attached pronouns that stand for it. You study the normal order of verb, doer and object and what may move. Then you set the two kinds of sentence side by side and see why, in the Basran view that the primer's commentators follow, a noun placed before its verb is parsed as a subject. The other accusatives belong to Arabic III." }
     outcomes: [ARB102.O1, ARB102.O3, ARB102.O6, ARB102.O7]
     practice_minutes: 120
     practice: { en: "Adding objects in the accusative to forty verbal sentences; replacing object nouns with attached pronouns; reordering sentences and re-parsing them; turning twenty verbal sentences into nominal ones and explaining what changed; translation both ways." }
@@ -159,7 +159,7 @@ modules:
       - { n: 1, kind: lesson, minutes: 60, title: { en: "Forming the imperative", ar: "صياغة فعل الأمر" }, objectives: ["Form the five imperative forms of a sound simple verb from its imperfect", "Choose the vowel of the linking hamza from the middle vowel of the verb", "Report the primer's statement about the ending of the imperative and the other view held by grammarians"] }
       - { n: 2, kind: lesson, minutes: 60, title: { en: "Prohibition, and a first look at the particles that change the imperfect", ar: "النهي ونظرة أولى إلى النواصب والجوازم" }, objectives: ["Form a prohibition with la and the shortened imperfect", "Recognise an, lan and lam before an imperfect and the change in its ending", "State which of these changes this course practises and which it leaves to ARB201"] }
       - { n: 3, kind: lesson, minutes: 60, title: { en: "Asking questions", ar: "الاستفهام" }, objectives: ["Form a yes-or-no question with hal and with the prefixed hamza", "Ask and answer questions with ma, man, ayna, mata, kayfa and kam", "Parse a question particle as a fixed word with no place in i'rab"] }
-      - { n: 4, kind: workshop, minutes: 60, title: { en: "Verb tables: producing and recognising every form", ar: "جداول التصريف: إنتاج الصيغ وتمييزها" }, objectives: ["Write from memory the perfect, imperfect and imperative of a sound simple verb", "Identify any of these forms in a vowelled text within a few seconds", "Give the root, the kind of verb, the person, the number and the gender of forty forms"] }
+      - { n: 4, kind: workshop, minutes: 60, title: { en: "Verb tables: producing and recognising every form", ar: "جداول التصريف: إنتاج الصيغ وتمييزها" }, objectives: ["Write from memory the perfect, imperfect and imperative of a sound simple verb", "Identify any of these forms in a vowelled text", "Give the root, the kind of verb, the person, the number and the gender of forty forms"] }
   - n: 11
     title: { en: "Full parsing", ar: "الإعراب التفصيلي" }
     summary: { en: "You now gather the pieces into the full traditional parse. For a word that changes you state its function, its case or mood and its sign. For a fixed word you state what it is fixed on and whose place it holds. You meet the words whose sign cannot be pronounced and is said to be estimated. Then you parse the examples of the primer and its commentators, and correct parses that contain errors." }
@@ -174,23 +174,23 @@ modules:
       - { n: 4, kind: workshop, minutes: 60, title: { en: "Parsing the primer's examples and correcting faulty parses", ar: "إعراب أمثلة المتن وتصحيح الإعراب الخاطئ" }, objectives: ["Parse the example sentences of the chapters studied", "Compare your parse with that of a commentary and explain any difference", "Find the error in a faulty parse and cite the rule that corrects it"] }
   - n: 12
     title: { en: "A passage parsed and translated, and review", ar: "نص معرب مترجم والمراجعة" }
-    summary: { en: "The course ends on connected text. You learn a method for moving from a parse to an English translation and for stating an alternative where the Arabic allows two readings. You read vowelled passages built from short reports of the Forty of al-Nawawi and from simple classical prose, parse them, translate them and check your work. A cumulative review covers every chapter of the primer studied and looks ahead to Arabic III." }
+    summary: { en: "The course ends on connected text. You learn a method for moving from a parse to an English translation and for stating an alternative where the Arabic allows two readings. You read vowelled short reports from the Forty of al-Nawawi, two for practice and two that make the assignment passage, parse them, translate them and check your work, writing a note on each construction not yet studied. A cumulative review covers every chapter of the primer studied and looks ahead to Arabic III." }
     outcomes: [ARB102.O1, ARB102.O7, ARB102.O8, ARB102.O2, ARB102.O5]
     practice_minutes: 120
     practice: { en: "Cumulative retrieval across all twelve modules: the primer's definitions, every table of endings and every verb table; two unseen vowelled passages parsed and translated against a key; a checklist review of the draft assignment." }
-    primary_source: { en: "Four short reports from al-Nawawi's Forty, fully vowelled, chosen to contain only constructions taught in this course: you classify every word, parse the marked words and translate each report." }
+    primary_source: { en: "Four short reports from al-Nawawi's Forty, fully vowelled: nos. 12 and 16 for practice in lesson 12.2 and nos. 27 and 13, the assignment passage, in lesson 12.3. Most of their constructions are taught in this course; those that are not, such as the derived verbs, the relative ma and the subjunctive after an and hatta, are flagged and noted rather than parsed in full. You classify every word, parse the marked words and translate each report." }
     lessons:
       - { n: 1, kind: lesson, minutes: 60, title: { en: "From parse to translation", ar: "من الإعراب إلى الترجمة" }, objectives: ["Translate a sentence by first finding its verb or its subject and predicate", "Choose an English tense for an Arabic perfect or imperfect from the context", "Record an alternative translation where the parse allows two readings"] }
-      - { n: 2, kind: reading, minutes: 60, title: { en: "A connected passage: reports from the Forty", ar: "نص متصل: أحاديث من الأربعين" }, objectives: ["Divide a vowelled passage into its sentences and label each as nominal or verbal", "Parse the marked words of the passage", "Translate the passage and note any construction not yet studied"] }
+      - { n: 2, kind: reading, minutes: 60, title: { en: "Reading real text: two reports from the Forty", ar: "نص متصل: أحاديث من الأربعين" }, objectives: ["Divide a vowelled passage into its sentences and label each as nominal or verbal", "Parse the marked words of the passage", "Translate the passage and note any construction not yet studied"] }
       - { n: 3, kind: project, minutes: 60, title: { en: "Drafting the parsed passage", ar: "إعداد النص المعرب" }, objectives: ["Classify every word of the assignment passage as noun, verb or particle", "Draft the full parse of the marked words and the table of verbs", "Draft the translation with notes on alternatives"] }
       - { n: 4, kind: review, minutes: 60, title: { en: "Cumulative review, and what Arabic III adds", ar: "المراجعة الشاملة وما تضيفه العربية الثالثة" }, objectives: ["Recite the definitions of the chapters studied", "Write from memory the tables of noun endings and of the three kinds of verb", "List the chapters of the primer that remain and the verb classes that ARB201 will teach"] }
 readings:
-  - { id: r1, kind: primary, access: onsite, cite: "Ibn Ajurrum (d. 723/1323), al-Muqaddima al-Ajurrumiyya.", note: { en: "The backbone of the course. The first half is read chapter by chapter in Arabic, fully vowelled, with a facing translation; the remaining chapters are read in ARB201." } }
-  - { id: r2, kind: primary, access: public-domain, cite: "Khalid al-Azhari (d. 905/1499), Sharh al-Muqaddima al-Ajurrumiyya.", note: { en: "A classical commentary that explains each sentence of the primer and parses its examples. The lessons translate the passages they use." } }
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Ajurrum (d. 723/1323), al-Muqaddima al-Ajurrumiyya.", note: { en: "The backbone of the course. Selected chapters are read in Arabic, fully vowelled, with a facing translation, in a teaching order; the scope notes list them in the primer's own order. The remaining chapters and passages are read in ARB201." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Khalid al-Azhari (d. 905/1499), Sharh al-Muqaddima al-Ajurrumiyya.", note: { en: "A classical commentary that explains each sentence of the primer and parses its examples. The lessons cite it by the chapter of the primer it explains, not by edition or page; what they give is the course's paraphrase in translation, not a quotation." } }
   - { id: r3, kind: primary, access: library, cite: "al-Khatib al-Shirbini (d. 977/1570), Nur al-sajiyya fi hall alfaz al-Ajurrumiyya. Edited and translated in M. G. Carter, Arab Linguistics: An Introductory Classical Text with Translation and Notes (Amsterdam: John Benjamins, 1981).", note: { en: "A commentary on the primer with a full English translation and notes. The best way to see how the tradition explains its own terms." } }
-  - { id: r4, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya.", note: { en: "Short reports supply sentences for parsing from module 3 onward and the connected passage of module 12. They are read here for their grammar." } }
-  - { id: r5, kind: primary, access: library, cite: "Ibn Hisham al-Ansari (d. 761/1360), Qatr al-nada wa-ball al-sada.", note: { en: "The primer traditionally studied after the Ajurrumiyya. Named so that you know where the path leads; it is the reference grammar of ARB202." } }
-  - { id: r6, kind: secondary, access: library, cite: "Muhammad Muhyi al-Din 'Abd al-Hamid, al-Tuhfa al-saniyya bi-sharh al-Muqaddima al-Ajurrumiyya.", note: { en: "The most widely used modern commentary on the primer, with exercises and model parses. In Arabic; for use once your reading allows." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya.", note: { en: "Short reports supply sentences for parsing from module 3 onward and the passages read in module 12. They are read here for their grammar." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn Hisham al-Ansari (d. 761/1360), Qatr al-nada wa-ball al-sada.", note: { en: "A primer often studied after the Ajurrumiyya. Named so that you know where the path leads; it is the reference grammar of ARB202." } }
+  - { id: r6, kind: secondary, access: library, cite: "Muhammad Muhyi al-Din 'Abd al-Hamid, al-Tuhfa al-saniyya bi-sharh al-Muqaddima al-Ajurrumiyya.", note: { en: "A widely studied twentieth-century commentary on the primer, with exercises and model parses. In Arabic; for use once your reading allows. The lessons cite it by the chapter of the primer, not by edition or page. Their explanations and model parses follow its method, but the wording is the course's own unless a passage is quoted and labelled as a translation." } }
   - { id: r7, kind: secondary, access: library, cite: "'Ali al-Jarim and Mustafa Amin, al-Nahw al-wadih fi qawa'id al-lugha al-'arabiyya.", note: { en: "A graded school grammar that teaches each rule from examples. A source of further exercises in Arabic." } }
   - { id: r8, kind: secondary, access: library, cite: "V. Abdur Rahim, Durus al-lugha al-'arabiyya li-ghayr al-natiqin biha, 3 vols (Islamic University of Madina).", note: { en: "Fully vowelled graded lessons. Books 1 and 2 give connected reading that uses the constructions of this course." } }
   - { id: r9, kind: secondary, access: library, cite: "J. A. Haywood and H. M. Nahmad, A New Arabic Grammar of the Written Language (London: Lund Humphries, 1962).", note: { en: "A compact grammar in English with exercises. A second explanation of the noun, the idafa and the simple verb." } }
@@ -216,16 +216,16 @@ terms:
   - { term: jazm, ar: الجزم, gloss: { en: "The jussive, a mood of verbs only." } }
   - { term: "'alama", ar: العلامة, gloss: { en: "The sign, a vowel or a letter, that shows a case or mood." } }
   - { term: ma'rifa, ar: المعرفة, gloss: { en: "A definite noun, of which the primer lists five kinds." } }
-  - { term: nakira, ar: النكرة, gloss: { en: "An indefinite noun, one that can take the article." } }
-  - { term: jumla ismiyya, ar: الجملة الاسمية, gloss: { en: "A nominal sentence: one that begins with a noun." } }
-  - { term: jumla fi'liyya, ar: الجملة الفعلية, gloss: { en: "A verbal sentence: one that begins with a verb." } }
-  - { term: mubtada', ar: المبتدأ, gloss: { en: "The subject of a nominal sentence, in the nominative." } }
-  - { term: khabar, ar: الخبر, gloss: { en: "The predicate of a nominal sentence, in the nominative." } }
-  - { term: fa'il, ar: الفاعل, gloss: { en: "The doer: the nominative noun that follows its verb." } }
+  - { term: nakira, ar: النكرة, gloss: { en: "An indefinite noun: in the primer's words, one common to its whole kind and not belonging to one member rather than another. The primer gives as an approximate test that it can take the article, as rajul and faras can; the commentaries discuss the nouns the test does not fit." } }
+  - { term: jumla ismiyya, ar: الجملة الاسمية, gloss: { en: "A nominal sentence: one built on a subject and its predicate. In the basic pattern it begins with the subject; when a phrase predicate comes first, as in fi l-bayti rajulun, it is still nominal (lesson 4.4)." } }
+  - { term: jumla fi'liyya, ar: الجملة الفعلية, gloss: { en: "A verbal sentence: one built on a verb and its doer. In the basic pattern it begins with the verb; a particle such as a negation before the verb, or an object placed before the doer, does not change its kind (lesson 8.3). A noun placed before the verb makes the sentence nominal in the Basran view (lesson 8.4)." } }
+  - { term: mubtada', ar: المبتدأ, gloss: { en: "The subject of a nominal sentence, in the nominative; a fixed word as subject, such as a pronoun, is in the place of a nominative." } }
+  - { term: khabar, ar: الخبر, gloss: { en: "The predicate of a nominal sentence. A single-word predicate is in the nominative; the primer also allows a prepositional phrase, an adverb, a verb with its doer, or a subject with its predicate, which stand in the place of a nominative (lessons 4.4 and 8.4)." } }
+  - { term: fa'il, ar: الفاعل, gloss: { en: "The doer: in the primer's words, the noun in the nominative whose verb is mentioned before it. A pronoun doer is fixed and in the place of a nominative." } }
   - { term: maf'ul bih, ar: المفعول به, gloss: { en: "The direct object, in the accusative." } }
   - { term: harf jarr, ar: حرف الجر, gloss: { en: "A preposition, which puts its noun in the genitive." } }
   - { term: idafa, ar: الإضافة, gloss: { en: "Annexation: two nouns joined so that the second limits the first." } }
-  - { term: mudaf, ar: المضاف, gloss: { en: "The first term of an idafa, without tanwin or article." } }
+  - { term: mudaf, ar: المضاف, gloss: { en: "The first term of an idafa. In the ordinary idafa taught here it drops its tanwin, or the final nun of a dual or sound masculine plural, and does not take the article; an adjective in the idafa of form only may keep the article, as in al-hasanu l-wajhi, which later courses treat." } }
   - { term: mudaf ilayh, ar: المضاف إليه, gloss: { en: "The second term of an idafa, always in the genitive." } }
   - { term: na't, ar: النعت, gloss: { en: "The adjective, which follows its noun in case and definiteness." } }
   - { term: "'atf", ar: العطف, gloss: { en: "Conjunction: joining a word to another so that it shares its case." } }
@@ -242,19 +242,19 @@ terms:
   - { term: lazim, ar: اللازم, gloss: { en: "An intransitive verb, which takes no direct object." } }
   - { term: muta'addi, ar: المتعدي, gloss: { en: "A transitive verb, which takes a direct object." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on the definitions and tables learned so far and closes with sentences to build, parse or translate, each with feedback. Every module ends with a mixed practice set and worked keys. Nothing is timed and everything can be repeated; later attempts draw different sentences." }
+  formative: { en: "Every lesson opens with a short recall check on the definitions and tables learned so far and closes with sentences to build, parse or translate, each with feedback. Nothing is timed and everything can be repeated; a repeat shows the same items in a new order. The module practice sets described with each module are planned: the site does not yet offer them as separate sets, so for now the exercises of each module's lessons carry its practice, and keys exist only where a lesson gives an answer, a model or a worked example." }
   authentic:
     title: { en: "A parsed passage and its translation" }
     minutes: 300
-    brief: { en: "You are given a fully vowelled passage of 60 to 80 words, built from short reports and simple classical prose and containing only constructions taught in this course. It is not from the Qur'an. Produce five things. One: a list that classifies every word as noun, verb or particle. Two: a division of the passage into sentences, each labelled nominal or verbal, with its subject and predicate or its verb, doer and object identified. Three: a full parse of the fifteen marked words in the traditional formula, in English or in Arabic. Four: a table of every verb with its root, kind, person, number and gender. Five: an English translation, with notes on at least three places where another rendering is possible and why you chose yours. Then check your work against the published key, mark each difference, and write a correction note that cites the rule for every error." }
+    brief: { en: "The passage is the one set out in lesson 12.3: two short reports from al-Nawawi's Forty, nos. 27 and 13, fully vowelled, about twenty words in all. It is not from the Qur'an. Most of its constructions are taught in this course; those that are not, such as the relative ma, the derived verbs and the subjunctive after an and hatta, are flagged in the lesson, and for them you write a note naming the word, what you see and where it is taught, not a full parse. Produce four things. One: a list that classifies every word, with attached pronouns and particles separated, as noun, verb or particle. Two: a full parse of the eight marked words in the traditional formula, in English or in Arabic. Three: a table of every verb with its kind, person, number and gender, the mood of each imperfect, and a note on what is not yet studied. Four: an English translation, with notes on at least two places where another rendering is possible and why you chose yours. Then check your work against the model parses, hints, worked example and model answers of lesson 12.3, mark each difference, and write a correction note that cites the rule for every error. A complete numbered key is not yet published. The two reports of lesson 12.2, nos. 12 and 16, are practice and are not part of the assignment." }
     rubric:
-      - { criterion: "Parsing", levels: ["Functions are mostly wrong or missing", "Functions are mostly right; cases or signs are often wrong", "Function, case and sign are right for at least twelve of the fifteen words", "All fifteen are right, in the traditional wording, with fixed words and secondary signs handled correctly"] }
-      - { criterion: "Sentence analysis and verb forms", levels: ["Sentence types are confused and verb forms misidentified", "Sentence types are right; several verb forms are wrong", "Sentences are correctly divided and labelled and nearly all verb forms are right", "All sentences and verb forms are right, including a sentence that serves as a predicate"] }
+      - { criterion: "Parsing", levels: ["Functions are mostly wrong or missing", "Functions are mostly right; cases or signs are often wrong", "Function, case and sign are right for at least six of the eight words", "All eight are right, in the traditional wording, with fixed words and secondary signs handled correctly"] }
+      - { criterion: "Classification and verb forms", levels: ["Words are misclassified and verb forms misidentified", "Most words are classified correctly; several verb forms or moods are wrong", "Every word is classified, attached pronouns included, and nearly all verb forms and moods are right", "All words, verb forms and moods are right, with an honest note on every construction not yet studied"] }
       - { criterion: "Translation", levels: ["The translation does not follow the Arabic", "The sense is roughly right; roles or tenses are often wrong", "The translation is accurate and follows from the parse", "Accurate and natural, with real alternatives noted and the choice justified"] }
       - { criterion: "Checking and correction", levels: ["No comparison with the key is made", "Differences are marked but not explained", "Every error is marked and corrected with the rule cited", "As before, and recurring errors are grouped and a plan to address them is given"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in four parts: recall of the primer's definitions and of the tables of endings and verb forms; producing forms and sentences to order; parsing and translating two unseen vowelled passages; and finding and correcting the errors in a faulty parse. It is not timed. It can be retaken after review, with different passages." }
+    description: { en: "A cumulative assessment in four parts: recall of the primer's definitions and of the tables of endings and verb forms; producing forms and sentences to order; parsing and translating two unseen vowelled passages; and finding and correcting the errors in a faulty parse. It is not timed. It is planned to be retakable after review with different passages, but no bank of passages exists yet. This specification sets its parts and weights; the passages, items and keys are not part of it, and the site does not yet offer the final as a test." }
     blueprint:
       - { outcome: ARB102.O1, weight: 25, demand: analyze }
       - { outcome: ARB102.O2, weight: 10, demand: remember }
@@ -267,12 +267,20 @@ assessment:
 labs: [arabic-parsing, translation-workshop]
 scope_notes:
   en: >-
-    This course covers the first half of the Ajurrumiyya and the sound simple verb. It does not treat the
-    subjunctive and jussive in full, the passive, kana and inna and their sisters, the remaining accusatives,
+    This course covers selected chapters of the Ajurrumiyya and the sound simple verb. In the primer's own order it
+    reads the chapter on speech (module 1); on i'rab (module 2); on the signs of i'rab, with the section on what is
+    declined by vowels and by letters (modules 2, 6 and 9; the signs of the subjunctive and jussive only named); on
+    the verbs (modules 7, 9 and 10; the particles of the subjunctive and jussive listed for recognition only); from
+    the nominatives, the doer (module 7), the subject and predicate (module 3), the adjective with the definite and
+    indefinite noun, and conjunction (module 5); from the accusatives, the direct object (module 8); and the final
+    chapter, on the genitives (module 4). It leaves to ARB201 the noun that stands in for the doer, emphasis and
+    substitution, and the chapters it names below. It does not treat the
+    subjunctive and jussive in full, the passive, kana, inna, zanna and their sisters, the remaining accusatives,
     the derived forms or the weak verbs; these are ARB201. No passage of the Qur'an is set for parsing, and no
     verse is typed in a lesson. Where grammarians differ, as on the names of the genitive or the ending of the
     imperative, the lesson reports both views with the school that holds each and does not choose. Your work is
-    checked by you against worked keys; the course gives no certificate of proficiency.
+    checked by you against the answers, model answers and worked examples in the lessons; the course gives no
+    certificate of proficiency.
 review:
   status: draft
   authored_by: "AI draft (Claude), 2026-12-09"
