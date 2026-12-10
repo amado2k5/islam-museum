@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: ARB201 module 9 (four lessons): the verbal noun, the active and passive participle, how a root dictionary is arranged (Wehr, Lane, al-Jawhari's Sihah from the museum's Bulaq scans), and a lab from word to root to entry with the Mukhtar al-Sihah. AI drafts, unreviewed.
 - University: ARB201 module 8 (four lessons): Forms V and VI, Forms VII and VIII with the changes to the ta' of ifta'ala, Forms IX and X, and the ten forms active and passive. AI drafts, unreviewed.
 - University: QUR102 module 3 (four complete lessons): al-Tabari and Ibn Kathir and how each presents a verse; al-Zamakhshari, al-Razi and al-Baydawi, with their strengths and theological schools stated accurately; al-Qurtubi and the Ahkam al-Qur'an genre, Sufi commentary by allusion, and al-Tabrisi's Twelver Shi'i Majma' al-bayan described in its tradition's terms; and three modern commentaries with a five-line method for describing any commentary before quoting it. Written in full; review by a qualified scholar is pending.
 - University: ARB201 module 7 (four lessons): the scale of morphology, Form II, Forms III and IV, and a workshop recognising Forms I to IV in a vowelled text. AI drafts, unreviewed.
