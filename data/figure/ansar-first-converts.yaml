@@ -1,0 +1,86 @@
+id: figure/ansar-first-converts
+class: figure
+label:
+  ar: أول نفر الأنصار
+  en: The first group of the Ansar
+  ur: انصار کا پہلا گروہ
+  fr: Le premier groupe des Ansar
+  es: El primer grupo de los Ansar
+  tr: Ensar’ın ilk grubu
+  id: Kelompok pertama kaum Ansar
+summary:
+  ar: يذكر مقال دار الإفتاء المصرية أن أول نفر من الخزرج أجابوا الدعوة كانوا ستة فيما ذكر ابن إسحاق، وينقل عن موسى
+    بن عقبة في المغازي أنهم كانوا ثمانية. يعرض العددان مع أسماء الروايتين بلا ترجيح.
+  en: Egypt’s Dar al-Ifta article says the first Khazraj group who answered the call were six in Ibn Ishaq’s account,
+    and transmits Musa ibn Uqba’s Maghazi count of eight. Both counts are shown with their transmitters and no verdict.
+  ur: دارالافتاء مصر کے مضمون کے مطابق خزرج کا پہلا گروہ، جس نے دعوت قبول کی، ابن اسحاق کی روایت میں چھ نفر تھا،
+    اور موسیٰ بن عقبہ کی مغازی میں آٹھ۔ دونوں تعدادیں راویوں کے نام کے ساتھ بلا ترجیح پیش ہیں۔
+  fr: L’article du Dar al-Ifta égyptien dit que le premier groupe de Khazraj qui répondit à l’appel comptait six
+    hommes dans le récit d’Ibn Ishaq, et transmet le décompte de huit des Maghazi de Musa ibn Uqba. Les deux comptes
+    sont montrés avec leurs transmetteurs, sans verdict.
+  es: El artículo del Dar al-Ifta egipcio dice que el primer grupo de Jazray que respondió a la llamada era de seis
+    en el relato de Ibn Ishaq, y transmite el recuento de ocho de los Maghazi de Musa ibn Uqba. Ambos recuentos
+    se muestran con sus transmisores, sin veredicto.
+  tr: Mısır Darü’l-İfta makalesi, davete ilk icabet eden Hazrec grubunu İbn İshak rivayetinde altı kişi olarak verir
+    ve Musa b. Ukbe’nin el-Meğazi’sindeki sekiz sayımını nakleder. İki sayım da ravilariyle hükümsüz gösterilir.
+  id: Artikel Dar al-Ifta Mesir menyebut kelompok Khazraj pertama yang menerima seruan berjumlah enam dalam riwayat
+    Ibn Ishaq, dan menukil hitungan delapan dalam Maghazi Musa ibn Uqba. Keduanya ditampilkan dengan nama perawinya
+    tanpa vonis.
+unit:
+  ar: شخص
+  en: people
+  ur: افراد
+  fr: personnes
+  es: personas
+  tr: kişi
+  id: orang
+nature: enumeration
+counted:
+  label:
+    ar: أول نفر من الخزرج أجابوا الدعوة
+    en: the first Khazraj group who answered the call
+    ur: خزرج کا پہلا گروہ جس نے دعوت قبول کی
+    fr: le premier groupe de Khazraj qui répondit à l’appel
+    es: el primer grupo de Jazray que respondió a la llamada
+    tr: davete ilk icabet eden Hazrec grubu
+    id: kelompok Khazraj pertama yang menerima seruan
+  about:
+  - event/first-encounter-with-the-ansar
+  - event/six-men-of-yathrib
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/dar-alifta-ansar-islam-beginning
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch20-2026-12-10
+  source: numbers lane batch 20; seerah leads verified directly against the defined Dar al-Ifta, Islamweb and Raheeq
+    records on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 6
+variants:
+- value: 8
+  note:
+    ar: ثمانية في مغازي موسى بن عقبة، في نقل مقال دار الإفتاء المصرية
+    en: eight in the Maghazi of Musa ibn Uqba, as transmitted by the Dar al-Ifta article
+    ur: دارالافتاء کے نقل میں موسیٰ بن عقبہ کی مغازی کے مطابق آٹھ
+    fr: huit dans les Maghazi de Musa ibn Uqba, transmis par l’article de Dar al-Ifta
+    es: ocho en los Maghazi de Musa ibn Uqba, transmitido por el artículo de Dar al-Ifta
+    tr: Darü’l-İfta makalesinin naklinde Musa b. Ukbe’nin el-Meğazi’sine göre sekiz
+    id: delapan dalam Maghazi Musa ibn Uqba, sebagaimana dinukil artikel Dar al-Ifta
+  sources:
+  - source/dar-alifta-ansar-islam-beginning
+scope:
+  date:
+    edtf: 0620-07~
+    calendar: julian
+    precision: month
+    status: tradition
+  places:
+  - place/mecca
+  - place/medina
