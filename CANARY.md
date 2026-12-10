@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: FIQ101 module 12 (four lessons), completing the course: Ja'fari, Zaydi and Ibadi positions from their own books; the method of working a fictional case without ruling; a review studio checking a draft comparison against the checklist; and a cumulative review. AI drafts, unreviewed.
 - University: FIQ101 module 11 (four lessons): the regular sunnas and the value and form of the witr; the tarawih, eclipse prayer, prayer for rain and istikhara; the two 'Id prayers with their value, additional takbirs and sermon; and the funeral prayer as the example of a communal obligation, with washing, shrouding and burial. AI drafts, unreviewed.
 - University: FIQ101 module 10 (four lessons): the value of congregation in each primer with the later preferred views, who leads and the latecomer; the Friday prayer, its conditions and least number; the traveller's shortening and combining; and the prayer of the sick and the prayer of fear. AI drafts, unreviewed.
 - University: FIQ101 module 9 (four lessons): what invalidates and what is disliked in prayer, with the difference on forgetful speech; the prostration of forgetfulness and its place before or after the salam from the reports of Dhu al-Yadayn and Ibn Buhayna; doubt, building on certainty and habitual doubt; and missed prayers with their order, and the prostration of recitation. AI drafts, unreviewed.
