@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- **Open Islamic Education: ARB101 module 12 written; Arabic I is complete.** Four lessons: connected reading of four short reports from al-Nawawi's Forty, a copying, dictation and transliteration workshop on the Ajurrumiyya, other hands and unvowelled print with vocabulary set 9, and the cumulative review with the portfolio. AI drafts that no qualified person has reviewed.
 - Four event pages from the records' own sides and dates: Castromoros (920, Cordoba and Leon), Cellorigo (882, Cordoba and Asturias), Campo da Matanza (795, Cordoba and Asturias) and Chach (1009, the Ghaznavids and the Hindu shahs).
 - **Open Islamic Education: ARB101 module 11 written.** Four lessons: the three-letter root with vocabulary set 8 in fifteen root families and how root-ordered dictionaries work, five common patterns and what they signal, the numerals of Arabic print with the numbers one to ten and reading references, and the rules of pausing. AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: ARB101 module 10 written.** Four lessons: the attached pronouns on nouns, the one-letter words and the prepositions with their pronouns (and a routine for splitting long written words), the separate pronouns and demonstratives with the verbless sentence, and core vocabulary set 7 (forty-five particles, question words and connectors). AI drafts that no qualified person has reviewed.
