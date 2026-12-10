@@ -83,7 +83,7 @@ This course makes you at home in the copy of the Qur'an before you study what sc
 
 #### SIR101: Seerah I: sources, Arabia and the Makkan period
 
-core · 80 hours · 48 lessons, 20 written
+core · 80 hours · 48 lessons, 24 written
 
 *The life of the Prophet to the eve of the Hijra, built from its sources, with every date and event tied to the report it rests on.*
 
