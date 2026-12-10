@@ -39,7 +39,7 @@ This optional unit is for a learner to whom most of the vocabulary of Islam is n
 
 #### BRG005: Academic writing
 
-bridge · 25 hours · 24 lessons, 0 written
+bridge · 25 hours · 24 lessons, 9 written
 
 *From a clear sentence to a short essay with honest references, one small step at a time.*
 
@@ -405,7 +405,7 @@ This course teaches you to work as a historian works. It starts with a case and 
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 16 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 20 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 44 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 
