@@ -177,7 +177,7 @@ FIQ101 took you through purification and prayer in the four schools. This course
 
 #### HAD201: Hadith II: terminology and the methods of transmission
 
-core · 80 hours · 48 lessons, 40 written · requires HAD101
+core · 80 hours · 48 lessons, 44 written · requires HAD101
 
 *The vocabulary hadith scholars use to classify reports, learned from the Bayquniyya and the Nukhba, and used to compare what named scholars have said about a report.*
 
@@ -365,7 +365,7 @@ USL301 studied the proofs one at a time. This course studies how jurists think a
 
 #### ARB401: Arabic VII: advanced primary-source reading
 
-core · 80 hours · 48 lessons, 4 written · requires ARB302
+core · 80 hours · 48 lessons, 8 written · requires ARB302
 
 *Reading complex classical prose on your own: commentary and gloss, the technical language of the disciplines, and the page you have never seen.*
 
