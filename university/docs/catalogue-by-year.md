@@ -15,7 +15,7 @@ This optional unit is for anyone who has never read Arabic, or who tried once an
 
 #### BRG002: Reading and note-taking
 
-bridge · 15 hours · 16 lessons, 8 written
+bridge · 15 hours · 16 lessons, 12 written
 
 *Learn to read a study text so that it stays with you, and to keep notes you can trust later.*
 
