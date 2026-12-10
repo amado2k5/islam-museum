@@ -2,8 +2,9 @@
 
 The founder decided on 10 December 2026, in chat, that a completed course is released after an AI review and an AI
 revision, with no human review. This page is the procedure. It replaces "awaiting review by a qualified scholar" as
-the route a course takes from draft to released. It does not touch the signed approval registry
-([review.md](review.md)): that stays the only way into a `--target release` build, and no reviewer is enrolled in it.
+the route a course takes from draft to released. It does not change the signed approval registry
+([review.md](review.md)), in which no reviewer is enrolled; an AI-released course enters the `--target release`
+build on its own record, listed apart from the registry (see "Public: in the release build" below).
 
 What a released course is, said plainly: the English text was written by an AI model (Claude) from cited sources,
 evaluated by another AI model (ChatGPT) against the full course, revised by Claude, and released. No scholar and no
@@ -64,6 +65,23 @@ It does not mean correct, approved, endorsed or reviewed by a person. A reader w
 the lesson page; the fix goes through the same checks. The coverage line "Reviewed by a qualified scholar: 0" stays
 true and stays on the page.
 
-The site's `--target release` build is unchanged: it still carries only units signed in the approval registry, so it
-carries none of these courses. Whether AI-released courses should enter that build, and how, is a decision left
-open for the founder; until then they are published in the labelled preview build.
+## Public: in the release build
+
+The founder decided on 10 December 2026, in chat, that every course signed off through this process is released,
+public and open to everyone ([decisions.md](../decisions.md), decision 11). The `--target release` build therefore
+carries an AI-released course whole, on its own record, apart from the signed approval registry:
+
+- `tools/lib/release.mjs` (`applyAiReleases`) admits a course only if its `review` block passes `checkReview`, every
+  lesson is written and says `released`, and `reviews/<CODE>/review-log.json` records the sign-off by "Claude (AI)"
+  with `human_review: none`. Anything less stops the release build.
+- `release-manifest.json` lists these units in `ai_release`, with the decision, `human_review: none`, `scope: en` and
+  each course's sign-off. It names no trust root when nothing in the release rests on the registry
+  (`trust_sha256: null`). The trust root and its pin are still required whenever the registry holds any record.
+- `workers/university/tools/check-release.mjs` accepts a release with no trust root only if every unit is an AI
+  release.
+- The release pages say what happened: a band on every page (reviewed by an AI model and revised by Claude, not by a
+  scholar or any other person; not accredited; no degree, credit or licence), the course's status box and a line on
+  every lesson.
+- `--ai-releases off` (or `OIE_AI_RELEASES=off`) builds from the signed registry alone.
+
+"Public" means present in the release build in the repository. Deploying it is the founder's manual step.

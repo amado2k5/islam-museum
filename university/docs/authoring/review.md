@@ -7,8 +7,9 @@ the secret, reviewing and signing a course) is [reviewer-guide.md](reviewer-guid
 
 Since 10 December 2026 a completed course can also be **released after an AI review**, with no human review, by
 the founder's decision: [ai-review.md](ai-review.md). That state is written in the unit's own files (`review.status:
-released`, `human_review: none`) and logged in `reviews/<CODE>/`; it is not an approval, and it does not put anything
-into a `--target release` build, which still needs the signed registry below.
+released`, `human_review: none`) and logged in `reviews/<CODE>/`; it is not an approval in the registry below. By the founder's
+decision of the same day (`docs/decisions.md`, decision 11) such a course enters the `--target release` build on its own
+record, listed as `ai_release` in `release-manifest.json`, apart from anything the registry approves.
 
 ## The states of a unit
 
