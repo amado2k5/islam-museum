@@ -147,6 +147,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "ETH101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ETH101/review-log.json",
+   "review_file": "reviews/ETH101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 31,
+     "medium": 104,
+     "low": 11
+    },
+    "total": 146,
+    "by_decision": {
+     "fixed": 146,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }

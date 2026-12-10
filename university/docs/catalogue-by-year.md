@@ -119,9 +119,9 @@ Arabic I taught you to read a vowelled line aloud. This course teaches you why e
 
 core · 80 hours · 48 lessons, 48 written · requires THE101
 
-*The literature on character and the inner life, read in three of its most widely taught books, with its concepts compared across writers and a method for reasoning about fictional cases.*
+*The literature on character and the inner life, studied through three of its most widely taught books, with its concepts compared across writers and a method for reasoning about fictional cases.*
 
-Islamic learning has always held that knowledge is for the sake of character, and it produced a large literature on how character is formed. This course reads three of its most widely taught books. From the Riyad al-salihin of al-Nawawi (d. 676/1277) you read chapters of verses and hadith on sincerity, repentance, patience, truthfulness and conduct toward others. You read in full the Bidayat al-hidaya of al-Ghazali (d. 505/1111), a short manual that orders the day, guards the limbs and names the diseases of the heart. And you read selected aphorisms of the Hikam of Ibn 'Ata' Allah (d. 709/1309) with their commentators. Around these books you learn the vocabulary of the field, the map of the soul that its writers share, and the three approaches to character found in the tradition: hadith-based, Sufi and philosophical. You study the debates about Sufism with each side described fairly. In the last part you learn a method for reasoning about ethical cases, which are always fictional, and for examining your own reasoning. The course studies a literature. It does not direct anyone's spiritual life, and nobody's piety is graded.
+Many classical Muslim scholars taught that knowledge is sought for the sake of character and action, and they produced a large literature on how character is formed. This course studies three of its most widely taught books. From the Riyad al-salihin of al-Nawawi (d. 676/1277) you study chapters of verses and hadith on sincerity, repentance, patience, truthfulness and conduct toward others. You follow the whole plan of the Bidayat al-hidaya of al-Ghazali (d. 505/1111), a short manual that orders the day, guards the limbs and names the diseases of the heart, part by part. And you read selected aphorisms of the Hikam of Ibn 'Ata' Allah (d. 709/1309) with summaries of what their commentators say. The lessons give these books in summaries, paraphrases and selected reports, not in full (see the scope notes). Around these books you learn the vocabulary of the field, the map of the soul that its writers share, and the three approaches to character found in the tradition: hadith-based, Sufi and philosophical. You study the debates about Sufism with each side described fairly. In the last part you learn a method for reasoning about ethical cases, which are always fictional, and for examining your own reasoning. The course studies a literature. It does not direct anyone's spiritual life, and nobody's piety is graded.
 
 #### FIQ101: Fiqh I: worship, purification and prayer
 
@@ -193,7 +193,7 @@ SIR102 ended in 11/632 with a community in Madina. This course follows what came
 
 #### LOG201: Logic I: argumentation and reasoning
 
-core · 80 hours · 48 lessons, 16 written · requires SKL101
+core · 80 hours · 48 lessons, 20 written · requires SKL101
 
 *How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.*
 
@@ -287,7 +287,7 @@ Takhrij is the craft of finding where a report is recorded and with which chains
 
 #### HIS301: Intellectual history: schools, libraries and transmission
 
-core · 80 hours · 48 lessons, 36 written · requires HIS202
+core · 80 hours · 48 lessons, 40 written · requires HIS202
 
 *How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.*
 
@@ -381,7 +381,7 @@ This course has two tasks and keeps them apart. The first is literacy: to descri
 
 #### HAD401: Advanced hadith research seminar
 
-core · 80 hours · 48 lessons, 12 written · requires HAD301, ARB301
+core · 80 hours · 48 lessons, 20 written · requires HAD301, ARB301
 
 *Editions and manuscripts of the collections, hidden defects, the great commentaries and modern scholarship on hadith, reported fairly and never graded.*
 
@@ -561,7 +561,7 @@ The earlier history courses ended in the fifteenth century. This one carries the
 
 #### RES501: Research ethics, open scholarship and reproducibility
 
-core · 80 hours · 48 lessons, 24 written · requires RES402, HER401
+core · 80 hours · 48 lessons, 28 written · requires RES402, HER401
 
 *How to make a piece of research honest, lawful to share and possible for someone else to check.*
 
