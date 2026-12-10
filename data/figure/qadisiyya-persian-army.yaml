@@ -1,0 +1,85 @@
+id: figure/qadisiyya-persian-army
+class: figure
+label:
+  ar: عدد جيش الفرس في القادسية
+  en: The Sasanian army at al-Qadisiyya
+  ur: قادسیہ میں فارسی فوج کا عدد
+  fr: L'armée sassanide à al-Qadisiyya
+  es: El ejército sasánida en al-Qadisiyya
+  tr: Kadisiye’deki Sasani ordusunun sayısı
+  id: Bilangan tentera Sasaniyah di al-Qadisiyyah
+summary:
+  ar: يروي البلاذري أن جيش الفرس كان نحو مئة وعشرين ألفًا ومعه ثلاثون فيلاً، ويورد خليفة بن خياط رواية ستين ألفًا في أكثر
+    من إسناد. لا يحسم المتحف العدد؛ تُعرض الروايات بمصادرها.
+  en: Al-Baladhuri reports the Sasanian army as about one hundred and twenty thousand with thirty elephants, while Khalifa
+    ibn Khayyat transmits sixty thousand in more than one chain. The museum does not settle the number; the reports are shown
+    with their sources.
+  ur: بلاذری کے مطابق فارسی فوج تقریباً ایک لاکھ بیس ہزار تھی اور اس کے ساتھ تیس ہاتھی تھے، جبکہ خلیفہ بن خیاط ایک سے زیادہ
+    اسناد میں ساٹھ ہزار نقل کرتے ہیں۔ عجائب گھر عدد کا فیصلہ نہیں کرتا؛ روایتیں اپنے مآخذ کے ساتھ دکھائی جاتی ہیں۔
+  fr: Al-Baladhuri rapporte l'armée sassanide à environ cent vingt mille avec trente éléphants, tandis que Khalifa ibn Khayyat
+    transmet soixante mille dans plus d'une chaîne. Le musée ne tranche pas le nombre ; les récits sont présentés avec leurs
+    sources.
+  es: Al-Baladhuri refiere el ejército sasánida en unos ciento veinte mil con treinta elefantes, mientras Khalifa ibn Khayyat
+    transmite sesenta mil en más de una cadena. El museo no resuelve la cifra; los relatos se muestran con sus fuentes.
+  tr: Belâzurî Sasani ordusunun otuz fille birlikte yaklaşık yüz yirmi bin olduğunu rivayet eder; Halife bin Hayyat ise birden
+    fazla isnadda altmış bin aktarır. Müze sayıya hükmetmez; rivayetler kaynaklarıyla gösterilir.
+  id: Al-Baladhuri meriwayatkan tentera Sasaniyah sekitar seratus dua puluh ribu dengan tiga puluh gajah, manakala Khalifa
+    ibn Khayyat membawa enam puluh ribu dalam lebih daripada satu sanad. Museum tidak memutuskan bilangan itu; riwayat-riwayatnya
+    ditampilkan dengan sumber masing-masing.
+unit:
+  ar: مقاتل
+  en: fighters
+  ur: جنگجو
+  fr: combattants
+  es: combatientes
+  tr: savaşçı
+  id: pejuang
+nature: estimate
+counted:
+  label:
+    ar: مقاتلو جيش الفرس في وقعة القادسية
+    en: the fighting men of the Sasanian army at the battle of al-Qadisiyya
+    ur: جنگ قادسیہ میں فارسی فوج کے جنگجو
+    fr: les combattants de l’armée sassanide à la bataille d’al-Qadisiyya
+    es: los combatientes del ejército sasánida en la batalla de al-Qadisiyya
+    tr: Kadisiye Muharebesi’ndeki Sasani ordusunun savaşçıları
+    id: pejuang tentera Sasaniyah dalam Pertempuran al-Qadisiyyah
+  about:
+  - event/battle-of-al-qadisiyya
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/futuh-buldan-maarif-1407
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch23-2026-12-10
+  source: numbers lane batch 23; classical transmitted army figures verified in the museum corpus against al-Baladhuri, Khalifa
+    ibn Khayyat and al-Dinawari, with every transmitted variant carried and no verdict
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0635/0638'
+    hijri: '0015~'
+    calendar: julian
+    precision: year
+    status: debated
+  places:
+  - place/al-qadisiyya
+value: 120000
+variants:
+- value: 60000
+  note:
+    ar: رواية ستين ألفًا في أثر أبي وائل وابن إسحاق عند خليفة بن خياط
+    en: the sixty-thousand report in the transmissions of Abu Wa'il and Ibn Ishaq in Khalifa ibn Khayyat
+    ur: خلیفہ بن خیاط میں ابو وائل اور ابن اسحاق کی روایتوں میں ساٹھ ہزار
+    fr: le récit de soixante mille dans les transmissions d’Abu Wa’il et d’Ibn Ishaq chez Khalifa ibn Khayyat
+    es: el relato de sesenta mil en las transmisiones de Abu Wail e Ibn Ishaq en Khalifa ibn Khayyat
+    tr: Halife bin Hayyat’ta Ebû Vâil ve İbn İshak rivayetlerindeki altmış bin
+    id: riwayat enam puluh ribu dalam transmisi Abu Wail dan Ibn Ishaq dalam Khalifa ibn Khayyat
+  sources:
+  - source/tarikh-khalifa-umari-1985
