@@ -63,6 +63,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "SIR101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/SIR101/review-log.json",
+   "review_file": "reviews/SIR101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 42,
+     "medium": 115,
+     "low": 7
+    },
+    "total": 164,
+    "by_decision": {
+     "fixed": 164,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
