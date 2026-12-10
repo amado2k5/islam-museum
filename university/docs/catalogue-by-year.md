@@ -23,7 +23,7 @@ This optional unit is for anyone who has not studied for a long time, or who was
 
 #### BRG003: Digital literacy and weighing sources
 
-bridge · 15 hours · 16 lessons, 0 written
+bridge · 15 hours · 16 lessons, 4 written
 
 *Keep your study files safe, search well, and learn to ask of anything you find online who says so and how they know.*
 
