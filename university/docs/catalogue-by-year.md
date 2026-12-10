@@ -129,7 +129,7 @@ core · 80 hours · 48 lessons, 48 written · requires ISL101
 
 *Purification and prayer as the four Sunni schools describe them, read from one primer of each school, with the vocabulary and the reasons given and with every position attributed.*
 
-This is the first course in fiqh, and it begins where every book of fiqh begins: with purification and prayer. You read the chapters on them in four primers, one from each Sunni school, that students have read first for centuries: the Mukhtasar of al-Quduri (d. 428/1037) for the Hanafi school, the Risala of Ibn Abi Zayd (d. 386/996) for the Maliki, the short text of Abu Shuja' (d. after 500/1107) for the Shafi'i and the 'Umda of Ibn Qudama (d. 620/1223) for the Hanbali. You first learn to read such a book: its order, its vocabulary of legal values, and the words condition, pillar and invalidator. You then follow the chapters in turn, from water and wudu' to the times, conditions and description of the prayer, its repair, the congregation, the Friday prayer, travel and the other prayers. On each question you set the four primers side by side, say where they agree and where they differ, and report the reasons that named scholars give for a difference. Other Muslim traditions are described accurately beside them. The course describes the law. It gives no rulings, and every case you work on is plainly fictional.
+This is the first course in fiqh, and it begins where the legal chapters of the four primers read here, and many other manuals of worship, begin: with purification and prayer. You read the chapters on them in four primers, one from each Sunni school, that students have read first for centuries: the Mukhtasar of al-Quduri (d. 428/1037) for the Hanafi school, the Risala of Ibn Abi Zayd (d. 386/996) for the Maliki, the short text of Abu Shuja' (d. after 500/1107) for the Shafi'i and the 'Umda of Ibn Qudama (d. 620/1223) for the Hanbali. You first learn to read such a book: its order, its vocabulary of legal values, and the words condition, pillar and invalidator. You then follow the chapters in turn, from water and wudu' to the times, conditions and description of the prayer, its repair, the congregation, the Friday prayer, travel and the other prayers. On each question you set the four primers side by side, say where they agree and where they differ, and report the reasons that named scholars give for a difference. Other Muslim traditions are described accurately beside them. The course describes the law. It gives no rulings, and every case you work on is plainly fictional.
 
 #### HAD101: Hadith I: Sunna, collections, isnad and matn
 
@@ -381,7 +381,7 @@ This course has two tasks and keeps them apart. The first is literacy: to descri
 
 #### HAD401: Advanced hadith research seminar
 
-core · 80 hours · 48 lessons, 32 written · requires HAD301, ARB301
+core · 80 hours · 48 lessons, 36 written · requires HAD301, ARB301
 
 *Editions and manuscripts of the collections, hidden defects, the great commentaries and modern scholarship on hadith, reported fairly and never graded.*
 
