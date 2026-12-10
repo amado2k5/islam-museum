@@ -91,7 +91,7 @@ This course studies the first part of the Prophetic biography and teaches you to
 
 #### SKL101: Learning, research literacy, adab and digital skills
 
-core · 80 hours · 48 lessons, 44 written
+core · 80 hours · 48 lessons, 48 written
 
 *How to study alone for five years, how to weigh and cite what you read, and how to use an AI assistant without being misled by it.*
 
