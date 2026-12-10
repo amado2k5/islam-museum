@@ -149,7 +149,7 @@ Qur'an I taught you to find a verse and to read a translation as a translation. 
 
 #### SIR102: Seerah II: the Madinan period and the early community
 
-core · 80 hours · 48 lessons, 28 written · requires SIR101
+core · 80 hours · 48 lessons, 32 written · requires SIR101
 
 *The ten years from the Hijra to the death of the Prophet, read from the expedition literature, the hadith collections, the documents and the Madinan suras, with every event set in its chronology and context.*
 
@@ -169,7 +169,7 @@ You arrive able to parse a simple nominal or verbal sentence. This course finish
 
 #### FIQ201: Fiqh II: fasting, zakat and pilgrimage
 
-core · 80 hours · 48 lessons, 44 written · requires FIQ101
+core · 80 hours · 48 lessons, 48 written · requires FIQ101
 
 *The fast, the alms and the pilgrimage as the four Sunni schools set them out in their primers, with their exceptions, and zakat worked out on fictional figures.*
 
