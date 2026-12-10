@@ -365,7 +365,7 @@ USL301 studied the proofs one at a time. This course studies how jurists think a
 
 #### ARB401: Arabic VII: advanced primary-source reading
 
-core · 80 hours · 48 lessons, 45 written · requires ARB302
+core · 80 hours · 48 lessons, 48 written · requires ARB302
 
 *Reading complex classical prose on your own: commentary and gloss, the technical language of the disciplines, and the page you have never seen.*
 
