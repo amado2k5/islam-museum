@@ -529,3 +529,22 @@ internal pilgrims 48,931; Makkah Route beneficiaries 388,694; workforce 441,049;
 administrative-records methodology through the new source. Cite-check passed 14/14. The Mac
 browser control surface again reported "workspace is not on screen", so verification used
 web_search/webfetch and the already extracted PDF text rather than an AI-browser tab.
+
+## Batch 23 — Qadisiyya and Yarmuk army figures with variants (10 December 2026)
+
+The founder's civilization-measures item was written as six figure records, without verdicts.
+The Qadisiyya figures take al-Baladhuri's continuous report as the card entry point and carry the
+other transmissions beside it: the Muslim army 9,000–10,000 in al-Baladhuri, with Khalifa ibn
+Khayyat's transmitted 7,000–8,000, 40,000 and 6,000–7,000 reports and al-Dinawari's about
+20,000 as variants (`figure/qadisiyya-muslim-army`); the Sasanian army 120,000 in al-Baladhuri
+with Khalifa's 60,000 reports as variant (`figure/qadisiyya-persian-army`); and the elephants
+30 in al-Baladhuri with Khalifa's 70-elephant report as variant (`figure/qadisiyya-elephants`).
+The Yarmuk figures are the Muslim army 24,000 (`figure/yarmuk-muslim-army`), the Byzantine army
+200,000 with Ibn Ishaq's 100,000 and Ibn al-Kalbi's 300,000 as variants
+(`figure/yarmuk-byzantine-army`), and the transmitted Byzantine dead 70,000
+(`figure/yarmuk-byzantine-dead`). Verification used the already registered corpus editions:
+Baladhuri's printed text was checked against the digitized text rendering of Futuh al-Buldan;
+Khalifa ibn Khayyat pp. 130–131 was checked directly in the archive.org OCR text of the
+registered scan; Dinawari p. 119 was checked in a digitized text rendering and matches the
+museum's existing scan-read event dossier. The cards state explicitly that the numbers are
+transmitted reports, not settled field counts.
