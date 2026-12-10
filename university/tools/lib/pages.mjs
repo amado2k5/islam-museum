@@ -109,7 +109,7 @@ export function homePage(site, lang) {
   const sh = strandHours(site);
   const first = cur.courses.get("ISL101");
   const firstLesson = first?.lessons.find((l) => l.written);
-  const startHref = firstLesson ? `/en/courses/ISL101/${firstLesson.id}/` : u(lang, "courses", "ISL101");
+  const startHref = firstLesson ? `/${lang}/courses/ISL101/${firstLesson.id}/` : u(lang, "courses", "ISL101");
   const stat = (n, label) => `<li><b>${n}</b><span>${esc(label)}</span></li>`;
   // The little weave in the hero: ten strands across ten semesters, a dot wherever a course sits.
   const strands = P.strands;

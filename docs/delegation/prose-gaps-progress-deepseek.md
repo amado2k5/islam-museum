@@ -379,3 +379,9 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-114` (4 event pages).** Anatolia, Granada, Thrace and the eastern frontier.
 - **9 Dec 2026, packet `deepseek-work-115` (4 event pages).** The Iberian frontier and Transoxiana.
 - **9 Dec 2026, packet `deepseek-work-116` (4 event pages).** The final train of the 160-round budget.
+- **10 Dec 2026, packet `deepseek-work-117` (4 event pages).** Resumed after the harvest volume went offline; this packet was staged locally and its landed copy kept under packets-local.
+- **10 Dec 2026, packet `deepseek-work-118` (4 event pages).** Staged locally while the harvest volume is offline.
+- **10 Dec 2026, packet `deepseek-work-119` (4 event pages).** Staged locally while the harvest volume is offline.
+- **10 Dec 2026, packet `deepseek-work-120` (4 event pages).** Staged locally while the harvest volume is offline.
+- **10 Dec 2026, packet `deepseek-work-121` (4 event pages).** Back on the real packet root after the SD volume returned; works 117-120 replayed to BOARD.
+- **10 Dec 2026, packet `deepseek-work-122` (4 event pages).** Armenia, the Sudan, Ethiopia and northern India.
