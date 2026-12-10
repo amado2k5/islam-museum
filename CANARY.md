@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- University: LOG201 module 8 (four lessons): contradiction and its conditions, the square of opposition, conversion, and a lab on immediate inferences and the question of empty terms. AI drafts, unreviewed.
 - University: LOG201 module 7 (four lessons): the parts of a proposition, quality and quantity in the four forms, conditional and disjunctive propositions, and a workshop putting ordinary sentences and two hadith into logical form. AI drafts, unreviewed.
 - University, RES501 (Research ethics) module 9, four lessons on open scholarship and its limits: the open access declarations of Budapest, Bethesda and Berlin and the UNESCO Recommendation; repositories, persistent identifiers and preprints; open data, open methods and open review; and when not to open, and who is left out. Written in full; review by AI is pending.
 - University, HAD401 (Advanced hadith research seminar) module 6: four lessons describe how al-Daraqutni's Ilzamat and Tatabbu' criticised reports in the two Sahihs, set out the form of a criticism of a report in al-Bukhari with the kinds of reply Ibn Hajar gives in Hady al-sari, follow al-Nawawi's discussion of a documented case in Muslim (Abu Sufyan's three requests), and state and attribute the scholars' positions on the addition of a reliable transmitter and on a connected against a broken chain, without grading any report. Written in full; review by AI is pending.
