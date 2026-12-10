@@ -15,7 +15,7 @@ This optional unit is for anyone who has never read Arabic, or who tried once an
 
 #### BRG002: Reading and note-taking
 
-bridge · 15 hours · 16 lessons, 12 written
+bridge · 15 hours · 16 lessons, 16 written
 
 *Learn to read a study text so that it stays with you, and to keep notes you can trust later.*
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 1 written · requires HIS202
+core · 80 hours · 48 lessons, 3 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
