@@ -401,7 +401,7 @@ Taylor-Schechter collection page, Çizakça's Bursa cash-waqf article, and Karak
 Sultan Hasan's 81.60 m south minaret and 48 m mausoleum dome, and the Roda nilometer's 873
 restoration date.
 
-## Batch 18 — verified and landing (10 December 2026)
+## Batch 18 — landed (10 December 2026)
 
 Twenty-five further exact-form enumerations over the frozen Tanzil simple-clean text,
 continuing batches 14–16. The primary value is the exact orthographic form standalone or
