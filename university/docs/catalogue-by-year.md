@@ -125,7 +125,7 @@ Islamic learning has always held that knowledge is for the sake of character, an
 
 #### FIQ101: Fiqh I: worship, purification and prayer
 
-core · 80 hours · 48 lessons, 40 written · requires ISL101
+core · 80 hours · 48 lessons, 44 written · requires ISL101
 
 *Purification and prayer as the four Sunni schools describe them, read from one primer of each school, with the vocabulary and the reasons given and with every position attributed.*
 
