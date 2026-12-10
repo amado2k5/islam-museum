@@ -201,7 +201,7 @@ Every discipline you will study from here on argues. This course teaches you to 
 
 #### QUR201: Qur'anic sciences I: revelation, compilation and context
 
-core · 80 hours · 48 lessons, 12 written · requires QUR102
+core · 80 hours · 48 lessons, 16 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
@@ -569,7 +569,7 @@ You have learned to design a historical study (RES401), to build and analyse a d
 
 #### SEM501: Contemporary Islamic studies seminar
 
-core · 80 hours · 48 lessons, 36 written · requires THE401, USL302
+core · 80 hours · 48 lessons, 40 written · requires THE401, USL302
 
 *Present-day debates in Islamic studies, mapped fairly: who holds what, on what evidence, and what is still uncertain.*
 
