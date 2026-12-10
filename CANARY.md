@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: ARB201 module 3 (four lessons): kana and her sisters, inna and her sisters, zanna and her sisters, and a workshop transforming nominal sentences with each family, read from the Ajurrumiyya. AI drafts, unreviewed.
 - University: ARB201 module 2 (four lessons): the indicative and what removes it, the particles of the subjunctive and of the jussive with their signs on sound, five and weak-final verbs, and a reading of the Ajurrumiyya's chapter on verbs. AI drafts, unreviewed.
 - University: HAD101 module 11 (four lessons): reports 33 to 37, with the commentators' explanation of the degrees in 'whoever sees a wrong'; reports 38 to 42, with Ibn Rajab's judgment on the grading of report 41 and a note on his eight added reports; the hadith of Jibril from 'Umar (Muslim 8) and Abu Hurayra (al-Bukhari 50) compared chain by chain; and a documented comparison of report 3 in al-Bukhari 8 and Muslim 16 worked through in six steps. AI drafts, unreviewed.
 - University: ARB201 module 1 (four lessons): the four-question parsing routine, the five nouns, the dual and the sound plurals, the five verbs, and supposed signs with a first full parse. AI drafts, unreviewed.
