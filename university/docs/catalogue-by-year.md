@@ -99,7 +99,7 @@ This course teaches the working habits that every other course takes for granted
 
 #### THE101: Islamic beliefs I: foundations and terminology
 
-core · 80 hours · 48 lessons, 36 written
+core · 80 hours · 48 lessons, 40 written
 
 *The articles of faith and the words of theology, learned by reading the creed of al-Tahawi from its first line to its last.*
 
