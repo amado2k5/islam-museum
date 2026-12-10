@@ -137,7 +137,7 @@ core · 80 hours · 48 lessons, 48 written · requires ISL101
 
 *What a hadith is made of, where the collections keep it and how to find it, learned by reading al-Nawawi's Forty in full.*
 
-This course teaches you to handle a hadith as scholars do: to see its two parts, to know where it is kept, to find it, to cite it, and to report how it has been judged. Its backbone is the Forty of al-Nawawi (d. 676/1277), forty-two reports that he chose as foundations of the religion, and you read all of them with their sources. You begin with the words sunna and hadith and with the argument Muslim scholars make for the authority of the Sunna. You study the chain and then the text: how a chain is built and why it was demanded, and how wording varies between narrators. You follow the reports from memory and private notebooks into the arranged books of the second and third centuries, learn how each of the great collections is organised, and learn to find a report by book, chapter and number and to explain why editions number differently. You learn how al-Nawawi cites his sources, how to report a grading in the name of the scholar who made it, and how a commentary works, with Ibn Rajab as the guide. You finish by comparing two transmitted versions of one report and documenting every step. You do not grade reports.
+This course teaches you to handle a hadith as scholars do: to see its two parts, to know where it is kept, to find it, to cite it, and to report how it has been judged. Its backbone is the Forty of al-Nawawi (d. 676/1277), forty-two reports that he chose as foundations of the religion. You meet all of them, each summarised with its Companion and source, its Arabic text in the museum's record. You begin with the words sunna and hadith and with the argument Muslim scholars make for the authority of the Sunna. You study the chain and then the text: how a chain is built and why it was demanded, and how wording varies between narrators. You follow the reports from memory and private notebooks into the arranged books of the second and third centuries, learn how each of the great collections is organised, and learn to find a report by book, chapter and number and to explain why editions number differently. You learn how al-Nawawi cites his sources, how to report a grading in the name of the scholar who made it, and how a commentary works, with Ibn Rajab as the guide. You finish by comparing two transmitted versions of one report and documenting every step. You do not grade reports.
 
 #### QUR102: Qur'an II: introductory tafsir and thematic reading
 
@@ -389,7 +389,7 @@ HAD301 taught you to trace a report through the sources and to tabulate its vari
 
 #### QUR401: Advanced Qur'anic interpretation seminar
 
-core · 80 hours · 48 lessons, 4 written · requires QUR301, ARB301
+core · 80 hours · 48 lessons, 8 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
