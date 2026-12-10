@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four final event pages from the records' own sides and dates: Cairo in 1367 (the rebels and al-Mutawakkil's authorities) and 1569 (the Zaydi imamate and the Ottomans), Catlabuga (1485, the Ottomans and the Moldavian principality) and Cayawal (1862, the Toucouleur sultanate and the Massina empire).
 - Four event pages from the records' own sides and dates: Castromoros (920, Cordoba and Leon), Cellorigo (882, Cordoba and Asturias), Campo da Matanza (795, Cordoba and Asturias) and Chach (1009, the Ghaznavids and the Hindu shahs).
 - **Open Islamic Education: ARB101 module 11 written.** Four lessons: the three-letter root with vocabulary set 8 in fifteen root families and how root-ordered dictionaries work, five common patterns and what they signal, the numerals of Arabic print with the numbers one to ten and reading references, and the rules of pausing. AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: ARB101 module 10 written.** Four lessons: the attached pronouns on nouns, the one-letter words and the prepositions with their pronouns (and a routine for splitting long written words), the separate pronouns and demonstratives with the verbless sentence, and core vocabulary set 7 (forty-five particles, question words and connectors). AI drafts that no qualified person has reviewed.
