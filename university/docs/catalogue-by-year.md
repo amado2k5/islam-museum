@@ -303,7 +303,7 @@ This is a reading seminar. Until now you have read about commentary and read the
 
 #### USL301: Usul al-fiqh I: sources and interpretive principles
 
-core · 80 hours · 48 lessons, 36 written · requires FIQ202, LOG201
+core · 80 hours · 48 lessons, 40 written · requires FIQ202, LOG201
 
 *How jurists justify a ruling. The legal value, the agreed and disputed sources, and the rules for reading a text, from al-Juwayni's Waraqat.*
 
