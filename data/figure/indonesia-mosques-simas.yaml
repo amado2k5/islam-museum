@@ -1,0 +1,58 @@
+id: figure/indonesia-mosques-simas
+class: figure
+label:
+  ar: مساجد إندونيسيا المسجلة في نظام معلومات المساجد
+  en: Indonesia's registered mosques in SIMAS
+  ur: مسجد انفارمیشن سسٹم میں درج انڈونیشیا کی مساجد
+  fr: Les mosquées enregistrées d'Indonésie dans SIMAS
+  es: Las mezquitas registradas de Indonesia en SIMAS
+  tr: SIMAS'ta kayıtlı Endonezya camileri
+  id: Masjid berdaftar Indonesia dalam SIMAS
+summary:
+  ar: سجل نظام معلومات المساجد التابع لوزارة الشؤون الدينية الإندونيسية ٣٢٠٬٠٦٥ مسجدًا عندما طُلعت صفحة الإحصاء في العاشر من ديسمبر ٢٠٢٦م. العدد يتحرك باستمرار مع استمرار التسجيل والتحقق، فهو لقطة بتاريخ لا رقم ثابت.
+  en: The Indonesian Ministry of Religious Affairs' Mosque Information System recorded 320,065 mosques when its statistics page was read on 10 December 2026. The number moves continuously as registration and verification proceed, so it is a dated snapshot, not a fixed count.
+  ur: انڈونیشیائی وزارت مذہبی امور کے مسجد انفارمیشن سسٹم نے ۱۰ دسمبر ۲۰۲۶ء کو شماریاتی صفحہ دیکھنے پر ۳۲۰٬۰۶۵ مساجد درج کی ہوئی تھیں۔ یہ عدد اندراج اور تصدیق جاری رہنے کے سبب مسلسل بدلتا ہے، اس لیے یہ مورخہ تصویر ہے، مستقل عدد نہیں۔
+  fr: 'Le Système d''information des mosquées du ministère indonésien des Affaires religieuses comptait 320 065 mosquées enregistrées lorsque sa page statistique a été lue le 10 décembre 2026. Le nombre évolue en continu au fil des enregistrements et vérifications : c''est un instantané daté, non un chiffre fixe.'
+  es: 'El Sistema de Información de Mezquitas del Ministerio indonesio de Asuntos Religiosos registraba 320 065 mezquitas cuando se leyó su página estadística el 10 de diciembre de 2026. El número se mueve continuamente conforme avanza el registro y la verificación: es una instantánea fechada, no una cifra fija.'
+  tr: Endonezya Din İşleri Bakanlığı Cami Bilgi Sistemi, istatistik sayfası 10 Aralık 2026'da okunduğunda 320.065 kayıtlı cami gösteriyordu. Kayıt ve doğrulama sürdükçe sayı sürekli değişir; bu sabit bir sayı değil, tarihli bir anlık görüntüdür.
+  id: Sistem Maklumat Masjid Kementerian Agama Indonesia merekodkan 320,065 masjid apabila halaman statistiknya dibaca pada 10 Disember 2026. Bilangan itu berubah secara berterusan seiring dengan pendaftaran dan pengesahan, jadi ia ialah petikan bertarikh, bukan angka tetap.
+unit:
+  ar: مساجد
+  en: mosques
+  ur: مساجد
+  fr: mosquées
+  es: mezquitas
+  tr: cami
+  id: masjid
+nature: enumeration
+counted:
+  label:
+    ar: المساجد الإندونيسية المسجلة في النظام
+    en: the Indonesian mosques registered in the system
+    ur: نظام میں درج انڈونیشیا کی مساجد
+    fr: les mosquées indonésiennes enregistrées dans le système
+    es: las mezquitas indonesias registradas en el sistema
+    tr: sistemde kayıtlı Endonezya camileri
+    id: masjid Indonesia yang berdaftar dalam sistem
+  about:
+  - place/indonesia
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/simas-kemenag-statistik
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch25-2026-12-10
+  source: numbers lane batch 25; SIMAS statistics page fetched directly and GASTAT Services Statistics PDFs downloaded and text-extracted on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 320065
+volatile: true
+as_of: '2026-12-10'
+scope:
+  places:
+  - place/indonesia

@@ -1,0 +1,74 @@
+id: figure/saudi-mosques-2024
+class: figure
+label:
+  ar: جوامع السعودية ومساجدها في نشرة ٢٠٢٤
+  en: Saudi Arabia's mosques in the 2024 publication
+  ur: ۲۰۲۴ء کی اشاعت میں سعودی عرب کی مساجد
+  fr: Les mosquées d'Arabie saoudite dans la publication 2024
+  es: Las mezquitas de Arabia Saudí en la publicación 2024
+  tr: 2024 yayınında Suudi Arabistan camileri
+  id: Masjid Arab Saudi dalam penerbitan 2024
+summary:
+  ar: حصرت نشرة إحصاءات الخدمات للهيئة العامة للإحصاء ٧٨٬٠٩٤ جامعًا ومسجدًا في مناطق المملكة لعام ٢٠٢٤م، اعتمادًا على السجلات الإدارية. نشرة العام السابق حملت ٧٤٬٤٨٢ مسجدًا لعام ٢٠٢٣م، وهي القراءة السابقة المعروضة في البطاقة والنشرة الأحدث عنوانها.
+  en: The General Authority for Statistics' Services Statistics publication enumerated 78,094 mosques and grand mosques across the Kingdom's regions for 2024, from administrative records. The previous year's publication carried 74,482 mosques for 2023, which the museum shows as the earlier reading while the newer publication heads the card.
+  ur: جنرل اتھارٹی برائے شماریات کی خدمات کی شماریات کی اشاعت نے ۲۰۲۴ء کے لیے انتظامی ریکارڈ سے مملکت بھر میں ۷۸٬۰۹۴ جامع اور مساجد شمار کیں۔ پچھلے سال کی اشاعت میں ۲۰۲۳ء کے لیے ۷۴٬۴۸۲ مساجد تھیں، جسے عجائب گھر ابتدائی قراءت کے طور پر دکھاتا ہے جبکہ نئی اشاعت کارڈ کی سرخی ہے۔
+  fr: La publication des statistiques des services de l'Autorité générale des statistiques a recensé 78 094 mosquées et grandes mosquées dans les régions du Royaume pour 2024, à partir des registres administratifs. La publication de l'année précédente portait 74 482 mosquées pour 2023, que le musée montre comme la lecture antérieure tandis que la publication récente fait le titre de la carte.
+  es: La publicación de estadísticas de servicios de la Autoridad General de Estadísticas enumeró 78 094 mezquitas y grandes mezquitas en las regiones del Reino para 2024, a partir de registros administrativos. La publicación del año anterior llevaba 74 482 mezquitas para 2023, que el museo muestra como la lectura anterior mientras la publicación reciente encabeza la tarjeta.
+  tr: Genel İstatistik Kurumu'nun Hizmet İstatistikleri yayını, idari kayıtlardan yola çıkarak 2024 için Krallık genelinde 78.094 cami ve ulu cami saydı. Bir önceki yılın yayını 2023 için 74.482 cami taşıyordu; müze bunu önceki okuma olarak gösterir, kartın başlığı ise yeni yayındır.
+  id: Penerbitan Perangkaan Perkhidmatan oleh Pihak Berkuasa Perangkaan Am menyenaraikan 78,094 masjid dan masjid jamek di seluruh Kerajaan bagi 2024, berdasarkan rekod pentadbiran. Penerbitan tahun sebelumnya membawa 74,482 masjid bagi 2023, yang dipaparkan museum sebagai bacaan awal manakala penerbitan baharu menjadi tajuk kad.
+unit:
+  ar: جوامع ومساجد
+  en: mosques and grand mosques
+  ur: جامع اور مساجد
+  fr: mosquées et grandes mosquées
+  es: mezquitas y grandes mezquitas
+  tr: cami ve ulu cami
+  id: masjid dan masjid jamek
+nature: enumeration
+counted:
+  label:
+    ar: الجوامع والمساجد المحصاة في نشرة الخدمات
+    en: the mosques and grand mosques enumerated in the services publication
+    ur: خدمات کی اشاعت میں شمار شدہ مساجد
+    fr: les mosquées recensées dans la publication des services
+    es: las mezquitas enumeradas en la publicación de servicios
+    tr: hizmet yayınında sayılan camiler
+    id: masjid yang disenaraikan dalam penerbitan perkhidmatan
+  about:
+  - place/saudi-arabia
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/gastat-services-statistics-2024
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch25-2026-12-10
+  source: numbers lane batch 25; SIMAS statistics page fetched directly and GASTAT Services Statistics PDFs downloaded and text-extracted on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 78094
+variants:
+- value: 74482
+  note:
+    ar: عدد نشرة ٢٠٢٣ لعام ٢٠٢٣م
+    en: the 2023 publication's count for 2023
+    ur: ۲۰۲۳ء کی اشاعت کی ۲۰۲۳ء کی تعداد
+    fr: le décompte de la publication 2023 pour 2023
+    es: el recuento de la publicación 2023 para 2023
+    tr: 2023 yayınının 2023 için sayısı
+    id: kiraan penerbitan 2023 bagi 2023
+  sources:
+  - source/gastat-services-statistics-2023
+scope:
+  date:
+    edtf: '2024'
+    hijri: 1445/1446
+    calendar: gregorian
+    precision: year
+    status: historical
+  places:
+  - place/saudi-arabia
