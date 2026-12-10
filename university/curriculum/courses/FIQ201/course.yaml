@@ -269,6 +269,11 @@ scope_notes:
     sources that give them. Questions of personal practice belong with a qualified scholar. Why the schools
     differ and how they formed is the subject of FIQ202; the theory of evidence is USL301.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/FIQ201/review-log.json"
