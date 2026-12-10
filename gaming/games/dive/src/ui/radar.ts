@@ -1,0 +1,222 @@
+// The radar: a small round chart in the bottom-left corner, asked for by the founder on 10 December 2026, so that a
+// diver always knows which way the court lies.
+//
+// The diver is the dot in the middle, and the chart turns with them: straight up on it is the way they are facing.
+// North is marked on the rim. A place further away than the chart's reach (`REACH` metres, about a hundred feet) is
+// drawn on the rim, in its true direction from the diver, so that a place behind them shows at the bottom and they
+// know to turn round; nearer than that it comes inside the rim, nearer the dot the nearer it is, and on the dot when
+// the diver is in it. Places come as a list, so that the court is the first of them and others are added as the
+// ocean gains them.
+//
+// The chart is shown at every graphics level and by default; the graphics card has a box to hide it, and the choice
+// is not kept: a page loaded again shows it again. It is drawn on a small canvas of its own, at most twenty times a
+// second, and only when what it shows has changed. What it says to a screen reader is updated when the nearest
+// place's direction or distance changes by a step, never every frame.
+
+export interface Place {
+  key: string;
+  /** what the place is called, in the diver's language */
+  name: string;
+  /** metres east */
+  x: number;
+  /** metres south */
+  z: number;
+  /** how it is drawn on the chart */
+  icon: "court";
+}
+
+/** metres from the dot to the rim */
+export const REACH = 30;
+
+/** Where a place falls on the chart, as a share of its radius (0 the dot, 1 the rim), from the diver at (x, z) facing
+ * `yaw` (0 north, rising clockwise toward the east; the page's own convention: forward is (sin yaw, -cos yaw)). `dx`,
+ * `dy` are the place's offset on the chart, right and down, in shares of the radius. */
+export function onChart(from: { x: number; z: number; yaw: number }, to: { x: number; z: number }, reach = REACH): { dx: number; dy: number; r: number; metres: number; turn: number } {
+  const ex = to.x - from.x;
+  const ez = to.z - from.z;
+  const metres = Math.hypot(ex, ez);
+  // its bearing from north, clockwise; and how far round from the way the diver faces
+  const bearing = Math.atan2(ex, -ez);
+  let turn = bearing - from.yaw;
+  turn = Math.atan2(Math.sin(turn), Math.cos(turn));
+  const r = Math.min(1, metres / reach);
+  return { dx: Math.sin(turn) * r, dy: -Math.cos(turn) * r, r, metres, turn };
+}
+
+/** Which way a place lies, in words: ahead, behind, left or right (each a quarter of the circle), or here. */
+export function side(turn: number, metres: number): "here" | "ahead" | "right" | "behind" | "left" {
+  if (metres < 4) return "here";
+  const a = Math.abs(turn);
+  if (a <= Math.PI / 4) return "ahead";
+  if (a >= (3 * Math.PI) / 4) return "behind";
+  return turn > 0 ? "right" : "left";
+}
+
+export class Radar {
+  readonly element: HTMLElement;
+  private readonly canvas: HTMLCanvasElement;
+  private readonly ctx: CanvasRenderingContext2D | null;
+  private last = -1e9;
+  private drawn = "";
+  private said = "";
+  private shown = true;
+
+  constructor(
+    private readonly t: Record<string, string | undefined>,
+    private readonly places: readonly Place[],
+    private readonly size = 132,
+  ) {
+    this.element = document.createElement("div");
+    this.element.className = "radar";
+    this.element.setAttribute("role", "img");
+    this.canvas = document.createElement("canvas");
+    this.canvas.setAttribute("aria-hidden", "true");
+    this.element.append(this.canvas);
+    this.ctx = this.canvas.getContext("2d");
+    this.fit();
+    addEventListener("resize", () => {
+      this.fit();
+      this.drawn = "";
+    });
+  }
+
+  /** Show or hide the chart (the graphics card's box). Not kept: a page loaded again shows it. */
+  set visible(on: boolean) {
+    this.shown = on;
+    this.element.hidden = !on;
+    this.drawn = "";
+  }
+  get visible(): boolean {
+    return this.shown;
+  }
+
+  private fit(): void {
+    const dpr = Math.min(2, devicePixelRatio || 1);
+    this.canvas.width = Math.round(this.size * dpr);
+    this.canvas.height = Math.round(this.size * dpr);
+    this.canvas.style.inlineSize = `${this.size}px`;
+    this.canvas.style.blockSize = `${this.size}px`;
+    this.ctx?.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  /** Called with every frame; draws at most twenty times a second, and only what has changed. */
+  update(now: number, pose: { x: number; z: number; yaw: number }): void {
+    if (!this.shown || now - this.last < 50) return;
+    this.last = now;
+    const marks = this.places.map((p) => ({ p, at: onChart(pose, p) }));
+    // (what is drawn, rounded to what the eye can tell apart on a chart this size: the same picture is not drawn twice)
+    const key = `${pose.yaw.toFixed(2)}|${marks.map((m) => `${m.at.dx.toFixed(3)},${m.at.dy.toFixed(3)}`).join("|")}`;
+    if (key !== this.drawn) {
+      this.drawn = key;
+      this.draw(pose.yaw, marks);
+    }
+    this.say(marks);
+  }
+
+  private draw(yaw: number, marks: { p: Place; at: ReturnType<typeof onChart> }[]): void {
+    const g = this.ctx;
+    if (!g) return;
+    const s = this.size;
+    const c = s / 2;
+    const rim = c - 15;
+    g.clearRect(0, 0, s, s);
+    // the disc, and a ring at half the reach
+    g.fillStyle = "rgba(4, 20, 31, 0.62)";
+    g.beginPath();
+    g.arc(c, c, c - 2, 0, Math.PI * 2);
+    g.fill();
+    g.strokeStyle = "rgba(127, 196, 216, 0.55)";
+    g.lineWidth = 1.5;
+    g.beginPath();
+    g.arc(c, c, rim, 0, Math.PI * 2);
+    g.stroke();
+    g.strokeStyle = "rgba(127, 196, 216, 0.22)";
+    g.lineWidth = 1;
+    g.beginPath();
+    g.arc(c, c, rim / 2, 0, Math.PI * 2);
+    g.stroke();
+    // the way the diver faces: a faint wedge up from the dot
+    g.fillStyle = "rgba(207, 238, 247, 0.1)";
+    g.beginPath();
+    g.moveTo(c, c);
+    g.arc(c, c, rim, -Math.PI / 2 - 0.4, -Math.PI / 2 + 0.4);
+    g.closePath();
+    g.fill();
+    // north, on the rim: where north is from the way the diver faces
+    const n = -yaw;
+    const nx = c + Math.sin(n) * (rim + 8);
+    const ny = c - Math.cos(n) * (rim + 8);
+    g.fillStyle = "#e76f51";
+    g.beginPath();
+    g.moveTo(c + Math.sin(n) * (rim - 1), c - Math.cos(n) * (rim - 1));
+    g.lineTo(c + Math.sin(n + 0.09) * (rim - 9), c - Math.cos(n + 0.09) * (rim - 9));
+    g.lineTo(c + Math.sin(n - 0.09) * (rim - 9), c - Math.cos(n - 0.09) * (rim - 9));
+    g.closePath();
+    g.fill();
+    g.font = "700 11px system-ui, sans-serif";
+    g.textAlign = "center";
+    g.textBaseline = "middle";
+    g.fillStyle = "#ffffff";
+    g.fillText(this.t.radar_north ?? "N", nx, ny);
+    // the places
+    for (const { p, at } of marks) {
+      const x = c + at.dx * rim;
+      const y = c + at.dy * rim;
+      if (p.icon === "court") court(g, x, y, at.r >= 1 ? 1 : 1.15);
+    }
+    // the diver
+    g.fillStyle = "#ffffff";
+    g.strokeStyle = "rgba(4, 20, 31, 0.9)";
+    g.lineWidth = 2;
+    g.beginPath();
+    g.arc(c, c, 4.2, 0, Math.PI * 2);
+    g.fill();
+    g.stroke();
+  }
+
+  /** what a screen reader is told: the nearest place, which way it lies and about how far */
+  private say(marks: { p: Place; at: ReturnType<typeof onChart> }[]): void {
+    const near = marks.reduce<(typeof marks)[number] | undefined>((a, m) => (!a || m.at.metres < a.at.metres ? m : a), undefined);
+    const way = near ? side(near.at.turn, near.at.metres) : undefined;
+    const step = near ? (near.at.metres < 100 ? 10 : 50) : 1;
+    const metres = near ? Math.max(step, Math.round(near.at.metres / step) * step) : 0;
+    const text = near && way
+      ? (this.t[`radar_${way}`] ?? "{place}: {metres} m").replace("{place}", near.p.name).replace("{metres}", new Intl.NumberFormat(document.documentElement.lang || undefined).format(metres))
+      : this.t.radar ?? "Radar";
+    if (text === this.said) return;
+    const lang = document.documentElement.lang || undefined;
+    this.said = text;
+    // (a sentence that opens with the place's name opens with a capital, where the language has capitals)
+    this.element.setAttribute("aria-label", `${this.t.radar ?? "Radar"}. ${text.charAt(0).toLocaleUpperCase(lang)}${text.slice(1)}`);
+  }
+}
+
+/** The court's mark: a horseshoe arch in gold, the shape the court is known by. */
+function court(g: CanvasRenderingContext2D, x: number, y: number, scale: number): void {
+  const w = 7 * scale;
+  const h = 9 * scale;
+  g.save();
+  g.translate(x, y);
+  g.fillStyle = "rgba(4, 20, 31, 0.85)";
+  g.beginPath();
+  g.arc(0, 0, 9.5 * scale, 0, Math.PI * 2);
+  g.fill();
+  g.strokeStyle = "#e9c46a";
+  g.lineWidth = 2;
+  g.lineJoin = "round";
+  g.beginPath();
+  // a horseshoe arch: a circle carried past its half on either side, on two piers, over a sill
+  const r = w / 2 + 1;
+  const turn = 0.45;
+  const spring = -h * 0.08;
+  const px = r * Math.cos(turn);
+  const py = spring + r * Math.sin(turn);
+  g.moveTo(-px, h / 2);
+  g.lineTo(-px, py);
+  g.arc(0, spring, r, Math.PI - turn, turn);
+  g.lineTo(px, h / 2);
+  g.moveTo(-px - 2.5, h / 2);
+  g.lineTo(px + 2.5, h / 2);
+  g.stroke();
+  g.restore();
+}

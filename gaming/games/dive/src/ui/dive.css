@@ -705,3 +705,43 @@ body {
     transition: none;
   }
 }
+/* the radar, bottom left: a chart of its own, drawn on a canvas; it sits under the plaque when one is open */
+.radar {
+  position: absolute;
+  inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  inset-inline-start: max(1rem, env(safe-area-inset-left));
+  z-index: 1;
+  inline-size: 132px;
+  block-size: 132px;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 4px rgb(0 0 0 / 0.45));
+}
+.radar[hidden] {
+  display: none;
+}
+.radar canvas {
+  display: block;
+}
+.gfx-shows {
+  margin-block-start: 0.6rem;
+  padding-block-start: 0.6rem;
+  border-block-start: 1px solid var(--line);
+}
+.gfx-show {
+  justify-content: flex-start;
+}
+.gfx-box {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin: 0;
+  accent-color: var(--gold);
+}
+.gfx-box:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+/* an open plaque stands over the radar, which is under it in the same corner */
+.hud .plaque {
+  z-index: 2;
+}

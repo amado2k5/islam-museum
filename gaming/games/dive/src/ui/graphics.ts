@@ -122,6 +122,8 @@ export class Graphics {
   private readonly state = el("div", "gfx-state");
   private readonly apply = el("button", "help-close gfx-apply");
   private readonly fields: Record<string, HTMLSelectElement> = {};
+  /** the boxes for what is shown over the sea: not settings of the picture, so never kept and never a reason to rebuild */
+  private readonly shows = el("div", "gfx-fields gfx-shows");
   /** the settings as the card shows them: the live ones are already in force, the rest wait for "apply" */
   private shown: Settings;
 
@@ -185,7 +187,8 @@ export class Graphics {
       if (e.detail > 0) sea.focus({ preventScroll: true });
     });
     actions.append(this.apply, reset, close);
-    card.append(title, this.now, this.state, form, note, actions);
+    this.shows.hidden = true;
+    card.append(title, this.now, this.state, form, this.shows, note, actions);
     card.addEventListener("keydown", (e) => {
       // (the keys of the card are the card's: the diver does not swim while a list is being worked)
       e.stopPropagation();
@@ -197,6 +200,22 @@ export class Graphics {
     notice.hidden = true;
     this.write();
     this.tell(plan);
+  }
+
+  /** A box for something drawn over the sea (the radar): it takes effect at once and is not kept, so a page loaded
+   * again shows the thing again whatever the box said. */
+  addShown(key: string, label: string, on: boolean, change: (on: boolean) => void): void {
+    const row = el("div", "gfx-row gfx-show");
+    const box = el("input", "gfx-box");
+    box.type = "checkbox";
+    box.id = `gfx-show-${key}`;
+    box.checked = on;
+    const l = el("label", "", label);
+    l.htmlFor = box.id;
+    box.addEventListener("change", () => change(box.checked));
+    row.append(box, l);
+    this.shows.append(row);
+    this.shows.hidden = false;
   }
 
   private field(into: HTMLElement, key: string, label: string, options: readonly (readonly [string, string])[]): HTMLSelectElement {
