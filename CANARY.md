@@ -235,6 +235,13 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, ARB201 (Arabic III: intermediate grammar and regular and weak verbs): the English text was corrected after two ChatGPT review rounds (115 findings: 32 high, 79 medium, 4 low). Fixes include:
+  - Grammar rules now carry the qualifications of the classical grammars, or are attributed: the fixed imperfect, the complete use of kana, word order, the object of reason, adverbs of place, the hal, the exception and the conditions on a governing participle or verbal noun.
+  - Weak-verb paradigms and explanations were corrected, with full tables where they were partial.
+  - Several answer keys and parses were corrected, for example the case of ma in the Forty no. 12.
+  - The root-letter and imperative rules now hold for weak verbs too.
+  - The specification says what the course really uses and marks practice sets and the final as planned.
+  - Every model answer reaches its own minimum length.
 - University, ARB301 (Arabic V: rhetoric, semantics and classical literature): the English text was corrected after two ChatGPT review rounds (156 findings: 56 high, 99 medium, 1 low). Fixes include:
   - Definitions of simile, metaphor, majaz 'aqli, kinaya, the separation and joining of sentences, ijaz and musawat now follow al-Qazwini's Talkhis, or are attributed where al-Sakkaki and the later handbooks differ.
   - Several Arabic examples and their classifications were corrected, and constructed examples are now labelled as course illustrations.
