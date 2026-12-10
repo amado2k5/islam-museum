@@ -201,7 +201,7 @@ Every discipline you will study from here on argues. This course teaches you to 
 
 #### QUR201: Qur'anic sciences I: revelation, compilation and context
 
-core · 80 hours · 48 lessons, 20 written · requires QUR102
+core · 80 hours · 48 lessons, 28 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
@@ -303,7 +303,7 @@ This is a reading seminar. Until now you have read about commentary and read the
 
 #### USL301: Usul al-fiqh I: sources and interpretive principles
 
-core · 80 hours · 48 lessons, 24 written · requires FIQ202, LOG201
+core · 80 hours · 48 lessons, 48 written · requires FIQ202, LOG201
 
 *How jurists justify a ruling. The legal value, the agreed and disputed sources, and the rules for reading a text, from al-Juwayni's Waraqat.*
 
@@ -389,7 +389,7 @@ HAD301 taught you to trace a report through the sources and to tabulate its vari
 
 #### QUR401: Advanced Qur'anic interpretation seminar
 
-core · 80 hours · 48 lessons, 40 written · requires QUR301, ARB301
+core · 80 hours · 48 lessons, 48 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
@@ -397,7 +397,7 @@ QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi close
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
-core · 80 hours · 48 lessons, 0 written · requires HIS301, SKL101
+core · 80 hours · 48 lessons, 8 written · requires HIS301, SKL101
 
 *How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.*
 
@@ -569,7 +569,7 @@ You have learned to design a historical study (RES401), to build and analyse a d
 
 #### SEM501: Contemporary Islamic studies seminar
 
-core · 80 hours · 48 lessons, 44 written · requires THE401, USL302
+core · 80 hours · 48 lessons, 48 written · requires THE401, USL302
 
 *Present-day debates in Islamic studies, mapped fairly: who holds what, on what evidence, and what is still uncertain.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 0 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 12 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 

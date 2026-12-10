@@ -585,3 +585,28 @@ passage.
   300,000-700,000+ with no defined corpus or counting body behind them; nothing citable yet.
 - Indonesia SIMAS is continuously updated; any future re-read should refresh the four volatile
   cards' as_of and values together.
+
+## Batch 27 — classical wonders and measures landed (10 December 2026)
+
+- Jonah's days in the fish: LANDED as `figure/jonah-fish-days` — forty days in Abu Malik's
+  report through al-Tabari, with Qatada's three days and Jaʿfar al-Sadiq's week as cited
+  variants; the Qur'an states no number and the card makes no choice.
+- Talut's river crossing: LANDED as `figure/talut-faithful-crossers` — 313 in the explicit
+  al-Baraa transmission; "three hundred and a few above ten" is carried as the bounded
+  inexact 313–319 transmission, and al-Suddi's 4,000 crossers are labelled as the separate
+  stage before the falling-away, never flattened into one contradiction.
+- Abraha's elephant(s): LANDED as `figure/abraha-elephants` — the named lead elephant Mahmud
+  in Ibn Kathir's main narrative, with the eight- and twelve-elephant sayings as variants.
+- qirat/mithqal/mudd/saʿ: LANDED as `figure/prophetic-saa-mudds`,
+  `figure/prophetic-saa-ritl-thirds`, `figure/prophetic-mudd-ritl-thirds`,
+  `figure/iraq-qirats-per-mithqal`, `figure/abdulmalik-qirat-weight` and
+  `figure/abdulmalik-mithqal-weight`, using the TDV saʿ, mudd, qirat and mithqal entries.
+  TDV direct pages returned an anti-bot shell; KÜRE's identical llms.txt mirrors were read
+  directly, with indexed TDV table text used for the qirat tables omitted by the mirror.
+- Related hadith measures: LANDED as `figure/funeral-prayer-qirat`,
+  `figure/funeral-burial-qirats` and `figure/uhud-gold-mudd-measure` from the museum's
+  scan-checked Bukhari/Muslim passage records.
+- Still open from the same programme: the Egyptian written ministerial reply has not surfaced;
+  India still has no official mosque count; Cordoba's column count remains unverified; the
+  broader civilization leads (Baghdad translation movement, bimaristan and madrasa counts,
+  Ottoman/Mughal measures) remain for later batches.
