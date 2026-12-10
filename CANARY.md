@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- QUR102 module 12, The dossier and review: four lessons in full (the Jalalayn, Ibn Kathir and al-Baydawi on 2:1-5; building the dossier on sura 93; the voice check; cumulative review pointing to QUR201 and QUR202). QUR102 now has all 48 lessons. Written in full; review by a qualified scholar is pending.
 - QUR102 module 11, Thematic reading, a worked theme and its limits: four lessons in full (the orphan through the Jalalayn from appeal to rule; Fazlur Rahman and Izutsu with a criticism of each; what a reader without Arabic can and cannot conclude, with quru' in 2:228; a 300-word thematic note checked against five overstatements). Written in full; review by a qualified scholar is pending.
 - Four event pages from the records' own sides and dates: Ctesiphon (1915, Townshend's Indian army and Nur al-Din's Ottomans), Dabarki (1848, Egypt and Ethiopia), Dabul (1508, the Adilshahis and Portugal) and Covadonga (722, the Umayyad army and Pelagius's Asturian rising).
 - QUR102 module 10, Thematic reading, the method: four lessons in full (old roots and the modern name of al-tafsir al-mawdu'i; collecting verses by root and subject; ordering, grouping and reading each verse in context; a first theme, patience, with a 200-word note). Written in full; review by a qualified scholar is pending.
