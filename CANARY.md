@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: FIQ101 module 3 (four lessons): the verse of wudu' and each primer's obligatory acts, the differences on intention, order, continuity and the head with Ibn Rushd's causes, a complete wudu' in Abu Shuja', and the nullifiers. AI drafts, unreviewed.
 - University: FIQ101 module 2 (four lessons): hadath and filth, the kinds of water in the four primers, filth and its removal with the classic differences on the dog and on the urine of eaten animals, and a first comparison table on used water. AI drafts, unreviewed.
 - University: FIQ101 module 1 (four lessons): the four primers and their authors, how a primer is arranged, the legal values with the Hanafi refinements, and condition, pillar, invalidator and the attributed sentence. AI drafts, unreviewed.
 - **Open Islamic Education: ETH101 completed with module 12 (synthesis and cumulative review).** The three approaches to character, hadith-based, Sufi and philosophical, set side by side with each author placed on the map; drafting a case analysis from a list of fictional cases with two texts for each concept; checking a draft for attribution and for verdicts on anyone's piety, grounded in the reports of Usama, Abu Bakra and Jundub; and a cumulative review of authors, works, dates and virtues, looking ahead to ETH401. All 48 lessons of ETH101 are now written. AI drafts that no qualified person has reviewed.
