@@ -141,7 +141,7 @@ This course teaches you to handle a hadith as scholars do: to see its two parts,
 
 #### QUR102: Qur'an II: introductory tafsir and thematic reading
 
-core · 80 hours · 48 lessons, 0 written · requires QUR101
+core · 80 hours · 48 lessons, 8 written · requires QUR101
 
 *What a commentary is and what it draws on, learned by reading the Jalalayn on chosen passages, with a first practice of reading by context and by theme.*
 
@@ -161,7 +161,7 @@ Seerah I ended on the eve of the Prophet's departure from Makka. This course fol
 
 #### ARB201: Arabic III: intermediate grammar and regular and weak verbs
 
-core · 80 hours · 48 lessons, 16 written · requires ARB102
+core · 80 hours · 48 lessons, 24 written · requires ARB102
 
 *The rest of the Ajurrumiyya, the ten verb forms, the weak verbs and the root dictionary, practised until you can parse a vowelled passage and say why.*
 
