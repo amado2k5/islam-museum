@@ -169,7 +169,7 @@ You arrive able to parse a simple nominal or verbal sentence. This course finish
 
 #### FIQ201: Fiqh II: fasting, zakat and pilgrimage
 
-core · 80 hours · 48 lessons, 6 written · requires FIQ101
+core · 80 hours · 48 lessons, 8 written · requires FIQ101
 
 *The fast, the alms and the pilgrimage as the four Sunni schools set them out in their primers, with their exceptions, and zakat worked out on fictional figures.*
 
