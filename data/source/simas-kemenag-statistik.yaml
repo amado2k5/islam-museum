@@ -1,0 +1,37 @@
+id: source/simas-kemenag-statistik
+class: source
+kind: reference_data
+type: dataset
+label:
+  ar: إحصاءات المساجد والمصليات — نظام معلومات المساجد، وزارة الشؤون الدينية الإندونيسية
+  en: Mosque and Mushalla Statistics — SIMAS, Indonesian Ministry of Religious Affairs
+  ur: مساجد اور مصلوں کے اعداد و شمار — مسجد انفارمیشن سسٹم، انڈونیشیائی وزارت مذہبی امور
+  fr: Statistiques des mosquées et mushallas — SIMAS, ministère indonésien des Affaires religieuses
+  es: Estadísticas de mezquitas y mushallas — SIMAS, Ministerio indonesio de Asuntos Religiosos
+  tr: Cami ve Mescit İstatistikleri — SIMAS, Endonezya Din İşleri Bakanlığı
+  id: Statistik Masjid dan Mushalla — SIMAS, Kementerian Agama Indonesia
+summary:
+  ar: صفحة الإحصاء الرسمية لنظام معلومات المساجد التابع لوزارة الشؤون الدينية الإندونيسية، وتُحدَّث باستمرار من السجلات الإدارية التي يدخلها مشغلو الوزارة في المكاتب المحلية والأقاليم والمركز. تنشر أعداد المساجد والمصليات المسجلة ومجموعها وحالات أرض الوقف وانتشارها في المحافظات.
+  en: The official statistics page of the Mosque Information System of the Indonesian Ministry of Religious Affairs, continuously updated from administrative records entered by ministry operators at local, provincial and central offices. It publishes the registered mosque and mushalla counts, their total, waqf-land status and the spread across provinces.
+  ur: انڈونیشیائی وزارت مذہبی امور کے مسجد انفارمیشن سسٹم کا سرکاری شماریاتی صفحہ، جو مقامی، صوبائی اور مرکزی دفاتروں میں وزارت کے آپریٹروں کے درج کردہ انتظامی ریکارڈ سے مسلسل تازہ ہوتا ہے۔ اس میں درج مساجد اور مصلوں کی تعداد، ان کا مجموعہ، اراضیِ وقف کی حیثیت اور صوبائی تفصیل شائع ہوتی ہے۔
+  fr: Page statistique officielle du Système d'information des mosquées du ministère indonésien des Affaires religieuses, mise à jour en continu à partir des registres administratifs saisis par les opérateurs du ministère aux niveaux local, provincial et central. Elle publie les nombres de mosquées et mushallas enregistrées, leur total, le statut des terres waqf et la répartition par province.
+  es: Página estadística oficial del Sistema de Información de Mezquitas del Ministerio indonesio de Asuntos Religiosos, actualizada continuamente a partir de registros administrativos introducidos por operadores del ministerio en oficinas locales, provinciales y centrales. Publica los recuentos de mezquitas y mushallas registradas, su total, el estatuto de tierras waqf y la distribución por provincias.
+  tr: Endonezya Din İşleri Bakanlığı Cami Bilgi Sistemi'nin resmî istatistik sayfası; bakanlık operatörlerinin yerel, il ve merkez düzeyde girdiği idari kayıtlardan sürekli güncellenir. Kayıtlı cami ve mescit sayılarını, toplamlarını, vakıf arazisi durumunu ve illere göre dağılımı yayımlar.
+  id: Halaman statistik rasmi Sistem Maklumat Masjid Kementerian Agama Indonesia, dikemas kini berterusan daripada rekod pentadbiran yang dimasukkan oleh operator kementerian di pejabat tempatan, wilayah dan pusat. Ia memaparkan bilangan masjid dan musala berdaftar, jumlah keseluruhan, status tanah wakaf dan taburan mengikut wilayah.
+title: Statistik Masjid & Mushalla — Sistem Informasi Masjid (SIMAS)
+publisher: Ditjen Bimas Islam, Kementerian Agama Republik Indonesia
+URL: https://simas.kemenag.go.id/statistik
+language: id
+reliability_note: 'Official continuously-updated national mosque registry. Fetched directly on 10 December 2026: 320,065 masjid, 396,370 mushalla, total 716,435 registered worship places across 38 provinces, 266,032 mosques on waqf land, East Java the largest province count at 174,448 units. The page states the data are collected and verified by ministry operators at KUA, district, provincial and central levels. Figures shift as registrations continue, so figure records carry as_of dating.'
+open_access: true
+sources:
+- source/simas-kemenag-statistik
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch25-2026-12-10
+  source: numbers lane batch 25; SIMAS statistics page fetched directly and GASTAT Services Statistics PDFs downloaded and text-extracted on 10 December 2026
+status:
+  review: published
+  generated_by: Devin (SWE-2.1 Medium)
