@@ -596,3 +596,27 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   before landing: EDTF and Hijri year values were quoted strings throughout (the validator's
   octal trap), and two truncated Urdu summaries were rewritten. Cite-check passed 14/14.
   Full `npm run validate` exited 0: 95,322 entities, 455,474 prose files, 0 errors.
+
+- 10 December 2026 — batch 29 (5 records + 1 source): the Fatimid Dar al-Hikma / Dar al-Ilm
+  volume programme, a flagship wonders-and-civilization card. Mahmut Kaya's TDV İslâm
+  Ansiklopedisi article DÂRÜLHİKME (1993, cilt VIII, ss. 537-538) relays al-Maqrizi's
+  description of the library as unmatched in the Islamic lands: one million books at its
+  beginning, rising to 1,600,000 after al-Hakim bi-Amr Allah gathered the books of Cairo's
+  pavilions and endowed his own collections, among them 100,000 rare works of artistic value
+  in calligraphy, binding and illumination, and 18,000 works of ancient science and philosophy.
+  Landed as `figure/dar-al-hikma-cairo-volumes` (peak 1,600,000 with the initial million as a
+  cited variant, shown as transmitted with no verdict), `figure/dar-al-hikma-cairo-rare-volumes`
+  (100,000) and `figure/dar-al-hikma-cairo-ancient-science-volumes` (18,000). The 160,000-600,000
+  named-scholar estimates circulating in the secondary press carry garbled names (the Ibn
+  al-Tuwayr / Ibn Abi Tayy tradition) and were left as a lead until a scholarly source pins
+  them. Also landed the two re-verified Nur al-Din bimaristan dimensions deferred from batch
+  28: the courtyard pool's long side 8.5 m (7 × 8.5 m of carved stone) as
+  `figure/nur-al-din-bimaristan-pool-long-side` and the east iwan's long side 8 m (8 × 7.5 m,
+  the largest iwan, the physicians' lecture hall with its two built-in bookcases) as
+  `figure/nur-al-din-bimaristan-east-iwan-long-side`, both from the Archnet record already
+  registered, re-verified in its mirrored text. New source: `source/tdv-darulhikme` — TDV
+  blocks direct automated fetching, so the identical article text was read in the
+  search-indexed TDV text and the verbatim reproduction at sorularlaislamiyet.com which
+  credits the same article, author, volume and pages; the source record discloses this.
+  Full `npm run validate` exited 0 (95,328 entities, 455,478 prose files, 0 errors), graph
+  and coverage regenerated, `npm test` green.

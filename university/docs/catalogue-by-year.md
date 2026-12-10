@@ -7,7 +7,7 @@ AI draft that no qualified person has reviewed. "Lessons written" counts lesson 
 
 #### BRG001: Arabic script and pronunciation
 
-bridge · 30 hours · 32 lessons, 24 written
+bridge · 30 hours · 32 lessons, 32 written
 
 *Meet the twenty-eight Arabic letters one small family at a time, until you can say, read and write each of them.*
 
@@ -15,7 +15,7 @@ This optional unit is for anyone who has never read Arabic, or who tried once an
 
 #### BRG002: Reading and note-taking
 
-bridge · 15 hours · 16 lessons, 0 written
+bridge · 15 hours · 16 lessons, 16 written
 
 *Learn to read a study text so that it stays with you, and to keep notes you can trust later.*
 
@@ -23,7 +23,7 @@ This optional unit is for anyone who has not studied for a long time, or who was
 
 #### BRG003: Digital literacy and weighing sources
 
-bridge · 15 hours · 16 lessons, 0 written
+bridge · 15 hours · 16 lessons, 8 written
 
 *Keep your study files safe, search well, and learn to ask of anything you find online who says so and how they know.*
 
@@ -201,7 +201,7 @@ Every discipline you will study from here on argues. This course teaches you to 
 
 #### QUR201: Qur'anic sciences I: revelation, compilation and context
 
-core · 80 hours · 48 lessons, 40 written · requires QUR102
+core · 80 hours · 48 lessons, 48 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 0 written · requires ARB201
+core · 80 hours · 48 lessons, 4 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -313,7 +313,7 @@ You already know rulings and the four schools. This course asks how a ruling is 
 
 #### ARB302: Arabic VI: advanced text seminar and translation
 
-core · 80 hours · 48 lessons, 28 written · requires ARB301
+core · 80 hours · 48 lessons, 44 written · requires ARB301
 
 *Sustained hard passages from law, theology, history and literature, translated with every real alternative stated.*
 
@@ -397,7 +397,7 @@ QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi close
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
-core · 80 hours · 48 lessons, 36 written · requires HIS301, SKL101
+core · 80 hours · 48 lessons, 48 written · requires HIS301, SKL101
 
 *How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.*
 
@@ -405,7 +405,7 @@ This course teaches you to work as a historian works. It starts with a case and 
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 0 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 4 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 28 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 40 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 
