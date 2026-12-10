@@ -201,7 +201,7 @@ Every discipline you will study from here on argues. This course teaches you to 
 
 #### QUR201: Qur'anic sciences I: revelation, compilation and context
 
-core · 80 hours · 48 lessons, 0 written · requires QUR102
+core · 80 hours · 48 lessons, 4 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
@@ -295,7 +295,7 @@ HIS201 and HIS202 told the history of states and societies. This course tells th
 
 #### QUR301: Tafsir seminar I: selected classical texts
 
-core · 80 hours · 48 lessons, 44 written · requires QUR202, ARB202
+core · 80 hours · 48 lessons, 48 written · requires QUR202, ARB202
 
 *Close reading in Arabic of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi on set passages, telling each commentator's argument apart.*
 
@@ -389,7 +389,7 @@ HAD301 taught you to trace a report through the sources and to tabulate its vari
 
 #### QUR401: Advanced Qur'anic interpretation seminar
 
-core · 80 hours · 48 lessons, 12 written · requires QUR301, ARB301
+core · 80 hours · 48 lessons, 20 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
@@ -569,7 +569,7 @@ You have learned to design a historical study (RES401), to build and analyse a d
 
 #### SEM501: Contemporary Islamic studies seminar
 
-core · 80 hours · 48 lessons, 20 written · requires THE401, USL302
+core · 80 hours · 48 lessons, 28 written · requires THE401, USL302
 
 *Present-day debates in Islamic studies, mapped fairly: who holds what, on what evidence, and what is still uncertain.*
 
