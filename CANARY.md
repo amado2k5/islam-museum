@@ -252,6 +252,7 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, BRG001 module 4: two matching exercises (lesson 4.2, your turn question 3, and lesson 4.3, the opening question) had only two pairs, fewer than the lesson checker requires; each now has the three or four pairs the exercise format needs, so both lessons pass the checker again.
 - University, ARB301 (Arabic V: rhetoric, semantics and classical literature): the English text was corrected after two ChatGPT review rounds (156 findings: 56 high, 99 medium, 1 low). Fixes include:
   - Definitions of simile, metaphor, majaz 'aqli, kinaya, the separation and joining of sentences, ijaz and musawat now follow al-Qazwini's Talkhis, or are attributed where al-Sakkaki and the later handbooks differ.
   - Several Arabic examples and their classifications were corrected, and constructed examples are now labelled as course illustrations.
