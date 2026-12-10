@@ -168,6 +168,38 @@ export function coursePage(site, lang, c) {
 }
 
 // ---------------------------------------------------------------- the lesson studio
+// A visitor's report on a lesson opens a new GitHub issue whose title names the course, module and lesson exactly,
+// and whose body offers the kinds of report (correction, wrong information, source, proposal, anything else).
+const ISSUES = "https://github.com/amado2k5/islam-museum/issues/new";
+function reportHref(c, m, l, lang) {
+  const title = `[Open Islamic Education] ${c.code} ${bi(c.spec.title, "en")}, Module ${m.n}: ${bi(m.title, "en")}, Lesson ${l.module}.${l.n}: ${bi(l.title, "en")}`;
+  const body = [
+    `**Course:** ${c.code} ${bi(c.spec.title, "en")} (Year ${c.year ?? "?"}, Semester ${c.semester ?? "?"})`,
+    `**Module:** ${m.n}. ${bi(m.title, "en")}`,
+    `**Lesson:** ${l.module}.${l.n} ${bi(l.title, "en")} (file ${c.code}/lessons/${l.id}.en.md)`,
+    `**Page:** https://university.islam.museum/${lang}/courses/${c.code}/${l.id}/ (read in: ${lang})`,
+    "",
+    "**What kind of report is this?** (tick any, or write your own)",
+    "- [ ] A correction (a typo, a wrong word, a wrong reference)",
+    "- [ ] Wrong or doubtful information",
+    "- [ ] A missing or better source",
+    "- [ ] An exercise or answer that is wrong or unclear",
+    "- [ ] A translation problem",
+    "- [ ] A proposal or suggestion",
+    "- [ ] Something else",
+    "",
+    "**Where in the lesson?** (section name, exercise number or a short quotation)",
+    "",
+    "",
+    "**What is wrong, or what do you propose?**",
+    "",
+    "",
+    "**Your source, if any** (book, page, edition, or link)",
+    "",
+  ].join("\n");
+  return `${ISSUES}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+}
+
 export function lessonPage(site, lang, c, l) {
   const T = site.T(lang);
   const s = c.spec;
@@ -210,6 +242,7 @@ export function lessonPage(site, lang, c, l) {
     <footer class="lf" dir="${dirOf(lang)}">
       <p class="lf-hint">${esc(T("lesson.doneHint"))}</p>
       <p class="lf-done"><button class="btn btn-primary btn-xl" type="button" data-done data-on="${esc(T("lesson.undone"))}" data-off="${esc(T("lesson.done"))}">${esc(T("lesson.done"))}</button></p>
+      <p class="lf-report"><a class="btn" href="${esc(reportHref(c, m, l, lang))}" target="_blank" rel="noopener">${esc(T("lesson.report"))}</a><br><small class="muted">${esc(T("lesson.reportHint"))}</small></p>
       <nav class="lf-nav">${prev ? `<a class="btn" rel="prev" href="/${lang}/courses/${c.code}/${prev.id}/"><span class="flip">${ICON.arrow}</span> ${esc(T("lesson.prev"))}: ${esc(bi(prev.title, lang))}</a>` : "<span></span>"}${next ? `<a class="btn btn-primary" rel="next" href="/${lang}/courses/${c.code}/${next.id}/">${esc(T("lesson.next"))}: ${esc(bi(next.title, lang))} ${ICON.arrow}</a>` : `<a class="btn" href="${u(lang, "courses", c.code)}">${c.code} ${ICON.arrow}</a>`}</nav>
     </footer>
   </article>
