@@ -23,7 +23,7 @@ description:
     hand you turn to reading: the labels Makkan and Madinan, the habit of reading a verse with what surrounds
     it, and the study of translations as the work of named translators, compared side by side. The course ends
     with a first slow reading of the opening sura and of thirteen short suras with their meanings, and with the
-    tools that find a verse from any kind of pointer. You do not need to read Arabic: terms are given in
+    tools that find a verse from the common kinds of pointer, or narrow a vague one to a few candidates. You do not need to read Arabic: terms are given in
     transliteration with the Arabic beside them, and the Arabic text of the Qur'an is shown by the site from a
     fixed copy.
 why:
@@ -33,7 +33,7 @@ why:
     the Qur'an in QUR201 and QUR202 return in depth to matters this course only names: the collection of the
     text, Makkan and Madinan, and the transmitted readings.
 outcomes:
-  - { id: QUR101.O1, level: apply, text: { en: "Navigate the suras and verses of a printed or digital copy from any kind of pointer, distinguish the Arabic text from a translation of its meanings, and explain the textual context in which a verse stands." } }
+  - { id: QUR101.O1, level: apply, text: { en: "Navigate the suras and verses of a printed or digital copy from the common kinds of pointer, resolving each to a passage or to a short list of candidates and naming the copy or numbering used, distinguish the Arabic text from a translation of its meanings, and explain the textual context in which a verse stands." } }
   - { id: QUR101.O2, level: remember, text: { en: "Recall the structure of the copy: the number of suras, the names and numbers of selected suras, the divisions for reading, and what a sura heading records." } }
   - { id: QUR101.O3, level: understand, text: { en: "Explain why verse totals and verse numbers differ between counting traditions and editions although the text is the same, and convert a reference with a table." } }
   - { id: QUR101.O4, level: understand, text: { en: "Describe the printed copy in accurate terms: its consonantal outline and its signs, the transmitted reading it records, and the main modern editions." } }
@@ -67,7 +67,7 @@ modules:
       - { n: 4, kind: lesson, minutes: 70, title: { en: "Long and short: the traditional groups", ar: "الطوال والمئون والمثاني والمفصل" }, objectives: ["Name the four traditional groups of suras and say roughly where each begins", "Identify the mufassal and explain why beginners start there", "Place twenty named suras in their group"] }
   - n: 3
     title: { en: "The verse and the reference", ar: "الآية والإحالة إليها" }
-    summary: { en: "The verse is the unit by which the Qur'an is cited. You learn what an aya is, how the end of a verse is marked, why the total number of verses differs between the counting traditions while the text is the same, and how older European numbering differs from the numbering used today. You practise until a reference can be written and resolved in seconds." }
+    summary: { en: "The verse is the unit by which the Qur'an is cited. You learn what an aya is, how the end of a verse is marked, why the total number of verses differs between the counting traditions while the text is the same, and how older European numbering differs from the numbering used today. You practise until you can write and resolve a reference correctly without help; speed comes with practice and is not measured." }
     outcomes: [QUR101.O1, QUR101.O3]
     practice_minutes: 80
     practice: { en: "Resolving forty references of mixed style; writing references for twenty displayed passages; converting ten references from an older numbering with the table; explaining in two sentences a case where two copies number a verse differently." }
@@ -78,7 +78,7 @@ modules:
       - { n: 4, kind: lesson, minutes: 70, title: { en: "When the numbers disagree: older editions and other counts", ar: "إذا اختلفت الأرقام: الطبعات القديمة والأعداد الأخرى" }, objectives: ["Explain why verse numbers in Flügel's edition of 1834 differ from those of the Cairo edition of 1924", "Convert a reference from a book that follows another numbering, using a table", "State which numbering this programme follows"] }
   - n: 4
     title: { en: "Divisions of the copy and finding your way", ar: "تقسيمات المصحف والاهتداء فيه" }
-    summary: { en: "For reading and memorising, the copy is divided into equal parts that cut across the suras. You learn the thirty parts, the sixty sections and their quarters, the seven stations for reading the whole in a week, the paragraph marks of South Asian copies, the marks of prostration and the pause signs. Then you use them to find a place from any kind of pointer, in print and on the site." }
+    summary: { en: "For reading and memorising, the copy is divided into parts of roughly equal length that cut across the suras. You learn the thirty parts, the sixty sections and their quarters, the seven stations for reading the whole in a week, the paragraph marks of South Asian copies, the marks of prostration and the pause signs. Then you use them to find a place from the common kinds of pointer, in print and on the site, and learn that a page number holds only for one layout and that a juz' or a sura name alone points to a range, not a verse." }
     outcomes: [QUR101.O1, QUR101.O2]
     practice_minutes: 80
     practice: { en: "Thirty navigation tasks from mixed pointers: sura and verse, juz' and hizb, page number, and sura name alone; completing a location record for ten verses; matching margin marks to their meaning." }
@@ -100,16 +100,16 @@ modules:
       - { n: 4, kind: lab, minutes: 70, title: { en: "Old copies at first sight", ar: "المصاحف القديمة: نظرة أولى" }, objectives: ["Describe what an early leaf in Hijazi or Kufic script looks like and what it lacks compared with print", "Read a catalogue description of an early leaf and say what is and what is not claimed about its date", "State which questions about early copies are left to QUR201"] }
   - n: 6
     title: { en: "Recitation described, and the conduct of the reader", ar: "وصف التلاوة وآداب القارئ" }
-    summary: { en: "The Qur'an is recited by rules handed down from teacher to student. This module describes that discipline from outside: what tajwid covers, how reciters are trained and what the paces of recitation are. It then reads what al-Nawawi wrote on the conduct of those who carry and read the Qur'an. You learn to follow a recitation with the text before you. The course describes recitation. It does not teach or certify it." }
+    summary: { en: "The Qur'an is recited by rules handed down from teacher to student. This module describes that discipline from outside: what tajwid covers, how reciters are trained and what the paces of recitation are. It then reads what al-Nawawi wrote on the conduct of those who carry and read the Qur'an. You learn to follow a recitation with the text before you, using a recording you choose from a published source; the site does not supply recordings, and a learner who cannot hear or obtain one does the same work from the printed pause signs alone. The course describes recitation. It does not teach, assess or certify it." }
     outcomes: [QUR101.O5, QUR101.O1]
     practice_minutes: 80
-    practice: { en: "Matching terms of recitation to definitions; following three recorded short suras on the displayed text and marking the pauses; a written summary of al-Nawawi's advice that separates attributed rulings from manners." }
-    primary_source: { en: "Selected chapters of al-Nawawi's al-Tibyan fi adab hamalat al-Qur'an, in translation with the key terms in Arabic: you summarise his advice on reading and on handling the copy, and mark which points he rests on a report and which on the practice of earlier scholars." }
+    practice: { en: "Matching terms of recitation to definitions; following three short suras on the displayed text with a recording of your choice and marking the pauses, or, without a recording, marking and describing the printed pause signs of the same suras; a written summary of al-Nawawi's advice that separates attributed rulings from manners." }
+    primary_source: { en: "Passages from al-Nawawi's al-Tibyan fi adab hamalat al-Qur'an, given in lesson 6.3 as labelled course paraphrases with the key terms in Arabic (the full text is in Musa Furber's translation, optional): you summarise his advice on reading and on handling the copy, and mark which points he rests on a report and which on the practice of earlier scholars." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Tilawa, tartil, tajwid", ar: "التلاوة والترتيل والتجويد" }, objectives: ["Define tilawa, tartil and tajwid", "List four subjects that a manual of tajwid treats", "Explain why the tradition holds that recitation is taken from a teacher and not from a book"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Reciters and their training", ar: "القراء وتلقي القراءة" }, objectives: ["Describe how a reciter is trained and what a licence in recitation attests", "Name the slow, the middle and the quick pace of recitation", "Name the Jazariyya as a teaching poem of the discipline and say what its opening sections cover"] }
       - { n: 3, kind: reading, minutes: 70, title: { en: "Al-Nawawi on the conduct of the reader", ar: "النووي في آداب حامل القرآن وقارئه" }, objectives: ["Summarise five points of conduct that al-Nawawi sets out for reading", "Report what he says on handling the copy, and note that the schools differ on details of ritual purity", "Distinguish in his text a ruling he attributes to a school from advice on manners"] }
-      - { n: 4, kind: lab, minutes: 70, title: { en: "Listening with the text", ar: "الاستماع مع متابعة النص" }, objectives: ["Follow a recitation of a short sura verse by verse on the displayed text", "Mark where the reciter pauses and compare the places with the pause signs", "Describe in plain words two features of the recitation you heard, without judging its correctness"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Listening with the text", ar: "الاستماع مع متابعة النص" }, objectives: ["Follow a recitation of a short sura verse by verse on the displayed text, using a recording you choose", "Mark where the reciter pauses and compare the places with the pause signs, or, without a recording, mark the printed pause signs and say what each advises", "Describe in plain words two features of the recitation you heard, without judging its correctness"] }
   - n: 7
     title: { en: "Makkan and Madinan, and a verse in its place", ar: "المكي والمدني والآية في موضعها" }
     summary: { en: "Every sura heading carries one of two labels. You learn what Makkan and Madinan mean in the definition most scholars use, which features are commonly listed for each, and why the label of some suras is disputed. You then learn the habit this course most wants you to keep: before saying what a verse means, read what stands before and after it and say where it sits. The science of Makkan and Madinan is studied from its sources in QUR201." }
@@ -150,10 +150,10 @@ modules:
     outcomes: [QUR101.O8, QUR101.O7, QUR101.O6]
     practice_minutes: 80
     practice: { en: "Recall of the sura's names and structure; matching each verse to its meaning in two translations; a word-by-word record of the seven verses from the word explorer; a page sorted into words of the Qur'an, of a translator and of a commentator." }
-    primary_source: { en: "Qur'an 1:1-7, displayed by the site with two translations and a word-by-word view, and the comment on it in the Tafsir al-Jalalayn in translation: you outline the sura and attribute each explanation to its source." }
+    primary_source: { en: "Qur'an 1:1-7, displayed by the site with two translations and a word-by-word view, and the comment on it in the Tafsir al-Jalalayn, given in lesson 10.4 as a labelled close paraphrase (the full text is in Feras Hamza's translation, optional): you outline the sura and attribute each explanation to its source." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Names and place", ar: "أسماؤها ومكانها" }, objectives: ["Give four names of the opening sura and the meaning of each", "State its place in the copy, its label and its number of verses", "Explain its place in the daily prayer in general terms, leaving the rules to FIQ101"] }
-      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading phrase by phrase", ar: "قراءتها عبارة عبارة" }, objectives: ["Give the meaning of each verse from two named translations", "Identify the key term of each verse in transliteration", "Follow a recitation of the sura on the displayed text"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading phrase by phrase", ar: "قراءتها عبارة عبارة" }, objectives: ["Give the meaning of each verse from two named translations", "Identify the key term of each verse in transliteration", "Follow the sura on the displayed text, with a recording of your choice if you can hear one"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "Structure: praise, commitment, request", ar: "بناؤها: ثناء وعهد وطلب" }, objectives: ["Outline the sura in three movements and assign each verse to one of them", "Identify the turn from speaking about God to addressing God", "Report how commentators relate the request that ends the sura to the opening of the sura that follows"] }
       - { n: 4, kind: reading, minutes: 70, title: { en: "A first look at commentary", ar: "نظرة أولى إلى التفسير" }, objectives: ["Read the comment of the Jalalayn on the sura in translation", "List three things the comment adds that no translation shows", "Distinguish on a displayed page the words of the Qur'an, of a translator and of a commentator"] }
   - n: 11
@@ -177,18 +177,18 @@ modules:
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Concordance and index", ar: "المعجم المفهرس والفهارس الموضوعية" }, objectives: ["Find a verse from a remembered English phrase with a concordance of a translation", "Describe how the Arabic concordance of Muhammad Fu'ad 'Abd al-Baqi is arranged by root", "Use a subject index to collect five verses on one topic"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Digital copies, used with care", ar: "المصاحف الرقمية واستعمالها بتثبت" }, objectives: ["Name the source and the version of the text in a digital tool before relying on it", "Check a verse quoted online against the site's copy and report any difference of wording or reference", "List three risks of Qur'anic text that has been copied and pasted"] }
-      - { n: 3, kind: project, minutes: 70, title: { en: "Drafting the navigation and comparison", ar: "إعداد مشروع الاهتداء والمقارنة" }, objectives: ["Resolve the ten pointers of the assignment and complete a location record for each", "Draft context notes for three passages", "Draft the comparison table for one passage"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Drafting the navigation and comparison", ar: "إعداد مشروع الاهتداء والمقارنة" }, objectives: ["Choose ten pointers for the assignment under the stated rules, resolve them and complete a location record for each", "Draft context notes for three passages", "Draft the comparison table for one passage"] }
       - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the structure and the divisions of the copy without notes", "Explain the difference between text, reading, edition, translation and commentary", "State which questions this course has left to QUR102, QUR201 and QUR202"] }
 readings:
   - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site verse by verse wherever a lesson cites it. The Arabic is displayed unaltered and is never retyped." } }
-  - { id: r2, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Tibyan fi adab hamalat al-Qur'an.", note: { en: "Selected chapters on the conduct of reading and handling the copy, read in module 6. An English translation by Musa Furber exists under the title Etiquette with the Quran." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Tibyan fi adab hamalat al-Qur'an.", note: { en: "Selected chapters on the conduct of reading and handling the copy, read in module 6. The site gives passages as labelled course paraphrases, not as the text itself; the full work is in Musa Furber's English translation, Etiquette with the Quran (Starlatch Press, 2003), which is optional." } }
   - { id: r3, kind: primary, access: public-domain, cite: "al-Suyuti (d. 911/1505), al-Itqan fi 'ulum al-Qur'an, the chapters on the names of the Qur'an and of its suras and on the number of its suras, verses and words.", note: { en: "The classical handbook of the sciences of the Qur'an. Modules 1 to 3 summarise these chapters; the work is studied in QUR201." } }
   - { id: r4, kind: primary, access: public-domain, cite: "Ibn al-Jazari (d. 833/1429), al-Muqaddima al-Jazariyya.", note: { en: "The teaching poem on tajwid, shown in module 6 as an example of how the discipline is taught. It is described, not studied." } }
   - { id: r5, kind: primary, access: library, cite: "Mushaf al-Madina al-Nabawiyya, in the transmission of Hafs from 'Asim (Madina: King Fahd Complex for the Printing of the Holy Qur'an).", note: { en: "The most widely distributed printed copy, with a fixed layout of 604 pages. Any copy with the same layout serves for the navigation drills." } }
   - { id: r6, kind: primary, access: public-domain, cite: "George Sale, The Koran, Commonly Called the Alcoran of Mohammed (London, 1734).", note: { en: "The first English translation made from the Arabic, with a long preliminary discourse. Studied in modules 8 and 9 as a document of its time." } }
-  - { id: r7, kind: primary, access: library, cite: "Abdullah Yusuf Ali, The Holy Qur-an: Text, Translation and Commentary (Lahore: Shaikh Muhammad Ashraf, 1934 to 1937).", note: { en: "One of the two most widely read English translations by Muslim translators of its period. Compared with Pickthall in module 9. Its copyright status differs between countries." } }
-  - { id: r8, kind: primary, access: onsite, cite: "Jalal al-Din al-Mahalli (d. 864/1459) and Jalal al-Din al-Suyuti (d. 911/1505), Tafsir al-Jalalayn, on the opening sura.", note: { en: "A first sight of a classical commentary, read in translation in module 10. The work is the backbone of QUR102." } }
-  - { id: r9, kind: secondary, access: purchase, cite: "M. A. S. Abdel Haleem, The Qur'an: A New Translation (Oxford University Press, 2004).", note: { en: "A modern translation in plain English with a useful introduction. A third voice for the comparisons of module 9." } }
+  - { id: r7, kind: primary, access: library, cite: "Abdullah Yusuf Ali, The Holy Qur-an: Text, Translation and Commentary (Lahore: Shaikh Muhammad Ashraf, 1934 to 1937).", note: { en: "One of the two most widely read English translations by Muslim translators of its period. Compared with Sale and Pickthall in module 9. The lessons quote its translation as distributed by the Tanzil Project (en.yusufali) and name that text in each citation; the printed edition with its commentary is optional further reading. Its copyright status differs between countries." } }
+  - { id: r8, kind: primary, access: onsite, cite: "Jalal al-Din al-Mahalli (d. 864/1459) and Jalal al-Din al-Suyuti (d. 911/1505), Tafsir al-Jalalayn, on the opening sura.", note: { en: "A first sight of a classical commentary, read in module 10 as a labelled close paraphrase on the site; the full English translation by Feras Hamza (Fons Vitae and Royal Aal al-Bayt Institute, 2008) is optional. The work is the backbone of QUR102." } }
+  - { id: r9, kind: secondary, access: purchase, cite: "M. A. S. Abdel Haleem, The Qur'an: A New Translation (Oxford University Press, 2004).", note: { en: "A modern translation in plain English with a useful introduction. Optional: the comparisons of module 9 use Sale, Pickthall and Yusuf Ali, and a learner who has this translation may add it as a further voice. Lessons cite its introduction and notes for background." } }
   - { id: r10, kind: secondary, access: library, cite: "Arthur J. Arberry, The Koran Interpreted (London: George Allen and Unwin, 1955).", note: { en: "A translation that attends to rhythm and sound. Its title and preface bear on the argument of module 8." } }
   - { id: r11, kind: secondary, access: purchase, cite: "Ingrid Mattson, The Story of the Qur'an: Its History and Place in Muslim Life, 2nd ed. (Wiley-Blackwell, 2013).", note: { en: "An accessible account of the Qur'an in Muslim life. Background reading for modules 1, 6 and 7." } }
   - { id: r12, kind: secondary, access: library, cite: "Muhammad Mustafa al-A'zami, The History of the Qur'anic Text from Revelation to Compilation (Leicester: UK Islamic Academy, 2003).", note: { en: "A Muslim scholar's account of the writing and transmission of the text. Further reading for module 5." } }
@@ -205,15 +205,15 @@ terms:
   - { term: mushaf, ar: المصحف, gloss: { en: "The written copy of the Qur'an between two covers." } }
   - { term: sura, ar: السورة, gloss: { en: "One of the 114 named divisions of the Qur'an." } }
   - { term: aya, ar: الآية, gloss: { en: "A verse of the Qur'an; literally a sign." } }
-  - { term: basmala, ar: البسملة, gloss: { en: "The name of the formula 'In the name of God' that heads every sura but one." } }
+  - { term: basmala, ar: البسملة, gloss: { en: "The name of the formula 'In the name of God, the Merciful, the Compassionate' (in Pickthall's wording, 'In the name of Allah, the Beneficent, the Merciful'), which heads every sura but sura 9 and also occurs within 27:30." } }
   - { term: fasila, ar: الفاصلة, gloss: { en: "The word that closes a verse; the verse ending." } }
   - { term: "'add al-ay", ar: عد الآي, gloss: { en: "The counting of verses, of which several regional traditions exist." } }
-  - { term: juz', ar: الجزء, gloss: { en: "One of the thirty equal parts of the copy." } }
+  - { term: juz', ar: الجزء, gloss: { en: "One of the thirty parts of roughly equal length into which the copy is divided for reading." } }
   - { term: hizb, ar: الحزب, gloss: { en: "One of the sixty sections; half of a juz'." } }
   - { term: rub' al-hizb, ar: ربع الحزب, gloss: { en: "A quarter of a hizb, marked in the margin." } }
   - { term: manzil, ar: المنزل, gloss: { en: "One of seven stations for reading the whole in a week." } }
   - { term: ruku', ar: الركوع, gloss: { en: "A paragraph division marked in copies printed in South Asia." } }
-  - { term: sajdat al-tilawa, ar: سجدة التلاوة, gloss: { en: "The prostration made at certain verses when they are recited." } }
+  - { term: sajdat al-tilawa, ar: سجدة التلاوة, gloss: { en: "The prostration of recitation, made at certain verses when they are recited or heard; the schools of law differ on its status and on which verses call for it." } }
   - { term: al-mufassal, ar: المفصل, gloss: { en: "The last group of suras, short and frequently divided." } }
   - { term: al-Fatiha, ar: الفاتحة, gloss: { en: "The Opening, the first sura of the copy." } }
   - { term: makki, ar: المكي, gloss: { en: "Makkan: in the usual definition, revealed before the Hijra." } }
@@ -224,7 +224,7 @@ terms:
   - { term: tartil, ar: الترتيل, gloss: { en: "Measured and distinct recitation, without haste." } }
   - { term: tajwid, ar: التجويد, gloss: { en: "The discipline of giving each letter its due in recitation." } }
   - { term: qira'a, ar: القراءة, gloss: { en: "A transmitted reading of the Qur'an named after an early reciter." } }
-  - { term: riwaya, ar: الرواية, gloss: { en: "A transmission of a reading through one of that reciter's students." } }
+  - { term: riwaya, ar: الرواية, gloss: { en: "A transmission of a reading named after a transmitter, who took it from the reciter directly (Hafs from 'Asim) or through an intermediary (al-Duri from Abu 'Amr, through Yahya al-Yazidi)." } }
   - { term: qari', ar: القارئ, gloss: { en: "A reciter; a trained reader of the Qur'an." } }
   - { term: hafiz, ar: الحافظ, gloss: { en: "One who has memorised the whole Qur'an." } }
   - { term: khatma, ar: الختمة, gloss: { en: "A complete reading of the Qur'an from beginning to end." } }
@@ -238,19 +238,19 @@ terms:
   - { term: siyaq, ar: السياق, gloss: { en: "Context: what precedes and follows a verse and bears on its meaning." } }
   - { term: taqwa, ar: التقوى, gloss: { en: "Mindfulness of God; rendered also as piety, fear of God or God-consciousness." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on what came before and closes with look-up and classification items that give feedback on each answer. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different verses." }
+  formative: { en: "Every lesson opens with a short recall check on what came before and closes with look-up and classification items that give feedback on each answer. Nothing is timed and everything can be repeated; a repeat shows the same items, not different verses. The module practice sets described with each module are planned: the site does not yet offer them as separate sets, so for now the exercises of each module's lessons carry its practice." }
   authentic:
     title: { en: "Verse navigation and a comparison of sources" }
     minutes: 300
-    brief: { en: "You are given ten pointers of different kinds: references by number, a sura name with a verse, a juz' and hizb, a page of the Madina copy, and remembered phrases in English. Find each passage and complete a location record: sura name and number, verse, juz', hizb, page and the label in the heading. For three of the passages write a context note of 150 words: where the verse stands in its sura and what precedes and follows it. For one of those three, set three named translations in parallel, tabulate every difference by kind, and write 500 to 700 words that describe the differences, attribute each to its translator, and say where a commentary would be needed to go further. State which tools you used for each step. Do not claim what the Arabic means beyond what your named sources say." }
+    brief: { en: "No fixed set of pointers is published, so you choose your own ten, as lesson 12.3 sets out: at least one of each of five kinds (a reference by number, a sura name with a verse, a juz' and hizb, a page of the Madina copy, and a remembered phrase in English), none taken from the practice passages of that lesson, and all ten written down before you resolve any of them. Find each passage and complete a location record: sura name and number, verse, juz', hizb, page and the label in the heading. Where a pointer cannot be resolved with confidence, record what you found, the tools tried and why the result is uncertain. For three of the passages write a context note of 150 words: where the verse stands in its sura and what precedes and follows it, or, for a whole short sura, its own structure, with the neighbouring suras given only as location; claim a link of meaning between suras or verses only with a named commentator who makes it. For one of those three, set three named translations in parallel, tabulate every difference by kind, and write 500 to 700 words that describe the differences, attribute each to its translator, and say where a commentary would be needed to go further. State which tools you used for each step. Do not claim what the Arabic means beyond what your named sources say." }
     rubric:
-      - { criterion: "Navigation and reference", levels: ["Several passages are not found or are wrongly referenced", "Passages are found; records are incomplete or use mixed styles", "All ten are found and every record is complete and correct", "Complete and correct, with numbering differences between copies noticed and explained"] }
-      - { criterion: "Textual context", levels: ["The verse is treated alone", "The surrounding verses are mentioned but not used", "Each note places the verse and summarises what precedes and follows", "Each note also separates what the text shows from what a commentary adds"] }
+      - { criterion: "Navigation and reference", levels: ["Several passages are not found or are wrongly referenced", "Passages are found; records are incomplete or use mixed styles", "All ten are found, or any that cannot be resolved with confidence is reported as such with the tools tried, and every record is complete and correct", "Complete and correct, with numbering differences between copies noticed and explained"] }
+      - { criterion: "Textual context", levels: ["The verse is treated alone", "The surrounding verses are mentioned but not used", "Each note places the passage: for a verse, it summarises what precedes and follows, saying so where the verse opens or closes its sura; for a whole short sura, it describes the sura's own structure and gives the neighbouring suras as location only", "Each note also separates what the text shows from what a commentary adds, and attributes any link between verses or suras to a named commentator"] }
       - { criterion: "Comparison of translations", levels: ["Translations are quoted without comparison", "Differences are listed but not classified or attributed", "Every difference is classified and attributed to its translator", "Differences are classified, attributed and related to each translator's stated aim and method"] }
       - { criterion: "Care with claims", levels: ["A translation is treated as the Qur'an itself, or one rendering is declared correct without a source", "Text and translation are distinguished, with some unsupported claims about the Arabic", "Text and translation are kept apart and no claim goes beyond the named sources", "As before, and the points where a commentary is needed are identified precisely"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of the structure of the copy and of the course terms; navigation and referencing tasks on unseen pointers; and a short written comparison of translations of an unseen verse with a context note. It is not timed. It can be retaken after review, with different verses." }
+    description: { en: "A cumulative assessment in three parts: recall of the structure of the copy and of the course terms; navigation and referencing tasks on unseen pointers; and a short written comparison of translations of an unseen verse with a context note. It is not timed. It is planned to be retakable after review with different verses, but no retake mechanism or bank of unseen pointers and verses exists yet. This specification sets its parts and weights; the items, keys and verses are not part of it, and the site does not yet offer the final as a test." }
     blueprint:
       - { outcome: QUR101.O1, weight: 20, demand: apply }
       - { outcome: QUR101.O2, weight: 10, demand: remember }
@@ -269,7 +269,22 @@ scope_notes:
     explanation to its source; it offers no interpretation of its own and no ruling on handling or reciting the
     copy, where it reports what al-Nawawi and the schools say. The Arabic text of the Qur'an is shown by the site
     and is never typed in a lesson. The collection of the text, the detailed science of Makkan and Madinan and
-    the transmitted readings are named here and studied in QUR201 and QUR202.
+    the transmitted readings are named here and studied in QUR201 and QUR202. The programme is not accredited: it
+    grants no degree, academic credit, ijaza, licence or other qualification, and taking this course is not
+    admission to any university. No tutor marks the assignment and the site does not mark it: you judge it
+    yourself against its rubric. The 80 hours are a planning estimate: 48 lessons of 70 minutes, twelve module
+    practice sets of 80 minutes, 300 minutes for the assignment and 180 for the final. They cover the reading,
+    look-ups and exercises on the site, not the optional further readings or any retake, and many learners will
+    need longer; a lesson can be split across several sittings, and no pace is required. Everything the lessons
+    require is on the site, except a recitation recording for the listening tasks, for which a text-only
+    alternative is given; the readings marked for a library or for purchase are optional further reading.
+    Lessons cite a named work and, where they can, a chapter, verse or report number; they rarely give an edition
+    and page, so check a claim against the named work before relying on it. Passages from classical works that
+    the museum does not yet hold are given as course paraphrases and are labelled as such: they are not the
+    author's own words. English renderings labelled "course translation" were made with AI as the lessons were
+    drafted, and no qualified translator has checked them. The lessons were drafted with AI and reviewed by an AI
+    model (ChatGPT); no scholar has reviewed them. The Pickthall translation shown for the Qur'an dates from 1930
+    and is archaic in places; read it with the lesson's own explanation.
 review:
   status: draft
   authored_by: "AI draft (Claude), 2026-12-09"

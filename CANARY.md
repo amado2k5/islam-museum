@@ -35,6 +35,16 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, QUR101 (Qur'an I: text, structure, reading and translation): the English text was corrected after two ChatGPT review rounds (173 findings: 44 high, 118 medium, 11 low). The fixes include:
+  - the Cairo 1924 copy is now described as composed at Bulaq and printed at Giza by a government committee;
+  - part boundaries and the page rule are now approximate, and checked against the page data;
+  - Abu Dawud no. 1393 now carries its weak grading;
+  - school positions on the prostration of recitation, al-Fatiha in prayer and recitation without wudu are attributed;
+  - the site's Pickthall line for 103:2 is marked as probably missing "in";
+  - every listening task now has a text-only route, because the site supplies no recordings;
+  - the assignment now says learners choose their own ten pointers and judge the work themselves.
+
+  The translations still carry the earlier wording.
 - University, ISL101 (Islamic literacy and the map of the disciplines): the English text was corrected after two ChatGPT review rounds (274 findings: 58 high, 203 medium, 13 low). Absolute rules now say whose view they are, contested positions are attributed (Sunni first, other views labelled), and wrong dates, counts and citations are corrected, among them the hadith of intentions, whose full wording is in al-Bukhari no. 54 and Muslim no. 1907 and not in al-Bukhari no. 1. Overstated claims about practice sets and a final test are gone, and the two unsourced Isma'ili cells in lesson 11.2 are rewritten from the cited source. Lesson 12.2 now says the lessons were drafted with AI, checked by an AI review and not reviewed by any scholar. Translations still carry the earlier wording.
 - University: the unattended Word translation loop now stops when a file imports nothing, instead of sending the same failing lessons to Word again and again; on 10 December it resent one batch 87 times and used up Word's translation allowance.
 - University, ARB101 (Arabic I): the English text revised after a full review by ChatGPT (151 findings: 46 high, 100 medium, 5 low, none critical). Over-broad rules are now scoped (tanwin and definiteness, hamza seats, the forms of ab, root extraction, pause on ta' marbuta), wrong analyses and answer keys are corrected (the rhythm of al-imani, the shape of set 2b, the word classes of laysa, ma'a and 'inda), hadith excerpts carry honest notes on their wording, excerpting and standing with no ruling given, and the course no longer promises audio it does not have. Each finding's decision is logged in `university/reviews/ARB101/`. English only; the translations are updated in a later stage.
