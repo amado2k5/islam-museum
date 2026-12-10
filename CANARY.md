@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: ARB201 module 5 (four lessons): the circumstantial accusative, the specifying accusative, exception with illa, ghayr and siwa, and the five kinds of vocative, read from the Ajurrumiyya. AI drafts, unreviewed.
 - University: ARB201 module 6 (four lessons): coordination and its ten particles, emphasis and the four kinds of substitute, the chart of the nominatives, accusatives and genitives, and report 13 of the Forty parsed in full. AI drafts, unreviewed.
 - University: QUR102 (Qur'an II: introductory tafsir) begins with module 1 (four lessons): the words tafsir and ta'wil and Ibn Taymiyya's three senses of ta'wil; why a clear book is explained, with the four aspects of commentary al-Tabari transmits from Ibn 'Abbas; the first interpreters among the Companions and Successors and the centres of Makka, Kufa and Madina; and a workshop on keeping text, translation, commentary and inference apart. Verses are shown from the Tanzil text, never typed. AI drafts, unreviewed.
 - University: ARB201 module 4 (four lessons): the passive and the deputy of the agent, the direct object and the object pronouns, the absolute object and the object of reason, and the adverbs of time and place with the object of accompaniment. AI drafts, unreviewed.
