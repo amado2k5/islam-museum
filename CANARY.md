@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: HAD101 module 5 (four lessons): memory and writing in the first century, with the reports for and against writing and the Sahifa of Hammam; the Muwatta' and the musannafs; the musnad, with Ahmad's as the example; and the third century, the first Sahih and the six compilers by death date. AI drafts, unreviewed.
 - University: HAD101 module 4 (four lessons): transmission by wording and by meaning, with the scholars' conditions and 'or as he said'; long and short versions of the hadith of Jibril and the four kinds of difference; reports 4 to 7 of the Forty; and reports 8 to 10, with report 8 read from the start through Ibn Rajab's commentary and no ruling drawn. AI drafts, unreviewed.
 - University: HAD101 module 3 (four lessons): parts of a chain and the words of transmission, read in two reports of al-Bukhari; Companions, Successors and generations, with the six Companions who narrate most; the early statements of Ibn Sirin and Ibn al-Mubarak on the chain, with the views on dating; and a lab drawing chains and their joining point. AI drafts, unreviewed.
 - University: HAD101 module 2 (four lessons): al-Nawawi's life and works; the preface of the Forty and his rule of selection; reports 1 to 3 with summary cards; and the full chain of report 1 in al-Bukhari, solitary at four links. AI drafts, unreviewed.
