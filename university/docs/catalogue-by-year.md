@@ -287,7 +287,7 @@ Takhrij is the craft of finding where a report is recorded and with which chains
 
 #### HIS301: Intellectual history: schools, libraries and transmission
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202
+core · 80 hours · 48 lessons, 4 written · requires HIS202
 
 *How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.*
 
@@ -553,7 +553,7 @@ The capstone is one project carried out over two courses and 160 hours. This fir
 
 #### HIS501: Global Islamic civilization: comparative synthesis
 
-core · 80 hours · 48 lessons, 40 written · requires HIS301, SOC301
+core · 80 hours · 48 lessons, 44 written · requires HIS301, SOC301
 
 *The early modern empires, Africa, Asia, Europe and the Americas, colonial rule and after, compared from sources.*
 
