@@ -133,7 +133,7 @@ This is the first course in fiqh, and it begins where every book of fiqh begins:
 
 #### HAD101: Hadith I: Sunna, collections, isnad and matn
 
-core · 80 hours · 48 lessons, 16 written · requires ISL101
+core · 80 hours · 48 lessons, 20 written · requires ISL101
 
 *What a hadith is made of, where the collections keep it and how to find it, learned by reading al-Nawawi's Forty in full.*
 
