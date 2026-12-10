@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: ARB201 module 4 (four lessons): the passive and the deputy of the agent, the direct object and the object pronouns, the absolute object and the object of reason, and the adverbs of time and place with the object of accompaniment. AI drafts, unreviewed.
 - University: HAD101 module 12 (four lessons), completing the course: the Forty grouped by theme with the early scholars' statements on the few reports on which the religion turns and where later courses draw on it; a workshop on checking citations in the wild (abridged, paraphrased, unattributed and untraceable); the project session for the documented comparison, with a list of six reports in both Sahihs; and a cumulative review leading to HAD201. AI drafts, unreviewed.
 - University: ARB201 module 3 (four lessons): kana and her sisters, inna and her sisters, zanna and her sisters, and a workshop transforming nominal sentences with each family, read from the Ajurrumiyya. AI drafts, unreviewed.
 - University: ARB201 module 2 (four lessons): the indicative and what removes it, the particles of the subjunctive and of the jussive with their signs on sound, five and weak-final verbs, and a reading of the Ajurrumiyya's chapter on verbs. AI drafts, unreviewed.

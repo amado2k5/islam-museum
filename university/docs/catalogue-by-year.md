@@ -161,7 +161,7 @@ Seerah I ended on the eve of the Prophet's departure from Makka. This course fol
 
 #### ARB201: Arabic III: intermediate grammar and regular and weak verbs
 
-core · 80 hours · 48 lessons, 12 written · requires ARB102
+core · 80 hours · 48 lessons, 16 written · requires ARB102
 
 *The rest of the Ajurrumiyya, the ten verb forms, the weak verbs and the root dictionary, practised until you can parse a vowelled passage and say why.*
 
