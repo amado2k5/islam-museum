@@ -3,7 +3,9 @@
 Used by the Year 2 authoring session (10 December 2026) to hand one module (four lessons) to a helper agent. The prompt
 names the course code `<CODE>`, the module number `<M>` and the prerequisite course; everything else is here.
 
-Do not commit, push, translate, build or touch any file other than the four lesson files.
+Do not commit, push, translate, build or touch any file other than the four lesson files. Never run or wait for the
+test suite, a build or CI (founder, 10 December 2026): the only check you run is the lesson checker below, which takes
+seconds.
 
 Working folder: the `university/` folder of the worktree named in the prompt; run every command from there.
 
