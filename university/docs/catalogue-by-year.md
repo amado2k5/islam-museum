@@ -569,7 +569,7 @@ You have learned to design a historical study (RES401), to build and analyse a d
 
 #### SEM501: Contemporary Islamic studies seminar
 
-core · 80 hours · 48 lessons, 24 written · requires THE401, USL302
+core · 80 hours · 48 lessons, 28 written · requires THE401, USL302
 
 *Present-day debates in Islamic studies, mapped fairly: who holds what, on what evidence, and what is still uncertain.*
 
