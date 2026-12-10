@@ -1,0 +1,1358 @@
+{
+ "course": "ETH101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 356,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T18:30:43Z",
+  "chat_ended": "2026-12-10T18:49:34Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (99 findings): ChatGPT reported extracting the whole 356-page PDF, with the specification and modules 1-3 in detail, module 4 substantially and modules 5-12 in a targeted review. Round 2 (47 findings, ids ETH101-R2-*): a further pass over modules 4-12 at our request; ChatGPT said exhaustive verification remained incomplete. Model not shown in the interface.",
+  "review_file": "reviews/ETH101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ETH101/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 31,
+   "medium": 104,
+   "low": 11
+  },
+  "total": 146,
+  "by_decision": {
+   "fixed": 146,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ETH101-001",
+   "severity": "high",
+   "location": "course.yaml: description, short, readings r1-r3, primary_source of modules 3-9, module 6 summary, scope_notes",
+   "summary": "The spec promised the Bidaya in full and facing Arabic/English texts, but the lessons give mostly English summaries and paraphrases.",
+   "decision": "fixed",
+   "reason": "Verified: Riyad and Bidaya passages in the lessons are paraphrase blocks with no Arabic; only the Hikam aphorisms and a few reports carry Arabic. The description, short line, r1-r3 notes and every primary_source now say summaries, paraphrases and selected reports, Arabic only where shown, not the books in full, and scope_notes points to editions and the listed translations; supplying complete public-domain Arabic texts and aligned translations is outside what editing can provide.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-002",
+   "severity": "high",
+   "location": "course.yaml: readings r5-r22, assessment.formative",
+   "summary": "Library and purchase readings are not a usable source packet for a self-paced learner assessed on tracing and comparing.",
+   "decision": "fixed",
+   "reason": "Formative now states that the exercises and the planned final work from the summaries, extracts and references the lessons supply, and that library and purchase readings are further reading no task requires; r6 and r19 notes are marked optional. Supplying open Arabic editions and lawful translations for every work cannot be done by editing the specification (partial fix).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-003",
+   "severity": "low",
+   "location": "Course specification, Module 2 primary_source",
+   "summary": "Module 2 primary_source lists three passages and omits 49:9-13, which lesson 2.1 reads.",
+   "decision": "fixed",
+   "reason": "Module 2 primary_source in course.yaml now lists the four passages the module teaches: 31:12-19, 17:23-39, 25:63-76 and 49:9-13 (fixed by the lead after the lesson agent deferred it as a spec item).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-004",
+   "severity": "medium",
+   "location": "course.yaml: description; module 10 summary",
+   "summary": "Unscoped historical generalisations: learning 'has always held' knowledge is for character; 'most Sunni scholars' honoured Sufism.",
+   "decision": "fixed",
+   "reason": "Description now says many classical Muslim scholars taught this; module 10 now says many Sunni scholars honoured Sufism and some criticised it, many praised some teachings and objected to others, and views of particular teachings differed. The same 'most Sunni scholars' sentence is in lessons 10-02 (line 24) and 10-04 (line 148), owned by another agent.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-005",
+   "severity": "medium",
+   "location": "course.yaml: terms kibr, tadbir, kasb, wasat, haya'",
+   "summary": "Glossary gives context-specific senses as universal definitions.",
+   "decision": "fixed",
+   "reason": "Kibr now cites the definition in Sahih Muslim no. 91 (rejecting the truth and looking down on people); tadbir gives the ordinary sense and marks the Hikam's blameworthy sense, pointing to lesson 9.4 on praiseworthy planning; kasb gives earning/acquisition and notes the separate theological sense; wasat gives middle, the just and best of Qur'an 2:143, and Miskawayh's mean; haya' uses al-Nawawi's reported definition from lesson 4.1.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-006",
+   "severity": "medium",
+   "location": "course.yaml: requires; objectives of 2.2, 2.4, 5.4; module 3 summary; scope_notes",
+   "summary": "Only THE101 is required, yet lessons assume HAD101, QUR102, FIQ101 and SKL101.",
+   "decision": "fixed",
+   "reason": "Verified in programme.yaml that HAD101, QUR102 and FIQ101 run in the same semester as ETH101, so 'read in HAD101' and 'met in QUR102' were wrong. The objectives and module 3 summary now say 'also studied in' or 'as FIQ101 sets it out', and scope_notes states the real dependencies and that lessons restate what they need. The requires list is fixed by programme.yaml and the checker, so it was not changed; diagnostics were not added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-007",
+   "severity": "medium",
+   "location": "course.yaml: assessment.formative, assessment.final; lesson exercises",
+   "summary": "Recognition items are too easy, and the final promises unseen extracts with no bank.",
+   "decision": "fixed",
+   "reason": "Formative now says the module practice sets are planned and not yet offered, and the final now says no bank of extracts or cases exists yet, the items and keys are not part of the specification and the site does not offer the final as a test. Distractor quality is lesson-side and is listed for the lesson agents; a self-checkable final bank cannot be supplied by editing (partial fix).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-008",
+   "severity": "medium",
+   "location": "course.yaml: assessment.authentic.brief",
+   "summary": "The case project has no word allocation, no self-assessment procedure and no annotated exemplar.",
+   "decision": "fixed",
+   "reason": "The brief now gives words per part (150/100/400/250/300), names the real case list of lesson 12.2 (the old examples did not match the lesson), sets out a self-marking procedure using the lesson 12.3 checklist and the rubric, points to the worked analyses in 11.3 and 12.2, says no full annotated model at each level exists, and states that it is practice, not a credential. Writing exemplars at each level and adding automated feedback were not done (partial fix).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-009",
+   "severity": "low",
+   "location": "Lesson 1.1, Read the source, What it does not show",
+   "summary": "Cross-reference says module 3 reads al-Ghazali on changing character; it is lesson 7.2.",
+   "decision": "fixed",
+   "reason": "Changed 'module 3' to 'lesson 7.2', matching the Learn section's own pointer.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-010",
+   "severity": "medium",
+   "location": "Lesson 1.1, Character is not a single act; Summary; q6; cards",
+   "summary": "Teaching omitted al-Ghazali's normative criterion (reason and revealed law), so ease could look sufficient for goodness.",
+   "decision": "fixed",
+   "reason": "Added the criterion to al-Ghazali's definition and a paragraph separating stability (whether a character exists) from the standard that judges it good or bad; added it to the summary, the review card, a q6 rubric line and the q6 model.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-011",
+   "severity": "low",
+   "location": "Lesson 1.1, Summary on Qur'an 68:4",
+   "summary": "Summary implied both al-Tabari and Ibn Kathir cite 'A'isha's report.",
+   "decision": "fixed",
+   "reason": "Summary now says al-Tabari gathers the early explanations and Ibn Kathir adds 'A'isha's report from Sahih Muslim, matching the Learn section.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-012",
+   "severity": "medium",
+   "location": "Lesson 1.2, pre2",
+   "summary": "Question about the Jibril hadith's narrator in Muslim marked Abu Hurayra wrong although Muslim also has his version.",
+   "decision": "fixed",
+   "reason": "Prompt now asks specifically about Muslim, Kitab al-iman, no. 8; the Abu Hurayra feedback now says Muslim also records his related version right after no. 8, as does al-Bukhari, and that no. 8 is from 'Umar. No new hadith numbers added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-013",
+   "severity": "medium",
+   "location": "Lesson 1.2, Tazkiya; Summary",
+   "summary": "Only the self-purification reading of 91:9-10 was given, and the self-praise warning had no reference.",
+   "decision": "fixed",
+   "reason": "Added that al-Tabari and Ibn Kathir report both readings (the person purifies his self; God purifies it), with the two works added to the sources, and added a Qur'an 53:32 passage block for the warning against self-praise; summary updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-014",
+   "severity": "medium",
+   "location": "Lesson 1.2, Tasawwuf; c2; q7; cards; Read the source",
+   "summary": "Al-Qushayri's insider account was treated as historical proof and his nuance on wool was flattened to 'no derivation fits'.",
+   "decision": "fixed",
+   "reason": "Rewrote to say he finds safa', suffa and saff linguistically unfit but allows wool as possible in the language while objecting that the Sufis were not marked by wool; labelled his dating as a later insider's retrospective account, contrasted modern historians, and distinguished Sufi (person) from tasawwuf (path). Updated c2, q7 model, card, passage summary, What it does not show, and the matching pre2 in lesson 1.4. No direct translation added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-015",
+   "severity": "medium",
+   "location": "Lesson 1.3, genres table; philosophical ethics; Twelver section",
+   "summary": "Table was called a Sunni map though it includes al-Tusi; Miskawayh's affiliation was implicitly assumed.",
+   "decision": "fixed",
+   "reason": "Labelled al-Tusi as Twelver Shi'i in the table, introduced the table as a map of genres with mostly Sunni authors and one genre that crossed confessional lines, said Miskawayh's affiliation is uncertain and discussed by modern historians, and updated the Twelver section and summary.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-016",
+   "severity": "medium",
+   "location": "Lesson 1.3, Sources; genres table",
+   "summary": "Ibn al-Mubarak, al-Tusi and Ibn Qutayba appear in the table without their works in the sources; al-Tusi's claim was cited to Miskawayh.",
+   "decision": "fixed",
+   "reason": "Added source entries for Ibn al-Mubarak's Kitab al-zuhd wa-l-raqa'iq, al-Tusi's Akhlaq-i Nasiri (introduction, on its relation to Miskawayh) and Ibn Qutayba's 'Uyun al-akhbar (introduction), and cited each where used. No editions or page numbers were invented.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-017",
+   "severity": "medium",
+   "location": "Lesson 1.4, Studying counsel; private journal; q2",
+   "summary": "Lesson implied a teaching staff and promised that nobody sees the journal.",
+   "decision": "fixed",
+   "reason": "Now says the course is self-study from texts with no instructors; the journal is optional, kept by the learner wherever they choose, never asked for or stored by the course, so its privacy is in the learner's hands. Changed the q2 distractor that mentioned teachers; summary and card updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-018",
+   "severity": "medium",
+   "location": "Lesson 1.4, Rule 1; q1; pre1",
+   "summary": "Attribution was treated as enough; q1's correct option named no work; the genre feedback could imply accuracy does not matter.",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating three questions (is the attribution correct, is the evidence sound, is the teaching right); q1's correct option now names Tahdhib al-akhlaq and its explanation adds checking the text; pre1 feedback now says the course checks what it reports but does not rule on doctrine; summary updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-019",
+   "severity": "medium",
+   "location": "Lesson 2.1, Luqman and al-Isra' lists; q6 model",
+   "summary": "Lists presented in order omitted clauses of 31:15, 17:25, 17:33, 17:38-39 and the reason in 31:19.",
+   "decision": "fixed",
+   "reason": "Added the missing clauses with verse numbers (following those who turn to God; God's knowledge and forgiveness; the heir's authority without excess; the evil of all these hateful; the repeated prohibition of another god; the donkey comparison), added a note that the lists are summaries rather than the full text, and added 17:25 to the q6 model.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-020",
+   "severity": "high",
+   "location": "Lesson 2.1, Al-Hujurat 49:9",
+   "summary": "The paraphrase of 49:9 left out the clause about the transgressing party and the just reconciliation.",
+   "decision": "fixed",
+   "reason": "The bullet now describes the whole verse: make peace; if one party transgresses, the verse directs it be fought until it returns to God's command; then reconcile with justice and equity. Framed as description of a conflict within the community, with Ibn Kathir's note that the verse still calls both parties believers. Nothing is addressed to the reader.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-021",
+   "severity": "low",
+   "location": "Lesson 2.1, Worked example on 31:18-19",
+   "summary": "The worked example omitted 31:19's own reason for lowering the voice.",
+   "decision": "fixed",
+   "reason": "Steps 1 and 3 now give 31:19's reason (the donkey comparison) separately from 31:18's; the Luqman list was updated too.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-022",
+   "severity": "medium",
+   "location": "Lesson 2.2, sabr; c2; table; worked example; q6; cards; lesson 3.3 pre1",
+   "summary": "Taught 70:19-22 as the explicit sabr/jaza' pairing; 14:21 is the verse that names both.",
+   "decision": "fixed",
+   "reason": "Introduced lexical versus interpretive contrasts; 14:21 is now the direct sabr/jaza' contrast and 70:19-22 a thematic example; 'adl/zulm is labelled an interpretive contrast. Updated the table, c2, worked example, q6 model, summary, card, the pickthall source list and lesson 3.3 pre1.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-023",
+   "severity": "low",
+   "location": "Lesson 2.2, Read the source on 16:90",
+   "summary": "The three prohibitions were called the contraries of the three commands, implying one-to-one pairs.",
+   "decision": "fixed",
+   "reason": "'What it shows' now calls them a contrasting group and says the verse does not pair each command with a prohibition.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-024",
+   "severity": "medium",
+   "location": "Lesson 2.3, Two books; c1; q1; q6; Summary",
+   "summary": "Hadith criticism was reduced to one chain, and al-Bukhari's conditions were not limited to his principal connected reports.",
+   "decision": "fixed",
+   "reason": "Limited the strict conditions to the Sahih's principal connected reports, noting the mu'allaq material and chapter headings; added the classical criteria (connection, integrity and precision, no shudhudh, no hidden 'illa) and corroborating routes. Updated c1, the c1 and q1 explanations, the q6 model and the summary.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-025",
+   "severity": "medium",
+   "location": "Lesson 2.3, Perfecting character; worked example; card; common mistakes",
+   "summary": "No grading was given for the al-Adab al-mufrad 273 wording, and makarim al-akhlaq was presented as al-Bayhaqi's alone.",
+   "decision": "fixed",
+   "reason": "Partial. Added al-Albani's sound grading for the no. 273 wording, attributed to him, kept separate from Ibn 'Abd al-Barr's judgment of the connected routes and from Malik's unconnected balagh. Makarim al-akhlaq is now 'attested in' al-Bayhaqi, with no claim that he is the only source. Not done: exact Musnad and Bayhaqi numbers or volume and page, which I could not verify and did not invent.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-026",
+   "severity": "high",
+   "location": "Lesson 2.4, Why this matters; worked example; q4; card",
+   "summary": "Both prayers and both gifts were declared valid on too few facts, which amounts to a ruling.",
+   "decision": "fixed",
+   "reason": "Validity of the attentive and distracted prayer is now attributed to al-Ghazali's account of the jurist. For a prayer done for show the lesson says juristic answers differ, some holding it void, and that acceptance before God is a separate question left unanswered. The worked example now lists the missing facts (whether the gift is obligatory alms, amount, eligibility, the required intention) and settles nothing. q4 has a 'Both' category for intention; a common mistake was added and the card was rescoped.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-027",
+   "severity": "medium",
+   "location": "Lesson 2.4, Hadith of intention; q6; Summary; lesson 3.1 tracing",
+   "summary": "The full migration wording was attached to al-Bukhari no. 1, which is abbreviated; the two journeys were presented as narrated individuals.",
+   "decision": "fixed",
+   "reason": "Now says Bukhari no. 1 is abbreviated, with the fuller wording in Kitab al-iman no. 54 and Muslim no. 1907 (source cite updated). The two journeys are described as two kinds of emigrant, with the identical-journey framing marked as the commentators' illustration. Updated the q6 model, c1 and q1 explanations, summary, common mistakes and the lesson 3.1 tracing step.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-028",
+   "severity": "medium",
+   "location": "Lesson 3.1, Why this matters; method; q1; q5; Summary; popularity; (12.4 cumulative review)",
+   "summary": "The Riyad was said to contain only sound reports with every chapter opening with verses, and the Qur'an was called a book of hadith.",
+   "decision": "fixed",
+   "reason": "Opening now says 'most widely read hadith collection' and states that the Qur'an is not a book of hadith. Soundness and opening verses are framed as al-Nawawi's stated aims, with some chapters lacking verses and a few reports graded weak; q1, q5 ('Most chapters'), the popularity paragraph, What it does not show and the summary were updated. The lesson 12.4 cumulative review belongs to another group and is reported to the lead.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-029",
+   "severity": "high",
+   "location": "Lesson 3.1, Worked example; lesson 3.2 key reports",
+   "summary": "The hearts report was cut so that it omitted deeds, and the lesson concluded the inward side alone decides.",
+   "decision": "fixed",
+   "reason": "The worked example now gives Muslim's versions under no. 2564: bodies and forms with the heart alone, and forms and wealth with hearts and deeds. It tells the learner to check their Riyad edition against them and says the report regards both heart and deeds. The lesson 3.2 key-reports bullet was updated to match. The exact Riyad number was not added because editions differ and no museum passage record exists for it.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-030",
+   "severity": "medium",
+   "location": "Lesson 3.1, Tracing a report; worked example; common mistakes; pre1; (4.1 pre2)",
+   "summary": "'Rawahu Muslim' was taught as proof that al-Bukhari lacks the report, and muttafaq 'alayh as identical wording.",
+   "decision": "fixed",
+   "reason": "Explained that the formula is al-Nawawi's positive attribution, and that only a search of the other collections can show parallel versions; muttafaq 'alayh in his usage allows variant wording; a compiler's grading in the formula is that compiler's. Added a common mistake and updated the pre1 explanation. Lesson 4.1 pre2 belongs to another group and is reported to the lead.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-031",
+   "severity": "medium",
+   "location": "Lesson 3.2, Sources: Muslim cave report",
+   "summary": "The cave report was assigned to Kitab al-riqaq in Muslim; it is no. 2743 in Kitab al-dhikr wa-l-du'a wa-l-tawba wa-l-istighfar.",
+   "decision": "fixed",
+   "reason": "Corrected the Muslim source entry to Kitab al-dhikr wa-l-du'a wa-l-tawba wa-l-istighfar, no. 2743. The Bukhari entry now notes the report appears elsewhere in the Sahih with variant wording, and the key-reports bullet names both locations. No Bukhari numbers were added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-032",
+   "severity": "high",
+   "location": "Lesson 3.2, Cave narrative; c1; q1; q7; Common mistakes",
+   "summary": "The second man's coercive sexual demand was softened to 'yield', and sincerity was equated with secrecy.",
+   "decision": "fixed",
+   "reason": "The narrative now plainly describes help made conditional on sexual relations with a woman whose need left her unable to refuse, and his withdrawal. A paragraph says sincerity concerns motive, not secrecy (the children, the woman and the worker knew), and that the report does not approve the men's earlier acts. Updated c1, the q1 feedback, the q7 model and common mistakes, and removed the commentator claim that sincerity shows best when no one knows.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-033",
+   "severity": "high",
+   "location": "Lesson 3.2, Repentance; worked example; q5; Summary",
+   "summary": "Repentance was described as always open until the sun rises in the west, omitting the personal limit at death and the disagreement on disclosing backbiting.",
+   "decision": "fixed",
+   "reason": "Added the chapter's Ibn 'Umar report (death rattle), using al-Nawawi's attribution to al-Tirmidhi with al-Tirmidhi's hasan grading and the museum record's no. 18, plus a Qur'an 4:18 block and a paragraph separating the personal and world limits. Al-Nawawi's restitution rule now sits beside the view of Ibn Taymiyya and Ibn al-Qayyim on cases where disclosure would harm. Worked example, q5, summary and What it does not show updated. Tirmidhi's own number was not added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-034",
+   "severity": "high",
+   "location": "Lesson 3.3, Woman at the grave; worked example; c1; (4.4)",
+   "summary": "'Patience at the first blow' could read as denying worth to later patience or condemning grief, and an exercise praised night prayer through illness.",
+   "decision": "fixed",
+   "reason": "The worked example now gives the commentators' reading (special excellence at the first shock, not denying later patience) and their distinction between grief and tears and wailing or complaint, citing the Prophet's weeping for Ibrahim (Bukhari source added). The c1 case was changed to keeping daily prayers on time through a demanding job; a common mistake was added and the card rescoped. Lesson 4.4 belongs to another group and is reported to the lead.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-035",
+   "severity": "low",
+   "location": "Lesson 3.3, Patience and gratitude pairing",
+   "summary": "'From Ibn al-Qayyim to al-Ghazali' reverses the chronology.",
+   "decision": "fixed",
+   "reason": "Changed to 'al-Ghazali and, later, Ibn al-Qayyim'.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-036",
+   "severity": "high",
+   "location": "Lesson 3.4, Chapter 7 report of the seventy thousand; card; Summary",
+   "summary": "The seventy thousand report was given in one wording, without the cauterisation and disputed la yarqun variants, and could imply treatment is incompatible with trust.",
+   "decision": "fixed",
+   "reason": "Partial. Added a variant comparison: al-Bukhari's versions with cauterisation, and Muslim no. 220 with the la yarqun phrase that many Riyad editions carry and that Ibn Taymiyya among others judged a narrator's error. Added the commentators' reading that the praise concerns asking others, not ruqya free of association or treatment generally, and stated that the course gives no medical direction. Sources (Muslim 220, Bukhari Kitab al-tibb), card, summary and a common mistake updated. Not done: naming one base edition of the Riyad, since editions differ; learners are told to check theirs.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-037",
+   "severity": "medium",
+   "location": "Lesson 3.4, Why this matters; definitions; c2; Summary",
+   "summary": "Tawakkul was presented as freeing a person from anxiety, and yaqin had only a one-line definition.",
+   "decision": "fixed",
+   "reason": "Recast tawakkul as a spiritual ideal the authors describe, explicitly not a promise of freedom from anxiety and not a test of anyone's faith. Added a separate attributed definition of yaqin (al-Qushayri's chapter on yaqin; source updated) with the commentators' reading of its order before tawakkul. Added a yaqin pair to c2 and updated the summary.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-038",
+   "severity": "medium",
+   "location": "04-01, chapter on modesty; q5",
+   "summary": "Branches-of-faith wording given only as seventy-some, without the variants",
+   "decision": "fixed",
+   "reason": "The report now gives 'seventy-some or sixty-some' and notes that al-Bukhari no. 9 (museum record passage/bukhari-api-9) has sixty-some with only the modesty clause, while the fuller wording is Muslim's; the q5 cloze blank on the number was replaced by an unambiguous one (the road).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-039",
+   "severity": "medium",
+   "location": "04-01, Read the source, al-Junayd",
+   "summary": "Junayd's saying may not be part of al-Nawawi's closing note",
+   "decision": "fixed",
+   "reason": "Partial: the attribution is correct (al-Nawawi does add al-Junayd's saying after the scholars' definition, introducing it as a report transmitted to him), so nothing was removed; the passage and 'What it shows' now separate the scholars' definition from al-Junayd's saying as a distinct report. No Risala citation was added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-040",
+   "severity": "medium",
+   "location": "04-01, haya' and rifq definitions",
+   "summary": "Modesty not distinguished from inhibiting shyness; gentleness read as avoidance",
+   "decision": "fixed",
+   "reason": "Added, attributed to the commentators, the distinction between haya' and a timidity that keeps one from necessary questions or truths, and a note that rifq is a manner of acting that does not abandon what must be done (the Bedouin report: the floor is still washed); Common mistakes updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-041",
+   "severity": "high",
+   "location": "04-02, neighbour key reports; worked example; summary",
+   "summary": "Triple-oath neighbour report attributed to Abu Hurayra in al-Bukhari; no faith-deficiency caveat",
+   "decision": "fixed",
+   "reason": "Narrator corrected to Abu Shurayh with al-Bukhari no. 6016 and the threefold oath, per museum record passage/bukhari-api-6016; noted that al-Nawawi gives it from Abu Hurayra and that Muslim's Abu Hurayra wording is 'will not enter paradise'; added the commentators' reading as denial of complete faith, not exclusion from Islam, in the Learn section, worked example and summary.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-042",
+   "severity": "low",
+   "location": "04-02, comparison table; 4:36",
+   "summary": "17:26 cited in the 17:23-24 column; 4:36 summary omits those whom the right hands possess",
+   "decision": "fixed",
+   "reason": "Table row now says 17:23-24 has no wider circle and that kin, the needy and the traveller follow in 17:26 outside the passage (no orphan); 4:36 summary and q6 model now include 'those whom your right hands possess', glossed historically; 17:26 added to the Pickthall source line.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-043",
+   "severity": "medium",
+   "location": "04-02, fiqh vs moral teaching; q2, q4",
+   "summary": "Virtue and legal obligation presented as exclusive categories",
+   "decision": "fixed",
+   "reason": "The section now says the line is not between virtue and obligation, that many duties are also legal obligations, and that the chapters lack only detailed legal application; q2 feedback, q4 prompt and explanation, Common mistakes and Summary adjusted accordingly.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-044",
+   "severity": "medium",
+   "location": "04-03, namima definition and warning; q3",
+   "summary": "Tale-bearing defined only by malicious aim; paradise warning without context",
+   "decision": "fixed",
+   "reason": "Gave the Riyad definition (carrying words to cause corruption) and the broader account al-Nawawi reports from al-Ghazali in al-Adhkar, with his note that conveying words for a recognised purpose such as warning of harm is not the blameworthy kind; added the Sunni commentators' treatment of such warnings without judging any individual; q3, card and summary updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-045",
+   "severity": "high",
+   "location": "04-03, applying the cases; worked example",
+   "summary": "Worked example assumes the conditions are met; 'consult a scholar' could delay safety reporting",
+   "decision": "fixed",
+   "reason": "Step 4 now poses the conditions as open questions (reliability, relevance, other means, minimal disclosure, right recipient); step 5 and a new paragraph distinguish a personal ruling from reporting danger, abuse or wrongdoing to those able to stop it, which the lesson does not restrict, citing al-Nawawi's own cases 1, 2 and 4.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-046",
+   "severity": "medium",
+   "location": "04-04, Step 2 and popular retelling",
+   "summary": "Heading credited with the three kinds of patience; invented retelling not clearly labelled",
+   "decision": "fixed",
+   "reason": "Step 2, summary and card now separate the heading (names the theme), the chapter's contents (scope) and the commentators' synthesis (three kinds); the retelling is labelled as invented for the lesson with its added details named as in no collection, and the exercise feedback marks them as invented.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-047",
+   "severity": "medium",
+   "location": "05-01, the stages of his life",
+   "summary": "Chronology mixes secure dates with approximate reconstructions without saying so",
+   "decision": "fixed",
+   "reason": "Added a paragraph after the table distinguishing dates resting on the Munqidh and biographers (484, 488, 499, 505) from approximate early years and the modern estimate for the Munqidh; the orphanhood row is attributed to al-Subki and the Munqidh row marked as an estimate. Per-row page references were not added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-048",
+   "severity": "medium",
+   "location": "05-01, four seekers; the four groups in brief",
+   "summary": "Batinis reduced to a slogan without Isma'ili context; critique of philosophers presented as sweeping",
+   "decision": "fixed",
+   "reason": "The Batinis are identified as the Isma'ili Ta'limiyya of his day and his account labelled as an opponent's polemic, with Isma'ili self-description acknowledged; the critique of the philosophers now gives twenty points, three judged unbelief (named) and seventeen innovation; q4 feedback updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-049",
+   "severity": "high",
+   "location": "05-02, al-'Iraqi and the hadith of the Ihya' (also 05-03, 06-01)",
+   "summary": "Learners told to check every Bidaya hadith in al-'Iraqi, whose work covers the Ihya' only; untraced conflated with fabricated",
+   "decision": "fixed",
+   "reason": "05-02 now says al-'Iraqi covers the Ihya' not the Bidaya, tells the reader to find the matching Ihya' report or trace it in the collections, and distinguishes no source found, weak and fabricated; the same correction was made in 05-03 and 06-01. A Bidaya-specific takhrij was not supplied, since none can be cited without inventing; lesson 7.2 is outside this group.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-050",
+   "severity": "medium",
+   "location": "05-02, how the Ihya' was received",
+   "summary": "Abridger named only as Ibn Qudama al-Maqdisi, inviting confusion with Muwaffaq al-Din",
+   "decision": "fixed",
+   "reason": "Gave Najm al-Din Ahmad ibn 'Abd al-Rahman ibn Qudama al-Maqdisi (d. 689/1290) in text, source line, q3, q7 model and summary, distinguished from Muwaffaq al-Din (d. 620/1223); the Cordoba date is now 'the date usually given, chronologies differ slightly'. No edition was added, as none can be named without inventing.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-051",
+   "severity": "medium",
+   "location": "05-03, opening address; three seekers",
+   "summary": "Angels and fish images uncited; summary uses second-person threats; categories could read as a diagnostic",
+   "decision": "fixed",
+   "reason": "Cited Abu al-Darda's report in Abu Dawud 3641 and al-Tirmidhi 2682 (museum records), with al-Tirmidhi's own reservation on the chain and a note that later grades differ; the opening address is recast in the third person as al-Ghazali's counsel; the three kinds are labelled his rhetorical classification, not a diagnostic of sincerity.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-052",
+   "severity": "medium",
+   "location": "05-04, separating law and manners; exercises",
+   "summary": "Six obligatory acts presented as sufficient for validity and not distinguished from the Bidaya's own text",
+   "decision": "fixed",
+   "reason": "Now called the six Shafi'i integrals as listed in al-Nawawi's Minhaj, with conditions of validity treated separately, and the text notes that the Bidaya gives no such list; q3, q7 model, summary and introduction adjusted.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-053",
+   "severity": "medium",
+   "location": "06-01, the limbs are a trust; seven gates",
+   "summary": "Seven-gates/seven-limbs mapping called a report to trace; 15:44 not cited",
+   "decision": "fixed",
+   "reason": "Qur'an 15:44 is cited for the seven gates and the mapping to the limbs is labelled al-Ghazali's own homiletic reading, not a transmitted report; Common mistakes and the Pickthall source line updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-054",
+   "severity": "medium",
+   "location": "06-01, seven limbs; ear and stomach",
+   "summary": "Listener-shares and doubtful-food counsel simplified into universal requirements",
+   "decision": "fixed",
+   "reason": "The ear row and commentary now limit the warning to listening by choice, leaving unavoidable hearing and conditions of objection to the jurists; the stomach row and section separate the legal prohibition of the unlawful from scrupulousness about the doubtful; a Common mistake on universalising ascetic counsel was added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-055",
+   "severity": "medium",
+   "location": "06-02, eight faults; worked example; summary",
+   "summary": "Cursing and invoking evil presented as blanket rules",
+   "decision": "fixed",
+   "reason": "Added a scope paragraph: cursing a named individual versus the generic curse of a description (al-Ghazali in the Ihya', and the Riyad's paired chapters), and Qur'an 4:148 and al-Nawawi's complaint case for the wronged; the counsel is framed as about spite, not lawful redress, with application left to the law books; worked example, q6 model and summary adjusted.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-056",
+   "severity": "high",
+   "location": "06-03, self-admiration; classification; model answers",
+   "summary": "'Ujb defined by contempt for others, conflating it with kibr",
+   "decision": "fixed",
+   "reason": "The Bidaya's combined treatment is stated as such and the Ihya' distinction (book 29) is added: pride needs another person (Muslim no. 91, Ibn Mas'ud), self-admiration does not; c1, the c2 classification (new Pride category and a self-admiration case with no other person), q5, q6 model, Common mistakes and summary revised.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-057",
+   "severity": "medium",
+   "location": "06-03, envy and ostentation remedies",
+   "summary": "Envy said to harm only the envier, absolutely; remedies could read as proven psychological treatment",
+   "decision": "fixed",
+   "reason": "The harm claim is now attributed to al-Ghazali and scoped to envy as an inner state, with harmful acts that envy leads to distinguished; the worked example follows; a note frames the remedies as historical spiritual counsel, not tested psychological treatment.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-058",
+   "severity": "high",
+   "location": "06-04, manners of student and parent; Moses",
+   "summary": "Advice not to question a teacher and to obey parents reproduced without limits",
+   "decision": "fixed",
+   "reason": "Added that the Moses story (18:82) illustrates suspending hasty judgment, not a rule that teachers are beyond question; a paragraph frames the list as historical adab, cites Ibn Jama'a on choosing a teacher and the report from 'Ali in al-Bukhari and Muslim on no obedience in disobedience, and says the Bidaya is no warrant for coercion or harm; parents section cites 29:8 and 31:15; a Common mistake added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-059",
+   "severity": "medium",
+   "location": "06-04, qualities of a friend",
+   "summary": "'Innovator', fasiq and 'fool' given without context",
+   "decision": "fixed",
+   "reason": "'Aql is glossed as practical judgment and the 'fool' as one lacking it, not a disability category; innovator and fasiq are presented as al-Ghazali's period labels, disputed between schools and not applied to anyone; the criteria are marked as for close companionship, distinct from courtesy owed to all.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-060",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.1 (07-01.en.md), the four words and the diagram",
+   "summary": "Vital-vapour sense of ruh could be read as current anatomy; 'lower sense' oversimplifies 'aql; diagram needs prose.",
+   "decision": "fixed",
+   "reason": "Added a paragraph labelling ruh's first sense as premodern Galenic medical theory, distinct from al-Ghazali's metaphysical sense and from the Qur'an's wording; explained that 'lower' is course shorthand and that knowledge ('aql 1) is not low for al-Ghazali; added a prose equivalent of the diagram and a Common mistakes line.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-061",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1 (07-01.en.md), three states of the self",
+   "summary": "Three states presented as the tradition's uniform model.",
+   "decision": "fixed",
+   "reason": "Reworded to 'many authors'; stated that the verses come from different suras and contexts, that reading them as a scheme is the later authors' synthesis (al-Ghazali among them), and that some later Sufi writers count more stages; Common mistakes now attributes 'one self in three conditions' to al-Ghazali.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-062",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2 (07-02.en.md), his argument and method",
+   "summary": "Report on improving character untraced; humoral analogy may read as medicine; repetition presented as guaranteed.",
+   "decision": "fixed",
+   "reason": "The report is now marked as untraced by the course, with no number or grade, to be treated as al-Ghazali's quotation and not an established hadith (al-'Iraqi's verdict not supplied since it could not be verified); heat/cold labelled humoral medicine used as analogy; repetition framed as al-Ghazali's proposed method, not a guarantee, in Learn, the worked example and Common mistakes.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-063",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 (07-03.en.md), virtue as mean and the table",
+   "summary": "Justice treated as symmetrical mean; philosophical mean not separated from revealed limits.",
+   "decision": "fixed",
+   "reason": "Added that justice is a mean in a different sense (Miskawayh following Aristotle), that the mean applies to dispositions admitting degree and never makes a forbidden act a matter of moderation, that al-Ghazali sets it by intellect and law, and that it is a philosophers' theory not a creedal doctrine; noted the English labels are course renderings. Did not add Miskawayh's Arabic term for the excess of wisdom, which I could not verify.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-064",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 (07-03.en.md), Miskawayh and the Greek inheritance",
+   "summary": "Unscoped 'most influential' claim and unsourced Plato/Aristotle/Galen attributions.",
+   "decision": "fixed",
+   "reason": "Scoped to 'widely counted by historians among the most influential', with the criterion (later authors' use) and citations; Greek attributions now presented as historians' tracing with uncertain routes of transmission, Plato's Republic named. Partial: no edition locators for textual parallels, which the course does not have; the text says so and points to Fakhry and EI2.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-065",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4 (07-04.en.md), calling oneself to account",
+   "summary": "False cross-reference to lesson 3.4 for Shaddad's report; three-stage structure presented as the Ri'aya's own.",
+   "decision": "fixed",
+   "reason": "Replaced the pre2 review question (lesson 3.4 does not contain the report) with one from lesson 7.2; cited Tirmidhi no. 2459 from the museum record (passage/tirmidhi-api-2459) with al-Tirmidhi's grade hasan and a note that later critics such as al-Albani judged the chain weak; separated 'Umar's chainless attributed saying from the prophetic report; labelled before/during/after as the course's arrangement, in Learn, the source cite, Summary and card.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-066",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4 (07-04.en.md), reservations about al-Muhasibi",
+   "summary": "Ahmad's opposition needs separation of anecdote from documented methodological disagreement.",
+   "decision": "fixed",
+   "reason": "Stated that the reasons given are matters of method (kalam, scrutiny of inner states), that they are the biographers' and historians' interpretations, that the reports do not show Ahmad's private motives, and that the unseen-listening story is a later biographical anecdote, not from Ahmad's own writings.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-067",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1 (08-01.en.md), station and state; worked example",
+   "summary": "Station/state contrast simplified; worked example invokes unnamed sayings.",
+   "decision": "fixed",
+   "reason": "The persistence disagreement was already present; added al-Qushayri's report that Khurasanis counted contentment a station and Iraqis a state, and framed the contrast as a first summary not a fixed rule; the worked example now says its three kinds of definition are the course's illustration, not quotations, and directs the learner to take names and wording from the chapter. Partial: no actual tawakkul passage with locators was supplied, since I could not verify wording and pages.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-068",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.2 (08-02.en.md), two halves of faith",
+   "summary": "'Faith is two halves' quoted without provenance; risks being memorised as established hadith.",
+   "decision": "fixed",
+   "reason": "Now stated: al-Ghazali cites it as a prophetic report without a collection, the course has not traced it to a graded record and gives no number or grade, Ibn al-Qayyim in 'Uddat gives it as a saying of Ibn Mas'ud, and Suhayb's sound report is the text for the pairing; updated c2, Summary, card, q7 model and Common mistakes. Al-'Iraqi's verdict not supplied (unverified).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-069",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2 (08-02.en.md), comparing the two",
+   "summary": "'Neither is more correct' conflates not ranking authors with equal evidential authority.",
+   "decision": "fixed",
+   "reason": "Replaced with: the books ask different questions and the course does not rank authors, but verse, sound hadith, author interpretation and master's saying or anecdote carry different authority and must be recorded as such; added a Common mistakes line.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-070",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.3 (08-03.en.md), tie the camel, assessment",
+   "summary": "Lesson said a scholar graded one narrator weak; al-Tirmidhi reports al-Qattan calling the hadith munkar and himself calls it gharib.",
+   "decision": "fixed",
+   "reason": "Corrected: al-Tirmidhi (no. 2517 in the common numbering; no museum record exists) reports Yahya ibn Sa'id al-Qattan calling the report munkar, himself calls it gharib from Anas and mentions the 'Amr ibn Umayya route; explained gharib is not by itself a grade of weakness; al-Albani's hasan kept as taking the routes together; c1, q1 explain, q6 model, Summary and card updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-071",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3 (08-03.en.md), al-Ghazali on means and earning",
+   "summary": "Farming given as a certain means; lawyer/judge analogy and exceptional-people rule need care.",
+   "decision": "fixed",
+   "reason": "Certain means now eating and drinking; farming and trade moved to means whose outcome is not guaranteed; replaced the lawyer-and-judge version with al-Ghazali's analogy of trusting an agent (wakil) in a lawsuit for his knowledge, ability, eloquence and care; earning exceptions attributed and conditioned; q4 why and Summary updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-072",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4 (08-04.en.md), shared Qur'anic ground; medicine metaphor",
+   "summary": "39:53 isolated from 39:54; medicine analogy can read as clinical or universal psychological advice.",
+   "decision": "fixed",
+   "reason": "Added that 39:53 is read with 39:54's call to turn to the Lord; added a paragraph that 'medicine' is al-Ghazali's analogy for spiritual counsel, not clinical advice, that he does not say fear helps every healthy person, that fear leading to despair exceeds its purpose, and that anxiety is not presented as spiritual failure; two Common mistakes lines.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-073",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4 (08-04.en.md), source comparison and alignment",
+   "summary": "Alignment uses summaries, not checkable extracts with locators.",
+   "decision": "fixed",
+   "reason": "Partial: added a 'kind of evidence' row separating Qur'an, hadith and authorial analogy or image, and a paragraph stating the table aligns the course's summaries, not extracts, and telling the learner to take extracts with locators from a named edition. Arabic extracts with page locators were not added because I could not verify their wording and pages.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-074",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1 (09-01.en.md), life, teachers, branches",
+   "summary": "Mansuriyya, twelve years, ~20 works and transmission routes asserted without pinpoints; 'third master' implies sole succession.",
+   "decision": "fixed",
+   "reason": "Mansuriyya now attributed to modern introductions with a caution on posts; twelve years marked as his own account in Lata'if; '~twenty works' replaced by a statement that modern lists differ; spread of the Hikam attributed to historians with routes not traced and South-East Asia softened in the opening; 'third master' rephrased as a major successor often counted third, not a sole succession, in Learn, worked example, q4, q6 model, Summary and Common mistakes. Pinpoint page references not supplied.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-075",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1 (09-01.en.md), the Shadhili path in outline",
+   "summary": "Al-Shadhili's rule on unveiling may be read as verbatim and as uniform practice.",
+   "decision": "fixed",
+   "reason": "Marked as a saying attributed to al-Shadhili in Shadhili sources, given in paraphrase, not located to a page, transmitted through disciples; the outline is labelled the early masters' self-description as Ibn 'Ata' Allah reports it, with later branches differing; c2 why and q7 model updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-076",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2 (09-02.en.md), commentators and aphorism numbering",
+   "summary": "No named base edition for numbering; superlatives about Ibn 'Ajiba and 'every major commentator'.",
+   "decision": "fixed",
+   "reason": "Partial: stated that the course uses the common numbering without a named base edition and that opening words are the stable reference (also in the worked example and Common mistakes); replaced 'the classic', 'the fullest', 'clearest and most widely used' and 'every major commentator' with bounded descriptions attributed to the module's commentators and to Danner and Nwyia. No base edition was named, since I could not verify one's numbering.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-077",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3 (09-03.en.md), first aphorism translation",
+   "summary": "Nuqsan al-raja' rendered 'loss of hope' overstates a decrease.",
+   "decision": "fixed",
+   "reason": "Changed to 'diminished hope' throughout (passage, terms, c1, q1, q4, q6 model, Summary, cards); added that nuqsan is a decrease and that despair goes further than the sign named; adjusted 'collapse' wording and the Rashid example's explanation.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-078",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.3 (09-03.en.md), the hadith on deeds",
+   "summary": "Entry-to-Paradise wording wrongly assigned to Bukhari 6463 from Abu Hurayra; variants merged.",
+   "decision": "fixed",
+   "reason": "Separated the variants: 'A'isha's entry-to-Paradise wording (Muslim 2816, quoted from the museum record passage/muslim-2816, also in al-Bukhari's Kitab al-riqaq) and Abu Hurayra's 'deeds will not save' wording in al-Bukhari; removed the Bukhari number (no museum record to verify 6463/6464); fixed the frontmatter cite; kept the mercy qualification and added the Sunni reconciliation with 16:32 and 43:72 attributed to al-Nawawi and Ibn Hajar; Summary and card updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-079",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4 (09-04.en.md), aphorisms 4 to 6 and q6/q7",
+   "summary": "Three-outcome report quoted without its no-sin, no-severing-kinship condition; guarantee needs source qualification.",
+   "decision": "fixed",
+   "reason": "Added Muslim no. 2735's condition (not for sin or severing kinship, not hasty) and the same condition in Abu Sa'id's report in Ahmad; framed the guarantee as the author's, meaning one of several kinds of response, not a specific worldly outcome; added that ordinary planning and seeking needed help are not excluded; q3, q7 model, Summary, card and Common mistakes updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-080",
+   "severity": "high",
+   "location": "10-01, Three aphorisms on the self; The earth of obscurity",
+   "summary": "'Dissatisfaction with the self' could read as self-loathing; obscurity limits needed isolation and self-harm distinction.",
+   "decision": "fixed",
+   "reason": "Restated as refusing complacency about one's own moral faults, glossed with the commentators' ittiham al-nafs, and added that it is not self-hatred or despair, with referral to lesson 11.4 for persistent distress; added a labelled course note that obscurity is not isolation or self-neglect, kept apart from the commentators' limits; added a Common mistakes item.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-081",
+   "severity": "medium",
+   "location": "10-01, second and third aphorisms; q6",
+   "summary": "Second and third aphorisms paraphrased without incipits or numbers; number 35 edition-dependent.",
+   "decision": "fixed",
+   "reason": "Gave the transliterated incipit of the second aphorism (cited by opening words because its number varies) and identified the third as aphorism 1 with its incipit, marking the link to self-satisfaction as the commentators' paraphrase; updated q6 model and Common mistakes. Edition pages were not added because none can be verified; the source line already notes that numbering varies.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-082",
+   "severity": "high",
+   "location": "10-02, The path, the teacher and the disciple",
+   "summary": "Counsel to obey the teacher and keep no secrets could read as unlimited authority or required disclosure.",
+   "decision": "fixed",
+   "reason": "Added a paragraph framing points 4 and 5 as al-Qushayri's description of a disciple who chose a Sufi path, not a universal duty; openness concerns one's own states to a chosen guide; the teacher stands under the law per al-Qushayri and Zarruq; nothing licenses coercion or harm; the solo course asks only comprehension. Added a Common mistakes item.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-083",
+   "severity": "medium",
+   "location": "10-02, counsel point 1; Three Sufi orders",
+   "summary": "Creed presented as undifferentiated Sunni creed; orders implied as founded by their eponyms.",
+   "decision": "fixed",
+   "reason": "Labelled al-Qushayri's creed as framed in Ash'ari terms, noting Maturidis and Hanbali traditionalists share principles but word points differently; changed 'named after a founder' to an eponymous master and added that the organised orders took shape among later disciples (Trimingham).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-084",
+   "severity": "medium",
+   "location": "10-03, Which groups the book criticises; c1, q1, q6",
+   "summary": "Rafida used without noting it is polemical; 'longest chapter' claim unsupported.",
+   "decision": "fixed",
+   "reason": "Rafida now identified as Ibn al-Jawzi's hostile name for the Imami Shi'a, not a neutral description; 'longest chapter' softened to 'a very long chapter that takes up a large part of the book' everywhere it appeared. Exact chapter numbers by edition were not added (no edition can be verified); the lesson does not claim Ibn al-Jawzi 'admired' the Ihya', so nothing to change there.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-085",
+   "severity": "high",
+   "location": "10-03, Ibn al-Qayyim and the Madarij; q5, q7, cards, Summary",
+   "summary": "'Annihilation of the will in God's will' imprecise; Ibn al-Qayyim distinguishes kinds of fana' and religious from cosmic will.",
+   "decision": "fixed",
+   "reason": "Replaced with Ibn al-Qayyim's threefold division (fana' of existence rejected, of witnessing an excused incomplete state, of will praised), explained that the will meant is God's religious will, not cosmic decree, and that it does not mean approving every event or giving up responsibility; attributed as his classification. Updated q5 cloze and bank, q7 model, review card and Summary.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-086",
+   "severity": "medium",
+   "location": "10-04, A fair summary: an example; q6 model",
+   "summary": "Model summary ends with unsourced 'many scholars'; fairness test cannot establish truth.",
+   "decision": "fixed",
+   "reason": "Replaced the 'many scholars' sentence with named examples (Ibn al-Jawzi, Ibn Taymiyya, al-Qushayri, Zarruq) in the summary and q6 model; added two cautions: the checks test fairness not truth, source quality is checked separately (lesson 12.3), and documented facts are stated plainly while disputed claims are marked as disputed; added a Summary line.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-087",
+   "severity": "medium",
+   "location": "11-01, Three kinds of question; worked example; q6; c2; Summary; card",
+   "summary": "Fact/law/character lacks a place for institutional rules and civil law; copying case treated as fiqh.",
+   "decision": "fixed",
+   "reason": "Split questions of law into Islamic law (for jurists) and institutional rules or civil law (for those rules and those who apply them), noted that what rules say is a checkable fact, and updated the shop example, c2, q6 model, Summary and review card accordingly. No rulings given.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-088",
+   "severity": "medium",
+   "location": "11-01, Read the source, Muslim 55",
+   "summary": "Passage truncates the objects of nasiha and narrows it to advice.",
+   "decision": "fixed",
+   "reason": "The lesson already paraphrased the five objects after the passage; added al-Nawawi's explanation (new source: his Sharh Muslim on no. 55) that nasiha is wishing and working for the good of its object, meaning sincerity and faithfulness towards God, His Book and His Messenger, with advice as one form. Wording and number match passage/muslim-0055.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-089",
+   "severity": "high",
+   "location": "11-02, The six steps applied",
+   "summary": "Worked analysis names five concepts without two sources each and compares private advice with unchecked reporting.",
+   "decision": "fixed",
+   "reason": "Narrowed to three main concepts (nasiha, satr, ghiba) with two located texts each (Muslim 55 and the Ihya' Book of Brotherhood; Bukhari 2442 and Muslim 2699 with al-Nawawi; 49:12 and the Riyad chapter on backbiting), labelled sidq and amana as supporting; replaced course B with a confidential report through the school's channel limited to what Yusra knows; named harm and missing facts; made the Omar/Tariq course B a discreet report to the shop.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-090",
+   "severity": "high",
+   "location": "11-03, Separate; Name and source; Maryam's position; courses table; c2; worked example; q7; Summary",
+   "summary": "Courses unbalanced; no confidential handling of observable conduct; buhtan vs ghiba missing; policy and consent ignored.",
+   "decision": "fixed",
+   "reason": "Added Muslim 2589 (from Abu Hurayra, matching passage/muslim-2589) on ghiba versus buhtan; separated unknowable intention from checkable facts about publicity and policy; added organisational policy and consent as named-and-left questions; replaced course B with a policy-based private or general reminder that never speaks of motive, and moved 'tell Idris' to an option both courses avoid; updated c2, worked example, q7 model and Summary.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-091",
+   "severity": "medium",
+   "location": "11-04, Why reflection helps; Limit one; Read the source",
+   "summary": "100-150 words conflicts with the capstone's ~300; mujahirun report could be misread as forbidding seeking help or reporting harm.",
+   "decision": "fixed",
+   "reason": "Stated that practice reflections are 100-150 words and the final project's is about 300 (per course.yaml); added the course's reading that the report concerns telling of covered sins without need, not seeking help, confiding in a counsellor, reporting harm or discussing a fictional case; extended 'What it does not show'.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-092",
+   "severity": "medium",
+   "location": "12-01, The hadith-based approach; author table; q2",
+   "summary": "Says al-Nawawi stays within hadith and definitions come only from commentators, ignoring his own notes.",
+   "decision": "fixed",
+   "reason": "Distinguished the layers of the Riyad (headings, verses, reports, compiler's notes, commentaries) and noted al-Nawawi's own notes on the conditions of repentance and the permitted kinds of backbiting; updated the table cell and q2 feedback. Added that the three approaches are the course's selection, not a complete taxonomy.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-093",
+   "severity": "medium",
+   "location": "12-01, Placing the authors; q4",
+   "summary": "Map may imply Sunni identity for philosophical writers and Sufi vocabulary exclusive to Sufis.",
+   "decision": "fixed",
+   "reason": "Added cautions that an approach names a method and genre, not confession (al-Tusi labelled a Twelver Shi'i scholar), that Ibn al-Qayyim uses maqam and hal, and that theology, legal theory and adab literature are genres outside the course's three; adjusted q4 feedback on maqam and hal.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-094",
+   "severity": "medium",
+   "location": "12-02, Step 3 and Step 4; Writing the draft; Summary",
+   "summary": "Worked case merges patience and forbearance into one concept; final length unclear.",
+   "decision": "fixed",
+   "reason": "Made the three concepts explicit and bounded (haqq al-jar, rifq, hilm) with two texts each, labelled patience, backbiting and covering as supporting considerations, and stated the final project's 1,000-1,300 words with a ~300-word reflection. A full 1,000-1,300-word annotated model and a new self-check rubric were not added: beyond a proportionate edit, and the rubric lives in course.yaml (spec group).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-095",
+   "severity": "high",
+   "location": "12-02, Step 5 comparison table",
+   "summary": "Course B (angry group-chat post) is not a serious alternative; confidential management report missing.",
+   "decision": "fixed",
+   "reason": "Course A now applies where direct contact is safe; course B is a factual report through the building's confidential complaint channel, with how each concept bears on it; the angry post is described as the option both avoid; whether contact is safe is marked a question of fact and the building rules or law named and left.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-096",
+   "severity": "medium",
+   "location": "12-03, Finding verdict sentences; Summary",
+   "summary": "Treats every statement of intention and every 'must' as a forbidden verdict.",
+   "decision": "fixed",
+   "reason": "Narrowed the forms to inferred motives the case does not state and rulings in one's own voice, and added three distinctions: stated fictional facts versus inferred motives, attributed jurists' teaching versus own ruling, attributed assessment of an act versus verdict on piety; updated Summary. Existing exercise feedback remained consistent.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-097",
+   "severity": "medium",
+   "location": "12-03, Rule one checklist; Rule two inference; q7; Summary",
+   "summary": "A course lesson accepted as a source (circular); the course's own inference not labelled.",
+   "decision": "fixed",
+   "reason": "A lesson is now a pointer, not a source; the learner carries over the underlying locator; step 3 separates checking a reference from checking its support; step 4 adds marking course summaries and one's own synthesis; the praise-to-condemnation step is labelled as the course's inference in the text and q7 model.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-098",
+   "severity": "low",
+   "location": "12-04, c1; What you can now do; q6; authors table",
+   "summary": "Three vs four backbone books; 'three kinds' listing five; q6 asks six authors but model gives seven.",
+   "decision": "fixed",
+   "reason": "c1 now says four main works, two of them among the three backbones with the Bidaya; the skills line names the three kinds and the genres within them; the q6 model now gives exactly six authors. Also put al-Muhasibi (d. 243) before al-Bukhari (d. 256) in the authors table, which was out of date order.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-099",
+   "severity": "medium",
+   "location": "12-04, Virtues and faults table; How to use this review",
+   "summary": "Arabic column romanised only, imprecise references, no lesson numbers despite instructions to return to the named lesson.",
+   "decision": "fixed",
+   "reason": "Added Arabic script, a Lesson column (from the course's lesson titles), and more precise locators (Muslim 2999 for Suhayb, matching passage/muslim-2999; al-Bukhari 1 and Muslim 1907; chapter names), and added a source-verification step to the review instructions. A new unseen-extract exercise was not added: module practice sets and the final assessment are planned separately.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-001",
+   "severity": "medium",
+   "location": "Lesson 4.1, Key reports; q7 model",
+   "summary": "Two separate Anas reports (best character; ten years of service) were fused into one.",
+   "decision": "fixed",
+   "reason": "Split into two bullets, each muttafaq 'alayh, noted as distinct reports that both illustrate the chapter; the q7 model now presents the ten-years report as separate. Riyad numbers not added because the lesson's source notes that numbering varies between editions.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-002",
+   "severity": "medium",
+   "location": "Lesson 4.1, Key reports; al-Nawwas report",
+   "summary": "The saying that sin is what wavers in the soul is given without its interpretive limits.",
+   "decision": "fixed",
+   "reason": "Added Muslim no. 2553 (matches passage/muslim-2553) and the commentators' limits: it concerns matters not settled by evidence in a sound conscience, is distinct from obsessive scruples (waswasa) and does not override clear texts; added a matching Common mistakes entry.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-003",
+   "severity": "medium",
+   "location": "Lesson 4.2, orphans; key reports; c2, q5, review card",
+   "summary": "Kafil al-yatim rendered 'guardian', suggesting formal legal guardianship is needed for the reward.",
+   "decision": "fixed",
+   "reason": "Rendered as 'the one who takes care of the orphan, kafil al-yatim' in the report, c2, q5 and the card; added al-Bukhari no. 6005 (matches passage/bukhari-api-6005, Sahl ibn Sa'd) and a note that the report does not make formal legal guardianship, which fiqh treats, a condition.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-004",
+   "severity": "medium",
+   "location": "Lesson 4.2, parents and kin; Anas report",
+   "summary": "Lengthening of life through kinship given without the classical interpretive distinctions.",
+   "decision": "fixed",
+   "reason": "Added Muslim no. 2557 (matches passage/muslim-2557) and al-Nawawi's reported readings in his commentary on Muslim (blessing in life, what is recorded with the angels while God's knowledge is unchanged, a good name after death), with a sentence that no measurable lifespan is promised; new source entry nawawimuslim.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-005",
+   "severity": "medium",
+   "location": "Lesson 4.3, six cases table",
+   "summary": "Complaint category narrowed to ruler or judge; al-Nawawi includes anyone with authority or power to obtain redress.",
+   "decision": "fixed",
+   "reason": "Table now reads 'a ruler, a judge or anyone else with authority or power to obtain redress', following al-Nawawi's wording; added a sentence distinguishing the first four cases by purpose (redress, stopping a wrong, a ruling, protecting others).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-006",
+   "severity": "medium",
+   "location": "Lesson 4.3, c1 classification",
+   "summary": "The Sami item assumes he would not dislike the disclosure.",
+   "decision": "fixed",
+   "reason": "The item now states the remark is made with Sami's knowledge and that he is glad for it to be known; the explanation adds that true praise disclosing something he wished kept private could still be backbiting.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-007",
+   "severity": "medium",
+   "location": "Lesson 4.4, Step 4 table; review card",
+   "summary": "Table implied the grave was the woman's own and treated the child detail loosely, without numbers.",
+   "decision": "fixed",
+   "reason": "Row now reads 'mourning her only son, a boy of seven' and answers that al-Bukhari's wording (no. 1283, matches passage/bukhari-api-1283) says only that she wept at a grave, while one wording in Muslim (no. 926) says she wept over a child of hers; no wording gives her age, an only son or the child's age. Card reworded the same way; no. 1283 added to the bukhari source entry.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-008",
+   "severity": "medium",
+   "location": "Lesson 4.4, Three kinds of addition",
+   "summary": "Calling invented details 'harmless colour' and saying retellings may serve a purpose risks licensing invented prophetic details.",
+   "decision": "fixed",
+   "reason": "Renamed the category 'added colour' throughout (text, q3, card, summary) and stated that an invented detail is never presented as part of a hadith; replaced the 'may serve a purpose' sentence with a distinction between a clearly signposted illustration and a narration attributed to the Prophet; adjusted Why this matters and Common mistakes.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-009",
+   "severity": "low",
+   "location": "Lesson 5.1, Learn: born in Tus",
+   "summary": "Tus placed in north-eastern Iran without distinguishing medieval from modern geography.",
+   "decision": "fixed",
+   "reason": "Now: Tus, a town of historical Khurasan, then under Seljuk rule, whose site lies near present-day Mashhad in north-eastern Iran.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-010",
+   "severity": "medium",
+   "location": "Lesson 5.2, al-'Iraqi and the hadith of the Ihya'",
+   "summary": "Text implied al-'Iraqi's takhrij is the only route to knowing which reports are sound, and final.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph: his tracing is the standard aid, not the only evidence or the final word; locating a report differs from judging its chains and wordings; al-Zabidi's commentary often adds further tracing of the same reports.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-011",
+   "severity": "medium",
+   "location": "Lesson 5.2, How the Ihya' was received",
+   "summary": "Objections compressed into general categories without a named critic or a specific disputed passage.",
+   "decision": "fixed",
+   "reason": "Partial: the paragraph now separates hadith-authenticity objections (Ibn al-Jawzi, al-'Iraqi) from doctrinal ones and names al-Mazari (d. 536/1141), whose objection that parts of the Ihya' drew on the philosophers al-Subki quotes and answers in the Tabaqat (source entry added). Not done: a specific passage with a locator, which could not be verified here and is not invented; the lesson says it names the objection without examining the passages.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-012",
+   "severity": "high",
+   "location": "Lesson 5.3, Beginning and end of guidance; worked example step 2",
+   "summary": "The preface's warning was turned into a binary diagnosis that finding practice heavy means one's aim is not God.",
+   "decision": "fixed",
+   "reason": "The Learn section now calls it al-Ghazali's rhetorical test whose warning falls on the turn from practice to debate and rivalry, not a diagnosis; difficulty from illness, disability, circumstance or effort can coexist with sincerity, and the course never infers a learner's faith or intention. Worked example step 2 attributes the warning to him and adds the same limit.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-013",
+   "severity": "medium",
+   "location": "Lesson 5.3, Comparison with al-Zarnuji; q7 model; summary",
+   "summary": "The comparison did not distinguish the spiritual aim of religious study from lawful study for livelihood.",
+   "decision": "fixed",
+   "reason": "Added that both passages concern aims brought to religious learning, neither is about or condemns learning a trade or useful science for a livelihood, and that al-Ghazali in the Book of Knowledge counts sciences such as medicine and arithmetic among the communal obligations; q7 model and summary scoped to match. The intention chapter of the Ta'lim is already located as chapter 2.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-014",
+   "severity": "medium",
+   "location": "Lesson 5.4, Worked example: entering the mosque",
+   "summary": "Greeting prayer and entry supplication lumped together without sources; 'none is obligatory' broader than the validity question.",
+   "decision": "fixed",
+   "reason": "Step 2 now asks only about validity of the prayer; step 3 cites Abu Qatada (al-Bukhari 444, Muslim 714) for the two units and Abu Humayd or Abu Usayd (Muslim 713) for the supplication, and attributes the classification: al-Nawawi in his commentary on Muslim reports the jurists hold the two units sunna and records Dawud al-Zahiri's view that they are obligatory; labelled as the Shafi'i account. Step 5 and sources updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-015",
+   "severity": "medium",
+   "location": "Lesson 5.4, The hours from sunrise to midday; Read the source",
+   "summary": "Al-Ghazali's ordered states were flattened and serving others conflated with worship.",
+   "decision": "fixed",
+   "reason": "Rewrote the list as his four states in order (useful knowledge; worship; serving others, as a state of its own, such as helping with needs, visiting the sick, attending funerals; earning a living for self and family), corrected the passage summary to keep service separate from worship, and added that this is his devotional ordering, not a list of legal obligations.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-016",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1, Stomach and lawful food",
+   "summary": "Counsel to eat less than one's fill is given with bodily and mental claims and no protection for vulnerable learners.",
+   "decision": "fixed",
+   "reason": "Added a paragraph saying these are a premodern ascetic writer's claims, reported as his and not dietary or medical guidance; classical law relieves the sick, pregnant and nursing of harmful duties; health and eating difficulties are a matter for a medical professional; nothing asks the learner to restrict eating and intake is no measure of worth. The moderation bullet, q2 feedback, a common mistake, the summary and a review card now carry the same attribution; no exercise assesses restricted eating.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-017",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.2, Warning against disputation; cited al-Tirmidhi report",
+   "summary": "The disputation report is misquoted and conflates the Tirmidhi (Anas) and Abu Dawud (Abu Umama) versions and gradings.",
+   "decision": "fixed",
+   "reason": "Rewrote the bullet to give al-Tirmidhi's version from Anas (leaving lying while in falsehood: outskirts; leaving disputation while right: middle; good character: highest), graded hasan by him with later critics judging the chain weak, and Abu Dawud's version from Abu Umama separately, with a note not to merge them; added sources, and updated the cloze, review card, summary and further reading. Collection numbers were not given because the museum holds no passage record for either report.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-018",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, Eight faults; breaking promises",
+   "summary": "The sign-of-the-hypocrite report lacks the distinction between practical hypocrisy and disbelief, and between deliberate breach and inability.",
+   "decision": "fixed",
+   "reason": "Identified al-Bukhari no. 33 from Abu Hurayra (matches passage/bukhari-api-33), added that commentators such as al-Nawawi read it as a trait of conduct and not a verdict of disbelief, and that the fault is breach by intent or without excuse, not inability; c1 feedback now gives a promise missed through illness as a counterexample; summary updated. Muslim's number was not added because the museum's Muslim records use another numbering and none for this report was checked.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-019",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Envy and emulation; Bukhari report",
+   "summary": "The 'no envy except in two' report is paraphrased without distinguishing its versions, and ghibta is not marked as interpretation.",
+   "decision": "fixed",
+   "reason": "Now lists the Ibn Mas'ud version in the Book of Knowledge (wealth and wisdom) and the Ibn 'Umar version, no. 7529 (Qur'an and wealth; matches passage/bukhari-api-7529), and states that the word is hasad and that reading it as ghibta is the commentators' interpretation; the number 73 was not given because the museum holds no record for it. Source line and summary updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-020",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.3, Ostentation; seriousness",
+   "summary": "Calling riya' hidden association without qualification may suggest showing off equals leaving Islam.",
+   "decision": "fixed",
+   "reason": "Added a paragraph distinguishing greater from lesser association in Sunni scholarship, placing ostentation in the lesser kind that spoils the act without making its doer a disbeliever, citing the report recorded by Ahmad that names riya' the lesser association (museum card passage/islamenc-101-8328, graded hasan by that encyclopedia), and stating that judging individuals is outside the course; added a common mistake and updated the summary.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-021",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, Comparing with SKL101",
+   "summary": "'Most systematic treatment' ranks Ibn Jama'a without criteria and flattens different genres.",
+   "decision": "fixed",
+   "reason": "Replaced the ranking with observable structure (a whole book with separate chapters for teacher, student and books, in numbered manners), named the three genres, and pointed to comparable passages (speaking before the teacher; al-Zarnuji's chapter 4 and Ibn Jama'a's chapter on the student with the teacher).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-022",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, Three states of the self; references",
+   "summary": "12:53 is used as a universal label without noting the disputed speaker and the later synthesis.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already names the two views on the speaker (the wife of the ruler of Egypt or Joseph) and calls the three-state scheme a later synthesis; this round adds that in the verse it is a statement within the Joseph narrative and that naming it a 'state' is the later authors' reading, al-Ghazali's among them.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-023",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, Definition and four parts",
+   "summary": "The criterion of ease may imply that a good act done with difficulty is morally deficient.",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating the technical test of a settled disposition from the worth of an act, noting al-Ghazali's praise of effortful struggle and Muslim no. 798 (matches passage/muslim-0798) on two rewards for one who recites with difficulty, with a fictional example of praiseworthy effort that shows the trait is not yet settled; summary updated.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-024",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, Four virtues; source terminology",
+   "summary": "Arabic equivalents in the extremes table are incomplete and author's words are not separated from glosses.",
+   "decision": "fixed",
+   "reason": "Added safah for the excess of wisdom, stated that the English labels are the course's glosses (not Zurayk's), that the italic terms are the names usually cited from Miskawayh's first discourse with his explanation of safah and balah, and that later authors name them differently (al-Ghazali's khubth and jarbaza). Edition page locators were not added: the course cites no edition with pages and none can be invented.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-025",
+   "severity": "low",
+   "location": "Module 7, Lesson 7.4, Analysis of self-delusion",
+   "summary": "ghirra may be the wrong term; al-Ghazali's term is ghurur.",
+   "decision": "fixed",
+   "reason": "Kept ghirra as al-Muhasibi's term in the Ri'aya and in studies of it, added the Arabic script, and added that al-Ghazali's book on delusion uses the related noun ghurur, with a line telling the learner to keep each term with its author.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-026",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, Comparison with Riyad; model answer",
+   "summary": "The text says the Riyad has only sound hadith and no scholars' sayings, contradicting lessons 3.1 and 4.1.",
+   "decision": "fixed",
+   "reason": "The comparison paragraph, the q4 classify item and the q7 model now say al-Nawawi aimed to select sound reports (a few later graded weak, lesson 3.1) and occasionally adds a scholar's remark, such as Ibn al-Mubarak's description of good character in his chapter on good character. The Riyad number 630 was not given because the museum holds no passage record for it.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-027",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, Patient poor and grateful rich",
+   "summary": "Al-Ghazali's 'general preference for the poor' is not tied to the precise comparison and its conditions.",
+   "decision": "fixed",
+   "reason": "The paragraph now places the question in the Book of Patience and Gratitude (within which virtue is better) and the Book of Poverty and Renunciation, separates the arguments he reports from his own conditional assessment (depending on actual patience, gratitude and use of one's condition, inclining to the patient poor for most people), and the q2 and q4 feedback, q7 model, summary and 'what it does not show' line match.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-028",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, Renunciation definitions",
+   "summary": "'Short hope' could be read as pessimism or refusal to plan.",
+   "decision": "fixed",
+   "reason": "Added that qisar al-amal in Sufyan al-Thawri's saying means awareness of mortality and loosened attachment, not hopelessness (distinct from hope in God, lesson 8.4) or refusal to plan or meet long-term duties, linking to al-Ghazali's treatment of earning in the same lesson.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-029",
+   "severity": "low",
+   "location": "Module 8, Lesson 8.4, Opening paragraph; comparison table",
+   "summary": "'Three writers from three centuries' is chronologically inaccurate.",
+   "decision": "fixed",
+   "reason": "Replaced it with 'across the fifth to the eighth Islamic centuries' and gave the lifespans (376-465/986-1072, 450-505/1058-1111, 691-751/1292-1350), noting the overlap of al-Qushayri and al-Ghazali.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-030",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, Comparison table; definition row",
+   "summary": "The definition row mixes al-Ghazali's definition of hope with Ibn al-Qayyim's relation of fear, hope and love.",
+   "decision": "fixed",
+   "reason": "Split the row into 'definition of fear' and 'definition of hope', added al-Ghazali's definition of fear to the text and the table, moved the bird image and the health/death counsel to a separate relation row, and marked Ibn al-Qayyim's definitions as not summarised (to be recorded from the Madarij, where he comments on al-Harawi's) rather than inventing them.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-031",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, Teachers and Shadhili path",
+   "summary": "'Neither master wrote much' does not separate treatises, attributed litanies and disciples' reports.",
+   "decision": "fixed",
+   "reason": "Rewrote both passages: no surviving treatise of al-Shadhili's own composition is known; the evidence is attributed ahzab and teachings transmitted by disciples (chiefly the latter for al-Mursi); added that absence of a surviving treatise does not prove none was written.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-032",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, How an aphorism works; reading aphorism 3",
+   "summary": "City-wall siege image narrows the Arabic metaphor and is presented as the text's.",
+   "decision": "fixed",
+   "reason": "The lesson now gives the Arabic image as it stands, labels the city-wall charge as the course's interpretive aid, and attributes the explanation of decree to the commentators; glossed sur as an enclosing wall and removed the siege simile from the Ibn 'Abbad summary, where it was not his.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-033",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.3, Why the book begins here",
+   "summary": "Lesson offered a personal self-test and treated a fall in hope as a diagnosis.",
+   "decision": "fixed",
+   "reason": "Removed the self-test and the second-person diagnosis in the opening and in the Learn section; the lesson now says a sign is not proof, that a change of mood after failure is not by itself evidence of a spiritual fault, and frames the task as interpreting fictional cases with stated motives (as exercise c2 already does).",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-034",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, Second aphorism; tajrid/asbab",
+   "summary": "Tajrid glossed as employment status rather than a technical term of divestment.",
+   "decision": "fixed",
+   "reason": "Glossed tajrid as outward and inward divestment from the means, a technical term of the path; added that the aphorism describes circumstances and is not, in the commentators' reading, permission to abandon dependants, study or work, pointing to lesson 9.4 and al-Tanwir; updated exercise q3 and the review card.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-035",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Aphorism 7; delay",
+   "summary": "Aphorism 7 paraphrase does not separate a revealed divine promise from a private expectation.",
+   "decision": "fixed",
+   "reason": "Added that a promise of God in revelation differs from a person's expectation or reading of a dream, prompting or claimed unveiling, and that the aphorism is not evidence that such an expectation is a divine promise; the attributed discussion of certainty and timing is kept.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-036",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1, Sincerity: form and spirit",
+   "summary": "'Lifeless deeds' not distinguished from legal invalidity.",
+   "decision": "fixed",
+   "reason": "Attributed the metaphor to aphorism 10, stated that 'lifeless' concerns spiritual worth and is not a fiqh ruling of invalidity, linked to lesson 2.4's soundness/reward distinction (Ibn Rajab), and said neither the aphorism nor the course measures anyone's inward worth.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-037",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, Al-Ghazali and law",
+   "summary": "'Three writers say the same thing' collapses a preface, a personal narrative and a book of rules.",
+   "decision": "fixed",
+   "reason": "Replaced the sentence with one that names each genre and proposition (al-Qushayri's preface and definitions, al-Ghazali's intellectual narrative, Zarruq's rules) and says their conceptions are not identical and should not be reported as one consensus; reworded the c2 explanation to match.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-038",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3, Ibn Taymiyya's distinction; three categories",
+   "summary": "Three categories may read as moral ranks or as exhaustive.",
+   "decision": "fixed",
+   "reason": "Arabic terms were already given (sufiyyat al-haqa'iq, al-arzaq, al-rasm); explained arzaq as stipends from endowments for Sufis and rasm as outward affiliation, stated that the typology classifies uses of the name, is neither a moral ranking nor exhaustive, and is separate from his assessment of conduct; updated c2, q2 and the review card. No page number added, since none could be verified: the text asks the reader to cite the passage in vol. 11 of the edition used.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-039",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, Words carrying judgment",
+   "summary": "Exercise treats 'saints' and 'orthodox' as inherently judgmental.",
+   "decision": "fixed",
+   "reason": "Qualified 'orthodox' in the B list as the writer's own verdict ('saints' was already qualified as in the museum's voice) and added a paragraph saying a word's judgment depends on use: an attributed translation of awliya' or an attributed claim to orthodoxy is acceptable; unqualified praise or exclusion in the writer's voice is not.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-040",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1, q7 model; Qur'an 16:43",
+   "summary": "16:43 was used as a direct command to seek a fatwa, without its context of the earlier messengers.",
+   "decision": "fixed",
+   "reason": "Learn section now gives the verse's own context (those who doubted a human messenger told to ask the followers of the Remembrance) and attributes the wider principle of asking those who know to jurists and commentators and to al-Nawawi's Adab al-fatwa; q7 model, q2 distractor, cloze, summary and card aligned, and a common-mistake line added.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-041",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2, q6 model; source step",
+   "summary": "The q6 model names amana without evidence and the rubric asks for two sources for only one concept.",
+   "decision": "fixed",
+   "reason": "Model now keeps nasiha and satr as main concepts with two texts each and labels amana a supporting consideration; rubric now requires two referenced sources for each main concept. Also corrected the step-3 pointer for amana, which said lesson 4.2 (4.2 does not teach amana), to al-Nawawi's chapter on returning trusts.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-042",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3, q7 model; tale-bearing",
+   "summary": "Tale-bearing was pointed to al-Ghazali's faults of the tongue (lesson 6.2), whose eight-item Bidaya list has no namima.",
+   "decision": "fixed",
+   "reason": "11.3 Learn and q7 model now ground namima in al-Nawawi's Riyad chapter on tale-bearing (lesson 4.3, which defines it), with the riyad source cite extended; the 11.1 concepts table, which made the same al-Ghazali attribution, was corrected and now says namima is not among the eight faults.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-043",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4, q6 model; 49:6",
+   "summary": "49:6 was used to require checking every report, without its condition of a fasiq bringing news.",
+   "decision": "fixed",
+   "reason": "11.4 reflection example and q6 model now state the verse's condition (tidings brought by an evil-liver, fasiq) and present checking any report of uncertain reliability as a caution the course draws from it; 49:6 added to the Pickthall cite. The same paraphrase in 11.1 (Learn, q2, summary, card) was corrected the same way.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-044",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1, q7 model; shared points",
+   "summary": "The model says all three approaches share a conviction that character can change, though the Riyad is a compilation, not a theory.",
+   "decision": "fixed",
+   "reason": "Shared point 1, the q7 model and the summary now distinguish explicit argument (Miskawayh, al-Ghazali) from what the course infers is presupposed by the Riyad's exhortations and the Sufi stations; no hadith was added as proof.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-045",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2, Draft and case selection",
+   "summary": "Cases of uneven complexity lack a common checklist, so the required depth may be uneven.",
+   "decision": "fixed",
+   "reason": "Added a common starting sheet giving each of the four cases its stated facts, unknowns, three candidate concepts and the lessons or chapters where texts are found, plus a five-question written self-check before drafting. The q7 model's wrong pointer for amana (lesson 4.2) was replaced by al-Nawawi's chapter on returning trusts and 4:58.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-046",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3, q7 model; report of Abu Bakra",
+   "summary": "The report was turned into a blanket restriction on all praise, dropping its context and condition.",
+   "decision": "fixed",
+   "reason": "Learn section, match item, q7 model, card and 'What it shows' now give Bukhari 2662 and Muslim 3000, the context (a man praised in the Prophet's presence, 'you have cut your companion's neck'), the condition 'if he knows that of him', and distinguish claims about purity before God and praise beyond knowledge from proportionate description of observable conduct, citing al-Nawawi's chapter heading on excessive praise. No museum passage record exists for these reports.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  },
+  {
+   "id": "ETH101-R2-047",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4, Virtues and faults table; trust in God",
+   "summary": "The review table cites 'tie it and trust' without the grading caveats taught in 8.3.",
+   "decision": "fixed",
+   "reason": "Row now gives al-Tirmidhi no. 2517 from Anas, his gharib, al-Qattan's munkar as he reports it, Ibn Hibban's version from 'Amr ibn Umayya and al-Albani's hasan grading, all as lesson 8.3 states them, with a new tirmidhi source entry; the birds report was not added since the course does not teach it.",
+   "commit": "744fa9d0d7ee3ada16419dbcebb29181ef221df5"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
