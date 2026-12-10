@@ -259,6 +259,11 @@ scope_notes:
     renderings that paraphrase are labelled as paraphrase. The Pickthall translation shown for the Qur'an dates
     from 1930 and is archaic in places; read it with the lesson's own explanation.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude Fable 5.2), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/ISL101/review-log.json"
