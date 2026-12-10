@@ -111,7 +111,7 @@ export function parseLesson(raw) {
   return { meta, sections, blocks, prose: prose.join("\n"), errors, raw: text };
 }
 
-function checkExercise(x, at, E, W = () => {}) {
+export function checkExercise(x, at, E, W = () => {}) {
   if (!x || typeof x !== "object") return E(`${at}: empty exercise`);
   if (!EXERCISE_TYPES.includes(x.type)) return E(`${at}: type must be one of ${EXERCISE_TYPES.join(", ")}`);
   if (words(x.prompt) < 3) E(`${at}: prompt is missing`);
