@@ -279,7 +279,7 @@ The fiqh courses so far have dealt with worship. This one moves to the law of de
 
 #### HAD301: Hadith IV: takhrij and variant reports
 
-core · 80 hours · 48 lessons, 36 written · requires HAD202, ARB202
+core · 80 hours · 48 lessons, 40 written · requires HAD202, ARB202
 
 *Trace a report through the collections, draw its chains as a tree, set its wordings side by side, and report what named scholars said of it.*
 
