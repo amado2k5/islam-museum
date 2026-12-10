@@ -69,12 +69,25 @@ open a new block on top with the new version and today's date.
 - University: a new route from draft to released, by the founder's decision of 10 December 2026. A completed course's English text is built into one PDF (`university/tools/review-pdf.mjs`), reviewed in full by a second AI model (ChatGPT), and every medium, high and critical finding is checked by Claude against the sources and fixed or rejected with a reason; the course is then released with no human review. The state is written in the course and lesson files (`review.status: released`, `human_review: none`, `scope: en`), checked by `tools/lib/release.mjs` (no file may claim a human review, and a course is released whole), shown truthfully on the course and lesson pages, counted in `docs/coverage.md`, and logged per course in `university/reviews/`. The signed approval registry and the `--target release` build are unchanged. Procedure: `university/docs/authoring/ai-review.md`.
 
 ### Data
+- University: SIR101 (Seerah I: sources, Arabia and the Makkan period) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (164 findings). Claude fixed all 164 and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/SIR101/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - Islam in Numbers: the 1447/2026 Hajj season joins the browser from GASTAT's official statistics — 1,707,301 pilgrims, with the internal and external split, men and women, nationalities, arrival routes, Makkah Route beneficiaries, workforce and volunteers, each figure dated to 26 May 2026.
 - University: QUR101 (Qur'an I: text, structure, reading and translation) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (173 findings). Claude fixed 172 of them and rejected 1 with a reason, and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/QUR101/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - University: ISL101 (Islamic literacy and the map of the disciplines) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (274 findings). Claude fixed 268 of them and rejected 6 with reasons, and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/ISL101/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, SIR101 (Seerah I: sources, Arabia and the Makkan period): the English text was corrected after two ChatGPT review rounds (164 findings: 42 high, 115 medium, 7 low). The fixes include:
+  - Abraha's Murayghan inscription is correctly placed north of Najran and dated 552.
+  - Waraqa's copying is given as Hebrew in al-Bukhari no. 3 and Arabic in no. 4953.
+  - Ibn Ishaq's 83 emigrants are his total for Abyssinia.
+  - The story of the cranes now opens with the Sunni doctrine of protection in conveying revelation, then gives the scholars' positions on the reports.
+  - Sunni scholars hold that the Negus died a Muslim.
+  - The rejection of 27 Rajab is attributed to Ibn Taymiyya.
+  - The prayers' "five count as fifty" is credited to the right reports.
+  - The seminar has a solo written form.
+  - Practice sets and the final are described as planned.
+
+  The translations still carry the earlier wording.
 - University, QUR101 (Qur'an I: text, structure, reading and translation): the English text was corrected after two ChatGPT review rounds (173 findings: 44 high, 118 medium, 11 low). The fixes include:
   - the Cairo 1924 copy is now described as composed at Bulaq and printed at Giza by a government committee;
   - part boundaries and the page rule are now approximate, and checked against the page data;
