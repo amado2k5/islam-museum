@@ -1,0 +1,72 @@
+id: figure/abyssinia-first-migration-women
+class: figure
+label:
+  ar: نساء الهجرة الأولى إلى الحبشة
+  en: The women of the first migration to Abyssinia
+  ur: حبشہ کی پہلی ہجرت کی عورتیں
+  fr: Les femmes de la première migration vers l’Abyssinie
+  es: Las mujeres de la primera migración a Abisinia
+  tr: Habeşistan’a ilk hicretin kadınları
+  id: Perempuan migrasi pertama ke Abyssinia
+summary:
+  ar: تتفق رواية الرحيق المختوم المنقولة في إسلام ويب مع مقال دار الإفتاء المصرية على أن نساء الهجرة الأولى إلى
+    الحبشة أربع.
+  en: The account of al-Raheeq al-Makhtum transmitted by Islamweb and the Egypt Dar al-Ifta article agree that four
+    women were in the first migration to Abyssinia.
+  ur: اسلام ویب سے منقول الرحیق المختوم اور دارالافتاء مصر کے مضمون دونوں متفق ہیں کہ حبشہ کی پہلی ہجرت میں چار
+    عورتیں تھیں۔
+  fr: Le récit d’al-Raheeq al-Makhtum transmis par Islamweb et l’article du Dar al-Ifta égyptien s’accordent sur
+    quatre femmes dans la première migration vers l’Abyssinie.
+  es: El relato de al-Raheeq al-Makhtum transmitido por Islamweb y el artículo del Dar al-Ifta egipcio coinciden
+    en que cuatro mujeres participaron en la primera migración a Abisinia.
+  tr: İslamweb’in naklettiği el-Rahik el-Mahtum rivayeti ile Mısır Darü’l-İfta makalesi, Habeşistan’a ilk hicrette
+    dört kadın olduğunda birleşir.
+  id: Riwayat al-Raheeq al-Makhtum yang dinukil Islamweb dan artikel Dar al-Ifta Mesir sama-sama menyebut empat
+    perempuan dalam migrasi pertama ke Abyssinia.
+unit:
+  ar: امرأة
+  en: women
+  ur: عورت
+  fr: femmes
+  es: mujeres
+  tr: kadın
+  id: perempuan
+nature: enumeration
+counted:
+  label:
+    ar: نساء فوج الهجرة الأولى إلى الحبشة
+    en: the women of the first migration party to Abyssinia
+    ur: حبشہ کی طرف پہلی ہجرت کے قافلے کی عورتیں
+    fr: les femmes du premier groupe de migration vers l’Abyssinie
+    es: las mujeres del primer grupo migratorio a Abisinia
+    tr: Habeşistan’a ilk hicret kafilesinin kadınları
+    id: perempuan rombongan migrasi pertama ke Abyssinia
+  about:
+  - event/first-migration-to-abyssinia
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/mubarakpuri-raheeq
+- source/islamweb-abyssinia-migrants-count
+- source/dar-alifta-abyssinia-migration
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch20-2026-12-10
+  source: numbers lane batch 20; seerah leads verified directly against the defined Dar al-Ifta, Islamweb and Raheeq
+    records on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 4
+scope:
+  date:
+    edtf: 0615~
+    calendar: julian
+    precision: year
+    status: tradition
+  places:
+  - place/mecca
+  - place/aksum
