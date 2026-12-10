@@ -79,7 +79,7 @@ core · 80 hours · 48 lessons, 48 written
 
 *How the copy of the Qur'an is built, how to find and cite any verse, and how to read a translation as a translation.*
 
-This course makes you at home in the copy of the Qur'an before you study what scholars have said about it. You begin with the difference between the Qur'an as recited speech and the mushaf as a written book. You then learn the parts of the copy in the order a reader meets them: the sura and its heading, the verse and its number, the divisions made for reading, and the script, signs and editions of the printed copy. You learn how recitation is described and what al-Nawawi wrote on the conduct of the reader. With the object in hand you turn to reading: the labels Makkan and Madinan, the habit of reading a verse with what surrounds it, and the study of translations as the work of named translators, compared side by side. The course ends with a first slow reading of the opening sura and of thirteen short suras with their meanings, and with the tools that find a verse from any kind of pointer. You do not need to read Arabic: terms are given in transliteration with the Arabic beside them, and the Arabic text of the Qur'an is shown by the site from a fixed copy.
+This course makes you at home in the copy of the Qur'an before you study what scholars have said about it. You begin with the difference between the Qur'an as recited speech and the mushaf as a written book. You then learn the parts of the copy in the order a reader meets them: the sura and its heading, the verse and its number, the divisions made for reading, and the script, signs and editions of the printed copy. You learn how recitation is described and what al-Nawawi wrote on the conduct of the reader. With the object in hand you turn to reading: the labels Makkan and Madinan, the habit of reading a verse with what surrounds it, and the study of translations as the work of named translators, compared side by side. The course ends with a first slow reading of the opening sura and of thirteen short suras with their meanings, and with the tools that find a verse from the common kinds of pointer, or narrow a vague one to a few candidates. You do not need to read Arabic: terms are given in transliteration with the Arabic beside them, and the Arabic text of the Qur'an is shown by the site from a fixed copy.
 
 #### SIR101: Seerah I: sources, Arabia and the Makkan period
 
@@ -271,7 +271,7 @@ Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence
 
 #### FIQ301: Fiqh IV: transactions, property and contracts
 
-core · 80 hours · 48 lessons, 40 written · requires FIQ202
+core · 80 hours · 48 lessons, 44 written · requires FIQ202
 
 *Property, sale, riba, hire, partnership, security and endowment in the four schools, from their primers, with plainly fictional contracts. Study, not advice.*
 
