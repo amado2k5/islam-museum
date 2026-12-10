@@ -1,0 +1,75 @@
+id: figure/zamzam-well-diameter
+class: figure
+label:
+  ar: قطر بئر زمزم
+  en: The diameter of Zamzam Well
+  ur: زمزم کے کنویں کا قطر
+  fr: Le diamètre du puits de Zamzam
+  es: El diámetro del pozo de Zamzam
+  tr: Zemzem kuyusunun çapı
+  id: Diameter sumur Zamzam
+summary:
+  ar: يتراوح قطر بئر زمزم بين متر ونصف ومترين ونصف بحسب عمقه في نقل الموسوعة السعودية، وعند هيئة المساحة الجيولوجية السعودية قطره الداخلي بين 1.08 و2.66 متر — مجالان متقاربان لا متطابقان يُعرضان كلاهما
+    بمصدريهما.
+  en: The diameter of Zamzam Well varies between one and a half and two and a half metres with its depth in Saudipedia's transmission, while the Saudi Geological Survey gives an internal diameter ranging
+    from 1.08 to 2.66 metres — two near but not identical ranges, each shown with its source.
+  ur: زمزم کے کنویں کا قطر گہرائی کے مطابق ڈیڑھ سے ڈھائی میٹر کے درمیان ہے سعودی پیڈیا کی روایت میں، جبکہ سعودی جیولوجیکل سروے اندرونی قطر 1.08 تا 2.66 میٹر بتاتا ہے — دو قریب مگر غیر مطابق حدیں، دونوں
+    اپنے ماخذ کے ساتھ۔
+  fr: Le diamètre du puits de Zamzam varie entre un mètre et demi et deux mètres et demi selon la profondeur dans la transmission de Saudipedia, tandis que le Service géologique saoudien donne un diamètre
+    interne de 1,08 à 2,66 mètres — deux fourchettes proches mais non identiques, chacune citée avec sa source.
+  es: El diámetro del pozo de Zamzam varía entre metro y medio y dos metros y medio según la profundidad en la transmisión de Saudipedia, mientras el Servicio Geológico Saudí da un diámetro interno de 1,08
+    a 2,66 metros — dos rangos cercanos pero no idénticos, cada uno con su fuente.
+  tr: Saudipedia'nın naklinde Zemzem kuyusunun çapı derinliğine göre bir buçuk ile iki buçuk metre arasında değişir; Suudi Jeolojik Araştırma ise iç çapı 1,08 ila 2,66 metre verir — birbirine yakın ama
+    özdeş olmayan iki aralık, ikisi de kaynağıyla gösterilir.
+  id: Diameter sumur Zamzam berkisar antara satu setengah hingga dua setengah meter menurut kedalamannya dalam nukilan Saudipedia, sedangkan Survei Geologi Saudi menyebut diameter dalam 1,08 hingga 2,66
+    meter — dua rentang yang mirip namun tidak sama, masing-masing dengan sumbernya.
+unit:
+  ar: متر
+  en: metres
+  ur: میٹر
+  fr: mètres
+  es: metros
+  tr: metre
+  id: meter
+nature: exact
+counted:
+  label:
+    ar: قطر بئر زمزم المتغير بحسب العمق
+    en: the diameter of Zamzam Well varying with depth
+    ur: زمزم کے کنویں کا قطر جو گہرائی کے ساتھ بدلتا ہے
+    fr: le diamètre du puits de Zamzam variant avec la profondeur
+    es: el diámetro del pozo de Zamzam variable con la profundidad
+    tr: derinlikle değişen Zemzem kuyusu çapı
+    id: diameter sumur Zamzam yang berubah menurut kedalaman
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-zamzam-depth
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch19-2026-12-10
+  source: numbers lane batch 19; round-5 leads verified directly against the defined sources on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  places:
+  - place/mecca
+value_min: 1.5
+value_max: 2.5
+variants:
+- value_min: 1.08
+  value_max: 2.66
+  note:
+    ar: القطر الداخلي عند هيئة المساحة الجيولوجية السعودية
+    en: the internal diameter in the Saudi Geological Survey's description
+    ur: سعودی جیولوجیکل سروے کے بیان میں اندرونی قطر
+    fr: le diamètre interne dans la description du Service géologique saoudien
+    es: el diámetro interno en la descripción del Servicio Geológico Saudí
+    tr: Suudi Jeolojik Araştırma tanımındaki iç çap
+    id: diameter dalam menurut uraian Survei Geologi Saudi
+  sources:
+  - source/sgs-zamzam-centre
