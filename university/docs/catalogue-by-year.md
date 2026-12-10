@@ -313,7 +313,7 @@ You already know rulings and the four schools. This course asks how a ruling is 
 
 #### ARB302: Arabic VI: advanced text seminar and translation
 
-core · 80 hours · 48 lessons, 44 written · requires ARB301
+core · 80 hours · 48 lessons, 48 written · requires ARB301
 
 *Sustained hard passages from law, theology, history and literature, translated with every real alternative stated.*
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202
+core · 80 hours · 48 lessons, 11 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
