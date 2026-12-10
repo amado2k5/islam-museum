@@ -47,7 +47,7 @@ This optional unit is for anyone who has never written an essay, has not written
 
 #### BRG006: Mathematical literacy for the labs
 
-bridge · 20 hours · 20 lessons, 8 written
+bridge · 20 hours · 20 lessons, 12 written
 
 *Fractions, ratios, angles and graphs, taken slowly, so that the inheritance and science labs hold no fear.*
 
