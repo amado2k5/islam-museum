@@ -23,7 +23,7 @@ This optional unit is for anyone who has not studied for a long time, or who was
 
 #### BRG003: Digital literacy and weighing sources
 
-bridge · 15 hours · 16 lessons, 12 written
+bridge · 15 hours · 16 lessons, 16 written
 
 *Keep your study files safe, search well, and learn to ask of anything you find online who says so and how they know.*
 
@@ -31,7 +31,7 @@ This optional unit is for anyone who is unsure with a computer or a phone as a t
 
 #### BRG004: Orientation to Islamic terms
 
-bridge · 15 hours · 16 lessons, 0 written
+bridge · 15 hours · 16 lessons, 8 written
 
 *A calm first meeting with the words, names and dates you will see on every page of the programme.*
 
@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 4 written · requires ARB201
+core · 80 hours · 48 lessons, 8 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -313,7 +313,7 @@ You already know rulings and the four schools. This course asks how a ruling is 
 
 #### ARB302: Arabic VI: advanced text seminar and translation
 
-core · 80 hours · 48 lessons, 44 written · requires ARB301
+core · 80 hours · 48 lessons, 48 written · requires ARB301
 
 *Sustained hard passages from law, theology, history and literature, translated with every real alternative stated.*
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202
+core · 80 hours · 48 lessons, 12 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
@@ -405,7 +405,7 @@ This course teaches you to work as a historian works. It starts with a case and 
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 4 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 8 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 40 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 44 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 
