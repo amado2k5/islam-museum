@@ -26,7 +26,7 @@ died: { edtf: "1651", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/dawlat-uthmaniyya-salabi] }
   - {type: built, target: building/cinili-mosque-istanbul, sources: [source/goodwin-ottoman-architecture-1971], note: 'Stated in the summary of building/cinili-mosque-istanbul: "built in 1640 by the valide sultan Kösem"'}
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/tdv-kosem-sultan]
 external_ids:
   wikidata: Q61127
   viaf: "218064589"
@@ -39,3 +39,7 @@ provenance:
 status:
   review: draft
   completeness: 1
+story_roles:
+  - role: convert
+    note: "Per the TDV article she is said to have been the daughter of an Orthodox priest, probably brought from the Bosnia region — the western tradition of a Greek girl Anastasia from Tinos is not the article’s account. Her harem records give the name Mahpeyker, Kosem being a later appellation. When and how she entered the palace and converted is unknown; she was in the palace by about 1609-1610 and became the leading haseki of Ahmed I."
+    sources: [source/tdv-kosem-sultan]

@@ -1,0 +1,103 @@
+label:
+  ar: تيتوس بوركهارت
+  en: Titus Burckhardt
+  ur: ٹیٹس برکھارٹ
+  es: Titus Burckhardt
+  fr: Titus Burckhardt
+  tr: Titus Burckhardt
+  id: Titus Burckhardt
+summary:
+  ar: كاتب سويسري في تاريخ الفن والحكمة التقليدية، من أسرة بروتستانتية عريقة في بازل. اعتنق الإسلام في
+    المغرب سنة 1934 متخذا اسم إبراهيم عز الدين، وانتسب إلى الطريقة الدرقاوية الشاذلية، وصار من أعلام المدرسة
+    التقليدية ومرشدا روحيا أسلم على يده كثيرون.
+  en: Swiss writer on sacred art and the traditionalist school, from a patrician Protestant family of
+    Basel. He embraced Islam in Morocco in 1934, taking the name Ibrahim Izz al-Din, joined the Darqawi
+    branch of the Shadhili order, and became a leading traditionalist author through whom others, including
+    Abd al-Wahid Pallavicini, came to Islam.
+  ur: سوئس مصنف اور روایتی مکتب فکر کے رہنما، بازل کے ایک نامور پروٹسٹنٹ گھرانے سے۔ انہوں نے 1934 میں
+    مراکش میں اسلام قبول کیا اور ابراہیم عز الدین کا نام اختیار کیا، شاذلیہ درقاویہ سلسلے سے وابستہ ہوئے
+    اور روایتی مکتب کے مؤثر ترین مصنفین میں شمار ہوئے۔
+  es: Escritor suizo de arte sagrado y de la escuela tradicionalista, de una familia protestante patricia
+    de Basilea. Abrazó el islam en Marruecos en 1934 tomando el nombre de Ibrahim Izz al-Din, se unió
+    a la rama darqawi de la orden shadhili y llegó a ser un autor tradicionalista de referencia.
+  fr: Écrivain suisse de l’art sacré et de l’école traditionaliste, issu d’une famille patricienne protestante
+    de Bâle. Il embrassa l’islam au Maroc en 1934, prenant le nom d’Ibrahim Izz al-Din, et devint un auteur
+    majeur de l’école traditionaliste.
+  tr: Basel’in aristokrat Protestan ailesine mensup İsviçreli yazar ve gelenekselci ekolün önde gelen
+    ismi. 1934’te Fas’ta İslam’ı kabul edip İbrahim İzzeddin adını aldı, Şazeliyye’nin Derkaviyye koluna
+    intisap etti ve birçoklarının İslam’a girmesine vesile oldu.
+  id: Penulis Swiss bidang seni sakral dan mazhab tradisionalis, dari keluarga Protestan terhormat di
+    Basel. Ia masuk Islam di Maroko pada 1934 dengan nama Ibrahim Izz al-Din, bergabung dengan tarekat
+    Darqawiyya-Syadziliyya, dan menjadi penulis tradisionalis terkemuka.
+names:
+- value: Titus Burckhardt
+  kind: full
+- value: Ibrahim Izz al-Din
+  kind: full
+- value: Sidi Ibrahim
+  kind: full
+- value: تيتوس بوركهارت
+  kind: full
+  lang: ar
+gender: male
+roles:
+- scholar
+- writer
+wings:
+- people
+regions:
+- andalus-europe
+- maghreb
+themes:
+- converts-and-leavers
+- spirituality-and-sufism
+born:
+  edtf: '1908-10-24'
+  calendar: gregorian
+  precision: day
+  status: historical
+  sources:
+  - source/tdv-burckhardt-titus
+died:
+  edtf: '1984-01-15'
+  calendar: gregorian
+  precision: day
+  status: historical
+  sources:
+  - source/tdv-burckhardt-titus
+story_roles:
+- role: convert
+  start:
+    edtf: '1934'
+    calendar: gregorian
+    precision: year
+    status: historical
+  note: TDV records that the Protestant-born Burckhardt accepted Islam in Morocco in 1934 and took the
+    name Ibrahim Izzeddin; some Western accounts place the conversion in 1933, the year he settled in
+    Fez to seek a spiritual master.
+  sources:
+  - source/tdv-burckhardt-titus
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion and his attachment to the Darqawi branch of the Shadhili order are documented,
+    but the cited source does not name a legal school for him; the order is a spiritual path, not a madhhab.
+  sources:
+  - source/tdv-burckhardt-titus
+sources:
+- source/tdv-burckhardt-titus
+provenance:
+  layer: own-research
+  source: Research continued from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited
+    publisher, reference or institutional pages read through search extracts on 10 December 2026. The
+    person was selected as a documented convert absent from the graph; slug and alias checks against origin/main
+    found no existing record.
+  generated_by: Devin
+  model: swe-2.1-medium
+  run: dukhul-converts-batch-3
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin
+id: person/titus-burckhardt
+class: person

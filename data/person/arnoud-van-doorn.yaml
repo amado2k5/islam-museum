@@ -1,0 +1,93 @@
+label:
+  ar: أرنود فان دورن
+  en: Arnoud van Doorn
+  ur: آرنود وان دورن
+  es: Arnoud van Doorn
+  fr: Arnoud van Doorn
+  tr: Arnoud van Doorn
+  id: Arnoud van Doorn
+summary:
+  ar: سياسي هولندي كان من قادة حزب الحرية المعادي للإسلام وشارك في تسويق فيلم «فتنة»، ثم أعلن إسلامه سنة
+    2013 وحج في العام نفسه معلنا ندمه على ما مضى. قصته من أغرب التحولات في السياسة الأوروبية المعاصرة.
+  en: Dutch politician who was a leading member of Geert Wilders’s anti-Islam Party for Freedom and helped
+    market the film Fitna. He announced his conversion to Islam in the spring of 2013 and performed the
+    hajj that same year, publicly expressing regret for his former actions — one of the most unexpected
+    conversions in contemporary European politics.
+  ur: ڈچ سیاستدان جو گیرت ویلڈرز کے اسلام مخالف پارٹی فار فریڈم کا اہم رکن تھا اور فلم فتنا کی تشہیر میں
+    شریک تھا۔ 2013 کے موسم بہار میں اس نے اسلام قبول کرنے کا اعلان کیا اور اسی سال حج کیا، اپنے ماضی پر
+    علانیہ ندامت کا اظہار کیا۔
+  es: Político neerlandés que fue dirigente del Partido por la Libertad de Geert Wilders y ayudó a promocionar
+    la película Fitna. Anunció su conversión al islam en la primavera de 2013 y realizó el hajj ese mismo
+    año, expresando públicamente su arrepentimiento.
+  fr: Homme politique néerlandais, ancien membre dirigeant du Parti pour la liberté de Geert Wilders,
+    qui participa à la promotion du film Fitna. Il annonça sa conversion à l’islam au printemps 2013 et
+    accomplit le hajj la même année en exprimant publiquement ses regrets.
+  tr: Hollandalı siyasetçi; Geert Wilders’in İslam karşıtı Özgürlük Partisi’nin önde gelen üyelerindendi
+    ve Fitna filminin tanıtımına katıldı. 2013 baharında İslam’a geçtiğini duyurdu ve aynı yıl hacca giderek
+    geçmişinden pişmanlığını açıkladı.
+  id: Politikus Belanda yang pernah menjadi tokoh Partai Kebebasan Geert Wilders dan ikut memasarkan film
+    Fitna. Ia mengumumkan masuk Islam pada musim semi 2013 dan menunaikan haji pada tahun yang sama dengan
+    menyatakan penyesalan.
+names:
+- value: Arnoud van Doorn
+  kind: full
+- value: أرنود فان دورن
+  kind: full
+  lang: ar
+gender: male
+roles:
+- politician
+wings:
+- people
+- living
+regions:
+- andalus-europe
+themes:
+- converts-and-leavers
+- muslim-minorities-under-non-muslim-rule
+born:
+  edtf: 1966~
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Derived: the Guardian gives his age as 47 in October 2013.'
+  sources:
+  - source/guardian-van-doorn-hajj-2013
+story_roles:
+- role: convert
+  start:
+    edtf: '2013'
+    calendar: gregorian
+    precision: year
+    status: historical
+  note: HuffPost records that he publicly announced his conversion in March 2013, while the Guardian says
+    he converted in April; both agree on the spring of 2013, and he performed the hajj in October of the
+    same year.
+  sources:
+  - source/guardian-van-doorn-hajj-2013
+  - source/huffpost-van-doorn-hajj-2013
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion and hajj are documented, but the cited reports do not name a school or madhhab
+    for him.
+  sources:
+  - source/guardian-van-doorn-hajj-2013
+sources:
+- source/guardian-van-doorn-hajj-2013
+- source/huffpost-van-doorn-hajj-2013
+provenance:
+  layer: own-research
+  source: Research continued from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited
+    publisher, reference or institutional pages read through search extracts on 10 December 2026. The
+    person was selected as a documented convert absent from the graph; slug and alias checks against origin/main
+    found no existing record.
+  generated_by: Devin
+  model: swe-2.1-medium
+  run: dukhul-converts-batch-3
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin
+id: person/arnoud-van-doorn
+class: person

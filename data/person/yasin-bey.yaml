@@ -46,10 +46,15 @@ occupations:
     sources: [source/wikipedia-yasin-bey-en, source/wikipedia-yasin-bey-ar, source/wikidata-yasin-bey]
 relations:
   - { type: born_in, target: place/brooklyn, sources: [source/wikidata-yasin-bey], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q18419)" }
-sources: [source/wikipedia-yasin-bey-en, source/wikipedia-yasin-bey-ar, source/wikidata-yasin-bey]
+sources: [source/wikipedia-yasin-bey-en, source/wikipedia-yasin-bey-ar, source/wikidata-yasin-bey, source/beliefnet-mos-def-2001, source/theawl-yasiin-bey-2012]
 provenance:
   layer: own-research
   source: "English Wikipedia 'Yasiin Bey' (revision 1381502995 of 22 October 2026), Arabic Wikipedia «ياسين باي» (revision 75980237 of 23 July 2026) and Wikidata Q38875 (confirmed via the Wikidata API: human, male, born 11 December 1973 at Brooklyn, religion Islam generically), all read in full on 25 October 2026. No Urdu article exists. No earlier record for him existed in data/person/ under any spelling (Mos Def, Yasiin Bey, Dante Smith); this is a new build, not an enrichment."
   generated_by: "Muse (Muse Spark 1.3)"
   run: century-additions-11
 status: { review: published, completeness: 3, generated_by: "Muse (Muse Spark 1.3)" }
+story_roles:
+  - role: convert
+    start: { edtf: "1993~", calendar: gregorian, precision: year, status: historical }
+    note: "Born Dante Smith in Brooklyn in 1973 and raised by his Christian mother; his father Abdul Rahman had been a member of the Nation of Islam before joining the community of Imam Warith Deen Mohammed. Mos Def was first exposed to Islam at thirteen when his father taught him the ablution, and took the shahada at nineteen (about 1993) after reading, reflection and the company of Muslim rappers. The Awl discusses whether he is best described as a convert from his mother’s Christianity or a revert to his father’s Islam; the museum records the fact with both framings."
+    sources: [source/beliefnet-mos-def-2001, source/theawl-yasiin-bey-2012]

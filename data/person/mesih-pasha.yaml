@@ -22,7 +22,7 @@ periods: [period/gunpowder-empires]
 died: { edtf: "1501", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Agrees with Wikidata Q2480875 (P570, a statement without a reference), item revision 2567597019, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/shadharat-dhahab, source/dawlat-uthmaniyya-salabi]
+sources: [source/shadharat-dhahab, source/dawlat-uthmaniyya-salabi, source/tdv-mesih-pasa]
 external_ids:
   wikidata: Q2480875
 provenance:
@@ -34,3 +34,8 @@ provenance:
 status:
   review: draft
   completeness: 1
+story_roles:
+  - role: convert
+    start: { edtf: "1453~", calendar: gregorian, precision: year, status: historical }
+    note: "Of Greek origin and a member of the Palaiologos dynasty — per Angiolello a nephew of the last Byzantine emperor Constantine XI — he was captured with his brother Has Murad Pasha at the fall of Constantinople in 1453 and raised in Mehmed II’s palace; conversion followed capture in childhood, its exact date undocumented. A third brother remained Christian and lived as a zaim near Serres per a document of 1491: one family spanning both faiths."
+    sources: [source/tdv-mesih-pasa]

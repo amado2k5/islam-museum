@@ -60,3 +60,8 @@ status:
   review: draft
   completeness: 2
   generated_by: "Devin (SWE-2 Medium)"
+story_roles:
+  - role: convert
+    start: { edtf: "1520~", calendar: gregorian, precision: year, status: historical }
+    note: "Born Giovanni Dionigi Galeni in Calabria; per the TDV article he was captured in 1520 by the Algerian corsair Ali Ahmed Reis while travelling to Naples to become a priest, and is believed to have accepted Islam after his capture and joined the corsairs. The two Muslim patronymics in his mosque endowment deed confirm him as a convert, and his nickname Uluc was itself the North African term for a non-Muslim sailor. He rose to kapudan pasha and built the Tophane complex."
+    sources: [source/tdv-kilic-ali-pasa]

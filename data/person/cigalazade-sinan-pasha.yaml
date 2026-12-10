@@ -25,7 +25,7 @@ relations:
   - { type: born_in, target: place/messina, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/diyarbak-r, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: buried_in, target: place/edirnekap-martyr-s-cemetery, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/tdv-cigalazade-sinan-pasa]
 external_ids:
   wikidata: Q248058
   viaf: "197149414828189550417"
@@ -38,3 +38,8 @@ provenance:
 status:
   review: draft
   completeness: 1
+story_roles:
+  - role: convert
+    start: { edtf: "1560~", calendar: gregorian, precision: year, status: historical }
+    note: "Born Scipione in Messina in 1544 into the Genoese Cicala family of corsairs; captured with his father at the battle of Djerba in 1560 and taken into the palace, where he was educated in the Enderun and after some time accepted Islam, taking the name Yusuf Sinan. His father remained Christian, died in the Yedikule prison in December 1564 and was buried in the San Francesco church in Galata — father and son split across the two faiths."
+    sources: [source/tdv-cigalazade-sinan-pasa]

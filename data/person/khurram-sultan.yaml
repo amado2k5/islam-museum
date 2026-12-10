@@ -24,7 +24,7 @@ periods: [period/gunpowder-empires]
 died: { edtf: "1558", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi Confirmed on 13 November 2026 against Wikidata Q255809 (P570, a statement with a reference), item revision 2567027321.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/anatolia, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/tdv-hurrem-sultan]
 external_ids:
   wikidata: Q255809
 provenance:
@@ -36,3 +36,7 @@ provenance:
 status:
   review: draft
   completeness: 1
+story_roles:
+  - role: convert
+    note: "Per the TDV article she was probably the daughter of a poor Catholic priest in the Rohatyn region of Ruthenia, then under Polish rule and today in Ukraine, her original name Alexandra Lisowska — Roxelane in western sources. Captured in a Crimean raid and presented to the prince Suleyman at fourteen to seventeen years of age, she received the name Hurrem for her cheerful face. Conversion followed enslavement in the palace; its date is undocumented."
+    sources: [source/tdv-hurrem-sultan]

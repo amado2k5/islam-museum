@@ -32,7 +32,7 @@ occupations:
 relations:
   - { type: died_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q406)" }
   - { type: buried_in, target: building/sehzade-mosque, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q644677)" }
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/tdv-rustem-pasa]
 external_ids:
   wikidata: Q642614
   viaf: "271983444"
@@ -45,3 +45,7 @@ provenance:
 status:
   review: draft
   completeness: 1
+story_roles:
+  - role: convert
+    note: "Per the TDV article he was born at the start of the 1500s in a village near Sarajevo, the sources variously describing him as Croat, Bosnian, Serb or Albanian. By his own account to the Venetian bailo Bernardo Navagero, a master who could not pay his tax handed him over as a slave to the sultan’s palace at Galata, where he caught attention and entered palace service. Conversion followed within that system; its date and inner circumstance are undocumented."
+    sources: [source/tdv-rustem-pasa]

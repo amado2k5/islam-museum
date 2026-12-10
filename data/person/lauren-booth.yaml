@@ -1,0 +1,96 @@
+label:
+  ar: لورين بوث
+  en: Lauren Booth
+  ur: لورین بوٹھ
+  es: Lauren Booth
+  fr: Lauren Booth
+  tr: Lauren Booth
+  id: Lauren Booth
+summary:
+  ar: صحفية ومذيعة بريطانية، أخت شيري بلير زوجة رئيس الوزراء الأسبق. أسلمت سنة 2010 بعد ما وصفته بتجربة
+    روحية في مقام فاطمة المعصومة في قم، وكانت قبل ذلك قد عملت مع الجمعيات الخيرية في غزة والضفة الغربية،
+    وكتبت بنفسها عن نظرة الغرب المستعلية إلى النساء المسلمات.
+  en: British journalist and broadcaster, the half-sister of Cherie Blair, wife of the former prime minister.
+    She embraced Islam in 2010 after what she described as a holy experience at the shrine of Fatima al-Masumeh
+    in Qom, following years of charity work in Gaza and the West Bank; she later wrote in her own words
+    about the condescension with which Western commentators treat Muslim women.
+  ur: برطانوی صحافی اور براڈکاسٹر، سابق وزیر اعظم کی اہلیہ شیرے بلیئر کی سوتیلی بہن۔ غزہ اور مغربی کنارے
+    میں خیراتی کام کے برسوں کے بعد 2010 میں قم میں فاطمہ معصومہ کے مقام پر ایک روحانی تجربے کے بعد اسلام
+    قبول کیا؛ بعد ازاں انہوں نے خود مغربی مبصرین کے مسلمان خواتین کے بارے میں رویوں پر لکھا۔
+  es: Periodista y locutora británica, hermanastra de Cherie Blair. Abrazó el islam en 2010 tras lo que
+    describió como una experiencia santa en el santuario de Fátima al-Masumeh en Qom, después de años
+    de trabajo caritativo en Gaza y Cisjordania.
+  fr: Journaliste et animatrice britannique, demi-sœur de Cherie Blair. Elle embrassa l’islam en 2010
+    après ce qu’elle décrivit comme une expérience sainte au sanctuaire de Fatima al-Masumeh à Qom, après
+    des années de travail caritatif à Gaza et en Cisjordanie.
+  tr: İngiliz gazeteci ve sunucu; eski başbakanın eşi Cherie Blair’in üvey kız kardeşi. Gazze ve Batı
+    Şeria’daki yardım çalışmalarının ardından 2010’da Kum’daki Fatıma Masume türbesinde yaşadığını söylediği
+    manevi bir deneyimin ardından İslam’ı kabul etti.
+  id: Wartawan dan penyiar Inggris, saudari tiri Cherie Blair. Ia masuk Islam pada 2010 setelah apa yang
+    ia sebut pengalaman suci di makam Fatima al-Masumeh di Qom, setelah bertahun-tahun bekerja untuk amal
+    di Gaza dan Tepi Barat.
+names:
+- value: Lauren Booth
+  kind: full
+- value: لورين بوث
+  kind: full
+  lang: ar
+gender: female
+roles:
+- journalist
+- presenter
+wings:
+- people
+- living
+regions:
+- andalus-europe
+themes:
+- converts-and-leavers
+- women
+- muslim-minorities-under-non-muslim-rule
+born:
+  edtf: 1967~
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Derived: the Guardian gives her age as 43 in October 2010.'
+  sources:
+  - source/guardian-lauren-booth-2010
+story_roles:
+- role: convert
+  start:
+    edtf: '2010'
+    calendar: gregorian
+    precision: year
+    status: historical
+  note: The Guardian reports that she decided to become a Muslim six weeks after a visit to the shrine
+    of Fatima al-Masumeh in Qom, in her words a Tuesday evening of absolute bliss and joy, and announced
+    her conversion publicly at the Global Peace and Unity event in October 2010.
+  sources:
+  - source/guardian-lauren-booth-2010
+  - source/guardian-booth-why-shock-2010
+faith:
+- value: unknown
+  basis: unknown
+  note: Her conversion from Christianity is documented in her own writing and in press reports, but the
+    cited sources do not name a school or madhhab for her.
+  sources:
+  - source/guardian-booth-why-shock-2010
+sources:
+- source/guardian-lauren-booth-2010
+- source/guardian-booth-why-shock-2010
+provenance:
+  layer: own-research
+  source: Research continued from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited
+    publisher, reference or institutional pages read through search extracts on 10 December 2026. The
+    person was selected as a documented convert absent from the graph; slug and alias checks against origin/main
+    found no existing record.
+  generated_by: Devin
+  model: swe-2.1-medium
+  run: dukhul-converts-batch-3
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin
+id: person/lauren-booth
+class: person

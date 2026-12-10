@@ -47,18 +47,23 @@ faith:
       in its own words that he 'converted to Islam in order to marry her'.
       No text names a legal school for him, and his later-life statements
       complicate any simple reading: in a 2004 ABC Australia interview he
-      said 'I believe in everything and nothing... I believe that God is
-      Justice', and in 2010 he told Daily News Egypt, 'I believe in God and
+      said that he believed in everything and nothing, and that God is
+      Justice, in his words, and in 2010 he told Daily News Egypt, 'I believe in God and
       I believe in religion, but religion should belong to you'. His
       Wikidata item carries only a generic Islam statement. The conversion
       and the later statements are preserved here in full; the value is
       unknown.
     sources: [source/wikipedia-omar-sharif-en, source/wikipedia-omar-sharif-ar, source/wikidata-omar-sharif]
 external_ids: { wikidata: Q170515, viaf: "85507480" }
-sources: [source/wikipedia-omar-sharif-en, source/wikipedia-omar-sharif-ar, source/wikidata-omar-sharif, source/wikidata]
+sources: [source/wikipedia-omar-sharif-en, source/wikipedia-omar-sharif-ar, source/wikidata-omar-sharif, source/wikidata, source/guardian-omar-sharif-obituary-2015, source/bbc-omar-sharif-obituary-2015]
 provenance:
   layer: own-research
   source: "English Wikipedia article 'Omar Sharif' revision 1381983786 of 25 October 2026; Arabic Wikipedia article 'عمر الشريف' revision 77054381 of 24 October 2026; Wikidata item Q170515 revision 2560316719 of 24 October 2026 (all retrieved live in-session on 2 November 2026 via the MediaWiki API and re-asserted identical on a second query). The Wikidata item is the one linked from the English article itself. No Urdu article about the actor exists (the Urdu sitelink is a disambiguation page), so no Urdu source is registered; the Urdu label and summary in this record are the lane's own translations. No spouse edge to Faten Hamama is written: she has no record on main, and under the lane's elder-spouse rule the edge would in any case live in her record. The role value 'actor' follows merged records such as person/aamir-khan, as the roles enum file's list is not exhaustive of the values in live use. No record or draft stub of any kind for him existed on main when this record was built (checked against origin/main on 2 November 2026); the near slug nawaz-sharif on main is a different person."
   generated_by: "Muse (Muse Spark 1.3)"
   run: "modern-figures-wave-183p"
 status: { review: published }
+story_roles:
+  - role: convert
+    start: { edtf: "1955~", calendar: gregorian, precision: year, status: historical }
+    note: "Born Michel Demitri Shalhoub in Alexandria to a Melkite Greek Catholic family of Lebanese descent; he converted to Islam when he married the actress Faten Hamama, taking the name Omar al-Sharif. The Guardian obituary places the conversion in the process of the marriage, which it dates to 1954, while the BBC and Telegraph date the marriage to 1955; the exact year is therefore approximate. The motivation is documented as entangled with the marriage; no inner testimony is cited here. The record’s faith note preserves his later-life statements complicating any simple reading, and the browser entry should be read with them."
+    sources: [source/guardian-omar-sharif-obituary-2015, source/bbc-omar-sharif-obituary-2015]

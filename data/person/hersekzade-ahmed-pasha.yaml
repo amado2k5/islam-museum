@@ -23,7 +23,7 @@ died: { edtf: "1517", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/herceg-novi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/marash, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/shadharat-dhahab, source/wikidata]
+sources: [source/shadharat-dhahab, source/wikidata, source/tdv-hersekzade-ahmed-pasa]
 external_ids:
   wikidata: Q1312312
   viaf: "36831913"
@@ -36,3 +36,8 @@ provenance:
 status:
   review: draft
   completeness: 1
+story_roles:
+  - role: convert
+    start: { edtf: "1466~", calendar: gregorian, precision: year, status: historical }
+    note: "Born Stjepan in 1459, youngest son of Duke Stjepan Vukcic-Kosaca of Herzegovina; taken as a hostage to the Ottoman court and, after his father’s death in 1466 and Herzegovina’s full incorporation, taken into palace service where he was given the name Ahmed and called Hersekzade after his father’s ducal title. Conversion followed within the palace; the exact date is undocumented."
+    sources: [source/tdv-hersekzade-ahmed-pasa]

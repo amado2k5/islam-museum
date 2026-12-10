@@ -1,0 +1,96 @@
+label:
+  ar: مايكل وولف
+  en: Michael Wolfe
+  ur: مائیکل وولف
+  es: Michael Wolfe
+  fr: Michael Wolfe
+  tr: Michael Wolfe
+  id: Michael Wolfe
+summary:
+  ar: 'شاعر وناشر أمريكي، وُلد لأب يهودي وأم مسيحية. عاش ثلاث سنوات في شمال أفريقيا وغربها، ثم أسلم في
+    أواخر ثلاثينيات عمره بعد حادث سيارة أقعده، فكتب «الحج: رحلة أمريكي إلى مكة» وأنتج أول فيلم وثائقي
+    سائد عن الحج للتلفزيون الأمريكي.'
+  en: 'American poet and publisher, born to a Jewish father and a Christian mother. After three years
+    in North and West Africa he embraced Islam in his late thirties, in the long recovery from a car accident;
+    he wrote The Hadj: An American’s Pilgrimage to Mecca and made the first mainstream television documentary
+    on the Hajj for ABC.'
+  ur: امریکی شاعر اور ناشر، یہودی والد اور مسیحی والدہ کے ہاں پیدا ہوئے۔ شمالی و مغربی افریقہ میں تین
+    سال گزارنے کے بعد تیسری دہائی کے آخر میں اسلام قبول کیا؛ انہوں نے The Hadj لکھا اور ABC کے لیے حج
+    پر پہلی مرکزی دستاویزی فلم بنائی۔
+  es: Poeta y editor estadounidense, hijo de padre judío y madre cristiana. Tras tres años en el norte
+    y el oeste de África abrazó el islam al final de la treintena; escribió The Hadj y realizó el primer
+    documental mayoritario sobre el Hajj para ABC.
+  fr: Poète et éditeur américain, né d’un père juif et d’une mère chrétienne. Après trois ans en Afrique
+    du Nord et de l’Ouest, il embrassa l’islam à la fin de la trentaine ; il écrivit The Hadj et réalisa
+    le premier documentaire grand public sur le Hajj pour ABC.
+  tr: Amerikalı şair ve yayıncı; Yahudi bir baba ile Hıristiyan bir annenin oğlu. Kuzey ve Batı Afrika’da
+    geçen üç yılın ardından otuzlu yaşlarının sonunda İslam’ı kabul etti; The Hadj kitabını yazdı ve ABC
+    için ilk ana akım hac belgeselini yaptı.
+  id: Penyair dan penerbit Amerika, dari ayah Yahudi dan ibu Kristen. Setelah tiga tahun di Afrika Utara
+    dan Barat, ia masuk Islam pada akhir usia tiga puluhan; ia menulis The Hadj dan membuat film dokumenter
+    haji pertama untuk ABC.
+names:
+- value: Michael Wolfe
+  kind: full
+- value: مايكل وولف
+  kind: full
+  lang: ar
+gender: male
+roles:
+- poet
+- writer
+wings:
+- people
+- living
+regions:
+- americas-oceania
+themes:
+- converts-and-leavers
+- sacred-space-and-pilgrimage
+born:
+  edtf: '1945'
+  calendar: gregorian
+  precision: year
+  status: historical
+  sources:
+  - source/trtworld-michael-wolfe-hajj
+story_roles:
+- role: convert
+  start:
+    edtf: 1985~
+    calendar: gregorian
+    precision: year
+    status: tradition
+    note: TRT World states that he converted in his late thirties, which places the gradual conversion
+      in the mid-1980s; the catalyst he describes is the long recovery from a car accident in the 1980s.
+    derived: true
+  note: 'A gradual conversion rather than a single moment: years in Morocco, Ghana, Togo, Ivory Coast
+    and Liberia were followed by solitary study, and the final step came in his late thirties.'
+  sources:
+  - source/trtworld-michael-wolfe-hajj
+  - source/groveatlantic-michael-wolfe
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion is documented in his own account, but the cited sources do not name a school or
+    madhhab for him.
+  sources:
+  - source/trtworld-michael-wolfe-hajj
+sources:
+- source/trtworld-michael-wolfe-hajj
+- source/groveatlantic-michael-wolfe
+provenance:
+  layer: own-research
+  source: Research continued from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited
+    publisher, reference or institutional pages read through search extracts on 10 December 2026. The
+    person was selected as a documented convert absent from the graph; slug and alias checks against origin/main
+    found no existing record.
+  generated_by: Devin
+  model: swe-2.1-medium
+  run: dukhul-converts-batch-3
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin
+id: person/michael-wolfe
+class: person
