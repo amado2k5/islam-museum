@@ -27,6 +27,7 @@ import { Reef } from "./view/reef/reef";
 import { Stage, type Pose } from "./view/stage";
 import { furnish } from "./view/gardens";
 import { Court } from "./view/court/court";
+import { Radar } from "./ui/radar";
 import { Hoard } from "./view/court/hoard";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
@@ -303,6 +304,14 @@ async function start(): Promise<void> {
   top.className = "hud-top";
   top.append(bar, ...(graphics ? [graphics.notice] : []), help.card, ...(graphics ? [graphics.card] : []));
   hud.append(top);
+  // the radar, bottom left: the diver in the middle, north on the rim, and the places of the ocean, so that a diver
+  // always knows which way the court lies. Shown at every level and by default; the graphics card can hide it for this
+  // visit only (?radar=off leaves it out, for photographs)
+  const radar = withHud && courtAt && query.get("radar") !== "off" ? new Radar(t, [{ key: "court", name: t.radar_court ?? "", x: courtAt.p[0], z: courtAt.p[2], icon: "court" }]) : undefined;
+  if (radar) {
+    hud.append(radar.element);
+    graphics?.addShown("radar", t.gfx_radar!, true, (on) => (radar.visible = on));
+  }
   // the animals: they are told where the rock is, and which rocks are homes (?life=off leaves the sea empty of them)
   await progress.step("load_life");
   const life = query.get("life") === "off" ? undefined : await Life.create({
@@ -504,6 +513,7 @@ async function start(): Promise<void> {
     place();
     const cp = Math.cos(pose.pitch);
     pace.time("court", () => { court?.update(stage.time, pose); plaques?.update(pose); });
+    radar?.update(now, pose);
     if (sound.on) {
       sound.update({ x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
       if (++heard % 90 === 0) sound.setHeads(reef.info().heads as [number, number, number, number][]);
