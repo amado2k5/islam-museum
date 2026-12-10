@@ -217,6 +217,13 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, ARB301 (Arabic V: rhetoric, semantics and classical literature): the English text was corrected after two ChatGPT review rounds (156 findings: 56 high, 99 medium, 1 low). Fixes include:
+  - Definitions of simile, metaphor, majaz 'aqli, kinaya, the separation and joining of sentences, ijaz and musawat now follow al-Qazwini's Talkhis, or are attributed where al-Sakkaki and the later handbooks differ.
+  - Several Arabic examples and their classifications were corrected, and constructed examples are now labelled as course illustrations.
+  - A line wrongly placed in the Mu'allaqa of Imru' al-Qays is now attributed to another of his poems.
+  - In the i'jaz lesson the Sunni authorities come first and al-Rummani is labelled Mu'tazili.
+  - Lessons now say what they print and what the learner copies from the named edition.
+  - Every model answer now reaches its own minimum length.
 - University, SIR102 (Seerah II: the Madinan period and the early community): the English text was corrected after two ChatGPT review rounds (136 findings: 30 high, 103 medium, 3 low). Fixes include:
   - Dates now follow one convention: Julian dates by tabular conversion, a whole Hijri month given as a span, and disputed dates listed one by one.
   - Numbers are attributed to the source that gives them, for example Ibn Ishaq's 314 at Badr as those present or credited with a share.
