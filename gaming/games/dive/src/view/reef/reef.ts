@@ -399,8 +399,9 @@ export class Reef {
     this.work(1e9);
   }
   /** The same as `fill`, square for square, in slices of the page's time with a pause between them: a start that
-   * made the whole reef at once held the page's thread for about six seconds at High (graphics-levels.md section 10). */
-  async fillGently(x: number, z: number, pause: () => Promise<void>, slice = 50): Promise<void> {
+   * made the whole reef at once held the page's thread for about six seconds at High (graphics-levels.md section 10).
+   * (A single square can take longer than a slice: the slice is checked after each piece, not within it.) */
+  async fillGently(x: number, z: number, pause: () => Promise<void>, slice = 12): Promise<void> {
     if (this.crust) await this.crust.fillGently(x, z, pause, slice);
     if (!this.rocks) return;
     const late = { ...this.late };

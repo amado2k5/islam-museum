@@ -44,6 +44,9 @@ export interface StageOptions {
   motes?: boolean;
   /** true draws through the browser's older interface (WebGL 2) though WebGPU is there: for seeing what a browser without WebGPU is given */
   webgl?: boolean;
+  /** Told when the graphics device or context is lost, from before the renderer starts (the fifth outside review,
+   * D5-01): a loss while the page is still starting is answered like any other. three.js's own answer runs first. */
+  onLost?: (info: unknown) => void;
 }
 export interface Pose {
   x: number;
@@ -240,6 +243,17 @@ export class Stage {
 
   static async create(canvas: HTMLCanvasElement, terrain: Terrain, options: StageOptions): Promise<Stage> {
     const renderer = new THREE.WebGPURenderer({ canvas, antialias: false, powerPreference: "high-performance", forceWebGL: options.webgl === true });
+    if (options.onLost) {
+      const own = renderer.onDeviceLost.bind(renderer);
+      const told = options.onLost;
+      renderer.onDeviceLost = (info) => {
+        try {
+          own(info);
+        } finally {
+          told(info);
+        }
+      };
+    }
     await renderer.init();
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1;
@@ -705,7 +719,7 @@ export class Stage {
     this.floor.update(this.camera.position.x, this.camera.position.z, true);
   }
   /** The same, in slices of the page's time with a pause between them (the start: ui/boot.ts). */
-  async fillFloorGently(pause: () => Promise<void>, slice = 50): Promise<void> {
+  async fillFloorGently(pause: () => Promise<void>, slice = 12): Promise<void> {
     const { x, z } = this.camera.position;
     let t0 = performance.now();
     for (let i = 0; i < 400 && this.floor.update(x, z, true); i++) {

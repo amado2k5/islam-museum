@@ -58,7 +58,8 @@ export class Sound {
   /** The tab is hidden, or the sea has stopped: the sound is suspended, not turned off. (A tab that plays sound is
    * never discarded by Chrome to free memory, so a hidden one is kept silent.) */
   quiet(): void {
-    if (this.ctx && this.ctx.state === "running") void this.ctx.suspend();
+    // (a refusal is no matter: the sound is then left as it was, and quieted again at the next hiding)
+    if (this.ctx && this.ctx.state === "running") void this.ctx.suspend().catch(() => {});
   }
   /** The tab is shown again: the sound comes back if the diver had it on. */
   wake(): void {

@@ -31,12 +31,15 @@ import { Hoard } from "./view/court/hoard";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
 import { startRoom } from "./room";
-import { BootProgress } from "./ui/boot";
+import { BootProgress, Stopped } from "./ui/boot";
+import { diveHere, takeLease } from "./ui/lease";
 import { ARCH, ARRIVAL } from "./arrival";
 
 interface Hook {
   ready: boolean;
   error?: string;
+  /** frames drawn since the page began (for the tools: a picture is being drawn) */
+  presented?: number;
   stage?: Stage;
   setPose(p: Partial<Pose> & { above?: number }): Promise<void> | void;
   freeze(t: number | null): void;
@@ -84,8 +87,72 @@ bootText.textContent = t.loading;
 // wait: that it takes time and the browser may seem to stop, to stay on the tab, and to close it when done (ui/boot.ts)
 const el = (id: string): HTMLElement => document.getElementById(id)!;
 for (const [id, key] of [["boot-note", "load_note"], ["boot-tabs", "load_tabs"], ["boot-close", "load_close"]] as const) el(id).textContent = t[key] ?? "";
-let mediaFiles: { asked: number; done: number } | undefined;
+let mediaFiles: { asked: number; done: number; failed: number } | undefined;
 const progress = new BootProgress({ text: bootText, bar: el("boot-bar"), meter: el("boot-meter"), step: el("boot-step") }, t as unknown as Record<string, string | undefined>, () => mediaFiles ?? { asked: 0, done: 0 });
+// ---- Where the dive stands in this page (the fifth outside review, D5-01 to D5-08). One record, written from the
+// first moment: the dive can be stopped for good (the graphics lost, or the dive taken by another tab) at any point
+// of the start or after it, and whatever is still to come of the start then stops at its next step or pause (ui/boot.ts,
+// `Stopped`) instead of going on to draw over the notice.
+type Over = "lost" | "moved" | "busy";
+const dive = {
+  over: undefined as Over | undefined,
+  /** where the diver is, once known, and the ocean's digest that it is kept under */
+  pose: undefined as { x: number; y: number; z: number; yaw: number; pitch: number } | undefined,
+  world: undefined as string | undefined,
+  /** what the page lets go of when the dive stops: its frames, its sound, and where it moved, its graphics */
+  release: [] as ((why: Over) => void)[],
+  /** the timer that hides the loading screen after the first picture: cancelled if the dive stops meanwhile */
+  fade: undefined as ReturnType<typeof setTimeout> | undefined,
+};
+/** Keep where the diver is in this tab: true if it was kept. */
+const keepPlace = (): boolean => (dive.pose ? kept.leave(dive.pose, dive.world) : false);
+/** The dive stops in this page, once: the start is stopped, what the page holds is let go of, and the visitor is
+ * told why, with one button. It never reloads by itself: Chrome refuses 3D to a page whose graphics fail twice in two
+ * minutes. */
+function stopDive(why: Over, message: string, button: { label: string; run: () => void }): void {
+  if (dive.over) return;
+  dive.over = why;
+  if (dive.fade) clearTimeout(dive.fade);
+  progress.stop(why);
+  for (const f of dive.release.splice(0)) {
+    try {
+      f(why);
+    } catch (e) {
+      console.error(e);
+    }
+  }
+  if (window.__DV__) window.__DV__.error = `dive stopped: ${why}`;
+  boot.hidden = false;
+  boot.classList.remove("leaving");
+  boot.classList.add("failed");
+  bootText.textContent = message;
+  boot.querySelector(".boot-again")?.remove();
+  const again = document.createElement("button");
+  again.type = "button";
+  again.className = "hud-button boot-again";
+  again.textContent = button.label;
+  let pressed = false;
+  again.addEventListener("click", () => {
+    if (pressed) return;
+    pressed = true;
+    again.disabled = true;
+    button.run();
+  });
+  boot.append(again);
+  again.focus();
+}
+/** The graphics device or context was lost (from before the renderer started: view/stage.ts, `onLost`). Where the
+ * diver was is kept first, so that the notice says whether it was. */
+function deviceLost(): void {
+  if (dive.over) return;
+  const keptIt = keepPlace();
+  stopDive("lost", (keptIt ? t.device_lost : t.device_lost_unkept) ?? "", { label: t.device_lost_restart ?? "", run: () => location.reload() });
+}
+/** Another tab took the dive (ui/lease.ts). */
+function moved(): void {
+  keepPlace();
+  stopDive("moved", t.dive_moved ?? "", { label: t.dive_here ?? "", run: diveHere });
+}
 const canvas = document.getElementById("sea") as HTMLCanvasElement;
 /** Where the compiled ocean is served from: beside the page while developing, a snapshot folder in a release. */
 /** where the hoard lies, from the middle of the court (metres east, metres south): on the open sand before the portico */
@@ -93,6 +160,12 @@ const HOARD: readonly [number, number] = [2.5, 10.5];
 const DATA = (import.meta as unknown as { env?: Record<string, string | undefined> }).env?.VITE_DIVE_DATA ?? "./data/generated/";
 
 async function start(): Promise<void> {
+  // one dive at a time in this browser (ui/lease.ts; ?lease=off for a tool that must open two)
+  const lease = query.get("lease") === "off" ? "none" : await takeLease(moved);
+  if (lease === "busy") {
+    stopDive("busy", t.dive_elsewhere ?? "", { label: t.dive_here ?? "", run: diveHere });
+    throw new Stopped("busy");
+  }
   // (the screen is listened to while the page starts and nothing is drawn: view/govern.ts, `Screen`)
   const screen = new Screen();
   const stopListening = screen.listen();
@@ -100,6 +173,7 @@ async function start(): Promise<void> {
   el("boot-advice").hidden = false;
   await progress.step("load_map");
   const world = (await (await fetch(`${DATA}world.json`)).json()) as WorldManifest;
+  dive.world = world.digest.slice(0, 16);
   const terrain = new Terrain(world.seed, world.clusters);
   // Which graphics level is drawn (view/quality.ts). A level named in the address (?q=, as every tool names one)
   // stands exactly as its table says: nothing is governed, nothing is read from or kept on the device. Otherwise it
@@ -127,7 +201,12 @@ async function start(): Promise<void> {
   mediaFiles = media.files;
   await media.loadPairs(GROUND_PHOTOGRAPHS);
   await progress.step("load_sea");
-  const stage = await Stage.create(canvas, terrain, { quality, seed: world.seed, comfort: query.has("comfort"), media, motes: query.get("motes") !== "off", webgl: query.get("backend") === "webgl2" });
+  const stage = await Stage.create(canvas, terrain, { quality, seed: world.seed, comfort: query.has("comfort"), media, motes: query.get("motes") !== "off", webgl: query.get("backend") === "webgl2", onLost: deviceLost });
+  dive.release.push((why) => {
+    stage.renderer.setAnimationLoop(null);
+    // (where the dive went to another tab, its graphics are let go of here: the other tab needs them)
+    if (why === "moved") stage.renderer.dispose();
+  });
   await progress.step("load_records");
   const index = (await (await fetch(`${DATA}index.json`)).json()) as WorldIndex;
   const sight = Math.min(190, stage.quality.reach * 0.45);
@@ -215,7 +294,7 @@ async function start(): Promise<void> {
   // not the visitor's to change and nothing is kept.
   const rebuild = (s: Settings): void => {
     kept.keep(s);
-    kept.leave(pose);
+    keepPlace();
     location.reload();
   };
   const graphics = withHud && !address ? new Graphics(t, live, canvas, settings, drawn, { live: (s) => relever(s), rebuild }) : undefined;
@@ -265,10 +344,11 @@ async function start(): Promise<void> {
   pose.z = num("z", pose.z);
   pose.yaw = (num("yaw", ARRIVAL.yaw) * Math.PI) / 180;
   pose.pitch = (num("pitch", ARRIVAL.pitch) * Math.PI) / 180;
-  // (the page reloaded itself to build the sea again at another level: the diver is where they were, whatever
-  // place the address names; the place is kept for that one reload only)
-  const resumed = address ? undefined : kept.resume();
+  // (the page was reloaded in this tab: to build the sea again at another level, after a lost graphics device, or
+  // after Chrome discarded the tab. The diver is where they were last kept, whatever place the address names.)
+  const resumed = address ? undefined : kept.resume(dive.world);
   if (resumed) Object.assign(pose, resumed);
+  dive.pose = pose;
   // for telling causes apart (never for a picture that is shown as the game): ?water=clear takes the water's
   // absorption and scattering away, ?water=noscatter only its own light, ?water=noloss only the loss of daylight
   const water = query.get("water");
@@ -359,53 +439,31 @@ async function start(): Promise<void> {
   };
   // A hidden tab is left quiet and ready to be let go (docs/gaming/dive/browser-safety.md, section 4). Nothing is
   // drawn while it is hidden, for the browser sends no frames; the sound is suspended, so that Chrome may discard
-  // the tab if the machine needs its memory; and where the diver is is kept in the tab's own storage, so that a
-  // discarded tab, when the visitor comes back to it, starts again at the same place. Shown again, the kept place
-  // is forgotten (the sea is still there) and the sound comes back if it was on.
+  // the tab if the machine needs its memory; and where the diver is is kept in the tab's own storage, as it is every
+  // few seconds while swimming, so that a discarded tab starts again at the same place. Shown again, or brought back
+  // from the browser's back-forward cache, the sound comes back if it was on.
   const away = (): void => {
     keepWhatWasLearnt();
-    kept.leave(pose);
+    keepPlace();
     sound.quiet();
   };
   addEventListener("pagehide", away);
+  addEventListener("pageshow", (e) => {
+    if ((e as PageTransitionEvent).persisted && !document.hidden && !dive.over) sound.wake();
+  });
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) return away();
-    if (!lost) {
-      kept.resume();
-      sound.wake();
-    }
+    if (!dive.over) sound.wake();
   });
-  // The graphics device can be lost through no fault of the page: a driver that restarts, memory the graphics chip
-  // could not give, another page that reset it. three.js then only stops drawing, and says nothing (browser-safety.md,
-  // section 2). So the page stops, keeps where the diver was, notes a level that Auto chose as too much for this
-  // device, and tells the visitor in their language, with a button to start again. It never reloads by itself: Chrome
-  // refuses 3D to a page whose graphics fail twice in two minutes.
-  let lost = false;
-  const lose = stage.renderer.onDeviceLost.bind(stage.renderer);
-  stage.renderer.onDeviceLost = (info) => {
-    lose(info);
-    if (lost) return;
-    lost = true;
-    stage.renderer.setAnimationLoop(null);
+  // When the dive stops (deviceLost, moved, above): the sound is silenced, and a level Auto chose is noted as too much
+  // for this device after a lost device, so that the next start is a level lighter. A level the visitor chose is theirs.
+  dive.release.push((why) => {
     sound.quiet();
-    kept.leave(pose);
-    if (drawn.governed && !address && (!remembered.ceiling || TIERS.indexOf(drawn.tier) > TIERS.indexOf(remembered.ceiling))) {
+    if (why === "lost" && drawn.governed && !address && (!remembered.ceiling || TIERS.indexOf(drawn.tier) > TIERS.indexOf(remembered.ceiling))) {
       remembered = { ...remembered, ceiling: drawn.tier };
       kept.remember(remembered);
     }
-    if (window.__DV__) window.__DV__.error = `device lost: ${String((info as { message?: unknown } | undefined)?.message ?? "")}`;
-    boot.hidden = false;
-    boot.classList.remove("leaving");
-    boot.classList.add("failed");
-    bootText.textContent = t.device_lost ?? "";
-    const again = document.createElement("button");
-    again.type = "button";
-    again.className = "hud-button boot-again";
-    again.textContent = t.device_lost_restart ?? "";
-    again.addEventListener("click", () => location.reload());
-    boot.append(again);
-    again.focus();
-  };
+  });
   let advised = false;
   /** The governor has reached the end of what it can do at this level: the visitor is told, and may go to another level (a short reload). */
   const advise = (kind: "lower" | "raise"): void => {
@@ -641,18 +699,29 @@ async function start(): Promise<void> {
   }
   let shownAt = -1e9;
   stopListening();
+  // (a dive stopped while the last of the start ran does not begin to draw over its notice)
+  if (dive.over) throw new Stopped(dive.over);
+  let lastKept = performance.now();
   stage.renderer.setAnimationLoop((now: number) => {
-    if (filming) return;
+    if (filming || dive.over) return;
     // (where fewer frames are asked for than the screen shows, ticks are passed over so that the frames come evenly)
     screen.tick(now);
     if (!screen.draws(drawn.target, now - shownAt)) return;
     shownAt = now;
     frame(now);
+    window.__DV__!.presented = (window.__DV__!.presented ?? 0) + 1;
+    // where the diver is, kept every five seconds while swimming (a crash keeps the last of these)
+    if (now - lastKept > 5000) {
+      lastKept = now;
+      keepPlace();
+    }
     if (!window.__DV__!.ready) {
       window.__DV__!.ready = true;
       progress.done();
       boot.classList.add("leaving");
-      setTimeout(() => (boot.hidden = true), 950);
+      dive.fade = setTimeout(() => {
+        if (!dive.over) boot.hidden = true;
+      }, 950);
       if (greets) help.greet();
     }
   });
@@ -665,6 +734,8 @@ const begin = (): Promise<void> => {
   return startRoom({ canvas, data: DATA, query, shown: () => { boot.classList.add("leaving"); setTimeout(() => (boot.hidden = true), 950); } });
 };
 begin().catch((e: unknown) => {
+  // (a dive stopped on purpose has already said why)
+  if (e instanceof Stopped || dive.over) return;
   const message = e instanceof Error ? `${e.message}\n${e.stack ?? ""}` : String(e);
   window.__DV__ = { ready: false, error: message, setPose: () => {}, freeze: () => {}, frame: () => {}, info: () => ({ error: message }) };
   // A visitor is told in their own language that DIVE could not start and what it is made for; what the page

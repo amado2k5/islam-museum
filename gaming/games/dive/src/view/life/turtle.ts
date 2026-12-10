@@ -546,6 +546,30 @@ const HEAD_PLATES: Plate[] = [
 
 /** The painted skin of the turtle, `size` texels square (four tiles of half that). */
 export function turtleSkin(seed: number, size = 2048): TurtleSkin {
+  const paint = paintTurtleSkin(seed, size);
+  for (;;) {
+    const r = paint.next();
+    if (r.done) return r.value;
+  }
+}
+
+/** The same skin, with the page's thread given back whenever `slice` milliseconds of painting are spent (the start:
+ * ui/boot.ts). The skin is painted a row at a time either way, so the two are the same to the byte; at 2,048 pixels it
+ * held the thread for about three seconds in one piece (fifth outside review, D5-12). */
+export async function turtleSkinGently(seed: number, size: number, pause: () => Promise<void>, slice = 12): Promise<TurtleSkin> {
+  const paint = paintTurtleSkin(seed, size);
+  let t0 = performance.now();
+  for (;;) {
+    const r = paint.next();
+    if (r.done) return r.value;
+    if (performance.now() - t0 >= slice) {
+      await pause();
+      t0 = performance.now();
+    }
+  }
+}
+
+function* paintTurtleSkin(seed: number, size: number): Generator<void, TurtleSkin> {
   const N = size;
   const H = N / 2;
   const d = new Uint8Array(N * N * 4);
@@ -606,7 +630,7 @@ export function turtleSkin(seed: number, size = 2048): TurtleSkin {
     const own = Math.abs(a.s > ROUND ? 2 * ROUND - a.s : a.s);
     return [(d2 * d2 - d1 * d1) / (2 * Math.max(0.004, Math.hypot((c.z - a.z) / a.long, c.s - a.s))), hash1(a.z * 91.7 + own * 57.3)];
   };
-  for (let py = 0; py < N; py++)
+  for (let py = 0; py < N; py++) {
     for (let px = 0; px < N; px++) {
       const tile = (py < H ? 0 : 2) + (px < H ? 0 : 1);
       const u = (px % H) / H;
@@ -808,6 +832,9 @@ export function turtleSkin(seed: number, size = 2048): TurtleSkin {
       hgt[i + 2] = hgt[i]!;
       hgt[i + 3] = 255;
     }
+    // (a row painted: where the painting may pause)
+    yield;
+  }
   const relief = pictureTexture(hgt, N, 4);
   relief.colorSpace = THREE.NoColorSpace;
   return { map: pictureTexture(d, N, 8), relief };
