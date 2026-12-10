@@ -47,7 +47,7 @@ This optional unit is for anyone who has never written an essay, has not written
 
 #### BRG006: Mathematical literacy for the labs
 
-bridge · 20 hours · 20 lessons, 0 written
+bridge · 20 hours · 20 lessons, 4 written
 
 *Fractions, ratios, angles and graphs, taken slowly, so that the inheritance and science labs hold no fear.*
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 38 written · requires HIS202
+core · 80 hours · 48 lessons, 40 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
@@ -405,7 +405,7 @@ This course teaches you to work as a historian works. It starts with a case and 
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 24 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 28 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
