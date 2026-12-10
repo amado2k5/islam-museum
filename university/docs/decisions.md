@@ -72,3 +72,9 @@ Each decision states what was chosen, why, and what would make us change it. Ite
 **Chosen.** Authors, human or AI, write to two contracts (`docs/authoring/course-spec.md`, `docs/authoring/lesson.md`) and two checkers enforce them. A file counts as written only if its checker passes. Courses are written in dependency order. Parallel authors each own a disjoint set of files.
 
 **What the checkers cannot see.** Whether a statement is true. They enforce structure, length, the presence of sources, exercises and review cards, and the hard rules above. Correctness is the reviewers' work, which is why nothing is released on a checker's word.
+
+## 10. Translating lessons
+
+**Chosen, at the founder's instruction of 10 December 2026.** Lessons are translated by Microsoft Word's Translate Document on Windows, from Word files built and read back by `tools/translate-docx.mjs`, into the six languages besides English, always from the English. The method, the checks and what Word does to a file are in `docs/translation.md`. The translations are machine drafts, marked so in the file and on the page; they begin the translation that item 8 of decision 5 left for later, from draft English by the founder's choice, and each file records the hash of the English it came from so that it can be redone once the English is reviewed.
+
+**Pilot.** HAD101, 10 December 2026: 286 of 288 files passed; the Arabic kept is that of `tools/translate-word.mjs`, landed the same day, and the pilot adds the other five languages (240 files). Two tools now do this job (`docs/translation.md`, "Two tools"); they should be made one. **For the founder:** two Arabic files are held because the Qur'an check matches the testimony formula «أنه لا إله إلا الله» (also five words of 47:19) in a hadith wording; whether that formula should be an exception of the check.
