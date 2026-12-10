@@ -13,6 +13,11 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.5.0 — 2026-12-10
+
+### Added
+- University: a new route from draft to released, by the founder's decision of 10 December 2026. A completed course's English text is built into one PDF (`university/tools/review-pdf.mjs`), reviewed in full by a second AI model (ChatGPT), and every medium, high and critical finding is checked by Claude against the sources and fixed or rejected with a reason; the course is then released with no human review. The state is written in the course and lesson files (`review.status: released`, `human_review: none`, `scope: en`), checked by `tools/lib/release.mjs` (no file may claim a human review, and a course is released whole), shown truthfully on the course and lesson pages, counted in `docs/coverage.md`, and logged per course in `university/reviews/`. The signed approval registry and the `--target release` build are unchanged. Procedure: `university/docs/authoring/ai-review.md`.
+
 ## v3.4.0 — 2026-12-09
 
 ### Added

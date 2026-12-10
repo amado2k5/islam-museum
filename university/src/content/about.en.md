@@ -39,6 +39,12 @@ museum's founder**. They are checked by programs for structure, for sources, and
 have **not yet been reviewed by qualified scholars**, and every page says so. Until a course has been reviewed
 it must be read as a careful draft and not as an authority. If you find an error, it is an error in the draft.
 
+From 10 December 2026, by the founder's decision, a completed course can be **released after an AI review**: its
+English text is evaluated in full by a second AI model (ChatGPT), whose findings Claude checks against the sources
+and fixes or rejects with a reason, and the course is then released **without any human review**. The course page
+says when this happened, and the review and its log are public in the repository. A released course is still not
+reviewed by a scholar, and its translations are still machine drafts.
+
 Rules every lesson is held to:
 
 - Only real sources, cited as fully as is certain. No invented quotation, reference or address.

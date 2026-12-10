@@ -161,7 +161,7 @@ export function coursePage(site, lang, c) {
     <section class="side-box"><h2>${esc(T("course.workload"))}</h2><div class="wlbar">${wl}</div><p class="muted">${(total / 60).toFixed(1)} ${esc(T("unit.hours"))}</p></section>
     ${labs ? `<section class="side-box"><h2>${esc(T("course.labs"))}</h2><p class="chips">${labs}</p></section>` : ""}
     <section class="side-box"${lang === "en" || c.trLangs?.includes(lang) ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.scope"))}</h2><p>${esc(bi(s.scope_notes, lang))}</p></section>
-    <section class="side-box status-box"><h2>${esc(T("course.status"))}</h2><p>${esc(T("course.statusDraft", { by: s.review?.authored_by || "", needs: (s.review?.needs || []).join(", ") }))}</p></section>
+    <section class="side-box status-box"><h2>${esc(T("course.status"))}</h2><p>${esc(s.review?.status === "released" ? T("course.statusReleased", { by: s.review.authored_by || "", ai: s.review.ai_review?.date || "", date: s.review.released || "" }) : T("course.statusDraft", { by: s.review?.authored_by || "", needs: (s.review?.needs || []).join(", ") }))}</p></section>
   </aside>
 </div>`;
   return shell(site, lang, { page: "course", title: `${c.code} ${bi(s.title, lang)}`, desc: bi(s.short, lang), body, rest: `courses/${c.code}/` });
@@ -234,7 +234,7 @@ export function lessonPage(site, lang, c, l) {
       <p class="crumbs"><a href="${u(lang, "courses", c.code)}">${c.code}</a> <a href="${u(lang, "courses", c.code)}#m${m.n}">${esc(T("unit.module"))} ${m.n}: ${esc(bi(m.title, lang))}</a></p>
       <h1><span class="lh-n">${l.module}.${l.n}</span> ${esc(bi(l.title, lang))}</h1>
       <p class="lh-meta"><span class="tag tag-${l.kind}">${esc(T("kind." + l.kind))}</span><span>${esc(T("lesson.time", { n: l.minutes }))}</span><span>${l.stats.words.toLocaleString("en-US")} ${esc(T("unit.words"))}</span><span class="state-pill" data-state="lesson:${c.code}/${l.id}"></span></p>
-      ${site.target === "release" ? "" : `<p class="lh-draft">${esc(T("lesson.draft"))}</p>`}
+      ${site.target === "release" ? "" : `<p class="lh-draft">${esc(l.parsed?.meta?.review?.status === "released" ? T("lesson.released", { ai: l.parsed.meta.review.ai_review?.date || "", date: l.parsed.meta.review.released || "" }) : T("lesson.draft"))}</p>`}
       ${lang === "en" || tl ? "" : `<p class="lh-draft" lang="${lang}" dir="${dirOf(lang)}">${esc(T("lesson.english"))}</p>`}
       ${tl?.meta?.translation?.read_by_human === false ? `<p class="lh-draft">${esc(T("lesson.machine"))}</p>` : ""}
       <div class="objectives"><h2>${esc(T("lesson.objectives"))}</h2><ul>${(l.objectivesTr?.[lang] || l.objectives).map((o) => `<li>${esc(o)}</li>`).join("")}</ul></div>

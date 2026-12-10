@@ -5,6 +5,11 @@ what review means here and how an approval is recorded, so that the release buil
 draft without trusting anyone's word, an agent's included. The step-by-step version (making a key, enrolling, setting
 the secret, reviewing and signing a course) is [reviewer-guide.md](reviewer-guide.md).
 
+Since 10 December 2026 a completed course can also be **released after an AI review**, with no human review, by
+the founder's decision: [ai-review.md](ai-review.md). That state is written in the unit's own files (`review.status:
+released`, `human_review: none`) and logged in `reviews/<CODE>/`; it is not an approval, and it does not put anything
+into a `--target release` build, which still needs the signed registry below.
+
 ## The states of a unit
 
 A course specification, a lesson or a lab is in exactly one of these states. Say which one whenever you describe a
@@ -14,6 +19,7 @@ unit.
 |---|---|---|
 | planned | Listed in the programme table; no specification, lesson text or lab code yet. | The programme table |
 | drafted | The file exists and its checker prints `ok`: structure and machine-visible rules only. | An author (human or AI) |
+| released after AI review | English text reviewed by ChatGPT, revised by Claude, released without human review (`review.status: released`). Not an approval. | Claude, by the founder's decision of 10 December 2026 ([ai-review.md](ai-review.md)) |
 | approved | Enrolled reviewers signed this exact text, its sources and its rights, in the registry below. | Reviewers |
 | released | Carried by a release build that the founder deployed. | The founder, by hand |
 
