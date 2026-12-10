@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Monastir (1603, the Hospitallers and the eyalet of Tunis), Selarong (1826, the Javanese and the United Netherlands), the Andalusian revolt against the Almoravids (1144-1147) and Lalish (1415, al-Mu'tadid's forces and the Lalish garrison).
 - University: QUR102 module 2 (four complete lessons): the Qur'an explained by the Qur'an, with Ibn Taymiyya's principle and four pairs of verses; the Sunna, the Companions and the Successors, with al-Bukhari's book of commentary and the difference over the Successors' weight; language, poetry and reasoned judgment, with the genre of gharib al-Qur'an; and the division into commentary by transmission and by opinion, the warning reports with their attributed gradings, the critique of the division, and Isra'iliyyat. Written in full; review by a qualified scholar is pending.
 - University: ARB201 module 5 (four lessons): the circumstantial accusative, the specifying accusative, exception with illa, ghayr and siwa, and the five kinds of vocative, read from the Ajurrumiyya. AI drafts, unreviewed.
 - University: ARB201 module 6 (four lessons): coordination and its ten particles, emphasis and the four kinds of substitute, the chart of the nominatives, accusatives and genitives, and report 13 of the Forty parsed in full. AI drafts, unreviewed.
