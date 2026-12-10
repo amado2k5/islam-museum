@@ -281,6 +281,11 @@ scope_notes:
     Forty summarise each report's transmission from Ibn Rajab's commentary: they help you find a report and are
     not independent confirmation of what the collections contain, which you check in the collection itself.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/HAD101/review-log.json"
