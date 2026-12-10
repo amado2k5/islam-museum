@@ -1,0 +1,60 @@
+id: "figure/biruni-horizon-dip"
+class: "figure"
+label:
+  ar: "انخفاض الأفق في قياس البيروني"
+  en: "The horizon dip in al-Biruni's measurement"
+  ur: "بیرونی کی پیمائش میں افق کا جھکاؤ"
+  fr: "L'inclinaison de l'horizon dans la mesure d'al-Biruni"
+  es: "La inclinación del horizonte en la medición de al-Biruni"
+  tr: "Bîrûnî'nin ölçümünde ufuk alçalması"
+  id: "Kemiringan cakrawala dalam pengukuran al-Biruni"
+summary:
+  ar: "انخفاض الأفق في رواية نندنة عند البيروني مكتوب 0;34 درجة، أي 34 دقيقة قوسية لا 0.34 درجة، في ترجمة جميل علي لكتاب تحديد نهايات الأماكن."
+  en: "The horizon dip in al-Biruni's Nandana account is written 0;34 degrees — 34 arcminutes, not 0.34 degrees — in Jamil Ali's translation of the Determination of the Coordinates."
+  ur: "بیرونی کے نندنہ واقعے میں افق کا جھکاؤ 0;34 درجے لکھا ہے — یعنی 34 قوسی منٹ، 0.34 درجہ نہیں — جمیل علی کے ترجمہ Determination of the Coordinates میں۔"
+  fr: "L'inclinaison de l'horizon dans le récit de Nandana d'al-Biruni est écrite 0;34 degré — 34 minutes d'arc, non 0,34 degré — dans la traduction de Jamil Ali du Determination of the Coordinates."
+  es: "La inclinación del horizonte en el relato de Nandana de al-Biruni aparece como 0;34 grados — 34 minutos de arco, no 0,34 grados — en la traducción de Jamil Ali del Determination of the Coordinates."
+  tr: "Bîrûnî'nin Nandana anlatımındaki ufuk alçalması Jamil Ali'nin Determination of the Coordinates çevirisinde 0;34 derece — 34 yay dakikası, 0,34 derece değil — olarak yazılır."
+  id: "Kemiringan cakrawala dalam kisah Nandana al-Biruni ditulis 0;34 derajat — 34 menit busur, bukan 0,34 derajat — dalam terjemahan Jamil Ali atas Determination of the Coordinates."
+unit:
+  ar: "دقيقة قوسية"
+  en: "arcminutes"
+  ur: "قوسی منٹ"
+  fr: "minutes d'arc"
+  es: "minutos de arco"
+  tr: "yay dakikası"
+  id: "menit busur"
+nature: "exact"
+counted:
+  label:
+    ar: "دقائق انخفاض الأفق عند البيروني"
+    en: "the arcminutes of al-Biruni's horizon dip"
+    ur: "بیرونی کے افقی جھکاؤ کے قوسی منٹ"
+    fr: "les minutes d'arc de l'inclinaison d'al-Biruni"
+    es: "los minutos de arco de la inclinación de al-Biruni"
+    tr: "Bîrûnî'nin ufuk alçalmasının yay dakikaları"
+    id: "menit busur kemiringan cakrawala al-Biruni"
+  about:
+    - "invention/al-biruni-earth-radius"
+tags:
+  - "numbers-browser"
+  - "numbers-civilization"
+sources:
+  - "source/biruni-tahdid-ali-translation"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; Gemini's approximate radius lead was corrected to the primary text's exact dip figure already documented in invention/al-biruni-earth-radius"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+scope:
+  date:
+    edtf: "1025"
+    hijri: "0416"
+    calendar: "julian"
+    precision: "year"
+    status: "historical"
+value: 34

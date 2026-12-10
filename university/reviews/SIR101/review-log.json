@@ -1,0 +1,1520 @@
+{
+ "course": "SIR101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 386,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T16:19:01Z",
+  "chat_ended": "2026-12-10T16:39:12Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (110 findings): ChatGPT reported extracting all 386 pages and examining every lesson, with the specification and modules 1-2 in detail and modules 3-12 in a targeted review. Round 2 (54 findings, ids SIR101-R2-*): a further pass over all 40 lessons of modules 3-12 at our request; ChatGPT said it could not certify exhaustive line-by-line scrutiny or verification of every primary source. Model not shown in the interface (reasoning setting 'High').",
+  "review_file": "reviews/SIR101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SIR101/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 42,
+   "medium": 115,
+   "low": 7
+  },
+  "total": 164,
+  "by_decision": {
+   "fixed": 164,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "SIR101-001",
+   "severity": "high",
+   "location": "Specification, scope notes and assessment",
+   "summary": "The 'set out all positions, decide none' rule blurs mainstream Sunni doctrine (prophetic protection) with disputed historical detail.",
+   "decision": "fixed",
+   "reason": "Scope notes now separate historical questions (positions attributed, no decision) from doctrinal ones (main Sunni position first with named authority, minority Sunni and Shi'i or academic views labelled, no ruling), with the example of protection in conveying revelation as al-Qadi 'Iyad reports the agreement; the module 9 summary now states the Sunni doctrine and that the story is disputed as a report within it. Lesson 9.4 text itself belongs to the module 9 group.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-002",
+   "severity": "high",
+   "location": "Specification readings r1-r21; all lesson source lists",
+   "summary": "Citations often lack edition, volume/page or report locators.",
+   "decision": "fixed",
+   "reason": "Partial: added the Sachau edition to r2 (Ibn Sa'd) and the report number (no. 3) to r6 (al-Bukhari), and the scope notes now state truthfully that lessons rarely give edition and page for every claim, that summaries and paraphrases are not the author's words and that course translations are AI-made and unchecked. Adding edition-level locators to every lesson assertion is lesson-group work and needs collation not possible here.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-003",
+   "severity": "medium",
+   "location": "Specification, readings and primary-source activities",
+   "summary": "Library and purchase sources and Arabic material appear to be needed for required tasks.",
+   "decision": "fixed",
+   "reason": "Scope notes now say everything required is on the site as course translations or summaries, library and purchase readings are optional, and no task requires reading Arabic; the module 2, 5 and 8 primary-source lines now say where the lesson supplies the text (5.1 summary, Faris optional), and the timeline brief says a source may be cited as a lesson gives it, with no book beyond the site needed.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-004",
+   "severity": "medium",
+   "location": "Specification, assessment and hours",
+   "summary": "80 hours only adds up if components are additive; feedback on written tasks unclear.",
+   "decision": "fixed",
+   "reason": "Scope notes give the 80 hours as a planning estimate with its parts (48x70, 12x80, 330, 150) counted one after another, excluding optional reading and retakes; formative text now says module practice sets are planned and not yet on the site, written answers get a model and checklist, and the brief and scope notes say no tutor or site marks the timeline, which is self-judged against the rubric with the worked examples of 12.2 and 12.3. The final is described as planned and not yet offered as a test.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-005",
+   "severity": "medium",
+   "location": "Specification, glossary: sahabi",
+   "summary": "Definition of Companion omits dying as a Muslim and blurs eyewitness status.",
+   "decision": "fixed",
+   "reason": "Gloss now gives Ibn Hajar's definition from the introduction to al-Isaba (met the Prophet believing in him and died as a Muslim) and says a Companion is not thereby an eyewitness of every event. The same short definition remains in lesson 2.1 (line 60-61) and possibly 1.1 and 1.3, which belong to the module 1 and 2 groups.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-006",
+   "severity": "low",
+   "location": "Specification, glossary: hanif, nasi', ta'rikh",
+   "summary": "Glosses reduce broad or contested terms to one meaning.",
+   "decision": "fixed",
+   "reason": "Ta'rikh now covers dating and history arranged as annals or otherwise; hanif gives the Qur'anic sense (3:67) and the sira usage with a pointer to 5.2; nasi' cites 9:37 and the two explanations given in lesson 3.3.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-007",
+   "severity": "high",
+   "location": "01-01 Learn (arrangement), compare table, c2, c3, q1, Summary, cards",
+   "summary": "Hadith collections said to give full chains for every report; Sahih called a musannaf without qualification.",
+   "decision": "fixed",
+   "reason": "Added that al-Bukhari's own title is jami', that musannaf in technical use names works like 'Abd al-Razzaq's and Ibn Abi Shayba's that include Companion and Successor sayings, and that the course uses musannaf broadly; table now says main reports have connected chains and al-Bukhari also cites mu'allaq material in chapter headings. Updated c2, c3, q1 explain, Summary and the musannaf card.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-008",
+   "severity": "low",
+   "location": "01-01 Read the source, al-Bukhari 3549",
+   "summary": "Count of 'five men' in the chain is ambiguous.",
+   "decision": "fixed",
+   "reason": "Now says five transmitters before the Companion, names them, and notes six named positions counting al-Bara'.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-009",
+   "severity": "medium",
+   "location": "01-01 Learn, compare table, Shama'il paragraph, Worked example A, Summary, q6 model",
+   "summary": "Sira said to tell each event once in order; shama'il said to contain no events; sample contents presented as Ibn Hisham's order.",
+   "decision": "fixed",
+   "reason": "Recast as tendencies (mainly by time, usually at its place, may repeat or give second versions); shama'il now 'no continuous story', reports may mention incidents; Book A marked as a simplified model, noting Ibn Hisham tells the Elephant within the earlier history of Yemen.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-010",
+   "severity": "high",
+   "location": "01-02 Learn (list of eight), hadith mark, table, Kinds nest, Summary",
+   "summary": "Eight kinds mix form, transmission, date and provenance yet are taught as exclusive.",
+   "decision": "fixed",
+   "reason": "Added a paragraph presenting the eight as a course working tool spanning form, transmission, date and channel, allowing more than one label; hadith mark now 'usually' ends at a Companion; 'Kinds nest and overlap' rule and Summary updated; exercises kept as clear cases, which the text now says.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-011",
+   "severity": "medium",
+   "location": "01-02 Read the source, al-Tirmidhi 3619",
+   "summary": "Extract begins mid-chain yet is used to teach complete chains.",
+   "decision": "fixed",
+   "reason": "Passage note says the extract starts partway; the reading now gives the full chain (Muhammad b. Bashshar, Wahb b. Jarir, Jarir b. Hazim, Ibn Ishaq, al-Muttalib, his father, his grandfather) with the family relationships. Al-Tirmidhi's hasan gharib note was already preserved. The museum record itself was not edited.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-012",
+   "severity": "medium",
+   "location": "01-02 Documents; outside evidence; table; q2, q3; Summary; card",
+   "summary": "Documents said never to date themselves; outside evidence treated as necessarily independent of Muslims.",
+   "decision": "fixed",
+   "reason": "Scoped the undated claim to the Madinan agreement (some documents carry dates); defined 'outside' as outside the scholars' chains, noting Muslim-made coins, papyri and inscriptions; added that independence must be tested since a non-Muslim writer may rely on Muslim informants. Table, q2, q3, Summary and card updated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-013",
+   "severity": "medium",
+   "location": "01-03 table of names, c1, q3 explain, Summary, card",
+   "summary": "Names table omits Ahmad (61:6) and Bakka (3:96); Abu Lahab is a kunya; 'everyone else' and 'no dates' overbroad.",
+   "decision": "fixed",
+   "reason": "Added rows for Ahmad (61:6) and Bakka (3:96), noted Abu Lahab is a kunya (given name 'Abd al-'Uzza), scoped to other contemporaries, and changed 'Dates: none' to no year for these events (months such as Ramadan are named).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-014",
+   "severity": "medium",
+   "location": "01-03 The link; Summary; Common mistakes; card",
+   "summary": "Every interpretive link called sabab al-nuzul.",
+   "decision": "fixed",
+   "reason": "Sabab al-nuzul now reserved for occasion claims; other links are tafsir identification or application; Summary, Common mistakes and the sabab al-nuzul card updated. q1 already defined it as the occasion and was left.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-015",
+   "severity": "medium",
+   "location": "01-03 Worked example, sura 80",
+   "summary": "Twelver view unnamed; Sunni reading stated generically and omitted from the model note.",
+   "decision": "fixed",
+   "reason": "Named Ibn Kathir for the Sunni reading (stated first) and al-Tabataba'i's al-Mizan on these verses for the labelled Twelver Shi'i view, with a new source entry; model note now includes both. Exact wording or pages of al-Mizan not supplied.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-016",
+   "severity": "high",
+   "location": "01-04 Three cases, c1, Worked example I, Summary, card; also 01-02, 02-01 pre2, 03-01",
+   "summary": "Any report stopping at a Successor called mursal; maqtu' and unnamed intermediaries not distinguished.",
+   "decision": "fixed",
+   "reason": "01-04 now distinguishes mursal (Successor reporting the Prophet without source), maqtu' (Successor's own saying) and an unnamed informant (cannot assume one missing link), keeping 'narrative report with a partial chain' as the course's own label. The mursal definition was aligned in 01-02, 02-01 pre2 and 03-01 (pre1, and the Ibn Mas'ud report now called a broken chain rather than mursal).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-017",
+   "severity": "medium",
+   "location": "01-04 Extracts D, H, K; q1; q3",
+   "summary": "Learners asked to see metre, stone or language that paraphrases do not show.",
+   "decision": "fixed",
+   "reason": "Added notes to D, H and K saying what each paraphrase is (prose of Arabic verse; paraphrase of Sabaic, catalogue Ry 506; English of an Armenian text) and naming the visible cues (label, royal self-reference, era date). q1 and q3 now point to those cues. Lineated Arabic and a transcription were not added: the course cannot type verified Arabic verse or Sabaic text from its sources.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-018",
+   "severity": "medium",
+   "location": "01-04 q5",
+   "summary": "Abu 'Ubayd's and Ibn Ishaq's versions called independent copies.",
+   "decision": "fixed",
+   "reason": "Now 'two transmitted versions' compared for overlap and variance, with a warning to check transmission and possible common source before treating agreement as confirmation. Edition and section of al-Amwal not added: not verifiable here.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-019",
+   "severity": "medium",
+   "location": "02-01 Generations; Common mistakes",
+   "summary": "Last Companions said to have died in the nineties AH.",
+   "decision": "fixed",
+   "reason": "Added Abu al-Tufayl 'Amir b. Wathila, usually counted last, with death given as 100/718 or as late as 107 or 110, attributed to the biographical dictionaries; Common mistakes corrected. Ibn Hajar's Isaba not added as a source entry.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-020",
+   "severity": "medium",
+   "location": "02-01 Musa b. 'Uqba; Summary",
+   "summary": "Unnamed recently published manuscript of Musa b. 'Uqba asserted without details.",
+   "decision": "fixed",
+   "reason": "Removed the unverifiable claim: text now cites the Sachau Berlin fragment (1904), modern reconstructions from quotations, and says claims of further manuscript material are unchecked by the course. No other place in course.yaml or 12.4 mentions the manuscript (grep found none).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-021",
+   "severity": "medium",
+   "location": "02-01 Notes not books; reasons for survival; Worked example; q7 model",
+   "summary": "Reconstruction of oral/written teaching and continuity stated as fact; death dates treated as composition dates.",
+   "decision": "fixed",
+   "reason": "Marked the note-taking model as Schoeler's reconstruction, the absorption explanation as likely rather than documented book by book, death-date subtraction as an upper limit, and separated recorded teacher-pupil contact from report-specific transmission. Schoeler page numbers not added (not verifiable here).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-022",
+   "severity": "high",
+   "location": "02-02 Key idea; Worked example steps 4-5",
+   "summary": "Al-Mansur commission treated as established; al-Tabari's chain via Ibn Humayd and Salama treated as proving the date.",
+   "decision": "fixed",
+   "reason": "Key idea now presents the commission as al-Khatib's later report; worked example says al-Tabari attributes the report to Ibn Ishaq, notes the critics' severe judgment of Ibn Humayd and mixed assessments of Salama (new source: al-Dhahabi, Mizan al-i'tidal entries), and makes the date conditional on the attribution holding.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-023",
+   "severity": "medium",
+   "location": "02-03 Ibn Sa'd; Read the source; Worked example; Summary; Common mistakes",
+   "summary": "Ibn Sa'd's reports equated with extracts from lost books; 'they said' always means combined chain; date 'rests on al-Waqidi alone'.",
+   "decision": "fixed",
+   "reason": "Reports now 'transmitted from al-Waqidi', from lost books or teaching, not necessarily verbatim; 'they said' a strong clue, not proof; the conclusion scoped to 'among the sources compared here' with a note on wider search. Exact passages for each version not supplied.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-024",
+   "severity": "high",
+   "location": "02-04 Two standards; Careful box; q6; Worked example; Common mistakes; Summary",
+   "summary": "Leniency for historical reports presented as uniform; 'forged reports excluded everywhere' confuses quoting with relying.",
+   "decision": "fixed",
+   "reason": "Added the four grades (mild weakness, severe weakness, accusation of lying or forgery, established fabrication), tied leniency to al-Bayhaqi's statement and to mild weakness, presented al-Dhahabi's use of al-Waqidi as his practice against critics like al-Nasa'i, distinguished quoting a fabrication to expose it from relying on it, and said narrative still had standards. q6, Common mistakes, Summary and worked example aligned.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-025",
+   "severity": "medium",
+   "location": "02-04 opening; critics and words; tables",
+   "summary": "Paraphrased verdicts with vague entry citations; blanket claim that every quotation is in the classical books.",
+   "decision": "fixed",
+   "reason": "Replaced the blanket assurance with attribution to the dictionaries cited; added that the tables are paraphrases, that sayings were transmitted and the compiler is not the speaker, that the course cites entries not pages, and that critics' scales differ. Partial: original Arabic wordings, volumes and pages were not added because they cannot be verified here.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-026",
+   "severity": "medium",
+   "location": "03-01 transmission words table; c1; q4; card",
+   "summary": "Za'ama glossed as necessarily doubt, balaghani as 'no chain', akhbarana given one fixed sense.",
+   "decision": "fixed",
+   "reason": "Table now gives usual senses: akhbarana with the later reading-to-teacher convention not universally observed; balaghani as no chain stated here; za'ama as may signal distance, sometimes just 'stated'. c1 category, q4 and the balaghani card revised. New examples with source locators not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-027",
+   "severity": "medium",
+   "location": "03-01 Giving a reference; Worked example step 6",
+   "summary": "Students asked to add their own page to the Ibn Sa'd paraphrase; Guillaume pages unverified.",
+   "decision": "fixed",
+   "reason": "Step 6 now labelled a template with a page placeholder and the reason, distinct from the Guillaume examples; added a note that the Guillaume pages are the course's own and should be checked against the copy used. Partial: no Ibn Sa'd page supplied and Guillaume pages not re-verified against the edition (no copy available).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-028",
+   "severity": "high",
+   "location": "03-02 Read the source, Accounts A and B",
+   "summary": "A and B are reconstructed summaries with course numbering; B's combined chain not shown.",
+   "decision": "fixed",
+   "reason": "Added an explicit statement that the episode numbers are the course's, the paraphrases condense and omit without marking every omission (e.g. the inscriptions in A), B's chain is summarised, and that own work must compare the texts and keep source wording apart from inference. Partial: the full Ibn Sa'd chain and Arabic locators were not supplied because they cannot be verified here.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-029",
+   "severity": "medium",
+   "location": "03-02 three witnesses; Worked example step 5; q1, q8; Summary",
+   "summary": "Agreement among sira, compilation and hadith treated as independent corroboration of age, arbitration, Black Stone.",
+   "decision": "fixed",
+   "reason": "Added a claim-by-claim matrix (rebuilding, Hijr/short foundation, carrying stones, age 35, arbitration) across A, B, Muslim 1333/al-Bukhari 1584, al-Bukhari 1582 and al-Zuhri, showing what each lacks; noted al-Zuhri is not independent of compilers who drew on him; softened 'confirms' and 'independent' in q1, q8, step 5 and Summary. Suffix for Muslim 1333 not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-030",
+   "severity": "high",
+   "location": "03-03 From a count to a CE date; timeline",
+   "summary": "Hybrid lunar/solar chronology with tight ranges that look like confidence intervals; elapsed age vs ordinal year not distinguished.",
+   "decision": "fixed",
+   "reason": "Added cautions that ranges are conditional working ranges not statistical intervals, that alternative counts get separate ranges, that units must be shown, and that age is elapsed while mission year is ordinal; timeline marked as representative markers with derived dates flagged. Both birth computations were already shown. 3.4 fixed too (see SIR101-032); 7.1 and 12.2 belong to other groups.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-031",
+   "severity": "medium",
+   "location": "03-03 nasi' section; Ibn Ishaq passage reading; Summary",
+   "summary": "Postponement of sanctity and intercalation said to have the same consequence.",
+   "decision": "fixed",
+   "reason": "Now distinguishes the models: postponement leaves the year at twelve lunar months and affects month labels; intercalation lengthens some years and keeps seasons; conversions allow for both and the unknowns are stated conditionally. Exact al-Biruni location not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-032",
+   "severity": "high",
+   "location": "03-04 two rules; anchor table; timeline; Worked example",
+   "summary": "Rule age N = 570 + N mixes calculated CE year with possibly lunar ages; derived dates look independently established.",
+   "decision": "fixed",
+   "reason": "Rule now labelled a convenient approximation with a careful method counting back from the Hijra in lunar and solar years; added a note that rows 1-5 derive from the birth and move with it, with the worked lunar/solar check for row 5 (about 605.2 or 604.7); timeline title marks points as representative; worked example entry updated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-033",
+   "severity": "medium",
+   "location": "03-04 atlas",
+   "summary": "Map exercise may depend on an interactive map; routes not labelled as approximate.",
+   "decision": "fixed",
+   "reason": "Stated that the place table is a complete text version and every question can be answered without a map, that distances are modern straight-line approximations, and that the caravan route is a reconstructed corridor, with a text description. Keyboard-access testing of a live map is a platform task and was not done.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-034",
+   "severity": "medium",
+   "location": "04-01 Learn, The routes",
+   "summary": "Western route and one-month journey presented as documented fact despite the trade debate.",
+   "decision": "fixed",
+   "reason": "Labelled the routes a modern schematic reconstruction, separated the earlier incense trade from debated sixth-century traffic (pointing to 6.3), and made the month a rough sira figure varying with itinerary, season and stops; softened 'took a month' in the opening. No dated route evidence or pages added (none can be supplied without invention).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-035",
+   "severity": "low",
+   "location": "04-01 Learn, five-fold geography",
+   "summary": "Scheme attribution, shifting regional terms and vague 'size of western Europe'.",
+   "decision": "fixed",
+   "reason": "Replaced the analogy with 'roughly three million square kilometres', attributed the five-fold division to al-Hamdani with Yaqut using the names, and stated that boundaries are approximate and terms like al-'Arud and Bahrayn shifted. Edition pages not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-036",
+   "severity": "medium",
+   "location": "04-02 Learn, ways of life; lineage as protection",
+   "summary": "Nomad/oasis/town and 'no state', collective revenge, protection stated as universal.",
+   "decision": "fixed",
+   "reason": "Marked the three ways of life as overlapping broad categories; scoped 'no state' to the Hijaz (no king or state authority); said protection was not equally effective; recast collective revenge as patterns the reports describe, varying by tribe and case. Updated summary, exercise option, card and common mistakes.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-037",
+   "severity": "medium",
+   "location": "04-02 Learn, levels of lineage",
+   "summary": "Six-level terminology presented as a fixed pre-Islamic hierarchy; eponyms as units.",
+   "decision": "fixed",
+   "reason": "Labelled the six levels a later scholars' classification (al-Qalqashandi, fifteenth century), noted authors differ (e.g. 'ashira), and explained that each example names an eponym standing for his descendants (Banu Hashim); updated summary and common mistakes. No page locator added for al-Qalqashandi (not verifiable here).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-038",
+   "severity": "medium",
+   "location": "04-03 Learn, Arab clients",
+   "summary": "Ghassanids/Lakhmids as fixed client kingdoms at 600.",
+   "decision": "fixed",
+   "reason": "Added that historians prefer Jafnids/Nasrids, that these were shifting alliances with leading families rather than fixed states, and dated the end of each (Jafnid from the 580s, Nasrid about 602) in the text and summary. Page-specific Fisher citations not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-039",
+   "severity": "medium",
+   "location": "04-03 Learn, war timeline; Sura 30",
+   "summary": "Egypt 'completed' 619; exact chronology; verse vs reports vs synchronisation conflated.",
+   "decision": "fixed",
+   "reason": "Timeline now says Alexandria taken about 619 with occupation consolidated afterwards, with a note that several dates are approximate; added that the verse names no battle or date, that reports differ on the fulfilment (one in al-Tirmidhi links it to Badr, others near al-Hudaybiya, per Ibn Kathir), and that matching them to historians' dates is a modern synchronisation.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-040",
+   "severity": "high",
+   "location": "04-04 Learn, Abraha and inscriptions",
+   "summary": "Murayghan findspot wrongly 'central Arabia'; identifiers, dates and Elephant distinction missing.",
+   "decision": "fixed",
+   "reason": "Findspot corrected to Murayghan in south-western Saudi Arabia, north of Najran; added CIH 541 (548) and Ry 506 / Murayghan 1 (552) and Murayghan 3; stated Ry 506 records a campaign against Ma'add, not a march on Makka, and that older links to the Elephant are unproven; updated worked example, model answer and summary. Robin's 2012 CRAI article not added as a new source because its exact title could not be verified here.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-041",
+   "severity": "medium",
+   "location": "04-04 Learn, Himyar and Aksum chronology",
+   "summary": "Chronology of Yusuf, Aksumite intervention and Abraha's rise needs witnesses and alternatives.",
+   "decision": "fixed",
+   "reason": "Named the dated Bi'r Hima inscriptions, the Syriac letter attributed to Simeon of Beth Arsham, the Book of the Himyarites and the Greek Martyrdom of Arethas; said 523 is fixed epigraphically while the invasion date varies by a year or two around 525; separated Abraha's rise (probably 530s, exact year uncertain, reported by Procopius) in text, model answer and summary.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-042",
+   "severity": "medium",
+   "location": "05-01 Learn, four idols; other shrines",
+   "summary": "Ibn al-Kalbi's reports generalised; Ka'ba drawing every shrine together is an inference.",
+   "decision": "fixed",
+   "reason": "Rewrote the landscape paragraph as 'this later picture': many (not all) tribes, the Ka'ba drawing pilgrims from a number of them, idol-place-tribe links as Ibn al-Kalbi's reports with variants, and the Qur'an naming idols without sites or worshippers. Faris page numbers not added (not verifiable).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-043",
+   "severity": "medium",
+   "location": "05-01 Learn, weighing the sources; pilgrimage and hums",
+   "summary": "'Every source written by Muslims after Islam' ignores the Qur'an's date; epigraphy; generalised customs.",
+   "decision": "fixed",
+   "reason": "Distinguished the Qur'an (contemporary with the mission) from later reports, noted no worshipper's text survives, added that inscriptions attest some deities (e.g. Lat in northern Arabian inscriptions) but from other regions and centuries, and scoped the pilgrimage customs to Makka and not every group. The Bukhari report is already cited precisely (no. 1665).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-044",
+   "severity": "medium",
+   "location": "05-02 Learn, what Makka knew",
+   "summary": "Contact network stated without specific evidence; Arabic Bible absence overstated.",
+   "decision": "fixed",
+   "reason": "Attributed caravans, Jewish dealings, Christian slaves and monks to sira reports (pointing to 6.3 for the scale debate), scoped knowledge to some Makkans, and changed the Arabic Bible point to 'no evidence survives', naming Syriac, Greek and Ge'ez and the open question of oral Arabic transmission.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-045",
+   "severity": "medium",
+   "location": "05-02 Learn, hanifs in the sira",
+   "summary": "'Hanif' suggests an organised group; Qur'anic and historical senses conflated.",
+   "decision": "fixed",
+   "reason": "Added that Ibn Ishaq tells of four individuals, three of whom became Christians, that 'hanifs' for all four is a later label and the evidence shows no formal movement; separated the Qur'anic theological use (3:67) from the sira story; adjusted a review card.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-046",
+   "severity": "medium",
+   "location": "05-03 Learn, poet, muruwwa and markets",
+   "summary": "Mu'allaqat doubters unnamed; market and contest functions presented as established.",
+   "decision": "fixed",
+   "reason": "Named Abu Ja'far al-Nahhas (d. 338/950), in his commentary on the odes, as saying the transmitters did not know the hanging story; marked 'Ukaz functions as reported by later sources; updated exercise explanation and common mistakes. Edition pages for Ibn Rashiq or al-Nahhas not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-047",
+   "severity": "medium",
+   "location": "05-03 Practice, poetry as evidence",
+   "summary": "Inferring ideals from translated poetry without caveats on translation, selection and class.",
+   "decision": "fixed",
+   "reason": "Added a caveat that the poems are the ideals of poets and patrons, selected by later collectors, read in translation that loses metre and ambiguity, and show what a poem praises rather than what every tribe, slave, client or woman did; added a common mistake. Partial: no attributed extract with translation provenance was added, since none could be sourced reliably here.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-048",
+   "severity": "medium",
+   "location": "05-04 Learn, word and root; period label",
+   "summary": "Sunni moral and theological sense of Qur'anic jahiliyya underexplained.",
+   "decision": "fixed",
+   "reason": "Added a paragraph that each of the four verses censures what it qualifies, with the commentators' readings, making Qur'anic jahiliyya a moral and religious category; corrected the paraphrase of Ibn Taymiyya to his point that after the mission jahiliyya may be found in one land or person and not another but no longer covers all people; updated summary. No page locator for Iqtida' added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-049",
+   "severity": "medium",
+   "location": "06-01 Learn, traditional account and offices",
+   "summary": "Qusayy's consolidation and offices framed as documented institutional fact.",
+   "decision": "fixed",
+   "reason": "Labelled the fifth-century date a modern reconstruction by calculation; added the variant versions (arbitration in Ibn Ishaq; keys bought from Abu Ghubshan or left by Hulayl's will, in al-Azraqi and others); stated no source of Qusayy's time survives; softened 'divided as Ibn Ishaq says' to 'broadly as Ibn Ishaq describes'. Partial: no full Ibn Ishaq/al-Azraqi/Ibn Sa'd table.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-050",
+   "severity": "medium",
+   "location": "06-01 Read the source, Qusayy's offices",
+   "summary": "'Kingship' given without the Arabic term or context; risk of reading as monarchy.",
+   "decision": "fixed",
+   "reason": "Gave the Arabic term mulk and the phrase 'a kingship that his people obeyed' as in Ibn Hisham's chapter on Qusayy, and distinguished prestige and sanctuary offices from sovereignty with army, officials and taxes; noted the offices were divided after him. Guillaume page not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-051",
+   "severity": "medium",
+   "location": "06-02 Learn, lineage and protection",
+   "summary": "Family tree as proof; 'town without a ruler' vs Qusayy; protection overgeneralised.",
+   "decision": "fixed",
+   "reason": "Labelled the line as the tradition's genealogy recorded later; reconciled Qusayy's reported authority with the divided offices and clan council of the Prophet's day; added a 'Protection had limits' bullet (Abu Bakr and Ibn al-Dughunna, in al-Bukhari); softened the worked example, model answer and summary.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-052",
+   "severity": "medium",
+   "location": "06-02 Read the source, al-Bukhari 3527",
+   "summary": "Warning hadith used as if it proves the genealogy and clan offices.",
+   "decision": "fixed",
+   "reason": "Added a 'What it does not show' note: the report's purpose is the warning; it names kin groups of the Prophet's day but does not prove earlier generations or the offices, which rest on Ibn Ishaq and the genealogists; softened 'exactly the levels'.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-053",
+   "severity": "high",
+   "location": "06-03 Learn, debate over Makkan trade",
+   "summary": "Claims neither Watt nor Crone denies Syria/Yemen caravans; compresses Crone to scale and goods.",
+   "decision": "fixed",
+   "reason": "Removed the claimed consensus; stated Crone accepted a modest trade with Syria and the fairs, added her reading of the ilaf reports as exegetical stories and that her critique covered geography, routes and reliability; listed what is contested (routes, destinations, goods, scale, consequences, reliability). Serjeant was already cited. Page-specific theses not added (not verifiable here).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-054",
+   "severity": "medium",
+   "location": "06-03 Learn, Year of the Elephant",
+   "summary": "Abraha said to die 'on the way back'; Ibn Ishaq has him die after reaching San'a.",
+   "decision": "fixed",
+   "reason": "Corrected to: stricken, carried back, and died after reaching San'a, as Ibn Ishaq says, in the narrative list and the q6 model answer; added that no inscription records the march, so no epigraphic date exists, and aligned the campaign date to 552.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-055",
+   "severity": "medium",
+   "location": "06-04 Learn, Alliance of the Virtuous",
+   "summary": "Merchant episode, oath and remark all attributed to Ibn Ishaq; disputed date.",
+   "decision": "fixed",
+   "reason": "Separated the merchant episode (other reports, not Ibn Ishaq's account in Ibn Hisham) from Ibn Ishaq's meeting and oath and from the remark he records with its own chain; noted hadith variants in other wording; marked the age after Fijar as approximate; updated the order exercise prompt and q7 model.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-056",
+   "severity": "medium",
+   "location": "06-04 Learn, blood-money and limits of violence",
+   "summary": "'No one fought at all' contradicts Fijar; 100-camel standard unattributed.",
+   "decision": "fixed",
+   "reason": "Changed to fighting forbidden by custom with reported violations (the Fijar wars); separated the redemption narrative of 'Abd Allah from the later jurists' hundred-camel standard, noted amounts varied by tribe and case, and dropped 'a hundred' from a classify item; no ruling in the museum's voice.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-057",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.1, lineage objective",
+   "summary": "Objective says lineage to Hashim on both sides, but the maternal line meets the paternal at Kilab.",
+   "decision": "fixed",
+   "reason": "The lesson already traced both lines to Kilab; the wrong wording was the module 7 lesson 1 objective in course.yaml, which now traces both lines to Kilab, through Hashim on the father's side and Zuhra on the mother's.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-058",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, day, month and year",
+   "summary": "Al-Falaki's 9 Rabi' al-Awwal / 20 April 571 lacks calendar convention and is given too precisely.",
+   "decision": "fixed",
+   "reason": "Now named as a proposed reconstruction from his essay on the pre-Islamic Arabian calendar, stated as a Julian date (20 April 571 Julian was a Monday, checked by calculation), with its assumptions listed; review card and q4 item updated. No page locator added, since none could be verified.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-059",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, reports of the birth itself",
+   "summary": "Alternative timing of 'Abd Allah's death misattributed to Ibn Ishaq; naming scene and 'later additions' overstated.",
+   "decision": "fixed",
+   "reason": "Ibn Ishaq's version (death during the pregnancy) now separated from Ibn Sa'd's reports of a death after the birth (matching lesson 7.2); naming attributed to Amina's report in Ibn Ishaq and the rarity of the name to later scholars; 'later additions' replaced by 'first attested only in later sources', with late attestation not treated as proof of late origin.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-060",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, herdsman and orphan",
+   "summary": "Bukhari 2262 does not say he was a boy in Abu Talib's house or earned the household's keep.",
+   "decision": "fixed",
+   "reason": "The section now cites no. 2262 and states only what it says (herding for the people of Makka for qirats); the age and Abu Talib household link are labelled an inference of later biographers, and the earlier forward reference 'the boy worked, as the next section shows' was removed.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-061",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, fosterage",
+   "summary": "Halima's narrative and Muslim's chest-opening report merged into one chronology.",
+   "decision": "fixed",
+   "reason": "The two reports are now set out separately: Ibn Ishaq for the two men in white, Halima's fear and the return; Muslim (Anas) for Jibril, the boys and the nurse, which gives no name, age or return. The return age is marked uncertain; the chronology table, q6 model and Summary updated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-062",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, Bahira; Read the source",
+   "summary": "Passage extract stops before the disputed Abu Bakr/Bilal ending; al-Dhahabi's verdict needs a locator.",
+   "decision": "fixed",
+   "reason": "Partial: the ending (Abu Talib sends him back, Abu Bakr sends Bilal, the monk gives bread and oil) is summarised in Learn; Read the source now says the extract stops before it and points to the full text; al-Dhahabi's comment is located in Tarikh al-Islam's sira section, with an explicit note that no edition/page is quoted, and meeting, signs and ending are distinguished. The museum passage record (an excerpt) was not changed, and no Arabic quotation of al-Dhahabi was added because it could not be verified.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-063",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, youth and trade",
+   "summary": "Second journey and monk risk being read as corroborating Bahira through shared motifs.",
+   "decision": "fixed",
+   "reason": "Replaced 'same family of reports' with an explicit separation of the two journeys (age, merchant, monk unnamed in Ibn Ishaq and called Nestor by Ibn Sa'd) and a statement that similar motifs are not corroboration.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-064",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, marriage and children",
+   "summary": "Children's names and count transmitted with variants; one list looks definitive.",
+   "decision": "fixed",
+   "reason": "Corrected a wrong attribution: Ibn Ishaq (Ibn Hisham) names al-Qasim, al-Tayyib and al-Tahir, while the common later count, recorded by Ibn Sa'd, has two sons with al-Tayyib and al-Tahir as epithets of 'Abd Allah. Table caption, c1 prompt and feedback, q6 model and Summary now give two or three sons by source; Khadija's age variants were already present. No page locators added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-065",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, retreat at Hira'; Read the source",
+   "summary": "Retreat chronology mixes Bukhari 3 with Ibn Ishaq's month each year; extract does not support the duration.",
+   "decision": "fixed",
+   "reason": "Bukhari's 'a number of nights' is now separated from Ibn Ishaq's month each year; the gloss 'wa huwa al-ta'abbud' is noted as attributed by commentators (Ibn Hajar) to al-Zuhri; the Khadija extract is said not to bear on duration; i'tikaf and reconstruction of a pre-Islamic rite are cautioned against; a q4 item and a Common mistake added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-066",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.1, Read the source; specification primary reading",
+   "summary": "Specification promises the report read in full with facing translation; the lesson gives stages and a partial extract.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now states that the site shows short extracts, that its stages summarise all of no. 3, and where to read the full text, and a two-row variant table distinguishes nos. 3 and 4953. The full Arabic text and checked translation were not supplied: the museum passage records are excerpts and data/ is read-only. The promise 'read in full' / 'facing translation' is in course.yaml (module 8 primary_source and reading r6 note) and is flagged to the specification group.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-067",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, account in Ibn Hisham",
+   "summary": "Comparison labels Bukhari's encounter 'awake', which the report does not say.",
+   "decision": "fixed",
+   "reason": "The comparison table now says al-Bukhari's report does not state whether he was awake or asleep, while 'Ubayd's account says asleep explicitly; the q7 model answer was corrected to match.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-068",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.1, stages (stage 7); Read the source",
+   "summary": "Stage summary credited to no. 3 says Waraqa wrote the Gospel in Arabic; no. 3 says Hebrew, and quotes 96:1-3 not 96:1-5.",
+   "decision": "fixed",
+   "reason": "Verified against the museum records passage/bukhari-api-3 (Hebrew) and passage/bukhari-api-4953 (Arabic). Stage 4 and stage 7 now follow no. 3, a two-row variant table (writing; verses quoted) was added with an instruction not to merge them, and the 4953 'What it shows' note now marks Arabic as that version's wording.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-069",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, direct speech",
+   "summary": "'Will they drive me out?' labelled as Waraqa's words; the Prophet asks it.",
+   "decision": "fixed",
+   "reason": "Changed to 'the Prophet's question \"Will they drive me out?\" and Waraqa's answer'; stage 7 and the exercises already attributed it correctly.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-070",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, who believed first?",
+   "summary": "Category should be 'adult free man'; Abu Hanifa attribution unverified.",
+   "decision": "fixed",
+   "reason": "'Adult free man' now used in the text, c1, q1 feedback, q4, worked example, Summary and card, with a note that 'Ali was free but a boy; the attribution is now 'Ibn Kathir reports it and attributes it to Abu Hanifa', with a note that the course gives no earlier source. No exact page for Ibn Kathir added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-071",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, early believers as a group",
+   "summary": "Group features presented as if demographic statistics of the whole community.",
+   "decision": "fixed",
+   "reason": "The section now states the evidence base (named believers in later lists, approximate ages), attributes the features to Watt's reading, notes selection effects and that adding or dropping names changes the picture; the Summary line is qualified.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-072",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, private and public call",
+   "summary": "Three years is Ibn Ishaq's chronology; 'O morning!' over-literal.",
+   "decision": "fixed",
+   "reason": "The three years were already attributed to Ibn Ishaq and Bukhari 4801 was already said not to date the scene; the cry is now rendered as an alarm cry (ya sabahah) with the literal sense given as a note, in Learn, the course translation of the passage, c2, q5, q6 model and the card.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-073",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, house of al-Arqam",
+   "summary": "Lesson may imply a fixed headquarters and dated phase the evidence does not establish.",
+   "decision": "fixed",
+   "reason": "Rewrote the closing sentences to give the role the reports assign, to say that 'headquarters' and a fixed period go beyond the reports, and qualified the Summary (mainly Ibn Sa'd and later writers; no exact dates). The existing exercises already required the limits.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-074",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, early suras and themes",
+   "summary": "Whole-sura labels and sura 107 used as a settled first-phase snapshot.",
+   "decision": "fixed",
+   "reason": "Partial: theme 3 now notes that sura 107's dating is disputed and points to 89 and 90; sura 99's disputed label is also noted, and the Summary flags 99 and 107. The limits section already distinguishes traditional and stylistic ordering and composite suras. No page locators for al-Suyuti or Sinai were added, as none could be verified.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-075",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, worked example, themes",
+   "summary": "Social realities inferred from exhortations.",
+   "decision": "fixed",
+   "reason": "Added a 'what the text says / what may be inferred / what further evidence is needed' paragraph applying to every theme, a line in the worked example's limits step, and a Common mistake on reading an exhortation as a statistic.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-076",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, stated and inferred motives",
+   "summary": "Collective reported speech and historians' motives risk being read as individual motives.",
+   "decision": "fixed",
+   "reason": "Partial: added a paragraph separating reported utterance, inferred motive and structural context, noting that the Qur'an's reports are collective and unnamed and that reported speech does not prove sincerity, and attributing differing readings. No page numbers for Watt or Brown added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-077",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, Read the source, 'Utba's report",
+   "summary": "Paraphrase punctuated as direct dialogue; the chain's unnamed informant is not stated.",
+   "decision": "fixed",
+   "reason": "The passage is recast as indirect speech and labelled a paraphrase, not a translation; the chain (Ibn Ishaq from Yazid b. Ziyad from Muhammad b. Ka'b al-Qurazi, who was told by an unnamed informant) is stated with a cross-reference to lesson 1.4, which uses the same example; 'What it does not show' warns against reading private motives from it.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-078",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, persecution and protection",
+   "summary": "Named persecution stories, deaths and the 16:106 link need distinct support and confidence.",
+   "decision": "fixed",
+   "reason": "Partial: Sumayya's death and 'first to die' now attributed to Ibn Sa'd, Khabbab's hot irons to the biographical sources, the 16:106 link to the commentators as an occasion report separate from the sira; a 'How firm are these details?' paragraph sorts each detail by source type; table and q6 model adjusted. Page-level locators not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-079",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, conversions of Hamza and 'Umar",
+   "summary": "Conversion narratives taught as connected scenes; dialogue and sequence less certain than the social effect.",
+   "decision": "fixed",
+   "reason": "Partial: added that both accounts of 'Umar's conversion are narrative reports reaching Ibn Ishaq by different routes and not in al-Bukhari or Muslim, that speeches and sequence (and Hamza's words) should be given as attributed accounts, and that the effect is better attested (Ibn Mas'ud in al-Bukhari). Full chains for each version were not printed because they could not be verified here.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-080",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.3, two emigrations",
+   "summary": "Eighty-three is Ibn Ishaq's total of all Abyssinian emigrants, with 'Ammar doubtful, not a count of the second wave.",
+   "decision": "fixed",
+   "reason": "The text now gives eighty-three as Ibn Ishaq's total of named men across the emigrations, excluding small children and those born there, with his own doubt about 'Ammar b. Yasir, and warns against adding it to the first group; c1 items, q5 cloze, q6 model, Summary and a card (no longer 'led') updated. Alternative counts are only pointed to (Ibn Sa'd), not quoted with edition citations.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-081",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, audience before the Negus and standing",
+   "summary": "Ibn Ishaq and Ahmad share one route; Bukhari 3877 supports only the Negus's death and prayer; vague grading.",
+   "decision": "fixed",
+   "reason": "Partial: the chain (Ibn Ishaq from al-Zuhri from Abu Bakr b. 'Abd al-Rahman b. al-Harith from Umm Salama) is stated, Ahmad's version is said to share it and not to be independent corroboration, the unattributed 'many hadith scholars judged the chain good' is removed in favour of 'name the scholar if you cite a grading', and 3877 is limited to the funeral prayer; q7 model, worked example and Summary updated. No Musnad number or named grading added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-082",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4, story and modern scholars; seminar model",
+   "summary": "Shared Sunni doctrine of protection in conveying revelation is not stated before the narrative.",
+   "decision": "fixed",
+   "reason": "Added 'Two questions to keep apart' before the story: the shared Sunni doctrine of protection in conveying revelation, the historical question of the reports' origin, and the separate sound prostration report; Ibn Hajar's finding of a basis is stated not to mean accepting the words as revelation; modern Sunni scholarship (al-Albani) now precedes the academic view; worked example, q7 model, Summary and the Ibn Hajar card updated. No verdict in the museum's voice.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-083",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4, story as reports give it; Qur'an 22:52",
+   "summary": "22:52 paraphrased as Satan casting into every prophet's recitation, turning one tafsir into the verse's assertion.",
+   "decision": "fixed",
+   "reason": "The link between 22:52 and the story is now attributed to the reports; the verse is referenced separately, and the commentators' two main senses of tamanna/umniyya (recited/recitation and wished/wish) are reported with [tabari] [ibnkathir], without choosing; worked example, q7 model and Summary no longer say '22:52 was revealed/followed' in the course's voice.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-084",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4, how to run the seminar",
+   "summary": "Group rounds, oral presentation and inter-group questions assume participants in a solo course.",
+   "decision": "fixed",
+   "reason": "Replaced with a solo written seminar: position cards for the three classical scholars (checked against c2 and the Summary), argument classification and method questions (linked to q4), and a written comparison checked against q7's rubric and model and the worked example; the introduction now says the seminar is done alone in writing.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-085",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, three classical judgments",
+   "summary": "Ibn Hajar's treatment reduced to one harmonization.",
+   "decision": "fixed",
+   "reason": "Partial: Ibn Hajar's discussion is now split into his view of the chains (some mursal routes with narrators meeting the Sahih standard), his conclusion that the story has some basis, and the several explanations he weighs as possibilities (e.g. Satan's voice in a pause heard by the idolaters), not one settled reconstruction. No Arabic quotation or edition/page added; the text says so.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-086",
+   "severity": "medium",
+   "location": "10-01 Learn, document and ending; Read the source; q4",
+   "summary": "Termite story and composite ending must be kept apart from the boycott that al-Bukhari attests.",
+   "decision": "fixed",
+   "reason": "Separated no. 3058 (place of the oath) from no. 1590 (terms, flagged as a possible narrator's gloss); stated that al-Bukhari says nothing of the document, length or ending; marked the termite story as sira narrative without sound chains, with differing versions. Exact chain analysis of each sira variant was not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-087",
+   "severity": "medium",
+   "location": "10-01 Learn, valley and hardship; length",
+   "summary": "'Confined' implies a sealed prison; year 7 to 10 dating is a later reckoning.",
+   "decision": "fixed",
+   "reason": "Added that the reports describe economic and social exclusion, not walls or guards, with unclear limits on movement; marked the usual year 7 to 10 dating as a later reckoning from the reported lengths.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-088",
+   "severity": "high",
+   "location": "10-02 Learn, faith of Abu Talib",
+   "summary": "Mainstream Sunni reading of Bukhari 1360 / Muslim 24 needs stating plainly, with named commentary and the minority views placed.",
+   "decision": "fixed",
+   "reason": "Restated the majority position as the plain reading of the report (he died on the religion of 'Abd al-Muttalib and refused the profession), cited Bukhari 1360 and Muslim 24 (new source entry), named al-Nawawi's commentary on Muslim and Ibn Hajar's al-Isaba, placed Dahlan as a minority within Sunni scholarship, and separated reported words from any judgment of fate. Editions and pages for Dahlan and al-Mufid were not added (not invented).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-089",
+   "severity": "medium",
+   "location": "10-02 Learn, household after Khadija",
+   "summary": "Motives for the marriages to Sawda and 'A'isha stated as causal fact.",
+   "decision": "fixed",
+   "reason": "Attributed the proposal to Khawla's report in Ibn Sa'd, said the report does not give the Prophet's reasons, marked household need and alliance motives as later readings, and separated contract from later move. Also corrected 'four daughters at home' (Zaynab was married and Ruqayya in Abyssinia).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-090",
+   "severity": "medium",
+   "location": "10-03 Learn, journey to Ta'if; Read the source",
+   "summary": "No extract of Bukhari 3231; the supplication's weakness stated without a named critic.",
+   "decision": "fixed",
+   "reason": "Added a paraphrased passage of Bukhari 3231 (no museum record exists, so marked paraphrase); stated it supports only the core, not 'Addas, the orchard or the prayer; explained the prayer's transmission limit (Ibn Ishaq via Muhammad b. Ka'b al-Qurazi, not an eyewitness) and named al-Albani as judging it weak.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-091",
+   "severity": "medium",
+   "location": "10-03 Learn, return to Makka; Summary; exercises",
+   "summary": "Jinn at Nakhla conflated with the return from Ta'if.",
+   "decision": "fixed",
+   "reason": "Attributed the Ta'if link to Ibn Ishaq, added the Ibn 'Abbas report (Bukhari and Muslim: on the way to 'Ukaz, linked with sura 72) and Ibn Mas'ud's report in Muslim, noted Ibn Kathir's discussion of one occasion or several; updated cloze, model, Summary and Common mistakes.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-092",
+   "severity": "high",
+   "location": "10-04 Learn, nature of the journey; exercises",
+   "summary": "'A'isha/Mu'awiya reports from Ibn Ishaq shown with apparent parity to the sound hadith.",
+   "decision": "fixed",
+   "reason": "Named al-Nawawi (new source) and Ibn Hajar for the majority bodily-and-awake view; explained that Ibn Ishaq gives 'A'isha's words from unnamed members of Abu Bakr's family and Mu'awiya's through a later narrator, neither a witness; relabelled the vision view as a minority; updated q4, q7 model and Common mistakes.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-093",
+   "severity": "medium",
+   "location": "10-04 Learn, verses and date; c2; worked example",
+   "summary": "53:13-18 dispute over who was seen; 'all reports' and the Rajab claim need named references.",
+   "decision": "fixed",
+   "reason": "Added the Companions' dispute ('A'isha and Ibn Mas'ud: Jibril; Ibn 'Abbas in Muslim: with the heart) citing al-Nawawi; softened 'all the reports'; reattributed the rejection of 27 Rajab to Ibn Taymiyya as quoted by Ibn al-Qayyim in Zad al-ma'ad (new source), with Ibn Hajar listing Rajab as one opinion. Volume/page for Fath al-Bari not added (not invented).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-094",
+   "severity": "medium",
+   "location": "11-01 Learn, oasis and peoples",
+   "summary": "Five-group outline hides smaller groups, mixed alliances and uncertain placement.",
+   "decision": "fixed",
+   "reason": "Marked placings as approximate with no source giving boundaries; added smaller Jewish groups attached to Arab clans (the Madina document's 'Jews of the Banu 'Awf') and that alliances were not fixed blocs. No map exists in the lesson; the table is already text.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-095",
+   "severity": "medium",
+   "location": "11-01 Learn, why Yathrib needed an arbiter; worked example; q7",
+   "summary": "Wish for an arbiter is Watt's reconstruction, not Bukhari 3777's statement.",
+   "decision": "fixed",
+   "reason": "Distinguished what 'A'isha's report states from Watt's reconstruction, noted Yathrib was not of one mind, and updated the worked example, q7 model and Common mistakes. Page references to Watt not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-096",
+   "severity": "high",
+   "location": "11-02 Learn, first pledge; Read the source; worked example",
+   "summary": "Bukhari 3893 does not itself identify the first pledge or the number twelve.",
+   "decision": "fixed",
+   "reason": "Attributed the first-pledge identification, terms and number to Ibn Ishaq; set out Bukhari 18 and 3893 separately (3893 names 'Ubada as a naqib, chosen at the second pledge, and differs in wording); noted Ibn Hajar's discussion and that 60:12 is later and Madinan; updated c1 prompt and worked example.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-097",
+   "severity": "medium",
+   "location": "11-02 Learn, second pledge; what it meant",
+   "summary": "Al-'Abbas's religious status and 'handing over' responsibility stated without attribution.",
+   "decision": "fixed",
+   "reason": "Attributed 'still of his people's religion' to Ka'b's report, noted other reports of earlier hidden conversion and the disputed date, and marked the handing-over reading as Watt's inference from the speech. Numerical variants were already kept distinct.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-098",
+   "severity": "medium",
+   "location": "11-03 Learn, where the emigrants arrived",
+   "summary": "Damp-climate cause of the fevers is inference beyond the reports.",
+   "decision": "fixed",
+   "reason": "Attributed the fevers to 'A'isha's report (Bukhari 3926, added to sources) on Abu Bakr and Bilal, removed the climatic explanation and labelled such explanations as modern inference. The Abu Salama qualification was kept.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-099",
+   "severity": "medium",
+   "location": "11-03 Learn, Suhayb; why small groups",
+   "summary": "2:207 link to Suhayb is a tafsir link; individual stories are not statistics.",
+   "decision": "fixed",
+   "reason": "Stated the verse names no one, the link is an occasion report, and al-Tabari gives other readings; reframed the small-groups section as inference from examples, noting al-Bara's report of 'Umar arriving with twenty.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-100",
+   "severity": "medium",
+   "location": "11-04 Learn, council; reading the night",
+   "summary": "Composite council narrative may overstate what 8:30 supports.",
+   "decision": "fixed",
+   "reason": "Added Ibn Ishaq's chain (Ibn 'Abbas via Mujahid, with an unnamed first link), al-Tabari's several versions, and that 8:30 supports the plotting but not venue, speakers or words; split the 'wide support' paragraph claim by claim. Exercises already keep verse and link apart.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-101",
+   "severity": "low",
+   "location": "11-04 Learn, where this course ends",
+   "summary": "Boundary between SIR101 and SIR102 blurred.",
+   "decision": "fixed",
+   "reason": "Defined the end: SIR101 includes the permission, the preparations in Abu Bakr's house and the departure from the Prophet's door; SIR102 starts when he and Abu Bakr set out together. Aligning course.yaml and SIR102 is outside this group.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-102",
+   "severity": "high",
+   "location": "12-01 Learn, reconstructing an early core",
+   "summary": "Isnad-cum-matn presented as proving a real source and excluding invention.",
+   "decision": "fixed",
+   "reason": "Recast the method as inferential, stated its limits (dates a stage, not the event; cannot exclude editing; Cook's spread-of-isnad critique, new source), added a miniature comparison with alternative explanations, and softened q1 and c2. Page references to Schoeler, Motzki and Gorke not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-103",
+   "severity": "medium",
+   "location": "12-01 Learn, Muslim biographies; Read the source",
+   "summary": "Sealed Nectar described as consistently noting weak reports; prize not authentication; Donner's types too fixed.",
+   "decision": "fixed",
+   "reason": "Reworded the prize as a Muslim World League competition first prize awarded in 1979, said the book does not grade every report and a prize is not authentication, and added that Donner's types are ideal types and Muslim and academic scholarship overlap. Preface quotations were not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-104",
+   "severity": "medium",
+   "location": "12-02 Learn, suggested frame; q7",
+   "summary": "Frame omits the Night Journey and does not yield a clear 20 to 25 count.",
+   "decision": "fixed",
+   "reason": "Added the Night Journey and Ascension (and the permission to leave) to the frame, counted the 25 options and named which cells combine events, explained how pre-birth topics become dated entries, and revised q7 to 20 to 25 entries with a 23-entry model.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-105",
+   "severity": "medium",
+   "location": "12-02 Read the source; worked example",
+   "summary": "Model entry lacks claim-level support and does not separate what 8:30 and Bukhari 3905 support.",
+   "decision": "fixed",
+   "reason": "Added a 'which source supports which claim' line, separated reported from derived dates, named the book and number for al-Bukhari, and explained what 3905 and 8:30 each support. Edition-specific page locators for Ibn Ishaq were not invented.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-106",
+   "severity": "high",
+   "location": "12-03 Learn, three levels of support; Common mistakes",
+   "summary": "Rubric downgrades sound single-line reports and conflates hadith grading with historical corroboration.",
+   "decision": "fixed",
+   "reason": "Rewrote the level table so a sahih report, even single-line, can make an entry well supported; added three separate questions (critics' grading, independence of lines, coverage of the detail or date); cited al-Shafi'i's al-Risala on khabar al-wahid (new source); said dependent weak accounts count as one line; updated c1 and Common mistakes.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-107",
+   "severity": "high",
+   "location": "12-03 revisions table; worked example; q7 model",
+   "summary": "Bahira labelled as a whole; birth-date revision asserts the Year of the Elephant flatly.",
+   "decision": "fixed",
+   "reason": "Split the Bahira entry into meeting, signs, disputed ending and date with a level for each; rewrote the birth revision as 'the common tradition places the birth in the Year of the Elephant; about 570 is derived and contested' in the table and q7 model.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-108",
+   "severity": "medium",
+   "location": "12-04 Learn, compilers table",
+   "summary": "Table omits al-Baladhuri; Musa described only as known through quotations.",
+   "decision": "fixed",
+   "reason": "Labelled the table a selection, added al-Baladhuri (about 279/892, Ansab al-ashraf), described Musa as known from quotations and the Berlin manuscript selection as in lesson 2.1, and marked 'Urwa's death as about 94/713.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-109",
+   "severity": "high",
+   "location": "12-04 Learn, Makkan period in ten sentences; q6 model",
+   "summary": "Ten-sentence review omits the Night Journey, compresses the emigrations, and is overconfident on Bahira and the private call.",
+   "decision": "fixed",
+   "reason": "Rebalanced the ten sentences: added the Night Journey with its disputed date, both Abyssinian waves and the return, Hamza and 'Umar, attributed the Syria journey with al-Tirmidhi's grading and al-Dhahabi's doubts and the three-year private call to the sira writers, and tied each citation to the claim it supports (sources list updated, Muslim added). q6 model updated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-110",
+   "severity": "medium",
+   "location": "12-04 Learn, how to use this review",
+   "summary": "Unseen assessment bank and alternate-answer feedback not demonstrated.",
+   "decision": "fixed",
+   "reason": "Partial: corrected the text so module practice sets and the final assessment are described as planned, not existing; added a self-check for a comparison task with a four-question self-scoring guide and a note that more than one classification can be right. An unseen-extract bank and retake variation cannot be supplied by editing and are not added.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-001",
+   "severity": "high",
+   "location": "Lesson 3.1, Your turn q7 explanation",
+   "summary": "Feedback said a combined chain 'guarantees the group as a whole'.",
+   "decision": "fixed",
+   "reason": "Rewrote the explanation: a combined chain attributes the composite account to the named group, does not show that each member supplied or accurately transmitted every part, and leaves accuracy and each informant's role to be investigated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-002",
+   "severity": "medium",
+   "location": "Lesson 3.1, Read the source, Abu Talib's ode and its commentary",
+   "summary": "Ibn Hisham's editorial formula paraphrased as 'what I hold to be genuine'.",
+   "decision": "fixed",
+   "reason": "Paraphrase now reads 'what has proved sound to me of this ode', and the commentary distinguishes his own reserve about what reached him from the poetry experts' wider rejection. Partial: the wording was not collated here against a printed Arabic edition; no review card depended on it.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-003",
+   "severity": "medium",
+   "location": "Lesson 3.2, Learn method step 3; Worked example step 3; q1 feedback",
+   "summary": "'What two tellings share is your firmest ground' stated as an unconditional rule.",
+   "decision": "fixed",
+   "reason": "Step 3 is now a descriptive record, with weighing moved to step 5 and a warning that shared material can come from a common error, informant or motif and that a single reliable telling can outweigh it. Added a counterexample to the q1 feedback and a note in the worked example that both compilers drew on al-Zuhri.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-004",
+   "severity": "medium",
+   "location": "Lesson 3.3, Worked example step 5",
+   "summary": "Sensitivity analysis gave only the ten-year alternative, omitting the fifteen-year count.",
+   "decision": "fixed",
+   "reason": "Step 5 now has a table for the 10-, 13- and 15-year counts on one stated convention (617 to 618; 614 to 615; 612 to 613), and separates the working range 614 to 615 from the full envelope of about 612 to 618.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-005",
+   "severity": "medium",
+   "location": "Lesson 3.3, Read the source, Bukhari 3934",
+   "summary": "Drew from Sahl's report that nobody kept a running count of mission years.",
+   "decision": "fixed",
+   "reason": "Now says the report establishes the epoch adopted for the Muslim era only, and that whether earlier relative dating existed or al-Waqidi's 'year of the prophethood' was received or worked out later is a separate question the report does not settle.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-006",
+   "severity": "high",
+   "location": "Lesson 3.4, Learn 'Firm report or calculation'; c2; review card",
+   "summary": "F defined as 'without dispute' but illustrated with age forty despite the forty-three variant.",
+   "decision": "fixed",
+   "reason": "Separated degree of support from the presence of variants: F is a strongly supported mainstream datum (sound collections and main compilers, or two independent reference points agreeing) with variants named; R rests on the compilers with variants of real weight. Updated the c2 reasons, its feedback, the review card and the q6 model answer; no key changed.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-007",
+   "severity": "medium",
+   "location": "Lesson 3.4, Read the source, Bukhari 3896; q6 model",
+   "summary": "'Urwa's statement taught beside Ibn 'Abbas's without marking it as a Successor's statement.",
+   "decision": "fixed",
+   "reason": "Citation and paraphrase now label it a statement of the Successor 'Urwa transmitted by Hisham (checked against passage/bukhari-api-3896), with a paragraph explaining it is not eyewitness or prophetic and why it is still a useful anchor; the q6 model now grounds the F mark on the agreement with al-Waqidi's year 10.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-008",
+   "severity": "medium",
+   "location": "Lesson 4.1, Before you start pre2; Common mistakes",
+   "summary": "Sources classified by date alone, e.g. a tenth-century geographer as 'later synthesis'.",
+   "decision": "fixed",
+   "reason": "Each pre2 item now names the claim the source is used for, the reasons distinguish own-time observation from retrospective application, and the explanation separates original observation, compilation and reconstruction; the Common mistakes line was aligned.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-009",
+   "severity": "high",
+   "location": "Lesson 4.2, Read the source 9:97; Learn on badw and hadar",
+   "summary": "A'rab presented as distinct from 'the settled believers', ignoring believers among them in 9:99.",
+   "decision": "fixed",
+   "reason": "The passage block now shows 9:97-99 and the commentary explains that a'rab are the Bedouin, with 9:97-98 censuring some and 9:99 describing believers among them, so the term is not a category of unbelief; the Learn sentence and the source line were aligned. No exercise implied the binary.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-010",
+   "severity": "medium",
+   "location": "Lesson 4.2, Read the source 49:13",
+   "summary": "The verse's criterion of taqwa was reduced to generic 'conduct'.",
+   "decision": "fixed",
+   "reason": "Names taqwa as the criterion, notes Pickthall's 'best in conduct' beside other renderings, glosses the root w-q-y, and attributes the contrast with pride in descent to al-Tabari and Ibn Kathir instead of generalising about pre-Islamic Arabs.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-011",
+   "severity": "medium",
+   "location": "Lesson 4.3, Your turn q1; war timeline",
+   "summary": "Question implied Khusraw II ruled for the whole war of 602 to 628.",
+   "decision": "fixed",
+   "reason": "q1 now asks who opened the war and ruled for most of it, and its feedback and the timeline add Khusraw's deposition in 628 and Kavad II's peace, with a sentence after the timeline.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-012",
+   "severity": "medium",
+   "location": "Lesson 4.3, Read the source, Tirmidhi 3194",
+   "summary": "Extract stops before the outcome; narrator and al-Tirmidhi's grading omitted.",
+   "decision": "fixed",
+   "reason": "Added an attributed summary of the ending (six years pass, Romans prevail in the seventh, Abu Bakr faulted for naming six, many accept Islam), the narrator Niyar b. Mukram al-Aslami and al-Tirmidhi's composite grading hasan sahih gharib, and noted that the report's years count from the wager, not modern dates. The extract itself (museum record) is unchanged.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-013",
+   "severity": "medium",
+   "location": "Lesson 4.4, Learn on Najran; Read the source, 85:4-8; review card",
+   "summary": "Najran identification of the ditch presented without the unnamed hadith in Muslim 3005.",
+   "decision": "fixed",
+   "reason": "Added an attributed paragraph: Muslim 3005 from Suhayb names neither king nor place, Ibn Ishaq links the ditch to Dhu Nuwas at Najran, and Ibn Kathir sets both side by side and reports other identifications; wording elsewhere now says 'many commentators', and the review card was corrected. Added muslim and ibnkathir to the lesson's sources.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-014",
+   "severity": "medium",
+   "location": "Lesson 5.1, Learn 'God and the gods'; Common mistakes; Summary",
+   "summary": "Shirk presented as the Qur'an's single charge 'rather than denial of God'.",
+   "decision": "fixed",
+   "reason": "Scoped the statement to interlocutors who acknowledged God while associating partners (citing 29:61 and 39:3), added that the Qur'an also answers deniers of the resurrection (45:24), and kept shirk as one form of kufr; Common mistakes, Summary and the source line were aligned.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-015",
+   "severity": "low",
+   "location": "Lesson 5.2, Learn, Christian communities; q6 model",
+   "summary": "'In the Yemen, at Najran' conflates the historical region with the modern state.",
+   "decision": "fixed",
+   "reason": "Najran is now placed in the southern borderlands of Arabia, then under the Himyarite kings of the Yemen, today in south-western Saudi Arabia, with a note that ancient divisions do not match modern borders; the q6 model was aligned. No map is added (the lesson has none).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-016",
+   "severity": "high",
+   "location": "Lesson 5.3, Read the source, Bukhari 2098 and Qur'an 2:198",
+   "summary": "Ibn 'Abbas's 'in the seasons of the pilgrimage' described as an addition without stating its non-canonical status.",
+   "decision": "fixed",
+   "reason": "The paraphrase brackets the phrase, and the commentary states it is not part of the Qur'an's text but a non-canonical (shadhdh) reading reported from Ibn 'Abbas that Ibn Hajar in Fath al-Bari treats as explanation, while the Tanzil verse shown is the canonical text, unchanged; Fath al-Bari added to the sources.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-017",
+   "severity": "medium",
+   "location": "Lesson 5.4, Read the source, Bukhari 30",
+   "summary": "Ghulam translated as 'servant', hiding that he was enslaved.",
+   "decision": "fixed",
+   "reason": "Translation now reads 'his slave (ghulam)' (checked against passage/bukhari-api-30), and a new paragraph explains the setting and summarises, as attributed Prophetic instruction recorded by al-Bukhari, the rest of the report (those under one's authority are 'your brothers', to be fed and clothed as oneself), without passing judgment on the institution.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-018",
+   "severity": "medium",
+   "location": "06-01 Worked example",
+   "summary": "Worked example names 'Abd al-Muttalib as holder of the water and feeding 'in the Prophet's youth', though he died when the Prophet was eight.",
+   "decision": "fixed",
+   "reason": "Task, step 2 and the model account now cover the early childhood up to the grandfather's death; step 2 adds that Ibn Ishaq reports the siqaya passing to al-'Abbas, who held it at the conquest, and warns against extending one generation's holder to the whole period.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-019",
+   "severity": "low",
+   "location": "06-02 Read the source (Bukhari 3527)",
+   "summary": "'Widening levels of lineage' is wrong; the groups narrow toward individuals.",
+   "decision": "fixed",
+   "reason": "Now 'successively narrower groups, then individuals', with a note that the hadith names groups and persons, not the genealogists' technical levels.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-020",
+   "severity": "medium",
+   "location": "06-02 Worked example; q4",
+   "summary": "Exercise ranks Bilal's suffering above Abu Bakr's and implies Abu Bakr was shielded by his clan.",
+   "decision": "fixed",
+   "reason": "Task reframed to how social status shaped the protection each could call on, with no ranking of suffering; Abu Bakr's limits (Ibn al-Dughunna, al-Bukhari) added and the reports attributed one by one; q4 categories changed to 'had a clan to call on' with the limit noted.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-021",
+   "severity": "medium",
+   "location": "06-03 Read the source (Abraha meeting)",
+   "summary": "Does not separate the Qur'an's attribution of the defeat to God from the dialogue attributed to 'Abd al-Muttalib in Ibn Ishaq.",
+   "decision": "fixed",
+   "reason": "Added 'Keep the two sources apart': sura 105 itself attributes the defeat to 'thy Lord', read so by Sunni commentators; the dialogue is Ibn Ishaq's narrative, not Qur'anic or independently attested, and illustrates the theme without grounding it.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-022",
+   "severity": "high",
+   "location": "06-04 Read the source (Muslim 2530, Bukhari 2294)",
+   "summary": "Course settles the reconciliation of the two alliance hadiths in its own voice.",
+   "decision": "fixed",
+   "reason": "The museum-voice reconciliation is replaced by al-Nawawi's (commentary on Muslim) and Ibn Hajar's (Fath al-bari on 2294) explanations, attributed and marked as theirs, not a ruling; both added to sources; Summary and Common mistakes updated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-023",
+   "severity": "medium",
+   "location": "07-01 Worked example step 3",
+   "summary": "'Counted in completed lunar years' stated as fact, and a symmetric one-year margin assumed.",
+   "decision": "fixed",
+   "reason": "Worked example now states its assumptions and separates exact-anniversary (spring 571), completed-age (spring 570 to spring 571) and rounded-age (late 570 to late 571) scenarios, then intercalation (al-Biruni's account of nasi') and the ages 60 and 65 one at a time; Learn text says an age is elapsed time and ranges hold only on stated assumptions (also meets round-1 SIR101-030); q7 model and Summary updated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-024",
+   "severity": "medium",
+   "location": "07-02 Learn, The grandfather and the uncle",
+   "summary": "Abu Talib's 'guardianship lasted the rest of his life' blurs childhood custody with adult clan protection.",
+   "decision": "fixed",
+   "reason": "Guardianship now limited to childhood and youth; the later years are described as the protection Abu Talib gave an adult member of his clan as head of Hashim, until his death.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-025",
+   "severity": "medium",
+   "location": "07-02 Sura 93 and the commentators; q3",
+   "summary": "93:8 narrowed to prosperity through Khadija; the matching exercise teaches one gloss as the meaning.",
+   "decision": "fixed",
+   "reason": "93:8 now gives both explanations (means through Khadija; contentment of heart), consistent with lesson 1.3, plus Ibn Kathir's own explanation; 93:7 notes that Sunni commentators do not read it as past idol worship; q3 asks for 'one explanation reported in this lesson' and its 93:8 answer carries both readings.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-026",
+   "severity": "high",
+   "location": "07-03 al-Dhahabi assessment; Worked example; q2, q7; cards; Summary",
+   "summary": "Lesson says al-Dhahabi accepted a basis for the story and only rejected the Bilal ending; his verdict was munkar jiddan with several anomalies.",
+   "decision": "fixed",
+   "reason": "Every place now reports al-Dhahabi's verdict in Tarikh al-Islam as very objectionable (munkar jiddan) with several anomalies (Abu Bakr and Bilal; the cloud versus the tree's shade); a paragraph separates accepting this narration from accepting a more limited encounter, and attributes Ibn Hajar's more favourable view (al-Isaba). No edition page is given. The 12.3 worked example is outside my files.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-027",
+   "severity": "high",
+   "location": "07-03 Worked example step 1; Summary; cards",
+   "summary": "The name Bahira (and Busra) is attributed jointly to Ibn Ishaq and al-Tirmidhi; Tirmidhi 3620's monk is unnamed.",
+   "decision": "fixed",
+   "reason": "Learn, worked example, Summary, q5, q6 model and rubric, a review card and a new Common mistake now say that the name Bahira and Busra come from Ibn Ishaq and that al-Tirmidhi's report names neither.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-028",
+   "severity": "medium",
+   "location": "07-04 Read the source (Bukhari 3)",
+   "summary": "Calls the extract 'Khadija's own description' without separating the speaker from the narrator 'A'isha, and states fifteen years of marriage as if in the hadith.",
+   "decision": "fixed",
+   "reason": "Added a paragraph distinguishing Khadija, a speaker in the matn, from 'A'isha, the narrator who was not present, with the report's place in al-Bukhari and its Sunni acceptance; the fifteen years is now labelled a calculation from the conventional ages (also in 'Why this matters'); Summary updated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-029",
+   "severity": "high",
+   "location": "08-01 Worked example step 2",
+   "summary": "'A'isha reports what she learned 'through 'Urwa and al-Zuhri' reverses the chain.",
+   "decision": "fixed",
+   "reason": "Step 2 now reads: 'A'isha narrates; 'Urwa transmits from her and al-Zuhri from 'Urwa; the report does not name her own source for the cave scene. The mursal explanation of 'Ubayd's account (Learn and a card) was also brought into line with lesson 1.2's definition.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-030",
+   "severity": "medium",
+   "location": "08-02 Read the source (Bukhari 3726)",
+   "summary": "Sa'd's 'third of Islam' is explained as 'at the time he accepted Islam', which the wording does not state.",
+   "decision": "fixed",
+   "reason": "Now presented as Sa'd's recollection of a period of the early community; 3727's seven days is described as memory, not a rank; possible explanations listed, and Ibn Hajar's explanation (he spoke according to what he knew, since the very first believers hid their Islam) attributed, with Fath al-bari added to sources; card and Common mistake adjusted.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-031",
+   "severity": "high",
+   "location": "08-03 Learn, warning to the near kin",
+   "summary": "Meal report attributed to Ibn Ishaq with Ibn Hisham as source, without distinguishing al-Tabari's recension or Ahmad's versions; blanket 'not in the major collections'.",
+   "decision": "fixed",
+   "reason": "Now: Ibn Ishaq's version through 'Ali is preserved by al-Tabari, not in Ibn Hisham; other versions through 'Ali are in Ahmad's Musnad; none in al-Bukhari or Muslim; weakness attributed to 'Abd al-Ghaffar b. al-Qasim, held unreliable by critics such as 'Ali ibn al-Madini. The passages are marked as not yet collated against editions, and al-Tabari and Ahmad were added to sources with 'to be collated'.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-032",
+   "severity": "high",
+   "location": "08-03 Your turn q4",
+   "summary": "Feedback says knowing where a report is found tells you its grade.",
+   "decision": "fixed",
+   "reason": "q4 now asks only which kind of work transmits each report; its explanation separates a collection's stated aim from an individual report's grade and asks for a named critic's verdict; a Common mistake was added. No separate verdict question was added, to keep the exercise set stable.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-033",
+   "severity": "high",
+   "location": "08-04 Which suras are early; Four themes; Summary",
+   "summary": "Sura 99 is listed as agreed-early between the tradition and Nöldeke, though the Cairo edition's list counts it Madinan (93rd).",
+   "decision": "fixed",
+   "reason": "99 removed from the agreed list; the text now states that Nöldeke places it in the first Makkan period while the Cairo edition's list counts it Madinan, 93rd, and other lists Makkan. It is kept as a deliberately disputed example, with suras 81 and 82 named as undisputed early examples of the theme; c2, the worked example, the q6 model and the Summary are updated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-034",
+   "severity": "medium",
+   "location": "08-04 Four themes, theme 3; Read the source; q5; card",
+   "summary": "Sura 107 presented as a 'definition of denying religion'.",
+   "decision": "fixed",
+   "reason": "Every place now says the passage links denial of the Judgment (al-din, which Sunni commentators such as Ibn Kathir explain as the Recompense) with harshness to the orphan and failing to urge feeding the needy; it is labelled an ethical warning, not an exhaustive definition of unbelief or a ruling on anyone's faith; Ibn Kathir added to sources.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-035",
+   "severity": "medium",
+   "location": "09-01, Read the source, What it does not show",
+   "summary": "Collective 'the critics do not count it as strong' verdict on 'Utba's report is unattributed.",
+   "decision": "fixed",
+   "reason": "Replaced the collective verdict with the observable limitation (the informant after Muhammad son of Ka'b is not named, so the chain reaches no identified witness); the q6 model answer now says the same for 'Utba and keeps the weak-chain note only for the sun-and-moon reply.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-036",
+   "severity": "medium",
+   "location": "09-02, Worked example table, Khabbab row",
+   "summary": "'None at the time' for Khabbab's protection infers a negative from a report's silence.",
+   "decision": "fixed",
+   "reason": "Cell now reads 'not named in this report' (sources Ibn Sa'd; al-Bukhari), and the Reasoning paragraph adds a sentence distinguishing a known negative (Sumayya) from silence (Khabbab).",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-037",
+   "severity": "high",
+   "location": "09-03, Read the source; Common mistakes; Summary",
+   "summary": "Lesson left the Negus's faith unsettled although Sunni scholarship holds he died a Muslim.",
+   "decision": "fixed",
+   "reason": "Added 'How Sunni scholars read them': the Prophet calls him 'your brother', prays over him and (Abu Hurayra, same chapter of al-Bukhari) asks forgiveness for him; Sunni scholars hold he died a Muslim, the jurists use the prayer as precedent for prayer over an absent Muslim, and al-Nawawi treats it so (nawawi source added). 'What they do not show' now limits the uncertainty to when and how he accepted Islam; the Common mistake, Summary and a q1 distractor were updated; Aksum's Christianity is kept as setting.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-038",
+   "severity": "medium",
+   "location": "09-03, Learn step 3 and Worked example step 3",
+   "summary": "Prayer, alms and fasting in Ja'far's speech could be read as the later Madinan obligations.",
+   "decision": "fixed",
+   "reason": "Added that these are the words as Umm Salama's retrospective report transmits them, that Ramadan fasting was prescribed after the Hijra (2:183-185) and the fixed rules of zakat set out in Madina, with Makkan devotional practice before; the worked example now says the same. No cross-course reference was added, as the course that covers the legislation could not be confirmed.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-039",
+   "severity": "medium",
+   "location": "09-04, Read the source, What they show / do not settle; Summary; card",
+   "summary": "Explanation reduced Bukhari 1071's 'Muslims, idolaters, jinn and mankind' to Muslims and idolaters.",
+   "decision": "fixed",
+   "reason": "The explanation now reports the full wording, notes that Ibn 'Abbas (born about three years before the Hijra) did not witness the event and that the hadith scholars accept such Companion reports as received from the Prophet or other Companions, that the jinn are not an eyewitness detail, and that the report says who prostrated, not why; the report's canonical standing is kept. Summary and review card updated. No named commentary was quoted, to avoid an unsourced attribution.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-040",
+   "severity": "medium",
+   "location": "10-01, Learn (document and terms), c1 whys, Read the source, Worked example",
+   "summary": "Course did not say which Bukhari version gives which boycott terms.",
+   "decision": "fixed",
+   "reason": "Learn now separates no. 3058 (Usama: Kinana with Quraysh against Banu Hashim, no trade and no shelter) from no. 1590 (Abu Hurayra: marriage, trade, Banu al-Muttalib, handing over the Prophet), both as explanations after the Prophet's quoted words; c1 whys, the Read-the-source note and worked example step 1 cite the right number. No. 3882 was not cited because its wording could not be checked.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-041",
+   "severity": "high",
+   "location": "10-02, Read the source, Bukhari 1360; Learn Sunni position; q4; card",
+   "summary": "Extract stops mid-sentence before Abu Talib's last words and the verse links the lesson relies on.",
+   "decision": "fixed",
+   "reason": "Added a summary of the rest of no. 1360 after the extract (the pressure from Abu Jahl and Ibn Abi Umayya, the last words, the refusal, the promise to seek forgiveness, 9:113), noting that Muslim no. 24 adds 28:56 and separating the last words from the occasions of revelation; the Learn paragraph, a q4 why and a review card now attribute 9:113 to al-Bukhari's version and 28:56 to Muslim's.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-042",
+   "severity": "medium",
+   "location": "10-03, Why this matters; Learn, offer to the tribes; q7 model; Summary",
+   "summary": "'From then on' dates the start of the tribal search to after Ta'if as if fixed.",
+   "decision": "fixed",
+   "reason": "Rewritten as 'In Ibn Ishaq's narrative, the search for tribal support is described at this point', adding that the encounter reports are mostly undated and the effort may have begun earlier; 'Then' in the introduction, the q7 model and the Summary were softened to match. The c1 order exercise covers only events at Ta'if, so no change there.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-043",
+   "severity": "medium",
+   "location": "10-04, Learn, report of Malik son of Sa'sa'a; q2; q6 model",
+   "summary": "'Five count as fifty' attributed to Bukhari 3887, which has a different closing declaration.",
+   "decision": "fixed",
+   "reason": "Stage 5 now gives the caller's declaration that God put His obligation into effect and lightened the burden for His servants; a new sentence attributes 'five count as fifty' to Abu Dharr in al-Bukhari (no. 349, already a listed source) and Anas in Muslim (no. 162) and asks for each detail of a combined account to be attributed; the q2 correct option is now 'Five' with the equivalence in the explanation, and the q6 model matches.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-044",
+   "severity": "medium",
+   "location": "10-04, Learn, report of Anas in Muslim",
+   "summary": "Text says al-Buraq was tied 'at the gate'; Muslim 162 says to the ring used by the prophets.",
+   "decision": "fixed",
+   "reason": "Replaced with 'tied it to the ring to which the prophets tied their mounts', per Muslim no. 162.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-045",
+   "severity": "medium",
+   "location": "11.1 Your turn q1; Summary; Review cards",
+   "summary": "Jewish clans' alliances presented as timeless affiliations.",
+   "decision": "fixed",
+   "reason": "q1 now asks which clans stood with the Aws in the sources' account of the feud around Bu'ath, and its explanation says this is the reported alignment for that period, not a permanent affiliation, and that alliances varied among smaller groups and over time. The Summary line and the Khazraj review card are scoped the same way.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-046",
+   "severity": "high",
+   "location": "11.3 Read the source, What they do not show; Summary",
+   "summary": "Single post-second-pledge departure window contradicts Abu Salama's earlier departure.",
+   "decision": "fixed",
+   "reason": "Now reads: most left after the second pledge, but Abu Salama, in Ibn Ishaq's account, left before it, Umm Salama followed about a year later, and individual dates vary. The Summary says most believers left after the pledge, and that Abu Salama had gone earlier.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-047",
+   "severity": "medium",
+   "location": "11.4 Worked example steps 1, 3, 4",
+   "summary": "Clan revenge under Abu Lahab presented as inevitable.",
+   "decision": "fixed",
+   "reason": "Step 1 now presents clan revenge as the council's expectation in Ibn Ishaq's account. It separates Abu Lahab's withdrawal of protection from the wider duty of kin, and says the actual response is unknown because the plan was never carried out. Steps 3 and 4 are worded as the council's expectation.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-048",
+   "severity": "medium",
+   "location": "12.1 Worked example step 1",
+   "summary": "Says al-Bukhari placed 'A'isha's report first in the Sahih.",
+   "decision": "fixed",
+   "reason": "Changed to 'near the beginning of his Sahih, in the Book of Revelation (no. 3)', which matches 1.1, 8.1 and course.yaml r6.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-049",
+   "severity": "medium",
+   "location": "12.1 Learn (Schoeler bullet); Worked example step 2; q2 explanation",
+   "summary": "'Within about sixty years' was tied to the event in one place and to the Prophet's death in another.",
+   "decision": "fixed",
+   "reason": "The number is removed everywhere. The lesson now says Schoeler traces the report to 'Urwa (d. 94/713), who taught it in the later first Islamic century after hearing 'A'isha. The q2 explanation says Schoeler dates that stage of transmission, not the event. 'Writing' became 'taught'.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-050",
+   "severity": "medium",
+   "location": "12.1 Read the source (Donner summary) and What they show",
+   "summary": "Donner's 'descriptive' type could be read as classical Sunni hadith scholarship.",
+   "decision": "fixed",
+   "reason": "The Donner summary now says his map covers modern, mainly Western, scholarship, and that his descriptive type is not the classical hadith critics' method. 'What they show' says the three-part grouping is the course's own, that the hadith-standards approach is not Donner's descriptive type, and that the course does not adopt his framework as a Sunni standard. Partial: his conclusion's preference for tradition criticism was not added, because it could not be checked here.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-051",
+   "severity": "medium",
+   "location": "12.2 Learn (suggested frame); Your turn q7 prompt and model",
+   "summary": "Pre-birth entries are broad topics, with no worked dated sequence.",
+   "decision": "fixed",
+   "reason": "Added a worked four-entry pre-birth sequence of discrete events, each with a date basis and source: Qusayy, no early date, derived by generations; Aksum's conquest of Himyar about 525; Abraha's Murayghan inscription about 552; the Year of the Elephant. Added a line on turning a broad topic into a dated event. q7 is labelled a planning draft, and its model's pre-birth entries are now discrete and dated.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-052",
+   "severity": "high",
+   "location": "12.3 Your turn q1; q6 model",
+   "summary": "93:6 used to rate the timing of the father's death as well supported.",
+   "decision": "fixed",
+   "reason": "The correct option is now orphanhood in childhood. A new distractor ('father died two months before his birth') explains that the timing rests on differing biographical reports (most say before the birth, a minority after; 7.2) and that 93:6 does not give it. The explanation and the q6 model treat the timing as a separate claim with a lower level.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-053",
+   "severity": "low",
+   "location": "12.4 Read the source, What they show",
+   "summary": "96:1-5 and 8:30 called the first and last moments of the course.",
+   "decision": "fixed",
+   "reason": "Now: 'the opening of the revelation narrative and the plot near the close of the Makkan narrative', noting that the course begins earlier, with sixth-century Arabia and the birth.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  },
+  {
+   "id": "SIR101-R2-054",
+   "severity": "high",
+   "location": "12.4 Worked example steps 2-5; ten-sentence narrative, sentence 6",
+   "summary": "Fifth-year dating given 'by most reports', and Bukhari 3877 used as if it supported the migration and date.",
+   "decision": "fixed",
+   "reason": "The worked example now separates migration, protection and date, each with its own sources and level. The date is attributed to al-Waqidi as Ibn Sa'd gives it (lesson 3.4), with 614 to 615 CE marked derived; the date is 'supported at most', not confirmed by a sound report. Bukhari 3877 is cited only for the Prophet's funeral prayer for the Negus, in both the worked example and sentence 6.",
+   "commit": "30ce77b07c0cd59fc19a5613f7f902e87adf098d"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

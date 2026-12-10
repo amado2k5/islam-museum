@@ -1,0 +1,95 @@
+id: figure/yarmuk-byzantine-army
+class: figure
+label:
+  ar: عدد جيش الروم في اليرموك
+  en: The Byzantine army at the Yarmuk
+  ur: یرموک میں رومی فوج کا عدد
+  fr: L'armée byzantine au Yarmouk
+  es: El ejército bizantino en el Yarmuk
+  tr: Yermuk’teki Bizans ordusunun sayısı
+  id: Bilangan tentera Byzantine di Yarmuk
+summary:
+  ar: يذكر البلاذري أن هرقل جمع نحو مئتي ألف، وينقل خليفة بن خياط عن ابن إسحاق مئة ألف وعن ابن الكلبي ثلاثمئة ألف. لا يحسم
+    المتحف العدد؛ تُعرض الروايات بمصادرها.
+  en: Al-Baladhuri says Heraclius gathered about two hundred thousand; Khalifa ibn Khayyat transmits one hundred thousand
+    from Ibn Ishaq and three hundred thousand from Ibn al-Kalbi. The museum does not settle the number; the reports are shown
+    with their sources.
+  ur: بلاذری کے مطابق ہرقل نے تقریباً دو لاکھ جمع کیے؛ خلیفہ بن خیاط ابن اسحاق سے ایک لاکھ اور ابن کلبی سے تین لاکھ نقل کرتے
+    ہیں۔ عجائب گھر عدد کا فیصلہ نہیں کرتا؛ روایتیں اپنے مآخذ کے ساتھ دکھائی جاتی ہیں۔
+  fr: Al-Baladhuri dit qu'Héraclius rassembla environ deux cent mille hommes ; Khalifa ibn Khayyat transmet cent mille d'Ibn
+    Ishaq et trois cent mille d'Ibn al-Kalbi. Le musée ne tranche pas le nombre ; les récits sont présentés avec leurs sources.
+  es: Al-Baladhuri dice que Heraclio reunió unos doscientos mil; Khalifa ibn Khayyat transmite cien mil de Ibn Ishaq y trescientos
+    mil de Ibn al-Kalbi. El museo no resuelve la cifra; los relatos se muestran con sus fuentes.
+  tr: Belâzurî Herakleios’un yaklaşık iki yüz bin topladığını söyler; Halife bin Hayyat İbn İshak’tan yüz bin, İbn Kelbî’den
+    üç yüz bin nakleder. Müze sayıya hükmetmez; rivayetler kaynaklarıyla gösterilir.
+  id: Al-Baladhuri berkata Heraclius mengumpulkan kira-kira dua ratus ribu; Khalifa ibn Khayyat membawa seratus ribu daripada
+    Ibn Ishaq dan tiga ratus ribu daripada Ibn al-Kalbi. Museum tidak memutuskan bilangan itu; riwayat-riwayatnya ditampilkan
+    dengan sumber masing-masing.
+unit:
+  ar: مقاتل
+  en: fighters
+  ur: جنگجو
+  fr: combattants
+  es: combatientes
+  tr: savaşçı
+  id: pejuang
+nature: estimate
+counted:
+  label:
+    ar: مقاتلو جيش الروم في وقعة اليرموك
+    en: the fighting men of the Byzantine army at the battle of the Yarmuk
+    ur: جنگ یرموک میں رومی فوج کے جنگجو
+    fr: les combattants de l’armée byzantine à la bataille du Yarmouk
+    es: los combatientes del ejército bizantino en la batalla del Yarmuk
+    tr: Yermuk Muharebesi’ndeki Bizans ordusunun savaşçıları
+    id: pejuang tentera Byzantine dalam Pertempuran Yarmuk
+  about:
+  - event/battle-of-yarmuk
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/futuh-buldan-maarif-1407
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch23-2026-12-10
+  source: numbers lane batch 23; classical transmitted army figures verified in the museum corpus against al-Baladhuri, Khalifa
+    ibn Khayyat and al-Dinawari, with every transmitted variant carried and no verdict
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0634/0637'
+    hijri: '0015~'
+    calendar: julian
+    precision: year
+    status: debated
+  places:
+  - place/yarmuk
+value: 200000
+variants:
+- value: 100000
+  note:
+    ar: رواية ابن إسحاق عند خليفة بن خياط
+    en: Ibn Ishaq's transmission in Khalifa ibn Khayyat
+    ur: خلیفہ بن خیاط میں ابن اسحاق کی روایت
+    fr: la transmission d'Ibn Ishaq chez Khalifa ibn Khayyat
+    es: la transmisión de Ibn Ishaq en Khalifa ibn Khayyat
+    tr: Halife bin Hayyat’ta İbn İshak rivayeti
+    id: riwayat Ibn Ishaq dalam Khalifa ibn Khayyat
+  sources:
+  - source/tarikh-khalifa-umari-1985
+- value: 300000
+  note:
+    ar: رواية ابن الكلبي عند خليفة بن خياط
+    en: Ibn al-Kalbi's transmission in Khalifa ibn Khayyat
+    ur: خلیفہ بن خیاط میں ابن کلبی کی روایت
+    fr: la transmission d'Ibn al-Kalbi chez Khalifa ibn Khayyat
+    es: la transmisión de Ibn al-Kalbi en Khalifa ibn Khayyat
+    tr: Halife bin Hayyat’ta İbn Kelbî rivayeti
+    id: riwayat Ibn al-Kalbi dalam Khalifa ibn Khayyat
+  sources:
+  - source/tarikh-khalifa-umari-1985

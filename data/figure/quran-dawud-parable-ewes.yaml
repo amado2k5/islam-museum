@@ -1,0 +1,65 @@
+id: figure/quran-dawud-parable-ewes
+class: figure
+label:
+  ar: نعاج المثَل أمام داود
+  en: The ewes of the parable before David
+  ur: داود کے سامنے مثل کی بھیڑیں
+  fr: Les brebis de la parabole devant David
+  es: Las ovejas de la parábola ante David
+  tr: Davud'un önündeki meselin koyunları
+  id: Kambing biri-biri dalam perumpamaan di hadapan Daud
+summary:
+  ar: 'في المثل الذي عُرض على داود: لهذا أخي تسع وتسعون نعجة ولي نعجة واحدة، كما نصت ص ٢٣ — تسع وتسعون في مقابل واحدة، العددان معًا منصوصان.'
+  en: 'In the parable presented before David: this brother of mine has ninety-nine ewes and I have one ewe, as sura Sad 23 states — ninety-nine against one, both numbers stated together.'
+  ur: 'داود کے سامنے پیش کی گئی مثل میں: میرے اس بھائی کے پاس ننانوے بھیڑیں ہیں اور میرے پاس ایک بھیڑ ہے، جیسا کہ ص 23 میں نص ہے — ننانوے بمقابلہ ایک، دونوں اعداد ساتھ نص شدہ ہیں۔'
+  fr: 'Dans la parabole présentée devant David : ce frère à moi a quatre-vingt-dix-neuf brebis et moi j''en ai une seule, comme le stipule la sourate Sad 23 — quatre-vingt-dix-neuf contre une, les deux nombres stipulés ensemble.'
+  es: 'En la parábola presentada ante David : este hermano mío tiene noventa y nueve ovejas y yo tengo una sola, como establece la sura Sad 23 — noventa y nueve contra una, ambos números estipulados juntos.'
+  tr: 'Davud''a sunulan meselde: şu kardeşimin doksan dokuz koyunu var, benim ise bir koyunum var, Sad suresi 23''te belirtildiği gibi — doksan dokuza karşı bir, iki sayı birlikte nass ile belirtilmiştir.'
+  id: 'Dalam perumpamaan yang dikemukakan kepada Daud: saudaraku ini mempunyai sembilan puluh sembilan ekor kambing biri-biri dan aku mempunyai seekor sahaja, sebagaimana dinyatakan surah Sad 23 — sembilan puluh sembilan berbanding satu, kedua-dua bilangan dinyatakan bersama.'
+unit:
+  ar: نعاج
+  en: ewes
+  ur: بھڑیں
+  fr: brebis
+  es: ovejas
+  tr: koyun
+  id: kambing biri-biri betina
+nature: exact
+counted:
+  label:
+    ar: نعاج المثل المنصوصة
+    en: the stated ewes of the parable
+    ur: مثل کی نص شدہ بھیڑیں
+    fr: les brebis stipulées de la parabole
+    es: las ovejas estipuladas de la parábola
+    tr: meselin nass ile belirtilen koyunları
+    id: kambing biri-biri perumpamaan yang dinyatakan
+  about:
+  - passage/quran-38-23
+  - person/dawud
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch24-2026-12-10
+  source: numbers lane batch 24; stated Qur'anic numbers verified directly against the frozen Tanzil simple-clean text on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 99
+variants:
+- value: 1
+  note:
+    ar: النعجة الواحدة في النص نفسه
+    en: the single ewe in the same text
+    ur: اسی نص میں ایک بھیڑ
+    fr: l'unique brebis dans le même texte
+    es: la única oveja en el mismo texto
+    tr: aynı nassdaki tek koyun
+    id: seekor kambing dalam nass yang sama
+  sources: *id001

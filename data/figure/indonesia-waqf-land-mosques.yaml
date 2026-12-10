@@ -1,0 +1,58 @@
+id: figure/indonesia-waqf-land-mosques
+class: figure
+label:
+  ar: مساجد إندونيسيا على أرض الوقف
+  en: Indonesia's mosques on waqf land
+  ur: وقف کی زمین پر انڈونیشیا کی مساجد
+  fr: Les mosquées d'Indonésie sur terre waqf
+  es: Las mezquitas de Indonesia sobre tierra waqf
+  tr: Endonezya'nın vakıf arazisindeki camileri
+  id: Masjid Indonesia di atas tanah wakaf
+summary:
+  ar: من المساجد المسجلة تلك، تقف ٢٦٦٬٠٣٢ مسجدًا على أرض حالتها وقف، كما تفصل صفحة الإحصاء في اللقطة نفسها — الغالبية العظمى من مساجد البلاد.
+  en: Of those registered mosques, 266,032 stand on land whose status is waqf, as the statistics page details in the same snapshot — the great majority of the country's mosques.
+  ur: ان درج مساجد میں سے ۲۶۶٬۰۳۲ مساجد ایسی زمین پر ہیں جس کی حیثیت وقف ہے، جیسا کہ شماریاتی صفحہ اسی تصویر میں تفصیل دیتا ہے — ملک کی مساجد کی بڑی اکثریت۔
+  fr: Parmi ces mosquées enregistrées, 266 032 se dressent sur une terre dont le statut est waqf, comme le détaille la page statistique dans le même instantané — la grande majorité des mosquées du pays.
+  es: De esas mezquitas registradas, 266 032 se levantan sobre tierra cuyo estatuto es waqf, como detalla la página estadística en la misma instantánea — la gran mayoría de las mezquitas del país.
+  tr: Bu kayıtlı camilerin 266.032'si, istatistik sayfasının aynı anlık görüntüde ayrıntılandırdığı gibi, vakıf statüsündeki arazi üzerinde durur — ülke camilerinin büyük çoğunluğu.
+  id: Daripada masjid berdaftar itu, 266,032 berdiri di atas tanah berstatus wakaf, sebagaimana diperincikan halaman statistik dalam petikan yang sama — majoriti besar masjid negara itu.
+unit:
+  ar: مساجد
+  en: mosques
+  ur: مساجد
+  fr: mosquées
+  es: mezquitas
+  tr: cami
+  id: masjid
+nature: enumeration
+counted:
+  label:
+    ar: المساجد القائمة على أرض الوقف
+    en: the mosques standing on waqf land
+    ur: وقف کی زمین پر قائم مساجد
+    fr: les mosquées érigées sur terre waqf
+    es: las mezquitas erigidas sobre tierra waqf
+    tr: vakıf arazisi üzerindeki camiler
+    id: masjid yang berdiri di atas tanah wakaf
+  about:
+  - place/indonesia
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/simas-kemenag-statistik
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch25-2026-12-10
+  source: numbers lane batch 25; SIMAS statistics page fetched directly and GASTAT Services Statistics PDFs downloaded and text-extracted on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 266032
+volatile: true
+as_of: '2026-12-10'
+scope:
+  places:
+  - place/indonesia

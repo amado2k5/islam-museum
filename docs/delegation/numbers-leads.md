@@ -363,3 +363,250 @@ fa-bi-ayyi ala'i rabbikuma tukadhdhiban 31; sirat mustaqim 23; ʿadhab alim 37 e
 (46 including seven bi-initial and two wa-initial occurrences); ghafur rahim 42;
 al-ʿAziz al-Hakim 29. The primary count is the exact token sequence as written in
 simple-clean; broader clitic-inclusive totals are variants, not semantic claims.
+
+## Batch 17 — round-4 leads verified and prepared (10 December 2026)
+
+All twelve Gemini round-4 leads were opened against their defining institutional or scholarly
+sources and written as figure records; none of the numbers below rests on Gemini's wording.
+Corrections and qualifications found during verification:
+
+- Cambridge University Library's own Taylor-Schechter page gives **193,000** manuscript
+  fragments, not Gemini's rounded "about 190,000"; because collection statistics can change,
+  the figure is volatile and dated to the 10 December 2026 access day.
+- al-Biruni: Gemini's approximate 12.85-million-cubit radius was not reused. The landed
+  figure is the exact textual horizon-dip notation **0;34 degrees** (34 arcminutes) in Jamil
+  Ali's translation, with the sexagesimal notation explained in the summary; the exact radius
+  already documented by `invention/al-biruni-earth-radius` is 12,803,337;2,9 cubits.
+- Bursa cash waqfs: Çizakça's article is titled for Bursa **1555–1823**, while the exact
+  sentence used for this figure says 1,563 profit/capital ratios covering **1667–1805** were
+  entered for evaluation; 1,559 returned 9–12% and four fluctuated significantly. Both scopes
+  are therefore kept distinct.
+- The Topkapı Scroll count is the 114 drawings catalogued 1–114 in Gülru Necipoğlu's 1995
+  Getty edition of MS H.1956, not a loose count of every repeated geometric motif.
+- The Sinan count is explicitly the 2025 classification study's attribution count (48 masonry
+  domed mosques after sorting 107 entries in three Ottoman treatises), not a museum verdict on
+  attribution.
+
+Prepared records: `figure/minaret-jam-height`, `figure/kuwait-towers-tallest-height`,
+`figure/kairouan-minaret-height`, `figure/sultan-hasan-complex-area`,
+`figure/roda-nilometer-pillar-length`, `figure/berlin-gravestone-i4465-width`,
+`figure/topkapi-scroll-patterns`, `figure/sufi-fixed-stars-constellations`,
+`figure/cairo-geniza-fragments`, `figure/biruni-horizon-dip`,
+`figure/bursa-cash-waqfs-stable-returns`, and `figure/sinan-masonry-domed-mosques`.
+Newly registered source records: UNESCO WHC Jam 211, UNESCO tentative-list Kuwait Towers 5933,
+the Getty/Necipoğlu Topkapı Scroll edition, Hafez's 2010 al-Sufi thesis edition, Cambridge's
+Taylor-Schechter collection page, Çizakça's Bursa cash-waqf article, and Karakuş & Çalışkan's
+2025 Sinan classification study. The Museum With No Frontiers records reuse the registered
+`source/mwnf-discover-islamic-art` family. Still unwritten as separate figures from these leads:
+Sultan Hasan's 81.60 m south minaret and 48 m mausoleum dome, and the Roda nilometer's 873
+restoration date.
+
+## Batch 18 — landed (10 December 2026)
+
+Twenty-five further exact-form enumerations over the frozen Tanzil simple-clean text,
+continuing batches 14–16. The primary value is the exact orthographic form standalone or
+with only the defined clitics wa/fa/bi/ka and their combinations when the exact spelling is
+preserved; the standalone-only count is carried explicitly as a variant on every record.
+The batch is orthographic only, never a claim about every derivative or semantic occurrence:
+al-nabi 31 (30 standalone), al-nubuwwa 5 (2), al-hikma 18 (5), al-kufr 15 (11),
+al-fasad 6 (6), al-sidq 3 (1), al-qalb 1 (1), al-ihsan 3 (2), al-qital 8 (8),
+al-shahada 13 (2), al-fitna 8 (6), al-dalal 4 (3), al-salam 7 (5), al-arsh 20 (20),
+al-qalam 2 (0), al-riba 7 (7), al-khamr 3 (3), al-maysir 3 (0), al-bahr 32 (23),
+al-jibal 31 (24), al-anhar 43 (43), al-nujum 9 (6), al-hadid 3 (3), al-dhahab 2 (2),
+al-fidda 2 (0).
+
+In-session verification before landing: every count was generated from
+`data/work/quran-source/tanzil-simple-clean-v1.1.txt`, recomputed by a second token-membership
+implementation (0 mismatches), and independently re-derived from the frozen `text_search`
+fields of the 6,236 ayah `data/passage/quran-*` records (82,826 tokens, 0 mismatches). The
+singular wording in `quran-qalb-named` and `quran-sidq-named` was corrected after generation.
+The Mac browser control surface again reported "workspace is not on screen", so no Gemini or
+ChatGPT tab was opened this round; no browser tab remains open from this lane.
+
+## Research round 5 — direct web fallback (10 December 2026)
+
+With the Mac browser surface inaccessible, a short direct-web round checked four queued topic
+areas. These remain LEADS; none is a museum fact until a source record is registered and the
+passage is re-read in that record's verification round.
+
+- Zamzam well: Saudipedia's answer page says 30 m deep, built part 12.80 m and drilled part
+  17.20 m, diameter 1.5–2.5 m, citing the General Authority and SPA; the Saudi Geological
+  Survey's Zamzam platform instead says 30.50 m deep and diameter 1.27–2.66 m, while its
+  archived research-centre page gives internal diameter 1.08–2.66 m, upper 13.5 m in alluvium
+  and lower 17.0 m in diorite. A strong variants card, but the exact official-source wording
+  and dates must be pinned before writing.
+- Hassan II Mosque: the mosque foundation's own minaret page says 200 m high on a 625 m²
+  surface, with a 15.5 m jamour of 3,700 kg and three balls 3.80/2.50/1.60 m; Casablanca's
+  official tourism council says 210 m, 25,000 worshippers inside and 80,000 outside. The
+  foundation/tourism height mismatch is exactly a variants card, never a choice by the museum.
+- Cordoba Mosque-Cathedral: the official brochure and building pages were found, but the
+  search snippets did not expose the claimed 856-column statement; the column count stays
+  unverified.
+- al-Jazari: Donald Hill's Springer encyclopaedia entry says the 1206 book has six categories,
+  the first four of ten chapters and the last two of five each (50 chapters/devices); Hill's
+  translation introduction quotes al-Jazari's own "fifty specimens" and notes completion in
+  1204 or 1206 by manuscript. Strong lead for a civilization/wonders card with the date variant.
+
+## Batch 19 — landed (10 December 2026)
+
+Round-5 leads verified directly and landed. Zamzam: Saudipedia's Q&A page (General
+Authority/SPA) gives depth 30 m, built part 12.80 m, drilled part 17.20 m, diameter 1.5–2.5 m;
+the SGS Zamzam Studies and Research Centre page (archived 19 June 2013) gives about 30.5 m and
+internal diameter 1.08–2.66 m, upper 13.5 m in alluvium, lower 17.0 m in diorite — landed as
+two records (depth, diameter) with the SGS values as cited variants, plus a third record for
+the pumping rate 11–18.5 L/s from the Saudipedia Zamzam Well article. Hassan II Mosque: the
+foundation's minaret page says 200 m on a 625 m² base with a 15.5 m jamour and a 30 km
+qibla-directed laser; the foundation's own dimensional table says 190.50 m total height above
+the prayer-hall level; the Casablanca Regional Tourism Council says 210 m — landed as one
+height record with both variants cited, no verdict, plus a capacity record (25,000 inside,
+80,000 outside per the tourism council) and a laser-range record. al-Jazari: verified inside
+the full text of Hill's 1974 translation itself — the author's introduction says "I assembled
+that in a book comprising fifty specimens, and it is divided into six categories", and Hill's
+chronology gives completion in 1204 or 1206 by manuscript — landed as one record citing
+source/jazari-hill-1974. Cordoba's 856 columns remain UNVERIFIED: the official brochure and
+building pages found in round 5 do not expose the count in readable text; the lead stays open.
+
+## Batch 20 — seerah counts verified direct-web (10 December 2026)
+
+Twelve figure records and five new source records, researched without the browser surface
+(which again reported "workspace is not on screen"; no Gemini or ChatGPT tab was opened).
+Dar al-Ifta's Abyssinia, Ansar and Aqaba pages, its English first-four-years article, and
+Islamweb fatwa 31074 were each read directly before writing. Landed with variants, no verdict:
+
+- first migration to Abyssinia: twelve men in al-Raheeq al-Makhtum as quoted by Islamweb,
+  with Dar al-Ifta's eleven and Ibn Ishaq's ten first-named men in Ibn Hisham's recension
+  as cited variants (`figure/abyssinia-first-migration-men`); four women in the Raheeq and
+  Dar al-Ifta accounts (`figure/abyssinia-first-migration-women`).
+- second migration to Abyssinia: eighty-three men in Islamweb's sira-scholars transmission,
+  with Ibn Jarir's eighty-two apart from women and children as cited variant
+  (`figure/abyssinia-second-migration-men`); eighteen women with nineteen as variant
+  (`figure/abyssinia-second-migration-women`). Dar al-Ifta's looser note that Ibn Ishaq's
+  list "exceeded eighty" is recorded in the summary, not padded into a numeric variant.
+- first Ansar group: six in Ibn Ishaq's list, eight in Musa ibn Uqba's Maghazi as variant
+  (`figure/ansar-first-converts`); twelve men in the first Aqaba delegation
+  (`figure/first-aqaba-delegates`).
+- the Dar al-Ifta first-four-years article's own accounting of the early community after
+  six months: forty-five Muslims, twenty-seven men, eighteen women, thirty-four well-off,
+  eleven poor, sixteen tribes (`figure/early-muslims-forty-five`,
+  `figure/early-muslim-men`, `figure/early-muslim-women`, `figure/early-muslims-well-off`,
+  `figure/early-muslims-poor`, `figure/early-muslims-tribes`). The records explicitly say
+  the article gives no detailed counting method; these are its attributed counts, not a
+  claimed consensus of the sira books.
+
+## Batch 21 — wonders: stated spans and angels (10 December 2026)
+
+Four further figure records in the founder's wonders corner, all verified directly against
+the frozen Tanzil simple-clean text before writing (six numeric-phrase checks, six matches;
+no Qur'an text typed into the records): the stated angel reinforcements at Badr as one
+variants card — 3,000 in Al Imran 124 with 1,000 in al-Anfal 9 and 5,000 marked angels in the conditional promise of
+Al Imran 125 shown beside it, never summed or ranked (`figure/badr-angels-reinforcement`);
+Moses' forty appointed nights, composed of thirty plus ten (`figure/moses-appointed-nights`);
+and Joseph's seven plentiful and seven hard years of Egypt as two separate exact spans
+(`figure/egypt-seven-plenty-years`, `figure/egypt-seven-hard-years`).
+
+
+## Open-lead check — Cordoba columns (10 December 2026)
+
+A fresh direct-web check for the open Cordoba lead found the official Mosque-Cathedral
+site and brochure, Archnet's monument page, tourism pages and an Archivision record. The
+856-column number appears in secondary/tourism wording, while the official and academic
+pages checked do not state it in readable text. The lead therefore remains UNVERIFIED and
+no Cordoba column-count record was written in batches 20–21.
+
+## Batch 22 — GASTAT Hajj 1447/2026 verified and written (10 December 2026)
+
+The round-3 Hajj lead was verified directly, not from the Gemini wording: the Arabic GASTAT
+press release (`https://www.stats.gov.sa/ar/w/news/194`, dated 26 May 2026) was read for the
+headline total, internal/external split, sex split and arrival modes, and the official English
+PDF `Hajj Statistics 2026` was read for the same figures plus the nationality count, the
+Saudi/non-Saudi internal split, Makkah Route beneficiaries, workforce and volunteers. The
+batch writes one new source record (`source/gastat-hajj-statistics-2026`) and fourteen volatile,
+as-of-26-May-2026 figure records: total pilgrims 1,707,301; external 1,546,655; internal
+160,646; men 893,396; women 813,905; 165 external-pilgrim nationalities; arrivals by air
+1,485,729, road 54,429 and sea 6,497; Saudi internal pilgrims 111,715; non-Saudi resident
+internal pilgrims 48,931; Makkah Route beneficiaries 388,694; workforce 441,049; volunteers
+26,701. Every record is scoped to 1447 AH / 2026 and cites GASTAT's Ministry-of-Interior
+administrative-records methodology through the new source. Cite-check passed 14/14. The Mac
+browser control surface again reported "workspace is not on screen", so verification used
+web_search/webfetch and the already extracted PDF text rather than an AI-browser tab.
+
+## Batch 23 — Qadisiyya and Yarmuk army figures with variants (10 December 2026)
+
+The founder's civilization-measures item was written as six figure records, without verdicts.
+The Qadisiyya figures take al-Baladhuri's continuous report as the card entry point and carry the
+other transmissions beside it: the Muslim army 9,000–10,000 in al-Baladhuri, with Khalifa ibn
+Khayyat's overlapping transmitted 7,000–8,000, 6,000–7,000 and 8,000–9,000 reports and
+al-Dinawari's about 20,000 as variants (`figure/qadisiyya-muslim-army`); the Sasanian army
+120,000 in al-Baladhuri with Khalifa's 60,000 reports and his compressed 40,000 report —
+immediately followed in the text by the seventy elephants — as variants
+(`figure/qadisiyya-persian-army`); and the elephants
+30 in al-Baladhuri with Khalifa's 70-elephant report as variant (`figure/qadisiyya-elephants`).
+The Yarmuk figures are the Muslim army 24,000 (`figure/yarmuk-muslim-army`), the Byzantine army
+200,000 with Ibn Ishaq's 100,000 and Ibn al-Kalbi's 300,000 as variants
+(`figure/yarmuk-byzantine-army`), and the transmitted Byzantine dead 70,000
+(`figure/yarmuk-byzantine-dead`). Verification used the already registered corpus editions:
+Baladhuri's printed text was checked against the digitized text rendering of Futuh al-Buldan;
+Khalifa ibn Khayyat pp. 130–131 was checked directly in the archive.org OCR text of the
+registered scan; Dinawari p. 119 was checked in a digitized text rendering and matches the
+museum's existing scan-read event dossier. The cards state explicitly that the numbers are
+transmitted reports, not settled field counts. Correction after the first merge: the first
+writing had placed Khalid ibn Umayr's compressed 40,000 report on the Muslim card; closer
+reading of Khalifa's wording, confirmed by al-Dhahabi's later parallel in Siyar A'lam
+al-Nubala', shows it belongs with the Sasanian side because the seventy-elephant clause follows
+it directly, so the variant was moved to `figure/qadisiyya-persian-army` and the Muslim card
+instead carries the overlapping 8,000–9,000 Ibrahim transmission found in the same Khalifa
+passage.
+
+## numbers lane batch-25 research residue (10 December 2026)
+
+- Egypt: RESOLVED in batch 26 — the CAPMAS annual bulletin of social services statistics
+  2023-2024 (moss.gov.eg PDF) was downloaded and its mosque tables read visually page by
+  page (the embedded Arabic extracts garbled, exactly as feared): table 5 gives 79,531
+  government mosques, 37,877 corners and 38,574 imams in 2024; table 6 gives 21,584 civil
+  mosques and 17,276 civil corners. Landed as `figure/egypt-mosques-capmas-2024` (101,115,
+  the museum's labelled sum), `figure/egypt-zawaya-capmas-2024` (55,153),
+  `figure/egypt-mosque-imams-2024` (38,574). The minister's spoken 15 May 2025 answer
+  (~160,000 mosques including ~38,500 zawaya, per al-Masry al-Youm) landed separately as
+  `figure/egypt-mosques` and `figure/egypt-zawaya`; the CAPMAS total of mosques+corners
+  (156,268) sits close to it. The written ministerial reply promised to the committee has
+  still not surfaced in the press — a re-check is worthwhile in a later session.
+- Bangladesh: LANDED in batch 26 as `figure/bangladesh-mosques` (~300,000 per the Islamic
+  Foundation as carried by Arab News 2021, BBC 2016, Dhaka Tribune and DW 2020) — an undated
+  round official-body estimate; no dated enumeration exists.
+- Iran: LANDED in batch 26 as `figure/iran-mosques` — 78,661 in the province table of the
+  National Cultural Observatory's report no. 45 (summer 1402 SH / 2023), with the Mosques
+  Affairs Centre's 79,668 and the Endowment Organization's ~85,000 as cited variants; the
+  unbounded figures (>70k, >72k, >79k) and the February 2025 seminary figure of ~70,000 are
+  in the summary per the unbounded-variant rule.
+- Pakistan: LANDED in batch 26 as `figure/pakistan-mosques-economic-census` — 600,403
+  mosques in the PBS Economic Census 2023 (first digital economic census, released August
+  2025, read verbatim off pbs.gov.pk).
+- India: still OPEN — no official count found. Press carries unsourced round estimates of
+  300,000-700,000+ with no defined corpus or counting body behind them; nothing citable yet.
+- Indonesia SIMAS is continuously updated; any future re-read should refresh the four volatile
+  cards' as_of and values together.
+
+## Batch 27 — classical wonders and measures landed (10 December 2026)
+
+- Jonah's days in the fish: LANDED as `figure/jonah-fish-days` — forty days in Abu Malik's
+  report through al-Tabari, with Qatada's three days and Jaʿfar al-Sadiq's week as cited
+  variants; the Qur'an states no number and the card makes no choice.
+- Talut's river crossing: LANDED as `figure/talut-faithful-crossers` — 313 in the explicit
+  al-Baraa transmission; "three hundred and a few above ten" is carried as the bounded
+  inexact 313–319 transmission, and al-Suddi's 4,000 crossers are labelled as the separate
+  stage before the falling-away, never flattened into one contradiction.
+- Abraha's elephant(s): LANDED as `figure/abraha-elephants` — the named lead elephant Mahmud
+  in Ibn Kathir's main narrative, with the eight- and twelve-elephant sayings as variants.
+- qirat/mithqal/mudd/saʿ: LANDED as `figure/prophetic-saa-mudds`,
+  `figure/prophetic-saa-ritl-thirds`, `figure/prophetic-mudd-ritl-thirds`,
+  `figure/iraq-qirats-per-mithqal`, `figure/abdulmalik-qirat-weight` and
+  `figure/abdulmalik-mithqal-weight`, using the TDV saʿ, mudd, qirat and mithqal entries.
+  TDV direct pages returned an anti-bot shell; KÜRE's identical llms.txt mirrors were read
+  directly, with indexed TDV table text used for the qirat tables omitted by the mirror.
+- Related hadith measures: LANDED as `figure/funeral-prayer-qirat`,
+  `figure/funeral-burial-qirats` and `figure/uhud-gold-mudd-measure` from the museum's
+  scan-checked Bukhari/Muslim passage records.
+- Still open from the same programme: the Egyptian written ministerial reply has not surfaced;
+  India still has no official mosque count; Cordoba's column count remains unverified; the
+  broader civilization leads (Baghdad translation movement, bimaristan and madrasa counts,
+  Ottoman/Mughal measures) remain for later batches.

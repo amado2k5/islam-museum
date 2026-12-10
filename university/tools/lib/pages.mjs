@@ -67,7 +67,7 @@ ${bare ? "" : `<header class="top" id="top">
     <button class="icon-btn" type="button" data-theme-toggle aria-label="${esc(T("nav.theme"))}" title="${esc(T("nav.theme"))}">${ICON.theme}</button>
   </div>
 </header>
-${site.target === "release" ? "" : `<p class="draft-band" role="note">${esc(T("site.draft"))} <a href="${u(lang, "about")}#status">${esc(T("site.draftMore"))}</a></p>`}`}
+${site.target === "release" ? `<p class="draft-band" role="note">${esc(T("site.released"))} <a href="${u(lang, "about")}#status">${esc(T("site.draftMore"))}</a></p>` : `<p class="draft-band" role="note">${esc(T("site.draft"))} <a href="${u(lang, "about")}#status">${esc(T("site.draftMore"))}</a></p>`}`}
 <main id="main" class="page page-${page}">
 ${body}
 </main>

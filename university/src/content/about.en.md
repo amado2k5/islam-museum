@@ -34,10 +34,16 @@ lessons say who holds what.
 
 <h2 id="status">Who wrote it, and its status</h2>
 
-The courses and lessons you see here are **drafts written with an AI system (Claude) under the direction of the
-museum's founder**. They are checked by programs for structure, for sources, and against the rules below. They
-have **not yet been reviewed by qualified scholars**, and every page says so. Until a course has been reviewed
-it must be read as a careful draft and not as an authority. If you find an error, it is an error in the draft.
+The courses and lessons you see here are **written with an AI system (Claude) under the direction of the
+museum's founder**. They are checked by programs for structure, for sources, and against the rules below. **No
+qualified scholar has reviewed them**, and every page says so. Read every course as careful work to be checked, not
+as an authority. A course that has not been through the AI review below is a draft. If you find an error, it is an error in the text.
+
+From 10 December 2026, by the founder's decision, a completed course can be **released after an AI review**: its
+English text is evaluated in full by a second AI model (ChatGPT), whose findings Claude checks against the sources
+and fixes or rejects with a reason, and the course is then released **without any human review**. The course page
+says when this happened, and the review and its log are public in the repository. A released course is still not
+reviewed by a scholar, and its translations are still machine drafts.
 
 Rules every lesson is held to:
 

@@ -1,0 +1,278 @@
+{
+ "about": "AI review and release of Open Islamic Education courses (docs/authoring/ai-review.md). English text only; no human review.",
+ "courses": [
+  {
+   "course": "ARB101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ARB101/review-log.json",
+   "review_file": "reviews/ARB101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 46,
+     "medium": 100,
+     "low": 5
+    },
+    "total": 151,
+    "by_decision": {
+     "fixed": 142,
+     "rejected": 9,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "ISL101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ISL101/review-log.json",
+   "review_file": "reviews/ISL101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 58,
+     "medium": 203,
+     "low": 13
+    },
+    "total": 274,
+    "by_decision": {
+     "fixed": 268,
+     "rejected": 6,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "QUR101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/QUR101/review-log.json",
+   "review_file": "reviews/QUR101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 44,
+     "medium": 118,
+     "low": 11
+    },
+    "total": 173,
+    "by_decision": {
+     "fixed": 172,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SIR101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/SIR101/review-log.json",
+   "review_file": "reviews/SIR101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 42,
+     "medium": 115,
+     "low": 7
+    },
+    "total": 164,
+    "by_decision": {
+     "fixed": 164,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SKL101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/SKL101/review-log.json",
+   "review_file": "reviews/SKL101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 36,
+     "medium": 151,
+     "low": 29
+    },
+    "total": 216,
+    "by_decision": {
+     "fixed": 214,
+     "rejected": 0,
+     "deferred-low": 2
+    }
+   }
+  },
+  {
+   "course": "THE101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/THE101/review-log.json",
+   "review_file": "reviews/THE101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 23,
+     "medium": 123,
+     "low": 7
+    },
+    "total": 153,
+    "by_decision": {
+     "fixed": 153,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "ARB102",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ARB102/review-log.json",
+   "review_file": "reviews/ARB102/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 10,
+     "medium": 115,
+     "low": 18
+    },
+    "total": 143,
+    "by_decision": {
+     "fixed": 143,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "ETH101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ETH101/review-log.json",
+   "review_file": "reviews/ETH101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 31,
+     "medium": 104,
+     "low": 11
+    },
+    "total": 146,
+    "by_decision": {
+     "fixed": 146,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "FIQ101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/FIQ101/review-log.json",
+   "review_file": "reviews/FIQ101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 20,
+     "medium": 123,
+     "low": 4
+    },
+    "total": 147,
+    "by_decision": {
+     "fixed": 147,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "HAD101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/HAD101/review-log.json",
+   "review_file": "reviews/HAD101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 33,
+     "medium": 96,
+     "low": 7
+    },
+    "total": 136,
+    "by_decision": {
+     "fixed": 136,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "QUR102",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/QUR102/review-log.json",
+   "review_file": "reviews/QUR102/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 23,
+     "medium": 89,
+     "low": 5
+    },
+    "total": 117,
+    "by_decision": {
+     "fixed": 117,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SIR102",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/SIR102/review-log.json",
+   "review_file": "reviews/SIR102/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 30,
+     "medium": 103,
+     "low": 3
+    },
+    "total": 136,
+    "by_decision": {
+     "fixed": 136,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "ARB301",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ARB301/review-log.json",
+   "review_file": "reviews/ARB301/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 56,
+     "medium": 99,
+     "low": 1
+    },
+    "total": 156,
+    "by_decision": {
+     "fixed": 156,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  }
+ ]
+}

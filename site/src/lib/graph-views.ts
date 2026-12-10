@@ -44,3 +44,37 @@ export const SCRIPT_STRINGS = [
   "relation_types", "relations_n", "shape_card", "shape_counts", "spin", "stop", "stubs_n", "table_records", "table_relations",
   "to", "truncated", "undated", "wanted",
 ] as const;
+
+/**
+ * "How to use this view": three worked examples per view (the text is the views_guide block of i18n/<lang>.yaml).
+ * `q` is the address that opens the example as described (the script reads root, depth, size, mentions and order from
+ * it); `img` is its screenshot, a WebP under site/public/media/graph-views/guide/ (media go to R2, AGENTS.md). One set of
+ * pictures serves every language; their alt text is translated.
+ */
+export const GUIDE: Record<string, { q: string; img: string }[]> = {
+  "3d": [
+    { q: "?root=person/al-shafii&depth=1", img: "3d-1" },
+    { q: "?root=place/baghdad&depth=1", img: "3d-2" },
+    { q: "?root=person/al-shafii&depth=2", img: "3d-3" },
+  ],
+  timeline: [
+    { q: "?root=person/malik-ibn-anas&depth=2", img: "timeline-1" },
+    { q: "?root=person/al-shafii&depth=3", img: "timeline-2" },
+    { q: "?root=person/ahmad-ibn-hanbal&depth=1", img: "timeline-3" },
+  ],
+  matrix: [
+    { q: "?root=person/al-shafii&order=kind", img: "matrix-1" },
+    { q: "?root=person/al-shafii&order=degree", img: "matrix-2" },
+    { q: "?root=person/al-ghazali&order=century", img: "matrix-3" },
+  ],
+  shape: [
+    { q: "", img: "shape-1" },
+    { q: "", img: "shape-2" },
+    { q: "", img: "shape-3" },
+  ],
+  galaxy: [
+    { q: "?size=1000", img: "galaxy-1" },
+    { q: "?size=1000", img: "galaxy-2" },
+    { q: "?size=3000&mentions=1", img: "galaxy-3" },
+  ],
+};

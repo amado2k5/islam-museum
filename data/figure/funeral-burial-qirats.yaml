@@ -1,0 +1,75 @@
+id: figure/funeral-burial-qirats
+class: figure
+label:
+  ar: قيراطا أجر اتباع الجنازة إلى الدفن
+  en: The two qirats for following the funeral to burial
+  ur: دفن تک جنازے کے ساتھ رہنے کے دو قیراط
+  fr: Les deux qirats pour suivre la funéraille jusqu’à l’inhumation
+  es: Los dos qirats por seguir el funeral hasta el entierro
+  tr: Cenazeyi definne kadar takip etmenin iki kıratı
+  id: Dua qirat mengiringi jenazah sehingga dikebumikan
+summary:
+  ar: قيراطان هما أجر من شهد الجنازة حتى تُدفن في حديث أبي هريرة عند مسلم في صحيحه ٩٤٥، ويصرح حديث البخاري ٤٧ بأن كل قيراط
+    مثل أحد وأن من صلى ثم رجع قبل الدفن رجع بقيراط. فالأرقام الثلاثة في النصوص — واحد للصلاة واثنان للاتباع إلى الدفن وواحد
+    أحد لكل قيراط — تبقى في باب الأجر لا في باب المعايرة المادية.
+  en: Two qirats are the reward of whoever attends a funeral until burial in Abu Hurayra’s hadith in Sahih Muslim 945; Sahih
+    al-Bukhari 47 states explicitly that each qirat is like Uhud and that whoever prays then leaves before burial returns
+    with one qirat. The text’s three numbers — one for the prayer, two for following through burial, and one Uhud for each
+    qirat — belong to the language of reward, not material metrology.
+  ur: دو قیراط اس شخص کا اجر ہیں جو دفن تک جنازے کے ساتھ رہے، صحیح مسلم ۹۴۵ میں ابو ہریرہ کی حدیث کے مطابق؛ صحیح بخاری ۴۷
+    صراحت سے کہتی ہے ہر قیراط احد جیسا ہے اور جو نماز کے بعد دفن سے پہلے لوٹ جائے وہ ایک قیراط لے کر لوٹتا ہے۔ متن کے تین
+    اعداد — نماز کے لیے ایک، دفن تک ساتھ رہنے پر دو، اور ہر قیراط کے لیے ایک احد — اجر کی زبان میں ہیں، مادی پیمائش میں نہیں۔
+  fr: Deux qirats sont la récompense de qui assiste à une funéraille jusqu’à l’inhumation dans le hadith d’Abu Hurayra du
+    Sahih Muslim 945 ; Sahih al-Bukhari 47 précise que chaque qirat est comme Uhud et que celui qui prie puis repart avant
+    l’inhumation revient avec un qirat. Les trois nombres du texte — un pour la prière, deux pour l’accompagnement jusqu’à
+    l’inhumation, un Uhud par qirat — relèvent du langage de la récompense, non de la métrologie matérielle.
+  es: Dos qirats son la recompensa de quien asiste a un funeral hasta el entierro en el hadiz de Abu Hurayra de Sahih Muslim
+    945; Sahih al-Bukhari 47 precisa que cada qirat es como Uhud y que quien ora y se retira antes del entierro vuelve con
+    un qirat. Los tres números del texto — uno por la oración, dos por acompañar hasta el entierro, un Uhud por qirat — pertenecen
+    al lenguaje de la recompensa, no a la metrología material.
+  tr: İki kırat, Sahih Müslim 945’teki Ebu Hureyre hadisine göre cenazeyi definne kadar izleyenin sevabıdır; Sahih-i Buhari
+    47 her kıratın Uhud kadar olduğunu ve namaz kılıp definden önce dönenin bir kıratla döneceğini açıkça söyler. Metindeki
+    üç sayı — namaz için bir, definne kadar takip için iki ve her kırat için bir Uhud — sevap diline aittir, maddi metrolojiye
+    değil.
+  id: Dua qirat ialah pahala orang yang mengiringi jenazah sehingga dikebumikan dalam hadis Abu Hurairah pada Sahih Muslim
+    945; Sahih al-Bukhari 47 menyatakan setiap qirat seperti Uhud dan sesiapa yang solat lalu pulang sebelum pengebumian kembali
+    dengan satu qirat. Tiga angka dalam teks — satu untuk solat, dua untuk iringan sehingga kebumi dan satu Uhud bagi setiap
+    qirat — ialah bahasa ganjaran, bukan metrologi material.
+unit:
+  ar: قراريط
+  en: qirats
+  ur: قیراط
+  fr: qirats
+  es: qirats
+  tr: kırat
+  id: qirat
+nature: exact
+counted:
+  label:
+    ar: أجر من تبع الجنازة حتى الدفن
+    en: the reward of one who follows the funeral through burial
+    ur: دفن تک جنازے کے ساتھ رہنے والے کا اجر
+    fr: la récompense de qui suit la funéraille jusqu’à l’inhumation
+    es: la recompensa de quien sigue el funeral hasta el entierro
+    tr: cenazeyi definne kadar takip edenin sevabı
+    id: pahala orang yang mengiringi jenazah sehingga pengebumian
+  about:
+  - person/muhammad
+  - place/uhud
+  - concept/hisab-qirat-al-janaza
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/sahih-muslim
+- source/sahih-al-bukhari
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch27-2026-12-10
+  source: numbers lane batch 27; passage/muslim-0945 and passage/bukhari-api-47 re-read 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 2

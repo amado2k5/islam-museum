@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // Builds the site into dist/. Static HTML that reads without scripts, one stylesheet, one script bundle.
 //   node tools/build.mjs --target preview    everything, drafts labelled, closed to search engines (default)
-//   node tools/build.mjs --target release    only courses, lessons and labs signed by enrolled reviewers in the
+//   node tools/build.mjs --target release    only courses released after the AI review (docs/authoring/ai-review.md,
+//                                            decision 11; --ai-releases off leaves them out), and courses, lessons and
+//                                            labs signed by enrolled reviewers in the
 //                                            approval registry (approvals/, docs/authoring/review.md), for the exact
 //                                            text and sources they read. Writes to release/ by default, through a
 //                                            staging folder that replaces it only when every gate passes; on a
@@ -20,6 +22,7 @@ import * as esbuild from "esbuild";
 import { UNI, REPO } from "./lib/lesson.mjs";
 import { loadCurriculum, coverage } from "./lib/curriculum.mjs";
 import { applyApprovals } from "./lib/approvals.mjs";
+import { applyAiReleases, AI_RELEASE_DECISION } from "./lib/release.mjs";
 import * as P from "./lib/pages.mjs";
 import * as C from "./lib/pages-course.mjs";
 import * as S from "./lib/studio.mjs";
@@ -94,6 +97,16 @@ const cur = loadCurriculum();
 // A release carries only what the approval registry approves for the text as it stands now. A review status written
 // inside a unit's own file counts for nothing.
 const approval = applyApprovals(cur, { dir: APPROVALS_DIR, trustFile: TRUST_FILE });
+// Courses released after the AI review (founder's decision of 10 December 2026, docs/decisions.md decision 11) are
+// released whole on their own record: the course and every English lesson say review.status released, human_review
+// none, and a review log records Claude's sign-off. They are not approvals in the signed registry and are listed apart
+// in release-manifest.json. `--ai-releases off` (or OIE_AI_RELEASES=off) builds from the signed registry alone.
+const aiMode = arg("ai-releases", process.env.OIE_AI_RELEASES || "on");
+if (!["on", "off"].includes(aiMode)) { console.error("--ai-releases must be on or off"); process.exit(1); }
+const aiRelease = aiMode === "on" ? applyAiReleases(cur, { uni: UNI }) : { courses: [], lessons: 0, units: [], problems: [] };
+// The trust root and its pin guard the signed registry. They are required whenever the registry holds any record or
+// approves anything; a release made only of AI-released courses names no trust root.
+const humanGate = approval.registry.records.size > 0 || approval.courses + approval.lessons + approval.labs > 0;
 // Text from every lesson that will NOT be released, kept to search the finished output for leaks.
 const canaries = [], noCanary = [];
 if (target === "release") {
@@ -103,7 +116,10 @@ if (target === "release") {
   const empty = [...cur.courses.values()].filter((c) => c.approved && !c.lessons.length).map((c) => c.code);
   if (empty.length) fail(5, "release: an approved course has no lessons, so it cannot be released: " + empty.join(", "));
   if (partial.length) fail(5, "release: an approved course must have every lesson approved; refusing a partial course:\n  " + partial.join("\n  "));
-  if (approval.lessons === 0) fail(2, "release: nothing is approved yet, so there is nothing to publish.");
+  if (aiRelease.problems.length) fail(5, "release: a course says released but its AI release is incomplete:\n  " + aiRelease.problems.join("\n  "));
+  if (approval.lessons === 0 && aiRelease.lessons === 0) fail(2, "release: nothing is approved or released yet, so there is nothing to publish.");
+}
+if (target === "release" && humanGate) {
   // The trust root must lie outside the repository and match the pin the protected release environment holds, so that
   // enrolling a key in a file the authors can edit approves nothing.
   if (inside(approval.trustFile, REPO)) fail(6, `release: the trust root ${path.relative(REPO, approval.trustFile)} is inside the repository, where authors can edit it; a release needs one held outside it`);
@@ -114,10 +130,15 @@ if (target === "release") {
   // (The release verifier keeps this state itself and refuses a replay whether or not the build was told.)
   const floor = process.env.OIE_TRUST_EPOCH_FLOOR;
   if (floor && !(/^[1-9]\d*$/.test(floor) && approval.trust.epoch >= Number(floor))) fail(6, `release: the trust root is at epoch ${approval.trust.epoch}, older than the newest accepted (${floor}); a replayed trust root approves nothing`);
+}
+if (target === "release") {
+  // Prose that will be released, so that a canary is never a sentence an approved lesson also carries (a hadith or a
+  // definition quoted in two lessons would otherwise read as a leak).
+  const released = [...cur.courses.values()].filter((c) => c.approved).flatMap((c) => c.lessons.filter((l) => l.approved && l.file).map((l) => fs.readFileSync(l.file, "utf8").replace(/[*_`]/g, "").replace(/\s+/g, " ")));
   for (const c of cur.courses.values()) {
-    // A canary: the first run of 60 or more plain letters, spaces and commas in the lesson's prose, so that HTML
-    // escaping cannot hide it. A lesson with no such run is counted, not silently skipped.
-    for (const l of c.lessons) if (l.file && !l.approved) { const m = /[A-Za-z][A-Za-z ,]{58,}[A-Za-z]/.exec((l.parsed?.prose || "").replace(/[*_`]/g, "")); if (m) canaries.push([`${c.code}/${l.id}`, m[0].slice(0, 100)]); else noCanary.push(`${c.code}/${l.id}`); }
+    // A canary: the first run of 60 or more plain letters, spaces and commas in the lesson's prose that no released
+    // lesson also contains, so that HTML escaping cannot hide it. A lesson with no such run is counted, not silently skipped.
+    for (const l of c.lessons) if (l.file && !l.approved) { const m = [...((l.parsed?.prose || "").replace(/[*_`]/g, "")).matchAll(/[A-Za-z][A-Za-z ,]{58,}[A-Za-z]/g)].map((x) => x[0].slice(0, 100)).find((s) => !released.some((t) => t.includes(s))); if (m) canaries.push([`${c.code}/${l.id}`, m]); else noCanary.push(`${c.code}/${l.id}`); }
     if (!c.approved) { c.spec = null; c.hasSpec = false; c.lessons = []; continue; }
     for (const l of c.lessons) if (!l.approved) l.written = false;
   }
@@ -258,8 +279,11 @@ if (target === "release") {
   const git = (...a) => { try { return execFileSync("git", a, { cwd: UNI, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim(); } catch { return null; } };
   const reg = approval.registry.records; const regHash = crypto.createHash("sha256").update([...reg.keys()].sort().map((u) => u + " " + JSON.stringify(reg.get(u))).join("\n")).digest("hex");
   fs.writeFileSync(path.join(OUT, "release-manifest.json"), JSON.stringify({
-    built: manifest.built, commit: git("rev-parse", "HEAD"), working_tree_clean: git("status", "--porcelain") === "", policy: approval.trust.policy, trust_epoch: approval.trust.epoch, trust_sha256: approval.trust.digest, registry_sha256: regHash,
-    units, canaries_checked: canaries.length, lessons_without_canary: noCanary,
+    built: manifest.built, commit: git("rev-parse", "HEAD"), working_tree_clean: git("status", "--porcelain") === "", policy: humanGate ? approval.trust.policy : null, trust_epoch: humanGate ? approval.trust.epoch : null, trust_sha256: humanGate ? approval.trust.digest : null, registry_sha256: regHash,
+    units,
+    // Units released on the AI sign-off, not on signatures in the registry. Every one is also in `units`.
+    ai_release: { decision: AI_RELEASE_DECISION, human_review: "none", scope: "en", units: aiRelease.units, courses: aiRelease.courses.map((code) => cur.courses.get(code)?.aiRelease).filter(Boolean) },
+    canaries_checked: canaries.length, lessons_without_canary: noCanary,
     note: "files lists every file of the release except this manifest. The manifest is not signed here: the protected release job verifies the build and signs this file before any deployment.",
     files: Object.fromEntries(files.map((p) => [path.relative(OUT, p).replace(/\\/g, "/"), hashFile(p)])) }, null, 1));
   fault("before-promote");

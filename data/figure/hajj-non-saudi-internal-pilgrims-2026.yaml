@@ -1,0 +1,65 @@
+id: figure/hajj-non-saudi-internal-pilgrims-2026
+class: figure
+label:
+  ar: الحجاج المقيمون غير السعوديين في ١٤٤٧هـ
+  en: The non-Saudi resident internal pilgrims of 1447 AH
+  ur: ۱۴۴۷ھ کے غیر سعودی مقیم داخلی حاجی
+  fr: Les pèlerins internes résidents non saoudiens en 1447 AH
+  es: Los peregrinos internos residentes no saudíes en 1447 AH
+  tr: 1447’deki Suudi olmayan ikametli ülke içi hacılar
+  id: Jemaah domestik bukan Saudi pada 1447 H
+summary:
+  ar: أحصت الهيئة العامة للإحصاء ٤٨٬٩٣١ حاجًا وحاجة من المقيمين غير السعوديين في موسم حج ١٤٤٧هـ الموافق ٢٠٢٦م اعتمادًا على سجلات وزارة الداخلية. الرقم مؤرخ بيوم النشر ٢٦ مايو ٢٠٢٦ لأنه إحصاء موسمي رسمي قابل للتحديث.
+  en: The General Authority for Statistics enumerated 48,931 non-Saudi resident internal pilgrims in the 1447 AH Hajj season of 2026 from Ministry of Interior administrative records. The figure is dated to its publication day, 26 May 2026, because it is an official seasonal statistic subject to update.
+  ur: جنرل اتھارٹی برائے شماریات نے ۱۴۴۷ھ کے حج موسم، ۲۰۲۶ء، میں ۴۸٬۹۳۱ غیر سعودی مقیم داخلی حاجی کی گنتی وزارت داخلہ کے انتظامی ریکارڈ سے کی۔ یہ عدد ۲۶ مئی ۲۰۲۶ء کی اشاعت کی تاریخ کا ہے، کیونکہ یہ سرکاری موسمی شماریات تازہ ہوسکتی ہیں۔
+  fr: L’Autorité générale des statistiques a dénombré 48 931 pèlerins internes résidents non saoudiens pendant la saison du Hajj 1447 AH de 2026 à partir des registres administratifs du ministère de l’Intérieur. Le chiffre est daté du jour de publication, le 26 mai 2026, car il s’agit d’une statistique saisonnière officielle susceptible d’être mise à jour.
+  es: La Autoridad General de Estadísticas enumeró 48.931 peregrinos internos residentes no saudíes en la temporada del Hayy de 1447 AH de 2026 a partir de los registros administrativos del Ministerio del Interior. La cifra se fecha en el día de publicación, 26 de mayo de 2026, porque es una estadística estacional oficial sujeta a actualización.
+  tr: Genel İstatistik Kurumu, 2026’daki 1447 hac mevsiminde 48.931 Suudi olmayan ikametli ülke içi hacı sayısını İçişleri Bakanlığı idari kayıtlarından çıkardı. Sayı, resmi bir mevsimsel istatistik olduğu ve güncellenebileceği için yayımlandığı 26 Mayıs 2026 gününe tarihlendirilmiştir.
+  id: Otoritas Umum Statistik menghitung 48.931 jemaah domestik bukan Saudi pada musim haji 1447 H tahun 2026 berdasarkan catatan administratif Kementerian Dalam Negeri. Angka ini diberi tanggal publikasinya, 26 Mei 2026, karena merupakan statistik musiman resmi yang dapat diperbarui.
+unit:
+  ar: حاجًا
+  en: pilgrims
+  ur: حاجی
+  fr: pèlerins
+  es: peregrinos
+  tr: hacı
+  id: jemaah haji
+nature: enumeration
+volatile: true
+as_of: '2026-05-26'
+counted:
+  label:
+    ar: الحجاج المقيمون غير السعوديين ضمن حجاج الداخل في موسم ١٤٤٧هـ
+    en: the non-Saudi resident pilgrims among the internal pilgrims in the 1447 AH season
+    ur: ۱۴۴۷ھ موسم میں داخلی حاجیوں میں غیر سعودی مقیم حاجی
+    fr: les pèlerins résidents non saoudiens parmi les pèlerins internes en 1447 AH
+    es: los peregrinos residentes no saudíes entre los peregrinos internos en 1447 AH
+    tr: 1447 mevsiminde ülke içi hacılar arasındaki Suudi olmayan ikametli hacılar
+    id: jemaah bukan Saudi yang menetap dalam kalangan jemaah domestik pada musim 1447 H
+  about:
+  - practice/hajj
+  - place/mecca
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/gastat-hajj-statistics-2026
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch22-2026-12-10
+  source: numbers lane batch 22; GASTAT Hajj Statistics 2026 press release and English PDF checked directly on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 48931
+scope:
+  date:
+    edtf: '2026'
+    hijri: '1447'
+    calendar: gregorian
+    precision: year
+    status: historical
+  places:
+  - place/mecca

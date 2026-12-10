@@ -34,6 +34,8 @@ Each decision states what was chosen, why, and what would make us change it. Ite
 
 **For the founder.** Who the reviewers are, what a sign-off record looks like, and whether a partial release (for example the Arabic and study-skills courses first) is wanted.
 
+**Amended 10 December 2026.** Courses released after the AI review enter the release build too (decision 11).
+
 ## 5. Content policy
 
 1. **Sunni mainstream at the centre, every tradition described accurately.** Where the four Sunni schools or the theological schools differ, each position is reported with its attribution and none is ranked. Other Muslim traditions are described in terms their own adherents would recognise.
@@ -75,6 +77,30 @@ Each decision states what was chosen, why, and what would make us change it. Ite
 
 ## 10. Translating lessons
 
-**Chosen, at the founder's instruction of 10 December 2026.** Lessons are translated by Microsoft Word's Translate Document on Windows, from Word files built and read back by `tools/translate-docx.mjs`, into the six languages besides English, always from the English. The method, the checks and what Word does to a file are in `docs/translation.md`. The translations are machine drafts, marked so in the file and on the page; they begin the translation that item 8 of decision 5 left for later, from draft English by the founder's choice, and each file records the hash of the English it came from so that it can be redone once the English is reviewed.
+**Chosen, at the founder's instruction of 10 December 2026.** Lessons and course texts are translated by Microsoft Word's Translate Document (Microsoft Translator), on the Mac unattended or on Windows by computer use, into the six languages besides English, always from the English. One tool builds the Word files and imports the result with checks: `tools/translate-word.mjs` (method, checks and measurements in `docs/translation.md`). The translations are machine drafts, marked `read_by_human: false` in the file and with a notice on the page. They begin the translation that item 8 of decision 5 left for later, from draft English by the founder's choice; each file records the hash of the English it came from, so it can be redone once the English is reviewed.
 
-**Pilot.** HAD101, 10 December 2026: 286 of 288 files passed; the Arabic kept is that of `tools/translate-word.mjs`, landed the same day, and the pilot adds the other five languages (240 files). Two tools now do this job (`docs/translation.md`, "Two tools"); they should be made one. **For the founder:** two Arabic files are held because the Qur'an check matches the testimony formula «أنه لا إله إلا الله» (also five words of 47:19) in a hadith wording; whether that formula should be an exception of the check.
+**Two tools made one.** Two tools were written in parallel the same day, one on each machine, and were made one that day; every existing translation was moved to one frontmatter block. Arabic made before the checks existed and failing them stays published (golden-set rule) and is listed in `tools/translation-baseline.tsv`, a list that only shrinks.
+
+**For the founder.** The Qur'an check matches the testimony formula «أنه لا إله إلا الله» (also five words of 47:19) when Word renders a hadith wording; the import keeps such a stretch in English. Whether that formula should be an exception of the check is open.
+
+## 11. Courses released after an AI review, without human review
+
+**Chosen, at the founder's instruction of 10 December 2026 (in chat).** A completed course is reviewed in full by
+ChatGPT against one PDF of its English text; Claude checks every finding against the sources, fixes or rejects it with
+a reason, and signs the course off; the course is then released without human review
+([authoring/ai-review.md](authoring/ai-review.md)). Every course signed off this way is released, public and open to
+everyone: the `--target release` build carries it, recorded apart from the signed approval registry as
+`ai_release` in `release-manifest.json`. This amends decision 4 for these courses; the signed registry and its trust
+root are unchanged for anything a human reviewer may approve later.
+
+**What it says.** Every record, log and page says that the English text was reviewed by an AI model (ChatGPT), revised
+by Claude (AI) and released without human review, that no scholar has reviewed it, and that the programme is not
+accredited and grants no degree, credit or licence. No reviewer name appears, because none reviewed it.
+
+**Scope.** The English text only. Translations follow in a later stage and stay machine drafts.
+
+**Open for the founder.** `.github/workflows/university-deploy-env.yml` still asks for the `OIE_TRUST_SHA256`
+variable before it publishes any release. An agent was not permitted to edit that deploy workflow. Either set the
+variable (the pack checker accepts an AI-only release whatever the pin), or change the workflow so that a release
+whose manifest names no trust root skips the pin.
+

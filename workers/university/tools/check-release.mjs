@@ -134,7 +134,14 @@ export function kindProblems(dir, manifest, listed, { expectTrust = null } = {})
     return [...out, "release-manifest.json cannot be read"];
   }
   if (!rm || typeof rm !== "object" || Array.isArray(rm)) return [...out, "release-manifest.json is not an object"];
-  if (typeof rm.trust_sha256 !== "string" || !HEX64.test(rm.trust_sha256)) out.push("release-manifest.json names no trust root (trust_sha256)");
+  // A release made only of courses released on the AI sign-off (founder's decision of 10 December 2026, university
+  // docs/decisions.md decision 11) names no trust root: every one of its units must be listed in ai_release.units.
+  // Any unit approved by the signed registry still needs the trust root and, when given, the founder's pin.
+  const ai = rm.ai_release && typeof rm.ai_release === "object" && Array.isArray(rm.ai_release.units) ? new Set(rm.ai_release.units) : new Set();
+  if (rm.ai_release && (rm.ai_release.human_review !== "none" || !Array.isArray(rm.ai_release.units))) out.push("release-manifest.json has an ai_release record that does not say human_review none or list its units");
+  const aiOnly = rm.trust_sha256 === null && Array.isArray(rm.units) && rm.units.length > 0 && rm.units.every((u) => ai.has(u));
+  if (aiOnly) { /* no trust root: nothing in this release rests on the signed registry */ }
+  else if (typeof rm.trust_sha256 !== "string" || !HEX64.test(rm.trust_sha256)) out.push(rm.trust_sha256 === null ? "release-manifest.json names no trust root, but not every unit is an AI release" : "release-manifest.json names no trust root (trust_sha256)");
   else if (expectTrust && rm.trust_sha256 !== expectTrust) out.push(`release-manifest.json was built under trust root ${rm.trust_sha256.slice(0, 12)}…, not the pinned ${String(expectTrust).slice(0, 12)}…`);
   if (typeof rm.registry_sha256 !== "string" || !HEX64.test(rm.registry_sha256)) out.push("release-manifest.json names no approvals registry (registry_sha256)");
   if (!Array.isArray(rm.units) || rm.units.length === 0 || rm.units.some((u) => typeof u !== "string")) out.push("release-manifest.json lists no approved units");

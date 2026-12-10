@@ -51,5 +51,9 @@ while :; do
   end tell" || { say "$NAME: could not save the translated copy"; exit 1; }
   OUT=$(node tools/translate-word.mjs import --lang "$L" --map "$W/$NAME.json" --docx "$W/$NAME-$L.docx" 2>&1); say "$OUT"
   mv "$W/$NAME.json" "$W/$NAME-en.docx" "$W/$NAME-$L.docx" "$W/done/" 2>/dev/null
+  # A file that imported nothing would come back unchanged on the next build (the failed lessons stay pending), so
+  # the loop would send the same text to Word again and again and spend its translation allowance (10 December 2026,
+  # 87 identical retries). Stop instead; the failures are in failed-<lang>.txt for a person to look at.
+  echo "$OUT" | grep -q "ok 0," && { say "$NAME: nothing imported; stopping so the same file is not sent again"; exit 1; }
   N=$((N + 1)); sleep 10
 done

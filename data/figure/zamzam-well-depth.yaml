@@ -1,0 +1,76 @@
+id: figure/zamzam-well-depth
+class: figure
+label:
+  ar: عمق بئر زمزم
+  en: The depth of Zamzam Well
+  ur: زمزم کے کنویں کی گہرائی
+  fr: La profondeur du puits de Zamzam
+  es: La profundidad del pozo de Zamzam
+  tr: Zemzem kuyusunun derinliği
+  id: Kedalaman sumur Zamzam
+summary:
+  ar: عمق بئر زمزم ثلاثون مترًا في نقل الموسوعة السعودية عن الهيئة العامة للعناية بشؤون المسجد الحرام ووكالة الأنباء السعودية، منها 12.80 مترًا جزء مبني و17.20 مترًا منقورة في صخر الجبل؛ وعند هيئة المساحة
+    الجيولوجية السعودية نحو 30.5 متر، أعلاها 13.5 متر في رسوبيات وادي إبراهيم وأسفلها 17.0 متر في الديوريت — والروايتان تُعرضان معًا بلا ترجيح.
+  en: Zamzam Well is thirty metres deep in Saudipedia's transmission from the General Authority for the Affairs of the Grand Mosque and the Saudi Press Agency — 12.80 m of it a built part and 17.20 m drilled
+    into the mountain rock — while the Saudi Geological Survey's research centre says about 30.5 m, the upper 13.5 m in the alluvium of Wadi Ibrahim and the lower 17.0 m in diorite bedrock; both accounts
+    are shown together with no verdict.
+  ur: زمزم کا کنواں تیس میٹر گہرا ہے — سعودی پیڈیا کا جنرل اتھارتی اور سعودی پریس ایجنسی سے نقل، جس میں 12.80 میٹر تعمیر شدہ حصہ اور 17.20 میٹر پہاڑی چٹان میں کھودا ہوا ہے — جبکہ سعودی جیولوجیکل سروے کے
+    ریسرچ سینٹر کے مطابق تقریباً 30.5 میٹر، اوپری 13.5 میٹر وادی ابراہیم کی تلچھٹ میں اور زیریں 17.0 میٹر ڈائیورائٹ میں؛ دونوں روایتیں بلا ترجیح پیش کی جاتی ہیں۔
+  fr: Le puits de Zamzam a trente mètres de profondeur selon la transmission de Saudipedia de l'Autorité générale et de l'Agence de presse saoudienne — dont 12,80 m de partie maçonnée et 17,20 m forés dans
+    la roche — tandis que le centre de recherches du Service géologique saoudien donne environ 30,5 m, les 13,5 m supérieurs dans l'alluvion du wadi Ibrahim et les 17,0 m inférieurs dans la diorite ; les
+    deux versions sont présentées sans verdict.
+  es: El pozo de Zamzam tiene treinta metros de profundidad según la transmisión de Saudipedia de la Autoridad General y la Agencia de Prensa Saudí — 12,80 m de parte construida y 17,20 m perforados en
+    la roca — mientras el centro de investigación del Servicio Geológico Saudí da unos 30,5 m, los 13,5 m superiores en el aluvión del uadi Ibrahim y los 17,0 m inferiores en diorita; ambas versiones se
+    muestran sin veredicto.
+  tr: 'Saudipedia''nın Genel İdare ve Suudi Basın Ajansı''ndan nakline göre Zemzem kuyusu otuz metre derinliğindedir — 12,80 m''si örme, 17,20 m''si dağ kayasına oyulmuştur — Suudi Jeolojik Araştırma merkezi
+    ise yaklaşık 30,5 m verir: üst 13,5 m Vadi İbrahim alüvyonunda, alt 17,0 m diyoritte; iki rivayet de hüküm verilmeden birlikte gösterilir.'
+  id: Sumur Zamzam sedalam tiga puluh meter menurut nukilan Saudipedia dari Otoritas Umum dan Kantor Berita Saudi — 12,80 m bagian berbingkai dan 17,20 m dibor ke batu gunung — sedangkan pusat riset Survei
+    Geologi Saudi menyebut sekitar 30,5 m, 13,5 m bagian atas pada aluvium Wadi Ibrahim dan 17,0 m bagian bawah pada diorit; kedua riwayat ditampilkan tanpa vonis.
+unit:
+  ar: متر
+  en: metres
+  ur: میٹر
+  fr: mètres
+  es: metros
+  tr: metre
+  id: meter
+nature: exact
+counted:
+  label:
+    ar: عمق بئر زمزم من فمه إلى قاعه
+    en: the depth of Zamzam Well from mouth to bottom
+    ur: زمزم کے کنویں کی منہ سے تہ تک گہرائی
+    fr: la profondeur du puits de Zamzam de l'orifice au fond
+    es: la profundidad del pozo de Zamzam de la boca al fondo
+    tr: Zemzem kuyusunun ağzından dibine derinliği
+    id: kedalaman sumur Zamzam dari mulut ke dasar
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-zamzam-depth
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch19-2026-12-10
+  source: numbers lane batch 19; round-5 leads verified directly against the defined sources on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  places:
+  - place/mecca
+value: 30
+variants:
+- value: 30.5
+  note:
+    ar: نحو ثلاثين مترًا ونصف عند مركز دراسات وأبحاث زمزم بهيئة المساحة الجيولوجية السعودية
+    en: about thirty and a half metres in the Saudi Geological Survey's Zamzam Studies and Research Centre description
+    ur: سعودی جیولوجیکل سروے کے زمزم ریسرچ سینٹر کے بیان میں تقریباً ساڑھے تیس میٹر
+    fr: environ trente mètres et demi dans la description du Centre d'études du Service géologique saoudien
+    es: unos treinta metros y medio en la descripción del centro de estudios del Servicio Geológico Saudí
+    tr: Suudi Jeolojik Araştırma merkezinin tanımına göre yaklaşık otuz buçuk metre
+    id: sekitar tiga puluh setengah meter menurut uraian pusat studi Survei Geologi Saudi
+  sources:
+  - source/sgs-zamzam-centre

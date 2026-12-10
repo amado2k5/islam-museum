@@ -4,7 +4,7 @@ A free, self-paced, non-degree programme of Islamic studies for `university.isla
 
 The public name is **Open Islamic Education**. The address says "university", but no page calls the programme a university, and it grants no degree, academic credit, ijaza or licence. See `docs/decisions.md`, decision 3.
 
-**Status.** Everything here is an AI-written draft awaiting review by qualified scholars. The preview build labels it so on every page and is not indexed. The release build publishes only what a reviewer has approved, and at present that is nothing. Honest numbers: `docs/coverage.md`.
+**Status.** Everything here is written by AI. A completed course is released after an AI review of its English text (ChatGPT finds the issues, Claude verifies and fixes them) with no human review, by the founder's decision of 10 December 2026 (`docs/authoring/ai-review.md`, logs in `reviews/`); every other course is a draft. No scholar has reviewed any of it. The preview build labels it so on every page and is not indexed. The release build publishes the courses released after the AI review (founder's decision of 10 December 2026, `docs/decisions.md` decision 11) and anything a reviewer has approved in the signed registry, where at present nothing is. Honest numbers: `docs/coverage.md`.
 
 ## This is a workspace of its own
 

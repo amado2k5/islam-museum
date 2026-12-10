@@ -4,7 +4,7 @@ title:
   en: "Arabic I: script, sound, reading and core vocabulary"
   ar: "اللغة العربية ١: الكتابة والأصوات والقراءة والمفردات الأساسية"
 short:
-  en: From the alphabet to reading fully vowelled text aloud, with the 400 words the rest of year 1 uses most.
+  en: From the alphabet to reading fully vowelled text aloud, with a core vocabulary of about 400 words chosen from the terms of the other year 1 courses.
   ar: من الحروف إلى قراءة النص المشكول قراءة صحيحة، مع أربعمئة كلمة يكثر ورودها في مقررات السنة الأولى.
 domain: arabic
 domains: [arabic]
@@ -23,9 +23,10 @@ description:
     way words link and pause in reading. The last third of the course turns reading toward meaning: the three
     kinds of word, gender and number in outline, the attached pronouns and small words that recur on every line,
     and the root and pattern system that lets you recognise families of words. Throughout you build a core
-    vocabulary of about 400 words taken from the terms of the other year 1 courses, and you keep a portfolio of
-    reading and transcription. The course names no grammatical category beyond noun, verb and particle. The
-    sentence belongs to Arabic II.
+    vocabulary of about 400 entries chosen from the terms of the other year 1 courses (a few words recur in more
+    than one set, for review), and you keep a portfolio of reading and transcription. Beyond noun, verb and
+    particle, the grammar the course meets (gender, number, the article, the pronouns, a case ending seen in
+    passing) is introduced for recognition in reading only. The sentence belongs to Arabic II.
 why:
   en: >-
     Arabic is the spine of the programme, and every later Arabic course assumes fluent reading of vowelled text.
@@ -38,9 +39,9 @@ outcomes:
   - { id: ARB101.O3, level: understand, text: { en: "Describe where each consonant is produced and distinguish by ear the pairs of sounds that learners most often confuse." } }
   - { id: ARB101.O4, level: apply, text: { en: "Read and write every mark of vowelled text: the short vowels, sukun, the long vowels, tanwin, shadda, madda and the hamza on each of its seats." } }
   - { id: ARB101.O5, level: apply, text: { en: "Apply in reading aloud the rules of the definite article with sun and moon letters, of the linking hamza, and of pausing at the end of a phrase." } }
-  - { id: ARB101.O6, level: remember, text: { en: "Recall about 400 core words in both directions, from Arabic to meaning and from meaning to Arabic, with the plural of the common nouns." } }
+  - { id: ARB101.O6, level: remember, text: { en: "Recall about 400 core vocabulary entries in both directions, from Arabic to meaning and from the course's English gloss to Arabic, with the plural of the common nouns." } }
   - { id: ARB101.O7, level: analyze, text: { en: "Analyse a vowelled word into prefix, root letters, pattern and attached pronoun, and classify it as noun, verb or particle from marks that can be seen." } }
-  - { id: ARB101.O8, level: apply, text: { en: "Transcribe Arabic three ways: copy a printed passage by hand, write a vowelled sentence from dictation, and move between Arabic script and the programme's transliteration." } }
+  - { id: ARB101.O8, level: apply, text: { en: "Transcribe Arabic three ways: copy a printed passage by hand, write a vowelled sentence from dictation, and transliterate: write Arabic in the programme's plain and precise spellings, and return a line in the precise spelling to Arabic script." } }
   - { id: ARB101.O9, level: evaluate, text: { en: "Assess a recording of your own reading against a model and a checklist, identify the errors that recur, and choose a drill that addresses each." } }
 modules:
   - n: 1
@@ -59,15 +60,15 @@ modules:
     summary: { en: "Arabic has consonants that English lacks, and several pairs that an untrained ear hears as one sound. This module works through the points of articulation from the throat to the lips as the classical grammarians described them, then drills the pairs most often confused. You learn to hear, to produce and to describe each sound, and to read the programme's transliteration of it." }
     outcomes: [ARB101.O3, ARB101.O8, ARB101.O9]
     practice_minutes: 120
-    practice: { en: "Daily listening sets of minimal pairs with immediate feedback; shadowing a model recording letter by letter; recording twenty words and marking each against the checklist; matching every consonant to its transliteration." }
+    practice: { en: "Daily listening sets of minimal pairs, said by a reader or taken from a recorded course, with immediate feedback; shadowing a model reader or recording letter by letter; recording twenty words and marking each against the checklist; matching every consonant to its transliteration." }
     lessons:
       - { n: 1, kind: lesson, minutes: 60, title: { en: "From the throat to the lips: the points of articulation", ar: "من الحلق إلى الشفتين: مخارج الحروف" }, objectives: ["Place each consonant on a diagram of the throat and mouth", "Describe the ordering of the letters by point of articulation that the tradition attributes to al-Khalil and Sibawayhi", "Produce each consonant before the vowel a, matching a model recording"] }
       - { n: 2, kind: lesson, minutes: 60, title: { en: "The throat letters and the hamza", ar: "حروف الحلق والهمزة" }, objectives: ["Distinguish by ear ه from ح and ء from ع in minimal pairs", "Produce خ and غ and describe how they differ", "Explain why the hamza is a consonant and not a vowel"] }
-      - { n: 3, kind: lesson, minutes: 60, title: { en: "The emphatic letters and their plain partners", ar: "الحروف المفخمة ونظائرها المرققة" }, objectives: ["Distinguish by ear س from ص, ت from ط, د from ض and ذ from ظ in minimal pairs", "Explain how an emphatic consonant colours the vowel beside it", "Produce ق and ك in contrast, and ث and ذ without replacing them by s and z"] }
+      - { n: 3, kind: lesson, minutes: 60, title: { en: "The emphatic letters and their plain partners", ar: "الحروف المفخمة ونظائرها المرققة" }, objectives: ["Distinguish by ear in minimal pairs sin ⁦(س)⁩ from sad ⁦(ص)⁩, ta' ⁦(ت)⁩ from the emphatic ta' ⁦(ط)⁩, dal ⁦(د)⁩ from dad ⁦(ض)⁩ and dhal ⁦(ذ)⁩ from the emphatic za' ⁦(ظ)⁩", "Explain how an emphatic consonant colours the vowel beside it", "Produce ق and ك in contrast, and ث and ذ without replacing them by s and z"] }
       - { n: 4, kind: lab, minutes: 60, title: { en: "Listening lab: minimal pairs and transliteration", ar: "مختبر الاستماع: الثنائيات الصغرى والنقل إلى الحروف اللاتينية" }, objectives: ["Identify the word heard in unseen minimal pairs with at least nine correct in ten", "Read and write the programme's transliteration of every consonant", "Record twenty words and compare each with the model, using the pronunciation checklist"] }
   - n: 3
     title: { en: "Joining the letters into words", ar: "وصل الحروف وكتابة الكلمات" }
-    summary: { en: "Arabic is always written joined. Each letter has up to four shapes, fixed by its place in the word, and six letters never join to the letter after them. You learn the shapes family by family, then the special forms: lam-alif, ta' marbuta and alif maqsura. By the end you can copy any printed word and split any word back into its letters." }
+    summary: { en: "Arabic is a joined script: within a word, letters connect wherever their shapes allow. Each letter has up to four shapes, fixed by its place in the word, and six letters never join to the letter after them. You learn the shapes family by family, then the special forms: lam-alif, ta' marbuta and alif maqsura. By the end you can copy any printed word and split any word back into its letters." }
     outcomes: [ARB101.O1, ARB101.O2, ARB101.O8]
     practice_minutes: 120
     practice: { en: "Joining drills from separate letters to whole words; splitting sixty printed words into letters; spotting each letter in initial, medial and final position; copying three lines of unvowelled print in joined handwriting." }
@@ -133,7 +134,7 @@ modules:
       - { n: 4, kind: lesson, minutes: 60, title: { en: "Core vocabulary 5: places, times and the natural world", ar: "المفردات الأساسية ٥: الأمكنة والأزمنة والطبيعة" }, objectives: ["Read and give the meaning of forty-five nouns with and without the article", "Say each noun with the article, applying the sun and moon rule", "Recall each word from its English meaning"] }
   - n: 9
     title: { en: "Kinds of word: noun, verb, particle", ar: "أقسام الكلمة: الاسم والفعل والحرف" }
-    summary: { en: "Reading turns toward meaning. Arabic grammarians divide every word into noun, verb or particle, and you learn to tell the three apart by marks you can already read. You then meet gender and number in outline: the feminine ending, the dual and the two sound plurals, with the fact that many nouns have a broken plural that must be learned with the word. No case ending is explained here. That is the work of Arabic II." }
+    summary: { en: "Reading turns toward meaning. Arabic grammarians divide every word into noun, verb or particle, and you learn to tell the three apart by marks you can already read. You then meet gender and number in outline: the feminine ending, the dual and the two sound plurals, with the fact that many nouns have a broken plural that must be learned with the word. A case ending may be pointed out where it is seen, but none is explained here. That is the work of Arabic II." }
     outcomes: [ARB101.O1, ARB101.O6, ARB101.O7, ARB101.O9]
     practice_minutes: 120
     practice: { en: "Classifying the words of ten vowelled lines as noun, verb or particle with the mark that shows it; gender and plural matching sets; the second recorded reading for the portfolio; spaced review of vocabulary sets 1 to 6." }
@@ -161,7 +162,7 @@ modules:
     practice_minutes: 120
     practice: { en: "Root extraction from sixty vowelled words; grouping words into root families; pattern recognition sets; reading numbers and references in Arabic numerals; reading a paragraph aloud with pauses; spaced review of vocabulary sets 1 to 8." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 60, title: { en: "The three-letter root", ar: "الجذر الثلاثي" }, objectives: ["Extract the root of twenty vowelled words by removing prefixes, suffixes and long vowels", "Group the forty-five words of vocabulary set 8 into their root families", "Explain how a root-ordered dictionary arranges its entries"] }
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "The three-letter root", ar: "الجذر الثلاثي" }, objectives: ["Extract the root of twenty vowelled words with three sound root letters by removing prefixes, suffixes, long vowels and added consonants, and check each result against a family of known words", "Group the forty-five words of vocabulary set 8 into their root families", "Explain how a root-ordered dictionary arranges its entries"] }
       - { n: 2, kind: lesson, minutes: 60, title: { en: "Common patterns and what they signal", ar: "أوزان شائعة ودلالاتها" }, objectives: ["Recognise the patterns fa'il, maf'ul, fa''al, maf'al and fi'ala in vowelled words", "State the usual sense of each pattern and say why it is a tendency and not a rule", "Predict the reading of an unseen vowelled word from its pattern"] }
       - { n: 3, kind: lesson, minutes: 60, title: { en: "Numerals and the numbers from one to ten", ar: "الأرقام والأعداد من واحد إلى عشرة" }, objectives: ["Read and write the numerals from 0 to 9 and numbers of several digits as printed in Arabic books", "Say and read the number words from one to ten", "Read page, section and report numbers printed in these numerals"] }
       - { n: 4, kind: lesson, minutes: 60, title: { en: "Pausing: how a word ends when you stop", ar: "الوقف: كيف تنطق آخر الكلمة عند السكوت" }, objectives: ["Drop the final short vowel and the tanwin of damma and kasra at a pause", "Read the tanwin of fatha as long a, and ة as h, at a pause", "Read a vowelled paragraph aloud with correct pauses at its punctuation"] }
@@ -171,18 +172,18 @@ modules:
     outcomes: [ARB101.O1, ARB101.O6, ARB101.O7, ARB101.O8, ARB101.O9]
     practice_minutes: 120
     practice: { en: "Cumulative retrieval across all twelve modules: letters, marks, rules of linking and pausing, and the full vocabulary; timed reading of three unseen vowelled passages against your own earlier pace; the third recorded reading; two dictations." }
-    primary_source: { en: "Four short reports from al-Nawawi's Forty and the first chapter of the Ajurrumiyya, fully vowelled: read aloud against a model recording, copied by hand, and transliterated." }
+    primary_source: { en: "Four short reports from al-Nawawi's Forty and the first chapter of the Ajurrumiyya, fully vowelled: read aloud against a model reader or recording, copied by hand, and transliterated." }
     lessons:
       - { n: 1, kind: reading, minutes: 60, title: { en: "Reading connected text: short reports and sayings", ar: "قراءة النص المتصل: أحاديث قصيرة وأقوال مأثورة" }, objectives: ["Read aloud a vowelled passage of forty words with no more than two errors", "Mark where the article is linked and where you pause", "Give the gist of the passage with the help of the course vocabulary and a glossary"] }
-      - { n: 2, kind: workshop, minutes: 60, title: { en: "Copying, dictation and transliteration", ar: "النسخ والإملاء والنقل إلى الحروف اللاتينية" }, objectives: ["Copy a vowelled passage by hand with every mark in place", "Write a dictated vowelled sentence and check it against the original", "Transliterate a line into the programme's system and turn a transliterated line back into Arabic script"] }
+      - { n: 2, kind: workshop, minutes: 60, title: { en: "Copying, dictation and transliteration", ar: "النسخ والإملاء والنقل إلى الحروف اللاتينية" }, objectives: ["Copy a vowelled passage by hand with every mark in place", "Write a dictated vowelled sentence and check it against the original", "Transliterate a line into the programme's system and turn a line in the precise spelling back into Arabic script"] }
       - { n: 3, kind: lesson, minutes: 60, title: { en: "Other hands, and print without vowels", ar: "خطوط أخرى، ونص بلا شكل" }, objectives: ["Recognise one word in naskh print, in ruq'a handwriting and in a simple display script", "Read familiar course vocabulary printed without vowel marks", "Explain what a reader must supply when the vowels are not written", "Read and give the meaning of the forty words of vocabulary set 9, which are met in the passages"] }
-      - { n: 4, kind: review, minutes: 60, title: { en: "Cumulative review and the portfolio", ar: "المراجعة الشاملة وملف الإنجاز" }, objectives: ["Read an unseen vowelled passage aloud and assess the recording against the course checklist", "Recall the core vocabulary of about 400 words in both directions", "Assemble the portfolio and write a short plan for the errors that remain"] }
+      - { n: 4, kind: review, minutes: 60, title: { en: "Cumulative review and the portfolio", ar: "المراجعة الشاملة وملف الإنجاز" }, objectives: ["Read an unseen vowelled passage aloud and assess the recording against the course checklist", "Recall the core vocabulary of about 400 entries in both directions", "Assemble the portfolio and write a short plan for the errors that remain"] }
 readings:
   - { id: r1, kind: primary, access: onsite, cite: "Ibn Ajurrum (d. 723/1323), al-Muqaddima al-Ajurrumiyya.", note: { en: "The opening chapter, fully vowelled, is a reading text in modules 9 and 12. Its grammar is studied in ARB102." } }
   - { id: r2, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya.", note: { en: "Short vowelled reports serve as connected reading passages in module 12. They are read for practice in reading, not for hadith study." } }
   - { id: r3, kind: primary, access: library, cite: "Sibawayhi (d. c. 180/796), al-Kitab, the chapter on assimilation, which opens with the points of articulation of the letters.", note: { en: "The classical description of where each consonant is produced. Module 2 summarises it; you are not asked to read it." } }
-  - { id: r4, kind: reference, access: public-domain, cite: "W. Wright, A Grammar of the Arabic Language, 3rd ed., 2 vols (Cambridge: Cambridge University Press, 1896 to 1898).", note: { en: "Volume 1, part 1, on orthography and pronunciation, is the reference for every rule of script in this course." } }
-  - { id: r5, kind: secondary, access: purchase, cite: "Kristen Brustad, Mahmoud Al-Batal and Abbas Al-Tonsi, Alif Baa: Introduction to Arabic Letters and Sounds, 3rd ed. (Georgetown University Press, 2010).", note: { en: "A widely used workbook for script and sound. Optional extra handwriting and listening practice for modules 1 to 8." } }
+  - { id: r4, kind: reference, access: public-domain, cite: "W. Wright, A Grammar of the Arabic Language, 3rd ed., 2 vols (Cambridge: Cambridge University Press, 1896 to 1898).", note: { en: "Volume 1, part 1, on orthography and pronunciation, is the main reference for the rules of script in this course." } }
+  - { id: r5, kind: secondary, access: purchase, cite: "Kristen Brustad, Mahmoud Al-Batal and Abbas Al-Tonsi, Alif Baa: Introduction to Arabic Letters and Sounds, 3rd ed. (Georgetown University Press, 2010).", note: { en: "A widely used workbook for script and sound, with recordings. Not required, but it is the recorded model the lessons name most often: the course provides no audio of its own, so a learner without this book needs a person who reads Arabic well for the listening work, or must rely on the weaker method of testing a delayed recording of their own voice." } }
   - { id: r6, kind: secondary, access: library, cite: "J. A. Haywood and H. M. Nahmad, A New Arabic Grammar of the Written Language (London: Lund Humphries, 1962).", note: { en: "Chapters 1 and 2 cover the script and its marks in a compact form. Useful as a second explanation." } }
   - { id: r7, kind: secondary, access: purchase, cite: "W. M. Thackston, An Introduction to Koranic and Classical Arabic (Bethesda: IBEX Publishers, 1994).", note: { en: "The preliminary section on sounds and script suits a learner whose aim is classical texts." } }
   - { id: r8, kind: secondary, access: library, cite: "T. F. Mitchell, Writing Arabic: A Practical Introduction to Ruq'ah Script (London: Oxford University Press, 1953).", note: { en: "The standard guide to the everyday handwriting met for recognition in module 12." } }
@@ -233,11 +234,11 @@ terms:
   - { term: ruq'a, ar: خط الرقعة, gloss: { en: "The quick everyday handwriting, met here for recognition only." } }
   - { term: abjad, ar: الأبجدية, gloss: { en: "The older order of the letters, still used to number sections." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on letters, marks and vocabulary met earlier and closes with reading and listening items that give feedback on each answer. Every module ends with a mixed practice set. Nothing is timed by the site, everything can be repeated, and later attempts draw different words." }
+  formative: { en: "Every lesson opens with a short recall check on letters, marks and vocabulary met earlier and closes with reading items that give feedback on each answer. The course provides no audio, so listening practice is done with a reader or a recorded course, who gives the feedback. Every module ends with a mixed practice set. Nothing is timed by the site, everything can be repeated, and later attempts draw different words." }
   authentic:
     title: { en: "A reading and transcription portfolio" }
     minutes: 300
-    brief: { en: "Over the course you collect seven pieces. One: three recordings of yourself reading a vowelled passage aloud, made at the end of modules 6, 9 and 12, each with a completed checklist that marks every error against the model recording. Two: two passages of at least forty words copied by hand with every mark. Three: two dictations taken from the course audio, with your corrections shown. Four: one passage transliterated into the programme's system and one transliterated passage returned to Arabic script. Five: a table that analyses twenty words from your passages into prefix, root, pattern and attached pronoun and labels each as noun, verb or particle. Six: your vocabulary record, showing the 400 words and your recall on three dates. Seven: one page that names your three most frequent errors and what you did about each. No passage is from the Qur'an." }
+    brief: { en: "Over the course you collect seven pieces. One: three recordings of yourself reading a vowelled passage aloud, made at the end of modules 6, 9 and 12, each with a completed checklist that marks every error against a model reader or recording. Two: two passages of at least forty words copied by hand with every mark. Three: two dictations read to you by a reader or taken from a recorded course, with your corrections shown. Four: one passage transliterated into the programme's plain and precise spellings and one passage in the precise spelling returned to Arabic script. Five: a table that analyses twenty words from your passages into prefix, root, pattern and attached pronoun and labels each as noun, verb or particle. Six: your vocabulary record, showing the core vocabulary and your recall on three dates. Seven: a short note, as a list or table if you prefer, that names your most frequent errors (or records that none recurred) and what you did about each. No passage is from the Qur'an. You make and keep every recording yourself, on your own device; the course asks you to upload nothing." }
     rubric:
       - { criterion: "Accuracy of reading aloud", levels: ["Letters or marks are misread on most lines", "Letters are right; long vowels, shadda or linking are often missed", "Fewer than three errors in forty words, with correct linking and pausing", "Accurate and even in pace, with errors noticed and corrected by the reader"] }
       - { criterion: "Transcription", levels: ["Copies and dictations have wrong letters or joins", "Letters are right; marks are missing or misplaced", "Copies are exact and dictations have only occasional errors of hamza or tanwin", "Copies, dictations and both directions of transliteration are exact and legible"] }
@@ -245,7 +246,7 @@ assessment:
       - { criterion: "Self-assessment", levels: ["Checklists are empty or do not match the recordings", "Errors are marked but not grouped or explained", "Recurring errors are identified and a drill is chosen for each", "Recurring errors are identified, addressed, and shown to have fallen between the first and the last recording"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in four parts: recognition of letters and marks in unseen words; listening discrimination and dictation; reading two unseen vowelled passages aloud, recorded and scored by you against a key; and vocabulary recall with the analysis of words. It is not timed. It can be retaken after review, with different passages." }
+    description: { en: "A cumulative assessment in four parts: recognition of letters and marks in unseen words; listening discrimination and dictation, which need a reader or a recorded course to supply the sound; reading two unseen vowelled passages aloud, recorded and scored by you against a key; and vocabulary recall with the analysis of words. It is not timed, and it is meant to be retaken after review with different passages. This specification sets its parts and weights; the items, keys and passages themselves are not part of it." }
     blueprint:
       - { outcome: ARB101.O1, weight: 25, demand: apply }
       - { outcome: ARB101.O2, weight: 5, demand: remember }
@@ -260,12 +261,25 @@ labs: [arabic-script]
 scope_notes:
   en: >-
     This course teaches the reading of vowelled Arabic. It does not teach the recitation of the Qur'an: it uses no
-    passage of the Qur'an as a reading text, teaches no rule of tajwid and certifies nobody's recitation. The
-    printed copy of the Qur'an, with its own spelling and signs, is described in QUR101, and recitation is learned
-    from a qualified teacher. The course names no grammatical category beyond noun, verb and particle and
-    explains no case ending; that is ARB102. Your pronunciation is checked by you, against recordings and a
-    checklist. The course cannot hear you, and a recording is no substitute for a teacher's ear.
+    passage of the Qur'an as a reading text, does not teach tajwid and certifies nobody's recitation. A few
+    features of careful Classical Arabic pronunciation that tajwid also treats, such as the heavy and light lam of
+    the divine name, are described as features of reading; their full rules in recitation are learned from a
+    qualified teacher. The printed copy of the Qur'an, with its own spelling and signs, is described in QUR101.
+    Beyond noun, verb and particle, the course introduces gender, number, the article and the pronouns for
+    recognition in reading, and points out a case ending where one is seen; syntax and the system of case endings
+    belong to ARB102. The course provides no audio: listening work needs a person who reads
+    Arabic well or a recorded course. Your pronunciation is checked by you, against a model and a checklist. The
+    course cannot hear you, and a recording is no substitute for a teacher's ear. The course relies on sight for
+    the script and on hearing for the sounds, and does not yet offer equivalent routes for learners who are blind,
+    have low vision, or are Deaf or hard of hearing; its speed targets are practice aims, not conditions of
+    passing. The hours are planning estimates for an adult working alone; a learner new to the script may need
+    more time for the review deck and the recordings.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/ARB101/review-log.json"

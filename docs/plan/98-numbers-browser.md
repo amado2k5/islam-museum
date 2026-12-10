@@ -361,3 +361,202 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   records. The home-page emblem remains blocked on `Landing.astro`'s other-lane work.
 
 - 9 December 2026 (batches 15–16 verified; browser round 4; PR 10101 pending at writing) — the continuing worker verified the in-flight tree rather than trusting it: every one of batch 15's twenty exact-form counts was recomputed from the frozen Tanzil simple-clean text with the batch-14 clitic rule (0 mismatches), and cite-check passed for all twenty. The home-page Islam in Numbers emblem was checked as a card-only geometric SVG diff and the `pages.numbers` interface keys were confirmed in all seven languages. A cross-lane blocker inherited from main — the malformed YAML of `data/source/nguyen-exegesis-muqattaat.yaml` — was repaired in its own small commit (`fbe2136a9e5`) by quoting the colon-bearing bibliographic scalars only; no fact or wording changed. Batch 15, the emblem and that repair were merged forward with current main and locally validated to exit 0. Browser round 4 was then completed in a fresh Gemini tab on the founder's Mac browser: Gemini, not signed in, returned twelve quantitative leads (Minaret of Jam, Kuwait Towers, Kairouan, Sultan Hasan, the Roda Nilometer, a Berlin Kufic gravestone, the Topkapı Scroll, al-Sufi's constellations, the Cairo Geniza, al-Biruni's measurement, Ottoman cash waqfs and Sinan mosque attributions); the tab was closed, and all twelve are recorded in `docs/delegation/numbers-leads.md` strictly as leads pending direct source verification. Batch 16 was written and independently verified: eight exact consecutive-phrase enumerations over the frozen Tanzil text — ya ayyuha al-nas 20; al-hamdu lillah 21 exactly / 23 with wa-; subhan Allah 5 exactly / 9 with wa- or fa-; the al-Rahman refrain 31; sirat mustaqim 23; ʿadhab alim 37 exactly / 46 with bi- or wa-; ghafur rahim 42; al-ʿAziz al-Hakim 29. Cite-check passed all eight; `npm run graph && npm run coverage` regenerated the report at 95,140 entities and 174 figure records; full `npm run validate` on the merged batch-16 tree exited 0. PR #10101 carries batches 15–16, the emblem, the YAML repair and these notes; at the time of this entry its GitHub checks are still running and it has not merged. The duplicate pre-merge batch-15 stash is deliberately retained at `stash@{0}` and the pre-commit backup remains at `/tmp/numbers-inflight-backup-20261209145001`.
+
+- 10 December 2026 (batch 17 verified; round-4 leads exhausted; ChatGPT unavailable) — PR #10101 is now merged (`20efd73c48b9`), so the previous entry's pending state is closed. The continuing worker verified all twelve Gemini round-4 leads directly against their defining institutional or scholarly sources and wrote batch 17: twelve figure records (Minaret of Jam 65 m; Kuwait Towers 185 m; Kairouan minaret 32 m; Sultan Hasan footprint 7,906 m²; Roda nilometer pillar 10.50 m with the 16-cubit variant; Berlin I.4465 width 106 cm; Topkapı Scroll 114 catalogued drawings; al-Sufi 48 constellations; Cambridge Geniza 193,000 fragments; al-Biruni horizon dip 34 arcminutes; Bursa cash waqfs 1,559 stable-return cases; Sinan study 48 masonry domed mosques) plus seven newly registered source records, reusing the MWNF source family for the four MWNF monument/object records. Citation check: 12 pass, 0 fail. Important corrections are recorded in `docs/delegation/numbers-leads.md`: Cambridge's own figure is 193,000, not Gemini's rounded 190,000; Gemini's approximate al-Biruni radius was not reused, only the text's exact 0;34-degree dip was landed; Çizakça's article title scope 1555–1823 is distinct from the 1667–1805 evaluated profit/capital series. The branch was fast-forwarded/merged through origin/main `c99406027fb` before checks. Full `npm run validate` on the merged tree exited 0 (95,169 entities, 455,474 prose files, 0 errors); `npm run graph && npm run coverage` exited 0 and regenerated `docs/coverage.md` at 95,169 entities, 1,812 wanted stubs and **186 figure records**. A ChatGPT browser round was attempted through the Mac-browser control surface, but the workspace was not on screen (`browser_tab tabs` could not attach), so no ChatGPT tab was opened and no new leads were harvested. Local disk pressure interrupted the first graph run; only ignored generated caches and this lane's temporary PDFs/logs were removed, never tracked content. Push and PR creation follow this entry; the cross-lane `/ar/event/hijra/` and `/ar/modern/` weight-budget blocker remains a founder/site-lane decision, not caused by this lane.
+
+- 10 December 2026 (batch 18 verified; 211 figures locally) — PR #10290 merged as `f3b339b1e17`, closing the previous entry's push state. The continuing worker synced forward through origin/main and wrote batch 18: twenty-five further Qur'an-internal exact-form enumerations over the frozen Tanzil simple-clean text, each carrying the standalone-only count as a cited variant: al-nabi 31 (30 standalone), al-nubuwwa 5 (2), al-hikma 18 (5), al-kufr 15 (11), al-fasad 6 (6), al-sidq 3 (1), al-qalb 1 (1), al-ihsan 3 (2), al-qital 8 (8), al-shahada 13 (2), al-fitna 8 (6), al-dalal 4 (3), al-salam 7 (5), al-arsh 20 (20), al-qalam 2 (0), al-riba 7 (7), al-khamr 3 (3), al-maysir 3 (0), al-bahr 32 (23), al-jibal 31 (24), al-anhar 43 (43), al-nujum 9 (6), al-hadid 3 (3), al-dhahab 2 (2), al-fidda 2 (0). Verification was threefold: generation from `data/work/quran-source/tanzil-simple-clean-v1.1.txt`; an independent token-membership recomputation (0 mismatches); and re-derivation from the frozen `text_search` fields of the 6,236 ayah passage records (82,826 tokens, 0 mismatches). `npm run cite-check` passed 25/25; full `npm run validate` exited 0 (95,194 entities, 455,474 prose files); `npm run graph && npm run coverage` exited 0 and regenerated `docs/coverage.md` at 95,194 entities, 1,812 wanted stubs and **211 figure records**. The browser control surface again reported "workspace is not on screen", so no Gemini/ChatGPT tab was opened; a short direct-web research round instead added verified leads on Zamzam, Hassan II Mosque, Cordoba and al-Jazari to the leads file. `npm test` then passed on the merged tree after the worktree's missing `site/node_modules` symlink was repaired (79 files, 34,173 passed, 2 skipped, 0 failed). PR #10307 merged as `3f272dfabe3`; the branch was fast-forwarded back to origin/main and the generated `.cache/graph.json` was deleted.
+
+- 10 December 2026 (batch 19 verified; round-5 leads landed; 218 figures locally) — the continuing worker verified the four round-5 topic areas directly against their defining sources before writing anything. Batch 19: seven figure records and six new source records. Zamzam three ways, variants honestly carried: depth 30 m (Saudipedia Q&A, citing the General Authority and SPA) with the SGS research centre's 30.5 m as cited variant; diameter 1.5–2.5 m (Saudipedia) with the SGS internal 1.08–2.66 m as cited variant; pumping rate 11–18.5 L/s (Saudipedia article). Hassan II Mosque exactly as the founder's standard demands: the foundation's own two pages disagree with each other and with the tourism council, so the height card carries 200 m (FMH2 minaret page) with 210 m (Casablanca Regional Tourism Council) and 190.50 m above the prayer-hall level (FMH2 dimensional table) as cited variants, no verdict; plus capacity 25,000 inside / 80,000 outside (tourism council) and the 30 km qibla-directed laser from the 15.5 m jamour. al-Jazari's fifty devices were verified inside the full text of Hill's 1974 translation itself — the author's own introduction says the book comprises fifty specimens in six categories, and Hill's manuscript chronology gives completion in 1204 or 1206, both dates shown. Cordoba's 856 columns stay an open lead: the official pages found in round 5 do not expose the count in readable text. Corrections made after generation, before landing: the validator's one-section-tag rule forced single numbers-<section> tags on three records; book/jazari-ingenious-devices does not exist as an entity so the about-reference became person/al-jazari-engineer; Arabic-script parentheses in three source records were wrapped in U+2066/U+2069 isolates. Full `npm run validate` on the tree exited 0 (95,207 entities, 455,474 prose files, 0 errors); `npm run graph && npm run coverage` regenerated `docs/coverage.md` at **218 figure records**. The browser control surface remains unavailable to this lane, so verification was again direct-web (web_search/webfetch), no AI tabs. Push, PR #10318 and merge (`9833669428d`) completed this session; the generated `.cache/graph.json` was deleted after coverage. Figure count on main: 218 records.
+
+- 10 December 2026 (batches 20–21 verified; 234 figures locally) — the continuing worker
+  verified two small batches directly and merged forward through origin/main before the gate
+  run. Batch 20, the seerah/early-community batch, landed twelve figure records and five new
+  source records: the first Abyssinia migration as a no-verdict variants card — twelve men in
+  al-Raheeq al-Makhtum as quoted by Islamweb, eleven in Dar al-Ifta's article, and ten in the
+  close of Ibn Ishaq's first-named list in Ibn Hisham's al-Saqqa recension, which was checked
+  directly («فكان هؤلاء العشرة أول من خرج»); four women in the first migration; eighty-three
+  men in the second migration with Ibn Jarir's eighty-two as variant; eighteen women with
+  nineteen as variant; six first Ansar converts with Musa ibn Uqba's eight as variant; twelve
+  first-Aqaba delegates; and the Dar al-Ifta first-four-years article's attributed six-month
+  accounting of forty-five Muslims, twenty-seven men, eighteen women, thirty-four well-off,
+  eleven poor and sixteen tribes. The early-community cards explicitly say the article gives
+  no detailed counting method, so the museum presents its account rather than a sira consensus.
+  Batch 21, a small wonders-duration batch, landed four further records verified directly in
+  the frozen Tanzil simple-clean text: Badr's angelic reinforcement as one variants card
+  (1,000 in al-Anfal 9, 3,000 in Al Imran 124, and the conditional 5,000 marked angels of
+  Al Imran 125, never summed or ranked), Moses' forty appointed nights composed of thirty plus
+  ten, and Joseph's seven plentiful and seven hard years as separate exact spans. Corrected
+  `npm run cite-check` invocation passed 16/16. Full `npm run validate` on the merged data tree
+  exited 0: 95,228 entities, 455,474 prose files, 0 errors; the later same-session fast-forward
+  through `e855884c4f9` touched university files, not `data/` or `content/`. `npm run graph &&
+  npm run coverage` exited 0 and regenerated `docs/coverage.md` at 95,228 entities, 1,812
+  wanted stubs and **234 figure records**; `.cache/graph.json` was deleted. The Cordoba
+  856-column lead was checked again against official, academic and secondary pages and remains
+  UNVERIFIED, so no Cordoba column-count record was written. Browser control remained
+  unavailable, so verification was direct-web and direct-text rather than AI-browser leads.
+
+- 10 December 2026 (batch 22 written and validated; 248 figures locally) — the continuing
+  worker merged forward through origin/main and landed the verified GASTAT Hajj 1447/2026
+  statistics as the present-day umma batch. One new source record,
+  `source/gastat-hajj-statistics-2026`, defines the official publication: the Arabic press
+  release of 26 May 2026 was read directly and the English PDF was checked for the detailed
+  tables; the methodology is the Ministry of Interior's administrative records. Fourteen
+  volatile figure records carry `as_of: 2026-05-26` and the 1447 AH / 2026 scope: total
+  pilgrims 1,707,301; external 1,546,655; internal 160,646; men 893,396; women 813,905;
+  165 external-pilgrim nationalities; air arrivals 1,485,729, road 54,429 and sea 6,497;
+  Saudi internal pilgrims 111,715; non-Saudi resident internal pilgrims 48,931; Makkah Route
+  beneficiaries 388,694; workforce serving pilgrims 441,049; volunteers 26,701. Cite-check
+  passed 14/14. Full `npm run validate` exited 0: 95,243 entities, 455,474 prose files,
+  0 errors. `npm run graph && npm run coverage` exited 0 and regenerated `docs/coverage.md`
+  at 95,243 entities, 1,812 wanted stubs and **248 figure records**; `.cache/graph.json` was
+  deleted after coverage. The browser control surface remained unavailable ("workspace is not
+  on screen"), so verification was direct-web rather than a Gemini or ChatGPT round.
+
+- 10 December 2026 (batch 23 written and validated; 254 figures locally) — the founder's
+  civilization-measures item was taken first: six figure records now carry the transmitted army
+  numbers of Qadisiyya and Yarmuk with their variants and no verdict. At Qadisiyya the Muslim
+  army opens with al-Baladhuri's 9,000–10,000 and carries Khalifa ibn Khayyat's overlapping
+  7,000–8,000, 6,000–7,000 and 8,000–9,000 transmissions plus al-Dinawari's about 20,000; the
+  Sasanian army opens with al-Baladhuri's 120,000 and carries Khalifa's 60,000 reports plus the
+  compressed 40,000 report immediately followed in the text by the seventy elephants; the elephants open with 30
+  and carry the transmitted 70. At Yarmuk the Muslim army is al-Baladhuri's 24,000; the
+  Byzantine army opens with his about 200,000 and carries Ibn Ishaq's 100,000 and Ibn
+  al-Kalbi's 300,000 through Khalifa; the Byzantine dead are the transmitted about 70,000. The
+  wording on every card says these are transmitted reports, not settled field counts. Direct
+  verification used the museum's registered sources: the relevant Khalifa ibn Khayyat pages
+  were checked in the archive.org OCR text of the registered scan, while the Baladhuri and
+  Dinawari wordings were checked against digitized text renderings matching the passages already
+  scan-read in the published event dossiers. Cite-check passed 6/6. The first full validate run
+  exposed only the lane's own malformed Hijri intervals; the Hijri scope was corrected to the
+  quoted approximate year `0015~` with `status: debated`, and the rerun exited 0: 95,249
+  entities, 455,474 prose files, 0 errors. Browser control remained unavailable, so no new AI
+  lead round was attempted. After PR #10389 merged, a closer parallel reading of Khalifa and
+  al-Dhahabi caught that Khalid ibn Umayr's compressed 40,000 report belongs with the Sasanian
+  side, not the Muslim card; the correction is being landed separately rather than rewriting the
+  merged batch.
+
+- 10 December 2026 (batch 24 written and validated; 270 figures locally) — the continuing
+  worker merged forward through origin/main and landed the wonders-corner batch from the
+  founder's programme: sixteen figure records of numbers stated in the Qur'an text itself,
+  every one verified directly in the frozen Tanzil simple-clean text before writing. Abraham's
+  four birds (al-Baqara 260); the twelve springs of Moses' people, stated identically in
+  al-Baqara 60 and al-A'raf 160; the twelve tribes in the same verse of al-A'raf; the seven
+  gates of Hell (al-Hijr 44); the nineteen guardians of the Fire (al-Muddaththir 30, with the
+  card explicitly refusing to interpret the number beyond the verse); Jonah's people at one
+  hundred thousand with the verse's own rider "or more" carried in the summary rather than as
+  a pseudo-variant, since an unbounded variant cannot satisfy the value-pair rule; the
+  ninety-nine ewes against one in David's parable (Sad 23); the eleven stars of Joseph's
+  dream; the seventy chosen men of al-A'raf 155; the reported counts of the cave sleepers —
+  the card carries no verdict, shows the transmitted sayings as the range three to seven with
+  each of the three sayings (three, five, seven, the dog counted after) as cited variants, and
+  quotes the verse's own close that God knows best their number; the grain that bears seven
+  ears of a hundred grains, shown as seven hundred with the two stated components as variants;
+  the four sacred months among the twelve of at-Tawba 36; Zechariah's sign of three days in
+  Al Imran 41 with the three nights of Maryam 10 as cited variant; the ten complete days of
+  the tamattu fast with the three and the seven as variants; the two full years of nursing;
+  and the seven of the oft-repeated, with the card stating plainly that identifying the
+  mathani is a chapter of exegesis the museum does not settle. Corrections after generation,
+  before landing: the validator's value-pair rule forced the cave-sleepers card onto the
+  value_min/value_max pair of the transmitted range and dropped Jonah's unbounded "or more"
+  variant into the summary; one Arabic grammatical slip (هذا البطاق for هذه البطاقة) was fixed.
+  Cite-check passed 16/16. Full `npm run validate` on the merged tree exited 0: 95,265+
+  entities, 455,474 prose files, 0 errors. The browser control surface reported "workspace is
+  not on screen" again, so no Gemini or ChatGPT lead round was possible this session and no
+  new leads were harvested; the wonders-corner items that remain unwritten (Jonah's days in
+  the fish per the exegetes, Talut's river-crossing count, Abraha's elephant or elephants, the
+  ninety-nine names counting traditions, the measures of qirat and mithqal) all need classical
+  or hadith sourcing beyond the Qur'an text and stay on the programme list.
+
+- 10 December 2026 (batch 25 written; mosque counts beyond the US and Türkiye begun; 275
+  figures locally) — the continuing worker took the founder's umma-today item in the same
+  session. Direct verification, no AI-browser leads: the SIMAS statistics page of the
+  Indonesian Ministry of Religious Affairs was fetched and read on 10 December 2026 —
+  320,065 registered masjid, 396,370 mushalla, 716,435 total worship places across 38
+  provinces, 266,032 mosques on waqf land, East Java the largest provincial count; the two
+  GASTAT Services Statistics PDFs were downloaded and text-extracted locally, the 2024
+  publication's key-indicators passage reading verbatim that mosques and grand mosques
+  reached 78,094 and the 2023 publication that mosques reached 74,482. Three new source
+  records (the SIMAS dataset and the two GASTAT publications) and five figure records: the
+  four Indonesian cards volatile with as_of 2026-12-10 since the registry is continuously
+  updated, and the Saudi card headed by the 2024 publication with the 2023 count as the
+  cited earlier reading. The Saudi summary explicitly frames the two readings as successive
+  publications, not a discrepancy. Cite-check passed 5/5. Egypt, Bangladesh, India and Iran
+  remain open: the Egyptian minister's May 2025 parliamentary answer of about 160,000
+  mosques including about 38,500 zawaya is on record in the press but awaits the written
+  ministerial reply or a CAPMAS table read directly; leads are noted in
+  docs/delegation/numbers-leads.md. The browser control surface remained unavailable.
+
+- 10 December 2026 (batch 26 written; umma-today mosque counts for Egypt, Pakistan,
+  Bangladesh and Iran, plus the first classical-sourced wonders card; 284 figures locally)
+  — the continuing worker took the founder's umma-today items in the same session, all by
+  direct verification without AI-browser leads. Egypt resolved properly: the CAPMAS annual
+  bulletin of social services statistics 2023-2024 was downloaded from moss.gov.eg and its
+  two mosque tables read visually page by page (the embedded Arabic extracts garbled, exactly
+  as the batch-25 lead feared) — table 5: 79,531 government mosques, 37,877 government
+  corners, 38,574 imams in 2024; table 6: 21,584 civil mosques, 17,276 civil corners, both
+  tables footnoted "according to the Ministry of Awqaf". Landed as three cards: the labelled
+  museum-summed 101,115 mosques, the summed 55,153 corners, and the 38,574 imams; the
+  minister's spoken parliamentary answer of 15 May 2025 (~160,000 mosques including ~38,500
+  zawaya, verbatim in al-Masry al-Youm) landed separately as two estimate cards, the summary
+  noting the CAPMAS total of mosques and corners (156,268) sits close to it, no verdict.
+  Pakistan: 600,403 mosques in the PBS Economic Census 2023 read verbatim off the Bureau's
+  own page. Bangladesh: the Islamic Foundation's undated round estimate of more than 300,000
+  as carried by Arab News 2021 (BBC 2016, Dhaka Tribune and DW 2020 concurring), honestly
+  labelled as no census. Iran: 78,661 in the province table of the National Cultural
+  Observatory's report no. 45 (summer 1402 SH / 2023), the Mosques Affairs Centre's 79,668
+  and the Endowment Organization's ~85,000 as cited variants, the unbounded figures (>70k,
+  >72k, >79k) and the February 2025 seminary figure of ~70,000 in the summary per the
+  unbounded-variant rule — a documented-discrepancy card with no preferred figure. And the
+  first classically-sourced wonders card: the ninety-nine names of the hadith of Abu Hurayra,
+  the matn verified in the museum's own scan-checked passage record passage/muslim-2677
+  (Sahih Muslim 2677), the card stating plainly that the sahih narration gives the count
+  without listing the names and that the enumeration literature is a chapter the card does
+  not settle. India stays open: no official count exists and the press figures are unsourced
+  round numbers. Corrections after generation, before landing: YAML plain-scalar colons in
+  the French, Spanish, Turkish and Indonesian summaries of several cards were replaced with
+  dashes (the validator's YAML parse), and the wonders card's quotation marks were converted
+  to Arabic guillemets. Cite-check passed 14/14. The browser control surface remained
+  unavailable this session, so no Gemini or ChatGPT lead round was attempted.
+
+- 10 December 2026 (batch 27 written; classical wonders, Prophetic measures and early Islamic
+  weight standards; 296 figures locally) — the continuing worker took the remaining
+  classical-wonders leads and the qirat/mithqal/mudd/saʿ measure leads in one batch, all by
+  direct verification without AI-browser leads. Twelve figure records and four source records:
+  Jonah's reported forty days in the fish with Qatada's three and Jaʿfar al-Sadiq's week as
+  cited variants (`figure/jonah-fish-days`); Talut's explicit 313 faithful crossers in one
+  al-Baraa transmission, with the inexact "three hundred and a few above ten" shown honestly
+  as the bounded 313–319 transmission and al-Suddi's separate 4,000-crossers stage beside it
+  (`figure/talut-faithful-crossers`); Abraha's one named elephant Mahmud with the transmitted
+  eight- and twelve-elephant sayings beside it (`figure/abraha-elephants`); the agreed four
+  Prophetic mudds in one Prophetic saʿ (`figure/prophetic-saa-mudds`); the majority saʿ
+  capacity expressed exactly as sixteen thirds of a ritl with the Hanafi twenty-four thirds
+  and Imami twenty-seven thirds as variants (`figure/prophetic-saa-ritl-thirds`); the three-
+  school mudd as four thirds of a Baghdadi ritl with the Hanafi six thirds as variant
+  (`figure/prophetic-mudd-ritl-thirds`); twenty qirats in the Iraqi mithqal against the
+  twenty-four-part Mecca/Egypt/Syria ratio (`figure/iraq-qirats-per-mithqal`); the Baghdad
+  qirat's 0.2125 g in the Abd al-Malik reform table with the inherited Byzantine siliqua
+  0.1888 g, the Fâris qirat 0.1770833 g and the archaeological Egyptian glass-harruba average
+  about 0.196 g as variants (`figure/abdulmalik-qirat-weight`); the 4.25 g shariʿi
+  mithqal-dinar of Abd al-Malik's distinctively Islamic coinage (`figure/abdulmalik-mithqal-weight`);
+  the funeral prayer's one qirat (`figure/funeral-prayer-qirat`), following the funeral through
+  burial as two qirats (`figure/funeral-burial-qirats`), and the companionly mudd in the
+  Uhud-of-gold hadith with the half-mudd stated in the same text (`figure/uhud-gold-mudd-measure`).
+  New sources: `source/tdv-sa`, `source/tdv-mud`, `source/tdv-kirat` and `source/tdv-miskal`.
+  Verification: Quran.com's tafsir API was re-read at the registered endpoint
+  (`api.quran.com/api/v4/tafsirs/14/by_ayah/...` for Ibn Kathir, resource 15 for al-Tabari):
+  37:142 and 37:144 for Jonah, 2:249 for Talut, 105:1 for Abraha. The hadith cards were checked
+  against the museum's scan-checked passage records `passage/muslim-0945`,
+  `passage/muslim-api-2196`, `passage/bukhari-api-47` and `passage/muslim-2540`. The TDV
+  website returned an anti-bot shell to direct fetching, so the identical KÜRE `llms.txt`
+  mirrors were read directly; the mirror's omission of the qirat HTML measurement tables was
+  covered by indexed TDV table text, and that limitation is disclosed in the source record.
+  Corrections after generation, before landing: an initial pseudo-variant of exactly 300 for
+  Talut was removed because the sources say "three hundred and a few above ten", not 300; it
+  became the bounded 313–319 inexact transmission. The mithqal-ratio card was corrected from
+  Baghdad to Iraq where TDV's sentence is regional, while the 0.2125 g qirat remains Baghdad's
+  own row in the reform table. Cite-check passed 12/12. Full `npm run validate` exited 0:
+  95,303 entities, 455,474 prose files, 0 errors. `npm run graph && npm run coverage` exited 0
+  and regenerated `docs/coverage.md` at 95,303 entities, 1,812 wanted stubs and **296 figure
+  records**; `.cache/graph.json` was deleted after coverage. The browser control surface
+  remained unavailable, so no Gemini or ChatGPT lead round was attempted.
+

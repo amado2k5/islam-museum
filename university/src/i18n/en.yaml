@@ -8,6 +8,7 @@ site:
   skip: Skip to the content
   draft: "Preview. These courses are drafts written with AI and have not yet been reviewed by qualified scholars. The programme grants no degree, credit or licence."
   draftMore: What this means
+  released: "Written with AI. A course released after AI review was reviewed by an AI model (ChatGPT) and revised by Claude (AI), not by a scholar or any other person; its page says so. Not accredited: the programme grants no degree, credit or licence."
   nodegree: This is an open-learning programme. It grants no degree, academic credit, ijaza or licence.
   museum: Back to the museum
 nav:
@@ -217,6 +218,7 @@ course:
   scope: Scope and limits
   status: Status
   statusDraft: "Draft written with AI ({by}). Awaiting review by qualified scholars: {needs}."
+  statusReleased: "Written with AI ({by}). The English text was reviewed by an AI model (ChatGPT) on {ai}, revised by Claude (AI) and released on {date} without human review. No scholar has reviewed it."
   path: Where this course sits
   start: Start the course
   continue: Continue
@@ -263,6 +265,7 @@ lesson:
   english: "This lesson is in English. Translations will follow."
   machine: "This translation was made by machine from the English lesson and no person has read it yet. The English lesson is the reference."
   draft: "Draft written with AI, not yet reviewed by a qualified scholar."
+  released: "Written with AI. The English text was reviewed by an AI model (ChatGPT) on {ai}, revised by Claude (AI) and released on {date} without human review; no scholar has reviewed it."
   time: "{n} min"
   pendingTitle: This lesson is being written
   pendingBody: "Its objectives are below. The full lesson will appear here when it has passed its checks."

@@ -1,0 +1,70 @@
+id: figure/yarmuk-muslim-army
+class: figure
+label:
+  ar: عدد جيش المسلمين في اليرموك
+  en: The Muslim army at the Yarmuk
+  ur: یرموک میں مسلمان فوج کا عدد
+  fr: L'armée musulmane au Yarmouk
+  es: El ejército musulmán en el Yarmuk
+  tr: Yermuk’teki Müslüman ordusunun sayısı
+  id: Bilangan tentera Muslim di Yarmuk
+summary:
+  ar: يذكر البلاذري أن المسلمين في وقعة اليرموك كانوا أربعة وعشرين ألفًا. هذا هو العدد المنقول في هذا المصدر، ولا يجعله المتحف
+    حاسمًا لكل الرواية العسكرية.
+  en: Al-Baladhuri states that the Muslims at the battle of the Yarmuk were twenty-four thousand. That is the number transmitted
+    in this source; the museum does not make it decisive for every military report.
+  ur: بلاذری کے مطابق جنگ یرموک میں مسلمان چوبیس ہزار تھے۔ یہ اس مآخذ کی منقولہ تعداد ہے؛ عجائب گھر اسے ہر عسکری روایت کے
+    لیے حتمی نہیں بناتا۔
+  fr: Al-Baladhuri indique que les musulmans à la bataille du Yarmouk étaient vingt-quatre mille. Tel est le nombre transmis
+    dans cette source ; le musée n'en fait pas le chiffre décisif de tous les récits militaires.
+  es: Al-Baladhuri afirma que los musulmanes en la batalla del Yarmuk eran veinticuatro mil. Esa es la cifra transmitida en
+    esta fuente; el museo no la convierte en decisiva para todos los relatos militares.
+  tr: Belâzurî Yermuk Muharebesi’ndeki Müslümanların yirmi dört bin olduğunu belirtir. Bu, kaynaktaki nakledilen sayıdır;
+    müze onu bütün askerî rivayetler için kesin saymaz.
+  id: Al-Baladhuri menyatakan bahawa umat Islam dalam Pertempuran Yarmuk berjumlah dua puluh empat ribu. Itulah angka yang
+    diriwayatkan dalam sumber ini; museum tidak menjadikannya muktamad bagi semua riwayat ketenteraan.
+unit:
+  ar: مقاتل
+  en: fighters
+  ur: جنگجو
+  fr: combattants
+  es: combatientes
+  tr: savaşçı
+  id: pejuang
+nature: estimate
+counted:
+  label:
+    ar: مقاتلو جيش المسلمين في وقعة اليرموك
+    en: the fighting men of the Muslim army at the battle of the Yarmuk
+    ur: جنگ یرموک میں مسلمان فوج کے جنگجو
+    fr: les combattants de l’armée musulmane à la bataille du Yarmouk
+    es: los combatientes del ejército musulmán en la batalla del Yarmuk
+    tr: Yermuk Muharebesi’ndeki Müslüman ordusunun savaşçıları
+    id: pejuang tentera Muslim dalam Pertempuran Yarmuk
+  about:
+  - event/battle-of-yarmuk
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/futuh-buldan-maarif-1407
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch23-2026-12-10
+  source: numbers lane batch 23; classical transmitted army figures verified in the museum corpus against al-Baladhuri, Khalifa
+    ibn Khayyat and al-Dinawari, with every transmitted variant carried and no verdict
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0634/0637'
+    hijri: '0015~'
+    calendar: julian
+    precision: year
+    status: debated
+  places:
+  - place/yarmuk
+value: 24000
