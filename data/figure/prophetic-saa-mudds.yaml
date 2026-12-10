@@ -1,0 +1,68 @@
+id: figure/prophetic-saa-mudds
+class: figure
+label:
+  ar: أربعة أمداد في الصاع النبوي
+  en: Four mudds in the Prophetic sa‘
+  ur: نبوی صاع میں چار مد
+  fr: Quatre mudd dans le sa‘ prophétique
+  es: Cuatro mudd en el sa‘ profético
+  tr: Peygamber sâında dört müd
+  id: Empat mudd dalam sa‘ Nabi
+summary:
+  ar: أربعة أمداد نبوية هي الصاع النبوي الواحد. تقرر موسوعة TDV في مدخلي الصاع والمد أن هذه هي النقطة الوحيدة المتفق عليها
+    بين المذاهب رغم اختلافها في تحويل الصاع والمد إلى الأرطال والمقاييس اللاحقة. البطاقة تقف عند النسبة المصرح بها ولا تختار
+    وزنًا ولا حجمًا.
+  en: Four Prophetic mudds make one Prophetic sa‘. The TDV encyclopedia’s entries on the sa‘ and the mudd state that this
+    is the only point agreed across the legal schools, despite their disagreement in converting the sa‘ and the mudd into
+    ritls and later measures. The card stops at the stated ratio and chooses neither a weight nor a volume.
+  ur: چار نبوی مد ایک نبوی صاع بناتے ہیں۔ TDV انسائیکلوپیڈیا کے صاع اور مد مداخل کے مطابق یہی واحد متفقہ نکتہ ہے، اگرچہ مذاہب
+    صاع اور مد کو رطل اور بعد کی اکائیوں میں بدلنے پر اختلاف کرتے ہیں۔ کارڈ صرف مصرح نسبت پر رکھتا ہے اور نہ وزن نہ حجم منتخب
+    کرتا۔
+  fr: Quatre mudd prophétiques font un sa‘ prophétique. Les entrées de l’encyclopédie TDV sur le sa‘ et le mudd affirment
+    que c’est le seul point admis entre les écoles juridiques, malgré leur désaccord sur la conversion en ritl et en mesures
+    postérieures. La carte s’en tient au rapport énoncé et ne choisit ni poids ni volume.
+  es: Cuatro mudd proféticos forman un sa‘ profético. Las entradas de la enciclopedia TDV sobre el sa‘ y el mudd afirman que
+    este es el único punto acordado entre las escuelas jurídicas, pese a su desacuerdo al convertirlos en ritl y medidas posteriores.
+    La tarjeta se limita a la razón enunciada y no elige peso ni volumen.
+  tr: Dört Peygamber müddü bir Peygamber sâı eder. TDV ansiklopedisinin sâ‘ ve müd maddeleri, mezheplerin rıtl ve sonraki
+    ölçülere çeviride ihtilafına rağmen üzerinde uzlaşılan tek noktanın bu olduğunu belirtir. Kart açık oranda kalır ve ne
+    ağırlık ne hacim seçer.
+  id: Empat mudd Nabi membentuk satu sa‘ Nabi. Entri ensiklopedia TDV tentang sa‘ dan mudd menyatakan bahawa inilah satu-satunya
+    titik sepakat antara mazhab, walaupun mereka berbeza dalam menukarnya kepada ritl dan ukuran kemudian. Kad ini terhad
+    kepada nisbah yang dinyatakan dan tidak memilih berat mahupun isipadu.
+unit:
+  ar: أمداد
+  en: mudds
+  ur: مد
+  fr: mudd
+  es: mudd
+  tr: müd
+  id: mudd
+nature: exact
+counted:
+  label:
+    ar: المداد النبوية التي تملأ الصاع النبوي الواحد
+    en: the Prophetic mudds filling one Prophetic sa‘
+    ur: ایک نبوی صاع بھرنے والے نبوی مد
+    fr: les mudd prophétiques remplissant un sa‘ prophétique
+    es: los mudd proféticos que llenan un sa‘ profético
+    tr: bir Peygamber sâını dolduran Peygamber müddleri
+    id: mudd Nabi yang memenuhi satu sa‘ Nabi
+  about:
+  - concept/measure-sa
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/tdv-sa
+- source/tdv-mud
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch27-2026-12-10
+  source: numbers lane batch 27; TDV sa‘ and mudd entries read through the KÜRE llms.txt mirror, 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 4

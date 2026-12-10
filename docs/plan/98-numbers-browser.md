@@ -518,3 +518,45 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   to Arabic guillemets. Cite-check passed 14/14. The browser control surface remained
   unavailable this session, so no Gemini or ChatGPT lead round was attempted.
 
+- 10 December 2026 (batch 27 written; classical wonders, Prophetic measures and early Islamic
+  weight standards; 296 figures locally) — the continuing worker took the remaining
+  classical-wonders leads and the qirat/mithqal/mudd/saʿ measure leads in one batch, all by
+  direct verification without AI-browser leads. Twelve figure records and four source records:
+  Jonah's reported forty days in the fish with Qatada's three and Jaʿfar al-Sadiq's week as
+  cited variants (`figure/jonah-fish-days`); Talut's explicit 313 faithful crossers in one
+  al-Baraa transmission, with the inexact "three hundred and a few above ten" shown honestly
+  as the bounded 313–319 transmission and al-Suddi's separate 4,000-crossers stage beside it
+  (`figure/talut-faithful-crossers`); Abraha's one named elephant Mahmud with the transmitted
+  eight- and twelve-elephant sayings beside it (`figure/abraha-elephants`); the agreed four
+  Prophetic mudds in one Prophetic saʿ (`figure/prophetic-saa-mudds`); the majority saʿ
+  capacity expressed exactly as sixteen thirds of a ritl with the Hanafi twenty-four thirds
+  and Imami twenty-seven thirds as variants (`figure/prophetic-saa-ritl-thirds`); the three-
+  school mudd as four thirds of a Baghdadi ritl with the Hanafi six thirds as variant
+  (`figure/prophetic-mudd-ritl-thirds`); twenty qirats in the Iraqi mithqal against the
+  twenty-four-part Mecca/Egypt/Syria ratio (`figure/iraq-qirats-per-mithqal`); the Baghdad
+  qirat's 0.2125 g in the Abd al-Malik reform table with the inherited Byzantine siliqua
+  0.1888 g, the Fâris qirat 0.1770833 g and the archaeological Egyptian glass-harruba average
+  about 0.196 g as variants (`figure/abdulmalik-qirat-weight`); the 4.25 g shariʿi
+  mithqal-dinar of Abd al-Malik's distinctively Islamic coinage (`figure/abdulmalik-mithqal-weight`);
+  the funeral prayer's one qirat (`figure/funeral-prayer-qirat`), following the funeral through
+  burial as two qirats (`figure/funeral-burial-qirats`), and the companionly mudd in the
+  Uhud-of-gold hadith with the half-mudd stated in the same text (`figure/uhud-gold-mudd-measure`).
+  New sources: `source/tdv-sa`, `source/tdv-mud`, `source/tdv-kirat` and `source/tdv-miskal`.
+  Verification: Quran.com's tafsir API was re-read at the registered endpoint
+  (`api.quran.com/api/v4/tafsirs/14/by_ayah/...` for Ibn Kathir, resource 15 for al-Tabari):
+  37:142 and 37:144 for Jonah, 2:249 for Talut, 105:1 for Abraha. The hadith cards were checked
+  against the museum's scan-checked passage records `passage/muslim-0945`,
+  `passage/muslim-api-2196`, `passage/bukhari-api-47` and `passage/muslim-2540`. The TDV
+  website returned an anti-bot shell to direct fetching, so the identical KÜRE `llms.txt`
+  mirrors were read directly; the mirror's omission of the qirat HTML measurement tables was
+  covered by indexed TDV table text, and that limitation is disclosed in the source record.
+  Corrections after generation, before landing: an initial pseudo-variant of exactly 300 for
+  Talut was removed because the sources say "three hundred and a few above ten", not 300; it
+  became the bounded 313–319 inexact transmission. The mithqal-ratio card was corrected from
+  Baghdad to Iraq where TDV's sentence is regional, while the 0.2125 g qirat remains Baghdad's
+  own row in the reform table. Cite-check passed 12/12. Full `npm run validate` exited 0:
+  95,303 entities, 455,474 prose files, 0 errors. `npm run graph && npm run coverage` exited 0
+  and regenerated `docs/coverage.md` at 95,303 entities, 1,812 wanted stubs and **296 figure
+  records**; `.cache/graph.json` was deleted after coverage. The browser control surface
+  remained unavailable, so no Gemini or ChatGPT lead round was attempted.
+
