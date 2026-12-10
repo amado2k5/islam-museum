@@ -177,7 +177,7 @@ FIQ101 took you through purification and prayer in the four schools. This course
 
 #### HAD201: Hadith II: terminology and the methods of transmission
 
-core · 80 hours · 48 lessons, 28 written · requires HAD101
+core · 80 hours · 48 lessons, 32 written · requires HAD101
 
 *The vocabulary hadith scholars use to classify reports, learned from the Bayquniyya and the Nukhba, and used to compare what named scholars have said about a report.*
 
@@ -263,7 +263,7 @@ THE101 read one creed, that of al-Tahawi, and left its history aside. This cours
 
 #### ARB301: Arabic V: rhetoric, semantics and classical literature
 
-core · 80 hours · 48 lessons, 40 written · requires ARB202
+core · 80 hours · 48 lessons, 44 written · requires ARB202
 
 *The three sciences of Arabic rhetoric read from al-Qazwini's Talkhis, and how to say what a passage does without claiming more than it shows.*
 
