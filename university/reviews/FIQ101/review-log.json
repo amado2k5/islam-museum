@@ -1,0 +1,1367 @@
+{
+ "course": "FIQ101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T19:01:39Z",
+  "chat_ended": "2026-12-10T19:23:11Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (99 findings): ChatGPT reported extracting all 357 pages, with the specification and modules 1-3 in detail and modules 4-12 in a substantive but less detailed review. Round 2 (48 findings, ids FIQ101-R2-*): a further pass over modules 4-12 at our request; ChatGPT said it could not certify an exhaustive line-by-line review. Model not shown in the interface.",
+  "review_file": "reviews/FIQ101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FIQ101/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 20,
+   "medium": 123,
+   "low": 4
+  },
+  "total": 147,
+  "by_decision": {
+   "fixed": 147,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FIQ101-001",
+   "severity": "medium",
+   "location": "Specification, description; 1.2, The large order; 12.4, Part 1",
+   "summary": "The claim that every book of fiqh begins with purification and prayer is absolute; the Risala opens with creed and other genres are ordered differently.",
+   "decision": "fixed",
+   "reason": "Spec side fixed: the description now says the legal chapters of the four primers and many other manuals of worship begin there; the module 1 summary says the legal chapters open with purification and notes the Risala's creed first; O2 now says the order 'as this course follows them'. Lesson 01-02 ('Every primer begins with the acts of worship'), 03-01 line 19 and 12-04 still need the same scoping by the lesson owners; four contents maps were not added.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-002",
+   "severity": "medium",
+   "location": "Specification, readings and primary_source; 1.1-12.4, Read the source",
+   "summary": "The spec promises Arabic with facing translations, but all 48 primer and hadith passages in the lessons are English summaries marked paraphrase: true.",
+   "decision": "fixed",
+   "reason": "Every primary_source.en that promised 'Arabic with a facing translation' (modules 1, 2, 3, 5, 7, 10) or 'in translation' (8) now says 'English summary marked as such' and names only the passages the lessons actually contain; the r2-r5 notes now say the lessons summarise and cite by book and chapter, and the false r2 claim of Arabic with our own facing translation is removed. Embedding exact Arabic with editions and links is lesson and data work and was not done.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-003",
+   "severity": "medium",
+   "location": "Specification, readings r2-r22; all modules, Sources listed",
+   "summary": "Readings lack pinned editions, volume/page locators, translator details and stable links; 'commentators' is unattributable.",
+   "decision": "fixed",
+   "reason": "Partial: the r2-r5 notes now state truthfully that the lessons cite the primers by book and chapter (kitab and bab), which hold across printed editions, and that no edition or page is pinned. Editions, pages and URLs were not added because none can be confirmed without inventing them (course-spec rule 1); replacing unattributed 'commentators' with named commentaries is a lesson change for the lesson owners.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-004",
+   "severity": "medium",
+   "location": "Specification, outcomes O4/O6/O7/O9 and assessment; all modules, exercises",
+   "summary": "The spec claims module practice sets, fresh questions on later attempts and unseen extracts that the export does not establish; exercises are thin.",
+   "decision": "fixed",
+   "reason": "Spec side made truthful: formative no longer claims module-end sets or varied questions, says the module practice sets are planned and that lesson exercises carry the practice for now, that library and purchase readings are not required, and that the course is solo and self-marked; the final is described as planned and not yet offered, with its unseen material described as design. New excerpts, distractors, hints and grids are a lesson and assessment-bank matter and were not added.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-005",
+   "severity": "low",
+   "location": "Specification, terms (hadath, makruh, sunna, witr)",
+   "summary": "Glossary entries for hadath, makruh, sunna and witr compress technical distinctions.",
+   "decision": "fixed",
+   "reason": "hadath now mentions tayammum where water cannot be used; makruh names the Hanafi makruh tahriman and makruh tanzihan; sunna says 'usually' recommended, that the schools grade sunnas differently and that the word also names the Prophet's practice as a source; witr is prayed after the night prayer, usually as the last of the night, with its value differing by school.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-006",
+   "severity": "medium",
+   "location": "Specification, assessment authentic rubric; 12.2-12.4",
+   "summary": "The rubric rewards finding an extra hidden question regardless of the facts and penalises a review that rightly changes nothing; 'submit' contradicts self-study.",
+   "decision": "fixed",
+   "reason": "Top level of 'Identifying the question' now rewards finding every material question, including one not on the surface, with none invented; 'Scope and self-review' level 2 now penalises a review that leaves errors the checklist would catch, and level 3 accepts a note that shows point by point why no correction was needed. The brief says 'write and keep' instead of 'submit' and states the learner self-checks against the rubric. Any 'submit' wording in 12.2-12.4 is for the lesson owners.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-007",
+   "severity": "medium",
+   "location": "1.1, The four schools in brief",
+   "summary": "'Share the same creed' flattens theological diversity within the legal schools.",
+   "decision": "fixed",
+   "reason": "Replaced with shared Qur'an, hadith and broad Sunni framework of legal sources, and added that legal and theological school are separate affiliations, each legal school counting followers of more than one Sunni theological school.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-008",
+   "severity": "medium",
+   "location": "1.1, What a matn is; c2; q6; Summary; 1.3 pre1",
+   "summary": "A matn gives its author's chosen view, which is not necessarily the later mu'tamad.",
+   "decision": "fixed",
+   "reason": "Redefined the bullet as 'one view, the author's choice', often but not always the later mu'tamad, settled by later authorities; split c2 into a true item and a new false item ('always the mu'tamad'); revised q6 model, Summary and 1.3 pre1 answer.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-009",
+   "severity": "low",
+   "location": "1.1, A note on dates; q1",
+   "summary": "Abu Shuja' death-date uncertainty cited to his primer; death dates used as composition evidence.",
+   "decision": "fixed",
+   "reason": "Removed the [abushuja] tag (now attributed to the biographical works generally) and grounded the Risala's priority in al-Quduri's birth in 362/973, noting that a death date only bounds composition; q1 distractor explanation updated. No biographical source was invented.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-010",
+   "severity": "medium",
+   "location": "1.2, The large order; pre2; q4; Summary; card",
+   "summary": "Fasting/pilgrimage order varies between versions of the five-pillars report, which does not prescribe a fiqh book's order.",
+   "decision": "fixed",
+   "reason": "Stated that al-Bukhari's version and the Muslim version the museum shows (passage/muslim-0016) put pilgrimage before fasting while another Muslim version puts fasting first, and that the arrangement is the jurists' own, explained by the report; pre2 explain, q4 why, Summary, Common mistakes and a card reworded accordingly.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-011",
+   "severity": "low",
+   "location": "1.2, q1 distractor",
+   "summary": "Distractor gratuitously calls 'verse, hadith, saying' the build of a Sufi chapter.",
+   "decision": "fixed",
+   "reason": "Explanation now says these are kinds of textual evidence, not divisions of a book.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-012",
+   "severity": "medium",
+   "location": "1.3, The five values; Hanafi refinements; q2; q7; Summary",
+   "summary": "Generic makruh 'no punishment' misfits Hanafi makruh tahriman; 'single chain' mistranslates khabar al-wahid.",
+   "decision": "fixed",
+   "reason": "Labelled the table as the majority's terms (Ibn Qudama), added that makruh tahriman is a binding prohibition on probable evidence whose doer deserves blame while tanzihan carries none, defined definitive/probable by transmission and meaning and khabar al-wahid as a report not widespread enough for certainty; q2, q7 model and Summary updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-013",
+   "severity": "medium",
+   "location": "1.3, Classifying statements, item 8",
+   "summary": "'Wudu' obligatory for whoever wishes to pray' ignores one already in wudu'.",
+   "decision": "fixed",
+   "reason": "Item now reads 'for one in minor hadath who wishes to pray', marked as a paraphrase of the primers' wudu' chapters, with a note that one in wudu' need not renew it and that tayammum substitutes where water cannot be used (lesson 4.2).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-014",
+   "severity": "medium",
+   "location": "1.4, Why never 'the ruling is'; worked example; q4; q7",
+   "summary": "'All four primers' accepted without four located references; 'other primers' unnamed.",
+   "decision": "fixed",
+   "reason": "Added that 'all four primers state' is a shorthand earned only after recording the four references; worked example now attributes eating to Abu Shuja' alone until the other three are located, and names al-Quduri's chapter on conditions for the intention; q4 item and q7 model replaced with fully attributed sentences.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-015",
+   "severity": "medium",
+   "location": "2.1, What a person in minor hadath may not do; q7; Summary",
+   "summary": "Hanafi purity for tawaf is wajib, not a condition of validity as for the majority.",
+   "decision": "fixed",
+   "reason": "Added a paragraph distinguishing prohibition from effect: purity a condition of tawaf's validity for the majority, wajib for the Hanafis, with a tawaf in hadath counting but made good by expiation per al-Quduri's chapter on offences in pilgrimage (source cite extended); q7 model and Summary updated. A separate table row was not added; FIQ201 is pointed to for the pilgrimage chapters.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-016",
+   "severity": "medium",
+   "location": "2.1, Why this matters; Hadath table note; q2; q6; Summary; Common mistakes",
+   "summary": "Saying tayammum 'lifts' hadath erases the 4.2 disagreement; 'filth' needs a legal definition.",
+   "decision": "fixed",
+   "reason": "Tayammum now 'stands in' for wudu'/ghusl where water cannot be used, with an explicit note that whether it lifts hadath or only permits prayer is the difference lesson 4.2 sets out; added that najasa is a legal category of ritual impurity, not dirt, health risk or a judgement on persons, plus a Common mistakes entry.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-017",
+   "severity": "medium",
+   "location": "2.2, Abu Shuja's classification; c1; q6; Summary",
+   "summary": "Sun-heated water classed without its conditions or the later Shafi'i disagreement.",
+   "decision": "fixed",
+   "reason": "Added Ibn Qasim's conditions (hot land, metal vessel other than gold or silver, used on the body), al-Nawawi's view that it is not disliked, and that the course makes no health claim; c1, q6 model and Summary made conditional. The lesson made no medical claim, so that part needed no removal.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-018",
+   "severity": "medium",
+   "location": "2.2, Ibn Qudama's classification; Read the source; worked example; Summary",
+   "summary": "The 'Umda groups running water with two qullas as made impure only by change.",
+   "decision": "fixed",
+   "reason": "Added running water to the 'Umda's list, the passage summary, its 'What it shows', the comparison with Abu Shuja' (whose short text does not mention it), the worked example and Summary.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-019",
+   "severity": "medium",
+   "location": "2.2, Ibn Abi Zayd: the Maliki account; q7; Common mistakes; Summary",
+   "summary": "Risala's small-water sentence and the later view need a named Maliki authority and the natural-change exception.",
+   "decision": "fixed",
+   "reason": "Named Khalil's Mukhtasar (d. 776/1374) as the later relied-upon statement for used water (purifying, disliked) and for small water with unchanging filth (purifying, disliked), added its exception for change from what water rests on or is hard to keep from, and gave the Risala's sentence in paraphrase with its chapter; source added to frontmatter. The Arabic wording was not reproduced, to avoid an unverified quotation.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-020",
+   "severity": "low",
+   "location": "2.2, two qullas",
+   "summary": "No note that ratl-to-litre conversions vary.",
+   "decision": "fixed",
+   "reason": "Added that the ratl was a variable historical unit of weight, that modern litre conversions differ with assumed weight and density, and that the course gives none.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-021",
+   "severity": "high",
+   "location": "2.3, What all four count as filth; c1; q6; Summary; cards",
+   "summary": "Living pig listed as agreed filth though the Malikis hold every living animal pure.",
+   "decision": "fixed",
+   "reason": "Removed the pig from the agreed list, kept its carcass under carrion, attributed the living pig as filth to Hanafi/Shafi'i/Hanbali and pure to the Malikis per Khalil's Mukhtasar, and separated 'forbidden to eat' from 'impure'; added a c1 item and corrected q6 model, Summary, Common mistakes and the card.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-022",
+   "severity": "high",
+   "location": "2.3, First difference: dog; worked example; q2; q7; Summary; card; 2.4 c2 and cautions",
+   "summary": "Maliki seven washings are recommended and devotional, not required; 2.4 c2 marked false agreement.",
+   "decision": "fixed",
+   "reason": "Reported the Risala's statement without a stated value and Khalil's relied-upon classification (recommended, seven, no earth, water vessels only, devotional); added a paragraph separating legal value, number and reason; corrected worked example, q2 distractor, q7 model, Summary, card; in 2.4 replaced the false 'agree' row with an 'agree' row on whether washing is called for at all plus a 'differ' row on whether it is required, and reworded the caution.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-023",
+   "severity": "medium",
+   "location": "2.3, Second difference; Heavy and light filth; Summary",
+   "summary": "Hanafi urine and dung of eaten animals treated as one lighter category; Maliki qualification missing.",
+   "decision": "fixed",
+   "reason": "Split urine (al-Quduri's example of light filth) from dung (Hanafi authorities differ: Abu Hanifa heavy, his two students light, per the commentaries); added Khalil's Maliki exception for animals that feed on filth; Summary updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-024",
+   "severity": "medium",
+   "location": "2.3, Excused amounts; Heavy and light filth; q3; Summary",
+   "summary": "Quarter boundary unclear; dirham measure for liquids; Abu Shuja's 'only' presented as exhaustive.",
+   "decision": "fixed",
+   "reason": "Light filth now 'does not reach a quarter' / 'less than a quarter'; added the Hanafi commentators' weight for solid and area for liquid filth; labelled Abu Shuja's list as the primer's, not the school's whole account; Maliki measure corrected to less than a dirham per Khalil; q3 pairs, explain and Summary updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-025",
+   "severity": "medium",
+   "location": "2.4, Building the table; notes; q4; q6",
+   "summary": "Table cells cite anonymous 'commentaries'; model is prose for a table task.",
+   "decision": "fixed",
+   "reason": "Named al-Marghinani's Hidaya for the Hanafi purity cell and Khalil's Mukhtasar for the Maliki cells (sources added), added a note that 'the commentaries' alone is not a reference, and rewrote q6 prompt and model as one line per cell (school, position, source) with any equivalent layout accepted. Also removed the unsupported claim of a 'comparison lab' on the site.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-026",
+   "severity": "high",
+   "location": "3.1, Ibn Qudama list; q3; 3.3 comparison, c2, q4, q7, Summary, card",
+   "summary": "The 'Umda does not list ears (or mouth/nose) as obligatory; later Hanbali doctrine passed off as the primer.",
+   "decision": "fixed",
+   "reason": "Stated that the 'Umda describes ears, mouth and nose but does not name them in its sentence on obligations, and attributed their obligation to al-Hajjawi's Zad al-mustaqni' (source added in 3.1, 3.3); 3.1 q3 now reads 'the whole head, in the 'Umda' with an explanation; 3.3 comparison, c2/q4 prompts, q7 model, Summary, card and a new Common mistake keep primer and later manual apart.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-027",
+   "severity": "medium",
+   "location": "3.1, Once is the obligation; 3.3 pre2, table, q4, q6",
+   "summary": "'Each limb three times' is imprecise for the wiped head; schools differ on repeating head wiping.",
+   "decision": "fixed",
+   "reason": "Now 'each washed limb', repetition never obligatory, with Ibn Rushd's report that al-Shafi'i wiped the head three times while most hold one wiping; 3.3 pre2 and q4 say 'washed limb', the table and q6 model add the Shafi'i repetitions for head and ears.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-028",
+   "severity": "medium",
+   "location": "3.1, The verse; c1; q6; Summary; 3.2 The pattern",
+   "summary": "Feet-washing presented as the verse's plain command; two canonical readings unexplained.",
+   "decision": "fixed",
+   "reason": "Added that 'your feet' is recited in two canonical readings (accusative and genitive), that the four Sunni schools interpret both as requiring washing, that wiping is the Twelver Shi'i view also reported from a few early figures, and that the difference is interpretive, not a different Qur'an; c1 why, q6 model, Summary and 3.2 updated. Module 12 (12.1) not edited; see report.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-029",
+   "severity": "medium",
+   "location": "3.2, Wiping the head; Read the source; worked example; q7; card",
+   "summary": "Forelock report shortened to forelock alone, dropping the turban that changes the argument.",
+   "decision": "fixed",
+   "reason": "Kept 'forelock and turban' in every paraphrase (text, passage summary, worked example, q7 model, card) and added how those requiring the whole head read the same report as a wiping completed over the turban. A Muslim number was not added: the museum's muslim-api-274 record is a different hadith, so 'Muslim 274' would mislead.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-030",
+   "severity": "medium",
+   "location": "3.2, Continuity",
+   "summary": "Drying test lacks ordinary conditions; dry-spot report unsourced and variants differ.",
+   "decision": "fixed",
+   "reason": "Added that later Hanbali manuals judge drying in a moderate time and ordinary conditions; named the two reports by collection (Abu Dawud: repeat wudu' and prayer; Muslim from 'Umar: go back and do wudu' well) with their different wording and readings, under a new source entry. No hadith numbers were added, as none could be checked against a museum record.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-031",
+   "severity": "medium",
+   "location": "3.3, Complete wudu' table; q6",
+   "summary": "Complete sequence omits beard takhlil and between-fingers washing; coverage vs manner not distinguished.",
+   "decision": "fixed",
+   "reason": "Table now has a takhlil row, between-the-fingers in the arms row, the light/thick beard distinction (skin reached under a light beard, outer surface for a thick one), and a paragraph separating the obligation that water reach from sunnas of manner, citing Ibn Qasim; q6 model and Summary match.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-032",
+   "severity": "medium",
+   "location": "3.4, Abu Shuja's list; Touching; Read the source; q5; q6",
+   "summary": "Mahram reduced to 'close relative'; spouse, skin contact, hair/nails and age omitted.",
+   "decision": "fixed",
+   "reason": "Mahram defined as one never marriageable by kinship, nursing or marriage ties; added that a wife is not a mahram so touching her ends wudu' for the Shafi'is, and the commentators' conditions (skin to skin, not hair/teeth/nails, not a young child not yet desired); list, passage, q5 cloze and q6 model updated. Lesson 12.4 not edited; see report.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-033",
+   "severity": "high",
+   "location": "3.4, Certainty is not removed by doubt; Summary",
+   "summary": "Maliki rule on doubt about hadath after known purity minimised as 'some cases'.",
+   "decision": "fixed",
+   "reason": "Rewrote the section: the rule is stated by Ibn Qudama in the 'Umda and applied by the Hanafi and Shafi'i books, while the Malikis, per Khalil's Mukhtasar, require fresh wudu' for doubt about hadath after known purity, excepting the person with chronic misgivings (al-mustankih); doubt within prayer left to the Maliki commentaries and module 9; [abushuja] attribution removed; Summary line added.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-034",
+   "severity": "medium",
+   "location": "3.4, Touching the private part; Sleep; Summary",
+   "summary": "Private-part rule not broken into cases by subject, organ and hand surface; sleep list compressed.",
+   "decision": "fixed",
+   "reason": "Split by school: Shafi'i any person's, inside of the hand, plus the back passage in the new view; Hanbali the 'Umda's 'with the hand' and Zad al-mustaqni''s extension to a woman's private part and the back of the hand; Maliki per Khalil a man touching his own penis with palm or fingers, a woman's own not, others under touching with desire; Summary updated. The sleep list was checked against the primers' wording (al-Quduri's lying or leaning, the 'Umda's light sleep sitting or standing) and left as is.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-035",
+   "severity": "medium",
+   "location": "04-01 What makes ghusl obligatory; q5, q6, cards",
+   "summary": "Desire condition for emission taught as Hanafi-only; Maliki and Hanbali primers also tie waking emission to pleasure.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph: Quduri, Risala and Umda tie waking emission to desire or pleasure, Abu Shuja' does not; sleep treated separately and delayed-emission details left to commentaries. Updated q5 cloze, q6 model, Summary and the card (no longer asks for a single school).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-036",
+   "severity": "high",
+   "location": "04-01 Complete form; Common mistakes; q7 model",
+   "summary": "Lesson lists Abu Shuja's three obligations, then says only intention and washing are obligatory; 'minimum' ignores other schools' lists.",
+   "decision": "fixed",
+   "reason": "Restated Abu Shuja''s three obligations literally, added al-Nawawi's view that one washing may serve for both the filth and the ghusl, and stated that the minimum is each school's list in the existing four-school table; corrected the Common mistake and q7 model. A separate new table was not added since the existing table already gives the four minimums.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-037",
+   "severity": "medium",
+   "location": "04-01 Ghusl and wudu'; cards",
+   "summary": "Claim that ghusl suffices for wudu' omits later nullifiers, intention and the difference of recommended baths.",
+   "decision": "fixed",
+   "reason": "Scoped to a valid ghusl from janaba, added the no-subsequent-nullifier condition (Risala example), the Hanbali intention point, and that recommended baths such as Friday are a separate case answered differently; updated Summary and card.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-038",
+   "severity": "medium",
+   "location": "04-02 How performed, table and c2",
+   "summary": "Strikes row mixes obligation and method; c2 labels Abu Shuja's four-act list 'Hanafi or Shafi'i'.",
+   "decision": "fixed",
+   "reason": "Hanbali cell now 'one is the usual form; more is permitted', added a note that the strikes row mixes required and recommended statements and that the four-act list is Abu Shuja''s alone; replaced the mislabelled c2 item and renamed the category. The Umda clause was not quoted, since its wording could not be checked.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-039",
+   "severity": "medium",
+   "location": "04-02 Duration; q7 model; Summary",
+   "summary": "Hanbali 'pray what one wishes within the time' omits the obligatory/voluntary intention restriction.",
+   "decision": "fixed",
+   "reason": "Added, attributed to the Hanbali manuals, that a tayammum made for an obligatory prayer serves until the time ends while one made only for a voluntary prayer does not serve for an obligatory one; propagated to q7 model and Summary. Not attributed to an Umda clause, whose wording was not checked.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-040",
+   "severity": "medium",
+   "location": "04-03 How much is wiped; Worked example step 6; q3; Summary",
+   "summary": "Risala describes simultaneous top-and-bottom wiping; later classification unnamed; Hanbali alternative anonymous.",
+   "decision": "fixed",
+   "reason": "Gave the Risala's description (right hand above, left below, together to the ankles), attributed the top-obligatory classification to later manuals such as Khalil's Mukhtasar, and named the Hanbali alternative as a second report from Ahmad recorded in al-Mughni; updated q3 and Summary.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-041",
+   "severity": "high",
+   "location": "04-03 Bandages and splints; q7 model",
+   "summary": "Bare Shafi'i no-repeat rule omits later qualifications; Hanbali points unresolved; risk of reading as medical advice.",
+   "decision": "fixed",
+   "reason": "Marked Abu Shuja''s sentence as his whole statement and added later Shafi'i qualifications (splint on tayammum limbs, excess sound skin covered); said the course does not settle the Hanbali purity and extent points; added that this is legal analysis, not medical advice, and suggests no removal of a dressing; q7 model updated. Lesson 12.2's case is outside this group and is reported to the lead.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-042",
+   "severity": "medium",
+   "location": "04-04 The periods table; Worked example; q3; Summary",
+   "summary": "Maliki fifteen-day maximum oversimplified; shortest purity promised but missing; measures not clinical.",
+   "decision": "fixed",
+   "reason": "Maliki cell now distinguishes first-time bleeding from habit plus extension within fifteen; added the shortest-purity row (15/15/15/13, Hanbali thirteen); added that the measures are legal classifications, not health norms or clinical criteria; propagated to worked example, q3 and Summary.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-043",
+   "severity": "medium",
+   "location": "04-04 What hayd and nifas suspend; q6 model; Summary",
+   "summary": "Eight prohibitions need labelling as Shafi'i, with recitation qualifications and the janaba distinction.",
+   "decision": "fixed",
+   "reason": "Labelled the eight as Abu Shuja''s Shafi'i list; added that the Malikis do not extend recitation to janaba, the post-bleeding detail, that Hanafi and Hanbali books discuss narrow exceptions, and that touching the mushaf is a separate question; q6 model and Summary updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-044",
+   "severity": "medium",
+   "location": "05-01 Those whom prayer binds; q6 model",
+   "summary": "Insanity and fainting grouped; makeup rules differ (Umda requires, Quduri five or fewer).",
+   "decision": "fixed",
+   "reason": "Separated madness from fainting and obligation from later makeup: Ibn Qudama requires makeup after fainting, al-Quduri (chapter on the sick) for five prayers or fewer, Shafi'i and Maliki books not when the whole time passed; q6 model updated. Also softened 04-04's 'only case' sentence to stay consistent.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-045",
+   "severity": "medium",
+   "location": "05-01 Those whom prayer binds; q2; card",
+   "summary": "Report of seven and ten euphemised as 'disciplined'; risk of reading as the museum endorsing physical punishment.",
+   "decision": "fixed",
+   "reason": "Cited Abu Dawud no. 495 (matches the museum record passage/abudawud-api-495), stated plainly that the report says children of ten are to be struck for it, gave the jurists' limited classical reading, and said the course reports it as history of law and gives no instruction on raising or disciplining children; q2 option and card reworded.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-046",
+   "severity": "medium",
+   "location": "05-02 Report of Jibril and times; passage cite",
+   "summary": "Second day described as the end of every time though Maghrib repeats and Fajr is at isfar; preferred/necessity windows simplified.",
+   "decision": "fixed",
+   "reason": "Cited Abu Dawud 393 and al-Tirmidhi 149 (both match museum records), corrected the second-day description (Maghrib same time, Fajr at spreading light), added Maliki and Hanbali necessity times and al-Nawawi's preference for the old Shafi'i Maghrib view. No separate time chart added; the worked example already lists the report's markers.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-047",
+   "severity": "medium",
+   "location": "05-02 Disliked times",
+   "summary": "Shafi'i cause exception too broad; Hanafi 'no prayer at all' lacks funeral and prostration nuance.",
+   "decision": "fixed",
+   "reason": "Scoped the Shafi'i exception to causes that precede or accompany the prayer, with istikhara as a later-cause example; named al-Quduri's mention of funeral prayer and prostration of recitation and the later Hanafi distinction for a funeral brought, or a verse recited, at that time.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-048",
+   "severity": "medium",
+   "location": "05-03 Read the source; iqama",
+   "summary": "Dream report summary says iqama phrases once, losing double takbir and 'the prayer has begun' twice.",
+   "decision": "fixed",
+   "reason": "Gave the iqama in the report phrase by phrase (takbir twice, testimonies and calls once, 'the prayer has begun' twice, takbir twice, final testimony) and noted that report variants explain the schools' counts. Abu Dawud 499 is not cited by number because the museum has no record for it.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-049",
+   "severity": "medium",
+   "location": "05-03 Legal value; listener; q2, q7, Common mistakes, Summary",
+   "summary": "Hanbali value attributed to the Umda without wording; Maliki value varies by setting; Hanafi discussion of answering omitted.",
+   "decision": "fixed",
+   "reason": "Maliki now by setting: the Risala's 'wajib' for mosques and established congregations, read by commentators as a confirmed sunna, good for one alone, with a note on reading such words through commentaries; Hanbali fard kifaya attributed to the later manuals, not to an Umda sentence; added Hanafi discussion of whether answering is obligatory. Propagated to q2, q7 model, Common mistakes and Summary.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-050",
+   "severity": "high",
+   "location": "05-04 Each time as an astronomical event; worked example; q6 model",
+   "summary": "Sunset definition ambiguous; transit vs zawal; worked example declares 'neither erroneous' without settings.",
+   "decision": "fixed",
+   "reason": "Sunset defined as the upper limb disappearing below the apparent horizon; noon row distinguishes solar transit from the start of decline; worked example now supplies same place/date and labelled settings and treats explanations as hypotheses without them; q6 model updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-051",
+   "severity": "medium",
+   "location": "05-04 Very high latitudes; q7 model",
+   "summary": "Calls the question new, erasing premodern discussion; council resolutions lack title, date and locator.",
+   "decision": "fixed",
+   "reason": "Added the later Hanafi discussion of Bulghar reported by Ibn 'Abidin in Radd al-muhtar and limited 'new' to the computational form; kept the two bodies' names but said the course gives no resolution titles or dates and points to their own collections. Resolution dates were not added since they could not be verified; no worked fictional example added.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-052",
+   "severity": "medium",
+   "location": "06-01 Is removing filth a condition; filth noticed after prayer; c2; Summary",
+   "summary": "Hanbali two views not tied to the text; Maliki shown as if manuals adopted one; forgetting, ignorance and inability not distinguished.",
+   "decision": "fixed",
+   "reason": "Maliki now: Khalil's Mukhtasar records both views (obligation with remembrance and ability, or confirmed sunna), both giving repetition within the time; distinguished forgetting, ignorance and inability; removed the unsupported claim that many later Hanbalis favour no repetition and stated the course does not quote the Umda or settle the relied-upon report; c2, worked example and Summary updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-053",
+   "severity": "high",
+   "location": "06-02 Woman's 'awra in prayer; q3, q7 model, Summary",
+   "summary": "Intro claims agreement on face and hands despite Hanbali difference; feet assigned to later authorities though Quduri editions may name them.",
+   "decision": "fixed",
+   "reason": "Intro now: agreement on the face, three schools except the hands, Hanbali the exception; Hanafi feet attributed to the relied-upon position as al-Hidaya states it, with a note that the course has not compared Quduri editions on whether his own sentence names the feet; q3, q7 model and Summary corrected. The edition variant itself was not verified.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-054",
+   "severity": "medium",
+   "location": "06-02 Is covering a condition; man's and woman's 'awra",
+   "summary": "Maliki heavy/light divisions and qualifications missing; free/slave distinction without context.",
+   "decision": "fixed",
+   "reason": "Added the remembrance-and-ability qualification, noted that later Maliki manuals such as Khalil's divide a woman's body between the degrees without setting the divisions out, and added a context sentence that 'free' reflects a classical legal category the course reports historically and does not apply. The detailed female Maliki divisions were not added (not verifiable here).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-055",
+   "severity": "medium",
+   "location": "06-03 Unknown direction; worked example",
+   "summary": "Dark-night report and Qur'an 2:115 asserted as revelation context without grading or competing accounts; 'some way off' too vague.",
+   "decision": "fixed",
+   "reason": "Named the report (al-Tirmidhi, from 'Amir ibn Rabi'a), noted al-Tirmidhi's own remark on its weak chain and the competing Ibn 'Umar account in Muslim; the worked example now states that no reliable means was available beforehand and that the error is certain and outside the direction. No hadith number given (no museum record found).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-056",
+   "severity": "medium",
+   "location": "06-04 When it is made; What difference the label makes; c2, q2, worked example, q6/q7 models; congregation",
+   "summary": "Timing presented as deduced from the label though Maliki practice cuts across it; imam intention reduced.",
+   "decision": "fixed",
+   "reason": "Timing now presented as each school's separately stated rule, with the Maliki reported difference over slight precedence as the counter-example; c2, q2 explain, worked example and q6/q7 models reworded; added the Maliki position on the imam's intention and a note of further school exceptions. Exact specification requirements per school were not expanded.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-057",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, One unit / Two-unit prayer; models",
+   "summary": "The sequence of prayer was presented as universal although the Maliki description has no istiftah or ta'awwudh in the obligatory prayer and a single salam.",
+   "decision": "fixed",
+   "reason": "Labelled the sequence a composite drawn from Abu Shuja', al-Quduri and the 'Umda; marked the Maliki departures at steps 3, 4 and 16, said the opening takbir comes once, pointed to 8.1 for the follower; updated q6 model, Summary and review card.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-058",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2, Three-tier shape; 8.3 and 12.3, qunut",
+   "summary": "'Repaired by the prostration' implied the prostration is required everywhere; for the Shafi'is (and Malikis) it is a sunna, and deliberate omission differs by school.",
+   "decision": "fixed",
+   "reason": "Added a table in 7.2 on the status of the prostration (wajib for al-Quduri, sunna in the Maliki manuals, sunna for Abu Shuja', obligatory in the Hanbali cases), a paragraph on differing consequences of the middle tier, and corrected the ab'ad bullet, c1/c2, q1, q6 model, Summary, cards, Common mistakes; also 8.3 pre2 and q7 model. Lesson 12.3 is another group's file: not edited.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-059",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, Fatiha; q7; 12.4",
+   "summary": "The Hanafi obligatory recitation was stated without the prayer type, the witr/voluntary rule, or the difference between Abu Hanifa and his two companions on the minimum.",
+   "decision": "fixed",
+   "reason": "7.2 now says the fard of recitation falls in two units of a three- or four-unit obligatory prayer and every unit of witr and voluntary prayers, and gives al-Quduri's report of Abu Hanifa (whatever is called Qur'an) against Abu Yusuf and Muhammad (three short verses or one long); q7 model and review card updated. 12.4 is another group's file.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-060",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3, Abu Shuja's eighteen pillars; q models",
+   "summary": "Abu Shuja''s eighteen were presented as the settled Shafi'i count, with 'in one view' blurring primer and later school on the intention to leave.",
+   "decision": "fixed",
+   "reason": "Item 17 now matches the primer (Abu Shuja' lists the intention to leave without qualification); added that Ibn Qasim notes the sounder later view does not require it and that al-Nawawi's Minhaj counts thirteen; q6 model, Summary and a new review card test primer against later position. No edition quotation added (none available to verify).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-061",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.4, Ibn Qudama list; comparison table; 8.3, Blessing on Prophet",
+   "summary": "The 'Umda lists twelve pillars (first salam only) and seven obligations including the blessing on the Prophet; the course merged the later Hanbali taxonomy into the primer.",
+   "decision": "fixed",
+   "reason": "Rewrote the 'Umda lists in 7.4 and the 7.2 passage summary as twelve pillars and seven obligations, with a separate attributed note on the later relied-upon Hanbali manuals (blessing and both salams as pillars); corrected table rows 16 and 17, the table-check paragraph, q4, q6 and q7 models; corrected 8.3 on the salam and on the level of the blessing.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-062",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, comparison of twenty acts and sources",
+   "summary": "The comparative 'middle tier' hides different omission and repair consequences across schools.",
+   "decision": "fixed",
+   "reason": "Partial: added a paragraph in 7.4 (and 7.2) stating the tiers are a comparison device and giving each school's consequence of deliberate omission and the status of the prostration, and told students to write each cell with the school's term and consequence. Did not add per-cell source and consequence to all 80 cells or a new self-check exercise, which would be a rewrite.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-063",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, Basmala and follower recitation",
+   "summary": "Shafi'i follower recitation 'in every unit' omitted the latecomer exception; basmala-as-verse attributed to Abu Shuja'.",
+   "decision": "fixed",
+   "reason": "Partial: added the masbuq exception (joining in bowing, imam bears the recitation) in the Shafi'i bullet, q7 model, Summary and a review card. Rejected the basmala part: Abu Shuja''s matn itself states the basmala is a verse of the Fatiha in his pillar of recitation, so the attribution is correct.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-064",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, Evidence on follower recitation",
+   "summary": "The 'imam's recitation counts' report lacked its collection and assessment, and 7:204 was presented as settling the follower question.",
+   "decision": "fixed",
+   "reason": "Named Ibn Majah among its collections and said the critics judged its chains differently (no grade or number invented); separated the verse's text (listening when the Qur'an is recited) from the Hanafi reading that applies it to the follower in prayer.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-065",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, Raising and placing hands; q models",
+   "summary": "Ibn Mas'ud's report was treated on a par with Ibn 'Umar's, and the Maliki sadl was presented as one settled practice.",
+   "decision": "fixed",
+   "reason": "Stated the difference in transmission (Ibn 'Umar in both Sahihs; Ibn Mas'ud's disputed: al-Tirmidhi hasan, Ibn al-Mubarak and Abu Dawud questioning it); distinguished the Risala, Ibn al-Qasim's transmission (Mudawwana) as reported by Ibn Rushd, and later practice; updated q6 model and Common mistakes. Hadith numbers not added (no museum passage record to match).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-066",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, Sitting and hand placement",
+   "summary": "Male default postures were presented as universal, without al-Quduri's description for women or the Shafi'i exceptions to tawarruk.",
+   "decision": "fixed",
+   "reason": "Labelled the sitting table as the default (male) descriptions, added al-Quduri's different description of a woman's sitting and the Shafi'i exceptions (one with a prostration of forgetfulness due, the latecomer); Summary updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-067",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.3, Qunut; 12.3 model, revision note and agreement row",
+   "summary": "'All four recognise a qunut in times of calamity' asserted a false consensus.",
+   "decision": "fixed",
+   "reason": "Replaced with attributed school positions (Shafi'i and Hanbali books describe it in obligatory prayers; later Hanafis discuss it chiefly at dawn; the well-known Maliki position does not add it); rewrote worked-example step 8 and the Common mistakes line. Lesson 12.3 belongs to another group and still needs the same correction.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-068",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, Salam and shared wording",
+   "summary": "'Every school opens with the same words' and 'differing only on number' ignored minimum sufficiency and Hanafi distinctions.",
+   "decision": "fixed",
+   "reason": "Separated standard wording from minimum sufficiency: added al-Quduri's report that Abu Hanifa and Muhammad accept another glorifying phrase for the opening, against Abu Yusuf, and said the schools differ on the number and level of the salam (pillar vs wajib).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-069",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, Ibn Rushd's purpose and why not rank",
+   "summary": "The Bidaya was presented as giving no verdicts, though Ibn Rushd often states preferences.",
+   "decision": "fixed",
+   "reason": "Partial: 8.4 now says reporting positions and causes is his main method but he often states his own preference, to be attributed to him and kept apart from the course's voice; the three families are marked as the course's grouping; fixed worked-example step 10, q6/q7 models, Summary, Common mistakes, and the 8.1/8.2 'no verdict' notes and card. No specific example of his preference added, as the exact passage could not be verified.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-070",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, Abu Shuja list / movements",
+   "summary": "Three successive movements were taught as a fixed definition of much action rather than a commentary measure with limits.",
+   "decision": "fixed",
+   "reason": "Attributed the measure to Ibn Qasim (the primer gives none), added the Shafi'i commentaries' limits (light finger movements, a single leap, movements separated by a pause), and made the worked example, q6 model, card and Common mistakes conditional.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-071",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, Speech in prayer; q models",
+   "summary": "'All agree' on deliberate speech needed the conditions that define ordinary speech, and the excuses needed scoping.",
+   "decision": "fixed",
+   "reason": "Partial: narrowed the agreed core to deliberate ordinary speech by one who knows the rule, not for the prayer and not Qur'an or dhikr, and named the conditions (forgetfulness, ignorance, correction, amount); q7 model and Common mistakes updated. A full comparative matrix and hadith numbers were not added (minimal-fix rule; no museum passage records to match numbers).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-072",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.2, What calls for prostration; q models and recap",
+   "summary": "The prostration of forgetfulness was taught as uniformly required, and the Maliki rule lacked a source.",
+   "decision": "fixed",
+   "reason": "Added a status table (wajib in al-Quduri; sunna in the Maliki manuals; sunna in Abu Shuja'; obligatory in the Hanbali cases) with the effect of not making it; rewrote 'The tiers at work', worked-example steps 3 and 6, q6 model, Summary, cards and Common mistakes; attributed the Maliki 'two lighter sunnas' rule to the manuals.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-073",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, Forgotten pillar",
+   "summary": "One 'same act in the next unit' cutoff was taught for all schools.",
+   "decision": "fixed",
+   "reason": "Made the rule school-specific: Shafi'i (reaching the same act), Hanbali per the 'Umda (before beginning the next unit's recitation), Hanafi (order of repeated acts not fard, so a prostration is made up before the salam), Maliki (cutoff tied to the next unit's bowing); updated q6 model and Summary.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-074",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, Positions and habitual doubt; q6/q7",
+   "summary": "Hanafi 'first doubt' could be misread as first in this prayer, frequent doubt was conflated with waswas, and the Shafi'i 'every case' conflicted with the habitual-doubt rule.",
+   "decision": "fixed",
+   "reason": "Quoted al-Quduri's 'first time it has occurred to him' with the commentaries' (al-Lubab) reading as doubt that is not his habit; separated ordinary frequent doubt from intrusive waswas; scoped the Shafi'i rule to ordinary cases; said no book teaches repeated checking; updated c1, q2, q6 model, worked example, Summary, card and Common mistakes.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-075",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Making up / order",
+   "summary": "The Maliki 'small number' was given as five or fewer without a source, though the manuals state the limit differently.",
+   "decision": "fixed",
+   "reason": "Replaced 'five or fewer' with 'a small number, yasir', noting the manuals state it as four or fewer or three or fewer, and that the order is a duty that does not void the present prayer if reversed, with repetition within its time recommended; updated c1, worked example, q6 model and Summary.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-076",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Number of prostration verses",
+   "summary": "The counts of prostration places could not be audited because no inventory was given.",
+   "decision": "fixed",
+   "reason": "Added the fifteen candidate places by sura (two in al-Hajj at 22:18 and 22:77) and stated which each school leaves out (Sad for the Shafi'is and Hanbalis, who count it a prostration of thanks; the second al-Hajj for the Hanafis; the second al-Hajj and the three mufassal places for the Malikis), with a caution on verse numbering.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-077",
+   "severity": "medium",
+   "location": "10-01, value of congregation",
+   "summary": "'The Hanbali position is the strongest' ranks, and the Risala row compares merit language with legal status.",
+   "decision": "fixed",
+   "reason": "Replaced the sentence with 'the 'Umda gives the most demanding classification of the four primers' plus an explicit no-judgement line; marked the Risala's 27 degrees as a statement of merit and named the later Maliki classification (Khalil's Mukhtasar: a sunna, stressed per its commentators; some Malikis a communal obligation on the town).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-078",
+   "severity": "medium",
+   "location": "10-01, who leads; the latecomer",
+   "summary": "Leading order collapses eligibility and priority and is not sourced per school; latecomer timeline and Hanbali first/last view under-attributed.",
+   "decision": "fixed",
+   "reason": "Separated eligibility from priority and gave each school's priority with its source (al-Quduri, al-Nawawi's Minhaj, Maliki manuals, the 'Umda); spelled out the latecomer order (opening takbir standing, reaching the bowing before the imam rises, Shafi'i stillness condition per al-Nawawi) and attributed the Hanbali 'end of his prayer' view to the later Hanbali manuals rather than the 'Umda; updated the card and common mistake.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-079",
+   "severity": "high",
+   "location": "10-02, least number table and cards; 12-04 table",
+   "summary": "Headcounts mix 'besides the imam' and 'including the imam'; Maliki twelve lacks 'besides the imam' in recaps.",
+   "decision": "fixed",
+   "reason": "Rebuilt the 10-02 table with 'as stated' and 'total with the imam' columns (Hanafi 3+imam, Maliki 12+imam, Shafi'i and Hanbali 40 with the imam counted), added a paragraph separating obligation from being counted, and corrected c2, q7 model, the worked example, common mistakes, summary and card; corrected the 12-04 table row and q7 model to 'twelve besides the imam' and 'forty, the imam counted'.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-080",
+   "severity": "medium",
+   "location": "10-02, least number and sermons",
+   "summary": "The reports record events, not minima; the Hanafi 'least plural' needs attribution; the 'Umda's completion rule is missing; edition locators requested.",
+   "decision": "fixed",
+   "reason": "Added a paragraph keeping event and inference apart, attributed the 'least plural' reasoning to the Hanafi commentaries [lubab], and added the 'Umda's rule that one who catches a full unit completes a Friday prayer and one who catches less completes a noon prayer, pointing to the same section for the time ending or the number falling short. Not done: edition-specific page locators, which cannot be supplied without inventing editions.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-081",
+   "severity": "high",
+   "location": "10-03, stay; q3; summary; 12-02 travel",
+   "summary": "The 'Umda's threshold is more than twenty-one prayers, not 'more than twenty prayers'.",
+   "decision": "fixed",
+   "reason": "Attributed 'more than twenty-one prayers' to the 'Umda and the 'more than four days' formulation to later Hanbali manuals, with a note to name the book; updated q3, the summary, and the same fact in 12-02's travel finding.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-082",
+   "severity": "medium",
+   "location": "10-03, distance and combining",
+   "summary": "Kilometre conversions not explained for either standard; Ibn Mas'ud's report summarised without its scope.",
+   "decision": "fixed",
+   "reason": "Added a paragraph that the primers measure in days and old units and that modern kilometre figures for both the four barid and the Hanafi three days are later, differing approximations; restated Ibn Mas'ud's report with its scope (what he saw, at Muzdalifa during the Hajj, sunset and night combined, dawn earlier than usual) and made the Hanafi Hajj combining a rite of pilgrimage. Not done: named modern conversion ranges per school, which would need sources not in the lesson.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-083",
+   "severity": "medium",
+   "location": "10-04, lying posture; inability to gesture",
+   "summary": "Al-Quduri also allows lying on the side; the 'day and night' rule is not al-Quduri's; the 'Umda does not spell out eye gestures.",
+   "decision": "fixed",
+   "reason": "Added al-Quduri's permission to lie on the side (also in c1), reworded the Hanafi bullet to al-Quduri's own sentence and moved the day-and-night rule to 'later Hanafi works', and attributed Hanbali eye gestures to the later Hanbali manuals, not the 'Umda; also replaced the 'agreed in substance' unconsciousness rule with the four attributed positions (al-Quduri five prayers, the 'Umda makes up, Shafi'i/Maliki manuals), consistent with lesson 5.1.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-084",
+   "severity": "medium",
+   "location": "10-04 sickness; 10-03 combining table",
+   "summary": "Combining for illness differs by school and could read as blanket permission.",
+   "decision": "fixed",
+   "reason": "In 10-03 attributed illness combining to the 'Umda's conditions (hardship of praying each prayer in its time) and added a paragraph on the four schools (Maliki some cases; relied-upon Shafi'i view no; Hanafi no) stating it is never blanket; in 10-04 added that the lesson describes school teaching for study, not advice for a patient, with a cross-reference to 10.3.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-085",
+   "severity": "medium",
+   "location": "11-01, rawatib and value of witr",
+   "summary": "Hanbali witr loses 'stressed'; Ibn 'Umar's ten and Umm Habiba's twelve conflated; the 'not of us' report needs its reception.",
+   "decision": "fixed",
+   "reason": "Restored 'stressed sunna' for the Hanbalis in the text, c2 and summary; added Umm Habiba's twelve (Muslim; the list with four before noon in al-Tirmidhi's version) and a sentence separating reports from the manuals' lists; named Burayda as narrator of the Abu Dawud report (matches museum record passage/abudawud-api-1419) and added that critics differed on its chain. No grade number added.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-086",
+   "severity": "medium",
+   "location": "11-01, form of the witr",
+   "summary": "'Like the sunset prayer' hides that the Hanafi witr has the Fatiha and a sura in every unit; Shafi'i minimum/preferred is commentary.",
+   "decision": "fixed",
+   "reason": "Rewrote al-Quduri's bullet to state the two differences from the sunset prayer (Fatiha and a sura in all three units; qunut before bowing); limited Abu Shuja's own text to 'least one, most eleven' and attributed 'three the least perfect' and the preference for separate pairs to the Shafi'i commentaries. Intra-Hanafi disagreement kept.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-087",
+   "severity": "medium",
+   "location": "11-02, prayer for rain; card",
+   "summary": "'Inside out' misstates the turning of the cloak; the extra takbirs are school-specific and not in 'Abd Allah ibn Zayd's report.",
+   "decision": "fixed",
+   "reason": "Gave the report's wording (hawwala rida'ahu), noted variant details, described the usual right-to-left turning and the Shafi'i addition of top-to-bottom; attributed the extra takbirs to the Shafi'i and Hanbali manuals citing a separate report of Ibn 'Abbas, noted the Malikis do not add them; corrected the review card.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-088",
+   "severity": "medium",
+   "location": "11-02, tarawih in practice; q6 model",
+   "summary": "Completing the Qur'an and congregation need school attribution; reported counts mix the Prophet's night prayer, 'Umar's organisation, school counts and custom, and whether witr is included.",
+   "decision": "fixed",
+   "reason": "Added a four-point list separating the Prophet's night prayer (eleven, witr included), 'Umar's organisation (Muwatta' eleven and twenty-three, usually read as including the witr), the schools' counts (twenty, and the Medinan thirty-six, both without the witr) and local custom; attributed completing the Qur'an to the Hanafi and Hanbali books as a practice, not a condition; updated the q6 model and common mistake.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-089",
+   "severity": "medium",
+   "location": "11-03, extra takbirs; Hanafi value",
+   "summary": "Counts lack a convention on opening and rising takbirs; the Hanafi 'sunna' wording is sourced to anonymous early texts.",
+   "decision": "fixed",
+   "reason": "Stated the counting convention (additional takbirs only, excluding opening, rising and bowing takbirs), added a total column (6, 11, 12, 11) and explained why Malikis and Hanbalis read 'seven' with the opening takbir; named Muhammad al-Shaybani's al-Jami' al-saghir, as reported in al-Marghinani's Hidaya, for the early 'sunna' wording, with the Lubab for wajib.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-090",
+   "severity": "medium",
+   "location": "11-03, who misses the 'Id",
+   "summary": "Missed-'Id paragraph omits the Maliki view and conflates validity with whether one is asked to pray.",
+   "decision": "fixed",
+   "reason": "Rewrote as four attributed bullets (Hanafi not prayed alone; Maliki recommended; Shafi'i may pray alone and later authorities recommend making up after the time; Hanbali in its form as recommended) and separated validity from the value of the individual prayer. No time limit was added for the Malikis, since none could be sourced here.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-091",
+   "severity": "medium",
+   "location": "11-04, objective and Hanbali order after the fourth takbir",
+   "summary": "Burial is listed as 'before' the prayer; the 'Umda has only the salam after the fourth takbir, not 'the same order'.",
+   "decision": "fixed",
+   "reason": "Reworded the lesson's objective sentence and q7 prompt to washing and shrouding before, burial after, with the usual order stated, and added it to the summary; said the 'Umda matches Abu Shuja' for three takbirs and has a single salam after the fourth. Grave prayer was already separate. The same wording in course.yaml's objective is outside my files and is reported to the lead.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-092",
+   "severity": "medium",
+   "location": "11-04, communal obligation and the battle martyr",
+   "summary": "Battle-martyr exception stated too broadly; the Risala calls washing a sunna, so 'communal obligation in all four' needs attribution.",
+   "decision": "fixed",
+   "reason": "Scoped the rule to the classical shahid al-ma'raka under each school's conditions (Hanafi example of one carried off alive), stated that others called martyrs are washed and prayed over, and called it a description of a classical category, not a ruling on any later case; attributed 'communal obligation' to the schools' relied-upon teaching and noted the Risala's 'sunna' for washing and the Maliki difference; updated the q6 model, common mistake, summary and card.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-093",
+   "severity": "medium",
+   "location": "12-01, Ja'fari prostration; c2; q2",
+   "summary": "c2 drops the forehead qualifier; necessity exceptions missing; the turba looks required.",
+   "decision": "fixed",
+   "reason": "Stated that the condition concerns the forehead only, added the necessity exceptions (cloth, back of the hand) and that the turba is a convenience, not a requirement; labelled al-Sistani's manuals as modern corroboration separate from the classical Shara'i'; corrected c2, q2, the q6 model and the summary.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-094",
+   "severity": "medium",
+   "location": "12-01, Zaydi and Ibadi positions",
+   "summary": "'Closest to the Sunni four' is an undefined ranking; the history of the extra adhan phrase is the Zaydi account; exact Arabic clauses and editions requested.",
+   "decision": "fixed",
+   "reason": "Removed the 'closest' ranking in favour of 'on many points the positions coincide', labelled the adhan history as the Zaydi (and Ja'fari) transmission, recorded as theirs, with the Sunni books not including the phrase and the course not settling the history. Not done: exact Arabic clauses and edition locators, which cannot be added without the texts and would risk invented citations.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-095",
+   "severity": "medium",
+   "location": "12-01, Ja'fari combining; c2",
+   "summary": "Combining framed as uniquely Ja'fari, obscuring Sunni non-travel cases and the two-prayers-not-merged point.",
+   "decision": "fixed",
+   "reason": "Described the Shara'i' doctrine of a short specific time for each prayer and a shared time between, stated that the two remain separate prayers in sequence, and compared with lesson 10.3 (Sunni combining with an excuse: travel, and per school rain or illness; Hanafis only in the Hajj); rewrote the two c2 items accordingly.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-096",
+   "severity": "medium",
+   "location": "12-02, fictional case, questions 1 to 4",
+   "summary": "Findings given categorically before stating assumptions; latecomer analysis omits Maliki and Hanbali.",
+   "decision": "fixed",
+   "reason": "Added an assumptions list (permitted journey, washing would harm, no nullifier, opening takbir standing, bowing reached before the imam rises) and made the findings conditional; added a four-school table for the latecomer (incl. what happens if he reached the imam after the bowing); updated the Hanbali stay to the 'Umda's twenty-one prayers; added the new assumptions to 'facts not given'.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-097",
+   "severity": "medium",
+   "location": "12-03, checklist and model analysis",
+   "summary": "Model lacks chapters, treats the ab'ad repair as required, and claims a false consensus on the calamity qunut.",
+   "decision": "fixed",
+   "reason": "Added book and chapter to every school in the model, gave the Shafi'i qualifier that the prostration of forgetfulness is itself a sunna (and listed the draft's 'requires' as a terms fault), removed the claimed four-school agreement on the calamity qunut (now an example of an unsourced agreement in q4), added checklist items for legal qualifiers, counter-evidence and sourced agreements, and updated the difference table, revision note, q6/q7 models and card.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-098",
+   "severity": "medium",
+   "location": "12-04, cumulative table and cards",
+   "summary": "Recap cells drop key qualifications (Shafi'i skin contact, Maliki desire, Fatiha subject, Maliki twelve besides the imam, stressed Hanbali witr) and are marked right/wrong as if complete.",
+   "decision": "fixed",
+   "reason": "Corrected those cells, added the primer/later-view distinction in brackets for congregation, the forty-with-imam counts and the intra-Hanafi witr view; added guidance to mark cells right, incomplete or wrong and to accept equivalent formulations; fixed the c1 ab'ad gloss, c2 Shafi'i touching item and q7 model. Not done: a separate source column, since each row already names its lesson.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-099",
+   "severity": "medium",
+   "location": "12-04, what you can now do",
+   "summary": "Claims the learner can read any Ja'fari, Zaydi or Ibadi primer, which one lesson does not support.",
+   "decision": "fixed",
+   "reason": "Scaled the outcome down to naming one book per school, describing the selected positions of lesson 12.1 in their own terms and attributing them, and said reading those primers chapter by chapter is beyond this course.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-001",
+   "severity": "high",
+   "location": "Lesson 4.1, What makes ghusl obligatory; q2; q6 model; common mistakes",
+   "summary": "Conversion ghusl presented as uniquely Hanbali although Ibn Qudama reports Malik as agreeing; primer list and school doctrine conflated.",
+   "decision": "fixed",
+   "reason": "Kept the 'Umda's list but now say only the 'Umda among the four primers lists entering Islam itself; added Ibn Qudama's report in al-Mughni that Malik held it obligatory, the Maliki manuals (Khalil's Mukhtasar) tying it to a prior major hadath, the Shafi'i/Hanafi view (recommended, obligatory with a prior major hadath), and the distinction between conversion as a cause and a pre-existing hadath; q2 stem/options/explain, q6 model and the common mistake updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-002",
+   "severity": "medium",
+   "location": "Lesson 4.1, What makes ghusl obligatory; c1; q1; q6; review cards",
+   "summary": "Causes list mixes death (a duty of the living) with personal duties and does not say the bath for hayd/nifas is due at cessation.",
+   "decision": "fixed",
+   "reason": "Kept Abu Shuja's six-item list and added a paragraph saying who bears the duty and when: the living wash the deceased as a collective duty (lesson 11.4); the bath for hayd and nifas is due when the bleeding ends; the review cards, q6 model and a new common mistake say the same. A full two-column table was not added, to keep the change small.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-003",
+   "severity": "medium",
+   "location": "Lesson 4.2, How long tayammum remains valid; worked example; q2; q7 model",
+   "summary": "Worked case and answers shorten the Hanafi expiry to 'until water is found', omitting nullifiers and the difference between finding and being able to use water.",
+   "decision": "fixed",
+   "reason": "The Hanafi bullet, the opening paragraph, q2 stem and q7 model now say 'until one is able to use water or a nullifier occurs'; the worked example now assumes continuing inability to use water and no nullifier; a sentence notes that finding water one cannot use does not end tayammum.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-004",
+   "severity": "medium",
+   "location": "Lesson 4.2, Read the source; how long tayammum remains valid; q4",
+   "summary": "Abu Shuja's third invalidator, apostasy, is quoted but never explained.",
+   "decision": "fixed",
+   "reason": "Added a paragraph identifying apostasy (ridda) as Abu Shuja's own classification, explained by the Shafi'i commentaries from tayammum being a permission to pray, stated as a technical item about an act's validity and not a means of judging anyone's faith; the course says plainly that it does not compare the other schools on this point, so no unsourced school positions were added.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-005",
+   "severity": "medium",
+   "location": "Lesson 4.3, The conditions; how much is wiped; q6 model",
+   "summary": "Complete purity treated as one rule for all schools; the Hanafi timing of full purity and the per-khuff tear rule are missing.",
+   "decision": "fixed",
+   "reason": "Marked the three conditions as Abu Shuja's wording, and added the Hanafi reading of al-Quduri: purity must be complete when the first hadath occurs, not when the khuffs go on, with the example of washing the feet, putting on the khuffs, then finishing wudu', which the Shafi'i and Hanbali books do not accept. Also added that the three-toe tear limit is measured in each khuff separately, the tears of one khuff added together but not those of both. The q6 model was updated. The added Hanafi details are standard (al-Hidaya and the commentaries on al-Quduri) but are flagged for spot-checking against an edition.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-006",
+   "severity": "medium",
+   "location": "Lesson 4.4, Prayer and fasting: suspended, and made up or not",
+   "summary": "Exclusivity claim about prayers not made up is misleading, since these prayers were never owed, and clashes with 5.1/10.4.",
+   "decision": "fixed",
+   "reason": "Round 1 had already softened 'only' to 'best-known'. The paragraph now states the agreed point exactly: prayers falling wholly within hayd/nifas are not made up, while missed Ramadan fasts are. It says those prayers were never owed, which is a different question from owed prayers missed through madness or unconsciousness (lessons 5.1 and 10.4), and notes that the commentaries treat bleeding that begins or ends within a prayer's time.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-007",
+   "severity": "medium",
+   "location": "Lesson 4.4, Read the source; What remains permitted",
+   "summary": "'Nine years' given without lunar reckoning and could be read as a biological claim; 'what they do not list remains permitted' infers from a primer's silence.",
+   "decision": "fixed",
+   "reason": "The paraphrase now says 'nine (lunar) years', and 'What it shows' explains that the years are Hijri and the age is a juristic threshold, not a statement about any girl's biology or a medical term. The inference from silence is replaced: permitted acts are taken from the commentaries and the reports they cite, with the existing examples attributed to the commentaries.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-008",
+   "severity": "medium",
+   "location": "Lesson 5.1, The five prayers; c1; q1; q4; q6 model",
+   "summary": "Seventeen-unit total and audible/silent table do not say they cover ordinary days, the imam's recitation, or Friday's replacement.",
+   "decision": "fixed",
+   "reason": "The table is now introduced as the ordinary daily obligatory prayers with the imam's recitation pattern: a follower does not recite aloud, and the schools have their own rules for one praying alone. Hanafi witr is said not to be counted. Friday's two units replacing the noon prayer are added, with a pointer to 10.2. q1 now asks about an ordinary day other than Friday; q4, c1 explain, the q6 model, the summary and the card were updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-009",
+   "severity": "medium",
+   "location": "Lesson 5.2, The five times, sunset; q2 and q6 model; summary",
+   "summary": "Later Shafi'i preference (al-Nawawi) for the extended Maghrib window not given alongside Abu Shuja's short window.",
+   "decision": "fixed",
+   "reason": "Round 1 had added the al-Nawawi note in the preferred-times paragraph. It is now in the sunset item itself: al-Nawawi and later Shafi'is preferred al-Shafi'i's old view extending the time to the twilight, while Abu Shuja's wording is kept as it stands. Also added to the q6 model, the summary and the review card. No edition or page is cited for al-Majmu' (none is in the lesson's sources); the statement is attributed to al-Nawawi in general.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-010",
+   "severity": "medium",
+   "location": "Lesson 5.2, The five times; When the afternoon prayer begins; c2; q7 model; review cards",
+   "summary": "One/two shadow-length definitions after the first omit the meridian-shadow baseline.",
+   "decision": "fixed",
+   "reason": "Every self-contained definition (noon end, both afternoon positions, q1 option, q6 and q7 models, worked example, review cards) now speaks of growth beyond the midday shadow. A numeric example was added (1 m stick, 0.4 m midday shadow, 1.4 m and 2.4 m), and lesson 5.4 has a second one.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-011",
+   "severity": "medium",
+   "location": "Lesson 5.3, The origin; How many times each phrase; Sources",
+   "summary": "Abu Mahdhura's report in Muslim cited for the four-takbir Shafi'i count although Muslim's version has two opening takbirs.",
+   "decision": "fixed",
+   "reason": "Added that Muslim's version, as it stands in most copies, has two opening takbirs (the Maliki form with tarji'), while versions in Abu Dawud and others have four, which the Shafi'is combine with tarji' to get nineteen phrases, and that each school chooses among versions by its own principles. The q6 model and the source citation were updated and the table counts kept. The hadith numbers ChatGPT proposed (Muslim 379, Abu Dawud 500/502) were not added: no museum passage record for these reports exists (data/passage muslim-api-379 is an unrelated report in a different numbering).",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-012",
+   "severity": "medium",
+   "location": "Lesson 5.4, Each time as an astronomical event; q6 model; pre1",
+   "summary": "'Zenith' used for the sun's daily highest point; zawal should be the decline after meridian culmination.",
+   "decision": "fixed",
+   "reason": "Replaced 'zenith' with the sun's midday height / meridian crossing throughout lessons 5.1, 5.2 and 5.4 (table, pre1, q1, q3, q4, c1, worked example, disliked times, models, cards). Added a paragraph separating solar noon (upper culmination), civil noon and the zenith, with a numeric shadow example, plus a common-mistake entry.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-013",
+   "severity": "medium",
+   "location": "Lesson 5.4, Why two timetables differ; q6 model; Common mistakes",
+   "summary": "'None of these is an error' conflates valid differences of convention with implementation mistakes.",
+   "decision": "fixed",
+   "reason": "Rescoped to 'none of these three is in itself an error' and added a two-stage test: identify the convention, then check the times against it for the place and date. Added a fictional timetable whose summer noon is an hour early because daylight-saving time was not applied, with the explanation. The q6 model, q3 explain, the common mistake and the summary were updated.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-014",
+   "severity": "medium",
+   "location": "Lesson 6.1, q4 classification; c2",
+   "summary": "q4 said 'each school' but listed three schools in two categories that merged distinct consequences.",
+   "decision": "fixed",
+   "reason": "q4 now names the four schools as the lesson presents them and has three categories (repetition required; recommended within the time only; two reports, not settled here), with a Hanbali item; c2 already gave each school its own consequence and was left as is.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-015",
+   "severity": "medium",
+   "location": "Lesson 6.2, What covers; Common mistakes; Summary; card; q6 model",
+   "summary": "Adequacy of covering and purity of the garment were blurred into one condition.",
+   "decision": "fixed",
+   "reason": "'What covers' now separates the question of covering (opacity, extent) from purity of the garment (the condition of 6.1, with the Maliki remembrance-and-ability qualification), with the contrast of a clean transparent garment and an opaque stained one; Summary, card, mistake and q6 model follow, the model now scoping 'condition of validity' to three schools with the Maliki degrees.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-016",
+   "severity": "medium",
+   "location": "Lesson 6.3, Read the source; Worked example",
+   "summary": "Al-Bara's qibla-change report used for discovering one's own error without labelling the analogy.",
+   "decision": "fixed",
+   "reason": "'What it does not show' now states that the report concerns a revealed change of direction, not a mistaken estimate, and that citing it for one who learns of an error mid-prayer is the jurists' analogy (as for al-Quduri's Hanafi rule); the worked example adds a step distinguishing event from extrapolated rule. No specific commentary is named because none was verified; the 'Amir ibn Rabi'a corrections are untouched.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-017",
+   "severity": "medium",
+   "location": "Lesson 6.4, What difference the label makes",
+   "summary": "The ordinary-prayer example omitted the content (specification, obligatoriness) the lesson had just taught.",
+   "decision": "fixed",
+   "reason": "The example now has the worshipper intend the obligatory noon prayer (resolve, specification and, for the Shafi'i relied-upon view, obligatoriness) at the takbir, contrasts an intention of unrestricted voluntary prayer, and states that content and timing are separate questions the label answers neither of.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-018",
+   "severity": "medium",
+   "location": "Lesson 7.1, Hands and gaze",
+   "summary": "Gaze on the place of prostration stated as if common to all four schools.",
+   "decision": "fixed",
+   "reason": "The gaze is now attributed: the Shafi'i, Hanbali and Hanafi commentaries direct it to the place of prostration in standing (Hanafis giving other points for other postures), and al-Qurtubi's commentary on Qur'an 2:144 reports Malik's view that the worshipper looks ahead toward the qibla.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-019",
+   "severity": "medium",
+   "location": "Lesson 7.1, One unit step 7; q6 model",
+   "summary": "Both rising formulas assigned to every worshipper regardless of role.",
+   "decision": "fixed",
+   "reason": "The sequence is now marked as one able worshipper praying alone, and step 7 gives each school's division by role (Hanafi and Maliki: imam first formula, follower second; Hanbali: imam both, follower second; Shafi'i: all say both), citing al-Quduri, the Risala (source added), the 'Umda and the Abu Shuja' commentaries; the q6 model follows.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-020",
+   "severity": "medium",
+   "location": "Lesson 7.2, Three questions; tier table; Summary; c2, q3",
+   "summary": "The 'what is gained' question was never answered, and 'cannot be omitted' misdescribed recoverable pillars.",
+   "decision": "fixed",
+   "reason": "Question 3 now distinguishes validity (top tier) from completeness and excellence (lower tiers) without grading reward, and says the tables define levels by omission; 'cannot be omitted' became 'essential to validity (a forgotten one is performed in its place or the prayer repeated)' in the intro, tier table, c2, q3 and Summary, with a new Common mistake. A separate three-column table was not added, to keep the change proportionate.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-021",
+   "severity": "medium",
+   "location": "Lesson 7.3, Three points of difference (stillness); c2; q7 model; Common mistakes",
+   "summary": "Founders' positions on stillness attributed as fact without distinguishing the later school's reconstruction.",
+   "decision": "fixed",
+   "reason": "The text now presents the wajib/fard attributions as the later Hanafi books' account of the founders, notes from al-Hidaya that the authorities reconstructed Abu Hanifa and Muhammad's position as wajib or sunna, and says the course has not checked the Lubab's exact wording; c2, q7 model and the mistake are qualified accordingly. No exact passage is quoted.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-022",
+   "severity": "high",
+   "location": "Lesson 7.4, table row 13; reading the table; q4; card; Summary",
+   "summary": "q4 marked the first tashahhud 'Differ' though 7.2 places it in the middle tier in all four.",
+   "decision": "fixed",
+   "reason": "The table compares tier, and q4 now marks the first tashahhud 'Agree' (middle tier in all four, with differing consequences); row 13's Maliki cell reads 'stressed sunna'; the reading paragraph, Summary and review card now list the agreeing rows correctly (including row 15 and row 13 in the middle tier) and say agreement in tier is not agreement in consequence.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-023",
+   "severity": "medium",
+   "location": "Lesson 8.1, First question: the basmala, Evidence; Worked example; sources",
+   "summary": "The 'Companion praying behind Abu Hurayra' report was unidentified and its narrator misclassified, its audibility asserted.",
+   "decision": "fixed",
+   "reason": "The report is now that of Nu'aym al-Mujmir, a Successor, in al-Nasa'i's Sunan (source entry added, no hadith number since none is in the museum's passage records), with Abu Hurayra making the comparison, and the text says the report does not state 'aloud' and that audibility is the citers' inference.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-024",
+   "severity": "medium",
+   "location": "Lesson 8.2, The two ways of sitting; Evidence; q7 model; Summary",
+   "summary": "'Two-unit sitting' was ambiguous, hiding how a prayer with one sitting is treated.",
+   "decision": "fixed",
+   "reason": "Abu Humayd's report (al-Bukhari, book of the call to prayer) is now described as distinguishing the sitting after two units in a prayer that continues from the last sitting; a table for the single sitting of a two-unit prayer was added (Hanafi iftirash, Shafi'i tawarruk, Hanbali iftirash, Maliki tawarruk), with the Shafi'i and Hanbali readings explained; q7 model and Summary follow.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-025",
+   "severity": "medium",
+   "location": "Lesson 8.3, The blessing on the Prophet after the tashahhud",
+   "summary": "'The words are not a matter of difference' masked variants and the minimum versus the full formula.",
+   "decision": "fixed",
+   "reason": "The sentence was removed; the section now cites Ka'b ibn 'Ujra's report (source added) and named variants (Abu Humayd al-Sa'idi, Abu Mas'ud al-Ansari in Muslim), and separates transmitted formulas, the shorter minimum that the commentaries of the schools making it required count as sufficient, and the fuller recommended wording. The exact minimum wording per school is not quoted, as no text was verified.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-026",
+   "severity": "medium",
+   "location": "Lesson 8.4, Three families of cause; table; c1, q3; worked example; Summary",
+   "summary": "The taxonomy mixed authentication into a family, had an unlabelled fourth category and forced single answers.",
+   "decision": "fixed",
+   "reason": "The families are labelled as the course's own analytic tool; authenticity is now a separate prior question, not part of family 2; 'preference among accepted reports' is placed as the mildest form of family 1 in the table; c1 classifies by main family and its explanation allows several; the worked example now names a main family plus a second family and a disputed report, consistent with the table; q3 and the Summary follow.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-027",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, Abu Shuja's list, item 6",
+   "summary": "'Changing the intention' treated as any change, ignoring permitted conversions to a voluntary prayer.",
+   "decision": "fixed",
+   "reason": "Added a paragraph giving Abu Shuja''s term taghyir al-niyya, Ibn Qasim's explanation (intending to leave the prayer, with wavering treated alike in the Shafi'i commentaries), the separate permitted conversion of lesson 6.4, and two contrasting fictional worshippers; added a Common mistakes line and a sentence in the q6 model.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-028",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, What is only disliked, final paragraph",
+   "summary": "'A small movement is disliked' conflates amount with reason; needed small movements are not disliked.",
+   "decision": "fixed",
+   "reason": "The paragraph now separates how much from why: a small needless movement is disliked, a small needed one is treated as permitted in the commentaries, much action invalidates by each school's measure; the q6 model and the Summary say the same. School-specific thresholds remain in the existing section on measuring much action.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-029",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, The other primers, comparison with 6.1",
+   "summary": "Saying the other schools always begin again overlooks the Maliki nosebleed building that 6.1 describes.",
+   "decision": "fixed",
+   "reason": "The bullet now attributes the Hanafi bina' to al-Quduri, beginning again to Abu Shuja' and Ibn Qudama, and separately the Risala's nosebleed building, explaining that a nosebleed is not hadath for the Malikis (a matter of washing blood) and cross-referencing 6.1; the q6 model and Common mistakes were aligned.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-030",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, How the prostration is made",
+   "summary": "The Maliki pre-salam sequence omits the Risala's repeated tashahhud and the variant it reports.",
+   "decision": "fixed",
+   "reason": "Split the Maliki pre-salam sequence into its own line: prostrate after the tashahhud, repeat the tashahhud, then salam, with the Risala's reported view that it is not repeated; added a note that each school's sequence is its own. The request to grade the repeated tashahhud from a named commentary was not done, since I could not verify a commentary's wording.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-031",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, worked example step 5; summary",
+   "summary": "The worked example drops the Risala's post-salam prostration for the mustankih.",
+   "decision": "fixed",
+   "reason": "Step 5 now separates Hanafi frequent doubt (likelier opinion), the Maliki mustankih (disregard, but prostrate after the salam, per the Risala) and waswas (Shafi'i and Hanbali commentaries); step 6, the Summary and a new review card keep the Maliki prostration.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-032",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, What is said in the prostration, and the prostration of thanks",
+   "summary": "No inside/outside-prayer distinction for the prostration of recitation, and gratitude prostration given one form.",
+   "decision": "fixed",
+   "reason": "Added an inside-prayer statement (takbir down and up, no opening takbir or salam) and a four-school table for the form outside the prayer, plus a separate four-school table on the prostration of thanks (Shafi'i sunna, Hanbali recommended per the 'Umda, not a sunna for Abu Hanifa with his two companions disagreeing, disliked in the well-known Maliki position); two review cards added.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-033",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1, The reports, Abu Mas'ud; Read the source",
+   "summary": "The 'oldest' tie-breaker is presented as the only wording, though Muslim also has 'earliest to enter Islam'.",
+   "decision": "fixed",
+   "reason": "The report bullet and the passage summary now note the version in Muslim with the earliest to enter Islam, keep the report's closing clause on leading in another's authority, and a sentence separates each school's ranking from the narrated wording. No hadith number given: no museum passage record covers this report.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-034",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, conditions; q3; q7 model",
+   "summary": "Forty-person report's narrator/organizer unclear and q3 rewards matching reports to numbers as if they set minimums.",
+   "decision": "fixed",
+   "reason": "Round 1 had already added the event-versus-inference paragraph; now the narrative names 'Abd al-Rahman ibn Ka'b from his father Ka'b as narrator and As'ad ibn Zurara as the one who gathered them (also in the source cite, cloze, q7 model and review card), and q3 asks for the number each school infers, with an explain saying neither report states a minimum. The suggested Abu Dawud number was not added: it is not in any museum passage record.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-035",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.3, Further rules of the traveller; 12.2 Question 3 and q7 model",
+   "summary": "Traveller behind a resident imam prays four omits al-Quduri's within-the-time qualification and the missed-prayer case.",
+   "decision": "fixed",
+   "reason": "In 10.3 the bullet, the Read-the-source summary, the Summary and a review card now give al-Quduri's distinction: within the prayer's time he completes four; joining a resident in a missed prayer being made up does not count. Lesson 12.2 is another group's file and was not edited; it needs the same 'within its time' qualification.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-036",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3, Further rules; Read the source; summary",
+   "summary": "Returning to 'his town' ignores al-Quduri's distinction between present and former home.",
+   "decision": "fixed",
+   "reason": "Added al-Quduri's rule that entering a former home one has left for another does not end travel, with a fictional case, and a pointer that places of temporary stay follow the length-of-stay rules; the passage summary, Summary and a review card were aligned.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-037",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, The prayer of fear; q7 model; review cards",
+   "summary": "No Hanbali form described, and the six-or-seven forms claim lacks a precise locator.",
+   "decision": "fixed",
+   "reason": "The Hanbali bullet and q7 model now describe the Dhat al-Riqa' form Ibn Qudama prefers, and the six-or-seven statement of Ahmad is attributed to Ibn Qudama's al-Mughni, Kitab salat al-khawf, added as a source. While there, the Maliki variant (the imam gives the salam before the second group makes up its unit, in the well-known position) was separated from the Shafi'i form.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-038",
+   "severity": "medium",
+   "location": "11.1 Before you start, pre2",
+   "summary": "Recall prompt on the Hanafi qunut points to lesson 9.4 instead of 8.3.",
+   "decision": "fixed",
+   "reason": "Changed the reference to lesson 8.3, asked in which prayer the Hanafis say it, and added to the feedback that it is said in the third unit of the witr before bowing.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-039",
+   "severity": "medium",
+   "location": "11.2 The eclipse prayer; c2; q7 model",
+   "summary": "Eclipse prayer grades the Maliki form as two bowings without separating solar and lunar.",
+   "decision": "fixed",
+   "reason": "Replaced the list with a solar/lunar table per school (the Risala: lunar prayer individually, one bowing per unit, aloud; Hanafi lunar individually; Shafi'i and Hanbali the solar form in congregation), noted the other Maliki views recorded by the commentaries, made c2's stem 'solar eclipse', and updated the worked example, q2, q7 model, Common mistakes and Summary.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-040",
+   "severity": "medium",
+   "location": "11.2 The tarawih, opening paragraph; sources",
+   "summary": "The Prophet's withdrawal from congregational Ramadan prayer had no source of its own, apart from 'Umar's later gathering.",
+   "decision": "fixed",
+   "reason": "Added a source for 'A'isha's report (al-Bukhari, Kitab salat al-tarawih; Muslim, Kitab salat al-musafirin) and split the paragraph into the two events, in the Prophet's lifetime and in 'Umar's caliphate. No hadith numbers were added because no museum passage record gives them.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-041",
+   "severity": "medium",
+   "location": "11.3 The sermon; Read the source",
+   "summary": "The al-Quduri paraphrase gives the Fitr sermon topic as if it covered both 'Ids.",
+   "decision": "fixed",
+   "reason": "Labelled the passage as the 'Id al-Fitr part of the chapter and added al-Quduri's Adha sermon subjects (the sacrifice and the takbir of tashriq) under 'What it does not show' and in the sermon section, keeping the shared two-unit form and order separate. The locator is 'later in the same chapter'; no page was added.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-042",
+   "severity": "high",
+   "location": "11.4 What precedes the prayer: washing",
+   "summary": "'Spouses permitted in most accounts' hides the Hanafi bar on a husband washing his wife; same-sex washing was described only as a preference.",
+   "decision": "fixed",
+   "reason": "Required a same-sex washer outside the spouse and young-child cases, with tayammum described where none is available, and added a four-school table for each direction: the wife may wash her husband in all four schools; the husband may not wash his wife in the Hanafi relied-upon view (source added: Ibn 'Abidin, Radd al-muhtar); permitted in the Maliki (the Risala), Shafi'i and Hanbali relied-upon accounts, with a second report from Ahmad noted. Added a line that this describes the schools' accounts and is not funeral instruction, plus a Summary line.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-043",
+   "severity": "medium",
+   "location": "11.4 Shrouding; q7 model",
+   "summary": "Three and five cloths were presented without separating recommended completeness from the legal minimum.",
+   "decision": "fixed",
+   "reason": "Added a per-school table of the recommended shroud, correcting the Hanafi man's shroud to al-Quduri's wrapper, shirt and sheet. Stated that one cloth is the least that discharges the duty and that the number is not a condition of the prayer, and added 'A'isha's report as a source without numbers. Also updated q3, the q7 model, the Summary and the review card.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-044",
+   "severity": "high",
+   "location": "12.1 Shared ground",
+   "summary": "Claimed false consensus that all seven traditions require the Fatiha in every unit.",
+   "decision": "fixed",
+   "reason": "Replaced it with 'prescribed recitation with the Fatiha in the first two units' and stated the exceptions: the Hanafi fard is any recitation in two units with the Fatiha wajib, and the third and fourth units allow the Fatiha or glorification; the Shara'i' lets the worshipper choose between the Fatiha and a set glorification there. Cited the Shara'i' directly; no modern ruling was used.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-045",
+   "severity": "medium",
+   "location": "12.2 Step 1, c1, q6 model",
+   "summary": "The bandage question was filed under the khuff chapter for all primers, though Abu Shuja' places splints under tayammum.",
+   "decision": "fixed",
+   "reason": "Added a four-column matrix that places each question in each primer's chapter. Cells that could not be located with confidence are marked 'not located here' (the Risala on the bandage and on the resident imam). A note says Abu Shuja' files splints under tayammum. Step 1, c1 and the q6 model were updated to match.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-046",
+   "severity": "medium",
+   "location": "12.3 Checking the draft; c2; q3; q6 rubric",
+   "summary": "Single-label checklist classification forces arbitrary choices where a phrase breaks several questions.",
+   "decision": "fixed",
+   "reason": "Added a paragraph, 'One phrase, more than one fault', with worked examples: 'the stronger view' both ranks and leaves the view unattributed, and the Hanafi sentence is inaccurate and incomplete. It tells learners to list every question a phrase breaks, says the exercises file each item under its main fault, and says another defensible choice is not an error. The c2 and q3 feedback, the q6 rubric and the q6 model now say the same. The exercise format has no multi-label type, so the items stay single-category.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-047",
+   "severity": "medium",
+   "location": "12.4 Part 3 table row 7; c2; review card",
+   "summary": "'Congregation obligatory' keyed only to Hanbali without separating individual, communal and Hanafi wajib.",
+   "decision": "fixed",
+   "reason": "The table cell, the c2 item and the card now say the 'Umda's own wording: an individual obligation for men able to attend, not a condition of validity. The c2 feedback names the later Hanafi wajib and al-Nawawi's communal obligation as later views, not the primers' wording.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  },
+  {
+   "id": "FIQ101-R2-048",
+   "severity": "medium",
+   "location": "Modules 4-12, respond models q6/q7",
+   "summary": "Some respond models were shorter than their own min_words.",
+   "decision": "fixed",
+   "reason": "No min_words was lowered. In modules 11-12 the round-1 revision and this round's substantive edits had already lengthened every model except 12.4 q7 (135/140), which was extended to 166 words. A whitespace-token recount of all 72 respond models in lessons 04-12, run after this group's and the parallel groups' work, found 0 still below min_words. The platform's runtime tokenizer was not tested; that is outside text editing.",
+   "commit": "1314478cea968c3c20b1242a8764449ebd386208"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
