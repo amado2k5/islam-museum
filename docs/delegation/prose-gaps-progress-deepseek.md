@@ -385,3 +385,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **10 Dec 2026, packet `deepseek-work-120` (4 event pages).** Staged locally while the harvest volume is offline.
 - **10 Dec 2026, packet `deepseek-work-121` (4 event pages).** Back on the real packet root after the SD volume returned; works 117-120 replayed to BOARD.
 - **10 Dec 2026, packet `deepseek-work-122` (4 event pages).** Armenia, the Sudan, Ethiopia and northern India.
+- **10 Dec 2026, packet `deepseek-work-123` (4 event pages).** Palestine, Nigeria, Algeria and the Levantine coast.
