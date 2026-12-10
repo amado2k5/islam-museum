@@ -446,3 +446,22 @@ passage is re-read in that record's verification round.
   the first four of ten chapters and the last two of five each (50 chapters/devices); Hill's
   translation introduction quotes al-Jazari's own "fifty specimens" and notes completion in
   1204 or 1206 by manuscript. Strong lead for a civilization/wonders card with the date variant.
+
+## Batch 19 — landed (10 December 2026)
+
+Round-5 leads verified directly and landed. Zamzam: Saudipedia's Q&A page (General
+Authority/SPA) gives depth 30 m, built part 12.80 m, drilled part 17.20 m, diameter 1.5–2.5 m;
+the SGS Zamzam Studies and Research Centre page (archived 19 June 2013) gives about 30.5 m and
+internal diameter 1.08–2.66 m, upper 13.5 m in alluvium, lower 17.0 m in diorite — landed as
+two records (depth, diameter) with the SGS values as cited variants, plus a third record for
+the pumping rate 11–18.5 L/s from the Saudipedia Zamzam Well article. Hassan II Mosque: the
+foundation's minaret page says 200 m on a 625 m² base with a 15.5 m jamour and a 30 km
+qibla-directed laser; the foundation's own dimensional table says 190.50 m total height above
+the prayer-hall level; the Casablanca Regional Tourism Council says 210 m — landed as one
+height record with both variants cited, no verdict, plus a capacity record (25,000 inside,
+80,000 outside per the tourism council) and a laser-range record. al-Jazari: verified inside
+the full text of Hill's 1974 translation itself — the author's introduction says "I assembled
+that in a book comprising fifty specimens, and it is divided into six categories", and Hill's
+chronology gives completion in 1204 or 1206 by manuscript — landed as one record citing
+source/jazari-hill-1974. Cordoba's 856 columns remain UNVERIFIED: the official brochure and
+building pages found in round 5 do not expose the count in readable text; the lead stays open.
