@@ -6,7 +6,7 @@ teacher, no textbook to buy and nowhere else to go: if the learner needs it to m
 
 Read the model first: `curriculum/courses/ISL101/lessons/01-01.en.md`. Check your work with
 `node tools/check-lesson.mjs <CODE>` (all lessons of a course) or `node tools/check-lesson.mjs <CODE> 03-02`.
-A lesson counts as **drafted** when the checker prints `ok`: its structure and the rules a program can see are met. That is all `ok` means. The checker cannot tell whether a statement is true, a source is quoted fairly or an exercise teaches what it should, so a drafted lesson is not a finished one. A lesson is **approved** only when qualified human reviewers have approved that exact text in the approval registry (`docs/authoring/review.md`), and only approved lessons can be released. Never weaken the checker, and never describe a drafted lesson as ready, finished or reviewed.
+A lesson counts as **drafted** when the checker prints `ok`: its structure and the rules a program can see are met. That is all `ok` means. The checker cannot tell whether a statement is true, a source is quoted fairly or an exercise teaches what it should, so a drafted lesson is not a finished one. A drafted lesson reaches the release build by one of two paths. It is **approved** when qualified human reviewers have approved that exact text in the approval registry (`docs/authoring/review.md`). Or, since the founder's decision of 10 December 2026 (decision 11), its whole course is **released after AI review**: ChatGPT reviews the course's English text, Claude checks every finding against the sources, fixes or rejects it with a reason and signs the course off, and the course is released with no human approval required (`review.status: released`, `human_review: none`; procedure in `docs/authoring/ai-review.md`). An AI release is not an approval in the registry, and the lesson must still say that no scholar has reviewed it. Never weaken the checker, and never describe a drafted lesson as ready, finished or reviewed.
 
 ## Who you are writing for
 
@@ -200,4 +200,4 @@ A blockquote that begins with a bold label is drawn as a callout: `> **Key idea.
 6. **Plain writing.** Short sentences. No em dashes. No marketing words. Transliterate Arabic terms simply
    (`hadith`, `'ilm`, `fiqh`), give the Arabic script beside a term the first time it appears, and explain every
    term before you use it.
-7. **Honest status.** The frontmatter says `draft`. Do not claim review, authority or certainty you do not have.
+7. **Honest status.** The frontmatter says `draft` until the course is released; the release script, not the author, sets the `review` block. Do not claim review, authority or certainty you do not have.
