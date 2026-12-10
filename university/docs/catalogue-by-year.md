@@ -7,7 +7,7 @@ AI draft that no qualified person has reviewed. "Lessons written" counts lesson 
 
 #### BRG001: Arabic script and pronunciation
 
-bridge · 30 hours · 32 lessons, 20 written
+bridge · 30 hours · 32 lessons, 24 written
 
 *Meet the twenty-eight Arabic letters one small family at a time, until you can say, read and write each of them.*
 
@@ -313,7 +313,7 @@ You already know rulings and the four schools. This course asks how a ruling is 
 
 #### ARB302: Arabic VI: advanced text seminar and translation
 
-core · 80 hours · 48 lessons, 30 written · requires ARB301
+core · 80 hours · 48 lessons, 28 written · requires ARB301
 
 *Sustained hard passages from law, theology, history and literature, translated with every real alternative stated.*
 
@@ -397,7 +397,7 @@ QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi close
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
-core · 80 hours · 48 lessons, 32 written · requires HIS301, SKL101
+core · 80 hours · 48 lessons, 36 written · requires HIS301, SKL101
 
 *How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.*
 
