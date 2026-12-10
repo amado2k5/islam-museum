@@ -179,9 +179,13 @@ function transformLesson(raw, tr) {
 
 // ------------------------------------------------------------------ a course's long texts
 /** Every English text of a course specification that the pages show, as [key, english]. Bibliographic cites are not texts. */
-function specTexts(spec) {
+function specTexts(spec, lang) {
   const out = [];
   const o = (key, v) => { if (v && typeof v === "object" && isStr(v.en) && v.en.trim()) out.push([key, v.en]); };
+  // Titles are short and many outlines already carry them in some languages: only the missing ones are sent.
+  const ot = (key, v) => { if (!lang || !(v && typeof v === "object" && isStr(v[lang]) && v[lang].trim())) o(key, v); };
+  ot("title", spec.title); ot("short", spec.short);
+  for (const m of spec.modules || []) { ot(`module.${m.n}.title`, m.title); for (const l of m.lessons || []) ot(`lesson.${String(m.n).padStart(2, "0")}-${String(l.n).padStart(2, "0")}.title`, l.title); }
   o("description", spec.description); o("why", spec.why); o("scope_notes", spec.scope_notes);
   for (const x of spec.outcomes || []) o(`outcome.${x.id}`, x.text);
   for (const m of spec.modules || []) {
@@ -267,7 +271,7 @@ function pending(lang, only, codes) {
     if (only !== "lessons") {
       const f = path.join(COURSES, c.code, "i18n", `${lang}.yaml`);
       const have = fs.existsSync(f) ? parse(fs.readFileSync(f, "utf8")) || {} : {};
-      const texts = specTexts(c.spec).filter(([k]) => !have[k]);
+      const texts = specTexts(c.spec, lang).filter(([k]) => !have[k]);
       if (texts.length) recs.push({ kind: "spec", code: c.code, keys: texts.map(([k]) => k), english: texts.map(([, v]) => v) });
     }
     if (only !== "specs") for (const l of c.lessons) {
