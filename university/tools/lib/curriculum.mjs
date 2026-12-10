@@ -58,6 +58,9 @@ export function loadCurriculum({ withLessons = true } = {}) {
         const res = checkLesson(parsed, c.spec, f.name);
         l.file = f.file; l.parsed = parsed; l.problems = res.errors; l.stats = res.stats;
         l.written = res.errors.length === 0;
+        // A translation of the lesson sits beside it as <id>.<lang>.md; the page in that language shows it instead of the English.
+        l.tr = {};
+        for (const tl of ["ar", "ur", "fr", "es", "tr", "id"]) { const tf = f.file.replace(/\.en\.md$/, `.${tl}.md`); if (fs.existsSync(tf)) l.tr[tl] = parseLesson(fs.readFileSync(tf, "utf8")); }
       }
     }
   }

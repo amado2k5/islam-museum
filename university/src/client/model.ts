@@ -103,7 +103,7 @@ export const lessonsDone = (): number => Object.values(state.lessons).filter((r)
 /** The next lesson to open: the last one if unfinished, else the first unfinished written lesson in programme order. */
 export function resume(): { href: string; label: string; started: boolean } | null {
   const started = Object.keys(state.lessons).length > 0;
-  const hrefOf = (key: string) => `/en/courses/${key}/`;
+  const hrefOf = (key: string) => `/${lang}/courses/${key}/`;
   if (state.last && !lessonDone(state.last) && state.lessons[state.last]) return { href: hrefOf(state.last), label: state.lessons[state.last].t || state.last, started };
   const order = [...new Set([...state.plan, ...(state.last ? [state.last.split("/")[0]] : []), ...cat.slots.map((s) => (s.k === "elective" ? slotCourse(s.c) || "" : s.c)).filter(Boolean)])];
   for (const code of order) { const c = cat.courses[code]; if (!c) continue; for (const [id, , w] of c.l) if (w && !lessonDone(`${code}/${id}`)) return { href: hrefOf(`${code}/${id}`), label: `${code} ${id.replace("-", ".").replace(/\b0/g, "")}`, started }; }
