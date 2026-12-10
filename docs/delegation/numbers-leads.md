@@ -173,7 +173,7 @@ which must not be disturbed — the founder's tab-protection rule.
 - biographical dictionaries: Ibn Sa'd 4,725 entries; Tarikh Baghdad 7,831; Ibn Asakir ~10,000+ in 80 volumes; al-Dhahabi's Siyar 5,925 — al-Qadi 1995
 - al-Bukhari sifted 600,000 narrations per his own statement; Sahih 7,563 with repetitions (7,275 al-Firabri recension), 2,602 unique — Ibn Hajar, Hady al-Sari
 - Six Books counts: Sahih Muslim ~7,500 (~3,033 unique); Abi Dawud 5,274; Tirmidhi 3,956; Nasa'i 5,761; Ibn Majah 4,341; Shi'a al-Kafi 16,199 — Ibn al-Salah; al-A'zami
-- Fatimid Dar al-Ilm Cairo: 120,000-600,000 volumes — al-Maqrizi (extends the Cordoba card)
+- Fatimid Dar al-Ilm Cairo: 120,000-600,000 volumes — al-Maqrizi (extends the Cordoba card). PARTIALLY LANDED batch 29 as `figure/dar-al-hikma-cairo-volumes` (1,600,000 peak / 1,000,000 initial per TDV DÂRÜLHİKME relaying al-Maqrizi), `figure/dar-al-hikma-cairo-rare-volumes` (100,000) and `figure/dar-al-hikma-cairo-ancient-science-volumes` (18,000); the 160,000-600,000 named-scholar estimates in the secondary press carry garbled names and still need a scholarly source
 - al-Sufi's Book of Fixed Stars: 1,018 stars in 48 constellations, first record of the Andromeda galaxy — the book itself (964 CE), Bodleian MS Marsh 144
 
 ### wonders
@@ -612,5 +612,7 @@ passage.
   counts (Hunayn's 129 listed Galen works, about a hundred he translated, the 74-volume
   Graeco-Arabic Galen/Aristotle edition), the Adudi and Nur al-Din bimaristan enumerations,
   and Maqrizi's Cairo madrasa/jami counts are landed; still open: Ottoman/Mughal measures,
-  Gutas scale claims beyond the 74-volume figure, the Dar al-Ilm volume count, and further
-  bimaristan dimensions for later batches.
+  Gutas scale claims beyond the 74-volume figure, and further bimaristan dimensions for
+  later batches. LANDED batch 29: the Dar al-Ilm/Dar al-Hikma volume count (three cards,
+  TDV DÂRÜLHİKME relaying al-Maqrizi) and the Nur al-Din bimaristan pool (8.5 m long side)
+  and east iwan (8 m long side) dimensions.
