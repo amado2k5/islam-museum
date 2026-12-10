@@ -434,3 +434,54 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   al-Dhahabi caught that Khalid ibn Umayr's compressed 40,000 report belongs with the Sasanian
   side, not the Muslim card; the correction is being landed separately rather than rewriting the
   merged batch.
+
+- 10 December 2026 (batch 24 written and validated; 270 figures locally) — the continuing
+  worker merged forward through origin/main and landed the wonders-corner batch from the
+  founder's programme: sixteen figure records of numbers stated in the Qur'an text itself,
+  every one verified directly in the frozen Tanzil simple-clean text before writing. Abraham's
+  four birds (al-Baqara 260); the twelve springs of Moses' people, stated identically in
+  al-Baqara 60 and al-A'raf 160; the twelve tribes in the same verse of al-A'raf; the seven
+  gates of Hell (al-Hijr 44); the nineteen guardians of the Fire (al-Muddaththir 30, with the
+  card explicitly refusing to interpret the number beyond the verse); Jonah's people at one
+  hundred thousand with the verse's own rider "or more" carried in the summary rather than as
+  a pseudo-variant, since an unbounded variant cannot satisfy the value-pair rule; the
+  ninety-nine ewes against one in David's parable (Sad 23); the eleven stars of Joseph's
+  dream; the seventy chosen men of al-A'raf 155; the reported counts of the cave sleepers —
+  the card carries no verdict, shows the transmitted sayings as the range three to seven with
+  each of the three sayings (three, five, seven, the dog counted after) as cited variants, and
+  quotes the verse's own close that God knows best their number; the grain that bears seven
+  ears of a hundred grains, shown as seven hundred with the two stated components as variants;
+  the four sacred months among the twelve of at-Tawba 36; Zechariah's sign of three days in
+  Al Imran 41 with the three nights of Maryam 10 as cited variant; the ten complete days of
+  the tamattu fast with the three and the seven as variants; the two full years of nursing;
+  and the seven of the oft-repeated, with the card stating plainly that identifying the
+  mathani is a chapter of exegesis the museum does not settle. Corrections after generation,
+  before landing: the validator's value-pair rule forced the cave-sleepers card onto the
+  value_min/value_max pair of the transmitted range and dropped Jonah's unbounded "or more"
+  variant into the summary; one Arabic grammatical slip (هذا البطاق for هذه البطاقة) was fixed.
+  Cite-check passed 16/16. Full `npm run validate` on the merged tree exited 0: 95,265+
+  entities, 455,474 prose files, 0 errors. The browser control surface reported "workspace is
+  not on screen" again, so no Gemini or ChatGPT lead round was possible this session and no
+  new leads were harvested; the wonders-corner items that remain unwritten (Jonah's days in
+  the fish per the exegetes, Talut's river-crossing count, Abraha's elephant or elephants, the
+  ninety-nine names counting traditions, the measures of qirat and mithqal) all need classical
+  or hadith sourcing beyond the Qur'an text and stay on the programme list.
+
+- 10 December 2026 (batch 25 written; mosque counts beyond the US and Türkiye begun; 275
+  figures locally) — the continuing worker took the founder's umma-today item in the same
+  session. Direct verification, no AI-browser leads: the SIMAS statistics page of the
+  Indonesian Ministry of Religious Affairs was fetched and read on 10 December 2026 —
+  320,065 registered masjid, 396,370 mushalla, 716,435 total worship places across 38
+  provinces, 266,032 mosques on waqf land, East Java the largest provincial count; the two
+  GASTAT Services Statistics PDFs were downloaded and text-extracted locally, the 2024
+  publication's key-indicators passage reading verbatim that mosques and grand mosques
+  reached 78,094 and the 2023 publication that mosques reached 74,482. Three new source
+  records (the SIMAS dataset and the two GASTAT publications) and five figure records: the
+  four Indonesian cards volatile with as_of 2026-12-10 since the registry is continuously
+  updated, and the Saudi card headed by the 2024 publication with the 2023 count as the
+  cited earlier reading. The Saudi summary explicitly frames the two readings as successive
+  publications, not a discrepancy. Cite-check passed 5/5. Egypt, Bangladesh, India and Iran
+  remain open: the Egyptian minister's May 2025 parliamentary answer of about 160,000
+  mosques including about 38,500 zawaya is on record in the press but awaits the written
+  ministerial reply or a CAPMAS table read directly; leads are noted in
+  docs/delegation/numbers-leads.md. The browser control surface remained unavailable.
