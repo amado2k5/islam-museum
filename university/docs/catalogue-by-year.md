@@ -31,7 +31,7 @@ This optional unit is for anyone who is unsure with a computer or a phone as a t
 
 #### BRG004: Orientation to Islamic terms
 
-bridge · 15 hours · 16 lessons, 8 written
+bridge · 15 hours · 16 lessons, 12 written
 
 *A calm first meeting with the words, names and dates you will see on every page of the programme.*
 
@@ -405,7 +405,7 @@ This course teaches you to work as a historian works. It starts with a case and 
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 8 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 12 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
