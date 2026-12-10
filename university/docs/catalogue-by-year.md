@@ -149,7 +149,7 @@ Qur'an I taught you to find a verse and to read a translation as a translation. 
 
 #### SIR102: Seerah II: the Madinan period and the early community
 
-core · 80 hours · 48 lessons, 36 written · requires SIR101
+core · 80 hours · 48 lessons, 40 written · requires SIR101
 
 *The ten years from the Hijra to the death of the Prophet, read from the expedition literature, the hadith collections, the documents and the Madinan suras, with every event set in its chronology and context.*
 
@@ -177,7 +177,7 @@ FIQ101 took you through purification and prayer in the four schools. This course
 
 #### HAD201: Hadith II: terminology and the methods of transmission
 
-core · 80 hours · 48 lessons, 0 written · requires HAD101
+core · 80 hours · 48 lessons, 4 written · requires HAD101
 
 *The vocabulary hadith scholars use to classify reports, learned from the Bayquniyya and the Nukhba, and used to compare what named scholars have said about a report.*
 
