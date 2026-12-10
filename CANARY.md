@@ -18,6 +18,9 @@ open a new block on top with the new version and today's date.
 ### Added
 - University: a new route from draft to released, by the founder's decision of 10 December 2026. A completed course's English text is built into one PDF (`university/tools/review-pdf.mjs`), reviewed in full by a second AI model (ChatGPT), and every medium, high and critical finding is checked by Claude against the sources and fixed or rejected with a reason; the course is then released with no human review. The state is written in the course and lesson files (`review.status: released`, `human_review: none`, `scope: en`), checked by `tools/lib/release.mjs` (no file may claim a human review, and a course is released whole), shown truthfully on the course and lesson pages, counted in `docs/coverage.md`, and logged per course in `university/reviews/`. The signed approval registry and the `--target release` build are unchanged. Procedure: `university/docs/authoring/ai-review.md`.
 
+### Fixed
+- University, ARB101 (Arabic I): the English text revised after a full review by ChatGPT (151 findings: 46 high, 100 medium, 5 low, none critical). Over-broad rules are now scoped (tanwin and definiteness, hamza seats, the forms of ab, root extraction, pause on ta' marbuta), wrong analyses and answer keys are corrected (the rhythm of al-imani, the shape of set 2b, the word classes of laysa, ma'a and 'inda), hadith excerpts carry honest notes on their wording, excerpting and standing with no ruling given, and the course no longer promises audio it does not have. Each finding's decision is logged in `university/reviews/ARB101/`. English only; the translations are updated in a later stage.
+
 ## v3.4.0 — 2026-12-09
 
 ### Added
