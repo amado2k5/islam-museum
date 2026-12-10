@@ -145,7 +145,7 @@ core · 80 hours · 48 lessons, 48 written · requires QUR101
 
 *What a commentary is and what it draws on, learned by reading the Jalalayn on chosen passages, with a first practice of reading by context and by theme.*
 
-Qur'an I taught you to find a verse and to read a translation as a translation. This course opens the literature that explains the text. You begin with what commentary is, why a book that calls itself clear has always been explained, and what a commentator draws on: the Qur'an itself, the Sunna, the Companions and their students, the Arabic language and reasoned judgment. A first map sets the great commentaries in their places. Then you read one of them: the Tafsir al-Jalalayn of al-Mahalli (d. 864/1459) and al-Suyuti (d. 911/1505), the short commentary with which students have traditionally begun. You read it in translation, with its key terms in Arabic, on the short suras, on a narrative, and on a verse of belief and a passage of law, and you learn to say what kind of help each gloss gives. Beside it you meet the reports of the occasions of revelation and a second and third commentary for comparison. The last part teaches two disciplined ways of reading for yourself, by context and by theme, and their limits. You finish with a dossier that compares readings of one passage.
+Qur'an I taught you to find a verse and to read a translation as a translation. This course opens the literature that explains the text. You begin with what commentary is, why a book that calls itself clear has always been explained, and what a commentator draws on: the Qur'an itself, the Sunna, the Companions and their students, the Arabic language and reasoned judgment. A first map sets the great commentaries in their places. Then you read one of them: the Tafsir al-Jalalayn of al-Mahalli (d. 864/1459) and al-Suyuti (d. 911/1505), the short commentary with which students have traditionally begun. You read it in Feras Hamza's English translation, which the lessons summarise gloss by gloss with key terms in Arabic, on the short suras, on a narrative, and on a verse of belief and a passage of law, and you learn to say what kind of help each gloss gives. Beside it you meet the reports of the occasions of revelation and a second and third commentary for comparison. The last part teaches two disciplined ways of reading for yourself, by context and by theme, and their limits. You finish with a dossier that compares readings of one passage.
 
 #### SIR102: Seerah II: the Madinan period and the early community
 
@@ -201,7 +201,7 @@ Every discipline you will study from here on argues. This course teaches you to 
 
 #### QUR201: Qur'anic sciences I: revelation, compilation and context
 
-core · 80 hours · 48 lessons, 4 written · requires QUR102
+core · 80 hours · 48 lessons, 8 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
@@ -303,7 +303,7 @@ This is a reading seminar. Until now you have read about commentary and read the
 
 #### USL301: Usul al-fiqh I: sources and interpretive principles
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ202, LOG201
+core · 80 hours · 48 lessons, 8 written · requires FIQ202, LOG201
 
 *How jurists justify a ruling. The legal value, the agreed and disputed sources, and the rules for reading a text, from al-Juwayni's Waraqat.*
 
@@ -389,7 +389,7 @@ HAD301 taught you to trace a report through the sources and to tabulate its vari
 
 #### QUR401: Advanced Qur'anic interpretation seminar
 
-core · 80 hours · 48 lessons, 20 written · requires QUR301, ARB301
+core · 80 hours · 48 lessons, 28 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
@@ -569,7 +569,7 @@ You have learned to design a historical study (RES401), to build and analyse a d
 
 #### SEM501: Contemporary Islamic studies seminar
 
-core · 80 hours · 48 lessons, 28 written · requires THE401, USL302
+core · 80 hours · 48 lessons, 32 written · requires THE401, USL302
 
 *Present-day debates in Islamic studies, mapped fairly: who holds what, on what evidence, and what is still uncertain.*
 
