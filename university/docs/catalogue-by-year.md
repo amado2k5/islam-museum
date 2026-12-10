@@ -193,7 +193,7 @@ SIR102 ended in 11/632 with a community in Madina. This course follows what came
 
 #### LOG201: Logic I: argumentation and reasoning
 
-core · 80 hours · 48 lessons, 24 written · requires SKL101
+core · 80 hours · 48 lessons, 28 written · requires SKL101
 
 *How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.*
 
@@ -295,7 +295,7 @@ HIS201 and HIS202 told the history of states and societies. This course tells th
 
 #### QUR301: Tafsir seminar I: selected classical texts
 
-core · 80 hours · 48 lessons, 0 written · requires QUR202, ARB202
+core · 80 hours · 48 lessons, 8 written · requires QUR202, ARB202
 
 *Close reading in Arabic of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi on set passages, telling each commentator's argument apart.*
 
@@ -381,7 +381,7 @@ This course has two tasks and keeps them apart. The first is literacy: to descri
 
 #### HAD401: Advanced hadith research seminar
 
-core · 80 hours · 48 lessons, 24 written · requires HAD301, ARB301
+core · 80 hours · 48 lessons, 28 written · requires HAD301, ARB301
 
 *Editions and manuscripts of the collections, hidden defects, the great commentaries and modern scholarship on hadith, reported fairly and never graded.*
 
@@ -561,7 +561,7 @@ The earlier history courses ended in the fifteenth century. This one carries the
 
 #### RES501: Research ethics, open scholarship and reproducibility
 
-core · 80 hours · 48 lessons, 36 written · requires RES402, HER401
+core · 80 hours · 48 lessons, 40 written · requires RES402, HER401
 
 *How to make a piece of research honest, lawful to share and possible for someone else to check.*
 
