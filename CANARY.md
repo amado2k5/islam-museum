@@ -130,6 +130,14 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, ETH101 (Ethics, character and spiritual literature): the English text was corrected after two ChatGPT review rounds (146 findings: 31 high, 104 medium, 11 low). Fixes include:
+  - Hadith citations, narrators and merged wordings are corrected against the museum's passage records, and numbers that could not be checked are left out.
+  - Gradings are attributed to the scholars who gave them.
+  - Legal validity, sincerity and acceptance by God are kept apart.
+  - Claims about Sufism and its critics are scoped and attributed.
+  - The specification says the core books are read through summaries and selected reports, not in full.
+  - Sister courses taken in the same semester are no longer treated as already completed.
+  - A personal spiritual self-test is replaced by fictional cases.
 - University, ARB102 (Arabic II: introductory syntax and morphology): the English text was corrected after two ChatGPT review rounds (143 findings: 10 high, 115 medium, 18 low). Fixes include:
   - Grammar rules stated too broadly are scoped: tanwin and definiteness, definite predicates, diptotes, idafa in form only, agreement with non-human plurals, and the fixed imperfects.
   - Parsing examples and answer keys now agree. Practice sets A and B in lesson 3.4 and the lesson 12.3 assignment have complete keys.

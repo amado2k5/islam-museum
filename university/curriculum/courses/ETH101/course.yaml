@@ -4,7 +4,7 @@ title:
   en: "Ethics, character and spiritual literature"
   ar: "الأخلاق والسلوك وأدبيات التزكية"
 short:
-  en: The literature on character and the inner life, read in three of its most widely taught books, with its concepts compared across writers and a method for reasoning about fictional cases.
+  en: The literature on character and the inner life, studied through three of its most widely taught books, with its concepts compared across writers and a method for reasoning about fictional cases.
   ar: أدبيات الأخلاق وتزكية النفس من خلال ثلاثة من أشهر كتبها تدريسًا، مع مقارنة مفاهيمها بين المؤلفين ومنهج للتفكير في حالات افتراضية.
 domain: ethics
 domains: [ethics]
@@ -15,13 +15,15 @@ requires: [THE101]
 concurrent: []
 description:
   en: >-
-    Islamic learning has always held that knowledge is for the sake of character, and it produced a large
-    literature on how character is formed. This course reads three of its most widely taught books. From the
-    Riyad al-salihin of al-Nawawi (d. 676/1277) you read chapters of verses and hadith on sincerity,
-    repentance, patience, truthfulness and conduct toward others. You read in full the Bidayat al-hidaya of
-    al-Ghazali (d. 505/1111), a short manual that orders the day, guards the limbs and names the diseases of
-    the heart. And you read selected aphorisms of the Hikam of Ibn 'Ata' Allah (d. 709/1309) with their
-    commentators. Around these books you learn the vocabulary of the field, the map of the soul that its
+    Many classical Muslim scholars taught that knowledge is sought for the sake of character and action, and
+    they produced a large literature on how character is formed. This course studies three of its most widely
+    taught books. From the Riyad al-salihin of al-Nawawi (d. 676/1277) you study chapters of verses and hadith
+    on sincerity, repentance, patience, truthfulness and conduct toward others. You follow the whole plan of
+    the Bidayat al-hidaya of al-Ghazali (d. 505/1111), a short manual that orders the day, guards the limbs
+    and names the diseases of the heart, part by part. And you read selected aphorisms of the Hikam of Ibn
+    'Ata' Allah (d. 709/1309) with summaries of what their commentators say. The lessons give these books in
+    summaries, paraphrases and selected reports, not in full (see the scope notes). Around these books you
+    learn the vocabulary of the field, the map of the soul that its
     writers share, and the three approaches to character found in the tradition: hadith-based, Sufi and
     philosophical. You study the debates about Sufism with each side described fairly. In the last part you
     learn a method for reasoning about ethical cases, which are always fictional, and for examining your own
@@ -60,19 +62,19 @@ modules:
     outcomes: [ETH101.O3, ETH101.O5]
     practice_minutes: 80
     practice: { en: "A table of the counsels in four Qur'anic passages with those that recur marked; eight Qur'anic ethical terms matched to their opposites; references written for six reports on character; ten questions sorted into those a jurist asks and those a moralist asks." }
-    primary_source: { en: "Qur'an 31:12-19, 17:23-39 and 25:63-76, displayed by the site, with a named translation: you list the counsels of each passage in order and mark those that appear in more than one." }
+    primary_source: { en: "Qur'an 31:12-19, 17:23-39, 25:63-76 and 49:9-13, displayed by the site, with a named translation: you list the counsels of each passage in order and mark those that appear in more than one." }
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "Passages of counsel in the Qur'an", ar: "مواضع الوصايا في القرآن" }, objectives: ["Read Qur'an 31:12-19, 17:23-39, 25:63-76 and 49:9-13 in a named translation", "List the counsels of each passage in order", "Identify the faults of speech that Qur'an 49:11-12 names"] }
-      - { n: 2, kind: lesson, minutes: 70, title: { en: "The ethical vocabulary of the Qur'an", ar: "المعجم الأخلاقي في القرآن" }, objectives: ["Define birr, taqwa, ihsan, 'adl, sabr and shukr with one verse reference for each", "Pair each term with the opposite the Qur'an sets against it", "Explain Izutsu's observation, met in QUR102, that these terms form a connected field"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The ethical vocabulary of the Qur'an", ar: "المعجم الأخلاقي في القرآن" }, objectives: ["Define birr, taqwa, ihsan, 'adl, sabr and shukr with one verse reference for each", "Pair each term with the opposite the Qur'an sets against it", "Explain Izutsu's observation, also studied in QUR102, that these terms form a connected field"] }
       - { n: 3, kind: reading, minutes: 70, title: { en: "Hadith on character: from al-Adab al-mufrad", ar: "أحاديث الأخلاق: مختارات من الأدب المفرد" }, objectives: ["Describe al-Adab al-mufrad and how its conditions differ from those of the Sahih", "Report the hadith on the perfecting of good character with its collections and its wordings", "Report the saying of 'A'isha on the character of the Prophet with its collection"] }
-      - { n: 4, kind: lesson, minutes: 70, title: { en: "Outward act and inward state", ar: "العمل الظاهر والحال الباطن" }, objectives: ["Explain from the hadith of intention, read in HAD101, why moralists attend to the inward side of acts", "Distinguish what a jurist asks about an act from what a moralist asks", "Report how al-Ghazali describes the division of work between the jurist and the physician of hearts"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Outward act and inward state", ar: "العمل الظاهر والحال الباطن" }, objectives: ["Explain from the hadith of intention, also studied in HAD101, why moralists attend to the inward side of acts", "Distinguish what a jurist asks about an act from what a moralist asks", "Report how al-Ghazali describes the division of work between the jurist and the physician of hearts"] }
   - n: 3
     title: { en: "Riyad al-salihin I: the inward virtues", ar: "رياض الصالحين ١: أعمال القلوب" }
-    summary: { en: "Al-Nawawi built his Gardens of the Righteous from verses and sound hadith, arranged by theme and almost without comment, and it became one of the most read books in Islam. You learn its plan and read its opening chapters: sincerity and intention, repentance, patience, truthfulness, watchfulness, piety and trust. For each chapter you note the verses that open it, the reports that fill it and the sources al-Nawawi names, as HAD101 taught." }
+    summary: { en: "Al-Nawawi built his Gardens of the Righteous from verses and hadith he aimed to take from sound sources, arranged by theme with short notes of his own, and it became one of the most read books in Islam. You learn its plan and read its opening chapters: sincerity and intention, repentance, patience, truthfulness, watchfulness, piety and trust. For each chapter you note the verses that open it, the reports that fill it and the sources al-Nawawi names, a skill HAD101 also teaches." }
     outcomes: [ETH101.O4, ETH101.O5, ETH101.O3]
     practice_minutes: 80
     practice: { en: "A summary card for each of the seven chapters: opening verses, three reports with their sources, and the chapter's main point; references written for ten reports by chapter and number; definitions of seven virtues with their Arabic." }
-    primary_source: { en: "The first four chapters of Riyad al-salihin, on sincerity, repentance, patience and truthfulness, in Arabic with a facing translation: you record for each chapter the verses that open it and the source al-Nawawi names for each report." }
+    primary_source: { en: "The first four chapters of Riyad al-salihin, on sincerity, repentance, patience and truthfulness, as the lessons present them: a summary of each chapter with selected reports in translation, not the full chapters. You record for each chapter the verses that open it and the source al-Nawawi names for each report given." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Nawawi's book and its plan", ar: "كتاب النووي وخطته" }, objectives: ["State the aim and the method al-Nawawi sets out in his preface", "Describe the plan of the book and how each chapter is built", "Trace one report of the Riyad to the collection al-Nawawi names for it"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "Sincerity and repentance", ar: "الإخلاص والتوبة" }, objectives: ["Read the chapters on sincerity and on repentance", "List the conditions of repentance that al-Nawawi gives at the head of the chapter", "Summarise the report of the three men in the cave and what the chapter uses it to show"] }
@@ -84,7 +86,7 @@ modules:
     outcomes: [ETH101.O4, ETH101.O5, ETH101.O1]
     practice_minutes: 80
     practice: { en: "Summary cards for the chapters read; a table of the six cases in which al-Nawawi allows mention of a fault, each with his example; ten fictional remarks sorted by the term that names them; an attributed paragraph on one virtue from the Riyad." }
-    primary_source: { en: "The chapters of Riyad al-salihin on the prohibition of backbiting and on what is permitted of it, in Arabic with a facing translation: you list the definition the hadith gives and the cases al-Nawawi sets out." }
+    primary_source: { en: "The chapters of Riyad al-salihin on the prohibition of backbiting and on what is permitted of it, as lesson 4.3 presents them: the defining hadith in Arabic with a translation, and al-Nawawi's cases in summary. You list the definition the hadith gives and the cases al-Nawawi sets out." }
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "Good character, modesty, gentleness and forbearance", ar: "حسن الخلق والحياء والرفق والحلم" }, objectives: ["Read the chapters on good character, modesty, gentleness and forbearance", "Define husn al-khuluq, haya', rifq and hilm from the chapters", "Summarise three reports with their sources"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "What is owed to others", ar: "حقوق الآخرين: الوالدان والأرحام والجيران والضعفاء" }, objectives: ["Read the chapters on parents and kin, on the neighbour and on the orphan and the weak", "Compare the verses that open these chapters with Qur'an 17:23-24, read in module 2", "State which duties the chapters present and note that their legal detail belongs to fiqh"] }
@@ -96,23 +98,23 @@ modules:
     outcomes: [ETH101.O4, ETH101.O2, ETH101.O5]
     practice_minutes: 80
     practice: { en: "A dated timeline of al-Ghazali's life; a chart of the four quarters of the Ihya'; a summary of the three kinds of seeker in the preface; an outline of the first part of the Bidaya with law and added manners marked apart in two sections." }
-    primary_source: { en: "The preface of Bidayat al-hidaya, in Arabic with a facing translation: you restate the three kinds of seeker of knowledge that al-Ghazali describes and the test he gives the reader." }
+    primary_source: { en: "The preface of Bidayat al-hidaya, in a close English summary made for the course (the Arabic is not shown): you restate the three kinds of seeker of knowledge that al-Ghazali describes and the test he gives the reader." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Ghazali: a life and a crisis", ar: "الغزالي: سيرة وأزمة" }, objectives: ["State the main stages of al-Ghazali's life with their dates", "Summarise his own account of his crisis in al-Munqidh min al-dalal", "Report that modern scholars read that account as a shaped narrative and name one of them"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "The Ihya' in outline and the place of the Bidaya", ar: "الإحياء إجمالًا وموقع بداية الهداية منه" }, objectives: ["Name the four quarters of the Ihya' and what each contains", "Explain how the Bidaya relates to the larger work", "Report that al-'Iraqi traced and graded the hadith of the Ihya' and why a reader needs that work", "Describe how the Ihya' was received: taught, abridged and criticised"] }
       - { n: 3, kind: reading, minutes: 70, title: { en: "The preface: why do you seek knowledge", ar: "المقدمة: لماذا تطلب العلم" }, objectives: ["Restate the three kinds of seeker that al-Ghazali describes", "Explain what he means by the beginning of guidance and its end", "Compare the preface with what al-Zarnuji says of intention, read in SKL101"] }
-      - { n: 4, kind: reading, minutes: 70, title: { en: "Part one: the day in order", ar: "القسم الأول: ترتيب اليوم والليلة" }, objectives: ["List the occasions of the day for which al-Ghazali gives manners, from waking to sleep", "Separate in one section what the law requires, as studied in FIQ101, from the manners and supplications he adds", "Summarise his advice on the use of the hours between sunrise and midday"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Part one: the day in order", ar: "القسم الأول: ترتيب اليوم والليلة" }, objectives: ["List the occasions of the day for which al-Ghazali gives manners, from waking to sleep", "Separate in one section what the law requires, as FIQ101 sets it out, from the manners and supplications he adds", "Summarise his advice on the use of the hours between sunrise and midday"] }
   - n: 6
     title: { en: "The Beginning of Guidance II: the limbs, the heart and companionship", ar: "بداية الهداية ٢: الجوارح والقلب والصحبة" }
-    summary: { en: "The second part of the Bidaya turns from what to do to what to leave. Al-Ghazali goes through seven limbs and the faults of each, dwelling on the tongue, and then names three diseases of the heart that he found most common among the learned: envy, ostentation and self-admiration. The third part sets out the manners of companionship. You finish the book and compare its treatment of the tongue with al-Nawawi's." }
+    summary: { en: "The second part of the Bidaya turns from what to do to what to leave. Al-Ghazali goes through seven limbs and the faults of each, dwelling on the tongue, and then names three diseases of the heart that he found most common among the learned: envy, ostentation and self-admiration. The third part sets out the manners of companionship. You reach the end of the book's plan and compare its treatment of the tongue with al-Nawawi's." }
     outcomes: [ETH101.O4, ETH101.O1, ETH101.O5]
     practice_minutes: 80
     practice: { en: "A table of the seven limbs with one fault and one counsel for each; al-Ghazali's eight faults of the tongue set beside the chapters of the Riyad; definitions of envy, ostentation and self-admiration in his words; a summary of the qualities he asks for in a friend." }
-    primary_source: { en: "The sections of Bidayat al-hidaya on the tongue and on the diseases of the heart, in Arabic with a facing translation: you list the faults he names, his definition of each and the remedy he proposes." }
+    primary_source: { en: "The sections of Bidayat al-hidaya on the tongue and on the diseases of the heart, in English summaries and paraphrases made for the course (the Arabic is not shown): you list the faults he names, his definition of each and the remedy he proposes." }
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "Guarding the seven limbs", ar: "حفظ الجوارح السبع" }, objectives: ["Name the seven limbs al-Ghazali lists and one fault he warns of for each", "Explain his argument that the limbs are a trust for which a person will answer", "Summarise what he says of the stomach and lawful food"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "The tongue in al-Ghazali and in al-Nawawi", ar: "اللسان عند الغزالي والنووي" }, objectives: ["List the eight faults of the tongue in the Bidaya", "Compare his treatment of backbiting with al-Nawawi's chapters", "Explain his warning against disputation and how it bears on the manners of study"] }
-      - { n: 3, kind: reading, minutes: 70, title: { en: "Three diseases of the heart", ar: "ثلاثة من أمراض القلب" }, objectives: ["Define envy, ostentation and self-admiration as al-Ghazali defines them", "Explain why he singles out these three for the student of knowledge", "Summarise the remedy he gives for one of them"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Three diseases of the heart", ar: "ثلاثة من أمراض القلب" }, objectives: ["Define envy, ostentation and self-admiration as al-Ghazali defines them, distinguishing self-admiration ('ujb) from pride (kibr)", "Explain why he singles out these three for the student of knowledge", "Summarise the remedy he gives for one of them"] }
       - { n: 4, kind: reading, minutes: 70, title: { en: "Companionship and its manners", ar: "آداب الصحبة" }, objectives: ["List the manners he sets out toward a teacher, a student and parents", "List the qualities he asks for in a friend", "Compare his manners of teacher and student with those read in SKL101"] }
   - n: 7
     title: { en: "The map of the soul", ar: "خريطة النفس" }
@@ -120,7 +122,7 @@ modules:
     outcomes: [ETH101.O3, ETH101.O6, ETH101.O1]
     practice_minutes: 80
     practice: { en: "A diagram of the four terms for the inner person with the senses al-Ghazali gives each; a table of Miskawayh's four virtues with the two extremes of each; six extracts sorted into philosophical and other approaches with the deciding features named." }
-    primary_source: { en: "A passage from al-Ghazali's book on disciplining the soul in the Ihya', in translation with key terms in Arabic: you restate his definition of character and his argument that it can be changed." }
+    primary_source: { en: "A passage from al-Ghazali's book on disciplining the soul in the Ihya', in an English summary made for the course with key terms in Arabic: you restate his definition of character and his argument that it can be changed." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Heart, spirit, self and intellect", ar: "القلب والروح والنفس والعقل" }, objectives: ["Give the two senses al-Ghazali distinguishes for each of the four words", "Cite by reference the three verses from which the tradition takes three states of the self", "Explain why these writers say heart where a modern reader might say mind or character"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "Can character change? Al-Ghazali on training the self", ar: "هل يتغير الخلق؟ الغزالي ورياضة النفس" }, objectives: ["Restate al-Ghazali's definition of character as a settled disposition from which acts come easily", "Summarise his argument against those who say character cannot change", "Describe the method of treating a fault by its opposite"] }
@@ -132,7 +134,7 @@ modules:
     outcomes: [ETH101.O1, ETH101.O6, ETH101.O5]
     practice_minutes: 80
     practice: { en: "A comparison table for four virtues across three writers: definition, evidence cited and distinctive point; two definitions of renunciation attributed; a 250-word comparison of one virtue in two authors with references." }
-    primary_source: { en: "The chapter on trust in God in al-Qushayri's Risala, in translation with key terms in Arabic: you mark the verse, the hadith and the sayings of the masters in it and record how the sayings differ among themselves." }
+    primary_source: { en: "The chapter on trust in God in al-Qushayri's Risala, in an English summary made for the course with key terms in Arabic: you mark the verse, the hadith and the sayings of the masters in it and record how the sayings differ among themselves." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Stations and states: how the Sufi manuals arrange the virtues", ar: "المقامات والأحوال: ترتيب الفضائل في كتب التصوف" }, objectives: ["Define maqam and hal as al-Qushayri distinguishes them", "Describe how a chapter of his Risala is built: verse, hadith and sayings of the masters", "Name the work of al-Harawi on the stations and its commentary by Ibn al-Qayyim"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Patience and gratitude", ar: "الصبر والشكر" }, objectives: ["Compare the account of patience in the Riyad with that in al-Qushayri's chapter", "Explain how the writers relate patience to gratitude", "Report the old question of the patient poor and the grateful rich, and name the book Ibn al-Qayyim devoted to the two virtues"] }
@@ -144,7 +146,7 @@ modules:
     outcomes: [ETH101.O4, ETH101.O5, ETH101.O2]
     practice_minutes: 80
     practice: { en: "A card for each of eight aphorisms: the Arabic, a translation, its key terms and the commentator's point in two lines; matching three commentators to their dates and regions; a paraphrase of two aphorisms checked against a commentary." }
-    primary_source: { en: "The first aphorisms of the Hikam, in Arabic with a facing translation, with the commentary of Ibn 'Abbad al-Rundi on the first in translation: you restate the aphorism and list the points the commentator draws from it." }
+    primary_source: { en: "The first aphorisms of the Hikam, in Arabic with a course translation, with the commentary of Ibn 'Abbad al-Rundi on the first in summary: you restate the aphorism and list the points the commentator draws from it." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Ibn 'Ata' Allah and his world", ar: "ابن عطاء الله وعصره" }, objectives: ["State where and when Ibn 'Ata' Allah lived, his school of law and his teachers in the Shadhili path", "Name three of his works", "Describe the Shadhili path in outline in terms its followers would accept"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "How to read an aphorism", ar: "كيف تُقرأ الحكمة" }, objectives: ["Describe the parts of the book: aphorisms, letters and intimate prayers", "Explain why an aphorism is read with a commentary and name three commentators with death dates", "Identify the key terms of one aphorism read in Arabic with a facing translation"] }
@@ -152,7 +154,7 @@ modules:
       - { n: 4, kind: reading, minutes: 70, title: { en: "Aphorisms on planning, provision and supplication", ar: "حكم في التدبير والرزق والدعاء" }, objectives: ["Restate three aphorisms on planning and provision", "Explain the term tadbir and what the commentators say it does and does not exclude", "Summarise what the aphorisms say of delay in the answer to a supplication"] }
   - n: 10
     title: { en: "The Hikam II, and Sufism described and debated", ar: "الحكم العطائية ٢ والتصوف وصفًا ونقدًا" }
-    summary: { en: "You read a further group of aphorisms, on the self, sincerity and obscurity. Then you step back. The Hikam comes from Sufism, a tradition that most Sunni scholars over the centuries honoured, that some criticised sharply and that many did both. You study Sufism as its own authors describe it, then its critics and reformers, among them Ibn al-Jawzi, Ibn Taymiyya and Ibn al-Qayyim. A seminar practises describing the debate so that each side would call the description fair." }
+    summary: { en: "You read a further group of aphorisms, on the self, sincerity and obscurity. Then you step back. The Hikam comes from Sufism, a tradition that many Sunni scholars over the centuries honoured and some criticised sharply; many praised some of its teachings and objected to others, and their views of particular teachings differed. You study Sufism as its own authors describe it, then its critics and reformers, among them Ibn al-Jawzi, Ibn Taymiyya and Ibn al-Qayyim. A seminar practises describing the debate so that each side would call the description fair." }
     outcomes: [ETH101.O6, ETH101.O4, ETH101.O8]
     practice_minutes: 80
     practice: { en: "Cards for six further aphorisms; a two-column table of what Sufi authors claim for the path and what named critics object to, with references; two modern descriptions of Sufism marked for words that carry a judgment; a fair summary of 250 words." }
@@ -163,7 +165,7 @@ modules:
       - { n: 4, kind: seminar, minutes: 70, title: { en: "Describing a debated tradition fairly", ar: "كيف يوصف تراث مختلف فيه بإنصاف" }, objectives: ["Write a summary of the debate that each side would accept as fair", "Identify in two modern descriptions of Sufism the words that carry a judgment", "Explain why this course describes the debate and does not settle it"] }
   - n: 11
     title: { en: "Reasoning about cases", ar: "التفكير في الحالات الأخلاقية" }
-    summary: { en: "The last part of the course turns reading into reasoning. An ethical case is a short story about invented people facing a choice. You learn to separate three kinds of question in it: of fact, of law and of character. You learn a method in six steps, apply it in the case studio, and learn to write reflectively about your own reasoning without confessing, preaching or judging. Legal questions are named and left to qualified scholars." }
+    summary: { en: "The last part of the course turns reading into reasoning. An ethical case is a short story about invented people facing a choice. You learn to separate three kinds of question in it: of fact; of law and rules, whether Islamic law or an institution's rules and civil law; and of character. You learn a method in six steps, apply it in the case studio, and learn to write reflectively about your own reasoning without confessing, preaching or judging. Questions of Islamic law are named and left to qualified scholars, and questions of institutional rules or civil law to those rules and those who apply them." }
     outcomes: [ETH101.O7, ETH101.O8, ETH101.O1]
     practice_minutes: 80
     practice: { en: "Four short fictional cases with their questions sorted into fact, law and character; the six steps applied to two of them with attributed sources; a reflective paragraph on one analysis that names an assumption and what would change the conclusion." }
@@ -184,12 +186,12 @@ modules:
       - { n: 3, kind: workshop, minutes: 70, title: { en: "Checking attribution and the rule against grading piety", ar: "مراجعة العزو وقاعدة عدم الحكم على التدين" }, objectives: ["Check every claim in a draft for its source", "Find and remove any sentence that passes a verdict on a person's piety or gives a ruling", "Revise the reflective section so that it examines reasoning and not worth"] }
       - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the authors, works, dates and genres without notes", "Define the virtues and faults studied, each with its Arabic and one source", "State what ETH401 will add"] }
 readings:
-  - { id: r1, kind: primary, access: onsite, cite: "al-Ghazali (d. 505/1111), Bidayat al-hidaya. English: 'The Beginning of Guidance', in W. Montgomery Watt, The Faith and Practice of al-Ghazali (London: George Allen and Unwin, 1953); also The Beginning of Guidance, trans. Mashhad Al-Allaf (White Thread Press).", note: { en: "The first backbone, read in full in modules 5 and 6. The lessons give it in Arabic with a facing translation of our own." } }
-  - { id: r2, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), Riyad al-salihin.", note: { en: "The second backbone. Selected chapters are read in modules 3 and 4, each with the sources al-Nawawi names for its reports." } }
-  - { id: r3, kind: primary, access: onsite, cite: "Ibn 'Ata' Allah al-Iskandari (d. 709/1309), al-Hikam. English: Ibn 'Ata'illah's Sufi Aphorisms (Kitab al-Hikam), trans. Victor Danner (Leiden: Brill, 1973).", note: { en: "The third backbone. Selected aphorisms are read in modules 9 and 10 in Arabic with a facing translation of our own." } }
+  - { id: r1, kind: primary, access: onsite, cite: "al-Ghazali (d. 505/1111), Bidayat al-hidaya. English: 'The Beginning of Guidance', in W. Montgomery Watt, The Faith and Practice of al-Ghazali (London: George Allen and Unwin, 1953); also The Beginning of Guidance, trans. Mashhad Al-Allaf (White Thread Press).", note: { en: "The first backbone, followed part by part through modules 5 and 6. The lessons give it in English summaries and paraphrases made for the course, with key terms in Arabic; they do not reproduce the Arabic or the whole text, which a learner who wants it reads in an edition or in the translations cited." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), Riyad al-salihin.", note: { en: "The second backbone. Selected chapters are studied in modules 3 and 4 through summaries and selected reports in translation, each with the sources al-Nawawi names for its reports; the chapters are not reproduced in full." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Ibn 'Ata' Allah al-Iskandari (d. 709/1309), al-Hikam. English: Ibn 'Ata'illah's Sufi Aphorisms (Kitab al-Hikam), trans. Victor Danner (Leiden: Brill, 1973).", note: { en: "The third backbone. Selected aphorisms are read in modules 9 and 10 in Arabic with a course translation; what the commentators say of them is given in summary." } }
   - { id: r4, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site wherever a lesson cites a verse. The Arabic is displayed unaltered and is never retyped." } }
   - { id: r5, kind: primary, access: library, cite: "al-Bukhari (d. 256/870), al-Adab al-mufrad.", note: { en: "A collection of reports on manners, separate from the Sahih and with different conditions. Read in selections in module 2." } }
-  - { id: r6, kind: primary, access: purchase, cite: "al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, books 22 and 23. English: Al-Ghazali on Disciplining the Soul and on Breaking the Two Desires, trans. T. J. Winter (Cambridge: Islamic Texts Society, 1995).", note: { en: "The fullest classical argument that character can be trained. A passage is read in module 7." } }
+  - { id: r6, kind: primary, access: purchase, cite: "al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, books 22 and 23. English: Al-Ghazali on Disciplining the Soul and on Breaking the Two Desires, trans. T. J. Winter (Cambridge: Islamic Texts Society, 1995).", note: { en: "The fullest classical argument that character can be trained. Module 7 summarises a passage; the translation is optional further reading." } }
   - { id: r7, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), al-Munqidh min al-dalal. English: 'Deliverance from Error', in W. Montgomery Watt, The Faith and Practice of al-Ghazali (London: George Allen and Unwin, 1953).", note: { en: "Al-Ghazali's account of his own search and crisis. Summarised in module 5." } }
   - { id: r8, kind: primary, access: library, cite: "al-Qushayri (d. 465/1072), al-Risala al-Qushayriyya. English: Al-Qushayri's Epistle on Sufism, trans. Alexander D. Knysh (Reading: Garnet, 2007).", note: { en: "The classic Sufi manual, arranged by stations and states. Its chapters supply the Sufi column of the comparisons in module 8." } }
   - { id: r9, kind: primary, access: library, cite: "Miskawayh (d. 421/1030), Tahdhib al-akhlaq. English: The Refinement of Character, trans. Constantine K. Zurayk (Beirut: American University of Beirut, 1968).", note: { en: "The chief work of philosophical ethics in Arabic. Its scheme of the virtues is studied in module 7." } }
@@ -202,7 +204,7 @@ readings:
   - { id: r16, kind: primary, access: library, cite: "al-Mawardi (d. 450/1058), Adab al-dunya wa-l-din.", note: { en: "A jurist's book on the manners of religious and worldly life. An example of the genre of adab named in module 1." } }
   - { id: r17, kind: secondary, access: library, cite: "Majid Fakhry, Ethical Theories in Islam (Leiden: Brill, 1991).", note: { en: "A survey that divides the field into scriptural, theological, philosophical and religious ethics. Background for modules 1, 7 and 12." } }
   - { id: r18, kind: secondary, access: library, cite: "Toshihiko Izutsu, Ethico-Religious Concepts in the Qur'an (Montreal: McGill University Press, 1966).", note: { en: "A study of the Qur'an's ethical terms through their relations. Background for module 2." } }
-  - { id: r19, kind: secondary, access: purchase, cite: "Eric Ormsby, Ghazali: The Revival of Islam (Oxford: Oneworld, 2008).", note: { en: "A short and readable life of al-Ghazali with an account of the Ihya'. Read beside module 5." } }
+  - { id: r19, kind: secondary, access: purchase, cite: "Eric Ormsby, Ghazali: The Revival of Islam (Oxford: Oneworld, 2008).", note: { en: "A short and readable life of al-Ghazali with an account of the Ihya'. Optional reading beside module 5." } }
   - { id: r20, kind: secondary, access: library, cite: "Ahmet T. Karamustafa, Sufism: The Formative Period (Edinburgh: Edinburgh University Press, 2007).", note: { en: "An academic history of early Sufism to the time of al-Qushayri. Background for modules 7 and 8." } }
   - { id: r21, kind: secondary, access: library, cite: "Annemarie Schimmel, Mystical Dimensions of Islam (Chapel Hill: University of North Carolina Press, 1975).", note: { en: "A classic and sympathetic survey of Sufism. Read it as one view beside the critics studied in module 10." } }
   - { id: r22, kind: secondary, access: library, cite: "Sherman A. Jackson, Sufism for Non-Sufis? Ibn 'Ata' Allah al-Sakandari's Taj al-'Arus (New York: Oxford University Press, 2012).", note: { en: "A translation of another short work by the author of the Hikam, with an introduction on the debates about Sufism. Further reading for modules 9 and 10." } }
@@ -227,16 +229,16 @@ terms:
   - { term: muhasaba, ar: المحاسبة, gloss: { en: "Calling oneself to account for one's acts." } }
   - { term: taqwa, ar: التقوى, gloss: { en: "God-consciousness that guards against wrong." } }
   - { term: tawakkul, ar: التوكل, gloss: { en: "Trust in God while using the means." } }
-  - { term: kasb, ar: الكسب, gloss: { en: "Earning a living by lawful work." } }
+  - { term: kasb, ar: الكسب, gloss: { en: "Earning or acquisition; in this course, earning a living by lawful work (module 8). Theologians also use the word in a separate technical sense." } }
   - { term: khawf, ar: الخوف, gloss: { en: "Fear of God and of the outcome of one's acts." } }
   - { term: raja', ar: الرجاء, gloss: { en: "Hope in the mercy of God." } }
   - { term: tawadu', ar: التواضع, gloss: { en: "Humility toward God and people." } }
-  - { term: haya', ar: الحياء, gloss: { en: "Modesty: a shame that holds one back from wrong." } }
+  - { term: haya', ar: الحياء, gloss: { en: "Modesty: as al-Nawawi reports the scholars defining it, a disposition that holds one back from what is ugly and moves one to give others their due; more than social embarrassment." } }
   - { term: hilm, ar: الحلم, gloss: { en: "Forbearance: restraint when provoked." } }
   - { term: hasad, ar: الحسد, gloss: { en: "Envy: wishing that another lose a blessing." } }
   - { term: riya', ar: الرياء, gloss: { en: "Ostentation: doing good in order to be seen." } }
   - { term: "'ujb", ar: العجب, gloss: { en: "Self-admiration: being pleased with oneself and one's deeds." } }
-  - { term: kibr, ar: الكبر, gloss: { en: "Pride: holding oneself above others." } }
+  - { term: kibr, ar: الكبر, gloss: { en: "Arrogance: holding oneself above others; a hadith in Sahih Muslim (Kitab al-iman, no. 91) defines it as rejecting the truth and looking down on people." } }
   - { term: ghiba, ar: الغيبة, gloss: { en: "Backbiting: saying of an absent person what he would dislike." } }
   - { term: namima, ar: النميمة, gloss: { en: "Tale-bearing: carrying words to cause discord." } }
   - { term: nasiha, ar: النصيحة, gloss: { en: "Sincere counsel given for another's good." } }
@@ -244,15 +246,15 @@ terms:
   - { term: maqam, ar: المقام, gloss: { en: "A station: a lasting quality gained by effort." } }
   - { term: hal, ar: الحال, gloss: { en: "A state: a passing condition that comes as a gift." } }
   - { term: hikma, ar: الحكمة, gloss: { en: "Wisdom; also an aphorism that carries it." } }
-  - { term: tadbir, ar: التدبير, gloss: { en: "Anxious self-direction that forgets God's direction." } }
+  - { term: tadbir, ar: التدبير, gloss: { en: "Planning or managing an affair; in the Hikam and its commentators, the blameworthy kind: anxious self-direction that relies on its own plans and forgets God's direction. Planning for what the law asks is praised (lesson 9.4)." } }
   - { term: fadila, ar: الفضيلة, gloss: { en: "A virtue: an excellence of character." } }
-  - { term: wasat, ar: الوسط, gloss: { en: "The mean between two blameworthy extremes." } }
+  - { term: wasat, ar: الوسط, gloss: { en: "The middle; commentators on Qur'an 2:143 explain it as the just and best. In Miskawayh's philosophical ethics, the mean between two blameworthy extremes." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on terms, authors and the texts read so far, and closes with a passage to summarise, classify or attribute, with feedback. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated. The private reading journal is never collected, and no exercise asks about the learner's own religious practice." }
+  formative: { en: "Every lesson opens with a short recall check on terms, authors and the texts read so far, and closes with a passage to summarise, classify or attribute, with feedback. Nothing is timed and everything can be repeated. The module practice sets described with each module are planned: the site does not yet offer them as separate sets, so for now the exercises of each module's lessons carry its practice, and model answers exist only where a lesson gives one. The exercises and the planned final work from the summaries, extracts and references the lessons supply; the readings marked library or purchase are further reading and no task requires them. The private reading journal is never collected, and no exercise asks about the learner's own religious practice." }
   authentic:
     title: { en: "An ethical case analysis on a fictional case" }
     minutes: 300
-    brief: { en: "Choose one case from the list provided. Each concerns invented people and is marked as fictional: for example a student who learns that a friend has copied work, a shopkeeper known for his charity who notices that he has come to enjoy the praise, or a daughter torn between caring for a parent and a post abroad. Write an analysis of 1,000 to 1,300 words in five parts. One: restate the case and separate its questions of fact, of law and of character, naming the legal questions and leaving them to qualified scholars. Two: identify three ethical concepts in play, with their Arabic terms. Three: for each concept set out what at least two of the course texts say, with references, and compare them. Four: describe two courses of action open to the person and how the concepts bear on each, including any tension between goods. Five: in about 300 words examine your own reasoning: what you assumed, what you left out and what would change your view. Pass no verdict on any person's piety or sincerity." }
+    brief: { en: "Choose one case from the list in lesson 12.2. Each concerns invented people and is marked as fictional: the borrowed car, the group project, the unwanted gift and the noisy neighbour. Write an analysis of 1,000 to 1,300 words in five parts. One, about 150 words: restate the case and separate its questions of fact, of law and rules, and of character, naming the questions of Islamic law and leaving them to qualified scholars, and the questions of institutional rules or civil law and leaving them to those rules and those who apply them. Two, about 100 words: identify three ethical concepts in play, with their Arabic terms. Other concepts may appear as supporting considerations, labelled as such: they do not count among the three, they need no two texts of their own, and the rubric's 'Concepts and sources' criterion is judged on the three main concepts only (lesson 12.2). Three, about 400 words: for each concept set out what at least two of the course texts say, with references, and compare them. Four, about 250 words: describe two courses of action open to the person and how the concepts bear on each, including any tension between goods. Five, about 300 words: examine your own reasoning: what you assumed, what you left out and what would change your view. Pass no verdict on any person's piety or sincerity. There is no marker: you assess the analysis yourself. Lessons 11.3 and 12.2 give worked analyses of other cases to compare with, though no full-length annotated model at each level of the rubric is provided. To check your work, run the checklist of lesson 12.3 over the draft (a source for every claim, no ruling, no verdict on a person), then take each criterion of the rubric in turn, find the passage of your analysis that meets it, and record the level whose description fits what you can point to; where you cannot point to a passage, take the lower level. The result is for your own use: it is practice, not a credential, and the course is not accredited." }
     rubric:
       - { criterion: "Separating the questions", levels: ["The case is retold and judged as a whole", "Some questions are separated; legal questions are answered or missed", "Questions of fact, law and character are separated and the legal ones are named and left open", "As before, and missing facts that would matter are identified"] }
       - { criterion: "Concepts and sources", levels: ["Concepts are used loosely with no sources", "Concepts are named; sources are few or unattributed", "Three concepts are defined with Arabic terms and each is supported from two texts with references", "As before, and the kind of text behind each statement is distinguished: verse, hadith, counsel or argument"] }
@@ -260,7 +262,7 @@ assessment:
       - { criterion: "Reflection and limits", levels: ["The analysis passes a verdict on a person's piety, gives a ruling, or contains no reflection", "Reflection restates the conclusion; a judgment of a person remains", "Reflection names assumptions and omissions, and no verdict or ruling is given", "As before, with a precise account of what would change the conclusion and what lies beyond the scope of the analysis"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of terms, authors, works and the plans of the three books; unseen extracts to identify by genre and approach, summarise and reference, with one concept to compare across two supplied passages; and a short unseen fictional case to analyse by the six steps, with a paragraph examining a supplied piece of reasoning. It is not timed. It can be retaken after review, with different extracts and cases." }
+    description: { en: "A cumulative assessment in three parts: recall of terms, authors, works and the plans of the three books; unseen extracts to identify by genre and approach, summarise and reference, with one concept to compare across two supplied passages; and a short unseen fictional case to analyse by the six steps, with a paragraph examining a supplied piece of reasoning. It is not timed. It is planned to be retakable after review with different extracts and cases, but no bank of extracts or cases exists yet. This specification sets its parts and weights; the extracts, items and keys are not part of it, and the site does not yet offer the final as a test." }
     blueprint:
       - { outcome: ETH101.O1, weight: 20, demand: analyze }
       - { outcome: ETH101.O2, weight: 10, demand: remember }
@@ -279,7 +281,14 @@ scope_notes:
     never submitted. Every case is invented and marked as fictional. Sufism and its critics are each described
     in terms they would accept, and neither is ranked. Where the books quote hadith, the lessons report the
     gradings of named scholars and the learner grades none. A learner in distress is pointed to qualified help
-    near them, which this course is not.
+    near them, which this course is not. The lessons present the three books in English summaries, paraphrases
+    made for the course and selected reports, with key terms in Arabic; the Arabic itself is shown only for
+    the aphorisms read and some short reports. They do not reproduce any of the three books in full: a learner
+    who wants the whole text reads it in an Arabic edition or in one of the translations listed under
+    readings. Formally the course requires only THE101. Some lessons also draw on SKL101, taken earlier, and
+    on HAD101, QUR102 and FIQ101, taken in the same semester; where a lesson relies on one of them it names
+    the course and restates what it needs, and a learner who has not taken it can read the course named
+    alongside.
 review:
   status: draft
   authored_by: "AI draft (Claude), 2026-12-09"
