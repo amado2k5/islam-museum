@@ -535,9 +535,11 @@ web_search/webfetch and the already extracted PDF text rather than an AI-browser
 The founder's civilization-measures item was written as six figure records, without verdicts.
 The Qadisiyya figures take al-Baladhuri's continuous report as the card entry point and carry the
 other transmissions beside it: the Muslim army 9,000–10,000 in al-Baladhuri, with Khalifa ibn
-Khayyat's transmitted 7,000–8,000, 40,000 and 6,000–7,000 reports and al-Dinawari's about
-20,000 as variants (`figure/qadisiyya-muslim-army`); the Sasanian army 120,000 in al-Baladhuri
-with Khalifa's 60,000 reports as variant (`figure/qadisiyya-persian-army`); and the elephants
+Khayyat's overlapping transmitted 7,000–8,000, 6,000–7,000 and 8,000–9,000 reports and
+al-Dinawari's about 20,000 as variants (`figure/qadisiyya-muslim-army`); the Sasanian army
+120,000 in al-Baladhuri with Khalifa's 60,000 reports and his compressed 40,000 report —
+immediately followed in the text by the seventy elephants — as variants
+(`figure/qadisiyya-persian-army`); and the elephants
 30 in al-Baladhuri with Khalifa's 70-elephant report as variant (`figure/qadisiyya-elephants`).
 The Yarmuk figures are the Muslim army 24,000 (`figure/yarmuk-muslim-army`), the Byzantine army
 200,000 with Ibn Ishaq's 100,000 and Ibn al-Kalbi's 300,000 as variants
@@ -547,4 +549,10 @@ Baladhuri's printed text was checked against the digitized text rendering of Fut
 Khalifa ibn Khayyat pp. 130–131 was checked directly in the archive.org OCR text of the
 registered scan; Dinawari p. 119 was checked in a digitized text rendering and matches the
 museum's existing scan-read event dossier. The cards state explicitly that the numbers are
-transmitted reports, not settled field counts.
+transmitted reports, not settled field counts. Correction after the first merge: the first
+writing had placed Khalid ibn Umayr's compressed 40,000 report on the Muslim card; closer
+reading of Khalifa's wording, confirmed by al-Dhahabi's later parallel in Siyar A'lam
+al-Nubala', shows it belongs with the Sasanian side because the seventy-elephant clause follows
+it directly, so the variant was moved to `figure/qadisiyya-persian-army` and the Muslim card
+instead carries the overlapping 8,000–9,000 Ibrahim transmission found in the same Khalifa
+passage.
