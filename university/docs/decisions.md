@@ -72,3 +72,11 @@ Each decision states what was chosen, why, and what would make us change it. Ite
 **Chosen.** Authors, human or AI, write to two contracts (`docs/authoring/course-spec.md`, `docs/authoring/lesson.md`) and two checkers enforce them. A file counts as written only if its checker passes. Courses are written in dependency order. Parallel authors each own a disjoint set of files.
 
 **What the checkers cannot see.** Whether a statement is true. They enforce structure, length, the presence of sources, exercises and review cards, and the hard rules above. Correctness is the reviewers' work, which is why nothing is released on a checker's word.
+
+## 10. Translating lessons
+
+**Chosen, at the founder's instruction of 10 December 2026.** Lessons and course texts are translated by Microsoft Word's Translate Document (Microsoft Translator), on the Mac unattended or on Windows by computer use, into the six languages besides English, always from the English. One tool builds the Word files and imports the result with checks: `tools/translate-word.mjs` (method, checks and measurements in `docs/translation.md`). The translations are machine drafts, marked `read_by_human: false` in the file and with a notice on the page. They begin the translation that item 8 of decision 5 left for later, from draft English by the founder's choice; each file records the hash of the English it came from, so it can be redone once the English is reviewed.
+
+**Two tools made one.** Two tools were written in parallel the same day, one on each machine, and were made one that day; every existing translation was moved to one frontmatter block. Arabic made before the checks existed and failing them stays published (golden-set rule) and is listed in `tools/translation-baseline.tsv`, a list that only shrinks.
+
+**For the founder.** The Qur'an check matches the testimony formula «أنه لا إله إلا الله» (also five words of 47:19) when Word renders a hadith wording; the import keeps such a stretch in English. Whether that formula should be an exception of the check is open.

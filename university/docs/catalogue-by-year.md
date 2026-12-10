@@ -141,7 +141,7 @@ This course teaches you to handle a hadith as scholars do: to see its two parts,
 
 #### QUR102: Qur'an II: introductory tafsir and thematic reading
 
-core · 80 hours · 48 lessons, 32 written · requires QUR101
+core · 80 hours · 48 lessons, 48 written · requires QUR101
 
 *What a commentary is and what it draws on, learned by reading the Jalalayn on chosen passages, with a first practice of reading by context and by theme.*
 
@@ -149,7 +149,7 @@ Qur'an I taught you to find a verse and to read a translation as a translation. 
 
 #### SIR102: Seerah II: the Madinan period and the early community
 
-core · 80 hours · 48 lessons, 0 written · requires SIR101
+core · 80 hours · 48 lessons, 20 written · requires SIR101
 
 *The ten years from the Hijra to the death of the Prophet, read from the expedition literature, the hadith collections, the documents and the Madinan suras, with every event set in its chronology and context.*
 
