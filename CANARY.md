@@ -164,6 +164,15 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, HAD101 (Hadith I: Sunna, collections, isnad and matn): the English text was corrected after two ChatGPT review rounds (136 findings: 33 high, 96 medium, 7 low). Fixes include:
+  - The course now counts four divine sayings in al-Nawawi's Forty (24, 37, 38, 42).
+  - Hadith numbers and narrators are taken only from the museum's passage records; numbers that could not be checked were removed.
+  - Gradings are attributed to the scholar who gave them, and a grading inferred from a compiler's inclusion is kept apart from an explicit one.
+  - The meeting point of two chains is defined as the last narrator both share.
+  - Abu Dawud's letter is kept apart from the figures his student Ibn Dasa transmitted.
+  - Al-Nawawi's reading of "changing by the hand" in report 34 is corrected.
+  - Every model answer now reaches its own minimum length.
+  - The specification no longer promises Arabic texts and translations that the lessons do not give.
 - University authoring guide (`university/docs/authoring/lesson.md`): the guide said only lessons approved by human reviewers can be released. It now describes both release paths. One is human approval in the registry. The other, by the founder's decision 11 of 10 December 2026, is release after AI review: a ChatGPT review followed by Claude's fixes and sign-off, with no human approval needed (see `docs/authoring/ai-review.md`).
 - University, FIQ101 (Fiqh I: worship, purification and prayer): the English text was corrected after two ChatGPT review rounds (147 findings: 20 high, 123 medium, 4 low). Fixes include:
   - School positions are attributed to each school's relied-upon books, and a primer's own wording is kept apart from the later position. This applies to Khalil, al-Hajjawi and the Hidaya, as well as to the 'Umda's own lists of pillars and obligations.
