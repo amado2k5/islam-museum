@@ -1,0 +1,37 @@
+id: source/gastat-services-statistics-2023
+class: source
+kind: reference_data
+type: report
+label:
+  ar: إحصاءات الخدمات ٢٠٢٣ — الهيئة العامة للإحصاء
+  en: Services Statistics Publication 2023 — General Authority for Statistics
+  ur: خدمات کی شماریات ۲۰۲۳ — جنرل اتھارٹی برائے شماریات
+  fr: Publication des statistiques des services 2023 — Autorité générale des statistiques
+  es: Publicación de estadísticas de servicios 2023 — Autoridad General de Estadísticas
+  tr: Hizmet İstatistikleri Yayını 2023 — Genel İstatistik Kurumu
+  id: Penerbitan Perangkaan Perkhidmatan 2023 — Pihak Berkuasa Perangkaan Am
+summary:
+  ar: النشرة السنوية الرسمية السعودية لحصر الخدمات لعام ٢٠٢٣م، ومن مؤشراتها عدد المساجد في مناطق المملكة ومحافظاتها.
+  en: Saudi Arabia's official annual services enumeration publication for 2023; among its indicators is the number of mosques across the Kingdom's regions and governorates.
+  ur: ۲۰۲۳ء کی سعودی سرکاری سالانہ شماریاتی اشاعت؛ اس کے اشاریوں میں مملکت بھر کی مساجد کی تعداد شامل ہے۔
+  fr: Publication annuelle officielle saoudienne des services pour 2023 ; l'un de ses indicateurs est le nombre de mosquées dans les régions et gouvernorats du Royaume.
+  es: Publicación anual oficial saudí de servicios para 2023; entre sus indicadores figura el número de mezquitas en las regiones y gobernaciones del Reino.
+  tr: Suudi Arabistan'ın 2023 yılı resmî hizmet istatistikleri yayını; göstergeleri arasında ülke genelindeki cami sayısı vardır.
+  id: Penerbitan perangkaan perkhidmatan tahunan rasmi Arab Saudi bagi 2023; antara penunjuknya ialah bilangan masjid di seluruh Kerajaan.
+title: Services Statistics Publication 2023
+publisher: General Authority for Statistics, Kingdom of Saudi Arabia
+URL: https://www.stats.gov.sa/documents/20117/2067030/Services+Statistics+Publication+2023+EN+%282%29.pdf/e999b31e-e830-21e8-d562-17004f3eb71f
+language: en
+reliability_note: 'Official GASTAT publication. The English PDF was downloaded and text-extracted on 10 December 2026; the results passage reads verbatim: the number of mosques reached 74,482 for 2023.'
+open_access: true
+sources:
+- source/gastat-services-statistics-2023
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch25-2026-12-10
+  source: numbers lane batch 25; SIMAS statistics page fetched directly and GASTAT Services Statistics PDFs downloaded and text-extracted on 10 December 2026
+status:
+  review: published
+  generated_by: Devin (SWE-2.1 Medium)

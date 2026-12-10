@@ -1,0 +1,58 @@
+id: figure/indonesia-worship-places-total
+class: figure
+label:
+  ar: مجموع مواضع العبادة الإسلامية المسجلة في إندونيسيا
+  en: Indonesia's total registered Muslim worship places
+  ur: انڈونیشیا میں درج مسلم عبادت مقامات کا مجموعہ
+  fr: Le total des lieux de culte musulmans enregistrés d'Indonésie
+  es: El total de lugares de culto musulmanes registrados de Indonesia
+  tr: Endonezya'nın kayıtlı toplam Müslüman ibadet mekânları
+  id: Jumlah tempat ibadat Islam berdaftar Indonesia
+summary:
+  ar: مجموع المساجد والمصليات المسجلة معًا ٧١٦٬٤٣٥ موضع عبادة في ثمانية وثلاثين إقليمًا، كما تنشر صفحة الإحصاء نفسها في لقطة العاشر من ديسمبر ٢٠٢٦م — أكبرها إقليم جاوة الشرقية بمئة وأربعة وسبعين ألفًا وأربعمئة وثمانية وأربعين موضعًا.
+  en: The registered mosques and mushallas together total 716,435 worship places across thirty-eight provinces, as the same statistics page publishes in the snapshot of 10 December 2026 — the largest share in East Java province with 174,448 units.
+  ur: درج مساجد اور مصلیں مل کر ۳۸ صوبوں میں ۷۱۶٬۴۳۵ عبادت مقامات بنتی ہیں، جیسا کہ اسی شماریاتی صفحے کی ۱۰ دسمبر ۲۰۲۶ء کی تصویر میں شائع ہے — سب سے بڑا حصہ مشرقی جاوا صوبے میں ۱۷۴٬۴۴۸ مقامات کے ساتھ۔
+  fr: Les mosquées et mushallas enregistrées totalisent ensemble 716 435 lieux de culte dans trente-huit provinces, comme le publie la même page statistique dans l'instantané du 10 décembre 2026 — la plus grande part dans la province de Java oriental avec 174 448 unités.
+  es: Las mezquitas y mushallas registradas suman juntas 716 435 lugares de culto en treinta y ocho provincias, como publica la misma página estadística en la instantánea del 10 de diciembre de 2026 — la mayor parte en la provincia de Java Oriental con 174 448 unidades.
+  tr: Kayıtlı cami ve mescitler toplamı, aynı istatistik sayfasının 10 Aralık 2026 tarihli anlık görüntüsüne göre otuz sekiz ilde 716.435 ibadet mekânına ulaşır — en büyük pay 174.448 birimle Doğu Java ilinindir.
+  id: Masjid dan musala berdaftar berjumlah 716,435 tempat ibadat di tiga puluh lapan wilayah, sebagaimana diterbitkan halaman statistik yang sama dalam petikan 10 Disember 2026 — bahagian terbesar di wilayah Jawa Timur dengan 174,448 unit.
+unit:
+  ar: مواضع عبادة
+  en: worship places
+  ur: عبادت مقامات
+  fr: lieux de culte
+  es: lugares de culto
+  tr: ibadet mekânı
+  id: tempat ibadat
+nature: enumeration
+counted:
+  label:
+    ar: مواضع العبادة الإسلامية المسجلة مجموعًا
+    en: the registered Muslim worship places in total
+    ur: درج مسلم عبادت مقامات کا کل مجموعہ
+    fr: les lieux de culte musulmans enregistrés au total
+    es: los lugares de culto musulmanes registrados en total
+    tr: toplam kayıtlı Müslüman ibadet mekânları
+    id: tempat ibadat Islam berdaftar keseluruhannya
+  about:
+  - place/indonesia
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/simas-kemenag-statistik
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch25-2026-12-10
+  source: numbers lane batch 25; SIMAS statistics page fetched directly and GASTAT Services Statistics PDFs downloaded and text-extracted on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 716435
+volatile: true
+as_of: '2026-12-10'
+scope:
+  places:
+  - place/indonesia

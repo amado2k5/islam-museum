@@ -1,0 +1,85 @@
+id: figure/quran-cave-sleepers-number-guesses
+class: figure
+label:
+  ar: عدد أهل الكهف في أقوال الناس
+  en: The reported counts of the cave sleepers
+  ur: اصحاب کہف کی منقول تعدادیں
+  fr: Les effectifs rapportés des gens de la caverne
+  es: Los recuentos transmitidos de los durmientes de la caverna
+  tr: Ashab-ı kehf hakkında nakledilen sayılar
+  id: Bilangan penghuni gua yang diriwayatkan
+summary:
+  ar: 'لا يذكر القرآن عدد أهل الكهف، بل يذكر أقوال الناس فيهم: سيقولون ثلاثة رابعهم كلبهم، ويقولون خمسة سادسهم كلبهم رجمًا بالغيب، ويقولون سبعة وثامنهم كلبهم، ثم يأمر النص: قل ربي أعلم بعدتهم. يعرض المتحف الأقوال الثلاثة كما وردت بلا ترجيح — والآية نفسها تسميها رجمًا بالغيب.'
+  en: 'The Qur''an does not state the number of the cave sleepers; it reports what people say of them: some say three, the fourth being their dog; some say five, the sixth being their dog — guessing at the unseen; and some say seven, the eighth being their dog. Then the text commands: say, my Lord knows best their number. The museum shows the three sayings as transmitted, with no preference — the verse itself calls them guessing at the unseen.'
+  ur: 'قرآن اصحاب کہف کی تعداد بیان نہیں کرتا بلکہ لوگوں کے اقوال نقل کرتا ہے: کہیں گے تین، چوتھا ان کا کتا؛ کہیں گے پانچ، چھٹا ان کا کتا — غیب کا اندازہ؛ اور کہیں گے سات، آٹھواں ان کا کتا۔ پھر نص حکم دیتا ہے: کہہ دو میرا رب ان کی تعداد بہتر جانتا ہے۔ عجائب گھر تینوں اقوال جوں کے توں دکھاتا ہے، کوئی ترجیح نہیں — آیت خود انہیں غیب پر پتھر پھینکنا کہتی ہے۔'
+  fr: 'Le Coran ne donne pas le nombre des gens de la caverne ; il rapporte ce que les gens en disent : ils diront trois, le quatrième étant leur chien ; ils diront cinq, le sixième étant leur chien — conjecture sur l''invisible ; et ils diront sept, le huitième étant leur chien. Puis le texte ordonne : dis, mon Seigneur connaît mieux leur nombre. Le musée présente les trois dires tels que transmis, sans préférence — le verset lui-même les appelle conjecture sur l''invisible.'
+  es: 'El Corán no da el número de los durmientes de la caverna ; transmite lo que la gente dice de ellos : dirán tres, siendo el cuarto su perro ; dirán cinco, siendo el sexto su perro — conjetura sobre lo oculto ; y dirán siete, siendo el octavo su perro. Luego el texto ordena : di, mi Señor conoce mejor su número. El museo muestra los tres dichos tal como se transmitieron, sin preferencia — el versículo mismo los llama conjetura sobre lo oculto.'
+  tr: 'Kur''an ashab-ı kehfin sayısını vermez; insanların onlar hakkında söylediklerini nakleder: üçtürler, dördüncüleri köpekleridir diyecekler; beştirler, altıncıları köpekleridir — gaybı taşlama — diyecekler; yedidirler, sekizincileri köpekleridir diyecekler. Sonra nass emreder: de ki, Rabbim onların sayısını daha iyi bilir. Müze üç sözü de nakledildiği gibi, tercih yapmadan gösterir — ayetin kendisi bunlara gaybı taşlama der.'
+  id: 'Al-Quran tidak menyatakan bilangan penghuni gua; ia meriwayatkan kata orang tentang mereka: mereka akan berkata tiga, yang keempat anjing mereka; mereka berkata lima, yang keenam anjing mereka — konjectur tentang yang ghaib; dan mereka berkata tujuh, yang kelapan anjing mereka. Kemudian nass memerintahkan: katakanlah, Tuhanku lebih mengetahui bilangan mereka. Museum memaparkan ketiga-tiga pendapat sebagaimana diriwayatkan, tanpa memilih — ayat itu sendiri menyebutnya konjectur tentang yang ghaib.'
+unit:
+  ar: أشخاص
+  en: people
+  ur: افراد
+  fr: personnes
+  es: personas
+  tr: kişi
+  id: orang
+nature: estimate
+counted:
+  label:
+    ar: أقوال الناس في عدد أهل الكهف
+    en: the reported sayings on the number of the cave sleepers
+    ur: اصحاب کہف کی تعداد میں منقول اقوال
+    fr: les dires rapportés sur le nombre des gens de la caverne
+    es: los dichos transmitidos sobre el número de los durmientes
+    tr: ashab-ı kehf sayısı hakkında nakledilen sözler
+    id: pendapat yang diriwayatkan tentang bilangan penghuni gua
+  about:
+  - passage/quran-18-22
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch24-2026-12-10
+  source: numbers lane batch 24; stated Qur'anic numbers verified directly against the frozen Tanzil simple-clean text on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+variants:
+- value: 3
+  note:
+    ar: ثلاثة رابعهم كلبهم
+    en: three, the fourth being their dog
+    ur: تین، چوتھا ان کا کتا
+    fr: trois, le quatrième étant leur chien
+    es: tres, siendo el cuarto su perro
+    tr: üç, dördüncüleri köpekleri
+    id: tiga, yang keempat anjing mereka
+  sources: *id001
+- value: 5
+  note:
+    ar: خمسة سادسهم كلبهم رجمًا بالغيب
+    en: five, the sixth being their dog, guessing at the unseen
+    ur: پانچ، چھٹا ان کا کتا، غیب کا اندازہ
+    fr: cinq, le sixième étant leur chien, conjecture sur l'invisible
+    es: cinco, siendo el sexto su perro, conjetura sobre lo oculto
+    tr: beş, altıncıları köpekleri, gaybı taşlama
+    id: lima, yang keenam anjing mereka, konjectur tentang yang ghaib
+  sources: *id001
+- value: 7
+  note:
+    ar: سبعة وثامنهم كلبهم
+    en: seven, the eighth being their dog
+    ur: سات، آٹھواں ان کا کتا
+    fr: sept, le huitième étant leur chien
+    es: siete, siendo el octavo su perro
+    tr: yedi, sekizincileri köpekleri
+    id: tujuh, yang kelapan anjing mereka
+  sources: *id001
+value_min: 3
+value_max: 7

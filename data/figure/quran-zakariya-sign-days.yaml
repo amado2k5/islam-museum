@@ -1,0 +1,74 @@
+id: figure/quran-zakariya-sign-days
+class: figure
+label:
+  ar: آية زكريا ثلاثة أيام
+  en: Zechariah's sign of three days
+  ur: زکریا کی نشانی تین دن
+  fr: 'Le signe de Zacharie : trois jours'
+  es: 'La señal de Zacarías : tres días'
+  tr: Zekeriyya'nın üç günlük işareti
+  id: 'Tanda Zakaria: tiga hari'
+summary:
+  ar: 'سأل زكريا آية فقيل له: ألا تكلم الناس ثلاثة أيام إلا رمزًا في آل عمران ٤١، وفي مريم ١٠ ثلاث ليال سويًا — ثلاثة في الآيتين، أيام في إحداهما وليال في الأخرى.'
+  en: 'Zechariah asked for a sign and was told: you shall not speak to people for three days except by gesture, in Al Imran 41, and in Maryam 10, three nights sound — three in both verses, days in one and nights in the other.'
+  ur: 'زکریا نے نشانی مانگی تو کہا گیا: تین دن لوگوں سے بات نہیں کرو گے مگر اشارے سے، آل عمران 41 میں، اور مریم 10 میں تین راتیں تندرست — دونوں آیتوں میں تین، ایک میں دن اور دوسری میں راتیں۔'
+  fr: 'Zacharie demanda un signe et il lui fut dit : tu ne parleras pas aux gens pendant trois jours sinon par gestes, dans Âl Imran 41, et dans Maryam 10, trois nuits entières — trois dans les deux versets, jours dans l''un et nuits dans l''autre.'
+  es: 'Zacarías pidió una señal y se le dijo : no hablarás a la gente durante tres días salvo por señas, en Al Imran 41, y en Maryam 10, tres noches cabales — tres en ambos versículos, días en uno y noches en el otro.'
+  tr: 'Zekeriyya bir işaret istedi ve ona şöyle denildi: Âl-i İmran 41''de üç gün insanlarla işaretleşme dışında konuşmayacaksın, Meryem 10''da ise sapasağlam üç gece — iki ayette de üç, birinde günler diğerinde geceler.'
+  id: 'Zakaria memohon suatu tanda lalu dikatakan kepadanya: kamu tidak akan bercakap dengan manusia selama tiga hari kecuali dengan isyarat, dalam Ali Imran 41, dan dalam Maryam 10, tiga malam yang sempurna — tiga dalam kedua-dua ayat, hari dalam satu dan malam dalam satu lagi.'
+unit:
+  ar: أيام
+  en: days
+  ur: دن
+  fr: jours
+  es: días
+  tr: gün
+  id: hari
+nature: exact
+counted:
+  label:
+    ar: مدة آية زكريا المنصوصة
+    en: the stated span of Zechariah's sign
+    ur: زکریا کی نشانی کی نص شدہ مدت
+    fr: la durée stipulée du signe de Zacharie
+    es: la duración estipulada de la señal de Zacarías
+    tr: Zekeriyya'nın işaretinin nass ile belirtilen süresi
+    id: tempoh tanda Zakaria yang dinyatakan
+  about:
+  - passage/quran-3-41
+  - passage/quran-19-10
+  - person/zakariyya
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch24-2026-12-10
+  source: numbers lane batch 24; stated Qur'anic numbers verified directly against the frozen Tanzil simple-clean text on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 3
+variants:
+- value: 3
+  unit:
+    ar: ليال
+    en: nights
+    ur: راتیں
+    fr: nuits
+    es: noches
+    tr: gece
+    id: malam
+  note:
+    ar: ثلاث ليال سويًا في مريم ١٠
+    en: three nights sound, in Maryam 10
+    ur: مریم 10 میں تین راتیں تندرست
+    fr: trois nuits entières, dans Maryam 10
+    es: tres noches cabales, en Maryam 10
+    tr: Meryem 10'da sapasağlam üç gece
+    id: tiga malam sempurna, dalam Maryam 10
+  sources: *id001
