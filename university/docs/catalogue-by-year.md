@@ -397,7 +397,7 @@ QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi close
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
-core · 80 hours · 48 lessons, 24 written · requires HIS301, SKL101
+core · 80 hours · 48 lessons, 25 written · requires HIS301, SKL101
 
 *How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.*
 
