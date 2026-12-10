@@ -26,10 +26,15 @@ export interface Model {
   id: string;
   /** finest first */
   lods: THREE.BufferGeometry[];
+  /** which fineness `lods[0]` is: 0, unless the level fetched nothing finer than a coarser one */
+  first: number;
   pair: Pair;
   info: ModelInfo;
 }
 export type Resolution = "2k" | "1k";
+
+/** A model's shape of fineness `n` (0 the finest), or the nearest to it that was fetched. */
+export const shapeOf = (m: Model, n: number): THREE.BufferGeometry => m.lods[Math.max(0, Math.min(m.lods.length - 1, n - m.first))]!;
 
 const env = (import.meta as unknown as { env?: Record<string, string | undefined> }).env;
 /** Where the pack is served from: beside the workspace while developing, beside the game on the games host. */
@@ -42,6 +47,14 @@ export class Media {
   private readonly gltf = new GLTFLoader();
   /** what was asked for and could not be had */
   readonly missing: string[] = [];
+  /** how many files have been asked for and how many have come (or failed), for the loading screen's count */
+  readonly files = { asked: 0, done: 0 };
+  private counted<T>(p: Promise<T>): Promise<T> {
+    this.files.asked++;
+    return p.finally(() => {
+      this.files.done++;
+    });
+  }
   private infos: Record<"rock" | "coral", Record<string, ModelInfo>> = { rock: {}, coral: {} };
 
   private constructor(readonly base: string, readonly resolution: Resolution, private readonly anisotropy: number) {}
@@ -74,7 +87,7 @@ export class Media {
   }
 
   private async image(url: string, colour: boolean): Promise<THREE.Texture> {
-    const t = await this.textures.loadAsync(url);
+    const t = await this.counted(this.textures.loadAsync(url));
     t.colorSpace = colour ? THREE.SRGBColorSpace : THREE.NoColorSpace;
     t.wrapS = t.wrapT = THREE.RepeatWrapping;
     t.anisotropy = this.anisotropy;
@@ -107,7 +120,7 @@ export class Media {
   }
 
   /** Load scanned models with their own photographs. */
-  async loadModels(kind: "rock" | "coral", ids: readonly string[], resolution = this.resolution): Promise<void> {
+  async loadModels(kind: "rock" | "coral", ids: readonly string[], resolution = this.resolution, first = 0): Promise<void> {
     await Promise.all(
       ids.map(async (id) => {
         const key = `${kind}/${id}`;
@@ -115,7 +128,10 @@ export class Media {
         if (this.models.has(key) || !info) return;
         try {
           const stem = `${this.base}models/${kind}/${id}`;
-          const [pair, ...scenes] = await Promise.all([this.loadPair(stem, resolution), ...info.triangles.map((_, l) => this.gltf.loadAsync(`${stem}.lod${l}.glb`))]);
+          // (a level that draws nothing finer than a coarser shape does not fetch the finer ones: Low fetches a twentieth of the shapes)
+          const from = Math.max(0, Math.min(first, info.triangles.length - 1));
+          const wanted = info.triangles.map((_, l) => l).filter((l) => l >= from);
+          const [pair, ...scenes] = await Promise.all([this.loadPair(stem, resolution), ...wanted.map((l) => this.counted(this.gltf.loadAsync(`${stem}.lod${l}.glb`)))]);
           const lods = scenes.map((g) => {
             let found: THREE.BufferGeometry | undefined;
             g.scene.traverse((o) => {
@@ -128,7 +144,7 @@ export class Media {
           // scanned models keep the texture's first row at the top
           pair.c.flipY = false;
           pair.n.flipY = false;
-          this.models.set(key, { id, lods, pair, info });
+          this.models.set(key, { id, lods, first: from, pair, info });
         } catch {
           this.missing.push(key);
         }

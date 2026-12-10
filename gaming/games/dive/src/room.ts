@@ -15,7 +15,8 @@ import { GROUND_PHOTOGRAPHS } from "./view/floor";
 import { Media } from "./view/media";
 import { type CoralSet, coralSet, specimen } from "./view/reef/corals";
 import { type Item, Scatter } from "./view/reef/scatter";
-import { type Light, type Pose, QUALITY, Stage, type Tier } from "./view/stage";
+import { QUALITY, tierOf } from "./view/quality";
+import { type Light, type Pose, Stage } from "./view/stage";
 
 /** Where the room is: on the reef terrace (so its sand is drawn as the reef's sand), with its floor five metres down. */
 export const ROOM = { x: 3, z: 362, floor: -5 } as const;
@@ -172,17 +173,16 @@ export async function startRoom(env: { canvas: HTMLCanvasElement; data: string; 
   const { canvas, query } = env;
   const world = (await (await fetch(`${env.data}world.json`)).json()) as WorldManifest;
   const terrain = new Level(ROOM.floor);
-  const tier = (query.get("q") as Tier | null) ?? "high";
-  const quality = QUALITY[tier] ?? QUALITY.high;
-  const media = await Media.open(quality.tier === "ultra" || quality.tier === "high" ? "2k" : "1k", quality.tier === "mobile" ? 2 : 8, query.get("media") === "off" ? "about:blank/" : undefined);
-  if (quality.tier !== "mobile") await media.loadPairs(GROUND_PHOTOGRAPHS);
+  const quality = QUALITY[tierOf(query.get("q")) ?? "high"];
+  const media = await Media.open(quality.media, quality.anisotropy, query.get("media") === "off" ? "about:blank/" : undefined);
+  if (quality.tier !== "low") await media.loadPairs(GROUND_PHOTOGRAPHS);
   await media.loadModels("coral", media.ids("coral"), "2k");
   const stage = await Stage.create(canvas, terrain, { quality, seed: world.seed, comfort: false, media, motes: query.get("motes") !== "off" });
   const set: CoralSet = coralSet(media.loaded("coral"), stage.medium, world.seed);
   const scatter = new Scatter(set.kinds, 60, 0.5);
   stage.scene.add(scatter.group);
   // the court's pieces: each built once, and shown one at a time
-  const pieces = await Court.pieces(media, stage.medium, { x: ROOM.x, z: ROOM.z }, ROOM.floor, world.seed, quality.tier === "mobile" ? 1024 : 2048);
+  const pieces = await Court.pieces(media, stage.medium, { x: ROOM.x, z: ROOM.z }, ROOM.floor, world.seed, quality.court);
   for (const piece of Object.values(pieces)) {
     piece.group.visible = false;
     stage.scene.add(piece.group);

@@ -13,6 +13,7 @@
 // thickets claims the rock round its first colony. Which species has the upper hand changes from one stretch of
 // reef to the next, so a diver passes from a staghorn garden into a field of domes. All of it from the seed.
 import * as THREE from "three/webgpu";
+import { farShape } from "./far";
 import { abs, attribute, cameraPosition, cameraWorldMatrix, cos, dot, float, max, mix, mx_fractal_noise_float, mx_noise_float, mx_noise_vec3, mx_worley_noise_float, mx_worley_noise_float_2d, normalMap, normalWorld, positionGeometry, positionLocal, positionWorld, sin, smoothstep, sqrt, step, texture, transformDirection, transformNormalToView, uv, vec2, vec3 } from "three/tsl";
 import { REEF, type Terrain } from "../../data/terrain";
 import { bumped } from "../floor";
@@ -22,7 +23,7 @@ import { luma } from "../surfaces";
 import type { F, V3, V4 } from "../tsl";
 import { barrel, fan, fanPicture, grassTuft, noise3, whips } from "./forms";
 import { type RockPlacing, type RockSet, mixKey, seeded } from "./rocks";
-import { type Item, type Kind, placing } from "./scatter";
+import { type Item, type Kind, coarsened, placing } from "./scatter";
 import { colonyBody } from "./thicket";
 
 type RGB = readonly [number, number, number];
@@ -340,8 +341,13 @@ export function coralSet(scans: readonly Model[], m: Medium, seed: number): Cora
     const s = SCANS[model.id];
     if (!s) continue;
     // a pack built before the fourth fineness existed has three: then the third must do for the whole distance
-    const four = model.lods.length > 3;
-    kinds.push({ name: `coral:${model.id}`, lods: model.lods, material: scanMaterial(model, s.look), capacity: four ? [6, 60, 420, 7000] : [6, 70, 1200], near: four ? [2.3, 8, 24, 1e3] : [2.3, 8, 70], shadow: [true, true, false, false] });
+    const four = model.first + model.lods.length > 3;
+    // (a light level fetched only the coarser shapes: the first it has is drawn wherever a finer one would have been)
+    // A fifth, far shape of a few dozen triangles, made here from the coarsest scanned one (far.ts), for a colony
+    // more than a hundred times its own size away: under about nine pixels tall in a picture 1080 pixels high.
+    // Before it, those colonies drew the coarsest scanned shape and were six tenths of every triangle in the sea.
+    const lods = four ? [...model.lods, farShape(model.lods[model.lods.length - 1]!)] : model.lods;
+    kinds.push(coarsened({ name: `coral:${model.id}`, lods, material: scanMaterial(model, s.look), capacity: four ? [6, 60, 420, 1500, 7000] : [6, 70, 1200], near: four ? [2.3, 8, 24, 100, 1e3] : [2.3, 8, 70], shadow: four ? [true, true, false, false, false] : [true, true, false] }, model.first));
     species.push({ ...s.species, palette: s.species.palette.map((c) => tissue(c)), name: model.info.scientific_name ?? model.id, kind: kinds.length - 1, unit: model.info.height_m });
   }
   // What is grown by rule is only what has stood alone in the test room (src/room.ts) and held: the sea fan, the
@@ -502,7 +508,24 @@ export function specimen(set: CoralSet, name: string, at: { x: number; y: number
  * Everything that grows in one square of the reef, given the rocks that stand in it.
  */
 export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: number, rocks: readonly RockPlacing[]): Item[] {
+  const growing = growCell(ctx, cx, cz, cell, rocks);
+  for (;;) {
+    const step = growing.next();
+    if (step.done) return step.value;
+  }
+}
+
+/** How many turns of a loop are made between two places where the growing of a square may be set down. */
+const PAUSE = 160;
+
+/**
+ * The same, a little at a time: it stops every so often and is taken up again when asked (`next`), so that a
+ * square can be grown over many frames of a visitor's swim without holding any of them up. Whenever it is
+ * finished, and however it was paced, the square is the same: one run of chances is drawn in one order.
+ */
+export function* growCell(ctx: CoralContext, cx: number, cz: number, cell: number, rocks: readonly RockPlacing[]): Generator<void, Item[], void> {
   const out: Item[] = [];
+  let turns = 0;
   const { species } = ctx.set;
   if (!species.length) return out;
   const rnd = seeded(mixKey(cx, cz, ctx.seed + 271));
@@ -527,14 +550,16 @@ export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: nu
   const pos = new THREE.Vector3();
   const quat = new THREE.Quaternion();
   const scl = new THREE.Vector3();
-  rocks.forEach((r, k) => {
+  for (let k = 0; k < rocks.length; k++) {
+    const r = rocks[k]!;
     const sm = ctx.samples[r.model]!;
     const want = Math.min(sm.count, Math.round(r.cover * Math.min(r.wide * r.wide, 200) * 22));
-    if (want < 1) return;
+    if (want < 1) continue;
     r.matrix.decompose(pos, quat, scl);
     // each rock starts at its own place in the list of points, so two rocks of one scan do not grow alike
     const start = Math.floor(seeded(mixKey(Math.round(r.item.x * 7), Math.round(r.item.z * 7), 5))() * sm.count);
     for (let i = 0; i < want; i++) {
+      if (++turns % PAUSE === 0) yield;
       const j = ((start + i) % sm.count) * 3;
       v.set(sm.p[j]!, sm.p[j + 1]!, sm.p[j + 2]!).applyMatrix4(r.matrix);
       const x = v.x;
@@ -546,13 +571,14 @@ export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: nu
       if (inside(x, y, z, k)) continue;
       spots.push({ x, y, z, nx: v.x, ny: v.y, nz: v.z, cover: r.cover, taken: false });
     }
-  });
+  }
   const x0 = cx * cell;
   const z0 = cz * cell;
   const G = 0.9;
   const n = Math.round(cell / G);
   for (let i = 0; i < n; i++)
     for (let j = 0; j < n; j++) {
+      if (++turns % PAUSE === 0) yield;
       const x = x0 + (i + rnd()) * (cell / n);
       const z = z0 + (j + rnd()) * (cell / n);
       const rockiness = ctx.terrain.rock(x, z);
@@ -565,6 +591,7 @@ export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: nu
     }
   // the walls: their rock stands as a body over the ground, and a colony takes hold of that (two in five of its points)
   for (const s of ctx.crust?.spots(x0, z0, x0 + cell, z0 + cell) ?? []) {
+    if (++turns % PAUSE === 0) yield;
     if (rnd() > 0.4 || s.ny < -0.25 || s.y > -3.6 || ctx.keepClear(s.x, s.z, 0.5) || inside(s.x, s.y + 0.1, s.z, -1)) continue;
     // (out of a sheer face a colony grows up and outward, and no great one hangs there)
     const l = Math.hypot(s.nx, s.ny + 0.8, s.nz);
@@ -617,6 +644,7 @@ export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: nu
   };
   const weights = new Float64Array(species.length);
   for (const s of spots) {
+    if (++turns % (PAUSE / 4) === 0) yield;
     if (s.taken) continue;
     const depth = -s.y;
     const shallow = 1 - smooth(8, 11.5, depth);
@@ -678,6 +706,7 @@ export function coralsOfCell(ctx: CoralContext, cx: number, cz: number, cell: nu
   const gn = Math.round(cell / M);
   for (let i = 0; i < gn; i++)
     for (let j = 0; j < gn; j++) {
+      if (++turns % PAUSE === 0) yield;
       const x = x0 + (i + rnd()) * (cell / gn);
       const z = z0 + (j + rnd()) * (cell / gn);
       const r = Math.hypot(x, z);

@@ -1,0 +1,204 @@
+# The studio packet for ISL101-01-01, "Same root, different meaning: how to read a word and attribute a claim".
+# Built to B2.1, B2.2 and B2.4 of the fifth independent review (9 December 2026).
+#
+# Status: a DRAFT for engineering and usability testing with synthetic fixtures only. No real learner data is
+# collected (F7 is not decided) and nothing here is reviewed by a qualified person. The source-exploration activity
+# (S2) runs on a FICTIONAL dictionary because the real source packet (the Quranic Arabic Corpus counts) is not
+# cleared for rights or edition; see sources below. No Qur'an text is typed anywhere in this file.
+#
+# Content is English (content locale en). The interface around it is in seven languages (src/i18n/*.yaml, studio.*).
+lesson_id: ISL101-01-01
+course: ISL101
+lesson: "01-01"
+lesson_version: 0.1.0
+content_locale: en
+title: "Same root, different meaning"
+subtitle: "How to read a word and attribute a claim"
+availability: fixture_only
+availability_note: "The real source packet is not cleared, so the source activity uses a fictional dictionary made only for testing this screen. Nothing on this page is reviewed by a qualified person."
+minutes: 70
+outcomes:
+  - { id: O1, text: "Recognise a shared root in selected ordinary Arabic and transliterated examples, with a script aid if you want one." }
+  - { id: O2, text: "Reject the assumption that a shared root guarantees identical meaning, using form and context." }
+  - { id: O3, text: "Tell a specific source, edition or version, locator and scope apart from a general claim." }
+  - { id: O4, text: "Tell apart what a source states, a translator's rendering and an interpretation; write a bounded, attributed inference." }
+sources_from_lesson: [lane, raghib]
+next_step: { label: "Next in the pilot route: ISL101 lesson 9.1, the Hijri calendar (studio)", href: "/en/studio/isl101-09-01/" }
+
+steps:
+  - id: S0
+    minutes: 5
+    title: "Goal and entry question"
+    entry:
+      prompt: "Does a shared root mean an identical translation?"
+      cards:
+        - { id: yes, title: "Yes", text: "If two words share their root letters, they can be translated by the same English word." }
+        - { id: no, title: "Not necessarily", text: "Words that share a root can mean different things, depending on their form and context." }
+      later: "There is no grade here. You will see an explanation at the end of the lesson, beside what you chose now."
+      explain: "Not necessarily. A root carries a field of meaning; the pattern a word is built on, and the context it is used in, decide what it means. salam (peace, safety) and islam (handing over, surrender) share s-l-m and are not translated by the same word."
+  - id: S1
+    minutes: 12
+    title: "Root, pattern, context"
+    root: [s, l, m]
+    body: |
+      Most Arabic words are built from a **root** of three consonants and a **pattern** of vowels and added letters.
+      The root carries a broad field of meaning; the pattern makes a particular word from it: a verb, a noun, a
+      description, a doer. Then the **context** of a sentence decides which sense is meant.
+
+      The root s-l-m is a good one to start with. The classical dictionaries describe its base sense as being safe,
+      sound and whole [lane] [raghib]. Five ordinary words built on it are below. They are shown here as separate
+      linguistic examples, not as quotations from any text.
+    words:
+      - { id: salam, ar: "سَلام", tr: "salam", kind: "noun", gloss: "safety, soundness, peace; a greeting", pattern: "CaCāC" }
+      - { id: salim, ar: "سَليم", tr: "salim", kind: "adjective", gloss: "sound, whole, free of defect", pattern: "CaCīC" }
+      - { id: aslama, ar: "أَسْلَمَ", tr: "aslama", kind: "verb, fourth form", gloss: "he handed over, gave himself up, surrendered", pattern: "'aCCaCa" }
+      - { id: islam, ar: "إِسْلام", tr: "islam", kind: "verbal noun of aslama", gloss: "handing over, surrender", pattern: "'iCCāC" }
+      - { id: muslim, ar: "مُسْلِم", tr: "muslim", kind: "active participle of aslama", gloss: "one who hands over, who surrenders", pattern: "muCCiC" }
+    layers_note: "In each pattern, C marks a slot for a root letter. Choose a word to see which letters come from the root and which from the pattern."
+    letters:
+      prompt: "Find the three root letters of muslim. Choose them in order."
+      word: muslim
+      choices: [m, u, s, l, i]
+      answer: [s, l, m]
+      explain: "s, l and m are the root; the m- at the front and the vowels come from the pattern (muCCiC). The final m is a root letter, and it is a different m from the first."
+    advanced: "The fourth form ('aCCaCa) often has a causative sense: the plain verb salima means 'he was safe', and aslama, 'he made over, handed over'. Arabic I and II study the patterns in full; nothing in this lesson depends on it."
+    sources: [lane, raghib]
+  - id: S2
+    minutes: 12
+    title: "Explore the evidence"
+    body: |
+      A claim about a word is only as good as the record behind it. Open the source card, read what it says, where,
+      and in which version, and then decide how much the record supports.
+    claim: "In the Workshop Letters Corpus (fictional), release 0.3, the annotation of the root r-s-m lists 14 tokens as the Form I verb and 9 as the verbal noun."
+    broad_claim: "This count proves one English translation in every context."
+    source: fixture-wlc
+    entries: [wlc-rasama, wlc-rasm, wlc-marsum]
+    correct_entry: [wlc-rasama, wlc-rasm]
+    explain_entry: "The claim names two counts: the Form I verb (rasama, 14) and the verbal noun (rasm, 9). The passive participle marsum is a third form the claim does not mention."
+    explain_scope: "The numbers count annotations inside one specified corpus release. They say nothing about every use of the word in Arabic, and nothing about one correct translation."
+    relations:
+      - { id: exact_excerpt, label: "Exact excerpt", hint: "The record's own words, copied exactly." }
+      - { id: paraphrase, label: "Paraphrase", hint: "The record's content, in other words." }
+      - { id: independent_evidence, label: "Independent evidence", hint: "A separate witness that does not depend on the first." }
+      - { id: inference, label: "Inference", hint: "A conclusion drawn from the record, not stated in it." }
+      - { id: disagrees, label: "Disagrees", hint: "The record says something different." }
+      - { id: insufficient, label: "Insufficient", hint: "The record cannot carry this claim." }
+    judge:
+      - { id: j1, claim: "The Workshop Letters Corpus, release 0.3, lists 14 tokens of rasama as the Form I verb.", answer: paraphrase, why: "It restates the record's count in other words, with its source and version." }
+      - { id: j2, claim: "This count proves one English translation in every context.", answer: insufficient, why: "A count of annotations in one corpus says nothing about translation, or about texts outside that corpus." }
+      - { id: j3, claim: "Because rasm is common in these letters, the writers were artists.", answer: inference, why: "This goes beyond the record. It may be worth testing, but it needs other evidence." }
+  - id: S3
+    minutes: 10
+    title: "Worked example"
+    claim: "Words with one root must always have the same translation."
+    steps:
+      - { kind: evidence, title: "Evidence", text: "The practice word list in this lesson gives salam as 'safety, peace; a greeting' and islam as 'handing over, surrender'. Both are built on s-l-m [lane] [raghib]." }
+      - { kind: reasoning, title: "Reasoning", text: "The two words are built on different patterns (CaCāC and 'iCCāC), and the pattern changes the kind of word and its sense. The same root, in different forms and contexts, can need different translations." }
+      - { kind: conclusion, title: "Conclusion", text: "The claim is too broad. One counter-example from a cited dictionary is enough to show that 'always' fails." }
+    choose:
+      prompt: "Which piece of evidence matters most for testing the claim?"
+      options:
+        - { id: two-glosses, text: "Two words on one root, with their different dictionary glosses and their sources.", correct: true, why: "This is a direct counter-example: the claim says 'always', and here is a case where the translations differ." }
+        - { id: root-common, text: "The root s-l-m is common.", why: "How often a root occurs says nothing about whether its words share one translation." }
+        - { id: sounds-alike, text: "salam and islam sound alike.", why: "Sounding alike is what makes the claim tempting; it is not evidence about meaning." }
+    revised: "Words built on one root share a field of meaning, but their form and context decide their translation: in the dictionaries cited here, salam and islam, both on s-l-m, are glossed differently."
+    caution: "This shows what two cited dictionaries say about two words. It does not claim that all scholars or all translators agree on any single rendering."
+  - id: S4
+    minutes: 15
+    title: "Practice"
+    activities: [P1, P2, P3]
+  - id: S5
+    minutes: 10
+    title: "Check yourself"
+    form: C
+    note: "Four short questions and one written answer. No hints until you submit. You can review and change your answers before you commit them."
+  - id: S6
+    minutes: 6
+    title: "Keep a note"
+    body: "Write one note that you could defend: the claim, the source and where in it, how the claim relates to the source, and what the source does not show."
+
+# Practice activities (S4). Original examples, different from every assessment item.
+practice:
+  - id: P1
+    kind: match
+    title: "Root and form"
+    prompt: "Match each word to its root."
+    pairs:
+      - { id: salam, left: "salam", left_ar: "سَلام", right: s-l-m }
+      - { id: hamala, left: "hamala (he carried)", left_ar: "حَمَلَ", right: h-m-l }
+      - { id: haml, left: "haml (carrying)", left_ar: "حَمْل", right: h-m-l }
+      - { id: alima, left: "'alima (he knew)", left_ar: "عَلِمَ", right: "'-l-m" }
+      - { id: ilm, left: "'ilm (knowledge)", left_ar: "عِلْم", right: "'-l-m" }
+    roots: [s-l-m, h-m-l, "'-l-m"]
+    explain: "Each word keeps its three root letters in the same order; the vowels and any added letters come from the pattern. (Here ' marks the Arabic letter 'ayn.)"
+    remedy:
+      prompt: "Another example: sakana (he dwelt) and maskan (a dwelling). Which root do they share?"
+      options:
+        - { id: s-k-n, text: "s-k-n", correct: true }
+        - { id: m-s-k, text: "m-s-k", why: "The m- of maskan comes from the pattern (maCCaC), not from the root." }
+        - { id: k-n-s, text: "k-n-s", why: "The order is wrong: s comes first." }
+      explain: "maskan is s-k-n on the pattern maCCaC, a place noun: the place where one dwells."
+  - id: P2
+    kind: choice
+    title: "Choose the evidence"
+    prompt: "A learner writes: 'In the Workshop Letters Corpus (fictional), release 0.3, marsum is annotated 5 times as a passive participle.' Which record would let a reader check that sentence?"
+    options:
+      - { id: entry-locator, text: "The corpus entry for marsum, with the release number and the annotation layer it comes from.", correct: true, why: "It names the source, the version and the exact entry." }
+      - { id: general-dict, text: "A general dictionary that defines marsum.", why: "A definition does not check a count in a particular corpus." }
+      - { id: web-search, text: "A web search showing marsum is a common word.", why: "Commonness on the web is not the count in this corpus." }
+      - { id: teacher, text: "A teacher's memory of the number.", why: "A memory cannot be checked by another reader." }
+    explain: "A count is checkable only against the same corpus, the same release and the same entry."
+    remedy:
+      prompt: "Another example: 'The fictional Garden Ledger, edition 4, page 3, lists twelve trees.' What do you need to check it?"
+      options:
+        - { id: ledger-p3, text: "Edition 4 of the Garden Ledger, page 3.", correct: true }
+        - { id: any-edition, text: "Any edition of the Garden Ledger.", why: "Another edition may count differently." }
+        - { id: garden-photo, text: "A photograph of the garden today.", why: "Today's garden is not the ledger's record." }
+      explain: "The same edition and the same page."
+  - id: P3
+    kind: rewrite
+    title: "Rewrite the claim"
+    prompt: "Rewrite this claim so that it says only what the evidence supports: 'Since salam and islam share a root, islam means peace.'"
+    rubric:
+      - "Names the source of the meanings (for example, the dictionaries cited in this lesson)."
+      - "Keeps the two words apart: salam glossed as safety or peace, islam as handing over or surrender."
+      - "Says what a shared root does and does not show."
+    model: "The dictionaries cited in this lesson gloss salam as 'safety, peace' and islam as 'handing over, surrender'. The two words share the root s-l-m, and so a field of meaning, but a shared root does not make them mean the same thing."
+    min_chars: 20
+
+# The source packet. Availability is per source, and separate from the learner's progress.
+sources:
+  - id: fixture-wlc
+    title: "Workshop Letters Corpus (FICTIONAL, made for testing this screen)"
+    type: corpus annotation
+    version: "release 0.3 (fictional)"
+    availability: fixture_only
+    rights: "Invented by the builder for interface testing; no rights issue. Not a real corpus: no finding about Arabic may be drawn from it."
+    limitations: "Fictional data. The counts are invented so that the screen can be tested without a cleared source."
+    author_note: "The lesson author's explanation is kept apart from the corpus annotation, which is the record itself."
+    entries:
+      - { id: wlc-rasama, form: "rasama", ar: "رَسَمَ", label: "Form I verb", count: 14, locator: "root r-s-m, lemma rasama, annotation layer POS v0.3", annotation: "14 tokens annotated VERB, form I", author: "In these fictional letters rasama is used of drawing a plan." }
+      - { id: wlc-rasm, form: "rasm", ar: "رَسْم", label: "verbal noun", count: 9, locator: "root r-s-m, lemma rasm, annotation layer POS v0.3", annotation: "9 tokens annotated NOUN, verbal noun", author: "Here rasm is mostly 'a drawing'; in other texts it can mean 'a trace' or 'a fee'." }
+      - { id: wlc-marsum, form: "marsum", ar: "مَرْسوم", label: "passive participle", count: 5, locator: "root r-s-m, lemma marsum, annotation layer POS v0.3", annotation: "5 tokens annotated NOUN, passive participle", author: "In these letters marsum means 'a decree': a very different English word from the same root." }
+  - id: qac-slm
+    title: "Quranic Arabic Corpus, Quran dictionary, root s-l-m"
+    type: corpus annotation
+    version: "live dictionary page consulted 9 December 2026; the underlying release is not identified"
+    availability: review_pending
+    rights: "PENDING. The corpus licence (GNU GPL, with attribution and verbatim-copy conditions) is published for the morphology dataset; whether it covers the live dictionary page, and which release it is, are not established (F6)."
+    limitations: "Not used in this lesson until rights and edition are cleared. Its counts are not shown here."
+    entries: []
+  - id: lane
+    title: "Edward William Lane, An Arabic-English Lexicon, root s-l-m"
+    type: dictionary
+    version: "edition to be identified"
+    availability: draft
+    rights: "Cited, not reproduced. The glosses in this lesson are the builder's own wording."
+    limitations: "Cited from the existing lesson draft; the edition and page have not been collated."
+  - id: raghib
+    title: "al-Raghib al-Isfahani, Mufradat alfaz al-Qur'an, entry s-l-m"
+    type: dictionary
+    version: "edition to be identified"
+    availability: draft
+    rights: "Cited, not reproduced. The glosses in this lesson are the builder's own wording."
+    limitations: "Cited from the existing lesson draft; the edition and page have not been collated."

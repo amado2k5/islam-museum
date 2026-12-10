@@ -1,0 +1,250 @@
+# The studio packet for ISL101-09-01, "The Hijri calendar and the double date".
+# Built on the shape of studio/isl101-01-01 (B2.1, B2.2 and B2.4 of the fifth independent review).
+#
+# Status: a DRAFT for engineering and usability testing with synthetic fixtures only. No real learner data is
+# collected (F7 is not decided) and nothing here is reviewed by a qualified person. The teaching content, the sources
+# and the cautions are taken from the drafted lesson (curriculum/courses/ISL101/lessons/09-01.en.md). The
+# source-exploration activity (S2) runs on a FICTIONAL colophon register made only for testing this screen. Every
+# conversion below was computed with the arithmetical (tabular) calendar, epoch 16 July 622 (Julian); CE days before
+# 15 October 1582 are Julian and later days Gregorian, as in the drafted lesson. No Qur'an text is typed anywhere.
+#
+# Content is English (content locale en). The interface around it is in seven languages (src/i18n/*.yaml, studio.*).
+lesson_id: ISL101-09-01
+course: ISL101
+lesson: "09-01"
+lesson_version: 0.1.0
+content_locale: en
+title: "The Hijri calendar and the double date"
+subtitle: "How the Hijri year is reckoned, how to read 505/1111, and how exact a conversion can honestly be"
+availability: fixture_only
+availability_note: "The source activity uses a fictional colophon register made only for testing this screen; its records are invented. The other sources are cited from the drafted lesson and have not been collated. Nothing on this page is reviewed by a qualified person."
+minutes: 70
+outcomes:
+  - { id: H1, text: "Explain how the Hijri year is reckoned: twelve lunar months, about 354 days, no added month, counted from the year of the Hijra and beginning in Muharram." }
+  - { id: H2, text: "Read and write a double date, keeping apart the date a source gives and the modern conversion beside it." }
+  - { id: H3, text: "Estimate a conversion in your head with the 97-to-100 rule and state honestly how exact it is: one CE year, either of two, or only 'about'." }
+sources_from_lesson: [bukhari, tabari, ibnhajar, biruni, freeman, usno]
+next_step: { label: "Next in the pilot route: ISL101 lesson 5.4 (studio)", href: "/en/studio/isl101-05-04/" }
+
+steps:
+  - id: S0
+    minutes: 5
+    title: "Goal and entry question"
+    entry:
+      prompt: "Is the gap between a Hijri year number and its Common Era year number always the same?"
+      cards:
+        - { id: yes, title: "Yes", text: "Add or subtract one fixed number and you can move from one calendar to the other." }
+        - { id: no, title: "No, it changes", text: "The two calendars do not run side by side, so the gap between their year numbers changes over time." }
+      later: "There is no grade here. You will see an explanation at the end of the lesson, beside what you chose now."
+      explain: "It changes. In 505/1111 the gap is 606; in 204/820 it is 616; in 1400/1979 it is 579. The Hijri year is about eleven days shorter than the solar year, so Hijri years pile up a little faster and the gap shrinks by about three every century."
+  - id: S1
+    minutes: 12
+    kind: explore
+    title: "Twelve moons and a starting point"
+    body: |
+      The Hijri calendar is **lunar**. A month runs from one new crescent to the next, about twenty-nine and a half
+      days, so it has 29 or 30 days. Twelve months make a year of about **354 days**, about eleven days shorter
+      than the solar year, and no month is ever added. So each year begins about eleven days earlier in the
+      seasons than the last, and the months come round to the same season in about thirty-three years.
+
+      The years are counted from the year of the **Hijra**, the emigration from Makka to Madina in 622 CE. The
+      numbering was introduced under the caliph 'Umar ibn al-Khattab, in about the year 17, after several starting
+      points had been proposed [bukhari] [tabari] [ibnhajar]. Year 1 begins on 1 Muharram of the year of the
+      Hijra, about two months before the emigration itself, which took place in Rabi' al-awwal.
+    terms:
+      - { term: "Lunar month", text: "From one new crescent to the next: 29 or 30 days, never 28 and never 31. In the traditional observational reckoning a month begins when the crescent is seen; if it is not seen on the evening of the 29th, the month is completed as 30 days [usno]." }
+      - { term: "Hijri year", text: "Twelve lunar months, about 354 days: about eleven days shorter than the solar year of about 365." }
+      - { term: "No added month", text: "Some calendars with lunar months, such as the Hebrew calendar, add a thirteenth month in some years to stay with the seasons. The Hijri calendar adds none, so its months move through the seasons. Al-Biruni discusses the pre-Islamic practice called nasi' [biruni]." }
+      - { term: "The day begins at sunset", text: "The night of the 14th is the evening with which the 14th begins, not the night after it." }
+      - { term: "Era of the Hijra (AH)", text: "Years are counted from the year of the Hijra, 622 CE, and marked AH, anno Hegirae. The era was instituted under 'Umar, in about the year 17 [tabari]." }
+      - { term: "Double date", text: "The Hijri year first, the Common Era year second, with a stroke between: d. 505/1111 means died in 505 AH, which is 1111 CE. The first number is usually what the sources give; the second is a modern conversion." }
+      - { term: "Straddle", text: "A Hijri year usually overlaps two CE years, so a year alone converts to either of two: 505/1111-12. A few Hijri years, about three in every hundred, lie wholly inside one CE year." }
+      - { term: "Arithmetical calendar", text: "Also called the tabular calendar: months alternate between 30 and 29 days and one day is added in eleven years out of every thirty [usno]. Printed tables use it [freeman]. A date converted by table is a calculation, and it can differ by a day or two from the day people observed." }
+      - { term: "The 97-to-100 rule", text: "A hundred Hijri years are about ninety-seven solar years. CE ≈ AH × 0.97 + 622; AH ≈ (CE − 622) ÷ 0.97. It is an estimate, good to within about a year, not a conversion." }
+      - { term: "Julian or Gregorian", text: "Before the reform of 1582 this lesson gives CE days in the Julian calendar. Some software uses the proleptic Gregorian instead, three to ten days later. Say which calendar a day is in." }
+    order:
+      prompt: "Put these in order, earliest first."
+      items:
+        - { id: e1, text: "The Hijra: the emigration to Madina, in Rabi' al-awwal of year 1" }
+        - { id: e2, text: "1 Muharram of year 1: 16 July 622 (Julian) in the arithmetical calendar" }
+        - { id: e3, text: "The numbering of years is instituted under 'Umar, in about the year 17" }
+        - { id: e4, text: "Al-Bukhari dies: 256/870" }
+        - { id: e5, text: "The address of the Farewell Pilgrimage, on the Day of Sacrifice in the year 10" }
+      answer: [e2, e1, e5, e3, e4]
+      explain: "Year 1 begins on 1 Muharram, about two months before the Hijra in Rabi' al-awwal. The Farewell Pilgrimage came in the year 10. The numbering itself was introduced later, in about the year 17, and counted back to the year of the Hijra. Al-Bukhari died in 256."
+    advanced: "In the arithmetical calendar, thirty years have 30 × 354 + 11 = 10,631 days, an average of about 354.37 days a year. That is why 33 Hijri years come to about 32 solar years, and 100 Hijri years to about 97. Some tables use an epoch one day earlier, 15 July 622 (Julian); these are conventions for calculation, not records of a sighting."
+    sources: [usno, freeman, biruni, tabari, ibnhajar, bukhari]
+  - id: S2
+    minutes: 12
+    title: "Explore the evidence"
+    body: |
+      A date in a manuscript is evidence; a CE year written beside it is usually a later calculation. Open the
+      source card, read what each colophon says, where, and in which release of the register, and then decide how
+      much the record supports.
+    claim: "The Riverside Colophon Register (fictional), release 1.2, records one copy finished on 3 Sha'ban 676 and another finished in the year 897, with no month given."
+    broad_claim: "The copy in entry 15 was finished in 1492 CE."
+    source: fixture-rcr
+    entries: [rcr-07, rcr-12, rcr-15]
+    correct_entry: [rcr-12, rcr-15]
+    explain_entry: "Entry 12 gives the full date, 3 Sha'ban 676, and entry 15 gives the year 897 alone. Entry 7 is a different copy, finished in Rajab 676, which the claim does not mention."
+    explain_scope: "The register records what the colophons say, in Hijri dates. Any CE year beside them is a later conversion, and a year alone converts to a range of two CE years, not to one."
+    relations:
+      - { id: exact_excerpt, label: "Exact excerpt", hint: "The record's own words, copied exactly." }
+      - { id: paraphrase, label: "Paraphrase", hint: "The record's content, in other words." }
+      - { id: independent_evidence, label: "Independent evidence", hint: "A separate witness that does not depend on the first." }
+      - { id: inference, label: "Inference", hint: "A conclusion drawn from the record, not stated in it." }
+      - { id: disagrees, label: "Disagrees", hint: "The record says something different." }
+      - { id: insufficient, label: "Insufficient", hint: "The record cannot carry this claim." }
+    judge:
+      - { id: j1, claim: "Entry 15 of the register, release 1.2, records a copy finished in the year 897, with no month given.", answer: paraphrase, why: "It restates what the record says in other words, with its source, release and entry." }
+      - { id: j2, claim: "The copy in entry 15 was finished in 1492 CE.", answer: insufficient, why: "By table the year 897 ran from November 1491 to October 1492 (Julian), and the colophon gives no month, so the record cannot decide between 1491 and 1492. The '1492' on the flyleaf is a later conversion by an unnamed hand." }
+      - { id: j3, claim: "By the arithmetical table, the copy in entry 12 was finished on 30 December 1277 (Julian).", answer: inference, why: "This is a calculation drawn from the record, not something the record states. So close to 1 January, a difference of a day or two between table and observation could even move it into 1278." }
+      - { id: j4, claim: "Entry 7 records a copy finished in Sha'ban 676.", answer: disagrees, why: "Entry 7 says Rajab 676, the month before Sha'ban." }
+  - id: S3
+    minutes: 10
+    title: "Worked example"
+    claim: "To get the Hijri year, subtract 622 from the Common Era year."
+    steps:
+      - { kind: evidence, title: "Evidence", text: "Conversion tables give the first day of every Hijri year [freeman]. In the arithmetical calendar the year 1000 began in October 1591 CE. Subtracting 622 from 1591 gives 969: thirty-one years short of 1000." }
+      - { kind: reasoning, title: "Reasoning", text: "A Hijri year is about eleven days shorter than a solar year, so a hundred Hijri years pass in about ninety-seven solar years. The gap between the two year numbers shrinks by about three every century: 621 at the year 1, 591 at the year 1000. No fixed subtraction can follow a gap that keeps changing. Take away 622 and then divide by 0.97: 969 ÷ 0.97 = 998.97, about 999. The year 1591 overlaps 999 and 1000, so the estimate is within one." }
+      - { kind: conclusion, title: "Conclusion", text: "The claim fails. A single anchor from a table is enough to show it, and the 97-to-100 rule gives an estimate that stays within about a year." }
+    choose:
+      prompt: "Which piece of evidence tests the claim most directly?"
+      options:
+        - { id: o1, text: "The Hijra took place in 622 CE.", why: "That is where the number 622 comes from. It fits the claim at the very start and says nothing about later years." }
+        - { id: o2, text: "A known pair from a conversion table: the year 1000 began in 1591 CE, and 1591 − 622 is 969.", correct: true, why: "A known pair is a direct test, and here the subtraction misses by thirty-one years." }
+        - { id: o3, text: "Subtracting 622 from 1979 gives 1357, which looks like a reasonable Hijri year.", why: "Looking reasonable is not a test. You need a pair whose answer you already know." }
+        - { id: o4, text: "Many books print double dates.", why: "That double dates exist says nothing about how to convert them." }
+    revised: "To estimate a Hijri year from a CE year, take away 622 and then divide by 0.97: AH ≈ (CE − 622) ÷ 0.97, rounded to the nearest whole number. The estimate is good to within about a year; for an exact date, use a table and name its calendar."
+    caution: "This is an estimate against the arithmetical calendar. It cannot say on which side of a straddle an event fell, and it says nothing about the day people actually observed."
+  - id: S4
+    minutes: 15
+    title: "Practice"
+    activities: [P1, P2, P3, P4]
+  - id: S5
+    minutes: 10
+    title: "Check yourself"
+    form: C
+    note: "Four short questions and one written answer. No hints until you submit. You can review and change your answers before you commit them."
+  - id: S6
+    minutes: 6
+    title: "Keep a note"
+    body: "Write one note that you could defend: the date as the source gives it and where, the calendar it is in, the CE year or years it converts to and how you converted it, and how exact the result can honestly be."
+
+# Practice activities (S4). Original examples, different from every assessment item.
+practice:
+  - id: P1
+    kind: order
+    title: "Months in order"
+    prompt: "Put these dates from the Hijri year 676 in order, earliest first."
+    items:
+      - { id: m1, text: "Ramadan 676" }
+      - { id: m2, text: "1 Muharram 676" }
+      - { id: m3, text: "Dhu al-Qa'da 676" }
+      - { id: m4, text: "24 Rajab 676" }
+      - { id: m5, text: "Rabi' al-awwal 676" }
+      - { id: m6, text: "Shawwal 676" }
+    answer: [m2, m5, m4, m1, m6, m3]
+    explain: "The months run Muharram, Safar, Rabi' al-awwal, Rabi' al-thani, Jumada al-ula, Jumada al-akhira, Rajab, Sha'ban, Ramadan, Shawwal, Dhu al-Qa'da, Dhu al-Hijja. By table (Julian), the first three of these dates fall in 1277 CE and the last three in 1278: the year 676 straddles 1 January."
+  - id: P2
+    kind: choice
+    title: "One CE year or two?"
+    prompt: "By the arithmetical table, the Hijri year 589 ran from 7 January to 26 December 1193 (Julian). A colophon gives only 'the year 589'. How should the double date be written?"
+    options:
+      - { id: o1, text: "589/1192-93", why: "The year 589 does not reach back into 1192." }
+      - { id: o2, text: "589/1193-94", why: "The year 589 ends on 26 December 1193, before 1194 begins." }
+      - { id: o3, text: "589/1193", correct: true, why: "This is one of the few Hijri years that lie wholly inside one CE year, so even a year alone gives one CE year." }
+      - { id: o4, text: "589 alone: no CE year can be given without a month.", why: "Usually a year alone gives two CE years, but here the whole Hijri year lies inside 1193." }
+    explain: "Check the whole range first. When every day of the Hijri year falls in one CE year, write that one year."
+    remedy:
+      prompt: "Another example: by table, the year 1446 ran from 8 July 2024 to 26 June 2025 (Gregorian). A record gives only 'the year 1446'. How do you write it?"
+      options:
+        - { id: o1, text: "1446/2024", why: "The record could fall in the part of 1446 that lies in 2025." }
+        - { id: o2, text: "1446/2024-25", correct: true }
+        - { id: o3, text: "1446/2025", why: "The record could fall in the part of 1446 that lies in 2024." }
+      explain: "1446 straddles two CE years, so a year alone gives both."
+  - id: P3
+    kind: choice
+    title: "Estimate and report"
+    prompt: "A colophon gives only the year 922. Use the rule CE ≈ AH × 0.97 + 622 and choose the best report."
+    options:
+      - { id: o1, text: "1544", why: "922 + 622 = 1544 leaves out the step of taking 3 per cent off the Hijri year." }
+      - { id: o2, text: "300", why: "Subtracting 622 runs the wrong way; from Hijri to CE you add." }
+      - { id: o3, text: "Exactly 1516, with no margin.", why: "The rule is an estimate, and a Hijri year usually straddles two CE years." }
+      - { id: o4, text: "About 1516; from the year alone, 1516 or 1517.", correct: true, why: "922 × 0.97 = 894.34; add 622: 1516.34; drop the decimals: 1516. By table 922 ran from February 1516 to January 1517 (Julian), so from a year alone you write 922/1516-17." }
+    explain: "Take 3 per cent off, add 622, drop the decimals, and report the margin."
+    remedy:
+      prompt: "Another example: a record gives only the year 1176. What does the rule give?"
+      options:
+        - { id: o1, text: "About 1762", correct: true }
+        - { id: o2, text: "About 1798", why: "1176 + 622 = 1798 leaves out the 3 per cent." }
+        - { id: o3, text: "About 554", why: "That subtracts 622 instead of adding it." }
+      explain: "1176 × 0.97 = 1140.72; add 622: 1762.72; about 1762. By table 1176 ran from July 1762 to July 1763 (Gregorian), so from the year alone: 1176/1762-63."
+  - id: P4
+    kind: rewrite
+    title: "Rewrite the claim"
+    prompt: "Rewrite this claim so that it says only what the evidence supports: 'The letter was written in 1688, because it is dated 1099 and the rule gives 1688.' By table, the year 1099 ran from 7 November 1687 to 25 October 1688 (Gregorian), and the letter gives no month."
+    rubric:
+      - "Keeps the date the letter gives (1099) apart from the conversion."
+      - "Shows the rule's result as an estimate (1099 × 0.97 + 622 = 1688.03, about 1688)."
+      - "Gives both CE years, 1687 or 1688, because the letter gives no month, and names the calendar of the table."
+      - "Says what further evidence (a month or a day) would settle the CE year."
+    model: "The letter is dated 1099, with no month. The rule gives about 1688 (1099 × 0.97 + 622 = 1688.03), but that is only an estimate. By table the year 1099 ran from 7 November 1687 to 25 October 1688 (Gregorian), so the letter was written in 1687 or 1688: 1099/1687-88. A month or a day would settle which."
+    min_chars: 20
+
+# The source packet. Availability is per source, and separate from the learner's progress.
+sources:
+  - id: fixture-rcr
+    title: "Riverside Colophon Register (FICTIONAL, made for testing this screen)"
+    type: manuscript catalogue
+    version: "release 1.2 (fictional)"
+    availability: fixture_only
+    rights: "Invented by the builder for interface testing; no rights issue. Not a real catalogue: no finding about any manuscript may be drawn from it."
+    limitations: "Fictional data. The colophons and notes are invented so that the screen can be tested without a cleared source. The conversions quoted in the activity were computed with the arithmetical calendar."
+    author_note: "The cataloguer's notes are kept apart from the colophon text, which is the record itself."
+    entries:
+      - { id: rcr-07, label: "colophon, month and year", locator: "volume 1, entry 7", annotation: "Colophon reads: finished in Rajab of the year 676.", author: "A pencil note in the register adds '1277' beside the date. It is a conversion, not part of the colophon." }
+      - { id: rcr-12, label: "colophon, full date", locator: "volume 1, entry 12", annotation: "Colophon reads: finished on the 3rd of Sha'ban of the year 676.", author: "The register does not say how the copyist's town began the month." }
+      - { id: rcr-15, label: "colophon, year only", locator: "volume 2, entry 15", annotation: "Colophon reads: finished in the year 897. No month is given.", author: "A later hand on the flyleaf writes '1492'. The register records the note but does not say who wrote it." }
+  - id: bukhari
+    title: "al-Bukhari (d. 256/870), Sahih, nos. 3934 and 4662"
+    type: hadith collection
+    version: "edition and numbering scheme to be identified"
+    availability: draft
+    rights: "Cited, not reproduced in this packet. The course translation of the two reports is in the drafted lesson."
+    limitations: "Cited from the drafted lesson; the edition has not been collated."
+  - id: tabari
+    title: "al-Tabari (d. 310/923), Ta'rikh al-rusul wa'l-muluk, the reports on the institution of the Hijri era in the caliphate of 'Umar"
+    type: chronicle
+    version: "edition to be identified"
+    availability: draft
+    rights: "Cited, not reproduced. The wording in this packet is the builder's own."
+    limitations: "Cited from the drafted lesson; the edition and page have not been collated. The reports differ by a year or so on when the era was instituted."
+  - id: ibnhajar
+    title: "Ibn Hajar al-'Asqalani (d. 852/1449), Fath al-bari, commentary on al-Bukhari no. 3934"
+    type: hadith commentary
+    version: "edition to be identified"
+    availability: draft
+    rights: "Cited, not reproduced. The wording in this packet is the builder's own."
+    limitations: "Cited from the drafted lesson; the edition and page have not been collated."
+  - id: biruni
+    title: "al-Biruni (d. c. 440/1048), al-Athar al-baqiya 'an al-qurun al-khaliya; English: C. Edward Sachau, The Chronology of Ancient Nations (London, 1879)"
+    type: chronology
+    version: "Sachau's English translation, London 1879; page not identified"
+    availability: draft
+    rights: "Cited, not reproduced. The wording in this packet is the builder's own."
+    limitations: "Cited from the drafted lesson; the passage on nasi' has not been located by page. Commentators differ on what the practice was."
+  - id: freeman
+    title: "G. S. P. Freeman-Grenville, The Muslim and Christian Calendars (London: Oxford University Press, 1963)"
+    type: conversion tables
+    version: "1963 edition"
+    availability: draft
+    rights: "Cited, not reproduced. The conversions in this packet were computed by the builder with the arithmetical calendar, not copied from the tables."
+    limitations: "Cited from the drafted lesson; individual table entries have not been collated against the printed book."
+  - id: usno
+    title: "U.S. Naval Observatory, Astronomical Applications Department, The Islamic Calendar (web page)"
+    type: reference web page
+    version: "consulted 9 December 2026, according to the drafted lesson"
+    availability: draft
+    rights: "Cited, not reproduced. The wording in this packet is the builder's own."
+    limitations: "Not re-checked for this packet; the page may change."

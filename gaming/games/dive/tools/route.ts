@@ -21,6 +21,8 @@ export interface Leg {
   hold?: number;
   within?: number;
   closing?: boolean;
+  /** the diver is put here at once as the stretch begins, with nothing of the sea made ready for it (a stress case, not a visitor's act) */
+  jump?: [number, number, number];
 }
 export interface Route {
   start: { x: number; y: number; z: number; yaw: number; pitch: number };

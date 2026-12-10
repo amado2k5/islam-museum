@@ -6,6 +6,7 @@ import { describe, expect, it } from "vitest";
 import { REEF, Terrain } from "../src/data/terrain";
 import { Arch } from "../src/view/reef/arch";
 import { type Item, Scatter, placing } from "../src/view/reef/scatter";
+import { farShape } from "../src/view/reef/far";
 
 const SEED = 20261208;
 const NEAR = { x: 0.4, z: 444 };
@@ -109,5 +110,72 @@ describe("the scatter", () => {
     expect(where(0)).toEqual([0, 0.2]);
     expect(where(1)).toEqual([0.4, 0.6, 0.8]);
     expect(scatter.drawn).toEqual([2, 3, 35]);
+  });
+
+  it("does not mark its buffers as changing every frame, and marks them only when dealt again, for the part in use (the page's own marking: what reaches the graphics chip is not observed here)", () => {
+    // The renderer sends a buffer marked DynamicDrawUsage again on every render, changed or not. The scatter holds
+    // every rock and colony within reach; sent every frame, that was most of the page's work in a frame.
+    const shape = () => new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute([0, 0, 0, 1, 0, 0, 0, 1, 0], 3));
+    const scatter = new Scatter([{ name: "thicket", lods: [shape(), shape()], material: new THREE.MeshBasicMaterial(), capacity: [4, 2000], near: [10, 1e3] }], 500, 1);
+    const buffers = (level: number): THREE.BufferAttribute[] => {
+      const mesh = scatter.group.children[level] as THREE.InstancedMesh;
+      return [mesh.instanceMatrix, mesh.instanceColor!, mesh.geometry.getAttribute("aux") as THREE.BufferAttribute, mesh.geometry.getAttribute("tone") as THREE.BufferAttribute];
+    };
+    for (const level of [0, 1]) for (const a of buffers(level)) expect(a.usage).toBe(THREE.StaticDrawUsage);
+    const q = new THREE.Quaternion();
+    const items: Item[] = [];
+    for (let i = 0; i < 30; i++) items.push({ kind: 0, matrix: placing(i * 0.2, 0, 0, q, 1, 1, 1), x: i * 0.2, y: 0, z: 0, size: 1 });
+    scatter.add("0,0", items);
+    const before = buffers(1).map((a) => a.version);
+    scatter.update(0, 0, 0, true);
+    expect(scatter.drawn).toEqual([4, 26]);
+    // dealt: each buffer is marked once, for the twenty-six in use of the two thousand there is room for
+    buffers(1).forEach((a, i) => {
+      expect(a.version).toBe(before[i]! + 1);
+      expect(a.updateRanges).toEqual([{ start: 0, count: 26 * a.itemSize }]);
+    });
+    // standing still: nothing is dealt, and nothing is marked
+    const after = buffers(1).map((a) => a.version);
+    expect(scatter.update(0, 0, 0)).toBe(false);
+    expect(buffers(1).map((a) => a.version)).toEqual(after);
+    // a fineness that holds nothing is not sent at all
+    scatter.remove("0,0");
+    scatter.update(0, 0, 0, true);
+    expect(scatter.drawn).toEqual([0, 0]);
+    expect(buffers(1).map((a) => a.version)).toEqual(after);
+  });
+});
+
+describe("the far shape of a colony", () => {
+  // an uneven lump of 1,280 triangles, as a stand-in for a scanned colony's coarsest shape
+  const lump = (): THREE.BufferGeometry => {
+    const g = new THREE.IcosahedronGeometry(0.1, 3);
+    const p = g.getAttribute("position") as THREE.BufferAttribute;
+    for (let i = 0; i < p.count; i++) p.setXYZ(i, p.getX(i) * 1.6, p.getY(i) * 0.7 + 0.05, p.getZ(i));
+    return g;
+  };
+  it("is a few dozen triangles, and as big as the shape it was made from", () => {
+    const source = lump();
+    const far = farShape(source, 40);
+    const triangles = far.getIndex()!.count / 3;
+    expect(triangles).toBeGreaterThan(4);
+    expect(triangles).toBeLessThanOrEqual(40);
+    const a = new THREE.Box3().setFromBufferAttribute(source.getAttribute("position") as THREE.BufferAttribute);
+    const b = new THREE.Box3().setFromBufferAttribute(far.getAttribute("position") as THREE.BufferAttribute);
+    for (const k of ["x", "y", "z"] as const) {
+      expect(b.min[k]).toBeCloseTo(a.min[k], 5);
+      expect(b.max[k]).toBeCloseTo(a.max[k], 5);
+    }
+    // it keeps what the coral's material reads, and its normals have length one
+    expect(far.getAttribute("uv")).toBeDefined();
+    const n = far.getAttribute("normal") as THREE.BufferAttribute;
+    for (let i = 0; i < n.count; i++) expect(Math.hypot(n.getX(i), n.getY(i), n.getZ(i))).toBeCloseTo(1, 5);
+  });
+  it("is the same every time, and leaves a shape that is already coarse as it is", () => {
+    const one = farShape(lump(), 40);
+    const two = farShape(lump(), 40);
+    expect(Array.from(one.getAttribute("position").array)).toEqual(Array.from(two.getAttribute("position").array));
+    const small = new THREE.TetrahedronGeometry(0.1);
+    expect(farShape(small, 40)).toBe(small);
   });
 });

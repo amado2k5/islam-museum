@@ -351,3 +351,31 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-86` (4 event pages).** Two more anachronistic source lists corrected to Wikidata.
 - **9 Dec 2026, packet `deepseek-work-87` (4 event pages).** Ghazna, the Yamama, Georgia and the Sudan.
 - **9 Dec 2026, packet `deepseek-work-88` (4 event pages).** One more anachronistic source list corrected to Wikidata.
+- **9 Dec 2026, packet `deepseek-work-89` (4 event pages).** Palestine, Georgia, the Safavid frontier and Morocco.
+- **9 Dec 2026, packet `deepseek-work-90` (4 event pages).** Podolia, the Caucasus, Georgia and the Sudan border.
+- **9 Dec 2026, packet `deepseek-work-91` (4 event pages).** Podolia, the Caucasus, Mesopotamia and the Maghreb.
+- **9 Dec 2026, packet `deepseek-work-92` (4 event pages).** Azerbaijan, Morocco, Anatolia and Transcaucasia.
+- **9 Dec 2026, packet `deepseek-work-93` (4 event pages).** Pages written from the records' sides and date fields where the card had no descriptive summary.
+- **9 Dec 2026, packet `deepseek-work-94` (4 event pages).** Same sides-and-date approach for four more thin cards.
+- **9 Dec 2026, packet `deepseek-work-95` (4 event pages).** The final train of the 140-round budget.
+- **9 Dec 2026, packet `deepseek-work-96` (4 event pages).** Resumed at the 160-round budget.
+- **9 Dec 2026, packet `deepseek-work-97` (4 event pages).** Four more thin cards from their own sides and dates.
+- **9 Dec 2026, packet `deepseek-work-98` (4 event pages).** The Levant, Anatolia, Iraq and Libya.
+- **9 Dec 2026, packet `deepseek-work-99` (4 event pages).** The Malay world, Anatolia-Syria, the Sahel and the Morea.
+- **9 Dec 2026, packet `deepseek-work-100` (4 event pages).** The hundredth packet of this lane; the Red Sea, al-Andalus, the Balearics and Sumatra.
+- **9 Dec 2026, packet `deepseek-work-101` (4 event pages).** Palestine, the Hijaz, Iraq and the Balkans.
+- **9 Dec 2026, packet `deepseek-work-102` (4 event pages).** Anatolia, northern Syria, Egypt and Palestine.
+- **9 Dec 2026, packet `deepseek-work-103` (4 event pages).** The Maghreb, Egypt and central Greece.
+- **9 Dec 2026, packet `deepseek-work-104` (4 event pages).** Anatolia, the Sudan, Algeria and Tripolitania.
+- **9 Dec 2026, packet `deepseek-work-105` (4 event pages).** The Rif, the Hijaz, Anatolia and northern Syria.
+- **9 Dec 2026, packet `deepseek-work-106` (4 event pages).** Anatolia, Cilicia, the Punjab and Ethiopia.
+- **9 Dec 2026, packet `deepseek-work-107` (4 event pages).** Western Anatolia, the Punjab and the Aegean.
+- **9 Dec 2026, packet `deepseek-work-108` (4 event pages).** Castile twice, the Caucasus and the Ionian Sea.
+- **9 Dec 2026, packet `deepseek-work-109` (4 event pages).** Northern Syria, the Horn, the Maghreb and the Caspian.
+- **9 Dec 2026, packet `deepseek-work-110` (4 event pages).** The Caucasus three times and Khurasan.
+- **9 Dec 2026, packet `deepseek-work-111` (4 event pages).** Palestine, the Levantine coast, Bosnia and western Anatolia.
+- **9 Dec 2026, packet `deepseek-work-112` (4 event pages).** Sinai, eastern Anatolia, Thrace and the Aegean.
+- **9 Dec 2026, packet `deepseek-work-113` (4 event pages).** Anatolia, the Hauran, the Zibans and Epirus.
+- **9 Dec 2026, packet `deepseek-work-114` (4 event pages).** Anatolia, Granada, Thrace and the eastern frontier.
+- **9 Dec 2026, packet `deepseek-work-115` (4 event pages).** The Iberian frontier and Transoxiana.
+- **9 Dec 2026, packet `deepseek-work-116` (4 event pages).** The final train of the 160-round budget.

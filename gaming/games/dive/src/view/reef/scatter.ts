@@ -20,6 +20,15 @@ export interface Kind {
   /** which finenesses throw a shadow */
   shadow?: boolean[];
 }
+/**
+ * A kind's table for a level that fetched nothing finer than fineness `first`: the first shape it has is drawn
+ * wherever a finer one would have been, and may be drawn as often as all of them together.
+ */
+export function coarsened<T extends Pick<Kind, "capacity" | "near" | "shadow">>(k: T, first: number): T {
+  const f = Math.max(0, Math.min(first, k.near.length - 1));
+  if (!f) return k;
+  return { ...k, capacity: [k.capacity.slice(0, f + 1).reduce((a, b) => a + b, 0), ...k.capacity.slice(f + 1)], near: k.near.slice(f), shadow: k.shadow?.slice(f) };
+}
 export interface Item {
   kind: number;
   /** column-major, as THREE.Matrix4.elements */
@@ -66,27 +75,34 @@ export class Scatter {
    * `hold`: an item is kept at its finer level until it is this much farther than where it would take it, so a
    * diver hovering at a boundary does not see it flicker.
    */
-  constructor(readonly kinds: readonly Kind[], private reach: number, private readonly step = 3) {
+  /**
+   * How far the finer shapes are kept, as a multiple of each kind's own distances (the coarsest shape's distance
+   * is never shortened: a thing would vanish). Set by the level (view/quality.ts) and, while the diver swims, by the
+   * visitor or the governor (view/govern.ts); the finenesses are dealt again at the next update.
+   */
+  private fine = 1;
+  /** `room`: how many times the kinds' own numbers of each fineness there is room for (a level that keeps finer shapes farther needs more of them). */
+  constructor(readonly kinds: readonly Kind[], private reach: number, private readonly step = 3, room = 1) {
     for (const k of kinds) {
       const row: Slot[] = [];
       k.lods.forEach((geometry, level) => {
-        const capacity = k.capacity[level] ?? k.capacity[k.capacity.length - 1] ?? 64;
+        const capacity = Math.ceil((k.capacity[level] ?? k.capacity[k.capacity.length - 1] ?? 64) * Math.max(1, room));
         const mesh = new THREE.InstancedMesh(geometry, k.material, capacity);
         mesh.count = 0;
         mesh.frustumCulled = false;
         mesh.castShadow = k.shadow?.[level] ?? level < 2;
         mesh.receiveShadow = true;
         mesh.name = `${k.name}#${level}`;
-        mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+        // None of these buffers is marked as changing often (DynamicDrawUsage), and that is deliberate: the renderer
+        // sends such a buffer to the graphics chip again on every render, whether or not it changed, and these hold
+        // every rock and colony within reach. They change only when the finenesses are dealt again (`deal`), which
+        // marks them then. Sending them every frame was most of the page's work in a frame (tools/profile.ts).
         mesh.setColorAt(0, new THREE.Color(1, 1, 1));
-        mesh.instanceColor!.setUsage(THREE.DynamicDrawUsage);
         const aux = new THREE.InstancedBufferAttribute(new Float32Array(capacity * 4), 4);
-        aux.setUsage(THREE.DynamicDrawUsage);
         // each fineness needs the attribute on its own geometry: a geometry shared between two meshes would share it
         const own = geometry.clone();
         own.setAttribute("aux", aux);
         const tone = new THREE.InstancedBufferAttribute(new Float32Array(capacity * 3).fill(1), 3);
-        tone.setUsage(THREE.DynamicDrawUsage);
         own.setAttribute("tone", tone);
         mesh.geometry = own;
         this.group.add(mesh);
@@ -96,7 +112,19 @@ export class Scatter {
     }
   }
 
+  /** each item's fineness at the last deal, in the order they were dealt (kept between deals, grown as needed) */
+  private levels = new Int8Array(0);
+
+  setDetail(detail: number): void {
+    if (detail === this.fine) return;
+    this.fine = detail;
+    this.dirty = true;
+  }
+  get detail(): number {
+    return this.fine;
+  }
   setReach(reach: number): void {
+    if (reach === this.reach) return;
     this.reach = reach;
     this.dirty = true;
   }
@@ -177,6 +205,7 @@ export class Scatter {
     };
     // The fineness an item's distance and size call for (−1: not drawn), and how near it is for its size.
     let ratio = 0;
+    const fine = this.fine;
     const levelOf = (item: Item): number => {
       const dx = item.x - x;
       const dy = item.y - y;
@@ -186,7 +215,8 @@ export class Scatter {
       const kind = this.kinds[item.kind]!;
       ratio = Math.sqrt(d2) / Math.max(item.size, 0.05);
       let level = 0;
-      while (level < kind.near.length && ratio > kind.near[level]!) level++;
+      const lastOne = kind.near.length - 1;
+      while (level < kind.near.length && ratio > kind.near[level]! * (level < lastOne ? fine : 1)) level++;
       return level >= kind.near.length ? -1 : level;
     };
     // The two finest shapes are few and are for what the diver is closest to. A square is many metres across and
@@ -194,27 +224,39 @@ export class Scatter {
     // shapes and a colony at arm's length be left a coarse one. So those that call for a fine shape are dealt
     // first, the nearest (for its size) before all others; whatever a full fineness passes down still finds room
     // in the coarser ones, which are dealt after.
+    // (each item's fineness is worked out once, in the first pass, and kept for the second: there may be a
+    // hundred thousand items, and working it out twice was half the time of a deal)
     const close: { item: Item; level: number; ratio: number }[] = [];
+    let seen = 0;
+    for (const { cell } of order) seen += cell.items.length;
+    if (this.levels.length < seen) this.levels = new Int8Array(Math.ceil(seen * 1.25));
+    const levels = this.levels;
+    let n = 0;
     for (const { cell } of order)
       for (const item of cell.items) {
         const level = levelOf(item);
+        levels[n++] = level;
         if (level === 0 || level === 1) close.push({ item, level, ratio });
       }
     close.sort((a, b) => a.ratio - b.ratio);
     for (const c of close) put(c.item, c.level);
+    n = 0;
     for (const { cell } of order)
       for (const item of cell.items) {
-        const level = levelOf(item);
+        const level = levels[n++]!;
         if (level >= 2) put(item, level);
       }
     this.drawn = [];
     for (const row of this.slots)
       row.forEach((s, level) => {
         s.mesh.count = s.count;
-        s.mesh.instanceMatrix.needsUpdate = true;
-        s.mesh.instanceColor!.needsUpdate = true;
-        s.aux.needsUpdate = true;
-        s.tone.needsUpdate = true;
+        // only what is in use is sent, and nothing at all for a fineness that holds nothing
+        if (s.count > 0)
+          for (const a of [s.mesh.instanceMatrix, s.mesh.instanceColor!, s.aux, s.tone]) {
+            a.clearUpdateRanges();
+            a.addUpdateRange(0, s.count * a.itemSize);
+            a.needsUpdate = true;
+          }
         this.drawn[level] = (this.drawn[level] ?? 0) + s.count;
       });
     return true;

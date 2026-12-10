@@ -52,13 +52,13 @@ export class Wanderers {
   private readonly sg = { x: 0, z: 0 };
   private readonly buf = { q: new Float32Array(4), ip: new Float32Array(4), ia: new Float32Array(4), il: new Float32Array(4) };
 
-  private constructor(readonly ctx: LifeContext) {
+  private constructor(readonly ctx: LifeContext, skins: { turtle: THREE.Material; manta: THREE.Material; jelly: THREE.Material }) {
     this.group.name = "wanderers";
     const tier = ctx.quality.tier;
     const shadows = ctx.quality.shadow > 0;
-    const capT = tier === "mobile" ? 2 : 4;
-    const capM = tier === "mobile" ? 2 : 4;
-    const capJ = tier === "mobile" ? 30 : tier === "balanced" ? 50 : 80;
+    const capT = tier === "low" ? 2 : 4;
+    const capM = tier === "low" ? 2 : 4;
+    const capJ = tier === "low" ? 30 : tier === "balanced" ? 50 : 80;
     this.turtles = new Pool(TURTLE, capT);
     this.mantas = new Pool(MANTA, capM);
     const seed = ctx.seed;
@@ -66,18 +66,17 @@ export class Wanderers {
       { geometry: turtleGeometry(0), capacity: capT, shadow: shadows },
       { geometry: turtleGeometry(1), capacity: capT, shadow: shadows },
       { geometry: turtleGeometry(2), capacity: capT, shadow: false },
-    // (the turtle's skin is painted at full size only where the machine has the time and memory for it)
-    ], turtleMaterial(turtleSkin(seed + 101, tier === "ultra" || tier === "high" ? 2048 : 1024), ctx.medium));
+    ], skins.turtle);
     this.herdM = new Herd("manta", [
       { geometry: mantaGeometry(0), capacity: capM, shadow: shadows },
       { geometry: mantaGeometry(1), capacity: capM, shadow: shadows },
       { geometry: mantaGeometry(2), capacity: capM, shadow: false },
-    ], mantaMaterial(mantaSkin(seed + 202)));
+    ], skins.manta);
     this.herdJ = new Herd("jelly", [
       { geometry: jellyGeometry(0), capacity: 12, shadow: false },
       { geometry: jellyGeometry(1), capacity: 40, shadow: false },
       { geometry: jellyGeometry(2), capacity: capJ, shadow: false },
-    ], jellyMaterial(jellySkin(seed + 303)));
+    ], skins.jelly);
     // the jellies are drawn after everything solid
     this.herdJ.group.renderOrder = 10;
     this.group.add(this.herdT.group, this.herdM.group, this.herdJ.group);
@@ -88,8 +87,19 @@ export class Wanderers {
     for (let i = capJ - 1; i >= 0; i--) j.free.push(i);
   }
 
-  static async create(ctx: LifeContext): Promise<Wanderers> {
-    return new Wanderers(ctx);
+  /** The skins are painted here, one at a time, with the page's thread given back between them at the start
+   * (`pause`, ui/boot.ts): the turtle's alone took seconds. What is painted does not change. */
+  static async create(ctx: LifeContext, pause?: () => Promise<void>): Promise<Wanderers> {
+    const tier = ctx.quality.tier;
+    const seed = ctx.seed;
+    // (the turtle's skin is painted at full size only where the machine has the time and memory for it)
+    const turtle = turtleMaterial(turtleSkin(seed + 101, tier === "extreme" || tier === "ultra" || tier === "high" ? 2048 : 1024), ctx.medium);
+    await pause?.();
+    const manta = mantaMaterial(mantaSkin(seed + 202));
+    await pause?.();
+    const jelly = jellyMaterial(jellySkin(seed + 303));
+    await pause?.();
+    return new Wanderers(ctx, { turtle, manta, jelly });
   }
 
   private floorAt = (x: number, z: number): number => this.ctx.terrain.height(x, z);

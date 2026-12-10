@@ -46,9 +46,34 @@ the founder's look. Nothing was changed about it.
 
 ## What replaces the holding page
 
-The first release of the programme, deployed by the founder from the `university/` workspace: the same Worker name
-and the same custom domain, so nothing in DNS changes on that day. The release build must not carry the holding
-page's `noindex` unless the founder still wants the host closed to search engines.
+The programme's own Worker, `workers/university`, deployed by the founder with the programme's own workflows (added
+9 December 2026, on the founder's instruction). It has the same name and the same custom domain, so nothing in DNS
+changes on that day. It serves the live release from the bucket, under `university/` only, decides every header
+itself (a strict content security policy that allows only the inline scripts the release's manifest names), and keeps
+search engines out (`ROBOTS = "disallow"` in `workers/university/wrangler.production.toml`) until the founder changes
+that line.
+
+### The founder's steps (no agent starts any of them)
+
+1. **Actions, "Build Open Islamic Education", Run workflow.** Target `preview` (every lesson, each page labelled as an
+   unreviewed draft) or `release` (approved lessons only; it fails while nothing is approved, which is the state on
+   9 December 2026, and it needs the trust root in the secret `OIE_TRUST_YAML` and its SHA-256 in the variable
+   `OIE_TRUST_SHA256`). A push to `main` that changes `university/` builds a preview by itself. Note the run's number.
+2. **"Deploy Open Islamic Education to UAT"**, action `check` (writes nothing), then `release`, with that run's
+   number; tick `allow_preview` for a preview. The first run creates `islam-museum-university-uat` and the DNS record
+   and certificate for `uat-university.islam.museum`. Look at it there.
+3. **"Deploy Open Islamic Education to production"**, `check`, then `release`, with the same run number. It uploads
+   the release, reads it back and checks it, moves the pointer, and only then replaces the holding page's Worker with
+   this one, so the host never answers "nothing released". At most one production release an hour; `rollback` makes
+   the release before the live one live again.
+
+The museum's banner (`UNIVERSITY_IS_LIVE` in `site/src/components/Landing.astro`) was switched on by the founder's
+instruction of 9 December 2026, before the first release: it appears with the museum's next deploy, and until step 3
+it leads to the holding page. In UAT the museum's Worker rewrites its link to `uat-university.islam.museum`.
+
+The fourth outside review (9 December 2026) advised against a public banner and public deployment until learning
+has been tested and content reviewed; the founder decided otherwise, and the preview label, the banner's note and the
+closed search index are what keep the drafts from reading as a finished programme.
 
 ## To undo it
 

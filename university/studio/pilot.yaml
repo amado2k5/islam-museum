@@ -1,0 +1,22 @@
+# The private pilot route of the lesson studio (fifth review B2, sixth review B2 task 11): four 70-minute lessons,
+# 280 minutes of instruction. Order is a recommendation; "after" lists what a lesson builds on, so a learner with a
+# goal can start anywhere whose prerequisites are met. Pre- and post-tests (forms A and B, about 25 minutes each)
+# and the delayed form D are outside the 280 minutes and are not published.
+#
+# Every lesson here is an AI draft that no qualified person has reviewed; its source activity uses fictional records.
+id: pilot-280
+version: 0.1.0
+minutes: 280
+lessons:
+  - slug: isl101-01-01
+    goal: "Read an Arabic word by its root and pattern, and attribute a claim about a word to an exact source."
+    after: []
+  - slug: isl101-09-01
+    goal: "Read and write a double date, and convert a Hijri year to a Gregorian one to within a year, saying how exact the result is."
+    after: []
+  - slug: isl101-05-04
+    goal: "Read a reference to a report, name the reference work that answers each question about its chain, and keep a connected chain apart from a sound one."
+    after: [isl101-01-01]
+  - slug: arb101-03-01
+    goal: "Recognise and write the four positional forms of a letter, and tell which letters never join to the letter after them."
+    after: []
