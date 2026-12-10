@@ -1,0 +1,1988 @@
+{
+ "course": "SKL101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 403,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T16:49:14Z",
+  "chat_ended": "2026-12-10T17:14:57Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (139 findings): ChatGPT reported extracting all 403 pages and examining all 48 lessons, with the specification and modules 1-2 in detail and modules 3-12 in a targeted review. Round 2 (77 findings, ids SKL101-R2-*): a further pass over all 40 lessons of modules 3-12 at our request; ChatGPT said scrutiny was still uneven and not exhaustive line by line. Model not shown in the interface.",
+  "review_file": "reviews/SKL101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SKL101/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 36,
+   "medium": 151,
+   "low": 29
+  },
+  "total": 216,
+  "by_decision": {
+   "fixed": 214,
+   "rejected": 0,
+   "deferred-low": 2
+  }
+ },
+ "issues": [
+  {
+   "id": "SKL101-001",
+   "severity": "medium",
+   "location": "Course specification, terms: spacing",
+   "summary": "Glossary defined spacing as widening intervals only, though fixed separated intervals are also distributed practice.",
+   "decision": "fixed",
+   "reason": "Spacing gloss now reads: separating study or review sessions in time instead of massing them; widening intervals are one common schedule. Lesson 3.3 (another group) still introduces spacing through widening intervals and should be checked for the same definition.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-002",
+   "severity": "medium",
+   "location": "Course specification, terms: matn, primary source",
+   "summary": "Matn gloss gave only the base-text sense, and primary/secondary was defined by age rather than by the question.",
+   "decision": "fixed",
+   "reason": "Matn gloss now gives both senses (concise base text; in hadith, the wording as distinct from the isnad); primary and secondary source glosses now define the status relative to the question. Lessons in modules 4, 6 and 7 belong to other groups and were not edited.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-003",
+   "severity": "high",
+   "location": "Course specification, readings r9, r13-r15, r18; assessment",
+   "summary": "Free access is promised but several readings are purchase or library items and the bibliography needs five secondary sources.",
+   "decision": "fixed",
+   "reason": "Partial: r9, r13 and r14 notes now say they are optional further reading summarised in the lessons; scope_notes state that everything the lessons require is on the site, that library and purchase readings are optional, and that the bibliography can be compiled from open libraries and open-access journals with nothing bought. A ready-made free starter corpus for the bibliography was not supplied (that is new content, not an editing fix) and the notes say so plainly.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-004",
+   "severity": "high",
+   "location": "Course specification, assessment rubric",
+   "summary": "Mandatory elements (special citation forms, two search routes) sat at level 4 instead of level 3.",
+   "decision": "fixed",
+   "reason": "Level 3 of 'Finding' now requires the catalogue and open-library routes and level 3 of 'Citation' the special forms; level 4 now rewards explained choices of source and edition and citations that lead to the exact place. Lessons 12.1 and 12.3 (another group) repeat the rubric and need the same change.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-005",
+   "severity": "medium",
+   "location": "Course specification, final blueprint",
+   "summary": "O9 (and O4, O5) carry weight in the final blueprint but no final task assessed them.",
+   "decision": "fixed",
+   "reason": "Final description now names a note-taking task (O4), a search and title-page edition task (O5) and one 100-word annotation (O9, sampled; assessed in full by the assignment and scored separately). Weights unchanged.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-006",
+   "severity": "medium",
+   "location": "Course specification, assessment workload and timeline",
+   "summary": "Six weeks of contemporaneous log forces at least six calendar weeks, and 360 minutes is optimistic.",
+   "decision": "fixed",
+   "reason": "Brief and scope_notes now disclose the six-calendar-week constraint and allow the whole log if the course is finished sooner; the brief says the pieces are made in module practice and the 360 minutes estimate only final assembly, with many learners needing longer. Lessons 1.3, 5.4 and 12.2 (other groups) also say 'six weeks of your log'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-007",
+   "severity": "medium",
+   "location": "Course specification, reading r16; module 7.2",
+   "summary": "SIFT's four labels attributed to Caulfield's 2017 book, which used earlier names for the moves.",
+   "decision": "fixed",
+   "reason": "r16 note now says the 2017 book sets out four moves under other names and that the SIFT initials are Caulfield's later formulation, from 2019, used in Wineburg and Caulfield, Verified (2023), which lesson 7.2 also cites. No new reading entry was added (structure); lesson 7.2 belongs to another group.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-008",
+   "severity": "low",
+   "location": "Course specification, readings r11-r12",
+   "summary": "Original Ebbinghaus and Roediger/Karpicke experiments labelled secondary without qualification.",
+   "decision": "fixed",
+   "reason": "r11 and r12 notes now say each is an original research report, primary for the history of memory research and listed as secondary for this course's purposes; the primary source gloss explains the relativity. The kind field itself was left as it is (not an English value).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-009",
+   "severity": "medium",
+   "location": "Lesson 1.1, What the programme does not grant; cards",
+   "summary": "Ijaza defined too narrowly, as if always heard-and-corrected competence",
+   "decision": "fixed",
+   "reason": "Ijaza paragraph rewritten: authorisation to transmit or teach, many historical forms including the general ijaza and ijazas given to small children, a link in a chain rather than always proof of competence; states the programme grants no ijaza of any kind. Card updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-010",
+   "severity": "medium",
+   "location": "Lesson 1.1, Why the pages say draft",
+   "summary": "Absolute claim that programs cannot check truth",
+   "decision": "fixed",
+   "reason": "Section rewritten as 'What the status line says': distinguishes structural checks, mechanical factual checks and interpretation/attribution; states the checks actually run (programs, then a second AI review for released courses, per the founder's 10 Dec 2026 decision) and that no person reviews them and the AI review can miss errors. Passage, exercises, summary and cards updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-011",
+   "severity": "medium",
+   "location": "Lesson 1.1, Your work is recorded; pre1",
+   "summary": "Absolute privacy/restore claims",
+   "decision": "fixed",
+   "reason": "Narrowed to what the About page states: progress is kept in the browser and not sent to the site; it can be restored only from a copy the learner exported. Attributed to the About page rather than asserted as implementation fact.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-012",
+   "severity": "medium",
+   "location": "Lesson 1.1, What the programme does not grant",
+   "summary": "Universal claims about degrees, credit and fatwa licences",
+   "decision": "fixed",
+   "reason": "Qualified: degrees and credit are normally awarded by recognised institutions and arrangements differ by country; the programme is not accredited anywhere. Fatwa-licence comparison qualified as varying by place and period.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-013",
+   "severity": "low",
+   "location": "Lesson 1.1, Why this matters; Common mistakes",
+   "summary": "Unsupported 'commonest reason'; 24/80 is 30 per cent, not a third",
+   "decision": "fixed",
+   "reason": "'Commonest reason' removed; arithmetic stated as 24 hours, 30 per cent, here and in 1.2 pre1.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-014",
+   "severity": "medium",
+   "location": "Lesson 1.2, weekly plan",
+   "summary": "Maryam's 14-hour plan ambiguous",
+   "decision": "fixed",
+   "reason": "Plan now two hours Monday to Friday, four on Saturday, Sunday off (14 hours); narrative checked against it.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-015",
+   "severity": "medium",
+   "location": "Lesson 1.2, Why your estimate will be too short",
+   "summary": "Buehler denominator; later past-experience study omitted",
+   "decision": "fixed",
+   "reason": "Careful box notes the actual-time figure can only describe theses handed in and directs readers to the paper; 'on average' added; reserve section and Going further describe Buehler's later study in which relating past experiences to the prediction removed the optimistic bias on average.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-016",
+   "severity": "medium",
+   "location": "Lesson 1.2, c3 and worked example",
+   "summary": "Lesson overrun ratio applied to practice sets without basis",
+   "decision": "fixed",
+   "reason": "Exercise c3, its steps and the worked example now state explicitly that the ratio is applied provisionally to practice sets until one has been timed.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-017",
+   "severity": "medium",
+   "location": "Lesson 1.2, Read the source; hadith identifier",
+   "summary": "Muslim 782 (second version) vs museum record muslim-0783",
+   "decision": "fixed",
+   "reason": "Partial. Added a note and a 'note on numbers' paragraph explaining that the printed citation (782, Abd al-Baqi, second version) and the museum record's identifier differ, and why citing both matters. The suggested external URLs were not added: the authoring guide forbids links to other websites in the lesson body. The 782/783 mapping in the museum record is reported to the lead as a data-side question.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-018",
+   "severity": "low",
+   "location": "Lesson 1.2, weekly plan; q4",
+   "summary": "45-90 minute range conflicts with 120-minute sessions; rest day vs daily review",
+   "decision": "fixed",
+   "reason": "Range made a default, longer blocks allowed with breaks; day of rest defined as no new study, with review cards optional by the learner's choice.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-019",
+   "severity": "medium",
+   "location": "Lesson 1.3, An aim is not yet a goal; q5",
+   "summary": "Action goals called wholly in one's hands",
+   "decision": "fixed",
+   "reason": "Now 'more directly in your hands', but can still be interrupted; obstacles are logged without blame; q5 explain updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-020",
+   "severity": "medium",
+   "location": "Lesson 1.3, Read the source Q 59:18",
+   "summary": "English wording of verse not attributed to a translator",
+   "decision": "fixed",
+   "reason": "Attributed to Pickthall's 1930 translation as shown by the site's Qur'an reference.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-021",
+   "severity": "medium",
+   "location": "Lesson 1.3, Read the source Tirmidhi 2459",
+   "summary": "Al-Tirmidhi's hasan given without later disagreement; Umar and Maymun sayings unlabelled",
+   "decision": "fixed",
+   "reason": "Added named later assessments: critics judged the narrator Abu Bakr ibn Abi Maryam weak; al-Dhahabi, in his abridgement of al-Hakim's Mustadrak, rejected al-Hakim's authentication; al-Albani graded it weak. Al-Tirmidhi's judgement kept distinct as his. Sayings of 'Umar and Maymun now labelled 'attributed'. No edition page numbers added (none invented).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-022",
+   "severity": "low",
+   "location": "Lesson 1.3, study log; Summary",
+   "summary": "Overstated claims about log abandonment, recall as measure, nobody sees log",
+   "decision": "fixed",
+   "reason": "Conditional wording ('is likely to be abandoned'); one-sentence recall is 'a small sample, not a full measure'; learner decides where the log is kept and who sees it.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-023",
+   "severity": "low",
+   "location": "Lesson 1.3, worked example step 5",
+   "summary": "Cross-course pace applied; partial lesson counted as whole",
+   "decision": "fixed",
+   "reason": "Each remaining task estimated separately (about 55 + 112 + a provisional 112 minutes for the Arabic lesson, about 280 minutes).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-024",
+   "severity": "high",
+   "location": "Lesson 1.4, Step 4; worked example",
+   "summary": "Review time not budgeted in Salma's 10 hours",
+   "decision": "fixed",
+   "reason": "New paragraph 'Count this time in your plan'; worked example states review (about 10 minutes a day) and log time are outside her ten hours, and shows the recalculation if they were inside (about 8.7 hours of course work, about 30 weeks instead of 26). Result conditioned accordingly. Carry-through to 12.4 is outside my files and is reported to the lead.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-025",
+   "severity": "medium",
+   "location": "Lesson 1.4, Step 2; Read the source",
+   "summary": "Spacing evidence used to argue for concurrent courses",
+   "decision": "fixed",
+   "reason": "Concurrent courses described as a practical option, not a research finding, and distinguished from spacing within a subject and from interleaving.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-026",
+   "severity": "medium",
+   "location": "Lesson 1.4, q6 model",
+   "summary": "Light weeks recovered in one reserve week without stated capacity",
+   "decision": "fixed",
+   "reason": "Model rewritten with explicit hours: light weeks of 3 hours, hours lost, reserve week 12 recovering 6 hours, revised end of block 2 in week 12.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-027",
+   "severity": "medium",
+   "location": "Lesson 1.4, review time; q7 rubric",
+   "summary": "Daily review and minute thresholds enforced as universal rules",
+   "decision": "fixed",
+   "reason": "Labelled as adaptable starting defaults (most days, fixed days allowed, twenty minutes as a warning point, before new study where possible); q7 prompt and rubric accept daily or fixed-day schedules with counted minutes.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-028",
+   "severity": "medium",
+   "location": "Lesson 2.1, five works and their authors; q2; cards",
+   "summary": "Al-Zarnuji's death date treated as reliable",
+   "decision": "fixed",
+   "reason": "Table, paragraph, timeline label, q2 explain and card now say the date is uncertain, usually given as about 620/1223, 'early seventh/thirteenth century' being the safe form; same qualification in 2.2. No named biographical authority added (none verified).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-029",
+   "severity": "medium",
+   "location": "Lesson 2.1 and 2.2, evaluative claims; usual plan",
+   "summary": "'Most widely copied', 'most orderly', fixed common order",
+   "decision": "fixed",
+   "reason": "'Most explicitly structured' (2.1, 2.3 and its summary); 2.2 opening now 'one of the most widely copied'; plan described as recurring themes, often in a similar order but not a fixed sequence, with al-Zarnuji's lack of a teacher chapter used to show variation.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-030",
+   "severity": "high",
+   "location": "Lesson 2.1, Read the source; sayings of Ibn Sirin and Makhlad",
+   "summary": "Collective attribution; reliance on earlier books asserted; translation to quote",
+   "decision": "fixed",
+   "reason": "Partial. Cite now says al-Khatib gives them with chains and Ibn Jama'a without; the unproven claim that Ibn Jama'a relied on al-Khatib is removed (stated only as a likely, unshown source); commentary separates where a saying is found, whether its chain is sound (not assessed here) and whether the figure said it; English labelled a course paraphrase. Arabic text, edition, page and report numbers were not supplied: none verified, and the lesson now says they vary by edition and are not given.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-031",
+   "severity": "medium",
+   "location": "Lesson 2.1, Why conduct comes first; q6",
+   "summary": "Model denies obedience without acknowledging prescribed deference",
+   "decision": "fixed",
+   "reason": "Learn text and q6 model now acknowledge that the manuals ask for deep deference and obedience (as 2.3 shows), alongside the teacher's duties, and distinguish stated religious aims from social effects; rubric updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-032",
+   "severity": "low",
+   "location": "Lesson 2.1, other works and traditions",
+   "summary": "Titles missing for Ibn Sahnun and al-Nawawi; alternative date unsourced",
+   "decision": "fixed",
+   "reason": "Partial. Added Adab al-mu'allimin and al-Tibyan fi adab hamalat al-Qur'an (Munyat al-murid was already named; Twelver label kept). No biographical source added for the alternative date of al-Shahid al-Thani; none verified.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-033",
+   "severity": "high",
+   "location": "Lesson 2.2, four kinds of evidence; Common mistakes",
+   "summary": "Scholar's saying 'not binding' and poetry 'establishes nothing' erase usul distinctions",
+   "decision": "fixed",
+   "reason": "Narrowed to one later scholar's study advice; notes that Sunni usul al-fiqh counts ijma' as a source and debates the authority of a Companion's opinion, and that scholars of language cite early verse as linguistic evidence; in this book poetry illustrates a point of conduct. Common-mistakes line narrowed accordingly.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-034",
+   "severity": "high",
+   "location": "Lesson 2.2, chapter 5; q1",
+   "summary": "'Religion is firm' report: no locator or grading; q1 treats it as prophetic",
+   "decision": "fixed",
+   "reason": "Now 'a report al-Zarnuji ascribes to the Prophet'; a short form ascribed through Anas ibn Malik is in Ahmad's Musnad, other versions exist, critics differed over the chains; the lesson states it has not verified the report and grades nothing. q1 item and why say the category reflects how he presents it, soundness unsettled. No report number given (not verified).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-035",
+   "severity": "medium",
+   "location": "Lesson 2.2, chapter 2; worked example; chapter 5",
+   "summary": "'Not found' claim without search record; mediated sayings as direct speech",
+   "decision": "fixed",
+   "reason": "Replaced with 'al-Zarnuji gives no source and this lesson does not supply one or report a search'; table note now 'No source given; standing not established here'. Al-Shaybani, Abu Hanifa, Ibn 'Abbas and the teacher's saying now introduced as what al-Zarnuji reports or attributes; same for Ibn 'Abbas in 2.4.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-036",
+   "severity": "medium",
+   "location": "Lesson 2.2, how to read each passage; summary",
+   "summary": "Passages are selected paraphrases; summary gives imperatives",
+   "decision": "fixed",
+   "reason": "Partial. Passages now described as selected, abridged close paraphrases located by chapter, with context left out, to be quoted as the course's paraphrase and compared with von Grunebaum and Abel. Every normative summary bullet now begins with al-Zarnuji's attribution. Original Arabic excerpts were not added: no verified edition text was available and the lesson must not type unverified source text.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-037",
+   "severity": "low",
+   "location": "Lesson 2.2, author and book",
+   "summary": "1709 Latin edition and post-593 inference unreferenced",
+   "decision": "deferred-low",
+   "reason": "Low severity. The suggested catalogue URL cannot be used (no external links in the lesson body) and was not verified; a proper printed reference for the 1709 edition and the exact passage for the terminus can be added in a later pass.",
+   "commit": null
+  },
+  {
+   "id": "SKL101-038",
+   "severity": "high",
+   "location": "Lesson 2.3, student with himself; q2; c1; cards; summary",
+   "summary": "Eight-hour sleep ceiling memorised as a rule",
+   "decision": "fixed",
+   "reason": "'So long as no harm comes to his body or his mind' carried into the passage commentary, c1 item, q2 explain, q6 model, card and summary; Careful box states it is a fourteenth-century regimen, not modern sleep advice, that adults' needs differ and that the course asks no one to sleep less.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-039",
+   "severity": "high",
+   "location": "Lesson 2.3, student with teacher",
+   "summary": "No distinction between correction and abuse",
+   "decision": "fixed",
+   "reason": "Added that the passage is a historical text within a reciprocal relationship, not presented as a requirement to accept mistreatment, abuse or coercion, and not used to judge any learner.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-040",
+   "severity": "medium",
+   "location": "Lesson 2.3, books; summary",
+   "summary": "Ritual purity and book order given as unqualified instructions",
+   "decision": "fixed",
+   "reason": "Inspecting and copying now attributed ('He advises'); added note that these are one Shafi'i and one Hanafi author's counsels, not presented as their schools' legal positions or as rules for Sunni learners, with legal questions referred to the law courses; summary bullets now attributed to Ibn Jama'a.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-041",
+   "severity": "low",
+   "location": "Lesson 2.3, why books needed care",
+   "summary": "Every copy added mistakes; no copy trusted until checked",
+   "decision": "fixed",
+   "reason": "Now: copying could introduce or correct errors; the manuals teach collation as the ideal; surviving manuscripts show some copies checked carefully and others not.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-042",
+   "severity": "high",
+   "location": "Lesson 2.4, habit 1; q5; q6",
+   "summary": "Course's own reading list scored as independent confirmation",
+   "decision": "fixed",
+   "reason": "q6 item relabelled '1 (one source only)' with explain; habit 1 now separates checking that the lesson reported its book accurately from independently confirming the fact, and says the course's own reading list is not a second witness; q5 explain updated likewise.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-043",
+   "severity": "high",
+   "location": "Lesson 2.4, three habits; q7",
+   "summary": "Assessed task depends on finding a teacher and weekly recitation",
+   "decision": "fixed",
+   "reason": "q7 part 3 and rubric now require, for the second habit, a precisely worded question that needs a teacher and the reason a book cannot settle it; model no longer claims weekly recitation. Added that the programme does not assess whether the learner has found a teacher and cannot arrange one. The historical description in the worked example is kept as narrative.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-044",
+   "severity": "high",
+   "location": "Lesson 2.4, Moses narrative",
+   "summary": "Inline Arabic of Q 28:27; no visible verse reference",
+   "decision": "fixed",
+   "reason": "Partial. The source uses [[quran:28:27]], the site's canonical Tanzil reference, not authored Arabic; the Arabic in the PDF is the rendered reference. Added a visible 'Qur'an 28:27' before the reference so the sura and verse appear in the prose.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-045",
+   "severity": "medium",
+   "location": "Lesson 2.4, Abu Dawud 336",
+   "summary": "Narrators' sincerity asserted as fact",
+   "decision": "fixed",
+   "reason": "Now 'the report does not tell us what they intended; it describes them as answering without knowing'; Ibn Hajar's judgement kept, and the lesson says it does not treat the story as a settled account of what happened.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-046",
+   "severity": "high",
+   "location": "Lesson 2.4, worked example China saying; sources",
+   "summary": "Unnamed reference work; scholars' judgments unlocated; awarded V",
+   "decision": "fixed",
+   "reason": "Reference work named as al-Sakhawi's al-Maqasid al-hasana, entry on the saying, with a source-list entry. The note now separates what was checked (that al-Sakhawi's entry reports al-Bayhaqi's and Ibn al-Jawzi's judgments) from the judgments themselves, marked '1' until seen in their own books. No page or edition numbers invented. Coordination with 7.3 reported to the lead.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-047",
+   "severity": "medium",
+   "location": "Lesson 2.4, what tradition did not say",
+   "summary": "Ibn Ridwan-Ibn Butlan dispute unsourced; analogy presented as alignment",
+   "decision": "fixed",
+   "reason": "Added source entry for Ibn Abi Usaybi'a, 'Uyun al-anba' fi tabaqat al-atibba', entries on the two men; analogy now marked as the course's comparison, not the religious authors' own position in that quarrel. No page numbers given.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-048",
+   "severity": "medium",
+   "location": "Lesson 3.1, what Ebbinghaus did; curve; cards",
+   "summary": "'First' to measure; 'always' quicker; curve used to set review timing",
+   "decision": "fixed",
+   "reason": "Now 'usually counted the pioneering systematic experimental measurement'; savings 'on average'; inference about timing replaced by a statement that the curve alone does not set timing (spacing experiments do) and that long waits mean much has faded. Card and the 3.2 self-test question reworded.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-049",
+   "severity": "medium",
+   "location": "Lesson 3.1, meaningless material; c2",
+   "summary": "Learning effort conflated with retention",
+   "decision": "fixed",
+   "reason": "Text separates the poetry finding (learning effort) from retention, noting later research generally found meaningful material better retained as a separate result; c2 distractor changed to a learning-effort claim with matching feedback.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-050",
+   "severity": "low",
+   "location": "Lesson 3.1, replication; c-match",
+   "summary": "Murre and Dros said to use Ebbinghaus's intervals and match closely",
+   "decision": "fixed",
+   "reason": "Now 'intervals comparable to Ebbinghaus's', a curve of 'broadly the same form' with irregularities the authors discuss, including a feature around one day; match item updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-051",
+   "severity": "low",
+   "location": "Lesson 3.1, opening; self-test",
+   "summary": "Assumed two-week interval and typical recall; test 'tells the truth'",
+   "decision": "fixed",
+   "reason": "Opening made an optional prediction with an interval that depends on pace; 'many learners produce fewer than they predicted'; the test gives 'an honest sample'. Related 3.4 pre2 item qualified to Ebbinghaus's material.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-052",
+   "severity": "medium",
+   "location": "Lesson 3.2, retrieval definition; table; cards",
+   "summary": "Retrieval limited to production; restudy as passive; 'each time'",
+   "decision": "fixed",
+   "reason": "Distinguishes free recall, cued recall and recognition, notes multiple choice can help especially with feedback, favours effortful recall with checking; 'usually makes it easier'; restudy defined for the experiments and noted as not necessarily passive; table and card updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-053",
+   "severity": "medium",
+   "location": "Lesson 3.2, opening; experiment notes",
+   "summary": "Laboratory result extrapolated; unsuccessful retrieval with feedback neglected",
+   "decision": "fixed",
+   "reason": "Opening frames the 2006 study as a laboratory comparison with short passages and says application depends on material and task; the note now says no feedback was given in that design and that unsuccessful attempts followed by the answer, and pretesting, can help, as separate findings dependent on feedback.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-054",
+   "severity": "low",
+   "location": "Lesson 3.2, desirable difficulties; sources",
+   "summary": "Only a popular book cited for Bjork; mechanisms stated as fact",
+   "decision": "fixed",
+   "reason": "Added source: Bjork 1994, 'Memory and Metamemory Considerations in the Training of Human Beings', in Metcalfe and Shimamura (eds), Metacognition, MIT Press, 185-205. Mechanisms labelled hypotheses; added that a difficulty is desirable only if it improves later learning; card and explain updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-055",
+   "severity": "medium",
+   "location": "Lesson 3.3, spacing; Careful box; summary; q5; and 3.4",
+   "summary": "Widening intervals presented as necessary or optimal",
+   "decision": "fixed",
+   "reason": "Separates the distributed-practice finding from the chosen schedule; widening intervals presented as a common, adjustable default, with equal gaps also able to work and comparisons mixed; Careful box, q5 explain, summary and Read-the-source note updated; same correction carried into 3.4 (comparison paragraph, calendar step, q2, summary, card).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-056",
+   "severity": "medium",
+   "location": "Lesson 3.3, worked example card boxes",
+   "summary": "Card A box-4 timing conflated global calendar and per-card interval",
+   "decision": "fixed",
+   "reason": "Card A is now seen on the second Sunday (box 4's first due day), one week later, then moves to box 5; text explains that with a box calendar the first wait depends on when the box is next due, and that per-card dating gives exact intervals; counts corrected (card A four times; most cards in boxes 3 to 5); interval description made approximate.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-057",
+   "severity": "medium",
+   "location": "Lesson 3.3, evidence ratings; cards; summary",
+   "summary": "Low utility reduced to little benefit",
+   "decision": "fixed",
+   "reason": "Ratings described as the authors' 2013 overall judgments of utility (generalisability), distinguished from effect size in one study, with imagery and trained summarising as examples of narrow benefit; summary, card and classify feedback updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-058",
+   "severity": "medium",
+   "location": "Lesson 3.4, routine in Qur'an schools; summary",
+   "summary": "Sabaq/sabqi/manzil unsourced; Boyle used as adjacent support",
+   "decision": "fixed",
+   "reason": "Partial. No published source for the South Asian three-part routine could be verified, so the lesson now says it describes common report, gives no published study and the table should be treated as a single unverified description; Boyle's study is stated to concern Morocco, Yemen and Nigeria and not to document these terms; summary bullet qualified.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-059",
+   "severity": "medium",
+   "location": "Lesson 3.4, inherited routine; matching; c1",
+   "summary": "Manuals said to agree on exact sequence; repetition equated with retrieval",
+   "decision": "fixed",
+   "reason": "Steps now 'recur across the manuals, each stressing different ones'; step 2 attributed separately (Ibn Jama'a: correct before memorising; al-Zarnuji: write only what is understood) and notes Qur'an memorisation often precedes understanding; repetition counts as retrieval only without looking; claims that experiments 'support' the routines softened to resemblance, as the course's comparison. The solo calendar (q7) already is the practical task.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-060",
+   "severity": "low",
+   "location": "Lesson 3.4, worked example step 6",
+   "summary": "Day 5 load misdescribed",
+   "decision": "fixed",
+   "reason": "Day 4: one new portion and two reviews (A and C); day 5: two reviews (B and D), no new portion.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-061",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, Learn: survey; Summary",
+   "summary": "Survey treated as yielding a main claim even for complex, unheaded or translated texts.",
+   "decision": "fixed",
+   "reason": "The main claim is now a working hypothesis to test while reading; added a fallback (table of contents, opening and closing pages, 'not yet clear') and permission to take longer; Summary and review card updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-062",
+   "severity": "low",
+   "location": "Module 4, Lesson 4.1, Read the source; sources",
+   "summary": "Robinson and Adler given as course summaries; course timing not distinguished from Robinson's.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says its timings are the course's adaptation, since Robinson's survey is a glance of about a minute, and the Adler citation is corrected to part 1, chapter 4 (inspectional) and part 2 (analytical). No page excerpts were added: none can be verified here.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-063",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Learn: Three layers; worked example",
+   "summary": "Marginal notes assumed to be a formal gloss by a named third author.",
+   "decision": "fixed",
+   "reason": "Added a paragraph on what else margins hold (author's additions, copyists' corrections, editors' or readers' notes) and how to test authorship; the worked example now records unattributed notes as 'author not identified'; added a common mistake.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-064",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.2, Worked example: Ajurrumiyya",
+   "summary": "Worked example uses an unspecified commentary page as if real.",
+   "decision": "fixed",
+   "reason": "Partial: the example is now labelled as a typical page built to show the procedure, not a transcription; it gives the actual opening definition of the Ajurrumiyya (al-kalam huwa al-lafz al-murakkab al-mufid bi-l-wad') and tells learners to record commentator, edition and page. No edition-level excerpt or new answer-keyed exercise was added: none can be verified here.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-065",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Read the source: Nawawi and Ibn Rajab",
+   "summary": "Generic citations; Nawawi as compiler not separated from the Prophet as speaker.",
+   "decision": "fixed",
+   "reason": "Added that the words are the Prophet's, reported by 'Umar and recorded by al-Bukhari and Muslim, with al-Nawawi as compiler; added the Arabic edition and pages from the museum record passage/arbaun-01 (Dar Ibn Kathir 1429/2008, pp. 29-69) to the source and the passage cite.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-066",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Learn: parts of an article; Summary",
+   "summary": "Article structure presented as universal; notes as every source relied upon.",
+   "decision": "fixed",
+   "reason": "The table is now a pattern, with examples of humanities essays, older studies and edition introductions that depart from it; notes 'cite' rather than list every source relied on, with a paragraph on cited works that do not support the thesis; q2, Summary and card updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-067",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Read the source: Roediger/Karpicke abstract",
+   "summary": "Evaluating an article from an abstract summary alone.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says an abstract summary is not enough to evaluate an article and that the worked example and q6 need the article itself; the worked example says its points come from the method and results sections, to be checked there. No excerpts were added (copyrighted article).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-068",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.4, Learn: Step 3; Read the source; assignment",
+   "summary": "The close reading is done on the course's own summary of Ibn Khaldun.",
+   "decision": "fixed",
+   "reason": "Partial: added a 'What you need' paragraph saying the passages are course summaries and the close reading must be done on the section (Rosenthal vol. 3, chapter 6, or Arabic), checking the summary against it; Step 3, 'What they do not show', the worked-example claim and q7 now say this. No excerpt with verified page numbers was added.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-069",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, Worked example; Summary",
+   "summary": "Malaka compressed; sections mixed; 'nothing is added' overclaims.",
+   "decision": "fixed",
+   "reason": "Added a note that all seven points come from the one section on teaching (the separate severity section is not summarised), that point 7 is the course's compression of his account of malaka, and that the three passes are his model, with exceptions he names; the worked-example claim was softened.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-070",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.1, Worked example: quotation, paraphrase and summary",
+   "summary": "The model quotation is only an instruction, and the locators are '(3:same page)'.",
+   "decision": "fixed",
+   "reason": "The worked example now quotes the course's own English summary verbatim with a real locator (SKL101 5.1, Read the source) and says whose English it is. The paraphrase and summary cite the same locator, and it explains how to do the same with Rosenthal. The placeholder 'p. __' citations in exercises c1 and q4 were replaced in the same way.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-071",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Learn: four kinds of note",
+   "summary": "Quotation defined as the author's words; paraphrase defined by length.",
+   "decision": "fixed",
+   "reason": "Quotation is now the exact words of the text, the author's or a named translator's. Paraphrase is defined by keeping the meaning in independent wording and may be shorter or longer. The table, the follow-up paragraph, the q6 model, the Summary and the review card were updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-072",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, Learn: concept map and divided page",
+   "summary": "Claim that maps drawn from memory gain most is too categorical.",
+   "decision": "fixed",
+   "reason": "Scoped the Karpicke and Blunt finding to a comparison of two methods on short science texts. Separated the two purposes, organising (open-text mapping is useful) and recall. Mapping from memory is now framed as the course's suggestion for review. Summary, common mistakes and the q2 feedback were updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-073",
+   "severity": "low",
+   "location": "Module 5, Lesson 5.2, Worked example; your turn",
+   "summary": "No accessible text-only divided-page template; oral-only recall.",
+   "decision": "fixed",
+   "reason": "Added a text-only sequential CUE/NOTES/SUMMARY template for screens and screen readers, and allowed answering cues in writing as well as aloud.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-074",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3, Learn: Taqyid al-'ilm; Sayd al-khatir",
+   "summary": "No chronology or distinction of kinds of writing; Sayd al-khatir treated as a typical notebook.",
+   "decision": "fixed",
+   "reason": "Partial: added al-Khatib's date and Schoeler's distinction between private notes and books for readers, with a broad chronology attributed to Schoeler. Sayd al-khatir is now one author's collection of reflections, not evidence of a standard notebook system, and the Read-the-source passages are labelled as whole-work summaries. Section locators were not added (not verifiable here).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-075",
+   "severity": "low",
+   "location": "Module 5, Lesson 5.3, Learn: Luhmann; linking notes",
+   "summary": "Benefits of linked notes framed as guaranteed; Luhmann's case treated as evidence.",
+   "decision": "fixed",
+   "reason": "Luhmann's case is now one scholar's experience, not experimental evidence, and the method is presented as optional. 'Help' became 'can help' in the Learn section and the Summary. Also changed 'as the module practice asks' to the planned practice set.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-076",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, Learn: portfolio; worked example",
+   "summary": "Portfolio assumes desktop folders; phone-only or paper learners excluded.",
+   "decision": "fixed",
+   "reason": "Sections may now be phone notebooks or tags, a single plain-text index or a paper binder, and what counts is that each piece can be found and its date and source seen. The naming pattern can go in a note's title, and the worked example says the same filing works on phone or paper. Also added that feedback is optional in this solo, self-paced course.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-077",
+   "severity": "low",
+   "location": "Module 5, Lesson 5.4, Worked example: file naming and index",
+   "summary": "Specific 2026 dates look like deadlines; examples lack extensions.",
+   "decision": "fixed",
+   "reason": "Examples are labelled as invented dates and now show extensions and a version suffix. The worked example says its dates are not deadlines and that learners should use their own dates, whenever they started.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-078",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1, Learn: Why end with a primary source",
+   "summary": "Every claim and fact said to rest on primary sources; primary sources treated as proof.",
+   "decision": "fixed",
+   "reason": "The choice of source now depends on the question: for questions about modern scholarship or science, the studies are the primary material. Added three limits: cite where a claim was actually taken from, a primary source is evidence not proof, and say so when you cannot reach the sources. q2, the q6 rubric and model, the Summary, the review card and the common mistakes were updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-079",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, Learn: search engines; search terms",
+   "summary": "Search engines said to rank by popularity; catalogue always the best first step.",
+   "decision": "fixed",
+   "reason": "Ranking now uses many signals that differ by engine, and a high rank is no guarantee of quality. A search engine is named as right for known items, quick facts and recent material, and as usually weaker for exploring an unfamiliar topic. q4, the review card and the common mistakes were scoped to match.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-080",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, Learn: Six works; worked example",
+   "summary": "EI publication dates and 'twelve volumes' unqualified.",
+   "decision": "fixed",
+   "reason": "EI1 is now four volumes 1913-1936 with a supplement in 1938. EI2 is issued in fascicles and bound as eleven volumes and a supplement volume dated 1960-2004, with later indexes. Learners cite the year on the volume they use. Updated the review card, the 'old works' line and the EI2 cites in 6.1 and 6.2. The Brill guide ChatGPT cited could not be fetched (HTTP 403), so no fascicle start year was added.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-081",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.2, Worked example: al-Zuhri",
+   "summary": "Example asserts what two unread entries say and claims the dates are confirmed.",
+   "decision": "fixed",
+   "reason": "The example is now labelled as a model of the procedure whose details were not checked against the volumes. The 'confirmed' claim was removed, each step tells learners what to check and record (entry author, volume, page), and only the commonly given death year 124/742 is kept, labelled as usual.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-082",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, Learn: Six works; access",
+   "summary": "'Six works' counts Brockelmann and Sezgin as one; subscription access not mentioned.",
+   "decision": "fixed",
+   "reason": "The list is now 'six entries', with a note that the fifth pairs two works, seven in all, and the intro sentence is adjusted. Added an Access paragraph naming the subscription products and the freely available older volumes, and telling learners to log which works they could not consult.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-083",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Learn: Scans and retyped texts",
+   "summary": "Mandatory scan/print citation rule excludes born-digital editions and lawful retyped-only access; scans can be faulty.",
+   "decision": "fixed",
+   "reason": "The rule is now a recommended practice: prefer an identified edition, and born-digital editions are citable. A retyped-only text is cited as what it is (collection, address, date, claimed edition and locator), with a note that it was not checked against print. Scans can be incomplete. q2, q4, the q7 model, the Summary, the review card and the common mistakes were updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-084",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Learn: Lawful copies",
+   "summary": "Universal legal-risk assertion; public domain not distinguished from open access.",
+   "decision": "fixed",
+   "reason": "Removed the legal-risk claim and said the course gives no legal advice. Added practical guidance (access is not permission to redistribute; respect licences) and distinguished public domain from open access. Open-access publisher copies were added to the preferred options.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-085",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, Worked example: Book A",
+   "summary": "Wüstenfeld described simply as two volumes.",
+   "decision": "fixed",
+   "reason": "Book A and the source cite now describe two volumes in three parts: vol. 1, the Arabic text, in two parts (1858, 1859) with continuous pagination, and vol. 2 (1860), the introduction, notes and indexes. Learners cite vol. 1 and its page and look for both parts when searching. Related lessons 9.3 and 11.2 belong to other groups and were not edited.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-086",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, Worked example: Books B and C",
+   "summary": "Thin unannotated volume ruled an abridgement; tahqiq label taken as proof of critical quality.",
+   "decision": "fixed",
+   "reason": "Book B now notes that 'tahqiq' alone does not prove a critical edition, and the Learn section says the same. Book C is classed as 'uncertain', with tests (contents, opening and ending, one passage compared) to tell abridgement from a compact full reprint, and the record step allows 'uncertain'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-087",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.1, Learn: verification in Qur'an 49:6",
+   "summary": "Lesson generalised 49:6 (news from a fasiq) to anyone of unknown reliability as a duty in the museum's voice.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph: the verse names news from a fasiq; al-Tabari's reading is attributed; the hadith critics' extension to unknown narrators is attributed to them (Brown); the modern general habit is labelled an inference beyond the verse's wording, with no ruling. Variant reading tathabbatu was already present. No page reference to al-Tabari added (not verifiable here).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-088",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, From isnad to modern claims",
+   "summary": "Finding the origin was presented as if it established reliability and wording.",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating provenance, wording, reliability and independence, with an explicitly invented example of a fully traced but false claim. Also removed 'as the module practice asks' (module practice sets are not on the site).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-089",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, SIFT and how much checking is enough",
+   "summary": "A minute of lateral reading called usually sufficient; study generalised beyond its tasks.",
+   "decision": "fixed",
+   "reason": "Gave the study's sample (10 fact-checkers, 10 historians, 25 students, a handful of live web tasks) and scoped the results to those tasks; recast the minute of lateral reading as triage and separated source reputation from claim-level verification. Also aligned SIFT with Caulfield's later (around 2019) formulation, not the 2017 textbook, in the text, the source cite and a review card.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-090",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, An old habit in a new form",
+   "summary": "Hadith criticism and lateral reading equated; Muslim's duty to disclose weakness stated without attribution.",
+   "decision": "fixed",
+   "reason": "Attributed the statement to Muslim's introduction (the scholars took it on themselves to disclose transmitters' faults because of the danger), reported not restated as a rule, and added a paragraph on the limits of the analogy (specialised discipline vs quick web check; method not rigour). Summary bullet adjusted. No printed page given.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-091",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3, date conversion table, c3/q3",
+   "summary": "Formula used to infer year spans; 150 AH given as 767 only.",
+   "decision": "fixed",
+   "reason": "Table column now 'Span, from a conversion table'; 150 AH corrected to 767-768 in the table and in q3; text says spans and days come from a named table or converter, notes tabular vs observed months and Julian dates before 1582, and keeps the death-date pair 150/767 as separately sourced. Summary updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-092",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3, Learn and worked example: China hadith",
+   "summary": "Assessments cited by work only; later collections called 'the origin'.",
+   "decision": "fixed",
+   "reason": "Partial: 'origin' replaced by 'earliest attestation located in this check; origin not established'; added that the judgements concern the China wording (the 'obligation on every Muslim' sentence is assessed separately) and an instruction to record edition and volume/page or report number. Exact pages/report numbers for al-Bayhaqi and Ibn al-Jawzi were not added, since they could not be verified here and must not be invented.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-093",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, picture case",
+   "summary": "Holder's catalogue called the origin; reverse search may surface later copies.",
+   "decision": "fixed",
+   "reason": "Catalogue entry now 'the holder's attribution'; warned that reverse search can find only later copies; added a step separating object provenance, photographic provenance, catalogue attribution and caption; asked for accession number and date range.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-094",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.4, five claims",
+   "summary": "Picture task has no image or URL; claims lack real source addresses.",
+   "decision": "fixed",
+   "reason": "Stated that the five claims are practice claims and their bracketed settings are not real addresses; gave a text-only version of the picture task (find reports calling a manuscript 'the oldest Qur'an', then the holder's catalogue entry with accession number and date range) and aligned the q6 model answer. Supplying a rights-cleared image is outside what editing can do.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-095",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, confidence scale and worked example",
+   "summary": "No category for a contradicted claim; worked example switches propositions.",
+   "decision": "fixed",
+   "reason": "Added 'contradicted by the evidence' as a separate finding outside the three support levels (which come from SIR101 and were kept), with a corrected claim getting its own level; worked example now records the original claim as contradicted and the corrected claim as well supported. Summary updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-096",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.1, worked example: fair restatement",
+   "summary": "The 'fair restatement' weakened the author's claim; death date used as composition date.",
+   "decision": "fixed",
+   "reason": "Step 5 now restates the claim at full strength; a separate step 6 offers the qualified revision as the reader's own proposal, with an explanation of the difference. Evidence step now says a death date only bounds composition, which is a separate question.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-097",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, worked example: Ibn Ishaq criticism",
+   "summary": "Malik's criticism and others' acceptance given without named sources or the sira/hadith distinction.",
+   "decision": "fixed",
+   "reason": "Named al-Khatib al-Baghdadi's Tarikh Baghdad and al-Dhahabi's Siyar as reporting Malik's words in the context of a quarrel; attributed to Ahmad b. Hanbal the reported distinction (relied on for maghazi/sira, not legal reports); added that author reputation and report reliability are different questions. No passage/page numbers added.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-098",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.2, worked example: mawlid",
+   "summary": "Unsourced 'millions' and 'many' scholars; Fatimid context unlabelled; works cited generically.",
+   "decision": "fixed",
+   "reason": "Marked 'millions' as unsourced and dropped it from the rewrite ('widely kept'); 'many' changed to 'some'; Fatimid court labelled Isma'ili Shi'i and kept apart from later Sunni celebrations (Irbil under Muzaffar al-Din, d. 630/1233); named al-Suyuti's Husn al-maqsid fi 'amal al-mawlid and al-Fakihani's al-Mawrid fi al-kalam 'ala 'amal al-mawlid, noting al-Suyuti answers al-Fakihani. No verdict. Passage-level references not added (not verifiable here).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-099",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, is and ought",
+   "summary": "Ambiguous sentences like 'established part of Islam' forced into a binary.",
+   "decision": "fixed",
+   "reason": "Added a paragraph on mixed and ambiguous sentences (historical, reported classification, normative) and how to split them; the worked example now marks the clause as ambiguous plus prescriptive.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-100",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, worked example: Sufism bias",
+   "summary": "Unnamed scholar and commentary; unclear whether fictional; Sufism treated as one proposition.",
+   "decision": "fixed",
+   "reason": "Labelled the case as invented (nothing to look up) and added in the guard that 'Sufism' covers many teachers, practices and texts and has to be defined.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-101",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, four biases; review cards",
+   "summary": "Biases diagnosed from one anecdote without rival explanations.",
+   "decision": "fixed",
+   "reason": "Added a section 'A name is a hypothesis, not a diagnosis' (group-level research vs personal diagnosis, rival explanations, distinguishing check); worked example now says 'may be consistent with' and adds a rival-explanation step; added a common mistake and a summary bullet. Also replaced the claim that the programme asks for peer review (the course is self-paced and solo) with a solo alternative.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-102",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.4, worked example: newsletter",
+   "summary": "Rewrite invented counts, a free offer and survey numbers, and softened the measured outcome.",
+   "decision": "fixed",
+   "reason": "The rewrite now uses only what the newsletter gives and says which numbers are missing; a separate step lists what a fuller version would need from the publisher, keeping the survey's own wording 'changed their life'. No invented figures remain.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-103",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, population and causation",
+   "summary": "Randomised experiments called the strongest test; observational studies limited to association.",
+   "decision": "fixed",
+   "reason": "Randomisation now 'powerful when feasible and well run'; added natural experiments and other observational designs that need stated assumptions, plus sample selection and uncertainty; updated c3 explanation, q5 cloze sentence, summary and review card.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-104",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, worked example: plagiarism",
+   "summary": "Advised citing the Muqaddima even if not consulted; declared plagiarism on a hypothetical.",
+   "decision": "fixed",
+   "reason": "Verdict made conditional on the supposed textbook wording; distinguished copying, close paraphrase and inadequate citation (the supposed case is near-exact copying); fix now says cite only what you read and use 'as summarised in [textbook, page]' otherwise.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-105",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, scholarly trust and sariqa",
+   "summary": "Classical sariqa equated with modern plagiarism.",
+   "decision": "fixed",
+   "reason": "Added that sariqa discussions in poetry (al-Qadi al-Jurjani's al-Wasata, Ibn Rashiq's al-'Umda) praised improving a borrowed motif and expected no acknowledgement, that prose incorporation conventions differed, and that the programme applies the modern academic rule. Summary changed from 'condemned sariqa' accordingly.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-106",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, Chicago/Turabian style",
+   "summary": "17th edition presented as general rules; 18th edition (2024) changes not mentioned.",
+   "decision": "fixed",
+   "reason": "Named the course's house style as adapted from the 17th edition, noted that the 18th edition (2024) makes place of publication optional and no longer requires chapter page ranges, explained why the course keeps the place, and told learners to follow other venues' styles; 'current edition' on ibid. changed to '17th edition'; review card updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-107",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, worked example: Guillaume",
+   "summary": "Two pages claimed but 'page' placeholder used; no reprint identified.",
+   "decision": "fixed",
+   "reason": "Partial: labelled the example as a template with bracketed placeholders for the first and second pages and for a later printing's imprint, taken from the learner's own copy. Concrete pages and a specific reprint were not supplied, because the lesson cannot know the learner's copy and invented page numbers would be unsupported.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-108",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.3, classical citation; worked example",
+   "summary": "Death date said to tell when a work was written; worked notes left numbering and Ibn Hisham page as placeholders.",
+   "decision": "fixed",
+   "reason": "Death date now 'locates the author approximately in time and shows the work, if correctly attributed, was composed before it', with attribution/redaction caveat. Note on sources now names the 'Abd al-Baqi continuous numbering of al-Bukhari (Fath al-bari printings). The Ibn Hisham volume/page was not supplied (not verifiable here); the step now says plainly that the model numbers show form only and the page must come from the learner's copy.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-109",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, Read the source: hadith 1",
+   "summary": "Nawawi's hadith 1 wording presented as al-Bukhari no. 1, though Bukhari no. 1 lacks a clause.",
+   "decision": "fixed",
+   "reason": "Passage cite now names al-Nawawi's al-Arba'un hadith 1; the introduction says al-Bukhari no. 1 is a shorter wording lacking the clause on emigrating for God and His Messenger, the fuller wording being elsewhere in al-Bukhari and in Muslim no. 1907, and tells learners to name version, edition and translation; q6 model adjusted. The same fix was applied to the identical passage block in lesson 7.3.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-110",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, transliteration; worked example",
+   "summary": "ALA-LC romanisation conflated with authorised heading; simplified system's losses not stated.",
+   "decision": "fixed",
+   "reason": "Distinguished ALA-LC romanisation from the authorised heading in a name authority record (LC NAF, VIAF) with a stable identifier; relabelled the c2 match and the worked-example heading; added a compact table of distinctions the simplified system loses (s/ṣ, d/ḍ, t/ṭ, z/ẓ, h/ḥ, vowel length) with a warning. No specific authority identifiers given (not verifiable here).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-111",
+   "severity": "low",
+   "location": "Module 9, Lesson 9.4, worked example: Zotero",
+   "summary": "Death date in Zotero's Extra field will not print; no output shown.",
+   "decision": "fixed",
+   "reason": "Said styles usually will not print the Extra field and showed the hand-corrected note pattern; made the reference manager optional with a plain-text equivalent; aligned the Learn step and the q7 model.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-112",
+   "severity": "high",
+   "location": "10.1 Worked example: Ibn Ishaq",
+   "summary": "Model rewrite claims every view has a holder but uses 'other early scholars' and 'others have argued'.",
+   "decision": "fixed",
+   "reason": "Rewrote the model paragraph to name holders and works: Malik's criticism and Shu'ba's praise as recorded in al-Dhahabi's Siyar entry, al-Dhahabi's own split judgement (maghazi vs law), Watt in Muhammad at Mecca, Wansbrough in The Sectarian Milieu (1978); the closing note now says each sentence would carry a page or entry note in a finished essay.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-113",
+   "severity": "medium",
+   "location": "10.1 Learn: verbs of reporting",
+   "summary": "Verb groups presented as fixed rather than context-dependent.",
+   "decision": "fixed",
+   "reason": "Recast the three groups as tendencies, added a paragraph that 'claims' can be neutral and 'shows' justified, and distinguished attribution from endorsement; the worked example now says 'claim' reads as dismissing here. Exercises kept, since they test the common tendency the lesson now labels as such.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-114",
+   "severity": "medium",
+   "location": "10.2 Worked example: Schoeler annotation",
+   "summary": "Annotation's assessment vague and relies on an unverified chapter, then tells learner to check chapter titles.",
+   "decision": "fixed",
+   "reason": "Removed the unverified 'Aisha chapter claim; the assessment now names the evidence (chains and wording of versions side by side) and a named critic, Stephen Shoemaker, 'In Search of 'Urwa's Sira', Der Islam 85 (2011); the use now rests on the method, not a chapter. Did not verify the table of contents (no access), so the example no longer depends on it.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-115",
+   "severity": "low",
+   "location": "10.2 sources and passage: Cornell guide",
+   "summary": "Cornell guide cited without URL or access date.",
+   "decision": "fixed",
+   "reason": "Added the full guide title, URL, last-updated date (10 March 2026) and access date, verified by fetching the page; added a sentence that the five-part format with 'use' is the programme's own, beyond Cornell's generic guidance.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-116",
+   "severity": "medium",
+   "location": "10.3 Learn: working answer, outline, opening; q3",
+   "summary": "Ibn Hisham's motive asserted as focusing on the Prophet; 'pre-Prophetic history' too broad.",
+   "decision": "fixed",
+   "reason": "Working answer, outline row 2, example opening and q3 now give Ibn Hisham's stated criteria from his preface (stories not mentioning the Prophet or concerning the Qur'an, unrecognised poems, unseemly reports) and say any claim about overall purpose must be labelled as an interpretation.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-117",
+   "severity": "medium",
+   "location": "10.3 Worked example: Ibn Khaldun outline",
+   "summary": "Outline gives only 'same chapter, page' for distinct sections.",
+   "decision": "fixed",
+   "reason": "Each point now names its own section of Muqaddima ch. 6 by Rosenthal's section title (method of instruction; instruction as a craft; the great number of works and of brief handbooks; severity to students), split into four points; pages left to the learner's own edition with the reason stated, rather than invented.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-118",
+   "severity": "high",
+   "location": "10.4 Worked example: revision steps 4-6",
+   "summary": "Simulated page check reported as done, with p. __ blank.",
+   "decision": "fixed",
+   "reason": "Reworked the example so it no longer depends on Guillaume's page: the check now tests attribution (the list of omissions is Ibn Hisham's own preface, which Guillaume translates) and narrows 'the history before the Prophet'; no blank page and no claim of a page correction remains.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-119",
+   "severity": "low",
+   "location": "10.4 Worked example and Learn: reading as a stranger",
+   "summary": "Word cut not counted; reading aloud and asking a reader presented as needed.",
+   "decision": "fixed",
+   "reason": "Added a count (60 to 43 words, 17 cut, over a quarter) and a matching change record; added a checklist method and silent rereading, and marked 'ask a reader' optional for a solo course; also removed 'reviewer' from the change-record rationale and updated the Summary.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-120",
+   "severity": "high",
+   "location": "11.1 Learn: backups; worked example; q7 model",
+   "summary": "Connected backup and single restore test; no offline copy, encryption or account recovery.",
+   "decision": "fixed",
+   "reason": "Added offline copy (unplug the drive), version history, encryption, cloud recovery codes, cloud made optional with a two-drive alternative, and a no-complete-safety statement; restore test now from each backup with a non-private practice file, in Learn, worked example, q7 model and Summary.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-121",
+   "severity": "medium",
+   "location": "11.1 Learn: privacy; worked example",
+   "summary": "Privacy toggles presented as a remedy without data minimisation, retention or shared-device risks.",
+   "decision": "fixed",
+   "reason": "Added redaction before pasting into tools, the limits of settings (already-sent data, retention, staff and contractor access), shared-device advice, and the local-versus-remote rule; worked example now lists retention and redaction and uses a synthetic restore file. Also softened a reference to non-existent programme sharing rules and the classmate test.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-122",
+   "severity": "medium",
+   "location": "11.2 Learn: search operators",
+   "summary": "Operators presented as portable; Arabic normalisation and empty results overstated.",
+   "decision": "fixed",
+   "reason": "Operators now attributed to Google's documentation with a note that other engines differ; added catalogue Boolean forms, testing an operator, fallbacks, uneven Arabic normalisation, and a paragraph that an empty result means 'not found in these searches', never 'does not exist'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-123",
+   "severity": "medium",
+   "location": "11.2 Worked example: Wustenfeld",
+   "summary": "Trace not completed: no catalogue record or URL.",
+   "decision": "fixed",
+   "reason": "Added the BnF catalogue record (ark cb32677200c, consulted 10 Dec 2026, verified by fetch) with imprint and volume structure, and separated catalogue record from scan; no specific scan URL given because none was verified, and the log step records 'not found in these searches' if none is found.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-124",
+   "severity": "medium",
+   "location": "11.3 Learn: what a language model does; bias",
+   "summary": "Next-token account treated as the whole of an assistant; bias attributed only to training text.",
+   "decision": "fixed",
+   "reason": "Kept token prediction as the core simplification, added a paragraph distinguishing the model from the assistant (further training, hidden instructions, tools, step-by-step working, prompt) and noted that tuning and retrieval can reduce as well as add bias and that Abid et al. describe one model at one time.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-125",
+   "severity": "medium",
+   "location": "11.3 Learn and Read the source: Walters and Wilder",
+   "summary": "Study summarised as one assistant; omits GPT-3.5 vs GPT-4 comparison.",
+   "decision": "fixed",
+   "reason": "Now reports 636 references in 84 papers, 55% fabricated for GPT-3.5 and 18% for GPT-4, as that 2023 study's figures, not current rates, in Learn, passage, What it does not show, q6 model and review card. Figures from my knowledge of the abstract; the publisher and PubMed pages blocked automated fetching, so please spot-check.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-126",
+   "severity": "high",
+   "location": "11.3 Worked example: al-Nawawi and Bukhari 6491",
+   "summary": "Hadith check left as 'suppose'; book called invented rather than not located.",
+   "decision": "fixed",
+   "reason": "Step 3 now reports the actual content of Bukhari 6491 (Kitab al-Riqaq, Ibn 'Abbas, hadith qudsi: ten good deeds up to seven hundred times or many times more), checked against the museum record passage/bukhari-6491, with the numbering named; the AI wording is labelled a compressed paraphrase. The book is now 'not located in these searches', with the searches listed, not 'invented'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-127",
+   "severity": "medium",
+   "location": "11.4 Learn: never a source; authorship; Summary",
+   "summary": "Ban on citing AI absolute even when AI output is the object of study; COPE applied beyond publication.",
+   "decision": "fixed",
+   "reason": "Added a paragraph distinguishing AI as authority for facts (not accepted) from AI output documented as data under study; said COPE's statement concerns publications and the programme applies the principle by its own rule; Summary updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-128",
+   "severity": "high",
+   "location": "11.4 Worked example: Ibn Ishaq and Schoeler",
+   "summary": "Verification record rests on unnamed evidence; 'first biography' treated as absolute.",
+   "decision": "fixed",
+   "reason": "Each check now names its source (EI2 'Ibn Ishak' and 'Ibn Hisham', Ibn Hisham's preface, Guillaume's introduction, a catalogue record for Schoeler 1996 with Berlin: de Gruyter, and Schoeler's 2011 English book for his thesis); claim (b) explicitly treated as 'earliest surviving extended biography as transmitted', not an absolute first; learner told to record date and exact entry or page. No fabricated search dates added.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-129",
+   "severity": "medium",
+   "location": "11.4 Learn: disclosure; q7",
+   "summary": "AI-use record seems to require using an AI service.",
+   "decision": "fixed",
+   "reason": "Added a no-AI route: q7 now supplies a fictional sample answer to verify with the same steps, plus a 'no AI assistant used' note, no account needed and nothing personal entered; explained in the disclosure section.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-130",
+   "severity": "medium",
+   "location": "12.1 Learn: the brief; sources",
+   "summary": "Course requirements cited to Cornell; relations presented as a fourth criterion.",
+   "decision": "fixed",
+   "reason": "Added a source for the course specification's brief and rubric and cited it for the requirements; said three of the five rubric criteria judge this part and that relating sources is the top level of the annotations criterion; Cornell now cited only for the general method, with URL and dates.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-131",
+   "severity": "high",
+   "location": "12.1 Learn: worked start; source access",
+   "summary": "Worked start has five sources and does not show a lawful, free ten-source list.",
+   "decision": "fixed",
+   "reason": "Partial: added an access column stating which of the five need a library, named open substitutes by kind (Wustenfeld's public-domain edition, open-access articles), and added level 1 to 4 versions of the Colby annotation. A complete verified ten-source open-access bibliography was not supplied: I could not verify open access for each item without inventing, and the specification says the course does not supply a ready-made list.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-132",
+   "severity": "medium",
+   "location": "12.1 Why this matters; planning your time",
+   "summary": "Ten sources plus annotations implied within one 70-minute session.",
+   "decision": "fixed",
+   "reason": "Session now defined as a start (topic checked for access, two sources identified, one annotation drafted), with the rest spread over days within the specification's estimate and actual time logged; removed 'check availability in your first hour'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-133",
+   "severity": "medium",
+   "location": "12.2 Learn: required portfolio; reflection",
+   "summary": "'Honest application' may read as requiring religious conformity.",
+   "decision": "fixed",
+   "reason": "Table now asks for a reasoned comparison with documented practice; added that a reflection may conclude that the advice does not fit, and that only citation, evidence and reasoning are judged, never beliefs or conduct. Also removed references to a reviewer and a 'programme channel for submission', since no one marks or collects the portfolio.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-134",
+   "severity": "medium",
+   "location": "12.2 Worked example: reflection on repetition",
+   "summary": "Single recall score treated as grounds for a causal change.",
+   "decision": "fixed",
+   "reason": "Self-test now specified (20 fixed terms, one point each, 10 of 20), with its weakness stated (one score, no baseline, item difficulty); the change is framed as a personal experiment judged by the same test later, suggestive not proof.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-135",
+   "severity": "medium",
+   "location": "12.3 Learn: does self-assessment help; q2; cards; Summary",
+   "summary": "Dunning-Kruger oversimplified; Andrade and Du perceptions presented as improvement.",
+   "decision": "fixed",
+   "reason": "Andrade and Du labelled as students' reported perceptions; Kruger and Dunning restated as the lowest scorers in their tests overestimating, with the regression-to-the-mean debate noted; added a calibration check by scoring the lesson 10.2 model first; q2, card, Summary and Common mistakes aligned.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-136",
+   "severity": "medium",
+   "location": "12.3 Worked example: revision plan; rubric table; q4; q6",
+   "summary": "Overlapping counts (two and six vs eight) and level 2 scored inconsistently.",
+   "decision": "fixed",
+   "reason": "Worked example now lists the ten annotations by group (four complete, four lacking use, two lacking both), six distinct to revise; added mixed-work guidance on 'each annotation'. Also corrected the lesson's level 4 summaries, q4 and the q6 model, which misstated the specification's rubric (special forms are level 3; level 4 is exact place and explained choices).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-137",
+   "severity": "high",
+   "location": "12.4 Worked example: next semester schedule",
+   "summary": "Schedule of 'nine hours' adds to eleven; course count not reconciled.",
+   "decision": "fixed",
+   "reason": "Plan now covers one course: Sunday to Wednesday 7 to 9 pm (eight hours) plus Thursday 7 to 8 pm review (one hour) = nine; a learner with more courses is told to multiply and check against free hours as in lesson 1.2.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-138",
+   "severity": "medium",
+   "location": "12.4 Worked example: log and changes; q7 model",
+   "summary": "Recall scores not comparable; Thursday availability not shown; q7 budget not totalled.",
+   "decision": "fixed",
+   "reason": "Worked example uses the same 30-term test and scoring rule (15 then 22 of 30), labelled suggestive not causal, and the log shows Thursday was free; q7 model now totals 21 hours for three courses (15 weekday + 6 Saturday), shows Monday was free, and uses a comparable self-test.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-139",
+   "severity": "medium",
+   "location": "12.4 Learn: cumulative review",
+   "summary": "Review is mainly recall; applied unseen tasks of the final not practised.",
+   "decision": "fixed",
+   "reason": "Partial: added a section listing the final's applied tasks from the specification, stating that the final and the module practice sets are planned and not offered on the site, and pointing to the lesson exercises to redo on sources from other courses. A new unseen practice set with model reasoning was not written: that is an assessment bank, outside a text edit.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-001",
+   "severity": "medium",
+   "location": "3.1 Learn: What Ebbinghaus did; passage; q3; cards; 3.2 worked-example notes",
+   "summary": "Learning criterion was two errorless recitations, with sets of thirteen-syllable lists, not one recitation of one list.",
+   "decision": "fixed",
+   "reason": "Verified against Memory ch. VII s.27 (two errorless recitations; eight series of 13 syllables per test). Changed the procedure, the source summary, the q3 cloze and the savings card in 3.1, and the notes in the 3.2 worked example.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-002",
+   "severity": "medium",
+   "location": "3.1 Learn: savings calculation, c1, savings card",
+   "summary": "Worked savings arithmetic uses gross time; Ebbinghaus subtracted recitation time and worked with set totals.",
+   "decision": "fixed",
+   "reason": "Verified ch. VII s.28 ('the time for recitation having been subtracted'). Added a paragraph labelling the formula as a simplified teaching calculation and explaining his net learning time, plus a note in the c1 explanation and the savings card.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-003",
+   "severity": "medium",
+   "location": "3.1 Worked example, steps 2, 4 and 7",
+   "summary": "Scoring rule unstated, dates and titles not tied to authors, and 6/15 called a third.",
+   "decision": "fixed",
+   "reason": "Step 2 now fixes the scoring rule (one point per item, title or date counts only when attached to the right author, dates need both AH and CE); step 4 shows titles beside authors and paired dates; 'a third' changed to 'two fifths'. The 9/15 and 13/15 scores are unchanged.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-004",
+   "severity": "medium",
+   "location": "3.1 Learn: Recognising is not recalling; q5 explain",
+   "summary": "Glenberg et al. measured failure to detect contradictions, not failure to recall.",
+   "decision": "fixed",
+   "reason": "Added that the study measured failure to notice an inconsistency, a different example of misjudging one's own knowledge; the lead-in now says the research shows the illusion 'and its relatives', and the q5 explanation makes the distinction.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-005",
+   "severity": "medium",
+   "location": "3.2 Learn: rule 3; worked example step 5; q6 model",
+   "summary": "Rule 'one point per question' contradicted by compound questions in the model.",
+   "decision": "fixed",
+   "reason": "Rule 3 now requires compound questions to be split or scored part by part; the worked example states which questions score in parts; the q6 model was rewritten as ten single-point questions with a scoring note and answer references.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-006",
+   "severity": "medium",
+   "location": "3.2 Learn: rule 4; q6 model",
+   "summary": "Claim that only fact and definition questions can be answered by rote is wrong.",
+   "decision": "fixed",
+   "reason": "Rule 4 now says any kind can be answered from memorised wording, and that reasons, comparisons and applications test understanding when set on a new case and answered with an explanation; the q6 model's application question is scored on that basis. No new exercise added (it would break translation parity).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-007",
+   "severity": "low",
+   "location": "3.2 Learn: From notes to recall questions; rule 5",
+   "summary": "Ten-minute estimate overgeneralised; dullness presented as predicting forgetting.",
+   "decision": "fixed",
+   "reason": "The time is now tied to a short page on familiar material, with shorter batches allowed if coverage is checked; rule 5 now says interest is no sure guide and that objectives and past misses decide priority.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-008",
+   "severity": "medium",
+   "location": "3.3 Learn: Spacing; Read the source; Summary; review card",
+   "summary": "38 vs 68 repetitions presented as a matched pair of lists rather than averages across investigations.",
+   "decision": "fixed",
+   "reason": "Verified in Memory ch. VIII s.34: averages per series from two investigations (about 6 vs 7 repetitions to relearn), conclusion called tentative. Rewrote the Learn paragraph, the source summary, the summary bullet and the review card accordingly.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-009",
+   "severity": "medium",
+   "location": "3.3 Learn: Shuffled mathematics; q4 explain",
+   "summary": "Rohrer and Taylor figures shown without experiment number, design or sample caveats.",
+   "decision": "fixed",
+   "reason": "Now names Experiment 2, describes two practice sessions a week apart and a test a week later, labels the figures as group means from one small experiment, and points to the paper's method section for numbers analysed; q4's explanation adds the limits. Exact sample and attrition figures not given because the paper could not be retrieved to verify them; no new exercise added.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-010",
+   "severity": "medium",
+   "location": "3.3 Learn: the routine; q7 model",
+   "summary": "No rule for overloaded days or backlog; new-card allowance unsustainable.",
+   "decision": "fixed",
+   "reason": "Added routine step 7 (on an overloaded day add no new cards, review box 1 and recent misses first with promoted cards set aside, let the highest boxes wait); step 6 reduced to 'a few, about ten at most'. The q7 model now adds up to five cards, none when review overruns, and shows one overloaded day.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-011",
+   "severity": "medium",
+   "location": "3.4 Read the source: al-Khatib summary",
+   "summary": "Passage merges several claims under one locator; editorial advice vs reported sayings unclear.",
+   "decision": "fixed",
+   "reason": "Partial: the block and its intro now say it is the course's synthesis from the chapters on memorising and rehearsal, chapter-level only, and each point is framed as a report al-Khatib gathers, with an instruction to name the attributed scholar and find the place in an edition. No edition or page added, since none could be verified.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-012",
+   "severity": "medium",
+   "location": "3.4 Learn: matching table; q4",
+   "summary": "Reciting to a teacher and small lessons classed as supported by the experiments taught.",
+   "decision": "fixed",
+   "reason": "Added three levels before the table (directly tested, plausible application, not tested) and renamed the column 'Why it may help'; q4 now has these three categories, with teacher correction and the small lesson classed as plausible applications. The q6 model says the same.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-013",
+   "severity": "medium",
+   "location": "3.4 Your turn q7 model",
+   "summary": "Portion B's first review on day 4 breaks +1/+3/+7; final review on day 15 is outside two weeks.",
+   "decision": "fixed",
+   "reason": "Calendar now A on days 2, 4, 8 and B on days 3, 5, 9, with the mixed review on day 14; the rule is stated and written answers are the default, aloud only if writing is not possible.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-014",
+   "severity": "low",
+   "location": "3.4 q6 (also 7.3, 9.3, 11.2, 12.1, 12.3)",
+   "summary": "Model answers shorter than their min_words.",
+   "decision": "fixed",
+   "reason": "Using the site's own counter (split on whitespace), 3.4 q6 was 114 against 120; the model now has 145 words, and every respond model in modules 3 to 5 meets its minimum. min_words left unchanged (the translation checker requires it to match). The other lessons named belong to other groups.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-015",
+   "severity": "low",
+   "location": "4.1 Sources (Adler); Learn: Survey; Read the source",
+   "summary": "Adler part reference imprecise; ten-minute survey not flagged as course's adaptation.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already addresses it: the Adler citation gives part 1 chapter 4 for inspectional reading and part 2 for analytical reading, and the table note says the timings are the course's adaptation, not Robinson's one-minute survey. Added 'to be adjusted to the text'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-016",
+   "severity": "medium",
+   "location": "4.1 Learn: Marking the argument; Read the source; q2; card",
+   "summary": "Mixed SQ3R results attributed to Dunlosky, who does not rate the package; one mechanism given for highlighting's low rating.",
+   "decision": "fixed",
+   "reason": "Now says SQ3R as a package is not among the ten rated techniques and its value as a whole is not established here, while its recite and review steps correspond to the high-rated techniques. The highlighting rating is separated from a 'suggested reason'; q2 and the card reworded to match.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-017",
+   "severity": "medium",
+   "location": "4.1 Worked example; q6 model",
+   "summary": "Other-course lesson cited without version or alternative; historical causal claim presented as fact.",
+   "decision": "fixed",
+   "reason": "The worked example is now dated (lesson as it stands in December 2026), offers any chapter as an equivalent for learners without SIR101, and labels the notes as provisional survey notes; the q6 model's main claim is attributed to the lesson as its explanation, not a settled account. No self-contained substitute passage added.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-018",
+   "severity": "medium",
+   "location": "4.2 Learn: Three layers",
+   "summary": "Taqrir/ta'liqa equated with a fixed fourth layer.",
+   "decision": "fixed",
+   "reason": "Now says taqrirat and ta'liqat have broader, overlapping uses, that a title does not decide the layer, and that textual dependence is judged from the work; added a named three-layer example (al-Bajuri's Hashiya on Ibn Qasim al-Ghazzi's commentary on Abu Shuja'). No Gacek page locator added, since none could be verified.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-019",
+   "severity": "medium",
+   "location": "4.2 Learn: Why short texts were written to be explained; q6 model",
+   "summary": "Commentaries presented as usually transcribed lessons.",
+   "decision": "fixed",
+   "reason": "Point 2 and the q6 model now say that some commentaries began as recorded explanations, while many were composed as books for teaching, and that teaching is one important function of the genre, not its single origin.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-020",
+   "severity": "medium",
+   "location": "4.3 Before you start pre2",
+   "summary": "Recall item assumes SIR101 module 12, but the course has no prerequisite.",
+   "decision": "fixed",
+   "reason": "pre2 is now marked as an optional prior-knowledge check, invites a guess from learners who have not taken SIR101, and its explanation supplies the context (Crone's thesis against the view held by Watt and others).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-021",
+   "severity": "medium",
+   "location": "4.3 Learn: Using the notes; reading plan",
+   "summary": "No distinction between a source being cited and actually supporting the claim.",
+   "decision": "fixed",
+   "reason": "Added a worked check of one claim against one cited source (a forgetting statistic citing Ebbinghaus) under relevance, context, strength and independence, plus evidence vs criticism; reading-plan step 4 now asks the learner to open one cited source and test it.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-022",
+   "severity": "medium",
+   "location": "4.4 Learn: A connection with module 3",
+   "summary": "Gradual instruction conflated with retrieval and spacing.",
+   "decision": "fixed",
+   "reason": "Added a three-row table separating gradual instruction, distributed practice and recall practice, saying what overlaps and what was tested, including that his warning against long gaps is not the same as spacing; the historical claim stays attributed to Ibn Khaldun.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-023",
+   "severity": "medium",
+   "location": "5.1 Learn: Paraphrase, the safest method",
+   "summary": "Writing from memory can distort meaning; no fidelity check given.",
+   "decision": "fixed",
+   "reason": "Added a five-point check against the original (scope, uncertainty, exceptions, negation, attribution and evidence), advice to keep distinctive terms quoted, and a pair of paraphrases of Ibn Khaldun, one keeping his limiting clause ('some students need fewer') and one dropping it.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-024",
+   "severity": "low",
+   "location": "5.1 Learn: Source and page with every note; Summary; card",
+   "summary": "The source requirement is applied to comments as if they had an external author.",
+   "decision": "fixed",
+   "reason": "Now distinguishes notes that report a source (source and page) from comments, which record what they respond to (a source or uniquely identified earlier notes) and cite any fact taken from another author; the summary and card reworded to match.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-025",
+   "severity": "medium",
+   "location": "5.2 Learn: concept map; q6 model and rubric",
+   "summary": "Model map asserts historical edges without locators or attribution.",
+   "decision": "fixed",
+   "reason": "Added a paragraph applying attribution rules to maps and accepting a plain list of links; the q6 model now names SIR101 lessons 11.1 to 11.3 for each edge, attributes the Mus'ab and Sa'd edges to Ibn Ishaq as reported in 11.3 (checked), and the rubric asks for sources and marked attributions.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-026",
+   "severity": "low",
+   "location": "5.2 Learn: Four layouts; worked example",
+   "summary": "No linear alternative to the two-column Cornell layout.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already addresses it: the worked example gives a linear CUE/NOTES/SUMMARY template for narrow screens and screen readers, with instructions to hide the notes lines when reviewing.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-027",
+   "severity": "medium",
+   "location": "5.3 Worked example, notes 31, 12 and 18",
+   "summary": "Note 31 lacks a page, and linked notes lack source references.",
+   "decision": "fixed",
+   "reason": "Note 31 gives volume, chapter and section, with the page left to fill in and the note marked as a draft until it is checked; notes 12 and 18 now carry their sources (Cepeda via SKL101 3.3 section; al-Zarnuji ch. 6 via SKL101 2.2). Added the thematic vs evidentiary distinction and corrected the link's 'widening gaps' wording to match the course's definition of spacing.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-028",
+   "severity": "medium",
+   "location": "5.4 Sources (zarnuji); Read the source",
+   "summary": "Notebook advice cited to the chapter on beginning study rather than the chapter on gathering benefit; sayings mixed with the author's advice.",
+   "decision": "fixed",
+   "reason": "The source and the passage now cite the chapter on gathering benefit (istifada, chapter 10 in lesson 2.1's list), are marked as chapter-level only and not collated with an edition, render the implement as 'the means of writing (an inkwell, in his words)', and separate the sayings he quotes from his recommendation.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-029",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1, Worked example step 1-2",
+   "summary": "Worked example implies the 2011 Schoeler book was found in an EI2 (1960-2004) bibliography, which is impossible, and presents the search as done.",
+   "decision": "fixed",
+   "reason": "Labelled the worked example a model plan with no entry locators; step 1 now notes an EI2 entry can list only works older than its volume; step 2 finds Schoeler's 2011 book (English translation of his 1996 German study) through a catalogue search and says to record it as such.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-030",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, Worked example step 4",
+   "summary": "'Motzki's edited volume' is not identified, so the backward step cannot be reproduced.",
+   "decision": "fixed",
+   "reason": "Named the volume (Harald Motzki, ed., The Biography of Muhammad: The Issue of the Sources, Leiden: Brill, 2000) as an example to follow if Schoeler lists it, and told the learner to copy the entry exactly as Schoeler gives it rather than asserting the bibliography entry.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-031",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, Read the source (Ibn Khallikan)",
+   "summary": "Summary turns Ibn Khallikan's stated aim on death dates into a strict exclusion rule.",
+   "decision": "fixed",
+   "reason": "Reworded to 'he describes his aim as recording people whose dates of death he could establish' and added to 'What it does not show' that an aim is not an exclusion rule, with instructions to read the introduction in the cited edition and sample uncertain-date entries. No preface page given, as none was verified.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-032",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Library catalogues; worked example step 3; q6 model",
+   "summary": "WorldCat holdings conflated with local shelf marks and availability.",
+   "decision": "fixed",
+   "reason": "Separated bibliographic record, holdings, local shelf mark and access; step 3 now sends the learner to the holding library's own catalogue and gives a no-local-library route (interlibrary loan, lawful e-book loan, purchase); q6 model takes the shelf mark from the local catalogue. No mock record added.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-033",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Read the source (Guillaume title page)",
+   "summary": "Claims all later printings and reprints keep the same text and pages, contradicting 6.4.",
+   "decision": "fixed",
+   "reason": "Removed the universal claim from the passage and added that photographic reprints often keep pagination while reset, revised or digitised versions may not, with a check of the imprint and one passage before treating copies as interchangeable.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-034",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, Reading a title page, Author row",
+   "summary": "Author example 'Ibn Hisham' next to Guillaume's translation blurs Ibn Ishaq's and Ibn Hisham's roles.",
+   "decision": "fixed",
+   "reason": "Author row now gives Ibn Ishaq (recension of Ibn Hisham) for Guillaume and Ibn Hisham for Wustenfeld's Arabic edition, and a short paragraph separates author, classical redactor, modern editor and translator, to be taken from the title page and catalogue record.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-035",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, Three kinds of edition; review card",
+   "summary": "Critical edition described as gathering all manuscripts and establishing the most reliable text, as if it proved original wording.",
+   "decision": "fixed",
+   "reason": "Now says the editor uses all or selected witnesses, records all or selected variants, that methods differ (reconstruction vs best-manuscript), that the result is an editorial judgement and editions can differ, and asks the learner to read the stated aim and look at variants; review card updated. No new exercise added.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-036",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, Read the source (Ibn al-Mubarak)",
+   "summary": "The 'I heard' excerpt does not identify the speaker in Muslim's chain.",
+   "decision": "fixed",
+   "reason": "Added the chain before the passage: Muslim from Muhammad b. 'Abd Allah b. Quhzadh of Marw, from 'Abdan b. 'Uthman, who heard Ibn al-Mubarak, so the 'I' is 'Abdan; same identification added in 7.3 and 7.4. Lesson 12.4 is another group's file and was not edited.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-037",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, The origin and the hands; four-line record",
+   "summary": "Origin defined as the first utterance, though research usually reaches only the earliest surviving attestation.",
+   "decision": "fixed",
+   "reason": "Added the distinction between origin and earliest attestation located, with unresolved earlier steps recorded; the four-line write-up now says which was reached; review card updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-038",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, Sources; The four moves",
+   "summary": "SIFT attributed to the 2017 textbook, which has a different set of four moves.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already separated the 2017 textbook from the later SIFT form in the source line and text; this round also names the 2017 moves (check for previous work, go upstream, read laterally, circle back), says the sets differ, and updates the review card.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-039",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, Applying the moves, website example",
+   "summary": "About page called 'not evidence about it'; outside sources assumed independent.",
+   "decision": "fixed",
+   "reason": "About page now described as evidence of what the site claims, not independent confirmation; added that a newspaper reprinting a press release is not independent; review card and c1 feedback updated. A full extra exercise was not added (partial).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-040",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, Checking a quotation, step 4",
+   "summary": "Model 'verified' record ends in '[edition]' with no locator.",
+   "decision": "fixed",
+   "reason": "Step 4 is now labelled a template with bracketed fields for edition, locator and printed wording, and says the quotation is not 'verified' in the log until every field is filled from a copy seen.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-041",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, How the lab works; lab log",
+   "summary": "Lab does not credit an honest unsuccessful search as completing the skill.",
+   "decision": "fixed",
+   "reason": "Added a completion criterion for a trace that does not reach its origin (searches, resources with editions, earliest attestation, missing evidence, next search) and stated that a justified 'uncertain' counts as fully as a resolved case; no guessing to finish.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-042",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, The four parts; Toulmin",
+   "summary": "Warrant presented as necessarily unstated; four parts treated as a fixed division; signal words as decisive.",
+   "decision": "fixed",
+   "reason": "Warrant now 'often' unstated with an explicit-warrant example; added that the four parts are a simplified scaffold of Toulmin's model (backing, qualifier, rebuttal), that parts are roles allowing more than one justified mapping, and that signal words are clues; summary updated.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-043",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, c2 mosque roof",
+   "summary": "Warrant 'usually very old' cannot license 'must be very old'.",
+   "decision": "fixed",
+   "reason": "c2 feedback now points out the modal mismatch, that old forms can be revived, and what further evidence (inscription, dated building record) would be needed for 'must'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-044",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, How Muslim jurists treated practice",
+   "summary": "Four-source scheme presented as the classical theory of law in general.",
+   "decision": "fixed",
+   "reason": "Now framed as mainstream Sunni usul al-fiqh with differences among schools, with a labelled note that Twelver Shi'i legal theory lists reason ('aql) and rejects analogy. No Kamali page added, as none was verified.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-045",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, Practice of Madina",
+   "summary": "All Maliki reliance on Madinan practice treated as transmitted Sunna.",
+   "decision": "fixed",
+   "reason": "Added, attributed to Dutton's discussion, the Maliki distinction between practice transmitted from the Prophet's time and practice based on later ijtihad, with different weight and internal debate. No page given, as none was verified.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-046",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.2, c2 rewriting prescriptions",
+   "summary": "Exercise model answers attribute rulings to the Shafi'i manuals and the four schools without evidence.",
+   "decision": "fixed",
+   "reason": "c2 now uses bracketed placeholders ([named jurist or school], [work, section], [classification]) and its feedback says brackets are filled only from a checked source, since adding an unverified school name invents an authority; the voice guidance adds the same rule.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-047",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, Confirmation bias guard",
+   "summary": "Guard asks for contrary evidence without a rule for weighing it.",
+   "decision": "fixed",
+   "reason": "Added a 'weigh it, do not just count it' paragraph (same proposition, genre, period, edition, attribution) with an example of a superficially contrary passage that is not inconsistent, and a q4 item testing it.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-048",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, Percentages and their base",
+   "summary": "Respondent count treated as the base for every survey item.",
+   "decision": "fixed",
+   "reason": "Added a bullet distinguishing invited, responded and answered-this-item bases (skips, routing, weighting) and a numeric exercise c4 asking for the item percentage alongside a stated response rate.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-049",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, Learn, What does not need citing; c1",
+   "summary": "Common-knowledge rule ignored the writer's own analysis and treated the Hijra date as a blanket exemption.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph: borrowed words, facts, data and ideas need credit unless common knowledge in context; the Hijra date needs a source where chronology is the question; own reasoning needs no citation but should be marked as the writer's. Updated c1 item and explain, and the Summary line.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-050",
+   "severity": "low",
+   "location": "Module 9, Lesson 9.1, Learn, close paraphrase example",
+   "summary": "Model honest paraphrase still close to the source and uses a placeholder citation.",
+   "decision": "deferred-low",
+   "reason": "The honest paraphrase already changes structure (editors as well as recorders) and q7 gives real-citation practice on Brown; adding a licensed real passage with a real page would need a verified page we do not have, so not worth a risky change.",
+   "commit": null
+  },
+  {
+   "id": "SKL101-R2-051",
+   "severity": "low",
+   "location": "Module 9, Lesson 9.2, Learn, notes and bibliography table; A book",
+   "summary": "Notes always give a page and bibliography lists every source: needs exceptions.",
+   "decision": "fixed",
+   "reason": "Added a paragraph on exceptions: stable section or paragraph locators for unpaginated sources, and personal communications and scripture cited in notes or text only, pointing to lesson 9.3; qualified the ordering section's 'every source'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-052",
+   "severity": "low",
+   "location": "Module 9, Lesson 9.3, Learn, Qur'an citation c1",
+   "summary": "Keyed correct 'Q 2:255; 3:7' lacks a translator while the explanation says translator every time.",
+   "decision": "fixed",
+   "reason": "Learn text now distinguishes a bare reference (no translator needed) from a quotation, with one note-on-sources statement covering all quotations; c1 items, explain and the review card made consistent.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-053",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, Learn, citing a classical work; shortened note",
+   "summary": "Shortened title 'Sira' not mapped to the German title of Wüstenfeld's edition.",
+   "decision": "fixed",
+   "reason": "First note now ends '(hereafter cited as Sira)', with an explanation of why the short title is announced and how to give two editions distinct short titles; q7 model updated. Also corrected the edition's description to two volumes in three parts (vol. 1, the Arabic text, in two parts 1858 and 1859, continuous pagination; vol. 2, 1860, introduction, notes, indexes), in sources, bibliography and q7 model.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-054",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Learn, transliteration system; c2",
+   "summary": "Lesson calls al-Bukhārī, Ṣaḥīḥ the IJMES form for a name and title, but IJMES omits diacritics in names and titles.",
+   "decision": "fixed",
+   "reason": "Checked the IJMES guide: diacritics are not added to personal names or titles of books and articles (ayn and hamza kept), while technical terms are fully transliterated. The Learn text now separates the chart from the journal's editorial rules, and the c2 label reads 'full transliteration on the IJMES chart (not IJMES house style for a name and a title)'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-055",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Learn, setting up a reference manager, step 4",
+   "summary": "Suggests typing the death date into the author name field.",
+   "decision": "fixed",
+   "reason": "Removed that option; step 4 now says to keep author fields clean because they drive sorting, matching and export, store the date separately and add it by hand to the checked final note. The plain-text alternative was already in the lesson (intro of the section and the worked example).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-056",
+   "severity": "low",
+   "location": "Module 10, Lesson 10.1, Learn, A paragraph with one point",
+   "summary": "'Two points become two paragraphs' too mechanical.",
+   "decision": "fixed",
+   "reason": "Unity is now defined by a single controlling claim: a paragraph may compare, concede or qualify if every sentence serves that claim; two separate claims each needing support become two paragraphs. Lesson 10.4 q3 pair changed to 'two separate claims in one paragraph'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-057",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, Learn, annotation and abstract; Read the source",
+   "summary": "Abstracts presented as purely descriptive with no evaluation, though they often state results and conclusions.",
+   "decision": "fixed",
+   "reason": "Table now says an abstract gives question, method, findings and often conclusions, and carries the author's conclusions but no outside assessment; note added under the Cornell passage on how to read 'purely descriptive'; q7 model and review card updated; descriptive annotations recognised as a valid genre.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-058",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, Learn, assessment sentence c2",
+   "summary": "Keyed answer rewards unsupported specificity about an unpresented source.",
+   "decision": "fixed",
+   "reason": "Prompt now says the sentences describe an imagined book and test form only; the correct option's feedback and the explain say that specific is not the same as accurate and that a claim must be checked in the source.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-059",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3, Read the source, research-question rule",
+   "summary": "Booth's 'answer the writer does not already know' presented as if required for every essay.",
+   "decision": "fixed",
+   "reason": "Added to 'What it does not show' that Booth's test describes an open research question; the course's short essays are usually explanatory, may explain an established answer or synthesise known positions, and need a bounded question and reasoned, sourced answer, not novelty.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-060",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, Learn, revision order and change record",
+   "summary": "Top-down revision presented as a strict one-way sequence.",
+   "decision": "fixed",
+   "reason": "Top-down is now an efficient starting sequence with explicit loops back when a late check changes the evidence (citing Sommers's experienced writers moving between levels); c1 explain updated; the sample change record adds a source check that led to rewording and moving a claim, kept as a plain-text record.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-061",
+   "severity": "medium",
+   "location": "11.1 Test a restore; worked example step 4; q7 model",
+   "summary": "Restore test told learners to delete or rename the working copy, risking the only good copy.",
+   "decision": "fixed",
+   "reason": "The restore test now restores a non-private practice file from each backup into a separate temporary folder, leaving the original in place, then opens and compares it, with an explicit warning never to test by deleting or overwriting real work; the worked example and the q7 model were changed to match.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-062",
+   "severity": "medium",
+   "location": "11.1 A structure another person could follow; q6",
+   "summary": "File-structure test asked another person to search the learner's private folders.",
+   "decision": "fixed",
+   "reason": "Replaced with a solo find-and-open test after a week away, using folder and file names or system search, judged on finding the file rather than speed, and stating that nobody else needs to see the folders; q6 prompt, rubric line and model rewritten to match.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-063",
+   "severity": "low",
+   "location": "11.2 Keeping a search log",
+   "summary": "Search log required result counts, which are unstable estimates, and omitted filters and identifiers.",
+   "decision": "fixed",
+   "reason": "The log now records filters and limits and the address or catalogue number of each item kept; the result count is optional and described as a rough, changing estimate that does not measure how much exists.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-064",
+   "severity": "medium",
+   "location": "11.2 Judging the results page",
+   "summary": "Lesson did not address generated search answers and snippets that merge sources or drop qualifications.",
+   "decision": "fixed",
+   "reason": "Added a paragraph treating generated answers and snippets as pointers, with a text example of comparing a summary's dated claim against the linked page's wording, date and evidence, and the rule to record and cite the page read, never the summary.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-065",
+   "severity": "medium",
+   "location": "11.3 Why its output may be biased; q2; q7 model; review card",
+   "summary": "Said Abid, Farooqi and Zou traced the anti-Muslim bias to training data, overstating causal evidence.",
+   "decision": "fixed",
+   "reason": "Now names GPT-3 and the 2021 experiments, says the study measured output and did not identify particular training texts, and presents training-text stereotypes as a likely explanation, not a demonstrated cause; q2, its explanation, the q7 model and the review card were aligned.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-066",
+   "severity": "medium",
+   "location": "11.3 Why it invents; c2",
+   "summary": "Equated a hadith 'not found in any collection' with pure invention; ignored misquotation and conflation.",
+   "decision": "fixed",
+   "reason": "Added a paragraph that models also misquote, conflate or misattribute real texts, with the statuses 'not located after the searches listed', 'misquoted', 'conflated' and 'shown to be false' only when a source shows it, attribution staying unverified until found; c2 item reworded to 'not located in the collections searched'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-067",
+   "severity": "medium",
+   "location": "11.4 verification steps 4-5; c2; worked example; q4; q7; card; 12.2 set form and q5; 12.3 worked example",
+   "summary": "Claim-status set was inconsistent (unverifiable omitted from summary, 'partly right or simplified' undefined) and counts need not sum.",
+   "decision": "fixed",
+   "reason": "Defined five mutually exclusive marks (confirmed, partly right, wrong, not located, unverifiable), with 'invented' claimed only when a source shows it, and required the counts to add up to the total and to be set by the check, not the answer's confidence; updated the order exercise, worked example record, q4 categories, q7 model, review card, the 12.2 AI-use set form and cloze, and the 12.3 worked example.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-068",
+   "severity": "medium",
+   "location": "11.4 model disclosure note",
+   "summary": "Model note used an internal AI-written lesson as corroboration and gave no exact place for Gacek.",
+   "decision": "fixed",
+   "reason": "The model note now checks against Gacek with entry and page kept in the verification record and uses lesson 6.4 only for orientation; added a paragraph that the note summarises, the record gives the exact place for each check, and a course lesson, being AI-drafted, does not independently confirm a claim. No page number was invented.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-069",
+   "severity": "medium",
+   "location": "12.1 The brief; q6 model and rubric",
+   "summary": "Unclear whether the ten sources count works, passages or editions; verse and numbered hadith treated as entries.",
+   "decision": "fixed",
+   "reason": "Added 'What counts as one source': ten distinct works in stated editions or translations, passages named in annotations and notes, two reports from one collection one source, Qur'an cited in text with the translation in the bibliography as lesson 9.3 says; the q6 model now lists works (the Qur'an in Pickthall, al-Bukhari's Sahih, Muslim's Sahih) and its rubric line says 'ten distinct works'.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-070",
+   "severity": "high",
+   "location": "12.1 worked-start table; q6 model",
+   "summary": "Claimed Colby (2008) was found from the EI2 bibliography, an impossible discovery route.",
+   "decision": "fixed",
+   "reason": "The route is now a library-catalogue subject search on the ascension (Mi'raj) in the table and the q6 model, and a sentence explains that EI2's entries predate Colby, so a reference bibliography finds earlier work and a catalogue subject search or forward-citation search finds later work.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-071",
+   "severity": "medium",
+   "location": "12.2 table; Selecting, not dumping; c1; Summary",
+   "summary": "Learners could cherry-pick six log weeks after seeing results.",
+   "decision": "fixed",
+   "reason": "Now six consecutive weeks as kept, normally the most recent, chosen by dates and not by performance, or the whole log if the course was finished sooner (matching the spec's 'about six calendar weeks'); gaps stay as gaps and are explained, never filled later; c1 and the Summary aligned.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-072",
+   "severity": "medium",
+   "location": "12.2 Privacy in the portfolio; 11.4 step 1",
+   "summary": "Redaction guidance did not extend to AI prompts, answers and screenshots in the AI-use record.",
+   "decision": "fixed",
+   "reason": "Privacy section now applies to the AI-use record: private details unrelated to the checked claims are replaced with a marked omission and the rest kept as it was, and learners are advised to keep prompts free of personal material; 11.4 step 1 points to this.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-073",
+   "severity": "high",
+   "location": "12.2 Privacy in the portfolio; Putting it together",
+   "summary": "Lesson referred to a submission channel and a reviewer that the programme does not have.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already addresses it: the current text has no submission channel or reviewer and says no tutor marks the portfolio, the site does not collect it, the learner judges it against the rubric, and it stays in the learner's own folders unless they choose otherwise.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-074",
+   "severity": "medium",
+   "location": "12.3 Checking every citation",
+   "summary": "Citation check verified only bibliographic metadata, not whether the cited place supports the claim.",
+   "decision": "fixed",
+   "reason": "Added a step to check the content at the exact page, verse or report in context wherever a note quotes, gives a page or states what a source argues, with entries whose text cannot be reached marked 'details checked; content not checked' and ticked only when both are checked; the q6 model and review card aligned.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-075",
+   "severity": "medium",
+   "location": "12.3 A second pair of eyes",
+   "summary": "Relied on exchanging drafts with another student; solo learners lacked an equivalent calibration.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already made the peer exchange optional and added solo calibration on the 10.2 model annotation and delayed rescoring; this round adds anchor samples, the four versions of one annotation at each rubric level in 12.1's worked example, scored before rereading their levels and then compared.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-076",
+   "severity": "medium",
+   "location": "12.4 Why this matters; q1; q3; review card",
+   "summary": "Zimmerman's phases given as plan, monitor, reflect rather than forethought, performance, self-reflection.",
+   "decision": "fixed",
+   "reason": "Named the published phases (forethought; performance, including self-control and self-observation; self-reflection, including judgement and reaction), noted that monitoring falls within performance, and mapped plan, log and today's comparison onto them; q1, q3 and the review card use the published terms. No page or figure citation was added beyond the article's existing range (64-70).",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  },
+  {
+   "id": "SKL101-R2-077",
+   "severity": "medium",
+   "location": "12.4 Writing the plan, Monitoring; q7 model",
+   "summary": "'Log kept weekly' conflicted with lesson 1.3's record-each-session rule and invited reconstruction.",
+   "decision": "fixed",
+   "reason": "Monitoring now reads: each session recorded as it ends (lesson 1.3), a short weekly review of the log, and an evaluation at mid-semester and end; the q7 model uses the same wording.",
+   "commit": "8732d204b96309915d869bbe586ab202b5da7b3c"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

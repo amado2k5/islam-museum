@@ -185,7 +185,7 @@ In HAD101 you learned to tell a chain from a text, to find a report and to say w
 
 #### HIS201: Islamic history I: the caliphates and the histories of the regions
 
-core · 80 hours · 48 lessons, 28 written · requires SIR102
+core · 80 hours · 48 lessons, 36 written · requires SIR102
 
 *From the death of the Prophet to about the year 1000, told from the sources and with the sources compared, in the centre and in the regions.*
 
@@ -279,7 +279,7 @@ The fiqh courses so far have dealt with worship. This one moves to the law of de
 
 #### HAD301: Hadith IV: takhrij and variant reports
 
-core · 80 hours · 48 lessons, 32 written · requires HAD202, ARB202
+core · 80 hours · 48 lessons, 40 written · requires HAD202, ARB202
 
 *Trace a report through the collections, draw its chains as a tree, set its wordings side by side, and report what named scholars said of it.*
 
@@ -373,7 +373,7 @@ Six courses of Arabic have brought you to the point where you can translate a di
 
 #### CMP401: Comparative religion and interfaith literacy
 
-core · 80 hours · 48 lessons, 12 written · requires THE201
+core · 80 hours · 48 lessons, 20 written · requires THE201
 
 *Other religious traditions described as their own adherents would recognise them, and the classical Muslim writers on religions read as historical sources.*
 
@@ -553,7 +553,7 @@ The capstone is one project carried out over two courses and 160 hours. This fir
 
 #### HIS501: Global Islamic civilization: comparative synthesis
 
-core · 80 hours · 48 lessons, 24 written · requires HIS301, SOC301
+core · 80 hours · 48 lessons, 32 written · requires HIS301, SOC301
 
 *The early modern empires, Africa, Asia, Europe and the Americas, colonial rule and after, compared from sources.*
 

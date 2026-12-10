@@ -84,6 +84,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "SKL101",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/SKL101/review-log.json",
+   "review_file": "reviews/SKL101/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 36,
+     "medium": 151,
+     "low": 29
+    },
+    "total": 216,
+    "by_decision": {
+     "fixed": 214,
+     "rejected": 0,
+     "deferred-low": 2
+    }
+   }
   }
  ]
 }
