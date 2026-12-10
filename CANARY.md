@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Castromoros (920, Cordoba and Leon), Cellorigo (882, Cordoba and Asturias), Campo da Matanza (795, Cordoba and Asturias) and Chach (1009, the Ghaznavids and the Hindu shahs).
 - Four event pages from the records' own sides and dates: Caesarea (781, the Abbasids and Byzantium), Castril (1438, Granada and Castile), Catalca (1912, the Bulgarian and Ottoman armies) and Chapakchur (1387, the Qara Qoyunlu and the Timurids).
 - **Open Islamic Education: ARB101 module 9 written.** Four lessons: noun, verb and particle with the opening of the Ajurrumiyya, masculine and feminine (with the feminine nouns that carry no ending), the dual and the sound and broken plurals, and core vocabulary set 6 (fifty nouns from the hadith, law and biography courses with their plurals and genders). AI drafts that no qualified person has reviewed.
 - **Open Islamic Education: ARB101 module 8 written.** Four lessons on the definite article: the moon letters, the sun letters and assimilation explained by place of articulation, linking the article after another word (with li- and the heavy and light lam of the divine name), and core vocabulary set 5 (forty-five nouns of place, time and the natural world). AI drafts that no qualified person has reviewed.

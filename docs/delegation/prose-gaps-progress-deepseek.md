@@ -377,3 +377,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-112` (4 event pages).** Sinai, eastern Anatolia, Thrace and the Aegean.
 - **9 Dec 2026, packet `deepseek-work-113` (4 event pages).** Anatolia, the Hauran, the Zibans and Epirus.
 - **9 Dec 2026, packet `deepseek-work-114` (4 event pages).** Anatolia, Granada, Thrace and the eastern frontier.
+- **9 Dec 2026, packet `deepseek-work-115` (4 event pages).** The Iberian frontier and Transoxiana.
