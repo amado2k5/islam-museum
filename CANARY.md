@@ -104,6 +104,7 @@ open a new block on top with the new version and today's date.
 - University: a new route from draft to released, by the founder's decision of 10 December 2026. A completed course's English text is built into one PDF (`university/tools/review-pdf.mjs`), reviewed in full by a second AI model (ChatGPT), and every medium, high and critical finding is checked by Claude against the sources and fixed or rejected with a reason; the course is then released with no human review. The state is written in the course and lesson files (`review.status: released`, `human_review: none`, `scope: en`), checked by `tools/lib/release.mjs` (no file may claim a human review, and a course is released whole), shown truthfully on the course and lesson pages, counted in `docs/coverage.md`, and logged per course in `university/reviews/`. The signed approval registry and the `--target release` build are unchanged. Procedure: `university/docs/authoring/ai-review.md`.
 
 ### Data
+- University: THE101 (Islamic beliefs I: foundations and terminology) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (153 findings). Claude fixed all 153 and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/THE101/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - University: SKL101 (Learning, research literacy, adab and digital skills) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (216 findings). Claude fixed 214, deferred 2 low ones with reasons, and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/SKL101/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - University: SIR101 (Seerah I: sources, Arabia and the Makkan period) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (164 findings). Claude fixed all 164 and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/SIR101/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - Islam in Numbers: the 1447/2026 Hajj season joins the browser from GASTAT's official statistics — 1,707,301 pilgrims, with the internal and external split, men and women, nationalities, arrival routes, Makkah Route beneficiaries, workforce and volunteers, each figure dated to 26 May 2026.
@@ -113,6 +114,14 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, THE101 (Islamic beliefs I: foundations and terminology): the English text was corrected after two ChatGPT review rounds (153 findings: 23 high, 123 medium, 7 low). Fixes include:
+  - The course no longer claims to read al-Tahawi's creed in full. It names a reference edition and says which clauses are only outlined.
+  - Al-Tahawi's sentence on not declaring the people of the qibla unbelievers now keeps its condition ("so long as he does not hold it lawful") everywhere it is quoted.
+  - Merged hadith wordings are separated by collection and number.
+  - Protection of the prophets from error is set out as what Sunni authors share, the majority view and what they dispute.
+  - The pause in 3:7 is no longer presented as settling the question of method.
+  - Lesson 8.4's seminar is now a solo written exercise. Lesson 12.2 compares al-Ghazali's text, as the specification says.
+  - The practice sets and the final are marked as planned.
 - University, SKL101 (Learning, research literacy, adab and digital skills): the English text was corrected after two ChatGPT review rounds (216 findings: 36 high, 151 medium, 29 low). Fixes include:
   - Sayings on the adab of learning are attributed, and the hadith gradings are reported from named critics. The "China" saying follows al-Sakhawi.
   - Claims about memory research now match what the studies found.
