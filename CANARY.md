@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- **Open Islamic Education: QUR101 module 3 written.** Four lessons: what an aya is in the language, in the Qur'an's own usage and as a technical unit; why the counting traditions give totals from 6,204 to 6,236 with the opening sura as the worked case; a workshop on writing and resolving references in every style; and converting references from Flügel's 1834 numbering to the Kufan count the programme follows. AI drafts that no qualified person has reviewed.
 - Four final event pages from the records' own sides and dates: Cairo in 1367 (the rebels and al-Mutawakkil's authorities) and 1569 (the Zaydi imamate and the Ottomans), Catlabuga (1485, the Ottomans and the Moldavian principality) and Cayawal (1862, the Toucouleur sultanate and the Massina empire).
 - **Open Islamic Education: ARB101 module 12 written; Arabic I is complete.** Four lessons: connected reading of four short reports from al-Nawawi's Forty, a copying, dictation and transliteration workshop on the Ajurrumiyya, other hands and unvowelled print with vocabulary set 9, and the cumulative review with the portfolio. AI drafts that no qualified person has reviewed.
 - Four event pages from the records' own sides and dates: Castromoros (920, Cordoba and Leon), Cellorigo (882, Cordoba and Asturias), Campo da Matanza (795, Cordoba and Asturias) and Chach (1009, the Ghaznavids and the Hindu shahs).
