@@ -7457,6 +7457,10 @@ explore:
       title: Rakamlarla İslam Gezgini
       desc: 'İslam''ın her “kaç?” sorusu: Kur''an''ın sure, ayet ve kelime sayıları, vahyin yılları ve seferler, Mekke, Medine ve camilerin ölçüleri, hilafetlerin hazineleri ve şehirleri, bugünün ümmeti ve kimsenin beklemediği şaşırtıcı sayılar — her biri kaynağıyla kendi levhasında.'
       menu: Mushafın, Peygamber'in hayatının, mekânların, ümmetin, medeniyetin ve harikaların sayılarına göz atın
+    quotes:
+      title: Sözler Gezgini
+      desc: Müzenin sözler meclisi — Peygamber'in, sahabelerin, âlimlerin ve hükümdarların ünlü sözleri, sese ve biçime göre süzülebilir, her biri kendi kanıt sayfasına açılır.
+      menu: Sözler meclisi
     aayad:
       title: İslami Bayramlar ve Vesileler Tarayıcısı
       desc: Ramazan ve iki bayram, hac ve menasiki, Kâbe merasimleri, doğum, ölüm
@@ -13119,3 +13123,22 @@ dive:
   lede: "Su yüzeyinin altında bir İslam tarihi dünyasını keşfedin."
   go: "Dalışa başlayın"
   note: "Ön izleme: bazı bölümler henüz tamamlanmadı. dive.islam.museum adresinde açılır; Chrome veya Edge gibi WebGPU destekleyen güncel bir masaüstü tarayıcı gerektirir."
+qex:
+  title: Sözler Gezgini
+  lede: Müzedeki her söz tek bir mecliste — Peygamber'in, sahabelerin, âlimlerin ve hükümdarların meşhur sözleri, her biri sizin dilinizde ve her biri kanıtın, dinleyicilerin, yerin ve Hicri tarihin eksiksiz durduğu kendi sayfasına açılır.
+  status: 'Bu derlemede {n} söz · {v} ses'
+  evidence_note: Burada hiçbir söz şahitsiz durmaz; her isnadın konumu — sabit, nakledilmiş, ihtilaflı veya yanlış isnat — sözün sayfasında belirtilir.
+  featured_kicker: Meclisten
+  shuffle: Başka bir söz
+  open_quote: Sözü aç
+  voices_title: Sesler
+  voices_note: Bir sesi yalnız duymak için seçin; hepsini yeniden duymak için yıldızı seçin.
+  all_voices: Tüm sesler
+  wall_title: Sözler duvarı
+  wall_note: Sözler duvar boyunca ses ses sırayla gelir; aşağı indikçe hep yeni bir söyleyenle karşılaşırsınız.
+  search_label: Sözlerde ara
+  search_placeholder: bir kelime, bir isim…
+  mode_label: Biçim
+  any_mode: her biçim
+  showing: '{total} sözden {n}'
+  none: Uyan söz yok — aramayı, biçimi veya sesi gevşetin.

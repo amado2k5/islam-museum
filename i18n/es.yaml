@@ -1919,6 +1919,10 @@ explore:
       title: El islam en cifras
       desc: 'Cada «¿cuántos?» del islam: el número de suras, versículos y palabras del Corán, los años de la revelación y las expediciones, las medidas de La Meca, Medina y las mezquitas, los tesoros y las ciudades de los califatos, la umma hoy y las cifras extrañas que nadie espera — cada una en su placa con su fuente.'
       menu: Recorrer los recuentos del mushaf, de la vida del Profeta, de los lugares, de la umma, de la civilización y de las maravillas
+    quotes:
+      title: Explorador de dichos
+      desc: El majlis de los dichos del museo — las palabras célebres del Profeta, los Compañeros, los sabios y los gobernantes, filtrables por voz y forma, cada una abriendo a su página de evidencia.
+      menu: El majlis de los dichos
     aayad:
       title: Navegador de fiestas y ocasiones islámicas
       desc: Ramadán y las dos fiestas, el hajj y sus ritos, las ceremonias de la Kaaba,
@@ -13752,3 +13756,22 @@ dive:
   lede: "Descubre un mundo de historia islámica bajo la superficie."
   go: "Empieza tu inmersión"
   note: "Vista previa: hay partes sin terminar. Se abre en dive.islam.museum y necesita un navegador de escritorio reciente con WebGPU, como Chrome o Edge."
+qex:
+  title: Explorador de dichos
+  lede: Todos los dichos del museo en un solo majlis — las palabras célebres del Profeta, los Compañeros, los sabios y los gobernantes, cada uno en tu idioma, y cada uno abriendo a su propia página, donde la evidencia, el auditorio, el lugar y la fecha híyri aparecen por completo.
+  status: '{n} dichos · {v} voces en esta compilación'
+  evidence_note: Ningún dicho figura aquí sin su atestación; el estatus de cada atribución — establecida, tradicional, disputada o mal atribuida — se nombra en la página del dicho.
+  featured_kicker: Desde el majlis
+  shuffle: Otro dicho
+  open_quote: Abrir el dicho
+  voices_title: Las voces
+  voices_note: Elige una voz para oírla sola; elige la estrella para oírlas todas de nuevo.
+  all_voices: Todas las voces
+  wall_title: El muro de los dichos
+  wall_note: Los dichos alternan voz tras voz a lo largo del muro, de modo que al desplazarse se encuentran siempre nuevos oradores.
+  search_label: Buscar en los dichos
+  search_placeholder: una palabra, un nombre…
+  mode_label: Forma
+  any_mode: toda forma
+  showing: '{n} de {total} dichos'
+  none: Ningún dicho coincide — afloja la búsqueda, la forma o la voz.

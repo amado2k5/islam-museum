@@ -2004,6 +2004,10 @@ explore:
       title: L'islam en chiffres
       desc: 'Chaque « combien ? » de l''islam : le nombre de sourates, de versets et de mots du Coran, les années de la révélation et les expéditions, les mesures de La Mecque, de Médine et des mosquées, les trésors et les villes des califats, la oumma aujourd''hui et les nombres étranges que personne n''attend — chacun sur sa plaque avec sa source.'
       menu: Parcourir les comptes du mushaf, de la vie du Prophète, des lieux, de la oumma, de la civilisation et des merveilles
+    quotes:
+      title: Explorateur des paroles
+      desc: Le majlis des paroles du musée — les mots célèbres du Prophète, des Compagnons, des savants et des souverains, filtrables par voix et par forme, chacun ouvrant sur sa page de preuves.
+      menu: Le majlis des paroles
     aayad:
       title: Navigateur des fêtes et occasions islamiques
       desc: Ramadan et les deux Aïds, le hajj et ses rites, les cérémonies de la Kaaba,
@@ -13800,3 +13804,22 @@ dive:
   lede: "Découvrez un monde d’histoire islamique sous la surface."
   go: "Commencer la plongée"
   note: "Aperçu préliminaire : certaines parties sont inachevées. S’ouvre sur dive.islam.museum et demande un navigateur de bureau récent avec WebGPU, comme Chrome ou Edge."
+qex:
+  title: Explorateur des paroles
+  lede: Toutes les paroles du musée en un seul majlis — les mots fameux du Prophète, des Compagnons, des savants et des souverains, chacun dans votre langue, et chacun ouvrant sur sa propre page, où la preuve, l’auditoire, le lieu et la date hégirienne figurent en entier.
+  status: '{n} paroles · {v} voix dans cette version'
+  evidence_note: Aucune parole ne figure ici sans son attestation ; le statut de chaque attribution — établie, traditionnelle, disputée ou faussement attribuée — est nommé sur la page de la parole.
+  featured_kicker: Du majlis
+  shuffle: Une autre parole
+  open_quote: Ouvrir la parole
+  voices_title: Les voix
+  voices_note: Choisissez une voix pour l’entendre seule ; choisissez l’étoile pour les entendre toutes à nouveau.
+  all_voices: Toutes les voix
+  wall_title: Le mur des paroles
+  wall_note: Les paroles alternent voix après voix le long du mur, de sorte qu’au fil du défilement on rencontre sans cesse de nouveaux orateurs.
+  search_label: Rechercher dans les paroles
+  search_placeholder: un mot, un nom…
+  mode_label: Forme
+  any_mode: toute forme
+  showing: '{n} paroles sur {total}'
+  none: Aucune parole ne correspond — relâchez la recherche, la forme ou la voix.

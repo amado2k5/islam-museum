@@ -1878,6 +1878,10 @@ explore:
       title: Islam in Numbers Browser
       desc: 'Every “how many?” of Islam: the counts of the Qur''an''s surahs, verses and words, the years of the revelation and the expeditions, the measures of Mecca, Medina and the mosques, the treasuries and cities of the caliphates, the umma today, and the strange numbers nobody expects — each on its own plate with the source it is read from.'
       menu: Browse the counts of the mushaf, the Prophet's life, the places, the umma, the civilization and the wonders
+    quotes:
+      title: The Sayings Explorer
+      desc: A majlis of the museum's sayings — the famous words of the Prophet, the Companions, the scholars and the rulers, filterable by voice and form, each opening onto its evidence page.
+      menu: The sayings majlis
     aayad:
       title: Islamic Festivals and Occasions Browser
       desc: Ramadan and the two Eids, Hajj and its rites, the ceremonies of the Kaaba
@@ -13324,3 +13328,22 @@ dive:
   lede: "Discover a world of Islamic history beneath the surface."
   go: "Start your dive"
   note: "An early preview: parts are unfinished. It opens on dive.islam.museum and needs a recent desktop browser with WebGPU, such as Chrome or Edge."
+qex:
+  title: The Sayings Explorer
+  lede: Every saying in the museum in one majlis — the famous words of the Prophet, the Companions, the scholars and the rulers, each in your language and each opening onto its own page, where the evidence, the audience, the place and the Hijri date stand in full.
+  status: '{n} sayings · {v} voices in this build'
+  evidence_note: No saying stands here without its attestation; the standing of every attribution — established, traditional, disputed or misattributed — is named on the saying's page.
+  featured_kicker: From the majlis
+  shuffle: Another saying
+  open_quote: Open the saying
+  voices_title: The voices
+  voices_note: Choose a voice to hear it alone; choose the star to hear them all together again.
+  all_voices: All voices
+  wall_title: The wall of sayings
+  wall_note: The sayings alternate voice by voice down the wall, so a scroll keeps meeting new speakers.
+  search_label: Search the sayings
+  search_placeholder: a word, a name…
+  mode_label: Form
+  any_mode: every form
+  showing: '{n} of {total} sayings'
+  none: No saying matches — loosen the search, the form or the voice.

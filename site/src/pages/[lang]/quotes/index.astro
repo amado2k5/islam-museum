@@ -1,0 +1,244 @@
+---
+// The Sayings Explorer — "the majlis of sayings" (docs/delegation/quotes-class-proposal.md): one room for every
+// quote record in the museum. A minbar panel holds a featured saying that a shuffle button swaps for another without
+// a reload; a shelf of voices filters the wall by speaker; a search box and a form filter narrow it further. The wall
+// itself is a masonry of every saying in the visitor's language, each card linking to the saying's own page where the
+// evidence, the audience, the place and the Hijri date stand in full. Counts are read from the graph at build time
+// and appear on this page only; without JavaScript the whole wall is on the page and only the shuffling is lost.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../components/PageHeader.astro";
+import ExploreBar from "../../../components/ExploreBar.astro";
+import { ui, LANGS, fmt, ARABIC_SCRIPT, NUM_LOCALE, type Lang } from "../../../lib/i18n";
+import { href, labelOf, realNodes, byId } from "../../../lib/graph";
+import { num } from "../../../lib/nav";
+import { quoteText } from "../../../lib/quotes";
+import { formatDate } from "../../../lib/dates";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const Q = T.qex;
+const count = (n: number) => num(n, lang);
+const modeName = (m?: string) => (m ? T.quote?.mode?.[m] ?? m : "");
+
+type Card = {
+  id: string;
+  link: string;
+  text: string;
+  textLang: string;
+  rtl: boolean;
+  speaker: string;
+  speakerLabel: string;
+  speakerHref: string;
+  rank: number;
+  mode: string;
+  date: string;
+  placeLabel: string;
+  search: string;
+};
+
+const quoteNodes = realNodes.filter((n: any) => n.class === "quote" && (n.data?.attributions ?? []).length > 0);
+const cards: Card[] = [];
+for (const q of quoteNodes as any[]) {
+  const atts = [...(q.data.attributions ?? [])].sort((a: any, b: any) => (a.rank ?? 999) - (b.rank ?? 999));
+  const a = atts[0];
+  if (!a?.entity) continue;
+  const speakerNode: any = byId.get(a.entity);
+  if (!speakerNode) continue;
+  const shown = quoteText(q, lang);
+  if (!shown.text) continue;
+  const d = q.data.delivery ?? {};
+  const placeNode: any = d.place ? byId.get(d.place) : null;
+  const speakerLabels = [speakerNode.label?.ar, speakerNode.label?.en, speakerNode.label?.ur, speakerNode.label?.[lang]].filter(Boolean).join(" ");
+  const original = q.data.text?.original?.text ?? "";
+  cards.push({
+    id: q.id,
+    link: href(lang, q.id),
+    text: shown.text,
+    textLang: shown.lang,
+    rtl: ARABIC_SCRIPT.includes(shown.lang as Lang),
+    speaker: a.entity,
+    speakerLabel: labelOf(speakerNode, lang),
+    speakerHref: href(lang, a.entity),
+    rank: a.rank ?? 999,
+    mode: d.mode ?? "",
+    date: d.date ? formatDate(d.date, lang).text : "",
+    placeLabel: placeNode ? labelOf(placeNode, lang) : "",
+    search: [original, shown.text, speakerLabels, q.label?.ar, q.label?.en].filter(Boolean).join(" "),
+  });
+}
+
+// The voices shelf: every speaker with sayings in the museum, the most prolific first, ties broken in the language.
+const voices = new Map<string, { entity: string; label: string; n: number }>();
+for (const c of cards) {
+  const v = voices.get(c.speaker) ?? { entity: c.speaker, label: c.speakerLabel, n: 0 };
+  v.n++;
+  voices.set(c.speaker, v);
+}
+const collator = new Intl.Collator(lang, { sensitivity: "base" });
+const voiceList = [...voices.values()].sort((a, b) => b.n - a.n || collator.compare(a.label, b.label));
+
+// The wall's order: round-robin across the voices, each voice in its own rank order, so a scroll down the wall keeps
+// meeting new speakers rather than reading one voice out before the next begins.
+const bySpeaker = new Map<string, Card[]>();
+for (const c of [...cards].sort((a, b) => a.rank - b.rank || a.id.localeCompare(b.id))) {
+  const g = bySpeaker.get(c.speaker) ?? [];
+  g.push(c);
+  bySpeaker.set(c.speaker, g);
+}
+const orderedVoices = voiceList.map((v) => v.entity);
+const wall: Card[] = [];
+let more = true;
+for (let round = 0; more; round++) {
+  more = false;
+  for (const entity of orderedVoices) {
+    const g = bySpeaker.get(entity)!;
+    if (g[round]) { wall.push(g[round]); more = true; }
+  }
+}
+
+// The opening featured saying: the first voice's rank-one saying; the shuffle swaps it in the browser.
+const featured = wall[0];
+const modes = [...new Set(cards.map((c) => c.mode).filter(Boolean))].sort();
+const ACCENTS = ["#b27b42", "#2a7b88", "#8e5aa8", "#2e7d52", "#9a4f68", "#4a6e8a"];
+const accentOf = (i: number) => ACCENTS[i % ACCENTS.length];
+const status = fmt(Q.status, { n: count(cards.length), v: count(voiceList.length) });
+const initial = (s: string) => [...s][0] ?? "";
+---
+<BaseLayout lang={lang} title={Q.title} description={Q.lede} path={`/${lang}/quotes/`}>
+  <PageHeader title={Q.title} lede={Q.lede} crumbs={[{ label: T.entity.breadcrumb, href: `/${lang}/` }, { label: Q.title }]} crumbsLabel={T.entity.breadcrumb} />
+
+  <div class="wrap qex" style="padding-block:12px 32px">
+    <div data-pagefind-body>
+      <p class="panel ui" style="max-width:var(--measure)">{status}</p>
+      <p class="muted" style="max-width:var(--measure)">{Q.evidence_note}</p>
+    </div>
+
+    <section class="qex-minbar" aria-labelledby="qex-featured-label" data-pagefind-ignore>
+      <div class="qex-minbar-inner">
+        <span class="qex-mark" aria-hidden="true">”</span>
+        <p class="qex-kicker ui" id="qex-featured-label">{Q.featured_kicker}</p>
+        <blockquote class="qex-hero-text" data-hero-text lang={featured?.textLang} dir={featured?.rtl ? "rtl" : "ltr"}>{featured?.text}</blockquote>
+        <p class="qex-hero-who">
+          <a data-hero-speaker href={featured?.speakerHref}>{featured?.speakerLabel}</a>
+          <span class="ui qex-hero-meta" data-hero-meta>{[featured?.date, featured?.placeLabel, modeName(featured?.mode)].filter(Boolean).join(" · ")}</span>
+        </p>
+        <p class="qex-hero-actions ui">
+          <a class="btn btn-gold" data-hero-open href={featured?.link}>{Q.open_quote}</a>
+          <button class="btn btn-ghost-light" type="button" data-shuffle>{Q.shuffle}</button>
+        </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="qex-voices-title" data-pagefind-ignore style="margin-top:2.2rem">
+      <h2 id="qex-voices-title">{Q.voices_title}</h2>
+      <p class="muted" style="max-width:var(--measure)">{Q.voices_note}</p>
+      <div class="qex-voices" role="listbox" aria-label={Q.voices_title} tabindex="0">
+        <button type="button" class="qex-voice is-active" data-voice="" role="option" aria-selected="true">
+          <span class="qex-voice-initial" aria-hidden="true">✦</span>
+          <span class="qex-voice-name">{Q.all_voices}</span>
+          <span class="qex-voice-n ui">{count(cards.length)}</span>
+        </button>
+        {voiceList.map((v) => (
+          <button type="button" class="qex-voice" data-voice={v.entity} role="option" aria-selected="false">
+            <span class="qex-voice-initial" aria-hidden="true">{initial(v.label)}</span>
+            <span class="qex-voice-name">{v.label}</span>
+            <span class="qex-voice-n ui">{count(v.n)}</span>
+          </button>
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="qex-wall-title" data-pagefind-ignore style="margin-top:2rem">
+      <h2 id="qex-wall-title">{Q.wall_title}</h2>
+      <p class="muted" style="max-width:var(--measure)">{Q.wall_note}</p>
+      <div class="qex-controls ui">
+        <label class="qex-search">
+          <span>{Q.search_label}</span>
+          <input type="search" data-qex-search placeholder={Q.search_placeholder} autocomplete="off" />
+        </label>
+        <label class="qex-mode">
+          <span>{Q.mode_label}</span>
+          <select data-qex-mode>
+            <option value="">{Q.any_mode}</option>
+            {modes.map((m) => <option value={m}>{modeName(m)}</option>)}
+          </select>
+        </label>
+        <output class="qex-showing" data-qex-showing data-tpl={Q.showing} data-locale={NUM_LOCALE[lang]}>{fmt(Q.showing, { n: count(wall.length), total: count(wall.length) })}</output>
+      </div>
+
+      <ul class="qex-wall" role="list" data-qex-wall>
+        {wall.map((c, i) => (
+          <li class="qex-card" style={`--qacc:${accentOf(i)}`} data-qex-card data-voice={c.speaker} data-mode={c.mode} data-search={c.search}>
+            <a class="qex-card-link" href={c.link}>
+              <span class="qex-card-mark" aria-hidden="true">”</span>
+              <span class="qex-card-text" lang={c.textLang} dir={c.rtl ? "rtl" : "ltr"}>{c.text}</span>
+            </a>
+            <p class="qex-card-who">
+              <a class="qex-card-speaker" href={c.speakerHref}>{c.speakerLabel}</a>
+            </p>
+            {(c.date || c.placeLabel || c.mode) && (
+              <p class="qex-card-meta ui">{[c.date, c.placeLabel, modeName(c.mode)].filter(Boolean).join(" · ")}</p>
+            )}
+          </li>
+        ))}
+      </ul>
+      <p class="panel ui" data-qex-none hidden>{Q.none}</p>
+    </section>
+  </div>
+  <ExploreBar lang={lang} />
+  <script src="../../../scripts/quotes-explorer.ts"></script>
+</BaseLayout>
+
+<style>
+  .qex-minbar { margin-top: 1.4rem; border-radius: 18px; background: linear-gradient(140deg, #16233c, #1d2f52 60%, #233a63); color: #eef2fa; position: relative; overflow: hidden; }
+  .qex-minbar::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 85% 15%, rgba(200,162,74,.22), transparent 55%), radial-gradient(circle at 8% 90%, rgba(42,123,136,.25), transparent 50%); pointer-events: none; }
+  .qex-minbar-inner { position: relative; padding: 2.2rem clamp(1.2rem, 4vw, 3rem) 1.8rem; }
+  .qex-mark { position: absolute; inset-block-start: -1.2rem; inset-inline-start: .8rem; font-size: 9rem; line-height: 1; color: rgba(200,162,74,.28); font-family: var(--display, serif); pointer-events: none; }
+  .qex-kicker { color: #c8a24a; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; margin: 0 0 .8rem; }
+  .qex-hero-text { margin: 0 0 1.1rem; font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.65; font-family: var(--display, serif); max-width: 60ch; border: 0; padding: 0; }
+  .qex-hero-who { margin: 0 0 1.2rem; font-size: 1.05rem; }
+  .qex-hero-who a { color: #e8c85a; font-weight: 600; }
+  .qex-hero-meta { display: block; margin-top: .25rem; color: #b9c4da; font-size: .85rem; }
+  .qex-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+  .btn-gold { background: #c8a24a; color: #1a2338; border-radius: 999px; padding: .55rem 1.3rem; font-weight: 700; text-decoration: none; display: inline-block; min-height: 44px; line-height: 1.9; }
+  .btn-gold:hover, .btn-gold:focus-visible { background: #dcb85e; }
+  .btn-ghost-light { background: transparent; color: #eef2fa; border: 1px solid rgba(238,242,250,.45); border-radius: 999px; padding: .55rem 1.3rem; font: inherit; cursor: pointer; min-height: 44px; }
+  .btn-ghost-light:hover, .btn-ghost-light:focus-visible { border-color: #e8c85a; color: #e8c85a; }
+
+  .qex-voices { display: flex; gap: 10px; overflow-x: auto; padding: 6px 2px 12px; scroll-snap-type: x proximity; }
+  .qex-voice { scroll-snap-align: start; flex: 0 0 auto; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line, #d5d0c4); background: var(--card, #fff); color: inherit; border-radius: 999px; padding: 6px 14px 6px 6px; font: inherit; cursor: pointer; min-height: 44px; }
+  [dir="rtl"] .qex-voice { padding: 6px 6px 6px 14px; }
+  .qex-voice:hover, .qex-voice:focus-visible { border-color: #b27b42; }
+  .qex-voice.is-active { background: #1d2f52; color: #eef2fa; border-color: #1d2f52; }
+  .qex-voice-initial { width: 32px; height: 32px; border-radius: 50%; background: color-mix(in srgb, #b27b42 18%, transparent); color: #8a5f24; display: grid; place-items: center; font-weight: 700; font-size: .95rem; flex-shrink: 0; }
+  .qex-voice.is-active .qex-voice-initial { background: rgba(200,162,74,.3); color: #e8c85a; }
+  .qex-voice-name { max-width: 15ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .92rem; }
+  .qex-voice-n { font-size: .78rem; opacity: .75; }
+
+  .qex-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 20px; margin: .8rem 0 1.2rem; }
+  .qex-search, .qex-mode { display: grid; gap: 4px; font-size: .85rem; }
+  .qex-search input { font: inherit; min-height: 44px; min-width: min(100%, 300px); padding: 8px 14px; border: 1px solid var(--line, #d5d0c4); border-radius: 10px; background: var(--card, #fff); color: inherit; }
+  .qex-mode select { font: inherit; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line, #d5d0c4); border-radius: 10px; background: var(--card, #fff); color: inherit; }
+  .qex-showing { margin-inline-start: auto; font-size: .85rem; opacity: .8; padding-bottom: 10px; }
+
+  .qex-wall { list-style: none; padding: 0; margin: 0; columns: 300px; column-gap: 16px; }
+  .qex-card { break-inside: avoid; margin: 0 0 16px; border: 1px solid color-mix(in srgb, var(--qacc) 38%, var(--line, #d5d0c4)); border-inline-start-width: 4px; border-radius: 12px; background: color-mix(in srgb, var(--qacc) 4%, var(--card, #fff)); padding: 14px 16px 12px; position: relative; }
+  .qex-card[hidden] { display: none; }
+  .qex-card:hover { border-color: var(--qacc); }
+  .qex-card-link { text-decoration: none; color: inherit; display: block; position: relative; padding-inline-start: 1.6rem; }
+  .qex-card-mark { position: absolute; inset-inline-start: -0.2rem; inset-block-start: -0.7rem; font-size: 2.6rem; line-height: 1; color: color-mix(in srgb, var(--qacc) 55%, transparent); font-family: var(--display, serif); }
+  .qex-card-text { display: block; font-size: 1.02rem; line-height: 1.7; }
+  .qex-card-who { margin: .55rem 0 0; font-size: .92rem; }
+  .qex-card-speaker { color: var(--qacc); font-weight: 700; text-decoration: none; }
+  .qex-card-speaker:hover, .qex-card-speaker:focus-visible { text-decoration: underline; }
+  .qex-card-meta { margin: .3rem 0 0; font-size: .78rem; opacity: .75; }
+  @media (max-width: 480px) {
+    .qex-wall { columns: 1fr; }
+    .qex-showing { margin-inline-start: 0; width: 100%; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .qex-card { transition: border-color .15s; }
+    .qex-hero-text { transition: opacity .2s; }
+  }
+</style>
