@@ -17,6 +17,7 @@ open a new block on top with the new version and today's date.
 
 ### Added
 - University: FIQ201 module 6 (four lessons): gold and silver thresholds and rate with paper money, worn jewellery and adding gold to silver across the schools, trade goods and the Maliki trader distinction, and a lab of step-by-step calculations on a fictional shop under two schools. AI drafts, unreviewed; all figures fictional.
+- Four event pages from the records' own sides and dates: Artsap (647, the Rashidun caliphate and Persian Armenia), Atbara (1898, Kitchener's Anglo-Egyptian army and the Mahdist state), Badeqe (1528, the Adal Sultanate and the Ethiopian Empire) and Bagar (1192, the Chahamanas and the Ghurids).
 - University: FIQ201 module 5 (four lessons): zakat in the Qur'an and the report of Mu'adh, on whom it falls (the wealth of a child across the schools), the threshold, the year and the five kinds of wealth with an attributed grams conversion, and debts owed and owing. AI drafts, unreviewed; all figures fictional.
 - Four event pages from the records' own sides and dates: Arjona (1296, Granada and Castile), Aror (712, Muhammad ibn al-Qasim and Raja Dahir's army), Ayun Kara (1917, the British and Ottoman armies) and Aspindza (1770, Kartli-Kakheti and the Ottomans).
 - University: FIQ201 module 4 (four lessons): voluntary, disliked and forbidden fasts, the retreat (i'tikaf), zakat al-fitr, and a review workshop on the fast across the four primers. AI drafts, unreviewed.
