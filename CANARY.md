@@ -17,6 +17,7 @@ open a new block on top with the new version and today's date.
 
 ### Added
 - Four event pages from the records' own sides and dates: Alcoy (1276, the Mudejars and Aragon), Alinja (1399, Georgia and the Timurid state), Almosala (1145, the Almoravids and the taifa of Murcia) and the Banten-Dutch war (1654, the Sultanate of Banten and the VOC).
+- University: FIQ201 module 3 (four lessons): the traveller and the sick, pregnancy, nursing, old age and lasting illness, menstruation and the delayed make-up, and a reading of Ibn Rushd on the pregnant and nursing woman. AI drafts, unreviewed.
 - Four event pages from the records' own sides and dates: Alhandega (939, Cordoba and Leon), Aleppo (1400, Timur's army and the Mamluk garrison), Alexandretta (971, the Fatimids and Byzantium) and Alcoraz (1096, the Almoravids and Aragon).
 - University: FIQ201 module 2 (four lessons): the nullifiers in the four primers, make-up and expiation with the report of the man who broke his fast by intercourse, forgetfulness, mistake and compulsion, and a cupping and kohl workshop. AI drafts, unreviewed.
 - University: every lesson page, in every year, course and language, now ends with a link, Report an issue or propose a correction, in all seven languages. It opens a new GitHub issue whose title names the course, module and lesson exactly, and whose body offers the kinds of report (a correction, wrong information, a missing source, an exercise problem, a translation problem, a proposal, anything else) with room to say where, what and on which source.
