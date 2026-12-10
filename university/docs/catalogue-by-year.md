@@ -185,7 +185,7 @@ In HAD101 you learned to tell a chain from a text, to find a report and to say w
 
 #### HIS201: Islamic history I: the caliphates and the histories of the regions
 
-core · 80 hours · 48 lessons, 4 written · requires SIR102
+core · 80 hours · 48 lessons, 8 written · requires SIR102
 
 *From the death of the Prophet to about the year 1000, told from the sources and with the sources compared, in the centre and in the regions.*
 
@@ -271,7 +271,7 @@ Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence
 
 #### FIQ301: Fiqh IV: transactions, property and contracts
 
-core · 80 hours · 48 lessons, 32 written · requires FIQ202
+core · 80 hours · 48 lessons, 40 written · requires FIQ202
 
 *Property, sale, riba, hire, partnership, security and endowment in the four schools, from their primers, with plainly fictional contracts. Study, not advice.*
 
@@ -365,7 +365,7 @@ USL301 studied the proofs one at a time. This course studies how jurists think a
 
 #### ARB401: Arabic VII: advanced primary-source reading
 
-core · 80 hours · 48 lessons, 20 written · requires ARB302
+core · 80 hours · 48 lessons, 28 written · requires ARB302
 
 *Reading complex classical prose on your own: commentary and gloss, the technical language of the disciplines, and the page you have never seen.*
 
@@ -545,7 +545,7 @@ Core courses:
 
 #### CAP501: Capstone I: question, proposal and pilot
 
-capstone · 80 hours · 48 lessons, 24 written · requires RES401, RES402
+capstone · 80 hours · 48 lessons, 32 written · requires RES401, RES402
 
 *Turn an interest into a question one person can answer, plan the work, test the plan on a small scale and write the proposal.*
 
