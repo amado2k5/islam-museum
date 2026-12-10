@@ -7,7 +7,7 @@ AI draft that no qualified person has reviewed. "Lessons written" counts lesson 
 
 #### BRG001: Arabic script and pronunciation
 
-bridge · 30 hours · 32 lessons, 16 written
+bridge · 30 hours · 32 lessons, 20 written
 
 *Meet the twenty-eight Arabic letters one small family at a time, until you can say, read and write each of them.*
 
@@ -313,7 +313,7 @@ You already know rulings and the four schools. This course asks how a ruling is 
 
 #### ARB302: Arabic VI: advanced text seminar and translation
 
-core · 80 hours · 48 lessons, 28 written · requires ARB301
+core · 80 hours · 48 lessons, 30 written · requires ARB301
 
 *Sustained hard passages from law, theology, history and literature, translated with every real alternative stated.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 24 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 28 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 
