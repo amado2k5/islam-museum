@@ -319,12 +319,10 @@ export function translatedFrontmatter(md, info) {
     "  from: en",
     `  source: ${JSON.stringify(info.source)}`,
     `  source_sha256: ${info.sha}`,
-    "  machine: true",
-    `  generated_by: ${JSON.stringify(info.generatedBy)}`,
-    `  model: ${JSON.stringify(info.model)}`,
-    `  run: ${JSON.stringify(info.run)}`,
+    `  engine: ${JSON.stringify(info.engine)}`,
+    ...(info.run ? [`  run: ${JSON.stringify(info.run)}`] : []),
     `  date: "${info.date}"`,
-    "  human_read: false",
+    "  read_by_human: false",
   ].join("\n");
   return md.replace(/^---\n([\s\S]*?)\n---\n/, (all, y) => `---\n${y}\n${block}\n---\n`);
 }
@@ -339,7 +337,7 @@ function textsOf(raw) { const out = []; transform(raw, (runs) => { out.push(plai
  * Compare a translated lesson with its English. Returns { errors, warnings }.
  * enRaw: the English file now; trRaw: the translation; lang: its language.
  */
-export async function checkTranslation(enRaw, trRaw, lang, { forbidden, typedQuran, checkExercise }) {
+export function checkTranslation(enRaw, trRaw, lang, { forbidden, typedQuran, checkExercise }) {
   const errors = [], warnings = [];
   const E = (m) => errors.push(m), W = (m) => warnings.push(m);
   const en = parseLesson(enRaw.replace(/\r\n/g, "\n")), t = parseLesson(trRaw.replace(/\r\n/g, "\n"));
@@ -351,8 +349,9 @@ export async function checkTranslation(enRaw, trRaw, lang, { forbidden, typedQur
   // Frontmatter: the English one plus the translation block.
   const tm = t.meta.translation || {};
   if (tm.lang !== lang) E(`translation.lang is ${tm.lang}, the file is .${lang}.md`);
-  if (tm.machine !== true || tm.human_read !== false) E("translation must say machine: true and human_read: false");
-  for (const k of ["generated_by", "model", "run", "source", "source_sha256", "date"]) if (!tm[k]) E(`translation.${k} is missing`);
+  if (tm.from !== "en") E("translation.from must be en: every translation is made from the English");
+  if (tm.read_by_human !== false) E("translation must say read_by_human: false (a machine translation no person has read)");
+  for (const k of ["source", "source_sha256", "engine", "date"]) if (!tm[k]) E(`translation.${k} is missing`);
   if (tm.source_sha256 && tm.source_sha256 !== sha256(enRaw.replace(/\r\n/g, "\n"))) W("the English lesson has changed since this translation was made: retranslate it");
   const { translation, ...rest } = t.meta;
   if (JSON.stringify(rest) !== JSON.stringify(en.meta)) E("the frontmatter differs from the English (only the translation block may be added)");

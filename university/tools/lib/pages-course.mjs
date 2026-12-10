@@ -236,7 +236,7 @@ export function lessonPage(site, lang, c, l) {
       <p class="lh-meta"><span class="tag tag-${l.kind}">${esc(T("kind." + l.kind))}</span><span>${esc(T("lesson.time", { n: l.minutes }))}</span><span>${l.stats.words.toLocaleString("en-US")} ${esc(T("unit.words"))}</span><span class="state-pill" data-state="lesson:${c.code}/${l.id}"></span></p>
       ${site.target === "release" ? "" : `<p class="lh-draft">${esc(T("lesson.draft"))}</p>`}
       ${lang === "en" || tl ? "" : `<p class="lh-draft" lang="${lang}" dir="${dirOf(lang)}">${esc(T("lesson.english"))}</p>`}
-      ${tl?.meta?.translation && (tl.meta.translation.machine === true || tl.meta.translation.read_by_human === false || tl.meta.translation.human_read === false) ? `<p class="lh-draft">${esc(T("lesson.machine"))}</p>` : ""}
+      ${tl?.meta?.translation?.read_by_human === false ? `<p class="lh-draft">${esc(T("lesson.machine"))}</p>` : ""}
       <div class="objectives"><h2>${esc(T("lesson.objectives"))}</h2><ul>${(l.objectivesTr?.[lang] || l.objectives).map((o) => `<li>${esc(o)}</li>`).join("")}</ul></div>
     </header>
     <div class="lesson-body">${R.html}</div>
