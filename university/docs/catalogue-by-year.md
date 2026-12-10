@@ -263,7 +263,7 @@ THE101 read one creed, that of al-Tahawi, and left its history aside. This cours
 
 #### ARB301: Arabic V: rhetoric, semantics and classical literature
 
-core · 80 hours · 48 lessons, 12 written · requires ARB202
+core · 80 hours · 48 lessons, 16 written · requires ARB202
 
 *The three sciences of Arabic rhetoric read from al-Qazwini's Talkhis, and how to say what a passage does without claiming more than it shows.*
 
