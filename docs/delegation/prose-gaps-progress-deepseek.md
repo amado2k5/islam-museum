@@ -382,3 +382,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **10 Dec 2026, packet `deepseek-work-117` (4 event pages).** Resumed after the harvest volume went offline; this packet was staged locally and its landed copy kept under packets-local.
 - **10 Dec 2026, packet `deepseek-work-118` (4 event pages).** Staged locally while the harvest volume is offline.
 - **10 Dec 2026, packet `deepseek-work-119` (4 event pages).** Staged locally while the harvest volume is offline.
+- **10 Dec 2026, packet `deepseek-work-120` (4 event pages).** Staged locally while the harvest volume is offline.
