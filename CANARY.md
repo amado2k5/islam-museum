@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: QUR102 module 6 (four complete lessons): what an occasion of revelation is, how it differs from a later application, and its two usual wordings; the books of al-Wahidi and al-Suyuti, with three entries read for narrator and event; an occasion as a report, with a named scholar's grading reported and the two ways of handling several reports for one verse; and the maxim that the general wording, not the particular cause, sets a verse's scope, shown with 24:6-9 and 58:1-4. Written in full; review by a qualified scholar is pending.
 - University: ARB201 module 10 (four lessons): the classification of roots, the doubled verb, the hamzated verb and the assimilated verb, read through reports 30, 31, 9 and 11 of the Forty; and lesson 12.3 now reads report 15 in place of report 11, which module 10 parses in full. AI drafts, unreviewed.
 - Four event pages from the records' own sides and dates: Monastir (1603, the Hospitallers and the eyalet of Tunis), Selarong (1826, the Javanese and the United Netherlands), the Andalusian revolt against the Almoravids (1144-1147) and Lalish (1415, al-Mu'tadid's forces and the Lalish garrison).
 - University: ARB201 module 12 (four lessons): how to write a rationale (report 22), a guided unseen narrative passage (the monkey and the carpenter from Kalila wa-Dimna), guided unseen reports 11, 20 and 34 with weak and derived verbs, and a cumulative review. AI drafts, unreviewed.
