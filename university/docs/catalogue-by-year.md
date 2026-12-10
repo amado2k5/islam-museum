@@ -193,7 +193,7 @@ SIR102 ended in 11/632 with a community in Madina. This course follows what came
 
 #### LOG201: Logic I: argumentation and reasoning
 
-core · 80 hours · 48 lessons, 36 written · requires SKL101
+core · 80 hours · 48 lessons, 40 written · requires SKL101
 
 *How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.*
 
@@ -295,7 +295,7 @@ HIS201 and HIS202 told the history of states and societies. This course tells th
 
 #### QUR301: Tafsir seminar I: selected classical texts
 
-core · 80 hours · 48 lessons, 20 written · requires QUR202, ARB202
+core · 80 hours · 48 lessons, 24 written · requires QUR202, ARB202
 
 *Close reading in Arabic of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi on set passages, telling each commentator's argument apart.*
 
