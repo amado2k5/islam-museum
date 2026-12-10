@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- Four event pages from the records' own sides and dates: Arjona (1296, Granada and Castile), Aror (712, Muhammad ibn al-Qasim and Raja Dahir's army), Ayun Kara (1917, the British and Ottoman armies) and Aspindza (1770, Kartli-Kakheti and the Ottomans).
 - University: FIQ201 module 4 (four lessons): voluntary, disliked and forbidden fasts, the retreat (i'tikaf), zakat al-fitr, and a review workshop on the fast across the four primers. AI drafts, unreviewed.
 - Four event pages from the records' own sides and dates: Alcoy (1276, the Mudejars and Aragon), Alinja (1399, Georgia and the Timurid state), Almosala (1145, the Almoravids and the taifa of Murcia) and the Banten-Dutch war (1654, the Sultanate of Banten and the VOC).
 - University: FIQ201 module 3 (four lessons): the traveller and the sick, pregnancy, nursing, old age and lasting illness, menstruation and the delayed make-up, and a reading of Ibn Rushd on the pregnant and nursing woman. AI drafts, unreviewed.
