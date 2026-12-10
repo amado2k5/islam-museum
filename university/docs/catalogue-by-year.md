@@ -193,7 +193,7 @@ SIR102 ended in 11/632 with a community in Madina. This course follows what came
 
 #### LOG201: Logic I: argumentation and reasoning
 
-core · 80 hours · 48 lessons, 40 written · requires SKL101
+core · 80 hours · 48 lessons, 44 written · requires SKL101
 
 *How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.*
 
@@ -389,7 +389,7 @@ HAD301 taught you to trace a report through the sources and to tabulate its vari
 
 #### QUR401: Advanced Qur'anic interpretation seminar
 
-core · 80 hours · 48 lessons, 0 written · requires QUR301, ARB301
+core · 80 hours · 48 lessons, 4 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
