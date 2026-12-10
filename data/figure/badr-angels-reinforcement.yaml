@@ -1,0 +1,95 @@
+id: figure/badr-angels-reinforcement
+class: figure
+label:
+  ar: ملائكة النصر يوم بدر
+  en: The angels of reinforcement at Badr
+  ur: بدر میں نصرت کے فرشتے
+  fr: Les anges de renfort à Badr
+  es: Los ángeles de refuerzo en Badr
+  tr: Bedir’de yardıma gelen melekler
+  id: Malaikat bantuan pada perang Badar
+summary:
+  ar: 'تذكر الآيات ثلاثة أعداد لإمداد الملائكة يوم بدر: ألفًا في الأنفال ٩، وثلاثة آلاف في آل عمران ١٢٤، وخمسة آلاف
+    مسومين في الوعد المشروط في آل عمران ١٢٥. لا يجعلها المتحف مجموعًا واحدًا ولا يختار بينها، بل يعرض الأعداد المنصوصة
+    جنبًا إلى جنب.'
+  en: 'The verses state three numbers for the angelic reinforcement at Badr: one thousand in al-Anfal 9, three thousand
+    in Al Imran 124, and five thousand marked angels in the conditional promise of Al Imran 125. The museum does
+    not make them one total and does not choose among them; it sets the stated numbers side by side.'
+  ur: 'آیات میں بدر کے دن فرشتوں کی مدد کے تین اعداد ہیں: الانفال ٩ میں ایک ہزار، آل عمران 124 میں تین ہزار، اور
+    آل عمران 125 کے مشروط وعدے میں پانچ ہزار نشان زد فرشتے۔ عجائب گھر انہیں ایک مجموعہ نہیں بناتا اور نہ کوئی انتخاب
+    کرتا ہے؛ منصوص اعداد ساتھ ساتھ پیش کیے گئے ہیں۔'
+  fr: 'Les versets donnent trois nombres pour le renfort angélique de Badr : mille dans al-Anfal 9, trois mille
+    dans Âl Imran 124 et cinq mille anges marqués dans la promesse conditionnelle d’Âl Imran 125. Le musée n’en
+    fait ni un total ni un choix ; il place les nombres stipulés côte à côte.'
+  es: 'Los versículos dan tres números para el refuerzo angélico de Badr : mil en al-Anfal 9, tres mil en Al Imran
+    124 y cinco mil ángeles señalados en la promesa condicional de Al Imran 125. El museo no los convierte en un
+    total ni escoge entre ellos ; presenta los números estipulados uno junto a otro.'
+  tr: 'Ayetler Bedir’deki melek yardımı için üç sayı verir: Enfal 9’da bin, Âl-i İmran 124’te üç bin ve Âl-i İmran
+    125’teki şartlı vaatte işaretli beş bin melek. Müze bunları tek bir toplam yapmaz ve aralarında seçim yapmaz;
+    nassdaki sayıları yan yana koyar.'
+  id: 'Ayat-ayat itu menyebut tiga bilangan bagi bantuan malaikat di Badar: seribu dalam al-Anfal 9, tiga ribu dalam
+    Ali Imran 124, dan lima ribu malaikat bertanda dalam janji bersyarat Ali Imran 125. Museum tidak menjadikannya
+    satu jumlah dan tidak memilih salah satu; bilangan yang dinyatakan dipaparkan bersebelahan.'
+unit:
+  ar: ملائكة
+  en: angels
+  ur: فرشتے
+  fr: anges
+  es: ángeles
+  tr: melek
+  id: malaikat
+nature: exact
+counted:
+  label:
+    ar: أعداد إمداد الملائكة يوم بدر المنصوصة
+    en: the stated counts of angelic reinforcement at Badr
+    ur: بدر میں فرشتوں کی مدد کی منصوص تعدادیں
+    fr: les nombres stipulés du renfort angélique à Badr
+    es: los recuentos estipulados del refuerzo angélico en Badr
+    tr: Bedir’deki melek yardımının nass ile belirtilen sayıları
+    id: bilangan bantuan malaikat yang dinyatakan pada perang Badar
+  about:
+  - concept/angels-at-badr
+  - event/battle-of-badr
+  - passage/quran-8-9
+  - passage/quran-3-124
+  - passage/quran-3-125
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch21-2026-12-10
+  source: numbers lane batch 21; stated Qur’anic numbers verified directly against the frozen Tanzil simple-clean
+    text on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 3000
+variants:
+- value: 1000
+  note:
+    ar: ألف من الملائكة مردفين في الأنفال ٩
+    en: one thousand angels following one another in al-Anfal 9
+    ur: الانفال ٩ میں ایک ہزار فرشتے یکے بعد دیگرے
+    fr: mille anges se succédant dans al-Anfal 9
+    es: mil ángeles sucediéndose en al-Anfal 9
+    tr: Enfal 9’da birbiri ardına bin melek
+    id: seribu malaikat yang datang berturut-turut dalam al-Anfal 9
+  sources:
+  - source/qurancomplex-mushaf-madina
+- value: 5000
+  note:
+    ar: خمسة آلاف من الملائكة مسومين في الوعد المشروط في آل عمران ١٢٥
+    en: five thousand marked angels in the conditional promise of Al Imran 125
+    ur: آل عمران 125 کے مشروط وعدے میں پانچ ہزار نشان زد فرشتے
+    fr: cinq mille anges marqués dans la promesse conditionnelle d’Âl Imran 125
+    es: cinco mil ángeles señalados en la promesa condicional de Al Imran 125
+    tr: Âl-i İmran 125’teki şartlı vaatte işaretli beş bin melek
+    id: lima ribu malaikat bertanda dalam janji bersyarat Ali Imran 125
+  sources:
+  - source/qurancomplex-mushaf-madina
