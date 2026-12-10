@@ -6,7 +6,7 @@ import { Herd } from "./herd";
 import { jellyGeometry, jellyMaterial, jellySkin } from "./jelly";
 import { mantaGeometry, mantaMaterial, mantaSkin } from "./manta";
 import { type Mover, Pool, headingQuat, move } from "./sim";
-import { turtleGeometry, turtleMaterial, turtleSkin } from "./turtle";
+import { turtleGeometry, turtleMaterial, turtleSkin, turtleSkinGently } from "./turtle";
 import type { Eye, LifeContext } from "./types";
 import { clamp, mixKey, seeded, smooth, surge } from "./util";
 
@@ -93,7 +93,8 @@ export class Wanderers {
     const tier = ctx.quality.tier;
     const seed = ctx.seed;
     // (the turtle's skin is painted at full size only where the machine has the time and memory for it)
-    const turtle = turtleMaterial(turtleSkin(seed + 101, tier === "extreme" || tier === "ultra" || tier === "high" ? 2048 : 1024), ctx.medium);
+    const size = tier === "extreme" || tier === "ultra" || tier === "high" ? 2048 : 1024;
+    const turtle = turtleMaterial(pause ? await turtleSkinGently(seed + 101, size, pause) : turtleSkin(seed + 101, size), ctx.medium);
     await pause?.();
     const manta = mantaMaterial(mantaSkin(seed + 202));
     await pause?.();

@@ -358,7 +358,7 @@ short at its second jump (it ended at 175 seconds, leg 13): the tool still does 
 
 Auto, from Extreme, again ended with its triangle counter at 0, as in section 9. The cause is not yet found; owed.
 
-### 10d. The start no longer holds the page for seconds at a time
+### 10d. The start holds the page for less long (corrected after the fifth review: a task of about 1.5 s remains)
 
 The browser check of this change (`tools/safety.ts`) found that the start held the page's thread for about 15 seconds
 without a break at High, after the files had come: making the animals (5 s), the reef around the diver (5.9 s), the
@@ -375,7 +375,7 @@ The longest stretch with no answer from the page while loading went from about 1
 skin, one piece of work). The start as a whole took 17.7 seconds before and about 18 after. Painting the turtle's skin
 in pieces, or off the page's thread, is owed.
 
-### 10e. The screen's rate, heard true
+### 10e. The screen's rate, heard more truly (corrected after the fifth review: the estimate still drifted while drawing; fixed in the change after it)
 
 The screen's interval was taken as the tenth of the way up the ticks heard while starting. On this 120 Hz screen that
 read 7.4 ms, not 8.33: a browser's ticks come early and late by turns, and the early ones are the short ones. It is

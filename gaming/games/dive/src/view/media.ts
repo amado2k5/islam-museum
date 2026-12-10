@@ -48,12 +48,21 @@ export class Media {
   /** what was asked for and could not be had */
   readonly missing: string[] = [];
   /** how many files have been asked for and how many have come (or failed), for the loading screen's count */
-  readonly files = { asked: 0, done: 0 };
+  readonly files = { asked: 0, done: 0, failed: 0 };
   private counted<T>(p: Promise<T>): Promise<T> {
     this.files.asked++;
-    return p.finally(() => {
-      this.files.done++;
-    });
+    // (`done` counts every request settled, `failed` those of them that did not come: the loading screen shows both)
+    return p.then(
+      (v) => {
+        this.files.done++;
+        return v;
+      },
+      (e: unknown) => {
+        this.files.done++;
+        this.files.failed++;
+        throw e;
+      },
+    );
   }
   private infos: Record<"rock" | "coral", Record<string, ModelInfo>> = { rock: {}, coral: {} };
 
