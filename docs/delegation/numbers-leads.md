@@ -556,3 +556,16 @@ al-Nubala', shows it belongs with the Sasanian side because the seventy-elephant
 it directly, so the variant was moved to `figure/qadisiyya-persian-army` and the Muslim card
 instead carries the overlapping 8,000–9,000 Ibrahim transmission found in the same Khalifa
 passage.
+
+## numbers lane batch-25 research residue (10 December 2026)
+
+- Egypt: Minister of Awqaf Usama al-Azhari told parliament on 15 May 2025 that Egypt has
+  about 160,000 mosques, of which about 38,500 are zawaya, and promised the exact statistics
+  in writing to the committee (reported by Youm7, youm7.com/story/2025/5/15/...6988170).
+  LEAD ONLY — needs the written ministerial reply or a directly-read CAPMAS social-services
+  bulletin table (moss.gov.eg publishes نشرة الخدمات الاجتماعية 2023/2024 with mosque, corner
+  and imam counts by governorate, but the PDF tables extract garbled and must be read visually
+  before any card is written).
+- Bangladesh, India, Iran: not yet researched this session.
+- Indonesia SIMAS is continuously updated; any future re-read should refresh the four volatile
+  cards' as_of and values together.
