@@ -267,7 +267,7 @@ core · 80 hours · 48 lessons, 48 written · requires ARB202
 
 *The three sciences of Arabic rhetoric read from al-Qazwini's Talkhis, and how to say what a passage does without claiming more than it shows.*
 
-Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence was chosen and not another that says nearly the same thing. In this course you learn the three sciences of classical Arabic rhetoric from their standard school text, the Talkhis al-miftah of al-Qazwini, read in Arabic in selections with support. You begin with examples: two ways of saying one thing, and what changes. You then work through the science of meanings (statement and performative, emphasis, word order, omission, restriction, joining and separating, brevity and length), the science of figurative expression (simile, figurative use, metaphor, allusion) and the embellishments. Alongside, you study how words carry meaning: literal and figurative sense, polysemy, and how to use the classical dictionaries. The last third applies all of this to verse and prose: lines of the pre-Islamic and Abbasid poets, al-Jahiz, a maqama, short Prophetic sayings. Throughout you practise one discipline: every remark you make about a passage is tied to a feature of the text and to a named authority, and you say what your analysis does not establish. Verses of the Qur'an are discussed by reference only, and only through what named scholars wrote about them.
+Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence was chosen and not another that says nearly the same thing. In this course you learn the three sciences of classical Arabic rhetoric from their standard school text, the Talkhis al-miftah of al-Qazwini, read in Arabic in selections with support. You begin with examples: two ways of saying one thing, and what changes. You then work through the science of meanings (statement and performative, emphasis, word order, omission, restriction, joining and separating, brevity and length), the science of figurative expression (simile, figurative use, metaphor, allusion) and the embellishments. Alongside, you study how words carry meaning: literal and figurative sense, polysemy, and how to use the classical dictionaries. The last third applies all of this to verse and prose: lines of the pre-Islamic and Abbasid poets, al-Jahiz, a maqama, short Prophetic sayings. Throughout you practise one discipline: every remark you make about a passage is tied to a feature of the text and either to a named authority or, if it is your own, marked as your observation, and you say what your analysis does not establish. Verses of the Qur'an are discussed by reference only, and only through what named scholars wrote about them.
 
 #### FIQ301: Fiqh IV: transactions, property and contracts
 
@@ -397,7 +397,7 @@ QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi close
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
-core · 80 hours · 48 lessons, 8 written · requires HIS301, SKL101
+core · 80 hours · 48 lessons, 12 written · requires HIS301, SKL101
 
 *How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.*
 
