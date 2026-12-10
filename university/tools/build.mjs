@@ -158,7 +158,9 @@ for (const { code: lang } of P.LANGS) {
   for (const c of cur.courses.values()) page(`${lang}/courses/${c.code}`, C.coursePage(site, lang, c));
 }
 let lessons = 0;
-for (const c of cur.courses.values()) for (const l of c.lessons) if (l.written) { page(`en/courses/${c.code}/${l.id}`, C.lessonPage(site, "en", c, l)); lessons++; }
+// Every lesson page is built in every interface language, so a reader never leaves their language: the menus, outline and
+// navigation follow the page's language, and the lesson text is English until its translation is added.
+for (const c of cur.courses.values()) for (const l of c.lessons) if (l.written) { for (const { code: lang } of P.LANGS) page(`${lang}/courses/${c.code}/${l.id}`, C.lessonPage(site, lang, c, l)); lessons++; }
 
 // ---- the lesson studio (B2 of the fifth review). Preview only: nothing in it is reviewed, so a release has none.
 // Each studio page carries its teaching, practice and the public half of its check; the check's key is a file of
