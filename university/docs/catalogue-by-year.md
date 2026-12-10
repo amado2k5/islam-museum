@@ -39,7 +39,7 @@ This optional unit is for a learner to whom most of the vocabulary of Islam is n
 
 #### BRG005: Academic writing
 
-bridge · 25 hours · 24 lessons, 4 written
+bridge · 25 hours · 24 lessons, 8 written
 
 *From a clear sentence to a short essay with honest references, one small step at a time.*
 
