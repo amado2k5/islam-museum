@@ -182,6 +182,7 @@ open a new block on top with the new version and today's date.
 - University: a new route from draft to released, by the founder's decision of 10 December 2026. A completed course's English text is built into one PDF (`university/tools/review-pdf.mjs`), reviewed in full by a second AI model (ChatGPT), and every medium, high and critical finding is checked by Claude against the sources and fixed or rejected with a reason; the course is then released with no human review. The state is written in the course and lesson files (`review.status: released`, `human_review: none`, `scope: en`), checked by `tools/lib/release.mjs` (no file may claim a human review, and a course is released whole), shown truthfully on the course and lesson pages, counted in `docs/coverage.md`, and logged per course in `university/reviews/`. The signed approval registry and the `--target release` build are unchanged. Procedure: `university/docs/authoring/ai-review.md`.
 
 ### Data
+- University: QUR102 (Qur'an II: introductory tafsir and thematic reading) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (117 findings); Claude fixed all 117 and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/QUR102/review-log.json`. Translations are not covered. Not yet deployed.
 - University: HAD101 (Hadith I: Sunna, collections, isnad and matn) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (136 findings); Claude fixed all 136 and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/HAD101/review-log.json`. Translations are not covered. Not yet deployed.
 - University: FIQ101 (Fiqh I: worship, purification and prayer) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (147 findings). Claude fixed all 147 and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/FIQ101/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - University: ETH101 (Ethics, character and spiritual literature) is released after AI review. ChatGPT reviewed the English text on 10 December 2026 in two rounds (146 findings). Claude fixed all 146 and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/ETH101/review-log.json`. Translations are not covered by this release. Not yet deployed.
@@ -196,6 +197,15 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, QUR102 (Qur'an II: introductory tafsir and thematic reading): the English text was corrected after two ChatGPT review rounds (117 findings: 23 high, 89 medium, 5 low). Fixes include:
+  - Paraphrases are now labelled as the course's own, not as translations.
+  - The Jalalayn's two views of the Kursi are given correctly.
+  - 'A'isha's account of 2:158 is no longer reversed.
+  - Occasions of revelation are told as reports with their narrators and gradings: Jundub ibn 'Abd Allah on sura 93, and the Tha'laba story is no longer pinned on the Badri Companion.
+  - Ibn al-Salah's and Ibn Hajar's rules on a Companion's commentary are kept apart.
+  - Al-Sadr is labelled as a Twelver Shi'i scholar.
+  - Every model answer now reaches its own minimum length.
+  - The specification no longer promises translated extracts or labs that do not exist yet.
 - University, HAD101 (Hadith I: Sunna, collections, isnad and matn): the English text was corrected after two ChatGPT review rounds (136 findings: 33 high, 96 medium, 7 low). Fixes include:
   - The course now counts four divine sayings in al-Nawawi's Forty (24, 37, 38, 42).
   - Hadith numbers and narrators are taken only from the museum's passage records; numbers that could not be checked were removed.
