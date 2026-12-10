@@ -560,3 +560,39 @@ documented, and the home page carries the emblem. The WCAG 2.2 AA and no-JS bars
   records**; `.cache/graph.json` was deleted after coverage. The browser control surface
   remained unavailable, so no Gemini or ChatGPT lead round was attempted.
 
+
+- 10 December 2026 (batch 28 written; Graeco-Arabic translation movement, Baghdad bimaristan
+  enumerations and Maqrizi's Cairo counts; 310 figures locally) — the continuing worker took
+  the translation-movement and bimaristan leads from the open list, all verified directly in
+  the sources without AI-browser leads. Fourteen figure records and five source records.
+  Translation movement: Hunayn ibn Ishaq's Risala lists 129 works of Galen
+  (`figure/hunayn-galen-works-listed`), of which he himself translated about a hundred into
+  Arabic or Syriac (`figure/hunayn-galen-works-translated`, estimate after the sources' own
+  "about"); and the complete Graeco-Arabic edition of Galen and Aristotle in the classical
+  biobibliographical tradition ran to 74 volumes (`figure/graeco-arabic-galen-aristotle-edition-volumes`,
+  from Gutas, Greek Thought, Arabic Culture). Cairo after Maqrizi (all from André Raymond's
+  2003 MSR article on the Khitat): 110 monuments in the jamiʿ chapter
+  (`figure/cairo-khitat-jami-chapter-monuments`), 73 buildings in the madrasa chapter
+  (`figure/cairo-khitat-madrasa-chapter-buildings`), 93 Mamluk religious monuments enumerated
+  in the Khitat altogether (`figure/cairo-khitat-mamluk-religious-monuments`), 122 in the
+  corpus Raymond himself counted (`figure/cairo-mamluk-religious-monuments-raymond-corpus`),
+  19 of the Khitat's religious monuments unmentioned in other chronicles
+  (`figure/cairo-khitat-classified-monuments-unmentioned`) and 69 central mosques
+  (`figure/cairo-central-mosques-maqrizi`). Baghdad and Damascus hospitals (all from Ahmad
+  ʿIsa bey's 1939 Tarikh al-bimaristanat fi al-Islam, read in the digitised Arabic text, and
+  Archnet): 24 physicians at the ʿAdudi bimaristan's founding enumeration in 372/982-983
+  (`figure/adudi-bimaristan-founding-physicians`), 28 physicians after Amid al-Mulk al-Kunduri's
+  restoration of 449/1057-1058 with 100 shops in the market at its gate whose rents sustained
+  it (`figure/adudi-bimaristan-restoration-physicians` and `figure/adudi-bimaristan-market-shops`),
+  and the Nur al-Din bimaristan's courtyard long side of 20 metres and entrance-chamber area
+  of 5 square metres (`figure/nur-al-din-bimaristan-courtyard-long-side`,
+  `figure/nur-al-din-bimaristan-entrance-chamber-area`). New sources: `source/ahmad-isa-tarikh-al-bimaristanat-1939`,
+  `source/archnet-bimaristan-nur-al-din`, `source/bos-mcvaugh-shatzmiller-transmitting-text-2014`,
+  `source/gutas-greek-thought-arabic-culture-1998` and `source/raymond-maqrizi-khitat-2003`.
+  Verification: Ahmad ʿIsa's pages 188–190 were read in the digitised text at the NYU Arabic
+  Collections Online scan mirrored at lib.efatwa.ir; the Bos/McVaugh/Shatzmiller ISAW volume
+  was read in the NYU pdf; Raymond's MSR article is open access at the University of Chicago;
+  Archnet's Nur al-Din page gives the measured dimensions. Corrections after generation,
+  before landing: EDTF and Hijri year values were quoted strings throughout (the validator's
+  octal trap), and two truncated Urdu summaries were rewritten. Cite-check passed 14/14.
+  Full `npm run validate` exited 0: 95,322 entities, 455,474 prose files, 0 errors.

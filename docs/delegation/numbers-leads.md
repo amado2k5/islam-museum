@@ -608,5 +608,9 @@ passage.
   scan-checked Bukhari/Muslim passage records.
 - Still open from the same programme: the Egyptian written ministerial reply has not surfaced;
   India still has no official mosque count; Cordoba's column count remains unverified; the
-  broader civilization leads (Baghdad translation movement, bimaristan and madrasa counts,
-  Ottoman/Mughal measures) remain for later batches.
+  broader civilization leads are partially LANDED (batch 28): the Baghdad translation-movement
+  counts (Hunayn's 129 listed Galen works, about a hundred he translated, the 74-volume
+  Graeco-Arabic Galen/Aristotle edition), the Adudi and Nur al-Din bimaristan enumerations,
+  and Maqrizi's Cairo madrasa/jami counts are landed; still open: Ottoman/Mughal measures,
+  Gutas scale claims beyond the 74-volume figure, the Dar al-Ilm volume count, and further
+  bimaristan dimensions for later batches.
