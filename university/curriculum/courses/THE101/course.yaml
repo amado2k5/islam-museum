@@ -4,7 +4,7 @@ title:
   en: "Islamic beliefs I: foundations and terminology"
   ar: "العقيدة الإسلامية ١: الأسس والمصطلحات"
 short:
-  en: The articles of faith and the words of theology, learned by reading the creed of al-Tahawi from its first line to its last.
+  en: The articles of faith and the words of theology, learned by reading the main passages of the creed of al-Tahawi in order, with an outline of the whole text.
   ar: أركان الإيمان وألفاظ علم العقيدة، من خلال قراءة متن العقيدة الطحاوية من أوله إلى آخره.
 domain: theology
 domains: [theology]
@@ -15,15 +15,16 @@ requires: []
 concurrent: [ISL101]
 description:
   en: >-
-    This course teaches what Muslims believe by reading one short classical text in full: the creed of al-Tahawi
+    This course teaches what Muslims believe by reading one short classical text: the creed of al-Tahawi
     (d. 321/933), which Sunni Muslims of every theological tradition have taught for a thousand years. You begin
     with the words: iman, 'aqida, tawhid, and the names of the discipline that studies them. You meet the author,
-    the plan of his text and its commentators. Then you work through the articles of faith in order, each time
-    reading what the creed says, finding the verses and reports it rests on, and learning the terms scholars use:
-    the oneness of God, His names and attributes, the angels and the unseen, the books and the messengers, the
-    Last Day, and the decree. You go on to what the creed says about faith itself, its link to worship, and the
-    restraint it demands in judging other people, and to its statements about the Companions and the community.
-    The course closes with a first sight of the three Sunni theological traditions, a comparison of four short
+    the plan of his text and its commentators. Then you work through the articles of faith in the creed's order,
+    each time reading its main passages, finding the verses and reports they rest on, and learning
+    the terms scholars use: the oneness of God, His names and attributes, the angels and the unseen, the books and
+    the messengers, the Last Day, and the decree. You go on to what the creed says about faith itself, its link to
+    worship, and the restraint it demands in judging other people, and to its statements about the Companions and
+    the community. An outline places every passage; a few, such as the night ascent, the covenant, the Throne
+    and the ten promised Paradise, are named but not read closely. The course closes with a first sight of the three Sunni theological traditions, a comparison of four short
     creeds, and a concept explanation that you write with sources. You do not need to read Arabic. Every
     position is attributed to the text or scholar that holds it, and none is ranked.
 why:
@@ -36,7 +37,7 @@ outcomes:
   - { id: THE101.O1, level: understand, text: { en: "Explain, with each statement attributed to a named text or scholar, what Muslims believe under each article of faith, how faith relates to worship, and what the discipline of theology studies." } }
   - { id: THE101.O2, level: remember, text: { en: "Recall the outline of al-Tahawi's creed and state what it says on a given topic, with the place in the text." } }
   - { id: THE101.O3, level: understand, text: { en: "Define the key terms of creed and distinguish each from its neighbours, giving the Arabic term beside its transliteration." } }
-  - { id: THE101.O4, level: apply, text: { en: "Supply by reference the verses of the Qur'an and the reports on which a creed text rests a given article, naming the collection for each report." } }
+  - { id: THE101.O4, level: apply, text: { en: "Supply by reference the verses of the Qur'an and the reports on which a creed text rests a given article, naming the collection for each report and, where the lesson gives one, its number with the numbering it follows." } }
   - { id: THE101.O5, level: analyze, text: { en: "Compare how two short creeds or two commentators word one article, and identify what is shared and what differs without ranking them." } }
   - { id: THE101.O6, level: understand, text: { en: "Describe the Athari, Ash'ari and Maturidi traditions in outline, and other Muslim traditions with accurate labels, each in terms its own adherents would accept." } }
   - { id: THE101.O7, level: analyze, text: { en: "Separate in a passage of commentary the statement of the creed, the evidence cited for it, the commentator's explanation and any criticism of another group." } }
@@ -91,7 +92,7 @@ modules:
       - { n: 4, kind: lesson, minutes: 70, title: { en: "Three Sunni ways of speaking about the attributes: headlines only", ar: "ثلاث طرائق سنية في الكلام على الصفات: عناوين مجملة" }, objectives: ["State in two sentences each how Athari, Ash'ari and Maturidi authors describe their own approach", "Name one text of each tradition", "State what this course leaves to THE201 and why no approach is ranked here"] }
   - n: 5
     title: { en: "The unseen: angels and what is known by report", ar: "الغيب: الملائكة وما يُعلم بالخبر" }
-    summary: { en: "Much of what the creed affirms cannot be observed and is known only because revelation reports it. You learn the word for this, ghayb, and the classical sorting of creed into matters concerning God, matters concerning prophethood, and matters known by report. You then study the second article: the angels as the Qur'an and the reports describe them, and what the creed says about them." }
+    summary: { en: "Much of what the creed affirms cannot be observed. You learn the word for the unseen, ghayb, the distinction scholars draw between what is hidden from some people and what is hidden from all creatures, and the classical sorting of creed into matters concerning God, matters concerning prophethood, and matters known by report. You then study the second article: the angels as the Qur'an and the reports describe them, and what the creed says about them." }
     outcomes: [THE101.O1, THE101.O3, THE101.O4]
     practice_minutes: 80
     practice: { en: "Sorting twenty topics of creed under the three classical headings; matching named angels to the function the sources give them with a reference; separating six scriptural statements about unseen beings from six pieces of folklore." }
@@ -116,7 +117,7 @@ modules:
     summary: { en: "The fifth article covers everything from death to the final abode. You learn the sequence as the sources give it and the term for each stage, and you read the creed's statements on the basin, intercession, Paradise and the Fire, and the vision of God. The creed also lists signs of the Hour. You learn to report what a creed text affirms and to keep it apart from speculation about dates and current events." }
     outcomes: [THE101.O1, THE101.O2, THE101.O3, THE101.O4, THE101.O8]
     practice_minutes: 80
-    practice: { en: "Ordering twelve stages from death to the final abode; matching each stage to a verse or report with its reference; sorting ten claims about the end of time into those the creed affirms and those it does not mention." }
+    practice: { en: "Ordering nine stages from death to the final abode, keeping the relations the texts fix and accepting another placement of the middle stages that a commentator gives; matching each stage to a verse or report with its reference; sorting ten claims about the end of time into those the creed affirms and those it does not mention." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Death, the grave and the interval", ar: "الموت والقبر والبرزخ" }, objectives: ["Define barzakh and cite the verse in which the word occurs by reference", "Report what the creed affirms about the questioning and the state of the grave", "Name the reports on which the statements rest, with their collections"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Resurrection, reckoning, scale and bridge", ar: "البعث والحساب والميزان والصراط" }, objectives: ["Order the events of the Last Day as the creed lists them", "Define ba'th, hisab, mizan and sirat", "Cite one verse for each of resurrection, reckoning and the scale"] }
@@ -143,7 +144,7 @@ modules:
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "The creed's definition of faith", ar: "تعريف الإيمان في المتن" }, objectives: ["Read and restate the creed's definition: affirmation with the tongue and assent in the heart", "Restate its sentence that believers are equal in the root of faith and differ in piety", "Explain what the definition leaves out and why that matters"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Another Sunni definition: speech, belief and action", ar: "تعريف سني آخر: قول واعتقاد وعمل" }, objectives: ["State the definition that includes action and that says faith increases and decreases, naming two texts that give it", "Report how Ibn Abi al-'Izz describes the difference between the two definitions", "Present both definitions as Sunni without ranking them"] }
-      - { n: 3, kind: lesson, minutes: 70, title: { en: "The believer who sins: hope and fear", ar: "مرتكب الكبيرة بين الخوف والرجاء" }, objectives: ["Restate the creed's position on the believer who commits a grave sin", "Describe accurately the positions historically ascribed to the Khawarij, the Mu'tazila and the Murji'a", "Explain the creed's sentence that both feeling safe and despairing take a person out of the right path"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The believer who sins: hope and fear", ar: "مرتكب الكبيرة بين الخوف والرجاء" }, objectives: ["Restate the creed's position on the believer who commits a grave sin", "Describe accurately the positions historically ascribed to the Khawarij, the Mu'tazila and the Murji'a", "Explain the creed's sentence that both feeling safe and despairing take a person out of the religion of Islam"] }
       - { n: 4, kind: lesson, minutes: 70, title: { en: "Restraint in judging others: the people of the qibla", ar: "التورع عن الحكم على الناس: أهل القبلة" }, objectives: ["Restate the creed's sentences that no one of the people of the qibla is called an unbeliever for a sin, and that no one is assigned to Paradise or the Fire", "Report the hadith that warns against calling a fellow Muslim an unbeliever, with its collections", "Explain why the classical texts reserve such judgments for qualified authority and why this course judges nobody's faith"] }
   - n: 10
     title: { en: "Faith and worship", ar: "الإيمان والعبادة" }
@@ -169,7 +170,7 @@ modules:
       - { n: 4, kind: lesson, minutes: 70, title: { en: "Other Muslim traditions on these points, labelled accurately", ar: "التقاليد الإسلامية الأخرى في هذه المسائل بأسمائها الدقيقة" }, objectives: ["Describe the Twelver, Zaydi and Isma'ili Shi'i doctrines of the imamate and the Ibadi view of leadership in outline", "State the five principles of the Mu'tazila as they listed them", "Identify the groups the creed names in its closing lines and what each label meant to the heresiographers"] }
   - n: 12
     title: { en: "Three Sunni traditions, your explanation, and review", ar: "ثلاثة تقاليد سنية وشرحك أنت والمراجعة" }
-    summary: { en: "You have read one creed in full. You now place it. The Athari, Ash'ari and Maturidi traditions are introduced by their founders, regions and teaching texts, and four short creeds are set side by side on one article so that you can see what is shared and what is worded differently. You then draft your concept explanation and review the whole course. The arguments between the traditions are the subject of THE201." }
+    summary: { en: "You have read the main passages of one creed and seen the outline of the whole. You now place it. The Athari, Ash'ari and Maturidi traditions are introduced by their founders, regions and teaching texts, and four short creeds are set side by side on one article so that you can see what is shared and what is worded differently. You then draft your concept explanation and review the whole course. The arguments between the traditions are the subject of THE201." }
     outcomes: [THE101.O5, THE101.O6, THE101.O8, THE101.O9, THE101.O2]
     practice_minutes: 80
     practice: { en: "Cumulative retrieval across all twelve modules: terms, the outline of the creed, references and attributions; a comparison table of one article in four creeds; a checklist review of the draft concept explanation." }
@@ -180,12 +181,12 @@ modules:
       - { n: 3, kind: workshop, minutes: 70, title: { en: "Writing a concept explanation with sources", ar: "كتابة شرح لمفهوم عقدي مع مصادره" }, objectives: ["Plan an explanation: definition, text, evidence, commentary, differences, limits", "Quote the creed with its place in the text and cite verses and reports correctly", "Revise a draft so that every claim has a named source"] }
       - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the outline of the creed and its statement on each article without notes", "Define the forty key terms of the course", "State what this course has left to THE201 and to ETH101"] }
 readings:
-  - { id: r1, kind: primary, access: onsite, cite: "al-Tahawi (d. 321/933), Bayan al-sunna wa-l-jama'a, known as al-'Aqida al-Tahawiyya.", note: { en: "The backbone of the course, read in full across modules 2 to 11 in Arabic with a facing translation." } }
+  - { id: r1, kind: primary, access: onsite, cite: "al-Tahawi (d. 321/933), Bayan al-sunna wa-l-jama'a, known as al-'Aqida al-Tahawiyya. Reference edition: Beirut: Dar Ibn Hazm, 1995 (museum record source/aqida-tahawiyya), which numbers the statements 1 to 134.", note: { en: "The backbone of the course. Its main passages are read across modules 2 to 11, the key ones in Arabic with a course translation; an outline of the whole text is given in lesson 2.3. Statements are located by passage and opening words; a statement number refers to the Dar Ibn Hazm edition. Printed editions differ slightly in wording, and the lessons say so where they quote." } }
   - { id: r2, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site wherever a lesson cites a verse. The Arabic is displayed unaltered and is never retyped." } }
   - { id: r3, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya, reports 1 to 3, from the Sahih collections of al-Bukhari (d. 256/870) and Muslim (d. 261/875).", note: { en: "The hadith of intentions, the hadith of Jibril and the hadith of the five pillars, used in modules 1 and 10." } }
   - { id: r4, kind: primary, access: public-domain, cite: "Abu Hanifa (d. 150/767), attributed, al-Fiqh al-akbar.", note: { en: "A short early creed whose title gave the discipline one of its names. Its attribution is discussed by scholars; module 1 reports the discussion." } }
-  - { id: r5, kind: primary, access: library, cite: "Ibn Abi al-'Izz (d. 792/1390), Sharh al-'Aqida al-Tahawiyya.", note: { en: "The commentary most used in Athari teaching. Pages are read in translation in modules 8 and 9." } }
-  - { id: r6, kind: primary, access: library, cite: "'Abd al-Ghani al-Ghunaymi al-Maydani (d. 1298/1881), Sharh al-'Aqida al-Tahawiyya.", note: { en: "A commentary from the Hanafi and Maturidi teaching tradition of Damascus, set beside that of Ibn Abi al-'Izz in module 2." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn Abi al-'Izz (d. 792/1390), Sharh al-'Aqida al-Tahawiyya. Reference copy: Cairo: Dar al-Hadith, 2000 (museum record source/sharh-tahawiyya-ibn-abi-al-izz).", note: { en: "The commentary most used in Athari teaching. The lessons report his explanations in translation, located by the statement of the creed he is explaining, so no copy is needed to follow the course." } }
+  - { id: r6, kind: primary, access: library, cite: "'Abd al-Ghani al-Ghunaymi al-Maydani (d. 1298/1881), Sharh al-'Aqida al-Tahawiyya.", note: { en: "A commentary from the Hanafi and Maturidi teaching tradition of Damascus, set beside that of Ibn Abi al-'Izz in module 2. The lessons report its explanations, located by the statement of the creed, so no copy is needed to follow the course." } }
   - { id: r7, kind: primary, access: public-domain, cite: "Najm al-Din 'Umar al-Nasafi (d. 537/1142), al-'Aqa'id al-Nasafiyya.", note: { en: "The standard short creed of the Maturidi tradition, compared in module 12. It is studied with its commentary in THE201." } }
   - { id: r8, kind: primary, access: public-domain, cite: "Ibn Qudama al-Maqdisi (d. 620/1223), Lum'at al-i'tiqad.", note: { en: "A short creed by a Hanbali jurist, representing the Athari tradition in the comparison of module 12." } }
   - { id: r9, kind: primary, access: public-domain, cite: "al-Ghazali (d. 505/1111), Qawa'id al-'aqa'id, the second book of Ihya' 'ulum al-din.", note: { en: "Its opening section is a short creed in the Ash'ari tradition, used in the comparison of module 12." } }
@@ -205,7 +206,7 @@ terms:
   - { term: tawhid, ar: التوحيد, gloss: { en: "Affirming the oneness of God; also a name of the discipline." } }
   - { term: shirk, ar: الشرك, gloss: { en: "Associating a partner with God; the opposite of tawhid." } }
   - { term: kufr, ar: الكفر, gloss: { en: "Unbelief; literally covering over or denying." } }
-  - { term: nifaq, ar: النفاق, gloss: { en: "Hypocrisy: showing faith while concealing unbelief." } }
+  - { term: nifaq, ar: النفاق, gloss: { en: "Hypocrisy. In creed, hypocrisy in belief: showing faith while concealing unbelief. Scholars distinguish hypocrisy in conduct, traits such as lying and breaking promises named in hadith, which most Sunni scholars hold does not by itself put a person outside Islam." } }
   - { term: usul al-din, ar: أصول الدين, gloss: { en: "The roots of the religion: a name for the discipline of creed." } }
   - { term: kalam, ar: علم الكلام, gloss: { en: "Rational theology: the exposition and defence of creed by argument." } }
   - { term: matn, ar: المتن, gloss: { en: "A short base text meant to be memorised and explained." } }
@@ -215,7 +216,7 @@ terms:
   - { term: tanzih, ar: التنزيه, gloss: { en: "Declaring God free of any likeness to creation." } }
   - { term: tashbih, ar: التشبيه, gloss: { en: "Likening God to creation; a charge every school rejects." } }
   - { term: ta'til, ar: التعطيل, gloss: { en: "Emptying the attributes of content; denying them." } }
-  - { term: ghayb, ar: الغيب, gloss: { en: "The unseen: what is known only through revelation." } }
+  - { term: ghayb, ar: الغيب, gloss: { en: "The unseen: what is hidden from the senses. Scholars distinguish the absolute unseen, which God alone knows, from the relative unseen, hidden from some people and not from others. Matters of the unseen known only through revelation are called sam'iyyat." } }
   - { term: mala'ika, ar: الملائكة, gloss: { en: "The angels, created beings who obey God." } }
   - { term: jinn, ar: الجن, gloss: { en: "Unseen created beings who, like humans, are held responsible." } }
   - { term: nabi, ar: النبي, gloss: { en: "A prophet: one who receives revelation." } }
@@ -228,7 +229,7 @@ terms:
   - { term: ba'th, ar: البعث, gloss: { en: "The raising of the dead for judgment." } }
   - { term: hisab, ar: الحساب, gloss: { en: "The reckoning of deeds on the Last Day." } }
   - { term: mizan, ar: الميزان, gloss: { en: "The scale on which deeds are weighed." } }
-  - { term: sirat, ar: الصراط, gloss: { en: "The bridge over the Fire that all must cross." } }
+  - { term: sirat, ar: الصراط, gloss: { en: "The bridge set over the Fire, which the creed affirms and the hadith describe; who crosses it is drawn from the reports by the commentators." } }
   - { term: hawd, ar: الحوض, gloss: { en: "The basin of the Prophet from which believers will drink." } }
   - { term: shafa'a, ar: الشفاعة, gloss: { en: "Intercession on the Last Day by God's permission." } }
   - { term: ru'ya, ar: الرؤية, gloss: { en: "The vision of God by the believers in the hereafter." } }
@@ -237,15 +238,15 @@ terms:
   - { term: "'ibada", ar: العبادة, gloss: { en: "Worship; service and devotion owed to God alone." } }
   - { term: ikhlas, ar: الإخلاص, gloss: { en: "Sincerity: acting for God alone." } }
   - { term: ahl al-sunna wa-l-jama'a, ar: أهل السنة والجماعة, gloss: { en: "The people of the Sunna and the community; the Sunnis' name for themselves." } }
-  - { term: ahl al-qibla, ar: أهل القبلة, gloss: { en: "All who pray toward the Ka'ba; Muslims in the widest sense." } }
+  - { term: ahl al-qibla, ar: أهل القبلة, gloss: { en: "The people of the qibla: those who pray toward the Ka'ba. Al-Tahawi calls them Muslims and believers as long as they acknowledge what the Prophet brought and affirm all that he said; the name describes the community, not a verdict on any one person." } }
   - { term: sahaba, ar: الصحابة, gloss: { en: "The Companions of the Prophet." } }
   - { term: takfir, ar: التكفير, gloss: { en: "Declaring a person an unbeliever, which the creed tightly restricts." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on terms and on the creed's statements read so far, and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different items." }
+  formative: { en: "Every lesson opens with a short recall check on terms and on the creed's statements read so far, and closes with practice that gives feedback on each answer. Nothing is timed and everything can be repeated; a repeat shows the same items in a new order. The module practice sets described with each module are planned: the site does not yet offer them as separate sets, so for now the exercises of each module's lessons carry its practice." }
   authentic:
     title: { en: "A concept explanation with sources" }
     minutes: 300
-    brief: { en: "Choose one concept from the list provided, for example tawhid, iman, qadar, prophethood, intercession or the people of the qibla. Write 900 to 1,100 words that explain it to a reader who is new to the subject. Give the Arabic term and its lexical meaning. Quote what the creed of al-Tahawi says, in translation, with its place in the text. Cite at least two verses of the Qur'an by reference and one report with its collection named. Report how one commentator explains the passage. Say whether Sunni traditions word the concept differently, attribute each wording to a named text, and do not rank them. Where another Muslim tradition differs, label it accurately. End with what you have not yet studied and where the programme treats it. Every claim must name its source. Your own belief is not asked for and is not assessed." }
+    brief: { en: "Choose one concept from the list provided, for example tawhid, iman, qadar, prophethood, intercession or the people of the qibla. Write 900 to 1,100 words that explain it to a reader who is new to the subject. Give the Arabic term and its lexical meaning. Quote what the creed of al-Tahawi says, in translation, with its place in the text. Cite at least two verses of the Qur'an by reference and one report with its collection named, and its number where the lessons give one. Report how one commentator explains the passage. Say whether Sunni traditions word the concept differently, attribute each wording to a named text, and do not rank them. Where another Muslim tradition differs, label it accurately. End with what you have not yet studied and where the programme treats it. Every claim must name its source. Everything the task needs is in the lessons: the creed's passages, the verses and reports by reference, and the commentators' explanations as the lessons report them; the works marked library or purchase in the readings are optional. Your own belief is not asked for and is not assessed." }
     rubric:
       - { criterion: "Accuracy of the explanation", levels: ["The concept is misdefined or confused with a neighbour", "The definition is broadly right but vague or incomplete", "The concept is accurately defined and explained", "Accurate and precise, including what the concept excludes"] }
       - { criterion: "Use of the creed and its evidence", levels: ["The creed is not quoted and no evidence is cited", "The creed is paraphrased loosely; references are missing or wrong", "The creed is quoted with its place; verses and a report are correctly cited", "As before, and the link between each piece of evidence and the statement is explained"] }
@@ -253,7 +254,7 @@ assessment:
       - { criterion: "Fairness and labels", levels: ["Traditions are mislabelled or ranked", "Labels are mostly right; some loaded wording", "Labels are accurate and no tradition is ranked", "Each position is stated in words its holders would accept"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of terms and of the creed's statements on each article; attribution and referencing tasks on unseen statements and a page of commentary; and one extended attributed explanation. It is not timed. It can be retaken after review, with different items." }
+    description: { en: "A cumulative assessment in three parts: recall of terms and of the creed's statements on each article; attribution and referencing tasks on unseen statements and a page of commentary; and one extended attributed explanation. It is not timed. It is planned to be retakable after review with different items, but no bank of items exists yet. This specification sets its parts and weights; the items and keys are not part of it, and the site does not yet offer the final as a test." }
     blueprint:
       - { outcome: THE101.O1, weight: 20, demand: understand }
       - { outcome: THE101.O2, weight: 10, demand: remember }

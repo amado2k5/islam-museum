@@ -97,6 +97,14 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, THE101 (Islamic beliefs I: foundations and terminology): the English text was corrected after two ChatGPT review rounds (153 findings: 23 high, 123 medium, 7 low). Fixes include:
+  - The course no longer claims to read al-Tahawi's creed in full. It names a reference edition and says which clauses are only outlined.
+  - Al-Tahawi's sentence on not declaring the people of the qibla unbelievers now keeps its condition ("so long as he does not hold it lawful") everywhere it is quoted.
+  - Merged hadith wordings are separated by collection and number.
+  - Protection of the prophets from error is set out as what Sunni authors share, the majority view and what they dispute.
+  - The pause in 3:7 is no longer presented as settling the question of method.
+  - Lesson 8.4's seminar is now a solo written exercise. Lesson 12.2 compares al-Ghazali's text, as the specification says.
+  - The practice sets and the final are marked as planned.
 - University, SKL101 (Learning, research literacy, adab and digital skills): the English text was corrected after two ChatGPT review rounds (216 findings: 36 high, 151 medium, 29 low). Fixes include:
   - Sayings on the adab of learning are attributed, and the hadith gradings are reported from named critics. The "China" saying follows al-Sakhawi.
   - Claims about memory research now match what the studies found.
