@@ -118,7 +118,11 @@ export function applySpecTr(spec, code) {
     const put = (o, v) => { if (o && typeof o === "object" && typeof v === "string" && !o[lang]) o[lang] = v; };
     for (const [k, v] of Object.entries(map)) {
       const p = k.split(".");
-      if (["description", "why", "scope_notes"].includes(k)) put(spec[k], v);
+      if (["description", "why", "scope_notes", "title", "short"].includes(k)) put(spec[k], v);
+      else if (p[0] === "lesson" && p[2] === "title") {
+        const [mn, ln] = p[1].split("-").map(Number);
+        put((spec.modules || []).find((x) => x.n === mn)?.lessons?.find((x) => x.n === ln)?.title, v);
+      }
       else if (p[0] === "outcome") put((spec.outcomes || []).find((x) => x.id === p.slice(1).join("."))?.text, v);
       else if (p[0] === "module") put((spec.modules || []).find((x) => String(x.n) === p[1])?.[p[2]], v);
       else if (p[0] === "lesson" && p[2] === "objective") {

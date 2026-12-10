@@ -286,8 +286,11 @@ describe("release build (R2-02, R2-03, R2-04, AUTH-10 to AUTH-13)", () => {
     expect(r.status, r.stderr).toBe(0);
     const files: string[] = []; const walk = (d: string) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else files.push(path.relative(out, p).replace(/\\/g, "/")); } }; walk(out);
     const lessonPages = files.filter((f) => /courses\/[A-Z]{3}\d{3}\/\d\d-\d\d\/index\.html$/.test(f));
-    expect(lessonPages).toHaveLength(48);
-    expect(lessonPages.every((f) => f.startsWith("en/courses/ISL101/"))).toBe(true);
+    // Every lesson page is built in every interface language (7ebc7e57b2a): 48 approved lessons in each, and none of another course.
+    const langs = [...new Set(lessonPages.map((f) => f.split("/")[0]))].sort();
+    expect(langs).toEqual(["ar", "en", "es", "fr", "id", "tr", "ur"]);
+    for (const l of langs) expect(lessonPages.filter((f) => f.startsWith(`${l}/`))).toHaveLength(48);
+    expect(lessonPages.every((f) => /^[a-z]{2}\/courses\/ISL101\//.test(f))).toBe(true);
     expect(files.filter((f) => /labs\/[a-z-]+\/index\.html$/.test(f))).toEqual([]);
     expect(files.some((f) => f === "PREVIEW-NOT-FOR-RELEASE.txt")).toBe(false);
     const search = JSON.parse(fs.readFileSync(path.join(out, "assets/data/search.json"), "utf8")) as { c: string }[];
