@@ -23,7 +23,7 @@ This optional unit is for anyone who has not studied for a long time, or who was
 
 #### BRG003: Digital literacy and weighing sources
 
-bridge · 15 hours · 16 lessons, 4 written
+bridge · 15 hours · 16 lessons, 8 written
 
 *Keep your study files safe, search well, and learn to ask of anything you find online who says so and how they know.*
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 7 written · requires HIS202
+core · 80 hours · 48 lessons, 8 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
