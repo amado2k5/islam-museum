@@ -8,7 +8,11 @@ import { muqattaat, muqattaatInterpretationsFor } from "../../../lib/muqattaat";
 export function getStaticPaths() { return LANGS.flatMap((lang) => muqattaat.map((c) => ({ params: { lang, slug: c.slug }, props: { lang, combo: c } }))); }
 const { lang, combo: c } = Astro.props as { lang: Lang; combo: (typeof muqattaat)[number] };
 const T = ui(lang); const M = (T as any).muqattaat;
-const tx = (x: { ar: string; en: string }) => lang === 'ar' ? x.ar : x.en;
+// Interpretation entries carry Arabic and English only (the other languages are later translation work):
+// Arabic on the Arabic page, English elsewhere, and the language is marked so the text keeps its own direction.
+const txLang = lang === 'ar' ? 'ar' : 'en';
+const tx = (x: { ar: string; en: string }) => (txLang === 'ar' ? x.ar : x.en) || x.en || x.ar;
+const txDir = txLang === 'ar' ? 'rtl' : 'ltr';
 const entries = muqattaatInterpretationsFor(c.slug);
 const frameOrder = ["early", "classical", "sufi", "modern-muslim", "academic", "numerical"];
 const frames = frameOrder.filter((f) => entries.some((i) => i.frame === f));
@@ -19,32 +23,32 @@ const frames = frameOrder.filter((f) => entries.some((i) => i.frame === f));
     <header style="text-align:center;padding-block:1rem 1.5rem" data-pagefind-body>
       <p class="ui muted" style="margin:0">{M.combination_label}</p>
       <h1 lang="ar" dir="rtl" style="font-size:4rem;margin:.3rem 0">{c.letters}</h1>
-      <p class="ui muted" style="font-size:1.1rem">{c.transliteration}</p>
+      <p class="ui muted" style="font-size:1.1rem" lang="en" dir="ltr">{c.transliteration}</p>
       <p style="font-size:1.12rem;max-width:var(--measure);margin:.8rem auto 0">{summaryOf(c.node as any, lang)}</p>
     </header>
 
-    <section style="max-width:var(--measure);margin:1rem auto" data-pagefind-body>
+    <section style="margin:1rem 0" data-pagefind-body>
       <h2>{M.occurrences_title}</h2>
       <p>{M.occurrences_note}</p>
       <ul class="ui" style="display:flex;flex-wrap:wrap;gap:7px;padding:0;list-style:none">
-        {c.passages.map((p) => <li><a class="chip" href={href(lang, p.id)}>{p.node.data.ref}</a></li>)}
+        {c.passages.map((p) => <li><a class="chip" href={href(lang, p.id)}><bdi dir="ltr">{p.node.data.ref}</bdi></a></li>)}
       </ul>
     </section>
 
-    <section style="max-width:var(--measure);margin:2rem auto" data-pagefind-body>
+    <section style="margin:2rem 0" data-pagefind-body>
       <h2>{M.interpretations_title}</h2>
-      <p>{M.interpretations_note}</p>
+      <p style="max-width:var(--measure)">{M.interpretations_note}</p>
       {frames.map((f) => (
         <section style="margin-top:1.4rem">
           <h3>{M.frames[f] ?? f}</h3>
-          <ol style="padding-inline-start:1.3rem">
+          <ol role="list" class="muq-list">
             {entries.filter((i) => i.frame === f).map((i) => (
-              <li style="margin-bottom:1rem">
+              <li class="card muq-entry" lang={txLang} dir={txDir}>
                 <strong>{tx(i.who)}</strong>
                 <p style="margin:.25rem 0">{tx(i.position)}</p>
                 {i.note && <p class="muted" style="margin:.2rem 0">{tx(i.note)}</p>}
-                <p class="ui muted" style="font-size:.86rem;margin:.2rem 0">{M.sources_label} {i.sources.map((s,ix) => (<>{ix > 0 && ' · '}<a href={href(lang, s)}>{byId.get(s) ? labelOf(byId.get(s) as any, lang) : s}</a></>))}</p>
-                {i.reference && <p class="ui muted" style="font-size:.82rem;margin:.15rem 0"><bdi dir="ltr">{i.reference}</bdi></p>}
+                <p class="ui muted muq-src" lang={lang} dir="auto"><span lang={lang}>{M.sources_label}</span> {i.sources.map((s,ix) => (<>{ix > 0 && ' · '}<a href={href(lang, s)}><bdi>{byId.get(s) ? labelOf(byId.get(s) as any, lang) : s}</bdi></a></>))}</p>
+                {i.reference && <p class="ui muted" lang="en" dir="ltr" style="font-size:.82rem;margin:.15rem 0;text-align:end">{i.reference}</p>}
               </li>
             ))}
           </ol>
@@ -52,10 +56,15 @@ const frames = frameOrder.filter((f) => entries.some((i) => i.frame === f));
       ))}
     </section>
 
-    <section style="max-width:var(--measure);margin:2rem auto" class="ui">
+    <section style="margin:2rem 0" class="ui">
       <h2>{M.record_title}</h2>
       <p><a href={href(lang, c.concept)}>{M.record_link} ←</a></p>
       <p class="muted">{M.translation_note}</p>
     </section>
   </div>
+  <style is:inline>
+    .muq-list { list-style: none; padding: 0; margin: .6rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 14px; }
+    .muq-entry { display: flex; flex-direction: column; gap: .2rem; margin: 0; }
+    .muq-src { font-size: .86rem; margin: auto 0 .2rem; padding-top: .4rem; border-top: 1px dashed var(--line); }
+  </style>
 </BaseLayout>
