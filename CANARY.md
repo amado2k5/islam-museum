@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: HAD201 module 3 (four lessons): where a report ends (marfu', mawquf, maqtu'), the supported and connected chain, short and long chains and the chain with a repeated form, and a lab on the word 'an and the narrator left unnamed. AI drafts, unreviewed.
 - University: HAD201 module 2 (four lessons): the five conditions of the sound report, integrity and precision, the fair report and its competing definitions, and a workshop on what a weak report is missing. AI drafts, unreviewed.
 - SIR102 module 10, life in Madina: four lessons in full (the household, with each wife and the setting of her marriage, the rooms beside the mosque and Ibn Sa'd's volume on women; society and its institutions, the mosque and the Suffa, the market, alms and scribes, with women and freedmen whose part the sources record; a reading of the shama'il genre and al-Tirmidhi's work, with four reports on the Prophet's manner; an evidence-inspector lab rating ten claims about daily life and repairing two overconfident ones). Written in full; review by a qualified scholar is pending.
 - University: HAD201 opens with module 1 (four lessons): how the terminology of hadith criticism was written down from al-Ramahurmuzi to Ibn Hajar, the books of the field and their order, the Bayquniyya as a first map of the terms, and the conditions of the sound report from al-Shafi'i to Ibn al-Salah. AI drafts, unreviewed.
