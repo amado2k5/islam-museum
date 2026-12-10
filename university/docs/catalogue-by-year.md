@@ -287,7 +287,7 @@ Takhrij is the craft of finding where a report is recorded and with which chains
 
 #### HIS301: Intellectual history: schools, libraries and transmission
 
-core · 80 hours · 48 lessons, 36 written · requires HIS202
+core · 80 hours · 48 lessons, 40 written · requires HIS202
 
 *How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.*
 
@@ -561,7 +561,7 @@ The earlier history courses ended in the fifteenth century. This one carries the
 
 #### RES501: Research ethics, open scholarship and reproducibility
 
-core · 80 hours · 48 lessons, 24 written · requires RES402, HER401
+core · 80 hours · 48 lessons, 28 written · requires RES402, HER401
 
 *How to make a piece of research honest, lawful to share and possible for someone else to check.*
 
