@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 16 written · requires HIS202
+core · 80 hours · 48 lessons, 18 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
@@ -405,7 +405,7 @@ This course teaches you to work as a historian works. It starts with a case and 
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 8 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 12 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 40 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 44 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 
