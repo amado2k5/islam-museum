@@ -1,0 +1,2510 @@
+{
+ "course": "ISL101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 552,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T14:57:00Z",
+  "chat_ended": "2026-12-10T15:28:37Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (198 findings): ChatGPT reported extracting all 552 pages and screening all 48 lessons, with modules 1-2 in most detail. Round 2 (76 findings, ids ISL101-R2-*): a further detailed pass over modules 3-12 at our request. ChatGPT said it had not done an exhaustive sentence-by-sentence review of every page. Model not shown in the interface.",
+  "review_file": "reviews/ISL101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ISL101/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 58,
+   "medium": 203,
+   "low": 13
+  },
+  "total": 274,
+  "by_decision": {
+   "fixed": 268,
+   "rejected": 6,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ISL101-R001",
+   "severity": "medium",
+   "location": "Course specification: hours and assessment",
+   "summary": "The 80 hours are an exact sum with no allowance for reading, pauses or retakes, and the time allocations are not explained.",
+   "decision": "fixed",
+   "reason": "Partial. scope_notes now call the 80 hours a planning estimate, break them down (48 x 70, 12 x 80, 300, 180), say they exclude optional further readings and retakes, that many learners need longer and a lesson can be split, and give about seven hours a week over twelve weeks. No minutes were changed.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R002",
+   "severity": "high",
+   "location": "Course specification: scope notes and description",
+   "summary": "The specification itself does not say the programme is unaccredited and awards no degree, credit or credential.",
+   "decision": "fixed",
+   "reason": "scope_notes now state that the programme is not accredited, grants no degree, academic credit, ijaza, licence or other qualification, and that taking the course is not admission to any university. The site banner (src/i18n, not this group) already says so.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R003",
+   "severity": "medium",
+   "location": "Course specification: readings r4 to r12",
+   "summary": "Several further readings are library-only or purchase-only.",
+   "decision": "fixed",
+   "reason": "Partial. scope_notes now say everything the lessons require is on the site and the library and purchase readings are optional further reading (true: r4 to r12 are notes for further reading or summarised in the lessons). No open substitutes or URLs were added, since none could be named with certainty.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R004",
+   "severity": "high",
+   "location": "Course specification: primary_source, practice and assessment",
+   "summary": "The specification promises learning objects, mixed sets and alternate final passages whose existence is not shown.",
+   "decision": "fixed",
+   "reason": "Audited: both labs (source-comparison, timeline-atlas) exist in src/client/labs, and the licence and endowment summary are in lessons 10.2 and 10.3; but no separate module practice sets, item drawing or final test exist (exercises.ts only reshuffles the same items). The formative text now says module sets are planned and repeats reshuffle the same items; the final description says the items, keys and passages are not part of the specification and the site does not yet offer the final as a test.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R005",
+   "severity": "medium",
+   "location": "Course specification: O4 and module 5 summary",
+   "summary": "One dependency order and one founder per discipline suggest a single universal curriculum and founder.",
+   "decision": "fixed",
+   "reason": "O4 now distinguishes what one discipline needs from another, the order particular curricula taught them, and historical development. The module 5 summary speaks of an early figure the tradition credits with shaping each discipline and says most grew from many hands; the module 5 practice orders the language sciences 'as one traditional curriculum takes them'. Lessons 5.1 to 5.4 belong to another group.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R006",
+   "severity": "medium",
+   "location": "Course specification: O6 and rubric",
+   "summary": "The fairness rubric gives no way to check representative authority or majority/minority weight.",
+   "decision": "fixed",
+   "reason": "The top level of the 'Fairness and labels' criterion now requires each position to be stated from a named source of that tradition and the text to say whether it is the tradition's main position or one view within it. Rubric structure and number of levels unchanged.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R007",
+   "severity": "high",
+   "location": "Course specification: authentic assessment",
+   "summary": "No account of how an independent learner gets feedback on the map.",
+   "decision": "fixed",
+   "reason": "Partial. The brief now says no tutor or site marks the map, that the learner self-assesses against the rubric using the method, worked specimen and model answers of lesson 12.3 (verified present), may ask a teacher or fellow student to read it, and that AI feedback can be wrong (lesson 12.2). Annotated exemplars at every rubric level were not written.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R008",
+   "severity": "medium",
+   "location": "Course specification: final blueprint",
+   "summary": "O8 (create) is weighted 5% in a final that has no item assessing it.",
+   "decision": "fixed",
+   "reason": "The final description now says the extended attributed answer may ask the learner to sketch and defend a small part of a map of the disciplines, which is how the final samples O8, and that the assignment assesses O8 in full and is scored separately. Weights unchanged.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R009",
+   "severity": "medium",
+   "location": "Course specification: glosses",
+   "summary": "Glosses of hadith, isnad, sunna, mushaf, iman and ijma' are narrower than later usage.",
+   "decision": "fixed",
+   "reason": "hadith now includes descriptions of the Prophet and the wider usage covering Companion and Successor reports; isnad notes that some chains have a gap; sunna notes the different senses (module 3); iman notes wider usage and differing theological definitions (module 7); mushaf is distinguished from the recited Qur'an. ijma' was already qualified and was left.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R010",
+   "severity": "high",
+   "location": "All modules: sources and quotations",
+   "summary": "Claims are backed by a work or chapter, not an edition and page.",
+   "decision": "fixed",
+   "reason": "Partial, spec only. scope_notes now say lessons cite a named work and where they can a book, chapter or report number, rarely an edition and page, and advise checking claims against the named work. Adding editions and pages across 48 lessons cannot be done without checking editions, so none were invented; the lesson citations belong to the other groups.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R011",
+   "severity": "high",
+   "location": "All modules: museum passage blocks",
+   "summary": "The PDF showed only English and an ID, so excerpt, translation and grading cannot be compared.",
+   "decision": "fixed",
+   "reason": "Partial. The PDF export omits what the site shows: tools/lib/render.mjs prints the record's Arabic beside the English, labelled 'Arabic from the museum's record'. scope_notes now say this and that any grading is reported from the lesson's named source, with none made by the course. Editing museum records is out of scope.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R012",
+   "severity": "high",
+   "location": "All modules: course translation",
+   "summary": "The label 'Course translation' does not say the English is AI-made and unchecked.",
+   "decision": "fixed",
+   "reason": "Partial. scope_notes now say renderings labelled 'course translation' were made with AI as the lessons were drafted, that no qualified translator has checked them, and that paraphrases are labelled as such. The label string itself is in src/i18n (p.course), outside this group; the lead may want it to say AI. Scholarly review is rejected per the founder's 10 December 2026 decision.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R013",
+   "severity": "high",
+   "location": "All modules: summaries and review cards",
+   "summary": "Qualifiers drop out of summaries, cards and keys, turning school-specific claims into universal ones.",
+   "decision": "fixed",
+   "reason": "Fixed only in course.yaml: module 1 summary ('many scholars of the tradition treated as an outline'), module 7 practice ('many later madrasa curricula taught logic before theology... and who objected'), lesson 8.1 objective (the manuals of conduct put adab first), module 5 ordering. The cited examples 2.3, 3.1, 6.1, 7.2 and 10.3 are lesson files owned by other groups.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R014",
+   "severity": "high",
+   "location": "All modules: exercises and accessible delivery",
+   "summary": "Accessibility of matching, ordering and map exercises cannot be established from the PDF.",
+   "decision": "rejected",
+   "reason": "This concerns the platform's rendering, not the course text. Checked src/client/exercises.ts: matching uses click buttons and ordering uses up and down buttons, not drag, so keyboard routes exist; WCAG 2.2 testing is a platform task outside editing.",
+   "commit": null
+  },
+  {
+   "id": "ISL101-R015",
+   "severity": "medium",
+   "location": "All modules: workload",
+   "summary": "A 70-minute lesson may not fit a beginner's time, and repetition favours recognition.",
+   "decision": "fixed",
+   "reason": "Partial. The scope_notes hours note (R001) now says many learners will need longer and a lesson can be split across sittings. A pilot with learners and new unfamiliar-source exercises cannot be supplied by editing; lesson design belongs to other groups.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R016",
+   "severity": "medium",
+   "location": "All modules: learner language",
+   "summary": "Archaic Pickthall English and specialist vocabulary are hard for beginners.",
+   "decision": "fixed",
+   "reason": "Partial. scope_notes now say Pickthall's 1930 English is archaic in places and should be read with the lesson's own explanation; the key-terms glossary already exists in the specification. Audio and pronunciation guides cannot be supplied by editing.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R017",
+   "severity": "medium",
+   "location": "All modules: real vs hypothetical examples",
+   "summary": "Invented scenarios and model documents are not always marked as fictional.",
+   "decision": "fixed",
+   "reason": "The module 10 summary now says the licence and endowment summary are models written for the course with invented people (lessons 10.2 and 10.3 already say so in their bodies). Opening vignettes elsewhere are in lesson files owned by other groups.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R018",
+   "severity": "high",
+   "location": "All modules: AI and human review",
+   "summary": "Asks to keep draft status until independent scholars sign off.",
+   "decision": "rejected",
+   "reason": "On 10 December 2026 the founder decided that completed courses are released after this AI review without human review, and the release record and course page say so truthfully. The review block was not edited.",
+   "commit": null
+  },
+  {
+   "id": "ISL101-R019",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.1 , Learn — A word before it was a name; Summary",
+   "summary": "Lesson overstates 'surrender' as a single invariant gloss of islam",
+   "decision": "rejected",
+   "reason": "The lesson already separates root, lexical sense and Qur'anic usage and gives contextual glosses; the reviewer confirmed the corpus counts, so no change was needed.",
+   "commit": null
+  },
+  {
+   "id": "ISL101-R020",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1 , Learn — The same word as a name",
+   "summary": "Wide sense (religion of every prophet) stated as if historical fact",
+   "decision": "fixed",
+   "reason": "Attributed the wide sense to the Qur'an's usage as Ibn Kathir explains it and added that it is not a claim about how earlier communities named themselves; summary and card aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R021",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.1 , Learn — Three misuses; Your turn q6",
+   "summary": "Bank interest/riba presented as open disagreement without the dominant institutional position",
+   "decision": "fixed",
+   "reason": "Added the International Islamic Fiqh Academy resolution 10 (10/2), 1985 as a source; q6 model gives it as the majority position with Muhammad Sayyid Tantawi named as a minority view, and a new table row cites [iifa].",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R022",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1 , Your turn q6 — model, sentence 4",
+   "summary": "q6 model sentence 4 applies a ruling to the reader",
+   "decision": "fixed",
+   "reason": "Sentence 4 rewritten as a conditional, descriptive statement and the rubric adjusted to match.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R023",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.1 , Learn — Four words that scholars keep apart; q5",
+   "summary": "q5 example sentence reads as a real quotation",
+   "decision": "fixed",
+   "reason": "q5 now labels the sentence as a constructed example.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R024",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1 , Learn — Four words; Mohammedan and Islamism",
+   "summary": "Islamism and the Mohammedan objection defined without attribution",
+   "decision": "fixed",
+   "reason": "Islamism presented as a debated analytic term; the objection to 'Mohammedan' attributed to Muslim writers.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R025",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1 , Worked example — prayer; model",
+   "summary": "Worked example says all Muslims must pray, ignoring legal capacity",
+   "decision": "fixed",
+   "reason": "Now 'Muslims who are legally accountable (mukallaf)', with the repaired sentence updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R026",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2 , Learn — What a report looks like; Review cards",
+   "summary": "isnad defined as always a full chain reaching the Prophet",
+   "decision": "fixed",
+   "reason": "Definition scoped to a complete chain with a note on incomplete chains; card and summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R027",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2 , Read the source — Part one",
+   "summary": "Report's questions misdescribed",
+   "decision": "fixed",
+   "reason": "Now 'asks about four things', with a note on the follow-up question about the signs; q4 explanation adjusted.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R028",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2 , Read the source — Part two",
+   "summary": "Parallel versions treated as identical and the Nasa'i route as confirming every word",
+   "decision": "fixed",
+   "reason": "Paragraph now says numbering is in common modern use, wording differs, and the Nasa'i route does not confirm every word.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R029",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.2 , Learn — Where the report lives; Read the source Part five",
+   "summary": "Unsupported 'small town' generalisation",
+   "decision": "fixed",
+   "reason": "Generalisation removed.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R030",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2 , Learn — Where the report lives",
+   "summary": "Pilgrimage condition presented as the only condition in law",
+   "decision": "fixed",
+   "reason": "Now 'the only condition stated in this wording', with a note that jurists set conditions for the other pillars too.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R031",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.3 , Learn — The five practices; q1, review cards",
+   "summary": "Zakat described as a general share of wealth/charity",
+   "decision": "fixed",
+   "reason": "Table, paragraph, c1, q1, q5 and card now say a prescribed share of certain kinds of property, yearly for some and at harvest for crops; sadaqa's wider sense noted via 9:60.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R032",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3 , Learn — The six beliefs, item 4",
+   "summary": "Belief in books item lacks Sunni framing of finality and 'as revealed'",
+   "decision": "fixed",
+   "reason": "Item cites 5:48, Sunni belief in finality via 33:40, and states that belief concerns the books as revealed.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R033",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3 , Learn — The six beliefs, item 3",
+   "summary": "Messengers item gives an unqualified number and blurs nabi/rasul",
+   "decision": "fixed",
+   "reason": "Now 'twenty-five prophets and messengers by usual count', with the nabi/rasul distinction.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R034",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.3 , Learn — Where the scholars differed; q3 and cards",
+   "summary": "'Scholars rejected both readings' overgeneralises",
+   "decision": "fixed",
+   "reason": "Replaced by an attributed statement about the commentators cited in the lesson, some of whom spoke of ranks; q3 and card aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R035",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.3 , Learn — One religion, three dimensions; opening vignette",
+   "summary": "Opening judges practice as 'correct and hollow'",
+   "decision": "fixed",
+   "reason": "Reworded as practice that 'keeps its form but loses its presence', attributed to writers on the inner life, with a sentence that the lesson passes no judgment.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R036",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.3 , Learn — Where the scholars differed",
+   "summary": "Definition of faith and grave-sin position stated without school attribution",
+   "decision": "fixed",
+   "reason": "Word-and-deed definition attributed to Malik, al-Shafi'i and Ahmad; added Ash'ari tasdiq and Maturidi variation, the grave-sin position against the Kharijites, the debated case of abandoning prayer, and no individual takfir.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R037",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3 , Read the source — Qur'an 2:177",
+   "summary": "'ala hubbihi rendered with one interpretation only",
+   "decision": "fixed",
+   "reason": "Gives Pickthall's rendering and Ibn Kathir's 'despite love of it' (new source ibnkathir); q6, q7 model, worked example and card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R038",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.4 , Why this matters; Learn — three questions, Summary and cards",
+   "summary": "Three-branch map presented as history of how the disciplines grew",
+   "decision": "fixed",
+   "reason": "Why-this-matters and summary now say many curricula followed a comparable plan and that the mapping is not a history; 'grew from' language replaced throughout.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R039",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.4 , Learn — Where the map breaks down, point 2",
+   "summary": "Abu Hanifa's definition of fiqh and al-Fiqh al-akbar attribution stated as settled",
+   "decision": "fixed",
+   "reason": "Definition attributed via Sadr al-Shari'a's al-Tawdih (new source tawdih); attribution of al-Fiqh al-akbar described as debated with several versions.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R040",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4 , Learn — Three-branch mapping; school/geography paragraph",
+   "summary": "School and region pairings and Athari position overstated",
+   "decision": "fixed",
+   "reason": "Pairings now 'often, with many exceptions'; Atharis described as rejecting kalam as a method.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R041",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4 , Learn — The word fiqh was once wider",
+   "summary": "Older wider sense of fiqh and intention as a universal condition overstated",
+   "decision": "fixed",
+   "reason": "Added an outline caveat; intention now a condition for many acts, noting the Hanafis do not require it for ablution.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R042",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.1 , Why this matters; Learn — The recited Qur'an and the written copy",
+   "summary": "Qur'an defined as the written object, not the recited revealed speech",
+   "decision": "fixed",
+   "reason": "Paragraph and compare row now give the Sunni definition (revealed words recited, memorised and written) and distinguish God's speech from voice and ink, pointing to module 7.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R043",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1 , Learn — Qur'an: a word for reciting; q1 and cards",
+   "summary": "q-r-' derivation given as the only etymology",
+   "decision": "fixed",
+   "reason": "Called the usual derivation in Learn, c2, q1, common mistakes, summary and card, with al-Shafi'i's view noted.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R044",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1 , Learn — The recited Qur'an and the written copy",
+   "summary": "Recited Qur'an and written copy: Jibril and 'earliest passages' wording",
+   "decision": "fixed",
+   "reason": "Clarified that the human-form report concerns teaching, not bringing Qur'anic text; 'earliest passages (2:2)' corrected to 'many verses, for example 2:2'.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R045",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1 , Learn — About twenty-three years; q3",
+   "summary": "Twenty-three years given without lunar/solar note",
+   "decision": "fixed",
+   "reason": "Added the lunar-years note in Learn, q3 step and explanation, and card.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R046",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.1 , Learn — About twenty-three years; Read the source",
+   "summary": "Compilation account omits the return of sheets to Hafsa and the burning of other copies",
+   "decision": "fixed",
+   "reason": "Added the Bukhari 4987 details (sheets returned to Hafsa, other copies ordered burned) with the scholars' explanation and later courses noted.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R047",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1 , Your turn q6 — explanation",
+   "summary": "q6 explanation calls Anas an eyewitness",
+   "decision": "fixed",
+   "reason": "Anas no longer described as an eyewitness in the chain paragraph or q6 explanation.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R048",
+   "severity": "low",
+   "location": "Module 2, Lesson 2.1 , Learn — Wahy and tanzil",
+   "summary": "Wahy and tanzil distinction slightly blurred",
+   "decision": "fixed",
+   "reason": "Wording tightened in the wahy/tanzil paragraph.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R049",
+   "severity": "low",
+   "location": "Module 2, Lesson 2.2 , Learn — Suras and verses; table and cards",
+   "summary": "Al-Kawthar called the shortest sura without criterion",
+   "decision": "fixed",
+   "reason": "Now shortest by word count, noting that al-'Asr and al-Nasr also have three verses; q3 match and card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R050",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2 , Learn — Suras and verses; Summary",
+   "summary": "Every sura name said to be a word in the sura",
+   "decision": "fixed",
+   "reason": "Body and summary now say names are often a word in the sura, with al-Fatiha and al-Ikhlas as descriptive names.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R051",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.2 , Learn — Finding your place; Worked example and cards",
+   "summary": "Sura:verse said to work in every copy; juz' called equal",
+   "decision": "fixed",
+   "reason": "Careful box, q8 model and summary now limit this to copies following the same verse count, pointing to lesson 3; juz' described as roughly equal in card and cloze.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R052",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2 , Learn — order of verses within each sura",
+   "summary": "'Uthman report on verse placement cited without numbers or grading caveat",
+   "decision": "fixed",
+   "reason": "Added Abu Dawud no. 786 and al-Tirmidhi no. 3086 (new sources), the Ibn 'Abbas/suras 8 and 9 context, that several modern critics including Ahmad Shakir judged the chain weak, and that the agreement on verse order does not rest on this report alone.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R053",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2 , Learn — chronological order table",
+   "summary": "Chronological table presented as an exact sequence without edition",
+   "decision": "fixed",
+   "reason": "Partial: table now described as one transmitted chronology from the Cairo edition, not an exact sequence, noting reprints differ and readers should name their edition; no facsimile could be supplied.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R054",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.3 , Before you start pre2; Find the verse; q5",
+   "summary": "Kufan-only limits (2:286, 2:287 impossible) stated as universal",
+   "decision": "fixed",
+   "reason": "pre2 explanation, q5 prompt, item and explanation now say 'in the Kufan numbering' and note the Basran count gives al-Baqara 287 verses.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R055",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.3 , Learn — Why the numbers sometimes differ; q10 model",
+   "summary": "'Not one word differs' between counting traditions overlooks Hafs/Warsh reading differences",
+   "decision": "fixed",
+   "reason": "Lesson now says a difference of count by itself changes no word, and adds that Warsh copies also differ in small transmitted letters and vowels, a separate matter taught in 5.2; Fatiha section, q9, q10 model and rubric, summary, common mistakes and card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R056",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3 , Learn — Why the numbers sometimes differ; Fluegel examples",
+   "summary": "1913 encyclopaedia citation presented as a real, verifiable example; offset implied constant",
+   "decision": "fixed",
+   "reason": "Partial: opening, Task C and q7 made hypothetical; added that Fluegel's offset varies and can be checked against his edition. Fluegel 2:256 kept; no facsimile supplied.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R057",
+   "severity": "low",
+   "location": "Module 2, Lesson 2.3 , Learn — Finding the verse; cards",
+   "summary": "Claims every copy has a sura list and running title and uses eastern digits",
+   "decision": "fixed",
+   "reason": "Now 'most printed copies'; eastern digits attributed to many Arabic printings including Madina and Cairo, with North African copies often using European digits; card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R058",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.4 , Before you start pre2; Learn — How programme shows the text",
+   "summary": "pre2 says a reference works in every copy and translation",
+   "decision": "fixed",
+   "reason": "Cloze and explanation now limited to copies and translations following the same verse count, with matching by opening words otherwise.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R059",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4 , Learn — In worship; Summary",
+   "summary": "Prayer recitation in Arabic stated without exceptions",
+   "decision": "fixed",
+   "reason": "Now 'in ordinary practice', noting the schools discuss a person who cannot yet recite; summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R060",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4 , Learn — Every translation is a set of choices; comparison method",
+   "summary": "Agreement between translations treated as confirmation",
+   "decision": "fixed",
+   "reason": "Added that agreement may reflect a shared source or commentary and is not independent confirmation; only the Arabic and commentaries show why.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R061",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.4 , Learn — How this programme shows the text; q4",
+   "summary": "Claims embedded Arabic makes errors impossible",
+   "decision": "fixed",
+   "reason": "Partial: now says an author's typing slip cannot enter the Arabic but the reference can be wrong, hence checking by words (lesson 3). Checksum and platform requests rejected as platform features.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R062",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4 , Your turn q8 — model",
+   "summary": "q8 model infers Sale's preferred interpretation from keeping al-Kawthar",
+   "decision": "fixed",
+   "reason": "Model and rubric now say keeping the word leaves its sense to Sale's notes and does not show which explanation he preferred.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R063",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4 , Learn — The translator; Read the source",
+   "summary": "Sale called the first English translation from Arabic without qualification",
+   "decision": "fixed",
+   "reason": "Table, timeline and card now say 'usually described as' and note his heavy reliance on Marracci's Latin translation and notes (1698). Request to add a modern translation rejected as out of scope.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R064",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.1 , Learn — Two words, two things; summary",
+   "summary": "Weak report said to 'prove nothing'",
+   "decision": "fixed",
+   "reason": "Now says a weak report does not by itself establish attribution and that its use was discussed (lesson 4).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R065",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.1 , Learn — Sunna as revelation",
+   "summary": "Sunna presented as wholly revelation",
+   "decision": "fixed",
+   "reason": "Added that usul writers distinguish legislative acts from human habit and worldly know-how (date-palm pollination report in Muslim's Sahih) and that many held his ijtihad could be corrected by revelation.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R066",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1 , Learn — Two roads to a practice; c3",
+   "summary": "Midday prayer example ignores Friday and travel; transmission claim overstated",
+   "decision": "fixed",
+   "reason": "Specified the ordinary midday prayer of a resident; transmission argument put in al-Shafi'i's terms with no recorded disagreement; c3 prompt and option explanation aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R067",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1 , Learn — One word in four rooms",
+   "summary": "Jurists' sunna category oversimplified",
+   "decision": "fixed",
+   "reason": "Marked as introductory sense; added sunna mu'akkada and the Hanafi view that habitually abandoning an emphasised sunna is blameworthy.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R068",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1 , Learn — Twelver note",
+   "summary": "Twelver note reduces the Sunni-Shi'i difference to who transmits",
+   "decision": "fixed",
+   "reason": "Partial: now lists differences over transmission, assessment of reports, collections and the Imams' authority, pointing to module 11; no Twelver usul citation added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R069",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2 , Learn — The seam between chain and text; summary",
+   "summary": "Seam rule assumes every chain is complete and reaches the Prophet",
+   "decision": "fixed",
+   "reason": "Scoped to complete reports from the Prophet; added mawquf, mursal, dropped links and multiple routes; summary and card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R070",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2 , Learn — The words that join the links",
+   "summary": "Transmission words treated as proof of hearing",
+   "decision": "fixed",
+   "reason": "Words described as the narrator's own claim, checked against dates, meetings and tadlis; Qatada noted among mudallisin per Ibn Hajar (new source tabaqat); summary and q explanation updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R071",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2 , Learn — What a chain is for; Ibn Sirin quotation",
+   "summary": "Ibn Sirin's 'fitna' fixed to 'Uthman's killing and read as origin of chains",
+   "decision": "fixed",
+   "reason": "Identification now attributed (most often 'Uthman; some modern historians argue a later civil war) and the saying read as increased scrutiny, not invention of chains; card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R072",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3 , Learn — What the six books means; summary",
+   "summary": "'Agreed upon' defined without the same-Companion condition or author conventions",
+   "decision": "fixed",
+   "reason": "Now the usual later usage (both Sahihs, same Companion) with al-Majd Ibn Taymiyya's al-Muntaqa convention noted; line, q2 cloze, explanation, summary and card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R073",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3 , Learn — Three ways to arrange a collection",
+   "summary": "Collection names conflate content criterion and arrangement",
+   "decision": "fixed",
+   "reason": "Added the two axes (admission vs arrangement) with al-Bukhari's title al-Jami' al-Sahih as example.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R074",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.3 , Learn — What the six books means; citation exercises",
+   "summary": "Sahih condition said to cover everything in al-Bukhari",
+   "decision": "fixed",
+   "reason": "Condition limited to the main fully chained reports; chapter-heading material and mu'allaq reports noted per Ibn Hajar's Hady al-sari (new source hady); summary and card updated, and 3.4 aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R075",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3 , Learn — Reading a reference; q5",
+   "summary": "q6 numbering example presented as real and as proof of identity",
+   "decision": "fixed",
+   "reason": "Labelled a constructed example; the explanation says a number difference is a clue, and the text and Companion must be compared.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R076",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.4 , Learn — Sound, fair and weak",
+   "summary": "Weak reports said never to be accepted for rulings",
+   "decision": "fixed",
+   "reason": "Separated critics' classification from juristic use: many did not use weak reports, but Abu Hanifa and Malik accepted a reliable Successor's mursal and Ahmad is reported to have preferred a weak hadith to analogy; summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R077",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4 , Learn — Sound, fair and weak; practical use",
+   "summary": "Use of weak reports for virtuous deeds given without conditions or dissent",
+   "decision": "fixed",
+   "reason": "Added Ibn Hajar's conditions as reported by al-Sakhawi and Ibn al-'Arabi's rejection (new source qawlbadi), and that a weak report is not quoted as certain words of the Prophet.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R078",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4 , Learn — What a grading judges; c1",
+   "summary": "sahih glossed as established to the highest standard, implying certainty",
+   "decision": "fixed",
+   "reason": "Table, c1 match and card now say 'meets the critic's full conditions of soundness'; added that a grade is not mutawatir certainty and the li-dhatihi/li-ghayrihi distinction.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R079",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4 , Learn — Who grades; Read the source and worked example",
+   "summary": "Grades of different critics treated as verdicts on the same object",
+   "decision": "fixed",
+   "reason": "Partial: added that al-Bayhaqi, al-Nawawi, al-Mizzi and al-Suyuti judged the first sentence, al-Busiri Ibn Majah's chain and al-Albani the two sentences separately, with a warning not to transfer grades; card updated. Each critic's exact wording and edition could not be supplied.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R080",
+   "severity": "medium",
+   "location": "04-01 Learn, One subject, six kinds of text",
+   "summary": "Surface marks of the six kinds are neither necessary nor sufficient.",
+   "decision": "fixed",
+   "reason": "Added a paragraph after the table: marks are clues, not proofs (fatwa without school, chronicle without date, article quoting a primary text); decide by function, speaker and setting, and give two labels with a reason when two fit. Summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R081",
+   "severity": "low",
+   "location": "04-01 Learn, Scripture, report, commentary; Summary; card",
+   "summary": "Sharh presented as the only name for non-Qur'anic commentary.",
+   "decision": "fixed",
+   "reason": "Now 'usually called a sharh', with hashiya (supercommentary) and ta'liq (gloss) named as extensions and the list marked as not exhaustive; Summary and review card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R082",
+   "severity": "medium",
+   "location": "04-02 Learn, compare table; c1; q2; Summary; card",
+   "summary": "Says a legal opinion establishes a school's position.",
+   "decision": "fixed",
+   "reason": "Table row, c1 explanation, q2 pair, Summary and card now say it establishes its author's position or what he gives as his school's, and not necessarily the relied-upon view; c1 points to the founder/school distinction in the next lesson.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R083",
+   "severity": "medium",
+   "location": "04-02 Learn, The verse and the reading (quru' table); Summary",
+   "summary": "Quru' comparison could read as a full survey of Sunni positions.",
+   "decision": "fixed",
+   "reason": "The table already gave the settled Hanbali position; added that it is a summary, not a full survey, with internal reports (two transmitted from Ahmad) as an example. Summary now includes the Hanbali settled position.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R084",
+   "severity": "low",
+   "location": "04-03 Learn, The four parts of an attribution; Summary",
+   "summary": "Death date made mandatory and treated as identifying.",
+   "decision": "fixed",
+   "reason": "Death date now 'where known', approximate or disputed dates marked, unknown said so, and homonyms disambiguated by fuller name, city, work or teacher; Summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R085",
+   "severity": "medium",
+   "location": "04-03 Worked example, China saying; Summary",
+   "summary": "Negative 'not in the six books' claim lacks a search method; grading scope may bleed.",
+   "decision": "fixed",
+   "reason": "Absence now attributed to specialists who traced it, with a note that 'not found' is the report of a search (whose, which books, which wordings) and not a verdict; added that the Ibn Majah sentence's gradings are separate. Not done: exact editions and Arabic wording of al-Bayhaqi and al-Mawdu'at, which the lesson's chapter-level locators do not supply.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R086",
+   "severity": "medium",
+   "location": "04-04 Learn, The comparison grid; Summary",
+   "summary": "Four-text grid may imply the positions follow exhaustively from the texts.",
+   "decision": "fixed",
+   "reason": "Added that the grid is a sample, that each side cites further reports, linguistic arguments and analogies, and that column 5 should record what other evidence each side would bring; Summary notes the grid is not a complete proof. No new column added (column 5 now carries it).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R087",
+   "severity": "medium",
+   "location": "04-04 Read the source, intro",
+   "summary": "Learner may think ablution's validity is exhausted by intention.",
+   "decision": "fixed",
+   "reason": "Question now defined narrowly (is intention a condition of validity), noting other conditions on which schools also differ (order, continuity) lie outside it and are taken up in the law courses.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R088",
+   "severity": "medium",
+   "location": "05-01 Learn, Grammar; c2; Common mistakes; Summary",
+   "summary": "Grammar reduced to case endings.",
+   "decision": "fixed",
+   "reason": "Added that i'rab is the centre not the whole: mabni words, the daraba Musa 'Isa case where word order decides, sentence types, agreement and particles. c2 explanation, Common mistakes and Summary qualified accordingly.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R089",
+   "severity": "medium",
+   "location": "05-01 Learn, Rhetoric; q1; Summary; card",
+   "summary": "Talkhis al-Miftah presented as a beginner's primer.",
+   "decision": "fixed",
+   "reason": "Talkhis now described as a compressed classical text read with a commentary after grammar and morphology, with al-Balagha al-wadiha (al-Jarim and Amin) named as a usual modern starting point; q1, its explanation, Summary and card relabelled.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R090",
+   "severity": "medium",
+   "location": "05-01 Learn, Why the tradition calls them instruments; q4; q7 model; Summary; card",
+   "summary": "Overly uniform claim that curricula always put language sciences first.",
+   "decision": "fixed",
+   "reason": "Reframed as a widespread convention that varied by region, period and the learner's Arabic; 'first' changed to 'usually early' throughout. The existing paragraph on reading in translation meanwhile stands. Not done: citing specific named curricula.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R091",
+   "severity": "high",
+   "location": "05-02 Learn, The readings; Common mistakes",
+   "summary": "'Do not differ in the suras, the verses or the message' blurs real differences.",
+   "decision": "fixed",
+   "reason": "Now: readings share the suras and 'Uthmanic outline, differ in vowels, word forms and pronunciation that can carry nuance (1:4), scholars hold they do not contradict; verse-numbering conventions noted as separate. Common mistakes rewritten to match.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R092",
+   "severity": "high",
+   "location": "05-02 Learn, The readings; Worked example",
+   "summary": "Reader and transmission (riwaya) conflated in the 1:4 example.",
+   "decision": "fixed",
+   "reason": "Added that the recited unit is a riwaya (Hafs from 'Asim), and that on this word both transmissions from Nafi' (Warsh, Qalun) have the short vowel and both from 'Asim (Hafs, Shu'ba) the long, while transmitters of one reader sometimes differ elsewhere. The reader-level attribution (Nafi' short, 'Asim long) was already correct.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R093",
+   "severity": "high",
+   "location": "05-02 Learn, conditions; Read the source; Summary; card",
+   "summary": "Ibn al-Jazari's criteria given without qualifiers and without the tawatur dispute.",
+   "decision": "fixed",
+   "reason": "Learn paragraph now carries 'even in one recognised form' and 'even if only potentially', explains he asks for a sound, well-known chain while others required tawatur (discussed in the same introduction), and says these are specialists' criteria, not a student's test; Summary and card updated. Not done: quoting the Arabic of al-Nashr.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R094",
+   "severity": "medium",
+   "location": "05-02 Learn, licence chain diagram",
+   "summary": "Generic chain shown as if a documented isnad; licence scope overstated.",
+   "decision": "fixed",
+   "reason": "Chain titled schematic, middle link explained as standing for many lines, and the ijaza described as attesting the teacher's hearing and authorisation, not every later recitation. Rejected part: supplying a dated authentic sample chain needs a sourced document and permission the course does not hold.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R095",
+   "severity": "medium",
+   "location": "05-02 Learn, regional paragraph; q8 model; Summary; card",
+   "summary": "Warsh said to predominate in most of North and West Africa.",
+   "decision": "fixed",
+   "reason": "Now 'across much of North and West Africa, Morocco among them', with Qalun from Nafi' in Libya and parts of Tunisia and Hafs also heard; q8 model, Summary and card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R096",
+   "severity": "medium",
+   "location": "05-03 Learn, Two ways of explaining; Summary",
+   "summary": "Transmitted tafsir taught as automatically sound and as a fixed order.",
+   "decision": "fixed",
+   "reason": "Added that the order is a teaching framework and that transmitted reports are weighed: weak chains, disagreements, and isra'iliyyat, with Ibn Kathir following Ibn Taymiyya on neither affirming nor denying them; Summary updated. Not added: a separate disputed-report example.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R097",
+   "severity": "high",
+   "location": "05-03 Learn, The great commentaries; timeline; Summary; card",
+   "summary": "Al-Zamakhshari's Mu'tazili frame not marked in every learner-facing summary.",
+   "decision": "fixed",
+   "reason": "Kept al-Kashshaf as a major work and marked its Mu'tazili theology in the timeline, Summary and review card (table and q1 already did); added that Sunni readers compared doctrinal passages with Sunni commentaries, al-Baydawi used its language while leaving its Mu'tazili positions, and Ibn al-Munayyir's al-Intisaf answered it.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R098",
+   "severity": "medium",
+   "location": "05-03 Learn, Why commentators differ; Summary",
+   "summary": "Variety/contradiction typology treated as exhaustive.",
+   "decision": "fixed",
+   "reason": "Called an influential framework, and added the borderline case from Ibn Taymiyya himself: words like qaswara and 'as'asa may sometimes bear both meanings at once and sometimes not, left open. Not done: page-level citation of the Muqaddima.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R099",
+   "severity": "medium",
+   "location": "05-04 Learn, compare table and Takhrij; Summary; card",
+   "summary": "Grading presented as a necessary part of takhrij.",
+   "decision": "fixed",
+   "reason": "Takhrij now defined at its simplest as source location, with fuller works adding routes and gradings, so grading belongs to advanced takhrij; the course's limit on student grading is kept. Table, Summary and card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R100",
+   "severity": "medium",
+   "location": "05-04 Learn, Mustalah terms; Summary",
+   "summary": "Classification axes could be read as mutually exclusive.",
+   "decision": "fixed",
+   "reason": "Added that the lines are separate axes, a report takes a label on each (a mursal is also marfu'; a mawquf can be muttasil), and none alone makes a report sahih; Summary updated. No separate matrix table added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R101",
+   "severity": "medium",
+   "location": "05-04 Learn, Rijal reference works",
+   "summary": "Narrator reference works listed without their different coverage and limits.",
+   "decision": "fixed",
+   "reason": "Added coverage and purpose of each (Tahdhib al-kamal six books only; Mizan includes narrators most critics accepted; Taqrib a one-line synthesis), advice to read the fuller entry (al-Mizzi or Tahdhib al-tahdhib) before relying on a summary verdict, and homonym handling.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R102",
+   "severity": "medium",
+   "location": "06-01 Learn, Two words; Summary",
+   "summary": "Sharia/fiqh distinction presented as the whole of classical usage.",
+   "decision": "fixed",
+   "reason": "Added that the pairing is legal theory's technical usage, one formulation: classical authors call derived rulings 'ahkam shar'iyya', theorists debated whether certain rulings are fiqh, and the revealed norm, juristic knowledge and everyday usage should be kept apart; Summary line added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R103",
+   "severity": "medium",
+   "location": "06-01 Learn, The five legal values; Summary",
+   "summary": "Reward/punishment definitions lack qualifications and could read as judging fates.",
+   "decision": "fixed",
+   "reason": "New comment: these are al-Juwayni's teaching definitions; commentators read 'punished' as deserving punishment and tie reward for leaving to obedience and intention; legal values classify acts, not people's fates. Summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R104",
+   "severity": "medium",
+   "location": "06-01 Learn, The five legal values; Summary",
+   "summary": "No makruh tahriman/tanzihan distinction.",
+   "decision": "fixed",
+   "reason": "Added the Hanafi distinction, that unqualified makruh in Hanafi books often means tahriman, and that the lesson's examples carry the school of their source; Summary updated. Exercises already name the source school (Abu Shuja').",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R105",
+   "severity": "medium",
+   "location": "06-02 Learn, Where the schools spread; q8 model; Summary; card",
+   "summary": "Regional map generalises whole countries without demographic evidence.",
+   "decision": "fixed",
+   "reason": "Column now described as historically dominant traditions, not individual adherence, with no census existing; added Zaydis in Yemen and the other schools and Shi'i communities in Saudi Arabia; 'Yemen' became 'much of Yemen' and 'the Arabian Peninsula' became 'central Arabia' in table, model answer, Summary and card.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R106",
+   "severity": "medium",
+   "location": "06-02 Learn, What a school is; q7; Summary; card",
+   "summary": "'Founder' implies the imams built institutions.",
+   "decision": "fixed",
+   "reason": "Imam now 'eponym' and 'founding authority' in the list, q7 and card; added that consolidation came roughly in the 3rd/9th and 4th/10th centuries through students and later authors (Ibn Abi Zayd, al-Quduri, Ibn Qudama) and spread later still; Summary line added. The word 'founder' in 04-03 (my group) is used with the explicit founder/school distinction and was left.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R107",
+   "severity": "medium",
+   "location": "06-02 Learn, What following a school meant",
+   "summary": "Taqlid presented without the dispute over adherence and movement between schools.",
+   "decision": "fixed",
+   "reason": "Added that jurists differed on moving between schools and its conditions, that Ibn Hazm (Zahiri) rejected taqlid altogether, and that the lesson reports and does not tell anyone which school to follow.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R108",
+   "severity": "medium",
+   "location": "06-03 Learn, The four agreed sources",
+   "summary": "'Four agreed sources' implies universal Sunni consensus.",
+   "decision": "fixed",
+   "reason": "Heading and opening now say the four schools' convention, not every Sunni jurist (Zahiri exception was already there); added that consensus and analogy are ways of knowing from revelation, and that the definition of ijma' (whose agreement, silent agreement, post-Companion consensus) was debated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R109",
+   "severity": "medium",
+   "location": "06-03 Learn, The purposes of the law; Summary",
+   "summary": "Absolute summary that purposes are not an independent source.",
+   "decision": "fixed",
+   "reason": "Limits now attributed: al-Ghazali denied independence; the Maliki school gave maslaha mursala more room; al-Shatibi built a theory on purposes; the mainstream rejected interest that sets aside a clear text while al-Tufi argued for wider weight. Summary rewritten as attributed.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R110",
+   "severity": "medium",
+   "location": "06-03 Worked example, coffee",
+   "summary": "Coffee history needs sourcing; analogy presented as the only route.",
+   "decision": "fixed",
+   "reason": "Step 1 now notes that general texts ('every intoxicant is forbidden') would apply directly if coffee intoxicated, so every route turns on the same fact; task and Step 2 attribute the history to Hattox and mark the steps as the lesson's analysis. Not done: page citations in Hattox, which the lesson's source entry does not give.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R111",
+   "severity": "medium",
+   "location": "06-04 Learn, Three activities; Common mistakes; Summary; card",
+   "summary": "Fatwa non-binding and verdict binding stated for all systems.",
+   "decision": "fixed",
+   "reason": "Contrast limited to the classical account and labelled ideal types; added that judges consulted muftis and that in modern states fatwas may be advisory or given legal effect while courts apply state law. Common mistakes, Summary and card qualified.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R112",
+   "severity": "medium",
+   "location": "06-04 Learn, Who is qualified; Summary",
+   "summary": "Single mufti qualification list centred on ijtihad.",
+   "decision": "fixed",
+   "reason": "Al-Juwayni's list now labelled as for the mufti in the full sense; added that al-Nawawi carries Ibn al-Salah's ranks into the Majmu', qualification depends on rank and scope, and a student who reports a book is not giving a fatwa. Summary names the ranks.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R113",
+   "severity": "medium",
+   "location": "06-04 Learn, What a judge does; Summary",
+   "summary": "Evidence/oath formula presented as the whole of procedure.",
+   "decision": "fixed",
+   "reason": "Added that it is the general principle; law books add particular rules (kinds of proof, witnesses, returning the oath) on which schools differ, and the lesson is not a guide to any court. Summary qualified.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R114",
+   "severity": "medium",
+   "location": "07-01 Learn: What a creed text looks like; Summary",
+   "summary": "The three marks of a creed (short, assertive, plural) were presented as defining the genre.",
+   "decision": "fixed",
+   "reason": "Scoped the three marks to memorisation primers and noted that longer, argued creeds such as al-Ibana attributed to al-Ash'ari belong to the genre; Summary qualified the same way.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R115",
+   "severity": "medium",
+   "location": "07-01 Learn: What a creed covers",
+   "summary": "Kharijite view of the grave sinner stated as uniform; Ibadi distinction ignored.",
+   "decision": "fixed",
+   "reason": "Now says some of the groups their opponents called Kharijites held the view, that they differed, and that the later Ibadi tradition (which rejects the label) speaks of kufr ni'ma, not leaving Islam; points to lesson 11.2.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R116",
+   "severity": "medium",
+   "location": "07-01 Learn: A creed and an argument; compare table; Summary; card; rubric",
+   "summary": "Theological argument described as something that 'proves' without qualification.",
+   "decision": "fixed",
+   "reason": "Changed to 'argues: seeks to demonstrate or defend', added that success depends on premises and form and that readers accepted or rejected arguments (link to 7.3); compare row, Summary, card and rubric aligned. Also aligned the recall line in 07-02.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R117",
+   "severity": "medium",
+   "location": "07-02 Learn: Why it arose; timeline; q2",
+   "summary": "First civil war said to end in 40/661, conflating 'Ali's death with the settlement.",
+   "decision": "fixed",
+   "reason": "Now dated 35-41/656-661 with 'Ali killed in 40/661 and al-Hasan's abdication settling it in 41/661; timeline item moved to 41 and q2 explanation corrected.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R118",
+   "severity": "high",
+   "location": "07-02 Learn: Three Sunni traditions; Summary; card",
+   "summary": "Al-Saffarini's threefold Sunni description risked reading as a universally accepted boundary.",
+   "decision": "fixed",
+   "reason": "Named the work (introduction of Lawami' al-anwar al-bahiyya, his commentary on his own creed poem), called it one scholar's description, added that the labels shifted historically, and said the programme uses it as an editorial frame without settling who is Sunni; caveat carried into Summary and the review card. No page number given (not verified).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R119",
+   "severity": "high",
+   "location": "07-02 Learn: Ash'ari tradition / One verse, three ways; card",
+   "summary": "Tafwid not distinguished into tafwid al-ma'na and tafwid al-kayf; schools shown as monolithic.",
+   "decision": "fixed",
+   "reason": "Added the two terms (how consigned by all three; meaning consigned in the Ash'ari/Maturidi sense, Athari holding meaning known), labelled each side's appeal to the first generations as a contested historical claim, and noted variation within each tradition; card updated. No new citations to al-Laqani commentaries added (not to hand).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R120",
+   "severity": "high",
+   "location": "07-02 Learn: Maturidi tradition",
+   "summary": "Maturidi definition of faith given as a single rigid formula.",
+   "decision": "fixed",
+   "reason": "Now quotes al-Nasafi's creed (assent and affirmation) and reports, via al-Taftazani's commentary, the view also attributed to al-Maturidi that faith is assent of the heart with profession as the condition for worldly rulings; notes the formulations vary. The finding's request to change lesson 1.3 is outside this group (reported to lead).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R121",
+   "severity": "medium",
+   "location": "07-02 Learn: Maturidi tradition",
+   "summary": "Al-Subki's 'thirteen differences, mostly verbal' needed a work and a caveat on differing counts.",
+   "decision": "fixed",
+   "reason": "Identified the work as his poem known as the Nuniyya and added that other authors comparing the traditions reached different counts. No edition or page given.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R122",
+   "severity": "high",
+   "location": "07-02 Read the source: Malik on istiwa'",
+   "summary": "Malik's statement exists in several wordings; paraphrase and later readings could be confused with his intent.",
+   "decision": "fixed",
+   "reason": "Stated that the block is a summary, not verbatim; named the widely quoted 'the establishing is known' wording and al-Bayhaqi's shorter version through Ibn Wahb; said the tradition readings are later interpretations and the report does not recover Malik's full intention. Chains and critical apparatus not reproduced (the existing al-Dhahabi judgment is kept).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R123",
+   "severity": "medium",
+   "location": "07-03 Learn: What logic is; Key idea; Summary; card",
+   "summary": "Definition of logic as guarding the mind from error could suggest a guarantee.",
+   "decision": "fixed",
+   "reason": "Framed it as the classical description of logic's purpose, added the term 'sound' (valid form plus true premises) in the Key idea, and aligned Summary and card; changed 'the reasoning is sound' in the opening to 'holds' for consistency.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R124",
+   "severity": "medium",
+   "location": "07-03 Why this matters; Learn: How logic entered the curriculum; q6; Summary",
+   "summary": "Logic before theology and law presented as a universal Sunni curriculum.",
+   "decision": "fixed",
+   "reason": "Now 'many later curricula', with a sentence that the pattern varied by period, region and teacher and some circles avoided logic; q6 prompt, model and Summary aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R125",
+   "severity": "medium",
+   "location": "07-03 Learn: objectors table; Summary",
+   "summary": "Objectors grouped as if they objected to the same thing.",
+   "decision": "fixed",
+   "reason": "Added that none rejected rational argument and that their target was Greek logic as a discipline; each row now states its target (Ibn al-Salah: the discipline and its terms in rulings; al-Nawawi: al-Akhdari's report only; Ibn Taymiyya: the logicians' claims for definition and syllogism; al-Suyuti: Greek logic). Summary aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R126",
+   "severity": "high",
+   "location": "07-04 Learn: Al-Ghazali's book; q2; worked example; q6 model; Summary; card",
+   "summary": "Philosophers' view on God's knowledge of particulars compressed into 'God does not know particulars'.",
+   "decision": "fixed",
+   "reason": "Labelled the three as al-Ghazali's formulations, reworded the second ('God's knowledge does not encompass particulars as particulars'), added Ibn Sina's account of knowing particulars 'in a universal way' and Ibn Rushd's objection to the framing, carried through exercises, Summary and card. The existing Careful box already keeps the museum from judging anyone's faith.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R127",
+   "severity": "medium",
+   "location": "07-04 Learn: Falsafa and kalam",
+   "summary": "Falsafa/kalam contrast risked a false divide between free philosophy and constrained theology.",
+   "decision": "fixed",
+   "reason": "Added that the table describes ideal types, that philosophers wrote with commitments of their own and theologians from Ibn Sina on used philosophical metaphysics, and that the distinction is best seen in named texts.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R128",
+   "severity": "medium",
+   "location": "07-04 Learn: Ibn Rushd's reply; timeline",
+   "summary": "Both Ibn Rushd works dated 'about 575/1180' without qualification.",
+   "decision": "fixed",
+   "reason": "Now 'usually dated to about 575/1180; neither date is certain', with the different jobs of the two works stated; timeline label marked approximate.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R129",
+   "severity": "medium",
+   "location": "08-01 Learn: Telling them apart; Summary",
+   "summary": "Inward/outward split between akhlaq and adab presented as invariant.",
+   "decision": "fixed",
+   "reason": "Called it a teaching device of the lesson, noted the classical adab of the heart and intention (inward) and that akhlaq is known by acts (outward); Summary qualified.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R130",
+   "severity": "medium",
+   "location": "08-01 Learn: Why adab comes before knowledge; Summary",
+   "summary": "Religious reasons and unsupported empirical claims about study were mixed.",
+   "decision": "fixed",
+   "reason": "Attributed the reasons to the classical authors, marked the 'plain psychology' point as the course's observation and not a research finding, softened 'manners are study skills' and pointed to 8.4 for the research; Summary aligned. Existing Careful box already says character is not assessed.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R131",
+   "severity": "medium",
+   "location": "08-02 Learn: Tazkiya; plan of the Ihya'",
+   "summary": "Takhliya/tahliya presented as a universal, quasi-Qur'anic taxonomy.",
+   "decision": "fixed",
+   "reason": "Now attributed to many later authors, above all in Sufi manuals, noted the third stage tajliya, stated it is a teaching model and not a Qur'anic term nor universal; the Ihya' mapping is labelled 'in the terms of the later pair'. No specific authors named (not verified to hand).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R132",
+   "severity": "medium",
+   "location": "08-02 Learn: Nafs (Careful box)",
+   "summary": "Three Qur'anic descriptions of the nafs could read as an agreed three-level psychology.",
+   "decision": "fixed",
+   "reason": "Careful box now says the phrases come from three suras and contexts, the ladder is the literature's reading, some later Sufi manuals count seven stages and others use none, and the terms are spiritual, not clinical.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R133",
+   "severity": "medium",
+   "location": "08-02 Learn: How the book was received; q6 model; Summary; card",
+   "summary": "Ihya' criticism reduced to its hadith; al-'Iraqi's scope unclear.",
+   "decision": "fixed",
+   "reason": "Distinguished critics: Ibn al-Jawzi (weak reports; his abridgement dropped them), al-Mazari and al-Turtushi (philosophical and some Sufi content), disputed devotional practices; said al-'Iraqi's takhrij assesses reports only. Card, Summary and model answer aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R134",
+   "severity": "medium",
+   "location": "08-03 Learn: A discipline in Baghdad",
+   "summary": "'Nearly every later order traces its chain through al-Junayd' overstated.",
+   "decision": "fixed",
+   "reason": "Now 'many later orders', with the Qadiriyya, Suhrawardiyya and Shadhiliyya as examples, the main Naqshbandi chain as a different route, and a note that a silsila is a claim of spiritual descent not always independently documented.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R135",
+   "severity": "medium",
+   "location": "08-03 Learn: How the orders formed; c2; Summary; card",
+   "summary": "Order features presented as required elements.",
+   "decision": "fixed",
+   "reason": "Presented as frequent features, not a checklist, with early loose networks distinguished from later institutionalised orders; 'many lodges' endowed; c2 explanation, Summary and card aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R136",
+   "severity": "high",
+   "location": "08-03 Learn: Ibn 'Arabi; Criticism (Ibn Taymiyya, Sirhindi); table; Careful; card",
+   "summary": "Wahdat al-wujud label and critics' readings needed precise attribution and no museum verdict.",
+   "decision": "fixed",
+   "reason": "Said the phrase is a label of later interpreters, not Ibn 'Arabi's own term; gave admirers' and critics' readings with no verdict; framed Ibn Taymiyya's and Sirhindi's criticism as their readings (Sirhindi's wahdat al-shuhud added); added that judging a proposition is not judging every adherent. Exact quotations with work and page not added (not verified to hand).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R137",
+   "severity": "medium",
+   "location": "08-03 Read the source: al-Junayd and Ibn Khaldun",
+   "summary": "Idealised self-descriptions risk being read as proof of all later practice.",
+   "decision": "fixed",
+   "reason": "Added the three layers: normative self-description (the sayings), later memory (al-Qushayri's selection, Ibn Khaldun), and historical practice known from other evidence. The passage is already marked as a paraphrase from al-Qushayri's entry on al-Junayd; no variant wording added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R138",
+   "severity": "medium",
+   "location": "08-04 Learn: The author and his book; card",
+   "summary": "Al-Zarnuji's biography and his link to al-Marghinani stated with too much confidence.",
+   "decision": "fixed",
+   "reason": "Said the evidence for studying under al-Marghinani is the book itself (he calls him 'our teacher'), that almost nothing else is documented and even his personal name is not secure, and that c. 620/1223 is an estimate, not a recorded date; card aligned. No edition introduction cited.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R139",
+   "severity": "medium",
+   "location": "08-04 Worked example: repetition schedule; Summary",
+   "summary": "Comparison with spaced practice could validate the exact 5-4-3-2-1 dose and blur restudy and recall.",
+   "decision": "fixed",
+   "reason": "Separated restudy, active recall and feedback; noted rereading is rated low by Dunlosky; stated the studies' tasks and test intervals and that none tested his dose, so only the shape is supported; Result and Summary aligned. Did not add an 'adaptable schedule' because the course does not prescribe study methods.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R140",
+   "severity": "medium",
+   "location": "08-04 Read the source: Passage 3 note; Summary",
+   "summary": "Advice to choose the eldest and most scrupulous teacher could imply age or piety equals competence.",
+   "decision": "fixed",
+   "reason": "Added that these are al-Zarnuji's criteria for his context, that 'eldest' stands for experience, and that adult education today judges a teacher by checkable evidence (expertise, openness about sources, clear respectful teaching, learner safety), without judging anyone's faith; Summary line added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R141",
+   "severity": "medium",
+   "location": "09-01 Learn: When is the result uncertain? item 1",
+   "summary": "Claim that the rule was checked for AH 1-1500 gave no method.",
+   "decision": "fixed",
+   "reason": "Re-ran the check (arithmetical calendar, epoch 16 July 622 Julian, Julian before 15 Oct 1582 and Gregorian after; 0 failures for AH 1-1500) and described that method in the text, separating year conversion from day conversion. No script or dataset added to the course itself (a tool/data change outside text).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R142",
+   "severity": "low",
+   "location": "09-01 Learn: A year of twelve moons",
+   "summary": "33-year cycle stated without its unit and as if exact.",
+   "decision": "fixed",
+   "reason": "Added the drift of about ten to eleven days a year and that the return takes a little over 32 solar or a little over 33 Hijri years and is approximate.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R143",
+   "severity": "medium",
+   "location": "09-01 Learn: The double date",
+   "summary": "Year-only double dates risk false precision; keep both candidate years and source dates.",
+   "decision": "rejected",
+   "reason": "Already in the lesson: the double-date table tells the reader to give both CE years when only the year is known or the range crosses 1 January, the text names the calendar basis (arithmetical, Julian/Gregorian convention) and says to keep the date in the form the source gives it.",
+   "commit": null
+  },
+  {
+   "id": "ISL101-R144",
+   "severity": "medium",
+   "location": "09-02 Learn: first four caliphs; timeline; card",
+   "summary": "Al-Hasan's caliphate and the Year of Unity missing, leaving a gap between 40 and 41.",
+   "decision": "fixed",
+   "reason": "Added al-Hasan ibn 'Ali's months as caliph (40-41/661), his abdication and the 'am al-jama'a, noted that many Sunni scholars count his months with the rightly guided caliphate and that 'the first four' is a conventional category; timeline item and card updated; civil war end dated 41/661.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R145",
+   "severity": "medium",
+   "location": "09-02 Learn: The Umayyads; Summary",
+   "summary": "'Umar ibn 'Abd al-'Aziz's order presented as the first hadith collection.",
+   "decision": "fixed",
+   "reason": "Noted earlier private writing by Companions and Successors, called the order an early state-sponsored collection, and separated private writing, collecting and later compilation; Summary no longer says 'first'.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R146",
+   "severity": "medium",
+   "location": "09-02 Learn: The Abbasids table; timeline; Common mistakes; Summary; card",
+   "summary": "'Held a title after 334/945' understates changes in power and omits the Cairo caliphs.",
+   "decision": "fixed",
+   "reason": "Added Buyid then Seljuk domination 'for long stretches', al-Nasir's recovery of rule in Iraq, the persistence of religious authority, and the Cairo Abbasid line 659/1261 to 923/1517; labelled the table an introductory simplification; Summary, card, timeline and Common mistakes aligned. Also softened the matching line in 09-03 pre1.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R147",
+   "severity": "high",
+   "location": "09-03 Learn: empire table; timeline; q1; Summary; cards",
+   "summary": "Ottoman state dated to 1924, conflating the sultanate with the caliphate.",
+   "decision": "fixed",
+   "reason": "Ottoman dates now c. 699 to 1341/c. 1299 to 1922, with the republic in 1923 and the caliphate abolished separately in 1924 (1342); added a 1341/1922 timeline item; q1 match, explanation, Summary and both cards changed consistently.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R148",
+   "severity": "medium",
+   "location": "09-03 Learn: empire table; timeline; q1 explain; Summary; card",
+   "summary": "Safavid 1722 and Mughal 1857 endpoints not labelled against later formal ends.",
+   "decision": "fixed",
+   "reason": "Kept 1722 and 1857 as the stated convention (effective end) and labelled them: fall of Isfahan with nominal shahs to 1148/1736; the 1857 revolt with trial, exile and formal end of the dynasty in 1858; Summary, card, explanation and timeline aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R149",
+   "severity": "medium",
+   "location": "09-03 Learn: Six powers; Common mistakes; Summary",
+   "summary": "'Three in a row' implied simple succession; Seljuk branches outlasted 1194.",
+   "decision": "fixed",
+   "reason": "Said 'in a row' simplifies, that the three ruled different lands, that the dates are the Great Seljuks' and the Seljuks of Rum lasted into the early 8th/14th century, and that other regional powers ruled beside them; Common mistakes and Summary aligned. Overlapping visual time bars rejected as a platform/visual feature.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R150",
+   "severity": "medium",
+   "location": "09-03 Learn: What continued; Summary; q7 rubric and model",
+   "summary": "Endowments, schools and books described as not depending on rulers.",
+   "decision": "fixed",
+   "reason": "Now 'did not depend directly', with a paragraph on founders, judicial supervision, war and confiscation (using Ibn Khaldun's own confiscation point) and 'continuity and disruption ran side by side'; Summary, rubric and model aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R151",
+   "severity": "medium",
+   "location": "09-04 Learn: scale paragraph; Why this matters; q6",
+   "summary": "Distances and caravan rate given without method or source.",
+   "decision": "fixed",
+   "reason": "Recomputed the great-circle distances (all match) and stated the method (modern city-centre coordinates, rounded) and that they illustrate scale, not routes; labelled 30 km/day a rough illustrative estimate and separated travel days from waits, rests and study stays; q6 explanation and the Makka-Madina 'ten days' line softened. No coordinates table added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R152",
+   "severity": "medium",
+   "location": "09-04 Worked example: map line; Summary; card",
+   "summary": "Al-Shafi'i route could read as full biography; map line and text route differed.",
+   "decision": "fixed",
+   "reason": "Map line now matches the notice (Gaza, Makka, Madina, an unfilled gap, Baghdad, Makka, Baghdad, Fustat), the inferred return to Makka removed, and it is labelled one notice's itinerary with the Yemen period and disputed birthplace noted; Summary and card aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R153",
+   "severity": "medium",
+   "location": "09-04 Learn: Eight cities; regions",
+   "summary": "Memorising a west-to-east order and region names with shifting boundaries.",
+   "decision": "fixed",
+   "reason": "Partial: added that region boundaries changed, that the 'Today in' column is only a modern locator and a historical region is not a nation-state, and that al-Andalus shrank. Dated historical map layers and new assessment of unfamiliar journeys are rejected as platform and assessment-bank work outside the text.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R154",
+   "severity": "medium",
+   "location": "10.1 Learn, Inside the circle; c1; q5; summary",
+   "summary": "Halqa described universally as having no enrolment, term or exam; private reading ignored.",
+   "decision": "fixed",
+   "reason": "Framed the description as the common mosque-circle form, added that endowed colleges could fix numbers, stipends and subjects (Makdisi, Berkey) and that private reading went on; scoped the c1, c2 and q5 feedback and the summary line.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R155",
+   "severity": "medium",
+   "location": "10.1 Learn, From first hearing to command; q4; summary",
+   "summary": "Memorise-explain-repeat-companionship-permission presented as the one necessary sequence.",
+   "decision": "fixed",
+   "reason": "Labelled it the ideal the manuals describe and linked lesson 2's bare licence given without it, in the Learn text, the q4 explanation and the summary.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R156",
+   "severity": "high",
+   "location": "10.2 Learn, What a licence did and did not certify; summary",
+   "summary": "Blanket claim that an ijaza did not certify understanding or study.",
+   "decision": "fixed",
+   "reason": "Limited the five negatives to a bare licence to transmit taken by itself, added that a document recording a full reading, an assessed recitation or a jurist's judgment attests that much and no single licence shows general expertise; summary rewritten to match.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R157",
+   "severity": "medium",
+   "location": "10.2 Learn, kinds of ijaza; Common mistakes; q7 model",
+   "summary": "Licence to teach law and the Makdisi analogy overstate equivalence with degrees.",
+   "decision": "fixed",
+   "reason": "Learn text already attributed the thesis to Makdisi and called the European link debated; made the Common mistakes line and the q7 model attribute 'nearest to a qualification' to Makdisi and distinguish personal permission from institutional credential and modern accreditation. No further later scholarship added beyond the cited Stewart.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R158",
+   "severity": "medium",
+   "location": "10.2 model licence and q2",
+   "summary": "Constructed licence must be traceable to an original or labelled invented.",
+   "decision": "rejected",
+   "reason": "Both licences are already explicitly labelled as written for the lesson with invented people, and the specification says so; a facsimile, transcription and translation of a real licence is new media and source material that editing cannot supply.",
+   "commit": null
+  },
+  {
+   "id": "ISL101-R159",
+   "severity": "high",
+   "location": "10.3 Learn, The endowment; c2; q6; q7; summary; cards",
+   "summary": "Waqf defined as unconditionally perpetual, inalienable; school differences omitted.",
+   "decision": "fixed",
+   "reason": "Definition now says permanence is the view of most jurists, attributes the Maliki fixed-term endowment and exchange (istibdal) under conditions, most broadly among later Hanafis; propagated to c2, q6, q7 model and rubric, summary and card, and to 10.4 pre1 and 12.4 q4.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R160",
+   "severity": "medium",
+   "location": "10.3 Learn, five parts and order of payment; cards",
+   "summary": "Deed, administrator and fixed spending order presented as universal waqf law.",
+   "decision": "fixed",
+   "reason": "Labelled the five parts as the typical documented college arrangement, not conditions of validity ('Umar's endowment had no written deed), and the order as upkeep usually first by juristic reasoning, the rest as the deed decided; cards adjusted. No actual deed is cited (none in the lesson's sources).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R161",
+   "severity": "medium",
+   "location": "10.3 Learn, Before the madrasa; The madrasa; c1; summary",
+   "summary": "Makdisi's mosque-inn-college sequence and the madrasa's novelties treated as settled.",
+   "decision": "fixed",
+   "reason": "Called the sequence Makdisi's thesis, noted poorly documented Khurasani colleges, varied patronage and Berkey's emphasis on personal bonds; said the Nizamiyya is the best documented, not the first, and that each element had forerunners; c1 feedback and summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R162",
+   "severity": "medium",
+   "location": "10.3 timeline, institutions table, q1, q4, summary, cards",
+   "summary": "245/859 for the Qarawiyyin used as an unqualified founding fact.",
+   "decision": "fixed",
+   "reason": "Marked the date as traditional, from the same late source as the Fatima al-Fihri account, in the text, timeline label, table, q1 and q4 feedback, summary and card; 'oldest university' caution kept.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R163",
+   "severity": "medium",
+   "location": "10.4 Learn, four phases; Key idea; summary",
+   "summary": "Sayeed's phases read as a measure of all women's learning.",
+   "decision": "fixed",
+   "reason": "Stated that Sayeed counts women recorded as hadith transmitters, that a fall in recorded transmitters is not a fall in literacy or teaching, and that counts depend on surviving books and compilers' choices; phase 2 explanation attributed to her; Key idea and summary scoped.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R164",
+   "severity": "medium",
+   "location": "10.4 Learn, women and colleges; Common mistakes; q7 model; summary",
+   "summary": "Berkey's finding about college professors generalised.",
+   "decision": "fixed",
+   "reason": "Scoped the finding to salaried college posts in the Mamluk Cairo sources he studied, not every city and century, in all four places. Exact page and wording not added: not available without inventing a locator.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R165",
+   "severity": "medium",
+   "location": "10.4 Learn, Scholars with a trade; q7 model; summary",
+   "summary": "Occupational names treated as evidence of a family craft.",
+   "decision": "fixed",
+   "reason": "Lesson already had the inherited-name caution and q5; changed 'their names often say so' to a clue that does not prove it, and made the summary and q7 model say the name points to a craft in the person or family, to be confirmed from the notice.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R166",
+   "severity": "high",
+   "location": "11.1 Learn, The two zones; compare table; summary",
+   "summary": "Agreed/differed binary too rigid; text, consensus and practice conflated.",
+   "decision": "fixed",
+   "reason": "Added that the two zones are a first map and that textual certainty, consensus and shared practice are distinct (consensus can rest on probable evidence, claims are disputed, agreement on a rule can leave scope open); said Ibn al-Mundhir's wording reports what he knew and attributed the example list to scholars generally; summary updated. His exact wording for each example is not quoted.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R167",
+   "severity": "medium",
+   "location": "11.1 Learn, inner core; q3",
+   "summary": "'Any Muslim knows without study' is false of individuals.",
+   "decision": "fixed",
+   "reason": "Explained al-ma'lum min al-din bi-l-darura as a technical Sunni category that classifies matters, not people, and not a claim about children, converts or beginners; q3 feedback changed accordingly.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R168",
+   "severity": "medium",
+   "location": "11.1 qunut table; q3; card",
+   "summary": "Hanafi and Hanbali grouped as allowing dawn qunut in calamity.",
+   "decision": "fixed",
+   "reason": "Restricted the row to regular dawn qunut, noted the Shafi'i and Maliki difference in place and manner, and flagged qunut al-nazila as a separate question on which the schools differ; q3 item and card rewritten. Per-school relied-upon books not added (lesson's source is Ibn Rushd).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R169",
+   "severity": "high",
+   "location": "11.1 Learn, classical attitude; compare table; q5; summary",
+   "summary": "No-denunciation maxim and no-imposition presented as universal history.",
+   "decision": "fixed",
+   "reason": "Attributed the maxim to al-Suyuti's record, added that jurists discussed its limits and still argued positions weaker; recast 'no imposing' as Malik's refusal, distinguished it from courts where a judge's ruling settled the case, the Mamluks appointed four chief judges and the Ottomans made the Hanafi school the court school; q5 and summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R170",
+   "severity": "high",
+   "location": "11.2 compare table, Isma'ili column, mawla row",
+   "summary": "Cell reads 'Not yet sourced in this draft'.",
+   "decision": "fixed",
+   "reason": "Replaced with a sourced, scoped cell: the address is read together with the explicit designation of 'Ali as legatee already cited to Daftary in the first row, and the lesson says it does not set out a separate Isma'ili reading of the word. No new claim invented.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R171",
+   "severity": "high",
+   "location": "11.2 compare table, Isma'ili column, Saqifa row; review card",
+   "summary": "Second cell reads 'Not yet sourced in this draft'.",
+   "decision": "fixed",
+   "reason": "Replaced with: on the designation in the first row, rightful leadership belonged to 'Ali as legatee [daftary]; how the Isma'ili branches judged the first caliphs is not set out. Also corrected the card that attributed the Saqifa 'set aside the appointment' account to Isma'ilis as well as Twelvers. Nizari/Tayyibi variation not supplied (no source in hand).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R172",
+   "severity": "high",
+   "location": "11.2 compare table, Sunni cell; summary; cards; q7 rubric and model; 11.4 q4",
+   "summary": "Sunni 'no explicit appointment' account overuniform.",
+   "decision": "fixed",
+   "reason": "Now 'most Sunni scholars', with many pointing to indications such as Abu Bakr leading the prayer in the Prophet's last illness and a few, such as Ibn Hazm, holding these amounted to a designation; propagated to summary, card, q7 rubric and model, and the 11.4 q4 correct option.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R173",
+   "severity": "medium",
+   "location": "11.2 Learn, What is shared",
+   "summary": "'All recognise prayer, fasting, alms, pilgrimage as duties' flattens Nizari understanding.",
+   "decision": "fixed",
+   "reason": "Rewritten as shared Qur'anic vocabulary, with what the duties require, their form and whose guidance governs them understood differently in each tradition; existing per-tradition examples kept.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R174",
+   "severity": "medium",
+   "location": "11.2 Learn, Pew numbers",
+   "summary": "Two-way Pew split may be read as exhaustive current demographics.",
+   "decision": "fixed",
+   "reason": "Added that the report sorts all Muslims into the two categories and does not count Ibadis or smaller communities, so its figures say nothing precise about them. Newer estimates not added: none verified, and none invented.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R175",
+   "severity": "medium",
+   "location": "11.2 Learn, Amman Message",
+   "summary": "Modern declaration risks being read as a taxonomy or dispute settlement.",
+   "decision": "fixed",
+   "reason": "Added that it lists schools of law, not communities, and is neither a history nor a settlement of doctrinal questions between or within traditions. Exact clause and stable link not added: wording not verified here.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R176",
+   "severity": "medium",
+   "location": "11.2 Learn, Ghadir Khumm and Saqifa; compare table",
+   "summary": "Ibn Kathir narrative and Ahmad's Musnad lack locators; text vs reconstruction unclear.",
+   "decision": "fixed",
+   "reason": "Marked Ibn Kathir's earlier-pledge view and his Yemen-complaints context as his reconstruction, not what the reports state; noted that Muslim 2408 places an address at Khumm but lacks the mawla sentence. Volume, page and report numbers not added: no verified edition at hand, and none invented.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R177",
+   "severity": "medium",
+   "location": "11.2 Learn, The Ibadis",
+   "summary": "Ibadi origins and grave-sinner terminology need named Ibadi sources and passages.",
+   "decision": "rejected",
+   "reason": "The lesson already uses the Ibadi self-name, separates the opponents' label from self-description, distinguishes the later factions the Ibadis repudiate, and attributes kufr ni'ma and walaya/bara'a to Ibadi doctrine 'as Hoffman presents it' with variation by period; named Ibadi passages cannot be added without a verified source.",
+   "commit": null
+  },
+  {
+   "id": "ISL101-R178",
+   "severity": "medium",
+   "location": "11.3 Learn, school map; summary",
+   "summary": "Regional prevalence table may conceal pluralism and assign individuals a school.",
+   "decision": "fixed",
+   "reason": "Stated that the table is a region-level approximation from the historical spread of the schools, not survey data, and cannot tell any individual's school; summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R179",
+   "severity": "medium",
+   "location": "11.3 Learn, custom and its conditions; summary",
+   "summary": "Three conditions for custom presented as one exhaustive formula.",
+   "decision": "fixed",
+   "reason": "Labelled the list introductory, noted the schools state conditions differently and distinguish general from particular custom and practised from recognised custom; summary updated. Named jurists for each condition not added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R180",
+   "severity": "medium",
+   "location": "11.3 Read the source, Ibn Khaldun; summary; card",
+   "summary": "Ibn Khaldun's route and lifestyle explanation treated as settled cause.",
+   "decision": "fixed",
+   "reason": "Called it his explanation, not settled proof, added rulers' patronage (Umayyad emirs of Cordoba appointing Maliki judges) and scholarly networks, and said his desert/settled contrast describes no one today; summary and card retellings attributed.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R181",
+   "severity": "medium",
+   "location": "11.4 Move 1; summary; card",
+   "summary": "Fairness defined as every party accepting the description.",
+   "decision": "fixed",
+   "reason": "Added that the holder test catches caricature but is not a veto, that sourced description or marked criticism is not unfair because some adherent rejects it, and that fairness is accurate, proportionate description with evidence; summary and card rewritten.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R182",
+   "severity": "medium",
+   "location": "11.4 Read the source, al-Shahrastani; summary",
+   "summary": "His impartiality pledge does not prove his descriptions are accurate.",
+   "decision": "fixed",
+   "reason": "Called the rule his stated aim, said his descriptions must be checked against the groups' surviving books and modern scholarship and that he did not always have those books, removed 'has not been bettered'; summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R183",
+   "severity": "medium",
+   "location": "12.1 Learn, Two ways of studying; summary",
+   "summary": "Seminary/university contrast idealised as transmission vs criticism.",
+   "decision": "fixed",
+   "reason": "Added a fourth caution: the table is a heuristic of typical aims, both reason critically (narrator criticism, juristic disputation), universities have commitments and are not all secular; summary says 'broadly' and that both reason critically.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R184",
+   "severity": "medium",
+   "location": "12.1 Learn, seminary names",
+   "summary": "Hawza listed without its Twelver Shi'i association.",
+   "decision": "fixed",
+   "reason": "Hawza now introduced as the name used above all for the Twelver Shi'i seminaries of Najaf and Qom.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R185",
+   "severity": "medium",
+   "location": "12.1 al-Azhar reforms; timeline; c2; q1; summary; card",
+   "summary": "'Became a state university in 1961' implies a founding event.",
+   "decision": "fixed",
+   "reason": "Described the 1961 law as reorganisation and expansion of an institution that already had examinations, faculties and long state involvement, in text, timeline, c2, q1, summary and card. The law's number is not given.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R186",
+   "severity": "medium",
+   "location": "12.1 Dars-i Nizami; q7 model; summary; card",
+   "summary": "'Deoband added hadith' implies hadith was absent before.",
+   "decision": "fixed",
+   "reason": "Now says Deoband gave hadith, which the earlier course taught on a smaller scale, a much larger place; propagated to model, summary and card. Not re-verified against Metcalf's page.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R187",
+   "severity": "low",
+   "location": "12.1 mahdara; summary; card",
+   "summary": "One-teacher-and-tablet image presented as the whole of present mahdaras.",
+   "decision": "fixed",
+   "reason": "Called it the classic or traditional model and noted that many mahdaras today are settled town schools with varied arrangements; summary and card scoped.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R188",
+   "severity": "medium",
+   "location": "12.2 Six reference works",
+   "summary": "Reference works hard to obtain; lookup does not verify an argument.",
+   "decision": "fixed",
+   "reason": "Added notes that several works are in Arabic or paywalled, that EI1 and Lane are public domain with digital copies, and that a reference work locates and does not verify an author's argument. Links, walkthroughs and alternative-language equivalents not added (outside text editing and unverified).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R189",
+   "severity": "medium",
+   "location": "12.2 Digital tools",
+   "summary": "Routine ignores circular sourcing and sites copying each other.",
+   "decision": "fixed",
+   "reason": "Added a 'copying' item: two agreeing sites may share one text and count as one witness; ask provenance and check a scan of the printed edition or manuscript, never another AI answer.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R190",
+   "severity": "medium",
+   "location": "12.2 The limits of an AI assistant",
+   "summary": "Categorical 'do not cite it' ignores disclosure duties and AI as research object.",
+   "decision": "fixed",
+   "reason": "Changed to 'do not cite it as evidence for any fact', added disclosure of AI use where asked as a statement of method, and that a model's output under study is data. Also corrected the paragraph claiming lessons stay drafts until qualified people review them, which contradicts the 10 December release decision.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R191",
+   "severity": "medium",
+   "location": "12.2 Worked example (China report); summary; card; q7 rubric and model",
+   "summary": "Negative database result stated as universal absence; gradings of two phrases blurred.",
+   "decision": "fixed",
+   "reason": "Scoped the result to the nine collections as Wensinck indexed them, said a note should record the words searched, and said al-Sakhawi's judgments concern the China report while the obligation sentence has separate gradings; summary, card, rubric and model scoped. Exact critic passages and editions not added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R192",
+   "severity": "medium",
+   "location": "12.3 marks of certainty; summary; card",
+   "summary": "Solid link defined by citability, not by evidentiary support.",
+   "decision": "fixed",
+   "reason": "Added that a source is necessary but not sufficient: the passage must support the relation and the reason must say how; weak, misquoted or contested sources get a question mark; summary and card updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R193",
+   "severity": "medium",
+   "location": "12.3 What a concept map is; q6; summary",
+   "summary": "Link-count targets arbitrary; drawing may exclude text alternatives.",
+   "decision": "fixed",
+   "reason": "Called the counts a scaffold, said the rubric weighs accuracy, justification and limits over number, and allowed an outline or numbered list of propositions with the reasons table; q6 feedback and summary softened. The fifteen-discipline minimum stays because the course specification sets it.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R194",
+   "severity": "medium",
+   "location": "12.3 Three rules of fairness",
+   "summary": "'Athari within theology' may imply adherence to kalam.",
+   "decision": "fixed",
+   "reason": "Now 'traditions of creed and theology (Athari, Ash'ari, Maturidi)', with a note not to file them under kalam since belonging to a theological tradition is not practising kalam and the Athari tradition rejects kalam's method.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R195",
+   "severity": "high",
+   "location": "12.4 What this course opens; source programme; summary",
+   "summary": "Prerequisite and programme claims not versioned; direct vs transitive unclear.",
+   "decision": "fixed",
+   "reason": "Cross-checked against curriculum/programme.yaml, tracks.yaml and each course.yaml: HAD101 and FIQ101 are the only courses requiring ISL101, QUR101/THE101/SIR101 list it as concurrent, 60 slots, 10 specializations all match. Dated the source to 10 December 2026, named the files, and distinguished direct, indirect and alongside relations. Generating the table from the registry is a tooling change, not done.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R196",
+   "severity": "medium",
+   "location": "12.4 How to use this review; Common mistakes",
+   "summary": "Overstates retrieval research and bans rereading.",
+   "decision": "fixed",
+   "reason": "Described Roediger and Karpicke's design (prose passages, restudy vs free recall; rereading better at minutes, recall better at two days and a week; re-readers predicted better) and its limits, and recommended recall followed by checking, with rereading for understanding; Common mistakes softened.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R197",
+   "severity": "medium",
+   "location": "12.4 Choosing your route",
+   "summary": "Route advice assumes a standard linear learner.",
+   "decision": "fixed",
+   "reason": "Added 2, 4 and 8 hour per week durations, pausing and returning, no time limit, no credential and no lock on reading, and said the sample sets are examples with the recall checks as a guide to moving faster. A separate diagnostic is not created.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R198",
+   "severity": "medium",
+   "location": "12.4 The course in twelve distinctions; q4; q8",
+   "summary": "Cumulative key repeats earlier oversimplifications.",
+   "decision": "fixed",
+   "reason": "Added a warning that the table drops the qualifications, and updated rows 1 and 10 to 12 to carry the corrections made in modules 10 to 12 (three-branch map as scholars' scheme, bare licence, waqf permanence as majority view, consensus as first map, seminary/university as broad contrast); q4 and q8 matched. Rows 2 to 9 belong to other groups' modules and were left for the lead to align.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-001",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1, Learn: Two roads to a practice",
+   "summary": "Count of 'two hundred or more' transmitters from Yahya ibn Sa'id given without a source.",
+   "decision": "fixed",
+   "reason": "Attributed the figure to Ibn Rajab's commentary on the Forty (the source the museum record passage/arbaun-01 itself names), added it as source [ibnrajab], and said these are reported counts of names that later scholars disputed, not verified tallies of independent chains.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-002",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1, Learn: three forms of Sunna, lizard example",
+   "summary": "Animal should be named as the dabb; incident has both verbal and tacit evidence.",
+   "decision": "fixed",
+   "reason": "Named it the dabb, a desert lizard of Arabia; explained that the answer is a saying and letting Khalid eat is an approval; added that the report is about this animal, not reptiles in general. No collection number added (not in the lesson's sources).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-003",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1, Read the source: al-'Irbad report",
+   "summary": "'Obey even if a slave is put in command' lacks historical context and limits of obedience.",
+   "decision": "fixed",
+   "reason": "Added a short attributed note: a seventh-century text from a society with slavery, read by commentators such as Ibn Rajab as emphasis on obeying lawful authority whatever its origin, read by Sunni scholars with the al-Bukhari and Muslim report that obedience is only in what is right; studied here for the word sunna, not as course guidance.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-004",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.2, Learn: seam between chain and text, Abu Dawud 3916",
+   "summary": "'There is no contagion' could be misread as a denial that infections spread.",
+   "decision": "fixed",
+   "reason": "Added an immediate note that it is not a claim that illness cannot pass between people; al-Nawawi (commentary on Sahih Muslim) reads it with reports on avoiding plague lands and keeping sick animals apart, as denying that disease passes by its own power apart from God.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-005",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2, Learn: What a chain is for",
+   "summary": "'Claim with witnesses / rumour' analogy overstates what a chain proves.",
+   "decision": "fixed",
+   "reason": "Replaced with: a chain names those who answer for each step, most are not eyewitnesses, a chain does not by itself make a report authentic (chains can be faulty or forged), a statement without one is not thereby false, but it gives a critic nothing to examine. Changed 'named witnesses' to 'named transmitters' in the q5 explanation and q8 rubric.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-006",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2, Learn: Narrator, compiler, anthologist",
+   "summary": "Companion definition omits 'died a Muslim'.",
+   "decision": "fixed",
+   "reason": "Gave Ibn Hajar's definition from the introduction to al-Isaba (met the Prophet as a believer and died a Muslim), noted that other disciplines such as legal theory may define it more narrowly, and updated the review card.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-007",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2, Learn and Read the source: localising variants",
+   "summary": "Text says variants can be traced or pinned to where they arose.",
+   "decision": "fixed",
+   "reason": "Now says comparison may help critics localise a variation at the point where surviving routes first diverge, which is evidence of where it probably entered, not always proof of its cause; the Read-the-source sentence now says a critic can look for where it probably entered.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-008",
+   "severity": "low",
+   "location": "Module 3, Lesson 3.3, Learn: The compilers",
+   "summary": "The six placed in the third/ninth century though al-Nasa'i died 303/915.",
+   "decision": "fixed",
+   "reason": "Now: the six were active mainly in the third/ninth century; al-Nasa'i lived on into the early fourth/tenth. Date unchanged.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-009",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3, Why this matters",
+   "summary": "'Relied for a thousand years' implies a fixed six-book canon throughout.",
+   "decision": "fixed",
+   "reason": "The round-1 revision had already added 'The list grew up over time' (Ibn Tahir al-Maqdisi, Ibn al-Athir); the opening now says Sunnis have long relied on these books, that their recognition as a set grew gradually, and that other collections never ceased to matter. No new Brown page reference added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-010",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4, Learn: How to report a grading, sample table",
+   "summary": "Model sentence for al-Albani fails the lesson's own four-part rule.",
+   "decision": "fixed",
+   "reason": "Replaced with the real entry already in the lesson's sources: al-Albani, Sahih Sunan Ibn Majah (Riyadh, 1997), on no. 224, grading the first sentence sound and the second very weak.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-011",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4, Learn: five conditions",
+   "summary": "First three conditions presented as mechanically read off the chain.",
+   "decision": "fixed",
+   "reason": "Now says the dictionaries supply much of the evidence but do not settle it mechanically; critics also weigh dates, proof of hearing, and accuracy that varied by teacher or period (Ibn Hajar notes narrators whose memory weakened late in life). The worked example's Hafs ibn Sulayman already shows skill-specific accuracy.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-012",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, Learn: primary and secondary; exercise c3",
+   "summary": "Ibn Kathir treated as evidence for a whole century's reading.",
+   "decision": "fixed",
+   "reason": "Narrowed the Learn question, exercise item and review card to 'How did Ibn Kathir read 2:184?', and the feedback notes that a claim about his whole century would need more witnesses.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-013",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Learn: quru' example",
+   "summary": "2:228 presented without its scope among divorced women.",
+   "decision": "fixed",
+   "reason": "Added that the verse speaks of one class of divorced women, with 33:49 (divorce before consummation) and 65:4 (pregnant women, women who do not menstruate), and that the jurists work out how they fit together.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-014",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.2, Learn: qat'i and zanni",
+   "summary": "qat'i/zanni of meaning not distinguished from qat'i/zanni of transmission.",
+   "decision": "fixed",
+   "reason": "Introduced qat'i/zanni al-dalala and, separately, of thubut; stated that every verse is for Sunni scholars definitive in transmission and that 2:228 is definitive in transmission but probable in meaning on quru'; pointed to lesson 11.1 and the legal-theory courses; updated the review card. No usul page reference added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-015",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Read the source: report of Jabir",
+   "summary": "'Brought to collapse' goes beyond the extract.",
+   "decision": "fixed",
+   "reason": "Now says the man was evidently in distress: he had to be shaded and sprinkled with water, which is what the extract states. The other mentions in the lesson already said 'in distress'.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-016",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Learn: four parts of an attribution, Where",
+   "summary": "Report numbers described as unchanging between editions.",
+   "decision": "fixed",
+   "reason": "Now says a report number is useful but not fixed; gives the course's own case (Muslim no. 41 in the common numbering is no. 162 in a numbering that counts every chain, per data/passage/muslim-api-162) and asks for the numbering or edition, the Companion and the opening words.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-017",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, Read the source: Text 1, Qur'an 5:6",
+   "summary": "Description blurs washed and wiped parts and drops the illness/journey context of tayammum.",
+   "decision": "fixed",
+   "reason": "Now: face and hands to the elbows are washed, the head wiped, the feet to the ankles held by the Sunni schools to be washed with the clause's grammar and two canonical readings discussed by commentators; tayammum is for one who is ill, travelling or otherwise in need of purification and finds no water. No ruling given.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-018",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.4, Read the source: Text 2, opening hadith",
+   "summary": "Full wording with the positive emigration clause attributed to Bukhari no. 1, which has a shorter wording.",
+   "decision": "fixed",
+   "reason": "Cite and note now label the extract as al-Nawawi's wording, close to Muslim 1907, and say al-Bukhari's no. 1 lacks the clause 'whoever emigrated for God and His Messenger', which appears where he repeats the report. Lesson 12.1 (another group) still cites 'al-Bukhari, Sahih, no. 1' for the full wording; flagged to the lead.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-019",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, A first reading together",
+   "summary": "Says al-Nawawi brings verse and report together, but the extract does not cite the verse.",
+   "decision": "fixed",
+   "reason": "Now says Text 3 applies the report to washing but in this extract does not quote the verse; setting them side by side is the jurists' step and the student's in the grid. Common mistake and review card adjusted to match.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-020",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, Worked example, Step 3",
+   "summary": "Guessed reasons for the schools' preferences on the traveller's fast, including the end of 2:184.",
+   "decision": "fixed",
+   "reason": "Step 3 is now labelled a hypothesis, not the schools' stated reasons; it adds that many commentators read 'and that ye fast is better for you' with the fidya clause, which a report in al-Bukhari calls superseded (Ibn 'Abbas there applies it to the very old), and that a real account would quote a Hanafi and a Hanbali work. Partial: no named Hanafi or Hanbali commentary added, because none is in the lesson's sources.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-021",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Learn: Grammar, Sibawayh",
+   "summary": "Persian origin said to show 'who needed the science most'.",
+   "decision": "fixed",
+   "reason": "Removed the inference; now says the founding grammar was written by a scholar who was not an Arab by origin, in a city where Arabs and newcomers to the language lived side by side, and that grammar served native speakers and later learners alike.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-022",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Learn: One sentence, three questions",
+   "summary": "Fronted object given automatic restrictive effect.",
+   "decision": "fixed",
+   "reason": "Now says fronting can stress or contrast the word and, in the right setting (an answer to 'Did he write the letter?'), mean restriction; the rhetoric handbooks such as al-Qazwini's Talkhis list several such effects, and the occasion decides [qazwini].",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-023",
+   "severity": "low",
+   "location": "Module 5, Lesson 5.1, Learn: Grammar, i'rab",
+   "summary": "'The verse that opened the lesson' refers to an invented example sentence.",
+   "decision": "fixed",
+   "reason": "Changed to 'the example sentence about the boy and the lesson'.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-024",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, Learn: seven ahruf and Ibn Mujahid",
+   "summary": "Unsupported counterfactual that Ibn Mujahid 'might have chosen a different number'.",
+   "decision": "fixed",
+   "reason": "Removed it; now says he recorded seven among readings already transmitted and taught in the great cities, and later scholarship recognised ten.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-025",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3, Learn: great commentaries, other traditions",
+   "summary": "Al-Qushayri's Sufi commentary grouped with non-Sunni traditions.",
+   "decision": "fixed",
+   "reason": "Separated them: the Twelver commentary of al-Tabrisi stays under other Muslim traditions; al-Qushayri is now introduced as a Shafi'i jurist, Ash'ari theologian and Sufi whose Lata'if al-isharat belongs to the Sunni spiritual (ishari) genre, and Sufi commentary is called a genre and approach, not a separate branch of Islam.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-026",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3, Learn: Why commentators differ, Qur'an 3:7",
+   "summary": "Two pauses presented as incompatible without the senses of ta'wil.",
+   "decision": "fixed",
+   "reason": "Added that this is a matter of pause (waqf), not of two transmitted readings, and the distinction Ibn Kathir reports (developed by Ibn Taymiyya) between ta'wil as explanation and as the ultimate reality, on which the two divisions need not contradict; worked-example comparison and common mistake updated. Exercise c3's feedback already says 'the words are the same; the division differs' and needed no change.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-027",
+   "severity": "low",
+   "location": "Module 5, Lesson 5.3, Learn: timeline",
+   "summary": "Al-Mahalli missing from the timeline of commentary authors.",
+   "decision": "fixed",
+   "reason": "Added al-Mahalli (864/1459) as first author of the Jalalayn and retitled the timeline as the death dates of the eight authors (people, not publication dates).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-028",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, Learn: Mustalah; exercise c2",
+   "summary": "'Whose words they are' axis excludes acts and approvals.",
+   "decision": "fixed",
+   "reason": "Renamed the axis 'To whom the content is attributed', defined marfu' as a saying, act, approval or description and mawquf/maqtu' as a saying or act; added that some Companion reports are treated as marfu' in effect (Ibn al-Salah on 'it is from the sunna', linked to module 3); updated the c2 explanation, worked example and review card, and widened the ibnalsalah source description.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-029",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, Learn: Rijal, 'adala",
+   "summary": "Uprightness reduced to honesty and religious seriousness.",
+   "decision": "fixed",
+   "reason": "Kept the introductory definition but added Ibn al-Salah's technical one (Muslim, adult, of sound mind, free of the causes of grave wrongdoing and of what destroys muru'a), mentioned the debate over narrators who held doctrinal innovations, and said these tools are for reading verdicts on past narrators, not for judging people around you.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-030",
+   "severity": "medium",
+   "location": "06-01 Learn, five legal values; valid and void",
+   "summary": "Sahih/batil pair presented without the Hanafi fasid/batil distinction in transactions.",
+   "decision": "fixed",
+   "reason": "Labelled the valid/void pair as the Shafi'i primer's scheme and added that the Hanafi school distinguishes the void (batil) from the irregular (fasid) in transactions, deferring examples to the law courses; Summary updated to match.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-031",
+   "severity": "medium",
+   "location": "06-01 Learn, why fiqh contains disagreement",
+   "summary": "Claim that indifference to texts is never a cause reads as a universal claim about motives.",
+   "decision": "fixed",
+   "reason": "Reworded as Ibn Taymiyya's charitable explanation of the recognised imams' disagreements, stated that it is not a claim about everyone's motives, and noted error, local circumstance and partisanship among later followers.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-032",
+   "severity": "medium",
+   "location": "06-02 Learn, four imams table, students row",
+   "summary": "Table implied al-Khallal and al-Khiraqi were direct students of Ahmad.",
+   "decision": "fixed",
+   "reason": "Renamed the row 'Students and later transmitters', separated direct students (adding Ahmad's sons Salih d. 266/880 and 'Abd Allah d. 290/903) from later school authorities (al-Khallal, al-Khiraqi; Sahnun for Malik); Summary and review card aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-033",
+   "severity": "medium",
+   "location": "06-03 Read the source, Ibn Mas'ud's statement",
+   "summary": "Statement called an ordered version of the later four-source theory though it names neither ijma' nor qiyas.",
+   "decision": "fixed",
+   "reason": "Now presented as an early example of ordered recourse to authorities and judgment, explicitly not the later four-source theory, with the usul theorists (al-Juwayni, al-Ghazali) named separately; exercise q4 explanation aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-034",
+   "severity": "high",
+   "location": "06-03 Learn, purposes of the law table, religion row",
+   "summary": "Paraphrase of al-Ghazali's example for preserving religion obscured the coercive penalties he actually names.",
+   "decision": "fixed",
+   "reason": "Row now states al-Ghazali's own example precisely (the penalties of the law of his day for an unbeliever who led others astray and an innovator who propagated his innovation), and a new note says these are a classical jurist's account of court and state penalties in his time, not instructions to individuals or legal advice for any present-day state.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-035",
+   "severity": "medium",
+   "location": "06-03 Learn, four agreed sources, opening paragraph",
+   "summary": "Analogy said to start necessarily from a Qur'an or Sunna ruling.",
+   "decision": "fixed",
+   "reason": "Now says the original case's ruling must be established by a recognised proof, usually a text, and names the debates over consensus-based original cases and analogy built on an analogised case; the sources table wording adjusted to match.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-036",
+   "severity": "medium",
+   "location": "06-04 Learn, three activities, after comparison table",
+   "summary": "'No judge rules on whether your prayer was valid' stated as a universal historical claim.",
+   "decision": "fixed",
+   "reason": "Replaced with al-Qarafi's view that acts of worship as such are not matters for binding judicial decision, so an ordinary private question about prayer belongs to the mufti, and noted that courts and public authorities in some settings dealt with cases touching worship and public religious order; exercise q2 explanation aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-037",
+   "severity": "high",
+   "location": "07-01 Learn, what a creed covers, faith and community sentence",
+   "summary": "Al-Tahawi's clause on not declaring a sinner an unbeliever quoted without distinguishing doctrine from judging individuals.",
+   "decision": "fixed",
+   "reason": "Added a paragraph that the line is a general doctrinal statement, that Sunni commentators such as Ibn Abi al-'Izz (d. 792/1390) distinguish it from a judgment on a particular person (a grave matter for qualified scholars and courts, depending on knowledge, intention and circumstances), and that the course gives no guidance for judging anyone; no checklist given. No related exercise needed changing.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-038",
+   "severity": "medium",
+   "location": "07-02 Learn, why it arose, the Mu'tazila",
+   "summary": "'First systematic school' and 'first full form' asserted without attribution; origin anecdote near-factual.",
+   "decision": "fixed",
+   "reason": "Attributed the 'first systematic school' description to modern historians such as Watt, noted earlier argument among the Qadariyya and Murji'a, called the withdrawal story a later traditional account and not a verified event, and separated it from the documented doctrine; cloze q3, its explanation, c1 explanation, review card and Common mistakes aligned.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-039",
+   "severity": "medium",
+   "location": "07-02 Learn, why it arose, last paragraph",
+   "summary": "All three Sunni traditions derived from a single choice after the mihna.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph: the mihna is one major episode in a longer development; the traditionalist approach predates it with Ahmad as its emblem; al-Ash'ari's turn in Basra and Baghdad and al-Maturidi's Samarqand Hanafi milieu are given as distinct trajectories [winter]; q2 explanation also now gives the first civil war as 35-41/656-661.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-040",
+   "severity": "high",
+   "location": "07-02 Learn, three Sunni traditions, shared doctrine",
+   "summary": "Shared formula that the Qur'an is uncreated speech given without distinguishing divine speech from created recitation and materials.",
+   "decision": "fixed",
+   "reason": "Added a note citing al-Nasafi's creed (written in copies, preserved in hearts, recited by tongues, heard by ears, without indwelling them), stating that ink, pages and the reciter's voice and act are created, and briefly attributing the differing technical accounts (Ash'ari/Maturidi eternal speech and its expression; Athari view, e.g. Ibn Taymiyya, that the recited words are God's speech while the voice is the reciter's), with the controversy deferred.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-041",
+   "severity": "medium",
+   "location": "07-03 Learn, primers; Read the source cite; sources; q3; card",
+   "summary": "Al-Akhdari's death date given only as 953/1546 though 983/1575 is also recorded, including in the museum's work record.",
+   "decision": "fixed",
+   "reason": "Every mention now gives 953/1546 with the alternative 983/1575; the primer paragraph explains that the course follows the museum's person record and that some bibliographies give 983, and makes the composition date 941/1534 the firm anchor. The museum's work record (data/work/al-sullam-al-munawraq.yaml, 983) and person record (953) disagree: a data-side issue for the lead, not edited.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-042",
+   "severity": "medium",
+   "location": "07-03 Learn, how logic entered the curriculum",
+   "summary": "'The other side won the classroom' frames curricular prevalence as victory in a dispute.",
+   "decision": "fixed",
+   "reason": "Replaced with 'In later centuries logic became widely taught', stating El-Rouayheb's period (1500-1800) and 'many regions', adding that this is a finding about what was taught, not a verdict on who was right; the named objectors are retained.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-043",
+   "severity": "medium",
+   "location": "07-04 Learn, who the philosophers were, first paragraphs",
+   "summary": "'Nearly all the Greek science and philosophy that could be found' was translated is unqualified.",
+   "decision": "fixed",
+   "reason": "Now 'a very large body' of Greek writing, attributed to Gutas's account with the range named (most of Aristotle, much of Galen, Euclid, Ptolemy, later commentators), and states that not every Greek work was translated and not all translations survive. No page locator added, since none could be verified.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-044",
+   "severity": "medium",
+   "location": "07-04 Learn, 'All four were Muslims'",
+   "summary": "Collective claim about the four philosophers' religious identity and self-understanding without individual evidence.",
+   "decision": "fixed",
+   "reason": "Reworded to 'lived and wrote as Muslims' and gave each one's own stated account: al-Kindi's defence of seeking truth in On First Philosophy, al-Farabi and Ibn Sina on prophecy and philosophy [adamson], Ibn Rushd's Fasl al-maqal [fasl]; labelled these as their own accounts, noted critics rejected them, and stated the course judges no one's faith.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-045",
+   "severity": "medium",
+   "location": "08-01 Learn, telling them apart, link between adab and character",
+   "summary": "Habit-training claim ('made to sit humbly') unattributed and could encourage uncritical deference.",
+   "decision": "fixed",
+   "reason": "Attributed the habituation theory to al-Ghazali following Miskawayh (practise giving to become generous), labelled it the manuals' theory of formation rather than modern research and a historical custom rather than this programme's practice, and added that the manuals praise good questions and nothing in them requires accepting mistreatment.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-046",
+   "severity": "medium",
+   "location": "08-01 Learn, three genres, collections of reports",
+   "summary": "Al-Adab al-mufrad not distinguished from the Sahih and its selection conventions.",
+   "decision": "fixed",
+   "reason": "Added that al-Adab al-mufrad is a separate work not compiled under the Sahih's conditions, contains reports of differing grades assessed one by one, should be cited as 'al-Bukhari, al-Adab al-mufrad' with a named critic's grading, and that reports in Riyad al-salihin likewise carry named critics' gradings.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-047",
+   "severity": "medium",
+   "location": "08-02 Learn, qalb, four terms in the Ihya'",
+   "summary": "Four terms each said to have a bodily and a subtle sense, making al-Ghazali's distinctions look symmetrical.",
+   "decision": "fixed",
+   "reason": "Now names the opening of Book 21 (The Wonders of the Heart), paraphrases each term's senses separately (qalb, ruh, nafs, 'aql with its further uses), says the senses are not symmetrical, and labels the shared subtle referent as al-Ghazali's own analysis, not a universal Islamic psychology.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-048",
+   "severity": "medium",
+   "location": "08-02 Learn, al-Ghazali and the Ihya', chronology",
+   "summary": "'Lived in retirement for about ten years' suggests uninterrupted seclusion and fixes the Ihya''s composition too firmly.",
+   "decision": "fixed",
+   "reason": "Rewrote from al-Munqidh (added as source [munqidh]): about two years of devotion and travel, then a largely withdrawn life at Tus that he says family needs and events interrupted, and a return to teaching at the Nishapur Nizamiyya in 499/1106; states that the Ihya' was written in this period and that the dates of its parts are not known. No modern biography added, since none is in the lesson's sources.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-049",
+   "severity": "high",
+   "location": "08-03 Learn, critics, Ibn 'Abd al-Wahhab",
+   "summary": "Opponents' reply on grave visits and tawassul answered a different question from his criticism of asking the dead for help.",
+   "decision": "fixed",
+   "reason": "Separated ziyara, tawassul and istighatha, giving for each the positions attributed (schools broadly accept visiting graves; many jurists accepted tawassul while some, Ibn Taymiyya among them, restricted it; the sharpest dispute over addressing the dead, with each side's view stated), named Ahmad Zayni Dahlan (d. 1304/1886) as a writer of a reply, and stated that the course rules on no practice and judges no person.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-050",
+   "severity": "medium",
+   "location": "08-04 Read the source, passage 2",
+   "summary": "Al-Zarnuji's 'know God by proof' given without noting the Sunni debate over nazar and taqlid in belief.",
+   "decision": "fixed",
+   "reason": "Added a note labelling it al-Zarnuji's counsel, describing the Sunni debate over whether reasoned proof is required or the faith of a follower is valid (some Ash'ari authors required proof; many held the follower's faith valid), pointing to al-Laqani's Jawhara (module 7), and stating it is not a programme requirement.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-051",
+   "severity": "medium",
+   "location": "08-04 Read the source, passage 1 commentary",
+   "summary": "Commentary declared failure caused by method not ability, as if established.",
+   "decision": "fixed",
+   "reason": "Now 'Al-Zarnuji attributes the students' failure to method', called his diagnosis and not a demonstration, with a sentence that adult learners differ in prior knowledge, health, time and access and that a struggling learner has not necessarily used the wrong method.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-052",
+   "severity": "medium",
+   "location": "09-01 Learn, the double date; year boundaries",
+   "summary": "'About three in every hundred' Hijri years inside one CE year given without method.",
+   "decision": "fixed",
+   "reason": "Now presented as a rough consequence of the year-length difference (a 354/355-day year fits inside a 365-day one only when it begins in roughly the first eleven days of January, about once in thirty-three years), and the 1429/2008 example is marked as arithmetical-calendar.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-053",
+   "severity": "medium",
+   "location": "09-02 Learn, why the labels are conveniences, reason 1",
+   "summary": "'Nothing in their teaching changed in the year 132' is an untestable universal claim.",
+   "decision": "fixed",
+   "reason": "Replaced with the suggested wording: the change of dynasty alone does not establish a change in their teaching; their careers span both periods.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-054",
+   "severity": "medium",
+   "location": "09-02 Learn, the Umayyads; administration and coinage",
+   "summary": "Arabicisation under 'Abd al-Malik presented as one empire-wide switch.",
+   "decision": "fixed",
+   "reason": "Coinage reform (Arabic coins from 77/696-7) now separated from the registers, which moved to Arabic province by province (Iraq and Syria under 'Abd al-Malik, Egypt and Khurasan later), with older languages persisting in local documents; the classify item reworded to match. No new citation key was added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-055",
+   "severity": "medium",
+   "location": "09-03 Learn, nineteenth and twentieth centuries; colonial rule",
+   "summary": "'By 1920 most Muslims lived under a European power' is an unsourced quantitative claim.",
+   "decision": "fixed",
+   "reason": "Made qualitative: large Muslim populations (named regions) lived under European colonial or imperial rule as colonies, protectorates or mandates, with only a few states such as Turkey, Iran and Afghanistan independent; the respond model answer changed to match.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-056",
+   "severity": "medium",
+   "location": "09-03 Learn, nineteenth and twentieth centuries; print",
+   "summary": "Print presented as the point at which a book no longer had to come from a teacher.",
+   "decision": "fixed",
+   "reason": "Now says manuscripts were always copied and read privately, print made books far cheaper and wider in reach, having a text is not authorisation to transmit it, and study with teachers and licences continued, with a pointer to the ijaza in module 10; the table row and model answer adjusted.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-057",
+   "severity": "medium",
+   "location": "09-04 Learn, twelve scholars on one line; first habit",
+   "summary": "'Number of hundreds plus one' misclassifies round years such as 200.",
+   "decision": "fixed",
+   "reason": "Rule restated (1-100 first century, 101-200 second, and so on; a round year closes its century) with 200 and 201 as explicit boundary examples. No new boundary exercise was added, to avoid changing the exercise set.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-058",
+   "severity": "medium",
+   "location": "09-04 Learn, examples of meetings",
+   "summary": "Al-Shafi'i's age 29 at Malik's death is a subtraction, not a demonstrated age or date of study.",
+   "decision": "fixed",
+   "reason": "Now 'about twenty-nine in lunar years, on the usual dates of birth and death', separates what the dates allow (possible meeting) from what the biographical sources add (he studied the Muwatta' with Malik), and says the date of study is a separate question; the opening and worked example say 'about' and 'in Hijri years'.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-059",
+   "severity": "medium",
+   "location": "10-01 Learn, why they travelled; later purpose of isnad",
+   "summary": "'The journey was no longer needed to find a text' overgeneralises Ibn al-Salah.",
+   "decision": "fixed",
+   "reason": "Ibn al-Salah's remark is now attributed and scoped to the well-known books of his time, and the text adds that students still travelled for rare works, to compare copies, to obtain licences and for short chains.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-060",
+   "severity": "medium",
+   "location": "10-01 Worked example, step 3",
+   "summary": "Counterfactual that Yahya could have claimed the whole book undetected.",
+   "decision": "fixed",
+   "reason": "Counterfactual deleted; the step now says the preserved distinction between the two routes is evidence of careful attribution and lets readers compare the transmission of those chapters.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-061",
+   "severity": "high",
+   "location": "10-02 Learn, what a licence did and did not certify; first bullet",
+   "summary": "Licence holder said to say plain 'so-and-so informed us', blurring licence with audition.",
+   "decision": "fixed",
+   "reason": "Bullet now says Ibn al-Salah records disagreement over wording and that the sound practice is to name the licence ('so-and-so licensed me' or 'informed me, by licence'), not the plain words used for hearing or reading in session; the q3 explanation and the Common mistakes line aligned. The sample licence and worked example already used 'by licence' and needed no change; no direct quotation of Ibn al-Salah was added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-062",
+   "severity": "medium",
+   "location": "10-03 Learn, three institutions; al-Azhar restoration",
+   "summary": "Baybars 'restored the Friday sermon in 665/1266' flattens the emir's role and the jurisdictional issue.",
+   "decision": "fixed",
+   "reason": "Now: the sermon lapsed under the Ayyubids, which al-Maqrizi links to the Shafi'i chief judge's view of one Friday congregation per city; under Baybars the emir 'Izz al-Din Aydamur al-Hilli restored the building, and by al-Maqrizi's account the sermon resumed in 665/1266-7 (CE year widened since the exact service date is not verified here). The suggested URLs were not consulted.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-063",
+   "severity": "medium",
+   "location": "10-04 Learn, women who transmitted hadith; table and timeline",
+   "summary": "Timeline gives 'Amra's death as 98/716 without marking the dispute shown in the table.",
+   "decision": "fixed",
+   "reason": "Timeline label now marks the date as disputed (98, or 106/724 in another report). No exercise scores her date. Biographical authorities for both reports were not added, since the lesson's source list has no entry for them.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-064",
+   "severity": "medium",
+   "location": "10-04 Learn, eight links diagram",
+   "summary": "75 years per link treated as if it proved ages at hearing and teaching.",
+   "decision": "fixed",
+   "reason": "Reworded as a rough span per link between deaths, explicitly not an age, with a note that the lesson does not give dates of hearing for each stage; the 'possible only if' inference softened to 'fits what the biographers record of some of these people'. Per-person audition dates were not added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-065",
+   "severity": "high",
+   "location": "Lesson 11.1, Read the source (judge's ijtihad)",
+   "summary": "'The error is not a sin when the effort was real' implies any sincere opinion is excused.",
+   "decision": "fixed",
+   "reason": "Replaced the sentence: al-Nawawi limits the report to a judge qualified to judge, sincerity alone does not qualify, and an unqualified person who judges has no reward and is at fault even when right [muslim, which already cites al-Nawawi's commentary]. Also made the Learn heading and the Summary say 'the qualified jurist' instead of 'sincere effort'.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-066",
+   "severity": "medium",
+   "location": "Lesson 11.2, Three Shi'i traditions (Twelver names)",
+   "summary": "'Imami' presented as an exact synonym for Twelver across all periods.",
+   "decision": "fixed",
+   "reason": "Added that Imami usually means Twelver today but in the early centuries named a wider group of Shi'a holding to a designated line of Imams, before the line of twelve settled after 260/874 (date already in the lesson).",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-067",
+   "severity": "medium",
+   "location": "Lesson 11.2, Isma'ili origins",
+   "summary": "The account of the succession after Ja'far al-Sadiq merges distinct early Isma'ili positions.",
+   "decision": "fixed",
+   "reason": "Rewrote: the sources report Isma'il died before his father; Daftary distinguishes a group that denied his death and awaited his return from one that recognised Muhammad ibn Isma'il; the later Isma'ilis trace their line through both.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-068",
+   "severity": "medium",
+   "location": "Lesson 11.2, Nizari line",
+   "summary": "Unclear whether 'no Imam known after the eighteenth century' describes the documented line or surviving communities.",
+   "decision": "fixed",
+   "reason": "Now attributed to Daftary's 2007 edition, stated as describing the documented line and not whether followers survive, with his note of a small Muhammad-Shahi community in Syria; the 'great majority' statement is now 'by his account'.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-069",
+   "severity": "medium",
+   "location": "Lesson 11.3, five-layer model",
+   "summary": "Layer 'Culture the law leaves open' implies dress, food and arts are legally unregulated.",
+   "decision": "fixed",
+   "reason": "Renamed the layer 'Culture within the law's general norms' everywhere (table, worked example, label exercise and its key, model answer, review card), and the table now says the schools discuss rules on dress, food and some arts while regional style varies within them.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-070",
+   "severity": "medium",
+   "location": "Lesson 11.4, Move 2 (reporting verbs)",
+   "summary": "Reporting-verb table can read as a fixed banned-word list.",
+   "decision": "fixed",
+   "reason": "Added a paragraph: not a banned list; choose verbs by evidence and context, comparing a demonstrated finding ('shows'), a checked and unsupported assertion ('claims', with the reason given) and a self-description ('describe themselves as'); the rule is only that the verb must not silently decide the question being reported.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-071",
+   "severity": "medium",
+   "location": "Lesson 12.1, what the seminary offers",
+   "summary": "'Command of technical Arabic hard to gain otherwise' is an unsupported comparative claim.",
+   "decision": "fixed",
+   "reason": "Reframed as a common strength of sustained seminary study, not a guarantee; competence shows in what a person can read, and some gain it by other routes.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-072",
+   "severity": "high",
+   "location": "Lesson 12.2, practical notes on reference works",
+   "summary": "EI1 called public domain, contradicting the course spec's copyright warning.",
+   "decision": "fixed",
+   "reason": "Removed both public-domain claims; now says scans are widely available, reading a lawful copy differs from republishing, and EI1's copyright status differs by article, author and country (the spec's wording), and to read it where a library or lawful scan offers it. Lane's public-domain claim went with the same sentence.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-073",
+   "severity": "medium",
+   "location": "Lesson 12.2, table row on Lane's Lexicon",
+   "summary": "'From the letter qaf onward, are thin' is an imprecise account of the unfinished lexicon.",
+   "decision": "fixed",
+   "reason": "Now says Lane died in 1876 with the work unfinished, his great-nephew Stanley Lane-Poole published the last parts from the material Lane left, and the entries for the final letters are much less full; dropped the letter-specific boundary. No sample of coverage added.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-074",
+   "severity": "medium",
+   "location": "Lesson 12.3, vocabulary of links",
+   "summary": "'Sufism treats the inner side of what jurisprudence treats outwardly' teaches a blanket division of labour.",
+   "decision": "fixed",
+   "reason": "Label and example narrowed to 'discusses the inward side of acts also treated by: manuals of spiritual discipline -> jurisprudence (sincerity and attention in prayer)', with a note that this marks overlap, that Sufism is wider, and that jurists discuss intention (module 1); Summary updated.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-075",
+   "severity": "medium",
+   "location": "Lesson 12.3, Read the source (al-Ghazali's classification)",
+   "summary": "Al-Ghazali's four roots could be confused with the four legal proofs of usul.",
+   "decision": "fixed",
+   "reason": "Added a 'Careful' box after the passage: his roots are those of the praiseworthy religious sciences in his classification of knowledge, not the legal-theory list of module 6 that usually has analogy as the fourth; the lists answer different questions.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  },
+  {
+   "id": "ISL101-R2-076",
+   "severity": "medium",
+   "location": "Lesson 12.4, choosing your route",
+   "summary": "Route choice is not grounded in sampling an actual next-course lesson.",
+   "decision": "fixed",
+   "reason": "Added a paragraph asking the learner to work through part of the first lesson of the course considered, compare its outcomes, Arabic and pace with their goal, and choose again if needed, the reasoning being what counts; q10 prompt, rubric and model answer now include the sample.",
+   "commit": "c58132d728e458c689b24eed8b8d55f8f2e3930c"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
