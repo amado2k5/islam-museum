@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: FIQ201 module 12, completing the course (four lessons): a six-step routine for reading a fictional case, three cases in fasting, zakat and pilgrimage across the four schools, where describing a school's rule stops and a fatwa begins as the manuals on the conduct of the mufti set it out, and a cumulative review. FIQ201 now has all 48 lessons. AI drafts, unreviewed.
 - University: FIQ201 module 10, ihram and the rites in order (four lessons): entering the sacred state and what it forbids, a reading of the report of Jabir on the Prophet's pilgrimage, the circuits of the House and the walk between Safa and Marwa, and the days from the eighth to the thirteenth of Dhu al-Hijja laid out place by place. AI drafts, unreviewed.
 - University: FIQ201 module 11 (four lessons) on the ranks of the rites, what follows when one is missed, the prohibitions of the sacred state and their penalties, and prevention and pilgrimage on another's behalf, in the four Sunni schools. AI drafts, unreviewed.
 - University: Urdu machine translation of the written lessons and course outlines has begun, through Microsoft Word for Mac's Translate Document and the same import checks as the Arabic; the first Year 1 courses are in, each file marked as not read by a human. Course and lesson titles missing in a language are now sent for translation too.
