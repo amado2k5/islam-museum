@@ -9,23 +9,23 @@ label:
   tr: Kadisiye'deki Müslüman ordusunun sayısı
   id: Bilangan tentera Muslim di al-Qadisiyyah
 summary:
-  ar: يروي البلاذري أن المسلمين كانوا تسعة آلاف إلى عشرة آلاف، ويورد خليفة بن خياط روايات بين ستة آلاف وأربعين ألفًا، ويقول
-    الدينوري نحو عشرين ألفًا. لا يحسم المتحف العدد؛ تُعرض الروايات بمصادرها.
-  en: Al-Baladhuri reports nine to ten thousand Muslims; Khalifa ibn Khayyat transmits reports from six or seven thousand
-    up to forty thousand, and al-Dinawari says about twenty thousand. The museum does not settle the number; the reports are
-    shown with their sources.
-  ur: بلاذری کے مطابق مسلمان نو ہزار سے دس ہزار تھے؛ خلیفہ بن خیاط چھ یا سات ہزار سے چالیس ہزار تک کی روایتیں نقل کرتے ہیں،
+  ar: يروي البلاذري أن المسلمين كانوا تسعة آلاف إلى عشرة آلاف، ويورد خليفة بن خياط روايات متداخلة بين ستة آلاف وتسعة آلاف،
+    ويقول الدينوري نحو عشرين ألفًا. لا يحسم المتحف العدد؛ تُعرض الروايات بمصادرها.
+  en: Al-Baladhuri reports nine to ten thousand Muslims; Khalifa ibn Khayyat transmits overlapping reports between six and
+    nine thousand, and al-Dinawari says about twenty thousand. The museum does not settle the number; the reports are shown
+    with their sources.
+  ur: بلاذری کے مطابق مسلمان نو ہزار سے دس ہزار تھے؛ خلیفہ بن خیاط چھ ہزار سے نو ہزار تک کی باہم متداخل روایتیں نقل کرتے ہیں،
     اور دینوری تقریباً بیس ہزار کہتے ہیں۔ عجائب گھر عدد کا فیصلہ نہیں کرتا؛ روایتیں اپنے مآخذ کے ساتھ دکھائی جاتی ہیں۔
-  fr: Al-Baladhuri rapporte neuf à dix mille musulmans ; Khalifa ibn Khayyat transmet des récits allant de six ou sept mille
-    jusqu'à quarante mille, et al-Dinawari dit environ vingt mille. Le musée ne tranche pas le nombre ; les récits sont présentés
-    avec leurs sources.
-  es: Al-Baladhuri refiere entre nueve y diez mil musulmanes; Khalifa ibn Khayyat transmite relatos de seis o siete mil hasta
-    cuarenta mil, y al-Dinawari dice unos veinte mil. El museo no resuelve la cifra; los relatos se muestran con sus fuentes.
-  tr: Belâzurî Müslümanların dokuz ila on bin olduğunu rivayet eder; Halife bin Hayyat altı veya yedi binden kırk bine kadar
+  fr: Al-Baladhuri rapporte neuf à dix mille musulmans ; Khalifa ibn Khayyat transmet des récits qui se recouvrent entre six
+    et neuf mille, et al-Dinawari dit environ vingt mille. Le musée ne tranche pas le nombre ; les récits sont présentés avec
+    leurs sources.
+  es: Al-Baladhuri refiere entre nueve y diez mil musulmanes; Khalifa ibn Khayyat transmite relatos solapados de seis a nueve
+    mil, y al-Dinawari dice unos veinte mil. El museo no resuelve la cifra; los relatos se muestran con sus fuentes.
+  tr: Belâzurî Müslümanların dokuz ila on bin olduğunu rivayet eder; Halife bin Hayyat altı ile dokuz bin arasında örtüşen
     rivayetler aktarır, Dîneverî ise yaklaşık yirmi bin der. Müze sayıya hükmetmez; rivayetler kaynaklarıyla gösterilir.
-  id: Al-Baladhuri meriwayatkan sembilan hingga sepuluh ribu Muslim; Khalifa ibn Khayyat membawa riwayat dari enam atau tujuh
-    ribu hingga empat puluh ribu, dan al-Dinawari menyebut sekitar dua puluh ribu. Museum tidak memutuskan bilangan itu; riwayat-riwayatnya
-    ditampilkan dengan sumber masing-masing.
+  id: Al-Baladhuri meriwayatkan sembilan hingga sepuluh ribu Muslim; Khalifa ibn Khayyat membawa riwayat yang saling bertindih
+    antara enam dan sembilan ribu, dan al-Dinawari menyebut sekitar dua puluh ribu. Museum tidak memutuskan bilangan itu;
+    riwayat-riwayatnya ditampilkan dengan sumber masing-masing.
 unit:
   ar: مقاتل
   en: fighters
@@ -85,17 +85,6 @@ variants:
     id: riwayat Abu Wail dalam Khalifa ibn Khayyat
   sources:
   - source/tarikh-khalifa-umari-1985
-- value: 40000
-  note:
-    ar: رواية خالد بن عمير عند خليفة بن خياط
-    en: Khalid ibn Umayr's transmission in Khalifa ibn Khayyat
-    ur: خلیفہ بن خیاط میں خالد بن عمیر کی روایت
-    fr: la transmission de Khalid ibn Umayr chez Khalifa ibn Khayyat
-    es: la transmisión de Khalid ibn Umayr en Khalifa ibn Khayyat
-    tr: Halife bin Hayyat’ta Hâlid bin Umeyr rivayeti
-    id: riwayat Khalid ibn Umair dalam Khalifa ibn Khayyat
-  sources:
-  - source/tarikh-khalifa-umari-1985
 - value_min: 6000
   value_max: 7000
   note:
@@ -106,6 +95,18 @@ variants:
     es: la transmisión de Ibn Ishaq en Khalifa ibn Khayyat
     tr: Halife bin Hayyat’ta İbn İshak rivayeti
     id: riwayat Ibn Ishaq dalam Khalifa ibn Khayyat
+  sources:
+  - source/tarikh-khalifa-umari-1985
+- value_min: 8000
+  value_max: 9000
+  note:
+    ar: رواية إبراهيم عند خليفة بن خياط
+    en: Ibrahim's transmission in Khalifa ibn Khayyat
+    ur: خلیفہ بن خیاط میں ابراہیم کی روایت
+    fr: la transmission d'Ibrahim chez Khalifa ibn Khayyat
+    es: la transmisión de Ibrahim en Khalifa ibn Khayyat
+    tr: Halife bin Hayyat’ta İbrahim rivayeti
+    id: riwayat Ibrahim dalam Khalifa ibn Khayyat
   sources:
   - source/tarikh-khalifa-umari-1985
 - value: 20000
