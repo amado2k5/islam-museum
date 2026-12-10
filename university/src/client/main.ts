@@ -44,7 +44,7 @@ async function boot(): Promise<void> {
         const { cat, t, toast } = await import("./model");
         const code = btn.dataset.offline!; const c = cat.courses[code]; if (!c) return;
         btn.disabled = true; btn.textContent = t("js.saving") + "…";
-        const urls = [`/${lang}/courses/${code}/`, ...c.l.filter((l) => l[2]).map((l) => `/en/courses/${code}/${l[0]}/`)];
+        const urls = [`/${lang}/courses/${code}/`, ...c.l.filter((l) => l[2]).map((l) => `/${lang}/courses/${code}/${l[0]}/`)];
         const cache = await caches.open("oie-pages");
         let n = 0; for (const u of urls) { try { await cache.add(u); n++; } catch { /* skip */ } btn.textContent = `${t("js.saving")} ${n}/${urls.length}`; }
         btn.textContent = "✓ " + t("js.offlineReady"); toast(t("js.offlineReady"));
