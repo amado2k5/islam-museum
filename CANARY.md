@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- QUR102 module 11, Thematic reading, a worked theme and its limits: four lessons in full (the orphan through the Jalalayn from appeal to rule; Fazlur Rahman and Izutsu with a criticism of each; what a reader without Arabic can and cannot conclude, with quru' in 2:228; a 300-word thematic note checked against five overstatements). Written in full; review by a qualified scholar is pending.
 - Four event pages from the records' own sides and dates: Ctesiphon (1915, Townshend's Indian army and Nur al-Din's Ottomans), Dabarki (1848, Egypt and Ethiopia), Dabul (1508, the Adilshahis and Portugal) and Covadonga (722, the Umayyad army and Pelagius's Asturian rising).
 - QUR102 module 10, Thematic reading, the method: four lessons in full (old roots and the modern name of al-tafsir al-mawdu'i; collecting verses by root and subject; ordering, grouping and reading each verse in context; a first theme, patience, with a 200-word note). Written in full; review by a qualified scholar is pending.
 - QUR102 module 9, Context: four lessons in full (four circles of context; verses often cut short, 107:4-7 and 2:190-193; munasaba, the modern study of the sura as a unity and the reservation; a context sheet for 2:256). Written in full; review by a qualified scholar is pending.
