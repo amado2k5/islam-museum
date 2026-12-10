@@ -210,6 +210,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "QUR102",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/QUR102/review-log.json",
+   "review_file": "reviews/QUR102/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 23,
+     "medium": 89,
+     "low": 5
+    },
+    "total": 117,
+    "by_decision": {
+     "fixed": 117,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
