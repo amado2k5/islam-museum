@@ -282,6 +282,11 @@ scope_notes:
     checked by you against the answers, model answers and worked examples in the lessons; the course gives no
     certificate of proficiency.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/ARB102/review-log.json"
