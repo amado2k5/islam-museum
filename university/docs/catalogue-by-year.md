@@ -185,7 +185,7 @@ In HAD101 you learned to tell a chain from a text, to find a report and to say w
 
 #### HIS201: Islamic history I: the caliphates and the histories of the regions
 
-core · 80 hours · 48 lessons, 44 written · requires SIR102
+core · 80 hours · 48 lessons, 48 written · requires SIR102
 
 *From the death of the Prophet to about the year 1000, told from the sources and with the sources compared, in the centre and in the regions.*
 
@@ -287,7 +287,7 @@ Takhrij is the craft of finding where a report is recorded and with which chains
 
 #### HIS301: Intellectual history: schools, libraries and transmission
 
-core · 80 hours · 48 lessons, 4 written · requires HIS202
+core · 80 hours · 48 lessons, 8 written · requires HIS202
 
 *How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.*
 
