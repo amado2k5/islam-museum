@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: FIQ101 module 9 (four lessons): what invalidates and what is disliked in prayer, with the difference on forgetful speech; the prostration of forgetfulness and its place before or after the salam from the reports of Dhu al-Yadayn and Ibn Buhayna; doubt, building on certainty and habitual doubt; and missed prayers with their order, and the prostration of recitation. AI drafts, unreviewed.
 - University: FIQ101 module 8 (four lessons): the recognised differences in recitation (basmala, the follower), hands, movements and sitting, and the words of the prayer (tashahhud, qunut, amin, salam), each attributed with its evidence, and Ibn Rushd's causes of difference with the reasons the programme does not rank. AI drafts, unreviewed.
 - University: FIQ101 module 7 (four lessons): the sequence of prayer with its Arabic terms and the two central reports, the three-tier classification in each school with the Fatiha, and the chapters in al-Quduri, Abu Shuja', the Risala and the 'Umda, ending in a twenty-act comparison table. AI drafts, unreviewed.
 - University: FIQ101 module 6 (four lessons): purity of body, clothing and place with filth noticed after prayer; covering, limited to the condition of prayer; facing the qibla, building or direction; and a workshop on intention as condition or pillar. AI drafts, unreviewed.
