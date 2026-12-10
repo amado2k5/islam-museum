@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.4.0 — 2026-12-09
 
 ### Added
+- University: FIQ101 module 6 (four lessons): purity of body, clothing and place with filth noticed after prayer; covering, limited to the condition of prayer; facing the qibla, building or direction; and a workshop on intention as condition or pillar. AI drafts, unreviewed.
 - University: FIQ101 module 5 (four lessons): the five prayers and those they bind, the times by the sun with the report of Jibril and the two positions on the afternoon prayer, the adhan and iqama phrase by phrase in each school, and a workshop on how timetables compute the times. AI drafts, unreviewed.
 - University: FIQ101 module 4 (four lessons): ghusl, its causes and complete form; tayammum with Ibn Rushd's causes of difference; wiping over khuffs and bandages; and the chapters on menstruation in outline, with detailed questions referred to qualified teachers. AI drafts, unreviewed.
 - University: FIQ101 module 3 (four lessons): the verse of wudu' and each primer's obligatory acts, the differences on intention, order, continuity and the head with Ibn Rushd's causes, a complete wudu' in Abu Shuja', and the nullifiers. AI drafts, unreviewed.
