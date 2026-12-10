@@ -177,7 +177,7 @@ FIQ101 took you through purification and prayer in the four schools. This course
 
 #### HAD201: Hadith II: terminology and the methods of transmission
 
-core · 80 hours · 48 lessons, 40 written · requires HAD101
+core · 80 hours · 48 lessons, 44 written · requires HAD101
 
 *The vocabulary hadith scholars use to classify reports, learned from the Bayquniyya and the Nukhba, and used to compare what named scholars have said about a report.*
 
@@ -271,7 +271,7 @@ Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence
 
 #### FIQ301: Fiqh IV: transactions, property and contracts
 
-core · 80 hours · 48 lessons, 12 written · requires FIQ202
+core · 80 hours · 48 lessons, 16 written · requires FIQ202
 
 *Property, sale, riba, hire, partnership, security and endowment in the four schools, from their primers, with plainly fictional contracts. Study, not advice.*
 
