@@ -13810,32 +13810,29 @@ muqattaat:
   lede: Catalogue du musée des quatorze ouvertures en lettres disjointes de vingt-neuf sourates et des
     tentatives pour les comprendre — transmises, rhétoriques, ésotériques, modernes, académiques et numériques
     — chacune attribuée, sans verdict du musée.
-  status: '{c} combinations · {s} surahs'
-  combinations_title: The fourteen combinations
-  surah_count: '{n} surah(s)'
-  method_title: Method
-  method: Occurrences are checked against the frozen Tanzil passage records. The verse text is never retyped
-    here; references link to the fixed passage records.
-  neutral: Interpretations are attributed to their authors and schools. Contested academic, esoteric and
-    numerical claims are labelled as such; the museum gives no verdict.
-  api: The machine-readable catalogue is available at
-  combination_label: Disjoined opening
-  occurrences_title: Occurrences
-  occurrences_note: 'Reference passages in the frozen mushaf data:'
-  interpretations_title: Interpretation attempts
+  status: "{c} combinaisons · {s} sourates"
+  combinations_title: "Les quatorze combinaisons"
+  surah_count: "Sourates : {n}"
+  method_title: "Méthode"
+  method: "Les occurrences sont vérifiées sur les enregistrements figés des versets de Tanzil. Le texte des versets n'est jamais ressaisi ici ; les références renvoient aux enregistrements fixes des versets."
+  neutral: "Les interprétations sont attribuées à leurs auteurs et à leurs écoles. Les thèses académiques, ésotériques et numériques contestées sont signalées comme telles ; le musée ne tranche pas."
+  api: "Le catalogue lisible par machine est disponible à l'adresse"
+  combination_label: "Ouverture disjointe"
+  occurrences_title: "Occurrences"
+  occurrences_note: "Versets de référence dans les données figées du mushaf :"
+  interpretations_title: "Tentatives d'interprétation"
   interpretations_note: Un catalogue chronologique des tentatives transmises, classiques, soufies, musulmanes modernes, académiques et numériques. Les rapports liés à une ouverture apparaissent d’abord sur sa page; l’attribution et l’incertitude font partie du catalogue.
-  sources_label: 'Sources:'
-  record_title: Graph record
-  record_link: Open the canonical museum record
-  translation_note: Arabic and English prose are landed first; the remaining museum languages are recorded
-    translation debt under the founder's December 2026 relaxation.
+  sources_label: "Sources :"
+  record_title: "Fiche du graphe"
+  record_link: "Ouvrir la fiche de référence du musée"
+  translation_note: "Les notices d'interprétation sont rédigées d'abord en arabe et en anglais ; les traductions dans les autres langues suivront."
   frames:
-    early: Early reports
-    classical: Classical tafsir and Qur'anic sciences
-    sufi: Sufi and letter-science traditions
-    modern-muslim: Modern Muslim writers
-    academic: Academic and textual-historical theories
-    numerical: Numerical claims
+    early: "Récits anciens"
+    classical: "Tafsir classique et sciences coraniques"
+    sufi: "Traditions soufies et science des lettres"
+    modern-muslim: "Auteurs musulmans modernes"
+    academic: "Théories académiques et historico-textuelles"
+    numerical: "Thèses numériques"
 
 # The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
 # open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are
