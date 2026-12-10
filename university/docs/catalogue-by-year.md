@@ -7,7 +7,7 @@ AI draft that no qualified person has reviewed. "Lessons written" counts lesson 
 
 #### BRG001: Arabic script and pronunciation
 
-bridge · 30 hours · 32 lessons, 12 written
+bridge · 30 hours · 32 lessons, 16 written
 
 *Meet the twenty-eight Arabic letters one small family at a time, until you can say, read and write each of them.*
 
