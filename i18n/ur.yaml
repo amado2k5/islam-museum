@@ -12716,32 +12716,29 @@ muqattaat:
   lede: انتیس سورتوں کے آغاز کی چودہ منقطع حروفی افتتاحیات اور انہیں سمجھنے کی تاریخی کوششوں کا عجائب
     گھر فہرست — مأثور، بلاغی، اشاری، جدید، تعلیمی اور عددی — ہر قول اس کے قائل کے نام، بغیر عجائب گھر
     کے فیصلے کے۔
-  status: '{c} combinations · {s} surahs'
-  combinations_title: The fourteen combinations
-  surah_count: '{n} surah(s)'
-  method_title: Method
-  method: Occurrences are checked against the frozen Tanzil passage records. The verse text is never retyped
-    here; references link to the fixed passage records.
-  neutral: Interpretations are attributed to their authors and schools. Contested academic, esoteric and
-    numerical claims are labelled as such; the museum gives no verdict.
-  api: The machine-readable catalogue is available at
-  combination_label: Disjoined opening
-  occurrences_title: Occurrences
-  occurrences_note: 'Reference passages in the frozen mushaf data:'
-  interpretations_title: Interpretation attempts
+  status: "{c} ترکیبیں · {s} سورتیں"
+  combinations_title: "چودہ ترکیبیں"
+  surah_count: "سورتیں: {n}"
+  method_title: "طریقۂ کار"
+  method: "مقامات کو تنزیل کے منجمد آیات ریکارڈ سے ملایا جاتا ہے۔ آیات کا متن یہاں دوبارہ نہیں لکھا جاتا؛ حوالے مقررہ آیات ریکارڈ سے جڑے ہیں۔"
+  neutral: "تفسیریں اپنے قائلین اور مکاتب سے منسوب ہیں۔ متنازع تعلیمی، اشاری اور عددی دعووں پر ان کی نوعیت کا نشان ہے؛ عجائب گھر کوئی فیصلہ نہیں دیتا۔"
+  api: "یہ فہرست مشینی طور پر پڑھنے کے قابل صورت میں یہاں دستیاب ہے:"
+  combination_label: "منقطع افتتاحیہ"
+  occurrences_title: "مقامات"
+  occurrences_note: "منجمد مصحف ڈیٹا میں حوالہ آیات:"
+  interpretations_title: "تفسیر کی کوششیں"
   interpretations_note: منتقل شدہ، کلاسیکی، صوفیانہ، جدید مسلم، تعلیمی اور عددی کوششوں کی زمانہ وار فہرست۔ کسی ایک آغاز سے جڑی رپورٹیں اس کے صفحے پر پہلے آتی ہیں؛ نسبت اور عدم یقین اس فہرست کا حصہ ہیں۔
-  sources_label: 'Sources:'
-  record_title: Graph record
-  record_link: Open the canonical museum record
-  translation_note: Arabic and English prose are landed first; the remaining museum languages are recorded
-    translation debt under the founder's December 2026 relaxation.
+  sources_label: "ماخذ:"
+  record_title: "علمی گراف کا ریکارڈ"
+  record_link: "عجائب گھر کا اصل ریکارڈ کھولیں"
+  translation_note: "تفسیری اندراجات پہلے عربی اور انگریزی میں لکھے گئے ہیں؛ باقی زبانوں کے تراجم بعد میں آئیں گے۔"
   frames:
-    early: Early reports
-    classical: Classical tafsir and Qur'anic sciences
-    sufi: Sufi and letter-science traditions
-    modern-muslim: Modern Muslim writers
-    academic: Academic and textual-historical theories
-    numerical: Numerical claims
+    early: "ابتدائی روایات"
+    classical: "کلاسیکی تفسیر اور علوم القرآن"
+    sufi: "صوفی اور علم الحروف کی روایات"
+    modern-muslim: "جدید مسلم مصنفین"
+    academic: "تعلیمی اور متنی تاریخی نظریات"
+    numerical: "عددی دعوے"
 
 # The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
 # open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are

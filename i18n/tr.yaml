@@ -13129,32 +13129,29 @@ muqattaat:
   lede: Yirmi dokuz surenin başındaki on dört ayrık harf açılışı ve bunları anlama girişimlerinin müze
     kataloğu — nakledilen, retorik, batıni, modern, akademik ve sayısal — her biri sahibine atfedilir;
     müze hüküm vermez.
-  status: '{c} combinations · {s} surahs'
-  combinations_title: The fourteen combinations
-  surah_count: '{n} surah(s)'
-  method_title: Method
-  method: Occurrences are checked against the frozen Tanzil passage records. The verse text is never retyped
-    here; references link to the fixed passage records.
-  neutral: Interpretations are attributed to their authors and schools. Contested academic, esoteric and
-    numerical claims are labelled as such; the museum gives no verdict.
-  api: The machine-readable catalogue is available at
-  combination_label: Disjoined opening
-  occurrences_title: Occurrences
-  occurrences_note: 'Reference passages in the frozen mushaf data:'
-  interpretations_title: Interpretation attempts
+  status: "{c} terkip · {s} sure"
+  combinations_title: "On dört terkip"
+  surah_count: "Sure: {n}"
+  method_title: "Yöntem"
+  method: "Geçtiği yerler, Tanzil'in sabit ayet kayıtlarıyla karşılaştırılır. Ayet metni burada yeniden yazılmaz; atıflar sabit ayet kayıtlarına bağlanır."
+  neutral: "Yorumlar sahiplerine ve ekollerine nispet edilir. Tartışmalı akademik, işârî ve sayısal iddialar bu şekilde işaretlenir; müze hüküm vermez."
+  api: "Makine tarafından okunabilir katalog şu adreste:"
+  combination_label: "Hurûf-ı mukattaa ile açılış"
+  occurrences_title: "Geçtiği yerler"
+  occurrences_note: "Sabit mushaf verilerindeki referans ayetler:"
+  interpretations_title: "Yorum denemeleri"
   interpretations_note: Aktarılmış, klasik, tasavvufî, modern Müslüman, akademik ve sayısal denemelerin kronolojik bir kataloğu. Bir açılışa bağlı raporlar önce onun sayfasında görünür; isnat ve belirsizlik kataloğun parçasıdır.
-  sources_label: 'Sources:'
-  record_title: Graph record
-  record_link: Open the canonical museum record
-  translation_note: Arabic and English prose are landed first; the remaining museum languages are recorded
-    translation debt under the founder's December 2026 relaxation.
+  sources_label: "Kaynaklar:"
+  record_title: "Bilgi ağı kaydı"
+  record_link: "Müzenin asıl kaydını aç"
+  translation_note: "Yorum maddeleri önce Arapça ve İngilizce yazılmıştır; diğer dillere çeviriler ardından gelecek."
   frames:
-    early: Early reports
-    classical: Classical tafsir and Qur'anic sciences
-    sufi: Sufi and letter-science traditions
-    modern-muslim: Modern Muslim writers
-    academic: Academic and textual-historical theories
-    numerical: Numerical claims
+    early: "Erken rivayetler"
+    classical: "Klasik tefsir ve Kur'an ilimleri"
+    sufi: "Tasavvuf ve harf ilmi gelenekleri"
+    modern-muslim: "Modern Müslüman yazarlar"
+    academic: "Akademik ve metin-tarihsel teoriler"
+    numerical: "Sayısal iddialar"
 
 # The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
 # open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are

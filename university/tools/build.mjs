@@ -114,10 +114,13 @@ if (target === "release") {
   // (The release verifier keeps this state itself and refuses a replay whether or not the build was told.)
   const floor = process.env.OIE_TRUST_EPOCH_FLOOR;
   if (floor && !(/^[1-9]\d*$/.test(floor) && approval.trust.epoch >= Number(floor))) fail(6, `release: the trust root is at epoch ${approval.trust.epoch}, older than the newest accepted (${floor}); a replayed trust root approves nothing`);
+  // Prose that will be released, so that a canary is never a sentence an approved lesson also carries (a hadith or a
+  // definition quoted in two lessons would otherwise read as a leak).
+  const released = [...cur.courses.values()].filter((c) => c.approved).flatMap((c) => c.lessons.filter((l) => l.approved && l.file).map((l) => fs.readFileSync(l.file, "utf8").replace(/[*_`]/g, "").replace(/\s+/g, " ")));
   for (const c of cur.courses.values()) {
-    // A canary: the first run of 60 or more plain letters, spaces and commas in the lesson's prose, so that HTML
-    // escaping cannot hide it. A lesson with no such run is counted, not silently skipped.
-    for (const l of c.lessons) if (l.file && !l.approved) { const m = /[A-Za-z][A-Za-z ,]{58,}[A-Za-z]/.exec((l.parsed?.prose || "").replace(/[*_`]/g, "")); if (m) canaries.push([`${c.code}/${l.id}`, m[0].slice(0, 100)]); else noCanary.push(`${c.code}/${l.id}`); }
+    // A canary: the first run of 60 or more plain letters, spaces and commas in the lesson's prose that no released
+    // lesson also contains, so that HTML escaping cannot hide it. A lesson with no such run is counted, not silently skipped.
+    for (const l of c.lessons) if (l.file && !l.approved) { const m = [...((l.parsed?.prose || "").replace(/[*_`]/g, "")).matchAll(/[A-Za-z][A-Za-z ,]{58,}[A-Za-z]/g)].map((x) => x[0].slice(0, 100)).find((s) => !released.some((t) => t.includes(s))); if (m) canaries.push([`${c.code}/${l.id}`, m]); else noCanary.push(`${c.code}/${l.id}`); }
     if (!c.approved) { c.spec = null; c.hasSpec = false; c.lessons = []; continue; }
     for (const l of c.lessons) if (!l.approved) l.written = false;
   }
@@ -158,7 +161,9 @@ for (const { code: lang } of P.LANGS) {
   for (const c of cur.courses.values()) page(`${lang}/courses/${c.code}`, C.coursePage(site, lang, c));
 }
 let lessons = 0;
-for (const c of cur.courses.values()) for (const l of c.lessons) if (l.written) { page(`en/courses/${c.code}/${l.id}`, C.lessonPage(site, "en", c, l)); lessons++; }
+// Every lesson page is built in every interface language, so a reader never leaves their language: the menus, outline and
+// navigation follow the page's language, and the lesson text is English until its translation is added.
+for (const c of cur.courses.values()) for (const l of c.lessons) if (l.written) { for (const { code: lang } of P.LANGS) page(`${lang}/courses/${c.code}/${l.id}`, C.lessonPage(site, lang, c, l)); lessons++; }
 
 // ---- the lesson studio (B2 of the fifth review). Preview only: nothing in it is reviewed, so a release has none.
 // Each studio page carries its teaching, practice and the public half of its check; the check's key is a file of

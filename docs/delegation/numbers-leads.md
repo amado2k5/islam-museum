@@ -363,3 +363,40 @@ fa-bi-ayyi ala'i rabbikuma tukadhdhiban 31; sirat mustaqim 23; ʿadhab alim 37 e
 (46 including seven bi-initial and two wa-initial occurrences); ghafur rahim 42;
 al-ʿAziz al-Hakim 29. The primary count is the exact token sequence as written in
 simple-clean; broader clitic-inclusive totals are variants, not semantic claims.
+
+## Batch 17 — round-4 leads verified and prepared (10 December 2026)
+
+All twelve Gemini round-4 leads were opened against their defining institutional or scholarly
+sources and written as figure records; none of the numbers below rests on Gemini's wording.
+Corrections and qualifications found during verification:
+
+- Cambridge University Library's own Taylor-Schechter page gives **193,000** manuscript
+  fragments, not Gemini's rounded "about 190,000"; because collection statistics can change,
+  the figure is volatile and dated to the 10 December 2026 access day.
+- al-Biruni: Gemini's approximate 12.85-million-cubit radius was not reused. The landed
+  figure is the exact textual horizon-dip notation **0;34 degrees** (34 arcminutes) in Jamil
+  Ali's translation, with the sexagesimal notation explained in the summary; the exact radius
+  already documented by `invention/al-biruni-earth-radius` is 12,803,337;2,9 cubits.
+- Bursa cash waqfs: Çizakça's article is titled for Bursa **1555–1823**, while the exact
+  sentence used for this figure says 1,563 profit/capital ratios covering **1667–1805** were
+  entered for evaluation; 1,559 returned 9–12% and four fluctuated significantly. Both scopes
+  are therefore kept distinct.
+- The Topkapı Scroll count is the 114 drawings catalogued 1–114 in Gülru Necipoğlu's 1995
+  Getty edition of MS H.1956, not a loose count of every repeated geometric motif.
+- The Sinan count is explicitly the 2025 classification study's attribution count (48 masonry
+  domed mosques after sorting 107 entries in three Ottoman treatises), not a museum verdict on
+  attribution.
+
+Prepared records: `figure/minaret-jam-height`, `figure/kuwait-towers-tallest-height`,
+`figure/kairouan-minaret-height`, `figure/sultan-hasan-complex-area`,
+`figure/roda-nilometer-pillar-length`, `figure/berlin-gravestone-i4465-width`,
+`figure/topkapi-scroll-patterns`, `figure/sufi-fixed-stars-constellations`,
+`figure/cairo-geniza-fragments`, `figure/biruni-horizon-dip`,
+`figure/bursa-cash-waqfs-stable-returns`, and `figure/sinan-masonry-domed-mosques`.
+Newly registered source records: UNESCO WHC Jam 211, UNESCO tentative-list Kuwait Towers 5933,
+the Getty/Necipoğlu Topkapı Scroll edition, Hafez's 2010 al-Sufi thesis edition, Cambridge's
+Taylor-Schechter collection page, Çizakça's Bursa cash-waqf article, and Karakuş & Çalışkan's
+2025 Sinan classification study. The Museum With No Frontiers records reuse the registered
+`source/mwnf-discover-islamic-art` family. Still unwritten as separate figures from these leads:
+Sultan Hasan's 81.60 m south minaret and 48 m mausoleum dome, and the Roda nilometer's 873
+restoration date.
