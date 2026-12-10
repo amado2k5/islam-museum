@@ -58,6 +58,18 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, SIR101 (Seerah I: sources, Arabia and the Makkan period): the English text was corrected after two ChatGPT review rounds (164 findings: 42 high, 115 medium, 7 low). The fixes include:
+  - Abraha's Murayghan inscription is correctly placed north of Najran and dated 552.
+  - Waraqa's copying is given as Hebrew in al-Bukhari no. 3 and Arabic in no. 4953.
+  - Ibn Ishaq's 83 emigrants are his total for Abyssinia.
+  - The story of the cranes now opens with the Sunni doctrine of protection in conveying revelation, then gives the scholars' positions on the reports.
+  - Sunni scholars hold that the Negus died a Muslim.
+  - The rejection of 27 Rajab is attributed to Ibn Taymiyya.
+  - The prayers' "five count as fifty" is credited to the right reports.
+  - The seminar has a solo written form.
+  - Practice sets and the final are described as planned.
+
+  The translations still carry the earlier wording.
 - University, QUR101 (Qur'an I: text, structure, reading and translation): the English text was corrected after two ChatGPT review rounds (173 findings: 44 high, 118 medium, 11 low). The fixes include:
   - the Cairo 1924 copy is now described as composed at Bulaq and printed at Giza by a government committee;
   - part boundaries and the page rule are now approximate, and checked against the page data;
