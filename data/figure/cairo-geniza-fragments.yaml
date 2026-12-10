@@ -1,0 +1,56 @@
+id: "figure/cairo-geniza-fragments"
+class: "figure"
+label:
+  ar: "قطع جنيزة القاهرة في كامبريدج"
+  en: "The Cairo Geniza fragments at Cambridge"
+  ur: "کیمبرج میں Cairo Geniza کے ٹکڑے"
+  fr: "Les fragments de la Gueniza du Caire à Cambridge"
+  es: "Los fragmentos de la Guenizá de El Cairo en Cambridge"
+  tr: "Cambridge'deki Kahire Geniza parçaları"
+  id: "Fragmen Geniza Kairo di Cambridge"
+summary:
+  ar: "تذكر مكتبة جامعة كامبريدج أن مجموعة تايلر-شختر لجنيزة القاهرة تضم 193,000 قطعة مخطوط، معظمها بالعبرية والعربية اليهودية والآرامية والعربية؛ وإحصاء المجموعة قابل للتحديث فهو بتاريخ الاطلاع."
+  en: "Cambridge University Library states that the Taylor-Schechter Cairo Geniza Collection holds 193,000 manuscript fragments, mainly in Hebrew, Judaeo-Arabic, Aramaic and Arabic; the collection statistic can be updated, so it is dated to the access day."
+  ur: "Cambridge University Library کے مطابق Taylor-Schechter Cairo Geniza Collection میں 193,000 مخطوطوں کے ٹکڑے ہیں، زیادہ تر عبرانی، یہودی عربی، آرامی اور عربی میں؛ مجموعی شمار تازہ ہوسکتی ہے اس لیے یہ اطلاع کے دن کی ہے۔"
+  fr: "La bibliothèque de l'Université de Cambridge indique que la collection Taylor-Schechter de la Gueniza du Caire contient 193 000 fragments de manuscrits, principalement en hébreu, judéo-arabe, araméen et arabe ; la statistique peut être mise à jour, elle est donc datée du jour de consultation."
+  es: "La Biblioteca de la Universidad de Cambridge afirma que la colección Taylor-Schechter de la Guenizá de El Cairo conserva 193.000 fragmentos de manuscritos, principalmente en hebreo, judeoárabe, arameo y árabe; la estadística puede actualizarse, por eso se fecha al día de consulta."
+  tr: "Cambridge Üniversitesi Kütüphanesi, Taylor-Schechter Kahire Geniza Koleksiyonu'nun çoğunlukla İbranice, Yahudi Arapçası, Aramice ve Arapça 193.000 el yazması parçası içerdiğini belirtir; koleksiyon sayısı güncellenebileceğinden erişim gününe tarihlenmiştir."
+  id: "Perpustakaan Universitas Cambridge menyatakan Koleksi Geniza Kairo Taylor-Schechter memuat 193.000 fragmen manuskrip, terutama dalam bahasa Ibrani, Yudeo-Arab, Aram, dan Arab; statistik koleksi dapat diperbarui, sehingga diberi tanggal akses."
+unit:
+  ar: "قطعة مخطوط"
+  en: "manuscript fragments"
+  ur: "مخطوطوں کے ٹکڑے"
+  fr: "fragments de manuscrits"
+  es: "fragmentos de manuscritos"
+  tr: "el yazması parçası"
+  id: "fragmen manuskrip"
+nature: "estimate"
+counted:
+  label:
+    ar: "قطع مخطوطات مجموعة تايلر-شختر"
+    en: "the fragments of the Taylor-Schechter collection"
+    ur: "Taylor-Schechter collection کے ٹکڑے"
+    fr: "les fragments de la collection Taylor-Schechter"
+    es: "los fragmentos de la colección Taylor-Schechter"
+    tr: "Taylor-Schechter koleksiyonunun parçaları"
+    id: "fragmen koleksi Taylor-Schechter"
+tags:
+  - "numbers-browser"
+  - "numbers-civilization"
+sources:
+  - "source/cambridge-taylor-schechter-genizah"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; Gemini round-4 lead verified directly against the defined source on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+volatile: true
+as_of: "2026-12-10"
+scope:
+  places:
+    - "place/cairo"
+value: 193000

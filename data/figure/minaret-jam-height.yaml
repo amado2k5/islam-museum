@@ -1,0 +1,61 @@
+id: "figure/minaret-jam-height"
+class: "figure"
+label:
+  ar: "ارتفاع منار جام"
+  en: "The height of the Minaret of Jam"
+  ur: "منار جام کی اونچائی"
+  fr: "La hauteur du minaret de Jam"
+  es: "La altura del minarete de Jam"
+  tr: "Jam Minaresi'nin yüksekliği"
+  id: "Tinggi Menara Jam"
+summary:
+  ar: "يرتفع منار جام 65 مترًا من قاعدة ثمانية قطرها 9 أمتار، على وصف صفحة اليونسكو للتراث العالمي التي تؤرخه سنة 1194م."
+  en: "The Minaret of Jam rises 65 m from an octagonal base 9 m in diameter, in the UNESCO World Heritage description that dates it to 1194 CE."
+  ur: "منار جام 65 میٹر اونچا ہے اور اس کی ہشت پہلو بنیاد کا قطر 9 میٹر ہے؛ یونیسکو کے عالمی ورثہ صفحے کے بیان کے مطابق اسے 1194ء میں بنایا گیا۔"
+  fr: "Le minaret de Jam s'élève à 65 m depuis une base octogonale de 9 m de diamètre, selon la description UNESCO du patrimoine mondial qui le date de 1194."
+  es: "El minarete de Jam se eleva 65 m desde una base octogonal de 9 m de diámetro, según la descripción de la UNESCO que lo fecha en 1194."
+  tr: "Jam Minaresi, UNESCO'nun 1194 tarihli Dünya Mirası açıklamasına göre 9 metre çaplı sekizgen bir kaidesinden itibaren 65 metre yükselir."
+  id: "Menara Jam menjulang 65 m dari alas segi delapan berdiameter 9 m, menurut uraian Warisan Dunia UNESCO yang menarikhkannya ke 1194."
+unit:
+  ar: "متر"
+  en: "metres"
+  ur: "میٹر"
+  fr: "mètres"
+  es: "metros"
+  tr: "metre"
+  id: "meter"
+nature: "exact"
+counted:
+  label:
+    ar: "ارتفاع منار جام"
+    en: "the height of the Minaret of Jam"
+    ur: "منار جام کی اونچائی"
+    fr: "la hauteur du minaret de Jam"
+    es: "la altura del minarete de Jam"
+    tr: "Jam Minaresi'nin yüksekliği"
+    id: "tinggi Menara Jam"
+tags:
+  - "numbers-browser"
+  - "numbers-places"
+sources:
+  - "source/unesco-whc-jam-211"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; Gemini round-4 lead verified directly against the defined source on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+scope:
+  date:
+    edtf: "1194"
+    hijri: "0590"
+    calendar: "julian"
+    precision: "year"
+    status: "historical"
+    derived: true
+  places:
+    - "place/afghanistan"
+value: 65
