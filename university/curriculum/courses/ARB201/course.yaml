@@ -268,6 +268,11 @@ scope_notes:
     belong to ARB202. Rhetoric belongs to ARB301. Verses of the Qur'an are cited by number as examples and never
     typed, and the course teaches no interpretation of them. It certifies no level of proficiency.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/ARB201/review-log.json"
