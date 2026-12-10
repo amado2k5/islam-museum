@@ -147,6 +147,12 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, FIQ101 (Fiqh I: worship, purification and prayer): the English text was corrected after two ChatGPT review rounds (147 findings: 20 high, 123 medium, 4 low). Fixes include:
+  - School positions are attributed to each school's relied-upon books, and a primer's own wording is kept apart from the later position. This applies to Khalil, al-Hajjawi and the Hidaya, as well as to the 'Umda's own lists of pillars and obligations.
+  - Claimed agreements among the four schools are removed where the schools differ, including the calamity qunut, the prostration of forgetfulness and the Fatiha in every unit.
+  - Legal qualifications missing from the purification and prayer rules are restored.
+  - Every model answer now reaches its own minimum length.
+  - The specification no longer promises Arabic texts the lessons do not contain, or a comparison lab that does not exist.
 - University, ETH101 (Ethics, character and spiritual literature): the English text was corrected after two ChatGPT review rounds (146 findings: 31 high, 104 medium, 11 low). Fixes include:
   - Hadith citations, narrators and merged wordings are corrected against the museum's passage records, and numbers that could not be checked are left out.
   - Gradings are attributed to the scholars who gave them.
