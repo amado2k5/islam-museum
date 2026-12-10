@@ -280,6 +280,11 @@ scope_notes:
     lessons say so wherever the later preferred view of a school differs. The chapters on menstruation are read
     in outline only. The Arabic text of the Qur'an is shown by the site and is never typed.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/FIQ101/review-log.json"
