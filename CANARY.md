@@ -76,6 +76,16 @@ open a new block on top with the new version and today's date.
 - University, ARB101 (Arabic I) released: the English text passed the AI review and was released on 10 December 2026, reviewed by ChatGPT, revised by Claude and released without human review; no scholar has reviewed it. Of 151 findings, 142 were fixed and 9 rejected with reasons. Log: `university/reviews/ARB101/review-log.json`; index: `university/reviews/index.json`. Released in the repository; it goes live at the founder's next deploy.
 
 ### Fixed
+- University, SKL101 (Learning, research literacy, adab and digital skills): the English text was corrected after two ChatGPT review rounds (216 findings: 36 high, 151 medium, 29 low). Fixes include:
+  - Sayings on the adab of learning are attributed, and the hadith gradings are reported from named critics. The "China" saying follows al-Sakhawi.
+  - Claims about memory research now match what the studies found.
+  - SIFT is dated to Caulfield's later formulation, and Muslim's "I heard" chain is identified correctly.
+  - Wüstenfeld's Ibn Hisham is cited by volume.
+  - Worked examples now add up.
+  - The AI lessons and lesson 1.1 describe exactly how these courses are written and reviewed: drafted by Claude, reviewed by ChatGPT, released without human review.
+  - The course is described as solo throughout, with practice sets and the final marked as planned.
+
+  The About page's status paragraph no longer contradicts the release note beside it. Translations still carry the earlier wording.
 - University, SIR101 (Seerah I: sources, Arabia and the Makkan period): the English text was corrected after two ChatGPT review rounds (164 findings: 42 high, 115 medium, 7 low). The fixes include:
   - Abraha's Murayghan inscription is correctly placed north of Najran and dated 552.
   - Waraqa's copying is given as Hebrew in al-Bukhari no. 3 and Arabic in no. 4953.
