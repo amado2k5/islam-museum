@@ -5,7 +5,7 @@
 // ground that is drawn under it. Squares near the diver are finer than squares far away; each hangs a short skirt
 // below its edge so that no gap shows where a fine square meets a coarse one.
 import * as THREE from "three/webgpu";
-import { attribute, cameraPosition, cross, dFdx, dFdy, dot, float, min, mix, mx_fractal_noise_float, mx_noise_float, normalize, normalWorld, positionWorld, sign, sin, smoothstep, texture, transformNormalToView, vec2, vec3, vertexColor } from "three/tsl";
+import { attribute, cameraPosition, cross, dFdx, dFdy, dot, float, fract, min, mix, mx_fractal_noise_float, mx_noise_float, normalize, normalWorld, positionWorld, sign, sin, smoothstep, texture, transformNormalToView, vec2, vec3, vertexColor } from "three/tsl";
 import { CHUNK_SIZE } from "../data/compile";
 import { type Terrain, WORLD_RADIUS } from "../data/terrain";
 import { type FloorShape, cellsAt, floorShape } from "./floor-field";
@@ -59,12 +59,31 @@ function photographedFloor(media: Media): THREE.MeshStandardNodeMaterial | undef
   const tint = vertexColor().rgb;
   let sand: V3 = s.colour.div(0.45).mul(tint).mul(mix(float(1), wide, 0.55)).mul(broad.mul(0.1).add(0.97));
   const rubble = planar(rubbleP, p.mul(0.61), n, 1);
-  const skirt = smoothstep(0.16, 0.38, raw).mul(float(1).sub(rock)).mul(fine.mul(0.5).add(0.75)).clamp(0, 1);
+  // (the skirt of shell and rubble at the rock's foot is wider and more broken than it was: the reef's reference
+  // board, R2 and R3, shows debris lying against every colony and wall, not a clean line of sand)
+  const skirt = smoothstep(0.08, 0.36, raw.add(mx_noise_float(p.mul(1.3)).mul(0.08))).mul(float(1).sub(rock)).mul(fine.mul(0.5).add(0.75)).clamp(0, 1);
   sand = mix(sand, rubble.colour.div(0.42).mul(tint).mul(0.78), skirt);
-  // ripples the waves leave: long ones a pace apart, and a hand's breadth between the small ones seen from close
-  const rows = sin(p.x.mul(5.6).add(p.z.mul(2.9)).add(broad.mul(7)).add(fine.mul(1.6))).mul(0.012);
-  const small = sin(p.x.mul(31).add(p.z.mul(17)).add(fine.mul(5)).add(broad.mul(11))).mul(0.0016);
-  const sandNormal = bumped(mix(s.normal, rubble.normal, skirt), p, rows.add(small).mul(near).mul(float(1).sub(skirt)));
+  // Ripples the surge leaves: sharp crests and rounded troughs (the square of a saw), their crests across the groove,
+  // long ones about seven tenths of a metre apart and seven centimetres high, short ones a hand's breadth apart and about one high
+  // (a wave ripple stands about a seventh of its spacing), each row wavering. Debris settles in
+  // the troughs, so they are a little darker and flecked. Package B (reference-board-reef-2026-12-09.md): the form is
+  // the builder's, not yet checked against a photograph.
+  // (the relief fades by thirty metres, where a crest seven tenths of a metre apart is under a few pixels and would
+  // only shimmer)
+  // (crests are not ruled lines: they bend over a couple of metres, fork and die out, and their height comes and goes)
+  const bend = mx_fractal_noise_float(p.mul(0.45).add(vec3(3.1, 0, 7.7)), 2, 2, 0.5).mul(1.1);
+  const along = p.x.mul(0.33).add(p.z).add(bend);
+  const strength = smoothstep(-0.45, 0.3, mx_noise_float(p.mul(0.28).add(vec3(1.9, 0, 4.4))));
+  const longPhase = fract(along.mul(1 / 0.72).add(broad.mul(2.2)).add(fine.mul(0.25)));
+  const shortPhase = fract(along.mul(1 / 0.12).add(p.x.mul(3.4)).add(bend.mul(2.5)).add(broad.mul(6)).add(fine.mul(0.9)));
+  const longRow = longPhase.mul(2).sub(1);
+  const shortRow = shortPhase.mul(2).sub(1);
+  const rows = longRow.mul(longRow).mul(0.07).mul(strength);
+  const small = shortRow.mul(shortRow).mul(0.012).mul(smoothstep(14, 4, p.sub(cameraPosition).length()));
+  const trough = smoothstep(0.35, 0.0, longRow.mul(longRow)).mul(strength).mul(float(1).sub(skirt));
+  const flecks = smoothstep(0.55, 0.8, mx_noise_float(p.mul(23)));
+  sand = sand.mul(float(1).sub(trough.mul(0.24))).mul(float(1).sub(flecks.mul(trough.mul(0.5).add(0.12)).mul(0.35)));
+  const sandNormal = bumped(mix(s.normal, rubble.normal, skirt), p, rows.add(small).mul(smoothstep(32, 9, p.sub(cameraPosition).length())).mul(float(1).sub(skirt)));
   // rock
   const k = triplanar(rockP, p.mul(0.23), n, 1.15, 5, facing);
   const stone = reefGrowth(k.colour.mul(vec3(1.06, 1.02, 0.96)), p, k.normal.y);
