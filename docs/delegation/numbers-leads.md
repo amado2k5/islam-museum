@@ -559,13 +559,29 @@ passage.
 
 ## numbers lane batch-25 research residue (10 December 2026)
 
-- Egypt: Minister of Awqaf Usama al-Azhari told parliament on 15 May 2025 that Egypt has
-  about 160,000 mosques, of which about 38,500 are zawaya, and promised the exact statistics
-  in writing to the committee (reported by Youm7, youm7.com/story/2025/5/15/...6988170).
-  LEAD ONLY — needs the written ministerial reply or a directly-read CAPMAS social-services
-  bulletin table (moss.gov.eg publishes نشرة الخدمات الاجتماعية 2023/2024 with mosque, corner
-  and imam counts by governorate, but the PDF tables extract garbled and must be read visually
-  before any card is written).
-- Bangladesh, India, Iran: not yet researched this session.
+- Egypt: RESOLVED in batch 26 — the CAPMAS annual bulletin of social services statistics
+  2023-2024 (moss.gov.eg PDF) was downloaded and its mosque tables read visually page by
+  page (the embedded Arabic extracts garbled, exactly as feared): table 5 gives 79,531
+  government mosques, 37,877 corners and 38,574 imams in 2024; table 6 gives 21,584 civil
+  mosques and 17,276 civil corners. Landed as `figure/egypt-mosques-capmas-2024` (101,115,
+  the museum's labelled sum), `figure/egypt-zawaya-capmas-2024` (55,153),
+  `figure/egypt-mosque-imams-2024` (38,574). The minister's spoken 15 May 2025 answer
+  (~160,000 mosques including ~38,500 zawaya, per al-Masry al-Youm) landed separately as
+  `figure/egypt-mosques` and `figure/egypt-zawaya`; the CAPMAS total of mosques+corners
+  (156,268) sits close to it. The written ministerial reply promised to the committee has
+  still not surfaced in the press — a re-check is worthwhile in a later session.
+- Bangladesh: LANDED in batch 26 as `figure/bangladesh-mosques` (~300,000 per the Islamic
+  Foundation as carried by Arab News 2021, BBC 2016, Dhaka Tribune and DW 2020) — an undated
+  round official-body estimate; no dated enumeration exists.
+- Iran: LANDED in batch 26 as `figure/iran-mosques` — 78,661 in the province table of the
+  National Cultural Observatory's report no. 45 (summer 1402 SH / 2023), with the Mosques
+  Affairs Centre's 79,668 and the Endowment Organization's ~85,000 as cited variants; the
+  unbounded figures (>70k, >72k, >79k) and the February 2025 seminary figure of ~70,000 are
+  in the summary per the unbounded-variant rule.
+- Pakistan: LANDED in batch 26 as `figure/pakistan-mosques-economic-census` — 600,403
+  mosques in the PBS Economic Census 2023 (first digital economic census, released August
+  2025, read verbatim off pbs.gov.pk).
+- India: still OPEN — no official count found. Press carries unsourced round estimates of
+  300,000-700,000+ with no defined corpus or counting body behind them; nothing citable yet.
 - Indonesia SIMAS is continuously updated; any future re-read should refresh the four volatile
   cards' as_of and values together.

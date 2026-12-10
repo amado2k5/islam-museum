@@ -1,0 +1,64 @@
+id: figure/egypt-zawaya-capmas-2024
+class: figure
+label:
+  ar: زوايا مصر في نشرة الخدمات الاجتماعية ٢٠٢٤
+  en: Egypt's corners in the Social Services Bulletin 2024
+  ur: سماجی خدمات اشاعت ۲۰۲۴ء میں مصر کے زوایاہ
+  fr: Les corners d'Égypte dans le bulletin des services sociaux 2024
+  es: Los corners de Egipto en el boletín de servicios sociales 2024
+  tr: 2024 Sosyal Hizmetler Bülteni'nde Mısır'ın mescitleri
+  id: Zawiya Mesir dalam Buletin Khidmat Sosial 2024
+summary:
+  ar: خمسة وخمسون ألفًا ومئة وثلاث وخمسون زاوية في مصر عام ٢٠٢٤م — جمع المتحف لعددي نشرة الجهاز المركزي للتعبئة العامة والإحصاء ⁦(CAPMAS)⁩ بوزارة الأوقاف مصدرًا — ٣٧٬٨٧٧ زاوية حكومية في الجدول الخامس و١٧٬٢٧٦ زاوية أهلية في الجدول السادس. والزاوية في الجدولين «corners» أي الأركان، وهي في الاستعمال المصري المصليات الصغيرة.
+  en: Fifty-five thousand one hundred and fifty-three corners in Egypt in 2024 — the museum's addition of the CAPMAS bulletin's two figures sourced to the Ministry of Awqaf — 37,877 government corners in table 5 and 17,276 civil corners in table 6. The corners of the tables are the small prayer rooms of Egyptian usage, the zawaya.
+  ur: ۲۰۲۴ء میں مصر میں پچپن ہزار ایک سو ترپن زوایاہ — میوزیم کی جانب سے CAPMAS اشاعت کے دو اعداد کا جمع، جن کا ماخذ وزارت اوقاف ہے — جدول ۵ میں ۳۷٬۸۷۷ سرکاری اور جدول ۶ میں ۱۷٬۲۷۶ اہلی زوایاہ۔ جدولوں کے corners مصری استعمال کے چھوٹے مصلیے یعنی زوایاہ ہیں۔
+  fr: Cinquante-cinq mille cent cinquante-trois corners en Égypte en 2024 — addition par le musée des deux chiffres du bulletin du CAPMAS sourcés au ministère des Waqfs  — 37 877 corners gouvernementaux au tableau 5 et 17 276 civils au tableau 6. Les corners des tableaux sont les petites salles de prière de l'usage égyptien, les zawaya.
+  es: Cincuenta y cinco mil ciento cincuenta y tres corners en Egipto en 2024 — suma del museo de las dos cifras del boletín del CAPMAS cuya fuente es el Ministerio de Awqaf — 37 877 corners gubernamentales en la tabla 5 y 17 276 civiles en la tabla 6. Los corners de las tablas son las pequeñas salas de oración del uso egipcio, las zawiyas.
+  tr: 2024'te Mısır'da elli beş bin yüz elli üç mescit — müzenin, kaynağı Vakıflar Bakanlığı olan CAPMAS bültenindeki iki sayının toplamı — tablo 5'te 37.877 hükümet ve tablo 6'da 17.276 sivil. Tablolardaki "corners" Mısır kullanımındaki küçük mescitler yani zaviyelerdir.
+  id: Lima puluh lima ribu seratus lima puluh tiga zawiya di Mesir pada 2024 — hasil tambah museum ke atas dua angka buletin CAPMAS yang bersumberkan Kementerian Awqaf — 37,877 zawiya kerajaan dalam jadual 5 dan 17,276 zawiya awam dalam jadual 6. "Corners" dalam jadual itu ialah bilik sembahyang kecil dalam penggunaan Mesir, iaitu zawiya.
+unit:
+  ar: زوايا
+  en: corners
+  ur: زوایاہ
+  fr: corners
+  es: corners
+  tr: mescit
+  id: zawiya
+nature: enumeration
+volatile: true
+as_of: '2024'
+counted:
+  label:
+    ar: زوايا مصر الحكومية والأهلية في النشرة
+    en: Egypt's government and civil corners in the bulletin
+    ur: اشاعت میں مصر کے سرکاری اور اہلی زوایاہ
+    fr: les corners gouvernementaux et civils d'Égypte dans le bulletin
+    es: los corners gubernamentales y civiles de Egipto en el boletín
+    tr: bültendeki Mısır'ın hükümet ve sivil mescitleri
+    id: zawiya kerajaan dan awam Mesir dalam buletin
+  about:
+  - place/misr
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/capmas-social-services-2024
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch26-2026-12-10
+  source: numbers lane batch 26; CAPMAS bulletin PDF downloaded and mosque tables read visually on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 55153
+scope:
+  date:
+    edtf: '2024'
+    hijri: 1445~
+    calendar: gregorian
+    precision: year
+    status: historical
+  places:
+  - place/misr

@@ -1,0 +1,64 @@
+id: figure/egypt-mosque-imams-2024
+class: figure
+label:
+  ar: أئمة المساجد الحكومية في مصر ٢٠٢٤
+  en: The imams of Egypt's government mosques in 2024
+  ur: ۲۰۲۴ء میں مصر کی سرکاری مساجد کے ائمہ
+  fr: Les imams des mosquées gouvernementales d'Égypte en 2024
+  es: Los imames de las mezquitas gubernamentales de Egipto en 2024
+  tr: 2024'te Mısır'ın hükümet camilerinin imamları
+  id: Imam masjid kerajaan Mesir pada 2024
+summary:
+  ar: ثمانية وثلاثون ألفًا وخمسمئة وأربعة وسبعون إمامًا للمساجد الحكومية في مصر عام ٢٠٢٤م على عدّ الجدول الخامس من النشرة السنوية لإحصاءات الخدمات الاجتماعية الصادرة عن الجهاز المركزي للتعبئة العامة والإحصاء ⁦(CAPMAS)⁩ بوزارة الأوقاف مصدرًا — أي نحو إمام واحد لكل مسجدين حكوميين ⁦(٧٩٬٥٣١ مسجدًا)⁩.
+  en: Thirty-eight thousand five hundred and seventy-four imams of government mosques in Egypt in 2024 on the count of table 5 of CAPMAS's annual Social Services Statistics bulletin, sourced to the Ministry of Awqaf — roughly one imam for every two government mosques (79,531).
+  ur: ۲۰۲۴ء میں مصر کی سرکاری مساجد کے اڑتیس ہزار پانچ سو چوہتر ائمہ، CAPMAS کی سالانہ سماجی خدمات شماریات اشاعت کے جدول ۵ کی گنتی پر جس کا ماخذ وزارت اوقاف ہے — یعنی تقریباً ہر دو سرکاری مساجد ⁦(۷۹٬۵۳۱)⁩ پر ایک امام۔
+  fr: Trente-huit mille cinq cent soixante-quatorze imams des mosquées gouvernementales d'Égypte en 2024, selon le décompte du tableau 5 du bulletin annuel des statistiques des services sociaux du CAPMAS, sourcé au ministère des Waqfs — soit environ un imam pour deux mosquées gouvernementales (79 531).
+  es: Treinta y ocho mil quinientos setenta y cuatro imames de las mezquitas gubernamentales de Egipto en 2024, según el recuento de la tabla 5 del boletín anual de estadísticas de servicios sociales del CAPMAS, con fuente en el Ministerio de Awqaf — aproximadamente un imán por cada dos mezquitas gubernamentales (79 531).
+  tr: 2024'te Mısır'ın hükümet camilerinde otuz sekiz bin beş yüz yetmiş dört imam — kaynağı Vakıflar Bakanlığı olan CAPMAS yıllık sosyal hizmetler istatistikleri bülteni tablo 5'e göre; yani yaklaşık her iki hükümet camisine (79.531) bir imam.
+  id: Tiga puluh lapan ribu lima ratus tujuh puluh empat imam masjid kerajaan di Mesir pada 2024 menurut jadual 5 buletin tahunan perangkaan khidmat sosial CAPMAS, yang bersumberkan Kementerian Awqaf — iaitu kira-kira seorang imam bagi setiap dua masjid kerajaan (79,531).
+unit:
+  ar: أئمة
+  en: imams
+  ur: ائمہ
+  fr: imams
+  es: imames
+  tr: imam
+  id: imam
+nature: enumeration
+volatile: true
+as_of: '2024'
+counted:
+  label:
+    ar: أئمة المساجد الحكومية المحصاة في النشرة
+    en: the imams of government mosques enumerated in the bulletin
+    ur: اشاعت میں شمار شدہ سرکاری مساجد کے ائمہ
+    fr: les imams des mosquées gouvernementales recensés dans le bulletin
+    es: los imames de mezquitas gubernamentales enumerados en el boletín
+    tr: bültende sayılan hükümet camilerinin imamları
+    id: imam masjid kerajaan yang disenaraikan dalam buletin
+  about:
+  - place/misr
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/capmas-social-services-2024
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch26-2026-12-10
+  source: numbers lane batch 26; CAPMAS bulletin PDF downloaded and mosque tables read visually on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 38574
+scope:
+  date:
+    edtf: '2024'
+    hijri: 1445~
+    calendar: gregorian
+    precision: year
+    status: historical
+  places:
+  - place/misr
