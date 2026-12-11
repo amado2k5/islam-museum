@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 40 written · requires ARB201
+core · 80 hours · 48 lessons, 44 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -337,7 +337,7 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 28 written · requires HIS202
+core · 80 hours · 48 lessons, 40 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
@@ -417,7 +417,7 @@ Core courses:
 
 #### ECO401: Economic thought, waqf and Islamic finance studies
 
-core · 80 hours · 48 lessons, 36 written · requires FIQ301, SOC301
+core · 80 hours · 48 lessons, 44 written · requires FIQ301, SOC301
 
 *A history of economic ideas and institutions in Muslim societies, from the books on taxation to the modern Islamic bank: described from sources, compared by evidence, with no investment advice.*
 
@@ -595,7 +595,7 @@ This course reads works that every educated reader of Arabic was once expected t
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 8 written · requires HIS301, RES401, CSP410
 
 *How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.*
 
@@ -691,7 +691,7 @@ An edition is an argument about what a text says, and a digital edition is the s
 
 #### QSP510: Thematic interpretation of the Qur'an
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 12 written · requires QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 20 written · requires QUR401, QSP410
 
 *How commentators, old and new, have read the Qur'an by word, by topic and by sura, and how to test such a reading.*
 

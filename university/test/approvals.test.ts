@@ -107,7 +107,7 @@ describe("approval records", () => {
   it("voids the approval when the text changes, and ignores a status typed inside the lesson", () => {
     const f = lessonCopy(), t = trustOf(trustFile());
     const rec = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles);
-    fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace(/status: draft/, "status: approved"));
+    fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace(/status: (draft|released)/, "status: approved"));
     expect(approvalProblems(rec, { ...lessonFiles(f), trust: t })).toContain("the text has changed since it was approved");
   });
 
