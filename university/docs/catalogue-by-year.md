@@ -353,7 +353,7 @@ This course studies Muslims as societies: how many, where, in what kinds of fami
 
 #### USL302: Usul al-fiqh II: legal maxims, maqasid and disagreement
 
-core · 80 hours · 48 lessons, 21 written · requires USL301
+core · 80 hours · 48 lessons, 20 written · requires USL301
 
 *The five great maxims, al-Shatibi's purposes of the law, why jurists differ, and what ijtihad, taqlid and fatwa are, each studied with its limits.*
 
@@ -603,7 +603,7 @@ HIS202 showed you that trade and learning tied the medieval Muslim world togethe
 
 #### CSP511: Histories of institutions and gender: endowments, courts, households and the people in the records
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 4 written · requires HIS301, RES401, CSP410
 
 *How endowments, courts, colleges, lodges and households worked, and what biographical dictionaries, deeds and court records show about the women and men who used them.*
 
