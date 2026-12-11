@@ -276,6 +276,11 @@ scope_notes:
     inheritance belong to FIQ302; the waqf as an institution and Islamic finance as a field of study belong to
     ECO401; the theory of the effective cause belongs to USL301.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/FIQ301/review-log.json"
