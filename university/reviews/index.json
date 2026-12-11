@@ -443,6 +443,111 @@
    }
   },
   {
+   "course": "HIS301",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/HIS301/review-log.json",
+   "review_file": "reviews/HIS301/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 40,
+     "medium": 121,
+     "low": 3
+    },
+    "total": 164,
+    "by_decision": {
+     "fixed": 164,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "QUR301",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/QUR301/review-log.json",
+   "review_file": "reviews/QUR301/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 36,
+     "medium": 80,
+     "low": 1
+    },
+    "total": 117,
+    "by_decision": {
+     "fixed": 117,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "ARB202",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ARB202/review-log.json",
+   "review_file": "reviews/ARB202/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 40,
+     "medium": 112,
+     "low": 13
+    },
+    "total": 165,
+    "by_decision": {
+     "fixed": 163,
+     "rejected": 2,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "USL301",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/USL301/review-log.json",
+   "review_file": "reviews/USL301/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 1,
+     "high": 40,
+     "medium": 91,
+     "low": 6
+    },
+    "total": 138,
+    "by_decision": {
+     "fixed": 138,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "ARB302",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ARB302/review-log.json",
+   "review_file": "reviews/ARB302/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 37,
+     "medium": 93,
+     "low": 10
+    },
+    "total": 140,
+    "by_decision": {
+     "fixed": 140,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
    "course": "ART301",
    "released": "2026-12-10",
    "release_status": "released",

@@ -3,7 +3,7 @@
 
 export interface LessonRec { o?: string; d?: string; t?: string; ex?: Record<string, [number, number]>; s?: number }
 export interface CardRec { b: number; due: string; n: number; l: number }
-export interface Prefs { theme?: string; size?: number; lang?: string; track?: string; pace?: number; left?: boolean; right?: boolean; fit?: boolean }
+export interface Prefs { theme?: string; size?: number; lang?: string; track?: string; pace?: number; left?: boolean; right?: boolean; fit?: boolean; panel?: boolean }
 export interface State {
   v: 1;
   prefs: Prefs;

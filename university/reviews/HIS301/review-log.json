@@ -1,0 +1,1549 @@
+{
+ "course": "HIS301",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T01:10:30Z",
+  "chat_ended": "2026-12-11T01:27:30Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (121 findings): ChatGPT reported extracting the whole PDF, with the specification and early lessons read most closely and modules 5-12 screened through teaching text, sources, worked examples and selected assessments. Round 2 (43 findings, ids HIS301-R2-*): a further pass over modules 5-12 at our request; ChatGPT said each of the 32 lessons was represented but no claim of exhaustive line-by-line verification was made. Model not shown in the interface.",
+  "review_file": "reviews/HIS301/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HIS301/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 40,
+   "medium": 121,
+   "low": 3
+  },
+  "total": 164,
+  "by_decision": {
+   "fixed": 164,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HIS301-001",
+   "severity": "high",
+   "location": "Course-wide/specification; Specification, primary sources and O5.",
+   "summary": "The specification promises original Arabic excerpts, facing translations and actual licences/certificates, but 1.1, 3.3, 6.3, 8.1–8.2 substitute composed texts or English summaries.",
+   "decision": "fixed",
+   "reason": "Partial: course.yaml description, scope note and the module 1, 3, 6 and 8 primary_source lines (and the 6.3, 8.1, 8.2 objectives) now say what the lessons actually give: composed practice documents labelled as such, the Fihrist preface and Hunayn's Risala in English summary with the edition named where the Arabic and facing translation can be read, and the Ibn Khaldun passage in Arabic. Authentic Arabic excerpts with folio/edition locators were not added, since none could be verified here.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-002",
+   "severity": "high",
+   "location": "Course-wide/specification; Specification, readings and assessment.",
+   "summary": "The programme promises free independent study, yet key primary readings are library-only and Gutas is marked purchase.",
+   "decision": "fixed",
+   "reason": "Partial: scope note says library and purchase readings are not required and that every lesson summarises what it uses; r1 note points to free digital Arabic texts; Gutas (r11) is marked optional. No new open-access excerpts were supplied.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-003",
+   "severity": "high",
+   "location": "Course-wide/specification; Specification, prerequisites.",
+   "summary": "Only HIS202 is required, yet lessons assume HAD201, FIQ202, THE201, LOG201, ISL101 and Arabic source-reading skill; 5.1 expressly says FIQ202 is needed.",
+   "decision": "fixed",
+   "reason": "Scope note now states the recommended background (ISL101, HAD201, FIQ202, THE201, LOG201) beside the one requirement (HIS202), says each lesson recalls what it uses, and that every Arabic passage has a glossary and course translation.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-004",
+   "severity": "medium",
+   "location": "Course-wide/specification; Specification, r1.",
+   "summary": "Calling the Fihrist a catalogue of everything written in Arabic by 377/987 contradicts 1.3's explicit limits and ignores later textual additions.",
+   "decision": "fixed",
+   "reason": "r1 note now calls the Fihrist an ambitious but selective bibliography of books known or reported to its compiler, compiled mainly in 377/987-988 with later additions in the manuscripts.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-005",
+   "severity": "medium",
+   "location": "Course-wide/specification; Specification, assessment.",
+   "summary": "The final blueprint gives O8 (create a graph and narrative) 5% but the final's three described parts never explicitly require a graph or narrative.",
+   "decision": "fixed",
+   "reason": "Final description now has a fourth part (a small graph with source and certainty on each link and a short narrative), so O8 is assessed; it says the unseen items are planned and not yet published and the final is not yet offered; 12.4 and the project are named as what exists now.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-006",
+   "severity": "medium",
+   "location": "Course-wide/specification; Specification, authentic assessment.",
+   "summary": "The rubric requires precise references and conflicts but the course rarely models complete references and does not specify machine-checkable fields or a complete answer exemplar for the 25–40-node project.",
+   "decision": "fixed",
+   "reason": "Partial: the project brief now lists the required table fields (from, relation, to, source, locator, certainty, reason, conflicting source), points to 12.1-12.3 for the schema, worked table and narrative audit, asks for self-checking against the rubric and says nothing is marked or certified. No downloadable example dataset was created.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-007",
+   "severity": "medium",
+   "location": "Course-wide/specification; Specification, scope notes.",
+   "summary": "The explicit no-fatwa/no-independent-hadith-grading/no-new-authoritative-interpretation boundary requested for Year 3 is not stated in HIS301's scope notes.",
+   "decision": "fixed",
+   "reason": "Scope note now states that the course issues no fatwa, grades no hadith and offers no new authoritative interpretation, that past rulings and gradings are attributed, and that its certainty levels are historian's evidence labels, not hadith authentication or legal validity.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-008",
+   "severity": "medium",
+   "location": "Course-wide/specification; Specification, glossary.",
+   "summary": "Matn is defined as a short memorized base text; in hadith it is the report's text as distinct from isnad, and many scholarly base texts are not short.",
+   "decision": "fixed",
+   "reason": "Glossary: matn is now the course's usage (often concise, sometimes long) with the hadith sense (wording as against isnad) distinguished; hashiya now covers glosses on a commentary, a base text or another gloss. Lesson 9.1 adjusted to match.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-009",
+   "severity": "high",
+   "location": "Course-wide/specification; All modules, source apparatus.",
+   "summary": "Bracketed source keys mostly point to entire books or broad chapters without page, entry or passage.",
+   "decision": "fixed",
+   "reason": "Partial: scope note now says plainly that source keys point to a work, entry or chapter and rarely a page, that 'documented' in a lesson means the named source reports it, not that the course checked the page, and asks the learner to record locators; many over-strong 'documented' labels were also corrected in lessons (3.1, 3.4, 5.4, 8.2, 10.2). Page/entry/folio locators were not added, since none could be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-010",
+   "severity": "medium",
+   "location": "Course-wide/specification; All modules, assessment pattern.",
+   "summary": "Most fixed-response items test recognition of a phrase just taught with obviously implausible distractors; model answers often repeat the exposition rather than evaluate unfamiliar evidence.",
+   "decision": "fixed",
+   "reason": "Partial: the formative text now says what each item type tests (fixed items mainly recall; written responses, workshops and 12.4 test unseen evidence); several items were rewritten to test judgment (1.4 c2, 4.3 q4, 5.4 q4, 11.4 c1/c2). A full bank of unseen contrasting sources was not built.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-011",
+   "severity": "medium",
+   "location": "Course-wide/specification; All modules, accessibility.",
+   "summary": "Arabic glossaries and bilingual text are valuable but there is no demonstrated accessible text/table alternative for the graph tools or clear instructions for keyboard-only extraction/export; the PDF cannot establish actual site accessibility.",
+   "decision": "fixed",
+   "reason": "Partial: the formative text now says every graph task can be done as a plain table or CSV with a keyboard alone and that the site tools' accessibility is not assessed by the course; site behaviour itself is not verifiable from the text.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-012",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1; pp. 24–27, extraction table and worked example.",
+   "summary": "The exercise asks for every item but its extraction table omits al-Muzani, al-Rabi', al-Umm and movements; the worked answer gives the death as cited from a named book although the synthetic Arabic says صاحب كتاب كذا (an unspecified book).",
+   "decision": "fixed",
+   "reason": "1.1: the extraction table is now labelled a start, names the missing items (al-Muzani, al-Rabi', al-Umm, the movements), and the death row and worked step 6 say the source is an unnamed book ('such-and-such a book' is a placeholder), not a named citation.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-013",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1; pp. 25–27, c2 and q7.",
+   "summary": "It is said is categorized as cited and grouped with named authorities.",
+   "decision": "fixed",
+   "reason": "1.1: 'cited' now distinguishes a named source from the anonymous 'it is said', which is not a traceable citation; the glossary adds qila; the c2 explanation and q7 model say so, and a paragraph says no mark establishes truth and reliability is weighed separately (1.4).",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-014",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1; pp. 24–28, extraction vocabulary.",
+   "summary": "Sami'a min and rawa 'anhu are mapped directly to teacher/student, obscuring a specific reception or narration versus sustained instruction; this creates inflated network edges.",
+   "decision": "fixed",
+   "reason": "1.1: glossary, table rows, worked example and c1 now record sami'a min and rawa 'anhu as heard-from / narrated-from acts, with a wider teacher-student link only where the entry or another source says so.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-015",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1; pp. 23, 26–28, composed al-Shafi'i entry.",
+   "summary": "Gaza is presented as an unqualified birthplace in the practice data despite reported alternatives, and 150 AH alone does not uniquely specify 767 CE.",
+   "decision": "fixed",
+   "reason": "1.1: Gaza is now the place the composed text gives, with a note that dictionaries report other birthplaces to be recorded from the real entry; 150 AH is given as 767-768 (conventionally 767) and 204 AH as 819-820, marked derived.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-016",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2; pp. 30–35, classification and exercises.",
+   "summary": "By school, generation, city and century are treated as mutually exclusive arrangements although al-Subki is by school in selection and by generation in organization; Ta'rikh Baghdad is city-selected but alphabetically organized.",
+   "decision": "fixed",
+   "reason": "1.2: the lesson now separates whom a dictionary selects from how it orders them, with al-Subki (school, by generation) and Ta'rikh Baghdad (city, alphabetical) as examples, and says one work can belong to more than one kind.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-017",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2; pp. 31–35, silence.",
+   "summary": "The rule that a dictionary's silence is not evidence of absence is made absolute; negative evidence can matter when the source had reason and opportunity to record the specific fact.",
+   "decision": "fixed",
+   "reason": "1.2: silence is now 'not by itself' evidence; a paragraph distinguishes silence outside the source's interest, incomplete search, and informative silence where the source had reason and opportunity; summary, mistake, q7 model and card adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-018",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3; pp. 37–42, ten discourses.",
+   "summary": "The fifth discourse is reduced to kalam, although its coverage includes groups and other related material; eighth discourse similarly compresses several fields.",
+   "decision": "fixed",
+   "reason": "1.3: the ten-discourse table is now labelled short teaching labels, not Ibn al-Nadim's headings, with a pointer to Sayyid's and Dodge's full headings; discourse 5 now includes the theologians by group and the section on ascetics and Sufis, discourse 8 widened.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-019",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3; pp. 38–42, dating titles.",
+   "summary": "Dating a commentary by its author's death date supplies at most a terminus ante quem if attribution is sound, not composition date.",
+   "decision": "fixed",
+   "reason": "1.3: dating procedure now treats an author's death date as a terminus ante quem only and separates composition date, copy date and death; worked step 5, q7 model and a new common mistake say so.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-020",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3; pp. 37–42, Fihrist date.",
+   "summary": "Every title listed was known in Baghdad by 380/990 is stronger than the evidence; hearsay may be from elsewhere and later additions complicate the cutoff.",
+   "decision": "fixed",
+   "reason": "1.3: a Fihrist listing now shows that Ibn al-Nadim knew of a title by sight or by report, not that a copy was in Baghdad, with later additions noted; q4 item and q6 model adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-021",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3; pp. 37–39, Ibn al-Nadim.",
+   "summary": "The compiler's religious orientation, often discussed as Shi'i or Mu'tazili-leaning and not entirely settled, is absent despite the course's focus on compiler perspective.",
+   "decision": "fixed",
+   "reason": "1.3: added an attributed note that modern scholars often describe Ibn al-Nadim as Shi'i in sympathy and some as close to the Mu'tazila, that the question is unsettled, and that it is a modern inference to keep in mind when using the theology and sects sections.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-022",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.4; pp. 45–49, certainty rubric.",
+   "summary": "Documented is defined by original/edited primary evidence, probable by two independent later accounts or one strong source, possible by one later source or co-location.",
+   "decision": "fixed",
+   "reason": "1.4: the certainty section now asks four separate questions (attestation, directness, independence, reliability and conflict) before a level; levels redefined (documented = document at or near the event, not beyond doubt; probable = independent later sources or one close and specific source); 'contradicted' is a separate flag and co-location is an opportunity, not a link; c2, q3, q5 model and summary updated.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-023",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4; pp. 43–49, licence.",
+   "summary": "Ijaza is repeatedly defined as written permission, although permissions could be oral; certificates and colophons may be copies or subsequent entries, not always written at the event.",
+   "decision": "fixed",
+   "reason": "1.4: the licence is now a permission that could be given orally, the written licence recording the claim; notes record claims about acts, with act date and writing date kept apart; summary, q4 model, card and course glossary (ijaza) updated.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-024",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4; pp. 46–47, worked example.",
+   "summary": "The names are invented but learners are told to look them up in actual dictionaries and to label links documented if the certificate were genuine; this risks generating spurious historical matches.",
+   "decision": "fixed",
+   "reason": "1.4: the worked example now marks the certainty as simulated, drops the '[n]' folio placeholder, and tells the learner not to look up the invented names; the cross-check is moved to a real certificate (e.g. from Leder's corpus). Links are recorded as heard-from for this part.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-025",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.1; pp. 51–56, methods of receiving.",
+   "summary": "Munawala is described as transfer with authority without distinguishing with/without ijaza; i'lam is called the weakest link even though the quiz calls wijada lowest.",
+   "decision": "fixed",
+   "reason": "2.1: the ways-of-receiving table now attributes standings to Ibn al-Salah instead of one fixed ranking: munawala with and without a licence, i'lam as notification without licence (disputed), wasiyya disputed, wijada as a way of citing, treated as disconnected; q1 explanation adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-026",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1; pp. 50–56, generalization.",
+   "summary": "All eight hadith receipt methods are said to govern every field equally; the cited studies do not establish this across poetry, medicine, law and all periods.",
+   "decision": "fixed",
+   "reason": "2.1: the claim that the methods governed every field equally is now that several (audition, reading back, licence) appear in licences for other fields, with varying rigour by field and period; summary, mistake, card and q4 explanation adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-027",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1; pp. 52–55, chain and accuracy.",
+   "summary": "A living chain is said to secure accurate readings and authoritative copies; Arabic script is described broadly as without dots.",
+   "decision": "fixed",
+   "reason": "2.1: the living chain is now a means of checking, not a guarantee; script is described as often unvowelled with dots sometimes omitted in early or hasty hands, not as generally undotted; q7 model and summary adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-028",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.2; pp. 57–63, hadith references and reconciliation.",
+   "summary": "Muslim's report is cited with check in your copy; Bukhari reports lack precise identifiers.",
+   "decision": "fixed",
+   "reason": "2.2: Muslim is now cited as Kitab al-zuhd wa-l-raqa'iq no. 3004 (Fu'ad 'Abd al-Baqi numbering, caveat on other editions) and al-Bukhari as the chapter on writing knowledge, nos. 111-114, with 'Abd Allah ibn 'Amr's writing at 113; added Ibn Hajar's Fath al-bari as a source, reporting (attributed, no grading by the course) that some, al-Bukhari among them, held Abu Sa'id's report to stop at the Companion; reconciliations are now attributed: al-Khatib's two reasons and the views Ibn Hajar lists, with abrogation the one he thought nearest.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-029",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2; pp. 59–63, Hammam and Schoeler.",
+   "summary": "The Sahifa of Hammam is said to survive without distinguishing later manuscript witnesses and recensions from a first-century original; published books are presented as fixed texts, an idealization.",
+   "decision": "fixed",
+   "reason": "Partial: 2.2 now says the Sahifa of Hammam survives as a transmitted recension in manuscripts copied long after the first century, and that published books had texts meant to be stable but circulated in recensions and revisions ('fixed' is an ideal); c2 item and q7 model adjusted. Schoeler's exact pages were not added.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-030",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.3; pp. 65–70, Talas.",
+   "summary": "Al-Tha'alibi's story of Chinese captives at Samarqand is treated as explicitly a story of the battle of Talas.",
+   "decision": "fixed",
+   "reason": "2.3: al-Tha'alibi's report is now separated from the later link to Talas: he reports, from an earlier book, captives from China taken by Ziyad ibn Salih and names no battle or year; the link to 751 is a modern inference because Ziyad commanded at Talas. c1, q1, worked example, q6 model, mistake, summary and two cards updated.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-031",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3; p. 66, earliest paper manuscript.",
+   "summary": "The Leiden Gharib al-hadith is cited with check the dating in Bloom and the catalogue but lacks shelfmark or exact date reference; its status as one of earliest must be scoped to dated surviving Arabic paper codices.",
+   "decision": "fixed",
+   "reason": "2.3: the Leiden Gharib al-hadith is now identified as Leiden University Library Or. 298, dated in its colophon to 252/866, and the claim is scoped to dated surviving Arabic codices on paper (earlier paper documents exist; undated books may be older); the 'check the dating' placeholder is removed.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-032",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3; pp. 65–70, materials and paper.",
+   "summary": "Cost, spread and replacement claims flatten differences between papyrus documents, parchment Qur'ans and paper across regions; paper made large libraries possible is a causal interpretation, not a necessary condition.",
+   "decision": "fixed",
+   "reason": "2.3: cost claims qualified by region and period (papyrus local to Egypt, fine parchment for Qur'ans), consequences framed as Bloom's interpretations that vary by region and genre, with use before local manufacture and continuity of papyrus and parchment noted; 'made possible' softened to 'helped'.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-033",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4; pp. 72–77, collation.",
+   "summary": "A copy without marks is suspect and a marked copy trustworthy, although marks can be lost or copied and a flawed exemplar can be accurately reproduced.",
+   "decision": "fixed",
+   "reason": "2.4: collation marks are now evidence of a claimed operation, not a guarantee (faulty exemplars, copied marks, lost leaves); balagha is noted as also marking reading or audition progress; c2 item replaced with qubila; worked example and q2 explanation and card adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-034",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4; pp. 74–77, life cycle.",
+   "summary": "The model answer says a book typically started as lectures and became a fixed text then was read back, copied and sold.",
+   "decision": "fixed",
+   "reason": "2.4: the life cycle is now 'one possible route', with treatises, compilations, private copies and revised recensions as alternatives; worked example's owner order and certainty qualified; q7 model and summary adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-035",
+   "severity": "low",
+   "location": "Module 3, Lesson 3.1; p. 78, cross-reference.",
+   "summary": "Latin and Hebrew transmission is assigned to module 11, but is module 10.",
+   "decision": "fixed",
+   "reason": "3.1 and 4.1 now refer Latin and Hebrew transmission to module 10; other module cross-references were checked.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-036",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1; pp. 79–84, chronology and selection.",
+   "summary": "The timeline suggests Persian/Sanskrit translations began under al-Mansur, while Persian administrative and literary translation predates him; the q7 summary of no Greek histories/poetry is too categorical for excerpts and adaptations.",
+   "decision": "fixed",
+   "reason": "3.1: the timeline adds a pre-Abbasid row and says patronage became systematic under al-Mansur; 'Greek history not translated' is now 'no full translation known', with indirect excerpts and possible losses; q7 and the earlier model answer adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-037",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1; p. 81, Umayyad administration.",
+   "summary": "Syria, Iraq and Egypt are all described as switching from Greek and Persian at the end of the seventh century; Egypt also used Coptic and the transitions were regionally staggered.",
+   "decision": "fixed",
+   "reason": "3.1: the Arabisation of the registers is now regionally staggered (Iraq and Syria under 'Abd al-Malik, Egypt later), with practice lagging behind decrees and Greek and Coptic continuing in Egyptian documents.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-038",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1; pp. 80–84, translators and religious labels.",
+   "summary": "Nestorian/Jacobite are historical outsider labels, and Qusta's grouping as Syriac Christian can obscure language and church distinction; Ibn al-Muqaffa' is categorized ethnically without noting that ethnic and religious categories are not equivalent.",
+   "decision": "fixed",
+   "reason": "3.1: church names now lead (Church of the East, Syriac Orthodox, Melkite) with the older outsider labels in brackets; a note says language, origin and religious community are recorded separately; Ibn al-Muqaffa' described as of Persian origin and a convert; q5 cloze reworded, summary and q7 model adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-039",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1; p. 82, Euclid worked example.",
+   "summary": "Translation/revision claims are documented by the Fihrist and surviving manuscripts without identifying either passage or manuscript; source language for each version is asserted rather than traced.",
+   "decision": "fixed",
+   "reason": "3.1: the Euclid worked example now names the Fihrist entry (seventh discourse, on Euclid), grades the Fihrist's report and the translations as separate claims, leaves the Syriac question open per version, and removes the 'check' placeholders.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-040",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2; pp. 86–91, Gutas/Saliba.",
+   "summary": "The course summarizes modern motives and claims original work replaced translation, treating translation and original work as sequential and mutually exclusive.",
+   "decision": "fixed",
+   "reason": "3.2: Gutas's view is now a thesis that demand for large-scale translation fell away, not that translation stopped; translation and original work are shown overlapping (al-Kindi; Matta and Yahya ibn 'Adi still translating in the tenth century); table and card adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-041",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2; pp. 85–90, older accounts and dream.",
+   "summary": "Older accounts are not named in the comparison, while the dream's interpretation as propaganda is stated firmly as Gutas's position without page or alternative readings.",
+   "decision": "fixed",
+   "reason": "3.2: older accounts are now exemplified by Philip Hitti's History of the Arabs (source added), and Gutas's propaganda reading is placed in his chapter on al-Ma'mun and labelled his interpretation, noting that a story's usefulness to a reign does not prove its origin.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-042",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.3; pp. 92–98, reading task.",
+   "summary": "The advertised Arabic passages and facing translation are not present; the block on On Sects is explicitly an English paraphrase.",
+   "decision": "fixed",
+   "reason": "Partial: 3.3 now says the Read-the-source block is a course summary in English, not Hunayn's words, and names Lamoreaux's edition for the Arabic and facing English; the worked extraction is completed for what the summary gives and records the Arabic version as not stated; the course spec no longer promises Arabic with facing translation in the lesson. Authentic Arabic was not added.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-043",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3; pp. 94–98, translation route.",
+   "summary": "The Syriac-Christian patron versus Arabic-Muslim patron scheme is repeated as if a fixed mapping.",
+   "decision": "fixed",
+   "reason": "3.3: the Syriac-for-Christians / Arabic-for-Muslims scheme is now a common pattern, not a rule, with Arabic made from Greek and Christian Arabic readers as exceptions, and the learner records language and patron separately.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-044",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3; pp. 93–98, Risala dates/count.",
+   "summary": "856, the Seleucid date and about 129 works are stated with check in your edition but no entry count or distinction between first version and additions.",
+   "decision": "fixed",
+   "reason": "3.3: the Risala date is now the mid-850s, dated by the Seleucid era and usually converted as 856, with later additions noted; the 129 is explained as a count of entries in the expanded text; the 'check in Lamoreaux / your edition' placeholders are removed. Hunayn's age at the first translation, stated as 'about seventeen', is now given only as 'young' because the figure could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-045",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4; pp. 99–105, source comparison.",
+   "summary": "Al-Khalili is cited as source of a composite popular account even while the lesson acknowledges his caution.",
+   "decision": "fixed",
+   "reason": "3.4: the popular composite is now labelled composed for the course and not ascribed to al-Khalili; his book is offered as a popular account to test by quoting a passage with its page.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-046",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.4; pp. 101–105, evidence classification.",
+   "summary": "A late tenth-century Fihrist report of ninth-century people is marked documented by itself, while 1.4 labels one later dictionary possible.",
+   "decision": "fixed",
+   "reason": "3.4: the sorting table now separates 'the Fihrist reports' (documented as a report) from the events (probable, one specific late-tenth-century source), with Harun-era existence possible; worked example, c2 explanation and q6 model use the same qualified wording.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-047",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1; pp. 107–112, fiqh and kalam.",
+   "summary": "Al-Farabi's placement of fiqh and kalam is described as subordinate and practical, including in q2 feedback; it can be mistaken for a Sunni normative ranking.",
+   "decision": "fixed",
+   "reason": "4.1: al-Farabi's placement is now framed as his own conception within his philosophy, explicitly not a Sunni definition or ranking of fiqh and kalam; q2 explanation, worked example, q7 model and summary adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-048",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1; pp. 107–112, ordering.",
+   "summary": "The text treats order of enumeration as established order of teaching, though the source block explicitly says actual classroom use is not shown.",
+   "decision": "fixed",
+   "reason": "4.1: the lesson now separates al-Farabi's stated purpose (map and comparison), a sequence a reader may infer, and evidence of actual curricula, saying no evidence shows the Ihsa' used as a syllabus; q6/q7 models and summary adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-049",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.2; p. 114, dedication.",
+   "summary": "The vizier is called Abu al-Husayn 'Ubayd Allah al-'Utbi.",
+   "decision": "fixed",
+   "reason": "Partial: 4.2 removes the 'check the vizier's name' placeholder and gives the dedicatee as the Samanid vizier 'Ubayd Allah ibn Ahmad al-'Utbi, serving Nuh ibn Mansur, noting that modern references give his kunya as Abu al-Hasan or Abu al-Husayn; the reviewer's Bosworth page could not be verified, so no page was added.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-050",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2; pp. 113–119, classification development.",
+   "summary": "The origin-based native/foreign division is said to have become a method-based transmitted/rational division, with foreign label falling away, implying a demonstrated linear development across authors.",
+   "decision": "fixed",
+   "reason": "4.2: origin-based and method-based divisions are now presented as overlapping classifications, not a linear replacement, and the older labels are said to have stayed in use; q7 model and summary adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-051",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2; pp. 113–119, death date.",
+   "summary": "The secretary's death 387/997 is treated as certain whereas the spec uses fl.",
+   "decision": "fixed",
+   "reason": "4.2 now dates al-Khwarizmi the secretary by his book (second half of the fourth/tenth century) and treats 387/997 as a conventional death date on thin evidence, in the source line, text, model, mistake, summary and card.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-052",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.3; pp. 122–126, comparison.",
+   "summary": "Fiqh and kalam move to the centre and Sufism enters the map are taught as historical developments and attributed to madrasa curricula, based on comparing two different authors.",
+   "decision": "fixed",
+   "reason": "4.3: the comparison is now between two authors' classifications with different purposes, not proof of a change in discipline status; Sufism is noted as present in the tenth century (the Fihrist has a section on ascetics and Sufis); the madrasa link is a hypothesis needing its own evidence; q4 categories, worked example, q7 model and summary rewritten.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-053",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3; pp. 121–126, political science and language.",
+   "summary": "Political science is called a chapter of its own in the comparison, contradicting 4.1 where it shares chapter 5.",
+   "decision": "fixed",
+   "reason": "4.3: the table now places al-Farabi's political science in chapter 5 with fiqh and kalam, and his language row notes he also saw its use to the other sciences; q2 explanation adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-054",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.4; Specification; pp. 127–133, debate date.",
+   "summary": "The Matta–al-Sirafi debate is dated 326/938 throughout.",
+   "decision": "fixed",
+   "reason": "4.4 and the course spec now date the debate 320/932 as usually given, noting that some accounts give a later year such as 326/938, and identify the vizier as Abu al-Fath al-Fadl ibn Ja'far Ibn al-Furat; q1, q5 cloze, q6 model, summary and card updated.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-055",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4; pp. 129–133, logic in colleges.",
+   "summary": "The link from Matta through al-Farabi to later Sunni curricula risks implying acceptance was uniform; the historical controversy includes distinct approaches and objections to different kinds of logic.",
+   "decision": "fixed",
+   "reason": "4.4: added that acceptance of logic was not uniform and no single position is 'the Sunni position', distinguishing Ibn al-Salah's opposition to studying logic, Ibn Taymiyya's critique of definition and syllogism, and those who used it while rejecting its metaphysics; al-Ghazali made it acceptable to 'many' jurists.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-056",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1; pp. 135–140, schools.",
+   "summary": "The checklist of chief, abridgement, commentary, chain, name is treated as a sufficient quantitative test of institutional formation and the disappearance of schools.",
+   "decision": "fixed",
+   "reason": "5.1: the markers are now labelled this course's summary of Melchert's account, not a test he states or applies by counting; survival adds judgeships, patronage, colleges and regional politics (Zahiris in al-Andalus); worked verdict is now a cautious argument, not a count.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-057",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1; pp. 135–140, ancient schools.",
+   "summary": "Schacht's regional schools model and Hallaq's construction of authority are condensed into a general account without showing the contested nature of the regional-to-personal schema and Sunni jurisprudential self-understanding.",
+   "decision": "fixed",
+   "reason": "5.1: Schacht's regional-schools model is now a debated reconstruction, with Motzki and Dutton named as critics (sources added) and the Sunni jurists' self-understanding stated; Hallaq's 'construction' is glossed as elaboration that does not imply the founder's teaching was invented.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-058",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2; pp. 142–147, legal texts.",
+   "summary": "Abridgements are said to fix the preferred doctrine, but a mukhtasar may transmit earlier views or preserve disagreement; commentaries and later tarjih may alter what is relied upon.",
+   "decision": "fixed",
+   "reason": "5.2: the abridgement now 'signals' a preferred opinion rather than fixing doctrine; a paragraph distinguishes teaching text, signalled preference and later relied-on doctrine (tarjih, mu'tamad), with al-Nawawi's corrections of al-Rafi'i as the cited example; model, mistake, summary and course glossary adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-059",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.2; pp. 143–147, preface reading.",
+   "summary": "The al-Subki preface reading objective is not met by a vague commonly summarised paragraph with check the wording in your edition, and the source block instead summarizes al-Nawawi.",
+   "decision": "fixed",
+   "reason": "Partial: the vague 'as commonly summarised ... check the wording' account of al-Subki's preface is removed; the lesson now says it does not summarise that preface, sends the learner to read it in the named edition or a free digital text with the checklist, and keeps al-Nawawi's preface as a separate example. An actual al-Subki excerpt was not supplied because its wording could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-060",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3; pp. 149–154, Sunni theological schools.",
+   "summary": "Ash'ari and Maturidi networks are covered but Athari/traditionalist theology is not given a comparable account of transmission.",
+   "decision": "fixed",
+   "reason": "5.3: added a section on traditionalist (Athari) theology and its transmission (Ahmad ibn Hanbal; creeds handed on with chains: al-Barbahari, Ibn Batta, al-Lalaka'i, Ibn Qudama; Ibn Abi Ya'la's Tabaqat al-hanabila), distinguishing Hanbali law from traditionalist theology, with sources added (Abrahamov, Ibn Abi Ya'la) and no ranking; the three traditions are described as not rigidly bounded; summary updated.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-061",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3; pp. 149–154, Ash'ari chain.",
+   "summary": "Generational grouping from al-Ash'ari via Ibn Mujahid and al-Bahili to later theologians can be read as a direct chain, though each individual relation needs its own source and some were not direct.",
+   "decision": "fixed",
+   "reason": "5.3: the Ash'ari line is now a sequence of generations, not one chain; the text says which links are reported direct relations and that each needs its own source, and that the Tabyin's generation lists are memory, not proof of teaching; worked example and q6 model adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-062",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3; pp. 150–154, Sufi chain.",
+   "summary": "The blessing passed by silsila is stated as a feature in the narrator's voice; mystical transmission claims and retrospective chains require clear distinction from verifiable teacher relationships.",
+   "decision": "fixed",
+   "reason": "5.3: the silsila and its blessing are now described 'as Sufi traditions understand it'; a paragraph separates attested teacher relations, claimed initiations and retrospective early links, and notes Sunni differences over some practices of the orders; table, summary and q6 model adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-063",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4; pp. 156–161, createdness of Qur'an.",
+   "summary": "The wording uncreated speech of God which became the Sunni position can suggest that the Sunni belief originated after the trial.",
+   "decision": "fixed",
+   "reason": "5.4: the positions are restated: Ahmad and the traditionists defended the Qur'an as God's uncreated speech, which Sunni scholars hold to be the belief of the early community, not a doctrine born of the trial; al-Mutawakkil changed state policy (ceased coercion), and the traditionists' position gained public standing.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-064",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4; pp. 156–161, end of mihna.",
+   "summary": "About 234/848 is used as a single endpoint.",
+   "decision": "fixed",
+   "reason": "5.4: the end is now 'about 234/848-849', a reversal and a process over several years with later dismissals and rehabilitation; course spec objective kept, timeline, opening, q6 model, summary and card adjusted; the 'check in Bosworth and Hurvitz' placeholder replaced by an instruction to record each date with its source.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-065",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4; pp. 158–161, source status.",
+   "summary": "Al-Tabari's preserved letters are treated as the state's own documentary evidence, and family accounts of flogging are called documented without distinguishing surviving originals, copied text and later narration.",
+   "decision": "fixed",
+   "reason": "5.4: al-Tabari's letters are now copies made some eighty years later, the originals lost; the worked example grades the order, the flogging, the date and the execution separately (probable / possible), with Salih's and Hanbal ibn Ishaq's accounts described as close but partisan.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-066",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1; pp. 163–168, origin of madrasa.",
+   "summary": "The mosque–hostel–college progression is taught as a sequence of what was missing and what the madrasa supplied; it is a debated model associated with Makdisi rather than a necessary trajectory.",
+   "decision": "fixed",
+   "reason": "6.1: the mosque, masjid-khan, madrasa sequence is now attributed to Makdisi as a debated reconstruction; the text notes that the institutions coexisted, mosques stayed the main teaching place in many cities, and other endowed institutions also paid teachers; the Khurasan colleges are called the earliest documented, not the origin.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-067",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2; pp. 170–175, Nizamiyya network.",
+   "summary": "The list of Nizamiyyas across cities and the founding motives are stated broadly without individual foundation evidence; the opening anecdote is given only by year.",
+   "decision": "fixed",
+   "reason": "Partial: 6.2 now says the Nizamiyyas are reported in many cities with evidence that differs (Baghdad and Nishapur well attested, others later or brief), that each needs its own source, and that they were separate foundations with their own endowments, not a centrally run system; the opening story is tied to Ibn al-Athir's entry for 459. No page of Richards's translation was added, since none could be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-068",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2; pp. 171–175, college timeline.",
+   "summary": "Worked map examples leave dates of Nur al-Din's Dar al-Hadith and Salah al-Din's Cairo college as check the date.",
+   "decision": "fixed",
+   "reason": "Partial: the 'check the date' placeholders in 6.2 are removed; the worked timeline now gives the century where the course has only that, says the year is to be taken from al-Nu'aymi or al-Maqrizi, marks the Dar al-hadith as a hadith college, not a law madrasa, and grades each date by its source. The course spec no longer promises twelve colleges; it now asks for the colleges named in 6.1 and 6.2, each with its source. Exact founding years were not added because they could not be verified here.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-069",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.3; pp. 179–180, composed waqf deed.",
+   "summary": "The Arabic and translation put ten dirhams and two ratls of bread each day for each of twenty residents; this yields 6,000 dirhams per 30 days for residents versus 100/month professor, an implausible teaching example and inconsistent with expected stipend hierarchy.",
+   "decision": "fixed",
+   "reason": "6.3: the composed deed now sets the jurists' money by the month and the bread by the day in both the Arabic and the English ('ten dirhams each month and two ratls of bread each day'); the worked example gives the monthly total (200 dirhams for the twenty, against the professor's 100), notes the figures are invented, and the source note says the ratl varied by city. Since the passage is the course's own composed text, not a source quotation, the Arabic was corrected.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-070",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3; pp. 179–182, what deed leaves to custom.",
+   "summary": "Absence of books, hours or methods from an invented excerpt is treated as proof they were left to custom.",
+   "decision": "fixed",
+   "reason": "6.3: a 'typical' deed now leaves things to custom; the lesson says deeds vary and some name books or hours, and that what an excerpt omits is 'not stated', not proof of being left to custom; objectives, worked step 6, cards and summary use the same wording, and the course spec objective was aligned.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-071",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4; pp. 184–189, institutional debate.",
+   "summary": "Makdisi's doctorate analogy risks implying institutional degrees equivalent to modern credentials; the opposing views are simplified into buildings versus people.",
+   "decision": "fixed",
+   "reason": "6.4: the doctorate comparison is now labelled Makdisi's analogy, with the licence described as a personal authorisation by a teacher, not an institutional degree or modern credential; a paragraph compares the three historians' scope and evidence (place, period, kind of source) and says 'buildings versus people' flattens them; Berkey's 'setting, not system' is marked as the course's words.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-072",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4; pp. 184–189, women.",
+   "summary": "Women's transmission is framed as proof learning was personal rather than institutional; women could participate in endowed settings as transmitters, patrons and attendees without conventional officeholding.",
+   "decision": "fixed",
+   "reason": "6.4: women's transmission now 'fits' the personal view but is not proof against the institutional one; the lesson notes women as hearers in endowed settings, founders and heads of endowed hostels (Berkey), and asks the learner to keep attendance, licence, teaching, formal post and patronage apart; worked step 7, q7 model and card adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-073",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1; pp. 191–196, library sizes.",
+   "summary": "The Cordoba 400,000-volume claim and catalogue dimensions are attributed only generically to later Andalusian writers, despite the lesson's rule for quoting numerical claims with named sources.",
+   "decision": "fixed",
+   "reason": "Partial: 7.1 now names the transmitters as Wasserstein traces them (the 400,000 figure in later historians such as Ibn Khaldun; the catalogue figure back to Ibn Hazm citing the library's keeper), corrects the unit to 44 fascicles (kurrasa) of twenty leaves, notes variants, and keeps Wasserstein's caution; the q6 model matches. Passage locators in Ibn Hazm or al-Maqqari were not added, since they could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-074",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1; pp. 192–196, Fatimid library.",
+   "summary": "Dar al-'ilm is described as a library with public teaching but the Isma'ili Fatimid political/doctrinal setting must be explicit and differentiated from Sunni madrasa transmission.",
+   "decision": "fixed",
+   "reason": "7.1 now states that the Fatimids were an Isma'ili Shi'i dynasty with a religious mission and its sessions of wisdom, distinguishes the Dar al-'ilm's public library services from mission instruction, attributes the differing views on how closely they were linked, and notes it was a different institution from the Sunni law college and not part of Sunni chains; summary labels it an Isma'ili caliph's foundation.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-075",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2; pp. 198–203, Ashrafiyya catalogue.",
+   "summary": "The crucial shelfmark is left as check in Hirschler even though the exact edition is known.",
+   "decision": "fixed",
+   "reason": "Partial: 7.2 now identifies the catalogue's manuscript as Istanbul, Suleymaniye Library, Fatih 5433, as Hirschler identifies it, one of several texts in the volume, and the 'check' placeholders for the shelfmark and the count are removed. The folio range and ten numbered entries were not added: the folios could not be verified, and the entries are left to Hirschler's numbered edition, which the worked example now says the course does not reproduce.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-076",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2; pp. 198–203, catalogue organization.",
+   "summary": "The summary of entries stresses alphabetical order and juxtaposition; the classification system also used size and thematic organization, essential to spatial and retrieval reconstruction.",
+   "decision": "fixed",
+   "reason": "7.2: the arrangement is now three parameters (first letter of the title, format kept apart within a letter, and subject for some groups) explained as aids to shelving and finding and as a way to reconstruct the room, with the exact sections left to Hirschler's analysis; holdings are separated from readership throughout.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-077",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3; pp. 207–210, worked manuscript example.",
+   "summary": "An undated crossed-out ownership note is placed before a 680 AH reading note by hand and position even though no palaeographic evidence is provided; undated endowment is placed after 750 and Damascus-to-Cairo movement inferred from institution alone.",
+   "decision": "fixed",
+   "reason": "7.3: undated notes are now placed only by overlapping writing, a named earlier owner, a dated hand or known lives, with position and striking out treated as hints and the order otherwise 'undetermined'; the worked example leaves the crossed-out note and the endowment unordered, records the endowment's destination rather than a demonstrated move, and keeps the 680 reader as reader only; q4 items, q7 model, summary and a new common mistake follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-078",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.4; pp. 212–217, Baghdad books.",
+   "summary": "The table explicitly leaves what Juzjani and Ibn Kathir say about libraries to check, while the teaching draws distinctions about early and late narratives of books in the river.",
+   "decision": "fixed",
+   "reason": "Partial: 7.4's source table no longer says 'check'; it now says the course does not summarise what Juzjani, Rashid al-Din, al-Yunini, al-Dhahabi and Ibn Kathir say of books, and asks for each author's statement with its page, or 'nothing found' with the pages searched, so silence is verified rather than assumed; the Tigris image is described as not yet located by the course, its first appearance being part of the task; the Ibn Kathir passage is labelled a course summary. Actual passages were not supplied, since they could not be verified here.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-079",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4; pp. 213–217, survival.",
+   "summary": "Manuscripts surviving today and some bearing post-1258 Baghdad notes are claimed without any shelfmark; Biran's evidence is central to the workshop.",
+   "decision": "fixed",
+   "reason": "Partial: 7.4 now distinguishes the survival of works written before 1258 from the survival of a particular Baghdad copy, which needs a manuscript with notes placing it in Baghdad after 1258, and says the course gives no shelfmark: the learner takes one from Biran's notes with its catalogue reference and dated note. No shelfmark was added, since none could be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-080",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.1; pp. 219–224, general licence.",
+   "summary": "The lesson says Ibn al-Salah was cautious about general licences and some accepted them without precise citation or named positions; this blurs his detailed categories and his reservations about particular forms.",
+   "decision": "fixed",
+   "reason": "Partial: 8.1's table now follows Ibn al-Salah's seven kinds, separating the undefined-group (general) licence, unknown person or material, the unborn alone versus appended to a living licensee, material not yet received, and the licence of a licence; his caution is said to concern the general licence and some other kinds, and the learner is told to take the formulas and the named scholars on each side from his chapter. The proponents and critics are not named in the lesson, since the names could not be checked against his text; no course verdict is given.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-081",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1; pp. 220–224, weak links.",
+   "summary": "A general or distant licence is called a weak link, conflating strength of documentary attestation with scope of authorization and social closeness.",
+   "decision": "fixed",
+   "reason": "8.1 now separates the relation a licence shows (authorisation, sometimes personal study) from how well the licence itself is attested: a genuine licence sent by letter is strongly documented as an authorisation but shows no meeting. c2 categories are rewritten (authorisation and study / authorisation and contact without study / authorisation without personal contact), and worked step 7, q6 model and the later-centuries paragraph follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-082",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2; pp. 226–231, children.",
+   "summary": "The synthetic certificate describes a child in his second year, but the model calls him aged two; in second year normally means one completed year, not necessarily age two.",
+   "decision": "fixed",
+   "reason": "8.2: the ordinal ages are kept as written and explained: 'in his fifth year' is four completed years (between four and five), 'in his second year' one completed year (between one and two); the glossary row, the passage glossary and worked step 4 say so, and the export row in 12.2 now quotes 'in his second year' instead of 'aged two'.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-083",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2; pp. 225–231, co-presence.",
+   "summary": "A certificate is said to list all hearers; some omit people, group them or record partial attendance.",
+   "decision": "fixed",
+   "reason": "8.2: a certificate now lists the hearers it records, not always a complete roll (grouped or omitted people, partial attendance), and the lesson separates the session date, the writing of the certificate and any later confirmation or copy; the closing note, licence step, q6 model, summary and 12.4 q1 explanation were adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-084",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3; pp. 233–238, journey.",
+   "summary": "The objective is to map a scholar's journey from his own teacher record, but broad itinerary from al-Silafi is given without specific entry dates or route evidence; listed teachers may have been met elsewhere or licensed remotely.",
+   "decision": "fixed",
+   "reason": "Partial: 8.3 now says the course does not reproduce al-Silafi's entries and asks for several from the edition, with entry number, place of hearing and date; a place in an entry may be the meeting place or the person's home town; licences by letter are kept apart from visits; routes and orders not fixed by evidence are marked undetermined. Actual entries were not supplied, since none could be verified here.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-085",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3; pp. 233–238, women and travel.",
+   "summary": "Women travelled less often than men is a broad empirical claim that may reflect survival and record bias, and needs scope and data.",
+   "decision": "fixed",
+   "reason": "8.3: 'women travelled less often' is now 'fewer journeys are recorded for women' in the sources these studies use, with a note that this reflects a record mostly written by men about men, is not a measured frequency, and varies by period and region.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-086",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.4; pp. 240–245, synthetic dataset.",
+   "summary": "The network description lists 5 and 7 under father and daughter, but Yahya ibn Mahmud is explicitly son of entry 5.",
+   "decision": "fixed",
+   "reason": "8.4: the families line now reads father and son (1 and 4, 5 and 7), father and daughter (3 and 6, 4 and 9); 'three generations' is gone, and the network is described by graph layers counted by the shortest chain of teaching, explicitly distinguished from biological generations (entry 7 is entry 5's son yet studied with entry 2); a full edge list of the eleven named and two unidentified links, with the entries that state each, is added; q3 match and q7 model use 'layer'.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-087",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4; pp. 241–245, synthetic network.",
+   "summary": "Lesson labels same-city/time inference do not enter, whereas 1.4 says possible and 12.4 calls co-residence alone unsupported for influence.",
+   "decision": "fixed",
+   "reason": "Reconciled across the course: 1.4 now says co-location is an opportunity, not a link; 8.4 keeps such inferences out of the link set in a separate list of questions with relation-specific tests (a verb of study, a certificate naming both); 12.4 now grades a specific reading event with only co-location as unsupported, with the opportunity noted beside it.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-088",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1; pp. 247–252, commentary genres.",
+   "summary": "Hashiya is defined rigidly as gloss on commentary and base texts as necessarily condensed; format alone cannot determine genre.",
+   "decision": "fixed",
+   "reason": "Partial: 9.1 now defines the genres as relations of dependence, not size or layout: a base text is one others comment on and some are long (al-Sakkaki's Miftah); a gloss may be on a commentary, a base text or another gloss; a commentary may sit in another work's margin; the table, c1 match, q6 model and cards follow, as does the course glossary. Named counterexample editions were not added beyond the Miftah.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-089",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1; pp. 247–252, rhetoric genealogy.",
+   "summary": "The tree of Sakkaki–Qazwini–Taftazani–Jurjani is useful but gives no precise Kashf entries and does not identify the verse adaptation or later glosses.",
+   "decision": "fixed",
+   "reason": "Partial: 9.1 now names a versification of the Talkhis (al-Suyuti's 'Uqud al-juman), asks for each link to be labelled abridgement, commentary, gloss or versification, records the variant death date for al-Taftazani (792/1390 or 791/1389), and asks the learner to cite the Kashf entry by volume and column in the edition used. Exact Kashf page numbers were not added, since they could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-090",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2; pp. 254–259, decline historiography.",
+   "summary": "The older thesis of closed ijtihad and intellectual stagnation is treated as a single doctrine; juristic continuity, philosophical innovation and scientific production have different evidentiary histories.",
+   "decision": "fixed",
+   "reason": "Partial: 9.2 now presents the older thesis as a cluster of separate claims (law, genres, philosophy and science), each with its own history; adds Schacht's Introduction to Islamic Law as a named advocate for the law claim beside Gibb and Bowen, and notes that taqlid is a reasoned practice, not stagnation. Page-level quotations were not added.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-091",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2; pp. 255–259, theology example.",
+   "summary": "The demand to know proofs of creed is described generically for Sanusi and later Maghribi scholars; Sunni discussions of a muqallid's faith are nuanced and distinct from historical transmission.",
+   "decision": "fixed",
+   "reason": "9.2: the theology example is now attributed to El-Rouayheb's account and separates three questions Sunni scholars answered differently (a duty to examine proofs, the validity of the muqallid's faith, which many upheld, and how much proof to teach), with the lesson taking no position.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-092",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.3; pp. 261–266, comparative curriculum.",
+   "summary": "The West African mahdara, Al-Azhar, Ottoman medrese and Dars-i Nizami are compared as four stable regional curricula across different centuries, with claims such as shared primer recognized everywhere.",
+   "decision": "fixed",
+   "reason": "Partial: 9.3 now treats the four curricula as particular sources of a date, place and kind (prescribed or reconstructed), not stable regional systems; corrects the shared-grammar claim (West Africa and the Arab lands begin with the Ajurrumiyya and Alfiyya; the Ottoman and Indian lists with Ibn al-Hajib's Kafiya and al-Jami's commentary); limits the shared-primer claims to where the primer was taught; the worked example, c2, q2, q6/q7 models, summary and card follow. Actual dated source lists were not reproduced.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-093",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3; pp. 261–266, West African evidence.",
+   "summary": "The wider Sahel and Mauritanian mahdara are treated together; Eickelman's work on Moroccan learning is not direct evidence for all West African contexts.",
+   "decision": "fixed",
+   "reason": "9.3: the West African entry now attributes the core curriculum to Hall and Stewart's book lists and library inventories, tells the learner to take dates and regions from their chapter, distinguishes the Mauritanian mahdara from the wider Sahel, and labels Eickelman's Moroccan study a comparison from a neighbouring tradition, not evidence for West Africa.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-094",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4; pp. 268–273, book journey.",
+   "summary": "The exercise claims to trace a primer from Fez to three regions but largely establishes presence of titles in different regions, not transmission routes or intermediate links.",
+   "decision": "fixed",
+   "reason": "9.4 now separates presence (a commentary, copy, list or survey in a place) from route, which needs its own evidence; West Africa and Southeast Asia are documented for presence with routes unknown and hypotheses recorded separately; no arrow from Fez is drawn; c2 and q4 categories, worked example, q6/q7 models follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-095",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4; pp. 268–273, bibliographic details.",
+   "summary": "Several commentary titles and regional teaching claims are given without exact entries or dated examples; Kashf cannot attest post-seventeenth-century Ahmad Zayni Dahlan's commentary.",
+   "decision": "fixed",
+   "reason": "Partial: 9.4 now says Hajji Khalifa's Kashf can attest only works before about 1650 and that later works such as Dahlan's commentary are attested from Brockelmann's supplement, printed editions and manuscript catalogues, each with its reference. Exact entry numbers were not added, since they could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-096",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1; pp. 275–280, Toledo and Latin.",
+   "summary": "The link from translation to university use groups Paris, Oxford, Bologna and Montpellier together.",
+   "decision": "fixed",
+   "reason": "Partial: 10.1 now distinguishes universities and fields: at Paris, Aristotle's natural works were forbidden in 1210 and 1215 before the arts statutes of 1255 prescribed them, while Oxford had no such ban; Aristotle was read first from Arabic and then increasingly in direct Greek-Latin versions (William of Moerbeke); medical set texts varied by school; for any one university, the learner is told to cite its own statutes. Statute texts were not quoted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-097",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1; pp. 275–280, translation exercise.",
+   "summary": "Gerard's associates' list is invoked for the Canon but no numbered entry or source text is supplied; the over-seventy count needs exact list scope.",
+   "decision": "fixed",
+   "reason": "Partial: 10.1 now gives Gerard's list as 'some seventy items as Burnett edits it', notes that some are revisions and some attributions uncertain, and asks for items to be cited from Burnett's edition; summary, model and card follow. No excerpt of the Vita or page was added, since none could be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-098",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2; pp. 282–287, Judaeo-Arabic.",
+   "summary": "From the tenth century Jews wrote in Arabic usually Hebrew letters can read as origin date and universal script convention, though Judeo-Arabic writing and Arabic-script Jewish writing have varied histories.",
+   "decision": "fixed",
+   "reason": "10.2: Judaeo-Arabic is now described as having earlier roots and flourishing from the tenth century, mostly in Hebrew letters but with script varying (some Jewish writing in Arabic script, copies in either), and the learner records language and script of the copy used; q6 model follows.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-099",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.2; pp. 284–287, transmission chain.",
+   "summary": "The worked example uses a generic Ibn Rushd commentary, a Jewish scholar such as Jacob Mantino and a Venice edition dated 1550–52, yet marks every step documented.",
+   "decision": "fixed",
+   "reason": "10.2's worked chain is now labelled illustrative, a model of the kind of route, not the history of one named commentary, so no step is documented; step 7 lists what would document a real chain (Arabic manuscript or its loss, Hebrew colophon and dates, Latin preface, printed edition's statement of source); the Venice edition is noted to include Latin versions made directly from Arabic as well. No specific commentary's witnesses were named, since they could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-100",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3; pp. 289–294, Persian Sufism.",
+   "summary": "Kashf al-mahjub is called the oldest Persian treatise on Sufism; this needs the qualifier surviving and comparison with earlier Persian writings/translations.",
+   "decision": "fixed",
+   "reason": "10.3: the Kashf al-mahjub is now 'among the earliest surviving substantial Persian manuals of Sufism', with Nicholson's 'oldest' quoted as his title; Bal'ami's Tarikhnama is 'among the earliest surviving works of Persian prose history' in the model; the card question was reworded. Language roles are presented as tendencies by audience, genre and field.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-101",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3; pp. 290–294, Ottoman fatwas.",
+   "summary": "Ebussuud's Turkish fatwas and Arabic learned works are presented as a simple binary; legal writing and advice varied in genre, language and audience.",
+   "decision": "fixed",
+   "reason": "Partial: 10.3 now says many of Ebussuud's fatwas survive in Turkish while his learned works (such as his Qur'an commentary) were in Arabic, calls this a documented historical practice, not a rule for issuing fatwas, and not a simple binary, with language following genre and audience; the learner cites Imber's examples. Specific Imber page examples were not added.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-102",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4; pp. 296–301, influence claims.",
+   "summary": "Claim 3 about Copernicus using a device is graded probable based on uncertain transmission route; use of a mathematically equivalent device and historical borrowing are distinct propositions.",
+   "decision": "fixed",
+   "reason": "10.4 now splits claim 3 into four propositions graded separately (mathematical equivalence and al-Tusi's priority documented; a particular route possible; derivation probable in Ragep's and Saliba's argument and contested); claim 5 separates being read and cited (documented) from centrality, which rests on the Averroism debates and the condemnations of 1270 and 1277; c2 explanations, worked steps, summary and card follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-103",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4; pp. 297–301, Dante.",
+   "summary": "Brunetto Latini's embassy to Alfonso X's court is used as a plausible route without noting it predates the 1264 translation (his embassy was 1260).",
+   "decision": "fixed",
+   "reason": "10.4 now notes that Brunetto Latini's embassy to Alfonso X was in 1260, four years before the Latin and French Liber scalae of 1264, so it cannot be a route for it; the worked example separates availability in Europe from a route to Dante, grades 'modelled on' as unsupported as stated, and the narrower claim that Dante may have known it as a possible hypothesis; summary and q4 explanation follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-104",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1; pp. 303–308, print chronology.",
+   "summary": "Print in Arabic script is framed as coming late; early Arabic-script block printing and European Arabic type printing should be distinguished from wide Muslim adoption of movable type.",
+   "decision": "fixed",
+   "reason": "11.1 now defines what came 'late': not printing as such (block-printed Arabic amulets, tarsh, in medieval Egypt; Arabic movable type in Italy from 1514) but the adoption of movable type by Muslim-run state and commercial presses for books in Arabic script; the timeline adds a block-printing row, and lithography stays as a separate later technique.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-105",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1; pp. 304–308, licence.",
+   "summary": "The fatwa and government licence are conflated in the statement that the chief mufti allowed nonreligious books.",
+   "decision": "fixed",
+   "reason": "11.1 now separates the sultan's imperial order (ferman), which gave the licence and set its conditions including the exclusion of religious works, from the fatwa of the chief mufti Yenisehirli Abdullah Efendi, a religious opinion that printing such books was permissible; both are to be cited from the first book, where they were printed, or Murphy's translation; q1 explanation and card follow. The caution about the alleged 1485 ban is kept.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-106",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2; pp. 310–315, early print.",
+   "summary": "Bulaq examples lump Muqaddima and History from 1857 together, and Nights 1835 is placed under from mid-century.",
+   "decision": "fixed",
+   "reason": "11.2 now separates the Bulaq editions with their dates: the Thousand and One Nights (1835), the stand-alone Muqaddima (1274/1857) and the full Kitab al-'Ibar with the Muqaddima as its first volume (1284/1867), the Aghani (1868), Lisan al-'Arab (1882-90); each is identified by its own title page and closing note; the q6 model now begins 'from 1835'.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-107",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2; pp. 311–315, textual editing.",
+   "summary": "The example contrasts the Bulaq/Calcutta Nights with Mahdi's earliest-manuscript edition but does not identify which Calcutta edition or specific manuscript and textual differences.",
+   "decision": "fixed",
+   "reason": "Partial: 11.2 now distinguishes the first Calcutta edition (1814-18, first two hundred nights), Bulaq (1835) and the second Calcutta edition (1839-42) of a late Egyptian recension, and Mahdi's 1984 edition based mainly on the oldest manuscript, the Syrian copy once owned by Galland; it says Mahdi's edition shows an earlier stage, not a single original, and asks the learner to compare one story with page references. A concrete variant was not quoted, since it could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-108",
+   "severity": "high",
+   "location": "Module 11, Lesson 11.3; Specification, pp. 317–322 and 12.4 timeline.",
+   "summary": "The Muhammadan Anglo-Oriental College is said to be founded 1875.",
+   "decision": "fixed",
+   "reason": "Aligarh is now dated as a school opened in 1875 that became the Muhammadan Anglo-Oriental College in 1877 (university 1920) in 11.3's opening, objectives, section heading, text, q1 prompt, q5 cloze, q6 model, summary and card, in the course spec objective for 11.3, and in the 12.4 timeline.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-109",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3; Specification, pp. 318–322 and 12.4.",
+   "summary": "Al-Manar publication is dated 1898–1935 without qualification.",
+   "decision": "fixed",
+   "reason": "Al-Manar is now 'edited by Rida from 1898 until his death in 1935, with later issues irregularly to 1940' in 11.3 (source citation, opening, objective, section, q5 cloze, q7 model, summary, card), in the course spec and in the 12.4 timeline and cloze.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-110",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3; pp. 317–322, reformist schools.",
+   "summary": "Deoband, Aligarh and Al-Manar are described mainly through educational format, without sufficient differentiation of their intellectual orientations.",
+   "decision": "fixed",
+   "reason": "11.3 now gives brief neutral labels (Deoband, a Hanafi scholarly movement of reform with emphasis on hadith; Aligarh, a modernist project of educational reform; al-Manar, the reformist project of Rida and his circle), says Sunni scholars judged each differently, and that their influence is historical, not an endorsement; the course takes no position.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-111",
+   "severity": "high",
+   "location": "Module 11, Lesson 11.4; pp. 326–329, digital quotation worked example.",
+   "summary": "The earliest candidate source is identified by ordering authors by death dates.",
+   "decision": "fixed",
+   "reason": "11.4's worked example now orders the works by securely dated composition, not death dates, compares wording and variants, and leaves direction unresolved where the evidence does not show dependence, allowing for a lost or unsearched common source; the certainty step says the earliest securely dated occurrence found is not necessarily the source of the others.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-112",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4; pp. 323–329, database methods.",
+   "summary": "Claims about database functions and corpus coverage are general; the worked quotation is unnamed and thus not reproducible.",
+   "decision": "fixed",
+   "reason": "Partial: 11.4 now labels the worked quotation a model case and asks the learner to record corpus release, text identifier, edition and page for real searches and to log every query; the false-precision paragraph now says a well-designed schema can hold ranges, approximate dates or competing assertions, so the fault lies in modelling, not in fields. A concrete real query and text ID were not supplied.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-113",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.1; pp. 331–336, graph schema.",
+   "summary": "The course's documented/probable/possible rubric repeats conflation of source attestation and truth.",
+   "decision": "fixed",
+   "reason": "12.1 now models a link as a relation supported by one or more assertions, each with source and locator, quoted words or summary, the relation in its own terms, evidence type, date, certainty (lesson 1.4's revised rubric, with contradicted flagged separately), contrary evidence and a synthetic flag; several assertions may support or oppose one relation, and the overall grade is a recorded judgment; the certainty level grades evidence, not truth; q7 model, summary and 12.2's export follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-114",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1; pp. 333–336, name resolution.",
+   "summary": "The synthetic entry mentions a work called the Talkhis but the graph immediately identifies it as Talkhis al-Miftah; multiple works share that title.",
+   "decision": "fixed",
+   "reason": "12.1's worked example now records the work as 'the Talkhis' as the entry writes it, notes that several works bear the title, and records identification with al-Qazwini's Talkhis al-Miftah as a candidate with its reason, graded possible until the copy or another source settles it.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-115",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.2; pp. 338–343, twenty nodes.",
+   "summary": "The table categorizes a reading session as institution (4) although it is an event, and mixes unidentified juz' with named work.",
+   "decision": "fixed",
+   "reason": "12.2's node table now has three institutions and a separate event node (the session of Shawwal 675, located in the Salihiyya), marks the juz' as an unidentified work and the certificate's manuscript as having no shelfmark because it is composed, says Source B's 'Yusuf al-Halabi' is a name form, not a node, and states that the count is twenty before and after identity decisions because nothing is merged; 12.1 now has edition and event node kinds to match.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-116",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.2; pp. 339–343, certainty and identity.",
+   "summary": "The course suggests merging two manuscripts based on a probable match and says catalogue establishes a copy relation as documented while elsewhere catalogue-only is possible.",
+   "decision": "fixed",
+   "reason": "12.2: the two copies are no longer merged; they stay separate nodes joined by a 'possibly the same as' assertion, graded probable at most, so each keeps its provenance; Source D is a catalogue description, so 'is a copy of', 'copied', 'owned' and 'endowed' are possible until the colophon or notes are seen (worked step 2 corrected), and every assertion carries a synthetic flag; export table, q6 model, mistake and summary follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-117",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3; pp. 345–350, narrative audit.",
+   "summary": "The sentence-level audit treats a supporting graph row as sufficient for narrative certainty, but some rows depend on unresolved identities, synthetic sources, or indirect catalogue records.",
+   "decision": "fixed",
+   "reason": "12.3's audit now has a step that looks behind each row (source named, kind of source, whether composed, whether it depends on an unresolved identity) and matches wording to the weakest step; graph-supported claims are distinguished from historical facts and the whole narrative is labelled a simulation, including the q6 model.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-118",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3; pp. 347–350, source independence.",
+   "summary": "The narrative's two later entries are described as agreeing on Yusuf's study, but distinct texts/authors do not ensure independence; in the synthetic case the authorial relationship is unspecified.",
+   "decision": "fixed",
+   "reason": "12.3: the two later entries are no longer treated as independent; the fix sentence and the q6 model say their independence is not known, so agreement does not raise the link above possible; the probable wording row now reads 'two independent sources agree that' (also in the c1 match), and 12.2's entry section was changed the same way.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-119",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.4; pp. 352–357, cumulative review.",
+   "summary": "Unseen claim 2 labels two dictionaries by different authors as probable and independent; different authors can copy each other, as 1.2 explicitly teaches.",
+   "decision": "fixed",
+   "reason": "12.4: claim 2's evidence now states that the two dictionaries are shown to be independent (neither uses the other; different informants), and the answer notes that with independence unknown the grade would stay possible; the c2 item and explanation say different authors alone would not show independence; all five claims are labelled hypothetical.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-120",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4; pp. 353–357, cumulative review.",
+   "summary": "The worked claim about a Leiden Talkhis manuscript read in Azhar uses copying in Cairo as opportunity only, but the scheme elsewhere allows possible based on co-location.",
+   "decision": "fixed",
+   "reason": "12.4's worked example is now explicitly hypothetical (a Talkhis manuscript in a European library, no real manuscript meant; the Leiden reference is removed), and the specific reading event with only co-location is graded unsupported as stated, with the opportunity recorded beside it. No genuine source was supplied for this unseen item.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-121",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4; pp. 352–357, cumulative review.",
+   "summary": "The timeline and unseen document answers appear immediately beside prompts; the lesson refers to three parts although it has five.",
+   "decision": "fixed",
+   "reason": "12.4 now says it has five parts and numbers them; the answers to parts 3 and 5 are moved after part 5 under their own heading with a self-assessment grid keyed to outcomes and modules; the timeline separates Aligarh's school (1875) and college (1877) and gives al-Manar as edited by Rida 1898-1935 with later issues to 1940; the q5 cloze now says Rida edited al-Manar until his death in 1935.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-001",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1; pp. 136–137, Makdisi and source list.",
+   "summary": "The guild article is cited under a shortened title, and its argument about medieval English Inns of Court is not identified.",
+   "decision": "fixed",
+   "reason": "5.1: the Makdisi article now has its full title (... An Inquiry into the Origins of the Inns of Court), and the text separates his guild analogy from his hypothesis of transmission to the Inns of Court, which he acknowledged lacked direct evidence.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-002",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1; pp. 137–140, belonging and model answers.",
+   "summary": "The description of school affiliation makes licensing, adopting a school nisba and posthumous inclusion appear to be sequential universal markers of belonging.",
+   "decision": "fixed",
+   "reason": "5.1: school belonging is now described by possible indicators, none required and in no fixed order; it notes many affiliated jurists used no school nisba and that al-Shafi'i's own nisba is ancestral (from Shafi'), and gives al-Shirazi's placement of jurists by the compiler's judgment as an example.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-003",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2; pp. 142–147, abridging the commentary and worked example.",
+   "summary": "The lesson names al-Nawawi's Minhaj as an abridgement of another unnamed work by al-Rafi'i.",
+   "decision": "fixed",
+   "reason": "Partial: 5.2 now names al-Rafi'i's al-Muharrar as the work al-Nawawi abridged as Minhaj al-talibin, and adds al-Ghazali's al-Wajiz (chapter on the prayer of the traveller) to the sources; no edition with pages was added for al-Wajiz or al-Muharrar. The task stays historical, with a caution against drawing a ruling.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-004",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3; pp. 149–151, grammatical schools.",
+   "summary": "Grouping Khalil–Sibawayh–Mubarrad and Kisai–Farra–Thalab as chains risks supplying a lineage without intermediate teachers.",
+   "decision": "fixed",
+   "reason": "5.3: the grammarian lists are now affiliations, not chains: al-Khalil to Sibawayh and al-Kisa'i to al-Farra' are named as reported teacher links, al-Mubarrad and Tha'lab are said not to be direct students in those lines, and the learner records affiliation separately from teacher links.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-005",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4; pp. 155–161, source list, chronology, worked claim 3.",
+   "summary": "The only listed al-Tabari English volume, 32, ends with al-Ma'mun in 218 AH.",
+   "decision": "fixed",
+   "reason": "5.4: added al-Tabari vols. 33 (Bosworth, al-Mu'tasim) and 34 (Kraemer, al-Wathiq and al-Mutawakkil) as sources, noted that vol. 32 ends in 218, and placed Ahmad ibn Nasr's execution under the year 231 in vol. 34; page numbers were not added.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-006",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4; pp. 158–161, worked example claim 5 and c4.",
+   "summary": "The claim that every Baghdad scholar refused is labelled unsupported, although the presented evidence positively contradicts it.",
+   "decision": "fixed",
+   "reason": "5.4: 'every scholar refused' is now 'contradicted', explained as a counterexample refuting a universal claim; q4's category is now 'Unsupported or contradicted' and the summary line adjusted; lesson 1.4 introduces the contradicted flag course-wide.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-007",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1; pp. 163–168, mosque circles and endowment.",
+   "summary": "The assertions that mosque circles were open to anyone and that a patron's gift ended with the patron flatten access arrangements and funding mechanisms.",
+   "decision": "fixed",
+   "reason": "6.1: mosque circles are now described with varied access (public sessions, advanced-only circles, teachers admitting only those they accepted); a circle 'often' ended with its teacher unless a successor took his pillar; a personal gift is distinguished from recurring or endowed support for mosque teaching, and some mosque posts were endowed.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-008",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2; pp. 170–175, source list and first professor.",
+   "summary": "The Nizamiyya's first professor is named al-Shirazi, but the same narrative states Ibn al-Sabbagh taught initially when al-Shirazi did not appear.",
+   "decision": "fixed",
+   "reason": "6.2: the lesson now separates three relations: al-Shirazi as designated professor, Ibn al-Sabbagh as the first to teach (a substitute), and al-Shirazi as the regular professor after; the match item, summary, model and review card now say this. The length of Ibn al-Sabbagh's teaching is left to Ibn al-Athir's entry for 459, as the exact days could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-009",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3; pp. 177–182, posts and model response.",
+   "summary": "The label graduate members working towards a licence applies a modern degree-stage term to resident students without defining it.",
+   "decision": "fixed",
+   "reason": "6.3: 'graduate members' is replaced: Makdisi's comparison of resident law students to modern graduate students is labelled his analytical analogy, not a medieval category, and the plain description 'resident stipendiary law students' (fuqaha', talaba) is used.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-010",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3; pp. 177–178, components of deed.",
+   "summary": "The administrator is presented as managing and paying stipends, with the founder commonly followed by descendants or a judge; the beneficiary and ultimate reversion clauses are listed as if uniform.",
+   "decision": "fixed",
+   "reason": "6.3: the administrator clause now describes several succession arrangements (founder then descendants, the most capable, a named official, an office-holder such as a school's chief judge, a freed slave), separates the nazir, the agents who collect and pay, and the supervising judge, notes other final beneficiaries besides the poor, and tells the learner to extract the actual clause rather than fill from the general list; post table, card and match wording adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-011",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4; pp. 185–189, women and Sayeed.",
+   "summary": "The lesson's chronological account of women transmitters needs to distinguish the type of knowledge (especially hadith) and the evidence of participation from authority to teach law.",
+   "decision": "fixed",
+   "reason": "6.4: Sayeed's subject is now stated as hadith transmission above all; the lesson says hearing, licensing and transmitting hadith are not the same as authority to teach law or give opinions, and asks the learner to record the kind of knowledge and activity for each woman; q7 model and card adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-012",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1; pp. 191–196, palace libraries heading and match c1.",
+   "summary": "Sabur ibn Ardashir's endowed Dar al-'ilm is placed under palace libraries: Baghdad, but the text describes a vizier's endowed library for scholars, not a caliph's palace collection.",
+   "decision": "fixed",
+   "reason": "7.1: the Baghdad heading now separates palace libraries from a vizier's endowed library; Sabur ibn Ardashir's Dar al-'ilm is described as a minister's endowed foundation open to scholars, with different funding and access from palace collections, and the lesson names three kinds to keep apart (palace library, endowed scholarly library, the Fatimid Dar al-'ilm).",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-013",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2; pp. 198–203, holdings and interpretation.",
+   "summary": "The course specification asks what was actually read; the catalogue shows listed holdings, not actual usage, and an individual title may contain several works.",
+   "decision": "fixed",
+   "reason": "7.2: the catalogue is now evidence of what was available, not what was read; the unit of counting (entry, volume or work, with composite volumes) is explained; worked step 7 and the review card name the unit and send evidence of use (reading notes, certificates, loan records) to a separate step; c1 match, q5 cloze and the course spec objective were reworded to 'available to read'.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-014",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3; pp. 206–210, ownership and worked example.",
+   "summary": "The worked example treats ownership notes as documented ownership without first distinguishing a person's name in a note, a formula claiming possession, a sale and a later copy of an earlier ownership inscription.",
+   "decision": "fixed",
+   "reason": "7.3: a paragraph now separates a bare name, a formula claiming possession, a recorded purchase, gift or inheritance, and a later copy of an earlier note; a note records a claim of possession, not legal title, and successive names do not prove a direct transfer; worked step 4, q4 item, q7 model and a new common mistake use 'claimed ownership'.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-015",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4; pp. 212–217, source table and c1.",
+   "summary": "The table identifies al-Yunini, al-Dhahabi and Ibn Kathir collectively as Mamluk historians from the Mongols' enemies, but gives no specific basis for assigning each author's standpoint.",
+   "decision": "fixed",
+   "reason": "7.4: the 'Mamluk historians from the Mongols' enemies' row is replaced by author-by-author recording (date, place, patronage, known sources), with writing in a state at war with the Ilkhanids treated as a fact about setting, not an assumed bias; worked step 3 reworded; Biran's article now cited as JESHO 62, nos. 2-3 (2019), pp. 464-502.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-016",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4; pp. 215–217, other losses and Alexandria.",
+   "summary": "The Alexandria library burning story is dismissed by reference to late sources but no specialist study of that separate episode is listed.",
+   "decision": "fixed",
+   "reason": "7.4 now separates the ancient library's decline in Roman times from the conquest legend, and adds Bernard Lewis's 'The Arab Destruction of the Library of Alexandria: Anatomy of a Myth' (in El-Abbadi and Fathallah, eds, 2008) as the specialist source for its first appearance in writers of the late sixth/twelfth and seventh/thirteenth centuries.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-017",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.1; pp. 219–224, kinds of licence table.",
+   "summary": "Ibn al-Salah's categories are compressed to six, omitting the further type of ijaza for material received by ijaza, and treating licence to an unborn person alone as if identical to adding future children to a licence for an existing named person.",
+   "decision": "fixed",
+   "reason": "Partial: 8.1 now lists seven kinds, adding the licence of what the licensor holds by licence (ijazat al-mujaz) and distinguishing the unborn alone from the unborn appended to a living licensee; the c1 match now says 'licence to the unborn, appended' and adds a 'licence of a licence' pair. Exact Arabic wording from Ibn al-Salah was not added, since it could not be checked here; the learner is sent to his chapter for the formulas and named views.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-018",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1; pp. 221–224, forged and doubtful licences.",
+   "summary": "A licence in a city the licensor never visited is called a clear sign of trouble, even though the lesson teaches permission by correspondence.",
+   "decision": "fixed",
+   "reason": "8.1: the forged-licence check now asks which act the date and place refer to (licensor's writing, licensee's receipt, a later copy); a death before the date is a contradiction; a place the licensor never visited matters only if the licence claims presence or a meeting, not for a licence by correspondence.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-019",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2; pp. 227–231, composed certificate and worked example.",
+   "summary": "The worked example calls the five direct links documented by the certificate and folio even though the text is explicitly invented and no actual folio exists.",
+   "decision": "fixed",
+   "reason": "8.2: worked step 7 now records the five links as from composed certificate C with no real manuscript or folio, documented only if such a certificate were authentic and seen, and says the invented names and links never go into a historical dataset as facts; 12.2 and 12.3 carry a synthetic flag on every assertion from the composed sources.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-020",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3; pp. 233–238, teacher records and c1.",
+   "summary": "The distinction that mashyakha/mu'jam show whom a scholar met and fahrasa/thabat show what he studied is too categorical.",
+   "decision": "fixed",
+   "reason": "8.3: the teacher-register versus text-register distinction is now typical, not exclusive (registers of teachers include distant licensors; text registers may hold biographies); the learner records the mode of each relation, and a teacher's presence in a register does not show a meeting; common mistake, q7 model and cards adjusted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-021",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.3; pp. 235–238, worked journey.",
+   "summary": "Damascus is dated probably between 493 and 500 AH on the basis of a Baghdad session in 493 and the Damascus teacher's death in 500.",
+   "decision": "fixed",
+   "reason": "8.3: the Damascus stage is now 'heard there before 500', with the death date as an upper limit only; 493 is not a lower limit unless the record is chronological or another source dates the visit; the map step shows the order of Isfahan, Baghdad and Damascus as undetermined beyond those limits and routes as unrecorded; the procedure, q4 explanation, q7 model and card follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-022",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4; pp. 240–245, ten entries and graph procedure.",
+   "summary": "Entry 9 has a licence from an unnamed scholar abroad, and entry 3 studied with an unnamed jurist.",
+   "decision": "fixed",
+   "reason": "8.4: unnamed people now get separate source-specific identifiers ('unidentified jurist (entry 3)', 'unidentified scholar abroad (entry 9)') with mode and subject, are never merged because both are unnamed, and are kept in the export as unresolved, even if left out of named-network counts; the new edge list includes them.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-023",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.4; pp. 241–245, directions of relationships; compare 12.1.",
+   "summary": "This lab defines every teacher-student link as teacher to student; 12.1 defines studied with in the opposite direction, student to teacher.",
+   "decision": "fixed",
+   "reason": "8.4 states that its links run teacher to student ('taught') and that 12.1's 'studied with' runs student to teacher, as inverse names of one relation; links carried into module 12 are converted explicitly (taught(1, 3) becomes studied with(3, 1)) with a count check before and after; 12.1's link table and q6 model record the inverse.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-024",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1; pp. 247–252, terminology and other fields.",
+   "summary": "The language of verification (tahqiq) is equated with long digressions that introduce new problems.",
+   "decision": "fixed",
+   "reason": "9.1 now defines tahqiq in the commentaries as careful verification (establishing a point, settling a phrase's meaning, testing an earlier answer), which may be brief and need add nothing new, and distinguishes it from modern tahqiq, critical editing (module 11); the course glossary matches. No passage from a commentator was quoted, since none could be verified here.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-025",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2; pp. 254–259, test of decline thesis.",
+   "summary": "The proposed test treats a high proportion of works restating predecessors and being little used as evidence of decline without accounting for incomplete survival, unknown readership, or the function of teaching texts.",
+   "decision": "fixed",
+   "reason": "9.2's test now has four measures defined in advance (production, innovation, use, preservation), says they can diverge, compares like genres, warns that low documented use may reflect preservation, and allows an indeterminate result as a finding.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-026",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3; pp. 261–266, Ottoman syllabus.",
+   "summary": "The 973 AH ferman is rendered as a decree of 1565 without giving the exact date or the conventional year-range.",
+   "decision": "fixed",
+   "reason": "9.3: the ferman is now 'dated 973 AH, a year that ran from July 1565 into 1566, which the editors give as 1565', with the exact date to be taken from their edition; it is a prescription, and practice needs separate dated evidence (licences, reading notes, biographies); summary, model and card follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-027",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4; pp. 269–273, what the text contains.",
+   "summary": "The Ajurrumiyya is called a skeleton of Basran grammar.",
+   "decision": "fixed",
+   "reason": "9.4 no longer calls the Ajurrumiyya a skeleton of Basran grammar: it is a concise manual of the shared tradition using some terms associated with Kufa, such as khafd for the genitive (al-makhfudat) where Basran usage says jarr; the school label is described as unsettled, with Carter cited, and the learner is sent to the text's opening classification and chapter on inflection and to al-Azhari's commentary.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-028",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4; pp. 269–273, c2 and tradition.",
+   "summary": "The story of Ibn Ajurrum composing the work facing the Ka'ba is forced into the inferred category.",
+   "decision": "fixed",
+   "reason": "Partial: 9.4 adds 'reported tradition' as a label for the kind of source, separate from certainty; the Ka'ba story is classified as a reported tradition in c2 and q4 and is to be attributed to the earliest commentary found that reports it and graded by that evidence. The earliest commentary was not named, since it could not be verified.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-029",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1; pp. 277–280, Arabic words in Latin.",
+   "summary": "The explanation treats all listed Arabic-derived European words as products of scholarly translators retaining Arabic terms.",
+   "decision": "fixed",
+   "reason": "10.1 now separates the Arabic origin of a word from its route and date of borrowing: words came through trade, Spanish and Italian vernaculars and later scientific language as well as translation; cipher and zero both go back to sifr but by different paths (medieval Latin cifra; Italian, from Leonardo of Pisa's zephirum); alcohol's modern sense is early modern; a modern word alone does not show a medieval translation used it. First-attestation dates were not added.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-030",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2; pp. 283–287, Ibn Tibbon family and Maimonides letter.",
+   "summary": "The lesson discusses Samuel's translation as a single completed object dated 1204, then presents translation advice as if it explains the product.",
+   "decision": "fixed",
+   "reason": "10.2 now distinguishes Samuel ibn Tibbon's first version of the Hebrew Guide (1204) from his revised version of about 1213 with a glossary, and treats Maimonides' letter as advice, not evidence of compliance (a matter for comparing the Hebrew with the Arabic; Samuel is often described as rather literal); the q5 cloze, card and 12.4 timeline follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-031",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3; pp. 289–294, Bal'ami and emergence of Persian.",
+   "summary": "From one example of Bal'ami adapting an Arabic chronicle, the lesson concludes that Persian learning began by adapting rather than copying Arabic works.",
+   "decision": "fixed",
+   "reason": "10.3 now limits Peacock's conclusion to Bal'ami's Tarikhnama and the Samanid court, notes that early New Persian also includes poetry, other original works and translations of other kinds, and asks for each work to be recorded as translation, adaptation or independent composition on its own evidence.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-032",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4; pp. 296–301, grade table and c1.",
+   "summary": "The table treats a translation in a person's library as an example of documented influence and c1 equates naming an earlier writer with documented influence.",
+   "decision": "fixed",
+   "reason": "10.4 now separates access, reference, translation, adoption and influence: possession shows access (a copy may be unread), a citation shows reference (possibly hostile, as with Latin writers citing Ibn Rushd to refute him), and influence needs evidence of use; 'documented' requires the text to show use; the grade table, c1 match, q4 explanation, q6 model, summary and card follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-033",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4; pp. 297–301, claim 4.",
+   "summary": "The Defoe example compares island plots but does not distinguish the different English translations and their availability or alternative sources of the castaway motif.",
+   "decision": "fixed",
+   "reason": "10.4 now gives the 1708 Ockley title (The Improvement of Human Reason, Exhibited in the Life of Hai Ebn Yokdhan) and a competing source of the castaway motif, Alexander Selkirk's story (rescued 1709; Woodes Rogers 1712; Steele 1713), and says the translation's availability is an opportunity, not evidence of inspiration, so the grade stays possible on similarity and route weighed against the nearer source.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-034",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1; pp. 303–308, chronology and source list.",
+   "summary": "The date row says seventeen titles in seventeen volumes or more and implies active production until the founder's death in 1745.",
+   "decision": "fixed",
+   "reason": "11.1's timeline now says seventeen works in twenty-two volumes, printed 1729-1742; Müteferrika's death is given as 1158/1745 in older accounts and 1747 in more recent archival work published by Sabev, with both to be recorded with their sources.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-035",
+   "severity": "low",
+   "location": "Module 11, Lesson 11.1; pp. 302, source list.",
+   "summary": "Sabev's chapter in Ottoman Tulips, Ottoman Coffee is cited as The First Ottoman Turkish Printing Enterprise: Success or Failure?",
+   "decision": "fixed",
+   "reason": "11.1's Sabev citation now uses the chapter title 'The First Ottoman Turkish Printing Press: Success or Failure?'. Chapter pages were not added.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-036",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2; pp. 310–315, correctors of Bulaq.",
+   "summary": "The text says correctors chose a manuscript, corrected it and wrote a closing note naming the manuscript.",
+   "decision": "fixed",
+   "reason": "11.2 now says correctors worked from one or more manuscripts and often wrote a closing note whose contents vary (many name corrector and date; some name or describe the manuscript; others do not); the learner records the note field by field and records a missing exemplar as unknown; the source citation, summary and q6 model follow. No actual colophon was quoted.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-037",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3; pp. 317–322, Deoband.",
+   "summary": "The lesson highlights a fixed building rather than a teacher's circle as a feature of the newly founded institution and names Gangohi among founders without distinguishing his role as patron.",
+   "decision": "fixed",
+   "reason": "11.3 now names founders' roles as the school's own account gives them (several founders, among them Nanautawi and Haji Muhammad 'Abid, who managed its affairs; Gangohi listed as patron, sarparast) and says Deoband began modestly in an old mosque with one teacher and one student, its own buildings coming later; the 'fixed building' bullet becomes an institution with its own administration and, in time, buildings; the q6 model follows.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-038",
+   "severity": "high",
+   "location": "Module 11, Lesson 11.4; pp. 324–329, digital tools table and c1.",
+   "summary": "Text-reuse detection is described and marked correct as finding passages one author took from another.",
+   "decision": "fixed",
+   "reason": "11.4 now describes text-reuse detection as finding candidate matching passages, not direction or borrowing; a new paragraph names formulaic language, Qur'an quotations, proverbs and shared lost or unsearched sources as causes of matches, and requires dating, variant comparison and a search for a shared source before assigning direction; the table, c1 match, q6 model and card follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-039",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4; pp. 324–329, missing editions and c2.",
+   "summary": "A search with no results is said to prove the corpus lacks the sought text.",
+   "decision": "fixed",
+   "reason": "11.4 now says a null search shows only that the logged query returned no match in that corpus and release, since OCR, spelling, normalisation, indexing and query errors can hide a passage; queries are to be logged; c2 adds a 'Search failure' category with a false-negative item (a different spelling); q2's correct option, the q7 model and the card follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-040",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.1; pp. 331–336, node and relation tables.",
+   "summary": "The node table defines a copy as a particular manuscript or printed edition.",
+   "decision": "fixed",
+   "reason": "12.1's node table now separates work, edition (a printing or version), copy (one physical manuscript or printed copy, with shelfmark) and event, and adds 'took part in', 'studied at' and 'possibly the same as' links; q1's correct option, q6 model and cards follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-041",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2; pp. 338–343, case one identity and c2.",
+   "summary": "Yusuf ibn Ahmad and Yusuf ibn Abd al-Rahman are pronounced distinct solely on different fathers' names.",
+   "decision": "fixed",
+   "reason": "12.2: different fathers' names now make Yusuf ibn Ahmad and Yusuf ibn 'Abd al-Rahman provisionally distinct for these sources, with a note that in real records a patronymic can be miscopied or a grandfather's name given, so the alternative is recorded and further identifying facts sought; q1 explanation and q6 model follow.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-042",
+   "severity": "low",
+   "location": "Module 12, Lesson 12.3; pp. 346–350, writing for readability.",
+   "summary": "The narrative example directs learners to al-Nu'aymi's survey in lesson 5.4.",
+   "decision": "fixed",
+   "reason": "12.3's cross-reference to al-Nu'aymi now points to lesson 6.2, with the instruction to cite his entry on the college and to keep real external context separate from the composed simulation.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  },
+  {
+   "id": "HIS301-R2-043",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4; pp. 352–357, timeline table.",
+   "summary": "The timeline groups Maimonides' death and the completion of Samuel ibn Tibbon's Hebrew Guide under a row labelled d.",
+   "decision": "fixed",
+   "reason": "12.4's timeline now has separate rows for Maimonides' death (601/1204) and Samuel ibn Tibbon's Hebrew Guide (first version 1204, revised about 1213), and dates the translation movement to the second to fourth/eighth to tenth centuries with its main phase in the third/ninth.",
+   "commit": "93c884af7707b2ad6a635a8015e91ba57c95e6e0"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "HIS301 01-01",
+   "HIS301 01-04",
+   "HIS301 02-02",
+   "HIS301 02-03",
+   "HIS301 02-04",
+   "HIS301 03-01",
+   "HIS301 03-03",
+   "HIS301 04-03",
+   "HIS301 04-04",
+   "HIS301 05-04",
+   "HIS301 06-02",
+   "HIS301 07-02",
+   "HIS301 07-03",
+   "HIS301 08-01",
+   "HIS301 08-04",
+   "HIS301 09-01",
+   "HIS301 09-04",
+   "HIS301 10-02",
+   "HIS301 10-04",
+   "HIS301 11-03",
+   "HIS301 11-04",
+   "HIS301 12-01",
+   "HIS301 12-03",
+   "HIS301 12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
