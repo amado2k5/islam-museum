@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 32 written · requires ARB201
+core · 80 hours · 48 lessons, 36 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -337,7 +337,7 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 4 written · requires HIS202
+core · 80 hours · 48 lessons, 6 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
@@ -515,7 +515,7 @@ Palaeography is the skill of reading old handwriting and of describing it precis
 
 #### QSP410: Exegetical schools: the history and currents of Qur'an commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 36 written · requires QUR202, QUR401
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 40 written · requires QUR202, QUR401
 
 *A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.*
 
