@@ -651,6 +651,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "SOC301",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/SOC301/review-log.json",
+   "review_file": "reviews/SOC301/chatgpt-review-2026-12-11.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 30,
+     "medium": 115,
+     "low": 16
+    },
+    "total": 161,
+    "by_decision": {
+     "fixed": 161,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
