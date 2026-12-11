@@ -353,7 +353,7 @@ This course studies Muslims as societies: how many, where, in what kinds of fami
 
 #### USL302: Usul al-fiqh II: legal maxims, maqasid and disagreement
 
-core · 80 hours · 48 lessons, 21 written · requires USL301
+core · 80 hours · 48 lessons, 20 written · requires USL301
 
 *The five great maxims, al-Shatibi's purposes of the law, why jurists differ, and what ijtihad, taqlid and fatwa are, each studied with its limits.*
 
@@ -841,7 +841,7 @@ This is the last course of the Manuscripts and digital heritage track and it car
 
 #### QSP512: Advanced comparative commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 4 written · requires QUR401, QSP410, QSP510, QSP511
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 8 written · requires QUR401, QSP410, QSP510, QSP511
 
 *Set the commentators side by side on one passage, account for every difference, and write the track's dossier.*
 
