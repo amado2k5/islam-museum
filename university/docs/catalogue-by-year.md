@@ -47,7 +47,7 @@ This optional unit is for anyone who has never written an essay, has not written
 
 #### BRG006: Mathematical literacy for the labs
 
-bridge · 20 hours · 20 lessons, 16 written
+bridge · 20 hours · 20 lessons, 20 written
 
 *Fractions, ratios, angles and graphs, taken slowly, so that the inheritance and science labs hold no fear.*
 
@@ -515,7 +515,7 @@ Palaeography is the skill of reading old handwriting and of describing it precis
 
 #### QSP410: Exegetical schools: the history and currents of Qur'an commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 0 written · requires QUR202, QUR401
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 2 written · requires QUR202, QUR401
 
 *A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.*
 
