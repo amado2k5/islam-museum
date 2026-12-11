@@ -1228,5 +1228,36 @@
   "release_status": "released",
   "human_review": "none",
   "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
- }
+ },
+ "follow_up": [
+  {
+   "date": "2026-12-11",
+   "related": [
+    "HIS201-024",
+    "HIS201-R2-045"
+   ],
+   "location": "Lessons 1.3, 2.3, 12.2",
+   "summary": "The round-1 fix said al-Tabari states a preference for 14 AH as the date of al-Qadisiyya; that could not be verified against the text.",
+   "action": "Rewritten: al-Tabari's History records reports dating the battle to 14 (Sayf ibn 'Umar, under whose year the long narrative is placed), 15 (some Kufans) and 16 (al-Waqidi), each attributed to its transmitters, with no preference of his stated. Lesson 2.3's teaching point now treats the placement of a narrative as a compiler's arrangement, not a verdict; its prose, constructed passage model, exercise q3, model answers, summary and review card match, as does lesson 12.2."
+  },
+  {
+   "date": "2026-12-11",
+   "related": [
+    "HIS201-020",
+    "HIS201-R2-007"
+   ],
+   "location": "Lesson 4.1, sources (hammat); lesson 2.1",
+   "summary": "Check that the Green and Tsafrir citation is used only for what that article publishes.",
+   "action": "Kept. Green and Tsafrir, 'Greek Inscriptions from Hammat Gader: A Poem by the Empress Eudocia and Two Building Inscriptions', Israel Exploration Journal 32 (1982), publishes the building inscription of the baths dated in year 42 of the Arabs that names Mu'awiya; the lessons cite it for that inscription only. No text changed."
+  },
+  {
+   "date": "2026-12-11",
+   "related": [
+    "HIS201-R2-009"
+   ],
+   "location": "Lesson 4.2, sources (tirmidhi) and text",
+   "summary": "Al-Tirmidhi's numbering for the report on al-Hasan and al-Husayn.",
+   "action": "Already reads 'no. 3768 in the common numbering'. The museum has no al-Tirmidhi record numbered 3768; its nearest record, passage/tirmidhi-api-3769 (Kitab al-Manaqib), is labelled only as mentioning non-Muslim peoples, so the lesson does not link to it and it could not be confirmed as the same report. No text changed."
+  }
+ ]
 }
