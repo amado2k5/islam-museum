@@ -433,7 +433,7 @@ For four years you have been taught. This course turns you round to face the oth
 
 #### ETH401: Contemporary ethical questions and professional boundaries
 
-core · 80 hours · 48 lessons, 12 written · requires ETH101, USL302
+core · 80 hours · 48 lessons, 16 written · requires ETH101, USL302
 
 *What named scholars and bodies have said on questions of medicine, environment, technology and money, and where teaching about those positions ends and advice begins.*
 
