@@ -189,7 +189,7 @@ core · 80 hours · 48 lessons, 48 written · requires SIR102
 
 *From the death of the Prophet to about the year 1000, told from the sources and with the sources compared, in the centre and in the regions.*
 
-SIR102 ended in 11/632 with a community in Madina. This course follows what came next, across four centuries and from the Atlantic to the Oxus. You start with the sources, because every later statement depends on them: the collectors of reports, the great compilers such as al-Baladhuri and al-Tabari (d. 310/923), and the papyri, coins, inscriptions and outside witnesses that can be set against them. Then you follow the caliphates in order: the first four caliphs, the conquests and the first civil war; the Umayyads of Damascus; the Abbasid revolution, Baghdad and Samarra; and the tenth century, when three caliphates stood at once. Four modules turn to the regions: Iran and Central Asia, Egypt and North Africa, al-Andalus, and the societies that formed under Muslim rule. Contested episodes are presented as Sunni, Shi'i and modern academic accounts each tell them, with attribution. Throughout you keep a timeline in both calendars and a map, and you finish by building a map of one event in which every point is tied to its evidence.
+SIR102 ended in 11/632 with a community in Madina. This course follows what came next, across four centuries and from the Atlantic to the Oxus. You start with the sources, because every later statement depends on them: the collectors of reports, the great compilers such as al-Baladhuri and al-Tabari (d. 310/923), and the papyri, coins, inscriptions and outside witnesses that can be set against them. Then you follow the caliphates in order: the first four caliphs, the conquests and the first civil war; the Umayyads of Damascus; the Abbasid revolution, Baghdad and Samarra; and the tenth century, when three caliphates stood at once. Four modules turn to the regions: Iran and Central Asia, Egypt and North Africa, al-Andalus, and the societies that formed under Muslim rule. Contested episodes are presented with the Sunni account first, then the Shi'i and modern academic accounts, each attributed. Throughout you keep your own timeline in both calendars and a map, and you finish by building a map of one event in which every point is tied to its evidence.
 
 #### LOG201: Logic I: argumentation and reasoning
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 48 written · requires HIS202
+core · 80 hours · 48 lessons, 44 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
@@ -329,7 +329,7 @@ This course teaches you to look at the things Muslims made and built, and to say
 
 #### FIQ302: Fiqh V: family and inheritance studies
 
-core · 80 hours · 48 lessons, 1 written · requires FIQ301, USL301
+core · 80 hours · 48 lessons, 0 written · requires FIQ301, USL301
 
 *Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.*
 

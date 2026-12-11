@@ -278,6 +278,11 @@ scope_notes:
     to HIS301, the formation of the legal schools to FIQ202, the theological debates to THE201, and everything
     after about 390/1000 to HIS202. No verse of the Qur'an found on a coin or a building is typed; it is cited by number.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/HIS201/review-log.json"
