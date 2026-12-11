@@ -337,7 +337,7 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 10 written · requires HIS202
+core · 80 hours · 48 lessons, 11 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
@@ -587,7 +587,7 @@ ARB301 taught the three sciences of rhetoric at the level of the Talkhis. This c
 
 #### ASP511: Literature and poetry
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 36 written · requires ARB401, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 40 written · requires ARB401, ASP410
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
