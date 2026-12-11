@@ -36,7 +36,7 @@ outcomes:
   - { id: FIQ202.O3, level: understand, text: { en: "Explain how law was practised and transmitted among the Companions and in the regional circles before the schools took form." } }
   - { id: FIQ202.O4, level: understand, text: { en: "Explain how a school works from inside: the ranks of its jurists, the ranks of its opinions, and the layers of base text, commentary and gloss." } }
   - { id: FIQ202.O5, level: analyze, text: { en: "Identify the cause of disagreement on a given question as Ibn Rushd classifies it, citing his text." } }
-  - { id: FIQ202.O6, level: apply, text: { en: "Find the position a school relies on for a given question in an authoritative book of that school and cite it with the school's own term for its rank." } }
+  - { id: FIQ202.O6, level: apply, text: { en: "Find the position a school relies on for a given question in an authoritative book of that school, cite the passage, and record the school's own rank term where the passage or a cited later authority states one." } }
   - { id: FIQ202.O7, level: understand, text: { en: "Describe the schools that did not survive and the Ja'fari, Zaydi and Ibadi schools accurately and in their own terms." } }
   - { id: FIQ202.O8, level: analyze, text: { en: "Compile a comparison of the four schools on one question that sets out each position, its evidence, its reasoning and the cause of the difference." } }
   - { id: FIQ202.O9, level: evaluate, text: { en: "Judge whether a statement about a school's position is accurate, drawn from an authoritative source and free of ranking, and correct it where it is not." } }
@@ -47,7 +47,7 @@ modules:
     outcomes: [FIQ202.O3, FIQ202.O2]
     practice_minutes: 80
     practice: { en: "Define a school of law in three parts; place twelve Companions known for legal opinions in the cities where they taught; classify eight reported disagreements among Companions by the reason given for each; summarise in one hundred words why Shah Wali Allah says they differed." }
-    primary_source: { en: "The opening chapter of al-Insaf fi bayan sabab al-ikhtilaf of Shah Wali Allah on why the Companions and the Successors differed, in Arabic with a facing translation: you list the reasons he gives and one example of each." }
+    primary_source: { en: "A course-prepared reading from the opening chapter of al-Insaf fi bayan sabab al-ikhtilaf of Shah Wali Allah on why the Companions and the Successors differed. The lesson labels quotation and paraphrase honestly; you list the reasons it gives and one example of each." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "What a school of law is", ar: "ما المذهب الفقهي؟" }, objectives: ["Define a school as a method, a body of positions and a chain of teachers", "Explain why this course follows two courses on the rulings of worship", "State what the course will not do: rank the schools or give rulings"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "The jurists among the Companions", ar: "فقهاء الصحابة" }, objectives: ["Name the seven Companions from whom the most legal opinions are transmitted", "Assign the leading jurist Companions to Madina, Makka, Kufa, Basra, Syria and Egypt", "Explain why the city in which a Companion settled mattered for later law"] }
@@ -81,7 +81,7 @@ modules:
     outcomes: [FIQ202.O1, FIQ202.O2, FIQ202.O6]
     practice_minutes: 80
     practice: { en: "Place ten Maliki jurists and books on a timeline and a map; explain the practice of the people of Madina in your own words with one example; summarise both sides of the correspondence of Malik and al-Layth; find one ruling studied in FIQ201 in the Risala and in a commentary on Khalil." }
-    primary_source: { en: "The letter of Malik to al-Layth ibn Sa'd on following the practice of Madina and the reply of al-Layth, as the classical sources transmit them, in Arabic with a facing translation: you state the claim of each letter and the evidence each offers." }
+    primary_source: { en: "A course-prepared reading from the letter of Malik to al-Layth ibn Sa'd on following the practice of Madina and the reply of al-Layth, as the classical sources transmit them. The lesson labels paraphrase honestly; you state the claim of each letter and the evidence each offers." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Malik in Madina: the Muwatta' and the practice of its people", ar: "مالك في المدينة: الموطأ وعمل أهل المدينة" }, objectives: ["Give the dates and city of Malik and describe what the Muwatta' contains", "Explain the practice of the people of Madina as a source in his method", "Define consideration of public interest and blocking the means as Maliki authors use them"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Students and transmissions: from Ibn al-Qasim to Sahnun", ar: "التلاميذ والروايات: من ابن القاسم إلى سحنون" }, objectives: ["Name four students of Malik and the region each taught in", "Describe how the Mudawwana was compiled and why it ranks beside the Muwatta'", "Explain why the transmission of Ibn al-Qasim is preferred in the school"] }
@@ -93,11 +93,11 @@ modules:
     outcomes: [FIQ202.O1, FIQ202.O2, FIQ202.O6]
     practice_minutes: 80
     practice: { en: "Trace the journeys of al-Shafi'i on a map with dates; summarise in one hundred words what the Risala says of the Sunna beside the Qur'an; place ten Shafi'i jurists and books on a timeline; find one ruling studied in FIQ101 in Abu Shuja' and in the Minhaj of al-Nawawi." }
-    primary_source: { en: "A passage of the Risala of al-Shafi'i on the authority of the Sunna and the place of analogy, in Arabic with a facing translation: you outline the argument and note which earlier practice he is answering. Legal theory proper waits for USL301." }
+    primary_source: { en: "A course-prepared reading from a passage of the Risala of al-Shafi'i on the authority of the Sunna and the place of analogy. The lesson labels quotation and paraphrase honestly; you outline the argument and note which earlier practice he is answering. Legal theory proper waits for USL301." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Shafi'i between Hijaz, Iraq and Egypt", ar: "الشافعي بين الحجاز والعراق ومصر" }, objectives: ["Give the dates of al-Shafi'i and the stages of his life in order", "Name his principal teachers in Makka, Madina and Iraq", "Explain what the old and the new doctrine are"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "The Risala: a first reading in its context", ar: "الرسالة: قراءة أولى في سياقها" }, objectives: ["State the question the Risala was written to answer", "Summarise its position on a sound report from a single transmitter", "State its position on analogy and on juristic preference"] }
-      - { n: 3, kind: lesson, minutes: 70, title: { en: "Students, the two routes and the two shaykhs", ar: "التلاميذ والطريقتان والشيخان" }, objectives: ["Name three Egyptian students of al-Shafi'i and the work of each", "Describe the Iraqi and Khurasani routes of transmitting the school", "Explain why the agreement of al-Rafi'i and al-Nawawi settles the school's position for later jurists"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Students, the two routes and the two shaykhs", ar: "التلاميذ والطريقتان والشيخان" }, objectives: ["Name three Egyptian students of al-Shafi'i and the work of each", "Describe the Iraqi and Khurasani routes of transmitting the school", "Explain why the agreement of al-Rafi'i and al-Nawawi ordinarily supplies the school's relied-upon position for later jurists, subject to recorded exceptions"] }
       - { n: 4, kind: lesson, minutes: 70, title: { en: "The books and the spread of the school", ar: "كتب المذهب وانتشاره" }, objectives: ["Name six Shafi'i works from the Umm to the two late commentaries on the Minhaj with authors and death dates", "Describe the role of the Minhaj of al-Nawawi in later teaching", "Name the regions where the school is followed today"] }
   - n: 6
     title: { en: "Ahmad ibn Hanbal and the Hanbali school", ar: "أحمد بن حنبل والمذهب الحنبلي" }
@@ -127,7 +127,7 @@ modules:
     outcomes: [FIQ202.O4, FIQ202.O6, FIQ202.O9]
     practice_minutes: 80
     practice: { en: "Sort twelve works into base text, commentary and gloss; reproduce one classical ranking of jurists; define ten terms of ranking and assign each to its school; for four questions studied in FIQ101 and FIQ201 find and cite the relied-upon position of each school with its term." }
-    primary_source: { en: "The preface of Minhaj al-talibin of al-Nawawi, in which he defines the terms he uses to rank the views of al-Shafi'i and of the school's jurists, in Arabic with a facing translation: you tabulate each term with what it signals." }
+    primary_source: { en: "The preface of Minhaj al-talibin of al-Nawawi, in which he defines the terms he uses to rank the views of al-Shafi'i and of the school's jurists, in the excerpt supplied in the lesson with a course translation: you tabulate each term with what it signals." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Base text, commentary and gloss", ar: "المتن والشرح والحاشية" }, objectives: ["Define the three layers and the abridgement", "Explain why later books of a school are usually the safer guide to its settled position", "Read the layout of a printed page that carries all three layers"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "The ranks of jurists", ar: "طبقات الفقهاء" }, objectives: ["List the ranks from the independent jurist to the follower as one classical scheme gives them", "Place six named jurists in a rank and say on whose authority", "Report one classical criticism of such schemes"] }
@@ -139,7 +139,7 @@ modules:
     outcomes: [FIQ202.O5, FIQ202.O2]
     practice_minutes: 80
     practice: { en: "List the six causes of Ibn Rushd from memory with an example of each; classify fifteen short described disagreements under one of the six; summarise the three kinds of excuse in Ibn Taymiyya's treatise; compare the three authors' accounts in a table of what each stresses." }
-    primary_source: { en: "The introduction of Bidayat al-mujtahid of Ibn Rushd, read whole in Arabic with a facing translation: you outline the ways rulings are received and copy his list of the six causes of disagreement." }
+    primary_source: { en: "A course-prepared reading from the introduction of Bidayat al-mujtahid of Ibn Rushd. The lesson labels quotation and paraphrase honestly; you outline the ways rulings are received and record his list of the six causes of disagreement." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Ibn Rushd and the aim of his book", ar: "ابن رشد وغاية كتابه" }, objectives: ["Give the dates, city and offices of Ibn Rushd and distinguish him from his grandfather the Maliki jurist", "State the aim of the book in his own words", "Describe how each chapter is arranged: the agreed, the disputed, and the cause"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "The introduction: how rulings are received and the six causes", ar: "المقدمة: طرق تلقي الأحكام وأسباب الاختلاف الستة" }, objectives: ["State the three ways rulings are received from the Prophet: words, acts and approvals", "List the six causes of disagreement in his order", "Give his example or one of your own for each cause"] }
@@ -151,7 +151,7 @@ modules:
     outcomes: [FIQ202.O5, FIQ202.O8]
     practice_minutes: 80
     practice: { en: "For six questions from FIQ101 and FIQ201 read the passage of Ibn Rushd and record the positions, the jurists he names and the cause he gives; check his report of each school against that school's own primer and note any difference; complete one four-school comparison table." }
-    primary_source: { en: "Passages of Bidayat al-mujtahid on wiping the head, on touching and ablution, on reciting behind the imam and on the zakat of a child's wealth, in Arabic with a facing translation: for each you record the positions and the cause in his words." }
+    primary_source: { en: "Course-prepared readings from passages of Bidayat al-mujtahid on wiping the head, on touching and ablution, on reciting behind the imam and on the zakat of a child's wealth. The lessons label quotation and paraphrase honestly; for each you record the positions and the cause in Ibn Rushd's classification." }
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "Purification: a particle and a word with two senses", ar: "الطهارة: حرف ولفظ مشترك" }, objectives: ["State the positions on how much of the head is wiped and the cause Ibn Rushd gives, citing Qur'an 5:6 by number", "State the positions on touching and ablution and the cause he gives", "Name the kind of cause in each case from his list of six"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "Prayer: reports that seem to conflict", ar: "الصلاة: تعارض ظواهر الآثار" }, objectives: ["State the positions on reciting behind the imam with the jurists Ibn Rushd names", "Identify the reports each side relies on, by collection", "Explain how reconciling and preferring produce different positions"] }
@@ -228,7 +228,7 @@ terms:
   - { term: mashhur, ar: المشهور, gloss: { en: "The well-known position, the usual Maliki term for the school's standard view." } }
   - { term: mu'tamad, ar: المعتمد, gloss: { en: "The relied-upon position of a school." } }
   - { term: mufta bihi, ar: المفتى به, gloss: { en: "The position on which legal opinions are given, a Hanafi term." } }
-  - { term: tarjih, ar: الترجيح, gloss: { en: "Weighing the views within a school and stating which prevails." } }
+  - { term: tarjih, ar: الترجيح, gloss: { en: "Weighing competing views or proofs; in this course chiefly the weighing of views within a school and stating which prevails there." } }
   - { term: takhrij, ar: التخريج, gloss: { en: "Deriving a ruling for a new case from the founder's stated positions." } }
   - { term: tabaqat al-fuqaha', ar: طبقات الفقهاء, gloss: { en: "The ranks, or the generations, of the jurists." } }
   - { term: matn, ar: المتن, gloss: { en: "A concise base text of a school." } }
@@ -237,24 +237,24 @@ terms:
   - { term: mukhtasar, ar: المختصر, gloss: { en: "An abridgement that states the school's rulings in brief." } }
   - { term: ishtirak, ar: الاشتراك, gloss: { en: "Homonymy: one word with more than one meaning, a cause of disagreement." } }
   - { term: ta'arud, ar: التعارض, gloss: { en: "Apparent conflict between two proofs." } }
-  - { term: qadi al-qudat, ar: قاضي القضاة, gloss: { en: "The chief judge, who appointed other judges." } }
+  - { term: qadi al-qudat, ar: قاضي القضاة, gloss: { en: "A senior judicial office whose appointment and supervisory powers varied by period and polity." } }
   - { term: mufti, ar: المفتي, gloss: { en: "One qualified to give a legal opinion in answer to a question." } }
   - { term: talfiq, ar: التلفيق, gloss: { en: "Combining the positions of different schools within one act." } }
   - { term: taqnin, ar: التقنين, gloss: { en: "Codification: drafting school law as numbered articles of a state code." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on earlier jurists, books and terms and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set, and from module 3 onward each set includes finding and citing a position in a school's own book. None of it is timed and all of it can be repeated." }
+  formative: { en: "Every lesson opens with a short recall check on earlier jurists, books and terms and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set, and from module 3 onward each set includes finding and citing a position in a school's own book where the course supplies enough of that book to do so. None of it is timed and all of it can be repeated. Reading and lookup are included in the estimated study time, which is an estimate rather than a limit; the four onsite primers and the passages supplied in the lessons are enough for the required work, while readings marked library are optional enrichment unless a lesson supplies the needed passage." }
   authentic:
     title: { en: "A comparative issue dossier on one disputed question of worship" }
     minutes: 300
-    brief: { en: "Choose one of five disputed questions whose rulings you met in FIQ101 or FIQ201; the site lists them with the passages you need. Compile a dossier in seven parts. One: state the question exactly, and what all agree on around it. Two: for each of the four schools give the relied-upon position, quoted from a book of that school, with the school's own term for its rank. Three: give the evidence each school cites. Four: give the reasoning that links evidence to position. Five: state the cause of the difference as Ibn Rushd gives it, with a citation, and name which of his six kinds it is. Six: note any disagreement within a school that its own books record. Seven: write 600 to 800 words that set each answer in the context of its school's approach to the sources. Give no ruling, prefer no school and offer no advice; the dossier is a study of a question in the books, not of any person's own case." }
+    brief: { en: "Choose one of five disputed questions whose rulings you met in FIQ101 or FIQ201; the site lists them with the passages you need. Compile a dossier in seven parts. One: state the question exactly, and what all agree on around it. Two: for each of the four schools give the relied-upon position, quoted or closely cited from a book of that school. Give the school's own rank term only where the consulted passage or a cited later authority states one; otherwise write that no explicit rank marker appears in the consulted passage. Three: give the evidence each school cites. Four: give the reasoning that links evidence to position. Five: state the cause of the difference as Ibn Rushd gives it, with a citation, and name which of his six kinds it is. Six: note any disagreement within a school that its own books record. Seven: write 600 to 800 words that set each answer in the context of its school's approach to the sources. Give no ruling, prefer no school and offer no advice; the dossier is a study of a question in the books, not of any person's own case." }
     rubric:
-      - { criterion: "Positions from authoritative sources", levels: ["Positions are stated from memory or from another school's books", "Positions are cited for some schools; rank terms are missing", "Each position is quoted from a book of its own school with its rank term", "Each is so quoted, later decisive books are used, and internal disagreement is recorded"] }
+      - { criterion: "Positions from authoritative sources", levels: ["Positions are stated from memory or from another school's books", "Positions are cited for some schools; rank terms are missing", "Each position is cited from a book of its own school, with its rank term where a cited authority states one", "Each is so cited, later decisive books are used where available, explicit rank markers are not invented, and internal disagreement is recorded"] }
       - { criterion: "Evidence and reasoning", levels: ["Evidence is missing or attached to the wrong school", "Evidence is listed; the reasoning is not shown", "Evidence and reasoning are set out for each school", "Set out for each school, including how each answers the others' evidence, without judging between them"] }
       - { criterion: "Cause of disagreement", levels: ["No cause is given", "A cause is asserted without a source", "The cause is cited from Ibn Rushd and classified under his six kinds", "Cited, classified, and checked against what the schools' own books say"] }
       - { criterion: "Context and neutrality", levels: ["A school is ranked, or a ruling or advice is given", "No ruling, but the wording leans toward a school", "Each answer is related to its school's method in neutral, attributed wording", "Neutral and attributed, and the dossier states what it does not settle"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in four parts: recall of jurists, books, places and dates; the internal working of a school, with ranking terms to define and apply; unseen described disagreements to classify under Ibn Rushd's causes; and a short comparison of the four schools on one question from supplied passages. It is not timed and can be retaken with different questions." }
+    description: { en: "A cumulative assessment in five parts: recall of jurists, books, places and dates, including the schools outside the four; the internal working of a school, with ranking terms to define and apply without inventing them; unseen described disagreements to classify under Ibn Rushd's causes; correction of inaccurate or unsupported statements about a school; and a short comparison of the four schools on one question from supplied passages. It is not timed and can be retaken with different questions." }
     blueprint:
       - { outcome: FIQ202.O1, weight: 18, demand: understand }
       - { outcome: FIQ202.O2, weight: 10, demand: remember }
@@ -274,8 +274,14 @@ scope_notes:
     The theory of the sources and of ijtihad and following belongs to USL301 and USL302, sustained reading of
     one school's books to FSP410, and the published resolutions of the fiqh academies to FSP512. Modern academic
     accounts of the schools' formation are reported with attribution, and where they differ the difference is
-    stated.
+    stated. The programme is free and self-paced; it is not accredited and gives no degree, diploma, credit,
+    ijaza or licence, and finishing this course does not qualify the learner to issue a ruling.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-11" }
+  revised_by: "Devin (AI)"
+  released: "2026-12-11"
+  human_review: none
+  scope: en
+  log: "reviews/FIQ202/review-log.json"

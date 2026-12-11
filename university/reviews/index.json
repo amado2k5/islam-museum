@@ -588,6 +588,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "FIQ202",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/FIQ202/review-log.json",
+   "review_file": "reviews/FIQ202/chatgpt-review-2026-12-11.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 20,
+     "medium": 118,
+     "low": 17
+    },
+    "total": 155,
+    "by_decision": {
+     "fixed": 155,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
