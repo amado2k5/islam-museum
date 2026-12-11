@@ -417,7 +417,7 @@ Core courses:
 
 #### ECO401: Economic thought, waqf and Islamic finance studies
 
-core · 80 hours · 48 lessons, 28 written · requires FIQ301, SOC301
+core · 80 hours · 48 lessons, 32 written · requires FIQ301, SOC301
 
 *A history of economic ideas and institutions in Muslim societies, from the books on taxation to the modern Islamic bank: described from sources, compared by evidence, with no investment advice.*
 
