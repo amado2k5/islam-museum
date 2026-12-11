@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 20 written · requires ARB201
+core · 80 hours · 48 lessons, 24 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -329,7 +329,7 @@ This course teaches you to look at the things Muslims made and built, and to say
 
 #### FIQ302: Fiqh V: family and inheritance studies
 
-core · 80 hours · 48 lessons, 8 written · requires FIQ301, USL301
+core · 80 hours · 48 lessons, 20 written · requires FIQ301, USL301
 
 *Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.*
 
@@ -405,7 +405,7 @@ This course teaches you to work as a historian works. It starts with a case and 
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 40 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 48 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
@@ -515,7 +515,7 @@ Palaeography is the skill of reading old handwriting and of describing it precis
 
 #### QSP410: Exegetical schools: the history and currents of Qur'an commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 4 written · requires QUR202, QUR401
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 20 written · requires QUR202, QUR401
 
 *A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.*
 
@@ -587,7 +587,7 @@ ARB301 taught the three sciences of rhetoric at the level of the Talkhis. This c
 
 #### ASP511: Literature and poetry
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 12 written · requires ARB401, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 20 written · requires ARB401, ASP410
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
