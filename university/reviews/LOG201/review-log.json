@@ -1,0 +1,1187 @@
+{
+ "course": "LOG201",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 471,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T00:40:18Z",
+  "chat_ended": "2026-12-11T00:58:50Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (93 findings): ChatGPT reported extracting all 471 pages, with a detailed review of the specification, modules 1-2 and lessons 3.1-3.2, a partial review of lessons 3.3-3.4 and a targeted review of modules 4-12. Round 2 (34 findings, ids LOG201-R2-*): a further pass over lessons 3.3 to 12.4 at our request; ChatGPT said it could not certify that every sentence, exercise and citation in those lessons had received the same depth of scrutiny. Model not shown in the interface.",
+  "review_file": "reviews/LOG201/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/LOG201/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 26,
+   "medium": 96,
+   "low": 5
+  },
+  "total": 127,
+  "by_decision": {
+   "fixed": 124,
+   "rejected": 2,
+   "deferred-low": 1
+  }
+ },
+ "issues": [
+  {
+   "id": "LOG201-001",
+   "severity": "medium",
+   "location": "course.yaml description, module 12 summary, glossary 'fallacy'",
+   "summary": "Valid argument 'can still be false'; fallacy defined by actual persuasion.",
+   "decision": "fixed",
+   "reason": "Description now says a valid argument can still have a false premise and a false conclusion; the fallacy gloss and module 12 summary now define it as a defect in reasoning, often making a bad argument look good, whether or not anyone is persuaded. Lesson 12.1 (line 27) still says 'an argument that persuades more than it should' and is listed for the lead.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-002",
+   "severity": "medium",
+   "location": "course.yaml O5, module 5 summary, glossary kulli/juz'i",
+   "summary": "Five-universal role is relative to a subject; 'particular' gloss implied actual unique reference.",
+   "decision": "fixed",
+   "reason": "O5 now classifies a predicate relative to a named subject; the module 5 summary and the kulli/juz'i glosses now follow al-Abhari's definition (whether the conception itself prevents being said of many), with the particular explicitly not 'happens to fit one thing'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-003",
+   "severity": "medium",
+   "location": "course.yaml O6, module 8 summary",
+   "summary": "Square and conversion stated without the existence assumption.",
+   "decision": "fixed",
+   "reason": "O6 now derives the square relations and converses under the traditional non-empty-subject assumption and asks which fail on the modern reading; the module 8 summary says the same and points to lesson 8.4, which already teaches the modern objection.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-004",
+   "severity": "medium",
+   "location": "course.yaml readings r1 and the primary_source fields of modules 4 to 9 and 11",
+   "summary": "Primary extracts lack editions and locators; spec promised Arabic with a facing translation.",
+   "decision": "fixed",
+   "reason": "Partial: the seven primary_source fields and the r1 note no longer promise Arabic with a facing translation (the lessons give only English renderings); r1 now states that the renderings are the course's own, from the commonly printed text, not tied to a named edition or page, and that Calverley is the published English to check against. No edition, editor or page numbers were added because none can be verified here (Calverley's page range was not added for the same reason).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-005",
+   "severity": "medium",
+   "location": "course.yaml r3; lessons 3.2, 4.2-4.4, 5.1-5.3, 6.1-6.3, 7.1, 7.2, 12.1, 12.2, 12.4",
+   "summary": "Al-Akhdari's death date 953/1546 stated without the variant 983/1575.",
+   "decision": "fixed",
+   "reason": "r3 now reads 'd. 953/1546; some biographical sources give 983/1575', keeping the museum record's 953 first. The fifteen lesson files that cite '(d. 953/1546)' need the same convention and are listed for the lead.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-006",
+   "severity": "low",
+   "location": "course.yaml r1 and recurring al-Abhari citations",
+   "summary": "663 AH spans 1264-65; single CE year not explained.",
+   "decision": "deferred-low",
+   "reason": "663/1265 is the usual reference-work convention and matches the museum record (person/al-abhari-athir-al-din); changing it in the spec alone would make it disagree with some twenty lesson citations for no gain in accuracy that matters to learners.",
+   "commit": null
+  },
+  {
+   "id": "LOG201-007",
+   "severity": "medium",
+   "location": "course.yaml requires / scope_notes",
+   "summary": "Only SKL101 required but lessons lean on THE101, HIS201, FIQ101, HAD101, ARB101 and others.",
+   "decision": "fixed",
+   "reason": "Partial: scope_notes now states that SKL101 is the only prerequisite and that the other courses the lessons draw examples from or point to are optional background, used for the shape of an argument the lesson sets out. Whether every exercise is self-contained is a lesson-side check, flagged for the lead (01-04 THE101, 06-04 HAD101/FIQ101, 07-03 ARB101, 08-01 ISL101 are the heaviest).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-008",
+   "severity": "medium",
+   "location": "course.yaml assessment (formative, authentic, final)",
+   "summary": "Spec promised module practice sets, new passages on retry, three supplied passages and a final that do not exist.",
+   "decision": "fixed",
+   "reason": "Formative now says a repeat shows the same items and that the module practice sets are planned, with lesson exercises carrying the practice for now; the authentic brief says the supplied passages and invalid arguments are planned and gives the interim (own passage of the stated kinds, lesson 12.3's worked analysis as model, invalid arguments from modules 3, 9, 10 and 12); the final is described as planned and not yet offered, with no item bank.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-009",
+   "severity": "medium",
+   "location": "course.yaml glossary 'darb'",
+   "summary": "Mood gloss covers only premise forms; modern three-letter notation includes the conclusion.",
+   "decision": "fixed",
+   "reason": "The darb gloss now gives the classical sense (the combination of the two premises' forms within a figure) and the modern three-letter notation (major, minor, conclusion). Lesson 9.3 (lines 58-72) already distinguishes the two orders explicitly, so no lesson change seems needed.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-010",
+   "severity": "medium",
+   "location": "course.yaml assessment.formative; all modules",
+   "summary": "Word minimums may reward padding; model answers are not unique keys.",
+   "decision": "fixed",
+   "reason": "Partial: the minimums are kept (a design matter, never lowered), but the formative text now tells learners to check written answers against the exercise's criteria and model rather than length, and that equivalent formalisations, other valid counterexamples and differently drawn maps meeting the criteria are also right.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-011",
+   "severity": "medium",
+   "location": "01-01 Learn (key idea), Summary, cards",
+   "summary": "Doubt test stated as a necessary condition; explanations treated as only causal.",
+   "decision": "fixed",
+   "reason": "Key idea now turns on purpose (grounds to accept vs. understanding why), with the doubt question as the quickest clue; added a paragraph on arguments for accepted conclusions (proofs of known theorems) and non-causal explanations (mathematical, purposive). Summary and card aligned; mixed-use paragraph kept.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-012",
+   "severity": "low",
+   "location": "01-01 Learn (Statements), Summary",
+   "summary": "Sentence and proposition conflated; 'false argument' clashes with course terms.",
+   "decision": "fixed",
+   "reason": "Added a parenthesis distinguishing the declarative sentence from the proposition it expresses; summary now says 'weak, invalid or unsound argument'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-013",
+   "severity": "medium",
+   "location": "01-02 Read the source, steps 1-2",
+   "summary": "Bukhari 7314 reading overstates ('no evidence') and adds 'some of their young'.",
+   "decision": "fixed",
+   "reason": "Now says the comparison supplies a plausible alternative so colour alone does not establish non-paternity, marked as our reconstruction; 'some of their young are grey' replaced by the report's 'there are grey ones among them', noting the report does not say which camel was born of which.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-014",
+   "severity": "medium",
+   "location": "01-02 exercise c1",
+   "summary": "'The author quotes a book written after his death' is self-contradictory; whole-chapter conclusion overreaches.",
+   "decision": "fixed",
+   "reason": "Premise reworded to 'The chapter attributed to the author quotes...'; explain now separates identifying from validating and names the alternative of a single interpolated sentence.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-015",
+   "severity": "medium",
+   "location": "01-03 charity example, c3, q4, Summary",
+   "summary": "Charity silently replaces the stated conclusion with a weaker one.",
+   "decision": "fixed",
+   "reason": "Example now records the literal standard form first, then a labelled charitable alternative, allowing that the author may simply be inconsistent; q4 rebuilt so the correct answer keeps the literal form and adds the labelled reading (the 'only the repair' option is now wrong); c3 distractor and Summary/limits adjusted.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-016",
+   "severity": "medium",
+   "location": "01-03 removing rhetoric, c2, worked example step 3, Common mistakes",
+   "summary": "Appeals to agreement/authority removed even when they function as support.",
+   "decision": "fixed",
+   "reason": "Added the exception: an appeal really offered as a reason is recorded as a (weak) premise; c2 item scoped to emphasis; worked example notes the reading choice and how to record the appeal if it were load-bearing; Common mistakes aligned.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-017",
+   "severity": "medium",
+   "location": "01-04 Read the source / worked example; 03-02 Read the source",
+   "summary": "Two lines called equivalent though only one reaches 'small amounts'; analogy premise unrestricted; hadith version unidentified.",
+   "decision": "fixed",
+   "reason": "Conclusion split into (i) every intoxicant forbidden and (ii) small amounts; each line shown to reach (i) only, (ii) needing the agreed premise on wine; supplied analogy premise marked as reconstruction with the jurists' conditions (operative cause, no impediment) noted; Muslim 2003 version identified by its chain (Yahya al-Qattan from 'Ubayd Allah from Nafi', per the museum record) in 1.4 and 3.2, and noted that other versions say every intoxicant is forbidden; 3.2's 'in small amounts' claim qualified. Not done: no sunnah.com sub-letter (not verifiable here) and no exact Ibn Rushd page (none in sources; not invented). Lesson 9.3 is outside this group.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-018",
+   "severity": "medium",
+   "location": "01-04 q4, q5 model",
+   "summary": "Model moves from 'used less' to 'wasted' and drops the safety concession.",
+   "decision": "fixed",
+   "reason": "Model adds marked supplied premises (proportional waste; value lost exceeds money saved) and records the concession 'the new site may keep it safer'; q4 now classes 'however safe its new shelves' as a concession to rewrite, not remove. Model kept within 60-200 words and above min_words 80.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-019",
+   "severity": "medium",
+   "location": "02-01 removal test",
+   "summary": "Withdrawing a premise equated with assuming it false; linked/convergent made too binary.",
+   "decision": "fixed",
+   "reason": "Test now uses withdrawal (explicitly not falsification), holds background fixed, and a new caution covers overlapping evidence, partial linkage and passages readable either way.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-020",
+   "severity": "high",
+   "location": "02-01 Read the source (al-Nawawi), map, Summary, card",
+   "summary": "Weak forty-hadith report mapped as a line al-Nawawi relies on; consensus claim unqualified.",
+   "decision": "fixed",
+   "reason": "Map now shows the two sound sayings as his stated grounds, the precedent as a reading choice, and [1 + 3] as a line considered but not relied on; the consensus is attributed to al-Nawawi with a note that others set conditions or disputed it, no verdict; the sayings' collections named (al-Bukhari and Muslim; Abu Dawud and al-Tirmidhi). No hadith numbers given, to avoid unverified numbering.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-021",
+   "severity": "medium",
+   "location": "02-01 worked example step 3, q5 model",
+   "summary": "Removal test applied to 'rest of argument' rather than the isolated line.",
+   "decision": "fixed",
+   "reason": "Test explained as examining the remaining premise taken alone; worked example now isolates 2 and 5, then tests 3 and 4 inside their group; added the intermediate 'good witness' and its unstated editorial warrant; q5 model wording aligned.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-022",
+   "severity": "medium",
+   "location": "02-02 Cairo chain",
+   "summary": "First step invalid but evidential; last step to 'rejected readings' needs assumptions.",
+   "decision": "fixed",
+   "reason": "First step now called deductively invalid but still evidence; upper steps given their assumptions (no corrections imported; corrections vs. additions/omissions; 'readings the author later changed'), with advice to assess each step separately.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-023",
+   "severity": "high",
+   "location": "02-02 weakest step and probability; Summary; card",
+   "summary": "0.9^3 presented without independence; chain reliability conflated with probability of C.",
+   "decision": "fixed",
+   "reason": "0.73 now conditional on independence; without it the joint value lies between 0.7 and 0.9; weakest-link stated as a working rule about support through the chain, distinct from the conclusion's overall probability; Summary and card say 'usually falls'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-024",
+   "severity": "high",
+   "location": "02-02 Ibn Khaldun standard form, map, q3, card",
+   "summary": "Food or defence alone cannot yield the conjunctive statement 4; step count inconsistent.",
+   "decision": "fixed",
+   "reason": "Statement 4 split into 4a (food) and 4b (defence), each leading to 5 on its own with its unstated warrant noted; map redrawn and steps counted as six inferences; q3 and card now point to statement 5.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-025",
+   "severity": "medium",
+   "location": "02-02 worked example step 7, q5 rubric/model",
+   "summary": "Non-authorship to later addition treated as automatic; chronicle map insisted on.",
+   "decision": "fixed",
+   "reason": "Step 7 now separates validity, premise uncertainty and support; names the assumptions (interpolated sentence only; no student completion or posthumous dictation); weakest step made relative to what is known. q5 rubric accepts a justified alternative map and the model notes it.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-026",
+   "severity": "medium",
+   "location": "02-03 candidate premises table",
+   "summary": "Bridge and 'too strong' premises are contrapositive equivalents.",
+   "decision": "fixed",
+   "reason": "ChatGPT is right if both are universal: the bridge is now instance-specific ('if this report...'), with a paragraph explaining that its universal version is the too-strong premise read from the other end; added that a probabilistic warrant cannot make a categorical conclusion follow. Worked example's bridge also made instance-specific.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-027",
+   "severity": "medium",
+   "location": "02-03 term test, Toulmin paragraph, card",
+   "summary": "Term test stated as a general logical principle; warrants treated as deductive majors.",
+   "decision": "fixed",
+   "reason": "Term test restricted to a rule of thumb for simple subject-predicate reconstructions, with the disjunction counterexample and the point that a missing term shows incompleteness, not plausibility; added that a Toulmin warrant need not be an exceptionless major premise; card aligned.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-028",
+   "severity": "medium",
+   "location": "02-03 worked example, q1, q5 model",
+   "summary": "Translation premise asserted as fact; mihrab compared with a palace; age alone as risk.",
+   "decision": "fixed",
+   "reason": "Translation premise marked as a tendency/hypothesis with a counter-case, original conclusion kept and repair labelled; q1 fitting premise now compares interior decoration in both buildings, region- and period-specific, marked as hypothesis; q5 model's risk premise depends on condition and transport, and the repair is labelled against the speaker's unqualified conclusion.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-029",
+   "severity": "medium",
+   "location": "02-04 q1",
+   "summary": "'Inference' objection contradicts the granted premise (weekday evenings).",
+   "decision": "fixed",
+   "reason": "Item now grants that readers can only come on Fridays and proposes a Friday mobile service or appointment system without opening the building; 'why' aligned.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-030",
+   "severity": "medium",
+   "location": "02-04 q5 model",
+   "summary": "Rival argument attached to a reason; hypothetical replies presented as fact.",
+   "decision": "fixed",
+   "reason": "Rival argument moved directly under the claim; the note reply labelled as hypothetical evidence to be checked; the fragment reply now concedes age and is marked as a new consideration, not a denial. Model kept within 200 words.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-031",
+   "severity": "medium",
+   "location": "03-01 combinations table",
+   "summary": "Only five of seven possible combinations shown despite 'every combination'.",
+   "decision": "fixed",
+   "reason": "Added rows F (invalid, false premise, true conclusion) and G (invalid, false premises, false conclusion) with checked examples, explained the eight combinations and the one impossible; soundness paragraph and the 'true conclusion' list updated.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-032",
+   "severity": "high",
+   "location": "03-01 soundness table and 'true conclusion' section; 03-02 form/matter table",
+   "summary": "'False or not established' equated with unsound; invalid treated as no support even for inductive arguments.",
+   "decision": "fixed",
+   "reason": "Tables now separate a false premise (unsound) from an unestablished one (not shown to be sound); verdicts restricted to arguments offered as deductive proofs, with a pointer to lesson 3.4 for strength; 'no reason' became 'no proof'; Common mistakes gains an entry on unproved premises.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-033",
+   "severity": "medium",
+   "location": "03-02 c2 (Bukhara), invalid-form paragraph",
+   "summary": "Minor premise drops 'scholar'; invalid schema does not rule out validity.",
+   "decision": "fixed",
+   "reason": "Minor now 'Ibn Sina was a scholar who studied in Bukhara', with the explain noting what would be needed otherwise; added a caution that an invalid form is invalid only at the level of detail written down, while a valid coarse form settles validity.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-034",
+   "severity": "high",
+   "location": "03-02 q5 model",
+   "summary": "Model syllogism has four terms (after 500 AH vs after 300 AH).",
+   "decision": "fixed",
+   "reason": "Minor changed to 'a book written after 500 AH', with an explicit same-term check; dates confirmed from own knowledge (six compilers d. 256-303 AH; Ibn Hajar d. 852 AH). Also replaced the fish/lungs example, whose premise is false for lungfish, with 'No fish is a mammal; every shark is a fish'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-035",
+   "severity": "medium",
+   "location": "03-02 worked example step 5",
+   "summary": "'No B is A' and 'No A is B' called the same form.",
+   "decision": "fixed",
+   "reason": "Now: different surface forms, logically equivalent by conversion of the universal negative (lesson 8.3); the first is normalised by that named valid step, noted, and then the forms coincide.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-036",
+   "severity": "medium",
+   "location": "03-03 opening, steps, card",
+   "summary": "Cat/dog counterexample premise not literally true.",
+   "decision": "fixed",
+   "reason": "Replaced throughout with 'every multiple of four is even; six is even; so six is a multiple of four' (opening, step 3, review card).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-037",
+   "severity": "medium",
+   "location": "03-03 classical counterpart, Read the source, card",
+   "summary": "Counterexample to inference vs premise conflated; naqd analogy overstated; camel parentage overread.",
+   "decision": "fixed",
+   "reason": "Camel facts now given 'on the man's account' with the reconstruction marked; added a paragraph separating the countermodel to the bare inference from the counter-instance to the supplied premise; naqd described as kin but not identical, and the naqd label marked as our comparison. Not done: no specific disputation-manual passage cited, since none can be verified here and none will be invented.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-038",
+   "severity": "medium",
+   "location": "03-04 deductive/inductive aim, q5 model, Summary",
+   "summary": "'Probably' and 'before' treated as deciding the aim; feature dependence ignored.",
+   "decision": "fixed",
+   "reason": "Added that words are clues and the claimed support relation decides, with a deductive argument about a probability and a note that time words say nothing about aim; q5 model drops 'before' as evidence and notes the two features may not be independent; Summary aligned.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-039",
+   "severity": "medium",
+   "location": "04-01 Why later logic follows Ibn Sina; q4; q5 model; Summary; card",
+   "summary": "Shift to Ibn Sina explained by his books being 'clearer', an evaluative monocausal claim.",
+   "decision": "fixed",
+   "reason": "Reworded the reasons as convergent factors historians point to, none a single cause, over centuries and by region; replaced 'clearer/better books' with the descriptive 'systematic works composed in Arabic' in the list, q4, model, Summary and card. Page locators not added: none can be supplied without inventing them.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-040",
+   "severity": "medium",
+   "location": "04-02 Ibn Taymiyya section",
+   "summary": "Critique reduced to necessity/usefulness; Hallaq translates al-Suyuti's abridgement, not the original.",
+   "decision": "fixed",
+   "reason": "Added the full title Nasihat ahl al-iman fi al-radd 'ala mantiq al-Yunan, al-Suyuti's abridgement title Jahd al-qariha fi tajrid al-Nasiha, and that Hallaq translated the abridgement; added a third feature covering universal premises, essential definition, analogy versus syllogism and the metaphysics of universals (existing only in the mind), distinguishing denial of indispensability from acceptance of valid form. The four-claim table was already there. No section or page numbers added.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-041",
+   "severity": "medium",
+   "location": "04-02 Read the source, al-Akhdari passage; review card",
+   "summary": "Al-Akhdari's naming of al-Nawawi and his 'sound' judgment treated as if independent evidence.",
+   "decision": "fixed",
+   "reason": "Added that both the naming and the verdict are al-Akhdari's; Ibn al-Salah's naming matches the fatwa read, but al-Nawawi's is al-Akhdari's attribution, not read here; popularity is not proof and Sunni scholars held all three views. Card now says 'he names'. Arabic verse not typed (not needed for the fix, and not verified from a text).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-042",
+   "severity": "medium",
+   "location": "04-03 What the Isaghuji contains; q1",
+   "summary": "'Porphyry's covers only the five universals' overcompressed.",
+   "decision": "fixed",
+   "reason": "Now says the Isagoge defines the five, treats what they share and how they differ, and opens by setting aside whether genera and species exist in themselves or only in thought; q1 key reworded; added the barnes source to the frontmatter. No Barnes page given (not verifiable here).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-043",
+   "severity": "medium",
+   "location": "04-03 q5 model gloss",
+   "summary": "Gloss on arguments to a necessary truth conflates modern validity with classical syllogism and relevance with matter.",
+   "decision": "fixed",
+   "reason": "Replaced '2+2=4' with a logical truth, tied validity to the modern definition of lesson 3.1, said relevance is separate and not premise truth, and that the classical definition (another statement following from the premises themselves) need not count it a syllogism.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-044",
+   "severity": "medium",
+   "location": "04-04 al-Akhdari passage and gloss",
+   "summary": "'To perceive a relation' could mean mere understanding, not assent.",
+   "decision": "fixed",
+   "reason": "Rendering now reads 'to perceive a relation, that it holds or does not hold'; added a gloss that merely understanding a relation is conception and that Sullam commentators commonly explain the phrase as judging it. The Katibi-versus-judgment-alone difference was already in the lesson. No Arabic lines added.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-045",
+   "severity": "medium",
+   "location": "05-01 third fact; q1 items",
+   "summary": "'Blind' signifying sight by implication seems to contradict a definition naming sight; 'book' as pages not universal.",
+   "decision": "fixed",
+   "reason": "Kept the example, since it is the commentators' standard case, and added their answer: the coined meaning is an absence, and sight is what it is the absence of, outside the meaning yet needed to conceive it; noted relative words as the cleaner case. The q1 book item now stipulates 'a bound volume of pages'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-046",
+   "severity": "medium",
+   "location": "05-01 q5 model",
+   "summary": "Model equates report and matn and blurs isnad/matn.",
+   "decision": "fixed",
+   "reason": "Model now defines isnad (in the hadith-study sense) and matn separately, with matn as the text the chain carries, and calls transmitters conceptual parts of the chain as defined.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-047",
+   "severity": "medium",
+   "location": "05-02 'Careful' box on compound expressions",
+   "summary": "'A definition is always compound' ignores difference-alone and synonym definitions.",
+   "decision": "fixed",
+   "reason": "Scoped to the full genus-and-difference definition and noted the two edge cases (incomplete definition by the difference alone in 6.1; the verbal definition by synonym in 6.3).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-048",
+   "severity": "medium",
+   "location": "05-02 q5 model",
+   "summary": "Hadith defined only as sayings, acts and approvals, omitting attributes.",
+   "decision": "fixed",
+   "reason": "Model now gives the sense many hadith scholars use, adding his physical or moral attributes, and notes the broader use that includes Companion and Successor reports.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-049",
+   "severity": "high",
+   "location": "05-03 q5 model; also 05-02 q3 prompt",
+   "summary": "Angle sum of two right angles claimed to belong only to triangles 'among figures' without restricting the geometry.",
+   "decision": "fixed",
+   "reason": "Model now names Euclid's plane geometry, restricts the claim to figures bounded by straight lines with the (n-2) right-angle-pairs reason, notes failure on a sphere, and makes the common accident 'represented on paper'. The 05-02 q3 prompt names the same setting. The 6.1 triangle items use the same subject and were left as they are, since that lesson already fixes the meaning.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-050",
+   "severity": "medium",
+   "location": "05-03 property section; c2 and q1 items",
+   "summary": "Rationality and laughter presented as if empirical species diagnostics.",
+   "decision": "fixed",
+   "reason": "Added a 'Careful' box labelling them the school examples of Porphyry and the Avicennan handbooks, not findings of modern science, with laughter-like behaviour in animals left to zoology, and a line that the capacity is a species aptitude, not each individual's behaviour; c2 and q1 'why' lines now say 'on the classical example'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-051",
+   "severity": "high",
+   "location": "05-04 q5 model",
+   "summary": "Building tree not exhaustive or disjoint; leaf wrongly called lowest species.",
+   "decision": "fixed",
+   "reason": "Rewrote the model with one stipulated criterion (chief use), exhaustive branches (dwelling/non-dwelling; prayer/teaching/anything else; Friday prayer held or not), a note on multi-use buildings and other criteria, and that the leaf is lowest on this tree, not a classical lowest species.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-052",
+   "severity": "high",
+   "location": "06-01 q5 model",
+   "summary": "Verb description by qad and feminine -t fails for imperative/present; pronoun endings not verb-only.",
+   "decision": "fixed",
+   "reason": "Replaced with a disjunctive list of verb-only signs from the beginners' grammar books (qad, sa-/sawfa, quiescent feminine -t, emphatic -n) for the complete description and the same signs without genus for the incomplete (al-Akhdari's form); dropped pronoun endings; the doubt now concerns whether a disjunction counts as one property, and calls the signs practical tests.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-053",
+   "severity": "medium",
+   "location": "06-01 four grades",
+   "summary": "Narrower al-Abhari wording vs later variants; rubric unclear.",
+   "decision": "fixed",
+   "reason": "The lesson already gave al-Akhdari's variants side by side; added a paragraph saying the handbooks differ, that the course grades by al-Abhari's scheme unless an exercise names al-Akhdari's, and that a correctly labelled later form is not wrong. Exact locators not added (none verifiable).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-054",
+   "severity": "medium",
+   "location": "06-02 Two further rules from the Sullam",
+   "summary": "'No or' and 'no rulings' presented as universal rules.",
+   "decision": "fixed",
+   "reason": "Added a scope paragraph: both rules belong to the logicians' definition of what a thing is; stipulated, operational, legal and regulatory definitions may use alternatives or legal status for their own purpose without being faulty there. No page added.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-055",
+   "severity": "medium",
+   "location": "06-02 q5 model",
+   "summary": "Repair of 'hadith collection' ignores musannaf works and treats chains as near-condition.",
+   "decision": "fixed",
+   "reason": "Model now names the broad sense, includes Companion and Successor reports with the musannaf works as a hard case, and treats chains as a typical feature, not a condition, with al-Nawawi's Forty as the abridgement case.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-056",
+   "severity": "medium",
+   "location": "06-03 q5 model",
+   "summary": "Model declares facts settled though whether the book weighs sources/explains causes is unchecked.",
+   "decision": "fixed",
+   "reason": "Model now calls the dispute mixed: verbal over the word, real over what the book does; the stipulated definition settles the word openly and a testable criterion (sample chapters: does it compare conflicting reports and give causes) is stated for the factual part.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-057",
+   "severity": "medium",
+   "location": "06-04 q5 model; sources",
+   "summary": "Companion definition needs Ibn Hajar's qualifications (intervening apostasy, blind, infants) and attribution.",
+   "decision": "fixed",
+   "reason": "Model now attributes the definition to Ibn Hajar's Nukhbat al-fikar and notes other definitions, adds his view that intervening apostasy followed by return still counts, his choice of 'met' over 'saw' for the blind, and reports differing views on infants without ruling; nuzha source cite extended to cover the Companion definition. No Arabic quotation or locator added (not verifiable here).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-058",
+   "severity": "medium",
+   "location": "07-01, Subject, predicate and link",
+   "summary": "Copula rewriting may lose tense, modality or relational structure",
+   "decision": "fixed",
+   "reason": "Added a Careful box: the proposition is the asserted content, so the rewrite keeps tense, modality and relations in the predicate; 'Zayd wrote to Amr' shown as a constructed monadic predicate, with the modern two-place relational reading named.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-059",
+   "severity": "medium",
+   "location": "07-02, unquantified proposition; O quantifiers; q5 model",
+   "summary": "A-to-I step assumes non-empty subjects; generics vs muhmala; ليس بعض ambiguous",
+   "decision": "fixed",
+   "reason": "Named the non-empty-subject assumption (pointing to 8.4) and stated that 'in the force of the particular' is a rule for taking a premise, not a theory of generics; noted the handbook convention for ليس بعض and recommended بعض س ليس ب or ليس كل س ب; model q5 now says 'given that commentaries exist'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-060",
+   "severity": "high",
+   "location": "07-03, Why this matters, Learn (mani'at al-khulw), review card",
+   "summary": "Sea/drowning example is not empirically exhaustive",
+   "decision": "fixed",
+   "reason": "Each statement of the example now says it stipulates the sea as the only place of drowning (the passage commentary already said so), and a robust arithmetic case was added: a whole number is at least zero or at most zero, zero being both.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-061",
+   "severity": "high",
+   "location": "07-03, q5 model",
+   "summary": "Model asserted an unfounded rule about passing this course",
+   "decision": "fixed",
+   "reason": "Replaced with an explicitly hypothetical study circle whose stated admission rule gives a disjunction excluding joint falsity; nothing is now claimed about this course's requirements.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-062",
+   "severity": "medium",
+   "location": "07-04, 'unless' section; q5 prompt and model",
+   "summary": "'Unless' entailment vs implicature; classroom features presented as real; universal read from silence",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating what the words state from conversational implicature, keeping the same domain and modality; q5 now frames the rules as an invented handout, and the model grounds the universal reading in the setting of general rules, not the author's silence, and says the particular would stand if limited elsewhere.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-063",
+   "severity": "medium",
+   "location": "08-01, unities and verbal dispute; quantity rule; Summary",
+   "summary": "Not every failed unity is a verbal dispute; quantity rule scope",
+   "decision": "fixed",
+   "reason": "Verbal dispute now limited to equivocation, with change of subject and a substantive factual dispute distinguished; the quality-and-quantity rule is scoped to the quantified forms, singulars noted, and modal propositions said to have their own rules in the fuller handbooks; Summary corrected. The eight unities were already attributed to the commentators and later handbooks.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-064",
+   "severity": "medium",
+   "location": "08-02, q5 model",
+   "summary": "Condition for both speakers wrong misstated",
+   "decision": "fixed",
+   "reason": "Now reads: if at least one manuscript is dated and at least one is undated, both speakers are wrong.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-065",
+   "severity": "medium",
+   "location": "08-03, definition of conversion; Key idea",
+   "summary": "Truth preservation vs equivalence; existence proviso; distribution only a heuristic",
+   "decision": "fixed",
+   "reason": "Added that E and I conversions are equivalences while A-to-I is one-way and needs a non-empty subject (8.4); the existing A-false/I-true example was kept; added that the distribution principle is a necessary-condition test, the proofs being 'a thing described as both' and reduction to absurdity.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-066",
+   "severity": "medium",
+   "location": "08-03, Conversion by contradictory",
+   "summary": "Contraposition of conditionals stated without delimiting the conditional",
+   "decision": "fixed",
+   "reason": "Now scoped to the modern material conditional and to an 'if' asserting a strict tie, with causal, counterfactual and coincidental uses flagged and the Avicennan handbook treatment said to be fuller [katibi]. The request for a chapter or page reference was not met: no page is invented, and the chapter is already named in the source list.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-067",
+   "severity": "medium",
+   "location": "08-04, opening, 'Two answers from the tradition', q4 explain, Summary",
+   "summary": "'The traditional' presented as uniform; which term each starred mood needs",
+   "decision": "fixed",
+   "reason": "Replaced 'the traditional scheme' with the textbook scheme, said that older logicians did not all read the forms alike (on some readings an O is true with an empty subject), presented the two as ways the course uses, and listed which term each of the nine starred moods needs (checked: minor term for figures 1-2 and AEO-4, middle for figure 3 and EAO-4, major for AAI-4). The lab exists (src/client/labs/logic-lab.ts marks such moods with an asterisk); outputs were not re-run in a browser.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-068",
+   "severity": "high",
+   "location": "09-01, q6 model",
+   "summary": "Prayer-for-the-dead premise presented as generally true",
+   "decision": "fixed",
+   "reason": "Model now marks the supplied major premise as a hypothesis, gives the later-addition and prospective-prayer objections, distinguishes dating the phrase from dating the copy, and states the singular-as-universal convention; form is valid, premise doubtful.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-069",
+   "severity": "medium",
+   "location": "09-02, q5 model; Careful note on the fourth figure",
+   "summary": "AAI in figures 3 and 4 needs existence; changing term roles",
+   "decision": "fixed",
+   "reason": "Model now says both need at least one Cairo manuscript to exist (verified: middle in Darapti, major in Bramantip), names the role change, and replaced the fourth term 'uncatalogued thing' in the second-figure example with 'catalogued thing'; the Learn whale examples note that they rely on there being whales, linking to 8.4.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-070",
+   "severity": "medium",
+   "location": "09-03, c3, q2, q6 model",
+   "summary": "Invented factual universals not marked as hypothetical",
+   "decision": "fixed",
+   "reason": "Exercises c3 and q2 and the q6 model now say their premises are assumed for form; the model's fourth mood uses a true arithmetic example (some primes are even, no even number is odd, so some primes are not odd). Verifying the primer's own examples in a named Arabic edition was not done: the lesson already declines to reproduce them for that reason, and no edition is invented.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-071",
+   "severity": "medium",
+   "location": "09-04, Read the source, 'Test it in the lab'",
+   "summary": "Claimed exact match of Katibi's conditions to lab table conflates frameworks",
+   "decision": "fixed",
+   "reason": "'Match exactly' replaced by a scoped claim plus three limits: the lab lists premise pairs, not moods; it treats only non-modal propositions while the Shamsiyya adds modal conditions; and it relies on the non-empty convention. Pair counts 4, 4, 6, 5 (19) checked; no section or page number added because none can be cited without invention.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-072",
+   "severity": "medium",
+   "location": "09-04, q2, q5, diagram section",
+   "summary": "Single-fallacy naming; open Venn regions vs occupied ones",
+   "decision": "fixed",
+   "reason": "Checked every q2 and c4 item: each breaks exactly one rule, so the key stands; q2 now says so and asks for every broken rule in learners' own syllogisms, and q5 asks for every rule broken. Added a paragraph distinguishing a cross (a member) from an open region (only possible) and showing how to place a witness for a countermodel.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-073",
+   "severity": "medium",
+   "location": "Lesson 10.1, q6 model and c2",
+   "summary": "Model's exemplar and Bulaq premises presented as if true; soundness implied.",
+   "decision": "fixed",
+   "reason": "Exemplar premise now adds 'and no scribe corrected it'; the Bulaq chain is given with a letter key (p, q, r, s) and an explicit note that the premises are supposed for practice (colophons can be lost, lists incomplete); c2 explain notes scribes can correct errors.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-074",
+   "severity": "medium",
+   "location": "Lesson 10.2, worked example step 5, c4, q6 prompt/rubric/model",
+   "summary": "Repair by the converse should be described as adding a premise, not making the invalid form valid; recitation of some lines is not memorisation of the whole.",
+   "decision": "fixed",
+   "reason": "Step 5, c4 explain, the q6 prompt, rubric and model now say the added converse gives a different, valid argument while the original form stays invalid, and name the converse as a sufficient condition; the model now says recitation is at most necessary, replaces the teacher with a book and adds a check against a printed text.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-075",
+   "severity": "medium",
+   "location": "Lesson 10.3, q6 model and counter-dilemma section",
+   "summary": "Model calls the disjunction real then escapes it; asserts a concurrent timetable exists; counter-dilemma vs competing consideration.",
+   "decision": "fixed",
+   "reason": "The model now separates the intended 'exactly one' reading from whether both parts can be false, makes the joint study plan hypothetical ('a fact I would have to check'), replaces the teacher with the usul book, and says the counter-dilemma sets competing considerations beside the original without refuting it; the Learn section adds that weighing is not refuting.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-076",
+   "severity": "high",
+   "location": "Lesson 10.4, q5 model",
+   "summary": "Kalam argument from the impossibility of a completed infinite series smuggles in successive completion; contested premise not labelled.",
+   "decision": "fixed",
+   "reason": "The model now defines C as 'an infinite number of events completed one after another before today', makes line 2 carry both claims explicitly, removes the imported claim in line 5, and labels views without verdict: the kalam theologians affirm the premises, Ibn Sina and the philosophers who held the world eternal deny the conclusion, and Ibn Taymiyya held a succession of events with no first possible.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-077",
+   "severity": "medium",
+   "location": "Lesson 10.4, Read the source and worked example (mutual hindrance)",
+   "summary": "Keep 'possible' throughout; name independent-omnipotence assumption; distinguish 21:22 from later elaboration; exact Sharh page.",
+   "decision": "fixed",
+   "reason": "Line 4 now supposes the possible conflict occurring and says lines 4-11 reason about that supposition; line 12 is restated modally; the premise list adds that each god's will can fix on either contrary independently with power to carry it out (only possibility needed); a sentence separates the verse from al-Taftazani's elaboration. The exact page of the Sharh was not added: the course names no edition and none is invented.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-078",
+   "severity": "medium",
+   "location": "Lesson 11.1, key idea on the five arts",
+   "summary": "Five arts said not to differ in form; poetry and sophistry need qualification.",
+   "decision": "fixed",
+   "reason": "Key idea now says the primer sorts the arts by matter and aim; an added paragraph notes the scheme is idealised, that a poetic syllogism does not ask for belief, and that the fuller handbook (al-Katibi) allows sophistry to fail in form as well as matter. Abhari's exact text was not added: the lesson gives a labelled summary of the sense and invents no translation.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-079",
+   "severity": "high",
+   "location": "Lesson 11.1, q6 model",
+   "summary": "Archaeological cross-cutting rule classed as primary; conclusion not identical across the three arguments.",
+   "decision": "fixed",
+   "reason": "The model now classes the building-sequence rule as learned from repeated observation (nearest the experiential), conditional on reading the sequence correctly and on no later rebuilding, separates aiming at certainty from reaching it, and words all three conclusions as 'older than the wall'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-080",
+   "severity": "medium",
+   "location": "Lesson 11.2, the six kinds and the source reading",
+   "summary": "'Whole greater than part' and 'fire burns' need scope; classical certainty is not modern scientific certainty.",
+   "decision": "fixed",
+   "reason": "Added a paragraph after 'What the examples show': the axiom is read of finite magnitudes and proper parts (set theory allows infinite one-to-one matching with a part), 'fire burns' holds under conditions and al-Ghazali's Tahafut denial of a necessary link is labelled against the philosophers, and the handbooks' certainty is distinguished from modern revisable empirical findings.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-081",
+   "severity": "high",
+   "location": "Lesson 11.2, q5 model",
+   "summary": "Inscription-date premise not needed for relative order; reading an inscription is not verifying its date; sequence rule not primary.",
+   "decision": "fixed",
+   "reason": "The conclusion is now an absolute one (before the year the inscription gives), and the model says premises 1-2 give the relative order and premise 3 is needed only for the year; premise 2 is reclassed as experiential with stated conditions; observing the inscription's words is separated from the presumed truth of its date.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-082",
+   "severity": "medium",
+   "location": "Lesson 11.3, induction and analogy",
+   "summary": "Legal qiyas is not tamthil; complete induction needs proof of exhaustiveness; sampling quality and dependence matter.",
+   "decision": "fixed",
+   "reason": "Added that legal qiyas differs from tamthil (the 'illa as effective cause established by recognised routes and conditions on which the schools differ, deferred to USL301); complete induction now requires that the class be shown to have just those members (text, summary, card); the judging questions add sampling pool, independence (copies of one exemplar) and that how cases were drawn matters more than number.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-083",
+   "severity": "medium",
+   "location": "Lesson 11.3, q5 model (caravanserai)",
+   "summary": "Shared distance and route do not establish water access; rival uses and independent evidence needed.",
+   "decision": "fixed",
+   "reason": "The model now treats the setting as only partly relevant, names rival uses (fort, farmstead, toll post), says not every caravanserai had its own well (cistern or spring), keeps the conclusion as 'probably', and asks for a water source and a plan matching the source better than its rivals.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-084",
+   "severity": "medium",
+   "location": "Lesson 11.4, q5 model",
+   "summary": "Edition occurrence is not authenticity; colophons can be copied; radiocarbon dates material; both sides bear burdens about the legend.",
+   "decision": "fixed",
+   "reason": "Model (a) now separates occurrence in an edition from the soundness of the edition's text; (b) notes an inscription's date must be weighed; (c) adds that a colophon can be copied and radiocarbon dates the parchment, not the writing; (d) says each side bears the burden of its own assertion and that suspending judgment needs no proof.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-085",
+   "severity": "medium",
+   "location": "Lesson 11.4, Read the source (Arba'un 33)",
+   "summary": "Court rule is not a universal epistemic rule; 'proof' should be glossed as bayyina, evidentiary showing.",
+   "decision": "fixed",
+   "reason": "Glossed bayyina as evidence that makes the claim clear in court, such as witnesses, not a demonstration; the extension to a general rule of burden is now attributed to the course as an analogy; added that the report states court procedure and does not say every case is handled the same way. Al-Nawawi's grading and the al-Bayhaqi attribution were already present and match the museum record.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-086",
+   "severity": "high",
+   "location": "Lesson 12.1, q1 ambiguity-of-structure item",
+   "summary": "Neither reading of 'students and teachers of the college' admits a teacher of another school.",
+   "decision": "fixed",
+   "reason": "Replaced the case with a student of another school and the deed phrase 'students and teachers of the college'; the feedback sets out both readings and shows that only the reading attaching 'of the college' to 'teachers' alone admits him.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-087",
+   "severity": "high",
+   "location": "Lesson 12.1, q5 model and rubric ('illa)",
+   "summary": "Model calls the equivocating argument 'valid as written' and treats an unsupported premise as false.",
+   "decision": "fixed",
+   "reason": "The model now says it looks valid only on an artificial univocal reading, represents the two senses as A1 and A2 and shows the four-term, invalid form, and says premise 2 in the critics' sense is unsupported rather than false; the rubric now reads 'false or unsupported'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-088",
+   "severity": "medium",
+   "location": "Lesson 12.2, q5 model (conference)",
+   "summary": "'Agreement at a conference is not evidence' is too categorical.",
+   "decision": "fixed",
+   "reason": "Model now says agreement among unnamed people whose expertise and independence are unknown is at most very weak evidence, contrasts reasoned agreement of named independent specialists, and asks for names and the evidence the agreement rested on.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-089",
+   "severity": "medium",
+   "location": "Lesson 12.2, q1 feedback and appeal to numbers",
+   "summary": "Feedback calls unnamed specialists 'named experts'; popularity claims about popularity itself.",
+   "decision": "fixed",
+   "reason": "Feedback now says the specialists are stipulated relevant specialists, asks for names and reasons in real use, and notes independence alone does not make a judgment reliable; the appeal-to-numbers paragraph adds that when the conclusion is only that a view is popular, popularity is the evidence.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-090",
+   "severity": "medium",
+   "location": "Lesson 12.3, q4 feedback, q5 rubric and model (cistern)",
+   "summary": "Elders' testimony dismissed outright; 'every line fails' ignores weak inductive support.",
+   "decision": "fixed",
+   "reason": "The elders' item and the model now treat their belief as possible testimony whose transmission, independence and rivals are unknown, weak as offered; the model separates deductive invalidity of the plaster line from its weak inductive support, and gives a graded verdict (weak support, far short of certainty, not disproved); the rubric is adjusted within the 3-6 point limit.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-091",
+   "severity": "medium",
+   "location": "Lesson 12.3, Sargh report and worked example",
+   "summary": "Decision and Abd al-Rahman's later report run together; map should be labelled a reconstruction.",
+   "decision": "fixed",
+   "reason": "Added that the map and forms are the course's reconstruction and do not claim the participants used the later Arabic logic handbooks; the map and verdict now say the decision rested on the elders' advice and that Abd al-Rahman's report came afterwards as confirmation, and that the verdict is not a legal ruling. The summary's sequence was checked against the report as summarised (Bukhari 5729, Muslim 2219, from Ibn 'Abbas); no new variants or narrators were added.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-092",
+   "severity": "high",
+   "location": "Lesson 12.4, q5 model (mutawatir)",
+   "summary": "Conditional shifts from 'mutawatir' to 'mutawatir for us'; A-to-I converse needs existence; framework not marked.",
+   "decision": "fixed",
+   "reason": "The conditional now uses the same propositions throughout (if this report is mutawatir it yields certainty; it does not; so it is not), with a note that any 'for these hearers' reading must be carried into both parts; the converse states the existence assumption; the proposition is marked as a principle of the primer's scheme, close to a definition of tawatur, not a finding about any report.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-093",
+   "severity": "medium",
+   "location": "Lesson 12.4, exercises and final assessment",
+   "summary": "Review may allow rote matching; asks for novel valid and invalid cases, countermodel feedback, and the final assessment.",
+   "decision": "rejected",
+   "reason": "The lesson already mixes valid and invalid neutral items with reasons (q2, q3, the ten-inference drill) and requires transfer in q5 on a learner-chosen proposition with a rubric for self-check; a new assessment bank and the final assessment itself are outside this lesson's text (the assessment is specified in course.yaml, another group's file), and the text is already plain text.",
+   "commit": null
+  },
+  {
+   "id": "LOG201-R2-001",
+   "severity": "medium",
+   "location": "Lesson 3.3, Learn: The idea / The three steps; review cards",
+   "summary": "Substitution method presented as if real-world facts were required; stipulated countermodels not taught.",
+   "decision": "fixed",
+   "reason": "Added a paragraph after the definition naming substitution as the classroom method and the countermodel as the general notion, a note in step 3, and a worked stipulated countermodel (three objects x, y, z with assigned extensions) refuting 'Every A is B. c is B. therefore c is A'; added a summary line and a review card.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-002",
+   "severity": "medium",
+   "location": "Lesson 3.3, What a counterexample proves; c3 explain; card",
+   "summary": "'No number of failed searches proves validity' overbroad; exhaustive search (truth table) does prove validity.",
+   "decision": "fixed",
+   "reason": "Qualified to informal or incomplete searches and contrasted with complete checks such as truth tables (lesson 8.4); updated the table header, c3 explain, summary and review card.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-003",
+   "severity": "high",
+   "location": "Lesson 3.3, Your turn q5 model",
+   "summary": "Model counterexample uses 'whole number', whose truth for negative evens is convention-dependent.",
+   "decision": "fixed",
+   "reason": "Replaced with 'Every even integer is an integer. Seven is an integer. Therefore seven is an even integer', same form, unambiguous truth values; word count unchanged and above min_words 80.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-004",
+   "severity": "high",
+   "location": "Lesson 3.4, Why a counterexample does not refute a claim of probability",
+   "summary": "Sample selected by Fez origin cannot give P(Fez given paper); 'one Tunis copy among forty Fez copies' conflates the two.",
+   "decision": "fixed",
+   "reason": "Replaced the sentence with a note that the forty Fez copies show how often Fez copies use the paper, not how often copies on the paper are from Fez, which depends on use elsewhere and needs a fair sample of paper-bearing copies; the next paragraph now names that proportion explicitly.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-005",
+   "severity": "high",
+   "location": "Lesson 3.4, Read the source (Bukhari 7169)",
+   "summary": "Museum passage record is truncated before 'of the Fire'.",
+   "decision": "rejected",
+   "reason": "Repairing data/passage/bukhari-api-7169.yaml is outside the lesson brief (museum records are read-only); partly mitigated in the text, which now states that in the full text of both collections the sentence ends 'a piece of the Fire'. Flagged to the lead as a data-side fix.",
+   "commit": null
+  },
+  {
+   "id": "LOG201-R2-006",
+   "severity": "medium",
+   "location": "Lesson 3.4, Read the source: How it bears on this lesson; summary; card",
+   "summary": "Text says the hadith 'openly' calls adjudication inductive and the judgment rightly made.",
+   "decision": "fixed",
+   "reason": "Labelled the analysis as the course's, noted the report uses no logical terms, separated fact-finding (inductive, defeasible) from applying a rule (possibly deductive), and reworded 'rightly made' as the course's interpretation in the body, summary and review card.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-007",
+   "severity": "medium",
+   "location": "Lesson 4.1, Al-Farabi, the Second Teacher; review card",
+   "summary": "Causal claim that the title was earned chiefly in logic is unsupported.",
+   "decision": "fixed",
+   "reason": "Now says the course's sources do not settle exactly why the title arose, but logic was central to his work and his logical writings are well documented; review card answer matched.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-008",
+   "severity": "medium",
+   "location": "Lesson 4.2, Read the source: al-Akhdari, What it says",
+   "summary": "'Ought to be known' classified as 'recommended' without a cited commentary.",
+   "decision": "fixed",
+   "reason": "Now reports the second view as 'that it ought to be learned' and states that the wording does not by itself fix its legal degree and that the lesson has not read a commentary settling it.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-009",
+   "severity": "low",
+   "location": "Lesson 4.3 (and 4.4), al-Katibi's death date",
+   "summary": "675/1276 hides that 675 AH spans 1276-77.",
+   "decision": "fixed",
+   "reason": "Changed to (d. 675/1276-77) in all six occurrences in lessons 4.3 and 4.4; the same 675/1276 recurs in course.yaml and lessons 7.x to 11.x (other groups), flagged for consistency.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-010",
+   "severity": "medium",
+   "location": "Lesson 5.1, Your turn q1, book/author",
+   "summary": "Key assumes 'book' necessarily implies an author without fixing the sense.",
+   "decision": "fixed",
+   "reason": "Item now reads ''Book', meaning an authored written work, for 'an author''; the explanation notes that a blank notebook, a book in another sense, shows why the meaning must be fixed first.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-011",
+   "severity": "low",
+   "location": "Lesson 5.1, Learn (third condition) and q1 crow item; card",
+   "summary": "States as fact that every crow is black.",
+   "decision": "fixed",
+   "reason": "Learn now says the commentators took the crow as black and that not every kind is; the q1 explanation and the review card keep the semantic point without the factual claim.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-012",
+   "severity": "high",
+   "location": "Lesson 5.4, Sources; Learn: two senses, the ranks; Read the source; Summary; Going further",
+   "summary": "Relative species and the ranks attributed to al-Abhari's base Isaghuji, where the primer does not set them out.",
+   "decision": "fixed",
+   "reason": "Checked the Wikisource base text (no relative species or ranks) and al-Kalanbawi's commentary (has them, as commentary). Re-attributed: Porphyry for the two senses and the ranks, the commentaries on the Isaghuji (al-Kalanbawi, new source, no edition or page given) for the Arabic terms and the isolated rank; the passage is now a course summary of the commentaries' teaching; removed the unverifiable 'if we say' quote and the claim that Calverley has a section on the ranks; abhari source now cites the section on the five universals.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-013",
+   "severity": "medium",
+   "location": "Lesson 6.1, Your turn q1, horse items",
+   "summary": "Key treats 'neighing' as the horse's difference without condition, although the Learn section doubts it.",
+   "decision": "fixed",
+   "reason": "The prompt now stipulates that 'neighing' is taken as the difference by the handbooks' convention, not as a proven essence. Both horse items' explanations now give the property-based alternative (complete description; incomplete description in al-Akhdari's form).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-014",
+   "severity": "medium",
+   "location": "Lesson 6.2, Your turn q1, al-Azhar item",
+   "summary": "The 'Muslim scholar studied at al-Azhar' definition is too wide as well as too narrow, so the single key 'too narrow' is unsafe.",
+   "decision": "fixed",
+   "reason": "Replaced it with an example that is only too narrow: 'A Sunni school of law is the Hanafi or the Maliki school'. It leaves out the Shafi'i, the Hanbali and the extinct schools and lets in nothing outside the class.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-015",
+   "severity": "medium",
+   "location": "Lesson 6.2, Your turn q1, even/odd item",
+   "summary": "'Even is what is not odd' is informative if odd is defined independently on the integers, and too wide outside them.",
+   "decision": "fixed",
+   "reason": "The item is now set for a learner who knows neither word, which keeps the key 'equally obscure'. The explanation adds that a definition of odd given first for whole numbers would make the complement informative, and that without that range it is too wide.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-016",
+   "severity": "medium",
+   "location": "Lesson 6.4, Learn after the sound-report table; Summary; Review card",
+   "summary": "Saying that anomaly and hidden defect can 'only' be found by comparison is too absolute for 'illa.",
+   "decision": "fixed",
+   "reason": "Anomaly is now described as found by comparison by definition. A hidden defect is usually found by gathering and comparing routes, and the critics also use other evidence such as narrators' dates and whether they could have met (which matches the lesson's own c1 item). The Summary and the review card were changed to match.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-017",
+   "severity": "medium",
+   "location": "Lesson 7.2, Your turn q1, first item",
+   "summary": "'Every syllogism has two premises' is a false universal that conflicts with 9.1's 'at least two premises'.",
+   "decision": "fixed",
+   "reason": "The item now reads 'Every simple categorical syllogism has exactly two premises'. Its explanation notes that the syllogism in general needs at least two premises and that a chain has more.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-018",
+   "severity": "medium",
+   "location": "Lesson 7.3, Learn, Finding the kind in ordinary speech, menu example",
+   "summary": "The tea/coffee example mixes a permission rule with propositions about what is taken.",
+   "decision": "fixed",
+   "reason": "The rule is now stated (one free drink at most, no obligation to take one). The disjunction is fixed as being about what the diner actually takes, and the two questions are answered on that proposition. A note adds that a reading about entitlement is a different proposition.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-019",
+   "severity": "medium",
+   "location": "Lesson 7.3 real disjunction even/odd (also 7.1; later uses in 10.3, 12.4)",
+   "summary": "'A number is either even or odd' is exhaustive only over whole numbers.",
+   "decision": "fixed",
+   "reason": "In 7.3 I explained that the primer's 'adad means a counting (whole) number, that the disjunction fails for numbers in general (a half), and that the range of the subject decides whether a disjunction is real. pre2, the 'How it is built' question and the review card now say 'whole number', and 7.1 glosses 'number' the same way. The source passage keeps the primer's wording. The uses in 10.3 and 12.4 are in other groups' files and are reported to the lead.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-020",
+   "severity": "high",
+   "location": "Lesson 9.1, Two kinds of syllogism; Careful note; three terms; two premises; Read the source",
+   "summary": "The examples attributed to the Isaghuji (world/changing; affirming the sunrise) are not the primer's; the primer has body/composite/originated and denies the consequent.",
+   "decision": "fixed",
+   "reason": "Checked against the Arabic Wikisource transcription of Matn Isaghuji, which has 'kull jism mu'allaf wa-kull mu'allaf hadith' and 'if the sun has risen, day exists; but day does not exist; so the sun has not risen'. The passage, the Learn examples, the term and premise naming, the notes and the Careful note now use these examples; the world/changing version is labelled as a teaching variant. In 9.3, the four moods were wrongly called 'of the kind the primer uses'; they are now labelled the course's own, and the primer's body/composite examples are named. The same misattribution in lesson 10.1 (lines 61 and 264) is in another group's file and is reported.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-021",
+   "severity": "medium",
+   "location": "Lesson 9.3, Your turn q1 (dated letters); also c2, c3, q2(d), q6 model",
+   "summary": "'Some letters are dated; every dated letter is catalogued' does not word the middle term the same in both premises.",
+   "decision": "fixed",
+   "reason": "The middle term is now worded the same in every premise: 'Some letters are dated things; every dated thing is catalogued', with the negative item, c2, c3, q2(d) ('long reports') and the q6 model ('even numbers') changed to match. The same fix was made in 9.1 q3 ('dated copies').",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-022",
+   "severity": "high",
+   "location": "10-01 Your turn q6 model",
+   "summary": "Model equated a connected chain with every narrator having heard from the one before.",
+   "decision": "fixed",
+   "reason": "Replaced the major premise with an explicitly stipulated conditional about a chain whose every link is recorded as sama' (direct hearing); the model's closing sentence already keeps the validity test apart from the truth of the premises.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-023",
+   "severity": "medium",
+   "location": "10-03 Read the source",
+   "summary": "Passage attributed explicit rules for all three disjunctions to al-Abhari's exceptive section.",
+   "decision": "fixed",
+   "reason": "Checked the Arabic Wikisource base text: only the real-disjunction rule is stated there. Passage now gives that rule alone; the intro says the other two kinds are defined in the proposition section and recensions may differ; a new 'What the course adds' paragraph labels the other two rules as the course's derivation, and the ten-moods count is attributed to the manuals.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-024",
+   "severity": "medium",
+   "location": "11-01 Read the source",
+   "summary": "Lower-art examples presented as part of al-Abhari's text under one composite citation.",
+   "decision": "fixed",
+   "reason": "Confirmed against Wikisource that the base text gives an example only for dialectic. Passage now holds al-Abhari's definitions only; the night walker, ruby, honey and painted horse are labelled as stock handbook illustrations not tied to a page of a named commentary. Also changed a 'primer's examples' option, the sophistry review card, and the same claim repeated in 12-01.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-025",
+   "severity": "high",
+   "location": "11-02 Learn, experiential premises; match item; assignment steps",
+   "summary": "Claimed a hundred repeated observations 'could not' be coincidence.",
+   "decision": "fixed",
+   "reason": "The necessity argument is now attributed to the classical theory of mujarrabat, followed by a note that repetition alone excludes neither chance, hidden causes nor biased sampling and gives no deductive certainty, and that modern confidence rests on design, controls, measurement and probability; the match item and the assignment question now say 'held in the classical theory to rule out chance'.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-026",
+   "severity": "medium",
+   "location": "11-02 scammony example; review card; exercise why",
+   "summary": "Scammony example treated as certain modern knowledge.",
+   "decision": "fixed",
+   "reason": "Marked as a historical example from the medicine of the logicians' time, in humoral language, not a medical fact; the physician's hundred doses are now 'the handbooks' illustration'; the review card says so too; added a controlled nonmedical modern example (water boiling at about the same temperature in an open pan at sea level).",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-027",
+   "severity": "high",
+   "location": "11-03 Why this matters; Learn; q2; Summary; review card",
+   "summary": "The handbooks' crocodile counterexample was treated as true zoology.",
+   "decision": "fixed",
+   "reason": "Added that the story comes from Greek natural history (Herodotus, Aristotle) and that crocodiles in fact move the lower jaw; Learn and q2 now use the black swans recorded in Australia in the late seventeenth century as the verified counterexample; the Summary and review card label the crocodile as a story.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-028",
+   "severity": "high",
+   "location": "11-04 Read the source, How it is built; review card",
+   "summary": "Treated an undesirable consequence as a false consequent licensing modus tollens.",
+   "decision": "fixed",
+   "reason": "The text now says the consequent is a consequence no one would accept from a court, giving a reason against the rule; as a deduction it needs the unstated normative premise that a court's rule must not allow it, and only then does denying the consequent apply. The review card was corrected to match; the hadith text and its rule are unchanged.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-029",
+   "severity": "medium",
+   "location": "12-01 Learn define-and-substitute; q3; q4 match; q5 rubric; Common mistakes; Summary; card",
+   "summary": "Test made 'each sense falsifies one premise' a necessary condition of equivocation.",
+   "decision": "fixed",
+   "reason": "Define and substitute is now presented as a diagnostic: what must be shown is two senses (two terms) where the step needs one, and the step about falsity under uniform readings is marked as common but not required. The q3 key, q4 matching question, q5 rubric, common mistake, summary and review card were brought into line.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-030",
+   "severity": "medium",
+   "location": "12-02 Your turn q1",
+   "summary": "'Reliable, for he would never lie' keyed as presumption without context showing circularity.",
+   "decision": "fixed",
+   "reason": "Item now states the circle explicitly ('and we know he would never lie because he is reliable'); the feedback says independent evidence of honesty would be relevant but not enough, since reliable testimony also needs perception, memory and competence.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-031",
+   "severity": "medium",
+   "location": "12-04 Your turn q3, bank item",
+   "summary": "'A river has a bank' changes the grammatical relation, not just the sense.",
+   "decision": "fixed",
+   "reason": "Item now uses predication throughout: 'Every bank holds money; the side of a river is a bank; so the side of a river holds money', and the feedback names both senses and the four terms.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-032",
+   "severity": "low",
+   "location": "12-04 Your turn q3 explain",
+   "summary": "Feedback claimed one item from each of the four families.",
+   "decision": "fixed",
+   "reason": "Explanation now lists the families the items actually cover (language, presumption twice, relevance), notes that four terms shows in the form but comes from a shift of sense, points to q2 for pure formal fallacies, and says that classifications can overlap.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-033",
+   "severity": "medium",
+   "location": "12-04 Your turn q3, honesty item",
+   "summary": "'Honest because he always tells the truth' is not necessarily question-begging.",
+   "decision": "fixed",
+   "reason": "Item now makes the circle explicit ('and we know he always tells the truth because he is honest'); the feedback says independent observation of truthfulness would be real evidence.",
+   "commit": "b82adb08965"
+  },
+  {
+   "id": "LOG201-R2-034",
+   "severity": "medium",
+   "location": "12-04 Your turn q5 prompt",
+   "summary": "Learners could pick any proposition, but an O has no converse and non-categoricals fail the rubric.",
+   "decision": "fixed",
+   "reason": "Prompt now restricts the choice to a universal affirmative ('every S is P') whose subject is taken to have members, which matches the rubric and the model answer; the model was also trimmed to 199 words.",
+   "commit": "b82adb08965"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
