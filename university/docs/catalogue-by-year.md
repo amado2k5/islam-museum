@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 40 written · requires ARB201
+core · 80 hours · 48 lessons, 44 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
