@@ -353,7 +353,7 @@ This course studies Muslims as societies: how many, where, in what kinds of fami
 
 #### USL302: Usul al-fiqh II: legal maxims, maqasid and disagreement
 
-core · 80 hours · 48 lessons, 32 written · requires USL301
+core · 80 hours · 48 lessons, 37 written · requires USL301
 
 *The five great maxims, al-Shatibi's purposes of the law, why jurists differ, and what ijtihad, taqlid and fatwa are, each studied with its limits.*
 
