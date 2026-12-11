@@ -77,14 +77,14 @@ export function explorerPage(site, lang) {
     <h1>${esc(T("explore.title"))}</h1>
     <label class="xp-track"><span>${esc(T("explore.track"))}</span><select data-xp-track><option value="">${esc(T("explore.trackNone"))}</option>${cur.tracks.map((t) => `<option value="${t.id}">${esc(bi(t.title, lang))}</option>`).join("")}</select></label>
     <span class="xp-legend"><i class="lg lg-req"></i>${esc(T("explore.legendReq"))}<i class="lg lg-con"></i>${esc(T("explore.legendCon"))}<i class="lg lg-done"></i>${esc(T("explore.legendDone"))}</span>
-    <span class="xp-btns"><button class="btn btn-s" type="button" data-xp-fit aria-pressed="false" data-on="${esc(T("explore.actual"))}" data-off="${esc(T("explore.fit"))}">${esc(T("explore.fit"))}</button><button class="icon-btn" type="button" data-xp-full aria-label="${esc(T("nav.full"))}" title="${esc(T("nav.full"))}">${ICON.full}</button></span>
+    <span class="xp-btns"><button class="btn btn-s" type="button" data-xp-side aria-controls="xp-panel" aria-expanded="true" data-on="${esc(T("explore.hidePanel"))}" data-off="${esc(T("explore.showPanel"))}">${esc(T("explore.hidePanel"))}</button><button class="btn btn-s" type="button" data-xp-fit aria-pressed="false" data-on="${esc(T("explore.actual"))}" data-off="${esc(T("explore.fit"))}">${esc(T("explore.fit"))}</button><button class="icon-btn" type="button" data-xp-full aria-label="${esc(T("nav.full"))}" title="${esc(T("nav.full"))}">${ICON.full}</button></span>
   </div>
   <div class="xp-body">
     <div class="xp-scroll" data-xp-scroll tabindex="0"><div class="xp-canvas" data-xp-canvas style="width:${L.W}px;height:${L.H}px" dir="ltr">
       <svg class="xp-svg" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}" aria-hidden="true">${yearBands}${rowStripes}<g class="edges">${edges}</g></svg>
       ${heads}${labels}${nodes}
     </div></div>
-    <aside class="xp-panel" data-xp-panel aria-live="polite"><p class="xp-hint">${esc(T("explore.hint"))}</p><p class="lede">${esc(T("explore.lede"))}</p></aside>
+    <aside class="xp-panel" id="xp-panel" data-xp-panel aria-live="polite"><p class="xp-hint">${esc(T("explore.hint"))}</p><p class="lede">${esc(T("explore.lede"))}</p></aside>
   </div>
 </div>
 <div class="xp-after">${list}</div>`;
