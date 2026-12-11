@@ -345,7 +345,7 @@ This course studies what the scientists of Islamic civilization did, by doing so
 
 #### SOC301: Muslim societies, sociology and diaspora studies
 
-core · 80 hours · 48 lessons, 32 written · requires HIS202, SKL101
+core · 80 hours · 48 lessons, 36 written · requires HIS202, SKL101
 
 *Ibn Khaldun, the tools of sociology, and the craft of reading censuses and surveys about Muslim communities, with description kept apart from prescription.*
 
