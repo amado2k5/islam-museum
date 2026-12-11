@@ -672,6 +672,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "RES401",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/RES401/review-log.json",
+   "review_file": "reviews/RES401/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 38,
+     "medium": 98,
+     "low": 4
+    },
+    "total": 140,
+    "by_decision": {
+     "fixed": 140,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
