@@ -277,6 +277,11 @@ scope_notes:
     stated. The programme is free and self-paced; it is not accredited and gives no degree, diploma, credit,
     ijaza or licence, and finishing this course does not qualify the learner to issue a ruling.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-11" }
+  revised_by: "Devin (AI)"
+  released: "2026-12-11"
+  human_review: none
+  scope: en
+  log: "reviews/FIQ202/review-log.json"
