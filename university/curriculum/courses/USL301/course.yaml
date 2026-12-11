@@ -272,6 +272,11 @@ scope_notes:
     law, the causes of disagreement, ijtihad, taqlid and fatwa belong to USL302. The sciences of the Qur'an and
     hadith terminology are assumed from QUR201, QUR202 and HAD201 and are not retaught.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/USL301/review-log.json"
