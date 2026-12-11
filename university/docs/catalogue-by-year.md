@@ -189,7 +189,7 @@ core · 80 hours · 48 lessons, 48 written · requires SIR102
 
 *From the death of the Prophet to about the year 1000, told from the sources and with the sources compared, in the centre and in the regions.*
 
-SIR102 ended in 11/632 with a community in Madina. This course follows what came next, across four centuries and from the Atlantic to the Oxus. You start with the sources, because every later statement depends on them: the collectors of reports, the great compilers such as al-Baladhuri and al-Tabari (d. 310/923), and the papyri, coins, inscriptions and outside witnesses that can be set against them. Then you follow the caliphates in order: the first four caliphs, the conquests and the first civil war; the Umayyads of Damascus; the Abbasid revolution, Baghdad and Samarra; and the tenth century, when three caliphates stood at once. Four modules turn to the regions: Iran and Central Asia, Egypt and North Africa, al-Andalus, and the societies that formed under Muslim rule. Contested episodes are presented as Sunni, Shi'i and modern academic accounts each tell them, with attribution. Throughout you keep a timeline in both calendars and a map, and you finish by building a map of one event in which every point is tied to its evidence.
+SIR102 ended in 11/632 with a community in Madina. This course follows what came next, across four centuries and from the Atlantic to the Oxus. You start with the sources, because every later statement depends on them: the collectors of reports, the great compilers such as al-Baladhuri and al-Tabari (d. 310/923), and the papyri, coins, inscriptions and outside witnesses that can be set against them. Then you follow the caliphates in order: the first four caliphs, the conquests and the first civil war; the Umayyads of Damascus; the Abbasid revolution, Baghdad and Samarra; and the tenth century, when three caliphates stood at once. Four modules turn to the regions: Iran and Central Asia, Egypt and North Africa, al-Andalus, and the societies that formed under Muslim rule. Contested episodes are presented with the Sunni account first, then the Shi'i and modern academic accounts, each attributed. Throughout you keep your own timeline in both calendars and a map, and you finish by building a map of one event in which every point is tied to its evidence.
 
 #### LOG201: Logic I: argumentation and reasoning
 
@@ -197,7 +197,7 @@ core · 80 hours · 48 lessons, 48 written · requires SKL101
 
 *How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.*
 
-Every discipline you will study from here on argues. This course teaches you to see the argument. You begin with real passages: finding the conclusion and the reasons, writing them in standard form, drawing a map that shows which reasons work together and which stand alone, and supplying what the author left unsaid. You learn what makes an inference valid, why a valid argument can still be false, and how to prove that a form of argument is invalid by building a counterexample. Then you study the logic that was taught for centuries in the Muslim schools, through the short primer of al-Abhari (d. 663/1265) called Isaghuji: how words signify, the five universals, definition, propositions, contradiction and conversion, the syllogism in its figures, conditional reasoning, and the kinds of premise from the certain to the merely persuasive. Each classical topic is paired with its modern counterpart. You finish with the fallacies and with a full analysis of an argument that you map, test and weigh yourself.
+Every discipline you will study from here on argues. This course teaches you to see the argument. You begin with real passages: finding the conclusion and the reasons, writing them in standard form, drawing a map that shows which reasons work together and which stand alone, and supplying what the author left unsaid. You learn what makes an inference valid, why a valid argument can still have a false premise and a false conclusion, and how to prove that a form of argument is invalid by building a counterexample. Then you study the logic that was taught for centuries in the Muslim schools, through the short primer of al-Abhari (d. 663/1265) called Isaghuji: how words signify, the five universals, definition, propositions, contradiction and conversion, the syllogism in its figures, conditional reasoning, and the kinds of premise from the certain to the merely persuasive. Each classical topic is paired with its modern counterpart. You finish with the fallacies and with a full analysis of an argument that you map, test and weigh yourself.
 
 #### QUR201: Qur'anic sciences I: revelation, compilation and context
 
@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 28 written · requires ARB201
+core · 80 hours · 48 lessons, 36 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -329,7 +329,7 @@ This course teaches you to look at the things Muslims made and built, and to say
 
 #### FIQ302: Fiqh V: family and inheritance studies
 
-core · 80 hours · 48 lessons, 28 written · requires FIQ301, USL301
+core · 80 hours · 48 lessons, 48 written · requires FIQ301, USL301
 
 *Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.*
 
@@ -337,7 +337,7 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202
+core · 80 hours · 48 lessons, 12 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
@@ -417,7 +417,7 @@ Core courses:
 
 #### ECO401: Economic thought, waqf and Islamic finance studies
 
-core · 80 hours · 48 lessons, 4 written · requires FIQ301, SOC301
+core · 80 hours · 48 lessons, 24 written · requires FIQ301, SOC301
 
 *A history of economic ideas and institutions in Muslim societies, from the books on taxation to the modern Islamic bank: described from sources, compared by evidence, with no investment advice.*
 
@@ -515,7 +515,7 @@ Palaeography is the skill of reading old handwriting and of describing it precis
 
 #### QSP410: Exegetical schools: the history and currents of Qur'an commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 24 written · requires QUR202, QUR401
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 written · requires QUR202, QUR401
 
 *A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.*
 
@@ -587,7 +587,7 @@ ARB301 taught the three sciences of rhetoric at the level of the Talkhis. This c
 
 #### ASP511: Literature and poetry
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 24 written · requires ARB401, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 40 written · requires ARB401, ASP410
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
