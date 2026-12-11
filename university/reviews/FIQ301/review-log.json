@@ -1,0 +1,1869 @@
+{
+ "course": "FIQ301",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 358,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T00:52:00Z",
+  "chat_ended": "2026-12-11T01:10:06Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (122 findings): ChatGPT reported extracting all 358 pages, with the specification and modules 1-4 read most closely and a targeted review of modules 5-12. Round 2 (77 findings, ids FIQ301-R2-*): a further pass over modules 5-12 at our request; ChatGPT said source checks were selective and named lessons (6.2, 6.4, 7.3, 7.4, 9.2, 9.3, 10.3, 11.4, 12.3) that still had only targeted scrutiny. Model not shown in the interface.",
+  "review_file": "reviews/FIQ301/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FIQ301/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 27,
+   "medium": 157,
+   "low": 15
+  },
+  "total": 199,
+  "by_decision": {
+   "fixed": 199,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FIQ301-001",
+   "severity": "medium",
+   "location": "Specification, module 2 summary / glossary",
+   "summary": "Every subsequent transaction is called a contract, and the validity scheme is presented as a single scale.",
+   "decision": "fixed",
+   "reason": "The module 2 summary in course.yaml now says most following transactions are bilateral contracts, keeps validity, effectiveness and bindingness as separate questions, and notes unilateral dispositions such as the endowment; lesson 2.3 already presents the three axes in a table.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-002",
+   "severity": "medium",
+   "location": "Specification, readings r1–r21 / all lessons",
+   "summary": "Most classical citations name only a book or broad chapter, sometimes with 'check the wording in your edition'.",
+   "decision": "fixed",
+   "reason": "Partial. Where this pass touched a citation it added locators that could be stated with confidence (hadith numbers in the common numbering, resolution numbers and sessions, code article numbers, the reviser of r15) and kept 'check in your edition' flags elsewhere. Pinning edition, volume and page for every reading across 48 lessons needs the editions in hand and was not done; no locator was invented.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-003",
+   "severity": "medium",
+   "location": "Specification, primary sources / assessment",
+   "summary": "Readings list library materials, but no page spans, access paths or equivalent open extracts are supplied in the export.",
+   "decision": "fixed",
+   "reason": "Partial. The authentic assessment brief in course.yaml now says the two-page contract is planned and not yet published with the course, and that the fictional contracts of lessons 12.1 and 12.2 serve for practice meanwhile. Assigned extracts and the assessment document itself were not created, and the live site was not checked.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-004",
+   "severity": "medium",
+   "location": "Specification, assessment / all lessons",
+   "summary": "The formative description promises citation-backed feedback, but many answer explanations merely repeat the keyed answer and model responses omit exact locators.",
+   "decision": "fixed",
+   "reason": "Partial. The formative description no longer promises citation-backed feedback on every answer or different cases on later attempts: it says feedback names the school and source, that exact page locators are not yet given for every answer, and that feedback says when a case lacks facts. Insufficient-facts handling was added in 12.3 and 12.4; locators were not added course-wide.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-005",
+   "severity": "medium",
+   "location": "Specification, glossary qard; 5.3, 9.4, 12.4",
+   "summary": "Glossary restricts loans to fungibles, yet 9.4 expressly teaches that the other three schools allow describable nonfungibles, supported by the borrowed-camel report.",
+   "decision": "fixed",
+   "reason": "The qard glossary entry is now school-neutral: the Hanafis limit qard to fungibles, the other schools also allow describable non-fungibles such as an animal, citing the borrowed young camel report. The Muslim hadith number was not added to the glossary.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-006",
+   "severity": "low",
+   "location": "Specification, r15",
+   "summary": "The English translation credits El-Gamal alone.",
+   "decision": "fixed",
+   "reason": "r15 now credits Muhammad S. Eissa as reviser and notes the variously catalogued Damascus or Beirut imprint, to be checked on the title page. The ISBN was not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-007",
+   "severity": "medium",
+   "location": "Specification, glossary salam / 6.1 / 12.4",
+   "summary": "The definition makes future delivery inherent although 6.1 recognizes Shafi'i immediate salam.",
+   "decision": "fixed",
+   "reason": "The salam glossary entry now defines it as the sale of described goods owed for a price paid in the session, with the Maliki delay of two or three days and the Shafi'i immediate salam; lesson 12.4 scene 2 answer also names both.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-008",
+   "severity": "medium",
+   "location": "Specification, module 10 summary and 10.2–10.4",
+   "summary": "The endowment is defined as invariably perpetual, whereas Maliki doctrine recognizes temporary endowment.",
+   "decision": "fixed",
+   "reason": "The module 10 summary now states perpetuity as the Hanafi, Shafi'i and Hanbali main view and notes the Maliki temporary endowment; lesson 10.4's perpetual-line check was qualified the same way.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-009",
+   "severity": "medium",
+   "location": "All modules, historical vocabulary",
+   "summary": "Repeated classical examples involving enslaved persons are presented as ordinary contract illustrations, including purchase and manumission, with no clear historical context in the sampled passages.",
+   "decision": "fixed",
+   "reason": "Partial. A note at the start of lesson 1.1's Learn section explains that the manuals were written for societies with legal slavery, that the course reports such rules as historical law without endorsing or applying them, and that invented cases use animals, goods or land wherever the point allows. Individual historical mentions in later lessons were left in place as quoted or reported classical rules.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-010",
+   "severity": "medium",
+   "location": "All modules, pedagogy / accessibility",
+   "summary": "Repeated quizzes use conspicuously implausible distractors and binary categories for conditional doctrines.",
+   "decision": "fixed",
+   "reason": "Partial. Where this pass touched exercises it replaced binary keys for conditional doctrines with school-specific or conditional ones (for example 7.3 q3, 9.4 c1, 11.4 q3 with four categories, 12.4 answers with an insufficient-facts option). A course-wide redesign of distractors and word minimums in 48 lessons was not undertaken, since it would restructure every exercise and its translations.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-011",
+   "severity": "medium",
+   "location": "1.1, Learn / map, q3, summary",
+   "summary": "Claims all four books share an order of sale, security, services, partnership, then gifts, yet the lesson's own lists put partnership before hire in Abu Shuja' and 'Umda, and hire before several security contracts in al-Quduri.",
+   "decision": "fixed",
+   "reason": "Lesson 1.1 no longer claims a shared order or logic: it says only that sale comes first and gift and endowment come near the end, names the differences (Abu Shuja' and 'Umda put partnership before hire, al-Quduri puts hire earlier), and labels the sale/supporting/services/partnership/gratuitous grouping as the course's aid to memory, not the authors' stated reason. c1 explanation and q6 rubric and model revised; summary updated. Edition-specific tables of contents not supplied (no edition can be verified here): partial.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-012",
+   "severity": "high",
+   "location": "1.1, map in four primers / q6",
+   "summary": "Abu Shuja's sequence is inaccurately reconstructed: the independent muzara'a heading is suspect.",
+   "decision": "fixed",
+   "reason": "Partial. Added a caution that the four lists are the course's uncollated summary and that editions differ in headings; the Abu Shuja' list now calls the muzara'a item a short section on giving land for cultivation that some editions head as muzara'a or mukhabara, adds deposit at the end, says the place of reviving dead land depends on the edition, and the q6 model is labelled as an uncollated approximate list the learner replaces with their own edition's order. No edition-specific transcription was invented.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-013",
+   "severity": "medium",
+   "location": "1.1, worked example / q6",
+   "summary": "The opening sentences are described as headings, while the lesson warns that headings vary.",
+   "decision": "fixed",
+   "reason": "Worked example now presents the four items as the opening lines of the first sections of the matn (dropping the false 'فصل:' heading form), says editors add their own headings, and replaces the salam item with its opening words. The q6 model no longer claims an unnamed 'edition I use'; it says the learner names their own edition. A specific edition was not named because none could be verified: partial.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-014",
+   "severity": "low",
+   "location": "1.1, What the course does with the map",
+   "summary": "Places supporting contracts in modules 9 and 10, gift and endowment in 11 and modern restatements in 12.",
+   "decision": "fixed",
+   "reason": "Module map in 1.1 corrected to the actual sequence: hire, loan for use and deposit (7), partnerships (8), security, agency, loan and interdiction (9), gift and endowment (10), Majalla and modern restatements (11), method and review (12).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-015",
+   "severity": "medium",
+   "location": "1.1, presumption of permissibility / review cards",
+   "summary": "Presumption of permissibility in customary dealings is conflated with the distinct juristic controversy over the presumptive validity of contracts and contractual stipulations.",
+   "decision": "fixed",
+   "reason": "1.1 now separates the two maxims: permissibility of dealings (widely stated) versus presumptive validity of contracts and stipulations (the disputed one), attributes Ibn Taymiyya's argument to the second in al-Qawa'id al-nuraniyya, and says Ibn Hazm's contrary position concerns validity, not a ban on dealings. Summary and review card updated. Exact page locators not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-016",
+   "severity": "medium",
+   "location": "1.2, Learn / mutaqawwim / q7",
+   "summary": "The majority's definition of mal is conflated with conditions for valid sale and lawful value.",
+   "decision": "fixed",
+   "reason": "1.2 now separates three questions (whether a thing is property, whether it has protected value, whether it is eligible for sale under the conditions of lesson 3.2). 'Nothing is owed' under a void sale replaced throughout (teaching text, q7 model, summary) with 'no price is owed under the contract', adding that what was received is returned and a receiver may be liable for destruction (pointing to 2.3).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-017",
+   "severity": "medium",
+   "location": "1.2, Dogs / 1.4 q7",
+   "summary": "The binary Hanafi-versus-majority formulation omits important Maliki discussion of permitted-use dogs and intra-school distinctions.",
+   "decision": "fixed",
+   "reason": "Partial. Dog paragraph now gives the Shafi'i and Hanbali prohibition with its report (al-Bukhari and Muslim, from Abu Mas'ud al-Ansari, forbidding the price of a dog), the Hanafi allowance, and the Maliki question as disputed (best-known position forbids; other Maliki authorities allow a permitted dog, as reported by Ibn Rushd). q4 pair relabelled 'the Shafi'is and Hanbalis'; q7 model and common mistake updated. Hadith numbers and named Maliki variants with page locators not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-018",
+   "severity": "low",
+   "location": "1.2, Movable and immovable / Property in Majalla",
+   "summary": "Resale before possession is assigned to module 3, actually 4.3.",
+   "decision": "fixed",
+   "reason": "Cross-references in 1.2 corrected: resale before possession to module 4, lesson 3; the Majalla as a document to module 11, lesson 1.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-019",
+   "severity": "medium",
+   "location": "1.2, Learn / q2",
+   "summary": "Compensation for destroyed property is stated as unconditional.",
+   "decision": "fixed",
+   "reason": "1.2 now says the like/value rule applies where someone is liable, gives the move to value when the like is unavailable (with the schools differing on the valuation date), and notes a depositary losing without fault owes nothing. q2 prompt, distractor reason and explanation revised to match.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-020",
+   "severity": "medium",
+   "location": "1.2, worked example",
+   "summary": "Subletting is framed as a consequence of the majority recognizing usufruct as property, inviting the inference that Hanafis cannot sublet.",
+   "decision": "fixed",
+   "reason": "Worked example split: the majority result is stated as a matter of definition, and a new step says the Hanafis too let a tenant sub-let within the rules of hire, with their own conditions including the rule on sub-letting for more than the rent, so the disagreement is over usufruct outside a contract. Step numbering moved by one.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-021",
+   "severity": "medium",
+   "location": "1.3, Causes of ownership / q3",
+   "summary": "The farming example supplies only unowned land, although the text explicitly notes the Abu Hanifa permission condition and land must qualify as dead land.",
+   "decision": "fixed",
+   "reason": "q3 item now says the farmer revives dead land no one owns, with the ruler's permission where his school requires it; q2 now specifies a wild deer owned by no one.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-022",
+   "severity": "medium",
+   "location": "1.3, possession / review cards",
+   "summary": "Yad daman is glossed as liability 'whatever its cause', too absolute for cases such as permitted use and loss attributable to the owner.",
+   "decision": "fixed",
+   "reason": "Yad daman redefined in 1.3 as liability for loss even without fault as a rule, with its scope depending on the cause of holding and contract, loss caused by the owner excluded, and some holders excused for permitted use. c2 and q4 pairs and the q7 model no longer say 'whatever the cause'.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-023",
+   "severity": "medium",
+   "location": "1.3, worked example",
+   "summary": "A producing orchard is leased for its usufruct without defining whether the hire is for use of the land or for fruit.",
+   "decision": "fixed",
+   "reason": "Worked example now lets a storehouse for storage rather than an orchard, with a note that a let orchard raises the separate fruit question of 7.1.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-024",
+   "severity": "low",
+   "location": "1.3, ownership defined",
+   "summary": "Interdiction referred to module 10 rather than 9.4.",
+   "decision": "fixed",
+   "reason": "Interdiction cross-reference corrected to module 9, lesson 4.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-025",
+   "severity": "medium",
+   "location": "1.4, inventory / administrator / q1–q7",
+   "summary": "Ownership of items and causes are inferred from items merely found on the premises.",
+   "decision": "fixed",
+   "reason": "1.4 now supplies the facts the administrator has: purchases established by account book and witnesses, the shop built on bought land, the written pledge, loan, deposit and hire contracts, and that the caravan traders' religion and intention to abandon are unknown. 'Foreign' dropped from the caravan; the wine flag says being from elsewhere says nothing of religion.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-026",
+   "severity": "high",
+   "location": "1.4, item 9 / q3 / model q6",
+   "summary": "The estate automatically inherits the deceased borrower's liability as if a loan for use continued unchanged.",
+   "decision": "fixed",
+   "reason": "Item 9 now says the loan for use ends with the borrower's death, so the administrator holds the saddle for return, not as borrower; liability for loss during 'Isam's life (by school) is separated from the administrator's custody after death and delay without excuse, which is flagged, not settled. q3 items reworded to 'Isam's holding during his life; q6 model revised. No school citations for the heirs' duty were invented: partial.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-027",
+   "severity": "medium",
+   "location": "1.4, item 6 / q2",
+   "summary": "Unqualified 'hire ends at death of either party' omits exceptions, such as a party contracting as representative and circumstances where continued use is protected.",
+   "decision": "fixed",
+   "reason": "Item 6 now states the Hanafi rule for a party who contracted for himself, its exceptions (agent, guardian, endowment administrator; continuation where ending it would cause harm such as an unharvested crop), and works the refund: two of five years unexpired, two-fifths of the advance rent, on the stated assumption of uniform rent. q2 option and explanation updated. No page locator added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-028",
+   "severity": "medium",
+   "location": "1.4, inventory / exercises",
+   "summary": "There is no complete model inventory across all twelve items in the export.",
+   "decision": "fixed",
+   "reason": "Added a complete twelve-row model inventory table, placed after the learner's own work, with owner and cause, holder and possession, flags and explicit unknowns (caravan religion and abandonment).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-029",
+   "severity": "low",
+   "location": "1.4, worked example step 5",
+   "summary": "Deposit at death sent to module 10, which treats gifts and endowment, not deposits.",
+   "decision": "fixed",
+   "reason": "Worked example step 5 now points to module 7, lesson 4 for the deposit and says the deposit-not-found-at-death case is only flagged in the course.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-030",
+   "severity": "high",
+   "location": "2.1, Contract session / q2 / q6 / 4.1 q7",
+   "summary": "Treats offer as standing throughout the session for all schools, yet Shafi'i continuity between offer and acceptance is stricter.",
+   "decision": "fixed",
+   "reason": "2.1 now distinguishes continuity by school: the offer stands for the session in the Hanafi and Hanbali accounts, the Shafi'is require acceptance without a long pause or unrelated speech (Minhaj), the Malikis tie it to session and custom; the Maliki restriction on retraction is stated and the text says it is not true that all four allow withdrawal before acceptance unqualified. q6 model and summary updated. The 4.1 contradiction ('which all agree on') removed from step 3 and the q7 model. No new source excerpts added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-031",
+   "severity": "medium",
+   "location": "2.1, Offer and acceptance / q4",
+   "summary": "The matching exercise states ijab always first and qabul second, although the prose correctly identifies this as Hanafi terminology and gives an alternative usage.",
+   "decision": "fixed",
+   "reason": "q4 matching labels ijab and qabul 'in the Hanafi usage' and the explanation notes the other schools' usage. Exercise text changed.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-032",
+   "severity": "medium",
+   "location": "2.1, Other contracts",
+   "summary": "Bequest is presented as an example of contracts completed by one expression but the text says it is accepted after death.",
+   "decision": "fixed",
+   "reason": "'Other contracts' rewritten: bequest made by the testator's words, accepted after death by a named beneficiary and needing no acceptance for a general class; endowment and gift each described separately; the offer-acceptance-session formula labelled the model for bilateral contracts, not every disposition.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-033",
+   "severity": "low",
+   "location": "2.1, Other contracts / distance",
+   "summary": "Gift linked to module 11 instead of 10.1.",
+   "decision": "fixed",
+   "reason": "Gift link corrected to module 10, lesson 1; modern means of communication now pointed to lesson 4.1, which actually discusses the OIC Fiqh Academy resolution (module 11 does not).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-034",
+   "severity": "medium",
+   "location": "2.2, capacity / q3",
+   "summary": "The general description of all 'insane' adults as lacking discernment is an unqualified modern stigmatizing label and ignores fluctuating incapacity and lucid periods.",
+   "decision": "fixed",
+   "reason": "'The insane' replaced in 2.2 teaching text, q3 item and the intoxication note with 'an adult lacking legal discernment at the time', identifying junun as the classical category, judged at the moment of contracting, with lucid-interval contracts treated as made with capacity.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-035",
+   "severity": "medium",
+   "location": "2.2, minor's sale / worked example",
+   "summary": "A twelve-year-old is assumed legally a minor without stating puberty/status or whether the pot was his exclusively rather than part of a multi-heir estate.",
+   "decision": "fixed",
+   "reason": "Worked example now states Tamim is prepubescent, that the pot fell to him alone on division of the estate, that the uncle is a judge-appointed guardian and that the pot is not trivial, and notes that changed facts change the analysis.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-036",
+   "severity": "high",
+   "location": "2.2, coercion / c2 / q7",
+   "summary": "Blanket judicial compulsion valid in all schools for debtor sales ignores Abu Hanifa's position explicitly taught in 9.4.",
+   "decision": "fixed",
+   "reason": "Rightful-coercion paragraph rewritten: authority to compel is separated from validity of a compelled sale; Abu Hanifa's refusal to let the judge sell or force the sale (detaining a debtor who can pay) is contrasted with the companions and other schools, pointing to 9.4. c2 item and explanation and the q7 model made conditional.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-037",
+   "severity": "medium",
+   "location": "2.2, capacity of blind person",
+   "summary": "The Shafi'i discussion is reduced to inability to buy what has not been seen 'except by agency', overlooking transactions based on prior sight before blindness or description in permitted contracts.",
+   "decision": "fixed",
+   "reason": "Partial. Blind person: majority now say description or touch, taste or smell stand in for sight; the Shafi'i position is limited to specific unseen goods under the new doctrine, with agency and the qualifications the Shafi'i works discuss (previously seen unchanged thing, forward purchase on description), cited to the Minhaj without a page locator.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-038",
+   "severity": "low",
+   "location": "2.2, stages / agents and guardians",
+   "summary": "Interdiction and agency are cross-referenced to module 10 instead of 9.4 and 9.3.",
+   "decision": "fixed",
+   "reason": "Interdiction and agency cross-references corrected to module 9, lessons 4 and 3.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-039",
+   "severity": "high",
+   "location": "2.3, valid / c1 / review cards",
+   "summary": "The four-grade taxonomy mixes sahih/fasid/batil (validity) with mawquf (effectiveness).",
+   "decision": "fixed",
+   "reason": "2.3 adds a 'three axes, not one scale' table (validity: sahih/fasid/batil; effectiveness: nafidh/mawquf; bindingness: lazim/ghayr lazim), says a suspended contract is valid but not yet effective, and labels 'four grades' a teaching shorthand. c1 'sahih' pair no longer says 'full effect'; c1 explanation and q6 model revised. Course module 2 summary revised likewise (see FIQ301-001).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-040",
+   "severity": "high",
+   "location": "2.3, defective sale / q5–q6",
+   "summary": "Unqualified rule that inability to rescind leaves the buyer owing market value, not agreed price, misses Hanafi qualifications, including price ceiling in certain defective sales and the distinction between fungibles and nonfungibles.",
+   "decision": "fixed",
+   "reason": "Partial. The single 'value' rule replaced: in principle compensation, the like for fungibles and value for non-fungibles, with the Hanafi works qualifying by defect and case and discussing the valuation date, and a cap at the agreed figure in some defective contracts such as hire; learners told to name the case and report al-Hidaya and Ibn 'Abidin's rule. q5 cloze and q6 model narrowed to a non-fungible thing. Exact Hidaya and Radd passages not located here.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-041",
+   "severity": "high",
+   "location": "2.3, majority / Why distinction exists",
+   "summary": "Claim that the majority invalidates a transaction 'whatever' the prohibition targets contradicts 3.4 and the lesson's own Maliki fawat qualification.",
+   "decision": "fixed",
+   "reason": "The majority's argument now concerns prohibitions bearing on the contract, its object, price or terms; prohibitions aimed at external conduct (Friday call, the practices of 3.4) are said to be treated differently, some schools leaving the sale valid, and Maliki fawat is explained separately.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-042",
+   "severity": "medium",
+   "location": "2.3, worked example 7",
+   "summary": "The Hanafi case 'buyer never sell it' is classified defective without identifying whose benefit it serves.",
+   "decision": "fixed",
+   "reason": "Worked example 7 replaced with a stipulation benefiting the seller (milk for a month), defective for the Hanafis; a note says the 'never sell it' stipulation, benefiting no party, falls away for the Hanafis with the sale standing, consistent with 2.4.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-043",
+   "severity": "medium",
+   "location": "2.3, unauthorized agent",
+   "summary": "The unnamed Companion in the one-dinar report is 'Urwa.",
+   "decision": "fixed",
+   "reason": "Companion named as 'Urwa ibn Abi al-Ja'd al-Bariqi; report located in al-Bukhari, book of manaqib, no. 3642 in the common numbering, with a note that its chain passes through unnamed members of his tribe (discussed by commentators, no grade given) and that it does not settle the full scope of ratification. q7 model names him.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-044",
+   "severity": "medium",
+   "location": "2.4, Reports / q4 / q7",
+   "summary": "The report prohibiting a sale and a stipulation is said to have a criticized chain without a named hadith critic or exact report source.",
+   "decision": "fixed",
+   "reason": "Partial. Each report now identified: the 'sale and a stipulation' report as collected by al-Tabarani in al-Mu'jam al-awsat, its authenticity disputed as Ibn Rushd and Ibn Qudama report, with no course grade; 'no two stipulations' as part of 'Abd Allah ibn 'Amr's report in Abu Dawud, al-Tirmidhi and al-Nasa'i; 'Muslims are bound by their stipulations' in Abu Dawud (Abu Hurayra) and al-Tirmidhi ('Amr ibn 'Awf, with the exception clause). The anecdote now names 'Abd al-Warith ibn Sa'id and the three jurists (Abu Hanifa, Ibn Abi Layla, Ibn Shubruma) and their three answers, still labelled illustration not evidence. Hadith numbers not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-045",
+   "severity": "medium",
+   "location": "2.4, Hanbali stipulations / summary",
+   "summary": "The shorthand 'one allowed, two forbidden' loses the type-specific restrictions and can be read as forbidding two ordinary securing terms.",
+   "decision": "fixed",
+   "reason": "2.4 now says the Hanbali limit concerns stipulations of benefit foreign to the contract and does not forbid several ordinary securing terms (pledge, guarantor, deferred price), and that Hanbali authorities report narrower and broader readings to be attributed. c2 pair, summary and review card revised.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-046",
+   "severity": "medium",
+   "location": "2.4, worked example 4",
+   "summary": "Declares two months a permitted Maliki short use while instructing the learner to check the length.",
+   "decision": "fixed",
+   "reason": "Partial. Maliki step of the worked example made conditional: the stipulation stands if two months is within the short period Maliki texts allow for a house, which the course says it has not established, and otherwise counts as contradicting the contract. The exact Maliki duration was not supplied because it could not be verified here.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-047",
+   "severity": "medium",
+   "location": "2.4, Barira / review cards",
+   "summary": "The short wording 'not in the Book of God' is memorized without explaining that jurists do not all understand it as requiring a literally enumerated Qur'anic clause.",
+   "decision": "fixed",
+   "reason": "Added the juristic readings of 'not in the Book of God': contrary to God's law (many, including Ibn Taymiyya) versus requiring express authorisation (the Zahiri reading associated with Ibn Hazm), noting the literal enumeration reading is not the jurists'. Review card updated.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-048",
+   "severity": "low",
+   "location": "2.4, stipulations today",
+   "summary": "Penalty clauses linked to module 12 rather than 11.3–11.4.",
+   "decision": "fixed",
+   "reason": "Penalty clauses now referred to module 11, lessons 3 and 4.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-049",
+   "severity": "medium",
+   "location": "3.1, sources / Learn / review cards",
+   "summary": "Al-Hidaya is called a commentary on al-Quduri.",
+   "decision": "fixed",
+   "reason": "3.1 source tag now cites 'al-Hidaya sharh Bidayat al-mubtadi', the 'What the primers leave out' paragraph explains that al-Hidaya formally comments on al-Marghinani's own Bidayat al-mubtadi, built on al-Quduri's Mukhtasar and al-Shaybani's al-Jami' al-saghir, and the review card asking for the 'commentary on al-Quduri' was replaced. Other lessons (including 2.1) cite al-Hidaya without calling it a commentary on al-Quduri; spec r6 was already correct.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-050",
+   "severity": "low",
+   "location": "3.1, sources",
+   "summary": "Abu Shuja' death terminus after 500/1106 differs from after 500/1107 in the specification.",
+   "decision": "fixed",
+   "reason": "Abu Shuja's death terminus made uniform as 'd. after 500/1106-07' in the specification (r3) and lessons 1.1, 3.1 and 12.2, implying no known death year.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-051",
+   "severity": "medium",
+   "location": "3.1, conditions table / q3",
+   "summary": "The three Abu Shuja' conditions are assessed as direct Arabic words without reproducing the actual line in the reading.",
+   "decision": "fixed",
+   "reason": "3.1 now quotes the separate line of the matn giving the three conditions (ويصح بيع كل طاهر منتفع به مملوك، ولا يصح بيع عين نجسة ولا ما لا منفعة فيه) with a course translation and 'check the wording in your edition', places the option of the session after the riba section, and points to al-Nawawi's fuller list in 3.2. No edition locator given.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-052",
+   "severity": "medium",
+   "location": "3.1, q5",
+   "summary": "The cloze bank contains duplicate identical 'three' entries, which can make a token-based implementation ambiguous.",
+   "decision": "fixed",
+   "reason": "q5 cloze no longer has two identical 'three' tokens: the last blank is now 'days', with 'months' as distractor.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-053",
+   "severity": "high",
+   "location": "3.2, Learn / q5 / summary",
+   "summary": "Al-Nawawi is said to list five conditions including existence, yet the quoted list explicitly includes purity and does not list existence independently.",
+   "decision": "fixed",
+   "reason": "3.2 now gives al-Nawawi's own five as in the quoted Minhaj line (purity, benefit, ability to deliver, ownership or authority, knowledge), says he does not list existence separately, and labels 'existing, owned, deliverable, known, lawful to use' as the course's working arrangement. q6 prompt, rubric and model, summary and review card revised; the specification objective for 3.2 names both lists.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-054",
+   "severity": "high",
+   "location": "3.2, Worked example 6 / q7",
+   "summary": "Ibn Taymiyya's allowance of sale at the customary market price is applied to a price at a future fair, which may not exist or be ascertainable when contracting.",
+   "decision": "fixed",
+   "reason": "Teaching text now limits Ibn Taymiyya's allowance to the prevailing, ascertainable market price; worked example 6 says the sources cited do not show an extension to a price a future fair has yet to set and leaves the question open. q7 model aligned.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-055",
+   "severity": "medium",
+   "location": "3.2, worked example 5",
+   "summary": "Hanafi khiyar al-ta'yin case omits separate known prices of the different bolts and the exact conditions for choice, while declaring validity.",
+   "decision": "fixed",
+   "reason": "Worked example 5 now gives a separate known price for each bolt (10, 12, 15 dirhams) and states the Hanafi conditions (no more than three items, a known choice period of no more than three days).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-056",
+   "severity": "medium",
+   "location": "3.2, worked example 4",
+   "summary": "A seen heap of dates is declared to meet all Maliki jizaf conditions though the facts do not establish estimability and parties' lack of knowledge of exact quantity.",
+   "decision": "fixed",
+   "reason": "Worked example 4 now supplies the jizaf predicates (customarily sold by estimate, estimable by an experienced eye, neither party knowing the exact measure) and says the Maliki answer changes if they fail.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-057",
+   "severity": "medium",
+   "location": "3.2, Things at edges",
+   "summary": "Groups Shafi'i and Hanafi underground crops with the alternative of an inspection option, potentially assigning the Hanafi option to the Shafi'i new doctrine that rejects unseen specific goods.",
+   "decision": "fixed",
+   "reason": "Underground crops now stated school by school: Malikis and some Hanbalis allow on a seen sample; the Shafi'i new doctrine requires the crop to be pulled and seen and gives no inspection option; the Hanafis allow the sale with the option of inspection.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-058",
+   "severity": "medium",
+   "location": "3.3, Definitions / q6",
+   "summary": "Attributes a definition to al-Sarakhsi without listing his work, and the Shafi'i definition is unnamed.",
+   "decision": "fixed",
+   "reason": "Partial. The al-Sarakhsi definition is now attributed 'as the comparative works quote it', naming al-Mabsut but saying the course has not located the passage there; the Shafi'i definition is attributed to the comparative work reporting it rather than to an unnamed Shafi'i. The q6 model follows. No al-Mabsut locator invented.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-059",
+   "severity": "medium",
+   "location": "3.3, Gharar in other contracts",
+   "summary": "Hire is called a contract 'between exchange and gift' despite 7.1 defining it as exchange for consideration.",
+   "decision": "fixed",
+   "reason": "3.3 no longer calls hire a contract between exchange and gift: it says hire is an exchange (a sale of usufruct) to which the knowledge conditions apply, and that what varies is the degree of uncertainty tolerated in partnership, sharecropping and ju'ala according to need.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-060",
+   "severity": "medium",
+   "location": "3.3, prohibited sales / q5",
+   "summary": "The prohibition of selling fruit before soundness is stated without the familiar exception of immediate cutting and the Hanafi distinctions, making a broad negative misleading.",
+   "decision": "fixed",
+   "reason": "The fruit-before-soundness item now gives the schools' conditions: sale on condition of immediate cutting allowed by the four where the fruit is of use; on condition of leaving it forbidden; unconditional sale allowed by the Hanafis (buyer bound to cut) and forbidden by the other three. q5 cloze narrowed to 'on condition that it be left on the tree'.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-061",
+   "severity": "medium",
+   "location": "3.3, Worked example",
+   "summary": "The museum voice declares there is no need and proposes an alternative salam for fish tomorrow, without applying the term/availability conditions of each school.",
+   "decision": "fixed",
+   "reason": "Worked example step 4 rewritten as the jurists' test of need rather than the museum's 'there is no need' and an alternative route; step 6 makes the salam comparison conditional on each school's term, availability and describability conditions and states that it recommends no contract.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-062",
+   "severity": "medium",
+   "location": "3.4, two sales / q5 / q7",
+   "summary": "States fixing one price 'before parting' suffices in all cases.",
+   "decision": "fixed",
+   "reason": "Two sales in one now distinguishes negotiation from a concluded contract: concluding at one price with a known term is one valid sale; a sale concluded with the price open is invalid for the majority and not cured later, defective for the Hanafis, who allow the defect to be removed by settling one price within the session. c2 item reworded to a price agreed at formation; q6 model aligned.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-063",
+   "severity": "medium",
+   "location": "3.4, najsh / q6",
+   "summary": "Maliki option is presented as unconditional, without specifying involvement or knowledge of the seller and the threshold of deception.",
+   "decision": "fixed",
+   "reason": "Partial. The Maliki najsh option is now tied to the seller's involvement (collusion, instigation or knowledge), with no option where a stranger bid on his own, and notes that the school discusses the degree of inflation; the q6 model is conditional. Ibn Juzayy's passage is cited by work but without a page locator.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-064",
+   "severity": "medium",
+   "location": "3.4, q6 model",
+   "summary": "Asks for effects across schools but omits the Maliki position on meeting caravans and gives an incomplete Hanbali/Maliki account of selling over another's sale.",
+   "decision": "fixed",
+   "reason": "q6 model now covers all four schools on each practice: the Maliki position on meeting caravans, both Hanbali positions and the Maliki view on selling over another's sale, the Maliki condition on najsh, and the Hanafi/majority split on two sales in one.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-065",
+   "severity": "medium",
+   "location": "4.1, Why / Learn / q7",
+   "summary": "Calls the report 'authenticated' without naming whose authentication is meant.",
+   "decision": "fixed",
+   "reason": "4.1 now lists the transmissions separately (Ibn 'Umar in al-Bukhari, Muslim and Malik's Muwatta', the quoted wording being his; Hakim ibn Hizam in al-Bukhari and Muslim), adds Muslim to the lesson sources, replaces 'authenticated' with 'accepted as authentic by both sides' and states the basis is inclusion in both Sahihs, with no course grade. Malik's own remark is kept distinct from later Maliki reasoning. Hadith numbers not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-066",
+   "severity": "medium",
+   "location": "4.1, Why dispute matters",
+   "summary": "Says Shafi'is and Hanbalis have the same inspection option as Hanafis, contradicting 3.1 and 4.2 on the new Shafi'i doctrine.",
+   "decision": "fixed",
+   "reason": "'Why the dispute matters' no longer says the Shafi'is and Hanbalis have the same options: all four have stipulation and defect; inspection is Hanafi and absent from the new Shafi'i doctrine; the Malikis and Hanbalis sell absent goods by description with a remedy for mismatch; the Shafi'is and Hanbalis add the session option.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-067",
+   "severity": "medium",
+   "location": "4.1, Modern applications",
+   "summary": "Attributes the end-of-call option to unnamed modern writers and connects it to IIFA's communication resolution, which treats formation, not necessarily post-contract khiyar.",
+   "decision": "fixed",
+   "reason": "Partial. Modern applications now separate formation, which IIFA resolution 52 (3/6), sixth session, 1990, addresses, from the option of the session, which it does not settle; the end-of-call suggestion is reported as a view in the comparative literature discussed by al-Zuhayli, with an honest note that the writers are not named here. The incorrect module 12 pointer was removed.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-068",
+   "severity": "high",
+   "location": "4.2, The option of defect / objectives / 4.4",
+   "summary": "Promises duration for each option by school but omits the major timing dispute for defect: Shafi'i prompt exercise, Hanafi and a Hanbali position allowing delay absent assent, Maliki customary short period.",
+   "decision": "fixed",
+   "reason": "Added 'How long the option of defect lasts' with a four-school table: Hanafi not immediate, lapsing on acceptance; Maliki a short customary period; Shafi'i immediate on knowledge unless excused; Hanbali relied-on position not immediate, with a narration making it immediate; the clock runs from discovery and stops for excuse. The q7 model includes timing. Page locators not given.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-069",
+   "severity": "high",
+   "location": "4.2, buyer remedies / q7",
+   "summary": "Maliki remedies and disclaimer rules are missing despite a four-school objective.",
+   "decision": "fixed",
+   "reason": "Partial. Maliki remedies added as their own bullet (trivial defect no remedy; slight defect in buildings compensation without return; significant defect return or keep at full price; graded treatment of a new defect), with the Maliki disclaimer confined in the main position to sales by the ruler or heirs and, historically, slaves' unknown defects, as Ibn Juzayy reports. The 'All' line rewritten as 'In each school' with differences noted; q7 model includes the Malikis. Drills not expanded.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-070",
+   "severity": "medium",
+   "location": "4.2, inspection / worked example",
+   "summary": "Hanafi khiyar al-ru'ya is described as lasting until seeing and confirmation, ignoring other grounds of lapse, and examples assume unseen specific goods without stating sale of identified object.",
+   "decision": "fixed",
+   "reason": "Hanafi option of inspection now limited to specific unseen goods, allows rescission before seeing, cannot be waived in advance, and lapses by confirmation after seeing, disposal even before seeing, perishing or defect in the buyer's hands, and death. Worked example 3 now specifies an identified, unseen bale.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-071",
+   "severity": "medium",
+   "location": "4.2, musarrat / source list",
+   "summary": "A report from al-Bukhari is cited but the source-list entry describes the no-deception report only.",
+   "decision": "fixed",
+   "reason": "Musarrat now cites Abu Hurayra's report in al-Bukhari (a sa' of dates) and the version in Muslim (option of three days, a sa' of food not wheat), adds Muslim to the sources and widens the Bukhari source entry, explains the sa' as a measure of volume without a modern conversion, and attributes the disputes (start of the three days, dates or staple) to the schools. Hadith numbers not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-072",
+   "severity": "medium",
+   "location": "4.2, worked example 5 / 4.4",
+   "summary": "Wearing a shirt before discovering the old tear is said to potentially confirm the defect option, but 4.4 explicitly says use before discovery does not amount to assent.",
+   "decision": "fixed",
+   "reason": "Worked example 5 now says the tear was unknown, that wearing before knowledge is not assent (consistent with 4.4), and that return turns on whether wearing caused a new defect.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-073",
+   "severity": "high",
+   "location": "4.3, possession / q1 / worked example",
+   "summary": "Takhliya is said to suffice 'for all goods' in Hanafi law while the same lesson gives a categorical wheat resale-before-measurement answer for all four.",
+   "decision": "fixed",
+   "reason": "4.3 now separates Hanafi takhliya (which gives possession and passes risk for all goods) from the separate Hanafi requirement that goods bought by measure or weight be measured to the buyer before resale or consumption, and names effective possession, physical transfer and completing the measure as three things. Worked example steps 4 and 5 give each school's route and the effect of takhliya.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-074",
+   "severity": "medium",
+   "location": "4.3, risk / q6",
+   "summary": "Loss after possession is universally on buyer, without limiting this to accidental loss under a sound sale.",
+   "decision": "fixed",
+   "reason": "The after-possession rule is limited to accidental loss under a valid sale, with seller- or third-party-caused loss, blight and void or defective sales distinguished; c2 explanation, q5 cloze and q6 model aligned.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-075",
+   "severity": "medium",
+   "location": "4.3, al-kharaj bi-l-daman / read source",
+   "summary": "A named hadith/maxim is used as proof with only school manuals.",
+   "decision": "fixed",
+   "reason": "Partial. Al-kharaj bi-l-daman now identified as 'A'isha's report in Abu Dawud, al-Tirmidhi, al-Nasa'i and Ibn Majah, with the maxim's extension marked as juristic interpretation (no grade given). The 'same test across contracts' claim was qualified: sarf requires actual mutual receipt, pledge raises continuing possession, hire possession stands for a usufruct over time. Gift link corrected to 10.1 and the module 12 pointer removed. Hadith numbers not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-076",
+   "severity": "medium",
+   "location": "4.4, facts / steps 3–5",
+   "summary": "The 60/40 valuation and 3-dinar new defect arithmetic is plausible, but does not explicitly state both old-defect valuations are at the legally relevant time and exclude the broken treadle.",
+   "decision": "fixed",
+   "reason": "The case now states the carpenter values the loom as sold and delivered, excluding the later treadle damage, and that who concealed the crack is unknown (Tariq says he bought it second-hand). Step 2 separates a concealed condition from deliberate deception: the option arises without the seller's knowledge, and tadlis arises only if knowing concealment is proved.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-077",
+   "severity": "medium",
+   "location": "4.4, Step 5",
+   "summary": "Visible defect is equated with knowingly accepted defect.",
+   "decision": "fixed",
+   "reason": "Step 5 item 1 now speaks of a defect known and accepted, and adds that visible is not the same as known: whether a defect open to ordinary inspection counts as known is answered by each school's rules on inspection and proof.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-078",
+   "severity": "medium",
+   "location": "4.4, Hanafi remedy / worked answer",
+   "summary": "Leaves 'with or without the treadle's value' unspecified, despite training advanced students to give a definitive calculation.",
+   "decision": "fixed",
+   "reason": "The Hanafi seller's-consent rule is now stated from al-Quduri and al-Hidaya ('unless the seller agrees to take it back with its defect'), with the definite result that Nasim recovers the full sixty and pays nothing for the treadle, contrasted with the Hanbali return paying the three-dinar arsh (net fifty-seven). Worked example step 6 matches. No page locator added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-079",
+   "severity": "medium",
+   "location": "5.1, source passage / worked example",
+   "summary": "The six-commodity report has no standard number.",
+   "decision": "fixed",
+   "reason": "The six-commodity report is now located as Muslim, book of musaqat, no. 1587 in the common numbering (several versions); the two dates reports are distinguished by narrator (Abu Sa'id al-Khudri on Bilal; Abu Sa'id and Abu Hurayra on the Khaybar agent); worked example step 4 is recast from 'the lawful route' to the jurists' attributed reading, with no direction to anyone. Version letters and the dates reports' numbers not added: partial.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-080",
+   "severity": "high",
+   "location": "5.2, Hanafi cause / summary / glossary",
+   "summary": "The opening says all schools require same cause for delay and that without shared cause neither restriction applies.",
+   "decision": "fixed",
+   "reason": "The 5.2 opening now presents the share-the-cause structure as a common scheme the schools do not apply uniformly, with separate predicates for excess and delay (Hanafi: kind alone or measure/weight alone forbids delay; Maliki: delay forbidden in all food), and the exception for gold or silver as price of weighed goods; a summary line added. Glossary riba entries were already neutral.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-081",
+   "severity": "medium",
+   "location": "5.2, Hanbali narrations / worked example",
+   "summary": "Ibn Qudama's alleged personal preference for the third narration is a precise scholarly attribution but given without a passage.",
+   "decision": "fixed",
+   "reason": "Ibn Qudama's personal preference is no longer asserted: the text says he argues the third narration at length and comparative works present it as his inclination, to be checked in al-Mughni, and identifies the first narration as the relied-on Hanbali doctrine. c1, q3, q7 rubric and model, common mistake, summary and card renamed to 'the third narration'. The comparison table now has a Hanbali (relied-on) column with the Zahiri column labelled an additional view; the worked example puts the Hanbali analysis among the four and the Zahiri as additional.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-082",
+   "severity": "medium",
+   "location": "5.2, worked example / table",
+   "summary": "Raisins are quantified by kilograms but described as measured or weighed.",
+   "decision": "fixed",
+   "reason": "Worked example now uses three measures against two by volume, the classical standard for raisins, and adds a step that equality is tested by the legal measure, not by weight.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-083",
+   "severity": "high",
+   "location": "5.3, Paper money",
+   "summary": "Claims IIFA's 1986 resolution states each country's currency is a distinct kind.",
+   "decision": "fixed",
+   "reason": "Partial. 5.3 now reports only what resolution 21 (9/3), third session, Amman, 1986, says (paper currencies are money with full price quality and the rules of gold and silver), states that the separate-kind proposition is not in that text and is reported by the comparative works from other collective decisions (among them the Muslim World League's Fiqh Council in Mecca) and jurists, and notes that the kind follows the issuing authority, not the country, where currencies are shared. Summary revised. The MWL decision's session and date are not given because they could not be verified here.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-084",
+   "severity": "high",
+   "location": "5.3, loan that draws benefit / q6 / common mistakes",
+   "summary": "Calls the prophetic attribution weak without a named critic.",
+   "decision": "fixed",
+   "reason": "The 'weak chain' grade was removed from the teaching text, q6 model and common mistakes: the form attributed to the Prophet is left ungraded, and the rule is presented as a Companions' statement whose meaning the jurists accept by agreement.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-085",
+   "severity": "high",
+   "location": "5.3, worked example 4 / 9.4",
+   "summary": "Calls a loan repayable in one year valid and says deferral is allowed, but fails to distinguish a binding term from voluntary forbearance, taught in 9.4.",
+   "decision": "fixed",
+   "reason": "Worked example 4 now separates the validity of the loan from its term: for the Hanafis, Shafi'is and Hanbalis the loan's term does not bind and the lender may ask earlier, for the Malikis it binds (pointing to 9.4).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-086",
+   "severity": "medium",
+   "location": "5.3, worked metal / scope",
+   "summary": "The phrase 'the lawful route is to sell the bracelet for silver or another currency' is an unqualified prescriptive statement and fails to explicitly repeat hand-to-hand requirements.",
+   "decision": "fixed",
+   "reason": "The bracelet 'lawful route' is now the majority's analysis that exchanging it for silver or another currency is sarf between different kinds, still hand to hand, with a statement that the course advises no one; the q6 model no longer 'directs the parties'.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-087",
+   "severity": "medium",
+   "location": "5.4, modern debate / opening",
+   "summary": "Treats all deposits and advances as interest-bearing loans with fixed rates.",
+   "decision": "fixed",
+   "reason": "5.4 now defines the instrument narrowly: a deposit or advance treated in law as a loan with a stipulated rate, fixed or variable; current accounts paying nothing, profit-sharing investment accounts and interest-free loans are said to differ; IIFA Resolution 86 (3/9), Abu Dhabi, 1995, on categories of deposits is added; the course says it judges no actual product.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-088",
+   "severity": "medium",
+   "location": "5.4, minority positions / worked example",
+   "summary": "Tantawi's 1989 position, Fazlur Rahman's 1964 interpretation and broad necessity arguments are compressed into one minority side.",
+   "decision": "fixed",
+   "reason": "Partial. The minority section now separates Tantawi's 1989 fatwa on investment certificates, his characterisation argument in Mu'amalat al-bunuk, and the 2002 al-Azhar Islamic Research Academy decision (institutional, flagged for checking against the Arabic text); necessity is labelled an argument about exceptions, not classification, with no named authors and no implied headcount. Worked example, summary and q7 model aligned. Page numbers for these documents not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-089",
+   "severity": "medium",
+   "location": "6.1, worked example / price and term",
+   "summary": "The grain contract states delivery 'first day of the month after harvest' and restricts crop to district/year.",
+   "decision": "fixed",
+   "reason": "Worked example now uses an explicit fictional calendar date (15 Shawwal next year) and no restricted source, adds the riba check, and moves the harvest-term and district-crop versions to a variants step reported as textual analysis of how the schools test them; 'a cautious drafter would omit' removed.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-090",
+   "severity": "medium",
+   "location": "6.1, Read source",
+   "summary": "Ibn 'Abbas quotation uses 'and' between measure and weight, inviting both to be mandatory, while the appropriate standard depends on the commodity.",
+   "decision": "fixed",
+   "reason": "Partial. 'What it shows' now explains that the jurists read 'a known measure and a known weight' as measure for what is measured and weight for what is weighed, that al-Bukhari's chapter headings in the book of salam distinguish the two, and that some transmissions read 'or'; the quoted wording is kept unchanged. The Bukhari number was not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-091",
+   "severity": "medium",
+   "location": "6.2, Other schools / c2",
+   "summary": "Says non-Hanafi manufacture is valid only as salam with full immediate payment and known term, though the lesson notes Maliki special arrangements and 6.1 teaches limited delay and Shafi'i immediate salam.",
+   "decision": "fixed",
+   "reason": "6.2 now applies each school's salam conditions from 6.1 (Maliki two or three days' delay, Shafi'i immediate salam), says a deposit-only order is not a valid salam for the non-Hanafi schools unless restructured, treated as hire, or within the Maliki customary arrangement, and aligns the q7 model and the 12.4 case.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-092",
+   "severity": "medium",
+   "location": "6.2, Bindingness / 11.4 / 12.4",
+   "summary": "Abu Yusuf's rule on accepting conforming completed goods is presented elsewhere as full bilateral bindingness from inception, without distinguishing the classical stage-specific option doctrine from Majalla/IIFA formulations.",
+   "decision": "fixed",
+   "reason": "Stage-specific timeline added in 6.2 (Abu Yusuf's view concerns presentation; before completion either may withdraw), the Majalla's article 392 described as binding from conclusion and going beyond Abu Yusuf, and the same distinction carried into 11.3 (what it shows, worked step 4, summary), 11.4 (pre-exercise, Stage 1, Stage 2, worked statement 1, q5 pair, q6 model, summary, card) and 12.4 (table and case 3).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-093",
+   "severity": "medium",
+   "location": "6.3, false cost / modern banking",
+   "summary": "The remedies for incorrect cost are presented in compressed school-level statements without exact case distinctions (overstatement versus understatement, known versus unknown profit), and the modern banking account is broad.",
+   "decision": "fixed",
+   "reason": "Partial. 6.3 adds al-Shaybani's view (option in both), states that the remedies concern an overstated cost with the goods still with the buyer and that understatement and loss in the buyer's hands are separate questions, and adds a numerical problem with a defined ratio markup (declared 120, true 100, ten per hundred: 132 against 110). The modern IIFA account is now cited by resolution numbers 40 and 41 (2/5 and 3/5) with clause-by-clause paraphrase. Page locators for each school's remedy not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-094",
+   "severity": "medium",
+   "location": "6.4, reports / 'ina",
+   "summary": "Says chains are 'discussed by the hadith critics' without naming the critics or specific reports.",
+   "decision": "fixed",
+   "reason": "Partial. The Ibn 'Umar report now carries Abu Dawud no. 3462 (common numbering), names 'Ata' al-Khurasani among the narrators the critics discussed, notes Ahmad's other route and that some later scholars (al-Albani among them) accepted it by its routes, with no course grade. Al-Shafi'i's doubt is now stated in substance (whether it is established, and that 'A'isha may have objected to the term) and the reader is sent to his chapter on sales in al-Umm; an exact volume and page were not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-095",
+   "severity": "medium",
+   "location": "6.4, organized tawarruq / modern comparison",
+   "summary": "IIFA and AAOIFI positions risk appearing as opposite yes/no judgments without distinguishing an institutionally arranged resale from a separate resale satisfying AAOIFI's detailed restrictions.",
+   "decision": "fixed",
+   "reason": "Partial. 6.4 now separates a financier-arranged resale from an independent resale, paraphrases resolution 179's definitions of organised and reverse tawarruq, renumbers it 179 (5/19) in the Academy's English convention with a note on the Arabic order, and sets out AAOIFI Standard 30's independence conditions (ownership and possession, no sale back to the source, resale by the client or a non-institution agent), with a note that the two documents are not a simple yes and no. Clauses are paraphrased, not quoted, and the edition date was not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-096",
+   "severity": "medium",
+   "location": "7.1, worked example / conditions",
+   "summary": "A vague 'fair rent' and 'season' are categorized without separating ascertainable customary rate or season from a wholly indeterminate wage or term.",
+   "decision": "fixed",
+   "reason": "The 7.1 worked example now has a wholly indeterminate baseline ('for a while', 'whatever we agree later'), separates validity (Hanafi fasid, Shafi'i and Hanbali invalid) from the fair-rent consequence after use, and adds a determinable-custom variant (a known market calendar and a published rate) with a conditional, school-differentiated answer including the Maliki room for custom.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-097",
+   "severity": "medium",
+   "location": "7.2, craftsman liability / worked example",
+   "summary": "For Abu Yusuf and al-Shaybani, theft is treated as potentially unavoidable, but the criteria and burden of proof for public calamity versus ordinary theft are not established.",
+   "decision": "fixed",
+   "reason": "Partial. Abu Yusuf and al-Shaybani's exception is now 'what cannot be guarded against' (general fire, drowning, overpowering robbers), with ordinary theft outside it as their view is usually reported; the worked example separates act, negligence, ordinary theft and calamity, states each school's burden of proof, treats a forced lock as evidence for the Maliki court to weigh, and marks outcomes conditional on proof. Exact school locators were not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-098",
+   "severity": "medium",
+   "location": "7.3, ju'ala / worked example step 5",
+   "summary": "Groups the schools permitting reward contracts into a 'majority' withdrawal remedy, though revocation by offeror versus worker and compensation after commencement differ, particularly Maliki bindingness after work begins.",
+   "decision": "fixed",
+   "reason": "7.3 now gives a stage-by-stage withdrawal timeline by school (before work: either may withdraw; after work begins: Shafi'is and Hanbalis let the offeror withdraw against a fair wage, the main Maliki position as Ibn Juzayy reports binds the offeror; the worker may always stop and forfeit), with a conditional worked step 5, q3 prompt and item, q6 model and two cards aligned.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-099",
+   "severity": "medium",
+   "location": "7.4, worked example cauldron",
+   "summary": "Treats a cauldron's loss by fire as a loss that cannot be hidden for Malikis.",
+   "decision": "fixed",
+   "reason": "7.4 now says the Maliki category concerns the nature of the thing (a concealable movable), separate from proof of an external cause; the cauldron is treated as concealable, so the borrower is presumed liable unless he establishes loss in the fire without fault, with neighbours' witness and remains given as evidence for the court to weigh.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-100",
+   "severity": "medium",
+   "location": "8.1, partnership types",
+   "summary": "Counts mudaraba with the kinds of partnership but the Shafi'i 'only inan' summary needs to distinguish separate qirad from sharikat al-'aqd classification.",
+   "decision": "fixed",
+   "reason": "8.1 now separates joint ownership, contractual partnerships and mudaraba/qirad, noting that Maliki and Shafi'i works treat qirad in its own chapter so the Shafi'i 'only inan' statement concerns contractual partnerships, not qirad; item 4 of the list labelled accordingly.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-101",
+   "severity": "medium",
+   "location": "8.2, profit and loss / authority",
+   "summary": "The rule of loss by capital is presented as universal without limiting it to ordinary business loss.",
+   "decision": "fixed",
+   "reason": "Partial. 8.2 now limits loss-by-capital to ordinary business loss, separates liability for breach or negligence (also in the authority section and q6 model), and distinguishes actual liquidation (tandid) from an agreed constructive valuation whose closing effect differs by school. The authority for constructive valuation in each school was not located.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-102",
+   "severity": "medium",
+   "location": "8.3, capital and guarantee / 12.1",
+   "summary": "Treats presence and monetary capital as broadly common and the capital guarantee as automatically void with variable consequence, but no clear school-by-school table of invalid stipulation versus invalid contract is provided for the central capstone issue.",
+   "decision": "fixed",
+   "reason": "Partial. 8.3 now has a four-school table of capital eligibility, the consequence of a worker-guarantee term (term falls or contract defective), liability for breach, and what the worker receives in a defective mudaraba, with a caution to check each cell; a third party's undertaking is kept apart from the worker's guarantee. Cell-level locators were not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-103",
+   "severity": "medium",
+   "location": "8.4, worked example Abu Hanifa",
+   "summary": "The consequence for invalid cultivation contracts is simplified to fair wage and owner takes produce.",
+   "decision": "fixed",
+   "reason": "The 8.4 worked example now states who supplies seed, land, trees and work, and Abu Hanifa's consequence follows the seed and the trees (owner's seed: owner takes produce, worker a fair wage; worker's seed: produce his, fair rent of the land owed), with musaqat and muzara'a treated separately.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-104",
+   "severity": "medium",
+   "location": "9.1, pledge / use / shortfall",
+   "summary": "The rule allowing riding/milking by pledgee needs explicit limits (expenses, type of animal and relevant report) and should not imply general right to use pledged assets.",
+   "decision": "fixed",
+   "reason": "9.1 now names Abu Hurayra's report for the Hanbali rule and limits it to riding or milking an animal against and in proportion to its keep, with no general right to use pledged property and loan-debt use forbidden; priority is tied to net sale proceeds and separated from loss before sale; a theft-before-sale variant is worked by school, capped by the lesser of value and debt for the Hanafis.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-105",
+   "severity": "medium",
+   "location": "9.2, hawala / worked example",
+   "summary": "Calls the Hanafi transferor/payer consent rules and no-recourse majority outcome without sufficiently separating restricted/unrestricted hawala, insolvency at transfer versus later, and known versus concealed insolvency.",
+   "decision": "fixed",
+   "reason": "Partial. 9.2 now distinguishes insolvency at the transfer from later insolvency, known and concealed insolvency (Maliki return where the transferor knew), stipulated solvency (Hanbali return) and the Shafi'i more correct no-return, and the Hanafi restricted versus unrestricted hawala; the worked example specifies an unrestricted hawala with a solvent payer at transfer, adds variants, and the q7 model and common mistake are aligned. Maturity rules beyond equal due dates were not expanded.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-106",
+   "severity": "medium",
+   "location": "9.3, agency / worked example",
+   "summary": "Agency for sale below a set price or on credit is treated identically across outcomes even though explicit authority, customary tolerance, better terms, ratification and liability require school-specific treatment.",
+   "decision": "fixed",
+   "reason": "Partial. 9.3 now asks the learner to define the mandate's limits (express term, customary tolerance, silence), adds the alternative Hanbali narration making an exceeding sale suspended, explains why outcome C is a breach of an express term not saved by the improvement rule and notes ratification, and treats dismissal without notice as disputed (Hanafi and commonly reported Maliki: on knowledge; Shafi'i more correct and relied-on Hanbali: immediate), with worked step 5 and the common mistake revised. Exact locators not given.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-107",
+   "severity": "high",
+   "location": "9.4, declaration of insolvency / worked example",
+   "summary": "Says Abu Hanifa 'would only imprison him until he pays' in a case explicitly insolvent, despite 9.4 earlier teaching that genuine insolvency merits respite.",
+   "decision": "fixed",
+   "reason": "9.4 now separates a solvent debtor who refuses, investigative detention while insolvency is disputed, established hardship (respite, no detention) and the division procedure; Abu Hanifa's detention is limited to a debtor with property who refuses to sell; worked step 2 rewritten so the established-insolvent Mazin is not detained.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-108",
+   "severity": "high",
+   "location": "9.4, qard / c1",
+   "summary": "Matches unstipulated repayment gift to 'any school' as praised.",
+   "decision": "fixed",
+   "reason": "The c1 pair now credits unasked better quality at repayment to the majority and the Malikis rather than 'any school', and the qard benefit rule distinguishes quantity, quality, custom or expectation, timing at repayment, and gifts during the loan, with the Maliki quantity restriction.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-109",
+   "severity": "medium",
+   "location": "10.1, revocation / worked example",
+   "summary": "The father-gift example gives broad permission to reclaim gifts to a child, without clearly requiring the remaining property and other school-specific obstacles.",
+   "decision": "fixed",
+   "reason": "10.1 now states the father's revocation is conditional (thing still in the child's ownership, not sold, consumed or lost, plus school obstacles such as joined increase and the Hanbali narration on marriage or debts), separates whether equality is required from how it is measured (equal shares or inheritance proportions), and distinguishes the moral judgment from enforceability; worked step 4 and the q6 model aligned.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-110",
+   "severity": "medium",
+   "location": "10.2, bindingness / worked example",
+   "summary": "The majority is summarized as binding by words, then the Maliki requirement of delivery before death is added.",
+   "decision": "fixed",
+   "reason": "10.2 now separates formation, bindingness, completion and the effect of death before delivery, and states each position on each axis (Abu Hanifa, Abu Yusuf, al-Shaybani, Shafi'i and Hanbali, Maliki); worked step 5 now has separate Shafi'i/Hanbali and Maliki answers.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-111",
+   "severity": "medium",
+   "location": "10.3, administrator / exchange",
+   "summary": "Categorical 'real estate is not exchanged, even if ruined' for Malikis needs the limited exceptions to be located.",
+   "decision": "fixed",
+   "reason": "Partial. The Maliki rule is now the main position with limited exceptions to be located in the school's texts (chiefly enlarging a mosque, road or cemetery, with the price serving the endowment), noting later discussion of necessity; the worked example distinguishes the ruined-but-endowed case and lists later Hanafi conditions on exchange (fair price, no suspect buyer, replacement real property for the same purpose) with a pointer to Ibn 'Abidin. Section locators were not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-112",
+   "severity": "medium",
+   "location": "10.4, deed / analysis",
+   "summary": "The invented deed stipulates Hanafi teacher qualification and founder's self-benefit.",
+   "decision": "fixed",
+   "reason": "Partial. 10.4 now calls the deed a teaching reconstruction not modelled on one historical deed, states that its form does not establish validity, names the three Hanafi choices (judge's ruling, self-benefit, right of exchange) and disclaims endorsement, and the perpetual-line check now notes the Maliki temporary waqf. Exact historical form sources were not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-113",
+   "severity": "medium",
+   "location": "11.1, Dates and authors",
+   "summary": "The statement family law and inheritance stayed with shari'a courts 'until' the 1917 family law implies that law covered inheritance or ended the courts' jurisdiction.",
+   "decision": "fixed",
+   "reason": "Partial. 11.1 now says the 1917 Law of Family Rights codified marriage and divorce, not inheritance, and did not by itself end the shari'a courts' jurisdiction, and dates Egypt's French-based Mixed (1875-1876) and National (1883) codes instead of 'as Egypt was doing'; the q5 explanation is aligned. Page citations to historical sources were not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-114",
+   "severity": "medium",
+   "location": "11.1, worked example article 167",
+   "summary": "Says the article leaves out sale by conduct without directing the learner to the adjacent Majalla provisions that expressly cover conduct.",
+   "decision": "fixed",
+   "reason": "Worked step 2 now distinguishes omission from the excerpt and from the code: read with its neighbours, the Majalla's articles on formation of sale expressly admit sale by conduct. The specific article number was not given, as it could not be verified here.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-115",
+   "severity": "medium",
+   "location": "11.2, Egyptian Civil Code / worked example",
+   "summary": "Characterizes the code's main source as French law and says it allows capped interest 'which fiqh forbids', compressing comparative sources and earlier 5.4 debate into a categorical ruling.",
+   "decision": "fixed",
+   "reason": "Partial. 11.2 now describes French law as the largest single influence alongside the earlier Egyptian codes, case law and the shari'a, points to the preparatory works (Majmu'at al-a'mal al-tahdiriyya) for sources, identifies articles 226, 227 and 232 of the 1948 text on interest, and attributes the riba judgment to the councils and majority of contemporary jurists while disclaiming current law; c1 pair, worked steps and card aligned. Page citations to Sanhuri scholarship were not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-116",
+   "severity": "medium",
+   "location": "11.3, resolution 65 / worked example",
+   "summary": "The model says the Academy follows Abu Yusuf as its reasoning, but the official resolution's preamble refers to public interest, general maxims and industrial/economic importance, not an explicit selection of Abu Yusuf in the text.",
+   "decision": "fixed",
+   "reason": "11.3 worked step 4 now reports the resolution's own preamble grounds (public interest, general maxims, the contract's importance for industry and the economy) and labels the Abu Yusuf and Majalla comparison the course's analytical parallel; 'What it shows' and the q7 model aligned.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-117",
+   "severity": "medium",
+   "location": "11.4, worked example / classification",
+   "summary": "The historical code is categorized 'with doctrine' because it restates doctrine, undermining O7, which distinguishes code from school doctrine.",
+   "decision": "fixed",
+   "reason": "11.4 now uses four categories (school doctrine, historical state code, modern institutional text, advice): worked statements 2 to 4 relabelled and the q3 classify exercise given the four categories and a Majalla item.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-118",
+   "severity": "medium",
+   "location": "12.1, method / fixed return and worked example",
+   "summary": "Identifies a guaranteed-capital profit-share as mudaraba and says 'valid in all schools.",
+   "decision": "fixed",
+   "reason": "Partial. The 12.1 worked example now separates a tentative nominate name, validity with all clauses (school by school, with a grid) and an alternative characterisation attributed to some modern writers; the fixed-return case attributes the 'loan with interest' description to modern writers by analogy, not to the schools; the q6 model is aligned. The modern writers are not named.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-119",
+   "severity": "medium",
+   "location": "12.2, worked example rent calculation",
+   "summary": "The 10-dinar abatement assumes each loom represents one quarter of the rent, though the lease includes the workshop itself.",
+   "decision": "fixed",
+   "reason": "Clause 6 of the fictional contract now fixes each loom's share of the rent (2.5 dinars a month, the room counted with them), the clause 6 analysis states the schools' default rules for partial loss (option to cancel; Shafi'i apportionment; Hanafi continuation at agreed rent as usually reported) and that the agreed allocation governs here, and the rent step and q7 model compute 4 × 2.5 = 10.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-120",
+   "severity": "medium",
+   "location": "12.3, study versus advice / worked example",
+   "summary": "The dialogue illustrates scope appropriately, but the reply includes a purported all-schools legal conclusion on capital guarantees without precise school citations or the distinct invalidity consequences.",
+   "decision": "fixed",
+   "reason": "The 12.3 reply now cites the four manuals by school for the guarantee term (term falls for the Hanafis and relied-on Hanbali view; contract defective for the Malikis and Shafi'is), with the four sources added to the lesson, and states that the message gives too few facts to say whether any of it describes the friend's agreement.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-121",
+   "severity": "medium",
+   "location": "12.4, contracts at a glance / twelve scenes",
+   "summary": "The cumulative table lists price as necessarily 'existing, owned' in all sales, whereas a price can be a debt in the liability.",
+   "decision": "fixed",
+   "reason": "The 12.4 sale row now distinguishes a specific thing sold (existing, owned, deliverable, known), a described debt in salam, and a price that may be a debt in the buyer's liability; scene 2 now has a fixed delivery date and its answer tests the term, the Maliki delay, Shafi'i immediate salam and the riba check.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-122",
+   "severity": "medium",
+   "location": "12.4, review activity / assessment",
+   "summary": "The twelve scenes are printed together with answers and invite learners to cover italic answers, a technique not equally usable in a screen-reader/text-only export.",
+   "decision": "fixed",
+   "reason": "Partial. The twelve scenes now print the prompts alone, with answers in a separate 'Answers to the twelve scenes' section (no reliance on covering italics), each answer pointing to its lesson, and an explicit 'insufficient facts' option used in scenes 5, 7 and 12. Pinpoint page citations were not added, and the live rendering was not checked.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-001",
+   "severity": "high",
+   "location": "Lesson 5.1 — Learn, six commodities / c2 wheat-barley example",
+   "summary": "The unequal immediate wheat-for-barley exchange is keyed 'Neither' without a school qualification.",
+   "decision": "fixed",
+   "reason": "5.1 now says the Malikis treat wheat and barley (with sult) as one kind, so equality is required for them; the c2 wheat-for-barley item is limited to the Hanafi, Shafi'i and Hanbali view, with feedback giving the Maliki result, and the explanation notes that kinds differ by school.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-002",
+   "severity": "low",
+   "location": "Lesson 5.1 — Learn, Qur'an references / c1 / q6",
+   "summary": "4:161 is described as a passage about unspecified 'earlier communities'.",
+   "decision": "fixed",
+   "reason": "4:161 is now identified within 4:153-161 on the Children of Israel, with al-Tabari's explanation of the Jews of that period and an explicit statement that it is not about any later or present community; c1 pair and q6 model updated.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-003",
+   "severity": "medium",
+   "location": "Lesson 5.1 — Learn, Usama report / Ibn 'Abbas",
+   "summary": "The claim that Ibn 'Abbas withdrew his earlier position is supported only by broad comparative citations and 'several transmissions'.",
+   "decision": "fixed",
+   "reason": "Partial. The Ibn 'Abbas withdrawal is now reported as a historical question: transmissions of withdrawal are reported by Ibn Rushd and the comparative works, later scholars differ on how firmly they establish it, and the course does not settle it, while the four schools' later doctrine is stated separately. Individual transmissions and the Usama report's number (Muslim 1596 suggested) were not verified here and not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-004",
+   "severity": "medium",
+   "location": "Lesson 5.2 — Learn, arguments for causes",
+   "summary": "The report adding 'and so with everything measured or weighed' is attributed to no collection or narrator.",
+   "decision": "fixed",
+   "reason": "Partial. The 'everything measured or weighed' wording is now said to be absent from al-Bukhari and Muslim and cited by the comparative works from transmissions outside the Sahihs, among them al-Daraqutni's Sunan, with its authenticity disputed as Ibn Rushd and Ibn Qudama report and no course grade; the Hanafi analogical argument is separated from it. The Arabic wording and a narrator-level locator were not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-005",
+   "severity": "medium",
+   "location": "Lesson 5.2 — Learn, application to paper money / 5.3",
+   "summary": "The claim that the classical Hanafi answer would not reach paper money just because paper is not weighed or measured presents one mechanical deduction as historical doctrine about something the classical jurists did not confront in its modern form.",
+   "decision": "fixed",
+   "reason": "The paper-money paragraph now calls the Hanafi result a literal illustration of one classical cause, not a classical doctrine on fiat money, notes the Hanafi discussion of fulus and that contemporary Hanafi jurists debate the extension (many treating paper as money by convention), and attributes modern conclusions to modern authors. Contemporary Hanafi jurists are not named: partial. The stray module 12 pointer was removed.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-006",
+   "severity": "high",
+   "location": "Lesson 5.3 — Learn, Why the loan is treated as kindness",
+   "summary": "The text says that 'a return in money or in kind turns it into something else'.",
+   "decision": "fixed",
+   "reason": "'A return in money or in kind' replaced with 'a stipulated benefit over the principal, in money or in kind', with a note that the ordinary return of the like is the loan itself.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-007",
+   "severity": "medium",
+   "location": "Lesson 5.3 — Learn, sarf conditions / worked examples 1–2 / q1 and q6",
+   "summary": "Partial receipt is presented as a Hanafi-only qualification in the first condition.",
+   "decision": "fixed",
+   "reason": "Partial. The first sarf condition now gives a worked partial-receipt case (ten dinars for a hundred dirhams, six exchanged at parting): valid in the received part and void in the rest for the Hanafis, with the other schools said to treat it under tafriq al-safqa and not assumed to void the whole. Other schools' specific answers were not supplied because they could not be verified here.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-008",
+   "severity": "medium",
+   "location": "Lesson 5.3 — Learn, exchange through debts",
+   "summary": "The report about Ibn 'Umar selling camels and taking another currency is used as a direct textual foundation without a hadith-source citation, although the version, its qualifications and jurists' reliance matter.",
+   "decision": "fixed",
+   "reason": "The Ibn 'Umar report is now sourced to Abu Dawud and al-Tirmidhi (new 'sunan' source entry), with the 'day's rate' phrase, al-Tirmidhi's note that it is known as the Prophet's words only through Simak ibn Harb while others give it as Ibn 'Umar's statement, no course grade, and a distinction between settling an established debt and starting a deferred currency exchange. Hadith numbers not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-009",
+   "severity": "medium",
+   "location": "Lesson 5.4 — Learn, grounds / source reading / q6",
+   "summary": "The exercise reports the 1985 resolution's grounds exclusively as classical loan classification and return of capital, even though its official preamble also discusses adverse economic consequences, particularly for developing countries.",
+   "decision": "fixed",
+   "reason": "Partial. 5.4 now says the 1985 resolution's published text sets out the Academy's own economic considerations, including the harm it saw for economies and developing countries, to be read in the text and reported as the Academy's reasoning, distinct from the course's summary of grounds (now labelled as the course's). The wording was not quoted because it could not be collated here.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-010",
+   "severity": "medium",
+   "location": "Lesson 5.4 — Learn, minority views / q7",
+   "summary": "The model treats divergent positions as purely individual.",
+   "decision": "fixed",
+   "reason": "Partial. Added the 2002 decision of al-Azhar's Islamic Research Academy as an institutional act distinct from its 1965 conference and from personal opinions, with a note to check its Arabic text for exact scope, and IIFA Resolution 86 (3/9), 1995, on deposit categories (new source entry). The q7 model distinguishes institutional from individual authority. The 2002 decision's exact title and date were not verified.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-011",
+   "severity": "medium",
+   "location": "Lesson 5.4 — Learn, Islamic banking as response / summary",
+   "summary": "The claim that the councils' position led to growth of Islamic banks suggests the 1985/1986 resolutions initiated the phenomenon.",
+   "decision": "fixed",
+   "reason": "The causal claim was removed: Islamic banking is said to predate the resolutions (Mit Ghamr 1963; Dubai Islamic Bank and Islamic Development Bank 1975), with the councils' positions described as part of a wider development the course does not claim they caused. Summary revised.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-012",
+   "severity": "medium",
+   "location": "Lesson 6.1 — Learn, conditions of goods / c2",
+   "summary": "The category of goods eligible for salam is illustrated entirely with fungibles, implying nonfungibles are excluded.",
+   "decision": "fixed",
+   "reason": "6.1 now says describable is not the same as fungible: the Shafi'is, Malikis and Hanbalis allow salam in animals and other closely describable individually variable goods, the Hanafis exclude animals; q7 model updated. A full four-school matrix with section locators was not added: partial.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-013",
+   "severity": "high",
+   "location": "Lesson 6.1 — Learn, price and goods conditions / q7",
+   "summary": "The checklist omits the special riba restrictions between the salam capital and the goods.",
+   "decision": "fixed",
+   "reason": "Added a 'price and goods together (the riba check)' condition: gold for silver and pairs sharing a school's cause may not be exchanged by salam (Shafi'i: food for food; Hanafi and relied-on Hanbali: both measured or both weighed; Maliki: food for food in delay), with the money-for-weighed-goods exception; worked example step 7, q7 rubric and model include it.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-014",
+   "severity": "medium",
+   "location": "Lesson 6.1 — Learn, salam and credit sale",
+   "summary": "The phrase 'what the law forbids is deferring both sides' treats a credit sale and salam as exact mirror images, implying all nonimmediate delivery of specific goods is a sale of two debts.",
+   "decision": "fixed",
+   "reason": "The 'mirror' passage now distinguishes a specific existing asset sold on credit (owned from the contract, not a debt in the seller's liability) from a described debt, defines bay' al-kali' bi-l-kali' narrowly as both countervalues being debts in liability with neither paid, and replaces 'whose chain is discussed' with criticism noted by Ibn Qudama and Ibn Rushd and no course grade. Named hadith critics were not added: partial.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-015",
+   "severity": "low",
+   "location": "Lesson 6.1 — Learn, security and guarantees / navigation",
+   "summary": "Says module 12 introduces parallel salam.",
+   "decision": "fixed",
+   "reason": "Parallel salam no longer points to module 12: it is described as a separate second salam contract, not a resale of the first entitlement, addressed by published standards including AAOIFI's standard on salam, and not studied further in the course.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-016",
+   "severity": "medium",
+   "location": "Lesson 6.2 — Learn, Hanafi conditions",
+   "summary": "The text attributes permission to fix a term in customary manufacture jointly to both companions without distinguishing the precise reports and differences over a deadline fixed as a means of pressure versus a salam maturity term.",
+   "decision": "fixed",
+   "reason": "Partial. The companions' position is now attributed 'as al-Hidaya reports them': in customarily ordered things a stated date is read as a deadline for hastening the work (isti'jal) and leaves the contract an istisna', while in other things a term makes it salam; readers are told to read each companion's reasoning in al-Hidaya and al-Kasani before building on it. Exact page locators not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-017",
+   "severity": "medium",
+   "location": "Lesson 6.2 — Learn, modern restatements",
+   "summary": "The comparison does not make the IIFA requirement of a specified completion/delivery deadline explicit in the classical-versus-modern list, so learners may carry the classical no-fixed-term account into the modern binding contract.",
+   "decision": "fixed",
+   "reason": "6.2 now cites resolution 65 (3/7), seventh session, Jeddah, 1992, says its second clause requires a delivery period to be fixed, and contrasts this with Abu Hanifa's no-term rule; the stray module 12 pointer replaced with module 11 lessons 3 and 4. The clause was not quoted verbatim.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-018",
+   "severity": "high",
+   "location": "Lesson 6.3 — Learn, modern banking arrangement / q7",
+   "summary": "The 1988 IIFA decision is reduced to 'a promise binding on one party may be enforced' and 'binding on both parties ...",
+   "decision": "fixed",
+   "reason": "The 1988 paraphrase was replaced with three clauses of resolutions 40 and 41 (2/5 and 3/5), fifth session, Kuwait, December 1988: ownership and possession with the bank bearing loss and hidden-defect return; unilateral promise religiously binding and legally enforceable when tied to a cause with reliance costs, compensating actual loss; mutual promise permitted only with an option for one or both. q7 model and review card revised. Paraphrased, not quoted.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-019",
+   "severity": "medium",
+   "location": "Lesson 6.3 — Learn, modern banking arrangement / model q7",
+   "summary": "The classical/modern contrast treats deferred price as a distinguishing feature and the model says classical murabaha was 'usually for cash', without historical evidence.",
+   "decision": "fixed",
+   "reason": "The deferral point now says classical murabaha could be cash or credit (as the credit-purchase disclosure rule shows) and that the order-and-promise before acquisition and the separate stages are what is distinctive; 'usually for cash' removed from the q7 model.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-020",
+   "severity": "medium",
+   "location": "Lesson 6.4 — Learn, reports / 'A'isha incident",
+   "summary": "The speaker in the report is identified as 'the wife of Zayd ibn Arqam'.",
+   "decision": "fixed",
+   "reason": "The speaker is now the umm walad of Zayd ibn Arqam, with the narrator al-'Aliya bint Ayfa' named, and no marriage inferred.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-021",
+   "severity": "medium",
+   "location": "Lesson 6.4 — Read source, Abu Dawud Ibn 'Umar report",
+   "summary": "The English rendering 'abandon striving' is too unspecific for the Arabic jihad in the report's list.",
+   "decision": "fixed",
+   "reason": "Partial. 'Abandon striving' replaced by 'abandon jihad' in the teaching text and the passage translation, with a contextual note on the classical term and the jurists' use of the report for 'ina only, without a present-day exhortation; Abu Dawud 3462 identified. The edition was not specified.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-022",
+   "severity": "medium",
+   "location": "Lesson 7.1 — Learn, basis / sources",
+   "summary": "The 'before his sweat dries' worker-wage report is left as 'others transmit' and the listed Bukhari source is the Hijra guide.",
+   "decision": "fixed",
+   "reason": "The wage report is now identified as Ibn Majah's from 'Abd Allah ibn 'Umar (no. 2443, common numbering, new source entry), its role (duty of prompt payment) separated from the Hijra guide report (approved practice of hire), with the chain discussion noted and no course grade. Named critics not added: partial.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-023",
+   "severity": "medium",
+   "location": "Lesson 7.1 — Learn, rent due / q7",
+   "summary": "The comparative section explicitly presents the Hanafis and Shafi'is/Hanbalis but omits the Maliki position on when rent is owed and payable.",
+   "decision": "fixed",
+   "reason": "Partial. A Maliki position on rent timing from Ibn Juzayy was added (payment due as usufruct is received unless stipulation or custom requires advance, with some forms requiring advance), plus a note separating entitlement, payment schedule and receipt; q7 rubric and model now test all four schools. The specific forms requiring advance were not listed, as they could not be checked here.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-024",
+   "severity": "medium",
+   "location": "Lesson 7.1 — Learn, use and sub-letting",
+   "summary": "Hanafi sublease profit is restricted to cases where the tenant added something to the asset, with no mention of the separate different-kind consideration qualification.",
+   "decision": "fixed",
+   "reason": "Partial. Sub-letting now separates exceeding permitted use from contracting for a similar usufruct, adds the Hanafi exclusion of uses that differ by user, the Hanafi rule that excess rent is given in charity unless the lessee added something or the rent is of a different kind, the Maliki position as Ibn Juzayy reports it, and the owner's power to stipulate. Locators within the chapters not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-025",
+   "severity": "medium",
+   "location": "Lesson 7.2 — Learn, grounds for craftsmen's liability",
+   "summary": "The assertion that al-Shatibi explains the rule as adopted when craftsmen's honesty 'could no longer be assumed' turns a public-interest rationale into an unsupported historical generalization about craftsmen.",
+   "decision": "fixed",
+   "reason": "Partial. Al-Shatibi's use of the craftsmen case is now a juristic policy rationale about unverifiable loss claims, explicitly not a historical finding about craftsmen's honesty, with the reader sent to his treatment of public interest in al-I'tisam; the 'Ali report is attributed to Ibn Rushd and Ibn Qudama, untraced to a named collection, with no grade. The exact al-I'tisam passage and the report's transmission were not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-026",
+   "severity": "medium",
+   "location": "Lesson 7.2 — Learn, carrier / liability",
+   "summary": "A shipowner is assimilated to a common worker and 'general average' is invoked as if identical to the classical rules governing jettison.",
+   "decision": "fixed",
+   "reason": "Partial. The general-average identity was removed: the classical jettison rules are stated by their questions (who ordered it, consent, an undertaking to guarantee), with Ibn Qudama's own-goods and guarantee cases and the Maliki distribution among owners of saved cargo as reported, and 'general average' labelled a later European term used for comparison only. Locators not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-027",
+   "severity": "medium",
+   "location": "Lesson 7.3 — Learn, definition / examples",
+   "summary": "The examples 'curing a patient' and 'teaching a pupil to read' assume ascertainable results.",
+   "decision": "fixed",
+   "reason": "The definition now requires an objective, checkable result with fictional acceptance criteria; the cure example is moved to the classification debate with a statement that nothing describes a medical practice or promises a cure, the teaching example uses recitation before a named examiner, and the ruqya report is presented as historical evidence for a legal question only.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-028",
+   "severity": "medium",
+   "location": "Lesson 7.3 — Learn, distinction from hire / classification",
+   "summary": "The hire comparison makes a known named worker universally necessary.",
+   "decision": "fixed",
+   "reason": "Partial. The hire column of the table and the text now distinguish hiring a specific person's services from described work owed in liability (ijara fi al-dhimma), both contrasted with ju'ala's conditional entitlement; the q6 model aligned. School-specific classification locators were not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-029",
+   "severity": "medium",
+   "location": "Lesson 7.4 — Read source, Safwan report",
+   "summary": "The quoted Arabic differs from the accessible Abu Dawud 3562 wording (أغصب يا محمد ...",
+   "decision": "fixed",
+   "reason": "Partial. The passage now quotes the wording 'أغصب يا محمد؟ قال: لا بل عارية مضمونة' as in the edition numbering it 3562, the chapter is cited as bab fi tadmin al-'ariya, in Kitab al-ijara in that numbering and among the sales chapters in others, and a note says the report has more than one wording with no course grade. The specific printed edition was not collated, and Abu Dawud's own note on another wording was not quoted.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-030",
+   "severity": "medium",
+   "location": "Lesson 7.4 — Learn, using the borrowed thing",
+   "summary": "The question of lending onward is answered for Hanafis, Shafi'is and Hanbalis but not Malikis, despite the prior lesson's al-Qarafi ownership-of-usufruct distinction.",
+   "decision": "fixed",
+   "reason": "Partial. A Maliki account was added: on al-Qarafi's usufruct-versus-permission distinction, the loan transfers the usufruct, so onward gratuitous lending for similar use is allowed unless forbidden or tied by custom to the borrower; gratuitous lending is kept apart from letting for a fee, and the 'no school allows' claim was narrowed to the three schools with the Maliki answer referred to its texts. Exact Maliki locators not given.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-031",
+   "severity": "medium",
+   "location": "Lesson 8.1 — Learn, conditions / worked example A",
+   "summary": "The worked example classifies a 500+500 dinar investment as accepted by all four schools, but does not say the funds are mixed or even whether both have trading authority, although the lesson states mixing is required in the Shafi'i account.",
+   "decision": "fixed",
+   "reason": "Partnership A now states same-coinage dinars, mixed, with mutual trading authority, as the all-four baseline, and adds an unmixed variant testing the Shafi'i mixing condition.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-032",
+   "severity": "medium",
+   "location": "Lesson 8.1 — Learn, capital requirements",
+   "summary": "The phrase 'the schools require the capital to be money' followed by 'Malikis allow goods as capital at their value.",
+   "decision": "fixed",
+   "reason": "Partial. The generic capital rule was replaced with a four-school matrix (coin, non-money fungibles, merchandise at value, debt) with the Hanbali narration noted, a caution to check each cell in the manual, and a line distinguishing modern musharaka standards from classical sharika. Cell-level locators not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-033",
+   "severity": "high",
+   "location": "Lesson 8.2 — Learn, profit / worked example A–B / q7 and 12.2",
+   "summary": "The model automatically replaces a non-working Hanafi partner's prohibited 50% share with 30%, and allocates a nonconforming Shafi'i profit ratio as if the partnership is valid.",
+   "decision": "fixed",
+   "reason": "Partial. Worked examples A and B in 8.2 and the 12.2 analysis and worked step now classify validity first: the Shafi'i (and Maliki) departure from the capital ratio makes the partnership defective, trades stand, profit is settled by capital and reciprocal restitutionary fair wages follow; the Hanafi case is a settlement by capital after an invalid term, not an automatic rewrite to 30%; c1 pair and q6 model aligned; the Majalla mentioned as a later comparator. Al-Mawardi is named for the defective-partnership wages, without the page numbers, and the Majalla article number was not given.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-034",
+   "severity": "medium",
+   "location": "Lesson 8.2 — Learn, loss follows capital / worked example C",
+   "summary": "The statement that the Hanbali partnership survives a clause imposing more than a partner's capital share is categorical.",
+   "decision": "fixed",
+   "reason": "Partial. The Hanbali statement now reports two narrations on whether the invalid loss term spoils the contract and gives the relied-on view (term falls, contract stands) as in later manuals such as Ibn Muflih's al-Mubdi', separating survival of the contract from the obligatory capital-based loss; worked example C updated. Page locator not given.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-035",
+   "severity": "medium",
+   "location": "Lesson 8.2 — Learn, historians / q6",
+   "summary": "The statement that Maliki and Shafi'i partners achieve similar results by 'a wage for extra work' conflates permissible independently contracted remuneration and settlement after a defective profit arrangement.",
+   "decision": "fixed",
+   "reason": "The historians paragraph no longer says the Maliki and Shafi'i rule reaches a similar result: it separates a separately agreed hire, where a school allows it, from the restitutionary fair wage after a defective partnership (al-Mawardi, al-Hawi al-kabir, Kitab al-sharika), neither being a term of a sound partnership.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-036",
+   "severity": "medium",
+   "location": "Lesson 8.3 — Why this matters, origins",
+   "summary": "The phrase 'a model for the European commenda' presents the direction of historical transmission as established.",
+   "decision": "fixed",
+   "reason": "The commenda claim is now Udovitch's historical hypothesis of resemblance and possible influence, with similarity said to be established and transmission argued rather than demonstrated; 'backbone' softened to 'a mainstay'.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-037",
+   "severity": "medium",
+   "location": "Lesson 8.3 — Learn, mudaraba terms / worked example",
+   "summary": "The one-year duration in the worked example is accepted generically even though the lesson identifies school differences concerning restrictions to a period.",
+   "decision": "fixed",
+   "reason": "The worked example now states that 'for a year' is a valid restriction for the Hanafis and Hanbalis (the school followed for the figures), that the Malikis do not accept a fixed period in qirad, and that the Shafi'is in al-Nawawi's account reject a term ending the right to sell but accept one forbidding only purchase; the arithmetic is labelled net realised profit.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-038",
+   "severity": "medium",
+   "location": "Lesson 8.3 — Learn, fixed sum",
+   "summary": "The reason 'it turns mudaraba into a loan with a return' is stated generally for a fixed sum even when the fixed amount is for the worker, or payable only out of actual profit.",
+   "decision": "fixed",
+   "reason": "The loan rationale is now limited to the investor's fixed sum owed regardless of profit, labelled an analogy modern writers draw rather than the classical main reason, and the worker's fixed sum and a sum payable only from actual profit are distinguished, both remaining void because they may cut off the other's share.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-039",
+   "severity": "medium",
+   "location": "Lesson 8.4 — Learn, Khaybar / worked example 3",
+   "summary": "The statement that 'the Muslim community' owned the land and trees of Khaybar as a single owner is too broad: the historical land arrangements included distinct allocations and rights.",
+   "decision": "fixed",
+   "reason": "Partial. 'The owner, the Muslim community' was removed; Ibn 'Umar's report (al-Bukhari no. 2329, common numbering, with variants) is presented as evidence of the produce-sharing arrangement, not of title, and the historical allocation of Khaybar's lands is flagged as a separate question the course does not settle. No historical allocation source was added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-040",
+   "severity": "medium",
+   "location": "Lesson 8.4 — Learn, conditions / Shafi'i dependency",
+   "summary": "The model says the field is valid only if land between trees is let with musaqat but omits the detailed Shafi'i conditions concerning the dependence of the field and its inseparability, and the exercise does not supply those facts.",
+   "decision": "fixed",
+   "reason": "The Shafi'i dependency rule now lists al-Nawawi's conditions (same worker, palms hard to water apart from the land, contracted together, muzara'a not put first) and excludes a merely adjacent field; the worked example supplies those facts for land between the trees and adds a separate field as a different branch.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-041",
+   "severity": "medium",
+   "location": "Lesson 9.1 — Learn, growth of pledge",
+   "summary": "Offspring, fruit and milk are lumped together and the Hanafis and Hanbalis are said to include all growth in security.",
+   "decision": "fixed",
+   "reason": "Partial. The growth sentence was replaced by a four-school table distinguishing attached increase, offspring, separated fruit/milk/wool and income such as rent, with a caution to check each cell; no new exercise item was added and cell locators were not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-042",
+   "severity": "medium",
+   "location": "Lesson 9.1 — Learn, foreclosure / worked example",
+   "summary": "The lesson says the pledgee cannot sell unless authorized and gives a judicial-sale scenario without distinguishing default by a solvent debtor from an established debtor in hardship.",
+   "decision": "fixed",
+   "reason": "9.1 now specifies a solvent debtor who refuses, gives Abu Hanifa's detention-until-sale against the companions' and other schools' judicial sale, refers hardship to 9.4, and states net proceeds, no costs and no competing secured creditor in the worked example.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-043",
+   "severity": "low",
+   "location": "Lesson 9.2 — Learn, roles / c1 feedback",
+   "summary": "The explanation 'kafala adds a fourth person to a debt' is wrong for a standalone guarantee: an original debtor and creditor plus one guarantor are three parties.",
+   "decision": "fixed",
+   "reason": "c1 feedback corrected: each contract has three roles, and kafala adds a second liable person beside the debtor, not a fourth party.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-044",
+   "severity": "medium",
+   "location": "Lesson 9.2 — Learn, guarantee / conditions",
+   "summary": "The recourse statement 'one who paid without being asked recovers in the Maliki and Hanbali view' conflates authority to enter the guarantee, authorization to pay, intention to seek reimbursement and a purely voluntary payment.",
+   "decision": "fixed",
+   "reason": "Partial. The single recourse sentence was replaced by school-by-school conditions separating authorisation of the guarantee, authorisation of payment and intention to recover (Hanafi: request to guarantee; Shafi'i: guarantee with permission; Maliki: payment to discharge, not as gift; Hanbali relied-on: intention to recover, with a second narration noted). Exact passages not located.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-045",
+   "severity": "medium",
+   "location": "Lesson 9.2 — Learn, history of credit",
+   "summary": "The proposed derivation of European 'aval' from hawala is presented as 'often traced to it' with only a generic al-Zuhayli citation.",
+   "decision": "fixed",
+   "reason": "The aval etymology is now reported as an unverified suggestion by some writers, with other origins proposed and no supporting historical-linguistic study found; the suftaja is identified as a loan paid through a correspondent, not the nominate contract of hawala.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-046",
+   "severity": "medium",
+   "location": "Lesson 9.3 — Learn, capacity of parties / c1",
+   "summary": "The agent is said only to require discernment, then the Hanafi rule for a discerning child is supplied.",
+   "decision": "fixed",
+   "reason": "Partial. The agent's capacity is now set out by school and role: Hanafi discerning child as contracting agent; Shafi'i requiring capacity to do the act, but accepting a discerning child as a mere messenger; Hanbali discerning child in acts permitted by the guardian; Maliki conditions referred to Ibn Juzayy. The Maliki rule itself was not stated because it could not be verified here.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-047",
+   "severity": "medium",
+   "location": "Lesson 9.3 — Learn, general and specific agency",
+   "summary": "The general-agency paragraph compares Hanafis, Malikis and Shafi'is but omits the Hanbali account, although the course teaches four schools and asks about general versus specific agency.",
+   "decision": "fixed",
+   "reason": "A Hanbali account was added: an unrestricted authority in every matter is invalid for excessive uncertainty, as Ibn Qudama sets out, while a defined type of transaction is valid. No new exercise item was added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-048",
+   "severity": "medium",
+   "location": "Lesson 9.4 — Learn, grounds of interdiction",
+   "summary": "The fatal-illness rule is reduced to gifts beyond a third suspended on heirs' consent.",
+   "decision": "fixed",
+   "reason": "The fatal-illness bullet now gives a limited outline: gifts in an illness ending in death are treated like bequests, non-heir gifts beyond a third of the net estate valued at death after debts need the heirs' consent, a gift to an heir needs it even within the third in the majority view, and recovery leaves the gifts standing; full rules deferred to FIQ302.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-049",
+   "severity": "medium",
+   "location": "Lesson 9.4 — Worked example, steps 3–6",
+   "summary": "The case divides all 600 or 1,000 dinars of proceeds among creditors, then says clothing and household food are excluded, without establishing whether the listed values were already net of exempt necessities.",
+   "decision": "fixed",
+   "reason": "The worked example now states that the listed values are net of exempt necessities, with nil sale costs and no secured creditor, and distinguishes Samira reclaiming the thing itself (Shafi'i and Hanbali) from sharing proceeds as a creditor (Hanafi); step 6 explains the necessities were excluded before the figures.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-050",
+   "severity": "low",
+   "location": "Lesson 10.1 — Why this matters",
+   "summary": "The opening says every earlier contract was an exchange or service for return.",
+   "decision": "fixed",
+   "reason": "The opening now acknowledges the gratuitous contracts of modules 7 and 9 and defines the gift's difference as transferring ownership of the thing itself without return.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-051",
+   "severity": "high",
+   "location": "Lesson 10.1 — Learn, possession / answer keys",
+   "summary": "The text says for both Hanafis and Shafi'is that if either party dies before possession the gift lapses.",
+   "decision": "fixed",
+   "reason": "The Hanafi and Shafi'i positions on death before possession are now separated: the gift lapses for the Hanafis, while al-Nawawi gives the Shafi'i more correct view that the heir takes the deceased's place; worked Gift A and the q6 model corrected.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-052",
+   "severity": "medium",
+   "location": "Lesson 10.1 — Learn, possession / worked Gift A",
+   "summary": "The Hanbali gift-of-horse key says the gift necessarily lapses on death before delivery.",
+   "decision": "fixed",
+   "reason": "Partial. The Hanbali bullet now reports Ibn Qudama's two narrations for things not measured or weighed (binding by acceptance, or requiring possession), gives the second as the later manuals' position, and notes that the later authorities let the heirs complete or withhold a pending gift; Gift A now answers on both narrations. The later authorities are not named.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-053",
+   "severity": "medium",
+   "location": "Lesson 10.1 — Learn, gift conditions / earlier gharar",
+   "summary": "The gift definition requires an existing and identifiable thing without qualification, but 3.3 explicitly teaches the Maliki tolerance of an unknown or uncertain gift.",
+   "decision": "fixed",
+   "reason": "The gift conditions now say the thing must be owned and existing, known and deliverable for the Hanafis, Shafi'is and Hanbalis, while the Malikis tolerate uncertainty in a gift (pointing to lesson 3.3).",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-054",
+   "severity": "medium",
+   "location": "Lesson 10.2 — Read source, 'Umar report",
+   "summary": "The quotation joins the Prophet's proposal with 'Umar's subsequent endowment terms through an ellipsis, while the heading calls the entire excerpt the Prophet's answer.",
+   "decision": "fixed",
+   "reason": "The source heading now says the excerpt is from Ibn 'Umar's report, with the Prophet's proposal first and 'Umar's own terms after the ellipsis, and that only the first clause is the Prophet's words.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-055",
+   "severity": "medium",
+   "location": "Lesson 10.2 — Learn, cash endowment / elements",
+   "summary": "Movable property is described as an exception limited to Malikis and some Hanafis, overlooking the distinction between durable movable objects such as books and weapons and money consumed in ordinary use.",
+   "decision": "fixed",
+   "reason": "Partial. The endowed-thing element now separates real property, durable movables (accepted by the Malikis, Shafi'is and Hanbalis citing Khalid ibn al-Walid's armour, and by the Hanafis where custom or text supports it) and cash (Malikis and later Hanafis only). Locators for the armour report were not added.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-056",
+   "severity": "medium",
+   "location": "Lesson 10.3 — Learn, duties / supervision",
+   "summary": "The paragraph says a judge supervises 'all endowments' and may audit them, without distinguishing judicial supervisory jurisdiction from the historical practice of administration by appointed or family trustees.",
+   "decision": "fixed",
+   "reason": "The supervision paragraph now separates day-to-day administration by the founder's or deed-appointed administrator from the judge's supervisory jurisdiction (appointment where none, accounts on complaint, removal), noting variation by school, period and place.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-057",
+   "severity": "medium",
+   "location": "Lesson 10.3 — Read source, founder's stipulation maxim",
+   "summary": "The direct attribution to Ibn 'Abidin includes 'وجوب العمل به' as part of the gloss, but the lesson itself contrasts interpretation and obligation and cites an alternative reading.",
+   "decision": "fixed",
+   "reason": "The passage now quotes only the maxim 'شرط الواقف كنص الشارع'; Ibn 'Abidin's gloss on understanding and the duty to act is paraphrased, with a note that its wording and source authority should be checked before citing.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-058",
+   "severity": "medium",
+   "location": "Lesson 10.4 — Read source, deed parts 3–4 / q7",
+   "summary": "The deed names Sulayman as administrator during life and then his children, but the immediately following staged dispute has 'the administrator' litigate against the founder.",
+   "decision": "fixed",
+   "reason": "Part 4 of the fictional deed (English and its Arabic text in the English lesson) now has the founder deliver the endowment to a separate administrator appointed for the purpose, who then brings the claim; 'What it shows' explains why. The Arabic lesson's copy of the passage must be updated to match.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-059",
+   "severity": "low",
+   "location": "Lesson 10.4 — Vocabulary / part 1 translation",
+   "summary": "The glossary equates qibla with south 'in the Levant and Egypt'.",
+   "decision": "fixed",
+   "reason": "The glossary now explains that 'qibla' in Levantine and Egyptian deeds conventionally named the southern boundary, and that for the unlocated fictional town it is read as the deed's conventional boundary.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-060",
+   "severity": "high",
+   "location": "Lesson 10.4 — Worked example / q7",
+   "summary": "The claim that a judge's declaration makes the endowment binding 'on every view' contradicts the same model's account of substantive invalidity of self-benefit under other schools.",
+   "decision": "fixed",
+   "reason": "The q7 model no longer says the ruling makes the endowment binding 'on every view': it settles the Hanafi bindingness dispute as a ruling in a disputed matter but does not make the self-benefit clause valid for Maliki or Shafi'i jurists.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-061",
+   "severity": "medium",
+   "location": "Lesson 11.1 — Learn, code and courts / q7",
+   "summary": "The claim 'the judge no longer chooses among views' and that authority comes from the sultan rather than jurists is too absolute: the numbered code narrowed choice on matters it regulated, while interpretation and gaps persisted.",
+   "decision": "fixed",
+   "reason": "The 'one view' and 'state as author' points are qualified: on matters the code regulated the judge no longer chose, while interpretation and gaps remained; the code's force as law came from promulgation and its content from Hanafi doctrine. The c2 pairs and q7 model were aligned.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-062",
+   "severity": "medium",
+   "location": "Lesson 11.1 — Read source, five articles",
+   "summary": "The selected sequence jumps from article 198 to 200, omitting article 199, which requires the object to be recognized valuable property.",
+   "decision": "fixed",
+   "reason": "Article 199 (property of recognised value) was added to the passage, making six articles, with its link to lesson 1.2 in 'What it shows' and a worked-step note.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-063",
+   "severity": "medium",
+   "location": "Lesson 11.2 — Learn, codes and fiqh / q7",
+   "summary": "Defines a code of fiqh as one whose authority rests on school doctrine.",
+   "decision": "fixed",
+   "reason": "The code-of-fiqh definition now separates content (drawn from doctrine) from force as law (enactment by the state), in the teaching text and the q7 model.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-064",
+   "severity": "medium",
+   "location": "Lesson 11.2 — Learn, 1948 code / citation",
+   "summary": "The text asserts the rules on abuse of rights, hawala and pre-emption 'come from fiqh' without identifying the articles or preparatory works showing which formulation actually came from fiqh as opposed to parallel European doctrine.",
+   "decision": "fixed",
+   "reason": "Partial. The fiqh-derived rules are now attributed to scholars including al-Sanhuri, with a caution that abuse of rights also has a European doctrinal history and that each formulation's origin must be checked in the preparatory works. Specific article numbers for those rules were not supplied.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-065",
+   "severity": "medium",
+   "location": "Lesson 11.3 — Learn, types of authority / c2, q7 / 12.3",
+   "summary": "The lesson defines fatwa as an answer by one mufti to one person's specific question, excluding general written fatwas and collective institutional fatwas.",
+   "decision": "fixed",
+   "reason": "The fatwa row and definition now include general written fatwas and collective fatwa bodies, distinguishing a fatwa by function and authority rather than by number of authors; the q7 model is aligned. The c2 item on a mufti's answer to a merchant remains a correct example of the classic form.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-066",
+   "severity": "medium",
+   "location": "Lesson 11.3 — Worked example / q6 and q7",
+   "summary": "The learning objective asks learners to name the date and reason of a published document, but the worked answer gives only 1992 and instructs them to check.",
+   "decision": "fixed",
+   "reason": "Partial. Worked step 2 now gives the session's dates as the Academy's collection dates them (7 to 12 Dhu al-Qa'da 1412, 9 to 14 May 1992), and step 6 no longer attributes particular rules to AAOIFI standard no. 11, saying its rules must be stated only from cited clauses and edition. No AAOIFI clauses were quoted.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-067",
+   "severity": "medium",
+   "location": "Lesson 11.4 — Stage 3 / c1 / q7",
+   "summary": "The penalty clause is reduced to 'maker's delay' and force majeure, without emphasizing agreement by both parties or the separate debt-delay prohibition.",
+   "decision": "fixed",
+   "reason": "The penalty-clause permission is now stated as agreed by both parties, for the maker's delay in delivery, unless force majeure, and kept apart from a penalty on a debtor's late payment, which the Academy treats as riba in a separate later resolution; worked step 5, the q7 model and a card aligned. The later resolution's number was not given.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-068",
+   "severity": "medium",
+   "location": "Lesson 11.4 — Kept, dropped, added / c1",
+   "summary": "The historical comparison makes the modern standard sound as if it simply preserves the customarily ordered scope of the Majalla.",
+   "decision": "fixed",
+   "reason": "The 'Dropped' cell no longer says the modern texts apply the customary restriction more broadly: it says the resolution, as the course reads it, does not repeat the restriction and that whether institutional manufacture must be customary is to be checked in the clauses.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-069",
+   "severity": "high",
+   "location": "Lesson 12.1 — Learn, misleading labels, bay' al-wafa'",
+   "summary": "The course says the Majalla treats a sale with right of redemption in most respects as a pledge 'so that the buyer's use was a benefit drawn by a loan'.",
+   "decision": "fixed",
+   "reason": "Partial. Bay' al-wafa' now reports the Majalla's mixed characterisation in article 118 as usually numbered (like a valid sale for use, a defective sale for rescission, a pledge for resale to others) with articles 396 to 403 pointed to, and attributes the pledge-and-loan-benefit conclusion to some later Hanafis and other jurists rather than to the code. Article wording was paraphrased, not quoted.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-070",
+   "severity": "medium",
+   "location": "Lesson 12.1 — Learn, recording analysis / worked example",
+   "summary": "The text requires 'each cell with its citation' in the comparative grid but the worked example does not actually provide such a grid or individual source locators for each school.",
+   "decision": "fixed",
+   "reason": "The worked example now includes a school-by-school grid for the guaranteed-capital mudaraba, each cell with its source tag and a caution to check the cited work. Pinpoint page locators were not added: partial.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-071",
+   "severity": "high",
+   "location": "Lesson 12.2 — Learn, combination / clause 4 / c2",
+   "summary": "The combination paragraph calls the two agreements 'two valid contracts' under both schools although the Shafi'i profit ratio is nonconforming and needs a defective-partnership analysis.",
+   "decision": "fixed",
+   "reason": "'Two valid contracts' now reads two separate contracts tested separately: the hire valid in both schools, the partnership valid for the Hanafis and defective for the Shafi'is; the c2 pair and explanation note that the profit clause divides validity while withdrawal and death defaults also differ.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-072",
+   "severity": "medium",
+   "location": "Lesson 12.2 — Worked example, rent / distribution, q7",
+   "summary": "Sami personally pays 120 rent and the workshop is used to earn the partnership profit.",
+   "decision": "fixed",
+   "reason": "Clause 1 of the fictional contract now states the rent is Sami's personal expense, not charged to the partnership or counted in any share or wage; the gap paragraph and the q7 model say profit is computed without it.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-073",
+   "severity": "medium",
+   "location": "Lesson 12.3 — Learn, the two kinds of understanding / scope table",
+   "summary": "The table says advice's responsibility is 'for the outcome of the person's act', while study is responsible only for accuracy of report.",
+   "decision": "fixed",
+   "reason": "The responsibility row now gives study responsibility for accurate reporting and clearly stated limits, and advice responsibility for the soundness of the answer to the person's situation, explicitly not a guarantee of outcome; the q6 model aligned.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-074",
+   "severity": "low",
+   "location": "Lesson 12.3 — Worked example, step 6 / q7",
+   "summary": "The check says 'No you should', yet step 5 directs the friend to seek advice before signing.",
+   "decision": "fixed",
+   "reason": "Worked step 6 now distinguishes the scope referral in step 5 from a substantive recommendation on the contract, and says the line is substance, not the presence of a phrase.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-075",
+   "severity": "medium",
+   "location": "Lesson 12.4 — Summary table / q6 model",
+   "summary": "The cumulative model says rent is owed as usufruct is received without attribution, despite 7.1 distinguishing Hanafi staged entitlement from Shafi'i/Hanbali entitlement at contract with settlement as benefit is received.",
+   "decision": "fixed",
+   "reason": "The q6 model now attributes rent timing: owed as the usufruct is received for the Hanafis and Malikis, owed by the contract and settled as received for the Shafi'is and Hanbalis.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-076",
+   "severity": "medium",
+   "location": "Lesson 12.4 — Six disagreements, effective cause / q7",
+   "summary": "The recap gives only the Maliki staple/storable cause, omitting its separate delay rule covering other food, and describes the Hanbali best-known narration without indicating the alternate narrations taught in 5.2.",
+   "decision": "fixed",
+   "reason": "The recap of the effective cause now adds the Maliki prohibition of delay between all foods and the two other Hanbali narrations beside the best-known one.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  },
+  {
+   "id": "FIQ301-R2-077",
+   "severity": "medium",
+   "location": "Lesson 12.4 — Twelve scenes / scene 1",
+   "summary": "The camel scene says the seller leaves before the buyer can change his mind.",
+   "decision": "fixed",
+   "reason": "Scene 1 now states the facts (agreement reached, then 'Adil walks away) and its answer says that for the Shafi'is and Hanbalis the option has ended at that moment, while the Hanafis and Malikis grant none, so all four reach a binding sale by different routes.",
+   "commit": "5ece26050e15a8317819bd281f7379bb01b2f751"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-03",
+   "05-01",
+   "05-02",
+   "06-01",
+   "06-02",
+   "07-01",
+   "07-03",
+   "07-04",
+   "08-02",
+   "09-02",
+   "09-04",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-04",
+   "12-02",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

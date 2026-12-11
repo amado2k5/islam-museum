@@ -41,9 +41,12 @@ on:
 permissions:
   contents: read
 
+# A running build is never cancelled: a new one waits for it (founder, 11 December 2026). Release and preview builds
+# queue apart, so a push to main (a preview) never touches a release build started by hand. Within one queue GitHub
+# keeps at most one waiting run: a newer waiting run replaces an older waiting one, never the one that is running.
 concurrency:
-  group: university-build-${{ github.ref }}
-  cancel-in-progress: true
+  group: university-build-${{ github.ref }}-${{ inputs.target || 'preview' }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -95,9 +98,9 @@ jobs:
               # The trust root lives outside the repository, so the build reads it from the runner's own temporary folder.
               trust="$RUNNER_TEMP/oie-trust.yaml"
               printf '%s' "$OIE_TRUST_YAML" > "$trust"
-              npm run build -- --target release --trust "$trust"
+              npm run build:release -- --trust "$trust"
             else
-              npm run build -- --target release --trust "$RUNNER_TEMP/no-trust-root.yaml"
+              npm run build:release -- --trust "$RUNNER_TEMP/no-trust-root.yaml"
             fi
             echo "BUILT=release" >> "$GITHUB_ENV"
           else
