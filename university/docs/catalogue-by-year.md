@@ -329,7 +329,7 @@ This course teaches you to look at the things Muslims made and built, and to say
 
 #### FIQ302: Fiqh V: family and inheritance studies
 
-core · 80 hours · 48 lessons, 4 written · requires FIQ301, USL301
+core · 80 hours · 48 lessons, 5 written · requires FIQ301, USL301
 
 *Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.*
 
@@ -587,7 +587,7 @@ ARB301 taught the three sciences of rhetoric at the level of the Talkhis. This c
 
 #### ASP511: Literature and poetry
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 8 written · requires ARB401, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 12 written · requires ARB401, ASP410
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
