@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 20 written · requires FIQ201
+core · 80 hours · 48 lessons, 24 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
@@ -345,7 +345,7 @@ This course studies what the scientists of Islamic civilization did, by doing so
 
 #### SOC301: Muslim societies, sociology and diaspora studies
 
-core · 80 hours · 48 lessons, 44 written · requires HIS202, SKL101
+core · 80 hours · 48 lessons, 48 written · requires HIS202, SKL101
 
 *Ibn Khaldun, the tools of sociology, and the craft of reading censuses and surveys about Muslim communities, with description kept apart from prescription.*
 
@@ -353,7 +353,7 @@ This course studies Muslims as societies: how many, where, in what kinds of fami
 
 #### USL302: Usul al-fiqh II: legal maxims, maqasid and disagreement
 
-core · 80 hours · 48 lessons, 0 written · requires USL301
+core · 80 hours · 48 lessons, 4 written · requires USL301
 
 *The five great maxims, al-Shatibi's purposes of the law, why jurists differ, and what ijtihad, taqlid and fatwa are, each studied with its limits.*
 
@@ -425,7 +425,7 @@ This is a course in history and description. It asks how Muslim societies though
 
 #### EDU401: Islamic education, pedagogy and communication
 
-core · 80 hours · 48 lessons, 32 written · requires SKL101, ETH101
+core · 80 hours · 48 lessons, 40 written · requires SKL101, ETH101
 
 *How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources.*
 
@@ -595,7 +595,7 @@ This course reads works that every educated reader of Arabic was once expected t
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 36 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 40 written · requires HIS301, RES401, CSP410
 
 *How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.*
 
@@ -699,7 +699,7 @@ A verse-by-verse commentary follows the order of the written copy. Thematic inte
 
 #### QSP511: Arabic rhetoric in tafsir
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 24 written · requires ARB301, QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 36 written · requires ARB301, QUR401, QSP410
 
 *How the commentators use the sciences of meanings, expression and embellishment, read in the Kashshaf, its glosses and their heirs.*
 

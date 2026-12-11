@@ -1,0 +1,1538 @@
+{
+  "course": "ARB202",
+  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+  "pdf": {
+    "built": "2026-12-10",
+    "tool": "university/tools/review-pdf.mjs (HTML), printed to PDF with headless Chrome on macOS using the same flags",
+    "pages": 441,
+    "committed": false
+  },
+  "chatgpt": {
+    "chat_started": "2026-12-11T02:45:14Z",
+    "chat_ended": "2026-12-11T03:02:32Z",
+    "model": null,
+    "note": "Two rounds in one chat. Round 1 (103 findings): ChatGPT said it read the full 441-page PDF; its coverage table reports a detailed pass over the specification and modules 1-2, lesson 3.1 in detail, and a substantial but selective pass over the rest, with external citation checks selective. Round 2 (62 findings, ids ARB202-R2-*): a further pass over lessons 3.2 to 6.4 and modules 7 to 12 at our request; ChatGPT said it was not a line-by-line verification of every vowel or edition. Chat start is the time the lock was taken; the chat began within a minute of it. Model not shown in the interface.",
+    "review_file": "reviews/ARB202/chatgpt-review-2026-12-10.md",
+    "read_whole_pdf": true,
+    "extra_review_files": [
+      "reviews/ARB202/chatgpt-review-2026-12-10-round2.md"
+    ]
+  },
+  "counts": {
+    "by_severity": {
+      "critical": 0,
+      "high": 40,
+      "medium": 112,
+      "low": 13
+    },
+    "total": 165,
+    "by_decision": {
+      "fixed": 163,
+      "rejected": 2,
+      "deferred-low": 0
+    }
+  },
+  "issues": [
+    {
+      "id": "ARB202-001",
+      "severity": "medium",
+      "location": "Course specification; Outcomes O1; final assessment; PDF pp. 3–20.",
+      "summary": "Outcome asks for correct oral reading, but the specified written assessments establish vocalisation and translation, not actual spoken performance.",
+      "decision": "fixed",
+      "reason": "Outcome O1 now asks for vowelling in writing, marking words whose pausal and connected forms differ, which is what the written assessments test; reading aloud is no longer the assessed outcome.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-002",
+      "severity": "low",
+      "location": "Course specification; Hours, practice and assessment; PDF pp. 3–20.",
+      "summary": "48 one-hour lessons + 12 two-hour practice blocks + 5-hour assignment + 3-hour final total 80 hours, but the large practice quotas (e.g. 95 items in Module 2) are not visibly supplied in the lesson text.",
+      "decision": "fixed",
+      "reason": "The formative assessment now says the module practice sets are planned and not yet separate sets on the site, so the lessons' exercises carry the practice for now, and that all durations are suggested study time. The hours are unchanged.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-003",
+      "severity": "medium",
+      "location": "Course specification; Readings r12–r18 and assessment; PDF pp. 3–20.",
+      "summary": "Required dictionary work repeatedly assumes Wehr, marked purchase; Fischer is also purchase. The no-cost route is not consistently mapped to specific Lane and Wright entries.",
+      "decision": "fixed",
+      "reason": "The note on Wehr (r14) now says Lane (r15) and Wright (r12) are free and serve every lookup the course asks for, with the caveat that Lane records classical usage. Entry-level locators were not added from memory.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-004",
+      "severity": "medium",
+      "location": "Course specification; Module 2 summary and objectives; O3; PDF pp. 3–20.",
+      "summary": "Says finding the returning pronoun tells where the clause ends; also says every relative follows a definite noun or a descriptive clause follows an indefinite one. Free relatives, deleted links and coordinated material invalidate a mechanical boundary test.",
+      "decision": "fixed",
+      "reason": "The module 2 summary now says the returning pronoun is usually present, may be understood, and is one of the best clues to the clause's end, not the test; man and ma 'most often' serve as relatives with no noun before them.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-005",
+      "severity": "high",
+      "location": "Course specification; Modules 3 and 7 summaries; PDF pp. 3–20.",
+      "summary": "The summaries treat conditional tense as mechanically forward and say a passive verb has no object left; passives of ditransitives can retain an accusative object.",
+      "decision": "fixed",
+      "reason": "Module 3 summary: the perfect after in and idha usually refers to present or future, and context can give a past or habitual sense. Module 7 summary: a passive has one object fewer than its active, so a one-object verb has none left.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-006",
+      "severity": "medium",
+      "location": "Course specification; Module 5 summary; terminology mamnu' min al-sarf; PDF pp. 3–20.",
+      "summary": "The phrase “until it is made definite” wrongly includes proper names that remain diptotes despite inherent definiteness; the bare noun of negative la is not always built on fatha.",
+      "decision": "fixed",
+      "reason": "Module 5 summary now says 'unless it takes the article or becomes the first term of an idafa', and that only the single noun of la stands on fatha while a first term of idafa after la is accusative and declined.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-007",
+      "severity": "medium",
+      "location": "Course specification; Module 6 summary; PDF pp. 3–20.",
+      "summary": "Claims that every root can form a noun naming the instrument, place or time; lexical existence and productivity are not equivalent.",
+      "decision": "fixed",
+      "reason": "Module 6 summary now says the nouns of place, time and instrument are formed on regular patterns where usage attests them, not that every root forms them.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-008",
+      "severity": "medium",
+      "location": "Course specification; Assessment: authentic assignment and rubric; PDF pp. 3–20.",
+      "summary": "Requires at least five real ambiguities and twenty-five defensible notes but passage choices and detailed self-check keys are not present in this PDF; no way to establish these targets are feasible or self-assess all alternative readings.",
+      "decision": "fixed",
+      "reason": "The authentic assignment asks for the real alternatives (aim for five; say so if fewer, rather than inventing doubt), and states that the three passages and their keyed model annotations are planned and not yet on the site. The rubric line no longer rewards a count of five.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-009",
+      "severity": "medium",
+      "location": "Course specification; Formative assessment; all lessons; PDF pp. 3–20.",
+      "summary": "Claims practice can be repeated with different sentences, but this PDF supplies static item definitions and model answers; alternate banks and runtime feedback are not evidenced.",
+      "decision": "fixed",
+      "reason": "The formative text no longer claims repeats draw different sentences: it says a repeat does not draw new sentences.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-010",
+      "severity": "low",
+      "location": "Course specification; Terms: ma'dud; matn; tashkil; PDF pp. 3–20.",
+      "summary": "Definitions restrict counted noun to one following the number, matn to a memorised primer, and tashkil to short vowels, although this course uses counted nouns before one/two, hadith matn, and other diacritics.",
+      "decision": "fixed",
+      "reason": "The glossary entries for tashkil (all vowel signs, not only short vowels), ma'dud (one and two follow their noun) and matn (also the wording of a report as distinct from its chain) are widened.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-011",
+      "severity": "medium",
+      "location": "Course specification; Accessibility; constructed exercises, model answers; PDF pp. 3–20.",
+      "summary": "Arabic input and diacritic-only cloze tasks require clear handling of right-to-left text, equivalent Unicode encodings and connected versus pausal marks. The PDF lists item definitions but cannot establish whether these work in the live interface.",
+      "decision": "fixed",
+      "reason": "The formative text now says how Arabic answers are typed, that the model answer is shown after answering, and that differences only in the order of combined marks or a marked pausal ending count as the same. Behaviour of the live site was not verified here.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-012",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.1; Learn: What a vowel sign is; PDF pp. 21–30.",
+      "summary": "Every consonant supposedly carries a sign in a fully vocalised text, and tanwin is defined as ending an indefinite word; definite proper names such as زيدٌ also take tanwin.",
+      "decision": "fixed",
+      "reason": "1.1: tanwin is now described as the mark of a fully declinable noun, indefinite or a proper name such as zaydun; 'every consonant carries a sign' is now 'nearly every', noting that long vowel letters and the joining alif are usually left bare.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-013",
+      "severity": "high",
+      "location": "Module 1, lesson 1.1; Learn: Job one; worked example; recurring 1.2, 2.1, 3.1; PDF pp. 21–30.",
+      "summary": "The claim that an object proves a verb is not passive is false for passives retaining another object. This causes faulty elimination of candidate readings.",
+      "decision": "fixed",
+      "reason": "1.1: the structural test now says a verb with an object is usually active but not always, with the counterexample u'tiya Zaydun kitaban; the learner first asks how many objects the verb takes. The worked example states that sami'a takes one object. The same correction is made in 1.2 (step 2 and common mistakes) and 7.3.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-014",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.1; Learn: Job one; morphology; PDF pp. 21–30.",
+      "summary": "“A word that begins with است is Form X” mistakes a useful letter pattern for a conclusive diagnostic (e.g. أُسْتَاذ and اِسْتَبَقَ are not Form X).",
+      "decision": "fixed",
+      "reason": "1.1: ist- is now 'often Form X, once the root is split off', with ustadh (a noun) and istabaqa (Form VIII of s-b-q) as contrasts.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-015",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.1; Learn: Job two; summary; review cards; PDF pp. 21–30.",
+      "summary": "The text says demonstratives are fixed without exception, and gives the impression perfect verbs are always fixed on fatha.",
+      "decision": "fixed",
+      "reason": "1.1: perfect-verb endings change with the person suffix (katabtu, katabu) but not with role; 'most demonstratives' are fixed, the dual demonstratives being taught as declined. The pre2 feedback is aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-016",
+      "severity": "high",
+      "location": "Module 1, lesson 1.1; Learn: Job two; summary; PDF pp. 21–30.",
+      "summary": "“Grammar can always restore” a missing case ending ignores genuine syntactic ambiguities; later O2/O10 explicitly require preserving alternatives.",
+      "decision": "fixed",
+      "reason": "1.1: grammar restores most case endings but not every one; a two-parse example (ra'aytu akha Zaydin al-karim-a/-i) shows context or a vowelled source deciding. The summary line is aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-017",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.1; What survives; q3; 1.4 pre2; PDF pp. 21–30.",
+      "summary": "The written accusative alif is treated as conclusive evidence of the role of an unvowelled noun. It is a useful clue only after the stem is identified; the same skeleton can have other lexical or morphological analyses.",
+      "decision": "fixed",
+      "reason": "1.1: the accusative alif is now called a clue, not proof: the stem must be identified first (root alif, dual, verb ending), and an accusative can be an object, an adverb or a hal.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-018",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.2; Learn: step 1, splitting فليكتب; PDF pp. 31–39.",
+      "summary": "The segmentation gives lam of command with kasra after fa, without showing its normal connected sukun, which the course explicitly teaches later.",
+      "decision": "fixed",
+      "reason": "1.2: fa-l-yaktub is now segmented with the lam of command read with sukun after fa' or waw, noting that it is li- on its own.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-019",
+      "severity": "low",
+      "location": "Module 1, lesson 1.2; Read the source: report 30; PDF pp. 31–39.",
+      "summary": "The skeleton says five written words but enumerates six: إن الله فرض فرائض فلا تضيعوها.",
+      "decision": "fixed",
+      "reason": "1.2: the count of written words is corrected from five to six.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-020",
+      "severity": "high",
+      "location": "Module 1, lesson 1.2; Read the source: تضيعوها; PDF pp. 31–39.",
+      "summary": "Says there is “no sign of Form IV” and the object forces Form II. Form IV أضاع يُضِيع (to lose/squander) shares the same imperfect skeleton; both are transitive.",
+      "decision": "fixed",
+      "reason": "1.2: the lesson now says the skeleton cannot separate Form II tudayyi'u from Form IV tudi'u, that Wehr gives Form IV adaa'a as transitive too, and that the usual vowelled printings read Form II, which is followed; the museum record is unvowelled. The review card is aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-021",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.2; Learn: step 4; PDF pp. 31–39.",
+      "summary": "Absence of a form in Wehr supposedly rules out that reading; a modern dictionary is not exhaustive for classical or rare words.",
+      "decision": "fixed",
+      "reason": "1.2: absence from Wehr now makes a reading 'unlikely, not impossible'; the learner checks Lane before dropping it. Lane is added to the lesson's sources.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-022",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.2; Your turn q5 model; PDF pp. 31–39.",
+      "summary": "The exercise supplies the English translation in advance while claiming to assess the full reading cycle, including the sense check.",
+      "decision": "fixed",
+      "reason": "1.2 q5: the translation is removed from the prompt; the learner gives his or her own translation before comparing with the model.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-023",
+      "severity": "high",
+      "location": "Module 1, lesson 1.2; Step 2; Common mistakes; PDF pp. 31–39.",
+      "summary": "The text correctly says a passive has one object fewer, but Common mistakes says no object follows it. The two statements contradict each other.",
+      "decision": "fixed",
+      "reason": "1.2 Common mistakes now says a passive has one object fewer: none for a one-object verb, one left for a two-object verb, with an example, matching step 2.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-024",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.3; Learn: full, partial and bare; key idea and review cards; PDF pp. 40–47.",
+      "summary": "Claims editorial marks invariably reflect deliberate disambiguation and that most scholarly editions follow one pattern, without a sample or evidence. Marks may be inherited, inconsistent or erroneous.",
+      "decision": "fixed",
+      "reason": "1.3: partial vowelling is 'a common practice' rather than what 'most scholarly editions' do; the text adds that a mark may be inherited, uneven or wrong, and is strong evidence rather than proof; names are 'usually' the most heavily marked.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-025",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.3; Learn: Why the doubled letter is marked; PDF pp. 40–47.",
+      "summary": "The Form I قَدَمَ gloss “he came before” is not the same reading as قَدِمَ (arrived); the worked example uses the latter. The contrast needs precise lexical sourcing.",
+      "decision": "fixed",
+      "reason": "1.3: the shadda contrast is now qadima 'he arrived' and qaddama 'he put forward', matching the worked example.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-026",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.3; Your turn q4; PDF pp. 40–47.",
+      "summary": "Prompt says supply missing vowels, but all Arabic is supplied and the cloze asks for English grammatical labels.",
+      "decision": "fixed",
+      "reason": "1.3 q4: the prompt now asks the learner to name what the editor's marks show, matching the cloze, instead of asking for missing vowels.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-027",
+      "severity": "low",
+      "location": "Module 1, lesson 1.3; Read the source: Ibn al-Salah; worked example; PDF pp. 40–47.",
+      "summary": "The author paraphrase is clearly labelled, but chapter-only citation does not locate the specific statements; the worked example is framed as an edition without naming one.",
+      "decision": "fixed",
+      "reason": "1.3: the Ibn al-Salah citation now names type 25 of the Muqaddima (writing down hadith and fixing the text); the worked example sentence is labelled as constructed for practice. No edition or page is added.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-028",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.4; Workshop w1 rubric; log; PDF pp. 48–55.",
+      "summary": "Requires at least three hesitations even if the learner had fewer, contradicting the instruction to record actual doubt honestly.",
+      "decision": "fixed",
+      "reason": "1.4 rubric: every real hesitation is marked; a learner with none says so and names the points most open to doubt, instead of having to find three.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-029",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.4; Classifying an error c1 and worked example; PDF pp. 48–55.",
+      "summary": "Several supposed vowelling errors change the consonantal text (أوصني to أوصي; فردد to فرد; رجلا to رجل). “Every difference” is also not necessarily an error across legitimate variants.",
+      "decision": "fixed",
+      "reason": "1.4: a fifth kind of error, copying (a written letter dropped or changed), is added; real variant readings and omitted connected-speech vowels are set aside first. The worked example reclassifies the dropped nun and the dropped dal as copying errors that led to pattern errors; summary and card aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-030",
+      "severity": "medium",
+      "location": "Module 1, lesson 1.4; Five points; q1; review cards: حتى; PDF pp. 48–55.",
+      "summary": "States that حتى governs subjunctive as a universal rule. With prospective meaning an implicit أن governs the imperfect; indicative uses of حتى also exist.",
+      "decision": "fixed",
+      "reason": "1.4: the subjunctive after hatta is now tied to its forward-looking sense (with the Basran analysis of an understood an), and the indicative after hatta for what is already true or a mere consequence is mentioned, citing Wright vol. 2; q1 and the log example are aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-031",
+      "severity": "low",
+      "location": "Module 1, lesson 1.4; Read the source; texts 16 and 21; PDF pp. 48–55.",
+      "summary": "The learner is told to restore four reports in full but these are excerpts of the matn, with introductory narrator material removed; 16 begins dependent أن.",
+      "decision": "fixed",
+      "reason": "1.4: the reports are marked as excerpts without the narrator's opening; for report 16 the omitted frame (Abu Hurayra telling that a man spoke to the Prophet) is named, which is what makes the word anna.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-032",
+      "severity": "high",
+      "location": "Module 2, lesson 2.1; Learn: bracketing as you read; summary; PDF pp. 56–65.",
+      "summary": "The test “main sentence must stand without the bracket” fails for a substantival relative, e.g. جاء الذي نجح, and report 9's object. Removing it leaves an incomplete or semantically different sentence.",
+      "decision": "fixed",
+      "reason": "2.1: the deletion test now applies only where the clause describes a noun already named; where the relative fills a slot (ja'a alladhi najaha), the learner substitutes a plain noun instead of deleting.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-033",
+      "severity": "high",
+      "location": "Module 2, lesson 2.1; Learn: Vowelling the relative and its clause; PDF pp. 56–65.",
+      "summary": "The passive relative example is incorrectly described as having a returning pronoun as “doer” and no visible doer as a sign of passive. Active relative clauses commonly also have a hidden subject.",
+      "decision": "fixed",
+      "reason": "2.1: the passive relative's link is now called the deputy of the doer (na'ib al-fa'il); the text adds that an absent doer is not enough by itself, since active clauses also have hidden doers, and contrasts alladhi kataba and alladhi katabahu Zaydun.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-034",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.1; Your turn q2; PDF pp. 56–65.",
+      "summary": "Feedback calls الإمام in وُلِدَ فيها الإمام the doer even though it explicitly identifies a passive verb.",
+      "decision": "fixed",
+      "reason": "2.1 q2: the feedback calls al-imam the deputy of the doer of the passive verb, not the doer.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-035",
+      "severity": "high",
+      "location": "Module 2, lesson 2.1; Your turn q6 model; PDF pp. 56–65.",
+      "summary": "The model uses the Form I يَدْرُسُهَا but translates it as “teaches” rather than “studies”; Form II يُدَرِّسُهَا is a possible reading of the same spelling.",
+      "decision": "fixed",
+      "reason": "2.1 q6: the model now reads Form II yudarrisuha 'teaches' and notes that Form I yadrusuha 'studies' is also grammatical and accepted with its matching translation.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-036",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.1; Learn: agreement; form table and spelling; PDF pp. 56–65.",
+      "summary": "Makes feminine singular agreement obligatory with all nonhuman plurals and says feminine plural relatives all have two written lams; اللائي/اللاتي differ from اللواتي, and classical agreement allows variants.",
+      "decision": "fixed",
+      "reason": "2.1: feminine singular agreement with non-human plurals is now 'usually', with classical plural agreement noted; the spellings of the feminine plural relatives are listed separately (allati and alla'i with two lams, allawati as another form).",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-037",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.2; Learn: relatives that carry their own noun; PDF pp. 66–74.",
+      "summary": "Says man/ma never follow a noun, whereas relative man can be appositional or attributive in suitable analyses and ma has wider uses including human referents in special contexts.",
+      "decision": "fixed",
+      "reason": "2.2: the free-relative use of man and ma is now the default, not a law, with rarer uses (ma for persons) noted and pointed to Qatr al-nada.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-038",
+      "severity": "high",
+      "location": "Module 2, lesson 2.2; Learn: gap test; exercises and cards; PDF pp. 66–74.",
+      "summary": "“Relative ma fills a gap outside and leaves a gap inside; negative ma does neither” is not a sufficient diagnostic. A relative can have explicit links and negative clauses can omit objects; masdariyya and embedded questions also fill noun slots.",
+      "decision": "fixed",
+      "reason": "2.2: the gap questions are now clues, not proofs: a relative clause can carry an explicit pronoun instead of a gap, a negative clause can leave an object understood, and the masdariyya ma (module 7) also fills a noun slot. Key idea, summary and card aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-039",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.2; Read source: report 11; PDF pp. 66–74.",
+      "summary": "Gives يَرِيبُ as the sole Form I reading. يَرِيبُكَ and يُرِيبُكَ (Form IV) are both reported linguistic readings.",
+      "decision": "fixed",
+      "reason": "2.2: the lesson now says the skeleton also allows Form IV yuribuka and that both readings of report 11 are reported; Form I is followed as in common printings. Ibn al-Athir's Nihaya is added as the source to check.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-040",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.2; Your turn q1; PDF pp. 66–74.",
+      "summary": "أكرم من أكرمك is keyed solely as an imperative although أَكْرَمَ مَنْ أَكْرَمَكَ is also a grammatical perfect sentence.",
+      "decision": "fixed",
+      "reason": "2.2 q1: the prompt now gives a context of advice; the feedback says that out of context the perfect akrama man akramaka is also grammatical.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-041",
+      "severity": "high",
+      "location": "Module 2, lesson 2.3; Learn: default saying; q1 and summary; PDF pp. 75–83.",
+      "summary": "The caveat acknowledges exceptions, but the rule and test still turn any post-indefinite clause into an adjective and any post-definite clause into a hal. Clauses can be predicates, independent, and coordinated; indefinite hal owners can occur under conditions.",
+      "decision": "fixed",
+      "reason": "2.3: the 'Careful' note now says the saying applies only to describing clauses, gives Zaydun yaqra'u as a predicate, and says a clause can begin a new sentence or be coordinated; the waw clause is 'in practice not' an adjective (a few grammarians allowed it). The q1 feedback is aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-042",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.3; Learn: Translating the clause; PDF pp. 75–83.",
+      "summary": "Says omission of an English object relative is “casual,” and treats a separate sentence or hal-like English rendering as categorically wrong.",
+      "decision": "fixed",
+      "reason": "2.3: the English zero object relative is called standard English; a new sentence or hal-like rendering is described as losing or shifting the relationship rather than forbidden.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-043",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.3; Read source: report 26; PDF pp. 75–83.",
+      "summary": "Calls commentators' interpretation of سلامى and the verbal sentence تعْدِل بين الاثنين a settled explanation without identifying any commentator; the latter is not straightforwardly a verbal noun.",
+      "decision": "fixed",
+      "reason": "2.3: the reading of sulama as the joints is attributed to commentators on the Forty, Ibn Rajab among them (Jami' al-'ulum wa-l-hikam added as a source, without a page). For ta'dilu the lesson now says the wording has no verbal noun and grammarians explain it by an understood an.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-044",
+      "severity": "high",
+      "location": "Module 2, lesson 2.3; Your turn q5 model; PDF pp. 75–83.",
+      "summary": "Asserts that وسماه cannot be a second adjective because it opens with waw; the coordinated clause may remain within the descriptive modifier, rather than necessarily returning to main صنف.",
+      "decision": "fixed",
+      "reason": "2.3 q5: the model and rubric accept both scopes of wa-sammahu: joined to sannafa (main sentence) or to jama'a (inside the description), each with its reason.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-045",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.4; Before you start pre1; PDF pp. 84–91.",
+      "summary": "Says all four clause types contain a pronoun, contradicting 2.3 pre3's valid hal with waw only (جاء زيد والشمس طالعة).",
+      "decision": "fixed",
+      "reason": "2.4 pre1: the feedback now says relative and descriptive clauses hold a pronoun pointing back, while a hal clause is tied by a pronoun, by waw, or both.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-046",
+      "severity": "high",
+      "location": "Module 2, lesson 2.4; Attaching each clause; q2; summary/cards; PDF pp. 84–91.",
+      "summary": "“Exactly one pronoun in each bracket points back” contradicts this very lesson's long water clause, where فيه, هو and hidden subjects of كان/تغير can all refer to the same water.",
+      "decision": "fixed",
+      "reason": "2.4: 'exactly one pronoun points back' is now 'at least one, sometimes several'; the impure-water clause is given as the example where fihi, huwa and the hidden subject of kana all refer to the water. Summary, card, matching feedback and common mistakes aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-047",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.4; Read source: Abu Shuja'; worked example; PDF pp. 84–91.",
+      "summary": "Calls the implicit subject of كان a doer; كان ناقصة has an ism, not a fa'il. Describes the impurity clause as settling without distinguishing source doctrine from generic legal terminology.",
+      "decision": "fixed",
+      "reason": "2.4: the hidden pronoun of kana is now its subject (ism), with qullatayn as its accusative predicate; a sentence states that the division of water is the Shafi'i primer's own and that no ruling is drawn.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-048",
+      "severity": "medium",
+      "location": "Module 2, lesson 2.4; Your turn q5 model; PDF pp. 84–91.",
+      "summary": "Classifies replacing ـه with ـها as “ending of a pronoun,” although it is a gender/referent substitution, not an inflectional case ending.",
+      "decision": "fixed",
+      "reason": "2.4 q5 model: the error is reclassified as a choice of pronoun (reference), not an ending.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-049",
+      "severity": "high",
+      "location": "Module 3, lesson 3.1; Why this matters; The perfect that is not past; q1–q2 and cards; PDF pp. 92–100.",
+      "summary": "The categorical rejection of a past narrative translation after إذا or إن is incorrect. Classical إذا can introduce past habitual or narrative frames; إن may test a past event even without كان. Expected versus uncertain is a tendency, not a binary rule.",
+      "decision": "fixed",
+      "reason": "3.1: the forward-looking perfect after in and idha is now the default, not an absolute rule. A second exception is added: inside a past frame, most often after kana, idha speaks of what used to happen (kana idha salla jalasa, 'whenever he prayed he would sit'). The in/idha contrast is a strong tendency, not a sharp line. q1 now says 'with no context', and the key idea, feedback and common mistake are aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-050",
+      "severity": "high",
+      "location": "Module 3, lesson 3.1; Before you start pre1; 3.3 The twelve sorted; PDF pp. 92–100.",
+      "summary": "3.1 counts twelve including إذا in poetry; 3.3 correctly lists twelve plus إذا. The traditional stated eighteen counts six single-verb items and twelve ordinary conditional items, with poetic إذا mentioned additionally.",
+      "decision": "fixed",
+      "reason": "3.1 pre1 and the prerequisites now count the twelve two-verb words as running from in to kayfama, with idha in poetry added after Ibn Ajurrum's eighteen, as 3.3 already states.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-051",
+      "severity": "low",
+      "location": "Module 3, lesson 3.1; Worked example: ما بعدها; PDF pp. 92–100.",
+      "summary": "English shifts between “after it” and “after them” for the same nonhuman plural referent مسائل.",
+      "decision": "fixed",
+      "reason": "3.1 worked example: ma ba'daha is now glossed 'what comes after them', explaining that ha is feminine singular because masa'il is a non-human plural.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-052",
+      "severity": "high",
+      "location": "Module 3, lesson 3.2; Learn: Law condition not met; translation and q1; PDF pp. 101–108.",
+      "summary": "Treats nonoccurrence of the answer as a logical entailment of لو. Ibn Hisham and others refine the traditional formula because the consequent may hold for another cause; other hypothetical uses also exist.",
+      "decision": "fixed",
+      "reason": "3.2: law now marks the condition as unmet and the answer as unmet 'as a rule'. The worked line says only that the honouring tied to his coming did not happen. Ibn Hisham's refinement in the Mughni (what law denies for certain is the condition) is added, and the Mughni is added as a source. The summary is aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-053",
+      "severity": "medium",
+      "location": "Module 3, lesson 3.2; Learn: Lawla predicate; PDF pp. 101–108.",
+      "summary": "“Its predicate is omitted, and must be” is too broad. The obligatory omission is for general existence; a specific predicate may be expressed when required.",
+      "decision": "fixed",
+      "reason": "3.2: the predicate after lawla is omitted of necessity where it means mere existence; the lesson adds that some grammarians allow a particular predicate to be stated.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-054",
+      "severity": "medium",
+      "location": "Module 3, lesson 3.2; Read source: Bukhari 7240; PDF pp. 101–108.",
+      "summary": "Translation “were it not that I would burden” is understandable but treating actual burden as an existing fact distorts the counterfactual rationale; the anticipated hardship prevents the command.",
+      "decision": "fixed",
+      "reason": "3.2: the lesson now says the hardship is what would have followed had the tooth-stick been made a command, not a burden the community was already under; the translation is kept.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-055",
+      "severity": "medium",
+      "location": "Module 3, lesson 3.3; The twelve, sorted; pre1 and cards; PDF pp. 109–117.",
+      "summary": "Conditional كيفما is presented as a standard two-verb governor in the table even though the note acknowledges disagreement. Its status needs clearer attribution rather than equal treatment with إن.",
+      "decision": "fixed",
+      "reason": "3.3: the table marks kayfama's jussive as disputed; the note says many grammarians do not count it and the course asks only for recognition, not production.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-056",
+      "severity": "medium",
+      "location": "Module 3, lesson 3.3; Every conditional noun has a role; q5 model; PDF pp. 109–117.",
+      "summary": "The model for ما تعطه تجده calls ما the object while treating the attached pronoun as an ordinary returning pronoun; this can be analysed as a fronted topic with a resumptive object rather than the same parse as ما تفعل.",
+      "decision": "fixed",
+      "reason": "3.3 q5: the model and rubric now say that in ma tu'tihi tajidhu the verb already has its object pronoun resuming ma, so ma is parsed either as a subject or as the object of an understood verb; either analysis is accepted with its reason.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-057",
+      "severity": "low",
+      "location": "Module 3, lesson 3.3; The twelve, sorted; examples; PDF pp. 109–117.",
+      "summary": "“These words govern two verbs” is used without distinction between direct mood government and clauses linked by fa, and between conditional words' syntactic roles.",
+      "decision": "fixed",
+      "reason": "3.3: a fourth point says perfect verbs after a conditional word are 'in the place of' a jussive and a fa'-clause answer stands in that place as a whole, so no visible jussive is required on every answer.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-058",
+      "severity": "medium",
+      "location": "Module 3, lesson 3.4; Learn: seven kinds; rule for fa; PDF pp. 118–126.",
+      "summary": "The mnemonic and “put it directly after إن” test are useful but not sufficient as absolute tests; idha al-fuja'iyya may link some nominal answers, and actual discourse can omit an answer.",
+      "decision": "fixed",
+      "reason": "3.4: the seven kinds are now 'the common cases in prose'; the lesson notes the nominal answer linked by the idha of surprise and the answer left unsaid.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-059",
+      "severity": "medium",
+      "location": "Module 3, lesson 3.4; Read source: al-Quduri, prostration of forgetfulness; PDF pp. 118–126.",
+      "summary": "“Printed editions differ” does not identify the edition underlying a long quoted passage or the exact wording of its variants; the excerpt is legal material with consequences if altered.",
+      "decision": "fixed",
+      "reason": "3.4: the passage cite now says the wording is as the course quotes it, no single edition is named, and the learner checks it against their own edition. A sentence attributes the statements to al-Quduri as Hanafi doctrine and draws no ruling. No edition or page is added from memory.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-060",
+      "severity": "high",
+      "location": "Module 3, lesson 3.4; Your turn final response model; PDF pp. 118–126.",
+      "summary": "The model labels لم يُعِرْ غيرَه as passive of أعار; يُعِرْ is active jussive (he lends), passive would be يُعَرْ, and the translation requires the active.",
+      "decision": "rejected",
+      "reason": "The model's lam yu'ar is the passive jussive of the Form IV hollow verb a'ara (imperfect passive yu'aru, jussive yu'ar), and its translation 'he is not lent another' is passive, with ghayrahu as the retained second object: the model is internally consistent. ChatGPT read yu'ar as active. A sentence is added noting that the skeleton also allows the active lam yu'ir ghayrahu and that the sense of the rule chooses the passive.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-061",
+      "severity": "medium",
+      "location": "Module 3, lesson 3.4; Learn: fa-answer diagnostic; lesson 3.1 cross-reference; PDF pp. 118–126.",
+      "summary": "Conditional answer linking is taught via إن but examples with non-jussive إذا are presented as if all grammar were identical.",
+      "decision": "fixed",
+      "reason": "3.4: a paragraph now distinguishes the fa'-answer of a jussive conditional (a clause in the place of a jussive) from the answer of idha, which has no such place in prose though the same fa' rule applies.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-062",
+      "severity": "medium",
+      "location": "Module 4, lesson 4.1; Learn: One and two; PDF pp. 127–135.",
+      "summary": "“Arabic never puts them before the noun in idafa” overstates the rule and conflicts with the next paragraph's أحد الرجال construction.",
+      "decision": "fixed",
+      "reason": "4.1: the statement on one and two is restricted to cardinal numbers counting a noun directly, with the partitive ahadu al-rijal named as a different construction.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-063",
+      "severity": "medium",
+      "location": "Module 4, lesson 4.1; Learn: counted noun omitted; Read source Muwatta'; PDF pp. 127–135.",
+      "summary": "Claims the gender of a number is the “only evidence” for an omitted noun; context is essential. ذود is collective (not the expected plural of a singular feminine noun).",
+      "decision": "fixed",
+      "reason": "4.1: context is now the first evidence for an omitted counted noun, with the number's gender confirming it; khams dhawd is marked as an attested special pattern (a number with a collective noun) from which no single omitted singular is inferred.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-064",
+      "severity": "low",
+      "location": "Module 4, lesson 4.1; Read source Abu Dawud 172; chain translation; PDF pp. 127–135.",
+      "summary": "The identified hadith is traceable and the narrator chain matches the Arabic; the course citation omits the standard number and edition, leaving only an internal ID.",
+      "decision": "fixed",
+      "reason": "4.1: the Abu Dawud citation now gives no. 172 and the chapter, instead of the internal api number. The sunnah.com link is not added; the number is the standard one.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-065",
+      "severity": "medium",
+      "location": "Module 4, lesson 4.2; Read source: Muslim API 6092; PDF pp. 136–144.",
+      "summary": "The lesson gives 2349 “in the numbering of the museum's record” and API 6092 without a mapping to a named edition. The excerpt may be correct but the numbers are not independently reproducible as presented.",
+      "decision": "fixed",
+      "reason": "4.2: the Muslim citation now says no. 2349 is Muhammad Fu'ad 'Abd al-Baqi's numbering as given in the museum's record (checked: the record carries abd_al_baqi_number 2349), and that the record id is a database number.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-066",
+      "severity": "medium",
+      "location": "Module 4, lesson 4.3; Learn: hundreds and thousands; source and exercises; PDF pp. 145–153.",
+      "summary": "Describes the same number as ثمانمائة and ثمانِيَ مائة without explaining morphological status and case of the first component; contracted spelling and inflection are blurred.",
+      "decision": "fixed",
+      "reason": "4.3: eight hundred is now explained case by case (thamaniy mi'atin in nominative and genitive with estimated vowel, thamaniya mi'atin in the accusative), with the fused spelling thamanmi'a as a spelling that drops the ya', and the two words still two nouns in idafa.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-067",
+      "severity": "medium",
+      "location": "Module 4, lesson 4.3; Read source: Abu Dawud 4542; PDF pp. 145–153.",
+      "summary": "The excerpt omits the report's statement about People of the Book and ends before the related protected-community clause. A single ellipsis plus a generic “another matter” label obscures that this is selective historical legal material.",
+      "decision": "fixed",
+      "reason": "4.3: the lesson now says the record starts after the report's opening and stops before its end, names the omitted clause (the blood-money of the People of the Book as a fraction) and the later passage on the protected communities, explains why they are left out, and frames the passage as historical legal material, not present-day law. The citation gives no. 4542 with omissions marked.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-068",
+      "severity": "medium",
+      "location": "Module 4, lesson 4.3; Read source and worked example; PDF pp. 145–153.",
+      "summary": "The course equates classical ascending order with a rule and “all parts share one case”; adjacent components have internal idafa case even where outer coordinate phrases have the same syntactic case.",
+      "decision": "fixed",
+      "reason": "4.3: the coordinated parts share one case while each part keeps its internal genitive or tamyiz; the summary also names both orders.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-069",
+      "severity": "medium",
+      "location": "Module 4, lesson 4.4; Learn: dates, Hijri conversion; summary and review cards; PDF pp. 154–161.",
+      "summary": "An exact Common Era year cannot always be derived from an AH year alone: a lunar year overlaps two Gregorian years. A rough formula cannot disambiguate the exact date.",
+      "decision": "fixed",
+      "reason": "4.4: the lesson now says a Hijri year alone may fall in two Common Era years, that tables give the year in which it begins (the convention of 676/1277), and that only month and day fix the date; a range is given where the month is unknown. Card aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-070",
+      "severity": "low",
+      "location": "Module 4, lesson 4.4; Learn: dates and abbreviations; PDF pp. 154–161.",
+      "summary": "Treats the gender of omitted ليلة and date abbreviations too categorically; conventions vary by editor and wording, and remaining nights depend on the month's length.",
+      "decision": "fixed",
+      "reason": "4.4: the form li-khamsin is now 'the usual form', the lesson notes that writers and editors are not uniform, and explains that 'five remaining' is the 25th or the 24th depending on the month's length.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-071",
+      "severity": "low",
+      "location": "Module 4, lesson 4.4; Your turn q1; PDF pp. 154–161.",
+      "summary": "The exercise correctly subtracts years 676−631=45 but could be mistaken for exact age.",
+      "decision": "fixed",
+      "reason": "4.4 q1: the feedback says the answer is a difference of year numbers and an exact age needs months and days.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-072",
+      "severity": "high",
+      "location": "Module 5, lesson 5.1; Learn: What a diptote is; module-wide; PDF pp. 162–170.",
+      "summary": "Defines the diptote by absence of tanwin without qualification, then correctly admits weak-final farthest plurals have compensatory tanwin. The unqualified recall rules conflict with that treatment.",
+      "decision": "fixed",
+      "reason": "5.1: the first mark of a diptote is now 'no ordinary tanwin', with the compensatory tanwin of weak-final plurals (jawarin) flagged from the start; the key idea adds the article and idafa conditions. 5.2 adds the paradigm jawarin / jawariya / al-jawari / jawari al-madina.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-073",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.1; Learn: Farthest plural; PDF pp. 162–170.",
+      "summary": "Explains the name as “no plural can be built beyond these shapes.” Arabic has attested plurals of plurals, including shapes with analogous patterns; the name is a morphological classification, not a universal ban.",
+      "decision": "fixed",
+      "reason": "5.1: 'farthest' is now described as the grammarians' label for the class, not a law, noting that a few plurals of plurals are attested.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-074",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.1; Learn: feminine alif and examples; PDF pp. 162–170.",
+      "summary": "Says the hamza in أسماء and أبناء belongs to the word itself / is “original” in the feedback. Historically it reflects weak-root alternations (not an original root hamza).",
+      "decision": "fixed",
+      "reason": "5.1: the hamza of asma' and abna' is now said to stand for a weak final root letter (s-m-w, b-n-w in the traditional analysis), not to be original; the classify feedback is aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-075",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.1; Learn: proper names, adjectives; diagnostic questions; PDF pp. 162–170.",
+      "summary": "The simplified tests treat any adjective on أفعل or فعلان as diptote; some adjectives take a feminine in ة and do not meet the usual condition. The feminine-name explanation also needs semantic femininity (e.g. زينب).",
+      "decision": "fixed",
+      "reason": "5.1: the condition that the adjective has no feminine in ta' marbuta is added, with nadman/nadmana and armal/armala as triptote examples (citing Wright); the names table adds that a woman's name of more than three letters is a diptote without ta' marbuta (Zaynab) because it is feminine in meaning.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-076",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.1; Finding diptotes; alif test; PDF pp. 162–170.",
+      "summary": "Lists only ة and ـاء as exceptions to written accusative alif, omitting maqsur nouns (فتىً) and final hamza on alif (مَلْجَأً).",
+      "decision": "fixed",
+      "reason": "5.1: the alif test now lists further exceptions: the short-alif noun (fatan) and the noun whose final hamza sits on an alif (malja'an).",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-077",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.2; Learn: With article or idafa; q2; PDF pp. 171–178.",
+      "summary": "“An attached pronoun is always a second term” is false when attached to a verb or particle; the statement needs the noun restriction. Rules about final weak letters also require explicit forms.",
+      "decision": "fixed",
+      "reason": "5.2 q4: the feedback restricts the rule to a pronoun attached to a noun and contrasts katabahu and bihi; the weak-final paradigm is added (see 072).",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-078",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.2; Worked example: chain attributed to al-Tirmidhi; PDF pp. 171–178.",
+      "summary": "The task says “chain of a report in al-Tirmidhi” but no number/incipit accompanies it in the exercise; cannot identify the exact witness reliably.",
+      "decision": "fixed",
+      "reason": "5.2: the worked example now names the chain as that of al-Tirmidhi no. 3895, which lesson 5.3 reads in full (checked: the same chain is in the museum's record of that report).",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-079",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.2; Read source; chain rules and summary; PDF pp. 171–178.",
+      "summary": "The rule that ibn describing the preceding name is not itself an idafa of that name is correct, but stripping tanwin before ibn is applied without specifying the proper-name/directly connected conditions.",
+      "decision": "fixed",
+      "reason": "5.2: the conditions for the loss of tanwin and of the written alif before ibn are stated (directly between two names, describing the first, naming the father), with the exceptions where ibn is a predicate or the next name is not the father.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-080",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.3; Learn: formation of elative; PDF pp. 179–187.",
+      "summary": "The lesson correctly excludes colours, bodily defects and derived forms in its basic productive rule but does not teach the remaining traditional requirements (gradable meaning, affirmative, active, fully conjugable and complete verb).",
+      "decision": "fixed",
+      "reason": "5.3: the traditional conditions for a productive elative are added (triliteral, fully conjugated, active, affirmative, complete, gradable meaning), with lexical exceptions learned as words.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-081",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.3; Learn: three constructions; key idea and cards; PDF pp. 179–187.",
+      "summary": "Treats every idafa and definite elative as necessarily superlative and every bare form as comparative; actual semantics can express relative ranking, absolute quality and other readings.",
+      "decision": "fixed",
+      "reason": "5.3: the three constructions are now 'typical readings, not a law', with examples where 'most' is inappropriate (a'lamu said of God; khayrukum in a report).",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-082",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.3; Read source: Tirmidhi 3895; PDF pp. 179–187.",
+      "summary": "Compiler's comment is marked excerpt; the same source records the mursal route, which should not be erased by an ambiguous truncation of the grading discussion.",
+      "decision": "fixed",
+      "reason": "5.3: the lesson now says the excerpt breaks off in the compiler's comment, which goes on to mention a route from 'Urwa to the Prophet without 'A'isha that it calls mursal; no grading is given by the course. The citation gives no. 3895 in the common numbering.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-083",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.3; Learn: forming elative, weak roots; PDF pp. 179–187.",
+      "summary": "The statement that “all of these” are diptotes and show fatha in the genitive needs a restriction for maqsur forms such as أعلى and أدنى, whose case signs are estimated.",
+      "decision": "fixed",
+      "reason": "5.3: the alif-final elatives (a'la, adna, awla) are now said to show no case vowel; their case is estimated and only the missing tanwin is visible.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-084",
+      "severity": "high",
+      "location": "Module 5, lesson 5.4; Learn: three la's; q on بل كتابان; PDF pp. 188–196.",
+      "summary": "Claims nominative لا always denies only one rather than the whole genus; the nominative can also be non-governing لا with a nominal clause and semantic genus-negation depending on context.",
+      "decision": "fixed",
+      "reason": "5.4: the nominative after la 'can' deny only one; the lesson adds that a non-governing la before a nominal sentence, especially when repeated, can deny the whole kind, and that context decides the scope; bal + a larger number is named as the clearest sign.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-085",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.4; Read source: report 32; PDF pp. 188–196.",
+      "summary": "ضَرَر is called the verbal noun of ضرّ without explaining that the usual masdar is ضَرّ and ضرر is also a lexical harm noun; the difference from ضرار is attributed only to unnamed commentators.",
+      "decision": "fixed",
+      "reason": "5.4: darar is now described as a noun of harm whose usual verbal noun counterpart is darr, citing Lane; the commentators' differing accounts of darar and dirar are sketched and the course does not choose between them.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-086",
+      "severity": "medium",
+      "location": "Module 5, lesson 5.4; Read source: Abu Dawud 2870; parsing; PDF pp. 188–196.",
+      "summary": "ذِي is called one of the five nouns but the condition that ذو means possessor and is annexed to a suitable noun is left implicit; report number is only in internal record ID.",
+      "decision": "fixed",
+      "reason": "5.4: the conditions of dhu as one of the five nouns (meaning 'possessor of', annexed to a noun) are stated; the citation gives no. 2870 and the chapter.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-087",
+      "severity": "high",
+      "location": "Module 6, lesson 6.1; Learn: patterns; summary and common mistakes; PDF pp. 197–206.",
+      "summary": "States all plurals outside listed farthest/feminine-alif categories take tanwin “except أشياء,” contradicting the earlier weak-final rule and not distinguishing al- and idafa. The table gloss “all others” is too broad.",
+      "decision": "fixed",
+      "reason": "The tanwin rule is restricted to indefinite, unannexed plurals, and the compensation tanwin of weak-final farthest plurals is now stated in the Careful box and the summary.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-088",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.1; Learn: skeleton clues; PDF pp. 197–206.",
+      "summary": "Says a plural verb after طلبة signals plural, but verb-first agreement commonly has singular verb with plural subject; other agreement and lexical clues matter.",
+      "decision": "fixed",
+      "reason": "طلبة is now identified by a number or a later plural pronoun, not by a plural verb, since a verb placed first agrees in the singular.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-089",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.1; Going further; PDF pp. 197–206.",
+      "summary": "Claims Wehr prints the plural after every noun it lists; mass nouns, uncountable nouns and unlisted or multiple plurals defeat the guarantee.",
+      "decision": "fixed",
+      "reason": "Going further now says Wehr usually prints a plural where a noun has one, points to Lane for classical words, and allows nouns with no attested plural.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-090",
+      "severity": "low",
+      "location": "Module 6, lesson 6.1; Learn: plural patterns; transcription terminology; PDF pp. 197–206.",
+      "summary": "The terms mafaʿil and mafaʿil with a long i rely on an English distinction that is difficult for beginners to see.",
+      "decision": "fixed",
+      "reason": "The patterns are written in Arabic beside the transliteration (مَفَاعِل, مَفَاعِيل), with mafa'iil for the long vowel.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-091",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.2; Learn: hidden root letters table; dictionary procedure; PDF pp. 207–215.",
+      "summary": "The table gives roots from restored weak letters but the explanation implies the plural proves a root uniquely. Some alternations are analogical or etymologically disputed (e.g. يد and ماء).",
+      "decision": "fixed",
+      "reason": "The table column now gives the root under which Wehr and Lane file the word, and a note says the filing of old words such as ماء and يد is the grammarians' reconstruction.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-092",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.2; Learn: singular/plural pairings and exercises; PDF pp. 207–215.",
+      "summary": "Regular pairings are useful guesses but multiple singulars or plural senses can fit, and a modern dictionary omission is not a decisive failure.",
+      "decision": "fixed",
+      "reason": "Pairings are presented as candidates: when two singulars fit, keep both and let the dictionary and context decide; any recorded singular is accepted.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-093",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.2; Learn: step three; common mistakes and cards; PDF pp. 207–215.",
+      "summary": "States that every dictionary records plurals only under singulars and that plural form determines the sense (بيوت/أبيات). This overstates dictionary practice and lexical disambiguation.",
+      "decision": "fixed",
+      "reason": "'Every dictionary' is softened to 'normally', with cross-references noted; plural-sense pairings are typical, not guarantees, in the teaching text, the exercise explains, the mistake and the summary.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-094",
+      "severity": "high",
+      "location": "Module 6, lesson 6.3; Learn: Form I place/time; c1 and final model; PDF pp. 216–224.",
+      "summary": "“First letter waw” always gives mafʿil regardless of imperfect is too broad. The regular assimilated rule has restrictions, particularly defective-final roots, and lexical exceptions exist.",
+      "decision": "fixed",
+      "reason": "The first-waw rule is restricted to roots with a sound last letter; a weak last letter falls under the defective rule, and heard exceptions are noted.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-095",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.3; Learn: Form I; heard exceptions; PDF pp. 216–224.",
+      "summary": "Lists مشرق، مغرب، مطلع، مسكن، منبت as exclusively kasra exceptions without acknowledging attested fatha forms for some, and gives no edition/page for the claimed list of about a dozen.",
+      "decision": "fixed",
+      "reason": "'About a dozen' is removed; the text notes that مطلع and مسكن are also heard with fatha and accepts any form the dictionary records; Lane cite widened to the roots ط ل ع and س ك ن.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-096",
+      "severity": "high",
+      "location": "Module 6, lesson 6.3; Read source: Bukhari 335; PDF pp. 216–224.",
+      "summary": "The course translation calls the transmitter “Suhayb al-Faqir.” The numbered Arabic source names Yazid, son of Suhayb, known as al-Faqir, not Suhayb himself.",
+      "decision": "fixed",
+      "reason": "The transmitter in Bukhari 335 is corrected to Yazid ibn Suhayb al-Faqir in the course translation.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-097",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.3; Your turn final model; PDF pp. 216–224.",
+      "summary": "Calls all listed plurals diptotes and compares مَرَامٍ to لَيَالٍ without clarifying compensatory tanwin; this can appear to contradict the bare-plural diagnostic in 5.1.",
+      "decision": "fixed",
+      "reason": "The model and rubric now explain that the tanwin of مَرَامٍ compensates for the lost ya' and does not make it a triptote, with accusative مَرَامِيَ.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-098",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.4; Learn: diminutive, hidden letter returns; PDF pp. 225–233.",
+      "summary": "Says waw comes back “after the ya” whereas بُوَيْب and دُوَيْرَة have restored waw before diminutive ya.",
+      "decision": "fixed",
+      "reason": "The diminutive is corrected: the root waw returns just before the diminutive ya', as in ب و ي ب.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-099",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.4; Read source: Ibn Majah 567; PDF pp. 225–233.",
+      "summary": "Calls Herat هراة a “three-letter word” without clarifying treatment of feminine ending and stem; the nisba هَرَوِيّ is a specific attested form, not a simple universal rule.",
+      "decision": "fixed",
+      "reason": "هَرَوِيّ is presented as the form in use for Herat, with the stem treatment described carefully; no page from al-Sam'ani is added.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-100",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.4; Read source: Muslim API 2286; PDF pp. 225–233.",
+      "summary": "Cites only Muslim and an internal API identifier for the three food types. A standard parallel is Muslim 985d with this chain and wording.",
+      "decision": "fixed",
+      "reason": "The Muslim cite now reads no. 985, fourth version (985d on sunnah.com), Kitab al-zakat, mapped to hadith-api 2286.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-101",
+      "severity": "medium",
+      "location": "Module 6, lesson 6.4; Read source: Ibn Jurayj; PDF pp. 225–233.",
+      "summary": "Says Jurayj is a diminutive on fuʿayl without a source for origin; morphology-looking forms of personal names do not establish etymology, which the lesson itself cautions about.",
+      "decision": "fixed",
+      "reason": "Jurayj is described as having the shape of fu'ayl; the text says the shape does not establish the name's origin.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-102",
+      "severity": "high",
+      "location": "Module 6, lesson 6.4; Learn: nisba table, final ـاء; PDF pp. 225–233.",
+      "summary": "The table universally changes final hamza to waw, treating صحراء and سماء alike. The traditional rule depends on hamza origin: feminine hamza changes to waw, original root hamza remains, transformed weak-root hamza allows alternatives.",
+      "decision": "fixed",
+      "reason": "The final ـاء row now teaches three classes: صَحْرَاوِيّ, قُرَّائِيّ, and سَمَائِيّ or سَمَاوِيّ.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-103",
+      "severity": "high",
+      "location": "Module 7, lesson 7.3; Learn: active/passive tests (selective); PDF pp. 253–261.",
+      "summary": "The introductory diagnostic says an accusative after a verb or attached object pronoun means active. A later caution correctly notes a retained second object in a passive, but the initial absolute formulation conflicts with it and does not cover all multi-object frames.",
+      "decision": "fixed",
+      "reason": "Step two of the passive test now counts objects first and notes that a passive can keep a second object and that not every accusative is an object; lessons 1.1 and 1.2 hold no contrary absolute rule.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-001",
+      "severity": "medium",
+      "location": "Module 3, Lesson 3.2; The la of the answer, table and c2; PDF pp. 103.",
+      "summary": "The three-lam table is presented as a reliable exhaustive diagnostic. A lam of emphasis can also precede an imperfect or a nominal predicate; a lam followed by a perfect does not by itself identify the answer of law.",
+      "decision": "fixed",
+      "reason": "3.2: the lam table is now 'a local contrast, not a full list'; the lam of emphasis (inna Zaydan la-qa'imun) is added, with the rule to find law or lawla first and then the lam.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-002",
+      "severity": "medium",
+      "location": "Module 3, Lesson 3.3; Every conditional noun has a role; final model; PDF pp. 111–116.",
+      "summary": "In ما تعطه تجده the first verb has an attached recipient/thing ambiguity and the exercise gloss simply gives whatever you give. The double-object valency of أعطى is not accounted for in the parse.",
+      "decision": "fixed",
+      "reason": "3.3 q5 model: the double object of a'ta is explained: the -hu is the thing given (ma) and the recipient is left understood.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-003",
+      "severity": "medium",
+      "location": "Module 3, Lesson 3.4; Worked example, report 34; q on فبلسانه; PDF pp. 123–124.",
+      "summary": "The key calls the fa before a prepositional phrase the trace of a shortened answer whose verb is a command, without distinguishing the overt answer phrase from the supplied imperative.",
+      "decision": "fixed",
+      "reason": "3.4: the lesson distinguishes the transmitted wording (only fa-bi-lisanihi) from the verb the reader supplies, explains why the fa' stays, and describes the conditions as nested fallbacks; the classify feedback is aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-004",
+      "severity": "high",
+      "location": "Module 4, Lesson 4.1; c exercise صمت ثلاثة أيام; PDF pp. 131.",
+      "summary": "The explanation calls ثلاثة أيام the object of صمت. This is a duration, normally ظرف زمان (or نائب عن الظرف), not a direct object of fast.",
+      "decision": "fixed",
+      "reason": "4.1 c3: the feedback now says thalathata ayyamin stands in the place of an adverb of time (duration), not the object of sumtu; the vowelling is unchanged.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-005",
+      "severity": "medium",
+      "location": "Module 4, Lesson 4.2; Classification of compound numbers; PDF pp. 142.",
+      "summary": "The explanation says two ة in one compound is never right. اثنتا عشرة / اثنتي عشرة is a legitimate compound with feminine markers on both elements, although the first marker is written ت in the dual form. The wording is a superficial spelling shortcut rather than a grammatical rule.",
+      "decision": "fixed",
+      "reason": "4.2: the feedback now gives the rule by band: from thirteen to nineteen the parts take opposite genders, so both cannot carry ta' marbuta; eleven and twelve agree in both parts (ithnata 'ashrata laylatan).",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-006",
+      "severity": "high",
+      "location": "Module 4, Lesson 4.3; Careful, spelling of hundreds; PDF pp. 146.",
+      "summary": "The lesson says the alif of ثلاث is silent in some defective spellings. The long ā of ثلاث is pronounced even when not represented in an older spelling; the extra written alif of مائة is a different phenomenon.",
+      "decision": "fixed",
+      "reason": "4.3: the 'Careful' note now separates the silent written alif of mi'a from the defective spelling thlthmi'a, in which the long a of thalath is still pronounced.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-007",
+      "severity": "medium",
+      "location": "Module 4, Lesson 4.4; Exercises on livestock letter; PDF pp. 159–160.",
+      "summary": "The key's explanation calls the due a nominative subject as if this were always the role, although list-style legal texts may also use an implicit predicate or a fronted prepositional predicate and delayed subject depending on wording.",
+      "decision": "fixed",
+      "reason": "4.4: the key idea and the classify feedback now say the due is 'in these lines usually' a nominative subject, often delayed after a fronted phrase, and that each clause is parsed as it stands.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-008",
+      "severity": "medium",
+      "location": "Module 5, Lesson 5.1; Finding diptotes, four-question diagnostic; PDF pp. 166.",
+      "summary": "The checklist says if all four answers are no, the noun is a triptote. This is not a safe exhaustive test for unfamiliar lexicalised or historically irregular forms; the lesson itself needs exceptions elsewhere.",
+      "decision": "fixed",
+      "reason": "5.1: the four questions are now 'a first-pass checklist for the classes taught', and a 'no' to all four makes the noun 'most likely' a triptote, with the dictionary or grammar to be checked for irregular words.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-009",
+      "severity": "medium",
+      "location": "Module 5, Lesson 5.2; Practice classifying genitives; PDF pp. 175–176.",
+      "summary": "A category labelled ‘Second term: kasra on the diptote’ conflates being the second term with the condition which actually restores kasra. Being mudaf ilayh does not on its own restore kasra.",
+      "decision": "fixed",
+      "reason": "5.2 q4: the categories are renamed 'Diptote is a first term: kasra' and 'Not an idafa from the diptote: fatha stays', and the prompt says it is the diptote's own standing as first term that restores the kasra.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-010",
+      "severity": "medium",
+      "location": "Module 5, Lesson 5.3; Exercise on feminine elative; PDF pp. 184–185.",
+      "summary": "The distractor explanation contrasts the invented الصغراء with colour adjectives but does not make clear that an elative's feminine is often lexically restricted and that an adjective afʿal with faʿlāʾ is a different morphological class.",
+      "decision": "fixed",
+      "reason": "5.3: the distractor feedback for al-sughra' now names the two classes and their feminine patterns: colour adjectives af'al/fa'la' (ahmar/hamra') against the elative af'al/fu'la (asghar/sughra).",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-011",
+      "severity": "medium",
+      "location": "Module 5, Lesson 5.4; Learn, predicate and stock expressions; PDF pp. 191.",
+      "summary": "The expression لا شك أن is listed without the syntactic bridge or alternative analysis of the following anna-clause. It is not a transparent example of a one-word predicate.",
+      "decision": "fixed",
+      "reason": "5.4: la shakka fi dhalika is added before la shakka anna, and the lesson explains the anna-clause as standing for fi anna with fi dropped, citing Wright.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-012",
+      "severity": "medium",
+      "location": "Module 6, Lesson 6.1; Read source, report on walking to mosques; PDF pp. 202.",
+      "summary": "The text gives a report with a full chain without a source number or edition in the displayed citation; the learner cannot easily verify the nisbas, plurals or precise wording.",
+      "decision": "fixed",
+      "reason": "The Abu Dawud 561 and Bukhari 6065 references in 6.1 now name the book: Kitab al-salat and Kitab al-adab.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-013",
+      "severity": "low",
+      "location": "Module 6, Lesson 6.2; Final model, مدارس; PDF pp. 214.",
+      "summary": "The wording ‘mafa'il without a long i’ is confusing because mafāʿil already has short i. The contrast intended is with mafāʿīl.",
+      "decision": "fixed",
+      "reason": "The final model's explain now shows the Arabic patterns مَفَاعِل and مَفَاعِيل side by side.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-014",
+      "severity": "medium",
+      "location": "Module 6, Lesson 6.3; Instrument patterns and Careful box; PDF pp. 219–220.",
+      "summary": "The skeleton مفعال is said to be nearly always mifʿāl; it can also represent other vocalisations and lexical categories (including intensives). The warning lists non-tools but still overstates the vocalisation clue.",
+      "decision": "fixed",
+      "reason": "مفعال is now a strong candidate for mif'al rather than 'nearly always', with the intensive مِقْدَام given as a contrast.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-015",
+      "severity": "medium",
+      "location": "Module 6, Lesson 6.4; Final model, سليم and السلمي; PDF pp. 232.",
+      "summary": "The nisba to Sulaym is a lexical/tribal form; the model's generalisation that famous fuʿayl names shorten the same way gives no criterion for knowing which names do so.",
+      "decision": "fixed",
+      "reason": "سُلَمِيّ is treated as the form recorded for the tribe Sulaym, heard rather than formed by rule, in the table, rubric and model.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-016",
+      "severity": "high",
+      "location": "Module 7, Lesson 7.1; Opening; Read source, Nawawi 3; PDF pp. 234–239.",
+      "summary": "The report is presented with عبده ورسوله; the commonly transmitted text of Nawawi 3 has رسول الله at this point. The alternate testimony is plausible in other reports, but attribution to this report requires a documented edition.",
+      "decision": "fixed",
+      "reason": "The museum record of Nawawi 3 reads عبده ورسوله. The lesson now says so, notes that the commonly printed text reads رسول الله, and shows the grammar holds either way. The data record is listed as a data-side issue.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-017",
+      "severity": "high",
+      "location": "Module 7, Lesson 7.1; First test, attached pronoun; PDF pp. 236.",
+      "summary": "The categorical statement that an attached pronoun can only be the noun of a doubled particle excludes attested lightened constructions, including أنْ with an overt pronoun in exceptional usage. It also conflicts with the lesson's own lightened-anna discussion.",
+      "decision": "fixed",
+      "reason": "The attached-pronoun test is now a strong clue in ordinary prose, with rare exceptions noted, and no longer says 'wherever you meet it'.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-018",
+      "severity": "high",
+      "location": "Module 7, Lesson 7.1; Second test, Ibn Malik's rule; PDF pp. 237–238.",
+      "summary": "The lesson presents only obligatory fatha and kasra and implies the verbal-noun test is exhaustive. Ibn Malik goes on to give positions where either is allowed, including certain response and linking contexts.",
+      "decision": "fixed",
+      "reason": "The lesson now notes that the following Alfiyya lines allow both vowels in some places, such as after إذا of surprise; the review card answer is widened.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-019",
+      "severity": "medium",
+      "location": "Module 7, Lesson 7.1; Why inna follows the verb of saying; PDF pp. 237–238.",
+      "summary": "The rule ‘every form of قال’ is too broad: the syntactic function (quotation versus another use, including قول used in the sense of ظن in appropriate classical constructions) matters, not the lexical verb alone.",
+      "decision": "fixed",
+      "reason": "The قال rule now depends on direct quotation, not on the verb; the rare sense 'to think' is noted, and punctuation is called editorial evidence.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-020",
+      "severity": "medium",
+      "location": "Module 7, Lesson 7.1; Alfiyya, explanation of صله; PDF pp. 238.",
+      "summary": "The lesson labels the ending in صله a pausal ha. In the verse it represents the pausal realisation of tāʾ marbūṭa in صلة, not the separate هاء السكت appended to a word.",
+      "decision": "fixed",
+      "reason": "صِلَهْ is now explained as the pausal form of the ة in صلة, kept apart from the ha' of pause.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-021",
+      "severity": "high",
+      "location": "Module 7, Lesson 7.2; Ma of the verbal noun; PDF pp. 245.",
+      "summary": "The lesson says when a verb cannot take an object, ما cannot be relative. A relative can be the subject or have a prepositional or other resumptive, not just a direct-object gap.",
+      "decision": "fixed",
+      "reason": "The masdariyya test now asks what role a relative ما could play in the clause, contrasting سرني ما حضرت with سرني ما حدث.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-022",
+      "severity": "medium",
+      "location": "Module 7, Lesson 7.2; Four la's; negation versus prohibition; PDF pp. 246–247.",
+      "summary": "The third-person heuristic is based on a person usually not being commanded, but classical لا الناهية readily addresses an absent third person in prohibition/supplication. The indicative/jussive distinction is grammatical, not a person test.",
+      "decision": "fixed",
+      "reason": "Mood, not person, now separates prohibition from negation, with the third-person example لا يقم أحد.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-023",
+      "severity": "medium",
+      "location": "Module 7, Lesson 7.2; La classification, ال تقول الا حقا; PDF pp. 247.",
+      "summary": "The key gives ‘you say only what is true’ as the single answer, but the unvowelled string also permits other grammatical readings depending on subject and speaker; the long vowel only excludes the singular hollow jussive in ordinary spelling.",
+      "decision": "fixed",
+      "reason": "The key for لا تقول الا حقا now says the mood settles negation and the context settles the person (you or she).",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-024",
+      "severity": "high",
+      "location": "Module 7, Lesson 7.3; Test for passive, first question; PDF pp. 255.",
+      "summary": "It says an intransitive verb can have a passive only with a preposition. Classical grammar also permits an eligible verbal noun or adverb to serve as nāʾib al-fāʿil, e.g. سِيرَ يومٌ or سِيرَ سيرٌ شديدٌ in appropriate analyses.",
+      "decision": "fixed",
+      "reason": "The impersonal passive now also allows a verbal noun or adverb as deputy (سير يوم), and the preposition is no longer required.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-025",
+      "severity": "high",
+      "location": "Module 7, Lesson 7.3; c2 رفعت الأقلام; PDF pp. 255.",
+      "summary": "The standalone prompt excludes رَفَعْتُ الأقلامَ and رَفَعَتْ الأقلامَ by claiming no speaker or feminine doer is implied. In a context-free unvowelled sentence, the suffix itself supplies an agent, and accusative الأقلامَ is possible.",
+      "decision": "fixed",
+      "reason": "c2 now sets the sentence in the report studied; the explanations accept that the active readings are grammatical out of context.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-026",
+      "severity": "high",
+      "location": "Module 7, Lesson 7.4; Worked note item 14, ما دامت الشمس بيضاء نقية; PDF pp. 267.",
+      "summary": "The negative alternative supposedly leaves بيضاء with no role. Negative ما دامت الشمس بيضاءَ نقيةً is grammatically possible: the adjectives can still be predicates of دام. The temporal reading is determined by context.",
+      "decision": "fixed",
+      "reason": "Item 14 now rejects the negative reading on the sense of the report, acknowledging that it is grammatical with بيضاء as predicate.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-027",
+      "severity": "medium",
+      "location": "Module 7, Lesson 7.4; q5 model item 19; PDF pp. 269.",
+      "summary": "The model uses absence of a named person made to enter as conclusive evidence against Form IV أدخل. Objects may be understood or omitted; the source context, not an obligatory overt object, decides.",
+      "decision": "fixed",
+      "reason": "Item 19 now rejects Form IV on the report's context (the man asks about his own entering), not on a missing object; the classify, match and model are aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-028",
+      "severity": "medium",
+      "location": "Module 7, Lesson 7.4; Lab notes, hadith record and final model; PDF pp. 267–270.",
+      "summary": "The lab repeatedly treats ‘no doubt’ as equivalent to one candidate being more natural, and allows ‘both forms’ on a transmitted text without separating possible bare readings from the edition's actual vocalisation.",
+      "decision": "fixed",
+      "reason": "The lab now separates what the grammar allows, what the context prefers and what an edition prints, and says 'no doubt' refers to the context only.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-029",
+      "severity": "high",
+      "location": "Module 8, Lesson 8.1; Alif and tanwin rule; c2; PDF pp. 273–275.",
+      "summary": "The key idea claims alif and tanwin move together. The same exercise calls يحيى a tanwin-dropped example though it has no tanwin independently, and diptotes never take ordinary tamkin tanwin either.",
+      "decision": "fixed",
+      "reason": "The key idea now limits the rule to names that can take tanwin when ibn stands between a man and his father; يحيى is removed from the tanwin classify; the writing rules for the alif (line start, not between man and father) are noted.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-030",
+      "severity": "medium",
+      "location": "Module 8, Lesson 8.1; Abu Dawud 1384, source framing; PDF pp. 276.",
+      "summary": "The lesson quotes a particular report concerning the seventeenth, twenty-first and twenty-third nights. The source is graded weak by al-Albani in the cited online edition. A grammar-only framing is sound, but presenting the report without even attributed provenance status may invite an independent religious inference.",
+      "decision": "fixed",
+      "reason": "A note now says the report is read for its language only and that its grading and practical bearing belong to the hadith and fiqh courses. The grading ChatGPT cites (al-Albani, weak) was not checked here, so it is not stated.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-031",
+      "severity": "low",
+      "location": "Module 8, Lesson 8.1; Muslim 2548 source locator; PDF pp. 276.",
+      "summary": "The version with Abu Kurayb and Ibn Fudayl is specifically Muslim 2548b in the commonly used online numbering. The unqualified number does not distinguish the version.",
+      "decision": "fixed",
+      "reason": "The cite now names the version of Abu Kurayb from Ibn Fudayl; the sub-number on sunnah.com was not checked here, so it is not added.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-032",
+      "severity": "medium",
+      "location": "Module 8, Lesson 8.1; Worked chain, second Abu Dawud chain; PDF pp. 276–277.",
+      "summary": "The worked example describes the chain as from Abu Dawud but omits a collection number in the task itself; the displayed chain begins mid-route and uses a switch mark. Learners cannot independently check precisely where each branch resumes.",
+      "decision": "fixed",
+      "reason": "The worked example now gives the report's hadith-api number (1176) and shows where the first route stops and where the second route, opened by ح, reaches the same men.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-033",
+      "severity": "medium",
+      "location": "Module 8, Lesson 8.2; Read source, oath report; PDF pp. 284.",
+      "summary": "The report's wording about kufr/shirk is correctly presented as quoted speech, but the exercise risks conflating translation of a severe expression with a judgement of particular persons.",
+      "decision": "fixed",
+      "reason": "A note now says the report is translated as it stands, and that its explanation and application belong to the commentaries and fiqh courses; the language exercise is unchanged.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-034",
+      "severity": "medium",
+      "location": "Module 8, Lesson 8.2; Worked example and q on omitted speaker; PDF pp. 285–286.",
+      "summary": "Speaker alternation is treated as if each unnamed قال can always be resolved from the preceding question. Elliptical quotations, narrator intervention and multiple interlocutors can break alternation.",
+      "decision": "fixed",
+      "reason": "The unnamed-قال rule is now a default for two-party dialogue, with the cases where it fails (more speakers, narrator, cut quotations) and an 'uncertain' option; the mistake, summary, card and explain are aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-035",
+      "severity": "medium",
+      "location": "Module 8, Lesson 8.3; Short reports and final model; PDF pp. 292–294.",
+      "summary": "The final model for من هجر أخاه سنة does not give the independently checkable locator in its own answer. A self-study record is expected to include provenance, but the model omits it.",
+      "decision": "fixed",
+      "reason": "The final task, rubric and model now require the source: Riyad al-salihin no. 1596 in the museum's numbering, from Abu Dawud. The Abu Dawud number and the narrator's name ChatGPT gives were not checked here, so they are not added.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-036",
+      "severity": "medium",
+      "location": "Module 8, Lesson 8.4; Read source, two long reports; PDF pp. 299–302.",
+      "summary": "The assignment title frames the module as Riyad readings, but uses direct Bukhari and Muslim records (7373 and 2581) without mapping them to Nawawi's selection. A learner following the promised collection may not locate the precise text.",
+      "decision": "fixed",
+      "reason": "The lesson now explains that it reads the reports from al-Bukhari and Muslim, where the museum's vowelled records come from, and that the Riyad versions are excerpts that may differ.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-037",
+      "severity": "high",
+      "location": "Module 9, Lesson 9.1; Narrative connectors and tense; PDF pp. 305–306.",
+      "summary": "The lesson states إذا with a perfect inside a past habit means ‘whenever’, which is a useful context-specific reading but not a general rule for past narrative. A single actual event is possible after temporal إذا.",
+      "decision": "fixed",
+      "reason": "The 'whenever' reading of إذا is now tied to the habit marked by كان with an imperfect, with a single-event contrast (حتى إذا كان اليوم); the key idea, explain and summary are aligned.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-038",
+      "severity": "medium",
+      "location": "Module 9, Lesson 9.2; Sources and chain formula examples; PDF pp. 317–320.",
+      "summary": "Named genealogy references and constructed transmission examples are mixed in a lesson whose aim is precise name reading. A bare named example cannot establish that a reported chain is historically attested.",
+      "decision": "fixed",
+      "reason": "The lesson now says which examples are quoted from the Sira and which are made up for practice, and that reading a chain says nothing about its historical soundness; the c1 prompt is labelled as practice sentences.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-039",
+      "severity": "medium",
+      "location": "Module 9, Lesson 9.3; Source and final exercise, narrative dialogue; PDF pp. 326–328.",
+      "summary": "The final model gives a fully vowelled passage and translation, but the evidence for several proper-name and lexical choices is only the general Sira citation. This is weaker than the exercise's own requirement to record tools and decisions.",
+      "decision": "fixed",
+      "reason": "The final task's rubric now asks for the tool (lesson or dictionary headword with root) for each decision and for the edition's words to be kept apart from the reader's punctuation; the model says so. No new page is added.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-040",
+      "severity": "high",
+      "location": "Module 9, Lesson 9.4; Poetry exercise, rhyme and tanwin; PDF pp. 333.",
+      "summary": "The correct choice says the last word takes the rhyme vowel and loses its tanwin, as though universally true. Classical rhyme involves rawī, waṣl, pausal and metrical conventions; tanwin may be represented or transformed in particular readings, not categorically discarded.",
+      "decision": "fixed",
+      "reason": "The rhyme rule is now stated for this line and lines like it, with a pointer to the prosody conventions, in the teaching text, the choice option, the q option and the mistake.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-041",
+      "severity": "medium",
+      "location": "Module 9, Lesson 9.4; Translation comparison with Guillaume; PDF pp. 333–336.",
+      "summary": "The exercise expects comparison to a published translation, but the model explicitly depends on whichever printing the learner can access. Without a specific page/edition and a short lawful comparison excerpt or keyed alternatives, autonomous feedback is incomplete.",
+      "decision": "fixed",
+      "reason": "The task now points to Guillaume's margin numbers (Wüstenfeld's pages) to find the place, and gives a self-contained fallback: compare with the course translation if the book is not available. The 1955 edition was already cited.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-042",
+      "severity": "high",
+      "location": "Module 10, Lesson 10.1; Technical glossary, fard; PDF pp. 342.",
+      "summary": "The glossary defines fard as an act whose omission makes worship invalid, without limiting the claim to constituent requirements of the particular act. The term is broader; not every independently obligatory act is a condition or integral of another act.",
+      "decision": "fixed",
+      "reason": "The glossary now defines فرض as an obligatory act and separates the integral parts of an act (validity, in the school's account) from independent obligations.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-043",
+      "severity": "high",
+      "location": "Module 10, Lesson 10.1; Technical glossary, niyya; PDF pp. 342.",
+      "summary": "The gloss ‘the intention that must accompany an act of worship’ risks suggesting the same timing and validity requirement across all four schools and acts, including Hanafi wudu where intention is not a validity condition in the ordinary school account.",
+      "decision": "fixed",
+      "reason": "نية is now glossed lexically, with a note that its status and timing differ by school and act: Abu Shuja' counts it among the obligatory parts of wudu', and the Hanafi books do not.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-044",
+      "severity": "medium",
+      "location": "Module 10, Lesson 10.1; Final model, list of sunnas; PDF pp. 345.",
+      "summary": "The exercise labels the list the sunnas of purification broadly, whereas the quoted content concerns a particular description of wudu. This makes the source's scope broader than it is.",
+      "decision": "fixed",
+      "reason": "The task now names al-Quduri's Hanafi primer and his own heading سنن الطهارة in his section on wudu', and the model translation keeps his order.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-045",
+      "severity": "medium",
+      "location": "Module 10, Lesson 10.2; Read source, al-Quduri; PDF pp. 352.",
+      "summary": "The excerpt starts after a Qur'an reference and gives the legal author's argument about the forelock. The lesson should distinguish the author's inference from the hadith wording itself; otherwise a grammar learner may read the rationale as a museum conclusion.",
+      "decision": "fixed",
+      "reason": "A paragraph now separates al-Quduri's statement, his summary of al-Mughira's report (no chain or collection given), and the course's parsing. The collection and number ChatGPT proposes were not checked here, so they are not added.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-046",
+      "severity": "medium",
+      "location": "Module 10, Lesson 10.3; Read source and model, Risala/Umda; PDF pp. 361–364.",
+      "summary": "The two primer passages use technical obligation and recommendation language, but the exercises do not consistently repeat the school/author at the point where a standalone translation is supplied.",
+      "decision": "fixed",
+      "reason": "The worked translation and the Risala model now name the school's primer; the claim that the ranks are 'the same' is softened, and the comparison notes that the Hanbali list includes not delaying and the Shafi'i list does not.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-047",
+      "severity": "medium",
+      "location": "Module 10, Lesson 10.4; Woven commentary; المصنف; PDF pp. 369–370.",
+      "summary": "The statement that المصنف always means the author of the matn is a useful local convention but not a universal rule for commentaries; quotations of other commentators and editorial marginalia can shift reference.",
+      "decision": "fixed",
+      "reason": "المصنف is now said to mean Abu Shuja' in Ibn Qasim's own commentary, with a warning that quotations and editors' notes can shift the reference.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-048",
+      "severity": "medium",
+      "location": "Module 10, Lesson 10.4; Worked example; reconstructed brackets; PDF pp. 370–372.",
+      "summary": "When the original brackets have been removed, the exercise demands a single reconstructed division without establishing the precise edition's punctuation and any variants. Grammar alone cannot prove which words belong to each historical author.",
+      "decision": "fixed",
+      "reason": "A division made without brackets is now called provisional until a bracketed edition confirms it, in the teaching text and the q5 rubric.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-049",
+      "severity": "medium",
+      "location": "Module 11, Lesson 11.1; Plan of Qatr al-nada, page table; PDF pp. 375–379.",
+      "summary": "The lesson gives edition-specific page ranges as a lookup tool, but a learner with another reprint has no robust equivalent locator except broad chapters. This undermines O9 where the exact paragraph matters.",
+      "decision": "fixed",
+      "reason": "The page table is now said to hold for the named edition only, with a page-independent route: find each part by its Arabic topic terms in the table of contents. No new incipits were added from memory.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-050",
+      "severity": "medium",
+      "location": "Module 11, Lesson 11.2; Worked example, grammar terminology; PDF pp. 387–389.",
+      "summary": "The passage on definite nouns introduces six classes but does not distinguish the particular author's classification from grammarians who count the vocative intended indefinite separately. The number is an attributed taxonomy, not a universal count.",
+      "decision": "fixed",
+      "reason": "The worked example now says six is Ibn Hisham's count in this book and that other grammarians count and group the definite nouns differently.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-051",
+      "severity": "medium",
+      "location": "Module 11, Lesson 11.3; Glossary, جأواء; PDF pp. 392.",
+      "summary": "The gloss ‘a great army’ makes a feminine adjective into a noun. جأواء commonly describes a large/dark massed army (كتيبة جأواء), rather than simply naming any great army.",
+      "decision": "fixed",
+      "reason": "جأواء is now glossed as a feminine adjective of a great, dark-hued armed host, standing alone in the line, with the editor's gloss attributed.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-052",
+      "severity": "medium",
+      "location": "Module 11, Lesson 11.3; Read source, three conditions of la; PDF pp. 393–396.",
+      "summary": "The Arabic reading includes the condition that both governed terms are indefinite. Learners may assume this forbids a prepositional phrase as predicate or any definite expression in it, although the lesson uses في الدار.",
+      "decision": "fixed",
+      "reason": "The reading now explains that 'two governed words indefinite' is Ibn Hisham's wording and does not exclude a prepositional predicate like في الدار, which is attached to an understood predicate.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-053",
+      "severity": "medium",
+      "location": "Module 11, Lesson 11.4; Lookup exercise and model; PDF pp. 403–406.",
+      "summary": "The lesson explicitly requires the paragraph rather than the chapter but its own model references Wright only as ‘vol. 2, on la with the accusative’. That is the broad citation the lesson tells students not to use.",
+      "decision": "fixed",
+      "reason": "The note standard now asks for the paragraph's opening words and, for Wright, the paragraph number found through the index; the example and model say so. No Wright paragraph numbers were added from memory.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-054",
+      "severity": "medium",
+      "location": "Module 12, Lesson 12.1; Worked example, غير تمرة; PDF pp. 412.",
+      "summary": "The model gives only accusative غير, arguing adjective or exception. In this particular text accusative is indeed attested, but the discussion of exception after a complete negative clause should also mention substitution (badal), which is accusative here as well.",
+      "decision": "fixed",
+      "reason": "The note on غير تمرة now gives three analyses (adjective, substitute, exception) and explains that all of them give the accusative here because شيئا is accusative.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-055",
+      "severity": "high",
+      "location": "Module 12, Lesson 12.2; Read source; يولي, q3 and model; PDF pp. 420–423.",
+      "summary": "The lesson says the Arabic leaves open whether the father has departed or died, and encourages retaining that doubt. The parallel report and context concern filial kindness after a parent's death; rendering ‘after he has gone’ without explaining the established contextual sense obscures the report.",
+      "decision": "fixed",
+      "reason": "يولي is now translated by its context, 'after he has passed away', since the report concerns 'Umar's friendships after him, with the wider sense of the verb noted, in the teaching text, the passage translation and the worked note.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-056",
+      "severity": "medium",
+      "location": "Module 12, Lesson 12.2; Ishtighal, والعمامة; PDF pp. 420.",
+      "summary": "The model calls the nominative/accusative possibilities equally viable but does not distinguish the syntactic question from source vocalisation. The selected Muslim text prints العمامةَ; the intervening قال and command context also matter.",
+      "decision": "fixed",
+      "reason": "The ishtighal note now says the record prints the accusative and that the nominative is a grammatical reconstruction of the bare letters, not an attested reading.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-057",
+      "severity": "medium",
+      "location": "Module 12, Lesson 12.2; Source identifiers, Muslim 6515 and 6513; PDF pp. 420–423.",
+      "summary": "The exercises compare versions using API numbers without a standard crosswalk. At least 6515 corresponds to Muslim 2552c, so the generic citation is insufficient for independent checking in another edition.",
+      "decision": "fixed",
+      "reason": "From the museum's own records, the cites now give Muslim no. 2552, first and third versions, mapped to hadith-api 6513 and 6515, with the book named. The same check gave Muslim 2548, second version, in lesson 8.1.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-058",
+      "severity": "medium",
+      "location": "Module 12, Lesson 12.3; Worked correction, فرق; PDF pp. 430–432.",
+      "summary": "The model allows Form I and II on lexical grounds without checking the attested vocalisation in the cited report. Grammatical alternatives and source readings are distinct tasks.",
+      "decision": "fixed",
+      "reason": "The note on فرق now says the museum's record is unvowelled, so the form chosen is to be checked in a vowelled edition: a question of the text, not of grammar.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-059",
+      "severity": "medium",
+      "location": "Module 12, Lesson 12.3; Worked correction, عقالا; PDF pp. 430.",
+      "summary": "The glossary note glosses عقال as a cord, but this well-known historical report has commentary discussing its intended meaning and parallel عناق wording. A bare literal gloss does not alert the reader to the transmitted variant.",
+      "decision": "rejected",
+      "reason": "Already handled: lesson 12.3 discusses the variant عناقا with its feminine pronoun and notes that Lane records other senses of عقال discussed by the commentators; the worked note says so. No ruling is drawn.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-060",
+      "severity": "high",
+      "location": "Module 12, Lesson 12.4; Mixed set, #23 and #26; PDF pp. 435–438.",
+      "summary": "The key treats لا رجل في الدار and لا تكذب as uniquely vocalised. In isolation the first allows لا رجلٌ under other analyses and the second can be indicative negation or jussive prohibition; the course itself taught those alternatives.",
+      "decision": "fixed",
+      "reason": "Items 23 and 26 now carry a short context in brackets, and the key gives the other grammatical reading (لا رجلٌ, لا تكذبُ) for the bare sentence.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-061",
+      "severity": "high",
+      "location": "Module 12, Lesson 12.4; Mixed set #30, worked diagnostic; PDF pp. 438.",
+      "summary": "The key makes فتح الباب necessarily passive because a door cannot open itself. فَتَحَ البابَ has a normal hidden subject ‘he opened the door’; the worked example wrongly counts that reading as an error.",
+      "decision": "fixed",
+      "reason": "Item 30 now carries a context requiring the passive, and the key accepts فَتَحَ الْبَابَ as grammatical without it; the worked example's miss is tied to that context.",
+      "commit": "ae76255e6a2"
+    },
+    {
+      "id": "ARB202-R2-062",
+      "severity": "medium",
+      "location": "Module 12, Lesson 12.4; Source Bukhari 16, ثلَاثٌ and conditional; PDF pp. 438.",
+      "summary": "The parse calls كن feminine plural without naming the attached نون النسوة as the noun of كان, and فيه as the predicate; the lesson is meant to be cumulative parsing.",
+      "decision": "fixed",
+      "reason": "The parse of كُنَّ now names the attached feminine plural pronoun as the noun of كان and فيه as its predicate, and gives both parsings of the conditional sentence relative to ثلاث.",
+      "commit": "ae76255e6a2"
+    }
+  ],
+  "other_fixes": [
+    {
+      "id": "ARB202-own-001",
+      "summary": "Transliterations with macrons and dotted letters (lessons 1.2, 2.1, 3.2, 8.1) replaced by plain ASCII, as the content rules require; found during revision, not raised by ChatGPT.",
+      "decision": "fixed",
+      "reason": "Macrons and dotted letters in transliterations (lessons 1.2, 2.1, 3.2, 8.1) were replaced by plain ASCII, with long vowels written double, as the content rules require. This was found during the review, not raised by ChatGPT.",
+      "commit": "ae76255e6a2"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-10",
+    "signed_off_by": "Claude (AI)",
+    "release_status": "released",
+    "human_review": "none",
+    "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+  }
+}
