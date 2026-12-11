@@ -337,7 +337,7 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 23 written · requires HIS202
+core · 80 hours · 48 lessons, 20 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
@@ -691,7 +691,7 @@ An edition is an argument about what a text says, and a digital edition is the s
 
 #### QSP510: Thematic interpretation of the Qur'an
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 8 written · requires QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 12 written · requires QUR401, QSP410
 
 *How commentators, old and new, have read the Qur'an by word, by topic and by sura, and how to test such a reading.*
 
