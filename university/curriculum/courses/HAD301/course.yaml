@@ -270,6 +270,11 @@ scope_notes:
     Muslim traditions, such as the Twelver Shi'i four books, are outside the course and are not judged by it. No
     ruling is drawn from any report traced here.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/HAD301/review-log.json"
