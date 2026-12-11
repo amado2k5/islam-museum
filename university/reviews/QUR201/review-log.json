@@ -1,0 +1,953 @@
+{
+ "course": "QUR201",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 457,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T01:09:56Z",
+  "chat_ended": "2026-12-11T01:29:41Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (75 findings): ChatGPT reported extracting all 457 pages, with a detailed review of the specification and modules 1-2 and a selective review of modules 3-12. Round 2 (26 findings, ids QUR201-R2-*): a further pass over modules 3 to 12 at our request; ChatGPT said it had not completed an exhaustive line-by-line verification, named lessons that received only selective scrutiny (4.1, 4.2, 4.4, module 5, 6.1, 6.2, 7.2, 7.3, 8.1, 8.2, 9.1, 9.4, 10.1, 10.2, 10.4, 11.2, 11.3, 12.1) and said external source verification was not exhaustive. Model not shown in the interface.",
+  "review_file": "reviews/QUR201/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/QUR201/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 31,
+   "medium": 69,
+   "low": 1
+  },
+  "total": 101,
+  "by_decision": {
+   "fixed": 100,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "QUR201-001",
+   "severity": "medium",
+   "location": "Course specification, hours and assessment",
+   "summary": "80 hours correct but durations not labelled as suggested time and module practice not identified.",
+   "decision": "fixed",
+   "reason": "assessment.formative now says every duration is suggested study time, not a time limit, and breaks the 80 hours into four distinct parts (48 x 70 min = 56 h, 12 x 80 min practice = 16 h, assignment 5 h, final 3 h). It also says the module practice sets are planned and not yet separate sets on the site, so for now the lessons' exercises carry them. The final's description adds that its 180 minutes are suggested time. Hours, minutes and weights are unchanged.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-002",
+   "severity": "high",
+   "location": "Course specification primary_source fields (modules 1, 2, 4, 5, 8); readings r2, r6; description",
+   "summary": "Spec promises Arabic with facing translation where lessons give paraphrase or partial Arabic.",
+   "decision": "fixed",
+   "reason": "Each primary_source now says what the lesson actually shows: Itqan preface (1.3), 'A'isha report (2.2) and al-Wahidi preface and entries (8.1, 8.3) as marked English paraphrase; partial Arabic from the museum records Bukhari 7191 (4.1) and Bukhari 4984 and Tirmidhi 3104 (5.1) with the full accounts in paraphrase. The facing Arabic is marked as planned. Readings r2 and r6 and the description no longer promise facing translations, and the scope notes say a paraphrase is not the source's exact words. Adding the full Arabic texts is not possible through spec editing.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-003",
+   "severity": "high",
+   "location": "Readings r2-r10, r14-r19; throughout",
+   "summary": "Bibliography cites whole works rather than editions and pinpoint pages.",
+   "decision": "fixed",
+   "reason": "Partial fix. The scope notes now say classical works are cited by book, type, entry or hadith number and not by edition and page, and that reports known through a later author are cited with that author. r2, r3 and r6 say so too. r5 now says its reports are paraphrased, often as al-Suyuti quotes them, and names Jeffery 1937 as the first printed edition. Page spans were added for Motzki (Der Islam 78, pp. 1-34) and Sadeghi-Goudarzi (Der Islam 87, pp. 1-129). No editions or page numbers the course has not used were invented for the classical works, and no pinpoint pages were added for the modern works the lessons cite.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-004",
+   "severity": "medium",
+   "location": "01-01 name and senses; q6, q7; summary",
+   "summary": "Lesson treated commentary as outside the discipline although al-Zarqani's definition and the Itqan's last types include it.",
+   "decision": "fixed",
+   "reason": "Added a paragraph after the definition: as the manuals define it the discipline includes studies of commentary and its principles, the course covers a selection of types, and the contrast is between kinds of question. Corrected the q7 model, extended the q6 model (it was also under min_words: 116 of 120) and added a summary line.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-005",
+   "severity": "medium",
+   "location": "01-01 Why a commentator needs these sciences first, example 3",
+   "summary": "Claimed the class of an ambiguous verse is decided before commentary.",
+   "decision": "fixed",
+   "reason": "Rewrote example 3: which verses count as ambiguous depends on the definition used, and class and meaning can inform each other, so the commentator states his definition and reports disagreement. Added a matching summary line.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-006",
+   "severity": "low",
+   "location": "01-01 q2",
+   "summary": "Match pair for hadith criticism gave a description, not a book.",
+   "decision": "fixed",
+   "reason": "Removed the fourth pair and reworded the prompt to the three neighbouring disciplines, so no new title had to be added.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-007",
+   "severity": "medium",
+   "location": "01-02 The modern manuals",
+   "summary": "Subhi al-Salih's and Manna' al-Qattan's books and dates were not in the source list.",
+   "decision": "fixed",
+   "reason": "Partial fix. Added source entries [salih] and [qattan] (author, death date, title) and cited them in the text, with a note to cite the edition actually used. No edition or publisher was added, because none could be verified.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-008",
+   "severity": "medium",
+   "location": "01-03 eighty types; grouping table",
+   "summary": "Type 74 was rendered 'single expressions'; the table had a generic Family column; Arabic headings were not supplied.",
+   "decision": "fixed",
+   "reason": "Renamed type 74 'its singled-out verses, mufradat' and explained that it gathers verses singled out (the greatest, the most hopeful), not vocabulary. Moved 74 from family D to F in the table, the border note and the q6 model, and renamed the column 'What the family covers'. All eighty Arabic headings were not supplied, because they could not be checked against an edition; the lesson still tells learners to check headings in their edition.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-009",
+   "severity": "medium",
+   "location": "01-03 What al-Suyuti says; Read the source",
+   "summary": "The preface was given as a first-person reconstruction and described as al-Suyuti's own voice.",
+   "decision": "fixed",
+   "reason": "Rewrote the passage as a third-person summary labelled 'summarised by the course', not a translation, and asked learners to compare it with the Arabic of an edition. Changed 'own order and voice' to his order, summarised. No page or edition was cited, because none is verified (no extract was invented).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-010",
+   "severity": "high",
+   "location": "01-04 pre2 explain; worksheet rules and columns",
+   "summary": "The 'earliest book' rule for the book column conflicted with recording the wording of the witness actually consulted.",
+   "decision": "fixed",
+   "reason": "Column 4 now records the witness actually consulted, with number or page and edition or museum record. Earlier parallels and intermediaries go in marked 'earlier parallel' or 'met through' entries, and the lesson warns against citing an unopened book. Added one row per version and per distinct claim, and updated pre2, the table and q1.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-011",
+   "severity": "medium",
+   "location": "01-04 columns of the worksheet",
+   "summary": "No chain field; the date column mixed event, transmission and compilation dates.",
+   "decision": "fixed",
+   "reason": "Kept the nine columns and added optional sub-entries: the route or chain in column 5, and labelled event and transmission dates in column 7, with estimates marked as estimates. The table row for Date now says so.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-012",
+   "severity": "medium",
+   "location": "02-01 four uses table; c1; q6 model",
+   "summary": "c1 and q6 called Moses' mother a non-prophet without qualification, against the lesson's own note on Ibn Hazm.",
+   "decision": "fixed",
+   "reason": "Labelled the table, the c1 feedback and the q6 model as the majority Sunni reading, attributed the dissent to Ibn Hazm in al-Fisal, and added to the Careful box that the exercises follow the majority reading.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-013",
+   "severity": "high",
+   "location": "02-01 The modes in the reports, Ibn al-Qayyim table level 2",
+   "summary": "Level 2 (an angel casting into the heart) was mapped to wahyan, which the lesson had defined as without an intermediary.",
+   "decision": "fixed",
+   "reason": "Removed the mapping to wahyan; level 2 now cites the report he gives (the Holy Spirit breathing into the Prophet's heart). Added a paragraph saying the seven levels must not be forced onto 42:51, and distinguishing no visible or audible messenger from no angelic intermediary.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-014",
+   "severity": "medium",
+   "location": "02-01 Wahy, ilham and tanzil",
+   "summary": "'The Sunna is revelation in meaning' was stated without limits.",
+   "decision": "fixed",
+   "reason": "Attributed the recited/unrecited distinction to many legal theorists (citing 53:3-4) and limited it to authoritative prophetic teaching. Noted that they treat prophetic ijtihad and its correction separately and do not count ordinary human acts as revelation.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-015",
+   "severity": "medium",
+   "location": "02-02 c1",
+   "summary": "A segment containing the angel's quoted 'Read' was labelled narrator's statement.",
+   "decision": "fixed",
+   "reason": "Split the segment into a narrative frame and the quoted command, did the same for the Prophet's reply ('He said:' as frame), and updated the explanation.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-016",
+   "severity": "medium",
+   "location": "02-02 What later tellings add; q2",
+   "summary": "The Monday report was cited as Muslim from Abu Qatada without number or book.",
+   "decision": "fixed",
+   "reason": "Cited Muslim, Book of Fasting, no. 1162 in the common numbering. The summary of the wording ('sent, or on which revelation came down to me') is confirmed by museum record passage/muslim-1162. Noted that it gives a weekday, not a date, added a [muslim] source entry and updated q2.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-017",
+   "severity": "high",
+   "location": "02-03 The report from Ibn 'Abbas; Read the source",
+   "summary": "Several wordings were merged into one synthetic passage with no versions or gradings; marfu' hukman conditions were not explained.",
+   "decision": "fixed",
+   "reason": "Partial fix. The passage is now a third-person synopsis labelled 'not a single version', followed by a worksheet table with one row per wording (A, B, C) and a column for book, route and named grading for the learner to fill from the Itqan. Added the condition on marfu' hukman that Ibn Hajar and others apply (the Companion not known for taking from the People of the Book). No per-route grading was supplied, because none could be verified without inventing one; the lesson says so.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-018",
+   "severity": "medium",
+   "location": "02-03 Where is it transmitted?",
+   "summary": "The Mustadrak was described as if every report met both shaykhs' conditions.",
+   "decision": "fixed",
+   "reason": "Partial fix. The description now gives al-Hakim's distinct formulas (both shaykhs, one of them, sound on other grounds), says they were contested (al-Dhahabi), and says the title tells nothing about a particular route. Al-Hakim's actual verdict on this route was not quoted, because it is not verified.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-019",
+   "severity": "medium",
+   "location": "02-03 Three views; c2; q6; summary",
+   "summary": "The three views were presented as all that al-Suyuti records; a fourth view, al-Mawardi's, is omitted.",
+   "decision": "fixed",
+   "reason": "Renamed them 'three principal views' throughout and added an attributed note on al-Mawardi's fourth view (from the Tablet; the hafaza passed it to Jibril over twenty nights; Jibril to the Prophet over twenty years), described as unusual in the discussion al-Suyuti records. Updated c2, q6, the worked example and the summary.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-020",
+   "severity": "medium",
+   "location": "02-03 A note on two verb forms",
+   "summary": "Al-Zamakhshari was not labelled as a Mu'tazili.",
+   "decision": "fixed",
+   "reason": "Identified him as a Mu'tazili theologian whose commentary Sunni scholars used for its language, said the point here is linguistic, not sectarian, kept the 25:32 counterexample, and labelled him in the source entry.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-021",
+   "severity": "high",
+   "location": "02-04 First complete sura; reconciliation list; worked example; summary; cards",
+   "summary": "'First complete sura' was explained as the opening of 74 coming as a whole passage.",
+   "decision": "fixed",
+   "reason": "Restated it as a proposed reading: the whole 56-verse sura 74 completed before the rest of sura 96, which Jabir's report does not state. Added a paragraph separating the reading that rests on words in report C (first after the pause) from the proposed readings, and fixed the table, worked example, summary and card. Lesson 12.2 (another group) repeats the point and should be checked.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-022",
+   "severity": "high",
+   "location": "02-04 The last revealed, table and discussion",
+   "summary": "The closing-of-riba harmonization was attributed to al-Suyuti; the debt verse 2:282, Bukhari 4544 and the Itqan's identification of the riba verse as 2:278 were left out.",
+   "decision": "fixed",
+   "reason": "Gave Bukhari no. 4544 (common numbering) with its text kept as 'the verse of riba' and its chapter heading named as such, and added al-Suyuti's identification with 2:278. Added a 2:282 row (Sa'id ibn al-Musayyab, a Successor's balagh, cited by al-Suyuti). Separated Ibn Hajar's closing-passage argument from al-Suyuti's three-passage harmonization, and updated the summary, card, q6 model, q4 explanation and common mistakes. No grading was added.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-023",
+   "severity": "medium",
+   "location": "02-04 c4",
+   "summary": "The riba / 2:281 pair was keyed as different kinds of claim.",
+   "decision": "fixed",
+   "reason": "Re-keyed it as the same kind of claim, with feedback naming the reconciliations of Ibn Hajar and al-Suyuti as theirs. The explanation now says some claims of the same kind are reconciled by a named scholar. No third category was added, to keep the two-way exercise valid.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-024",
+   "severity": "medium",
+   "location": "02-04 The last revealed",
+   "summary": "The 9 versus 110 competition was not explained, and the al-Ma'ida reports were missing.",
+   "decision": "fixed",
+   "reason": "Added a row for al-Ma'ida ('A'isha; 'Abd Allah ibn 'Amr naming al-Ma'ida with al-Fath) as cited by al-Suyuti from al-Tirmidhi and al-Hakim, with a source entry. Added a paragraph on the different wordings (last complete, last all together, last sura) without a conclusive chronology, and marked the list as not exhaustive. No collection numbers or gradings were given, because they are not verified here.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-025",
+   "severity": "high",
+   "location": "03-01 Four or many?; c1, c3; worked example; q6",
+   "summary": "Bi'r Ma'una deaths were treated as counter-evidence to a claim about the moment of the Prophet's death.",
+   "decision": "fixed",
+   "reason": "Recast Bi'r Ma'una as contextual evidence of widespread early recitation, not a direct conflict with no. 5004. Added the limits of al-Qurtubi's argument (the Yamama reciters were alive at the death, those of Bi'r Ma'una were not; neither report says all knew the whole). Updated c1, c3, the worked example and the q6 model. Lesson 12.3 (another group) is cited in the finding and should be checked.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-026",
+   "severity": "medium",
+   "location": "03-01 How the Qur'an was taught; q3",
+   "summary": "Al-Sulami's ten-verse report was keyed 'Report from a Companion' although he is a Successor.",
+   "decision": "fixed",
+   "reason": "Renamed the category 'Report from a Companion or Successor' (lesson 1.4's own kind) with feedback naming al-Sulami as the speaker. Told learners to record al-Tabari's chain and the teachers the wording names. The chain itself was not typed, because it could not be checked here.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-027",
+   "severity": "medium",
+   "location": "03-02 Five scribes table",
+   "summary": "The five-name roster was not tied per person to evidence of writing revelation; Bukhari numbers were missing.",
+   "decision": "fixed",
+   "reason": "Added a column saying what each piece of evidence says the man wrote: revelation explicitly only for Zayd, 'a scribe' only for Mu'awiya and Hanzala, and the later-scholar footing for Ubayy and Ibn Abi Sarh. Added a note that the 'scribe of revelation' classification of the others comes from later lists, cited the 4:95 report as al-Bukhari no. 4990 (common numbering), and updated the q6 model and summary. The claim that Muslim 3004 was used for the roster is rejected: the lesson never uses it that way.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-028",
+   "severity": "high",
+   "location": "03-03 The final review; summary",
+   "summary": "The manuals' interpretation of the final review and the witness identifications were compressed onto the footing of the sahih reports.",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating the footing of the double review (al-Bukhari and Muslim) from the witness and text claims (al-Sulami via al-Baghawi and al-Zarkashi; Ahmad's Musnad via Ibn Hajar). It says the lesson gives neither's full wording nor a grading, and that points 1 and 2 are the manuals' interpretation. The summary is relabelled 'the manuals' reading, not stated in the reports', and Muslim's 'once or twice' is kept. No pinpoint wording or grading was added, because none is verified.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-029",
+   "severity": "medium",
+   "location": "03-04 What the report establishes; other reports; card",
+   "summary": "Whether seven is exact was presented as open on equal footing; the explicit number and the incremental reports were not separated from later theories.",
+   "decision": "fixed",
+   "reason": "The established/not-established lists now say the reports state the number seven and do not explain what the seven are. Added a paragraph: the reports of Ibn 'Abbas and Ubayy count up to seven; al-Suyuti records the non-literal opinion with the objection from those reports, Ibn Hajar discusses it, and the manuals take the number as real. Updated the 'does not establish' paragraph and the card. The lesson already separates the ahruf from the seven readers.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-030",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.1, Read the source",
+   "summary": "Zayd's full account is a composite paraphrase with only a middle extract checked; versions not separated by number.",
+   "decision": "fixed",
+   "reason": "Named the versions by number (4986 Fada'il, 4679 Tafsir, 7191 Ahkam) in text, sources and summary; added a table of materials and the man of sura 9 per version (7191 marked not checked); added the museum's 4679 extract as a second separately numbered passage; stated that the full text is a reading aid, not any one version, to be checked before quoting. Full Arabic of 4986 not supplied: the museum's passage/bukhari-4986 record appears to carry another version's wording (see report).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-031",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.2, Two witnesses; Read the source",
+   "summary": "Two-witness rule rests on an unchecked al-Masahif paraphrase; grading wording and layers not separated.",
+   "decision": "fixed",
+   "reason": "Added al-Suyuti's grading wording in Arabic (rijaluhu thiqat ma'a inqita'ihi) and a paragraph separating the report, the grading and the later readings, stating none is a statement by Zayd and that the paraphrase must be checked in an edition before quoting. The lesson already gave the route through 'Urwa and attributed each reading; no edition page is supplied because none was checked.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-032",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.3, The last verses of sura 9",
+   "summary": "Manuals' reconciliation ('known by heart to many, Zayd among them') presented as if in the report; sura 33 clause imported.",
+   "decision": "fixed",
+   "reason": "Added a paragraph stating the report says only 'found with one man' and that memory and 'written' are the commentators' reading; attributed the key idea, common mistake and summary; reworded the sura 33 paragraph to show the pattern is carried over by inference, and added a compare row on whether Zayd says he knew the verse.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-033",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.4, Parallel reports; Read the source",
+   "summary": "Report C is retold as 'a verse was lost', overstating the paraphrase; claim, grading and reconciliation blurred.",
+   "decision": "fixed",
+   "reason": "Replaced every 'lost verse' phrasing (prose, table, conclusion, worked example, summary, card) with 'a verse that had been with a man killed at Yamama'; added a paragraph that the report does not say the verse was lost to the Qur'an and that separates the report's claim, al-Suyuti's grading and his reconciliation. Arabic and exact al-Masahif locations not supplied: the course has no checked edition, and the passages stay marked as paraphrase.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-034",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Read the source; date of the copying",
+   "summary": "Date 25 AH is a reconstruction; Ibn Hajar uncited and alternatives not given; extracts not clearly separate witnesses.",
+   "decision": "fixed",
+   "reason": "Placed Ibn Hajar's dating in his commentary on no. 4987, added that he rejects a dating around the year 30 given by someone of his time without basis, and said the course gives no page; added that the two checked extracts (4984, Tirmidhi 3104) are separate witnesses, not the text of 4987. The lesson already used 4987 as the main witness in paraphrase; no museum record of 4987 exists to quote.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-035",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, The copies and cities; worked example",
+   "summary": "Treats the four/five/seven disagreement as largely a counting convention about the Madina copy.",
+   "decision": "fixed",
+   "reason": "Added that the Madina-copy distinction is a later harmonisation that can explain a difference of one at most, that four versus seven is a disagreement about destinations (Makka, Yemen, Bahrayn), and that al-Suyuti's five gives no list; updated the key idea, worked example and summary. Lesson 12.2 c1 is outside this group and may repeat the old framing.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-036",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, A reciter with each copy",
+   "summary": "City-reciter pairings taught from al-Zarqani without earlier authority or distinction from later teaching.",
+   "decision": "fixed",
+   "reason": "Added that the course gives no Manahil page and has traced no earlier authority, that Anas's report says nothing of reciters, and that being a city's well-known teacher is a different claim from being the original emissary, to be kept in separate rows. Earlier authorities for the pairings are not supplied because none could be verified.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-037",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3, The codices attributed to Companions",
+   "summary": "Counts 112 and 116 may imply surviving countable codices; inclusion vs canonicity not separated.",
+   "decision": "fixed",
+   "reason": "Added a Careful box that no personal codex survives and all is reconstructed from reports; noted that al-Suyuti's 112 and Ibn al-Nadim's report (which also omits the opening sura) do not give the same count; added that a report of writing in a personal copy is distinct from canonicity and that in Sunni teaching the two qunut prayers are not Qur'an; summary updated. Al-Itqan's Arabic wording and route for each count not supplied (no checked edition).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-038",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3, Ibn Mas'ud and the two protective suras",
+   "summary": "Al-Nawawi and Ibn Hajar presented as grading one identical text; Bukhari's indirect report and explicit versions merged.",
+   "decision": "fixed",
+   "reason": "Separated al-Bukhari's indirect wording from the explicit versions Ibn Hajar cites (not writing them; rubbing them out and saying they were not of the Book of God); stated what al-Nawawi and Ibn Hazm reject and what Ibn Hajar defends, noting they do not grade one identical text; named al-Nawawi's commentary on al-Muhadhdhab as Ibn Hajar's source; added a key idea that the canonical status of suras 113-114 in Sunni teaching does not rest on the report. Lesson 12.2 c1 is outside this group.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-039",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, Ibn al-Tin's distinction; Read the source",
+   "summary": "Unchecked Ibn al-Tin paraphrase may be conflated with Anas's instruction and Ibn al-Jazari.",
+   "decision": "fixed",
+   "reason": "Added the key Arabic phrase of Ibn al-Tin as usually quoted (marked unchecked against an edition), contrasted it with Anas's narrower instruction 'where the committee differed', and kept it in its own row apart from Ibn al-Jazari's survey; softened 'the manuals adopted' to 'pass on'. A pinpoint al-Nashr passage was not added (no checked edition).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-040",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1, Rasm, dots and vowels; summary",
+   "summary": "Rasm defined and retold as wholly undotted, against the lesson's own note that some letter dots predate al-Hajjaj.",
+   "decision": "fixed",
+   "reason": "Distinguished rasm, i'jam and vowelling; redefined the rasm as the skeleton considered apart from dots and signs; stated that early copies had sparse letter dots and that the traditional attributions concern systematisation; added the 22/643 papyrus example to the academic box; fixed the opening, definition, timeline title, worked example, common mistakes, summary, card, rubric and model. Same fix applied to 'undotted' wording in 5.2, 5.4 and 6.3.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-041",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, Suras 8 and 9",
+   "summary": "Tirmidhi's grading imprecise; numbers and modern grades not separated from Tirmidhi's own.",
+   "decision": "fixed",
+   "reason": "Added Abu Dawud no. 786 and al-Tirmidhi no. 3086 in the common numbering (no museum record exists), the route through 'Awf from Yazid al-Farisi and al-Tirmidhi's remark that it is known only by that route; kept the printing variant on sahih as unresolved; separated al-Tirmidhi's grade, modern scholars' judgments and publishers' printed grades; stated it is not treated as settled history. No page references for Ahmad Shakir or al-Albani are given because none was checked.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-042",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Manuscript lab",
+   "summary": "Lab has no primary folio images or catalogue links; unclear what the site shows.",
+   "decision": "fixed",
+   "reason": "Stated that the lab works from published catalogue data and shows no images, and pointed learners to the holding libraries' catalogues by shelfmark; added the shelfmarks BnF Arabe 328 and St Petersburg Marcel 18. Images, folio links and a transcription task with stable URLs were not added: images are outside what editing can supply and no URL was verified. The worked example already gives a description task with an answer.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-043",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, The replies; academic timeline",
+   "summary": "Debate stops at 2015; omits van Putten's 2019 study of shared orthographic idiosyncrasies.",
+   "decision": "fixed",
+   "reason": "Added van Putten (BSOAS 82, 2019) to the sources, a paragraph on his shared-spelling argument (ni'mat Allah) with what it does and does not establish about date and agents, a 2019 timeline entry and a summary line; changed 'Three lines' to 'Several lines'.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-044",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, three definitions and hard cases",
+   "summary": "The audience definition was taught as if the two vocatives reliably identify the addressee.",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating the historical audience definition from the vocatives as a fallible rule of thumb (with the manuals' own exceptions) and allowing 'not decidable from the wording alone'; marked the Case 3 audience answer, its exercise key and the summary line as tentative.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-045",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, marks",
+   "summary": "Classification by marks was not flagged as tentative, and sura-level and passage-level judgments were not kept apart.",
+   "decision": "fixed",
+   "reason": "Added a paragraph: classification by marks alone is tentative, the marks are not independent proofs, and a passage may differ in class from its sura, so state the level. Marked the sura 47 key tentative and added a summary line. The worked example on sura 29 already shows conflicting marks, so no new example was added.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-046",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3, sura 55",
+   "summary": "Jabir's report attests a recitation to the jinn, not the time of revelation; the Makkan inference was stated as if the report gave it.",
+   "decision": "fixed",
+   "reason": "Rewrote the sura 55 paragraph to separate what the report attests (two recitations) from the inference its holders draw (a latest possible date, which depends on placing the night of the jinn in Makka), and kept the classification disputed. Updated the compare row, the summary and the q4 key. No Tirmidhi number was added: the museum has no passage record for this report, and the brief forbids an unverified number.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-047",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, suras on the timeline",
+   "summary": "Placements mixed passage and whole-sura scope, and treated an attested recitation as if it dated revelation.",
+   "decision": "fixed",
+   "reason": "Added a third caution requiring a scope for each row (passage, opening only, whole sura) and separating revelation at an event, attested recitation (a latest date only) and an event referred to. Sura 19 now reads as its opening only, with the recitation as a latest date; changed the timeline label, the c1, c2 and q2 items, the summary and the card to match.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-048",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, al-Wahidi's rule",
+   "summary": "The transmission rule was compressed into an eyewitness rule while mursal Successor reports are accepted elsewhere.",
+   "decision": "fixed",
+   "reason": "Rewrote point 2 to separate direct observation, connected transmission from a witness, and a mursal Successor report, which al-Suyuti accepts only on conditions (stated in substance). Fixed the table's 'how known' cell and added a summary line. The request to quote al-Wahidi's exact wording was not met: the course has not checked an edition, so the preface stays in paraphrase.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-049",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, wording of reports",
+   "summary": "The wording signals were taught as decisive, with no allowance for abbreviated versions or insufficient context.",
+   "decision": "fixed",
+   "reason": "Added a paragraph on abbreviated versions: the signals are indications, so compare versions, and 'context insufficient' is a proper answer. Added a fourth category and an excerpt item to the c2 exercise, restated in its explanation that explicitness is not soundness, and added a summary line. The Arabic formulas were already shown (fa-nazalat, nazalat fi), so none were added.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-050",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.3, dossier R1 to R5",
+   "summary": "The five-report dossier on 2:115 was presented as complete, though Lubab cites further versions.",
+   "decision": "fixed",
+   "reason": "Called the dossier a selected teaching set of five and named the further versions Lubab cites (al-Hakim's version of Ibn 'Umar's report, Jabir through al-'Arzami, Ibn 'Abbas through al-Kalbi), saying a full worksheet gives each a row. The conclusion and summary now say the set is a selection. Their gradings were not added, because the course has not verified them.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-051",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.3, R2 grading and conclusion",
+   "summary": "The route through 'Ali ibn Abi Talha was not direct hearing, and al-Suyuti's preference read as the mechanical output of a rule.",
+   "decision": "fixed",
+   "reason": "Added to R2 that al-Suyuti (Itqan type 80) calls this the best route from Ibn 'Abbas, records that 'Ali did not hear the commentary from him but took it through Mujahid or Sa'id ibn Jubayr, and quotes Ibn Hajar that a known trustworthy intermediary does no harm; added type 80 to the source line. Step 5 now says 'al-Suyuti prefers R2' and calls it his judgment; the conclusion, summary and card were updated.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-052",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, R5 and step 3",
+   "summary": "Qatada's report lost its two objections and two verses, and al-Suyuti's grading of it was misstated.",
+   "decision": "fixed",
+   "reason": "The R5 row now gives both objections, that the Negus was not a Muslim (3:199) and the qibla (2:115). Its grading is now al-Suyuti's own: very unusual, mursal or mu'dal. R4 and R5 are now graded separately, and R4's mursal status is attributed to the course's definition, so no blanket rule is stated.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-053",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, general wording, particular occasion",
+   "summary": "The minority view and the 'same result' conclusion were overstated, and the li'an exercise read as a universal claim.",
+   "decision": "fixed",
+   "reason": "Added a qualification: the minority extends rulings by another proof rather than excluding cases, but analogy has its own conditions, so results usually but not always coincide. Worked example step 7, the q3 key and the summary now say 'analogy or another proof' and call the li'an case an illustration. The request for pinpoint locations in the works of legal theory was not met; the lesson now says it gives none, rather than inventing them.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-054",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, what cannot be abrogated",
+   "summary": "The rule that reports, promises and threats cannot be abrogated needed a qualification for scope clarification.",
+   "decision": "fixed",
+   "reason": "The lesson already covered commands worded as statements (2:228). Added a paragraph that a general promise or threat can still be specified or clarified, which the manuals treat as specification or clarification, not abrogation, and extended the summary line. Also qualified the c2 key on 2:240 as 'on the view of most of the manuals', to match 055.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-055",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.2, kinds and examples (2:240)",
+   "summary": "2:240 was taught as plainly lifted by 2:234, though the two verses state different provisions and the case is disputed.",
+   "decision": "fixed",
+   "reason": "Kind 1 now leads with 8:65-66 and 58:12-13 in the table and the text. Added a paragraph separating the provisions (a bequest of a year's provision and residence against a waiting period), attributing abrogation to most authorities and giving Mujahid's reconciliation as recorded by al-Bukhari. Qualified the opening scene, the c1, c2, q1 and q3 keys, the common mistake, the summary and the card.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-056",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, al-Shafi'i and cross-source abrogation",
+   "summary": "The cross-source dispute was reduced to al-Shafi'i against Hanafis and Malikis.",
+   "decision": "fixed",
+   "reason": "Added three distinctions: Sunna by Qur'an versus Qur'an by Sunna, mutawatir versus ahad, and al-Shafi'i's description of the Sunna as accompanying or making known a lifting carried by the Qur'an. The summary was expanded. No Risala section numbers were added: the course has not checked an edition, and the lesson now says so.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-057",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, how many verses",
+   "summary": "The counts mixed cases examined with cases accepted, so the figures read as one measure.",
+   "decision": "fixed",
+   "reason": "Added a paragraph after the table separating candidate cases examined (al-Nahhas, Hibat Allah, both approximate and from modern surveys) from cases accepted (al-Suyuti, Shah Wali Allah). It calls 'hundreds to five' a shorthand and asks for separate columns; the summary line was qualified. Edition page references and enumerated lists were not supplied, because the course has no verified edition; the title is unchanged by the rules.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-058",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4, 2:180 model answer",
+   "summary": "The abrogated/specified labels hid the residual ruling for non-heirs.",
+   "decision": "fixed",
+   "reason": "Expanded the compare table into a matrix by authority: judgment, heirs, non-heirs, abrogating text, abrogation or specification. Cells the lesson's sources do not support are marked 'not stated'. Added a paragraph and a summary line saying 'abrogated' does not fix whether a bequest to non-heirs is a duty, recommended or permitted, leaving that to the law courses with no ruling in the museum's voice. Abu Dawud 2870 was already cited from the museum record. No Bukhari number was added (no museum record), and no new al-Tabari, Itqan or Fawz passages were added (unverified wording).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-059",
+   "severity": "medium",
+   "location": "10-01, The verse and its terms",
+   "summary": "'Ambiguous' and Pickthall's 'allegorical' may suggest vagueness or figurative speech.",
+   "decision": "fixed",
+   "reason": "The lesson already had a Careful box and a Common mistake on Pickthall's 'allegorical'; added after part 3 that both English words are conventions for a technical term defined several ways (resemblance, God alone knows, more than one meaning, difficulty), not vagueness or figurative speech.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-060",
+   "severity": "high",
+   "location": "10-02, Who held which; Summary",
+   "summary": "Majority/'people of the Sunna' wording may make joining sound outside Sunni Islam.",
+   "decision": "fixed",
+   "reason": "Added a paragraph saying both readings are held by recognised Sunni authorities, that 'especially the people of the Sunna' is al-Suyuti's description of where most stood, not a verdict on joining, and that the question is one of parsing and meaning, separate from the recitational manuals of pausing; added the same to the Summary. Locators for the reports and for al-Nawawi were already in the text and sources (Itqan type 43; al-Minhaj, Kitab al-'Ilm, on the 'A'isha report).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-061",
+   "severity": "medium",
+   "location": "10-03, opening letters; academic views",
+   "summary": "Two Ibn 'Abbas reports need source distinction; Bellamy should be labelled a conjecture.",
+   "decision": "fixed",
+   "reason": "Added that the two Ibn 'Abbas reports reach al-Tabari by different chains, are separate reports, and are not graded by the course; labelled Bellamy's proposal a text-critical conjecture, not a reading, running against the received text as the manuals transmit it. Chain names and gradings were not added (not in the lesson's sources).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-062",
+   "severity": "high",
+   "location": "10-04, table and Summary for 2:240",
+   "summary": "2:240 under al-Raghib's 'aspect of time' questioned; summary omits D.",
+   "decision": "fixed",
+   "reason": "Substance rejected: al-Raghib himself gives abrogating and abrogated as his example of ambiguity from the aspect of time (lesson 10.3 already says so), so the cell stands. Added an explanation that 'time' is his label for abrogation, not an unclear time expression, marked the placement as the course's application, added the label in the table cell, and corrected the Summary to 'ambiguous under A and D'.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-063",
+   "severity": "medium",
+   "location": "10-04, 2:1 and 2:228",
+   "summary": "2:1 cells should be conditional; semantic ambiguity vs legal disagreement for qur'.",
+   "decision": "fixed",
+   "reason": "Made the 2:1 cell under C conditional on the view held (God's secret vs a known meaning) and said a reasoned alternative naming its view is acceptable; added a sentence separating a two-sense word, knowability under C, and the jurists' dispute. Each definition was already given in its source's terms before application.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-064",
+   "severity": "medium",
+   "location": "11-01, specification vs abrogation table; Summary; card; c4",
+   "summary": "'Timing does not matter' universalises the majority view; Hanafis differ.",
+   "decision": "fixed",
+   "reason": "Added after the table that it follows the majority as al-Zarqani presents it, and that in Hanafi theory specification proper is by an independent text that comes with the general, a later independent narrowing counting as partial abrogation; labelled the Summary, the review card and the c4 feedback accordingly.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-065",
+   "severity": "medium",
+   "location": "11-02, Turning away",
+   "summary": "Sarfa variants differ (al-Nazzam, al-Rummani, al-Murtada); al-Murtada unsourced.",
+   "decision": "fixed",
+   "reason": "Distinguished the strict form (al-Nazzam), al-Rummani's multi-aspect account beside eloquence, and al-Murtada's withdrawal of knowledge, with the three mechanisms named; added al-Murtada's al-Mudih 'an jihat i'jaz al-Qur'an (al-Sarfa) to the sources; adjusted Summary and the Common mistake that said turning away excludes the rest.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-066",
+   "severity": "medium",
+   "location": "11-02, The verses of the challenge; Summary",
+   "summary": "'Answered with words and noise, not a sura' overreaches 8:31, 74:25, 41:26.",
+   "decision": "fixed",
+   "reason": "Rewrote to say the verses record particular objections and acts, not every attempt, and attributed the argument that no accepted sura was produced to the manuals (al-Suyuti, al-Baqillani); same change in the Summary.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-067",
+   "severity": "medium",
+   "location": "11-03, Poetry as evidence; q3; Summary",
+   "summary": "The Nafi' ibn al-Azraq dossier is presented as if authenticated by inclusion in the Itqan.",
+   "decision": "fixed",
+   "reason": "Separated the attribution (a transmitted dossier al-Suyuti reports with its route, not authenticated by inclusion, not graded by the course) from the illustration of method, and told the learner to cite any single question as al-Suyuti's report; q3 prompt and Summary now say 'in the account al-Suyuti reports'. No specific question and verse was added (none cited in the lesson).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-068",
+   "severity": "high",
+   "location": "11-04, virtues; worked example; q3; q5 model; Summary",
+   "summary": "Virtues reports placed under Itqan type 73; type 72 is fada'il al-Qur'an.",
+   "decision": "fixed",
+   "reason": "Correct: type 72 is the virtues, type 73 the best and excellent parts. Made type 72 the principal locator throughout 11-04 (text, worked example, q3 order item, q5 model, Summary) and type 73 the related discussion of relative merit; updated 12-01's 'loose end' paragraph, which had said 11.4 called them type 73.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-069",
+   "severity": "medium",
+   "location": "11-04, motive of the fabricators; card",
+   "summary": "Fabricators' good motive stated as fact and as mitigating.",
+   "decision": "fixed",
+   "reason": "Now says the fabricators claimed an edifying aim in Ibn al-Salah's account, that private intentions cannot be checked, and that a claimed good aim does not excuse a false attribution; adjusted the 'good purpose' bullet and the review card.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-070",
+   "severity": "medium",
+   "location": "12-01, families table",
+   "summary": "Occasions shown as its own family while 1.3 kept type 9 under revelation.",
+   "decision": "fixed",
+   "reason": "Marked revelation as types 1 to 16 except 9 and added a paragraph saying the table is the course's practical regrouping of the same types, that 1.3 kept type 9 under revelation, that either is defensible, and that what is checked is the type number and the first book.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-071",
+   "severity": "medium",
+   "location": "12-02, combine, prefer, suspend; c3; Summary; card",
+   "summary": "Abrogation step stated without its conditions; reports of fact cannot be abrogated.",
+   "decision": "fixed",
+   "reason": "Added that abrogation applies only to reports carrying a ruling, with known later date and the other conditions, never to reports of fact, which is why historical reports use the other three steps; qualified the c3 step, the Summary and the review card.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-072",
+   "severity": "medium",
+   "location": "12-03, complete worksheet",
+   "summary": "The capstone dossier reuses practised sources and does not test transfer.",
+   "decision": "fixed",
+   "reason": "Partial: added a paragraph labelling it a worked example on familiar sources that does not show transfer, stating that the final's unseen dossier is planned but not yet written (as course.yaml says), and suggesting self-practice on a 12.1 question. Not done: a new unseen dossier with full source text and model answer, which needs new verified source material and is assessment-bank authoring beyond a review edit.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-073",
+   "severity": "medium",
+   "location": "12-04, cumulative review",
+   "summary": "Review is recall; unseen bank and retakes not shown to exist.",
+   "decision": "fixed",
+   "reason": "Partial: verified course.yaml already states that no bank of items or dossiers exists and that the final is not yet offered; added to 12-04's opening that retrieval is not the whole of the course, that the unseen-dossier final is planned but unwritten, and pointed to the limits-of-evidence worked example and 12.3's transfer practice. Not done: a new unfamiliar source task with worked feedback (new source material and assessment authoring).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-074",
+   "severity": "medium",
+   "location": "Throughout, verse blocks (1.1, 2.1, 3.1, 9.2, 11.1)",
+   "summary": "Claims Arabic verses appear inline without references and are hand-entered.",
+   "decision": "rejected",
+   "reason": "Wrong in substance. A scan of all 48 English lessons finds only four Arabic runs longer than a few letters, and none is a typed verse. Verses appear only in quran: blocks (14 of them), whose Arabic the site inserts from the frozen Tanzil file with the sura:aya reference in the block; the fragments ChatGPT saw are PDF extraction of those blocks. The scope notes now state this. One lesson-side point is passed to the lead: 10-01 line 90 types the three-word Qur'anic phrase al-rasikhun fi al-'ilm in Arabic as a term gloss.",
+   "commit": null
+  },
+  {
+   "id": "QUR201-075",
+   "severity": "medium",
+   "location": "Throughout, self-study source access, exercises and feedback",
+   "summary": "Source tasks ask for exact Arabic wording the learner cannot see; some matching tests rote labels.",
+   "decision": "fixed",
+   "reason": "Partial fix in the spec. The primary_source fields and readings say which texts are shown in Arabic and which only in paraphrase. The authentic brief no longer claims prepared dossiers: until they exist, the learner builds one from the sources of lessons 2.4, 8.3, 9.4 and 5.2 and records for each source whether it was read in Arabic, in translation or in paraphrase. Lesson-side changes, such as rewording tasks that ask for 'exact wording' where only a paraphrase is shown and making later practice less guided, are listed for the lead. Aligned source extracts cannot be supplied by editing the spec.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-001",
+   "severity": "medium",
+   "location": "03-01, Four or many?; worked example; q6",
+   "summary": "Al-Maziri's distributed-transmission (tawatur) argument missing; number of complete memorisers conflated with transmitters of each passage",
+   "decision": "fixed",
+   "reason": "Added an attributed paraphrase of al-Maziri's point, as reported and discussed by Ibn Hajar (tawatur needs each part carried by many, not each transmitter to hold the whole) and a note keeping the two numbers apart; added it to the q6 model (159 words, within 100-180), a rubric line and the Summary.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-002",
+   "severity": "medium",
+   "location": "03-01, Why this matters; list from Abu 'Ubayd",
+   "summary": "Lists of those from whom a reading is transmitted treated as lists of complete memorisers before the Prophet's death",
+   "decision": "fixed",
+   "reason": "Opening now says the manuals list Companions known for reciting, teaching, a personal copy or memorisation; after the Abu 'Ubayd list added that a transmitted reading does not show complete or pre-death memorisation, Ibn Hajar's caution that some completed it after the Prophet's death, and a worksheet instruction to record per name what the evidence shows and when. A per-name table was not added: the lesson's sources do not give that for each name.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-003",
+   "severity": "high",
+   "location": "03-02, Why this matters; q2 ordering; summary; review card",
+   "summary": "Bukhari 4990's narrator alternative (board, inkpot and shoulder blade, or shoulder blade and inkpot) suppressed",
+   "decision": "fixed",
+   "reason": "Opening, Summary and review card now give both wordings; q2 step changed to 'Zayd is summoned with writing implements (the report gives alternative wording)' with the explain naming both; lawh noted as present only in the first wording (materials paragraph, c2 match, q6 model).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-004",
+   "severity": "medium",
+   "location": "03-02, Why this matters",
+   "summary": "Exception added to 4:95 called a 'correction'",
+   "decision": "fixed",
+   "reason": "Replaced with 'a further revealed qualification recorded in the same sitting', distinguishing the verse as dictated, Ibn Umm Maktum's question and the newly revealed exception, and noting the report speaks of no error; q2 explain says 'further revealed words'.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-005",
+   "severity": "medium",
+   "location": "03-03, sources, yearly review, passage, cards",
+   "summary": "'Once or twice' attributed to Muslim as a whole with the undifferentiated number 2450",
+   "decision": "fixed",
+   "reason": "Checked the museum record (passage/muslim-api-6313, arabicnumber 2450.02) and its source edition: chain Abu Kamil al-Jahdari, Abu 'Awana, Firas, al-Sha'bi, Masruq, 'A'isha. Text, compare table, c1, q3 cloze, passage cite, museum source line, Summary and card now credit the wording to Muslim no. 2450 (2) (2450b online) only, and say Muslim's other versions under 2450 were not compared.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-006",
+   "severity": "medium",
+   "location": "03-04, The scene step by step, chronology paragraph",
+   "summary": "Unsupported claim that 'Umar learned sura 25 early and the two men learned it years apart",
+   "decision": "fixed",
+   "reason": "Now says the incident is commonly placed late (Hisham's conversion at the conquest, per the biographers via Ibn Hajar), that the report gives no date or interval of instruction, that a sura's revelation date is not the date a Companion learned a particular recitation, and that 'Umar's earlier learning is an inference.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-007",
+   "severity": "medium",
+   "location": "04-03, Khuzayma's special testimony",
+   "summary": "Horse-sale account omits that Khuzayma had not witnessed the sale and testified from belief in the Prophet's truthfulness",
+   "decision": "fixed",
+   "reason": "Added an attributed paraphrase of Abu Dawud no. 3607 (he was not present; asked his basis, he cited his belief in the Prophet's truthfulness) and a note that it explains one man's special standing, not ordinary eyewitness testimony or the collection's checking procedure; review card updated.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-008",
+   "severity": "medium",
+   "location": "Lesson 6.3, radiocarbon section; exercise c2; review card",
+   "summary": "Radiocarbon said to tell 'nothing' about when the ink went on, though the skin date constrains the writing.",
+   "decision": "fixed",
+   "reason": "Added that the result does not measure the writing directly but sets an indirect limit (the writing cannot be older than the skin, by an interval judged from other evidence such as script); rewrote c2 step 3 and the review card accordingly. The range-with-probability point was already in the lesson.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-009",
+   "severity": "medium",
+   "location": "Lesson 6.4, Dating the reports; Read the source; worked example; review card",
+   "summary": "Motzki said to have studied 'all the versions' of the Zayd and Anas reports.",
+   "decision": "fixed",
+   "reason": "Now 'the versions he collected from the hadith collections and later works' / 'the versions he analysed' in the Learn text, the paraphrase, the worked example and the card, and added that a common link dates the report's circulation from that transmitter, not every later wording. Not done: a page range for his corpus, which the course has not verified and will not invent.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-010",
+   "severity": "medium",
+   "location": "Lesson 7.1, definition by time",
+   "summary": "Hijra treated as an instant; no rule for revelation during the journey.",
+   "decision": "fixed",
+   "reason": "Added Yahya ibn Sallam's convention as al-Suyuti records it in Itqan type 1 (revelation on the road before reaching Madina is Makkan), with 28:85 at al-Juhfa as the example, marked as one scholar's application of the broad definition; added a summary line, a review card and the convention to the itqan source cite.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-011",
+   "severity": "medium",
+   "location": "Lesson 7.1, Test 2",
+   "summary": "'A verse cannot be both before and after the Hijra' conflicts with repeated revelation taught in 8.3.",
+   "decision": "fixed",
+   "reason": "Test 2 now says one revelation event cannot be both before and after; where reports say a passage came down more than once (lesson 8.3), each reported event is classed on its own and the printed label follows the author's convention.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-012",
+   "severity": "high",
+   "location": "Lesson 7.4, Makkan placement 1, timeline, sources",
+   "summary": "96:1-5 attributed to Bukhari no. 3, which quotes only 96:1-3 (lesson 2.2).",
+   "decision": "fixed",
+   "reason": "Placement 1 and the timeline label now give 96:1-3 in no. 3 and 96:1-5 in the parallel version no. 4953, matching lesson 2.2; no. 4953 added to the bukhari source cite. The pre-test match cites no. 3 only for 'the first words at Hira'', which is correct, so it is unchanged.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-013",
+   "severity": "medium",
+   "location": "Lesson 7.4, placement 6, timeline, worked example",
+   "summary": "The 616 marker for 30:2-4 may read as an attested year though it rests on a disputed identification.",
+   "decision": "fixed",
+   "reason": "Placement 6 now separates Makkan (firm) from 'after about 614' (probable, on the condition of the commentators' identification), and says no report gives a year. The timeline label marks 616 as an illustrative point inside a band, with a note under the timeline. The worked example now states the conditional band (after about 614 and before the Hijra) and keeps the Makkan classification apart from it. No new historical sources were added: the lesson already cites SIR101's timeline and al-Tirmidhi.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-014",
+   "severity": "high",
+   "location": "Lesson 8.3, steps; compare table; worked example step 4; summary",
+   "summary": "Step 1 lets an explicit but unreliable report beat a reliable non-explicit one.",
+   "decision": "fixed",
+   "reason": "Added a prior condition: record each chain's standing by named critics first; the steps compare reports of acceptable standing, and an explicit weak report does not win by being explicit (otherwise the cause is left open or stated with its weakness). Step 1 and the table row are qualified, and worked-example step 4 now uses R3 (explicit, weakened by al-Tirmidhi) against R1 (soundest, non-explicit) as the counterexample. Summary updated.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-015",
+   "severity": "medium",
+   "location": "Lesson 8.3, step 5; Careful box; compare table; summary; common mistakes",
+   "summary": "Repeated revelation reads as proven just because two reports conflict.",
+   "decision": "fixed",
+   "reason": "Step 5 now says repeated revelation is a reconciliation the scholars propose, not a further report, recorded as its holders' proposal, and that suspending judgment and leaving the occasion open is the other course (lesson 12.2, which already treats it as an attributed combination and lists suspension). Table, Careful box, summary and common mistake updated to match.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-016",
+   "severity": "medium",
+   "location": "Lesson 8.4, Why this matters; argument 2; exercise c2; Read the source",
+   "summary": "Lesson says the zihar verses had come down about Aws and Salama came later, which Salama's report does not show.",
+   "decision": "fixed",
+   "reason": "Removed 'had come down' and 'Salama came later'. The text now says the occasion reports name Aws and Khawla, Salama's report shows the steps applied to another named man, and the report does not date his case against Aws's. Added that last point to 'What they do not establish'.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-017",
+   "severity": "high",
+   "location": "Lesson 9.2, Kind 3, both lifted",
+   "summary": "The Bi'r Ma'una words, which carried no ruling, are given as a second example of 'both lifted'.",
+   "decision": "fixed",
+   "reason": "Moved the report out of Kind 3 into a separate paragraph, 'A report that sits outside the three kinds': a reported lifting of the recitation of a statement, which is not a case of kind 3 because no ruling was lifted or kept. The table, exercises and summary never listed it under kind 3, so they needed no change.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-018",
+   "severity": "medium",
+   "location": "Lesson 9.3, Why the lists shrink; exercise feedback",
+   "summary": "The lesson claims the lists shrink 'not because later authors found new reports' for every author.",
+   "decision": "fixed",
+   "reason": "Now says authors also differ in the reports they accept and in how they read the chronology, and that a narrower definition is the main cause in the lists studied, with Shah Wali Allah's five as the shown case of reconciliation. The exercise feedback is limited to that author and notes that other authors' counts can differ by the reports they accept. The item stays keyed Inaccurate.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-019",
+   "severity": "medium",
+   "location": "10-03, opinions on the opening letters; worked example step 5; common mistakes",
+   "summary": "The 'secret of God' view was said to exclude all other views, without separating exact meaning from function.",
+   "decision": "fixed",
+   "reason": "The lesson now compares the claims at the same level. The secret view conflicts with decoding the exact meaning, such as 'I am God, I know' or names of God, but not necessarily with observations about function, such as pointing to the challenge. The worked classification and the common-mistake line were updated to match.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-020",
+   "severity": "high",
+   "location": "11-01, Why this matters; separate specifiers; key idea; Read the source; common mistakes; review card",
+   "summary": "The paraphrase of 65:4 left out the clause on those who have not menstruated, and the lesson drew a legal conclusion in its own voice.",
+   "decision": "fixed",
+   "reason": "All three groups of 65:4 are now given wherever the verse is paraphrased: past menstruation, not having menstruated (Pickthall: 'those who have it not') and pregnant. The note in the passage block and the review card were updated too. The conclusion is now framed as 'in the manuals' reading', and the question of who falls in each class is left to the commentaries and the law courses.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-021",
+   "severity": "medium",
+   "location": "11-01, 46:25 example; c4 item; q4 feedback; summary; review card",
+   "summary": "'Save their dwellings' was treated as a direct exception to 'destroying all things'.",
+   "decision": "fixed",
+   "reason": "The two clauses are now given separately. The lesson explains that the exception belongs grammatically to 'naught could be seen' and that the reach of 'all things' is limited by the next clause and by context, which is a separate specifier, not a connected exception. The c4 item, the summary and the review card were reworded to match.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-022",
+   "severity": "high",
+   "location": "11-01, Your turn q4, last item",
+   "summary": "'Can be done by the Sunna' was keyed 'Specification only', which is false when stated without qualification.",
+   "decision": "fixed",
+   "reason": "The item now reads 'A report of the Sunna narrows a general Qur'anic wording, as Usama's report narrows 4:11', keyed Specification only. The explanation adds that the Sunna also abrogates the Sunna, and that whether a Sunna proof may abrogate a Qur'anic ruling divides the schools (al-Shafi'i denies it; many Hanafi and Maliki theorists allow it for a certain Sunna, as lesson 9.2 says).",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-023",
+   "severity": "medium",
+   "location": "11-04, why connection can be asked; q2 feedback",
+   "summary": "Companion arrangement of the suras was said to make any link between suras 'one they saw, not one revealed'.",
+   "decision": "fixed",
+   "reason": "The lesson now says that Companion arrangement weakens a claim that adjacency was prophetically prescribed. It does not decide whether a thematic relation is present in the revealed passages. Proposed links are marked as an exegete's interpretation, and no intention is attributed to the arrangers. The q2 explanation was updated to match.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-024",
+   "severity": "medium",
+   "location": "12-02, writing the conclusion; q5 rubric and model; summary; review card; common mistakes",
+   "summary": "Naming an authority was enough to place a claim at 'probable', without a stated ground.",
+   "decision": "fixed",
+   "reason": "Added a test: every probable sentence states its ground. The ground is the explicit wording of a report, a named grading, convergent independent sources, or an argued preference. Where none is in the dossier, the sentence says 'reported preference; evidential basis not established in this dossier'. The example, the q5 rubric and model, the summary, the card and the common mistake were updated. No learner grading is introduced.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-025",
+   "severity": "high",
+   "location": "12-03, S6 passage and commentary; Step 4; worked example step 3; summary; review card; q2 feedback",
+   "summary": "Ibn Hajar's qualified discussion of nos. 5003/5004 was turned into an unconditional 'al-Bukhari did not prefer one; both chains meet his conditions'.",
+   "decision": "fixed",
+   "reason": "Partial fix. The S6 paraphrase now keeps the opinions Ibn Hajar reports (al-Isma'ili, al-Bayhaqi, al-Dawudi) apart from his own possibilities, which are now worded as things he considers, not a verdict that the reports stand equal. It notes that no. 5004 runs through 'Abd Allah ibn al-Muthanna, whom Ibn Hajar's Taqrib calls truthful but making many errors (Taqrib added as a source), and says the paraphrase covers only part of the discussion. The card that taught 'al-Bukhari did not prefer one' was rewritten. Not done: rebuilding S6 word for word from Fath al-Bari, because the text could not be checked here (web fetches failed). The full wording should be checked against an edition.",
+   "commit": "90be45aebe1"
+  },
+  {
+   "id": "QUR201-R2-026",
+   "severity": "medium",
+   "location": "12-04, Read the source on al-Bukhari no. 4993: What it says; Module 7 use; What it establishes",
+   "summary": "'A'isha's statement on 54:46 was described as a memory of hearing the verse revealed.",
+   "decision": "fixed",
+   "reason": "The lesson now calls it her recollection of the period when the verse was revealed (at Makka, while she was a girl at play). It says her words do not claim that she was present at the revelation or heard it. The Module 7 use now says that sama'i, 'by hearing', names transmission, not eyewitness hearing. No exercise key in 12-04 depended on the old wording.",
+   "commit": "90be45aebe1"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
