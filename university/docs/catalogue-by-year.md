@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 44 written · requires FIQ201
+core · 80 hours · 48 lessons, 48 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
@@ -433,7 +433,7 @@ For four years you have been taught. This course turns you round to face the oth
 
 #### ETH401: Contemporary ethical questions and professional boundaries
 
-core · 80 hours · 48 lessons, 24 written · requires ETH101, USL302
+core · 80 hours · 48 lessons, 28 written · requires ETH101, USL302
 
 *What named scholars and bodies have said on questions of medicine, environment, technology and money, and where teaching about those positions ends and advice begins.*
 
@@ -499,7 +499,7 @@ The core fiqh courses met a first primer from each school. This course goes deep
 
 #### HSP410: Collection methods: how the hadith compilers worked
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 0 written · requires HAD202, HAD401
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 4 written · requires HAD202, HAD401
 
 *The method of each great compiler, read from his own preface, letter or chapter headings and from the scholars who studied him.*
 
@@ -603,7 +603,7 @@ HIS202 showed you that trade and learning tied the medieval Muslim world togethe
 
 #### CSP511: Histories of institutions and gender: endowments, courts, households and the people in the records
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 20 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 28 written · requires HIS301, RES401, CSP410
 
 *How endowments, courts, colleges, lodges and households worked, and what biographical dictionaries, deeds and court records show about the women and men who used them.*
 
@@ -841,7 +841,7 @@ This is the last course of the Manuscripts and digital heritage track and it car
 
 #### QSP512: Advanced comparative commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 40 written · requires QUR401, QSP410, QSP510, QSP511
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 written · requires QUR401, QSP410, QSP510, QSP511
 
 *Set the commentators side by side on one passage, account for every difference, and write the track's dossier.*
 
