@@ -1,0 +1,105 @@
+label:
+  ar: غاي إيتون
+  en: Gai Eaton
+  ur: گائی ایٹن
+  es: Gai Eaton
+  fr: Gai Eaton
+  tr: Gai Eaton
+  id: Gai Eaton
+summary:
+  ar: كاتب ودبلوماسي بريطاني، وُلد في سويسرا لأسرة إنجليزية ربّته على اللاأدرية. قاده البحث عن المعنى
+    عبر كتب كوماراسوامي وغينون إلى الإسلام سنة 1951 فاتخذ اسم حسن عبد الحكيم، وصار من أبرز أصوات الإسلام
+    في بريطانيا بكتبه مثل «الإسلام ومصير الإنسان».
+  en: British writer and diplomat, born in Switzerland to an English family that raised him as an agnostic.
+    His search for meaning through the writings of Coomaraswamy and Guénon led him to Islam in 1951, when
+    he took the name Hasan Abd al-Hakim; his books, among them Islam and the Destiny of Man, made him
+    one of the most respected Muslim voices in Britain.
+  ur: برطانوی مصنف اور سفارتکار، سوئٹزرلینڈ میں ایک انگریز گھرانے میں پیدا ہوئے جہاں انہیں لاادریت پر
+    پالا گیا۔ معنی کی تلاش انہیں 1951 میں اسلام تک لے آئی اور انہوں نے حسن عبدالحکیم کا نام اختیار کیا؛
+    ان کی کتابوں نے انہیں برطانیہ کے معتبر مسلم آوازوں میں سے ایک بنا دیا۔
+  es: Escritor y diplomático británico, nacido en Suiza en una familia inglesa que lo educó como agnóstico.
+    Su búsqueda de sentido lo llevó al islam en 1951, cuando tomó el nombre de Hasan Abd al-Hakim; sus
+    libros lo convirtieron en una de las voces musulmanas más respetadas de Gran Bretaña.
+  fr: Écrivain et diplomate britannique, né en Suisse dans une famille anglaise qui l’éleva comme agnostique.
+    Sa quête de sens le mena à l’islam en 1951, où il prit le nom de Hasan Abd al-Hakim ; ses livres firent
+    de lui l’une des voix musulmanes les plus respectées de Grande-Bretagne.
+  tr: İsviçre’de İngiliz bir ailede doğan ve agnostik yetiştirilen İngiliz yazar ve diplomat. Anlam arayışı
+    onu 1951’de İslam’a ulaştırdı ve Hasan Abdülhakim adını aldı; kitapları onu Britanya’nın en saygın
+    Müslüman seslerinden biri yaptı.
+  id: Penulis dan diplomat Inggris, lahir di Swiss dalam keluarga Inggris yang membesarkannya sebagai
+    agnostik. Pencarian makna membawanya kepada Islam pada 1951, ketika ia mengambil nama Hasan Abd al-Hakim;
+    buku-bukunya menjadikannya salah satu suara Muslim paling dihormati di Inggris.
+names:
+- value: Charles Le Gai Eaton
+  kind: full
+- value: Hasan Abd al-Hakim
+  kind: full
+- value: غاي إيتون
+  kind: full
+  lang: ar
+gender: male
+roles:
+- writer
+- diplomat
+wings:
+- people
+regions:
+- andalus-europe
+themes:
+- converts-and-leavers
+- spirituality-and-sufism
+- muslim-minorities-under-non-muslim-rule
+born:
+  edtf: '1921'
+  calendar: gregorian
+  precision: year
+  status: historical
+  sources:
+  - source/guardian-gai-eaton-obituary-2010
+died:
+  edtf: '2010-02-26'
+  calendar: gregorian
+  precision: day
+  status: historical
+  note: The Muslim Council of Britain condolence cited in coverage records his death on Friday 26 February
+    2010; the Times and Guardian obituaries followed in April.
+  sources:
+  - source/guardian-gai-eaton-obituary-2010
+  - source/times-gai-eaton-obituary-2010
+story_roles:
+- role: convert
+  start:
+    edtf: '1951'
+    calendar: gregorian
+    precision: year
+    status: historical
+  note: The Times obituary states that his quest led him to embrace Islam in 1951, when he was given the
+    Muslim name Hasan.
+  sources:
+  - source/times-gai-eaton-obituary-2010
+  - source/guardian-gai-eaton-obituary-2010
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion in 1951 and his discipleship to Frithjof Schuon in the Shadhili order are documented,
+    but no legal school is named for him in the cited obituaries.
+  sources:
+  - source/times-gai-eaton-obituary-2010
+sources:
+- source/guardian-gai-eaton-obituary-2010
+- source/times-gai-eaton-obituary-2010
+provenance:
+  layer: own-research
+  source: Research continued from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited
+    publisher, reference or institutional pages read through search extracts on 10 December 2026. The
+    person was selected as a documented convert absent from the graph; slug and alias checks against origin/main
+    found no existing record.
+  generated_by: Devin
+  model: swe-2.1-medium
+  run: dukhul-converts-batch-3
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin
+id: person/gai-eaton
+class: person
