@@ -273,6 +273,11 @@ scope_notes:
     life as people lived it belongs to CSP511. A learner facing a real family matter should go to a qualified
     scholar and the competent authorities, and anyone at risk of harm should seek help at once.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/FIQ302/review-log.json"

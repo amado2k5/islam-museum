@@ -462,6 +462,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "FIQ302",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/FIQ302/review-log.json",
+   "review_file": "reviews/FIQ302/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 39,
+     "medium": 94,
+     "low": 10
+    },
+    "total": 143,
+    "by_decision": {
+     "fixed": 143,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
