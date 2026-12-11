@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 16 written · requires FIQ201
+core · 80 hours · 48 lessons, 20 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
@@ -299,7 +299,7 @@ core · 80 hours · 48 lessons, 48 written · requires QUR202, ARB202
 
 *Close reading in Arabic of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi on set passages, telling each commentator's argument apart.*
 
-This is a reading seminar. Until now you have read about commentary and read the short Jalalayn. Now you read four of the great commentaries themselves, in Arabic, on set passages. You first learn how a commentary page works: lemma and comment, the formulas that introduce a report or a disagreement, and how to find a verse in a work of many volumes. Then each commentator is taken in turn, first his method from his own introduction, then a close reading. Al-Tabari is read on the opening sura and the first verse of al-Baqara; Ibn Kathir on verses of the same two suras and on Qur'an 2:67 to 2:73, where he handles Israelite reports; al-Qurtubi on the fasting verses, Qur'an 2:183 to 2:185, in his format of numbered questions; al-Baydawi on the opening sura and two short suras, where a whole discussion is compressed into a line. From these readings you build a typology of interpretive arguments, and you end by setting the four side by side on one passage. The verses are shown on the site from its fixed copy. You report what each commentator argues and how. You add no interpretation of your own.
+This is a reading seminar. Until now you have read about commentary and read the short Jalalayn. Now you read four of the great commentaries themselves, in Arabic, on set passages. You first learn how a commentary page works: lemma and comment, the formulas that introduce a report or a disagreement, and how to find a verse in a work of many volumes. Then each commentator is taken in turn, first his method from his own introduction, then a close reading. Al-Tabari is read on the opening sura and the first verse of al-Baqara; Ibn Kathir on verses of the same two suras and on Qur'an 2:67 to 2:73, where he handles Israelite reports; al-Qurtubi on the fasting verses, Qur'an 2:183 to 2:185, in his format of numbered questions; al-Baydawi on the opening sura and two short suras, where a whole discussion is compressed into a line. From these readings you build a typology of interpretive arguments, and you end by setting the four side by side on one passage. The verses are shown on the site and cited by number. The lessons outline each treatment; you read the Arabic in an edition or a free digital transcription. Background is recalled in the lessons; every task can be done alone. You report what each commentator argues and how, adding no interpretation of your own.
 
 #### USL301: Usul al-fiqh I: sources and interpretive principles
 
@@ -345,7 +345,7 @@ This course studies what the scientists of Islamic civilization did, by doing so
 
 #### SOC301: Muslim societies, sociology and diaspora studies
 
-core · 80 hours · 48 lessons, 32 written · requires HIS202, SKL101
+core · 80 hours · 48 lessons, 44 written · requires HIS202, SKL101
 
 *Ibn Khaldun, the tools of sociology, and the craft of reading censuses and surveys about Muslim communities, with description kept apart from prescription.*
 
@@ -425,7 +425,7 @@ This is a course in history and description. It asks how Muslim societies though
 
 #### EDU401: Islamic education, pedagogy and communication
 
-core · 80 hours · 48 lessons, 28 written · requires SKL101, ETH101
+core · 80 hours · 48 lessons, 32 written · requires SKL101, ETH101
 
 *How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources.*
 
@@ -595,7 +595,7 @@ This course reads works that every educated reader of Arabic was once expected t
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 32 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 36 written · requires HIS301, RES401, CSP410
 
 *How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.*
 
@@ -699,7 +699,7 @@ A verse-by-verse commentary follows the order of the written copy. Thematic inte
 
 #### QSP511: Arabic rhetoric in tafsir
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 16 written · requires ARB301, QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 24 written · requires ARB301, QUR401, QSP410
 
 *How the commentators use the sciences of meanings, expression and embellishment, read in the Kashshaf, its glosses and their heirs.*
 
