@@ -98,9 +98,9 @@ jobs:
               # The trust root lives outside the repository, so the build reads it from the runner's own temporary folder.
               trust="$RUNNER_TEMP/oie-trust.yaml"
               printf '%s' "$OIE_TRUST_YAML" > "$trust"
-              npm run build -- --target release --trust "$trust"
+              npm run build:release -- --trust "$trust"
             else
-              npm run build -- --target release --trust "$RUNNER_TEMP/no-trust-root.yaml"
+              npm run build:release -- --trust "$RUNNER_TEMP/no-trust-root.yaml"
             fi
             echo "BUILT=release" >> "$GITHUB_ENV"
           else
