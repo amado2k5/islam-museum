@@ -291,7 +291,7 @@ core · 80 hours · 48 lessons, 48 written · requires HIS202
 
 *How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.*
 
-HIS201 and HIS202 told the history of states and societies. This course tells the history of knowledge inside them: who taught whom, from which books, in which buildings, paid for by whom, and how a text written in one city came to be studied in another three centuries later. You begin with the sources themselves, an entry in a biographical dictionary and a page of Ibn al-Nadim's Fihrist, read in Arabic. You then follow the story in order: teaching by audition, the coming of paper and the book trade; the translation of Greek, Syriac, Persian and Indian learning into Arabic, and what historians now say about the House of Wisdom; the classification of the sciences; the formation of the schools of law and theology as bodies that reproduce themselves; the madrasa and the endowment; libraries and their catalogues; the licence and the audition certificate; the culture of commentary; the passage of Arabic learning into Latin and Hebrew; and the arrival of print. Throughout you record each link between a person, a work, a place and an institution with its evidence and its degree of certainty. The course ends with a small knowledge graph of your own.
+HIS201 and HIS202 told the history of states and societies. This course tells the history of knowledge inside them: who taught whom, from which books, in which buildings, paid for by whom, and how a text written in one city came to be studied in another three centuries later. You begin with the sources themselves: a short entry composed for practice in Arabic in the manner of a biographical dictionary, then the real entry in Ibn Khallikan, and Ibn al-Nadim's own statement of the purpose of his Fihrist, given in English summary. You then follow the story in order: teaching by audition, the coming of paper and the book trade; the translation of Greek, Syriac, Persian and Indian learning into Arabic, and what historians now say about the House of Wisdom; the classification of the sciences; the formation of the schools of law and theology as bodies that reproduce themselves; the madrasa and the endowment; libraries and their catalogues; the licence and the audition certificate; the culture of commentary; the passage of Arabic learning into Latin and Hebrew; and the arrival of print. Throughout you record each link between a person, a work, a place and an institution with its evidence and its degree of certainty. The course ends with a small knowledge graph of your own.
 
 #### QUR301: Tafsir seminar I: selected classical texts
 
@@ -425,7 +425,7 @@ This is a course in history and description. It asks how Muslim societies though
 
 #### EDU401: Islamic education, pedagogy and communication
 
-core · 80 hours · 48 lessons, 8 written · requires SKL101, ETH101
+core · 80 hours · 48 lessons, 12 written · requires SKL101, ETH101
 
 *How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources.*
 
