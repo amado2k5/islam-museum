@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- University: FIQ202 module 2 (four lessons): the law of Madina from the seven jurists to their heirs, Kufa from Ibn Mas'ud to Hammad, the jurists of Makka, Basra, Syria and Egypt, and a seminar on the people of hadith and the people of opinion. AI drafts, unreviewed.
 - University: FIQ202 opens with module 1 (four lessons): what a school of law is, the jurists among the Companions and their cities, how the Companions reasoned and where they differed, and Shah Wali Allah's account of the first differences. AI drafts, unreviewed.
 - University, CSP510 (Networks and mobility) module 3, four lessons on the travel account as a genre: what a rihla is and how it was made; reading Ibn Jubayr; Ibn Battuta, his editor Ibn Juzayy and the borrowed passages, with the debate over the doubted journeys attributed to named scholars; and a lab weighing how much a sentence of a rihla can carry. Written in full; review by AI is pending.
 - SOC301 module 1, description and prescription: four lessons on sorting sentences about the 2021 census table of England and Wales into descriptive, explanatory, predictive and normative (with Hume on is and ought), the difference between what the sources teach and what people do, the three ways a data source counts Muslims, and a workshop on finding and attributing hidden judgements. Written in full; review by a subject specialist is pending.
