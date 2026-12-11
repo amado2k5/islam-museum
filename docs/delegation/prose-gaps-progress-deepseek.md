@@ -390,3 +390,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **10 Dec 2026, packet `deepseek-work-125` (4 event pages).** Moldavia, Croatia, Thrace and Libya.
 - **10 Dec 2026, packet `deepseek-work-126` (4 event pages).** Mesopotamia, the Nile-Ethiopian border, the Konkan and Asturias.
 - **10 Dec 2026, packet `deepseek-work-127` (4 event pages).** The Hauran, Cilicia, northern Arabia and Moldavia.
+- **10 Dec 2026, packet `deepseek-work-128` (4 event pages).** The Byzantine frontier and al-Andalus.
