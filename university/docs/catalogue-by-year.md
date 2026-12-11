@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 44 written · requires FIQ201
+core · 80 hours · 48 lessons, 48 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
