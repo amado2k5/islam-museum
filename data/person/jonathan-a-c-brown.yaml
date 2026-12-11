@@ -48,6 +48,8 @@ sources:
   - source/wikipedia-brown-en
   - source/wikidata-brown
   - source/brown-shariah-homosexuality-imanwire-2016
+  - source/egyptian-gazette-jonathan-brown-2011
+  - source/aboutislam-jonathan-brown-2018
   - source/wikidata
 external_ids:
   wikidata: Q6272384
@@ -58,3 +60,9 @@ provenance:
   generated_by: "Muse (Muse Spark 1.3)"
   run: century-additions-141
 status: { review: published, generated_by: "Muse (Muse Spark 1.3)" }
+aliases: [person/jonathan-brown]
+story_roles:
+  - role: convert
+    start: { edtf: "1997", calendar: gregorian, precision: year, status: historical }
+    note: "Raised Episcopalian — his father holds a university degree in theology — he converted to Islam in 1997 at the age of nineteen while a student at Georgetown University, as the record’s existing summary, faith block and prose already document. His own published testimony tells of a strict but not fanatical home and a conviction built up bit by bit rather than a single decisive proof."
+    sources: [source/egyptian-gazette-jonathan-brown-2011, source/aboutislam-jonathan-brown-2018]
