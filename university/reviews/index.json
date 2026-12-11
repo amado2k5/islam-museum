@@ -294,6 +294,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "HAD201",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/HAD201/review-log.json",
+   "review_file": "reviews/HAD201/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 11,
+     "medium": 79,
+     "low": 5
+    },
+    "total": 95,
+    "by_decision": {
+     "fixed": 94,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
