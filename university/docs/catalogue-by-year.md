@@ -699,7 +699,7 @@ A verse-by-verse commentary follows the order of the written copy. Thematic inte
 
 #### QSP511: Arabic rhetoric in tafsir
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 32 written · requires ARB301, QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 36 written · requires ARB301, QUR401, QSP410
 
 *How the commentators use the sciences of meanings, expression and embellishment, read in the Kashshaf, its glosses and their heirs.*
 
