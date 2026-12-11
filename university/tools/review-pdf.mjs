@@ -76,7 +76,7 @@ const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>
 fs.mkdirSync(out, { recursive: true });
 const htmlFile = path.join(out, `${code}-review.html`), pdfFile = path.join(out, `${code}-review.pdf`);
 fs.writeFileSync(htmlFile, html);
-const browsers = ["C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Google/Chrome/Application/chrome.exe", "/usr/bin/google-chrome", "/usr/bin/chromium"];
+const browsers = ["C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Google/Chrome/Application/chrome.exe", "/usr/bin/google-chrome", "/usr/bin/chromium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"];
 const exe = browsers.find((b) => fs.existsSync(b));
 if (!exe) { console.log(`wrote ${htmlFile}; no Edge or Chrome found to print the PDF`); process.exit(0); }
 execFileSync(exe, ["--headless", "--disable-gpu", "--no-pdf-header-footer", `--print-to-pdf=${pdfFile}`, "file:///" + htmlFile.replace(/\\/g, "/")], { stdio: "ignore", timeout: 300000 });

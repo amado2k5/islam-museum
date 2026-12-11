@@ -97,6 +97,11 @@ root are unchanged for anything a human reviewer may approve later.
 by Claude (AI) and released without human review, that no scholar has reviewed it, and that the programme is not
 accredited and grants no degree, credit or licence. No reviewer name appears, because none reviewed it.
 
+**Amended 11 December 2026, at the founder's written instruction in chat.** For the Year 2 and later review run,
+Devin (SWE-2.1 Medium) may perform the check, fix and sign-off role. Every course record, log and page must name
+the AI that actually revised and signed it off. Claude-attributed records remain unchanged because Claude did that
+work; no other part of this decision changes.
+
 **Scope.** The English text only. Translations follow in a later stage and stay machine drafts.
 
 **Open for the founder.** `.github/workflows/university-deploy-env.yml` still asks for the `OIE_TRUST_SHA256`
