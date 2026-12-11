@@ -1,0 +1,1334 @@
+{
+ "course": "USL301",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 362,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T01:41:00Z",
+  "chat_ended": "2026-12-11T01:54:13Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (83 findings): ChatGPT reported extracting all 362 pages, called it a substantive first-pass audit rather than an exhaustive certification, read the specification and modules 1-3 most closely and modules 4 onwards selectively. Round 2 (55 findings, ids USL301-R2-*): a second pass over lessons 4.1-12.4 at our request, excluding defects already reported. Model not shown in the interface.",
+  "review_file": "reviews/USL301/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/USL301/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 1,
+   "high": 40,
+   "medium": 91,
+   "low": 6
+  },
+  "total": 138,
+  "by_decision": {
+   "fixed": 138,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "USL301-001",
+   "severity": "high",
+   "location": "Spec; all lessons",
+   "summary": "The specification promises the whole Waraqat in Arabic with vowelling, al-Mahalli alongside, and an Arabic Risala and Bidaya reading.",
+   "decision": "fixed",
+   "reason": "Partial. The course description, primary-source fields and reading note now say plainly that the classical texts are given in English summary with key Arabic terms and that a vowelled Arabic text is planned; no Arabic text was added.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-002",
+   "severity": "high",
+   "location": "Spec; all lessons, worked examples",
+   "summary": "Repeated p.",
+   "decision": "fixed",
+   "reason": "Partial. Every blank page, paragraph, chapter and number field was removed from the worked Attribute steps, which now name book and section only and tell the learner to add the edition and page they used; no page numbers were invented.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-003",
+   "severity": "medium",
+   "location": "Spec; glossary",
+   "summary": "The English definitions omit the Waraqat qualification على سبيل الوجوب and the English wording 'from one of lower rank' can reverse speaker and addressee.",
+   "decision": "fixed",
+   "reason": "Glossary amr and nahy now give the full Waraqat definition (speech, from higher to lower, by way of obligation) and the general term is labelled as the Waraqat formulation.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-004",
+   "severity": "medium",
+   "location": "Spec; assessment",
+   "summary": "The authentic task requires every step to cite Ibn Rushd and a school manual; the third rubric level allows Ibn Rushd OR a school manual.",
+   "decision": "fixed",
+   "reason": "The rubric level for attribution now requires each school's steps to draw on Ibn Rushd and at least one school manual, matching the assignment.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-005",
+   "severity": "medium",
+   "location": "Spec; assessment; 12.4",
+   "summary": "The blueprint promises unseen texts, variant attempts and feedback, but this PDF contains only source blocks for lessons, not the item pool or assessment implementation.",
+   "decision": "fixed",
+   "reason": "Partial. The assessment text now says the item bank and the bank of unseen texts are planned and that repeated attempts may show the same items; 12.4 and the practice sets serve meanwhile.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-006",
+   "severity": "medium",
+   "location": "Spec; all modules",
+   "summary": "Several core reading tasks assume learners possess specific printed books; the bibliography gives access labels without precise links or edition details for most classical texts.",
+   "decision": "fixed",
+   "reason": "Partial. The description states that every exercise can be done from the lessons alone and library books are for going further; access to the books themselves is not something the course text can change.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-007",
+   "severity": "high",
+   "location": "Module/lesson 1.1; 5.4; 12.3",
+   "summary": "The formula 'woman who is not a close relative' is not equivalent to a legally marriageable person; it omits skin contact, age and other school qualifications and may obscure that a spouse is included.",
+   "decision": "fixed",
+   "reason": "The Shafi'i rule is now stated in 1.1, 5.4 and 12.3 as skin-to-skin touching between a man and a woman outside the mahram relation, a wife included, with the school's conditions (young child, hair, nails); the Maliki rule is pleasure intended or experienced.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-008",
+   "severity": "medium",
+   "location": "Module/lesson 1.1; 5.4; 12.3",
+   "summary": "The head-wiping and touching discussions reduce the dispute to a binary reading; even 1.1 admits reports are involved, and 3.2 alternates 'extra' with 'attachment'.",
+   "decision": "fixed",
+   "reason": "1.1 now adds the forelock report used by the Hanafis and the ilsaq reading of bi-, and says the lesson simplifies and lesson 3.2 returns to the question.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-009",
+   "severity": "low",
+   "location": "Module/lesson 1.1; worked example",
+   "summary": "Step 6 assigns literal and figurative to module 7, which actually covers general/specific and unqualified/qualified.",
+   "decision": "fixed",
+   "reason": "The worked step now points to lesson 5.4 for literal and figurative reading.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-010",
+   "severity": "medium",
+   "location": "Module/lesson 1.2; q3 and model",
+   "summary": "The match answer includes analogy as a proof in the second pole, although the Mustasfa treats analogy as a method of deriving rulings in the third pole; the second pole is the Book, Sunna, consensus and rational proof/presumption of continuity.",
+   "decision": "fixed",
+   "reason": "1.2 now places the Book, Sunna, consensus and istishab in the second pole and analogy in the third, as al-Ghazali arranges them; the q3 pairs were corrected.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-011",
+   "severity": "low",
+   "location": "Module/lesson 1.3; timeline",
+   "summary": "Abu Ya'la (458 AH) appears before Ibn Hazm (456 AH) in a timeline.",
+   "decision": "fixed",
+   "reason": "Timeline order corrected: Ibn Hazm before Abu Ya'la.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-012",
+   "severity": "medium",
+   "location": "Module/lesson 1.3; combined method",
+   "summary": "The lesson and c1 unequivocally classify al-Subki's work as the combined Hanafi/mutakallimun method; it is normally situated in the later Shafi'i/mutakallimun synthesis, and collecting opinions is not the same as combining both methodological traditions.",
+   "decision": "fixed",
+   "reason": "1.3 now gives Ibn al-Sa'ati's Badi' al-nizam, Sadr al-Shari'a and al-Tahrir as combined-method works and notes that the classification of Jam' al-jawami' is disputed; the c1 pair was changed.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-013",
+   "severity": "low",
+   "location": "Module/lesson 1.4; chapter map, q7",
+   "summary": "Both lesson and model assign the order of proofs to module 8, whereas 12.1 is specifically devoted to it.",
+   "decision": "fixed",
+   "reason": "The chapter map and the q5 model now follow the order of proofs used in lesson 12.1.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-014",
+   "severity": "medium",
+   "location": "Module/lesson 1.4; c2/q4",
+   "summary": "The text says analogy usually yields zann, but q4 labels 'concluding a ruling by analogy' acquired knowledge without qualification.",
+   "decision": "fixed",
+   "reason": "The q4 prompt and the analogy item now separate necessary versus acquired knowledge from certainty versus probability.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-015",
+   "severity": "critical",
+   "location": "Module/lesson 2.1; table, q4, q7",
+   "summary": "The lesson repeatedly states that denial of a Hanafi fard is disbelief.",
+   "decision": "fixed",
+   "reason": "Critical finding fixed with care. The fard and wajib rows now say \"binds in belief and in practice\" and \"binds in practice, not in belief\"; the \"denial\" bullet was replaced by one saying the Manar doctrine concerns the class of proof, that the jurists tie any judgement to deliberate rejection of what is known of the religion by necessity, with conditions and impediments (ignorance, plausible interpretation, recent entry into Islam), that judging individuals belongs to qualified judges and scholars, and that the course applies it to no one. The q4, q6 and q7 models and the summary were brought into line, and 9.1 was hedged the same way.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-016",
+   "severity": "high",
+   "location": "Module/lesson 2.1; classification table",
+   "summary": "Leaving a garden unwatered is classified as 'no value: not an act of law'.",
+   "decision": "fixed",
+   "reason": "The invented garden-of-omission row was removed; the table now gives ten acts drawn from fiqh.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-017",
+   "severity": "medium",
+   "location": "Module/lesson 2.1; other names, q6",
+   "summary": "Halal may include obligatory, recommended and permissible acts; treating it as identical to the neutral category blurs technical scope.",
+   "decision": "fixed",
+   "reason": "2.1 now separates the broad sense of halal (all that is not haram) from the narrow sense equal to mubah.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-018",
+   "severity": "medium",
+   "location": "Module/lesson 2.1; table",
+   "summary": "The sevenfold chart folds sunna and mandub together and says denial of fard is automatic disbelief.",
+   "decision": "fixed",
+   "reason": "The table is labelled a teaching summary; it notes that some Hanafi works list eight or more grades and that the wording for haram and makruh tahriman varies.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-019",
+   "severity": "medium",
+   "location": "Module/lesson 2.1; outcomes, table, exercise",
+   "summary": "The displayed comparative table has six rows including one invalid no-value example, and the keyed Hanafi exercise covers four acts, not ten comparative examples.",
+   "decision": "fixed",
+   "reason": "The table now carries ten acts (wine, Ramadan, zakat al-fitr, the Id prayer, excess water in ablution and others), so the ten-act objective is met; q4 items changed.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-020",
+   "severity": "medium",
+   "location": "Module/lesson 2.2; choices",
+   "summary": "The claim that the Mu'tazilis hold all alternatives obligatory with performance of one releasing the rest is too broad; named theologians and transmitted variants are not supplied.",
+   "decision": "fixed",
+   "reason": "The attribution now reads \"some Mu'tazili theologians\" and notes that the difference may be verbal.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-021",
+   "severity": "low",
+   "location": "Module/lesson 2.2; time terms",
+   "summary": "Repetition within the time is described solely as correcting a defective first act, excluding repetitions for a recognized additional merit in some definitions.",
+   "decision": "fixed",
+   "reason": "I'ada is now defined in its wider sense, repeating an act within its time for a defect or to perfect it.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-022",
+   "severity": "high",
+   "location": "Module/lesson 2.3; cause table and model",
+   "summary": "The table states that presence of a cause entails presence of the ruling unconditionally, yet the lesson itself shows impediments and missing conditions.",
+   "decision": "fixed",
+   "reason": "The definition of sabab now carries the \"in itself\" (li-dhatihi) qualification with an explanatory paragraph, and the worked example separates conditions of obligation from conditions of validity.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-023",
+   "severity": "high",
+   "location": "Module/lesson 2.3; zakat examples",
+   "summary": "The worked zakat scheme and model say zakat is not due without a lunar year; agricultural produce and other categories have different triggers.",
+   "decision": "fixed",
+   "reason": "The lunar-year condition is now limited to wealth held for a year; crops are due at harvest.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-024",
+   "severity": "medium",
+   "location": "Module/lesson 2.3; concession table and q7",
+   "summary": "The table pairs four units as original rule and two as concession without identifying the school; Hanafi doctrine treats shortening as required for a qualifying traveler, and its technical classification differs.",
+   "decision": "fixed",
+   "reason": "A Hanafi note now says shortening in travel is required for them, in the table, the q7 model and the card.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-025",
+   "severity": "low",
+   "location": "Module/lesson 2.3; pre2",
+   "summary": "The correct option names ablution or bathing alone, although dry ablution is a recognized substitute under conditions.",
+   "decision": "fixed",
+   "reason": "The pre2 option now includes tayammum.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-026",
+   "severity": "medium",
+   "location": "Module/lesson 2.4; capacity table and q6",
+   "summary": "A fetus may be entitled to reserved rights, but acquisition of inheritance is conditional on live birth and other inheritance rules.",
+   "decision": "fixed",
+   "reason": "Unborn inheritance is now stated as a share held in reserve, conditional on live birth, in the table and the model.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-027",
+   "severity": "medium",
+   "location": "Module/lesson 2.4; impairments, q4",
+   "summary": "Teaching says sleep suspends address; q4 classifies a sleeping adult as lacking capacity for performance, as if identical to newborn or permanent impairment.",
+   "decision": "fixed",
+   "reason": "2.4 now says sleep suspends performance in the moment but does not remove capacity; the q4 item on an adult asleep was reclassified.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-028",
+   "severity": "medium",
+   "location": "Module/lesson 2.4; capacity, zakat",
+   "summary": "The text says Hanafis do not oblige zakat on a child's wealth generally, without noting agricultural dues and other distinct financial obligations.",
+   "decision": "fixed",
+   "reason": "2.4 now says ordinary zakat is not due on a child's wealth for the Hanafis, while their main view takes the tithe on crops and zakat al-fitr.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-029",
+   "severity": "medium",
+   "location": "Module/lesson 2.4; forgetful prayer, error",
+   "summary": "The report of the lifted pen is identified only by collection/book, and statements about missed prayer, forgetful fasting and accidental liability lack report-level sources; the latter is not invariably paid by a clan.",
+   "decision": "fixed",
+   "reason": "Partial. The lifted-pen and forgetfulness reports are now located at collection and narrator level (Abu Dawud from 'A'isha and 'Ali; Anas in al-Bukhari and Muslim; Abu Hurayra) with the Maliki make-up rule; no hadith numbers or gradings were added.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-030",
+   "severity": "high",
+   "location": "Module/lesson 3.1; four combinations, q7",
+   "summary": "The model states a ruling established by definitive proof is fard, otherwise wajib.",
+   "decision": "fixed",
+   "reason": "3.1 now says fard and wajib apply only to a binding demand, so certainty of evidence alone does not decide obligation; the q1 model was corrected.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-031",
+   "severity": "medium",
+   "location": "Module/lesson 3.1; basmala",
+   "summary": "The Maliki entry merely says they do not recite it aloud; the well-known Maliki position omits it in obligatory prayer, with distinctions and internal variation.",
+   "decision": "fixed",
+   "reason": "The basmala section now separates three questions and gives all four schools, including the Hanbalis and the Maliki view that it is not recited in the obligatory prayer; the typed English rendering was removed.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-032",
+   "severity": "medium",
+   "location": "Module/lesson 3.1–3.2; inheritance examples",
+   "summary": "3.1 uses 4:11 as definitive in both, while 3.2 correctly says grade the respect named.",
+   "decision": "fixed",
+   "reason": "The 4:11 example is now limited to a sole daughter's half share, in the text, exercises and card.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-033",
+   "severity": "medium",
+   "location": "Module/lesson 3.2; ten verses table",
+   "summary": "The table repeats 5:6 for two issues, so there are ten examples but nine distinct verses; rendered table lacks visible verse numbers despite promising numbers.",
+   "decision": "fixed",
+   "reason": "Partial. The duplicate 5:6 row was replaced by 4:43 and a note says the table gives ten distinct verses; the order of verse numbers was not otherwise changed.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-034",
+   "severity": "high",
+   "location": "Module/lesson 3.2; read the source",
+   "summary": "The heading calls it a verse on the waiting period after divorce before consummation; 2:237 concerns half the specified dower, while 33:49 states absence of a waiting period before consummation.",
+   "decision": "fixed",
+   "reason": "The read-the-source heading and note now describe 2:237 correctly, with a note on 33:49; the phrase was paraphrased, not quoted.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-035",
+   "severity": "low",
+   "location": "Module/lesson 3.2; 3.3; 3.4; 4.1; 4.3",
+   "summary": "General/specification is module 7, not 6 (3.2, 3.3 worked example, 4.1 and 4.3); qualifying unqualified is 7.4, not module 6 (3.4); implication is 5.3, not module 7 (3.3).",
+   "decision": "fixed",
+   "reason": "Module cross-references corrected (module 7 and lesson numbers) in 3.2, 3.3, 3.4 and 4.1.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-036",
+   "severity": "medium",
+   "location": "Module/lesson 3.3; legal verse estimates",
+   "summary": "The lesson says estimates are lower/higher without naming an author or count beyond al-Ghazali, and supplies no exact al-Zarkashi passage.",
+   "decision": "fixed",
+   "reason": "The estimates of legal verses are now attributed and softened in the text and the model.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-037",
+   "severity": "medium",
+   "location": "Module/lesson 3.3; implications",
+   "summary": "The six-month minimum is presented without specifying this is a historical legal inference for lineage and not a universal medical viability threshold.",
+   "decision": "fixed",
+   "reason": "The six-month derivation is labelled a legal inference from the commentaries of al-Jassas and al-Qurtubi, not a medical statement.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-038",
+   "severity": "medium",
+   "location": "Module/lesson 3.4; definition",
+   "summary": "The definition is presented as the legal theorists' single criterion and all ten readings as meeting three conditions, while the history includes debate on tawatur of individual readings and differing definitions of shadhdh.",
+   "decision": "fixed",
+   "reason": "The definition of shadhdh is attributed to al-Ghazali and Ibn Qudama, with the readers' definition and the tawatur debate.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-039",
+   "severity": "medium",
+   "location": "Module/lesson 3.4; school table and model",
+   "summary": "The course calls the additional reading a solitary report, then invokes technical mashhur to explain its acceptance; the exact passage and transmission category are not shown.",
+   "decision": "fixed",
+   "reason": "The Shafi'i acceptance is now reported through surveys such as al-Zarkashi's, and the mashhur link is given as the Hanafi manuals' own explanation.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-040",
+   "severity": "medium",
+   "location": "Module/lesson 4.1; Risala argument",
+   "summary": "The six-step synthesis says it is al-Shafi'i's argument 'in order', but the exact passages are missing and the Qur'an 59:7 context of distribution of fay' is not identified.",
+   "decision": "fixed",
+   "reason": "The Risala argument is labelled a teaching reconstruction; the typed verse renderings were removed.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-041",
+   "severity": "medium",
+   "location": "Module/lesson 4.1; reading source",
+   "summary": "The table merges kinds into four broad summaries, while the lesson asks for al-Shafi'i's own classification and section numbers.",
+   "decision": "fixed",
+   "reason": "Partial. The bayan table is labelled a modern summary and notes that Lowry counts five kinds; al-Shafi'i's own text was not added.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-042",
+   "severity": "high",
+   "location": "Module/lesson 4.2; c1",
+   "summary": "Sleeping on the right side has explicit prescriptive hadith evidence, not merely observation of natural conduct.",
+   "decision": "fixed",
+   "reason": "The c1 example was replaced by eating and drinking when hungry or thirsty; the c2 example likewise.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-043",
+   "severity": "medium",
+   "location": "Module/lesson 4.3; classification",
+   "summary": "Generic solitary reports are said to produce zann and oblige action; only reports satisfying applicable acceptance conditions warrant that conclusion, while rejected reports do not.",
+   "decision": "fixed",
+   "reason": "4.3 now separates accepted from rejected solitary reports instead of tying the category to a probability of truth.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-044",
+   "severity": "high",
+   "location": "Module/lesson 4.4; Shafi'i/Hanbali conditions, c2",
+   "summary": "The answer implies both schools apply no other conditions beyond soundness.",
+   "decision": "fixed",
+   "reason": "4.4 now says the Shafi'is and Hanbalis still examine abrogation and other defects; the c2 item and summary were corrected.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-045",
+   "severity": "high",
+   "location": "Module/lesson 4.4; mursal table",
+   "summary": "The list treats a narrator known to omit only trustworthy names as interchangeable with independent corroboration; the Risala imposes additional requirements regarding the senior Successor and comparison of transmissions.",
+   "decision": "fixed",
+   "reason": "The Shafi'i conditions on the mursal are now stated from the Risala: a senior Successor, conditions on the narrator, and corroboration.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-046",
+   "severity": "medium",
+   "location": "Module/lesson 4.4; Ahmad's preference",
+   "summary": "The statement that Ahmad preferred a weak report to analogy is not contextualized by older terminology and acceptable versus severely unreliable reports.",
+   "decision": "fixed",
+   "reason": "Ahmad's preference for a weak report is now explained in Ibn al-Qayyim's terms, avoiding the later sense of weak.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-047",
+   "severity": "high",
+   "location": "Module/lesson 4.4; pre2 feedback",
+   "summary": "The distractor feedback says the option-of-session report is in the Muwatta' 'with a sound chain', without naming the scholar whose chain assessment is being reported.",
+   "decision": "fixed",
+   "reason": "The pre2 feedback no longer grades a report in the course's own voice.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-048",
+   "severity": "medium",
+   "location": "Module/lesson 5.1; far interpretations",
+   "summary": "The examples of feeding sixty poor persons and marriage without guardian are attributed to al-Ghazali, with an anonymous Hanafi reply.",
+   "decision": "fixed",
+   "reason": "Partial. The verse renderings were replaced by descriptions and a note says the Hanafi answers must be checked in their own sources; a Hanafi text was not quoted.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-049",
+   "severity": "medium",
+   "location": "Module/lesson 5.2; grade conflict",
+   "summary": "The comparison presents the higher grade as prevailing, but conflict analysis requires scope, proof strength, chronology and genuine irreconcilability as well.",
+   "decision": "fixed",
+   "reason": "5.2 now states the assumptions under which a genuine conflict of clarity grades arises.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-050",
+   "severity": "medium",
+   "location": "Module/lesson 5.3; grazing sheep worked example",
+   "summary": "The worked example claims Hanafis reject counter-implication yet exempt fed sheep 'by other proofs', but does not identify those proofs; the Maliki contrary view also lacks its own source.",
+   "decision": "fixed",
+   "reason": "5.3 now gives the Hanafi route through their own chapter on livestock (growing wealth) and the Maliki view of the same result by a different reasoning.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-051",
+   "severity": "high",
+   "location": "Module/lesson 5.4; worked example",
+   "summary": "Steps 4–5 show choosing literal versus figurative meaning; step 6 instead identifies simultaneous use of both meanings as the dividing principle, which the demonstrated argument does not establish.",
+   "decision": "fixed",
+   "reason": "The worked example now identifies the first divergence as the choice of meaning and treats simultaneous use of both senses as a separate question; the q7 model was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-052",
+   "severity": "medium",
+   "location": "Module/lesson 6.1; worked example",
+   "summary": "The explanation refers vaguely to proofs that an owner is not compelled to free a slave, which does not itself establish the precise interpretation of 24:33 on mukataba.",
+   "decision": "fixed",
+   "reason": "The worked steps now give the majority principle (the owner is not compelled) with the condition as part of the argument, and the dissent through the report of 'Umar, Anas and Sirin in al-Bukhari.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-053",
+   "severity": "medium",
+   "location": "Module/lesson 6.2; pilgrimage",
+   "summary": "The Shafi'i answer 'may be delayed, provided he performs it before death' omits qualifications discussed by jurists concerning ability, anticipated risk and culpability if death intervenes.",
+   "decision": "fixed",
+   "reason": "The Shafi'i delay rule now carries its conditions in the table, step 5, the match pair, the model and the card.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-054",
+   "severity": "medium",
+   "location": "Module/lesson 6.3; command after prohibition",
+   "summary": "The prior-state position is presented without author in the worked answer and the analysis attributes broad positions to schools rather than particular theorists.",
+   "decision": "fixed",
+   "reason": "Partial. 6.3 now names Ibn Kathir (on 5:2) for the return-to-prior-state view and sends the reader to al-Zarkashi's al-Bahr al-muhit for named theorists on each side; the other two views remain attributed to groups within the schools with Ibn Qudama named.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-055",
+   "severity": "high",
+   "location": "Module/lesson 6.4; festival fast",
+   "summary": "2.3 says Hanafi fasid and batil are one in worship; 6.4 uses the prohibited festival fast as fasid rather than batil and explains that a vow can bind.",
+   "decision": "fixed",
+   "reason": "The 6.4 worked example now explains that the Hanafis separate the fast as a legal act (sound) from its prohibited day, so the vow binds but the fast on that day is prohibited, and says the 2.3 statement on fasid in worship is only general; 2.3 was qualified earlier.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-056",
+   "severity": "medium",
+   "location": "Module/lesson 7.1; generality definition",
+   "summary": "The Waraqat's 'two or more' formulation is a particular definition, not the sole definition of general expression; the distinction from unrestricted indefinite expressions needs a direct contrast.",
+   "decision": "fixed",
+   "reason": "7.1 now labels \"two or more\" as the Waraqat formulation and contrasts exhaustive coverage (al-rijal) with an unspecified individual (rajul).",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-057",
+   "severity": "high",
+   "location": "Module/lesson 7.2; worked example",
+   "summary": "The model says Hanafis accept the killer's inheritance exclusion because the report is 'well-known or the verse as already specified', without choosing or sourcing the actual school argument.",
+   "decision": "fixed",
+   "reason": "The Hanafi step no longer picks an explanation: it reports their exclusion of the killer with their conditions on the kinds of killing and sends the reader to al-Sarakhsi for their rationale.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-058",
+   "severity": "high",
+   "location": "Module/lesson 7.3; Fatiha argument",
+   "summary": "The example calls 'recite what is easy' (73:20) a definitive general verse and frames the dispute as specification; the Hanafi discussion also turns on unrestricted recitation and addition to the text (ziyāda 'ala al-nass).",
+   "decision": "fixed",
+   "reason": "7.3 now explains that many Hanafi manuals frame the al-Fatiha argument as the verse being unrestricted and as addition to the text (partial abrogation), and asks the learner to give the framing of the author cited; the worked steps and model were aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-059",
+   "severity": "medium",
+   "location": "Module/lesson 7.4; believing slave",
+   "summary": "The comparison of 4:92 and 58:3 must distinguish same ruling/different cause and the role of analogy rather than imply automatic linguistic restriction; source placeholders prevent the learner checking the exact reasoning.",
+   "decision": "fixed",
+   "reason": "Partial. 7.4 now says the basis column summarises the manuals and that al-Ghazali reports both the language and the analogy routes among the Shafi'is, with Ibn Qudama for the Hanbalis; no page locators were added.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-060",
+   "severity": "medium",
+   "location": "Module/lesson 8.1; worked example",
+   "summary": "The worked example asserts 2:228 never covered pregnant women, despite Hanafi treatment of delayed independent specification as potential partial abrogation.",
+   "decision": "fixed",
+   "reason": "The 8.1 worked example now says specification is the majority result as framed and states what chronology the Hanafi account would need before classifying it.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-061",
+   "severity": "medium",
+   "location": "Module/lesson 8.2; bequest worked example",
+   "summary": "The model conditionally says the no-bequest-for-heir report, 'if mass-transmitted or ...",
+   "decision": "fixed",
+   "reason": "8.2 now locates \"no bequest for an heir\" in Abu Dawud and al-Tirmidhi, gives the Hanafi classification as mashhur and al-Shafi'i's description of it as generally received, and the worked steps separate the two routes; no grading of its own.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-062",
+   "severity": "high",
+   "location": "Module/lesson 8.3; Busra and Talq",
+   "summary": "The worked example offers reconciliation by recommendation or desire, then conditional abrogation, then declares the Shafi'i/Hanbali outcome without establishing why reconciliation failed or dates were proven.",
+   "decision": "fixed",
+   "reason": "The 8.3 worked example now says which reconciliations were proposed and why the Shafi'is and Hanbalis declined them, treats the chronology as argued and disputed, and adds the preference from al-Tirmidhi's report of al-Bukhari's judgement.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-063",
+   "severity": "medium",
+   "location": "Module/lesson 8.4; Maymuna",
+   "summary": "The example reduces preference to direct participation and says 'after ihram' ambiguously; it omits the need to distinguish narrators' conflicting status reports and sources.",
+   "decision": "fixed",
+   "reason": "8.4 now says \"not in ihram\", locates Ibn 'Abbas's report (al-Bukhari and Muslim), Maymuna's (Muslim) and Abu Rafi's (al-Tirmidhi), and keeps the supporting prohibition report of 'Uthman in Muslim apart from the narrator-based preference.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-064",
+   "severity": "medium",
+   "location": "Module/lesson 9.1; 4:115 argument",
+   "summary": "Joining two acts in one threat does not alone prove that each independently incurs it.",
+   "decision": "fixed",
+   "reason": "9.1 now labels the 4:115 argument as the theorists' own, sets out the objection that the threat may attach only to the combination with the reply the manuals report, and notes the dispute over \"the way of the believers\"; the verse renderings were replaced by descriptions.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-065",
+   "severity": "medium",
+   "location": "Module/lesson 9.2; 'Ali example",
+   "summary": "The example treats Companions' initial agreement as established and uses 'Ali's reported reversal; it needs evidence of actual agreement by all rather than agreement with 'Umar or silence.",
+   "decision": "fixed",
+   "reason": "9.2 now locates 'Ali's change of view in the report of 'Abida al-Salmani (in 'Abd al-Razzaq's Musannaf and others), notes that it documents agreement with 'Umar rather than of every Companion, and labels the worked case hypothetical.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-066",
+   "severity": "high",
+   "location": "Module/lesson 9.3; tacit consensus worked example",
+   "summary": "The answer says tacit consensus is consensus and proof for both, without distinguishing conditions, alternative opinions, and whether its force is definitive or probable.",
+   "decision": "fixed",
+   "reason": "The tacit-consensus step now gives the Hanafi and Hanbali view as conditional on the step-3 conditions and separates its existence from its force, noting that some in both schools held it only probable.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-067",
+   "severity": "high",
+   "location": "Module/lesson 9.4; consensus verification workshop",
+   "summary": "The worked answer tells the learner to check whether Ibn al-Mundhir reports the periods and leaves both page fields blank; it then states a conclusion as verified.",
+   "decision": "fixed",
+   "reason": "Fixed earlier in 9.4: the blank fields were removed, the worked steps claim only what the source permits and tell the learner to check the edition, and the passage is labelled as composed.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-068",
+   "severity": "high",
+   "location": "Module/lesson 10.1; Friday-call analogy",
+   "summary": "The syllogism uses an unrestricted universal premise and declares a lease forbidden, without specifying persons obligated to attend Friday prayer or which jurist extends the rule to other contracts.",
+   "decision": "fixed",
+   "reason": "10.1 now restricts the Friday-call analogy to those obliged to attend and to the time after the call, labels the syllogism a teaching reconstruction of the view of those who extend it, names the Hanbali manuals as reporting the question, and separates prohibition from invalidity.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-069",
+   "severity": "medium",
+   "location": "Module/lesson 10.2; riba table and iron example",
+   "summary": "The shorthand 'being the medium of price' can suggest any contemporary medium automatically falls under the same classical 'illa; the classical gold/silver cause and debate over its being confined need clarification.",
+   "decision": "fixed",
+   "reason": "The Shafi'i cause in gold and silver is now jawhariyyat al-athman, confined to them, with a note that extension to other currencies is a later question; the table is set for riba al-fadl and delay is treated separately.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-070",
+   "severity": "medium",
+   "location": "Module/lesson 10.2; conditions, c1 and worked example",
+   "summary": "The lesson correctly notes the Shafi'i acceptance of an 'illa qasira, but later claims every school's cause must be extendable, including in its worked comparison.",
+   "decision": "fixed",
+   "reason": "10.2 now presents extendability as a condition for analogy, not for every cause, cites the Shafi'i confined cause in gold and silver, and the c2 item, worked step 6 and model were aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-071",
+   "severity": "high",
+   "location": "Module/lesson 10.3; Ramadan expiation",
+   "summary": "The model treats deliberately breaking the fast as the unrestricted cause and says eating requires expiation.",
+   "decision": "fixed",
+   "reason": "10.3 now gives the Hanafi and Maliki locus as the deliberate violation of the Ramadan fast under each school's conditions, says not every deliberate breaking brings expiation, and locates the Bedouin report (Abu Hurayra in al-Bukhari and Muslim).",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-072",
+   "severity": "high",
+   "location": "Module/lesson 10.4; apples workshop",
+   "summary": "The worked example asserts water is not a riba good and answers with speculative alternatives, then supplies an unnamed Shafi'i preference reply; the status of water has juristic detail and the course does not prove this argument is published.",
+   "decision": "fixed",
+   "reason": "The 10.4 worked example is labelled as constructed for practice, not a recorded debate; the water claim was removed and replaced by the requirement that the objector name a case the defender's school itself excludes, noting that the Shafi'i manuals discuss whether water is a riba good.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-073",
+   "severity": "high",
+   "location": "Module/lesson 11.1; ablution worked example",
+   "summary": "The answer says purity continues in doubt and attributes it to a general maxim without specifying school; the familiar Maliki treatment of doubt about ritual impurity differs in important cases.",
+   "decision": "fixed",
+   "reason": "11.1 now locates the report ('Abd Allah ibn Zayd in al-Bukhari; Abu Hurayra in Muslim), gives the well-known Maliki view (renew ablution before prayer unless overcome by recurring doubt), and the worked example and model state the rule per school; no practical ruling of the course's own.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-074",
+   "severity": "medium",
+   "location": "Module/lesson 11.2; three conditions",
+   "summary": "The familiar three-condition summary is a recognized reading of al-Ghazali, but the lesson presents it as an unqualified rule and obscures the distinction between his exceptional example and benefits supported by an established legal basis.",
+   "decision": "fixed",
+   "reason": "11.2 now presents the three conditions as the standard reading of al-Ghazali's passage, tied to his exceptional example, and notes that readers differ on how widely they apply.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-075",
+   "severity": "high",
+   "location": "Module/lesson 11.2; birds of prey",
+   "summary": "The worked example says birds drink with beaks, not tongues, as a zoological absolute; it also presents a Shafi'i response without a cited Shafi'i text and omits the Hanafi distinction between purity and disliked leftover water.",
+   "decision": "fixed",
+   "reason": "11.2 now gives the birds-of-prey reasoning as al-Sarakhsi's rationale (beaks he treats as bone, and the difficulty of guarding vessels), grades the water pure but disliked for the Hanafis, and replaces the invented Shafi'i reply with the school's own ruling that the leftover of all animals except the dog and pig is pure.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-076",
+   "severity": "medium",
+   "location": "Module/lesson 11.3; 'ina sale",
+   "summary": "The model calls the buyback 'void' without distinguishing fasid/batil and states intention is not judged; it also treats the report of 'A'isha as sufficient without identifying its transmission dispute.",
+   "decision": "fixed",
+   "reason": "11.3 now grades the Hanafi buy-back as fasid, separates outward validity from moral intention in the Shafi'i account, and identifies the 'A'isha report (Zayd ibn Arqam's sale) as disputed in its chain, with al-Shafi'i not relying on it; the classify categories were adjusted.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-077",
+   "severity": "medium",
+   "location": "Module/lesson 11.4; disputed-source table",
+   "summary": "The worked row treats opinions where reason cannot reach as ordinary Companion opinion preferred to analogy, though these can be treated as effectively transmitted (marfu' hukman) rather than mere ijtihad.",
+   "decision": "fixed",
+   "reason": "11.4 now separates a Companion's saying on what reason cannot reach (treated by many as marfu' hukman), the agreed practice of the Companions (consensus) and the disputed individual opinion.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-078",
+   "severity": "high",
+   "location": "Module/lesson 12.1; proof order",
+   "summary": "The general sequence places mashhur between mass and solitary for all, explicit then tacit consensus, all disputed sources after analogy, and continuity last.",
+   "decision": "fixed",
+   "reason": "12.1 now labels the general sequence a composite map, not a universal algorithm, treats the mashhur as a Hanafi category, distinguishes explicit and tacit consensus, and notes that istihsan and the Companion's opinion can precede analogy for those who hold them.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-079",
+   "severity": "high",
+   "location": "Module/lesson 12.2; intention worked example",
+   "summary": "The step reads 'actions are only by intentions' as reward not validity, then labels it specification or interpretation of a general text.",
+   "decision": "fixed",
+   "reason": "12.2 now presents the Hanafi reading of the intentions report as the requirement (iqtida') with no generality for the implied word, not specification, and keeps it apart from Ibn Rushd's resemblance; the steps, worked example and model were aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-080",
+   "severity": "high",
+   "location": "Module/lesson 12.3; touching argument",
+   "summary": "The steps say the kissing report is 'held weak ...",
+   "decision": "fixed",
+   "reason": "12.3 now attributes the weakness judgement on the kissing report to al-Bukhari as al-Tirmidhi reports it (Habib ibn Abi Thabit not having heard from 'Urwa), says others differ, and distinguishes Hanafi reliance from grading.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-081",
+   "severity": "medium",
+   "location": "Module/lesson 12.3; point of divergence",
+   "summary": "A reconstructed step 2 is declared the first divergence; the same sources may be weighed in different orders and hadith acceptance can inform the interpretation itself.",
+   "decision": "fixed",
+   "reason": "12.3 now calls it the first divergence in this teaching reconstruction, not a historical sequence.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-082",
+   "severity": "medium",
+   "location": "Module/lesson 12.4; cumulative worked example",
+   "summary": "The model says 'three' implies no fewer and no more by the implication of a number.",
+   "decision": "fixed",
+   "reason": "The 12.4 worked step now treats the count of three as stated (mantuq) and keeps the disputed implication of number for counts not stated.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-083",
+   "severity": "medium",
+   "location": "Module/lesson 12.4; worked example",
+   "summary": "The key says 'periods or purity', but the contrast is menstrual periods versus periods of purity, not generic periods versus purity.",
+   "decision": "fixed",
+   "reason": "12.4 now says \"menstrual periods or periods of purity\" in the worked example and the item.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-001",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1; Confirming, explaining, adding; c2 and q2",
+   "summary": "The prohibition of combining a woman and her aunt is keyed exclusively as adding a rule, but 7.2 explicitly uses the same report to specify the general permission in 4:24.",
+   "decision": "fixed",
+   "reason": "4.1 now gives the aunt report from Abu Hurayra in al-Bukhari and Muslim and explains that it is classed as adding a ruling in this lesson's framing and as specifying 4:24 in lesson 7.2; the c2 explanation was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-002",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2; Acts special to him",
+   "summary": "The assertion that an act proved special 'is not evidence for the community' conflates a special legal value with the act itself.",
+   "decision": "fixed",
+   "reason": "4.2 now says a ruling special to the Prophet does not transfer, while the act may still be evidence in other respects, with the night prayer as example.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-003",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2; Waraqat classification and hard case",
+   "summary": "The lesson attributes the three positions without making clear that the text says 'some of our companions' (Shafi'i authorities) for each.",
+   "decision": "fixed",
+   "reason": "4.2 now reports the Waraqat's positions as views of 'our companions' among the Shafi'is and no longer claims a cross-school main view; step 5 was rewritten.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-004",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.3; Comparing with HAD201",
+   "summary": "The definition of sahih mentions integrity, precision, continuity and freedom from hidden defect but omits freedom from shudhudh (anomalous transmission).",
+   "decision": "fixed",
+   "reason": "The sahih definition now has Ibn al-Salah's five conditions, including freedom from shudhudh and hidden defect.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-005",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3; Who differed; q7",
+   "summary": "Ibn al-Salah's certainty thesis is phrased as reports 'in both Sahihs', which suggests only jointly transmitted reports.",
+   "decision": "fixed",
+   "reason": "Ibn al-Salah's certainty thesis now covers reports in either Sahih, with the exceptions for passages the critics questioned, in the table, match pair and model.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-006",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4; mursal table; q2 and q5",
+   "summary": "The answer keys reduce the Waraqat's mursal rule to 'not a proof except Sa'id's mursals', omitting the explicit exception for a Companion's mursal, which the lesson's own source paraphrase includes.",
+   "decision": "fixed",
+   "reason": "The Companion's mursal exception was added to the text, the q2 correct option, the q5 cloze, the q7 model and the card.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-007",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.4; Worked example, steps 5–6",
+   "summary": "The report of Busra is called 'the sound report' without a named evaluator.",
+   "decision": "fixed",
+   "reason": "Busra's report is now located in Abu Dawud and al-Tirmidhi, with al-Tirmidhi recording that al-Bukhari called it the soundest on the subject; step 6 was made distinct.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-008",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1; Examples and q3",
+   "summary": "The lion metaphor in a context establishing bravery is classified as mu'awwal without showing an actually competing zahir.",
+   "decision": "fixed",
+   "reason": "The lion example is labelled a language illustration, not a case of the technical ta'wil.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-009",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1; Examples, classification of 'Muhammad is the Messenger of God'",
+   "summary": "The reason 'a proper name: one referent' does not establish definitiveness of the proposition's entire legal or theological indication.",
+   "decision": "fixed",
+   "reason": "The 48:29 row was replaced by the 24:4 row on the number of lashes, whose definiteness is in the number.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-010",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2; Grades of obscurity, mushkil and mujmal",
+   "summary": "The lesson says a mushkil is resolved by reflection and comparing other texts, while a mujmal can only be resolved by the speaker.",
+   "decision": "fixed",
+   "reason": "5.2 now says a mushkil is resolved by inquiry and comparison, while a mujmal needs an explanation from the Lawgiver, and notes the overlap.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-011",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3; Case where the route changes the ruling",
+   "summary": "The summary gives 'many in the majority' the position of lodging but no maintenance for a nonpregnant irrevocably divorced woman, invoking Fatima bint Qays.",
+   "decision": "fixed",
+   "reason": "5.3 now gives the three-school positions on lodging and maintenance of the irrevocably divorced woman with the report of Fatima bint Qays, without a hadith number.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-012",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3; The Hanafi four; model q7",
+   "summary": "The gloss of 'ibarat al-nass as only what a text is driven to state excludes subsidiary directly intended meanings.",
+   "decision": "fixed",
+   "reason": "'Ibarat al-nass now includes subsidiary meanings the wording directly states, in the table and the q7 model.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-013",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4; Case one, grammatical argument and q4",
+   "summary": "The answer 'three agrees with a masculine noun' is presented as supporting purity without supplying the counterargument: qur' itself is masculine regardless of which meaning is intended.",
+   "decision": "fixed",
+   "reason": "5.4 now sets out the gender-polarity argument and the reply that qur' is itself masculine, attributed to al-Razi and others, in the table, the q4 explanation and the q6 model.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-014",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4; Case one; q6 model",
+   "summary": "The ending of the waiting period is summarized as the beginning versus the end of the third menstruation, without the assumption that the divorce occurred during purity and without school-specific qualifications.",
+   "decision": "fixed",
+   "reason": "5.4 now says the comparison of when the waiting period ends assumes the divorce took place in a period of purity; the q6 model was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-015",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1; Forms of a command, Waraqat definition",
+   "summary": "The text first says 'by speech' excludes writing and gestures, then includes a report used as a command while al-Mahalli's gloss in q6 says demand excludes report.",
+   "decision": "fixed",
+   "reason": "6.1 now distinguishes a report's grammatical form from its function as a demand, and what 'by speech' excludes; the model says 'purely informative report'.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-016",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2; Repetition; q6 model",
+   "summary": "The unqualified claim that the penalty recurs with 'each theft' teaches mechanical recurrence.",
+   "decision": "fixed",
+   "reason": "The theft example of repetition was removed and replaced by a note that repeat penal offences have their own school rules; the exercise item was replaced by renewal of purification.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-017",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2; Immediacy and wide-time obligation",
+   "summary": "The phrase 'at any point in that time by agreement' ignores the discussion in 2.2 about the resolve required for delay, and conflates a legally valid performance within the broad time with equal permissibility of all times.",
+   "decision": "fixed",
+   "reason": "6.2 now separates valid performance at any point of a wide time from blameworthy delay, with the resolve discussed in 2.2.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-018",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3; Opposite of a command",
+   "summary": "The broad Hanafi assertion that the opposite is prohibited 'only to the degree of dislike where the opposite does not wholly prevent the act' has no named textual locus and fails to distinguish an opposite of a command from a competing act in a wide time.",
+   "decision": "fixed",
+   "reason": "Partial. 6.3 now reports the later Hanafi statement that the opposite of a command is disliked rather than forbidden, sends the reader to al-Sarakhsi's Usul or al-Nasafi's Manar for the exact wording, and separates the direct contrary, competing acts in a wide time and acts that push the act out of its time; no Hanafi text is quoted.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-019",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.4; Prohibited sale compared",
+   "summary": "The text says Hanafi ownership 'may pass on taking possession' in a same-kind unequal wheat exchange and that some allow correction if the excess is dropped.",
+   "decision": "fixed",
+   "reason": "The Hanafi wheat row now says the exchange is prohibited and sinful and must be annulled, with possession's legal effect to be undone, not a permission; the unsourced \"corrected if the excess is dropped\" clause was removed.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-020",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1; Forms of generality; cumulative 12.4 c1",
+   "summary": "The examples in 7.1 correctly recognize the singular definite noun in 5:38 (al-sariq), but the cumulative item paraphrases it as 'the thieves' and keys 'a definite plural'.",
+   "decision": "fixed",
+   "reason": "The 12.4 item now names the male and female thief of 5:38 as two definite singulars; the 7.1 table describes the forms.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-021",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1; General and occasion, model q7",
+   "summary": "The claim that the person of the occasion cannot be excluded by specification is categorical, though the theorists discuss the strength and scope of inclusion and whether other proof can qualify it.",
+   "decision": "fixed",
+   "reason": "7.1 now attributes the inclusion of the case of the occasion to the majority as al-Subki states it, as inclusion by the wording, and separates it from other proofs bearing on the person's ruling; the card was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-022",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2; Connected specifiers, c1",
+   "summary": "The example 'free a believing slave' is explicitly a muqayyad, not a general expression whose individual members are excluded (see 7.4).",
+   "decision": "fixed",
+   "reason": "The connected-specifier example is now the general plural narrowed by \"believing\" in 4:25, with a note that 4:92 is qualification (taqyid) and that some manuals use takhsis broadly; c1 and the model were aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-023",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2; Separate specifiers table",
+   "summary": "The purported Sunna-by-Qur'an illustration merely says reports on what is cut from a living animal are 'read with verses on what is lawful'.",
+   "decision": "fixed",
+   "reason": "The Sunna-by-Qur'an row now gives the report that what is cut from a living animal counts as carrion and its specification by 16:80 on wool, fur and hair.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-024",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3; Second case: zakat on crops",
+   "summary": "The statement that Abu Hanifa imposed zakat on 'all produce of the earth, small or large' omits the school's exclusions and treats the report excluding vegetables as established without a named evaluation.",
+   "decision": "fixed",
+   "reason": "7.3 now separates the quantity dispute from the kinds dispute, gives the Hanafi exclusions (firewood, grass, reeds) and the majority's differing kinds, and says al-Tirmidhi held nothing sound on the vegetable report.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-025",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3; q7 model",
+   "summary": "The answer describes the report on al-Fatiha as 'a sound solitary report' without naming a hadith evaluator.",
+   "decision": "fixed",
+   "reason": "The al-Fatiha report is now located as 'Ubada ibn al-Samit's in al-Bukhari and Muslim, accepted by the schools and classed by the Hanafis as solitary; no hadith numbers were added.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-026",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4; Blood example, table and worked example",
+   "summary": "The generic statement 'only flowing blood is forbidden' and the explanation 'blood itself' as the cause blur the subject of the prohibition with its legal cause and can be mistaken for a ruling about every use of blood.",
+   "decision": "fixed",
+   "reason": "The blood example is now labelled as the theorists' dietary example (consuming blood, residual blood in lawful meat), not a statement about every use of blood, in the table and the worked steps.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-027",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4; Zihar, source note and cards",
+   "summary": "The shorthand 'any slave suffices' erases the school's other conditions on emancipation.",
+   "decision": "fixed",
+   "reason": "\"Any slave suffices\" was replaced throughout (table, c2, note, model, summary, card) by \"need not be a believer, subject to the school's other conditions\".",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-028",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1; How abrogation is known; q7",
+   "summary": "Listing consensus as a way to know abrogation risks treating the consensus itself as proof of an earlier text's removal without distinguishing an explicit consensus reporting chronology from a claim that an inconsistent text must have been superseded.",
+   "decision": "fixed",
+   "reason": "8.1 now describes consensus as attested consensus that serves as evidence an abrogating text existed, not an abrogator, and distinguishes it from an inference that a text must have been superseded; the c2 explanation was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-029",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2; q6 model",
+   "summary": "The final clause 'or to none, as in Qur'an 8:65 to 8:66' associates the example with removal without replacement.",
+   "decision": "fixed",
+   "reason": "The q6 model now attaches 8:65-66 to a lighter ruling replacing a heavier one and lists abrogation to none separately without that example.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-030",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3; Waraqat conflict table; q6",
+   "summary": "The rules for two specific or two general texts end in suspension when chronology is unknown; the lesson's later majority order adds preference before suspension.",
+   "decision": "fixed",
+   "reason": "8.3 now says the Waraqat's cases go straight to suspension and that the fuller manuals insert preference before it, with an example of weighing reports of unknown date by their narrators.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-031",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.4; Limits of preference",
+   "summary": "The categorical claim 'a verse is not weighed against a solitary report, it prevails' is incompatible with the course's own majority treatment of specification and qualification, and ignores that definitive transmission does not always mean definitive indication.",
+   "decision": "fixed",
+   "reason": "8.4 now says a proof definitive in transmission and indication is not overturned by a probable one in a genuine conflict, and that a verse may be probable in indication, which is why specification by a solitary report is disputed.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-032",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4; Grounds in the text and q6",
+   "summary": "The list treats the apparent as always superior to the interpreted, although a valid ta'wil in lesson 5.1 depends on stronger evidence.",
+   "decision": "fixed",
+   "reason": "8.4 now says the explicit-over-apparent-over-interpreted ranking compares wordings alone, and that a supported interpretation can be stronger, as in lesson 5.1.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-033",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.1; Evidence from reports",
+   "summary": "The lesson says each consensus report is solitary and 'some of their chains were criticised' without naming any critic, route, collection or report number.",
+   "decision": "fixed",
+   "reason": "Partial. 9.1 now locates versions of the report in Ibn Majah (Anas) and al-Tirmidhi (Ibn 'Umar), says critics discussed particular routes and that the course gives no grade; no corpus of exact wordings was added.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-034",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2; Introducing a third view",
+   "summary": "The grandfather-and-brothers example is named but no two prior views or forbidden third view are actually described; the student cannot see what common proposition would be violated.",
+   "decision": "fixed",
+   "reason": "9.2 now gives the grandfather-and-brothers example as a table with the two earlier views, their shared proposition and the forbidden third view.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-035",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3; Why tacit consensus matters",
+   "summary": "The quantitative historical assertion 'most of the consensus claimed for rulings of the early period is of this kind' is unsupported by a corpus or named scholar's explicit assessment.",
+   "decision": "fixed",
+   "reason": "The quantitative claim was replaced by a qualitative one, and 9.3 now says absence of a recorded objection is not proof of tacit agreement.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-036",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3; Consensus of Companions only",
+   "summary": "The claim that the Companions were 'few, known and gathered' is an overly literal historical explanation.",
+   "decision": "fixed",
+   "reason": "9.3 now gives Ibn Hazm's argument as one about what can be known, notes that the Companions spread across the lands, and the model was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-037",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4; What books mean by agreement and read-source block",
+   "summary": "The supposed source passage is explicitly a generic summary of Ibn al-Mundhir's typical form, not a particular proposition.",
+   "decision": "fixed",
+   "reason": "Partial. The passage is labelled as a description composed for the course and the practice instruction asks the learner to classify claims and exceptions; no edition-located quotation of Ibn al-Mundhir was added.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-038",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.1; Classic example: wine and date wine; q7",
+   "summary": "The analogy treats intoxicating date drink as a new case without a text.",
+   "decision": "fixed",
+   "reason": "10.1 now says the wine analogy is a formal illustration, cites the report of Ibn 'Umar in Muslim that every intoxicant is forbidden, and distinguishes the dispute over the scope of khamr; the model was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-039",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.2; Six commodities; consequences and q7",
+   "summary": "The Maliki effective cause in foods is presented as stored staple without distinguishing riba al-fadl from riba al-nasi'a.",
+   "decision": "fixed",
+   "reason": "10.2 now separates riba al-fadl from riba al-nasi'a, gives the Maliki stored-staple cause for excess and food for delay, and says which kind the iron and apple examples concern.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-040",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3; Text; source block and model q6",
+   "summary": "The example 59:7 is described as the distribution of 'spoils'.",
+   "decision": "fixed",
+   "reason": "10.3 now describes 59:7 as concerning fay' (with 59:6), distinguishes a stated purpose from a transferable cause, and the source note, cloze and model were aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-041",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3; Co-presence and co-absence",
+   "summary": "The vinegar example says that wine turns to vinegar and becomes permitted without distinguishing spontaneous transformation from deliberately induced transformation, a disputed fiqh question.",
+   "decision": "fixed",
+   "reason": "The vinegar example is now spontaneous change, labelled as the theorists' illustration, with a note that deliberately made vinegar is a separate disputed question.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-042",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4; Ibn Hazm section",
+   "summary": "The claim that reports of Companions using analogy 'are weak or' otherwise non-probative is attributed broadly to Ibn Hazm without specifying which reports he criticised or his actual assessment.",
+   "decision": "fixed",
+   "reason": "The blanket claim was replaced: Ibn Hazm answered the reports one by one, some on their chains and some as not showing analogy, with 'Umar's letter to Abu Musa named as one whose authenticity he rejected; the learner is told to name the report.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-043",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4; Twelver Shi'i rejection",
+   "summary": "The explanation concludes that the practical gap is narrower than theory suggests and identifies the kinds of qiyas on which difference remains without specifying comparative evidence.",
+   "decision": "fixed",
+   "reason": "The narrower-gap generalisation was replaced: al-Muzaffar treats the stated cause and a fortiori as textual indication, and any overlap is an illustration to be shown case by case.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-044",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1; Original state of things and q7",
+   "summary": "The Waraqat's debate about prohibition and permission is phrased as what happens 'before the law speaks', then tied to 2:29, a revealed text.",
+   "decision": "fixed",
+   "reason": "11.1 now separates the theological question before revelation from the legal default after it and says 2:29 bears only on the second; the model was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-045",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2; Istihsan, salam example",
+   "summary": "Salam is described as the sale of goods 'not yet in existence'.",
+   "decision": "fixed",
+   "reason": "Salam is now defined by deferred delivery of goods described and owed, not by the goods not existing.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-046",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2; Unattested benefit; q7 model",
+   "summary": "The compilation of the Qur'an, register and liability of craftsmen are treated as examples with 'none ...",
+   "decision": "fixed",
+   "reason": "11.2 now attributes the classification to al-Shatibi's al-I'tisam among others, distinguishes absence of a naming text from absence of any proof, and notes the other classifications (consensus, istihsan).",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-047",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3; Hanbali account",
+   "summary": "The phrase 'prohibition of a woman travelling without a guardian' substitutes wali for mahram (or husband), categories that are not interchangeable.",
+   "decision": "fixed",
+   "reason": "The travel example now says mahram (husband or unmarriageable male relative), not guardian, and notes that the reports in al-Bukhari and Muslim differ in the journey length.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-048",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3; Custom and blocking means compared",
+   "summary": "The conclusion that custom 'usually widens what is permitted' mischaracterizes the function of custom: it may narrow, define or impose duties in contractual interpretation as readily as widen permission.",
+   "decision": "fixed",
+   "reason": "11.3 now describes custom as interpretation and supplementation that can widen, narrow or impose duties, with examples of each.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-049",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4; Laws of earlier communities; question and examples",
+   "summary": "The formula 'reported without abrogation' leaves out the important distinction between laws explicitly re-enacted, explicitly rejected and merely narrated without approval or rejection.",
+   "decision": "fixed",
+   "reason": "11.4 now distinguishes re-enacted, rejected and merely narrated earlier laws, names only the last as disputed, and applies the point to 5:45 and 54:28; the model was aligned.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-050",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1; The mufti, questioner and ijtihad",
+   "summary": "The account lists scholarly qualifications but omits the Waraqat's explicit references to the mufti's knowledge of grammar/language and the characteristics of the questioner in their precise wording; more importantly it compresses the distinction between differing senses of taqlid to a single definition.",
+   "decision": "fixed",
+   "reason": "Partial. 12.1 now reports the Waraqat's two definitions of taqlid in outline (accepting a word without a proof; accepting a word without knowing its source) and why following the Prophet falls outside the first and may fall under the second if he reasoned by analogy, with al-Mahalli named; no Arabic wording was quoted.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-051",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2; Evidence each side adds and steps",
+   "summary": "The Hanafi side treats the report on intentions as a solitary report and the majority as general, but the lesson does not distinguish solitary at the Companion level from its later wide circulation.",
+   "decision": "fixed",
+   "reason": "12.2 now says the intentions report comes from 'Umar alone and through single narrators before spreading in the generation of Yahya ibn Sa'id, so its fame does not make it mass-transmitted, and the Hanafis treat it as solitary here.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-052",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3; Checking a summary against the manual; q7",
+   "summary": "The exercise asks the learner to correct a summary using a school manual but its model supplies only named books, rather than a passage demonstrating which correction comes from which author.",
+   "decision": "fixed",
+   "reason": "Partial. 12.3 now maps each element of the corrected summary to al-Umm or al-Majmu' (the chapters on what breaks ablution) and labels the sentence a restatement to be checked; no extracts were quoted.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-053",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4; Twenty texts, part one, sheep item",
+   "summary": "The quoted expression 'free grazing sheep owe zakat' introduces 'free' ambiguously; the relevant term in the report is grazing (sa'ima), and the exercise does not establish whether 'free' modifies grazing, ownership or another legal condition.",
+   "decision": "fixed",
+   "reason": "The 12.4 item now gives the grazing (sa'ima) wording from the letter of Abu Bakr and asks about stall-fed sheep.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-054",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4; Twenty texts, part two, ankle item",
+   "summary": "The phrase 'the measure of what reaches the ankles' is not a recognizable wording of 5:6 and is not anchored to a verse in the item.",
+   "decision": "fixed",
+   "reason": "The 12.4 ankle item now names 5:6, the limit ila al-ka'bayn, and asks whether the end point is included.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  },
+  {
+   "id": "USL301-R2-055",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4; Twenty texts, part two, lease item",
+   "summary": "The answer labels extending 'leave sale' to leases as 'Implication' without acknowledging that the course itself uses this as a qiyas exercise in 10.1.",
+   "decision": "fixed",
+   "reason": "The lease item was replaced by an a fortiori item (4:10), with a note that 10.1 treats the lease extension as analogy.",
+   "commit": "15adff0195926ae15a55b51ad502fbb33a2442c7"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
