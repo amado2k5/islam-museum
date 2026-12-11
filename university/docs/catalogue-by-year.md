@@ -691,7 +691,7 @@ An edition is an argument about what a text says, and a digital edition is the s
 
 #### QSP510: Thematic interpretation of the Qur'an
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 12 written · requires QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 16 written · requires QUR401, QSP410
 
 *How commentators, old and new, have read the Qur'an by word, by topic and by sura, and how to test such a reading.*
 
