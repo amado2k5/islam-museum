@@ -1,0 +1,1336 @@
+{
+ "course": "ARB302",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T01:56:00Z",
+  "chat_ended": "2026-12-11T02:08:00Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (94 findings): ChatGPT reported extracting all 357 pages; the specification and modules 1-4 received the closest reading and modules 5-12 were screened lesson by lesson rather than verified line by line. Round 2 (46 findings, ids ARB302-R2-*): a further targeted pass over modules 5-12 at our request; ChatGPT said all 32 lessons were revisited to some extent but not every section and answer key was read line by line. Model not shown in the interface.",
+  "review_file": "reviews/ARB302/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ARB302/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 37,
+   "medium": 93,
+   "low": 10
+  },
+  "total": 140,
+  "by_decision": {
+   "fixed": 140,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ARB302-001",
+   "severity": "High",
+   "location": "Course specification; Portfolio brief and Lesson 12.1 (pp. 3–20).",
+   "summary": "The specification requires 150–250 Arabic words per passage, two new pieces from a set list, at least five meaning-changing notes per passage, 150-word comparisons and a 400-word statement; lesson 12.1 instead says 250–400 words, permits any revised or new piece, and omits several numerical requirements.",
+   "decision": "fixed",
+   "reason": "Fixed: course brief and lesson 12.1 reconciled (150 to 250 Arabic words, two revised and two new pieces, 150-word comparison, 400-word statement); 'new' defined so a self-paced learner can check it; partial: no fixed set list yet, marked as planned.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-002",
+   "severity": "High",
+   "location": "Course specification; Portfolio rubric and 4.2, 10.4, 12.1 (pp. 3–20).",
+   "summary": "Mandatory quotas for real meaning-changing alternatives reward inventing doubts even when a passage has none; lesson 10 explicitly rejects false alternatives.",
+   "decision": "fixed",
+   "reason": "Fixed: the five-alternatives quota removed from the brief and the rubric; every meaning-changing alternative is noted, a reasoned finding of none is acceptable and invented doubts are named as a fault (course.yaml and 12.1).",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-003",
+   "severity": "High",
+   "location": "Course specification; Readings, primary sources and 4–9, 11–12 (pp. 3–20).",
+   "summary": "The required readings often have access marked library or purchase; the PDF itself does not contain many of the set passages or comparison translations.",
+   "decision": "fixed",
+   "reason": "Fixed (partial): readings notes and every module's primary_source now say honestly which passages are reproduced, which are only located and outlined, which editions are out of copyright, and that the Arabic is planned; scope notes say what a learner without library books can do. No new passages or links were added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-004",
+   "severity": "Medium",
+   "location": "Course specification; Assessment, module practice and final (pp. 3–20).",
+   "summary": "The specification promises alternate practice passages, an unaided task per module and retakable final; the export includes lesson blocks but not the actual separate module practice or final variants.",
+   "decision": "fixed",
+   "reason": "Fixed (partial): the formative and final assessment text now says repeats show the same items and that a bank of alternative passages for practice and retakes is planned and not yet available.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-005",
+   "severity": "Medium",
+   "location": "Course specification; Course requirements and scope (pp. 3–20).",
+   "summary": "ARB301 is the only formal prerequisite while the course assumes particular lessons of USL301, LOG201, THE201, HAD101 and ETH101.",
+   "decision": "fixed",
+   "reason": "Fixed (partial): scope notes state that ARB301 is the only prerequisite and that lessons restate in outline what they use from USL301, LOG201, THE201, HAD101 and ETH101; no separate refresher pages written.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-006",
+   "severity": "Medium",
+   "location": "Course specification; Course bibliography and all lessons (pp. 3–20).",
+   "summary": "Most Arabic primary sources lack edition/editor, page/paragraph or stable passage identifiers; many actual source declarations contain literal pp. __.",
+   "decision": "fixed",
+   "reason": "Fixed (partial): every 'pp. __', 'p. __' and 'paras. __' placeholder removed from all 48 English lessons; cites now name the edition and section, with real locators only where known (e.g. Risala paras. 53 to 54, hadith numbers); scope notes explain the policy. Not every primary source has page-level locators.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-007",
+   "severity": "Low",
+   "location": "Course specification; Glossary: marji' al-damir (pp. 3–20).",
+   "summary": "Antecedent is defined as a noun the pronoun refers back to; a pronoun can refer to a proposition, an inferred referent or a following constituent.",
+   "decision": "fixed",
+   "reason": "Fixed: glossary entry for marji' al-damir broadened to a preceding noun, a proposition, an inferred referent or a following constituent.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-008",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.1; Questions; q6 model; common mistakes (pp. 21–27).",
+   "summary": "The rule that case, not order, gives roles is too absolute: syncretic or unmarked case, indeclinable nouns, semantic plausibility and syntactic order can determine roles.",
+   "decision": "fixed",
+   "reason": "Fixed: lesson 1.1 adds the case where case is unmarked (ضرب موسى عيسى) so order and sense decide; q6 model and common mistake revised.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-009",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.1; Learn and q7 model (pp. 21–27).",
+   "summary": "The model says errors surviving a two-stage check are writing errors.",
+   "decision": "fixed",
+   "reason": "Fixed: model no longer says that errors surviving the check are writing errors; reading and writing errors distinguished by cause.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-010",
+   "severity": "Low",
+   "location": "Module 1, Lesson 1.1; Learn, writing the construal down (pp. 21–27).",
+   "summary": "Claims that a written gloss is the only reliable method and that unmarked suppositions cause most published translation errors are unsupported generalisations.",
+   "decision": "fixed",
+   "reason": "Fixed: 'only reliable way' and 'source of most errors' softened to unsupported-claim-free wording.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-011",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.2; The scale and q3, summary (pp. 28–34).",
+   "summary": "Newmark's faithful and semantic methods, and idiomatic and free methods, are conflated; Nida's equivalence and Venuti's cultural/ethical distinction are treated as essentially the same linear scale.",
+   "decision": "fixed",
+   "reason": "Fixed: Newmark's eight methods named, the five-step scale labelled the course's simplified continuum, Nida and Venuti distinguished.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-012",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.2; Five renderings of the hadith (pp. 28–34).",
+   "summary": "The validity/reward interpretive alternatives for the intention hadith are presented generically, with only a cross-reference to USL301, and 'judged' adds a predicate not in the Arabic.",
+   "decision": "fixed",
+   "reason": "Fixed: Ibn Hajar's Fath al-Bari added as source for the commentators' validity and completeness readings; '[judged]' kept only in brackets as an addition; hadith located as Bukhari no. 1 in common numbering.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-013",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.3; The log of doubts; worked example (pp. 35–41).",
+   "summary": "The instruction that high-confidence doubts need no note conflicts with later obligations to record meaningful defensible alternatives even where a choice is strong.",
+   "decision": "fixed",
+   "reason": "Fixed: the log now records three kinds of doubt (rejected, resolved with a defensible alternative, unresolved), so a strong choice with a real alternative is still recorded.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-014",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.3; Read the source and diwan example (pp. 35–41).",
+   "summary": "The supposed source reading is an English summary of al-Jurjani's entry, not the entry, and the dictionary exercise on diwan has no actual Arabic sentence or reproducible entry locator.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the Jurjani block is labelled as a summary of the entry under العلم and a composed Arabic sentence is given for the diwan exercise; no edition page is given because none was verified.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-015",
+   "severity": "Low",
+   "location": "Module 1, Lesson 1.3; Pre2 and common mistakes (pp. 35–41).",
+   "summary": "Finding the root is described as necessary for any of today's tools, although al-Ta'rifat is alphabetical by term and grammars are indexed differently.",
+   "decision": "fixed",
+   "reason": "Fixed: lookup arrangement corrected (Lisan by last radical, Ta'rifat alphabetical by term, grammars by index); pre2 options changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-016",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.4; Diagnostic and q5 (pp. 42–48).",
+   "summary": "كان ببغداد رجل is taught as necessarily complete kāna.",
+   "decision": "fixed",
+   "reason": "Fixed: كان in كان ببغداد رجل shown as complete or incomplete, with both parses.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-017",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.4; Classify exercise c2 (pp. 42–48).",
+   "summary": "The option 'do not tell him you complained' is described as a statement and marked a reading error, although those English words are plainly a prohibition.",
+   "decision": "fixed",
+   "reason": "Fixed: the c2 item now reads as a statement and its classification and explanation are consistent.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-018",
+   "severity": "Medium",
+   "location": "Module 1, Lesson 1.4; Diagnostic procedure and model (pp. 42–48).",
+   "summary": "The diagnostic target is twelve unseen lines but the actual text is much shorter and immediately followed by all the answers; the separate longer passage is not present in this PDF.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: lesson states the passage is shorter than twelve lines, adds a stop-here instruction, and marks the longer passage as planned; objective changed to 'a short unseen passage' in lesson and course.yaml. The longer passage is not supplied.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-019",
+   "severity": "Medium",
+   "location": "Module 2, Lesson 2.1; What the skeleton is; q1 and cards (pp. 49–55).",
+   "summary": "Every long period is said to have one main clause with all other clauses dependent on it; a long period can have several coordinated independent clauses.",
+   "decision": "fixed",
+   "reason": "Fixed: a long period may have one or several independent cores (Ibn Hisham's third kind cited).",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-020",
+   "severity": "Medium",
+   "location": "Module 2, Lesson 2.1; Worked bracketing, q6 (pp. 49–55).",
+   "summary": "لا يرضى بالقليل is labelled a relative description of فطنة, although the masculine hidden subject refers to the man, not feminine فطنة; it can instead be circumstantial or an additional predication about him.",
+   "decision": "fixed",
+   "reason": "Fixed: لا يرضى بالقليل relabelled as a second predicate of كان or a hal about the man, not a description of feminine فطنة; q4 item and explanation changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-021",
+   "severity": "Low",
+   "location": "Module 2, Lesson 2.1; Signals and q4 (pp. 49–55).",
+   "summary": "A main clause has no grammatical position in the answer key without qualification, while the prose says usually.",
+   "decision": "fixed",
+   "reason": "Fixed: the key now says a main clause usually has no grammatical position, matching the prose.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-022",
+   "severity": "Medium",
+   "location": "Module 2, Lesson 2.2; Waw of resumption; q6 (pp. 56–62).",
+   "summary": "Resumptive waw is defined as beginning a sentence 'not joined in meaning' to the previous one.",
+   "decision": "fixed",
+   "reason": "Fixed: resumptive waw distinguished as a grammatical break, not necessarily a break in meaning; composed example added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-023",
+   "severity": "Medium",
+   "location": "Module 2, Lesson 2.2; Waw and fa, other readings; q2 (pp. 56–62).",
+   "summary": "The fish-and-milk example assesses only the subjunctive and relegates other moods to a generic reference.",
+   "decision": "fixed",
+   "reason": "Fixed: all three moods of تشرب (subjunctive, jussive, indicative) explained as grammar, not as dietary teaching.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-024",
+   "severity": "Low",
+   "location": "Module 2, Lesson 2.2; Fa and thumma; summary (pp. 56–62).",
+   "summary": "Immediate succession and delay are treated as fixed real-world timing, and 'after a pause' is inserted without contextual evidence.",
+   "decision": "fixed",
+   "reason": "Fixed: thumma interval made relative (al-ta'qib bi-hasabihi) and 'after a pause' removed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-025",
+   "severity": "Medium",
+   "location": "Module 2, Lesson 2.3; Rules of reference and q3 (pp. 63–69).",
+   "summary": "Agreement is described as always the same number and gender, omitting the usual feminine singular treatment of nonhuman plurals and agreement according to meaning.",
+   "decision": "fixed",
+   "reason": "Fixed: agreement exceptions added (non-human plurals, collectives, agreement by meaning).",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-026",
+   "severity": "High",
+   "location": "Module 2, Lesson 2.3; Reported speech, source and worked example (pp. 63–69).",
+   "summary": "The composed narrative has فقال: إن أباه مات with direct-speech punctuation, but teaches the speaker referring to his own living self in the third person as straightforward indirect reporting.",
+   "decision": "fixed",
+   "reason": "Fixed: narrative colon removed in text and passage; narrator-mediated and direct report distinguished, with the editor's colon explained.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-027",
+   "severity": "Medium",
+   "location": "Module 2, Lesson 2.3; Pronoun of the matter and separation (pp. 63–69).",
+   "summary": "The feminine pronoun of the matter is tied too categorically to a feminine following subject, and ضمير الفصل is said always to add restriction.",
+   "decision": "fixed",
+   "reason": "Fixed: feminine damir al-sha'n described as a convention, and damir al-fasl as separating and emphasising with restriction only in context; alternative parse added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-028",
+   "severity": "Medium",
+   "location": "Module 2, Lesson 2.4; Ellipsis of object; c1 and q6 (pp. 70–76).",
+   "summary": "The course rightly distinguishes absolute use from omission of a known object but classifies both as object ellipsis, then demands a recoverable dalil for all.",
+   "decision": "fixed",
+   "reason": "Fixed: object ellipsis (taqdir) distinguished from the verb used absolutely (no object posited); c1 pair changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-029",
+   "severity": "Medium",
+   "location": "Module 3, Lesson 3.1; Technical definitions and cards (pp. 77–83).",
+   "summary": "فاعل is glossed generically as grammatical subject of a verb; the نائب الفاعل of a passive is not the فاعل, and حال can be a clause or شبه جملة, not simply an accusative word.",
+   "decision": "fixed",
+   "reason": "Fixed: فاعل glossed as agent-subject of an active verb, na'ib al-fa'il distinguished, hal as word, phrase or clause; c1 pairs changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-030",
+   "severity": "Medium",
+   "location": "Module 3, Lesson 3.1; Terms carrying a school (pp. 77–83).",
+   "summary": "Kasb is presented as an exclusively Ash'ari account; acquisition language is also used in Maturidi and other Sunni discussions with important differences.",
+   "decision": "fixed",
+   "reason": "Fixed: kasb described as especially Ash'ari and also discussed by Maturidis, with differences.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-031",
+   "severity": "Medium",
+   "location": "Module 3, Lesson 3.1; Worked legal-theory example (pp. 77–83).",
+   "summary": "Nass is given a single generic technical definition and the composed rule against conflicting analogy reads as a freestanding legal principle.",
+   "decision": "fixed",
+   "reason": "Fixed: nass senses given (broad, narrow, Hanafi grade) with USL301 references; composed rule labelled composed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-032",
+   "severity": "Medium",
+   "location": "Module 3, Lesson 3.2; Q1 and twenty-word table (pp. 84–90).",
+   "summary": "The distractor 'planet' is rejected as a different form sayyar.",
+   "decision": "fixed",
+   "reason": "Fixed: the 'planet' distractor's explanation corrected (الكواكب السيارة).",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-033",
+   "severity": "Medium",
+   "location": "Module 3, Lesson 3.2; Anachronism classification and q6 (pp. 84–90).",
+   "summary": "The Abbasid state is marked inherently anachronistic for دولة بني العباس. 'State' can be a defensible English historical designation of a polity, without modern nation-state implications.",
+   "decision": "fixed",
+   "reason": "Fixed: 'the Abbasid state' accepted as defensible; the anachronism item changed to 'the Abbasid nation-state' with explanation.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-034",
+   "severity": "Low",
+   "location": "Module 3, Lesson 3.2; How meanings moved; table and q5 (pp. 84–90).",
+   "summary": "The claim that Wehr always gives modern senses first and that classical/modern senses occupy cleanly separate periods oversimplifies polysemy and dictionary entry ordering.",
+   "decision": "fixed",
+   "reason": "Fixed: Wehr described as built to record modern usage; overlap of senses across periods stated; table labelled a memory aid.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-035",
+   "severity": "Medium",
+   "location": "Module 3, Lesson 3.3; Idioms, proverbs, q6 (pp. 91–97).",
+   "summary": "A proverb is defined as an idiom with a story and every Maydani proverb as having an origin. كثير الرماد is more precisely a classic كناية for generosity; أخذ بيده can be literal.",
+   "decision": "fixed",
+   "reason": "Fixed: كثير الرماد treated as kinaya and أخذ بيده as possibly literal; idiom, kinaya, proverb and literal phrase distinguished; proverb origin stories called traditional accounts.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-036",
+   "severity": "Medium",
+   "location": "Module 3, Lesson 3.3; Pious formulas; q7 (pp. 91–97).",
+   "summary": "The lesson allows blanket omission of formulas, citing automatic site insertion.",
+   "decision": "fixed",
+   "reason": "Fixed: transcriptions keep the formulas; publisher or site additions identified as editorial; translation policy must be stated.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-037",
+   "severity": "High",
+   "location": "Module 3, Lesson 3.4; Passages A/B and model q6–q7 (pp. 98–105).",
+   "summary": "The AI-composed quasi-scholarly passage embeds the hadith phrase طلب العلم فريضة على كل مسلم without identifying it as a quotation, alludes to heirs of prophets without a reference, and states legal obligations in an invented authority voice.",
+   "decision": "fixed",
+   "reason": "Fixed: the composition now identifies its embedded reports with sources (Ibn Majah no. 224; Abu Dawud no. 3641, Tirmidhi 2682, Ibn Majah 223), says the course does not grade them, and labels the frame as composed statements, not rulings.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-038",
+   "severity": "Medium",
+   "location": "Module 3, Lesson 3.4; Term list, وجه الله (pp. 98–105).",
+   "summary": "The glossary asserts 'for God's sake' as an idiom and refers to lesson 3.3, which does not supply this theological expression or its evidence.",
+   "decision": "fixed",
+   "reason": "Fixed: the table row for ما قصد به وجه الله is given its own explanation; c1 pair changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-039",
+   "severity": "Medium",
+   "location": "Module 4, Lesson 4.1; Chain, report and compiler (pp. 106–112).",
+   "summary": "The narrative says each report has a chain and is placed year by year, although Tabari has non-annalistic early sections and reports of variable transmission detail.",
+   "decision": "fixed",
+   "reason": "Fixed: annalistic scope of the history and reports with shortened or no chains described; early non-annalistic parts noted.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-040",
+   "severity": "Medium",
+   "location": "Module 4, Lesson 4.1; Transmission formulas (pp. 106–112).",
+   "summary": "Haddathana is equated with teacher reading/hearing and akhbarana with reading to the teacher without historical qualification.",
+   "decision": "fixed",
+   "reason": "Fixed: transmission verbs described as conventions of period and scholar, with Ibn al-Salah cited.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-041",
+   "severity": "Medium",
+   "location": "Module 4, Lesson 4.1; Composed report and model q6 (pp. 106–112).",
+   "summary": "The invented chain uses real historical transmitter names Ahmad ibn Zuhayr and Ali ibn Muhammad.",
+   "decision": "fixed",
+   "reason": "Fixed: the composed chain now uses 'So-and-so' (فلان) instead of real transmitter names, and is labelled composed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-042",
+   "severity": "High",
+   "location": "Module 4, Lesson 4.2; Reading, source block, q6 (pp. 113–119).",
+   "summary": "No actual Tabari founding passage is supplied; the source block is an English summary, the Arabic is invented, and the primary citation ends pp. __.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: placeholder removed; the lesson says the Arabic is not reproduced, names de Goeje's out-of-copyright edition and marks the passage as planned. The actual passage is not supplied.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-043",
+   "severity": "High",
+   "location": "Module 4, Lesson 4.2; C2 and q7 pronoun example (pp. 113–119).",
+   "summary": "The object pronoun in فأعجبه is said to refer to the place or report; in the model it refers to the caliph, while the place/report is the subject.",
+   "decision": "fixed",
+   "reason": "Fixed: object of فأعجبه is the caliph, the open question the hidden subject; c2 item and q7 model corrected.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-044",
+   "severity": "Medium",
+   "location": "Module 4, Lesson 4.2; The setting (pp. 113–119).",
+   "summary": "The phrase that the Abbasids had no capital of their own making for thirteen years erases earlier Abbasid administrative seats, including al-Hashimiyya.",
+   "decision": "fixed",
+   "reason": "Fixed: capital sentence now mentions earlier residences, including several places called al-Hashimiyya.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-045",
+   "severity": "Medium",
+   "location": "Module 4, Lesson 4.3; Transliteration table and q6 (pp. 120–125).",
+   "summary": "Both ع and ء are represented by the same apostrophe while the prose claims to preserve their distinction.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: transliteration section rewritten without macrons and states plainly that the house style uses one apostrophe for 'ayn and hamza, a deviation from IJMES; current IJMES guide named without a URL.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-046",
+   "severity": "Low",
+   "location": "Module 4, Lesson 4.3; Double dates (pp. 120–125).",
+   "summary": "The lesson calls all converted CE dates Gregorian although dates in the eighth century are often quoted in the Julian calendar, and month-only dates can span two CE months or years.",
+   "decision": "fixed",
+   "reason": "Fixed: Julian calendar before 1582 and precision rules for day, month and year conversions added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-047",
+   "severity": "High",
+   "location": "Module 4, Lesson 4.4; Method, c1, q1, summary (pp. 126–132).",
+   "summary": "Only reading differences can make a version wrong, and style or policy differences are declared harmless.",
+   "decision": "fixed",
+   "reason": "Fixed: style can be an error of writing, and a policy is a fault if unstated or inconsistent.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-048",
+   "severity": "High",
+   "location": "Module 4, Lesson 4.4; Workshop source block and worked comparison (pp. 126–132).",
+   "summary": "The supposed published-version comparisons are composed examples rather than McAuliffe's actual text; both page citations are blank.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: page placeholders removed; the lesson says no McAuliffe sentence is reproduced and the samples are composed. No actual published wording added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-049",
+   "severity": "High",
+   "location": "Module 5, Lesson 5.1; Why this matters (pp. 133–139).",
+   "summary": "The Muqaddima is dated 776/1375 as its composition; Ibn Khaldun's colophon records completion of the first draft in mid-779/1377 after five months.",
+   "decision": "fixed",
+   "reason": "Fixed: withdrawal dated 776/1375 and the first draft's completion 779/1377.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-050",
+   "severity": "Medium",
+   "location": "Module 5, Lesson 5.1; Author and work structure (pp. 133–139).",
+   "summary": "The six divisions of the Muqaddima are described as 'six books' while the lesson elsewhere calls this book one, chapter two.",
+   "decision": "fixed",
+   "reason": "Fixed: six chapters of the first book of Kitab al-'Ibar, consistent with 'book one, chapter two'.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-051",
+   "severity": "High",
+   "location": "Module 5, Lesson 5.1; Set reading and q6 (pp. 133–139).",
+   "summary": "The original group-feeling passage is absent and the assigned edition pages are blank.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: placeholders removed and the lesson states the Arabic is not reproduced; the outline is rewritten to section 8 with its heading. The passage itself is not supplied.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-052",
+   "severity": "Medium",
+   "location": "Module 5, Lesson 5.2; Published renderings of 'asabiyya and 'umran (pp. 140–146).",
+   "summary": "Rosenthal, de Slane, Issawi and others are assigned renderings without exact passages; comparisons across French and English are presented as equivalent alternatives without contextual alignment.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the renderings table is captioned as associated renderings, not the same occurrence, with the de Slane French marked and translator's word distinguished from analytical term; no aligned quotations added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-053",
+   "severity": "High",
+   "location": "Module 5, Lesson 5.3; Source and q6–q7 (pp. 147–153).",
+   "summary": "Ibn Jubayr's actual Damascus passage and Broadhurst's exact English are not supplied.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: placeholders removed, Netton cite completed, and a statement of what the lesson supplies added; Ibn Jubayr's passage and Broadhurst's text are not reproduced.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-054",
+   "severity": "Medium",
+   "location": "Module 5, Lesson 5.4; Composed register example (pp. 154–160).",
+   "summary": "الأطيار تتشدق ordinarily suggests speaking affectedly or opening the mouth wide, and 'birds in full-throated song' softens the unusual human-register verb without comment.",
+   "decision": "fixed",
+   "reason": "Fixed: تتشدق explained as a human-register verb personifying the birds; renderings changed to 'holding forth' with the effect noted.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-055",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.1; First water sentence expansion (pp. 161–167).",
+   "summary": "Purification is narrowed to '[from ritual impurity]' in the first sentence, although the primer's term التطهير includes removal of physical impurity as well as رفع الحدث.",
+   "decision": "fixed",
+   "reason": "Fixed: first sentence no longer narrows purification; tathir covers raf' al-hadath and izalat al-najas.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-056",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.1; Four kinds, exercise and model (pp. 161–167).",
+   "summary": "Used water, changed water, and sun-heated water are stated too generally, with no contextual qualifications from the commentary; 'two qullas' should include at least two, not exactly two.",
+   "decision": "fixed",
+   "reason": "Fixed: water kinds qualified as the primer's statements, 'two qullas or more' and the primer's measure attributed; historical text, not guidance.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-057",
+   "severity": "High",
+   "location": "Module 6, Lesson 6.2; Ibn Rushd reading and model (pp. 168–174).",
+   "summary": "The head-wiping summary omits the Hanafi minimum of three fingers, Maliki minority views of one-third/two-thirds and the additional interpretive issue after the bāʾ discussion.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: positions given as Ibn Rushd reports them (Malik whole; some Malikis a third or two thirds; Abu Hanifa a quarter, three fingers; al-Shafi'i no limit); no page locator.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-058",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.2; Report evidence (pp. 168–174).",
+   "summary": "The report on wiping the forelock and turban is not given an actual collection number in the model despite Ibn Rushd naming Muslim and al-Mughira.",
+   "decision": "fixed",
+   "reason": "Fixed: the report is located in Muslim, no. 274 in 'Abd al-Baqi's numbering, from al-Mughira.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-059",
+   "severity": "High",
+   "location": "Module 6, Lesson 6.3; Risala comparison and q7 (pp. 175–181).",
+   "summary": "A single definition is supplied, not a sustained question-and-answer paragraph; the promised Khadduri/Lowry comparison consists of course-written renderings or instructions.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the two renderings are labelled as composed and not Khadduri's or Lowry's; the q7 model presents the translators' tendencies as general characterisations to be checked by page; no dialogue paragraph or published wording added (marked planned).",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-060",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.3; Early prose and model (pp. 175–181).",
+   "summary": "The claim that the Risala dialogue reflects actual teaching sessions is not demonstrated; literary dialogue may be constructed.",
+   "decision": "fixed",
+   "reason": "Fixed: the dialogue is a form of the text and its oral origin a hypothesis; 'no fixed formulas' softened, since dialogue markers recur.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-061",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.4; Five legal values table (pp. 182–188).",
+   "summary": "Wajib/fard and mandub/mustahabb/sunna are paired as straightforward equivalents without the Hanafi distinctions (fard versus wajib and varying categories of sunna).",
+   "decision": "fixed",
+   "reason": "Fixed: Hanafi fard and wajib, graded sunna and the two kinds of makruh added; the table is the majority's broad taxonomy.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-062",
+   "severity": "Medium",
+   "location": "Module 7, Lesson 7.1; Composed dialectical chain (pp. 189–195).",
+   "summary": "The sample proves that food cannot be better than knowledge by asserting وهو باطل without establishing the evaluative criterion; an asserted absurdity is not a completed reductio.",
+   "decision": "fixed",
+   "reason": "Fixed: a note explains that the reductio relies on an unstated shared premise and that the composed chain practises language, not a sound argument.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-063",
+   "severity": "High",
+   "location": "Module 7, Lesson 7.2; Creed with commentary, source block (pp. 196–202).",
+   "summary": "The source gives the creed's opening only; the actual commentary and divine-attributes passage are missing, and the worked example is invented.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the lesson states that only the creed's opening is reproduced, that the commentary outline and woven sample are composed, and that the commentary is to be read in an out-of-copyright edition; no commentary passage added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-064",
+   "severity": "Medium",
+   "location": "Module 7, Lesson 7.2; Divine attributes and term list (pp. 196–202).",
+   "summary": "Takwin is described as a Maturidi addition.",
+   "decision": "fixed",
+   "reason": "Fixed: takwin explained as an eternal attribute for the Maturidis, not a separate one for the Ash'aris; table row and card changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-065",
+   "severity": "High",
+   "location": "Module 7, Lesson 7.3; Classes of seekers, modes, exercises; 12.2 (pp. 203–209).",
+   "summary": "The lesson repeatedly treats يدعون as the same verb for all four groups and requires the identical English 'claim'; the Arabic actually uses يدعون for theologians and Sufis and يزعمون for Batiniyya and philosophers. 12.2 repeats the erroneous audit example.",
+   "decision": "fixed",
+   "reason": "Fixed: al-Ghazali's two verbs (يدّعون for theologians and Sufis, يزعمون for Batiniyya and philosophers) explained without exaggeration, with Lane cited; keys, q1 options, rubric, card and the follow-on items in 7.4, 10.1, 11.1, 11.2, 12.1, 12.2 and 12.4 revised.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-066",
+   "severity": "High",
+   "location": "Module 7, Lesson 7.3; Source, q7 and comparison with Watt/McCarthy (pp. 203–209).",
+   "summary": "The source block paraphrases the classes rather than giving their Arabic, and the model comparisons have no exact published wording/locators.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: two clauses of the Arabic quoted to show the verbs, translators' wording no longer claimed and q7 model framed as method; no full paragraph or aligned published excerpts added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-067",
+   "severity": "Medium",
+   "location": "Module 7, Lesson 7.4; Doctrinal term notes (pp. 210–216).",
+   "summary": "The Sunni frame is largely represented through a Maturidi creed and Mu'tazili opposition; the broad phrase 'the Sunni theologians affirmed' can obscure Athari approaches and the differences between Ash'ari and Maturidi treatments.",
+   "decision": "fixed",
+   "reason": "Fixed: notes name the specific creed and school, describe the Sunni range (Ash'ari, Maturidi, Athari) and the Mu'tazila as a distinct school.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-068",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.1; First aphorism parse and rendering (pp. 217–223).",
+   "summary": "The prose parses على الاعتماد as 'reliance on', but the actual phrase is الاعتماد على العمل. نقصان is a diminution/decrease, not necessarily complete loss of hope.",
+   "decision": "fixed",
+   "reason": "Fixed: الاعتماد على العمل parsed in full; نقصان rendered 'diminution'; the contrast with reliance on God marked as the commentators' interpretation.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-069",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.1; Ten aphorisms and activity (pp. 217–223).",
+   "summary": "The objective calls for full parsing and two renderings of each of ten aphorisms, yet only one is parsed in some detail and only selected aphorisms get two versions.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the lesson states which aphorisms are fully modelled and that a complete answer key for all ten is planned; no full key added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-070",
+   "severity": "High",
+   "location": "Module 8, Lesson 8.2; Commentator attribution and notes (pp. 224–230).",
+   "summary": "The lesson names Ibn Abbad and Ibn Ajiba as supporting particular readings while references remain p. __; the model requires the learner to fill them in after the assertion.",
+   "decision": "fixed",
+   "reason": "Fixed: Ibn 'Abbad's and Ibn 'Ajiba's readings are no longer asserted; the particular reading is labelled the course's illustration until the learner reads the commentary; placeholders removed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-071",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.2; Worked aphorism on obscurity (pp. 224–230).",
+   "summary": "The proposed 'renown' sense of وجود is treated as an independent lexical meaning instead of a contextual spiritual interpretation.",
+   "decision": "fixed",
+   "reason": "Fixed: وجود given its lexical sense 'existence'; self and self-display presented as interpretive applications of the metaphor.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-072",
+   "severity": "High",
+   "location": "Module 8, Lesson 8.3; Reading and worked quotation handling (pp. 231–237).",
+   "summary": "The actual Ihya passage is not supplied, and the model identifies 58:11 but leaves the English translation unnamed and quotation/report location incomplete.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the lesson states the Ihya' text is not reproduced and where to read it; verse references kept by number only (no wording typed), report locations and al-'Iraqi handled by attribution; no passage supplied.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-073",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.3; Structure of chapter (pp. 231–237).",
+   "summary": "The prose says each quotation has a short comment and rational proofs follow directly.",
+   "decision": "fixed",
+   "reason": "Fixed: structure described as uneven series, some quotations with comments and some without, to be checked in the edition.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-074",
+   "severity": "High",
+   "location": "Module 8, Lesson 8.4; Quotation workshop and model (pp. 238–244).",
+   "summary": "The worked log uses 'Qur'an S:V', unnamed poetry and hypothetical concordance results instead of completed citations.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the worked log now uses Qur'an 58:11 with Abdel Haleem named, and the heirs report located (Abu Dawud 3641, Tirmidhi 2682, Ibn Majah 223), the knowledge report located (Ibn Majah 224); the poetry row is labelled a model of an unlocated quotation; al-'Iraqi's wording not supplied.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-075",
+   "severity": "High",
+   "location": "Module 9, Lesson 9.1; Al-Jahiz reading and comparison (pp. 245–251).",
+   "summary": "The Marw anecdotes are supplied as a generic summary and fictional oil-lamp anecdote, not a specific passage from al-Bukhala or actual Serjeant translation.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the lesson separates the composed practice anecdote from evidence of al-Jahiz's irony and frames the Serjeant comparison as method; no specific anecdote with pages supplied.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-076",
+   "severity": "Medium",
+   "location": "Module 9, Lesson 9.1; Author and regional framing (pp. 245–251).",
+   "summary": "'The people of Marw were proverbial in Iraq for thrift' and characterisation of their miserliness risk treating a literary stereotype as a historical population trait.",
+   "decision": "fixed",
+   "reason": "Fixed: the Marw thrift motif attributed to al-Jahiz's narrators and literary jokes, explained as a stereotype, not a population trait; cloze and card changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-077",
+   "severity": "High",
+   "location": "Module 9, Lesson 9.2; Fable reading (pp. 252–258).",
+   "summary": "The chapter location is plausible and corroborated by the 1937 text, but the Arabic fable is absent; the practice passage is composed, and the summary flattens its nested frame (a female bird tells her mate the story).",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the nested frame (the female shore bird tells her mate) is described, the composed passage labelled, and the public-domain text pointed to; the actual fable is not reproduced.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-078",
+   "severity": "High",
+   "location": "Module 9, Lesson 9.3; Maqama reading and translation comparison (pp. 259–265).",
+   "summary": "No maqama number or actual passage is fixed; the main Arabic is invented, and the Chenery/Cooperson comparison lacks aligned quotations.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: Chenery's coverage limited to the first twenty-six assemblies with Steingass for the rest, the composed lines labelled, and published wording no longer claimed; no numbered maqama or aligned extracts added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-079",
+   "severity": "Medium",
+   "location": "Module 9, Lesson 9.3; Worked rhymed lines (pp. 259–265).",
+   "summary": "The rhyme is described as -ar, -ar and -ab, -ab but the first pair is غِيَر / عِبَر (matching end consonant, with vowels dependent on pausal reading), while the model 'succeeds' for أصاب leaves its object/sense open.",
+   "decision": "fixed",
+   "reason": "Fixed: rhyme described in pause (غيرْ/عبرْ on r, خابْ/أصابْ on b) as saj' correspondence, and أصاب construed in context.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-080",
+   "severity": "Medium",
+   "location": "Module 9, Lesson 9.4; Poetry worked example (pp. 266–272).",
+   "summary": "The opening of Imru' al-Qays is supposedly parsed fully, but the analysis lists only selected words; the case and syntactic attachment of بسقط اللوى, بين and place names need explicit treatment.",
+   "decision": "fixed",
+   "reason": "Fixed: word-by-word i'rab of the opening line added (cases, attachments, idafa, zarf, the fa after bayna and the wa variant) with al-Zawzani cited for the learner to read; metre named, not recreated.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-081",
+   "severity": "High",
+   "location": "Module 10, Lesson 10.1; Source and worked example (pp. 273–279).",
+   "summary": "The source sentence is already vowelled قُتِلَ الوزيرُ, but the exercise says vowels are unwritten and treats active/passive as a real uncertainty.",
+   "decision": "fixed",
+   "reason": "Fixed: the unvowelled وقتل الوزير shown first, with three readings (passive, active with the vizier as agent, active with the vizier as object) and the role of context.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-082",
+   "severity": "Medium",
+   "location": "Module 10, Lesson 10.2; Two editions comparison (pp. 280–286).",
+   "summary": "The invented حصبوه/حصنوه variation is described as comparing editions A and B, without a real pair of editions.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the example is labelled synthetic and the difference between two editions and two independent witnesses is explained; no real printed variant added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-083",
+   "severity": "High",
+   "location": "Module 10, Lesson 10.3; Imru' al-Qays and Ibn Abbad cases (pp. 287–293).",
+   "summary": "Specific explanations are attributed to al-Zawzani and Ibn Abbad but no checked passage/edition/page is supplied; the worked decision says the commentator 'leans to A' without evidence.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: al-Zawzani's and Ibn 'Abbad's views are no longer asserted; the learner reports what the commentator says, separating explicit statement from inference; the template no longer has blanks.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-084",
+   "severity": "High",
+   "location": "Module 10, Lesson 10.4; Model note and worked example (pp. 294–300).",
+   "summary": "The exemplar of a finished three-line note contains p. __ and an unverified assertion that Ibn Abbad reads (a); the answer also asserts some transmit wa without citing an identified witness.",
+   "decision": "fixed",
+   "reason": "Fixed: the model note no longer has p. __ or an unverified attribution; the wa variant is reported only if attested.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-085",
+   "severity": "Medium",
+   "location": "Module 11, Lesson 11.1; Criteria and judgment (pp. 301–307).",
+   "summary": "The criteria are useful but a five-category qualitative judgment lacks anchored examples of error magnitude and can conflate legitimate translator purpose with factual adequacy.",
+   "decision": "fixed",
+   "reason": "Fixed: a scored sample of four findings (serious, minor, harmless variant, missing note) added, and fidelity separated from fitness for the brief.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-086",
+   "severity": "High",
+   "location": "Module 11, Lesson 11.2; Two published translations seminar (pp. 308–315).",
+   "summary": "The entire assessment is designed around actual Khadduri/Lowry or Watt/McCarthy comparisons but the model uses placeholders and composed differences, including a shortened illustrative assessment, not a full documented comparison.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: placeholders removed from the models, the exact Arabic of the qualification quoted (Shakir para. 54), and model findings framed as illustrative; no full aligned table of published excerpts added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-087",
+   "severity": "Medium",
+   "location": "Module 11, Lesson 11.3; Translator's statement models (pp. 316–322).",
+   "summary": "The statement repeatedly demands named editions, pages and Qur'an translation yet models leave para. __, pp. __ and unnamed verse translation.",
+   "decision": "fixed",
+   "reason": "Fixed: placeholders removed; the sample statement now gives a real locator (Shakir, paras. 53 to 54) and names Abdel Haleem's translation.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-088",
+   "severity": "Medium",
+   "location": "Module 11, Lesson 11.4; Revision procedure (pp. 323–329).",
+   "summary": "The second pass deliberately avoids Arabic and can introduce a new reading error, especially after changing subject, negation, or modality; the model provides disconnected changes rather than a complete before-and-after paragraph.",
+   "decision": "fixed",
+   "reason": "Fixed: a final back-check of changed phrases against the Arabic added, with writing improvements kept apart from changes of meaning; a whole before-and-after paragraph given.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-089",
+   "severity": "High",
+   "location": "Module 12, Lesson 12.1; Set list and selection criteria (pp. 330–336).",
+   "summary": "The portfolio gives author/genre examples, not a bounded list of specific new texts with edition/page and available translations; self-paced learner cannot tell which passages meet the unseen requirement.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the brief now defines what counts as a new passage so a learner can check it alone, and names where to take one; no bounded set list with locators supplied (marked planned).",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-090",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.2; Self-audit checklist and worked sample (pp. 337–343).",
+   "summary": "The audit says a missing p. __ gets filled after checking but gives no actual example of a completed citation.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the worked audit no longer fills a 'p. __'; the self-audit is the course's check, an outside reviewer is optional; no complete annotated portfolio sample added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-091",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.3; Unseen passage and independent reading (pp. 344–350).",
+   "summary": "The lesson says no glossary/model and dictionaries only, yet lists all hard word meanings immediately below the text, permits Wright (a grammar), and gives the model on the same page sequence.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: a stop-and-translate instruction precedes the glosses and model, the tools are reconciled (dictionaries and a reference grammar) in lesson and course.yaml, and a twenty-line comparison passage is required; the hints cannot be hidden in the page format.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-092",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.3; A measure of progress (pp. 344–350).",
+   "summary": "Raw error counts and self-timed reading are used to infer improvement across different texts.",
+   "decision": "fixed",
+   "reason": "Fixed: comparison uses errors per hundred words with the same categories, separates flagged doubts from confident errors, and makes timing optional and personal.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-093",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.4; Cumulative review, source block and genre task (pp. 351–357).",
+   "summary": "The five 'unseen excerpts' are given in English and many repeat studied material.",
+   "decision": "fixed",
+   "reason": "Fixed: five new composed Arabic excerpts added with a request to quote the Arabic cues; the English excerpts kept as recap.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-094",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.4; Q7 model and classification (pp. 351–357).",
+   "summary": "The model classifies coordinating versus circumstantial wa as style, whereas 1.1 and 2.2 correctly treat a change from independent event to circumstance as a potentially meaning-changing reading.",
+   "decision": "fixed",
+   "reason": "Fixed: the wa classification marked as syntax that changes meaning when the parses differ, with style only for two renderings of one parse.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-001",
+   "severity": "High",
+   "location": "Module 5, Lesson 5.1; Learn , outline of the argument; q6 model (PDF pp. 133–139).",
+   "summary": "The outline attributes the defence/attack proposition, the contrast with settled people and the early dynasties example to the section on kinship.",
+   "decision": "fixed",
+   "reason": "Fixed: the outline now follows section 8 and separates material from section 7 and chapter 3.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-002",
+   "severity": "Medium",
+   "location": "Module 5, Lesson 5.1; Learn , glossary; worked example (PDF pp. 133–139).",
+   "summary": "The term النعرة is glossed simply as indignation, but here the relevant disposition is active solidarity/zeal in defending kin, not merely anger.",
+   "decision": "fixed",
+   "reason": "Fixed: النعرة glossed as protective zeal for kin.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-003",
+   "severity": "Medium",
+   "location": "Module 5, Lesson 5.2; Worked example and q7 model , semantic policy (PDF pp. 140–146).",
+   "summary": "The statement that Ibn Khaldun’s group feeling is neither blamed nor praised in itself makes a normative conclusion too sweeping: he discusses both censured partisanship and the legitimate/necessary functions of solidarity in different settings.",
+   "decision": "fixed",
+   "reason": "Fixed: the evaluation of group feeling described as contextual (censured partisanship and necessary solidarity both discussed).",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-004",
+   "severity": "Low",
+   "location": "Module 5, Lesson 5.3; Sources , Netton article (PDF pp. 147–153).",
+   "summary": "The Netton entry leaves the article pagination blank, although the complete journal record is readily identifiable.",
+   "decision": "fixed",
+   "reason": "Fixed: Netton citation completed with volume, issue, year and pages.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-005",
+   "severity": "Medium",
+   "location": "Module 5, Lesson 5.3; Worked example , rhyme (PDF pp. 147–153).",
+   "summary": "The three verbs تتدفق، تتألق، تتشدق are said to rhyme in -aqu, an inflected connected-speech ending.",
+   "decision": "fixed",
+   "reason": "Fixed: rhyme described in pause (-aq).",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-006",
+   "severity": "High",
+   "location": "Module 5, Lesson 5.4; Two registers; q7 model (PDF pp. 154–160).",
+   "summary": "The model claims the facts remain the same, yet running fast is not necessarily in full flood; birds sang everywhere is not the same as full-throated song; gold mosaics versus gilded mosaic may imply different material descriptions.",
+   "decision": "fixed",
+   "reason": "Fixed: plainer and higher versions now keep the same facts ('rushing'/'gushing onward', 'chattering away'/'holding forth') and amplification is noted.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-007",
+   "severity": "Medium",
+   "location": "Module 5, Lesson 5.4; Ibn Jubayr’s register; q6 model (PDF pp. 154–160).",
+   "summary": "The assertion that the Riḥla was written as a diary with set pieces revised for effect is given as an established compositional history.",
+   "decision": "fixed",
+   "reason": "Fixed: the diary form and its revision are presented as a hypothesis in the lesson and in the q6 model.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-008",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.1; Learn , legal verbs (PDF pp. 161–167).",
+   "summary": "The lesson groups يجوز as permitted or valid, then treats shifts among may, can and allowed as necessarily blurring the author’s distinction.",
+   "decision": "fixed",
+   "reason": "Fixed: يجوز explained as permissibility or validity by context, with the commentary's distinctions attributed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-009",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.1; How much to expand; c2 (PDF pp. 161–167).",
+   "summary": "The minimal-expansion option is defined as using brackets for words required by English grammar.",
+   "decision": "fixed",
+   "reason": "Fixed: minimal expansion leaves grammatical words unmarked; brackets are for content additions.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-010",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.2; Worked example , grammar of technical sentence (PDF pp. 168–174).",
+   "summary": "The Arabic practice sentence uses فمن رأى أنها ... ومن رأى أنها with a feminine referent الباء, but the worked explanation does not show what the feminine pronoun refers to or explain the syntactic force of the expression يجزئ بعضه.",
+   "decision": "fixed",
+   "reason": "Fixed: the feminine pronoun is explained as referring to الباء (letter names are feminine) and بعضه's syntax given.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-011",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.3; Learn , definition of bayān; worked example (PDF pp. 175–181).",
+   "summary": "The translation and analysis move from مجتمعة الأصول (related/shared roots, plural) to the claim that the kinds of clarification share one origin.",
+   "decision": "fixed",
+   "reason": "Fixed: the plural images (roots joined together, branches spreading) rendered faithfully; no single-origin claim; the following qualification summarised.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-012",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.3; Why early prose is harder; c2 (PDF pp. 175–181).",
+   "summary": "The activity treats key words not yet fixed as technical terms as special to early prose.",
+   "decision": "fixed",
+   "reason": "Fixed: the classify item reframed (author's own usage, tested in any period); item text changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-013",
+   "severity": "Medium",
+   "location": "Module 6, Lesson 6.4; Modal verbs; c1 and model (PDF pp. 182–188).",
+   "summary": "The blanket claim that one must addresses the reader confuses impersonal reported obligation with issuing advice.",
+   "decision": "fixed",
+   "reason": "Fixed: the fault is the unattributed modal, not the verb; attributed modals ('Malik held that one must') accepted; c1 key changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-014",
+   "severity": "Medium",
+   "location": "Module 7, Lesson 7.1; Worked example and q6 , concession (PDF pp. 189–195).",
+   "summary": "The objector asserts that food is necessary and knowledge is not.",
+   "decision": "fixed",
+   "reason": "Fixed: the reply's scope explained (it grants one proposition in a restricted sense and leaves the other unanswered); model revised.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-015",
+   "severity": "High",
+   "location": "Module 7, Lesson 7.2; q6 model , base text versus commentary (PDF pp. 196–202).",
+   "summary": "The model says every roman explanation is al-Taftazani’s, but its gloss of knowledge as attained by senses, sound reports and reason draws on the next proposition of al-Nasafi’s own creed, not just the commentator’s explanation of والعلم بها متحقق.",
+   "decision": "fixed",
+   "reason": "Fixed: the q6 model marks the causes of knowledge as al-Nasafi's next statement, not al-Taftazani's gloss.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-016",
+   "severity": "Medium",
+   "location": "Module 7, Lesson 7.2; Opening of creed; q6 model (PDF pp. 196–202).",
+   "summary": "The label Sophists is explained as those who doubt that knowledge is possible, but the model itself lists three different stances (denial of realities, belief-relative realities, suspension).",
+   "decision": "fixed",
+   "reason": "Fixed: Sophists described as the theologians' umbrella label covering three stances kept apart.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-017",
+   "severity": "High",
+   "location": "Module 7, Lesson 7.3; Worked example , conditional answer (PDF pp. 203–209).",
+   "summary": "Step 6 calls لم يبق في دركه مطمع the answer introduced by fa, but there is no fa on لم يبق.",
+   "decision": "fixed",
+   "reason": "Fixed: the fa before إن links the whole conditional; لم يبق is the apodosis with no fa.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-018",
+   "severity": "Medium",
+   "location": "Module 7, Lesson 7.4; Worked example , note on kalām Allāh (PDF pp. 210–216).",
+   "summary": "The reference step gives a handbook chapter on the Muʿtazila as a source for each position, including the specific creed’s affirmation.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the creed's position is cited to al-Nasafi's own statement and the Mu'tazili position to the Oxford Handbook chapter, with the principle that each source documents its own position; no page numbers given.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-019",
+   "severity": "High",
+   "location": "Module 8, Lesson 8.1; Ten aphorisms , final and penultimate rows (PDF pp. 217–223).",
+   "summary": "The final row quotes only the opening prohibition of the aphorism on delay in answering prayer, omitting its continuation about God’s choice and timing.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the two rows labelled opening excerpts and their continuations summarised in English; the complete Arabic units are not typed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-020",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.1; Ten aphorisms , سوابق الهمم (PDF pp. 217–223).",
+   "summary": "Forceful aspirations flattens the image of precedence/swiftness in سوابق and may miss the specialized Sufi sense of himma as concentrated spiritual resolve.",
+   "decision": "fixed",
+   "reason": "Fixed: سوابق الهمم glossed as the foremost resolves with the image of precedence; himma's Sufi sense to be checked in Ibn 'Abbad; keys and card changed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-021",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.1; q7 model , burial image (PDF pp. 217–223).",
+   "summary": "The close version Bury your existence in the earth of obscurity and fuller version Hide yourself in obscurity are only the first clause of the aphorism.",
+   "decision": "fixed",
+   "reason": "Fixed: q7 model translates both halves of the burial aphorism in both versions and keeps the causal link.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-022",
+   "severity": "High",
+   "location": "Module 8, Lesson 8.2; Sources of ambiguity; q6 and q7 models (PDF pp. 224–230).",
+   "summary": "The lesson says أعطاك and منعك have no objects, but the attached ـك is an explicit object (the recipient/affected person).",
+   "decision": "fixed",
+   "reason": "Fixed: ـك parsed as the stated object; the unstated element is the thing given or withheld; keys and notes revised.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-023",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.2; Giving and withholding , alternatives (PDF pp. 224–230).",
+   "summary": "Reading A (worldly gift versus spiritual benefit) is a narrower instance of reading B (something requested versus something better), not necessarily a competing construal.",
+   "decision": "fixed",
+   "reason": "Fixed: the two readings presented as a general reading and a particular application, not rivals.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-024",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.3; q6 model , quotation attributed to Ibn ʿAbbas (PDF pp. 231–237).",
+   "summary": "The model shortens the reported saying about scholars having degrees over believers to a vague claim without marking the omission.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: the abbreviation of Ibn 'Abbas's saying is marked and its continuation described; it is presented as attributed by al-Ghazali, ungraded; the full wording is not typed.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-025",
+   "severity": "Medium",
+   "location": "Module 8, Lesson 8.4; Rule two and q7 model , terminology (PDF pp. 238–244).",
+   "summary": "The justification that reports are translated because they are human transmissions could be understood as denying the distinction between a report’s transmission and its claimed prophetic or divine source (including hadith qudsi).",
+   "decision": "fixed",
+   "reason": "Fixed: the rule is stated as the course's editorial policy, with kind of report, attribution, source and named grading preserved; no claim about origin.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-026",
+   "severity": "Medium",
+   "location": "Module 9, Lesson 9.1; Worked example , rhetorical device (PDF pp. 245–251).",
+   "summary": "ذهب / بقي followed by الباقي / الذاهب is labelled chiasmus without identifying the actual pattern: antithesis in the paired verbs, then reversal of the corresponding participles.",
+   "decision": "fixed",
+   "reason": "Fixed: the A/B, B/A pattern marked and explained as antithesis with reversal, with ARB301 terms.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-027",
+   "severity": "Medium",
+   "location": "Module 9, Lesson 9.2; Learn , the plain style (PDF pp. 252–258).",
+   "summary": "The advice that the fables themselves are plain, with almost no adjectives/imagery, and that added variation makes them sound like a children’s book imposes an overly narrow description on a text with varied recensions, speakers, nested argument and didactic elaboration.",
+   "decision": "fixed",
+   "reason": "Fixed: plainness made a feature to test in the passage; variation kept where the Arabic has it.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-028",
+   "severity": "Medium",
+   "location": "Module 9, Lesson 9.3; Worked example , rhythmic prose (PDF pp. 259–265).",
+   "summary": "The supposedly non-rhymed rhythmic rendering changes time is full of changes to a school of lessons for the days, fails to falls, and succeeds to stands.",
+   "decision": "fixed",
+   "reason": "Fixed: the rhythmic version now keeps the original images, any compensation marked, and the added school metaphor shown as a cost.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-029",
+   "severity": "Medium",
+   "location": "Module 9, Lesson 9.4; The parts of a line (PDF pp. 266–272).",
+   "summary": "The statement The sixteen metres were described by al-Khalil ... with one added later is internally inconsistent.",
+   "decision": "fixed",
+   "reason": "Fixed: fifteen metres attributed to al-Khalil and the mutadarik to al-Akhfash; qafiya distinguished from the rawi consonant.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-030",
+   "severity": "Low",
+   "location": "Module 9, Lesson 9.4; Second line , what is lost (PDF pp. 266–272).",
+   "summary": "The text lists the address to two companions among what is lost in English, yet its own English explicitly says Stop, you two.",
+   "decision": "fixed",
+   "reason": "Fixed: the loss is the compact dual ending; the two addressees remain in 'you two'.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-031",
+   "severity": "High",
+   "location": "Module 10, Lesson 10.1; Kinds that combine (PDF pp. 273–279).",
+   "summary": "The rule that قُتِلَ makes the following noun its subject and قَتَلَ makes it the object is too broad, independently of the flawed worked example already reported: in active قَتَلَ زيدٌ the following nominative noun is the agent, and other constructions are possible.",
+   "decision": "fixed",
+   "reason": "Fixed: voice, case, valency and context decide roles together; na'ib al-fa'il named; active examples with overt subject and fronted object added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-032",
+   "severity": "Medium",
+   "location": "Module 10, Lesson 10.2; Worked example; q7 model , variant notes (PDF pp. 280–286).",
+   "summary": "The two variant forms are presented as lexical equivalents to choose by the context requiring fortification, but the model note has no actual context beyond a generic frontier town.",
+   "decision": "fixed",
+   "reason": "Fixed: the synthetic context widened, the pronoun's referent fixed for each reading, and the evidence said to favour rather than require one reading; plausibility separated from attestation.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-033",
+   "severity": "Medium",
+   "location": "Module 10, Lesson 10.3; q7 model , rejecting a commentary (PDF pp. 287–293).",
+   "summary": "The hypothetical later commentator’s interpretation is attributed to supporting his own order’s authority, an inference about motive not demonstrated by the grammar.",
+   "decision": "fixed",
+   "reason": "Fixed: the motive insinuation removed; only documented differences and evidence are described.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-034",
+   "severity": "Medium",
+   "location": "Module 10, Lesson 10.4; q6 model , textual note (PDF pp. 294–300).",
+   "summary": "The note gives hasanuhu/hasabuhu, but the intended fortified reading is Form II ḥaṣṣanūhu, not ḥasanuhu; the other form is ḥaṣabūhu (they pelted him/it).",
+   "decision": "fixed",
+   "reason": "Fixed: حَصَّنُوهُ / حَصَبُوهُ and hassanuhu / hasabuhu used consistently in 10.2, 10.4 and 12.4.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-035",
+   "severity": "Medium",
+   "location": "Module 10, Lesson 10.4; q7 model , audit workflow (PDF pp. 294–300).",
+   "summary": "The task’s only concrete audit model requires a classmate’s translation and sends findings to that translator.",
+   "decision": "fixed",
+   "reason": "Fixed, partial: auditing one's own page is an equal route and no classmate is needed (10.4 and 11.4); no fixed flawed page with a hidden key added.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-036",
+   "severity": "Medium",
+   "location": "Module 11, Lesson 11.1; Worked example; q7 model , evidence for criticism (PDF pp. 301–307).",
+   "summary": "The claim that only the Arabic can support every judgment is too broad for the five criteria.",
+   "decision": "fixed",
+   "reason": "Fixed: source-dependent judgments (accuracy, completeness) separated from those that can rest on the English and the brief.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-037",
+   "severity": "High",
+   "location": "Module 11, Lesson 11.2; Worked example and q6 row 3 (PDF pp. 308–315).",
+   "summary": "The qualification is presented as some more emphatic than others and the model gives the Arabic baʿḍuhu akkad bayānan, but the source reads وإن كان بعضها أشد تأكيد بيان من بعض.",
+   "decision": "fixed",
+   "reason": "Fixed: the exact Arabic وإن كان بعضها أشد تأكيد بيان من بعض quoted with Shakir para. 54, and the shorthand gloss distinguished from the quotation.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-038",
+   "severity": "Medium",
+   "location": "Module 11, Lesson 11.2; q6 and q7 models , consistency of judgment (PDF pp. 308–315).",
+   "summary": "The sample table identifies a causal fa rendered as mere sequence where consequence is required (reading error), then the model assessment concludes neither translation changes meaning in the examined passages.",
+   "decision": "fixed",
+   "reason": "Fixed: the connective finding is carried into the assessment as a slight change of meaning.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-039",
+   "severity": "Medium",
+   "location": "Module 11, Lesson 11.3; q7 model , limits (PDF pp. 316–322).",
+   "summary": "The statement says no verse is translated as verse.",
+   "decision": "fixed",
+   "reason": "Fixed: the statement says no Qur'anic wording is translated by the translator in any form, and quoted poetry is rendered in plain prose.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-040",
+   "severity": "Medium",
+   "location": "Module 11, Lesson 11.4; Worked example , cited exercise (PDF pp. 323–329).",
+   "summary": "The task says revise the first paragraph of your translation from lesson 2.2, but 2.2 provides discrete composed sentences and a short worked narrative sequence rather than a clearly identified first paragraph of a learner translation.",
+   "decision": "fixed",
+   "reason": "Fixed: the worked example now revises a fixed composed draft of lesson 2.2's sequence, with the Arabic, the missing clause and the term identified.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-041",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.1; Choosing a passage; c2; note on length (PDF pp. 330–336).",
+   "summary": "The selection criterion requires a complete unit, not a fragment cut mid-argument, but the length instruction allows an excerpt of a longer unit as long as the statement identifies it.",
+   "decision": "fixed",
+   "reason": "Fixed: excerpts allowed only at natural boundaries, with a contextual summary and full locator.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-042",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.2; Checklist A4, B6, C10, D14–15 (PDF pp. 337–343).",
+   "summary": "The checklist says no addition without brackets and every term glossed at first use, although 2.4 exempts obligatory English grammar and 3.1 allows transparent translated terms without a gloss.",
+   "decision": "fixed",
+   "reason": "Fixed: checklist aligned with the bracket and gloss policies, and items added for reports' kind and attribution, named gradings, sayings, poetry and proverbs, and unlocated versus unsearched references.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-043",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.3; Learn , historical vocabulary (PDF pp. 344–350).",
+   "summary": "The lesson defines أمان as a technical term of capitulation.",
+   "decision": "fixed",
+   "reason": "Fixed: أمان glossed as a guarantee of safety, protection or safe-conduct with wider uses, Lane cited.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-044",
+   "severity": "Low",
+   "location": "Module 12, Lesson 12.3; Learn , vocabulary target (PDF pp. 344–350).",
+   "summary": "A few thousand words beyond modern vocabulary is offered as a quantified requirement for reading classical prose without a source or definition of word, lemma, root or reading domain.",
+   "decision": "fixed",
+   "reason": "Fixed: the numerical vocabulary threshold removed in favour of tracking recurrent lemmas and reading accuracy.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-045",
+   "severity": "High",
+   "location": "Module 12, Lesson 12.4; q6 model , conditional fa (PDF pp. 351–357).",
+   "summary": "The example fa in the answer of a condition, whoever leans on them fails, refers to the composed sajʿ in 9.3: فمن ركن إليها خاب.",
+   "decision": "fixed",
+   "reason": "Fixed: the example replaced by a composed إن جاء زيدٌ فهو كريمٌ, with the fa of فمن ركن إليها خاب explained as different.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  },
+  {
+   "id": "ARB302-R2-046",
+   "severity": "Medium",
+   "location": "Module 12, Lesson 12.4; q7 model , consistency of forms (PDF pp. 351–357).",
+   "summary": "The example hassanuha or hasabuha changes the suffix from ـه of the worked variant in 10.2 to ـها of the city in 12.3 without explaining that it is a new hypothetical pair.",
+   "decision": "fixed",
+   "reason": "Fixed: the model uses the original masculine pair from the composed editions of lesson 10.2.",
+   "commit": "2357120fd9b4ce028bb286c1395e03652d57f3ec"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "ARB302 1.3",
+   "ARB302 1.4",
+   "ARB302 2.1",
+   "ARB302 2.4",
+   "ARB302 3.1",
+   "ARB302 3.2",
+   "ARB302 3.4",
+   "ARB302 4.2",
+   "ARB302 4.4",
+   "ARB302 5.1",
+   "ARB302 5.2",
+   "ARB302 6.1",
+   "ARB302 6.3",
+   "ARB302 6.4",
+   "ARB302 7.3",
+   "ARB302 7.4",
+   "ARB302 8.1",
+   "ARB302 8.2",
+   "ARB302 9.1",
+   "ARB302 9.3",
+   "ARB302 10.2",
+   "ARB302 10.4",
+   "ARB302 11.1",
+   "ARB302 11.2",
+   "ARB302 12.1",
+   "ARB302 12.2",
+   "ARB302 12.3"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
