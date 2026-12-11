@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 12 written · requires HAD201
+core · 80 hours · 48 lessons, 16 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -499,7 +499,7 @@ The core fiqh courses met a first primer from each school. This course goes deep
 
 #### HSP410: Collection methods: how the hadith compilers worked
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 36 written · requires HAD202, HAD401
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 40 written · requires HAD202, HAD401
 
 *The method of each great compiler, read from his own preface, letter or chapter headings and from the scholars who studied him.*
 
