@@ -329,7 +329,7 @@ This course teaches you to look at the things Muslims made and built, and to say
 
 #### FIQ302: Fiqh V: family and inheritance studies
 
-core · 80 hours · 48 lessons, 6 written · requires FIQ301, USL301
+core · 80 hours · 48 lessons, 0 written · requires FIQ301, USL301
 
 *Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.*
 
@@ -515,7 +515,7 @@ Palaeography is the skill of reading old handwriting and of describing it precis
 
 #### QSP410: Exegetical schools: the history and currents of Qur'an commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 0 written · requires QUR202, QUR401
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 4 written · requires QUR202, QUR401
 
 *A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.*
 
