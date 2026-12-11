@@ -19,7 +19,8 @@ description:
     You begin with what translating a classical text involves and with a diagnostic passage. Two modules then
     train the eye on what makes Arabic sentences and words hard: long periods, the many functions of waw, pronouns
     with doubtful reference, ellipsis, polysemy and technical senses. The middle of the course is a tour of
-    genres, each with set passages in Arabic: the historical report in al-Tabari; the argued prose of Ibn Khaldun
+    genres, each with a set passage, given in Arabic where the lesson reproduces it and otherwise located in a named edition
+    for you to read: the historical report in al-Tabari; the argued prose of Ibn Khaldun
     and the travel narrative of Ibn Jubayr; the compressed law primer and the discursive legal argument;
     theological dialectic and al-Ghazali's account of his own search; aphorism and devotional prose; and the
     literary prose of al-Jahiz and the maqama, with the verse that prose writers quote. You translate each,
@@ -53,7 +54,7 @@ modules:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Reading first: construe, then translate", ar: "القراءة أولًا: الفهم ثم الترجمة" }, objectives: ["Separate the stage of construing the Arabic from the stage of writing the English", "List the questions to answer before translating a sentence", "Explain how a fluent English sentence can hide a misreading"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Literal, free and in between", ar: "بين الحرفية والتصرف" }, objectives: ["Place five renderings of one sentence on a scale from literal to free", "State the purpose and the reader each would serve", "Write a translation brief for a passage"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "The translator's tools", ar: "أدوات المترجم" }, objectives: ["Choose between Lane, the Lisan, Hans Wehr and Dozy for a given problem", "Use Wright's grammar to resolve a point of syntax", "Keep a log of doubts and how each was resolved"] }
-      - { n: 4, kind: workshop, minutes: 80, title: { en: "Diagnostic passage", ar: "نص تشخيصي" }, objectives: ["Translate an unseen passage of twelve lines with tools", "Mark every point of doubt and the alternatives considered", "Compare your version with a model and classify each error as one of reading or of writing"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Diagnostic passage", ar: "نص تشخيصي" }, objectives: ["Translate a short unseen passage with tools", "Mark every point of doubt and the alternatives considered", "Compare your version with a model and classify each error as one of reading or of writing"] }
   - n: 2
     title: { en: "The long sentence", ar: "الجملة الطويلة" }
     summary: { en: "Classical prose is printed with little punctuation and builds long periods from short connectives. This module trains four habits: find the skeleton of the sentence, decide what each waw and fa is doing, settle what each pronoun points to, and notice what the writer left for the reader to supply. The rhetoric of omission from ARB301 is put to practical use." }
@@ -82,7 +83,7 @@ modules:
     outcomes: [ARB302.O1, ARB302.O2, ARB302.O4]
     practice_minutes: 60
     practice: { en: "Translate a second report of fifteen lines from al-Tabari; mark who speaks at every 'he said'; apply your policy for names, titles and dates; list the differences between your version and the published one by kind." }
-    primary_source: { en: "A passage on the founding of Baghdad from al-Tabari's Tarikh al-rusul wa-l-muluk, in Arabic without vowels, with a glossary of rare words: you translate it and mark three alternatives." }
+    primary_source: { en: "A passage on the founding of Baghdad from al-Tabari's Tarikh al-rusul wa-l-muluk, located and outlined in the lesson for reading in de Goeje's edition, which is out of copyright; the Arabic is not yet reproduced on the site (planned). You translate it from the edition and mark three alternatives." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "How a report is built", ar: "بناء الخبر" }, objectives: ["Identify chain, report and the compiler's own voice in a passage of al-Tabari", "Describe the features of report style: short clauses, direct speech and a repeated verb of saying", "Decide how much of the chain to keep in English and in what form"] }
       - { n: 2, kind: reading, minutes: 80, title: { en: "Al-Tabari on the founding of Baghdad", ar: "الطبري في بناء بغداد" }, objectives: ["Read a passage of the Tarikh in Arabic with tools", "Resolve who is speaking at each verb of saying", "Translate the passage and mark three alternatives"] }
@@ -94,7 +95,7 @@ modules:
     outcomes: [ARB302.O1, ARB302.O4, ARB302.O5]
     practice_minutes: 60
     practice: { en: "Outline and translate a second passage of the Muqaddima; tabulate three published renderings of two key terms with gains and losses; rewrite one of your paragraphs in two registers and choose between them with a reason." }
-    primary_source: { en: "A passage of Ibn Khaldun's Muqaddima on group feeling and a passage of Ibn Jubayr's Rihla describing a city, in Arabic with a glossary: you translate both and compare with the versions of Rosenthal and Broadhurst." }
+    primary_source: { en: "A passage of Ibn Khaldun's Muqaddima on group feeling and a passage of Ibn Jubayr's Rihla describing a city, located in named editions and outlined in the lessons, with their key terms glossed; the full Arabic passages are not yet reproduced on the site (planned). You translate both from the editions and compare with the versions of Rosenthal and Broadhurst." }
     lessons:
       - { n: 1, kind: reading, minutes: 80, title: { en: "Ibn Khaldun: an argument in long periods", ar: "ابن خلدون: استدلال في جمل طويلة" }, objectives: ["Read a passage of the Muqaddima on group feeling in Arabic", "Outline its argument as claim, reasons and example", "Translate it so that the logical connectives stay visible"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Key terms that resist translation", ar: "مصطلحات تستعصي على الترجمة" }, objectives: ["Compare published renderings of 'asabiyya and 'umran", "State what each rendering gains and loses", "Choose a policy for the two terms and defend it in a note"] }
@@ -106,7 +107,7 @@ modules:
     outcomes: [ARB302.O1, ARB302.O4, ARB302.O5]
     practice_minutes: 60
     practice: { en: "Expand and translate a further chapter of a primer with brackets for what is supplied; translate a second issue from Ibn Rushd by your stated term policy; find and correct six English sentences that turn a school's statement into advice." }
-    primary_source: { en: "A chapter of Matn Abi Shuja', one issue from Ibn Rushd's Bidayat al-mujtahid and a passage of al-Shafi'i's Risala, in Arabic: you translate each and compare the Risala passage in the versions of Khadduri and Lowry." }
+    primary_source: { en: "A chapter of Matn Abi Shuja', one issue from Ibn Rushd's Bidayat al-mujtahid and a passage of al-Shafi'i's Risala. The lessons give the opening of the primer's chapter on waters and the Risala's definition of bayan in Arabic, and outline Ibn Rushd's issue for reading in a named edition; you translate each and compare the Risala passage in the versions of Khadduri and Lowry." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "The compressed primer", ar: "المتن المختصر" }, objectives: ["Read a chapter of Matn Abi Shuja' and expand each clause into a full sentence", "Identify what the primer assumes the reader already knows", "Translate with square brackets for what is supplied"] }
       - { n: 2, kind: reading, minutes: 80, title: { en: "The discursive argument: Ibn Rushd", ar: "الاستدلال المبسوط: ابن رشد" }, objectives: ["Read one issue of Bidayat al-mujtahid in Arabic", "Follow the formulas that introduce a disagreement and its cause", "Translate the passage with the legal terms handled by your stated policy"] }
@@ -118,7 +119,7 @@ modules:
     outcomes: [ARB302.O1, ARB302.O4, ARB302.O6]
     practice_minutes: 60
     practice: { en: "Translate a further page of objection and reply with each speaker marked; compare two published versions of one paragraph of the Munqidh and classify ten differences; list the doctrinally weighted terms of a passage with a neutral rendering for each." }
-    primary_source: { en: "A passage of the creed of al-Nasafi with al-Taftazani's commentary and the passage of al-Ghazali's al-Munqidh min al-dalal on the classes of seekers, in Arabic: you translate both and compare with the published versions." }
+    primary_source: { en: "A passage of the creed of al-Nasafi with al-Taftazani's commentary and the passage of al-Ghazali's al-Munqidh min al-dalal on the classes of seekers. The lessons give the creed's opening and short clauses of the Munqidh in Arabic, and outline the rest for reading in named editions, which are out of copyright; you translate both and compare with the published versions." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Dialectic: objection and reply", ar: "الجدل: فإن قيل قلنا" }, objectives: ["Recognise the formulas of objection and reply", "Translate a chain of objections without losing who holds what", "Use the terms of argument from LOG201 consistently"] }
       - { n: 2, kind: reading, minutes: 80, title: { en: "A creed with its commentary", ar: "متن في العقيدة مع شرحه" }, objectives: ["Read a passage of al-Nasafi's creed with al-Taftazani's commentary", "Keep the base text and the commentary distinct in your translation", "Compare with Elder's translation for the terms used of the divine attributes"] }
@@ -130,7 +131,7 @@ modules:
     outcomes: [ARB302.O1, ARB302.O2, ARB302.O7]
     practice_minutes: 60
     practice: { en: "Parse and translate ten further aphorisms, each in two ways; for five that admit two construals, report how a named commentator reads them; identify and reference every quotation in a page of the Ihya'." }
-    primary_source: { en: "Ten aphorisms from the Hikam of Ibn 'Ata' Allah with excerpts from the commentary of Ibn 'Abbad al-Rundi, and a passage from the Book of Knowledge of al-Ghazali's Ihya', in Arabic: you parse, translate and annotate alternatives." }
+    primary_source: { en: "Ten aphorisms from the Hikam of Ibn 'Ata' Allah, given in Arabic (two as opening excerpts), with the commentary of Ibn 'Abbad al-Rundi to be read in a named edition, and a passage from the Book of Knowledge of al-Ghazali's Ihya', outlined for reading in an edition: you parse, translate and annotate alternatives." }
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "The Hikam of Ibn 'Ata' Allah", ar: "حكم ابن عطاء الله" }, objectives: ["Read ten aphorisms in Arabic and parse each fully", "Identify antithesis, parallelism and rhyme with the terms of ARB301", "Translate each in two ways and state what each version keeps"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Compression and ambiguity", ar: "الإيجاز والاحتمال" }, objectives: ["Identify aphorisms that admit two construals", "Report how Ibn 'Abbad al-Rundi or Ibn 'Ajiba reads each, with a reference", "Annotate the alternative you did not choose"] }
@@ -142,7 +143,7 @@ modules:
     outcomes: [ARB302.O1, ARB302.O4, ARB302.O6]
     practice_minutes: 60
     practice: { en: "Translate a second anecdote of al-Jahiz and state your brief; translate ten further lines of rhymed prose by a method you name; parse, gloss and render in plain prose five verses quoted in passages already read." }
-    primary_source: { en: "An anecdote from al-Jahiz's Kitab al-Bukhala', a fable from Kalila wa-Dimna and a passage of a maqama of al-Hariri, in Arabic with a glossary: you translate each and compare with published versions." }
+    primary_source: { en: "An anecdote from al-Jahiz's Kitab al-Bukhala', a fable from Kalila wa-Dimna and a passage of a maqama of al-Hariri, each located and summarised in the lessons for reading in a named edition, with practice passages composed in their manner; the original passages are not yet reproduced on the site (planned). You translate each from the edition and compare with published versions." }
     lessons:
       - { n: 1, kind: reading, minutes: 80, title: { en: "Al-Jahiz: an anecdote from the Book of Misers", ar: "الجاحظ: نادرة من كتاب البخلاء" }, objectives: ["Read an anecdote in Arabic with tools", "Describe his irony, digression and paired phrases", "Translate it so that the humour survives, and compare with Serjeant's version"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn al-Muqaffa': a fable from Kalila wa-Dimna", ar: "ابن المقفع: مثل من كليلة ودمنة" }, objectives: ["Read a fable in Arabic", "Describe the plain early Abbasid style and the device of the frame story", "Translate it for a general reader and state your brief"] }
@@ -172,18 +173,18 @@ modules:
       - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: revising", ar: "ورشة: المراجعة والتنقيح" }, objectives: ["Revise an early translation of your own against the Arabic", "Revise it a second time for the English alone", "Record the changes of each pass and what kind they were"] }
   - n: 12
     title: { en: "The portfolio, and review", ar: "ملف الترجمة والمراجعة" }
-    summary: { en: "You choose and order the passages of your portfolio, audit it against a checklist, and look ahead: ARB401 will take away the glossaries and the model translations and ask for independent reading of unseen prose. A last unseen passage, translated with dictionaries only, shows how far you have come since the diagnostic of module 1. The course closes with cumulative review." }
+    summary: { en: "You choose and order the passages of your portfolio, audit it against a checklist, and look ahead: ARB401 will take away the glossaries and the model translations and ask for independent reading of unseen prose. A last unseen passage, translated with dictionaries and a reference grammar only, shows how far you have come since the diagnostic of module 1. The course closes with cumulative review." }
     outcomes: [ARB302.O1, ARB302.O6, ARB302.O8]
     practice_minutes: 60
-    practice: { en: "Cumulative retrieval of connectives, pronoun types, genre conventions and note forms; one unseen passage of twenty lines translated with dictionaries only and with alternatives noted; a self-audit of one portfolio piece against the checklist." }
+    practice: { en: "Cumulative retrieval of connectives, pronoun types, genre conventions and note forms; one short unseen passage translated with dictionaries and a reference grammar only, with alternatives noted, and the same method applied to a new passage of about twenty lines of your choice; a self-audit of one portfolio piece against the checklist." }
     lessons:
       - { n: 1, kind: workshop, minutes: 70, title: { en: "Selecting and ordering the portfolio", ar: "اختيار نصوص الملف وترتيبها" }, objectives: ["Choose four passages from four genre groups that meet the brief", "Name the edition of each and check the Arabic text against it", "Draft the translator's statement"] }
       - { n: 2, kind: workshop, minutes: 70, title: { en: "Self-audit", ar: "التدقيق الذاتي" }, objectives: ["Audit each piece against a checklist of accuracy, alternatives, terms and apparatus", "Check the term list for consistency across the four pieces", "Correct what the audit finds and log it"] }
-      - { n: 3, kind: lesson, minutes: 70, title: { en: "From supported to independent reading", ar: "من القراءة بالمعونة إلى القراءة المستقلة" }, objectives: ["Translate an unseen passage with dictionaries only", "Compare the result with your diagnostic of module 1 and name what has changed", "State what ARB401 will add: commentary layouts, technical vocabulary and unseen passages"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "From supported to independent reading", ar: "من القراءة بالمعونة إلى القراءة المستقلة" }, objectives: ["Translate an unseen passage with dictionaries and a reference grammar only", "Compare the result with your diagnostic of module 1 and name what has changed", "State what ARB401 will add: commentary layouts, technical vocabulary and unseen passages"] }
       - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Recall the functions of the connectives and the kinds of pronoun with an example of each", "Identify the genre of five unseen excerpts and state one convention of each", "Classify ten alternatives by kind and by effect on the meaning"] }
 readings:
-  - { id: r1, kind: primary, access: onsite, cite: "al-Tabari (d. 310/923), Tarikh al-rusul wa-l-muluk. English: The History of al-Tabari, gen. ed. Ehsan Yarshater, 40 vols (State University of New York Press, 1985 to 2007).", note: { en: "The set passage of module 4 is given on the site in Arabic. The published translation is used for comparison after you have made your own." } }
-  - { id: r2, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "The set passage of module 5 is given on the site in Arabic. Rosenthal's renderings of the key terms are discussed." } }
+  - { id: r1, kind: primary, access: onsite, cite: "al-Tabari (d. 310/923), Tarikh al-rusul wa-l-muluk. English: The History of al-Tabari, gen. ed. Ehsan Yarshater, 40 vols (State University of New York Press, 1985 to 2007).", note: { en: "The set passage of module 4 is located and outlined in the lesson; its Arabic is not yet given on the site (planned), and de Goeje's edition is out of copyright. The published translation is used for comparison after you have made your own." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "The set passage of module 5 is located and outlined in the lesson, with its key terms; its full Arabic is not yet given on the site (planned). Rosenthal's renderings of the key terms are discussed." } }
   - { id: r3, kind: primary, access: library, cite: "Ibn Jubayr (d. 614/1217), Rihla. English: The Travels of Ibn Jubayr, trans. R. J. C. Broadhurst (London: Jonathan Cape, 1952).", note: { en: "A descriptive passage is read in module 5 and compared with Broadhurst's version." } }
   - { id: r4, kind: primary, access: onsite, cite: "Abu Shuja' al-Isfahani (d. after 500/1107), Matn al-Ghaya wa-l-taqrib.", note: { en: "The Shafi'i primer of the fiqh courses. A chapter is expanded and translated in module 6." } }
   - { id: r5, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, 2 vols (Reading: Garnet, 1994 to 1996).", note: { en: "One issue is read and translated in module 6." } }
@@ -215,7 +216,7 @@ terms:
   - { term: siyaq, ar: السياق, gloss: { en: "Context: what comes before and after, by which a sense is chosen." } }
   - { term: "damir al-sha'n", ar: ضمير الشأن, gloss: { en: "The pronoun of the matter: a pronoun that anticipates the whole following clause." } }
   - { term: damir al-fasl, ar: ضمير الفصل, gloss: { en: "The pronoun of separation, set between subject and predicate." } }
-  - { term: "marji' al-damir", ar: مرجع الضمير, gloss: { en: "The antecedent: the noun a pronoun refers back to." } }
+  - { term: "marji' al-damir", ar: مرجع الضمير, gloss: { en: "The referent of a pronoun: usually a preceding noun (the antecedent), but it may be a whole proposition, a referent the reader infers from context, or a constituent that follows." } }
   - { term: "jumla mu'tarida", ar: الجملة المعترضة, gloss: { en: "A parenthetical clause inserted between two parts of a sentence." } }
   - { term: hal, ar: الحال, gloss: { en: "A circumstantial expression or clause describing the state of a participant." } }
   - { term: "isti'naf", ar: الاستئناف, gloss: { en: "Resumption: beginning a new sentence, often with waw or fa." } }
@@ -234,20 +235,20 @@ terms:
   - { term: tashif, ar: التصحيف, gloss: { en: "Misreading of a word through its dots or letter shapes, by a copyist or printer." } }
   - { term: nuskha, ar: النسخة, gloss: { en: "A copy or edition of a text." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on connectives, pronoun types or terms, and every reading lesson closes with a short passage to construe and translate, with feedback on each sentence. Every module ends with an unaided translation task. None of it is timed and all of it can be repeated on a different passage." }
+  formative: { en: "Every lesson opens with a short recall check on connectives, pronoun types or terms, and every lesson closes with exercises that give feedback on each answer, and with tasks to construe and translate that have a model answer to compare. Every module ends with an unaided translation task. None of it is timed and all of it can be repeated; at present a repeat shows the same items and passages, and a bank of alternative practice passages is planned and not yet available." }
   authentic:
     title: { en: "A bilingual annotated portfolio" }
     minutes: 380
-    brief: { en: "Present four passages, each of 150 to 250 Arabic words, one from each of four groups: historical; legal; theological or ethical; literary. Two may be revised from your work in the modules; two must be new, chosen from the set list. For each passage give the Arabic text with its edition named, your English translation facing it, at least five notes of alternatives that change the meaning, written in the fixed form, lexical notes with dictionaries cited, and, where a published translation exists, a comparison of 150 words. Add one term list for the whole portfolio and a translator's statement of 400 words: brief, policies and limits. Do not translate any passage of the Qur'an: cite quoted verses by number from a named published translation. A legal passage must carry a note naming its school and saying that the translation is not a ruling." }
+    brief: { en: "Present four passages, each of 150 to 250 Arabic words, one from each of four groups: historical; legal; theological or ethical; literary. Two may be revised from your work in the modules; two must be new: passages that no lesson of this course reproduces, summarises or translates, taken from the works of the reading list or from other authors of the same genre groups, each located by edition and page (lesson 12.1 gives the criteria; a fixed set list is planned and not yet available). For each passage give the Arabic text with its edition named, your English translation facing it, a note in the fixed form for every alternative that changes the meaning (there is no minimum: a passage with few, or a reasoned statement that a passage has none, is acceptable, and invented doubts are a fault), lexical notes with dictionaries cited, and, where a published translation exists, a comparison of 150 words. Add one term list for the whole portfolio and a translator's statement of 400 words: brief, policies and limits. Do not translate any passage of the Qur'an: cite quoted verses by number from a named published translation. A legal passage must carry a note naming its school and saying that the translation is not a ruling." }
     rubric:
       - { criterion: "Accuracy of reading", levels: ["Misreadings change the sense in several places", "The sense is mostly right; clause relations or pronouns are sometimes wrong", "Accurate construal of every sentence", "Accurate throughout, including the hardest sentences, with residual doubts flagged"] }
       - { criterion: "Quality of the English", levels: ["Word-for-word English that cannot be read alone", "Readable but uneven; register drifts", "Clear English in a register that fits the stated brief", "Clear and consistent, with the genre's manner carried over where the brief asks for it"] }
-      - { criterion: "Alternatives", levels: ["No alternatives are stated", "Alternatives are listed but are matters of style", "Five alternatives per passage that change the meaning, each with evidence and a choice", "As before, in notes of three lines or fewer, with a commentator or edition cited where one decides the matter"] }
+      - { criterion: "Alternatives", levels: ["No alternatives are stated", "Alternatives are listed but are matters of style", "Every alternative that changes the meaning is noted, each with evidence and a choice, or a reasoned finding that there is none", "As before, in notes of three lines or fewer, with a commentator or edition cited where one decides the matter"] }
       - { criterion: "Terms and consistency", levels: ["Terms are rendered differently without notice", "A term list exists but is not followed", "A stated policy and a term list, followed throughout", "As before, with doctrinally or legally weighted terms rendered so as not to prejudge a dispute"] }
       - { criterion: "Criticism and apparatus", levels: ["No comparison, statement or sources", "Comparison is praise or blame without evidence", "Fair comparisons with evidence from the Arabic; a complete translator's statement", "As before, with editions named, quotations referenced and limits stated plainly"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: analysis of two long sentences (skeleton, connectives, pronouns, ellipsis); translation of one unseen passage of about twenty lines with tools, with alternatives noted in the fixed form; and a short comparison of two supplied translations of one paragraph against the Arabic. It is not timed and can be retaken with different passages." }
+    description: { en: "A cumulative assessment in three parts: analysis of two long sentences (skeleton, connectives, pronouns, ellipsis); translation of one unseen passage of about twenty lines with tools, with alternatives noted in the fixed form; and a short comparison of two supplied translations of one paragraph against the Arabic. It is not timed and can be retaken; a bank of alternative passages for retakes is planned and not yet available, so a retake now uses the same passages." }
     blueprint:
       - { outcome: ARB302.O1, weight: 25, demand: apply }
       - { outcome: ARB302.O2, weight: 15, demand: analyze }
@@ -266,8 +267,19 @@ scope_notes:
     ranked. The course does not certify proficiency in Arabic. It does not teach the editing of texts from
     manuscripts (HER401), the layouts of commentary and gloss or fully independent unseen reading (ARB401), or
     the translation of poetry beyond verses quoted in prose (ASP511, ASP512). Published translations are quoted
-    only in short excerpts for comparison.
+    only in short excerpts for comparison. The formal prerequisite is ARB301; the lessons also refer to USL301,
+    LOG201, THE201, HAD101 and ETH101, and where a lesson uses something from them it restates it in outline,
+    so those courses help but are not required. Many set passages are located in named editions rather than
+    reproduced; page and paragraph numbers are given only where they have been checked, and otherwise you
+    record them from the edition you read. Several books for comparison are in libraries rather than free
+    online; each lesson says what a learner without them can do, and the editions of the Arabic texts are, for
+    the most part, out of copyright and available in digitised copies.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/ARB302/review-log.json"
