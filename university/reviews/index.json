@@ -378,6 +378,27 @@
      "deferred-low": 1
     }
    }
+  },
+  {
+   "course": "QUR201",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/QUR201/review-log.json",
+   "review_file": "reviews/QUR201/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 31,
+     "medium": 69,
+     "low": 1
+    },
+    "total": 101,
+    "by_decision": {
+     "fixed": 100,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }

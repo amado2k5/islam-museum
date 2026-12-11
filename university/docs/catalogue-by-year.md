@@ -205,7 +205,7 @@ core · 80 hours · 48 lessons, 48 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
-QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7? You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports in al-Bukhari, Ibn Abi Dawud and al-Wahidi for yourself. Throughout you keep one worksheet habit: what does the report say, who transmits it, in which book, in what words, and what did later scholars do when two reports disagree. You also meet the early manuscripts and the modern academic debate, reported fairly.
+QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7? You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports of al-Bukhari, Ibn Abi Dawud and al-Wahidi in translation or marked paraphrase, with the Arabic shown where the museum holds a checked text. Throughout you keep one worksheet habit: what does the report say, who transmits it, in which book, in what words, and what did later scholars do when two reports disagree. You also meet the early manuscripts and the modern academic debate, reported fairly.
 
 ### Semester 4
 
@@ -337,7 +337,7 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 13 written · requires HIS202
+core · 80 hours · 48 lessons, 12 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 

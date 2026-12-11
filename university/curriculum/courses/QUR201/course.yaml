@@ -271,6 +271,11 @@ scope_notes:
     as a paraphrase and is not the source's exact words, and a report the course knows through a later author, such
     as a report of Ibn Abi Dawud quoted in the Itqan, is cited together with that author.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/QUR201/review-log.json"
