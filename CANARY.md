@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- University: ARB202 module 10 (four lessons): reading the chapter on wudu' in four legal primers (Abu Shuja', al-Quduri, the Risala and the 'Umda) for their Arabic, and Ibn Qasim's commentary on Abu Shuja', with editions and pages cited. AI drafts, unreviewed.
 - University: ARB202 module 9 (four lessons): narrative tenses and connectors, names, places and genealogies, and two readings of passages of Ibn Hisham's Sira from the vowelled al-Saqqa edition (the document of Quraysh and the Hijra), with a glossed line of verse. AI drafts, unreviewed.
 - University, ASP511 (Literature and poetry) module 9, four lessons on adab: what adab is; al-Jahiz's Book of Misers; Ibn Qutayba's Springs of Reports and its ten books; and anecdote and conversation in al-Tanukhi and al-Tawhidi. Model passages are labelled as such, and learners read the real anecdotes in the printed Arabic. Written in full; review by AI is pending.
 - University, ECO401 (Economic thought, waqf and Islamic finance studies) module 4, instruments of trade in practice: four lessons show how the commenda (mudaraba or qirad) served long-distance trade, how to read a Geniza merchant's letter and account, how the suftaja, the hawala and the sakk moved value without coin, and how to weigh Udovitch's thesis that Hanafi partnership law followed commercial practice. Written in full; review by AI is pending.
