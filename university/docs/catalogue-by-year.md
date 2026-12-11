@@ -205,13 +205,13 @@ core · 80 hours · 48 lessons, 48 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
-QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7? You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports in al-Bukhari, Ibn Abi Dawud and al-Wahidi for yourself. Throughout you keep one worksheet habit: what does the report say, who transmits it, in which book, in what words, and what did later scholars do when two reports disagree. You also meet the early manuscripts and the modern academic debate, reported fairly.
+QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7? You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports of al-Bukhari, Ibn Abi Dawud and al-Wahidi in translation or marked paraphrase, with the Arabic shown where the museum holds a checked text. Throughout you keep one worksheet habit: what does the report say, who transmits it, in which book, in what words, and what did later scholars do when two reports disagree. You also meet the early manuscripts and the modern academic debate, reported fairly.
 
 ### Semester 4
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 40 written · requires ARB201
+core · 80 hours · 48 lessons, 48 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ201
+core · 80 hours · 48 lessons, 16 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
@@ -291,7 +291,7 @@ core · 80 hours · 48 lessons, 48 written · requires HIS202
 
 *How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.*
 
-HIS201 and HIS202 told the history of states and societies. This course tells the history of knowledge inside them: who taught whom, from which books, in which buildings, paid for by whom, and how a text written in one city came to be studied in another three centuries later. You begin with the sources themselves, an entry in a biographical dictionary and a page of Ibn al-Nadim's Fihrist, read in Arabic. You then follow the story in order: teaching by audition, the coming of paper and the book trade; the translation of Greek, Syriac, Persian and Indian learning into Arabic, and what historians now say about the House of Wisdom; the classification of the sciences; the formation of the schools of law and theology as bodies that reproduce themselves; the madrasa and the endowment; libraries and their catalogues; the licence and the audition certificate; the culture of commentary; the passage of Arabic learning into Latin and Hebrew; and the arrival of print. Throughout you record each link between a person, a work, a place and an institution with its evidence and its degree of certainty. The course ends with a small knowledge graph of your own.
+HIS201 and HIS202 told the history of states and societies. This course tells the history of knowledge inside them: who taught whom, from which books, in which buildings, paid for by whom, and how a text written in one city came to be studied in another three centuries later. You begin with the sources themselves: a short entry composed for practice in Arabic in the manner of a biographical dictionary, then the real entry in Ibn Khallikan, and Ibn al-Nadim's own statement of the purpose of his Fihrist, given in English summary. You then follow the story in order: teaching by audition, the coming of paper and the book trade; the translation of Greek, Syriac, Persian and Indian learning into Arabic, and what historians now say about the House of Wisdom; the classification of the sciences; the formation of the schools of law and theology as bodies that reproduce themselves; the madrasa and the endowment; libraries and their catalogues; the licence and the audition certificate; the culture of commentary; the passage of Arabic learning into Latin and Hebrew; and the arrival of print. Throughout you record each link between a person, a work, a place and an institution with its evidence and its degree of certainty. The course ends with a small knowledge graph of your own.
 
 #### QUR301: Tafsir seminar I: selected classical texts
 
@@ -337,7 +337,7 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 24 written · requires HIS202
+core · 80 hours · 48 lessons, 48 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
@@ -345,7 +345,7 @@ This course studies what the scientists of Islamic civilization did, by doing so
 
 #### SOC301: Muslim societies, sociology and diaspora studies
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202, SKL101
+core · 80 hours · 48 lessons, 32 written · requires HIS202, SKL101
 
 *Ibn Khaldun, the tools of sociology, and the craft of reading censuses and surveys about Muslim communities, with description kept apart from prescription.*
 
@@ -417,7 +417,7 @@ Core courses:
 
 #### ECO401: Economic thought, waqf and Islamic finance studies
 
-core · 80 hours · 48 lessons, 32 written · requires FIQ301, SOC301
+core · 80 hours · 48 lessons, 48 written · requires FIQ301, SOC301
 
 *A history of economic ideas and institutions in Muslim societies, from the books on taxation to the modern Islamic bank: described from sources, compared by evidence, with no investment advice.*
 
@@ -425,7 +425,7 @@ This is a course in history and description. It asks how Muslim societies though
 
 #### EDU401: Islamic education, pedagogy and communication
 
-core · 80 hours · 48 lessons, 0 written · requires SKL101, ETH101
+core · 80 hours · 48 lessons, 28 written · requires SKL101, ETH101
 
 *How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources.*
 
@@ -595,7 +595,7 @@ This course reads works that every educated reader of Arabic was once expected t
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 32 written · requires HIS301, RES401, CSP410
 
 *How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.*
 
@@ -691,7 +691,7 @@ An edition is an argument about what a text says, and a digital edition is the s
 
 #### QSP510: Thematic interpretation of the Qur'an
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 12 written · requires QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 written · requires QUR401, QSP410
 
 *How commentators, old and new, have read the Qur'an by word, by topic and by sura, and how to test such a reading.*
 
@@ -699,7 +699,7 @@ A verse-by-verse commentary follows the order of the written copy. Thematic inte
 
 #### QSP511: Arabic rhetoric in tafsir
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 0 written · requires ARB301, QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 16 written · requires ARB301, QUR401, QSP410
 
 *How the commentators use the sciences of meanings, expression and embellishment, read in the Kashshaf, its glosses and their heirs.*
 
