@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ201
+core · 80 hours · 48 lessons, 4 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
@@ -345,7 +345,7 @@ This course studies what the scientists of Islamic civilization did, by doing so
 
 #### SOC301: Muslim societies, sociology and diaspora studies
 
-core · 80 hours · 48 lessons, 4 written · requires HIS202, SKL101
+core · 80 hours · 48 lessons, 8 written · requires HIS202, SKL101
 
 *Ibn Khaldun, the tools of sociology, and the craft of reading censuses and surveys about Muslim communities, with description kept apart from prescription.*
 
@@ -425,7 +425,7 @@ This is a course in history and description. It asks how Muslim societies though
 
 #### EDU401: Islamic education, pedagogy and communication
 
-core · 80 hours · 48 lessons, 0 written · requires SKL101, ETH101
+core · 80 hours · 48 lessons, 4 written · requires SKL101, ETH101
 
 *How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources.*
 
@@ -595,7 +595,7 @@ This course reads works that every educated reader of Arabic was once expected t
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 12 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 16 written · requires HIS301, RES401, CSP410
 
 *How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.*
 
@@ -691,7 +691,7 @@ An edition is an argument about what a text says, and a digital edition is the s
 
 #### QSP510: Thematic interpretation of the Qur'an
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 28 written · requires QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 36 written · requires QUR401, QSP410
 
 *How commentators, old and new, have read the Qur'an by word, by topic and by sura, and how to test such a reading.*
 
