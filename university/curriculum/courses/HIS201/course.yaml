@@ -22,9 +22,10 @@ description:
     you follow the caliphates in order: the first four caliphs, the conquests and the first civil war; the
     Umayyads of Damascus; the Abbasid revolution, Baghdad and Samarra; and the tenth century, when three
     caliphates stood at once. Four modules turn to the regions: Iran and Central Asia, Egypt and North Africa,
-    al-Andalus, and the societies that formed under Muslim rule. Contested episodes are presented as Sunni,
-    Shi'i and modern academic accounts each tell them, with attribution. Throughout you keep a timeline in both
-    calendars and a map, and you finish by building a map of one event in which every point is tied to its evidence.
+    al-Andalus, and the societies that formed under Muslim rule. Contested episodes are presented with the Sunni
+    account first, then the Shi'i and modern academic accounts, each attributed. Throughout you keep your own
+    timeline in both calendars and a map, and you finish by building a map of one event in which every point is
+    tied to its evidence.
 why:
   en: >-
     HIS202 continues from the tenth century and HIS301 studies the schools, libraries and translations that grew
@@ -36,10 +37,10 @@ outcomes:
   - { id: HIS201.O3, level: understand, text: { en: "Describe the kinds of source for the period (compilations of reports, documents, coins, inscriptions, buildings, writings by non-Muslims) and what each kind can and cannot establish." } }
   - { id: HIS201.O4, level: understand, text: { en: "Explain the main political and institutional developments under the first caliphs, the Umayyads and the Abbasids: succession, administration, army, taxation and cities." } }
   - { id: HIS201.O5, level: understand, text: { en: "Describe the histories of Iran and Central Asia, Egypt and North Africa, and al-Andalus to the tenth century, and how each region was tied to the caliphate and grew apart from it." } }
-  - { id: HIS201.O6, level: analyze, text: { en: "Present a contested episode as Sunni sources, Shi'i sources and modern academic studies each present it, attributing each account in words its holders would accept and ranking none." } }
+  - { id: HIS201.O6, level: analyze, text: { en: "Present a contested episode as Sunni sources, then Shi'i sources and modern academic studies, each present it, attributing each account in words its holders would accept and giving no theological verdict between them." } }
   - { id: HIS201.O7, level: apply, text: { en: "Place events, routes and cities on a map and a timeline, converting between Hijri and Common Era dates, and mark where a place or a date is uncertain." } }
   - { id: HIS201.O8, level: evaluate, text: { en: "Assess a claim about early Islamic history against the sources available for it and state how well it is supported." } }
-  - { id: HIS201.O9, level: create, text: { en: "Build an annotated map of one event or process in which every point is tied to at least two sources of different kinds." } }
+  - { id: HIS201.O9, level: create, text: { en: "Build an annotated map of one event or process in which every point is tied to its sources, two of different kinds where the evidence offers them, and a point resting on one source or one kind is marked and graded as such." } }
 modules:
   - n: 1
     title: { en: "Sources for the early caliphates", ar: "مصادر تاريخ الخلافة في القرون الأولى" }
@@ -47,7 +48,7 @@ modules:
     outcomes: [HIS201.O3, HIS201.O1]
     practice_minutes: 80
     practice: { en: "Match ten authors to their works, dates and methods of arrangement; classify fifteen source extracts by kind; for six statements about the seventh century say which kind of source could support each; describe one dated papyrus and one coin from their catalogue data." }
-    primary_source: { en: "The preface of al-Tabari to his History and one page of it with its chains of transmitters, in Arabic with a facing translation: you separate the chains from the reports and restate what al-Tabari says about his responsibility for them." }
+    primary_source: { en: "Two passages of the preface of al-Tabari to his History, in Arabic with a translation of our own, and a course model of one page of his annals built from his chain formulas, with the reports summarised and labelled as a model: you separate the chains from the reports and restate what al-Tabari says about his responsibility for them." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "What changes in the sources after 11/632", ar: "ما الذي يتغير في المصادر بعد سنة ١١ للهجرة" }, objectives: ["Compare the sources of the Prophetic biography studied in SIR101 with those for the caliphates", "Explain the gap in time between the events and the surviving compilations", "State three questions to ask of any report before using it"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Collectors of reports and the great compilers", ar: "الأخباريون وكبار المؤرخين" }, objectives: ["Name three early collectors of reports and the regions or parties each is associated with", "Describe the works of Khalifa ibn Khayyat, al-Baladhuri, al-Ya'qubi, al-Tabari and al-Mas'udi and how each is arranged", "Distinguish annals, conquest histories, genealogies and universal histories"] }
@@ -59,7 +60,7 @@ modules:
     outcomes: [HIS201.O4, HIS201.O6, HIS201.O7, HIS201.O2]
     practice_minutes: 80
     practice: { en: "Place twelve battles and treaties on a map with both dates; compare the dates three sources give for two battles and say what follows; summarise the Sunni and the Shi'i understanding of the succession in eighty words each; list what one treaty text grants and requires." }
-    primary_source: { en: "The account of the terms granted to one conquered city in the Futuh al-buldan of al-Baladhuri, in Arabic with a facing translation: you list the parties, the obligations and the variants al-Baladhuri records." }
+    primary_source: { en: "The document of Khalid ibn al-Walid for Damascus as the Futuh al-buldan of al-Baladhuri records it, in a course paraphrase marked as such (the full text is in the public-domain translation listed under readings): you list the parties, the obligations and the variants al-Baladhuri records." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "The succession as the sources tell it", ar: "خلافة أبي بكر كما ترويها المصادر" }, objectives: ["Retell the meeting at the Saqifa from the report of 'Umar's sermon in al-Bukhari", "State how Sunni tradition and Shi'i tradition each understand the succession, in each one's own terms", "Explain the titles khalifa and amir al-mu'minin and when the sources say each was first used"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "The wars of the Ridda", ar: "حروب الردة" }, objectives: ["Distinguish the different kinds of opposition the sources group under the word ridda", "Locate the main campaigns in Arabia on a map", "Name the transmitter on whom al-Tabari chiefly relies for these wars and why that matters"] }
@@ -71,7 +72,7 @@ modules:
     outcomes: [HIS201.O6, HIS201.O1, HIS201.O2]
     practice_minutes: 80
     practice: { en: "Order ten events of 35 to 41 on a timeline; attribute eight statements about the war to the tradition that makes them; compare two accounts of one episode from al-Tabari in a table of agreements and differences; rewrite a one-sided paragraph so that each view is attributed." }
-    primary_source: { en: "Two accounts of one episode of the first civil war as al-Tabari preserves them from two different transmitters, in translation with the Arabic chains shown: you tabulate what each includes, omits and stresses." }
+    primary_source: { en: "Two accounts of the crisis of 'Uthman's last years as al-Tabari preserves them from two different transmitters, Sayf ibn 'Umar and al-Waqidi, given as course outlines of several reports each with the chains named, not as full translations: you tabulate what each includes, omits and stresses." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "The caliphate of 'Uthman and the crisis", ar: "خلافة عثمان والأزمة" }, objectives: ["Describe the expansion and the administration of 'Uthman's reign", "List the grievances the sources report and who reports them", "Retell the siege of 35/656 in outline, marking what is disputed"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "The Camel, Siffin and the arbitration", ar: "الجمل وصفين والتحكيم" }, objectives: ["Order the events from the pledge to 'Ali to the settlement of 41/661 with dates", "Locate Basra, Kufa, Siffin and Nahrawan on a map", "Explain how the arbitration led to the secession of the group later called the Kharijites"] }
@@ -105,7 +106,7 @@ modules:
     outcomes: [HIS201.O4, HIS201.O1, HIS201.O8, HIS201.O2]
     practice_minutes: 80
     practice: { en: "Trace the route of the revolution from Marw to the Zab; attribute three modern interpretations of the revolution and state the evidence each stresses; label a plan of the Round City from a classical description; match eight offices of the Abbasid state to their functions." }
-    primary_source: { en: "The description of Baghdad in the Kitab al-Buldan of al-Ya'qubi, in translation with key Arabic terms: you draw the plan the text describes and note what a geographer writing a century later could and could not have seen." }
+    primary_source: { en: "The description of Baghdad in the Kitab al-Buldan of al-Ya'qubi, in a course paraphrase with key Arabic terms: you draw the plan the text describes and note what a geographer writing a century later could and could not have seen." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "The call in Khurasan and the revolution", ar: "الدعوة في خراسان وقيام الدولة العباسية" }, objectives: ["Describe the organisation and the slogan of the movement", "Order the events from the raising of the black banners to the fall of the Umayyads", "Compare the older reading of the revolution as an Iranian rising with later readings, each attributed"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Mansur and Baghdad", ar: "المنصور وبناء بغداد" }, objectives: ["Explain why al-Mansur chose the site, as the sources give his reasons", "Describe the Round City from al-Ya'qubi's account", "State how al-Mansur dealt with rivals inside and outside his family"] }
@@ -128,7 +129,7 @@ modules:
     outcomes: [HIS201.O5, HIS201.O8, HIS201.O7]
     practice_minutes: 80
     practice: { en: "Label a map of Iran and Transoxiana with provinces and cities; explain one method for estimating the pace of conversion and two objections to it; summarise a passage of the History of Bukhara; assess the traditional story of how paper-making reached the Muslim world against what specialists say." }
-    primary_source: { en: "A passage from the History of Bukhara of Narshakhi on the city under its early Muslim rulers, in English translation: you list what it reports, note that the text survives in a later Persian reworking, and say how that affects its use." }
+    primary_source: { en: "A passage from the History of Bukhara of Narshakhi on Qutayba ibn Muslim and the people of the city, in a course paraphrase: you list what it reports, note that the text survives in a later Persian reworking, and say how that affects its use." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "From the Sasanian empire to provinces of the caliphate", ar: "من الدولة الساسانية إلى ولايات الخلافة" }, objectives: ["Describe the end of Sasanian rule and the death of its last king", "Give three examples of continuity in administration and landholding", "Locate Khurasan, Fars, the Jibal and Transoxiana on a map"] }
       - { n: 2, kind: seminar, minutes: 70, title: { en: "Conversion and its pace", ar: "اعتناق الإسلام ووتيرته" }, objectives: ["Explain the method of estimating conversion from names in biographical dictionaries", "State two criticisms made of that method", "Distinguish conquest, rule by Muslims and conversion of a population as three different processes"] }
@@ -136,11 +137,11 @@ modules:
       - { n: 4, kind: lesson, minutes: 70, title: { en: "The frontier: Talas, the Turks and the roads east", ar: "الثغور الشرقية: طلاس والترك وطرق المشرق" }, objectives: ["Describe the battle of Talas and what the sources on each side say", "Assess the story that paper-making came west through prisoners taken there", "Describe the trade in slave soldiers from the steppe and its later consequences"] }
   - n: 9
     title: { en: "Egypt and North Africa", ar: "مصر وشمال أفريقيا" }
-    summary: { en: "Egypt offers what no other province does: thousands of papyri, letters and tax orders from the governors' own offices. West of it, the conquest took more than half a century, and within decades of its completion the Berbers rose against the caliphate under Kharijite ideas. From then on the Maghrib went its own way: an Ibadi imamate at Tahart, a dynasty descended from 'Ali at Fez, the Aghlabids at Qayrawan, and in 297/909 the Fatimids, an Isma'ili Shi'i caliphate that sixty years later took Egypt and founded Cairo." }
+    summary: { en: "Egypt offers what no other province does: thousands of papyri, letters and tax orders from the governors' own offices. West of it, the conquest took more than half a century, and within decades of its completion the Berbers rose against the caliphate under Kharijite ideas. From then on the Maghrib went its own way: an Ibadi imamate at Tahart, a dynasty descended from 'Ali at Fez, the Aghlabids at Qayrawan, and in 297/910 the Fatimids, an Isma'ili Shi'i caliphate that sixty years later took Egypt and founded Cairo." }
     outcomes: [HIS201.O5, HIS201.O3, HIS201.O7, HIS201.O2]
     practice_minutes: 80
-    practice: { en: "Extract sender, recipient, date and subject from the translation of a governor's letter on papyrus; map the dynasties of the Maghrib in the year 200 and in the year 300; label each dynasty by its religious affiliation in its own terms; order ten events from the founding of Qayrawan to the founding of Cairo." }
-    primary_source: { en: "A letter of the governor Qurra ibn Sharik to a district official, preserved on papyrus, in English translation: you record what it orders, what it shows about language and taxation, and how it differs in kind from a chronicle." }
+    practice: { en: "Extract sender, recipient, date and subject from a course paraphrase of a governor's letter on papyrus; map the dynasties of the Maghrib in the year 200 and in the year 300; label each dynasty by its religious affiliation in its own terms; order ten events from the founding of Qayrawan to the founding of Cairo." }
+    primary_source: { en: "A letter of the governor Qurra ibn Sharik to a district official about late taxes, of the type preserved on papyrus and published by C. H. Becker and Nabia Abbott, given as a course paraphrase of the type and not as the text of one identified papyrus: you record what such a letter orders, what it shows about language and taxation, and how it differs in kind from a chronicle." }
     lessons:
       - { n: 1, kind: lab, minutes: 70, title: { en: "Egypt under the governors: papyri and people", ar: "مصر في عهد الولاة: البرديات والناس" }, objectives: ["Describe the kinds of document that survive on papyrus from early Islamic Egypt", "Explain what the papyri show about language, taxation and the position of the Copts", "State what kinds of question the papyri cannot answer"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "The conquest of the Maghrib and the Berber revolt", ar: "فتح المغرب وثورة البربر" }, objectives: ["Order the stages of the conquest from the founding of Qayrawan to the crossing into Spain", "Describe the Berber revolt of 122/740 and the ideas it adopted", "Explain why the accounts of the Berber leaders who resisted are late and hard to verify"] }
@@ -152,7 +153,7 @@ modules:
     outcomes: [HIS201.O5, HIS201.O1, HIS201.O8, HIS201.O2]
     practice_minutes: 80
     practice: { en: "Compare the Latin chronicle of 754 with an Arabic account of the conquest in a table; draw a timeline of the emirate and the caliphate of Cordoba; define six social groups of al-Andalus; write one hundred words on the term convivencia that attribute two opposed views." }
-    primary_source: { en: "A passage on the conquest from the History of Ibn al-Qutiyya in English translation, set beside the entry of the Latin chronicle of 754 for the same years: you list what each reports and how far each stands from the events." }
+    primary_source: { en: "A passage on the conquest from the History of Ibn al-Qutiyya, set beside the entries of the Latin chronicle of 754 for the same years, both in course paraphrase: you list what each reports and how far each stands from the events." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "The year 92/711 and the governors", ar: "فتح الأندلس وعصر الولاة" }, objectives: ["Retell the conquest in outline, separating the reported from the legendary", "Name the Arabic and the Latin sources and date each", "Describe the tensions among Arabs and between Arabs and Berbers in the first decades"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "The Umayyad emirate of Cordoba", ar: "الإمارة الأموية في قرطبة" }, objectives: ["Describe how 'Abd al-Rahman I came to power", "Explain how the Maliki school became established in al-Andalus and who is credited with it", "Date the founding of the Great Mosque of Cordoba and describe its growth"] }
@@ -164,7 +165,7 @@ modules:
     outcomes: [HIS201.O4, HIS201.O3, HIS201.O8]
     practice_minutes: 80
     practice: { en: "List the stipulations of the Pact of 'Umar and attribute three views on its date; match eight trade goods to their regions of origin; explain what a hoard of dirhams found in northern Europe shows; assess three general statements about society under the caliphs against the evidence." }
-    primary_source: { en: "The text known as the Pact of 'Umar in one of its transmitted versions, in English translation: you list its clauses, note who transmits it and when, and set out why its dating is disputed." }
+    primary_source: { en: "The text known as the Pact of 'Umar in the version al-Turtushi transmits, in a shortened course paraphrase: you list its clauses, note who transmits it and when, and set out why its dating is disputed." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Non-Muslims under Muslim rule", ar: "غير المسلمين في ظل الحكم الإسلامي" }, objectives: ["Define dhimma and jizya as the period used them", "Describe the Pact of 'Umar and the views on when it took its present form", "Give examples of Christians, Jews and Zoroastrians in administration and learning"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Cities, money and trade", ar: "المدن والنقود والتجارة" }, objectives: ["Describe the growth of Basra, Baghdad and Fustat", "Explain the two-metal coinage of dinar and dirham", "Trace three long-distance trade routes of the ninth century and name the evidence for each"] }
@@ -182,7 +183,7 @@ modules:
       - { n: 3, kind: project, minutes: 70, title: { en: "Planning the multi-source map", ar: "تخطيط الخريطة المتعددة المصادر" }, objectives: ["Choose an event and list at least six sources of at least three kinds", "Place five points and tie each to its evidence", "Record one disagreement between sources and how the map shows it"] }
       - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall twenty key dates in both calendars", "Sketch from memory the map of the year 300 with its dynasties", "State what HIS202 takes up from each region"] }
 readings:
-  - { id: r1, kind: primary, access: library, cite: "al-Tabari (d. 310/923), Tarikh al-rusul wa-l-muluk. English: The History of al-Tabari, 40 vols (State University of New York Press, 1985 to 2007).", note: { en: "The fullest annalistic history of the period, with its chains of transmitters. Passages are read in modules 1, 3 and 7 with a translation of our own." } }
+  - { id: r1, kind: primary, access: library, cite: "al-Tabari (d. 310/923), Tarikh al-rusul wa-l-muluk. English: The History of al-Tabari, 40 vols (State University of New York Press, 1985 to 2007).", note: { en: "The fullest annalistic history of the period, with its chains of transmitters. Passages are read in modules 1, 3, 6, 7 and 8 in translations, paraphrases or outlines of our own, each labelled as such in the lesson." } }
   - { id: r2, kind: primary, access: public-domain, cite: "al-Baladhuri (d. c. 279/892), Futuh al-buldan. English: The Origins of the Islamic State, trans. Philip K. Hitti and Francis C. Murgotten, 2 vols (Columbia University, 1916 and 1924).", note: { en: "The classic history of the conquests arranged by region, with the terms granted to each place. Read in module 2." } }
   - { id: r3, kind: primary, access: library, cite: "Khalifa ibn Khayyat (d. 240/854), Tarikh.", note: { en: "The oldest surviving Arabic annals. Used to check dates against al-Tabari." } }
   - { id: r4, kind: primary, access: library, cite: "al-Ya'qubi (d. after 292/905), Tarikh and Kitab al-Buldan. English: The Works of Ibn Wadih al-Ya'qubi, ed. Matthew S. Gordon and others, 3 vols (Brill, 2018).", note: { en: "A history written with Shi'i sympathies and a geography that describes Baghdad and Samarra. Read in modules 3 and 6." } }
@@ -191,7 +192,7 @@ readings:
   - { id: r7, kind: primary, access: library, cite: "Ibn al-Qutiyya (d. 367/977), Tarikh iftitah al-Andalus. English: Early Islamic Spain: The History of Ibn al-Qutiya, trans. David James (Routledge, 2009).", note: { en: "An Andalusi history of the conquest and the emirate by a descendant of the Visigothic royal house. Read in module 10." } }
   - { id: r8, kind: primary, access: library, cite: "Narshakhi (d. 348/959), Tarikh-i Bukhara. English: The History of Bukhara, trans. Richard N. Frye (Mediaeval Academy of America, 1954).", note: { en: "A local history of Bukhara that survives in a later Persian reworking. Read in module 8." } }
   - { id: r9, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima: the preface on the errors of historians. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "A classical historian's list of the ways reports go wrong. Summarised in module 12; quoted only briefly in a translation of our own." } }
-  - { id: r10, kind: secondary, access: purchase, cite: "Hugh Kennedy, The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century, 3rd ed. (Routledge, 2016).", note: { en: "The standard political narrative in one volume. The companion reading for modules 2 to 7." } }
+  - { id: r10, kind: secondary, access: purchase, cite: "Hugh Kennedy, The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century, 3rd ed. (Routledge, 2016).", note: { en: "The standard political narrative in one volume. Recommended companion reading for modules 2 to 7; it is not required, and the lessons give what their exercises need." } }
   - { id: r11, kind: secondary, access: library, cite: "Chase F. Robinson (ed.), The New Cambridge History of Islam, vol. 1: The Formation of the Islamic World, Sixth to Eleventh Centuries (Cambridge University Press, 2010).", note: { en: "Chapters by specialists on each period and region of this course, with surveys of the sources." } }
   - { id: r12, kind: secondary, access: library, cite: "Fred M. Donner, Narratives of Islamic Origins: The Beginnings of Islamic Historical Writing (Darwin Press, 1998).", note: { en: "Sets out the approaches to the early sources that module 12 uses and argues for the origins of historical writing in the community's own concerns." } }
   - { id: r13, kind: secondary, access: library, cite: "Fred M. Donner, The Early Islamic Conquests (Princeton University Press, 1981).", note: { en: "A close study of the conquests of Syria and Iraq and their chronology. Further reading for module 2." } }
@@ -208,7 +209,7 @@ terms:
   - { term: khalifa, ar: الخليفة, gloss: { en: "Caliph: successor or deputy; the title of the head of the community after the Prophet." } }
   - { term: amir al-mu'minin, ar: أمير المؤمنين, gloss: { en: "Commander of the Believers: the caliph's formal title, attested on early coins and inscriptions." } }
   - { term: bay'a, ar: البيعة, gloss: { en: "The pledge of allegiance given to a ruler." } }
-  - { term: shura, ar: الشورى, gloss: { en: "Consultation; the council that chose 'Uthman." } }
+  - { term: shura, ar: الشورى, gloss: { en: "Consultation in general; in this course chiefly the council of six that 'Umar named to choose his successor, which chose 'Uthman." } }
   - { term: ridda, ar: الردة, gloss: { en: "The name the sources give to the opposition in Arabia after the Prophet's death; literally turning back." } }
   - { term: futuh, ar: الفتوح, gloss: { en: "The conquests; literally openings; also the genre of books about them." } }
   - { term: fitna, ar: الفتنة, gloss: { en: "Trial; the name given to the civil wars of the early community." } }
@@ -218,10 +219,10 @@ terms:
   - { term: misr, ar: المِصر, gloss: { en: "A garrison town founded by the conquerors; plural amsar." } }
   - { term: diwan, ar: الديوان, gloss: { en: "The register of those entitled to stipends; later any government bureau." } }
   - { term: "'ata'", ar: العطاء, gloss: { en: "The stipend paid from the treasury to those on the register." } }
-  - { term: jizya, ar: الجزية, gloss: { en: "The tax paid by protected non-Muslim subjects." } }
-  - { term: kharaj, ar: الخراج, gloss: { en: "The tax on land." } }
+  - { term: jizya, ar: الجزية, gloss: { en: "The tax paid by protected non-Muslim subjects, in the later legal works a poll tax on adult free men; in the early decades its terms and rates varied by treaty and province, and it was not yet always distinguished from kharaj (lesson 11.1)." } }
+  - { term: kharaj, ar: الخراج, gloss: { en: "The tax on land; in early usage also tribute or tax in general." } }
   - { term: dhimma, ar: الذمة, gloss: { en: "The protection extended to non-Muslim communities under Muslim rule." } }
-  - { term: mawla, ar: المولى, gloss: { en: "A client: a freedman or a convert attached to an Arab tribe; plural mawali." } }
+  - { term: mawla, ar: المولى, gloss: { en: "A word of many senses, among them patron, client, ally, kinsman and master; in this period chiefly a client, a freedman or a convert attached to an Arab patron or tribe; plural mawali (lessons 5.2 and 11.3)." } }
   - { term: shi'a, ar: الشيعة, gloss: { en: "The party of 'Ali; those who hold that leadership belonged to him and his descendants." } }
   - { term: khawarij, ar: الخوارج, gloss: { en: "Those who seceded from 'Ali's camp after the arbitration, and the movements that followed them." } }
   - { term: da'wa, ar: الدعوة, gloss: { en: "A call or mission; the organised movement that brought the Abbasids, and later the Fatimids, to power." } }
@@ -232,26 +233,26 @@ terms:
   - { term: barid, ar: البريد, gloss: { en: "The official post, which also carried intelligence to the caliph." } }
   - { term: sikka, ar: السكة, gloss: { en: "Coinage; the ruler's right to be named on it." } }
   - { term: khutba, ar: الخطبة, gloss: { en: "The Friday sermon, in which the ruler was named." } }
-  - { term: ghulam, ar: الغلام, gloss: { en: "A slave soldier, often of Turkish origin; plural ghilman." } }
+  - { term: ghulam, ar: الغلام, gloss: { en: "Literally a boy or young man, hence a servant; from the third/ninth century especially a soldier of slave origin, often Turkish; plural ghilman (lesson 7.1)." } }
   - { term: thaghr, ar: الثغر, gloss: { en: "A frontier district facing a non-Muslim power; plural thughur." } }
-  - { term: imam, ar: الإمام, gloss: { en: "Leader; in Shi'i usage the divinely designated guide from the Prophet's family." } }
+  - { term: imam, ar: الإمام, gloss: { en: "Leader, of the prayer or of the community; Sunni writers also use it of the caliph and of an eminent scholar; in Twelver and Isma'ili Shi'i doctrine the guide from the Prophet's family designated by God through the previous imam; in Ibadi doctrine the head chosen by the community (lesson 9.3)." } }
   - { term: muwallad, ar: المولَّد, gloss: { en: "In al-Andalus, a Muslim of local Iberian descent." } }
   - { term: musta'rib, ar: المستعرب, gloss: { en: "An Arabized Christian of al-Andalus; the source of the word Mozarab." } }
   - { term: hajib, ar: الحاجب, gloss: { en: "Chamberlain; in Cordoba the chief minister." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on dates, names and places from earlier lessons and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set and adds to your running timeline and map. None of it is timed and all of it can be repeated; later attempts draw different extracts and questions." }
+  formative: { en: "Every lesson opens with a short recall check on dates, names and places from earlier lessons and closes with practice that gives feedback on each answer. None of it is timed and all of it can be repeated; a repeat shows the same items. The module practice sets described with each module are planned: the site does not yet offer them as separate sets, so for now the exercises of each module's lessons carry its practice. The running timeline and map are your own, kept on paper or in a file; the timeline and calendar lab converts dates, and the site has no map tool. Check written answers against the lesson's model and criteria and the map against the rubric below; the course is studied alone and nothing is sent to anyone for marking." }
   authentic:
     title: { en: "A multi-source historical map of one event or process" }
     minutes: 300
-    brief: { en: "Choose one of five events or processes, each supplied with a dossier of sources on the site: the conquest of Egypt; the route of the Abbasid revolution from Khurasan to Iraq; the founding of Baghdad; the conquest of al-Andalus; the Fatimid move from Ifriqiya to Egypt. Build a map with at least ten located points: places, routes, battles, foundations. Tie every point to at least two sources of different kinds from the dossier (a compiled narrative, a document, a coin, an inscription, a building, a non-Muslim account) with exact references. Give dates in both calendars. Where sources disagree on a date, a place or a number, show the disagreement on the map and do not hide it. Add a commentary of 700 to 900 words: what the map shows, which points are secure, which are doubtful and why, and what the sources do not let you say." }
+    brief: { en: "Choose one of five events or processes: the conquest of Egypt; the route of the Abbasid revolution from Khurasan to Iraq; the founding of Baghdad; the conquest of al-Andalus; the Fatimid move from Ifriqiya to Egypt. A dossier of sources on the site for each is planned and does not yet exist; for now the dossier is the sources cited in the lessons that teach the subject, listed in lesson 12.3. Build a map with at least ten located points: places, routes, battles, foundations. The map may be drawn, or given as a table of point records (place, position, date, sources, grade) as lesson 12.3 sets out; both meet the brief. Tie every point to its sources (a compiled narrative, a document, a coin, an inscription, a building, a non-Muslim account) with exact references: two sources of different kinds where the evidence offers them. Where it offers only one source or one kind, keep the point, mark it as such and grade it, and never attach a source that does not speak of the point itself. Say for each point what each source establishes and whether one source depends on another. Give dates in both calendars. Where sources disagree on a date, a place or a number, show the disagreement on the map and do not hide it. Add a commentary of 700 to 900 words: what the map shows, which points are secure, which are doubtful and why, and what the sources do not let you say. Check the finished map against the rubric below and the worked example and model of lesson 12.3." }
     rubric:
       - { criterion: "Accuracy of places and dates", levels: ["Several points are misplaced or misdated", "Most are right; some dates are given in one calendar only or without a range", "All points are correctly placed and dated in both calendars", "Correct, with uncertainty of place or date marked exactly where it exists"] }
-      - { criterion: "Use of sources of different kinds", levels: ["Points rest on one narrative or on no stated source", "Two sources are named for most points but of one kind", "Every point is tied to two sources of different kinds with references", "Every point is tied, and the commentary says what each kind of source contributes"] }
+      - { criterion: "Use of sources of different kinds", levels: ["Points rest on one narrative or on no stated source", "Sources are named for most points, but single-kind points are not marked or a source is attached that does not speak of the point", "Every point is tied to its sources with references, two of different kinds where the evidence offers them, and single-source or single-kind points are marked and graded", "As before, and the commentary says what each source establishes and where one depends on another"] }
       - { criterion: "Handling of disagreement", levels: ["Disagreements are ignored or silently resolved", "A disagreement is mentioned without its sources", "Disagreements are shown with the source for each version", "Shown, attributed, and a reason for the difference is proposed and labelled as a proposal"] }
       - { criterion: "Commentary and limits", levels: ["Retells the event without reference to evidence", "Refers to evidence but claims more than it supports", "Claims match the evidence and limits are stated", "Claims are graded by strength, and contested matters are described fairly without taking a side"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in four parts: recall of chronology, dynasties and terms; a blank map and timeline to complete; comparison of two unseen short accounts of one event; and one extended answer that assesses a claim against named sources. It is not timed and can be retaken after review, with different extracts." }
+    description: { en: "The final is planned and the site does not yet offer it. As designed, it is a cumulative assessment in five parts: recall of chronology, dynasties and terms; a blank map and timeline to complete; comparison of two unseen short accounts of one event; one extended answer that assesses a claim against named sources; and a short map task in which three points are placed from a few supplied sources, each tied to its sources with their kinds and a confidence grade. That map task is the final's small sample of O9; the authentic map above is where O9 is assessed in full. It will not be timed, and the design allows a retake after review with different extracts. This specification sets its parts and weights; the items, keys and extracts are not part of it." }
     blueprint:
       - { outcome: HIS201.O1, weight: 20, demand: analyze }
       - { outcome: HIS201.O2, weight: 10, demand: remember }
@@ -265,9 +266,14 @@ assessment:
 labs: [timeline-atlas, source-comparison, evidence-inspector]
 scope_notes:
   en: >-
-    This course describes what the sources report and how historians read them. On the succession, the civil wars
-    and Karbala it sets out the Sunni, Shi'i and Ibadi accounts and the modern academic ones with attribution; it
-    passes no judgment on any Companion and ranks no tradition. It does not treat the caliphates as one uniform
+    This course describes what the sources report and how historians read them. Sunni historiography and creed
+    supply its main frame and are set out first. On the succession, the civil wars and Karbala it then sets out the
+    Shi'i and Ibadi accounts and the modern academic ones, each attributed in terms its holders would accept; it
+    passes no judgment on any Companion and gives no theological verdict between the traditions. Weighing how well
+    a reported event is supported by its sources (O8) is a judgment about evidence, not about any Companion or
+    tradition. The lessons give every passage their exercises need, in Arabic, translation, paraphrase or outline,
+    each labelled as what it is; readings marked library or purchase are further reading, not required. The course
+    does not treat the caliphates as one uniform
     civilization and ties every general claim to evidence. The history of ideas, schools and translation belongs
     to HIS301, the formation of the legal schools to FIQ202, the theological debates to THE201, and everything
     after about 390/1000 to HIS202. No verse of the Qur'an found on a coin or a building is typed; it is cited by number.
