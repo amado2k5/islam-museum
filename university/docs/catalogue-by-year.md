@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 36 written · requires ARB201
+core · 80 hours · 48 lessons, 40 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -417,7 +417,7 @@ Core courses:
 
 #### ECO401: Economic thought, waqf and Islamic finance studies
 
-core · 80 hours · 48 lessons, 24 written · requires FIQ301, SOC301
+core · 80 hours · 48 lessons, 28 written · requires FIQ301, SOC301
 
 *A history of economic ideas and institutions in Muslim societies, from the books on taxation to the modern Islamic bank: described from sources, compared by evidence, with no investment advice.*
 
