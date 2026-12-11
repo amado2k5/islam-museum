@@ -278,6 +278,11 @@ scope_notes:
     It claims no more for any scientist than the sources support. The English lesson passages are often careful paraphrases rather than complete licensed translations. They orient the learner and identify what must be checked, but they do not by themselves replace consultation of the cited editions; library-only and purchase-only works are marked as such in the reading list. Citation labels sometimes identify a chapter or work rather than a page for every sentence, so claims that need exact collation are labelled as paraphrase or verification-limited rather than presented as quotation. Interactive simulations are specified in text with inputs, outputs and hand-calculation alternatives, so the core tasks remain inspectable without relying on inaccessible controls; the live interfaces require separate accessibility testing. The methods in depth belong to SSP410, SSP510
     and SSP511, and the routes of transmission to HIS301.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-11" }
+  revised_by: "Devin (AI)"
+  released: "2026-12-11"
+  human_review: none
+  scope: en
+  log: "reviews/SCI301/review-log.json"
