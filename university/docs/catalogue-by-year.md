@@ -299,7 +299,7 @@ core · 80 hours · 48 lessons, 48 written · requires QUR202, ARB202
 
 *Close reading in Arabic of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi on set passages, telling each commentator's argument apart.*
 
-This is a reading seminar. Until now you have read about commentary and read the short Jalalayn. Now you read four of the great commentaries themselves, in Arabic, on set passages. You first learn how a commentary page works: lemma and comment, the formulas that introduce a report or a disagreement, and how to find a verse in a work of many volumes. Then each commentator is taken in turn, first his method from his own introduction, then a close reading. Al-Tabari is read on the opening sura and the first verse of al-Baqara; Ibn Kathir on verses of the same two suras and on Qur'an 2:67 to 2:73, where he handles Israelite reports; al-Qurtubi on the fasting verses, Qur'an 2:183 to 2:185, in his format of numbered questions; al-Baydawi on the opening sura and two short suras, where a whole discussion is compressed into a line. From these readings you build a typology of interpretive arguments, and you end by setting the four side by side on one passage. The verses are shown on the site from its fixed copy. You report what each commentator argues and how. You add no interpretation of your own.
+This is a reading seminar. Until now you have read about commentary and read the short Jalalayn. Now you read four of the great commentaries themselves, in Arabic, on set passages. You first learn how a commentary page works: lemma and comment, the formulas that introduce a report or a disagreement, and how to find a verse in a work of many volumes. Then each commentator is taken in turn, first his method from his own introduction, then a close reading. Al-Tabari is read on the opening sura and the first verse of al-Baqara; Ibn Kathir on verses of the same two suras and on Qur'an 2:67 to 2:73, where he handles Israelite reports; al-Qurtubi on the fasting verses, Qur'an 2:183 to 2:185, in his format of numbered questions; al-Baydawi on the opening sura and two short suras, where a whole discussion is compressed into a line. From these readings you build a typology of interpretive arguments, and you end by setting the four side by side on one passage. The verses are shown on the site and cited by number. The lessons outline each treatment; you read the Arabic in an edition or a free digital transcription. Background is recalled in the lessons; every task can be done alone. You report what each commentator argues and how, adding no interpretation of your own.
 
 #### USL301: Usul al-fiqh I: sources and interpretive principles
 
@@ -595,7 +595,7 @@ This course reads works that every educated reader of Arabic was once expected t
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 32 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 36 written · requires HIS301, RES401, CSP410
 
 *How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.*
 
