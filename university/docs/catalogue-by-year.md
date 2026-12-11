@@ -39,7 +39,7 @@ This optional unit is for a learner to whom most of the vocabulary of Islam is n
 
 #### BRG005: Academic writing
 
-bridge · 25 hours · 24 lessons, 4 written
+bridge · 25 hours · 24 lessons, 24 written
 
 *From a clear sentence to a short essay with honest references, one small step at a time.*
 
@@ -47,7 +47,7 @@ This optional unit is for anyone who has never written an essay, has not written
 
 #### BRG006: Mathematical literacy for the labs
 
-bridge · 20 hours · 20 lessons, 0 written
+bridge · 20 hours · 20 lessons, 16 written
 
 *Fractions, ratios, angles and graphs, taken slowly, so that the inheritance and science labs hold no fear.*
 
@@ -173,7 +173,7 @@ core · 80 hours · 48 lessons, 48 written · requires FIQ101
 
 *The fast, the alms and the pilgrimage as the four Sunni schools set them out in their primers, with their exceptions, and zakat worked out on fictional figures.*
 
-FIQ101 took you through purification and prayer in the four schools. This course completes the acts of worship with the same four primers open side by side: the Mukhtasar of al-Quduri for the Hanafis, the Risala of Ibn Abi Zayd for the Malikis, the Matn of Abu Shuja' for the Shafi'is and 'Umdat al-fiqh of Ibn Qudama for the Hanbalis. You study fasting first: who must fast, how the month begins, the intention, what breaks the fast and what is then owed, and the dispensations for the traveller, the sick and others. Then zakat: its conditions, the threshold and the year, the kinds of wealth, the recipients, with every calculation worked on plainly fictional figures. Then pilgrimage: the obligation, the state of ihram, the rites in order, and how each school ranks them as pillar, obligation or recommended act. For disputed points you read Ibn Rushd (d. 595/1198) on the evidence each side cites. You learn to apply a named school's rule to a fictional case, and to say where study ends and a ruling for a real person would begin.
+FIQ101 took you through purification and prayer in the four schools. This course completes the acts of worship with the same four primers, summarised in English, side by side: the Mukhtasar of al-Quduri for the Hanafis, the Risala of Ibn Abi Zayd for the Malikis, the Matn of Abu Shuja' for the Shafi'is and 'Umdat al-fiqh of Ibn Qudama for the Hanbalis. You study fasting first: who must fast, how the month begins, the intention, what breaks the fast and what is then owed, and the dispensations for the traveller, the sick and others. Then zakat: its conditions, the threshold and the year, the kinds of wealth, the recipients, with every calculation worked on plainly fictional figures. Then pilgrimage: the obligation, the state of ihram, the rites in order, and how each school ranks them as pillar, obligation or recommended act. For disputed points you read Ibn Rushd (d. 595/1198) on the evidence each side cites. You learn to apply a named school's rule to a fictional case, and to say where study ends and a ruling for a real person would begin.
 
 #### HAD201: Hadith II: terminology and the methods of transmission
 
@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 12 written · requires ARB201
+core · 80 hours · 48 lessons, 20 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -321,7 +321,7 @@ This seminar joins two skills: reading sustained, difficult classical prose, and
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 16 written · requires HIS202
+core · 80 hours · 48 lessons, 40 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
@@ -405,7 +405,7 @@ This course teaches you to work as a historian works. It starts with a case and 
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 16 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 32 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 44 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 
@@ -587,7 +587,7 @@ ARB301 taught the three sciences of rhetoric at the level of the Talkhis. This c
 
 #### ASP511: Literature and poetry
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 0 written · requires ARB401, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 8 written · requires ARB401, ASP410
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
