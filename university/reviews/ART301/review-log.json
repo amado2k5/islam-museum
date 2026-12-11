@@ -1,0 +1,1445 @@
+{
+ "course": "ART301",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T02:11:00Z",
+  "chat_ended": "2026-12-11T02:25:00Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (95 findings): ChatGPT reported extracting all 357 pages; the specification and modules 1-4 received the closest reading and modules 5-12 were screened. Round 2 (56 findings, ids ART301-R2-*): a further pass over modules 5-12 at our request; ChatGPT said all 32 lessons were revisited at teaching-section level or through selected assessment passages, but not every model answer and exercise was read. Model not shown in the interface. The museum collection record for the Cleveland ewer 1956.11, first suggested by the reviewer, was checked by Claude against the museum's own web page before it was cited.",
+  "review_file": "reviews/ART301/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ART301/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 40,
+   "medium": 106,
+   "low": 5
+  },
+  "total": 151,
+  "by_decision": {
+   "fixed": 151,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ART301-001",
+   "severity": "high",
+   "location": "Course-wide; Specification pp. 3–21; lessons throughout.",
+   "summary": "Visual evidence is not included in the review export: numerous lessons ask learners to inspect specific images, plans, inscriptions or models without identifying a stable record or supplying the asset in the text.",
+   "decision": "fixed",
+   "reason": "Partial. Lessons that depend on images now say where the image sets are planned and not yet published, give written descriptions or transcriptions to work from (e.g. 3.4 transcriptions, 1.1 composite bowl), and name real records where one could be named; the course-wide formative text now says the unseen image sets are planned. A full asset manifest with stable IDs cannot be built from the text alone.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-002",
+   "severity": "high",
+   "location": "Course-wide; Specification readings and lessons throughout.",
+   "summary": "The required textbook is marked purchase, and most named readings library; repeated instructions to read the course library, reader or exact passages are not supported by the supplied text.",
+   "decision": "fixed",
+   "reason": "Partial. The textbook note in course.yaml now says it is optional and that the lessons with the free museum records they name suffice; free alternatives named (Ashmolean copy of Allan's Abu al-Qasim translation, Smithsonian copy of Minorsky's Qadi Ahmad where available). Lessons that promised Arabic readers (Ibn Khaldun, Abu al-Wafa', al-Maqrizi) now say plainly they give summaries. Full free extracts for every reading not supplied.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-003",
+   "severity": "medium",
+   "location": "Course-wide; Specification, formative assessment; all modules.",
+   "summary": "The promised unseen-image exercises and alternate attempts cannot be audited from the static export; many printed questions give away their answer in the preceding description or use implausible distractors.",
+   "decision": "fixed",
+   "reason": "Fixed in course.yaml formative text (image sets and repeat attempts stated as planned) and in exercises across the lessons where options gave the answer away or distractors were implausible (options rewritten with reasons). Unseen-object practice in 12.4 no longer gives the identification before the learner's attempt.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-004",
+   "severity": "high",
+   "location": "Course-wide; Specification assessment pp. 19–21; 11.4–12.4.",
+   "summary": "The object study requires an inscription reading and pattern grid for every object, although some works have neither, and a single-view route may not provide the same visual evidence as DIVE.",
+   "decision": "fixed",
+   "reason": "Fixed. The object-study brief (course.yaml en) now asks for inscriptions and pattern grids 'where present', with a substitute task on a comparison or same-type object, states that reasoning about available evidence and its limits is assessed, and that DIVE is used where a model exists; 11.4 and 12.1 carry the same self-check and route limits.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-005",
+   "severity": "medium",
+   "location": "Course-wide; Specification final blueprint pp. 20–21.",
+   "summary": "The final allocates 10% to O8 (create an object study), yet the stated four final tasks do not include that study.",
+   "decision": "fixed",
+   "reason": "Fixed. The final-assessment description (course.yaml en) now states the object study is separate and the main assessment of O8, and that the final's O8 share is carried by the description, assignment and claim-grading tasks.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-006",
+   "severity": "medium",
+   "location": "Course-wide; Specification glossary pp. 18–19.",
+   "summary": "The glossary defines lustre as a second firing, provenance as recorded history and waqf only as an endowment maintaining a building.",
+   "decision": "fixed",
+   "reason": "Fixed. Glossary (course.yaml en): lustre = fired onto an already fired glaze in a separate later reducing firing; provenance = history of ownership and location to the present, with the record giving the documented part; waqf = endowment whose income serves the purposes its deed names, including a building, other charitable purposes and sometimes the founder's family.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-007",
+   "severity": "medium",
+   "location": "Course-wide; Sources marked [course] throughout.",
+   "summary": "AI-composed worksheets, hypothetical records and synthetic translations are categorised as primary sources, the same classification as historic texts.",
+   "decision": "fixed",
+   "reason": "Partial. In all 48 English lessons the composed-for-this-course source is now kind: secondary with '(teaching material, not historical evidence)' added to its cite; the lesson tool accepts only primary/secondary/reference, so a distinct 'instructional' kind could not be added.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-008",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1; pp. 22–28, bowl and worked example.",
+   "summary": "A generic type is introduced as a single object, but the model adds dimensions, colour, repairs and a specific motif without a unique record or actual image.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.1 now says the bowl is a composite of features common to the type, not one object's record, and that sizes, colours and repairs in the examples are composed for teaching.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-009",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1; pp. 23–27, fixed order and q6.",
+   "summary": "The task says observations only before reading the record, but size from the record and identification of slip, glaze, earthenware and repairs are treated as direct observations.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.1 separates direct observation, record data (marked 'from the record') and technical identifications such as slip, glaze or earthenware, which are marked as proposals; size is marked measured, estimated or from the record, or 'unknown'.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-010",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1; p. 22, sources [blairbloom].",
+   "summary": "The citation conflates The Art and Architecture of Islam 1250–1800 by Blair and Bloom with the 650–1250 survey by Ettinghausen, Grabar and Jenkins-Madina.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.1 source list corrected: the 650 to 1250 survey is cited as Ettinghausen, Grabar and Jenkins-Madina, separate from Blair and Bloom.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-011",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2; pp. 30–35, qualifying words, q1 and review.",
+   "summary": "Attributed to is defined as an assignment by style or comparison, not signature or document.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.2 defines 'attributed to' as a qualified assignment that may rest on style, comparison, technique or documents, with museum usage varying; workshop/school/style terms distinguished; q1 options and explanation revised.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-012",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2; pp. 30–35, record fields and q6.",
+   "summary": "Provenance is repeatedly limited to before the museum; credit line is equated with acquisition method.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.2 defines provenance as the history of ownership and location from making or finding to the present, including time in the museum, and the credit line as the museum's acknowledgement of acquisition whose wording follows museum policy; match pairs, q6 model and cards updated.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-013",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.2; pp. 30–31, sample record.",
+   "summary": "The fictional identifier 1975.123 and real-sounding Rogers Fund risk being mistaken for a real Met record despite the composed heading.",
+   "decision": "fixed",
+   "reason": "Fixed (low). The sample accession number and fund are now plainly invented (TRAINING.1975.0001, 'Example Fund (invented)').",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-014",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3; pp. 38–41, basin and q7.",
+   "summary": "The Washington basin with Christian scenes is not identified by title, accession or primary record.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.3 names the inlaid brass basin made for the Ayyubid sultan al-Salih Najm al-Din Ayyub in the Freer Gallery, and the Fatimid rock-crystal ewer with al-'Aziz's name in the treasury of San Marco, Venice, as real examples; learners are told to cite the holding museum's own record. No accession number given, as none could be verified here.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-015",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3; pp. 39–41, using the label and q4.",
+   "summary": "The example promotes made in Nishapur as precise even though previous lessons preserve probably or attributed to.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.3 now says precision is not certainty and keeps the record's qualifiers ('attributed to Nishapur'); classify item and explanation updated.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-016",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.4; pp. 45–47, accessibility and peer reading.",
+   "summary": "Learners who cannot use the two routes must ask a course team, and the peer activity requires a classmate.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.4 lets learners adapt the route themselves without asking anyone (alt text, large type, screen reader, describe only views available) and makes the peer read optional, replaced by a timed cold second reading.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-017",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4; p. 47, worked example step 2.",
+   "summary": "A tile is estimated at 20 cm despite explicitly having no scale in the image.",
+   "decision": "fixed",
+   "reason": "Fixed. Worked step 2 now says 'size unknown from the images' when there is no scale.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-018",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4; pp. 44–46, routes.",
+   "summary": "DIVE is asserted to permit measurement and relighting; the text implies photos under known lighting give true colour.",
+   "decision": "fixed",
+   "reason": "Fixed. 1.4 states DIVE is a model whose measurement depends on scale calibration, whose colour depends on capture, and whose relighting is simulated; photographs show colour only as far as they are calibrated.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-019",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.1; pp. 51–56, inscription.",
+   "summary": "The export actually displays Qur’anic Arabic instead of numbers alone, despite repeatedly saying it does not quote the text.",
+   "decision": "fixed",
+   "reason": "Fixed. The [[quran:...]] markers that render Arabic verse text were replaced by plain references '(Qur'an S:A)' in 2.1; the lesson states it gives references only and that the mosaic's wording comes from epigraphic publications.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-020",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1; pp. 52–55, two explanations.",
+   "summary": "Other explanations (Temple site, night journey, eschatology) are attributed only to other scholars; al-Ya‘qubi’s sympathies are invoked without identifying or contextualising them.",
+   "decision": "fixed",
+   "reason": "Fixed. 2.1 attributes the Temple, night-journey and eschatological readings to named scholars (Soucek, Grabar), contextualises al-Ya'qubi (writing two centuries later, generally described as sympathetic to the 'Alids, a single late witness), and separates these historians' debates from the standing of the Aqsa sanctuary in Sunni sources.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-021",
+   "severity": "low",
+   "location": "Module 2, Lesson 2.1; p. 51, inscription length.",
+   "summary": "About 240 m is a conventional estimate, not a surveyed exact length; Milwright calculates roughly 254 m when pier projections are counted.",
+   "decision": "fixed",
+   "reason": "Fixed (low). Inscription length now 'about 240 metres by a conventional estimate', noting published figures differ with method, e.g. whether pier projections are counted.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-022",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.2; pp. 59–63, Cordoba site.",
+   "summary": "The founding on the site of a church is presented as settled.",
+   "decision": "fixed",
+   "reason": "Fixed. 2.2 presents the shared church of Saint Vincent as a tradition in later Arabic chronicles and says the identification of excavated structures is debated.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-023",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.2; pp. 60–61, Cordoba worked plan; 2.4.",
+   "summary": "The mihrab is said to sit at the centre of the qibla wall.",
+   "decision": "fixed",
+   "reason": "Fixed. 2.2 says al-Hakam II's mihrab is on his hall's axis but off-centre in the final plan after al-Mansur's eastern extension; worked steps and summary updated.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-024",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2; pp. 58–63, mosque components.",
+   "summary": "Qibla wall is defined as facing Mecca and mihrab as necessarily in the middle; the summary implies all congregational mosques have a courtyard.",
+   "decision": "fixed",
+   "reason": "Fixed. Qibla wall defined as marking the intended direction of prayer, with achieved orientation varying; mihrab 'usually' on the axis; courtyards common in early mosques, absent in many later ones.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-025",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.3; pp. 65–70, stucco styles and cloze/review.",
+   "summary": "Herzfeld is credited with the A/B/C letters.",
+   "decision": "fixed",
+   "reason": "Fixed. 2.3 says Herzfeld numbered the styles beginning with the bevelled style and Creswell reversed the order and gave the letters A, B, C; cloze, mistakes and cards updated.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-026",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3; pp. 65–69, mosque and comparison.",
+   "summary": "The whole population of a capital is said to have been served by the great mosque, with no attendance or capacity evidence; the lesson itself identifies a second great mosque.",
+   "decision": "fixed",
+   "reason": "Fixed. 2.3 says no source tells how many attended and the city soon needed a second great mosque.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-027",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3; pp. 67–70, Ibn Tulun minaret.",
+   "summary": "The current minaret’s date is treated in the review as a settled later rebuilding, while the teaching itself says usually dated to a Mamluk restoration.",
+   "decision": "fixed",
+   "reason": "Fixed. Ibn Tulun's minaret is 'usually dated to a Mamluk restoration' with the ninth-century form debated, consistently in teaching, worked example, mistakes and cards.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-028",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.4; pp. 74–76, source, worked example and q4.",
+   "summary": "Ibn Tulun’s minaret is described as lying on the mihrab axis, shared with Samarra.",
+   "decision": "fixed",
+   "reason": "Fixed. 2.4 places Ibn Tulun's minaret in the north-west ziyada, offset from the mihrab axis, unlike Samarra; classify item and worked step corrected.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-029",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.4; pp. 72–77, orientation and q6.",
+   "summary": "Cordoba is described as roughly south-east, conflating direction toward Mecca with the historic mosque’s approximately south/south-southeast alignment.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 2.4 now gives orientations as rough guides only (Cordoba about south-south-east, Qayrawan about south-east) and tells learners to read bearings from a cited measured plan; no measured bearings are given because none could be verified here.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-030",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4; pp. 71–77, plans and scale.",
+   "summary": "The introduction counts five buildings while naming six.",
+   "decision": "fixed",
+   "reason": "Fixed. 2.4 counts six buildings, explains the six anchors plus four learner-chosen monuments with sources, and says plan conventions vary and the key should be read.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-031",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.1; pp. 78–84, angular scripts.",
+   "summary": "Early Qur’anic manuscripts are characterised as angular, leaving out early Hijazi and other scripts, including vertical-format manuscripts.",
+   "decision": "fixed",
+   "reason": "Fixed. 3.1 adds the Hijazi script of the earliest manuscripts and makes format and material clues, not rules; New Style 'usually' on paper in vertical format.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-032",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1; pp. 79–84, Ibn al-Bawwab and citations.",
+   "summary": "The manuscript securely associated with Ibn al-Bawwab is named but lacks the Chester Beatty shelfmark CBL Is 1431.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 3.1 now gives the Chester Beatty shelfmark CBL Is 1431 for Ibn al-Bawwab's Qur'an and says the worked early folio is a composed example of a type; no particular Déroche group folio is cited.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-033",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2; pp. 85–91, regional hands and ijaza.",
+   "summary": "All regional schools are said to have learned in the same way and ended in an ijaza.",
+   "decision": "fixed",
+   "reason": "Fixed. 3.2 says training and licensing varied by period and region, with the formal ijaza best documented in the Ottoman lands from the sixteenth century.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-034",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2; pp. 86–89, dotting and q6.",
+   "summary": "The Maghribi fa/qaf dotting is called decisive.",
+   "decision": "fixed",
+   "reason": "Fixed. Maghribi dotting is 'a strong clue, not a proof on its own'; combine with letter shapes, pen and support; q6 model updated.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-035",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.2; pp. 88–90, Ibn Khaldun primary reading.",
+   "summary": "The promised Arabic with glossary is not present in the export; only a generic English paraphrase appears, without a section number/page.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 3.2 and 3.4 say the Ibn Khaldun passage is given as a course summary in English with an edition or translation if reachable; course.yaml module 3 primary source and r2 note now say the course does not give the Arabic text. No section page given.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-036",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.3; pp. 93–98, scripture.",
+   "summary": "The PDF shows Arabic verse text where it says it identifies verses only by number; 24:35 and 2:255 should remain explicit reference labels.",
+   "decision": "fixed",
+   "reason": "Fixed. [[quran:...]] markers in 3.3 replaced by plain references; the lesson says inscription wording is established from an epigraphic reading and may differ from a modern printed copy.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-037",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3; pp. 95–98, pseudo-inscriptions and proof.",
+   "summary": "Unreadability alone is treated as proof of pseudo-inscription, and an original inscription is said to prove what it says.",
+   "decision": "fixed",
+   "reason": "Fixed. 3.3 separates illegible, not yet deciphered and pseudo-script, says to write 'unread' unless a published reading decides, and says an original inscription proves the text was inscribed, not that its claims are true; q options and cards revised.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-038",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.4; pp. 100–105, lab and q6.",
+   "summary": "The five inscriptions are synthetic, but only A’s transcription is provided in the PDF; B’s question calls for a likely transcription and the model supplies no maker name.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 3.4 now gives a written description and transcription of all five composed inscriptions (B with signature and nisba), with the worked example and model answers as the stated key; the inspection-tool images are stated as planned.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-039",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4; pp. 100–105, converting dates.",
+   "summary": "The rule says an AH year always overlaps two CE years, and a known month resolves it.",
+   "decision": "fixed",
+   "reason": "Fixed. 3.4 says a Hijri year usually overlaps two CE years and occasionally falls in one, that months can straddle the year turn, that the calendar used should be stated, and that tables can differ by a day or two.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-040",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1; pp. 107–112, ornament families.",
+   "summary": "The summary declares three exhaustive families while the teaching explicitly acknowledges figural ornament as a fourth.",
+   "decision": "fixed",
+   "reason": "Fixed. 4.1 calls the three families a working classification of non-figural ornament, not exhaustive, notes overlaps and figures as a fourth kind; course.yaml module 4 summary updated; quiz explanation allows between-family answers with reasons.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-041",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.2; pp. 114–119, circle division, exercises and cards.",
+   "summary": "The radius is said to fit exactly six times around its circle.",
+   "decision": "fixed",
+   "reason": "Fixed. 4.2 says six chords equal to the radius fit around the circle, and that the circumference is 2 pi r; cloze, explanation and cards corrected.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-042",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2; pp. 114–119, geometric construction.",
+   "summary": "The eightfold construction does not specify which of the two arc intersections to use or an opening guaranteeing the chosen intersection is outside the circle.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. The eightfold construction now specifies the outside intersection and the compass opening; the six-star repeat says which lines to darken and to record the choice. Not every alternative line selection is specified.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-043",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.2; pp. 116–119, historical construction and q7.",
+   "summary": "The promised actual Abu al-Wafa construction in Arabic and translation is not present in the PDF, and the model says only given line, one fixed opening and regular figure without naming any points or result.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 4.2 now says the Abu al-Wafa' reader passage is planned and not published, does not reconstruct his steps, and has the learner carry out a fixed-opening construction of the kind he describes, with his views on craftsmen summarised following Özdural; course.yaml primary source text revised. The lesson objective in course.yaml was revised to match.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-044",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.3; pp. 121–126, symmetry and worked example/q6.",
+   "summary": "Eightfold star symmetry is said to match a square grid; twelvefold stars similarly match a triangular grid.",
+   "decision": "fixed",
+   "reason": "Fixed. 4.3 restates grids as suited to four-, six- etc. fold patterns, with eight- and twelve-pointed stars as local symmetry, and notes the crystallographic restriction for the whole pattern.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-045",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3; pp. 121–125, fundamental region and grid.",
+   "summary": "The nearest visually identical centres need not define independent primitive translations, and one eighth of a square is not necessarily the fundamental region of every eight-pointed pattern.",
+   "decision": "fixed",
+   "reason": "Fixed. 4.3 defines repeat units by identical centres in two independent directions (colour and interlace included) and says the fundamental region and reflections must be tested, not assumed.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-046",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4; pp. 128–133, Lu and Steinhardt’s claim.",
+   "summary": "The lesson understates the authors’ historical claim about a conceptual breakthrough by 1200 and says they only show how patterns could have been made.",
+   "decision": "fixed",
+   "reason": "Fixed. 4.4 states Lu and Steinhardt's stronger historical claim about a conceptual breakthrough as theirs, and the critics' responses, each attributed.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-047",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4; pp. 128–132, quasi-periodicity and grades.",
+   "summary": "Ordered but nonrepeating is insufficient to define quasiperiodicity: many aperiodic patterns are not quasiperiodic.",
+   "decision": "fixed",
+   "reason": "Fixed. 4.4 distinguishes quasiperiodic from merely aperiodic order, and separates a claim being documented (a source states it) from its being true.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-048",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1; pp. 134–140, body identification and worked example.",
+   "summary": "The worked example treats white gritty body as proof of stonepaste and identifies clear alkaline glaze from appearance; colour/texture alone cannot identify composition reliably.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.1 worked example now treats body and glaze identifications as probable from appearance, needing analysis to confirm, and notes worn lustre may lack sheen.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-049",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1; pp. 134–140, chronology and firing.",
+   "summary": "Specification puts development of stonepaste from the twelfth century; introduction is earlier in some accounts.",
+   "decision": "fixed",
+   "reason": "Fixed. Stonepaste is dated from about the eleventh or twelfth century depending on the account; lustre described with an optional biscuit firing, so two or three firings, the lustre firing last. The lesson objective in course.yaml was revised to match.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-050",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.2; pp. 141–147, treatise and exact recipe.",
+   "summary": "The text calls itself a reading but provides only an outline, without the Persian terms, exact passages or complete reading model.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 5.2 now says it is an outline and names the free Ashmolean-hosted copy of Allan's translation; Persian terms and exact passages are not reproduced.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-051",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2; pp. 142–145, materials and order.",
+   "summary": "Tin is listed as a compulsory glaze ingredient in the reconstructed lustre process.",
+   "decision": "fixed",
+   "reason": "Fixed. Tin is no longer compulsory: opacifiers and glazes vary and the treatise's recipes are reported as his.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-052",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3; pp. 148–154, Blacas ewer and worked example.",
+   "summary": "The BM number, name, Mosul and date are confirmed.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.3 worked steps 2 and 3 now caution that colour and recesses are clues, not proof of the inlay metal or lost inlay.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-053",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3; pp. 148–154, mosque lamp.",
+   "summary": "The Sultan Hasan lamps are referred to as a group with no museum, individual inventory number or text.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 5.3 gives Sultan Hasan's two reigns as ranges (748 to 752/1347 to 1351 and 755 to 762/1354 to 1361) and says a lamp naming a patron does not date its installation; no museum accession numbers added.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-054",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4; pp. 155–161, inspection and source note.",
+   "summary": "The sample uses ultraviolet fluorescence, raking light, casting pits and adhesive lines as diagnostic evidence but the actual photos and capture metadata are not in the export.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.4 separates UV photographs from simulated views, points to fluorescence as one clue among several, and marks lab objects as composed, to be replaced by real records.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-055",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1; pp. 162–168, Saint Anne veil and synthetic tiraz.",
+   "summary": "The specific textile at Apt is summarised without an inventory, transcription or pinpoint source; the synthetic 489 inscription might be confused with that actual textile.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 6.1 gives the Apt veil as silk and gold, dated 489 or 490 (c.1096 to 1097), Isma'ili formulas attributed, its link to the Crusade a hypothesis; composed tiraz phrases in exercises made distinct. No inventory number added.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-056",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2; pp. 169–175, Ardabil carpet.",
+   "summary": "The carpet record number and date are correct.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.2 gives the Ardabil signature as 'work of the slave of the threshold, Maqsud of Kashan' and says the place of weaving is unrecorded; V&A and Iranica sources added.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-057",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.3; pp. 176–182, pyxis and source summary.",
+   "summary": "The inscription is said to name al-Mughira's father ‘Abd al-Rahman.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.3: the pyxis inscription does not name al-Mughira's father; 357 = late 967 to late 968; 'Abd al-Rahman III died 350/961.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-058",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4; pp. 183–189, motif workshop.",
+   "summary": "The comparison objects, including a phoenix tile and textile, are described as types without stable object identifiers.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 6.4 limits the phoenix comparison to silk and tile, adds East Asian and older lotus forms, and marks composed objects for replacement by real records; no specific accession numbers added.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-059",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1; pp. 190–196, illustrated Arabic book.",
+   "summary": "The Schefer manuscript shelfmark is supplied but neither folio numbers nor image/text links identify the scenes; observations about city life cannot be independently compared with the passage.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 7.1 says Grabar connects the library scene with the second maqama (Hulwan) and tells learners to check adjacent text; no folio number or Gallica link given, as none could be verified.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-060",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2; pp. 197–203, court painting.",
+   "summary": "The school-identification rules use generalisations (Ottoman paintings less detailed, Mughal more naturalistic) that overlap with Persian and other traditions.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 7.2 adds 'Tendencies, not rules', hedges Ottoman detail and revises worked steps; no folio references given.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-061",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3; pp. 204–210, hadith reports and source attribution.",
+   "summary": "Hadith paraphrases are grouped under broad collection/book labels without numbers or narrators for most reports.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 7.3 names the narrators (Ibn Mas'ud, Ibn 'Umar, Abu Talha, 'A'isha), gives the curtain-cushion report and the variants in Muslim, and says hadith numbers differ between editions and are not given; no numbers added.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-062",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3; pp. 205–210, Sunni positions.",
+   "summary": "The stated range of juristic positions is largely a summary of al-Nawawi, with anonymous early dissent and unspecified modern views.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 7.3 identifies al-Nawawi as a Shafi'i, separates his own conclusion from the reports, says other schools need named works, and attributes modern views; no page references.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-063",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3; pp. 205–210; 4.1; specification module 7.",
+   "summary": "Absolute claim that figural images are absent from mosques and Qur’an copies throughout the tradition exceeds the evidence and contradicts the same paragraph saying rare in religious architecture.",
+   "decision": "fixed",
+   "reason": "Fixed. 'Absent' replaced by 'generally avoided' with boundary cases in 4.1, 7.1, 7.3 and course.yaml module 7 summary.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-064",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3; pp. 206–209, reading hadith headings.",
+   "summary": "The chapter heading is said to show how the compiler understood the report; many widely printed Sahih Muslim headings are editorial, notably those associated with al-Nawawi.",
+   "decision": "fixed",
+   "reason": "Fixed. 7.3 says al-Bukhari's chapter headings are his own and the headings in Sahih Muslim are later editorial additions.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-065",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4; pp. 211–217, painted page workshop.",
+   "summary": "The sample page is a generic Herat folio around 1490 with no manuscript ID, folio, image or linked passage.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 7.4 marks the sample page as composed and asks learners to choose real assets without depictions of prophets; no specific folio chosen.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-066",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1; pp. 218–224, al-Azhar and gates.",
+   "summary": "The surviving Fatimid gates are all dated to the 480s/1080s; Bab Zuwayla is generally dated 1092 (485 AH), while Bab al-Nasr and al-Futuh date to 1087.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.1 dates Bab al-Nasr and Bab al-Futuh to 480/1087 and Bab Zuwayla to 485/1092, 'generally dated'.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-067",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.2; pp. 225–231, al-Maqrizi reading.",
+   "summary": "The primary reading promises Arabic, a glossary, exact reported costs and dimensions but supplies an outline instead.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 8.2 no longer promises an Arabic reader: al-Maqrizi is summarised and learners who read him should cite a named edition; course.yaml module 8 primary source and r6 note updated. No edition or page added.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-068",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2; pp. 225–231, reasons for tomb-mosque complexes.",
+   "summary": "Prayer, blessing and tomb visits are discussed as general motives without exact attributions to historians or Sunni positions.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.2 says historians' explanations of the complex are not juristic approval and keeps them attributed.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-069",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3; pp. 232–238, western style and Alhambra.",
+   "summary": "The inscriptions and poem of Ibn Zamrak are discussed without identifying a precise location or edition page.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 8.3 attributes the Alhambra reading to Puerta Vílchez without page references, which could not be verified.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-070",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4; pp. 239–245, Djenné and Kilwa.",
+   "summary": "The account assigns authorship of Djingareyber to tradition, but the role of al-Sahili in West African architecture is disputed.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 8.4 says al-Sahili's role at Timbuktu is disputed and attributed; no page of Ibn Battuta's Rihla given.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-071",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.1; pp. 246–252, Isfahan and Registan.",
+   "summary": "The two later Registan madrasas facing Ulugh Beg are described as Shaybanid and Ashtarkhanid.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.1 dates Sher-Dor 1619 to 1636 and Tilya-Kori 1646 to c.1660, built by Yalangtush Bahadur under the Ashtarkhanids.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-072",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1; pp. 246–252, Gunbad-i Qabus.",
+   "summary": "The tomb tower is described as about 50 m including its base, ambiguous about the mound; UNESCO describes the tower and mound separately.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.1 gives the Isfahan domes separately (479/1086 to 1087 and 481/1088 to 1089) and treats Gunbad-i Qabus's mound separately.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-073",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2; pp. 253–259, before Sinan.",
+   "summary": "The first Fatih mosque and Bayezid II mosque are jointly said to have used two semi-domes.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.2 says Fatih's original mosque had one semi-dome and the present building was rebuilt after 1766.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-074",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2; pp. 253–259, dome mechanics.",
+   "summary": "The general claim wider dome means greater thrust is not valid without controlling geometry, material and loading.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.2 says thrust depends on span, rise, thickness and loads, describes a shared load path qualitatively and labels the account as qualitative.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-075",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3; pp. 260–266, Humayun’s tomb and Taj Mahal.",
+   "summary": "Humayun’s tomb dating is broad and the widow is unnamed, leaving ambiguity between Haji Begum/Bega Begum and other historical patron attributions.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 9.3 names Bega Begum (Haji Begum) as patron of Humayun's tomb with Akbar's role, and gives the Taj stages following Koch; no page references.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-076",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4; pp. 267–273, Xi’an and Demak.",
+   "summary": "Mecca lies to the west of China/Java is too coarse as an actual bearing; the historically constructed axis and modern great-circle direction may differ.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.4 distinguishes conventional westward qibla orientation in Southeast Asia from the great-circle direction.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-077",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1; pp. 274–280, Gawhar Shad at Herat.",
+   "summary": "The dual date 820s to 840s/1417–1438 is internally inconsistent: 840s AH extends into the mid-1440s.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.1 dates Gawhar Shad's Herat complex by building, 820/1417 to 841/1437 to 1438.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-078",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1; pp. 274–280, motives and sources.",
+   "summary": "The practice asks for motives of ten patrons from records; a foundation inscription does not itself establish private motives and generic motive labels can reward speculation.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.1 separates declared purpose, function and inferred motive; c2, q6, q7 and summary revised.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-079",
+   "severity": "low",
+   "location": "Module 10, Lesson 10.2; pp. 281–287, Cleveland ewer.",
+   "summary": "The Cleveland ewer date and named artisan are confirmed, but the model lacks accession and record link; the official record identifies the artist as inscription by and notes later lid/base.",
+   "decision": "fixed",
+   "reason": "Fixed (low). 10.2 cites the Cleveland ewer by its record (1956.11, with URL) as given by the reviewer; the URL was not independently verified here.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-080",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2; pp. 281–287; 3.3–3.4; 5.3, nisba.",
+   "summary": "The assertion al-Mawsili implies a craftsman or his teacher came from Mosul overstates what a nisba itself proves.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.2 and 5.3 say al-Mawsili indicates some relation to Mosul, by origin, family or training, not necessarily where the object was made.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-081",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.3; pp. 288–294, Sinan autobiographies.",
+   "summary": "The primary source is only a composite summary of autobiographical texts; it does not identify a text or page for each anecdote and the apprentice/journeyman/master saying is not securely located here.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 10.3 says the five texts differ, Tezkiretü'l-bünyan was written by Sai Mustafa Celebi, and a list entry is not proof of personal design; course.yaml module 10 primary source and r7 note updated. No page reference.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-082",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3; pp. 288–294, waqf.",
+   "summary": "The endowment is simplified as permanent property for a charitable purpose, overlooking juristic variation, family beneficiaries and differences in terms of deeds.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.3 says waqf rules varied among jurists and deeds, that beneficiaries could include family, and that terms are deed-specific.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-083",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4; pp. 295–301, evidence hierarchy and grading.",
+   "summary": "A fixed ranking elevates dated inscription above signature and technical analysis regardless of the question; a date can be secure while maker or place remain unknown.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.4 no longer gives a fixed ranking of evidence: claims are graded one by one, with examples where a signature lacks a date or a TL test contradicts an inscription; course.yaml module 10 practice 'rank' changed to 'weigh'. The lesson objective in course.yaml was revised to match.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-084",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1; pp. 302–308, collecting history.",
+   "summary": "Purchase, gift, excavation and trade are treated as separate routes despite overlapping categories; the Cairo-versus-Berlin contrast simplifies histories and power relations, including the Mshatta transfer.",
+   "decision": "fixed",
+   "reason": "Fixed. 11.1 says acquisition routes overlap and involved power relations, uses actual cases, and nuances the Cairo/Berlin contrast.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-085",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2; pp. 309–315, sample provenance.",
+   "summary": "The sample says everything after 1928 is documented, but only the purchase invoice and 1979 lot are explicitly identified; inheritance is asserted without document.",
+   "decision": "fixed",
+   "reason": "Fixed. 11.2 says inheritance is as reported by the catalogue and a coherent chain is not proof of title.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-086",
+   "severity": "high",
+   "location": "Module 11, Lesson 11.2; pp. 309–315, UNESCO convention.",
+   "summary": "The summary omits important Article 7(b) qualifications, including that requested return is through diplomatic channels and the requesting state must pay just compensation to an innocent purchaser or person with valid title where applicable.",
+   "decision": "fixed",
+   "reason": "Fixed. 11.2 gives Article 7(a) and 7(b)(i)(ii) of the 1970 Convention with their conditions, says obligations fall on states not museums, and the AAMD guidelines are policy, not law.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-087",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3; pp. 316–322, open access and citations.",
+   "summary": "The course treats each object record as stating its licence; some sites do not, and object metadata rights can differ from individual images.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 11.3 separates data and image terms, unclear rights and the limits of CC0, and gives a citation pattern without bracket placeholders; no single real record used as exemplar there (12.3 now has one).",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-088",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4; pp. 323–329, route planning.",
+   "summary": "The assignment presupposes DIVE and a set list with appropriate images.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 11.4 adds a check of DIVE availability, simulated lighting, appearance under stated conditions and a low-bandwidth fallback; the set list of objects is not enumerated.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-089",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.1; pp. 330–336, set list and approved objects.",
+   "summary": "The lesson requires tutor approval for an external object, contrary to autonomous study.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 12.1 and the course.yaml brief replace tutor approval with a written eligibility self-check; the set list of twelve is not enumerated in the text.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-090",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.2; pp. 337–343, worked example.",
+   "summary": "A date in the 600s AH is treated as evidence of an early thirteenth-century date; that century spans approximately 1203–1301 CE.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.2 gives the year 607 as 1210 to 1211 instead of '600s'.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-091",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2; pp. 337–343, evidence worksheet.",
+   "summary": "The model associates style and a dated Kashan bowl with a specific place, without identifying the comparison; generic negative evidence such as lack of wear may indicate preservation rather than use.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.2 treats negative evidence with care and grades the market claim C.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-092",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3; pp. 344–350, caption and licences.",
+   "summary": "Credit is defined as naming the rights holder, which is not necessarily the creator or required attribution.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.3 separates creator, rights holder, source, credit line and licence; CC0 is a waiver to the extent the law permits; public domain covers expired terms, works never protected and dedications, with the basis to be stated; CC BY-SA requires version and allows the same, later or compatible licence; classify explanation, summary and cards updated; Creative Commons legal codes added as sources.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-093",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3; pp. 344–350, sample captions.",
+   "summary": "The source list and model caption deliberately use placeholders for museum number and credit, but no complete real exemplar models the required skill.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. All bracket placeholders removed from 12.3 (caption, building credit, DIVE credit, worked steps 5 and 6, q6 prompt and model). The object caption now uses a real record (Cleveland Museum of Art 1956.11, the reviewer-supplied record also used in 10.2) and tells learners to check every element against the live record; dimensions were not copied as they could not be verified.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-094",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.4; pp. 351–357, timeline.",
+   "summary": "The timeline puts Cordoba (785) before Qayrawan's rebuilding (836), which is fine, but uses 237/848–852 for Samarra, conflating a single end AH year with a four-year building campaign.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.4 timeline: Samarra 234 to 237/848 to 852; Isfahan domes dated separately (479/1086 to 1087 and 481/1088 to 1089); the second ten now say the first four, before 1250, are covered by the 650 to 1250 survey.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-095",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4; pp. 351–357, unseen study and final review.",
+   "summary": "The unseen bowl source gives both identification and reasoning in advance; the worked brass basin has no identifiable picture or record.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 12.4's unseen bowl passage now gives only the description, with the assignment moved to feedback after the attempt, alternative defensible answers and a scoring guide; the brass basin worked example is stated to be a composed type, with the record checked only after assigning, and its narrower date graded C. No real basin record supplied.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-001",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.1, PDF pp. 134–140; Learn: painting under glaze; summary and review.",
+   "summary": "The phrase “With stonepaste came underglaze painting” obscures the earlier underglaze decoration of earthenware, including the slip-painted ceramics already taught in lesson 1.1.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.1 says underglaze decoration of earthenware, including slip-painted wares of lesson 1.1, preceded stonepaste.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-002",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, PDF pp. 134–140; Learn: stonepaste and kilns.",
+   "summary": "Earthenware is asserted to fire at lower temperatures than stonepaste as a categorical distinction.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.1 says firing ranges can overlap and body composition, not one temperature, defines stonepaste.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-003",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, PDF pp. 134–140; Learn: other glazes and wares.",
+   "summary": "The combined description of splashed and sgraffito wares makes scratching through slip sound essential to both.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.1 separates splashed wares, which may have no incision, from sgraffito, which is incised through a coating.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-004",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, PDF pp. 141–147; Learn: reconstructing the order; q6.",
+   "summary": "The reconstruction omits distinctive stages explicitly recorded in Allan §23: maturing the mixture overnight, working it again, trimming and adding feet at the partly dry stage, and surface finishing.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 5.2 reconstruction adds maturing overnight, reworking, trimming and adding feet at the leather-hard stage and surface finishing, following Allan as summarised; no section-by-section text reproduced.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-005",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.2, PDF pp. 141–147; Learn: lustre and firing; q6 materials.",
+   "summary": "The learner-facing reconstruction reduces the historical lustre pigment to silver and copper compounds, with no mention that Allan §27 describes other mineral ingredients, including arsenic compounds.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.2 says the lustre recipe names other mineral ingredients, including arsenic compounds, and that the process is historical, not a safe practical recipe.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-006",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3, PDF pp. 148–154; Learn: Blacas ewer; object description.",
+   "summary": "The account describes a complete ewer type but omits an important condition detail for this specific object: the British Museum record says the spout and foot are missing.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.3 notes the Blacas ewer's missing spout and foot.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-007",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4, PDF pp. 155–161; Your turn q7: original versus replacement inlay.",
+   "summary": "The model begins “Original inlay is usually bright silver or copper” and uses brightness and flush seating as signs of originality.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.4 q7 rubric and model no longer treat brightness as a criterion; several clues are weighed together.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-008",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, PDF pp. 155–161; Learn: evidence on glass.",
+   "summary": "Stretched bubbles are treated as showing the direction of blowing.",
+   "decision": "fixed",
+   "reason": "Fixed. 5.4 adds elongated bubbles as a clue and grades casting pits as probable evidence.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-009",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, PDF pp. 162–168; Learn: veil of Saint Anne; q3.",
+   "summary": "The text assigns the year to the 480s AH, while specialist descriptions place the textile at 489 or 490 AH (1096–98), and Qantara dates it 1096–97.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.1 attributes the Isma'ili formulas and presents the Crusade link as hypothesis.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-010",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, PDF pp. 162–168; Learn: real inscription and confessional context.",
+   "summary": "The example identifies al-Musta'li and al-Afdal without explaining the Fatimid Isma'ili context of the formula.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.1 makes composed exercise phrases distinct from the real veil and adds a 'does not show' note.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-011",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, PDF pp. 169–175; Learn: court versus village and nomadic weaving; q3/q7.",
+   "summary": "The binary key pairs cartoons, fine knotting and curves with courts, and inherited designs, coarse knots and geometrical motifs with village/nomadic production.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.2 treats regional carpet features as tendencies and adds urban commercial workshops; q3 pairs and q7 model revised.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-012",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, PDF pp. 169–175; Learn: old carpets in European paintings.",
+   "summary": "“Paintings give an earliest date for a design” reverses the normal evidentiary direction.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.2 treats the Ardabil date as a terminus ante quem for completion of the weaving.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-013",
+   "severity": "low",
+   "location": "Module 6, Lesson 6.2, PDF pp. 169–175; Learn: carpets in use.",
+   "summary": "The niche design of a prayer rug is treated as literally pointing toward the qibla.",
+   "decision": "fixed",
+   "reason": "Fixed (low). 6.2 prayer-rug niche described without assuming use.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-014",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, PDF pp. 176–182; Learn: wood in the Maghrib and Egypt.",
+   "summary": "The sentence groups palace and mosque woodwork with animals, figures and scrolls without specifying which settings have which imagery, contradicting the course's distinction between religious and court contexts.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.3 separates palace and mosque woodwork and notes reuse in the Qalawun complex.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-015",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, PDF pp. 176–182; Worked comparison and q4.",
+   "summary": "The comparison labels the pyxis's named recipient as the patron and says both works have named patrons.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.3 separates recipient and patron in the workshop list, worked steps, q7 model and summary.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-016",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.4, PDF pp. 183–189; Learn: origin and direction of travel; q4, q7.",
+   "summary": "The key calls the lotus “of Chinese origin” and the model says it is native to Chinese art and appeared there before Iran.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.4 describes the lotus form as East Asian with older lotus traditions noted.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-017",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, PDF pp. 183–189; Four objects and task coherence.",
+   "summary": "The opening offers two motifs, but the metal and carved examples are described only as lotus, while the worked example traces phoenix through two media.",
+   "decision": "fixed",
+   "reason": "Fixed. 6.4 replaces composed objects' claims with a direction to real records and limits the phoenix to silk and tile.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-018",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, PDF pp. 190–196; Learn: categories of illustrated books.",
+   "summary": "Science, fables and literature are presented as three discrete groups, even though fables and Maqamat both belong to literature and illustrated historical, geographical and religiously related works are not represented.",
+   "decision": "fixed",
+   "reason": "Fixed. 7.1 calls the three kinds of illustrated text teaching examples, not exhaustive, adding al-Qazwini; q6 rubric revised.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-019",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, PDF pp. 190–196; Learn: library scene; q7.",
+   "summary": "The scene is identified as the Hulwan maqama and the narrative as an argument with scholars, without a maqama number or textual quotation/translation to establish that identification.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 7.1 attributes the library scene identification to Grabar and asks learners to check the adjacent text; no folio given.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-020",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, PDF pp. 197–203; Sources and Qadi Ahmad reading.",
+   "summary": "The lesson presents the treatise as an essentially single account written around 1606, without identifying the recension underlying the passage or distinguishing the translator's introduction from Qadi Ahmad.",
+   "decision": "fixed",
+   "reason": "Fixed, partial. 7.2 says Qadi Ahmad's text exists in versions of the 1590s to 1606 and cites Minorsky with Zakhoder's introduction; no page references.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-021",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, PDF pp. 204–210; Learn: why no ruling; writing about images.",
+   "summary": "The lesson directs students seeking a ruling to a jurist and then frames reporting multiple views as fairness to differing students.",
+   "decision": "fixed",
+   "reason": "Fixed. 7.3 replaces 'fairness' with completeness, drops referral to a jurist, and says art practice is not a legal argument.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-022",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, PDF pp. 211–217; Learn: what a single page cannot tell.",
+   "summary": "The list says a single page cannot give the colophon or ownership notes and seals.",
+   "decision": "fixed",
+   "reason": "Fixed. 7.4 states the limits of a single folio, with a counterexample, and that a colophon may be on a detached folio.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-023",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, PDF pp. 211–217; Learn: catchwords and scale.",
+   "summary": "A catchword is called proof that the page belonged to a bound book.",
+   "decision": "fixed",
+   "reason": "Fixed. 7.4 says a catchword shows intended order, not proof of present order.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-024",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, PDF pp. 218–224; Learn: al-Azhar; Ayyubid madrasa and q7.",
+   "summary": "The course passes from Fatimid congregational mosque to its later Sunni role without explaining its original Isma'ili educational function.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.1 says al-Azhar taught Fatimid Isma'ili doctrine from al-'Aziz's reign (370s/980s), was suspended under the Ayyubids and restored under the Mamluks.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-025",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, PDF pp. 218–224; Learn: iwan and teaching.",
+   "summary": "The assertion that a teacher sat at the back and students in front is presented as the standard historical arrangement of the iwan without documentary evidence.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.1 hedges iwan teaching use.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-026",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.2, PDF pp. 225–231; Learn: plan; q1; model q7.",
+   "summary": "The course repeatedly calls the structure behind the qibla iwan the “founder's tomb” and marks facing the founder's tomb as correct, while also stating that Sultan Hasan was never buried there.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.2 says the mausoleum was intended for the sultan, who was not buried there, and separates chamber, cenotaph and burial.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-027",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, PDF pp. 225–231; Learn: minarets and comparison with source.",
+   "summary": "The two present minarets are treated as a pair that can straightforwardly confirm the medieval building account.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.2 says only one original minaret survives.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-028",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, PDF pp. 232–238; Learn: western buildings and scripts.",
+   "summary": "The lesson tells learners to identify inscriptions on western buildings by the Maghribi features learned for manuscripts.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.3 separates monumental script from book hands.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-029",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, PDF pp. 232–238; Learn: regional form and minarets.",
+   "summary": "“Each face carries a different arrangement of blind arches, and inside, a ramp rather than stairs” reads as a universal property of all three cited minarets without separating the completed Kutubiyya/Giralda from unfinished Hassan Tower or subsequent repairs.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.3 says the Kutubiyya minaret has been restored and the three-tower comparison must be checked separately.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-030",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, PDF pp. 239–245; Learn: earthen buildings and community maintenance.",
+   "summary": "“Each year, before or after the rains” makes the timing of Djenné's annual replastering seem arbitrary; the community's preparation for the rainy season and local decisions about timing are part of the practice.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.4 attributes the replastering roles, adds dry-season timing and consolidation.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-031",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, PDF pp. 239–245; Learn: coral stone on the Swahili coast.",
+   "summary": "The description equates building coral with blocks cut from living reefs, then says coral once set lasts.",
+   "decision": "fixed",
+   "reason": "Fixed. 8.4 distinguishes coral rag, dressed coral and lime and notes weathering; no advocacy about reefs.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-032",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, PDF pp. 246–252; Learn: four-iwan court.",
+   "summary": "The statement that the four-iwan plan spread west to the Sultan Hasan madrasa compresses a debated history of forms into a direct diffusion line.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.1 presents the diffusion of the four-iwan plan as a hypothesis.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-033",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, PDF pp. 246–252; Learn: Shah-i Zinda and period sorting.",
+   "summary": "The exercise assigns a street of tiled tombs to “Timurid” without acknowledging the site's earlier phases and later repairs.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.1 describes Shah-i Zinda as multi-period.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-034",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, PDF pp. 253–259; Learn: Sinan and külliye.",
+   "summary": "The section attributes Sinan's rise to chief architect and then says the autobiographies were written by Sai Mustafa Çelebi, implying the entire five-text corpus has one established authorial relationship.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.2 and 10.3 say the five texts differ, Tezkiretü'l-bünyan is by Sai, and the apprentice saying was not located, so it is removed.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-035",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, PDF pp. 253–259; Learn: Iznik tile.",
+   "summary": "The sentence places perfection of the white fritware body in the later sixteenth century together with the introduction of raised red, although earlier Iznik ceramics already used high-quality white stonepaste.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.2 dates Iznik stonepaste from the late fifteenth century and bole red from the mid-sixteenth.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-036",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, PDF pp. 260–266; Learn: tile terminology; before-you-start q2.",
+   "summary": "The recall key equates cuerda seca and haft rang as exact alternatives.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.3 distinguishes cuerda seca from haft rang; pre-check prompt and option revised.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-037",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, PDF pp. 260–266; Learn: Humayun's tomb and Taj Mahal.",
+   "summary": "Hasht bihisht is simplified to eight rooms surrounding the central chamber.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.3 explains the hasht bihisht nine-part plan.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-038",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, PDF pp. 267–273; Learn: what is constant; q7 model.",
+   "summary": "The list calls Arabic inscriptions and a large unobstructed space constant across mosque regions.",
+   "decision": "fixed",
+   "reason": "Fixed. 9.4 separates the bedug signal from the adhan and marks features as functional, widespread or local.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-039",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.1, PDF pp. 274–280; Learn: objects and their patrons.",
+   "summary": "“A named patron is a commission; a generic owner is a buyer” makes an unwarranted inference.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.1 separates commissioner, payer, recipient, intended user and later owner.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-040",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1, PDF pp. 274–280; Learn: Herat surviving complex.",
+   "summary": "The statement that a few minarets of Gawhar Shad's complex survive obscures the fact that four prominent nearby minarets belong to Husain Baiqara's later madrasa; only one of her madrasa's minarets and a mosque minaret stump survive, according to Archnet.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.1 limits claims to the surviving minarets and names Husayn Bayqara's period.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-041",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, PDF pp. 281–287; Learn: court corps and payrolls.",
+   "summary": "The lesson merges the hassa mimarlari architectural corps and ehl-i hiref artisan payrolls into a single account, implying all construction workers are documented by court-artisan registers.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.2 explains the hassa architects, ehl-i hiref and construction accounts.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-042",
+   "severity": "low",
+   "location": "Module 10, Lesson 10.2, PDF pp. 281–287; Learn: signature formula and name.",
+   "summary": "“Nisbas, words ending in -i” is an overbroad grammatical test in transliteration; a nisba is a relational adjective, and spellings and grammatical forms vary.",
+   "decision": "fixed",
+   "reason": "Fixed (low). 10.2 gives a fuller definition of nisba.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-043",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3, PDF pp. 288–294; Learn: texts; worked example.",
+   "summary": "The text treats the five writings as a coherent personal account rather than showing how self-presentation, compilation and lists differ.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.3 says a list entry is not personal design and has learners test one entry against an independent record.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-044",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4, PDF pp. 295–301; Learn: six cases, case 1.",
+   "summary": "The hypothetical lustre bowl's painted inscription is said to be under the glaze and therefore Grade A.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.4 case 1 now describes overglaze lustre with originality checks.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-045",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4, PDF pp. 295–301; Learn: case 2 and label rewrite.",
+   "summary": "The course's own scale says style alone is grade C, yet case 2 gives grade B for both maker and date from an undated signature and style; the label rewrite says “probably Kashan” from style alone.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.4 case 2 grades maker B or A and date C, with reasons.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-046",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, PDF pp. 295–301; Learn: chains of attribution.",
+   "summary": "The rule “the longer the chain, the lower the grade” treats the number of intermediate attributions as determinative.",
+   "decision": "fixed",
+   "reason": "Fixed. 10.4 judges a chain of evidence by reliability and independence, not by number.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-047",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1, PDF pp. 302–308; Learn: records of acquisition.",
+   "summary": "An entry written at acquisition is automatically treated as stronger than a later summary.",
+   "decision": "fixed",
+   "reason": "Fixed. 11.1 weighs acquisition entries by contemporaneity, directness, reliability and corroboration.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-048",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2, PDF pp. 309–315; Learn: signs that need more questions.",
+   "summary": "Fresh soil, encrustation and recent breaks are grouped as evidence of recent excavation.",
+   "decision": "fixed",
+   "reason": "Fixed. 11.2 says soil traces and breaks are not diagnostic of looting on their own.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-049",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2, PDF pp. 309–315; Learn: restitution.",
+   "summary": "The return destination is simplified as the country of origin.",
+   "decision": "fixed",
+   "reason": "Fixed. 11.2 distinguishes restitution, return and repatriation.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-050",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3, PDF pp. 316–322; Learn: open access; q7.",
+   "summary": "The phrase that CC0 images may be used “for any purpose” is not qualified for third-party rights outside copyright (privacy, publicity, trademarks, cultural restrictions), and the model could teach CC0 as a guarantee of all permissions.",
+   "decision": "fixed",
+   "reason": "Fixed. 11.3 separates the image licence from the data licence and says credit remains good practice under CC0.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-051",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4, PDF pp. 323–329; Learn: Route B observation.",
+   "summary": "The text says viewing in person reveals “true colour and sheen” despite acknowledging glass and lighting limitations.",
+   "decision": "fixed",
+   "reason": "Fixed. 11.4 states DIVE availability and simulated lighting and gives a low-bandwidth fallback.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-052",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1, PDF pp. 330–336; Learn: what a comparison is for.",
+   "summary": "The rule that a good comparison must be the same object type (“not a basin with a carpet”) contradicts the cross-media design transfer method in lesson 6.4.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.1 says a comparison must suit the claim, allowing cross-media comparisons for ornament or script; q option, summary and card no longer require 'same type'.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-053",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.2, PDF pp. 337–343; Learn: sample paragraph; worked example steps 1–3.",
+   "summary": "The sample says an inscription is “painted in lustre under the same glaze,” and the worked example makes being under glaze the basis of Grade A.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.2 describes overglaze lustre and grades originality, reading and relevance separately.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-054",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3, PDF pp. 344–350; Learn: licence distinction.",
+   "summary": "The caption workflow assumes a single licence can be assigned to the pictured object itself.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.3 distinguishes a public-domain object from a modern photograph of it and from a drawing, crop or reconstruction, says to cite the specific image's terms, and to indicate modifications.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-055",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.4, PDF pp. 351–357; Learn: three media: lustre; q6 model.",
+   "summary": "The cumulative review teaches three mandatory vessel firings (body, glaze, lustre) after modules 5.1–5.2 teach the glaze firing followed by lustre firing, and the historical reconstruction omits a separate biscuit firing.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.4 describes lustre as two or three firings (optional biscuit firing), the reducing lustre firing last; classify item, q2 option, q6 model and summary revised.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  },
+  {
+   "id": "ART301-R2-056",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4, PDF pp. 351–357; Learn: map and timeline.",
+   "summary": "The map instruction places the Ardabil carpet by Ardabil and the pyxis by Madinat al-Zahra as though their manufacturing sites were securely established.",
+   "decision": "fixed",
+   "reason": "Fixed. 12.4 map task uses separate symbols for documented and probable places of making and for current repository; the pyxis is marked as attributed to Madinat al-Zahra', the Ardabil carpet's Ardabil as reported place of use, al-Wasiti's Maqamat as probably Baghdad, and current repositories are named.",
+   "commit": "5c8fd9e78ff8e73719ee53aa9b084f521f284fce"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "ART301 lesson 01-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 01-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 02-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 02-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 02-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 03-01: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 03-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 03-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 03-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 04-01: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 04-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 04-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 05-01: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 05-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 05-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 06-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 06-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 07-01: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 07-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 07-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 07-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 08-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 08-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 09-01: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 09-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 09-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 09-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 10-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 10-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 10-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 11-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 11-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 11-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 12-01: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 12-02: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 12-03: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)",
+   "ART301 lesson 12-04: exercise options, pairs, items, categories, rubric lines, cloze text or bank changed in the English (item counts unchanged)"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

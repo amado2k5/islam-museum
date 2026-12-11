@@ -271,6 +271,11 @@ scope_notes:
     authenticate or value objects and gives no advice on buying. It does not treat Islamic art as one uniform
     style or as religious art only, and it does not teach calligraphy as a practical craft.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/ART301/review-log.json"
