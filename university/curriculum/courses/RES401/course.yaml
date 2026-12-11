@@ -272,6 +272,11 @@ scope_notes:
     course's own. The course grades no hadith and rules on no matter of religion; where a historical report touches
     belief or law, it is treated here as a historical source only.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Devin (AI)"
+  released: "2026-12-11"
+  human_review: none
+  scope: en
+  log: "reviews/RES401/review-log.json"
