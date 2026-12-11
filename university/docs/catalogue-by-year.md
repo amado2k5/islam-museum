@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 0 written · requires HAD201
+core · 80 hours · 48 lessons, 4 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -433,7 +433,7 @@ For four years you have been taught. This course turns you round to face the oth
 
 #### ETH401: Contemporary ethical questions and professional boundaries
 
-core · 80 hours · 48 lessons, 28 written · requires ETH101, USL302
+core · 80 hours · 48 lessons, 36 written · requires ETH101, USL302
 
 *What named scholars and bodies have said on questions of medicine, environment, technology and money, and where teaching about those positions ends and advice begins.*
 
@@ -499,7 +499,7 @@ The core fiqh courses met a first primer from each school. This course goes deep
 
 #### HSP410: Collection methods: how the hadith compilers worked
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 4 written · requires HAD202, HAD401
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 16 written · requires HAD202, HAD401
 
 *The method of each great compiler, read from his own preface, letter or chapter headings and from the scholars who studied him.*
 
@@ -603,7 +603,7 @@ HIS202 showed you that trade and learning tied the medieval Muslim world togethe
 
 #### CSP511: Histories of institutions and gender: endowments, courts, households and the people in the records
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 28 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 32 written · requires HIS301, RES401, CSP410
 
 *How endowments, courts, colleges, lodges and households worked, and what biographical dictionaries, deeds and court records show about the women and men who used them.*
 
