@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 24 written · requires FIQ201
+core · 80 hours · 48 lessons, 28 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
@@ -353,7 +353,7 @@ This course studies Muslims as societies: how many, where, in what kinds of fami
 
 #### USL302: Usul al-fiqh II: legal maxims, maqasid and disagreement
 
-core · 80 hours · 48 lessons, 4 written · requires USL301
+core · 80 hours · 48 lessons, 8 written · requires USL301
 
 *The five great maxims, al-Shatibi's purposes of the law, why jurists differ, and what ijtihad, taqlid and fatwa are, each studied with its limits.*
 
