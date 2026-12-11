@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 0 written · requires HAD201
+core · 80 hours · 48 lessons, 4 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -433,7 +433,7 @@ For four years you have been taught. This course turns you round to face the oth
 
 #### ETH401: Contemporary ethical questions and professional boundaries
 
-core · 80 hours · 48 lessons, 28 written · requires ETH101, USL302
+core · 80 hours · 48 lessons, 32 written · requires ETH101, USL302
 
 *What named scholars and bodies have said on questions of medicine, environment, technology and money, and where teaching about those positions ends and advice begins.*
 
