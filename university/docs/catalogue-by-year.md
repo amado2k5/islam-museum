@@ -499,7 +499,7 @@ The core fiqh courses met a first primer from each school. This course goes deep
 
 #### HSP410: Collection methods: how the hadith compilers worked
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 4 written · requires HAD202, HAD401
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 8 written · requires HAD202, HAD401
 
 *The method of each great compiler, read from his own preface, letter or chapter headings and from the scholars who studied him.*
 
