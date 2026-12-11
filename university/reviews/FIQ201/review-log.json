@@ -1,0 +1,1034 @@
+{
+ "course": "FIQ201",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 460,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T22:34:59Z",
+  "chat_ended": "2026-12-10T22:52:51Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (64 findings): ChatGPT reported extracting all 460 pages, with a detailed review of the specification and lessons 1.1 to 3.2 and a targeted review of the rest. Round 2 (46 findings, ids FIQ201-R2-*): a further pass over lessons 3.3 to 12.4 at our request; ChatGPT said these lessons still required exhaustive scrutiny. Model not shown in the interface.",
+  "review_file": "reviews/FIQ201/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FIQ201/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 27,
+   "medium": 83,
+   "low": 0
+  },
+  "total": 110,
+  "by_decision": {
+   "fixed": 109,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FIQ201-001",
+   "severity": "medium",
+   "location": "Course specification, readings and primary-source activities; lessons 1.1, 1.4, 3.4, 7.1, 10.2",
+   "summary": "Spec promises Arabic with facing translation and the full Jabir report, but lessons give English summaries and short museum excerpts.",
+   "decision": "fixed",
+   "reason": "Rewrote the primary_source lines of modules 1, 3, 7 and 10 and the notes of readings r1 to r8 to say what the lessons actually give (English summaries marked as such, short museum excerpts with a course translation, citation by book and chapter) and removed 'Arabic with a facing translation' and 'read in full'; module 3's line also named the wrong question (expiation) and now names the one lesson 3.4 reads (pregnant and nursing woman), and module 10's practice now extracts phrases from the summary. Not done: supplying full Arabic texts with aligned translations, which needs new museum passage records.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-002",
+   "severity": "medium",
+   "location": "Course specification, assessment",
+   "summary": "Authentic assessment's supplied cases, keys and the variant-drawing final are claimed but not demonstrated.",
+   "decision": "fixed",
+   "reason": "Formative now says module practice sets are planned, repeats draw no new cases, keys exist only where a lesson gives one, and equivalent attributed wording counts; the authentic brief now says the two cases, household figures and keys are planned, gives an interim route (own case on the lesson 12.2 pattern, lesson 8.4 household with changed figures), self-checks against the rubric and accepts any correctly attributed position; the final is marked planned with no item bank yet. Not done: writing the cases, keys and variants themselves.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-003",
+   "severity": "medium",
+   "location": "Course specification, glossary",
+   "summary": "Glossary entries for hawl, nisab and zakat al-fitr read as unconditional rules.",
+   "decision": "fixed",
+   "reason": "Qualified the glosses: hawl applies to money, gold and silver, trade goods and livestock, not crops, treasure or minerals; nisab notes Abu Hanifa sets none for crops and all but the Shafi'is none for buried treasure; wasq says 'most jurists, though not Abu Hanifa'; zakat al-fitr depends on each school's means test and dependants. Module 5 summary scoped the threshold and year the same way, consistent with lessons 5.3, 4.3 and 7.4.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-004",
+   "severity": "medium",
+   "location": "Lesson 1.1, Why this matters; Kinds of fast",
+   "summary": "False claim that every primer puts fasting after prayer; fard/wajib oversimplified.",
+   "decision": "fixed",
+   "reason": "Now says fasting is next in this course's sequence and that al-Quduri, Abu Shuja' and Ibn Qudama put zakat first (zakat is module 5). Fard and wajib are now explained as definitive vs less-than-definitive proof, with no claim that every binding fast has the same rank.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-005",
+   "severity": "high",
+   "location": "Lessons 1.1 and 1.4, passage, intention table, worked example, keys",
+   "summary": "Hanafi 'midday' limit taught as solar noon; Karim case underdetermined.",
+   "decision": "fixed",
+   "reason": "Al-Quduri's wording (the zawal) is now kept apart from the later position in al-Marghinani's Hidaya (before the midpoint of the legal day, al-dahwa al-kubra). A hidaya source was added, and the condition that no nullifier occurred since dawn is now stated. Karim's case gives fictional dawn and sunset times, the time he intended and the midpoint calculation (12:00), and says no nullifier occurred. The table, c1, q2, q5, q6, the summary and the cards were updated.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-006",
+   "severity": "high",
+   "location": "Lesson 1.2, conditions of validity; classification",
+   "summary": "Eid fast called invalid categorically; two-list scheme treated as identical across schools.",
+   "decision": "fixed",
+   "reason": "The Eid item now says it is forbidden in all four schools and invalid for the majority, and gives the Hanafi separation of prohibition from validity (makruh tahriman; a vow for that day binds and is kept on another day), matching lesson 4.1. A paragraph on the Hanafi three-list scheme (including the duty to perform now) was added, and c1 now says an item can be classified in more than one way.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-007",
+   "severity": "medium",
+   "location": "Lesson 1.2, worked and model cases",
+   "summary": "Puberty inferred from age; Islam and discernment assumed.",
+   "decision": "fixed",
+   "reason": "Nur, Hadi, Sami, Rania, the q1 child, Idris and Salma are now explicitly Muslim, and where relevant discerning and not pubescent. The q1 explanation names puberty, not age. A common mistake on inferring puberty or Islam from age or a name was added.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-008",
+   "severity": "high",
+   "location": "Lesson 1.3, modern position, c2, q7, summary, cards, sources",
+   "summary": "IIFA resolution misnumbered; second clause omitted; Arabic/English discrepancy.",
+   "decision": "fixed",
+   "reason": "Checked against both official pages (iifa-aifi.org/1669.html and /en/1669.html). The resolution is now 18 (3/6) (the English page has 18 (6/3)), third session, Amman, 11-16 October 1986, Majallat al-Majma' issue 3 part 2 p. 811. Both clauses are reported, and the gap between the English 'all Muslims in that country' and the Arabic 'Muslims' is noted and left unresolved. The source, c2, q7, the summary, the card and Going further were updated.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-009",
+   "severity": "high",
+   "location": "Lesson 1.3, witnesses table and worked example",
+   "summary": "Female sole witness case left undecided for Shafi'i and Hanbali.",
+   "decision": "fixed",
+   "reason": "Added al-Nawawi's Minhaj (relied-upon Shafi'i: the single witness must have a witness's qualities, which excludes a woman) and al-Buhuti's Kashshaf (Hanbali: an upright woman is accepted), each as a source. The worked case now gives definite answers (Shafi'i: not established by Hind alone; Hanbali: established) and separates testimony from one's own sighting. The table, q6 model, a common mistake and the summary were updated. No page locators were added.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-010",
+   "severity": "medium",
+   "location": "Lesson 1.3, two ways, cloudy night, q2, summary, card",
+   "summary": "Hanbali cloud exception contradicts unqualified two-ways claim; q2 'thirtieth' ambiguous.",
+   "decision": "fixed",
+   "reason": "The two-ways list and the summary now carry the 'Umda's cloud exception. q2 and the card now say 'the evening following the twenty-ninth of Sha'ban, the night before what may be the thirtieth'. The text now separates the primer's narration (kept by the later relied-upon Hanbali manuals) from other narrations from Ahmad.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-011",
+   "severity": "medium",
+   "location": "Lesson 1.4, q6 model, comparison table",
+   "summary": "Model ranks schools as strict/lenient; Maliki uninterrupted condition missing from table.",
+   "decision": "fixed",
+   "reason": "The ranking sentences are replaced with descriptions of timing. The Maliki 'while uninterrupted; renewed after an interruption' condition is now in the table, c1, the q6 model, the summary and the cards. The worked example notes renewal after an interruption, and a new q8 sets a renewal scenario (travel on the tenth day).",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-012",
+   "severity": "high",
+   "location": "Lesson 2.1 core, c1, summary, cards; Lesson 2.2 pre1",
+   "summary": "Deliberate vomiting stated as unconditional despite al-Quduri's mouthful condition.",
+   "decision": "fixed",
+   "reason": "The core item, c1, the q6 model, the summary and the card now say 'deliberately induced vomiting meeting the school's amount conditions'. A Hanafi small-amount item (less than a mouthful, not on the agreed core) was added to c1, and 2.2 pre1 was aligned. Lesson 4.4's review is another group's file and was not edited.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-013",
+   "severity": "medium",
+   "location": "Lesson 2.1, jawf definition, c2, q4, summary, card",
+   "summary": "Jawf framed as applying to every nullifier and as literal anatomy.",
+   "decision": "fixed",
+   "reason": "The jawf rule is now limited to nullifiers that consist in something entering the body, with the other nullifiers named as resting on other reasons. It is described as a classical legal category, not modern anatomy. The framing in Why this matters, the definition box, c2, the q4 explanation, the summary and the card were updated.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-014",
+   "severity": "medium",
+   "location": "Lesson 2.1, report of Abu Hurayra on vomiting",
+   "summary": "Report lacks number and grading discussion.",
+   "decision": "fixed",
+   "reason": "Now cited as al-Tirmidhi no. 720 (the museum record passage/tirmidhi-api-720 carries his remark on practice), with Abu Dawud no. 2380 as a parallel. Al-Tirmidhi's assessment is given (hasan gharib; known by this route only through one transmitter; al-Bukhari did not consider it preserved), and the jurists' acceptance of the rule is kept apart from the critique of the chain. A tirmidhi source and a card were added.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-015",
+   "severity": "high",
+   "location": "Lessons 2.2 and 2.3 (expiation conditions; compulsion key idea and summary)",
+   "summary": "Universal deliberateness and compulsion statements contradicted by Hanbali intercourse rule.",
+   "decision": "fixed",
+   "reason": "2.2 now says deliberateness is the agreed case, not a universal condition. It notes that the 'Umda excuses forgetfulness and compulsion in its chapter on ordinary nullifiers, while the later relied-upon Hanbali position requires the expiation for forgetful intercourse, and of a compelled man. 2.3's 'Umda sentence is scoped to ordinary nullifiers, and its key idea and summary now say 'compelled to eat or drink'. Lesson 4.4's review belongs to another group and was not edited. The request for an exact collation of the 'Umda's intercourse section is not done here.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-016",
+   "severity": "high",
+   "location": "Lesson 2.2, trigger table and cases",
+   "summary": "Woman's liability in intercourse not compared across schools.",
+   "decision": "fixed",
+   "reason": "Added a paragraph on the woman. Hanafi and Maliki: a consenting wife owes her own expiation, and a Maliki husband who compels his wife expiates for her. Relied-upon Shafi'i: the expiation falls on the man alone. Hanbali: the works record two narrations from Ahmad. A compelled woman owes no expiation in any school. The paragraph also says a valid Ramadan fast without excuse is required, and keeps qada and kaffara apart. c1, a common mistake and the summary were updated. The citations are to al-Jaziri and the Mawsu'a by entry, not to commentaries with locators.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-017",
+   "severity": "high",
+   "location": "Lesson 2.2 delayed make-up; Lesson 3.3 tables and keys",
+   "summary": "One mudd per delayed day wrongly given to the Hanbalis.",
+   "decision": "fixed",
+   "reason": "The Hanbali measure for the delay ransom is now a mudd of wheat or half a sa' of other food, in the 2.2 text, q4 explanation, common mistake, summary and card, and in the 3.3 pre2 key, table and worked example. The Shafi'i numerical exercises are unchanged because they are Shafi'i. Lesson 4.4's review is another group's file; the same fix may be needed there.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-018",
+   "severity": "medium",
+   "location": "Lesson 2.2, introduction and common mistakes",
+   "summary": "Two consecutive months equated with sixty days.",
+   "decision": "fixed",
+   "reason": "The text now says two consecutive months throughout. A paragraph (citing the Mawsu'a) explains that months begun at a month's start are counted by the crescent and may be fewer than sixty days, that a count by days is used otherwise, and that the sixty of the third form is the number of poor people. A common mistake was added.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-019",
+   "severity": "medium",
+   "location": "Lesson 2.4, method, facts table, cases",
+   "summary": "Case method omits eligibility, excuses, role in intercourse; tells learners to discard facts early.",
+   "decision": "fixed",
+   "reason": "Step 1 now starts with eligibility (conditions met, a valid intention, no illness or travel excuse, each party's role and consent in intercourse). It records missing facts as stated assumptions and sets a detail aside only once no rule asks about it. Rows were added to the facts table, the seven cases now state their assumptions, and the method is described as a study routine, not an exhaustive decision procedure. q1, the card and the summary were updated, and the five-step count is kept.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-020",
+   "severity": "medium",
+   "location": "Lesson 3.1, travel distance, c1, worked example, q7, residence",
+   "summary": "Classical distance treated as modern travel time; residence counting omitted.",
+   "decision": "fixed",
+   "reason": "The text now says the classical measures are distances, not modern travel times. Cases give distances well above or below the classical measures on any conversion (Karim about 1,200 km, Chadi 30 km, Laith about 2,000 km), so no sourced conversion is needed. A note was added on counting residence days (the Shafi'is exclude the days of arrival and departure; the Hanbalis count by prayers), along with a common mistake and a summary line.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-021",
+   "severity": "high",
+   "location": "Lesson 3.1, illness and end of excuse; summary",
+   "summary": "'Sick person who never recovers owes nothing' conflicts with 3.2 fidya for incurable illness.",
+   "decision": "fixed",
+   "reason": "Three cases are now separated: a temporary excuse lasting until death (nothing owed), a lasting illness with no hope of recovery (fidya in three schools, lesson 3.2), and recovery followed by unperformed make-up (owed; see 3.3). The summary repeats this. The physician criteria are now labelled as the classical jurists' criteria, not modern clinical risk assessment.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-022",
+   "severity": "medium",
+   "location": "Lesson 3.2, fidya table and c1",
+   "summary": "'Twice' comparison of Hanafi half-sa' and Shafi'i mudd ignores different sa' sizes.",
+   "decision": "fixed",
+   "reason": "The 'twice' claim is removed. c1 and the text now say each school counts in its own units and that the Hanafi sa' is reckoned larger (consistent with lesson 4.3's ratl figures), so the counts are not a physical ratio. No physical conversion was added, in line with the course's stated policy.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-023",
+   "severity": "medium",
+   "location": "Lesson 3.2, pregnancy/nursing table, worked example, c2, q4, definition",
+   "summary": "Fear for both not covered; Maliki wet-nurse condition not supplied as fact; fidya replacing vs added not distinguished.",
+   "decision": "fixed",
+   "reason": "Added a 'fear for both' paragraph (Shafi'i and Hanbali: make-up only; Hanafi: make-up only), and for the Maliki nursing woman in that case the text says the longer works should be checked rather than giving a key. Hafsa's case, c2 and q4 now state the wet-nurse facts and fear for the child alone. The definition and summary now separate fidya that replaces the make-up from fidya owed in addition to it. A third table column was not added; a paragraph was used instead.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-024",
+   "severity": "medium",
+   "location": "Lesson 3.3, fasts owed by a person who has died",
+   "summary": "Shafi'i new vs old position and al-Nawawi's preference not distinguished by authority.",
+   "decision": "fixed",
+   "reason": "The table and text now name the authorities: Abu Shuja' gives the new position (a mudd from the estate), and al-Nawawi's Minhaj (added as a source) judges the old position, that a relative may fast, the more apparent here and applies it to vows and expiations. Shafi'i answers in the worked example and q2 are marked by named authority. The lesson says it does not settle which position later manuals treat as relied-upon; that collation is not done. Ability before death is kept as the first step.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-025",
+   "severity": "medium",
+   "location": "Lesson 3.4, Ibn Rushd and his book; four positions; course spec",
+   "summary": "Sweeping claim of authorial neutrality; reconstructed positions; spec mismatch.",
+   "decision": "fixed",
+   "reason": "The sweeping claim is now scoped to his usual method, with a note that he sometimes states a preference and does not in this passage. Rejected in part: the four positions and holders match Ibn Rushd's passage as known (Ibn 'Umar and Ibn 'Abbas; Abu Hanifa with Abu 'Ubayd and Abu Thawr; al-Shafi'i; Malik), and the lesson already marks the passage as a summary and separates the Hanbali material. No Arabic text or page locator was added, to avoid inventing one. The claimed spec mismatch is not in the current course.yaml: module 3's primary_source names the pregnant and nursing woman passage of lesson 3.4, and the r5 note matches it.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-026",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, day of doubt",
+   "summary": "Day-of-doubt teaching lacks locators and grades for 'Ammar's report and collapses owed/habitual fasts into a permitted/disliked label.",
+   "decision": "fixed",
+   "reason": "Added al-Tirmidhi no. 686 with his own grading hasan sahih (as the museum's record shows), al-Bukhari 1914 / Muslim 1082 for Abu Hurayra, and a paragraph scoping the table to the voluntary or precautionary fast, with owed fasts (make-up, vow, expiation) and habit treated separately as al-Zuhayli reports. The cloudy/clear distinction was already explicit; no new locators added for the Sahihayn reports that have none.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-027",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, shortest retreat table",
+   "summary": "Maliki row mixes the validity minimum with the Risala's ten-day preference and the rule of a vowed night.",
+   "decision": "fixed",
+   "reason": "Rewrote the Maliki row to separate validity minimum (al-Jaziri), preference (Risala: ten days) and vow (a vow of a day or more binds; a night obliges a day and a night), and added a paragraph keeping the three questions apart and tying them to the Risala's continuity, mosque and departure rules. No Arabic text quoted; the external link was not used as a source.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-028",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, definition and liability",
+   "summary": "Wealth zakat described as always needing a year; fitr hides who pays from whose assets for minors, adults and non-Muslim dependants.",
+   "decision": "fixed",
+   "reason": "Restricted the year to money, trade goods and livestock (crops at harvest, finds on finding); added a short list separating 'for whom' from 'out of whose wealth' for a child with his own wealth, an adult dependant and a non-Muslim dependant, attributed to al-Zuhayli, al-Jaziri and the primers.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-029",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Abu Dawud 1609",
+   "summary": "Report used without grading or parallel, and its 'charity among others' wording not separated from validity and continuing debt.",
+   "decision": "fixed",
+   "reason": "Added that the museum record gives no grading, the Ibn Majah parallel (no. 1827, confirmed in the museum's records) and al-Hakim's judgement of it as sound on al-Bukhari's condition; explained that the primers read the wording as merit and proper time, not cancellation, and linked this to the paying-late rules of al-Quduri and al-Jaziri.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-030",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, comparison tables",
+   "summary": "One-cell answers omit qualifiers (Hanafi day-time intention limit, Maliki intention after interruption, late-make-up fidya, Hanafi festival term).",
+   "decision": "fixed",
+   "reason": "Added qualifier notes under each of the three tables (Hanafi intention scope and zawal versus legal midday, Maliki renewal after interruption, expiation only in Ramadan itself, fidya added to the make-up and repeated only in the Shafi'i school, festival term, day-of-doubt and retreat scoping), each pointing to its lesson. Footnote/expandable UI and auto-feedback changes rejected as platform features; exercise keys checked and still correct.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-031",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, report of Mu'adh",
+   "summary": "Mu'adh report cited without numbers or variants, and its 'poor' could be read as excluding the other classes of 9:60.",
+   "decision": "fixed",
+   "reason": "Added al-Bukhari 1395, 1458 and 1496 (wordings checked against the museum's records) and Muslim 19, said which wording has which phrase and that the summary follows the fuller ones, and added that the jurists do not read 'their poor' as removing the other classes of 9:60. Original Arabic wording not added (frozen-text and length rules).",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-032",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, full ownership",
+   "summary": "Full ownership presented as excluding unreachable wealth in all schools; minor's fitr and crop exceptions not separated.",
+   "decision": "fixed",
+   "reason": "Scoped the exclusion of unreachable wealth to the Hanafi mal dimar and stated the Maliki one-year and Shafi'i/one Hanbali narration past-years-on-recovery rules; added the own/hold/collect/when-paid distinction; explained how the tenth and the festival alms work for a child; updated exercise q4, model q7 and Summary to match. A full matrix not added (proportionality).",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-033",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3, hawl, rate and exercises",
+   "summary": "Hawl implied to need the threshold all year in every school; proportional excess taught without Abu Hanifa's stepped exception.",
+   "decision": "fixed",
+   "reason": "Added the Hanafi two-ends rule, the Shafi'i/Hanbali whole-year rule and the trade-goods exceptions (pointing to 6.3), and Abu Hanifa's stepped count (pointing to 6.1); labelled the worked example and q3 as the proportional method with the stepped results (5 dirhams, about 14.9 g; about 2.1 g); updated Summary, Common mistakes and the hawl review card.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-034",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, debts owed and owing",
+   "summary": "Receivable classification not operational; accrual versus payable not kept apart; Hanbali apparent-wealth split easily lost.",
+   "decision": "fixed",
+   "reason": "Added four classification questions (acknowledged, able, due or deferred, origin) with the Hanafi strong/middle/weak grading and the Maliki trader distinction; separated accrued from payable in text and worked example; corrected the Hanafi deduction list to include trade goods and kept the Hanbali narrations on apparent wealth in the order of work. Exact school-text page locators not added, since none can be given without inventing them.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-035",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, check c1",
+   "summary": "360-dirham check applies proportional rate without naming the method before the stepped exception is taught.",
+   "decision": "fixed",
+   "reason": "Labelled c1 as counting the excess in full (majority and the two companions), explained that Abu Hanifa's steps give the same 9 here because 160 is four steps, and added the 239-dirham contrast (5.975 against 5 dirhams); key-idea box now points to the difference. Existing explanation of the disagreement kept.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-036",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, adding gold to silver",
+   "summary": "Hanbali method of adding the metals left unresolved; no Hanbali calculation; modern money policy not separated.",
+   "decision": "fixed",
+   "reason": "Stated, as the reference works report, that the later Hanbali manuals add by parts with a recorded minority view by value; put the Hanbali manuals under the by-parts calculation; updated q2 and Summary; added a sentence separating the classical metal-adding methods from the modern paper-money threshold convention. No specific later manual named, to avoid an unverifiable locator.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-037",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, conditions and valuation",
+   "summary": "Maliki holder/turnover rules given without conditions on sale for money, threshold, capital year and money coming in.",
+   "decision": "fixed",
+   "reason": "Added a paragraph giving the Maliki conditions as the reference works report them: the holder pays on sale for money reaching the threshold, his year counted from the purchase money; the turnover trader values yearly only if money came in from trade; cases must state acquisition and money. Existing cases already state purchase with money and intention. Replacing [jaziri] with named school passages rejected: no verified locators are available.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-038",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.4, threshold convention and q6",
+   "summary": "Gold threshold used as a default for all schools; Hanafi Q6 nil result presented as the school outcome though its own valuation rule points to silver.",
+   "decision": "fixed",
+   "reason": "Added to the assumptions that a single paper-money threshold is a modern convention and that al-Quduri and the 'Umda value in the more beneficial metal and Abu Shuja' in the purchase money, with results labelled accordingly; rewrote q6 prompt, rubric and model to label the nil result as the gold convention and give 175 as where al-Quduri's rule points. Worked example and q1/q7 pass both thresholds, so unchanged.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-039",
+   "severity": "medium",
+   "location": "07-01 Read the source / What it does not show",
+   "summary": "Letter of Abu Bakr is excerpted and paraphrased; omitted clauses not identified",
+   "decision": "fixed",
+   "reason": "Added to 'What it does not show' that the tables are not the whole letter and named the omitted clauses (full substitute schedule for each pair of ages, the sentence on silver), pointing to the parts in al-Bukhari. No edition or translation was invented; the museum records already hold the excerpts.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-040",
+   "severity": "medium",
+   "location": "07-02 Mixed herds; cattle table",
+   "summary": "20+20 mixing example unlabelled by school; Abu Hanifa's view on cattle 41-59 omitted",
+   "decision": "fixed",
+   "reason": "Labelled both mixing examples by school (20+20 raises the due only for Shafi'is and Hanbalis; Malikis and Hanafis: nothing; 40x3: Hanafis three sheep) and updated the q7 model. Marked the 40-59 cattle band as the majority's and Abu Yusuf's and Muhammad's, and added al-Quduri's report of Abu Hanifa's proportional share above forty.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-041",
+   "severity": "medium",
+   "location": "07-03 threshold conversion; worked example; q7; 07-04 q5, q7 model",
+   "summary": "653 kg is a wheat estimate but was applied to barley, dates and rice",
+   "decision": "fixed",
+   "reason": "Stated that 653 kg is al-Qaradawi's figure for clean dry wheat only and is never applied to other crops; changed the barley and rice calculations to wheat (07-03 worked example and q7, 07-04 q5 and q7 model) and made the dates line state the threshold as met instead of converting. The worked example keeps Abu Hanifa's position and now notes his two companions.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-042",
+   "severity": "medium",
+   "location": "07-04 Buried treasure; side-by-side table; Case 3; q1; Summary",
+   "summary": "Destination of the fifth and land status not separated; fifth treated as zakat",
+   "decision": "fixed",
+   "reason": "Gave each school's destination of the fifth (Shafi'i as zakat; Hanafi and Maliki as fay'/fifth of spoils; 'Umda as fay', with a report from Ahmad as zakat), added a note that land status decides who keeps the rest, and placed every fictional find in unowned waste land (Case 3, q1, q7 model). The Hanafi use of rikaz for minerals was already stated; table and summary now note the destination.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-043",
+   "severity": "medium",
+   "location": "08-01 The poor and the needy",
+   "summary": "Two-and-two grouping hides each school's eligibility test",
+   "decision": "fixed",
+   "reason": "Added that the grouping only concerns which name is worse off and gave each school's eligibility test: Hanafi threshold test (al-Quduri), Maliki year's sufficiency (as reported), Shafi'i/Hanbali sufficiency with earning ability. The modern fi sabil Allah reading was already attributed to al-Qaradawi's Fiqh al-zakat and labelled modern, so that part needed no change.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-044",
+   "severity": "medium",
+   "location": "08-02 Spouses; review card; 08-04 Read the source",
+   "summary": "Maliki position on a wife's zakat to her husband not stated",
+   "decision": "fixed",
+   "reason": "Stated the two reports from Ahmad (allowing and not) and the Malikis as reported divided between not allowing and allowing with dislike, and explained that the maintenance ground excluding the wife does not apply to the husband. Updated the review card and the same sentence in 08-04.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-045",
+   "severity": "medium",
+   "location": "08-03 Advance payment; transfer; worked example step 5",
+   "summary": "Advance rules not scoped to hawl assets; transfer permission not separated from discharge",
+   "decision": "fixed",
+   "reason": "Scoped advance payment to money, trade goods and livestock, with crops left to their own rules; added the Shafi'i requirement that payer and recipient remain qualified at year end versus the Hanafi look to the time of payment. Added a paragraph separating whether moving zakat is permitted from whether it counts, school by school, and updated the Shafi'i step of the worked example.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-046",
+   "severity": "high",
+   "location": "08-04 Tamim, Rania, household figures, Shafi'i worked example, review card",
+   "summary": "School labels given to results that depend on the course's gold-threshold convention",
+   "decision": "fixed",
+   "reason": "Added a 'Reading the label' paragraph: the primers set thresholds for the metals, not for bank money, so Rania's zero is 'Hanbali, gold-threshold convention' and 87.5 on the silver convention; household figures, the Shafi'i rework and the review card now carry the convention. Noted the 'Umda's valuation of trade goods by the metal better for the poor (lesson 6.3) does not change Tamim's figure. The owners were already kept separate, so that part of the fix needed no change.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-047",
+   "severity": "medium",
+   "location": "09-01 ability; worked example",
+   "summary": "Classical ability conditions risk being read as present-day travel authorisation",
+   "decision": "fixed",
+   "reason": "Added the three questions kept apart in every case (owed, able in person, deputy required) with the facts they turn on, and a classical-versus-present note that names visas, permits and quotas as outside the primers, says modern authors discuss them, and states no rule on any present system. The Salma case now states that the road is safe and that she can set out.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-048",
+   "severity": "medium",
+   "location": "09-02 compare table; Shafi'i pillars; pre2; definition; Summary",
+   "summary": "Table omits order and the station; Abu Shuja's two positions vs relied-upon list; 'any time' unqualified",
+   "decision": "fixed",
+   "reason": "Added columns for entering from the station (an obligation in all four) and order of the acts (a pillar only in the Shafi'i relied-upon list), with a note on what the table leaves to the text. Distinguished Abu Shuja's two recorded positions on shaving from the later relied-upon list, and qualified 'any time' in pre2, the definition and the Summary. The course glossary itself is outside this group's files.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-049",
+   "severity": "medium",
+   "location": "09-03 passing the station; c2",
+   "summary": "Hanafi return rule lacks named opinions; Dhat 'Irq attribution",
+   "decision": "fixed",
+   "reason": "Split the return rule by school and gave the Hanafi difference: Abu Hanifa, as reported, requires renewing the talbiya at the station, Abu Yusuf and Muhammad do not. Clarified the c2 item. The Dhat 'Irq attribution (Jabir's report in Muslim with a doubt in raising it, against 'Umar's setting in al-Bukhari) was already in the lesson. No hadith number was added for 'Umar's report because the museum holds no record of it.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-050",
+   "severity": "medium",
+   "location": "09-04 sacrifice of tamattu' and qiran; worked example; c3",
+   "summary": "Residency treated as the only condition of the tamattu' sacrifice",
+   "decision": "fixed",
+   "reason": "Added each school's condition on the interval between the rites as the reference works report it (Hanafi ilmam sahih; Maliki return to one's country or as far; Shafi'i return to a station; Hanbali travelling the distance at which prayers are shortened). Stated that the cases assume the pilgrim stays near Makka, and that these conditions decide the sacrifice, not the definitions. The worked example and c3 now state that assumption.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-051",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1, prohibitions and school differences",
+   "summary": "Sewn-clothing prohibition could be read as any seam; perfume before/after the intention not separated.",
+   "decision": "fixed",
+   "reason": "Defined 'sewn' as clothing cut to fit the body or a limb, with the hemmed or stitched wrapper as an example of what stays permitted; split perfume after the intention (forbidden in all four) from perfume on the body before it (Hanafi, Shafi'i, Hanbali allow; Malikis dislike it and treat a remaining substance differently from scent), noting differences on perfumed garments.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-052",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, Read the report of Jabir",
+   "summary": "Composite narrative from several collections presented as Jabir's report; full Muslim 1218 not given.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says the al-Nasa'i and Malik pieces are separate witnesses with their own chains (correcting the claim that all of al-Nasa'i's pieces come by Hatim's route; no. 2761 comes via Ibn al-Had), that 'in Muslim's version' passages are the course's paraphrase, and adds a common mistake and summary line. The full Arabic and exact translation of Muslim 1218 is not supplied: the museum does not hold the record and typing an unheld 1,500-word text risks invented wording; the course.yaml 'ten phrases' spec is another group's file.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-053",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3, tawaf and sa'y conditions",
+   "summary": "Hijr rule not taught; incomplete circuits implied equally invalid in all schools.",
+   "decision": "fixed",
+   "reason": "Added a section: a circuit through the Hijr does not go round the whole House (repeated in three schools; a deficiency made good by repetition or a sacrifice for the Hanafis), and fewer than seven circuits (incomplete for three schools; Hanafi four-circuit pillar with the rest repaired), cross-referenced to 11.2; summary updated. Also corrected the Hanbali walk citation to note the 'Umda lists it as an obligation.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-054",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, first and second releases",
+   "summary": "First release abbreviated; remaining prohibitions, outstanding sa'y and earliest valid times not separated.",
+   "decision": "fixed",
+   "reason": "Replaced the paragraph with a four-school table (what brings each release, what remains forbidden after the first, including Maliki hunting and perfume), added the effect of a walk still owed, and distinguished the narrated order from the earliest valid times; summary updated.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-055",
+   "severity": "high",
+   "location": "Lessons 11.1, 11.3, 12.4: sacrifice for a missed rite and its fast",
+   "summary": "Ten-day fast fallback for a missed obligation generalised to all schools and conflated with the tamattu' sacrifice.",
+   "decision": "fixed",
+   "reason": "11.1 now attributes the ten-day substitute to the Shafi'is and Hanbalis (and Malikis per the reference works), states the Hanafi general rule that the sacrifice stays owed, separates it from the tamattu' sacrifice and notes excused omissions owe nothing; worked example scoped to the Hanbali school. 11.3 attributes the fallback to Abu Shuja' with the Hanafi difference in text, table, match prompt and summary. 12.4 splits the tamattu' fast from the missed-obligation fast in the quantities table and summary.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-056",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2, four primer lists",
+   "summary": "Hanbali pillar list cited to the 'Umda without showing that the primer differs from the later relied-upon position.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now distinguishes Ibn Qudama's 'Umda (two pillars, the walk among the obligations) from the later Hanbali main position (four pillars), marks the authority in the comparison table, worked example and summary, and states that a primer's answer is correct for that primer. Exact quotations of each primer are not added: no edition is held, and the lists are given as labelled paraphrase; inventing exact wording is barred.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-057",
+   "severity": "high",
+   "location": "Module 11, Lesson 11.3, intercourse before the first release",
+   "summary": "'Only intercourse spoils' stated as a four-school rule; Maliki ejaculation, day-of-sacrifice boundary and post-stoning 'umra omitted.",
+   "decision": "fixed",
+   "reason": "Attributed the formulation to Abu Shuja'; added the Maliki second cause (deliberately induced ejaculation), the Maliki time line (before both stoning and the tawaf of the return on or before the day of sacrifice), and the Muwatta' 'umra plus sacrifice after stoning and before ifada; split the Shafi'i/Hanbali line from the Maliki one; revised the exercise keys and explanations (c4, q4), the opening, common mistakes, summary and review card; extended the muwatta source line.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-058",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4, missing the standing; source excerpt",
+   "summary": "Missed hajj defined by dawn alone; Muwatta' excerpt ends mid-sentence on an unrelated question.",
+   "decision": "fixed",
+   "reason": "Restated al-fawat as absence within the school's window (with each school's opening time and a worked contrast), trimmed the passage translation to 'Urwa's complete saying with a note that the record goes on to a separate remark of Malik, and updated summary, review card and exercise explanation. Exact locators for ihsar, missed rites and proxy hajj are not added: no editions or page numbers are held and none may be invented.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-059",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1, case method",
+   "summary": "Routine lacks a missing-facts / conditional-result branch; Hanafi debt deduction underspecified.",
+   "decision": "fixed",
+   "reason": "Added a 'when a fact is missing' paragraph (answer conditionally, name the position and the modern convention, report multiple authoritative views, flag analogies) stating that a well-supported conditional answer is correct; specified the debt type in exercise c3 with a conditional note; aligned the Hanbali source note with the 'Umda distinction; summary updated.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-060",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.2, Case 2, the 425-unit figure",
+   "summary": "425 presented as Abu Hanifa's result for mixed cash and jewellery without stating the conventions it rests on.",
+   "decision": "fixed",
+   "reason": "The text now says Abu Hanifa stated the stepped method for gold and silver by weight, shows the computation under two named course conventions (cash reckoned as gold at the fictional price, steps counted in grams of the gold equivalent), labels 425 as the course's illustration and not his stated result, and keeps 450 conditional on the stated assumptions; the worked-example hedge, summary and review card were changed to match.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-061",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3, fatwa definition",
+   "summary": "Fatwa defined too narrowly as a personal answer that cannot leave alternatives open; fatwa vs qada' not distinguished.",
+   "decision": "fixed",
+   "reason": "Partial: the definition now says a fatwa answers a question (personal application is one common form; general and hypothetical questions are answered too), may be conditional on facts, and is a non-binding opinion unlike qada'; difference 3, the pre-exercise explanations, the comparison table, the summary and the review card were adjusted. Exact passages of Ibn al-Salah and al-Nawawi are not added: no edition is held and none may be invented; the existing section-level citations stay.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-062",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.4, fixed quantities",
+   "summary": "Crop threshold, excess rule and cattle bands listed without Abu Hanifa's differences.",
+   "decision": "fixed",
+   "reason": "Added a sentence that a quantity is fixed only within the school stating it; the table rows now attribute the five-wasq threshold to the majority and Abu Hanifa's companions (Abu Hanifa: none), the excess rule (in full vs Abu Hanifa's steps), and the cattle bands from 30 with Abu Hanifa's difference between 40 and 60, consistent with lessons 6.1, 7.2 and 7.3; the cloze, its explanation, the summary and a new review card follow.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-063",
+   "severity": "medium",
+   "location": "All modules, sources and citations",
+   "summary": "Citations are author/book/chapter tags without edition, page or stable locator; some hadith numbers are internal museum indexes.",
+   "decision": "fixed",
+   "reason": "Partial: the formative statement now says honestly how sources are cited (author, work, book, chapter or question; no edition or page the course has not checked; hadith by collection, book and number with museum-record numbers marked as such; summaries are the course's wording), and the reading notes say the same. Not done and rejected in substance: adding editions, pages or claim-level Arabic locators, which the course must not invent; hadith numbers in lessons that may be museum indexes are listed for the lesson groups.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-064",
+   "severity": "medium",
+   "location": "All modules, delivery and accessibility",
+   "summary": "PDF shows raw exercise source and split tables, so live interaction and accessibility cannot be confirmed.",
+   "decision": "rejected",
+   "reason": "The review PDF shows exercise source text by design; the site renders the exercises, hides answers and handles direction, and testing live rendering, keyboard access and screen readers is platform work outside this text. The one textual point, accepting equivalent correct wording, is now stated in the formative and authentic assessment (see FIQ201-002).",
+   "commit": null
+  },
+  {
+   "id": "FIQ201-R2-001",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3, The time of the make-up; q4/summary",
+   "summary": "Make-up deadline at the next Ramadan stated for all schools, ignoring the Hanafi open-ended duty.",
+   "decision": "fixed",
+   "reason": "3.3 now separates the Maliki/Shafi'i/Hanbali time ending at the next Ramadan from the Hanafi make-up with no annual limit, says the arriving Ramadan is fasted first in every school, and limits 'pressing' to the three schools; q4 cloze and explain, worked-example step 2 and the summary were aligned, and 4.4's table cell now reads 'make-up only (no annual limit)'.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-002",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.3, Fasts owed by a person who has died; table and q7",
+   "summary": "Death analysis misses the case of an excuse that ended only briefly before death.",
+   "decision": "fixed",
+   "reason": "Added a third case (ten days missed, three days of health before death) with al-Quduri's rule that the make-up binds only to the extent of the days of health or residence; table header, worked-example step 5, q5, q7 rubric and model, a common mistake and the summary now count only the days within reach. Not done: the other schools' texts on the partial case are not cited; the lesson says so and points to al-Jaziri.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-003",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3, When the bleeding begins or ends; c1",
+   "summary": "c1 keys the fast as valid without supplying the facts the Hanafi conditions depend on.",
+   "decision": "fixed",
+   "reason": "The prose now sets out the Hanafi conditions (bleeding stopping at the ten-day limit, or before it with time left to bathe and begin a prayer); c1 now states the seventh day of the period and a full hour left, the distractor and explain give the Hanafi condition and the case that would break agreement, and the review card and summary carry the condition.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-004",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4, Two models; analogy and q6-q7",
+   "summary": "Companion reports of Ibn 'Abbas and Ibn 'Umar on the pregnant and nursing woman are missing as evidence.",
+   "decision": "fixed",
+   "reason": "Added a paragraph citing Ibn 'Abbas's report in Abu Dawud's book of fasting and Ibn 'Umar's answer in the Muwatta' (no. 853, with Malik's remark no. 854), labelled as Companion rulings rather than Prophetic reports, and distinguished Ibn Rushd's explicit cause from the course's reconstruction; the Read-the-source evidence list and q6 rubric and model updated, two sources added to the frontmatter. The Abu Dawud number was not added because the museum holds no record of it.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-005",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, Recommended fasts; table and q6",
+   "summary": "The ninth of al-Muharram beside 'Ashura' is missing from the calendar.",
+   "decision": "fixed",
+   "reason": "Partly present already (a bullet on the ninth existed); the table row, frontmatter, bullet (now citing Muslim no. 1134 with its context), q1 explanation, q6 model and summary now give the ninth with the tenth, and the bullet distinguishes the validity of fasting the tenth alone from the schools' later difference on singling it out.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-006",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, Days of tashriq; summary and review cards",
+   "summary": "Prose and cards erase the Maliki allowance of a vowed or running fast on the thirteenth.",
+   "decision": "fixed",
+   "reason": "The 'honest summary' paragraph, c2 key and explanation, worked-example day E, q6 rubric and model, common mistakes, summary and review card now say no voluntary fast is allowed in any school, with the two exceptions kept apart: the pilgrim without an animal (Maliki, Hanbali) and the Risala's vowed or running fast on the thirteenth only.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-007",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Evidence for fasting in the retreat; q5/q6; 4.4",
+   "summary": "Abu Dawud's note that the other transmitters give 'A'isha's words as her own statement is not stated.",
+   "decision": "fixed",
+   "reason": "4.2 now states the attribution issue (a Companion's 'the sunna is' against her own ruling, mawquf), reports Abu Dawud's note, and says a later grading would not settle the wording; q6 rubric and model, the summary and 4.4's evidence paragraph carry it. No al-Albani grade added: the museum's record carries none and the brief forbids adding unsourced grades.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-008",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Evidence against requiring fasting",
+   "summary": "'His known retreats were in Ramadan' overstates the evidence given the Shawwal retreat.",
+   "decision": "fixed",
+   "reason": "Replaced with 'his regular retreat was in the last ten nights of Ramadan', and both evidence paragraphs now say the Shawwal report does not show whether he fasted, so a date is not taken as proof of a fast.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-009",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, For whom; comparison table and c1",
+   "summary": "'Servants' reads as modern employees where al-Quduri means slaves owned in the classical setting.",
+   "decision": "fixed",
+   "reason": "Both table cells, q6 rubric and model, the summary and the review card now speak of slaves he owned (mamalik) in the classical legal setting, and a historical note says the rule does not concern free paid domestic workers; 4.2's 'person in another's service' was corrected the same way.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-010",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Who pays; liability threshold and q6",
+   "summary": "The three schools' test is reduced to 'a surplus of food for one day', inconsistent with the table.",
+   "decision": "fixed",
+   "reason": "The paragraph now gives each test (Risala: a sa' beyond the festival day's food; 'Umda: a sa' beyond the day and night; Abu Shuja': a surplus beyond that day's food), the labourer example states a sa' put aside beyond the festival's day-and-night food, and q6 rubric and model, the summary and the 4.4 table row were aligned.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-011",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, Three differences explained by their evidence; i'tikaf paragraph",
+   "summary": "'Umar's vow and 'A'isha's statement are called two wordings of one event.",
+   "decision": "fixed",
+   "reason": "4.4 now calls them two distinct reports about different things that the jurists weigh or reconcile, and keeps 'night' and 'day' as variants of 'Umar's one report; 4.2's Read-the-source section and the 4.4 summary were made consistent.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-012",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Legal definition; worked example",
+   "summary": "Worked example says wealth 'above a threshold', excluding a holding exactly at it.",
+   "decision": "fixed",
+   "reason": "Step 2 now says kinds of wealth that reach the threshold (at or above it), with a boundary check: 200 dirhams held for a year reach it, 199 do not.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-013",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, Wealth of a child; hadith evidence and q6 rubric",
+   "summary": "The orphan-trade report is only 'disputed in its chains'; Tirmidhi 641's own criticism and the Companion reports are not distinguished.",
+   "decision": "fixed",
+   "reason": "5.2 now names al-Tirmidhi no. 641 with his own remark (single route, al-Muthanna ibn al-Sabbah weak, others give it as 'Umar's saying), and separately cites the Companion evidence in the Muwatta': 'Umar's saying (no. 677, reached Malik without a chain) and 'A'isha's paying zakat from orphans' wealth (no. 678); sources added, q6 rubric and model updated.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-014",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3, Worked example, Haytham's 640 g of silver coins",
+   "summary": "The 640 g is not stated as pure silver, so alloyed coins could change the result.",
+   "decision": "fixed",
+   "reason": "The task now gives 640 g of pure silver, distinguishes coin count, gross weight and pure-metal weight, and steps 2 and 6 carry the assumption and point to lesson 6.1 and the reference works for alloys.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-015",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4, Working a balance in order; steps 4-6, Mariam worked example",
+   "summary": "The order of work leaves receivables out of the threshold test, which can wrongly give no zakat.",
+   "decision": "fixed",
+   "reason": "The order now recognises strong receivables in the base (Hanafi, Shafi'i, Hanbali; the Maliki loan reckoned on receipt) before the threshold test, then splits what is payable now from what accrues; Mariam's example adds the receivable to the base and a boundary case (4,000 in hand plus 2,000 owing against a 5,000 threshold) shows the difference; a common mistake was added, consistent with lesson 6.4.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-016",
+   "severity": "high",
+   "location": "06-01, Calculating the zakat on a holding of gold, step 5; worked example step 7",
+   "summary": "Stating the value of the gold due was presented as if paying value discharges the duty in every school.",
+   "decision": "fixed",
+   "reason": "Step 5 now says the 3 g due are worth 270 units and that stating the value is not a claim that paying money discharges the duty in every school; the follow-on paragraph now compares the schools (Hanafis allow value; Shafi'is in the relied-upon position require the kind; Malikis and Hanbalis mainly require the kind with exceptions; al-Qaradawi inclines to accept value), and worked-example step 7 and the Summary use 'report the value' wording.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-017",
+   "severity": "medium",
+   "location": "06-01, The two thresholds, paragraph on the gold threshold",
+   "summary": "The gold threshold's report from 'Ali was cited vaguely, blurring its footing with that of the silver threshold.",
+   "decision": "fixed",
+   "reason": "Now names Abu Dawud no. 1573 (added to sources) with its gold, silver and year clauses and its transmitters, Abu Dawud's own note on the doubt over whether it reaches the Prophet, the discussion of al-Harith, Ibn Hajar's hasan with the dispute over raf' (Bulugh al-maram), and distinguishes this footing from the Sahih report for silver and from the schools' agreement; added a Summary line.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-018",
+   "severity": "medium",
+   "location": "06-02, Jewellery evidence, Abu Dawud 1563 passage and following note",
+   "summary": "The two-bracelets excerpt stops before the warning and the chain's assessment was unspecified.",
+   "decision": "fixed",
+   "reason": "The note after the passage now gives the missing warning (two bracelets of fire) and the surrender, saying these words are supplied from the full report in Abu Dawud and are not in the museum's excerpt; the evidence paragraph now gives al-Tirmidhi's remark that nothing on the subject is soundly established and al-Albani's hasan for Abu Dawud's version, and says a grading alone does not settle the dispute. The museum record itself was not edited.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-019",
+   "severity": "medium",
+   "location": "06-02, Calculating by parts and by value; Summary; q7 model",
+   "summary": "The value method was framed as inherently reaching the threshold more easily than the parts method.",
+   "decision": "fixed",
+   "reason": "Added a worked check at the ratio implied by the thresholds (gold 8.75 vs silver 1.25 per gram), where Nadia's holding gives 1.1 by value as by parts, and qualified the claim by price ratio and valuation direction in the prose, the Summary and the q7 model.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-020",
+   "severity": "high",
+   "location": "06-03, Why trade goods owe zakat; Samura passage note; q5 explain; Summary; review card",
+   "summary": "The Samura report was given foundational weight without stating the outcome of the discussion of its weak chain.",
+   "decision": "fixed",
+   "reason": "Now states that many critics judge the chain weak because of little-known family transmitters, Ibn Hajar calling it soft and al-Albani grading it da'if; says the four-school agreement rests chiefly on Companion practice and juristic reasoning; the note after the passage, q5 explain, Summary and review card no longer present the report as the root of the definition.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-021",
+   "severity": "medium",
+   "location": "06-04, worked example line C, steps 4 and 10; receivables bullet; method step 7; review card",
+   "summary": "The Hanafi 'paid only on collection' rule for the receivable was unconditional and could be misread.",
+   "decision": "fixed",
+   "reason": "Line C is now assumed to be acknowledged, wholly unpaid bills for goods sold with nothing received in the year; 75 is labelled this year's share, not necessarily the final figure if years pass; the reported Hanafi rule is given (strong debt, due in portions once a fifth of a threshold is received for Abu Hanifa, any amount for his companions) and earlier payment is pointed to lesson 8.3's advance payment. Not done: no new partial-collection exercise was added, to keep the change proportionate.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-022",
+   "severity": "medium",
+   "location": "07-01, Above one hundred and twenty; worked example step 8; q5; Summary; review cards",
+   "summary": "The Hanafi restart above 120 was mentioned but learners could not compute it, and 130 was shown only on the majority method.",
+   "decision": "fixed",
+   "reason": "Added al-Quduri's Hanafi table for 121 to 150 and the later cycle (175, 186, 196 to 200), with 130 side by side (majority two bint labun and one hiqqa; Hanafi two hiqqa and two sheep, verified against al-Quduri's restart rule); worked-example step 8 gives the Hanafi answer, q5 is labelled as the majority rule with a note that both give three hiqqa at 150, and the Summary and a new review card carry the comparison.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-023",
+   "severity": "high",
+   "location": "07-02, Pasturing; c2 classification; review card on sa'ima",
+   "summary": "c2 assumed forty sheep for herds of oxen and camels and assigned mostly-grazing camels to all four schools despite the stricter Shafi'i rule.",
+   "decision": "fixed",
+   "reason": "c2 now states the species thresholds, ownership and year and asks only about the feeding and use condition; the camel item is now free pasture all year with no fodder or work, the feedback no longer says grazing meets every condition, and the explain says why part-year feeding is left out; the prose now gives the Shafi'i relied-upon rule as al-Nawawi states it (fodder for a span the animals could not live through without clear harm ends grazing), and the sa'ima card is scoped to the Hanafi and Hanbali measure.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-024",
+   "severity": "medium",
+   "location": "07-03, The tenth and the half-tenth; table; q2; worked example; Summary",
+   "summary": "The half-rain, half-pump case did not state the basis of comparison or give an unequal case.",
+   "decision": "fixed",
+   "reason": "The prose now defines 'equal' as equal contribution to sustaining and growing the crop (the measure reported for the Shafi'i relied-upon position, with the minority count-of-waterings view noted), gives the unequal rule (Hanafis and Hanbalis follow the predominant method, Shafi'is divide by proportion, Malikis reported with both) with a two-thirds rain example (full tenth vs about 8.3 per cent); the table, q2, the worked example and the Summary say 'equal contributions' and 7.5% is kept.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-025",
+   "severity": "medium",
+   "location": "Lesson 8.1, In the way of God; q7 rubric and model; Summary",
+   "summary": "Classical reading of fi sabil Allah hid the Hanafi intra-school reading of the stranded pilgrim.",
+   "decision": "fixed",
+   "reason": "Added a bullet for readings within the schools: Abu Yusuf (needy fighter) against Muhammad al-Shaybani (pilgrim cut off from completing his pilgrimage), as al-Zuhayli reports, kept apart from the single Hanbali report from Ahmad; updated the q7 rubric, model and Summary, and stated that the course describes the readings historically and applies none to a present-day recipient.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-026",
+   "severity": "high",
+   "location": "Lesson 8.2, Omar distribution, Shafi'i rule, Huda step 6, q7 rubric and model, Summary",
+   "summary": "One-recipient allocation and Shafi'i spreading left eligibility, per-recipient limits and the one-traveller case unresolved.",
+   "decision": "fixed",
+   "reason": "Stipulated at least three eligible persons per class with adequate needs in Omar's case; made the one-recipient option conditional on eligibility and the school's limit, with al-Quduri's dislike (but validity) of giving one person a full threshold and the Hanafi debtor exception, and sufficiency/debt measures for the others; added the Shafi'i rule for a class with fewer than three (share up to need, surplus to the other classes) and gave q7 a concrete allocation (traveller up to need, e.g. 300, 150 returned); scoped Huda's Hanbali step and the Summary.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-027",
+   "severity": "high",
+   "location": "Lesson 8.3, Intention; c1; Common mistakes",
+   "summary": "Later intention presented as always too late, ignoring the Hanafi exception while the money is still with the recipient.",
+   "decision": "fixed",
+   "reason": "Added a paragraph: the other three schools do not count an intention made after payment, while the Hanafi works accept one while the money is still in the recipient's possession; rewrote the c1 item so the recipient has already spent the gift, and qualified the c1 explain and the Common mistakes line. Al-Quduri's whole-wealth rule stays separate.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-028",
+   "severity": "high",
+   "location": "Lesson 8.3, When it is due (loss of wealth)",
+   "summary": "Zakat on wealth lost after it fell due was given as a general rule of remaining owed, hiding the Hanafi lapse rule.",
+   "decision": "fixed",
+   "reason": "Replaced the sentence with a four-school comparison attributed to the reference works: Hanafi lapse on loss without the owner's act (not on his own consumption or disposal); Maliki and Shafi'i lapse only before ability to pay and without fault; Hanbali later manuals: remains owed, with crops destroyed before being gathered excepted and a report from Ahmad for lapse without fault. Al-Quduri is not quoted, since the course cannot verify the exact wording of his text; the rule is attributed to the Hanafi works as the reference works report.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-029",
+   "severity": "medium",
+   "location": "Lesson 8.4, Shafi'i worked example step 8; q7 rubric and model",
+   "summary": "Shafi'i spreading described as the household's, blurring whose obligation is discharged.",
+   "decision": "fixed",
+   "reason": "Step 8 now says each payer applies the rule to his or her own obligation: Tamim's 325 units and 90 kg as his own, Yusra's 225 units spread by Tamim as guardian from her money with the intention made for her, Rania nothing on the gold convention, the payments not pooled; the q7 rubric and model say the same. No separate ledger table was added; the step lists the two payers' figures separately.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-030",
+   "severity": "medium",
+   "location": "Lesson 9.1, Conditions of obligation; pre1 and c1 explanations; Common mistakes",
+   "summary": "A child's hajj was said not to discharge the obligation without the case of puberty during the rites.",
+   "decision": "fixed",
+   "reason": "Scoped the rule to a hajj completed as a child, and added a comparative note: Shafi'is and Hanbalis count it if puberty comes before or at the standing (or he stands again within its time), repeating an earlier sa'y; Hanafis only if the child renews the sacred state before the standing; Malikis do not count it; mirrored in pre1, c1 and Common mistakes.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-031",
+   "severity": "medium",
+   "location": "Lesson 9.2, When the 'umra may be performed; Summary",
+   "summary": "Summary's 'any month' lost the distinction between no fixed season and the limits of dislike and the pilgrim's state.",
+   "decision": "fixed",
+   "reason": "The round-1 revision had already added the limits to the Summary; this round reworded it to 'no fixed annual season', with one already in the hajj not beginning it and the Hanafi five days, and the timing section now separates the season, the pilgrim's own state, the Hanafi dislike (not voidness) and the validity of the sacred state.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-032",
+   "severity": "medium",
+   "location": "Lesson 9.3, For whom and from where; c2; q6 rubric and model; Summary; review card",
+   "summary": "'Those inside start where they are' lost the 'umra exit to the hill for those inside the precinct.",
+   "decision": "fixed",
+   "reason": "Split the rule into residents between the stations and the precinct (from home, hajj or 'umra) and those inside the precinct (hajj from Makka, 'umra from the hill such as al-Tan'im); updated the Summary into two lines, the Makka review card to name both rites, the Jeddah item of c2, and the q6 rubric and model.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-033",
+   "severity": "medium",
+   "location": "Lesson 9.4, c3 numeric; sacrifice section",
+   "summary": "c3 asked for sheep (animals) when the count is of individual obligations, which a share in a camel or cow can meet.",
+   "decision": "fixed",
+   "reason": "c3 now asks for the number of individual sacrifices, each counted as one sheep or its equivalent, unit 'individual sacrifices', answer 8 unchanged, and the explain says it counts obligations not animals, with sharing in a camel or cow where the school allows it; the sacrifice bullet now limits the seventh share to the schools that allow sharing and notes, from Ibn Rushd, that Malik did not allow it in the hady.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-034",
+   "severity": "high",
+   "location": "Lesson 10.1, entry steps and shirt paragraph",
+   "summary": "Entry by intention stated unconditionally; Hanafi requirement of talbiya not applied to the steps and the shirt example.",
+   "decision": "fixed",
+   "reason": "Step 4 now says the intention alone begins the sacred state for the Malikis, Shafi'is and Hanbalis and the Hanafis need the talbiya or its substitute with it; the shirt paragraph separates the recommended order of changing clothes from the moment of entry and says the Hanafi pilgrim has not yet entered before the talbiya; the worked example adds the Maliki position (talbiya obligatory, not part of entry).",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-035",
+   "severity": "medium",
+   "location": "Lesson 10.1, women's face and hands",
+   "summary": "Face covering reduced to 'no face veil', without separating the report from the schools' wider rules.",
+   "decision": "fixed",
+   "reason": "The bullet now separates the report (niqab and gloves named) from the schools' rules (no covering of the face generally, a cloth lowered from above and held away from the face) and attributes the detail on touching and what is owed to the reference works, noting the schools differ; no personal instruction added.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-036",
+   "severity": "medium",
+   "location": "Lesson 10.2, Summary",
+   "summary": "Summary implied Ja'far was present when Jabir told the report.",
+   "decision": "fixed",
+   "reason": "Summary now reads: Jabir told it to Muhammad ibn 'Ali, and Muhammad told it to his son Ja'far; the chain diagram and Learn text were already correct.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-037",
+   "severity": "high",
+   "location": "Lesson 10.3, two units after tawaf; 11.1 repair rule",
+   "summary": "Rank and remedy of the two prayer units after tawaf not given.",
+   "decision": "fixed",
+   "reason": "Added an attributed rank: Hanafi obligation with no sacrifice (prayed later), Maliki obligatory after an obligatory tawaf and sunna after a voluntary one with a sacrifice if left until home, Shafi'i (preferred) and Hanbali sunna; Summary updated; lesson 11.1 gains a third detail noting that not every act called wajib is repaired by a sacrifice.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-038",
+   "severity": "medium",
+   "location": "Lesson 10.3, opening, heading, compare title, q6 prompt and model",
+   "summary": "'Three circuits' used for three tawafs, confusing with the seven circuits of one tawaf.",
+   "decision": "fixed",
+   "reason": "Replaced with 'three named tawafs, each of seven circuits' in the opening, objective sentence, heading, compare title, pre2 explain and q6; added that voluntary tawafs exist and that not every named tawaf applies to every pilgrim or form. The course.yaml objective of lesson 10.3 still says 'three circuits' and was outside this group's spec scope (reported).",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-039",
+   "severity": "medium",
+   "location": "Lesson 10.4, exercise c2 (Salma)",
+   "summary": "Clock time 3 a.m. treated as necessarily before dawn.",
+   "decision": "fixed",
+   "reason": "Salma now arrives during the night 'still before true dawn'; a new item places Yusuf just after true dawn (has not stood); the explain says true dawn is an astronomical moment with no fixed clock hour.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-040",
+   "severity": "medium",
+   "location": "Lesson 11.2, Hanafi obligations",
+   "summary": "Abu Hanifa's time limit on the tawaf of the return and the shaving omitted.",
+   "decision": "fixed",
+   "reason": "Added the Hanafi obligation of time (Abu Hanifa: delaying either past the days of sacrifice owes a sacrifice; Abu Yusuf and Muhammad: nothing), with the distinction between the pillar's continued validity and liability for the delay, and a new exercise c4 on a late but completed tawaf.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-041",
+   "severity": "medium",
+   "location": "Lesson 11.3, c2 and q2 explanations",
+   "summary": "Cross-school conversion of the same sa' into Shafi'i mudds and Hanafi half-sa's equated different measures.",
+   "decision": "fixed",
+   "reason": "Both explanations now present the other school's figure as a separate fictional valuation in its own sa', cite lesson 4.3 that the Hanafi sa' is larger, and warn against dividing one school's sa' into another's units; the keyed answers (24, 10) are unchanged.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-042",
+   "severity": "high",
+   "location": "Lesson 11.4, hajj on behalf of another",
+   "summary": "Deputy who has not done his own hajj: blanket 'valid but disliked', no number or status for the Shubruma report.",
+   "decision": "fixed",
+   "reason": "Cited Abu Dawud no. 1811 (text and source list), attributed the sahih grading to al-Albani and the marfu'/mawquf discussion to earlier hadith scholars via the reference works, separated the three questions, and gave school-specific statements (Hanafi stronger dislike when the deputy's own hajj is already due; Maliki narrow acceptance of a deputy at all); compare table and c3 reason adjusted.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-043",
+   "severity": "medium",
+   "location": "Lesson 12.1, exercise c1 (Nadia)",
+   "summary": "Exemption inferred from daily wear; savings threshold not stated.",
+   "decision": "fixed",
+   "reason": "The case now states the bracelets are permitted and customary and that the savings exceed the 8,500-unit threshold for the full year; a threshold item was added, the jewellery reason says daily wear alone does not settle it, and the explain points to conditional answers when such facts are missing.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-044",
+   "severity": "medium",
+   "location": "Lesson 12.2, ranking words and cumulative claim",
+   "summary": "Ban on 'only'/'even' too broad; 'each school asks most in one case' not demonstrable.",
+   "decision": "fixed",
+   "reason": "The lesson now distinguishes evaluative use from logical limits (with examples), the worked-example check, Common mistakes and card were revised accordingly, and the claim is replaced throughout (text, q4, summary, card) by 'the relative outcomes vary by case; no overall ranking is inferred', noting the cases share no common measure.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-045",
+   "severity": "medium",
+   "location": "Lesson 12.3, where the line runs",
+   "summary": "Real addressee treated as the test of fatwa rather than the sentence's function.",
+   "decision": "fixed",
+   "reason": "Added a functional test (report attributed doctrine / select a position for reliance / apply it to a person's facts) with paired examples (a real learner given a report; a fictional answer presented as normative), qualified difference 1, added classify exercise c3, a Summary line and a card.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  },
+  {
+   "id": "FIQ201-R2-046",
+   "severity": "medium",
+   "location": "Lesson 12.4, fixed quantities table and Summary",
+   "summary": "Hanbali daily fidya missing; summary conflated measures.",
+   "decision": "fixed",
+   "reason": "Added the Hanbali row (a mudd of wheat or half a sa' of dates or barley, as al-Jaziri reports, matching lesson 3.2), qualified the Maliki row (owed for the nursing woman without a wet-nurse, recommended for the very old), rewrote the Summary per school and separated fidya from kaffara, added a Hanbali retrieval card and the wet-nurse condition in the worked example.",
+   "commit": "b5c25505f0d8ee6744cfcf7476134f9a31ad6544"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
