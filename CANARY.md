@@ -15,6 +15,9 @@ open a new block on top with the new version and today's date.
 
 ## v3.5.0 — 2026-12-10
 
+### Fixed
+- The traffic page's ranking milestone now renders the latest verified Tranco reading from the traffic data (rank 332,377, list of 10 December 2026) instead of the hard-coded 7 December figure, in all seven languages; future daily ranking updates will surface on the page at the next deploy without a code change. The 7 December analytics snapshot itself is unchanged.
+
 ### Added
 - Open Islamic Education's AI-release record now names the AI that actually revised and signed off each course, rather than assuming every review was Claude's; the founder has authorised Devin (SWE-2.1 Medium) for the Year 2 and later review run. Existing Claude-attributed releases are unchanged, no course text or translation changes, and nothing is deployed.
 - University, HER401 (Manuscripts, codicology and digital preservation) module 1, the course opens: four lessons show how to open a digitised Arabic manuscript and give any image an exact reference (shelfmark, folio with recto or verso, and image number), how to tell the manuscript apart from its images and its catalogue record, the vocabulary of work, text, copy, recension and witness, and how to write a first description of the first and last pages in three columns: seen, inferred and unknown. Written in full; review by AI is pending.
