@@ -630,6 +630,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "SCI301",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/SCI301/review-log.json",
+   "review_file": "reviews/SCI301/chatgpt-review-2026-12-11.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 33,
+     "medium": 128,
+     "low": 9
+    },
+    "total": 170,
+    "by_decision": {
+     "fixed": 170,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
