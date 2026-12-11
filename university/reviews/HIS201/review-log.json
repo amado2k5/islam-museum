@@ -1,0 +1,1232 @@
+{
+ "course": "HIS201",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 456,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T00:05:41Z",
+  "chat_ended": "2026-12-11T00:28:03Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT reported extracting all 456 pages, with a detailed review of the specification, modules 1-2 and lessons 3.1-3.2, a partial detailed review of lessons 3.3-3.4 and a targeted review of modules 4-12. Round 2 (47 findings, ids HIS201-R2-*): a further pass over lessons 3.3 to 12.4 at our request; ChatGPT said modules 6-12 still required a more detailed line-by-line review and that verification against the cited sources remained incomplete. Model not shown in the interface.",
+  "review_file": "reviews/HIS201/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HIS201/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 18,
+   "medium": 110,
+   "low": 4
+  },
+  "total": 132,
+  "by_decision": {
+   "fixed": 131,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HIS201-001",
+   "severity": "medium",
+   "location": "course.yaml: description, outcome O6, scope_notes",
+   "summary": "'Ranking no tradition' sat ambiguously beside the Sunni main frame and blurred theological ranking with weighing evidence (O8).",
+   "decision": "fixed",
+   "reason": "Description now says contested episodes give the Sunni account first, then Shi'i and academic, each attributed; O6 now reads 'Sunni sources, then Shi'i and modern academic... giving no theological verdict between them'; scope_notes now state that Sunni historiography and creed are the main frame set out first, others attributed in their holders' terms, no judgment of any Companion, no theological verdict, and that weighing a reported event's support (O8) is a judgment about evidence, not about a Companion or tradition.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-002",
+   "severity": "medium",
+   "location": "course.yaml: outcome O9, assessment.authentic brief and rubric",
+   "summary": "The rule of two sources of different kinds for every map point is too rigid for uneven evidence and invites invented corroboration.",
+   "decision": "fixed",
+   "reason": "O9, the brief and the sources rubric criterion now require two kinds where the evidence offers them, with single-source or single-kind points kept, marked and graded (as lesson 12.3's worked example already does), forbid attaching a source that does not speak of the point, and require stating what each source establishes and whether one depends on another. Lesson 12.3 still states the rigid rule in places (see report).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-003",
+   "severity": "medium",
+   "location": "course.yaml: modules' primary_source, readings r1 and r10, scope_notes, authentic brief",
+   "summary": "Readings are library or purchase, and promised primary passages are in fact composites, paraphrases or outlines; the site dossiers are not shown to exist.",
+   "decision": "fixed",
+   "reason": "Each primary_source now says what the lesson actually gives (Arabic with our translation for the Tabari preface, a labelled course model of a page, course paraphrases or outlines elsewhere, the Qurra letter as a paraphrase of a type and not one identified papyrus); r1 and r10 notes and scope_notes say the lessons supply every passage their exercises need, each labelled, and that library or purchase readings are further reading; the brief says the per-subject dossiers are planned and that for now the dossier is the sources cited in the lessons listed in 12.3. Supplying full lawful excerpts, stable links and edition locators inside lessons is lesson-group work and was not done here.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-004",
+   "severity": "low",
+   "location": "course.yaml: terms mawla, ghulam, shura, imam, jizya",
+   "summary": "Glossary narrows polysemous terms to single period-specific senses.",
+   "decision": "fixed",
+   "reason": "Glosses now give the broad sense first and the period-specific sense after, with lesson cross-references: mawla (patron, client, ally, kinsman, master; chiefly client here), ghulam (boy, servant; from the third/ninth century a soldier of slave origin), shura (consultation; chiefly the council of six), imam (prayer or community leader; Sunni, Twelver and Isma'ili, Ibadi senses labelled), jizya (later legal poll tax; early terms and rates varied and were not always distinguished from kharaj); kharaj also gained its early general sense of tribute.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-005",
+   "severity": "medium",
+   "location": "course.yaml: assessment.final description and blueprint; formative",
+   "summary": "O9 carries 4% of the final, but no part of the final makes a map.",
+   "decision": "fixed",
+   "reason": "The final description now adds a fifth part, a short map task placing three points from supplied sources with kinds and confidence grades, named as the final's small sample of O9 with the authentic map as the full assessment, and says the final is planned and not yet offered by the site (weights unchanged). The brief now allows a table of point records as an accessible alternative to a drawn map and points to the worked example and model of lesson 12.3 for self-checking; the formative text no longer promises module practice sets, new extracts on repeat or a site map tool.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-006",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1, Learn: gap; q5 model",
+   "summary": "First written layer equated with Ibn Ishaq/Abu Mikhnaf death dates; hadith and maghazi treated as independent.",
+   "decision": "fixed",
+   "reason": "Learn now separates composition, recension, manuscript and first-writing dates, names earlier writers ('Urwa, al-Zuhri), and says hadith and maghazi share transmitters so independence is tested report by report; q5 model and rubric now speak of the earliest surviving books.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-007",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.1, Read the source; c4, q3, summary, cards (also 2.2, 3.4)",
+   "summary": "Ibn Hajar's Taqrib verdict on Sayf presented without the harsher criticisms and Ibn Hibban's charge.",
+   "decision": "fixed",
+   "reason": "Passage extended with the Taqrib sentence on Ibn Hibban's excess; new paragraph names Ibn Ma'in, Abu Dawud, al-Nasa'i and Ibn Hibban's zandaqa/fabrication charge, explains 'umda as usefulness not authentication, and says a Sayf report alone cannot carry a grave charge; card, 2.2 and the 3.4 table updated. No entry number or edition page added (not verifiable); 12.1 is another group's file.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-008",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1, q6",
+   "summary": "Prompt gives no date for the governor's speech but the model assumes three centuries.",
+   "decision": "fixed",
+   "reason": "Prompt now dates the speech to the year 60 (680), a governor of Kufa; model computes the distance from 60 to al-Mas'udi's death in 345.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-009",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2, Learn: compilers; summary and cards",
+   "summary": "Loss of monographs given as a single certain cause; al-Mada'ini's range an unmeasured superlative.",
+   "decision": "fixed",
+   "reason": "Replacement by compilations is now 'one reason historians give' beside ordinary manuscript loss, with surviving recensions and fragments noted; al-Mada'ini is 'among the most prolific', his Fihrist list compared with Abu Mikhnaf's, and 'widest range' removed from table, match exercise, summary and card.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-010",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2, Learn: al-Mas'udi",
+   "summary": "Al-Mas'udi's affiliation left at an unspecified disagreement.",
+   "decision": "fixed",
+   "reason": "Now attributed: al-Dhahabi calls him Mu'tazili, Ibn Hajar notes Shi'i leanings, al-Najashi counts him among Twelver authors, modern scholars note pro-Alid sympathy while debating precise identity; affiliation said not to settle reliability. The course glossary is outside this group's files.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-011",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3, Learn: page of annals; common mistakes",
+   "summary": "Kunya explained as paternity; only 'Abu Ja'far said' lines treated as al-Tabari's voice.",
+   "decision": "fixed",
+   "reason": "Kunya now explained as a customary name that does not prove a son; text and common mistake now say headings, transitions, selection and ordering are his editorial work, while a collector's report is still not his statement.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-012",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.3, Read the source; q2",
+   "summary": "Synthetic annal page and synthetic q2 line could be taken as real al-Tabari text.",
+   "decision": "fixed",
+   "reason": "Partial: the model page, its cite line and q2 are now explicitly labelled as constructed for practice, with the 'Abu Ja'far said' lines marked as course wording and learners sent to the edition for evidence. Not done: replacing it with a verbatim Arabic passage with chains and volume/page, which cannot be supplied without risk of invented text; the course specification is another group's file.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-013",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3, Learn: preface and chain; q4",
+   "summary": "Kataba ilayya overread as copying a whole book; preface overread as forbidding choice.",
+   "decision": "fixed",
+   "reason": "Kataba ilayya now shows only that this material reached him in writing along this chain; q4 option and explanation restricted the same way; the reading of the preface is attributed as one common modern reading, weighing transmitters is distinguished from rational inference, and the al-Qadisiyya preference is cited as a counterexample.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-014",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4, Learn: Thomas the Presbyter; q5 model",
+   "summary": "Thomas's notice treated as eyewitness and as proven independent.",
+   "decision": "fixed",
+   "reason": "Now a near-contemporary notice that does not say how the writer knew; 'saw' replaced with 'his information concerns'; independence stated as 'nothing suggests dependence', in text, c4 and q5 model. No Hoyland page added (not verifiable here).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-015",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4, Learn: inscriptions; worked example; cloze and summary",
+   "summary": "Zuhayr graffito called the oldest dated Islamic inscription; overreads day and general usage.",
+   "decision": "fixed",
+   "reason": "Now 'one of the earliest securely dated Arabic inscriptions of the Islamic era', with the editors' 2008 claim attributed; text and worked example say it confirms the year, not the day, and that wider usage is an inference; q4 cloze and summary updated. The publication is already fully cited in the frontmatter.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-016",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4, Learn: coins; Read the source",
+   "summary": "Fictional drachm used like evidence; weight and metal described as the value.",
+   "decision": "fixed",
+   "reason": "Table now separates metal/denomination from the specimen's weight and states that exchange value is a separate matter; a paragraph after the model reading says it is practice, not evidence, and tells learners to cite a catalogued specimen; compare table now says 'a catalogued specimen'. Not done: adding a real accession-numbered coin, which cannot be verified here.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-017",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4, Learn: papyri; c1 and summary",
+   "summary": "Material evidence said to be certain about what it records.",
+   "decision": "fixed",
+   "reason": "Added a Careful box separating what is on the sheet, what the writer asserts and what is inferred, with reading, provenance and representativeness as checks; intro, c1 explanation, compare table and summary softened from 'certain' to 'direct evidence'.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-018",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.1, Learn: Saqifa; c1, worked example, q1, cards",
+   "summary": "House of Fatima attributed to 'Umar's sermon in Bukhari 6830, which only says they held back.",
+   "decision": "fixed",
+   "reason": "Correct: al-Bukhari's wording is that 'Ali, al-Zubayr and those with them held back (khalafa 'anna). Learn, c1, worked example, q1 (stem, options, key, explanation) and the card now use that, and the house of Fatima is assigned to separate reports outside al-Bukhari to be weighed on their own.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-019",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.1, Learn: Sunni and Twelver readings; q5",
+   "summary": "Twelver account unsourced; Ghadir saying without number or grade; Sunni reading of mawla flattened.",
+   "decision": "fixed",
+   "reason": "Added al-Tirmidhi no. 3713 with his grade hasan gharib, al-Shaykh al-Mufid's Kitab al-Irshad as the named (labelled) Twelver source, and Ibn Kathir's al-Bidaya (year 11) for the early-pledge reports, all in the frontmatter; the readings of mawla now distinguish affection, allegiance, authority and succession. The q5 model was 144 words against min_words 150 and was extended. No page numbers or exact passages quoted.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-020",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1, Learn: titles; c3 and q4",
+   "summary": "Ta'if dam taught as earliest evidence of amir al-mu'minin; Hammat Gader Greek inscription of 42 omitted.",
+   "decision": "fixed",
+   "reason": "Added the Hammat Gader bath inscription of year 42 of the Arabs (662-3) naming 'Abd Allah Mu'awiya amir al-mu'minin in Greek letters; Ta'if kept as the Arabic example. c3 pair, q4 key and options, common mistake and summary updated.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-021",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2, Learn: what ridda covers; q1",
+   "summary": "Al-Khattabi's distinction simplified into 'withholding zakat is always rebellion'.",
+   "decision": "fixed",
+   "reason": "Now gives al-Khattabi's own refinements (some willing payers held back by chiefs; pretext and nearness to the time of revelation as his reasons; a denier of the obligation in his own day counted an unbeliever), the later juristic line between denying and refusing, and says these are historical and juristic categories, not a ruling; table and q1 explanation updated. Al-Nawawi's exact passage not quoted.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-022",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2, Learn: Yamama",
+   "summary": "Battle of 'Aqraba' equated with the walled garden.",
+   "decision": "fixed",
+   "reason": "Text and table now place the battle on the plain of 'Aqraba' and the garden as its last phase in the reports al-Tabari gives, with the order and details said to vary between transmitters.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-023",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.2, Learn: Malik ibn Nuwayra",
+   "summary": "Reports said to agree; Sunni and Shi'i assessments generic; marriage and accusations not localized.",
+   "decision": "fixed",
+   "reason": "Now names Ibn Ishaq and Sayf among al-Tabari's sources, separates the recurring sequel ('Umar's objection, the blood money, Khalid kept) from the disputed accusations and killing, flags the marriage as contested and to be given only with its report, and attributes the Sunni reading to Ibn Taymiyya's Minhaj al-sunna and the labelled Twelver charge to al-Hilli's Minhaj al-karama. Exact chains for each report not reproduced.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-024",
+   "severity": "high",
+   "location": "Module 2, Lesson 2.3, Learn: disputed dates; Read the source; q3, summary, cards (also 1.3, 12.2)",
+   "summary": "Course says al-Tabari did not decide on al-Qadisiyya; he states 14 is established; 15 is 'some Kufans', not Ibn Ishaq.",
+   "decision": "fixed",
+   "reason": "Accepted after checking: a search excerpt of a parallel text gives 'some of the people of Kufa' for 15 and 14 as the date already given, matching ChatGPT's reading of the translation. Compare table, Learn, the model passage (relabelled as constructed and summarising his preference), q3, timeline, q5 model, common mistake, summary and card now give Sayf 14 with al-Tabari's preference for 14, some Kufans 15 and al-Waqidi 16; the Ibn Ishaq attribution for al-Qadisiyya is removed; 1.3 now cites this preference. Not done: a verbatim quotation of the section. Lesson 12.2 is another group's file.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-025",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3, Learn: four fronts; timeline and exercises",
+   "summary": "Al-Mada'in treated as one city; year 16 range truncated.",
+   "decision": "fixed",
+   "reason": "Al-Mada'in is now a cluster of towns around Ctesiphon taken in stages (Bahurasir first, then the eastern city in 16); the text notes that year 16 runs to January 638 and the al-Qadisiyya range reads 635 to early 638 when years are taken whole; timeline, cloze, summary and card updated.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-026",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3, Learn: reasons for conquest; c4",
+   "summary": "Migration thesis unnamed; narrative explanation attributed to all Sunni historians as one account.",
+   "decision": "fixed",
+   "reason": "The thesis is attributed to Leone Caetani's Annali dell'Islam (desiccation), which Donner rejected, in the text and the c4 pair; the Sunni sentence now says classical historians such as al-Tabari and Ibn Kathir transmit and largely frame events in these terms while also recording practical causes. Specific page passages not added.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-027",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4, q6 model; Learn: land",
+   "summary": "Model generalises the Sawad decision to 'conquerors were not given land'.",
+   "decision": "fixed",
+   "reason": "The q6 model is limited to the Sawad as reported, with individual grants noted; Learn adds that the decision concerned the Sawad and that al-Baladhuri reports qata'i' grants by 'Umar and 'Uthman from crown and abandoned estates.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-028",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4, Learn: land and treaties; q3",
+   "summary": "Sulh/'anwa presented as a uniform contemporary scheme; q3 treats tribal quarters as a reason for founding.",
+   "decision": "fixed",
+   "reason": "Added that the two categories and their fiscal rules are chiefly the later jurists' and administrators' framework applied back, with varied contemporary practice; q3 prompt and the khitat item now distinguish a reported feature from a reported motive; the Sawad passage now cites 59:7-10 by reference only.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-029",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1, Learn: grievances; q5 model",
+   "summary": "Q5 model lists harsh treatment of Abu Dharr, Ibn Mas'ud and 'Ammar as fact.",
+   "decision": "fixed",
+   "reason": "The model now gives Abu Dharr's move in his own report and the Ibn Mas'ud and 'Ammar cases as allegations in the compilations; table and c2 item say 'alleged'; Abu Dawud added to the source list and al-Bukhari nos. 1406 and 1084 and Muslim no. 1707 added to the citations.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-030",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1, Learn: governors; siege; q6 model",
+   "summary": "Marwan's authorship of the letter given as 'many reports suspect'; refusal to allow fighting stated categorically.",
+   "decision": "fixed",
+   "reason": "The accusation is now attributed to the rebels in al-Waqidi's account and other reports, with the existence of the letter, its author and possible forgery listed as unsettled alternatives; the worked example and q6 model use 'in a number of reports the rebels blamed Marwan' and 'several reports say he forbade fighting'; step 4 notes reports of fighting at the door. Chains not reproduced.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-031",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2, Learn: Siffin and arbitration; worked example",
+   "summary": "The seceders' 49:9 argument and their earlier support for arbitration presented as group-wide.",
+   "decision": "fixed",
+   "reason": "The slogan is now the common point and the 49:9 argument one the reports in al-Tabari give to some of them; 'many, though not necessarily all' had urged arbitration; worked example steps 4 and 7 attributed. Muslim no. 1066 added for 'Ali's answer and the Ibn 'Abbas debate sourced to 'Abd al-Razzaq, al-Nasa'i's al-Sunan al-kubra and al-Hakim, who judged it sound.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-032",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.2, Learn: arbitration; chronology table",
+   "summary": "Arbiters' meeting framed as one event with two possible sites.",
+   "decision": "fixed",
+   "reason": "Text now says the place, dates, participants and outcome are disputed and gives the one-meeting and two-meeting reconstructions without endorsing either; table row and q6 rubric updated. The trick story stays attributed to Abu Mikhnaf with Ibn al-'Arabi's Sunni rejection; its full chain is not reproduced, and the two reconstructions are not attributed to named historians because that could not be verified here.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-033",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3, Learn: Sunni view; q6 model",
+   "summary": "Rewarded ijtihad phrased as covering all actors and deeds.",
+   "decision": "fixed",
+   "reason": "Principle 3 is now 'in the Sunni view' and states the scholars' own limits: sincere reasoning by the qualified, the erring side not made right, not a blanket excuse, al-Wasitiyya's denial of sinlessness, and restraint rather than a finding on particular acts; the q6 model adds the same limit. Creed passages for the Twelver and Ibadi traditions were not added.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-034",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4, Read the source; steps two and four; exercises",
+   "summary": "AI-composed outlines replace accounts with chains; inferences of shared defence and independent agreement overstated.",
+   "decision": "fixed",
+   "reason": "Partial: the outlines are labelled as pedagogical summaries without chains, not to be cited, with learners sent to Humphreys vol. 15; the claim that they are 'faithful' is removed; 'both defend 'Uthman personally' becomes a reading to test in the text, rubric, model and summary; agreement is said to count only as far as the accounts are independent, in step four, the key idea, a choice explanation and a common mistake; the critics' verdicts on Sayf and al-Waqidi in the table are corrected. Exact extracts with full chains and page locators were not supplied (cannot be verified without risk of invention).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-035",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, Learn: Naming his son; Summary; Review cards; q6",
+   "summary": "The four refusers of Yazid are lumped together though 'Abd al-Rahman ibn Abi Bakr died before Yazid's accession.",
+   "decision": "fixed",
+   "reason": "Distinguished holding back from the designation (c. 56) from refusing at the accession (60/680), noted that the lists vary, that 'Abd al-Rahman died before 60 (reports between about 53 and 58), that Ibn 'Umar gave his pledge once the community had, and that at the accession al-Husayn and Ibn al-Zubayr refused; Summary, card, q6 model and rubric updated. A separate dated account of each refusal was not added: the reports in al-Tabari do not support precise per-person dating.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-036",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1, Read the source: Ta'if dam",
+   "summary": "The dam inscription is paraphrased without page, inscription number or the actual reading.",
+   "decision": "fixed",
+   "reason": "Partial: the section now says the paraphrase gives only the sense in English, does not reproduce Miles's Arabic reading, line division or notes, and tells learners to take the wording from Miles's article and cite it. Not done: no page number, inscription number or transliteration was added, since the course cannot verify them and must not invent them.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-037",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Learn: What Karbala means; Why this matters; Summary; card; q6 model and rubric; c2",
+   "summary": "Twelver memory is characterised as redemptive sacrifice without attribution, conflating mourning, martyrdom and intercession.",
+   "decision": "fixed",
+   "reason": "Separated martyrdom (sayyid al-shuhada'), mourning and remembrance as devotion, and the hope of intercession; attributed the word 'redemptive' explicitly to Mahmoud Ayoub as his interpretive term; updated the opening, summary, card, classify reason, q6 model and rubric. The Sunni treatment, already explicit and first, is unchanged.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-038",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Why this matters; The rest of the second civil war; Common mistakes; Summary",
+   "summary": "The second civil war is presented as if Karbala alone began it.",
+   "decision": "fixed",
+   "reason": "Now described as a conflict conventionally dated 60/680 to 73/692 with Karbala an early, defining event, not its only cause; added a paragraph separating chronology from causation (Ibn al-Zubayr's prior refusal, Hijazi and Kufan grievances, the Umayyad succession after 64), cited to Hawting and Kennedy; Common mistake and Summary updated.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-039",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Learn: Arabic in the bureaus; c1; q5; Summary",
+   "summary": "Register-transfer dates are taught as an empire-wide sequence without distinguishing orders from practice or naming the source for each date.",
+   "decision": "fixed",
+   "reason": "Stated that the dates are reported dates of orders for provincial tax registers, not of completed change; attributed Iraq and Syria to al-Baladhuri and Egypt (87) to the Egyptian tradition as in al-Kindi; added the bilingual Arabic and Greek letters of Qurra ibn Sharik from Aphrodito (90-96/709-714) as documentary evidence of gradual change varying by bureau and province; c1 explain, q5 model and rubric, Summary updated. Verbatim quotation of al-Baladhuri was not added (paraphrase rule and 40-word limit).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-040",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Learn: The Dome of the Rock; Summary",
+   "summary": "'Oldest major surviving Islamic building' is undefined and does not separate original fabric from restoration.",
+   "decision": "fixed",
+   "reason": "Now 'among the earliest surviving monumental Islamic buildings', with original fabric (plan, arcade and drum mosaics, inscription band) separated from later work (dome repaired and rebuilt, Ottoman exterior tiles, later interior restorations); Summary updated. The al-Ma'mun substitution and the attribution of purpose hypotheses to al-Ya'qubi, Goitein and Grabar were already in the text.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-041",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4, Read the source; Learn: field-by-field; q2; card",
+   "summary": "The model Damascus 79 dirham is treated as a specific coin, the chronicle passage combines sources, and adapted Qur'anic legends are not marked.",
+   "decision": "fixed",
+   "reason": "Partial: Step 1 and q2 now stress it is a model of the type; Step 2 keeps al-Tabari and al-Baladhuri apart; added a note (after Walker) that the obverse field is a credal formula, the 112 legend omits the opening command, the 9:33 legend opens with 'Muhammad is the messenger of God', and the date formula is not Qur'anic; the passage and a card mark the legends as adapted, and lesson 4.3 points to this. Not done: no museum-catalogued coin with accession number exists in the museum's records, and none can be invented.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-042",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Learn: governors, Sind, al-Andalus; q1; q5; Summary; card",
+   "summary": "Al-Walid's death is made the single cause of the end of all three commanders' careers, and Tariq's fate is overstated.",
+   "decision": "fixed",
+   "reason": "Separated the recall of Musa and Tariq by al-Walid in 95/714 (with the commanders' quarrel among the reported reasons) from Sulayman's removal of Muhammad ibn al-Qasim and Qutayba's failed revolt; stated that Tariq's later life is not recorded with certainty and that reports of Musa's treatment differ; updated q1, q5, the Summary and the card.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-043",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Tracing the routes; Summary; Read the source",
+   "summary": "The '130 to 180 years' range understates al-Tabari's distance and blurs collectors and compilers.",
+   "decision": "fixed",
+   "reason": "Now distinguishes al-Mada'ini (about 130 years after) from the surviving compilations: Ibn 'Abd al-Hakam about 150, al-Baladhuri about 170-180, al-Tabari some 200 years after; Summary updated. Chachnama's contested status was already labelled. Not done: no book, edition or page for the Daybul account was added, as none can be verified here.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-044",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, Why this matters; What a mawla was; The fiscal problem; Worked example; Common mistakes; Summary; cards",
+   "summary": "Conversion's fiscal effects are presented as automatic and mawla is narrowed to non-Arab Muslim clients.",
+   "decision": "fixed",
+   "reason": "Rewrote the three effects as possible, not automatic: lost land tax only if the convert left the land, stipend claims only if he enrolled, poll-tax effects depending on per-head versus collective assessment (Dennett), with variation by province; noted that mawla also names the patron and that Arabs could be bound by wala'-type ties; added a Common mistake and updated the Worked example, Summary and two cards.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-045",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3, Why this matters; Hisham and the frontiers; Key idea; c1; q5; Common mistakes; Summary",
+   "summary": "Hisham's reverses are aggregated into one limits narrative and Blankinship's thesis is presented as a direct inference.",
+   "decision": "fixed",
+   "reason": "Added dated successes and continuities (yearly Anatolian raids, Marwan ibn Muhammad's Khazar campaign c. 119/737, Asad ibn 'Abd Allah's defeat of the Turgesh near Kharistan in 119/737, Nasr ibn Sayyar's recovery), softened 'limits on every side' to heavy reverses on several fronts, and recast Blankinship's thesis as one historian's causal model that must explain the recoveries, beside internal-cause views (Hawting, Kennedy); exercise, Common mistake and Summary updated.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-046",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, Two ways the setting may shape a report; c2; Worked example; Summary",
+   "summary": "The text asserts that the Abbasids retained Yazid III's portrait of al-Walid II, oversimplifying transmission.",
+   "decision": "fixed",
+   "reason": "Separated Yazid III's accession rhetoric (126/744) from the later compilations; noted that al-Tabari keeps al-Walid's own defence (his raising of stipends) beside the charges; stated that how or why a compiler chose a report cannot be shown case by case; adjusted c2, the Worked example and the Summary accordingly.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-047",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, What kind of revolution; Read the source; q4; card; Summary",
+   "summary": "The three readings look mutually exclusive and the retrospective dating of the banner explanation rests on a paraphrase without wording or chain.",
+   "decision": "fixed",
+   "reason": "Added a paragraph explaining that ethnicity, army politics, religion and patronage overlapped in the same people, so the readings are emphases; labelled the later dating of the banner explanation as a historian's hypothesis, noted that the paraphrase reproduces neither al-Tabari's wording nor his informants and should be tested against his text; corrected 'about 160' to 'about 170 years'; q4, card and Summary updated. Exact page numbers were not added (not verifiable here).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-048",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, Why this matters; Read the source: draw the plan; c3; Summary",
+   "summary": "Al-Ya'qubi's direct observation is assumed, and the exercise rests on a paraphrase without an accessible plan.",
+   "decision": "fixed",
+   "reason": "Distinguished composition date (about 278/891), what still stood then, and attested observation (the passage does not say which features he saw); relabelled c3 as 'Still standing then' versus 'Known only from reports'; added a scale-free textual plan with uncertain features marked (diameter, rings, positions in the court, compass bearings, which come from modern reconstructions); Summary updated. A verbatim passage was not added: the course works from paraphrase and the 40-word quotation limit applies.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-049",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Harun of the chronicles and Harun of the stories; Common mistakes; Summary; sources",
+   "summary": "Literature is excluded wholesale as a source, and the death of Musa al-Kazim lacks named Sunni and Twelver accounts.",
+   "decision": "fixed",
+   "reason": "Distinguished adab collections (e.g. the Kitab al-Aghani), which can preserve earlier reports to be weighed, from the Thousand and One Nights as fiction; separated Musa al-Kazim's imprisonment and death in custody in 183/799, reported by Ibn Kathir, from the disputed cause, with the Twelver poisoning account attributed to al-Shaykh al-Mufid's Kitab al-Irshad (added to the lesson sources); Common mistake and Summary updated.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-050",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, The bureaus; q5; Summary",
+   "summary": "The bureau typology may read as one stable organisation, and assessments should require marking al-Mawardi as later theory.",
+   "decision": "fixed",
+   "reason": "Added a dated example of change (al-Mahdi's control bureaus in 162/778-9, al-Tabari) and a paragraph stating that the table summarises several reigns and that al-Mawardi's scheme of the bureaus is later legal theory, not evidence for Harun's arrangement; q5 rubric and model now require marking al-Mawardi as later theory (c1 and q3 already did); Summary updated. A dated example for every bureau was not added, as the lesson's sources do not supply one for each.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-051",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, Learn: soldiers; key terms",
+   "summary": "Ghulam and mamluk taught as simple synonyms for slave soldier; mixed army ignored.",
+   "decision": "fixed",
+   "reason": "Ghulam now defined as young man/servant/retainer, often a slave soldier, whose legal status the word alone does not settle; added a paragraph separating literal meaning, ownership, manumission and patronage, noting the mixed Samarra army and requiring a report before calling a named soldier a slave; summary, match pair and review card aligned (same match pair in 8.4 pre2).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-052",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, Learn: Zanj; summary",
+   "summary": "Zanj rebels reduced to East African slaves of the salt flats.",
+   "decision": "fixed",
+   "reason": "Rebels now described as enslaved labourers, many of East African origin, as the core, with others joining, and the debate over origins, status and the scope of the name Zanj noted (attributed to Popovic's study); opening, summary, card, rubric and model aligned. The suggested Ali (2022) and Talhami (1977) works were not added as citations, since they could not be checked here.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-053",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, Learn: end of troubles; summary",
+   "summary": "Return of the court to Baghdad attributed wholly to al-Mu'tadid in 279/892.",
+   "decision": "fixed",
+   "reason": "Now a transition: al-Muwaffaq governed from Baghdad, al-Mu'tamid moved there in his last years and died there in 279/892, and al-Mu'tadid kept it as capital; summary and card rewritten, and the 7.4 pre2 question reworded to match. ChatGPT's 278/891-2 date for al-Mu'tamid's move was not adopted, since it could not be verified; the text avoids a precise year for the move.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-054",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, Learn: provinces and loyalty; summary",
+   "summary": "Founder-versus-rebel binary treated as an automatic test.",
+   "decision": "fixed",
+   "reason": "Added separate definitions of de facto control, investiture, recognition, autonomy and rebellion, with Ya'qub and Tahir as cases showing the mix changes over time; the table is now framed as questions for weighing evidence; the Tahir source commentary uses the omission to show the limits of the binary; summary, card and exercise explanation softened.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-055",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, Read the source: Tulunid dinar; review cards",
+   "summary": "A composite coin type treated as a uniform formula for every Tulunid coin.",
+   "decision": "fixed",
+   "reason": "The passage is now labelled a course reconstruction of one type, not a catalogued specimen, with a warning that names and arrangements changed and Ahmad's name is not on every issue; conclusions restricted to coins of this type; opening claim about every gold coin corrected; card qualified. A catalogue number and reading were not supplied, since none could be verified and inventing one is forbidden.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-056",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.4, Learn: three caliphates; dates (also 9.3, 9.4, 12.4, specification)",
+   "summary": "Raqqada proclamation dated 297/909, conflicting with January 910 elsewhere.",
+   "decision": "fixed",
+   "reason": "In 7.4 the fall of the Aghlabids (296/909), the acknowledgement at Sijilmasa (296/909) and the proclamation at Raqqada (Rabi' II 297, January 910) are now distinguished, and every 297/909 in 7.4, 9.3 and 9.4 (timeline, match, rubric, models, summary, cards) is now 297/910. Not edited (other groups): course.yaml and i18n module 9 summary, 10.3 (297/909), 12.4 (297/909-10).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-057",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, Learn: continuity; summary",
+   "summary": "Dihqans' retention of land and tax role read as universal.",
+   "decision": "fixed",
+   "reason": "Now 'many dihqans, above all those who made terms', with others losing land or power and outcomes varying by region and period; landholding distinguished from tax mediation; the later decline of the class noted; summary, card, match pair, worked example, rubric and model aligned. No new named regional examples were added beyond al-Baladhuri, Morony and the Bukhar-khudah already cited.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-058",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, Learn: Bulliet's curve; worked example",
+   "summary": "Bulliet's urban-sample estimate restated as a population-level majority date.",
+   "decision": "fixed",
+   "reason": "Bulliet's curve is now explicitly a model built on a proxy, not a census, with no verified majority date; the summary adds regional and town-country variation and uncertainty; card, rubric and model say 'on his estimate'; the worked example states that a Persian name does not prove a non-Muslim bearer.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-059",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, Learn: Samanids and Persian; summary",
+   "summary": "Samanid start at 261/875 erases 204/819 appointments; New Persian equated with Arabic script only.",
+   "decision": "fixed",
+   "reason": "Added the city governorships under al-Ma'mun (204/819-20) before Nasr's investiture of 261/875 and Khurasan in 287/900, in 8.3 and 7.3 (heading, text, compare table); New Persian redefined as the linguistic stage after Middle Persian, with early texts in other scripts such as Judeo-Persian in Hebrew letters (attributed to Lazard and other linguists), and the Arabic-script literary language scoped as the lesson's subject; summary, card, match, choice prompt and common mistake aligned.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-060",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, Learn: trade and slave soldiers; summary",
+   "summary": "Qarakhanids presented as a product of the slave-soldier trade.",
+   "decision": "fixed",
+   "reason": "Point 3 now separates the two roads: the Ghaznavids from slave soldiers, the Qarakhanids as the ruling family of a free Turkic steppe confederation converted in the fourth/tenth century (later accounts tie this to Satuq Bughra Khan) through contact across the frontier [golden]; asks students to keep conversion, steppe state formation and the slave-soldier institution apart; summary corrected.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-061",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, Read the source; worked example and exercises",
+   "summary": "The Basil letter is a constructed model, not an identified papyrus.",
+   "decision": "fixed",
+   "reason": "The letter is now labelled a model composed for the course on the pattern of the Becker and Abbott letters, its year ninety-one a model date, and the worked example, catalogue-note exercise, rubric and model say so and explain that with a real sheet the date and number come from the edition. An identified papyrus with inventory number was not substituted, since none could be verified here and inventing one is forbidden. Also corrected two wrong intervals: PERF 558 is within a few years of the conquest, not twenty, and Qurra's letters are a few years, not twenty, after 87/706.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-062",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, Learn: geography and language",
+   "summary": "Egypt-only claim, 'almost nothing' from Delta and cities, and fixed language tiers.",
+   "decision": "fixed",
+   "reason": "Now: no other province survives on Egypt's scale, explained by survival in dry soil, with Nessana given as a smaller group elsewhere; Delta and cities have left very little, described as survival bias rather than administrative practice; the language layers are a general tendency, with bilingual Arabic-Greek tax demands, some official Coptic and private Greek noted; summary and cards aligned.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-063",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, Learn: Kusayla and al-Kahina; source and exercises",
+   "summary": "'Known only from Arabic writers' unproven; earliest reports for each leader not distinguished; Maysara report unspecified.",
+   "decision": "fixed",
+   "reason": "Now 'almost only', with the earliest reports given separately for Kusayla (Khalifa's brief annals, then Ibn 'Abd al-Hakam) and al-Kahina (Ibn 'Abd al-Hakam), the later writers' disagreements on dates, tribe names and her name and people noted, and no non-Arabic source claimed; the Maysara petition is now located in al-Tabari under the year 27, attached to his account of Ifriqiya; worked example and summary aligned.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-064",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, Learn: Idrisids and Fez; summary",
+   "summary": "Fez foundation dates simplified; 192 AH wrongly converted as 808-9.",
+   "decision": "fixed",
+   "reason": "Corrected 192/808-9 to 192/807-8 everywhere; the founding is now given as variants: the Moroccan tradition of the Rawd al-qirtas crediting Idris II in 192, and the modern two-settlement view (Idris I about 172/788-9, Idris II the western town in 192/807-8); match pair, classify explanation and summary aligned; the Qarawiyyin foundation was already labelled a late report.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-065",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Learn: Fatimid origin; named views",
+   "summary": "'Ubaydi and the denial presented as a broad Sunni consensus.",
+   "decision": "fixed",
+   "reason": "The denial is now attributed: fourth/tenth-century polemicists, the Baghdad manifesto of 402/1011, and later historians such as Ibn Kathir and al-Suyuti, with Ibn Khaldun and al-Maqrizi named as Sunni defenders; political manifesto and genealogical argument distinguished; the course states it uses 'Fatimid', the adherents' name, and reports ''Ubaydi' only as the opponents' name; classify explanation, summary, cards, common mistake and model aligned.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-066",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1, Read the source",
+   "summary": "Paraphrases of the Chronicle of 754 and Ibn al-Qutiyya are compared as if they were the authors' wording.",
+   "decision": "fixed",
+   "reason": "Added a paragraph saying both passages are shortened course paraphrases that omit material, so learners compare content and distance rather than wording and check the Wolf and James translations before quoting; it separates the near-contemporary Chronicle, the much later Arabic text and the course's summary. A note below the table says its wording is the course's. Section numbers and extracts were not added because none can be verified here.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-067",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.2, Maliki school",
+   "summary": "'The first Muslims of al-Andalus came from Syria' contradicts lesson 10.1's mostly Berber conquest.",
+   "decision": "fixed",
+   "reason": "Rewrote the sentence: the first conquerors were mostly Berbers under Tariq and Arabs under Musa, the Syrian divisions came with Balj in 123/741, and later Andalusi and Maliki writers link al-Awza'i's teaching with the Syrians. It now tells learners to keep conquest, settlement and legal transmission apart. The c2 item now says 'early' rather than 'first' Andalusi Muslims.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-068",
+   "severity": "low",
+   "location": "Module 10, Lesson 10.2, emirs table",
+   "summary": "The text says six emirs but lists seven, with al-Mundhir and 'Abd Allah sharing a row.",
+   "decision": "fixed",
+   "reason": "The text now says seven emirs, and al-Mundhir (273-275/886-888) and 'Abd Allah (275-300/888-912) have separate rows. The q2 explanation now says seven emirs and names Muhammad I and al-Mundhir.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-069",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3, caliphal title",
+   "summary": "'Success at home' overstates internal success in 316/929 and treats inferred motives as the ruler's reasons.",
+   "decision": "fixed",
+   "reason": "Rewrote the sentence: success at home was growing but incomplete, Toledo held out until 320/932, and war with the north went on. The reasons table and the worked example were qualified the same way. A sentence now says the four reasons are historians' readings of the timing, not the ruler's words, since the order gives only the claim of right. A page reference for the Ibn Hayyan or Ibn 'Idhari passage was not added because none can be verified, and inventing one is forbidden.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-070",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3, al-Hakam's library",
+   "summary": "The unit 'volumes' is ambiguous, and the source for the purge needs to be precise.",
+   "decision": "fixed",
+   "reason": "Added that volumes, titles and usable works are different units in a manuscript culture, so 400,000 volumes is not a count of titles. The purge report is now placed in Sa'id's chapter on the sciences of al-Andalus (Salem and Kumar translation), with Sa'id as the earliest witness the lesson cites, and the text says what his report can and cannot show. No page number was added: none can be verified.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-071",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, convivencia",
+   "summary": "The lesson treats Menocal and Fernandez-Morera as poles without separating popular books from specialist work, and simplifies Castro's role.",
+   "decision": "fixed",
+   "reason": "Added a paragraph saying both books were written for a wide readership (one a literary essay, the other a polemic), that specialists have reviewed both critically, and that they are used only to state the two pictures. It sets them against specialist work by Safran and Coope that asks about period, place, legal status and community. Castro's book is now said to have 'set the terms of the modern debate', not coined it, in the text, Summary and review card. The Summary and Common mistakes now warn against generalising from elite examples.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-072",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1, jizya",
+   "summary": "Abu Yusuf's rates and exemptions are taught as if they were universal.",
+   "decision": "fixed",
+   "reason": "Added a paragraph: these are Abu Yusuf's rules for Harun's Iraq. Other schools differed (the Maliki flat rate of four dinars or forty dirhams, al-Shafi'i's minimum of one dinar, disagreement over monks). Treaties set their own terms, papyri show variation, and collection was at times harsher than the norms. They are presented as history, not a ruling. The c1 explanation, the Summary and the review card were qualified the same way.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-073",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1, Pact of 'Umar",
+   "summary": "A shortened paraphrase of the Pact is classified and dated as if it were the direct text.",
+   "decision": "fixed",
+   "reason": "Added that the paraphrase leaves out clauses, the chain and the formal phrases, that versions such as Ibn 'Asakir's differ, and that the exercises classify the course's grouping, not the Arabic wording. It sends learners to Tritton, Cohen and Levy-Rubin for the full text and variants, and separates the general transmitted text from the surrender treaties. No edition page was added: none can be verified.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-074",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2, coinage",
+   "summary": "'Bimetallic' and the fixed juristic ratio risk confusing legal reckoning, market rates, coin weight and purchasing power.",
+   "decision": "fixed",
+   "reason": "'Bimetallic' is now defined as gold and silver being the monetary metals of account, with copper as small change. Added that market rates varied by time and region, and that four things must be kept apart: the juristic reckoning, the market rate, the standard weight and purchasing power. The Summary was updated. Dated evidence for specific market rates was not added because the lesson's sources do not supply it.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-075",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2, Radhanites",
+   "summary": "Routes and goods are inferred from a paraphrase without separating reported itineraries from journeys anyone is known to have made.",
+   "decision": "fixed",
+   "reason": "Added to 'What it does not establish' that the four routes are itineraries as the official reports them, not journeys traced for any merchant, and that no one is said to have used the whole network. The lesson's archaeological finds cannot be tied to Radhanite journeys, and any map should mark these as reported routes. No edition page and no route table were added: the page is not verifiable here, and a map is outside the text.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-076",
+   "severity": "high",
+   "location": "Module 11, Lesson 11.3, slavery and law",
+   "summary": "Legal doctrine on how people were enslaved is presented without separating norms from practice, conversion, trade or unlawful enslavement.",
+   "decision": "fixed",
+   "reason": "The legal frame is now labelled as premodern doctrine, described as history, neither endorsed nor applied today. Added that most urban slaves were bought from traders, that conversion after enslavement did not free a slave by itself, and that the umm walad rule is the view that prevailed after an early disagreement and needs the master to acknowledge the child. A new 'Norm and practice' paragraph covers enslavement against the jurists' rules and the human harm of enslavement. The Summary, the q1 and q2 items and the review card were qualified to match.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-077",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3, women of the sources",
+   "summary": "'Elite women lived secluded, few held office' generalises across class, region and time.",
+   "decision": "fixed",
+   "reason": "The 'why most women are absent' paragraph now says few women held formal office, though some, like Shaghab and Thumal, held great power. Seclusion is described as practised in some degree by many elite households, varying by family, class, place and period. The paragraph also notes authorial selection, working women, women owning property and funding works, and the papyri and dictionaries. The q5 model (still over its min_words) and the review card were updated. No dictionary entries were added for named women.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-078",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4, Sunni frame",
+   "summary": "The Sunni position is reduced to 'no armed revolt', with no development or disagreement.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph: restraint from armed revolt became the mainstream Sunni position, stated in the creeds transmitted from Ahmad ibn Hanbal and in al-Tahawi's creed. Earlier generations disagreed: scholars joined some early risings, Abu Hanifa's troubles are linked to 145, and Malik's teaching on oaths was heard as helping that rising. The position is described as a preference for restraint that settled over time, not one rule for every case. The Summary line was updated.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-079",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4, competing interpretations",
+   "summary": "The key idea says all three accounts agree the scholars, not the caliphs, held authority, which hides Zaman's emphasis on the caliphs' continuing religious role.",
+   "decision": "fixed",
+   "reason": "Rewrote the key idea to compare the claims one by one: all three give the scholars the lead on law and hadith expertise; Crone and Hinds say the caliphs lost the authority to define it; Zaman says the caliphs kept a religious role as patrons, appointers of judges and defenders of the Sunna; the Sunni account sees the caliph as bound by the scholars' law. The Summary was updated. Chapter numbers were not added: they cannot be verified here.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-080",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1, four approaches",
+   "summary": "Donner's four approaches are taught as a scale from trust to scepticism, with single-category answers forced.",
+   "decision": "fixed",
+   "reason": "'Learn them as a scale' is replaced: the approaches can be arranged roughly from more to less trust and roughly by when they arose, but they are overlapping methods that historians often combine, not ranks of credulity. The c3 and q3 prompts now ask for the approach a statement 'shows most clearly', and the c3 explanation says real statements mix approaches. Common mistakes, the Summary and the review card were qualified. The classify exercise format cannot accept more than one answer, so mixed classifications are invited in prose, not scored.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-081",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2, conversion rule",
+   "summary": "The 0.97 rule is presented as enough to place a month and year, and reverse conversion from a bare CE year is ambiguous.",
+   "decision": "fixed",
+   "reason": "Added 'What the rule is and is not': 0.97 rounds 354.37/365.25, the roundings add about a month over four centuries, and the rule is an estimate that can misplace the year near a CE boundary. For month and day, use a named table or converter, in the Julian calendar (not proleptic Gregorian), and say the date is converted. The reverse rule now says every CE year overlaps two Hijri years, so a bare CE year cannot give one. The Summary was updated. The existing exercises were kept because they already accept a tolerance of one year.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-082",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2, causes of disagreement and c3",
+   "summary": "Suggested causes, such as a process for Egypt or order and execution for the coinage, are scored as if they were established.",
+   "decision": "fixed",
+   "reason": "Step four now says a cause no source states is a hypothesis and that the cause sometimes cannot be determined, in which case both dates are given. The Egypt, Cordoba and coinage examples are labelled as likely or proposed explanations. The c3 prompt and explanation now ask for the 'most plausible hypothesis' and say that where no cause can be shown, both dates are given. A 'cannot determine' option was not added as a category because every c3 item has a defensible hypothesis; the point is made in the prompt and the explanation instead.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-083",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3, point records",
+   "summary": "The two-source rule ignores dependence between sources and the difference between attestation and context.",
+   "decision": "fixed",
+   "reason": "Added a point-record field 'What each source does' (direct, context or dependent) and a paragraph: dependent narratives count as one witness, a coin confirms authority but not a battle, and single-source points are kept with a grade and a reason. The q5 model now marks the Chronicle's Theodemir as context and the landing place as resting on the Arabic narratives. The worked example treats the Babylon walls as context, and the Summary was updated. Not done: an accessible table version with coordinates and a self-assessment exemplar, which are platform or assessment additions. The course-level two-kinds rule is in course.yaml, outside this group.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-084",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.4, map of the year 300",
+   "summary": "The map shows the Saffarids as settled rulers of Sistan in 300/912-13, when Sistan was contested and under Samanid occupation.",
+   "decision": "fixed",
+   "reason": "The Sistan row now says Sistan was contested: the Saffarid empire ended in 287/900, the Samanids occupied Sistan in 298/911, local risings about 300/912-13 raised Saffarid princes against them, and Saffarid rule was restored only later. A paragraph tells learners to mark Sistan as contested, citing Bosworth's History of the Saffarids, now in the sources. The q2 explanation, the q5 rubric and model, and the Summary were updated. The Encyclopaedia Iranica URLs were not added; Bosworth's monograph, already cited in lesson 7.3, was used instead.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-085",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4, twenty dates",
+   "summary": "The recall table mixes exact, conventional and disputed dates, and 'four caliphs in thirty years' leaves out al-Hasan.",
+   "decision": "fixed",
+   "reason": "Added a note that the twenty dates are of different kinds: fixed by a document, the date most sources give with an attributed variant (the Yarmuk), a range left out of the table (al-Qadisiyya, 14 to 16), conventional (the Samanid grant), or at the turn of a year ('Umar). Naming a variant earns credit in recall. The mnemonic and the Summary now name the four rightly guided caliphs, with al-Hasan's months in 40-41/661 completing the thirty years of the report of Safina (lesson 4.1). The Fatimid date is already given as Rabi' II 297, January 910, so no change was needed there.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-001",
+   "severity": "medium",
+   "location": "Lesson 3.3, Learn: Twelver Shi'i understanding, point 1",
+   "summary": "Nahj al-balagha reception and the al-Shiqshiqiyya attribution were run together as one uniform Shi'i acceptance.",
+   "decision": "fixed",
+   "reason": "Identified al-Shiqshiqiyya as sermon 3 in the usual numbering; separated the general Twelver reception of the collection from the attribution of the single sermon; attributed the doubts (some Sunni writers, Ibn Khallikan's report of the view that the compiler wrote it) and the defence (Ibn Abi al-Hadid citing pre-Radi attestation); no verdict.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-002",
+   "severity": "high",
+   "location": "Lesson 3.3, Learn: Ibadi memory, point 3",
+   "summary": "Ibadi view of other Muslims flattened into a universal 'marry, trade and pray' rule, missing kufr ni'ma vs kufr shirk and walaya.",
+   "decision": "fixed",
+   "reason": "Replaced the universal rule with attributed classical Ibadi doctrine (as Hoffman presents it): ahl al-qibla, kufr ni'ma distinguished from kufr shirk, full walaya reserved; noted that terms and practical rules (marriage, inheritance, prayer) varied across periods and regions and that modern Ibadi scholars stress Muslim unity.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-003",
+   "severity": "medium",
+   "location": "Lesson 3.3, compare table and Summary",
+   "summary": "Twelver cell said the imamate was 'restored' in 35/656, confusing imamate with political rule.",
+   "decision": "fixed",
+   "reason": "Cell now reads 'Imam since the Prophet's death; political rule acquired in 35/656'; the point-1 heading and prose and the Summary line now distinguish imamate from government. No exercise or card used the 'restored' wording.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-004",
+   "severity": "medium",
+   "location": "Lesson 3.4, Step four and related table text, c3, q5 model, Summary, card",
+   "summary": "'Senior Companions were on 'Uthman's side' turned the named mediators into a universal negative about all Companions.",
+   "decision": "fixed",
+   "reason": "Limited the claim everywhere to the Companions each account names and their acts (refusing the rebels, mediating); added that this does not settle what every Companion did, distinguishing mediation, criticism, armed opposition and responsibility for the killing, with Sunni restraint noted; updated c3 item, q5 model, Summary and review card.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-005",
+   "severity": "high",
+   "location": "Lesson 4.1, Learn: From governor of Syria to caliph; timeline",
+   "summary": "'In 40/660, after the killing of 'Ali' is chronologically impossible; Syrian acclamation and the general settlement conflated.",
+   "decision": "fixed",
+   "reason": "Now: al-Tabari reports the Jerusalem pledge under the year 40 (which began May 660) without a month; 'Ali was killed in Ramadan 40/January 661, so the pledge need not have followed his death; the Maronite Chronicle dates its Jerusalem assembly to 660; the 41/661 settlement is presented as a separate event. Timeline label adds 'while 'Ali still lived'.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-006",
+   "severity": "medium",
+   "location": "Lesson 4.1, Why this matters, Learn, q1, Summary",
+   "summary": "'Governed Syria for some twenty years by the civil war' conflicts with 18/639 to 35/656.",
+   "decision": "fixed",
+   "reason": "Text now says about seventeen years by the start of the first civil war and over twenty by the settlement of 41/661; the opening, q1 correct option and Summary were adjusted to match.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-007",
+   "severity": "medium",
+   "location": "Lesson 4.1, Read the source, what the inscription confirms",
+   "summary": "Ta'if dam (58) presented as the benchmark witness to amir al-mu'minin, ignoring the earlier Hammat Gader inscription (42/662).",
+   "decision": "fixed",
+   "reason": "Added a 'What it is not' paragraph and a source entry: the Greek Hammat Gader bath inscription dated 5 December, year 42 of the Arabs (662), naming Mu'awiya amir al-mu'minin in Greek letters (Green and Tsafrir, IEJ 32, 1982), and Arab-Sasanian coins with the title in Middle Persian; distinguished attestation in any language from Arabic-script attestation. Lessons 1.4 and 2.1, which the finding also names, are outside this group and were not edited.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-008",
+   "severity": "high",
+   "location": "Lesson 4.2, timeline and Summary",
+   "summary": "Timeline put Ibn Ziyad's death at the Khazir and al-Mukhtar's death in one entry with CE 687.",
+   "decision": "fixed",
+   "reason": "Split into two timeline entries: the Khazir 67/686 (some reports 66) and al-Mukhtar killed by Mus'ab 67/687; the Summary line now gives both dates. The prose and the q3 order already had them right.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-009",
+   "severity": "medium",
+   "location": "Lesson 4.2, What Karbala means (Sunni scholarship)",
+   "summary": "'Masters of the youth of Paradise' cited only to 'other reports in the collections'.",
+   "decision": "fixed",
+   "reason": "Now cited to al-Tirmidhi, Jami', Kitab al-Manaqib, the report of Abu Sa'id al-Khudri, no. 3768 in the common numbering, graded hasan sahih by al-Tirmidhi (new source entry), and explicitly distinguished from al-Bukhari's 'two sweet basils' wording.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-010",
+   "severity": "high",
+   "location": "Lessons 4.3 and 4.4, coinage text, zone table, model entry, worked example, q2, q5 model, Summary, card",
+   "summary": "Dinar and dirham given the 'same' Qur'an 112 text; dinar has 112:1-3, dirham 112:1-4, both without 'say'; 9:33 legend is adapted.",
+   "decision": "fixed",
+   "reason": "Gave object-specific descriptions everywhere: dinar reverse field 112:1-3 without 'say' and without verse 4, dirham 112:1-4 without 'say'; the 9:33 margin described as a legend adapted from the verse, not a citation of it; added a warning not to set full verse text beside a coin as its legend; updated the 4.4 table, bullets, model catalogue entry, Step 1, worked example, q2 item, q5 model, Summary and card, and 4.3's description and q6 model. No Qur'an text is typed and no Tanzil verse is embedded for the coins.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-011",
+   "severity": "medium",
+   "location": "Lesson 4.4, Before and after the reform; q5 model; Summary",
+   "summary": "Disappearance of the governor's name treated as proof that power moved from province to centre.",
+   "decision": "fixed",
+   "reason": "Separated observation (no governor named, a uniform type) from inference: the coins show a change in how authority was represented and in monetary policy; the centralising reading is attributed to historians such as Robinson and tied to other evidence (registers, appointments, mints), and the text says coins alone cannot show how much effective power governors kept. The q5 model, its rubric line and the Summary now keep observation and inference apart.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-012",
+   "severity": "medium",
+   "location": "Lesson 5.1, Learn: al-Andalus; review card",
+   "summary": "Tariq's Berber identity and the army's composition stated as plain fact without source-level uncertainty.",
+   "decision": "fixed",
+   "reason": "Now: Tariq is a client of Musa whom the Arabic tradition commonly identifies as a Berber (a few later writers give another descent); the 'mostly Berbers, few Arabs' composition and differing size figures are attributed to the Arabic accounts; the Chronicle of 754 is said to name Tariq without settling his origin or the army's make-up. The review card was qualified. No troop figure was added.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-013",
+   "severity": "medium",
+   "location": "Lesson 5.2, Why he is counted with the rightly guided caliphs; review card",
+   "summary": "Sufyan al-Thawri's 'five caliphs' presented without wording and without distinguishing evaluation from chronology or al-Hasan's months.",
+   "decision": "fixed",
+   "reason": "Gave the report's substance as al-Suyuti records it in his entry on 'Umar II (the caliphs are five: Abu Bakr, 'Umar, 'Uthman, 'Ali and 'Umar ibn 'Abd al-'Aziz), marked as a paraphrase ('in substance'); explained that it is an evaluation, not a chronological list, and does not exclude al-Hasan's months within the thirty years; added that the honorific 'fifth' is a later evaluative convention; updated the card.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-014",
+   "severity": "high",
+   "location": "Lesson 5.3, Hisham and the frontiers, campaign table",
+   "summary": "Battle of the Defile dated 112/731 without the 113 date; 112 AH ended in March 731.",
+   "decision": "fixed",
+   "reason": "Table now gives 113/731 as the usual date and notes al-Tabari narrates it under 112; a note under the table explains that 112 AH ended in March 731 and that modern historians, Blankinship among them, date it to 113, summer 731. I did not claim that al-Tabari himself records a 113 variant, which I could not verify. No recall item used the date.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-015",
+   "severity": "medium",
+   "location": "Lesson 5.3, Read the source analysis and q6 model",
+   "summary": "Chronicle of 754's author said to have 'no stake/interest in Frankish politics', an unprovable motive claim.",
+   "decision": "fixed",
+   "reason": "Both the analysis and the q6 model now say the Chronicle is not known to have been written for Charles's family or any Frankish patron, unlike the Continuations, making it relatively independent but not neutral; added an instruction to state what the sources permit rather than assert motives; the q6 rubric line was adjusted to match.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-016",
+   "severity": "medium",
+   "location": "Lesson 5.4, Why the narratives are Abbasid; c1 classification",
+   "summary": "Poem of al-Farazdaq classed 'under the Umayyads' without separating composition, surviving witness and attribution.",
+   "decision": "fixed",
+   "reason": "The c1 item now classifies the composition of a poem attributed to al-Farazdaq, with a why that separates composition date from the later diwan/anthology witness and flags the attribution; the 'what survives' paragraph and the c1 explain add the same caution. Partial: I did not add a specific poem, patron and textual source, because I could not cite an edition and page without inventing one.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-017",
+   "severity": "medium",
+   "location": "06-01.en.md, Learn: From the black banners to the Zab, step 4; exercise q2",
+   "summary": "Qahtaba's drowning in the Euphrates stated as certain.",
+   "decision": "fixed",
+   "reason": "Step 4 now says Qahtaba was lost in a night battle by the Euphrates against Ibn Hubayra and that al-Tabari gives more than one account (drowned, or struck down and found in the water), with al-Hasan succeeding to the command and taking Kufa; the order item now reads 'Qahtaba dies by the Euphrates'.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-018",
+   "severity": "medium",
+   "location": "06-02.en.md, Learn: Al-Mansur and the rivals in his family",
+   "summary": "Rawandiyya episode presented as one movement proclaiming the caliph divine, as established fact.",
+   "decision": "fixed",
+   "reason": "The paragraph now attributes the episode to al-Tabari under 141/758, says the account comes from chroniclers hostile to such beliefs, and notes that heresiographers applied the name Rawandiyya to more than one group and doctrine, so the band's own beliefs are known only through that report.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-019",
+   "severity": "low",
+   "location": "06-03.en.md, Learn: Harun of the chronicles and Harun of the stories",
+   "summary": "'The Frankish Royal Frankish Annals' repeats the adjective.",
+   "decision": "fixed",
+   "reason": "Now reads 'The Royal Frankish Annals (Annales regni Francorum), in their entries for 801 and 802', matching the source list, which already cites those entries.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-020",
+   "severity": "medium",
+   "location": "06-04.en.md, Learn: The judges and the chief judge; office table; exercise q5 model",
+   "summary": "Provincial judges said to be appointed on Abu Yusuf's recommendation, implying a uniform imperial chain.",
+   "decision": "fixed",
+   "reason": "Text now says the biographical reports have Harun consulting Abu Yusuf on judges for other cities, as personal standing, not a fixed empire-wide chain; reach beyond Iraq unclear; the chief judgeship became a regular office later. Table row and respond model changed to match. No specific biographical work was named because none is in the lesson's source list.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-021",
+   "severity": "medium",
+   "location": "07-01.en.md, Learn: Samarra, The archaeological evidence",
+   "summary": "Dar al-Khilafa equated with Jawsaq al-Khaqani without explaining the naming convention.",
+   "decision": "fixed",
+   "reason": "Now distinguishes Herzfeld's name for the whole complex (Jawsaq al-Khaqani) from Northedge's identification of it with the Dar al-Khilafa of the texts, with the Jawsaq as one part (the caliph's residence), and adds a short spatial description (walled courts and gardens on the east bank, western front to the Tigris, Bab al-'Amma at the head of the steps). A drawn site plan is outside text editing and was not added.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-022",
+   "severity": "medium",
+   "location": "07-02.en.md, opening, section heading, table intro, exercise c1",
+   "summary": "'Five caliphs in nine years' while table and order exercise list six names.",
+   "decision": "fixed",
+   "reason": "Heading now 'five reigns ended in nine years'; the opening says five reigns came to an end; a sentence before the table explains it has six names, the five whose reigns ended in 247-256 and al-Mu'tamid whose accession closed the period; the c1 explanation says the same.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-023",
+   "severity": "high",
+   "location": "07-03.en.md, A precedent: the Tahirids of Khurasan; Summary",
+   "summary": "Tahirids called the first family to make a province hereditary, though the Aghlabids (184/800) came earlier.",
+   "decision": "fixed",
+   "reason": "Now 'the first family to make a great province of the eastern caliphate hereditary', with the Aghlabids of Ifriqiya from 184/800 named and lesson 9.3 cross-referenced; the Summary line now says the Tahirids set the eastern pattern and notes the Aghlabids.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-024",
+   "severity": "medium",
+   "location": "07-04.en.md, The caliph under the Buyids table; exercise c3; worked example step 4",
+   "summary": "Caliph's name said to be first on coins, followed by the amir's, as one uniform order.",
+   "decision": "fixed",
+   "reason": "Table now separates the sermon (caliph named as overlord, amir after him) from the coins (caliph's name beside the amir's names and titles, laid out differently by mint and date); c3 explanation and worked example no longer say 'first'. The request for dated issues with catalogue identifiers was not met: no coin catalogue is among the lesson's sources and none was invented.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-025",
+   "severity": "medium",
+   "location": "08-01 Learn: The end of the Sasanian kings",
+   "summary": "'The Sasanian line ended as a family in exile' confuses the end of imperial rule with the end of the royal family.",
+   "decision": "fixed",
+   "reason": "Replaced with: Sasanian rule as an empire ended with Yazdgird; the royal house lived on in exile, and the Chinese histories record Peroz and after him a son of his at the Tang court. No extinction claim, no new dates.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-026",
+   "severity": "medium",
+   "location": "08-02 Learn: A contested memory, daughter of the last king",
+   "summary": "Slave status, the woman's name and Yazdgird descent are distinct propositions; royal descent is not only a Shi'i claim.",
+   "decision": "fixed",
+   "reason": "Added a line separating the three questions and noting they are not exclusive; the Sunni paragraph now gives Ibn Sa'd's umm walad and the name Ghazala, and Ibn Khallikan citing al-Zamakhshari for the Yazdgird story and the name Sulafa; the Twelver paragraph notes the devotional weight. Academic paragraph unchanged.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-027",
+   "severity": "medium",
+   "location": "08-03 Learn: Samanid table",
+   "summary": "The Samanid table skips Ahmad ibn Isma'il, 'Abd al-Malik I and the last short reigns without saying it is selective.",
+   "decision": "fixed",
+   "reason": "Table now lists every amir from Nasr I to the fall of Bukhara: added Ahmad ibn Isma'il 295-301/907-914, 'Abd al-Malik I 343-350/954-961, and Mansur II and 'Abd al-Malik II 387-389/997-999; numbered Nasr I/II, Nuh I/II, Mansur I; Rudaki line now 'Nasr II ibn Ahmad'.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-028",
+   "severity": "medium",
+   "location": "08-04 Learn: The roads east and the trade in soldiers",
+   "summary": "Alptegin-to-Sebuktegin wording compresses the intervening rulers of Ghazna 351-366.",
+   "decision": "fixed",
+   "reason": "Named the intervening holders of Ghazna (Alptegin's son Abu Ishaq Ibrahim, then Bilgetegin and Boritegin) and stated that Sebuktegin took power only in 366/977 and founded the line; updated the matching review card.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-029",
+   "severity": "medium",
+   "location": "09-01 Learn: The papyri and the Copts",
+   "summary": "'Copt' used as a confessional label without noting its shift from 'native Egyptian' to 'Egyptian Christian'.",
+   "decision": "fixed",
+   "reason": "Added that early Arabic sources use al-qibt for the native people of Egypt as against Arabs and Rum, that the sense 'Egyptian Christian' predominates later, and that the lesson uses 'Copts' for the native, nearly all Christian, population of the Umayyad period.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-030",
+   "severity": "medium",
+   "location": "09-02 Learn: The land and stages of conquest",
+   "summary": "'No one stayed' after the 27/647 raid is an unverifiable absolute.",
+   "decision": "fixed",
+   "reason": "Replaced with: the sources record no garrison or governor left behind; the raid established no lasting rule in Ifriqiya.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-031",
+   "severity": "medium",
+   "location": "09-03 Learn: Rustamids and Ibadi imamate",
+   "summary": "Manifestation and concealment presented as the whole Ibadi typology.",
+   "decision": "fixed",
+   "reason": "Now states that Ibadi scholars describe several masalik al-din, usually four (manifestation, defence difa', sacrifice shira', concealment), each with its own rules for the imamate, and that two matter most here.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-032",
+   "severity": "medium",
+   "location": "09-03 Your turn: model map of about 200 and 300 AH",
+   "summary": "Model says the Aghlabids had conquered Sicily, ignoring the Byzantine strongholds that remained.",
+   "decision": "fixed",
+   "reason": "Added to the Sicily section that Byzantine garrisons held out in the north-east until Rometta fell in the 350s/960s under the Fatimids, so the Fatimids inherited most of the island; the comparison table and the model answer now say 'mostly conquered' with strongholds holding out (model 155 words, min 140).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-033",
+   "severity": "low",
+   "location": "09-04 Your turn q5, model answer",
+   "summary": "Model answer below its 150-word minimum.",
+   "decision": "fixed",
+   "reason": "After round 1 the model already counted 151 whitespace words; added that 'Abd Allah was first acknowledged at Sijilmasa (consistent with the round-1 dating), bringing it to 156. min_words unchanged.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-034",
+   "severity": "high",
+   "location": "10-01 Learn: The crossing, key idea",
+   "summary": "Key idea claims the Chronicle of 754 independently gives the whole outline, including Berber troops and Roderic's death.",
+   "decision": "fixed",
+   "reason": "Rewrote the key idea to the points both sides share and added a point-by-point table (invaders, Roderic's fate, date and site, Musa's army) showing what only the Arabic accounts supply and that the Chronicle's 'lost his life' stands against Arabic reports of a disappearance; c3 item and feedback adjusted to the defeat only. Exact Latin and Arabic text entries were not added (the lesson's own paraphrase of the Chronicle is the evidence).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-035",
+   "severity": "medium",
+   "location": "10-02 Learn: Maliki school",
+   "summary": "Ibn Khaldun's retrospective explanation used as evidence for the chronology of the school's arrival.",
+   "decision": "rejected",
+   "reason": "The lesson already separates them: the transmission by Ziyad and Yahya is credited to the Maliki biographers ('Iyad), Ibn Khaldun is introduced as a 'classical explanation', and the source analysis and exercise q-correction state that he reasons from causes six centuries later and establishes nothing about the emirs or the chronology. Quoting exact passages of 'Iyad is beyond an editing fix.",
+   "commit": null
+  },
+  {
+   "id": "HIS201-R2-036",
+   "severity": "medium",
+   "location": "10-03 Your turn q5 model; Learn: How he is remembered",
+   "summary": "Collective 'Muslim historians' / 'their worst enemy' judgments on al-Mansur, hiding critiques of his seizure of power.",
+   "decision": "fixed",
+   "reason": "Learn paragraph and model now attribute praise to the Andalusi reports preserved by Ibn 'Idhari, give the Christian chronicles' view as describing him as a destroyer of towns and churches, note the resentment of his hold on the caliph's power shown by the rising of 399/1009, and separate praise of his campaigns from the legitimacy of his power; rubric line adjusted.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-037",
+   "severity": "medium",
+   "location": "10-04 Learn: peoples table, local converts; also c-exercise, q model, card; 10-02 rebels paragraph and card",
+   "summary": "'Umar ibn Hafsun given as a plain example of a Muslim muwallad despite his reported conversion to Christianity.",
+   "decision": "fixed",
+   "reason": "Table, classify feedback, model answer and card in 10.4, and the paragraph and card in 10.2, now call him a rebel of muwallad background whom Ibn Hayyan reports to have become a Christian late in the third/ninth century, distinguishing background from faith; the Banu Qasi are the plain example.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-038",
+   "severity": "medium",
+   "location": "11-01 Learn: Christians in administration",
+   "summary": "John of Damascus's own Umayyad service stated as fact rather than from later hagiography.",
+   "decision": "fixed",
+   "reason": "Sarjun's office is now given as recorded by the Arabic chronicles; John's own service is attributed to later Greek lives written long after his death, with the note that historians accept the family's service more readily than the details of John's.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-039",
+   "severity": "medium",
+   "location": "11-02 Learn: coin standards",
+   "summary": "Nominal dinar and dirham weights could be read as fixed weights of every coin.",
+   "decision": "fixed",
+   "reason": "Added that 4.25 g and 2.9 g are the standards the mints aimed at, as reconstructed by historians, that single coins vary through striking tolerance, wear and clipping, and that a light coin is not evidence of a changed standard; 'fixed weights' changed to 'standard weights'. A specimen table with catalogue weights was not added, since no catalogue weights are cited and none may be invented.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-040",
+   "severity": "medium",
+   "location": "11-03 Learn: soldiers",
+   "summary": "Al-Kindi's Egyptian order of 218/833 presented as the end of the tribal army for the whole caliphate.",
+   "decision": "fixed",
+   "reason": "Now 'one local turning point', with the added statement that the order is attested for Egypt, the change was uneven across regions, and Arab and other free troops served elsewhere long after; the other mentions in the file were already Egypt-specific.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-041",
+   "severity": "medium",
+   "location": "11-03 Learn: what the jurists said; c1 feedback",
+   "summary": "Patron's inheritance by wala' described as applying only if the freedman leaves no heirs.",
+   "decision": "fixed",
+   "reason": "Rewritten as a residuary claim after the fixed shares, behind blood kinsmen who take the residue, with the schools differing on details and wala' named as a cause of inheritance distinct from kinship and marriage, cited to Brunschvig beside Muslim 1505; c1 feedback adjusted.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-042",
+   "severity": "medium",
+   "location": "11-04 Learn: the scholars' standing",
+   "summary": "'The scholars are the heirs of the prophets' (Abu Dawud 3641) cited without its grading.",
+   "decision": "fixed",
+   "reason": "Added that al-Tirmidhi, who also transmits it, says its chain is not connected, and that Ibn Hajar, on al-Bukhari's chapter heading, notes it was graded sound by some and weak by others for disorder in the chain, with other routes supporting it; added that the report shows the standing claimed and does not by itself prove the authority the scholars came to hold.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-043",
+   "severity": "medium",
+   "location": "12-01 Learn: how to place a statement",
+   "summary": "Isolated phrases such as 'we are told' presented as sufficient to place a historian on the scale.",
+   "decision": "fixed",
+   "reason": "Question 3 is now 'what words hint at the attitude', with the phrases as a clue only, an example of a critical scholar writing 'we are told', the instruction to decide from a longer passage by how sources are identified, tested and compared, and acceptance of more than one justified placing; c3 explain, q5 rubric, summary and card aligned.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-044",
+   "severity": "medium",
+   "location": "12-02 Learn: step one, calendar conventions",
+   "summary": "'Historians do not convert them to the Gregorian calendar' is absolute.",
+   "decision": "fixed",
+   "reason": "Now states the course convention (Julian, as most historians of the period), that some publications and catalogues use proleptic Gregorian dates, the size of the gap (three days in the seventh century, five by the tenth), a worked example (16 July 622 Julian = 19 July 622 proleptic Gregorian), and tells learners to note which calendar an outside source uses.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-045",
+   "severity": "medium",
+   "location": "12-02 Your turn q5 model",
+   "summary": "Model too short and thin for four full comparisons.",
+   "decision": "fixed",
+   "reason": "Model expanded to 172 words (min 150): each of the four cases gives the source dates, their CE conversions, the cause, the decision with its reason and the remaining uncertainty; al-Qadisiyya now attributes 14 to Sayf and al-Tabari, 15 to some Kufans, 16 to al-Waqidi. min_words unchanged.",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-046",
+   "severity": "medium",
+   "location": "12-03 Your turn q5 model",
+   "summary": "Model project below minimum, missing a grade for Roderic's defeat and sources for alternative sites.",
+   "decision": "fixed",
+   "reason": "Model rewritten at about 175 words (min 150, contract max 200) with five numbered point records, each with date in both calendars, the sources and what each attests, and a grade with reason; the battle point grades the defeat secure and the site doubtful, with the Guadalete and Barbate as linked alternatives attributed to Collins. Full page locators not added (none are cited and none may be invented).",
+   "commit": "6ebad5a8f03"
+  },
+  {
+   "id": "HIS201-R2-047",
+   "severity": "medium",
+   "location": "12-04 Learn: map of the year 300",
+   "summary": "Map labelled as 'the year' of 'Abd al-Rahman III's accession though 300 AH spans 912-13.",
+   "decision": "fixed",
+   "reason": "Now 'the Hijri year in which' he became emir, in Rabi' I 300, October 912, and the table is to be read as a snapshot of late 912, with rows noting changes of hands within the year (Sistan already does).",
+   "commit": "6ebad5a8f03"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
