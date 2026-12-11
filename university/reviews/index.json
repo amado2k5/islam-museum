@@ -380,6 +380,27 @@
    }
   },
   {
+   "course": "HAD301",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/HAD301/review-log.json",
+   "review_file": "reviews/HAD301/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 47,
+     "medium": 79,
+     "low": 5
+    },
+    "total": 131,
+    "by_decision": {
+     "fixed": 130,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
    "course": "QUR201",
    "released": "2026-12-10",
    "release_status": "released",
