@@ -99,7 +99,7 @@ const cur = loadCurriculum();
 const approval = applyApprovals(cur, { dir: APPROVALS_DIR, trustFile: TRUST_FILE });
 // Courses released after the AI review (founder's decision of 10 December 2026, docs/decisions.md decision 11) are
 // released whole on their own record: the course and every English lesson say review.status released, human_review
-// none, and a review log records Claude's sign-off. They are not approvals in the signed registry and are listed apart
+// none, and a review log records the actual AI's sign-off. They are not approvals in the signed registry and are listed apart
 // in release-manifest.json. `--ai-releases off` (or OIE_AI_RELEASES=off) builds from the signed registry alone.
 const aiMode = arg("ai-releases", process.env.OIE_AI_RELEASES || "on");
 if (!["on", "off"].includes(aiMode)) { console.error("--ai-releases must be on or off"); process.exit(1); }

@@ -264,7 +264,7 @@ describe("release build (R2-02, R2-03, R2-04, AUTH-10 to AUTH-13)", () => {
     expect(m.ai_release.human_review).toBe("none");
     expect(m.units.length).toBeGreaterThan(0);
     expect(m.units.every((u: string) => m.ai_release.units.includes(u))).toBe(true);
-    for (const c of m.ai_release.courses) { expect(c.signed_off_by).toBe("Claude (AI)"); expect(c.human_review).toBe("none"); }
+    for (const c of m.ai_release.courses) { expect(c.signed_off_by).toMatch(/\bAI\b/); expect(c.human_review).toBe("none"); }
     // A released lesson page says how it was reviewed.
     const [code, id] = m.units.find((u: string) => u.includes("/")).split("/");
     expect(fs.readFileSync(path.join(out, "en", "courses", code, id, "index.html"), "utf8")).toContain("without human review");

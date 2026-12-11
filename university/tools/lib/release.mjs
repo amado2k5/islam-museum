@@ -2,13 +2,14 @@
 // frontmatter. Two states are allowed (docs/authoring/ai-review.md):
 //
 //   draft     written by AI, not yet through the AI review.
-//   released  reviewed by an AI model (ChatGPT) against the course PDF, revised by Claude, and released by the
-//             founder's decision of 10 December 2026 WITHOUT any human review. The English text only.
+//   released  reviewed by an AI model (ChatGPT) against the course PDF, revised by the AI named in the
+//             record, and released by the founder's decision of 10 December 2026 WITHOUT any human review.
+//             The English text only.
 //
 // A released record must say so truthfully and completely:
 //
 //   review: { status: released, authored_by: "...", ai_review: { by: ChatGPT, date: "YYYY-MM-DD" },
-//             revised_by: "Claude (AI)", released: "YYYY-MM-DD", human_review: none, scope: en,
+//             revised_by: "Devin (AI)", released: "YYYY-MM-DD", human_review: none, scope: en,
 //             log: "reviews/<CODE>/review-log.json" }
 //
 // `human_review: none` is required and no other value is accepted: a file cannot claim a human review. Nothing here
@@ -31,7 +32,7 @@ export function checkReview(review, E, { code } = {}) {
   if (r.status !== "released") return;
   if (!r.ai_review || r.ai_review.by !== "ChatGPT") E("review.ai_review.by must name the AI reviewer (ChatGPT)");
   if (!realDate(r.ai_review?.date)) E('review.ai_review.date must be a date, "YYYY-MM-DD"');
-  if (!isStr(r.revised_by) || !/\bAI\b/.test(r.revised_by)) E('review.revised_by must name the AI that revised the text, e.g. "Claude (AI)"');
+  if (!isStr(r.revised_by) || !/\bAI\b/.test(r.revised_by)) E('review.revised_by must name the AI that revised the text, e.g. "Devin (AI)" or "Claude (AI)"');
   if (!realDate(r.released)) E('review.released must be a date, "YYYY-MM-DD"');
   if (realDate(r.released) && realDate(r.ai_review?.date) && r.released < r.ai_review.date) E("review.released cannot be before the AI review");
   if (r.human_review !== "none") E('review.human_review must be "none": a released unit has had no human review, and its file may not say otherwise');
@@ -43,7 +44,7 @@ export function checkReview(review, E, { code } = {}) {
 // The founder's decision of 10 December 2026 (university/docs/decisions.md, decision 11): every course signed off
 // through the AI review is released and public. A release build carries such a course when ALL of this holds; it is
 // not an approval in the signed registry and is recorded apart from it in release-manifest.json.
-export const AI_RELEASE_DECISION = "Founder's decision of 10 December 2026 (university/docs/decisions.md, decision 11): courses signed off by Claude (AI) after the ChatGPT review are released without human review.";
+export const AI_RELEASE_DECISION = "Founder's decision of 10 December 2026 (university/docs/decisions.md, decision 11): courses signed off by the authorised AI named in their review logs after the ChatGPT review are released without human review.";
 
 /** Mark the AI-released courses of a loaded curriculum as releasable. Returns { courses, lessons, units, problems }. */
 export function applyAiReleases(cur, { uni } = {}) {
@@ -56,13 +57,14 @@ export function applyAiReleases(cur, { uni } = {}) {
     const logFile = uni && path.join(uni, String(rv.log || ""));
     let log = null;
     try { log = logFile && JSON.parse(fs.readFileSync(logFile, "utf8")); } catch { why.push(`its review log ${rv.log} is missing or unreadable`); }
-    if (log && (log.course !== c.code || log.sign_off?.signed_off_by !== "Claude (AI)" || log.sign_off?.release_status !== "released" || log.sign_off?.human_review !== "none")) why.push("its review log does not record a Claude (AI) sign-off with no human review");
+    const signer = log?.sign_off?.signed_off_by;
+    if (log && (log.course !== c.code || !isStr(signer) || !/\bAI\b/.test(signer) || log.sign_off?.release_status !== "released" || log.sign_off?.human_review !== "none")) why.push("its review log does not record an AI sign-off with no human review");
     const notReady = c.lessons.filter((l) => !l.written || l.parsed?.meta?.review?.status !== "released").map((l) => l.id);
     if (!c.lessons.length) why.push("it has no lessons");
     if (notReady.length) why.push(`${notReady.length} lesson(s) are not written and released: ${notReady.slice(0, 5).join(", ")}`);
     if (why.length) { out.problems.push(`${c.code}: ${why.join("; ")}`); continue; }
     c.approved = true; c.releasedBy = "ai";
-    c.aiRelease = { course: c.code, released: rv.released, ai_review: rv.ai_review, revised_by: rv.revised_by, human_review: "none", scope: rv.scope, log: rv.log, signed_off_by: "Claude (AI)" };
+    c.aiRelease = { course: c.code, released: rv.released, ai_review: rv.ai_review, revised_by: rv.revised_by, human_review: "none", scope: rv.scope, log: rv.log, signed_off_by: signer };
     for (const l of c.lessons) { l.approved = true; l.releasedBy = "ai"; out.units.push(`${c.code}/${l.id}`); }
     out.courses.push(c.code); out.units.push(c.code); out.lessons += c.lessons.length;
   }

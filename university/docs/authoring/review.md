@@ -20,7 +20,7 @@ unit.
 |---|---|---|
 | planned | Listed in the programme table; no specification, lesson text or lab code yet. | The programme table |
 | drafted | The file exists and its checker prints `ok`: structure and machine-visible rules only. | An author (human or AI) |
-| released after AI review | English text reviewed by ChatGPT, revised by Claude, released without human review (`review.status: released`). Not an approval. | Claude, by the founder's decision of 10 December 2026 ([ai-review.md](ai-review.md)) |
+| released after AI review | English text reviewed by ChatGPT, revised by the AI named in the record, released without human review (`review.status: released`). Not an approval. | The authorised AI named in the record, under the founder's decision of 10 December 2026 and its later amendment ([ai-review.md](ai-review.md)) |
 | approved | Enrolled reviewers signed this exact text, its sources and its rights, in the registry below. | Reviewers |
 | released | Carried by a release build that the founder deployed. | The founder, by hand |
 

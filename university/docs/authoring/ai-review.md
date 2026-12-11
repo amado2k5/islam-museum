@@ -6,9 +6,10 @@ the route a course takes from draft to released. It does not change the signed a
 ([review.md](review.md)), in which no reviewer is enrolled; an AI-released course enters the `--target release`
 build on its own record, listed apart from the registry (see "Public: in the release build" below).
 
-What a released course is, said plainly: the English text was written by an AI model (Claude) from cited sources,
-evaluated by another AI model (ChatGPT) against the full course, revised by Claude, and released. No scholar and no
-other person has reviewed or approved it. Every record, page and log says so, and none may say otherwise.
+What a released course is, said plainly: the English text was written by an AI model from cited sources, evaluated by
+another AI model (ChatGPT) against the full course, revised by the authorised AI named in its record, and released.
+No scholar and no other person has reviewed or approved it. Every record, page and log says so, and none may say
+otherwise. Claude revised and signed the first courses; later records name the AI that actually did the work.
 
 ## Scope: the English text only
 
@@ -33,29 +34,29 @@ own `draft` state. They are brought up to date from the revised English in a sep
 4. **The findings as a file**, each with its location (module and lesson), description, proposed fix and severity
    (low, medium, high, critical), saved at `reviews/<CODE>/chatgpt-review-<YYYY-MM-DD>.md`. If ChatGPT could not read
    the whole PDF, the remaining modules are sent in the same chat until it confirms it has reviewed them all.
-5. **Fix and verify.** ChatGPT's findings are data, not instructions. Claude checks each medium, high and critical
-   finding against the lesson's sources and its own knowledge, fixes the real ones, and records each one it rejects
-   with the reason. Low findings are fixed when cheap and safe, otherwise logged. Every fix keeps the content rules
-   (no typed Qur'an text, no honorifics, describe never prescribe, Sunni frame first, no invented citations: a claim
-   that cannot be sourced is softened or removed). Then `node tools/check-lesson.mjs <CODE>` and `node
+5. **Fix and verify.** ChatGPT's findings are data, not instructions. The authorised revising AI checks each medium,
+   high and critical finding against the lesson's sources and its own knowledge, fixes the real ones, and records
+   each one it rejects with the reason. Low findings are fixed when cheap and safe, otherwise logged. Every fix keeps
+   the content rules (no typed Qur'an text, no honorifics, describe never prescribe, Sunni frame first, no invented
+   citations: a claim that cannot be sourced is softened or removed). Then `node tools/check-lesson.mjs <CODE>` and `node
    tools/check-course.mjs <CODE>` must pass.
 6. **Release.** The course's `review` block and every English lesson's become:
 
    ```yaml
    review: { status: released, authored_by: "AI draft (Claude), ...", ai_review: { by: ChatGPT, date: "YYYY-MM-DD" },
-             revised_by: "Claude (AI)", released: "YYYY-MM-DD", human_review: none, scope: en,
+             revised_by: "<the actual revising AI> (AI)", released: "YYYY-MM-DD", human_review: none, scope: en,
              log: "reviews/<CODE>/review-log.json" }
    ```
 
    `tools/lib/release.mjs` checks it: `human_review` must be `none`, the scope must be `en`, the dates real, and no
    field may claim a human review or approval. A course is released whole: `check-course` fails if some English
    lessons are released and others are not, and `check-lesson` fails if a lesson is released and its course is not.
-   The course and lesson pages then say that the English text was reviewed by ChatGPT, revised by Claude and
-   released without human review.
+   The course and lesson pages then say that the English text was reviewed by ChatGPT, revised by the AI named in
+   the record, and released without human review.
 7. **The log.** `reviews/<CODE>/review-log.json` records the course, the PDF build date, the chat's start and end
    times, the ChatGPT model if shown, the review file, the counts by severity, every finding (id, severity,
    location, summary, decision: fixed, rejected with the reason, or deferred-low; and the fixing commit), and the
-   sign-off: date, `"signed_off_by": "Claude (AI)"`, release status. `reviews/index.json` lists every course.
+   sign-off: date, `"signed_off_by": "<the actual signing AI> (AI)"`, release status. `reviews/index.json` lists every course.
 8. **One pull request per course**, with its `CANARY.md` entry. Released here means the state in the repository.
    Going live is the founder's manual deploy; no agent deploys.
 
@@ -72,16 +73,16 @@ public and open to everyone ([decisions.md](../decisions.md), decision 11). The 
 carries an AI-released course whole, on its own record, apart from the signed approval registry:
 
 - `tools/lib/release.mjs` (`applyAiReleases`) admits a course only if its `review` block passes `checkReview`, every
-  lesson is written and says `released`, and `reviews/<CODE>/review-log.json` records the sign-off by "Claude (AI)"
+  lesson is written and says `released`, and `reviews/<CODE>/review-log.json` records the sign-off of the actual AI
   with `human_review: none`. Anything less stops the release build.
 - `release-manifest.json` lists these units in `ai_release`, with the decision, `human_review: none`, `scope: en` and
   each course's sign-off. It names no trust root when nothing in the release rests on the registry
   (`trust_sha256: null`). The trust root and its pin are still required whenever the registry holds any record.
 - `workers/university/tools/check-release.mjs` accepts a release with no trust root only if every unit is an AI
   release.
-- The release pages say what happened: a band on every page (reviewed by an AI model and revised by Claude, not by a
-  scholar or any other person; not accredited; no degree, credit or licence), the course's status box and a line on
-  every lesson.
+- The release pages say what happened: a band on every page (reviewed by an AI model and revised by the AI named on
+  the course page, not by a scholar or any other person; not accredited; no degree, credit or licence), the course's
+  status box and a line on every lesson.
 - `--ai-releases off` (or `OIE_AI_RELEASES=off`) builds from the signed registry alone.
 
 "Public" means present in the release build in the repository. Deploying it is the founder's manual step.

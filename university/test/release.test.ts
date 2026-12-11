@@ -5,7 +5,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 // @ts-ignore: plain ES module
-import { checkReview, checkCourseRelease } from "../tools/lib/release.mjs";
+import { checkReview, checkCourseRelease, applyAiReleases } from "../tools/lib/release.mjs";
 
 const errs = (review: unknown, code = "ABC101") => { const out: string[] = []; checkReview(review, (m: string) => out.push(m), { code }); return out; };
 const released = {
@@ -46,5 +46,22 @@ describe("review state", () => {
     fs.writeFileSync(path.join(dir, "01-02.en.md"), fm("released"));
     expect(checkCourseRelease("ABC101", { status: "released" }, dir)).toEqual([]);
     fs.rmSync(dir, { recursive: true, force: true });
+  });
+
+  it("accepts and propagates the actual AI sign-off", () => {
+    const uni = fs.mkdtempSync(path.join(os.tmpdir(), "airel-"));
+    fs.mkdirSync(path.join(uni, "reviews", "ABC101"), { recursive: true });
+    fs.writeFileSync(path.join(uni, "reviews", "ABC101", "review-log.json"), JSON.stringify({
+      course: "ABC101",
+      sign_off: { signed_off_by: "Devin (AI)", release_status: "released", human_review: "none" },
+    }));
+    const course = {
+      code: "ABC101", spec: { review: { ...released, revised_by: "Devin (AI)" } }, hasSpec: true,
+      lessons: [{ id: "01-01", written: true, parsed: { meta: { review: { status: "released" } } } }],
+    };
+    const out = applyAiReleases({ courses: new Map([["ABC101", course]]) }, { uni });
+    expect(out.problems).toEqual([]);
+    expect((course as any).aiRelease.signed_off_by).toBe("Devin (AI)");
+    fs.rmSync(uni, { recursive: true, force: true });
   });
 });
