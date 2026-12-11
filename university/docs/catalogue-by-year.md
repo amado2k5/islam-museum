@@ -307,7 +307,7 @@ core · 80 hours · 48 lessons, 48 written · requires FIQ202, LOG201
 
 *How jurists justify a ruling. The legal value, the agreed and disputed sources, and the rules for reading a text, from al-Juwayni's Waraqat.*
 
-You already know rulings and the four schools. This course asks how a ruling is justified. It opens with disagreements you met in the fiqh courses and shows that behind each lies a difference of method. You then read al-Juwayni's Waraqat in Arabic, section by section, with al-Mahalli's commentary beside it, and widen each section with the Hanafi, Maliki and Hanbali manuals so that every school speaks in its own terms. The order is: the legal value and its kinds; the Qur'an and the Sunna as sources, and what kind of knowledge a report yields; the rules of language (clear and unclear, command and prohibition, general and specific, unqualified and qualified); abrogation and the handling of conflicting evidence; consensus; analogy and the search for the effective cause; and the sources the schools dispute, such as juristic preference, unattested benefit, custom and the practice of Madina. The course ends by following published arguments step by step and locating the exact step at which two schools part. You explain methods and attribute them. You derive no ruling.
+You already know rulings and the four schools. This course asks how a ruling is justified. It opens with disagreements you met in the fiqh courses and shows that behind each lies a difference of method. You then work through al-Juwayni's Waraqat section by section, with al-Mahalli's commentary beside it, and widen each section with the Hanafi, Maliki and Hanbali manuals so that every school speaks in its own terms. The order is: the legal value and its kinds; the Qur'an and the Sunna as sources, and what kind of knowledge a report yields; the rules of language (clear and unclear, command and prohibition, general and specific, unqualified and qualified); abrogation and the handling of conflicting evidence; consensus; analogy and the search for the effective cause; and the sources the schools dispute, such as juristic preference, unattested benefit, custom and the practice of Madina. The course ends by following published arguments step by step and locating the exact step at which two schools part. You explain methods and attribute them. You derive no ruling. For now the lessons give the classical texts in English summary with the key Arabic terms; a vowelled Arabic text is planned. Every exercise can be done from the lessons alone; library books are for going further.
 
 ### Semester 6
 
@@ -699,7 +699,7 @@ A verse-by-verse commentary follows the order of the written copy. Thematic inte
 
 #### QSP511: Arabic rhetoric in tafsir
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 40 written · requires ARB301, QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 44 written · requires ARB301, QUR401, QSP410
 
 *How the commentators use the sciences of meanings, expression and embellishment, read in the Kashshaf, its glosses and their heirs.*
 
