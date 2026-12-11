@@ -425,7 +425,7 @@ This is a course in history and description. It asks how Muslim societies though
 
 #### EDU401: Islamic education, pedagogy and communication
 
-core · 80 hours · 48 lessons, 32 written · requires SKL101, ETH101
+core · 80 hours · 48 lessons, 36 written · requires SKL101, ETH101
 
 *How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources.*
 
