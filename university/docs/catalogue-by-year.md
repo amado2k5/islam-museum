@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 20 written · requires FIQ201
+core · 80 hours · 48 lessons, 24 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
@@ -699,7 +699,7 @@ A verse-by-verse commentary follows the order of the written copy. Thematic inte
 
 #### QSP511: Arabic rhetoric in tafsir
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 24 written · requires ARB301, QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 28 written · requires ARB301, QUR401, QSP410
 
 *How the commentators use the sciences of meanings, expression and embellishment, read in the Kashshaf, its glosses and their heirs.*
 
