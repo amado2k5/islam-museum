@@ -609,6 +609,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "USL302",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/USL302/review-log.json",
+   "review_file": "reviews/USL302/chatgpt-review-2026-12-11.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 39,
+     "medium": 113,
+     "low": 5
+    },
+    "total": 157,
+    "by_decision": {
+     "fixed": 156,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
