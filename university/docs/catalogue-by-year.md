@@ -211,7 +211,7 @@ QUR101 taught you to find your way in the written copy and QUR102 to read a comm
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 28 written · requires ARB201
+core · 80 hours · 48 lessons, 32 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -329,7 +329,7 @@ This course teaches you to look at the things Muslims made and built, and to say
 
 #### FIQ302: Fiqh V: family and inheritance studies
 
-core · 80 hours · 48 lessons, 32 written · requires FIQ301, USL301
+core · 80 hours · 48 lessons, 39 written · requires FIQ301, USL301
 
 *Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.*
 
