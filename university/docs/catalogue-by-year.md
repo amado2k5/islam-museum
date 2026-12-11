@@ -197,7 +197,7 @@ core · 80 hours · 48 lessons, 48 written · requires SKL101
 
 *How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.*
 
-Every discipline you will study from here on argues. This course teaches you to see the argument. You begin with real passages: finding the conclusion and the reasons, writing them in standard form, drawing a map that shows which reasons work together and which stand alone, and supplying what the author left unsaid. You learn what makes an inference valid, why a valid argument can still be false, and how to prove that a form of argument is invalid by building a counterexample. Then you study the logic that was taught for centuries in the Muslim schools, through the short primer of al-Abhari (d. 663/1265) called Isaghuji: how words signify, the five universals, definition, propositions, contradiction and conversion, the syllogism in its figures, conditional reasoning, and the kinds of premise from the certain to the merely persuasive. Each classical topic is paired with its modern counterpart. You finish with the fallacies and with a full analysis of an argument that you map, test and weigh yourself.
+Every discipline you will study from here on argues. This course teaches you to see the argument. You begin with real passages: finding the conclusion and the reasons, writing them in standard form, drawing a map that shows which reasons work together and which stand alone, and supplying what the author left unsaid. You learn what makes an inference valid, why a valid argument can still have a false premise and a false conclusion, and how to prove that a form of argument is invalid by building a counterexample. Then you study the logic that was taught for centuries in the Muslim schools, through the short primer of al-Abhari (d. 663/1265) called Isaghuji: how words signify, the five universals, definition, propositions, contradiction and conversion, the syllogism in its figures, conditional reasoning, and the kinds of premise from the certain to the merely persuasive. Each classical topic is paired with its modern counterpart. You finish with the fallacies and with a full analysis of an argument that you map, test and weigh yourself.
 
 #### QUR201: Qur'anic sciences I: revelation, compilation and context
 
@@ -205,13 +205,13 @@ core · 80 hours · 48 lessons, 48 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
-QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7? You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports in al-Bukhari, Ibn Abi Dawud and al-Wahidi for yourself. Throughout you keep one worksheet habit: what does the report say, who transmits it, in which book, in what words, and what did later scholars do when two reports disagree. You also meet the early manuscripts and the modern academic debate, reported fairly.
+QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7? You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports of al-Bukhari, Ibn Abi Dawud and al-Wahidi in translation or marked paraphrase, with the Arabic shown where the museum holds a checked text. Throughout you keep one worksheet habit: what does the report say, who transmits it, in which book, in what words, and what did later scholars do when two reports disagree. You also meet the early manuscripts and the modern academic debate, reported fairly.
 
 ### Semester 4
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 32 written · requires ARB201
+core · 80 hours · 48 lessons, 44 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -329,7 +329,7 @@ This course teaches you to look at the things Muslims made and built, and to say
 
 #### FIQ302: Fiqh V: family and inheritance studies
 
-core · 80 hours · 48 lessons, 44 written · requires FIQ301, USL301
+core · 80 hours · 48 lessons, 48 written · requires FIQ301, USL301
 
 *Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.*
 
@@ -337,7 +337,7 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202
+core · 80 hours · 48 lessons, 36 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
@@ -417,7 +417,7 @@ Core courses:
 
 #### ECO401: Economic thought, waqf and Islamic finance studies
 
-core · 80 hours · 48 lessons, 12 written · requires FIQ301, SOC301
+core · 80 hours · 48 lessons, 40 written · requires FIQ301, SOC301
 
 *A history of economic ideas and institutions in Muslim societies, from the books on taxation to the modern Islamic bank: described from sources, compared by evidence, with no investment advice.*
 
@@ -515,7 +515,7 @@ Palaeography is the skill of reading old handwriting and of describing it precis
 
 #### QSP410: Exegetical schools: the history and currents of Qur'an commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 36 written · requires QUR202, QUR401
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 written · requires QUR202, QUR401
 
 *A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.*
 
@@ -587,7 +587,7 @@ ARB301 taught the three sciences of rhetoric at the level of the Talkhis. This c
 
 #### ASP511: Literature and poetry
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 32 written · requires ARB401, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB401, ASP410
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
@@ -595,7 +595,7 @@ This course reads works that every educated reader of Arabic was once expected t
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 4 written · requires HIS301, RES401, CSP410
 
 *How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.*
 
@@ -691,7 +691,7 @@ An edition is an argument about what a text says, and a digital edition is the s
 
 #### QSP510: Thematic interpretation of the Qur'an
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 0 written · requires QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 16 written · requires QUR401, QSP410
 
 *How commentators, old and new, have read the Qur'an by word, by topic and by sura, and how to test such a reading.*
 
