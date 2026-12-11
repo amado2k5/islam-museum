@@ -399,6 +399,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "HIS301",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/HIS301/review-log.json",
+   "review_file": "reviews/HIS301/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 40,
+     "medium": 121,
+     "low": 3
+    },
+    "total": 164,
+    "by_decision": {
+     "fixed": 164,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
