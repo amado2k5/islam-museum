@@ -41,9 +41,12 @@ on:
 permissions:
   contents: read
 
+# A running build is never cancelled: a new one waits for it (founder, 11 December 2026). Release and preview builds
+# queue apart, so a push to main (a preview) never touches a release build started by hand. Within one queue GitHub
+# keeps at most one waiting run: a newer waiting run replaces an older waiting one, never the one that is running.
 concurrency:
-  group: university-build-${{ github.ref }}
-  cancel-in-progress: true
+  group: university-build-${{ github.ref }}-${{ inputs.target || 'preview' }}
+  cancel-in-progress: false
 
 jobs:
   build:
