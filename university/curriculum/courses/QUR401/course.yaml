@@ -275,6 +275,11 @@ scope_notes:
     neither taught nor certified. Academic theories about the history of the text are noted with attribution in
     module 11 and are not the subject of the course.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/QUR401/review-log.json"
