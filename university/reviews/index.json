@@ -882,6 +882,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "CAP501",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/CAP501/review-log.json",
+   "review_file": "reviews/CAP501/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 33,
+     "medium": 76,
+     "low": 3
+    },
+    "total": 112,
+    "by_decision": {
+     "fixed": 111,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }

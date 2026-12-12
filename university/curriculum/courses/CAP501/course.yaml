@@ -267,6 +267,11 @@ scope_notes:
     here and the written self-review it describes; outside readers are optional and nothing depends on them. The capstone record is a record of study, not a degree, a thesis
     examined by a university, a credit, an ijaza or a licence.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/CAP501/review-log.json"
