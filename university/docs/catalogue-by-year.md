@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 28 written · requires HAD201
+core · 80 hours · 48 lessons, 32 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -441,7 +441,7 @@ People bring their hardest questions to anyone who has studied: about a parent o
 
 #### HER401: Manuscripts, codicology and digital preservation
 
-core · 80 hours · 48 lessons, 24 written · requires ARB302, RES401
+core · 80 hours · 48 lessons, 36 written · requires ARB302, RES401
 
 *Reading a digitised Arabic manuscript as an object and as a text: describing it, transcribing it with every doubt marked, and checking what its images and metadata may be used for.*
 
@@ -611,7 +611,7 @@ This course studies the institutions through which Muslim societies organised pr
 
 #### DSP510: Corpus and graph methods: counting texts and mapping transmission
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 20 written · requires RES401, RES402
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 28 written · requires RES401, RES402
 
 *Learn to prepare Arabic texts as data, to count, compare and trace them, to model scholars and chains of transmission as graphs, and to validate every result against close reading, publishing your data and method.*
 
@@ -659,7 +659,7 @@ USL302 introduced the five great maxims and a first outline of al-Shatibi. This 
 
 #### HSP510: Narrator disambiguation
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 40 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 48 written · requires HAD401, HSP410
 
 *Who exactly is the person named in this chain? The classical sciences of names, and a method for answering with evidence.*
 
@@ -667,7 +667,7 @@ A chain says only "Sufyan" or "Hammad" or "a man", and two famous scholars bore 
 
 #### HSP511: Variant transmission analysis
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 0 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 8 written · requires HAD401, HSP410
 
 *Gather every route of a report, find where the transmitters part in chain and wording, and read what the critics made of it.*
 
