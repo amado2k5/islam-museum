@@ -507,7 +507,7 @@ HAD202 told you how each of the great collections came to be. This course asks a
 
 #### MSP410: Palaeography: reading Arabic-script hands
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 44 written · requires ARB302, ARB401, RES401
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 48 written · requires ARB302, ARB401, RES401
 
 *Learn to read, describe and cautiously date the hands of Arabic manuscripts, from early inscriptions and papyri to scholars' naskh, Maghribi, nasta'liq and chancery scripts, marking every doubtful reading.*
 
@@ -707,7 +707,7 @@ ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. Thi
 
 #### SSP510: Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 20 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 28 written · requires SCI301, SSP410
 
 *Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.*
 
@@ -751,7 +751,7 @@ This course is the second half of the capstone: eighty hours to carry out the pr
 
 #### HER501: Public heritage, museum scholarship and open education
 
-core · 80 hours · 48 lessons, 16 written · requires HER401, EDU401
+core · 80 hours · 48 lessons, 20 written · requires HER401, EDU401
 
 *Turn scholarship into something the public can use: an object record, a label, a lesson, with every right cleared.*
 
