@@ -449,7 +449,7 @@ Almost everything you have read in this programme reached print from handwritten
 
 #### RES402: Research methods II: quantitative and computational humanities
 
-core · 80 hours · 48 lessons, 20 written · requires RES401
+core · 80 hours · 48 lessons, 24 written · requires RES401
 
 *Building a dataset from historical sources, counting honestly, documenting bias, and leaving a notebook that someone else can rerun.*
 
@@ -825,7 +825,7 @@ This course closes the fiqh track. Its material is published documents only: the
 
 #### HSP512: Historical hadith research
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 32 written · requires HAD401, HSP410, HSP510, HSP511
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 40 written · requires HAD401, HSP410, HSP510, HSP511
 
 *The history of hadith transmission and criticism as a research field, ending in a reproducible comparison of what named scholars have judged.*
 
