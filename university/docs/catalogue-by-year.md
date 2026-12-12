@@ -523,7 +523,7 @@ QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 m
 
 #### SSP410: Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 4 written · requires SCI301, HIS301
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 8 written · requires SCI301, HIS301
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
