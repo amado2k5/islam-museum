@@ -619,7 +619,7 @@ RES402 introduced tables, counting, text corpora, graphs and reproducible notebo
 
 #### DSP511: Assessment research: measuring learning honestly
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 32 written · requires EDU401, RES402, DSP410
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 36 written · requires EDU401, RES402, DSP410
 
 *Learn what it takes to claim that someone has learned something, from validity and reliability to item analysis, feedback research and the design of studies, and build a short test with its evidence and a plan to evaluate a unit.*
 
