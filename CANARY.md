@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- Four event pages from the records' own sides and dates: Sokoto (1903, the British Empire and the Sokoto Caliphate), Somnath (1026, the Chulukya dynasty and the Ghaznavids), Stavuchany (1739, the Russian and Ottoman armies) and Syracuse (859, the Aghlabids and Byzantium).
 - University, SKL501 (Scholarly criticism) module 12, four lessons completing the course's 48: the peer-review simulation, reviewing the supplied paper, being reviewed and responding, revising and recasting for three audiences, run alone or with a partner, with nothing claimed about the programme arranging readers or publishing learners' work. Written in full; review by AI is pending.
 - SSP510 module 10, Observatories and observation: four lessons on the programmes under al-Ma'mun and al-Khujandi's sextant, Maragha, Samarqand and Istanbul, the size and precision of instruments with a modern obliquity comparison, and Sayili's account of the observatory as an institution. Written in full; review by AI is pending.
 - University, SKL501 (Scholarly criticism) module 11, four lessons on writing for different audiences: knowing the audience; the specialist abstract, with a parallel Arabic abstract written rather than translated; a text for general readers that adds no claim in simplifying; and a short talk with slides, captions and prepared answers, all on the constructed sample paper. Written in full; review by AI is pending.
