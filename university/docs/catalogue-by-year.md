@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 12 written · requires HIS201
+core · 80 hours · 48 lessons, 16 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -393,7 +393,7 @@ core · 80 hours · 48 lessons, 48 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
-QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi closely. This seminar adds three commentators whose methods differ sharply, al-Zamakhshari, Fakhr al-Din al-Razi and Ibn 'Ashur, and turns from reading one commentary to comparing several on passages where the difficulty is real. You start by building the instrument of the course, a comparison table, on a single passage. You then study each of the three new commentators through his own preface and practice. The middle modules take legal verses, where grammar, variant readings and hadith feed different derivations in the schools, and theological verses, where Athari, Ash'ari, Maturidi and Mu'tazili readers part ways. A module on Qur'an 3:7 asks where interpretation stops, and one on coherence asks how commentators relate a verse to its surroundings. You meet other voices, Shi'i, Sufi and academic, in their own terms, and finish with an extended comparative analysis of a passage of your choice. No verse is typed in Arabic in this course: passages are cited by number and displayed from the site's copy.
+QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi closely. This seminar adds three commentators whose methods differ sharply, al-Zamakhshari, Fakhr al-Din al-Razi and Ibn 'Ashur, and turns from reading one commentary to comparing several on passages where the difficulty is real. You start by building the instrument of the course, a comparison table, on a single passage. You then study each of the three new commentators through his own preface and practice. The middle modules take legal verses, where grammar, variant readings and hadith feed different derivations in the schools, and theological verses, where Athari, Ash'ari, Maturidi and Mu'tazili readers part ways. A module on Qur'an 3:7 asks where interpretation stops, and one on coherence asks how commentators relate a verse to its surroundings. You meet a Twelver Shi'i tradition, the allusive method practised by Sunni Sufis and the academic study of the Qur'an, in their own terms, and finish with an extended comparative analysis of a passage of your choice. No verse is typed in any language, whole or in part, and no lesson renders or closely paraphrases a verse: passages are cited by number and shown from the site's copy. Most commentary extracts are English summaries or labelled compositions; the Arabic is read in the editions or free digital copies the lessons name, and many statements about a page are reports to confirm there.
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
@@ -449,7 +449,7 @@ Almost everything you have read in this programme reached print from handwritten
 
 #### RES402: Research methods II: quantitative and computational humanities
 
-core · 80 hours · 48 lessons, 36 written · requires RES401
+core · 80 hours · 48 lessons, 44 written · requires RES401
 
 *Building a dataset from historical sources, counting honestly, documenting bias, and leaving a notebook that someone else can rerun.*
 
@@ -491,7 +491,7 @@ SOC301 introduced Ibn Khaldun, the founders of modern sociology and the reading 
 
 #### FSP410: School-specific classical reading
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 28 written · requires FIQ301, USL302
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 44 written · requires FIQ301, USL302
 
 *Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic.*
 
@@ -619,7 +619,7 @@ RES402 introduced tables, counting, text corpora, graphs and reproducible notebo
 
 #### DSP511: Assessment research: measuring learning honestly
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 28 written · requires EDU401, RES402, DSP410
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 36 written · requires EDU401, RES402, DSP410
 
 *Learn what it takes to claim that someone has learned something, from validity and reliability to item analysis, feedback research and the design of studies, and build a short test with its evidence and a plan to evaluate a unit.*
 

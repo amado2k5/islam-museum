@@ -1,0 +1,1171 @@
+{
+ "course": "QUR401",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 440,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T03:50:58Z",
+  "chat_ended": "2026-12-11T04:06:34Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (86 findings, 2 critical): ChatGPT reported extracting all 440 pages; the specification, modules 1-2 and lessons 3.1-3.3 were read in detail and lesson 3.4 and modules 4-12 selectively, with a screening of all pages for Arabic verse text. Round 2 (34 findings, ids QUR401-R2-*): a deeper pass over lessons 3.4-12.4 at our request; ChatGPT certified no lesson as read line by line. Model not shown in the interface. The two critical findings (Arabic verse text in lessons 11.2 and 11.3) came from the review PDF export, which fills verse references from the frozen Tanzil text; the lesson files held only references, which are now plain references. Reviewer-suggested facts were cited only where Claude opened a source.",
+  "review_file": "reviews/QUR401/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/QUR401/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 2,
+   "high": 35,
+   "medium": 80,
+   "low": 3
+  },
+  "total": 120,
+  "by_decision": {
+   "fixed": 119,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "QUR401-001",
+   "severity": "critical",
+   "location": "11.2, pp. 382–383, Read the source and worked example step 2",
+   "summary": "Full Arabic Qur'an text is embedded inline, not merely a reference: 5:15, 16:89 and 3:138 on p. 382; those three recur on p. 383 together with 4:82. The worked example even claims each is cited by number only. This is vi",
+   "decision": "fixed",
+   "reason": "Checked the lesson source: 11-02.en.md held only [[quran:S:A]] reference markers, no typed Arabic; the Arabic in the PDF was expanded by the review export from the frozen Tanzil files (tools/lib/render.mjs inlineQuran). The typed-text claim is therefore not a defect in the lesson, but the four inline markers were converted to plain verse references, which suits a worked example better.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-002",
+   "severity": "critical",
+   "location": "11.3, p. 392, What it shows and worked example",
+   "summary": "Full Arabic 5:6 and 4:82 appear inside prose. The latter is also closely rendered in English immediately before the Arabic. Confirmed visually on the PDF page.",
+   "decision": "fixed",
+   "reason": "Same finding as 001 for 11-03.en.md: the source held [[quran:]] markers only, rendered to Arabic by the PDF export from the frozen Tanzil files; no Arabic was typed. The two markers were converted to plain references, and the English rendering of 4:82 and the course-voice allusion built on it were removed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-003",
+   "severity": "high",
+   "location": "Specification, pp. 3, 16, 21; all modules",
+   "summary": "The description and scope prohibit typing verses in Arabic only, whereas the required policy explicitly covers English and all other renderings. Repeated lesson statements that a close paraphrase is not a rendering creat",
+   "decision": "fixed",
+   "reason": "Description and the r1 reading note now state the policy for all languages, whole or partial verses, renderings and close paraphrases; lessons discuss single words and commentators' readings with attribution. Verse renderings found in lessons (2:6-7, 2:30-33, 4:43, 5:6, 20:5, 21:22, 23:91, 75:22-23, 93:5-8, 3:7 and others) were replaced with references and topic labels.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-004",
+   "severity": "high",
+   "location": "Specification, pp. 4–21; lessons 1.2–1.3, 2.1–2.3, 3.1–3.3, 4.2–4.3, 5.1–5.4, 6.2–6.3, 7.2–7.4, 8.1, 9.2–9.3, 10.1–10.3, 11.1–11.3",
+   "summary": "O3 promises Arabic primary-source reading. The reading blocks examined repeatedly contain English compositions or summaries, not the Arabic commentary extracts they say the course provides. References to an edition in th",
+   "decision": "fixed",
+   "reason": "partial: description now says plainly that most extracts are English summaries or labelled compositions and the Arabic is read in editions or free digital copies the lessons name; the r2 note no longer claims Arabic extracts are supplied; several lessons now cite the free digital copy actually read (Kashshaf 2:7, Razi 21:22, Maturidi 2:7, Ibn Kathir and al-Tabari 20:5, al-Biqa'i 107, Ibn 'Ashur 108, Ibn Kathir 37:96). Full Arabic extracts with locators were not added.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-005",
+   "severity": "high",
+   "location": "Specification and all modules; e.g. 1.2 pp. 33–39, 3.2 pp. 98–104, 5.4, 6.2, 7.3, 9.2, 10.2, 11.3",
+   "summary": "Repeated vague attributions to 'readers', 'later readers' or 'studies' are then tested as established facts. The learner is told to verify the number, order, wording or very existence of the claimed passage. Verse-level",
+   "decision": "fixed",
+   "reason": "partial: claims checked against a primary source are now stated as such with the copy used (see the verified list); unverified claims are marked as reports, illustrative, or points to confirm, and answer keys built on unverified specifics were softened. Not every claim has been given a primary location.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-006",
+   "severity": "low",
+   "location": "Specification, pp. 3–21, duration",
+   "summary": "The 80-hour headline reconciles exactly if all practice and assessment minutes are additional: 3,380 + 940 + 300 + 180 = 4,800 minutes. But the specification does not explicitly say whether these components overlap, and",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: the final assessment description now gives the 80 hours as an indicative total (3,380 + 940 + 300 + 180 minutes) and labels the 180 minutes as an estimate, not a time limit.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-007",
+   "severity": "medium",
+   "location": "Specification pp. 20–21; 1.1–12.4",
+   "summary": "The promise of different extracts on repeated attempts is not demonstrated by the fixed source-text exercise banks in this PDF. The final blueprint gives weights but no actual final instrument is included. O8 is a long a",
+   "decision": "fixed",
+   "reason": "Formative text now says the exercise banks are fixed and repeats meet the same questions with options reordered; the final description says the instrument is planned and not yet published, untimed, self-assessed and non-credentialed, with retakes intended. 12.4 also says the final instrument is not yet published and maps its exercises to outcomes.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-008",
+   "severity": "medium",
+   "location": "Specification p. 14; 11.3, 12.4",
+   "summary": "Calling Shi'i, Sufi and academic readings 'other voices' in a single taxonomic grouping can imply Sufi is a non-Sunni denomination. The lesson correctly identifies al-Qushayri as Sunni Ash'ari Shafi'i, so the category is",
+   "decision": "fixed",
+   "reason": "Module 11 English title changed to 'Shi'i, allusive and academic readings'; its summary and 12.4 now say al-Qushayri is a Sunni Sufi (Shafi'i, Ash'ari) and the module groups readings by theological tradition, method and discipline, not as one group outside the Sunni frame.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-009",
+   "severity": "high",
+   "location": "1.1 p. 27, Read the source",
+   "summary": "The paragraph beginning 'What it shows. In your own words' sequentially renders almost all of 2:30–33, including the divine and angelic dialogue. This is prohibited even with a disclaimer.",
+   "decision": "fixed",
+   "reason": "The 2:30-33 'What it shows' rendering was replaced with research topics; the verses stay cited by number.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-010",
+   "severity": "medium",
+   "location": "1.1 pp. 25–26, 3.1 pp. 90–95, 12.3",
+   "summary": "The original table system assigns R/P/X and 'none' but does not encode 'reported and explicitly left open', despite teaching it as distinct. It also lacks 'not read' until 3.1. In 1.1 q4 only evidence for preferred views",
+   "decision": "fixed",
+   "reason": "Codes O (open) and T (tentative) and 'not read' added beside R/P/X in 1.1; the table header, the q4 option and explanation, rubric and model now use R, P, X, O or T.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-011",
+   "severity": "medium",
+   "location": "1.1 p. 25; 1.2 p. 36; 1.3 pp. 41–47; 2.2 pp. 65–71; 12.4",
+   "summary": "The voice-marker rule is too mechanical. Qultu marks authorial speech, not automatically a preference; a reply may offer possibilities or cite others. Lesson 2.2 acknowledges nested reports but earlier and later exercise",
+   "decision": "fixed",
+   "reason": "1.2 and 1.3 now distinguish discourse voice from endorsement: wa-l-sahih and wa-hadha asahh state a preference, but qultu only marks that the author speaks; enter P only if what follows prefers, O if open, T if tentative, R for a further report. The worked step and the 1.3 'I say' explanation were changed accordingly.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-012",
+   "severity": "medium",
+   "location": "1.2 p. 32, source list and worked example p. 36",
+   "summary": "The Shakir and al-Turki volume references are supplied without pages, and the Qurtubi edition's stated volume 1 for 2:30 is questionable because large editions divide early material differently. The lesson itself insists",
+   "decision": "fixed",
+   "reason": "partial: the al-Tabari (Shakir) and al-Qurtubi (al-Turki) 'vol. 1' locations were removed from the sources and worked step 1, which now say volume, page and question number were not checked and must be taken from the printing used.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-013",
+   "severity": "medium",
+   "location": "1.2 pp. 33–38, al-Tabari and al-Qurtubi",
+   "summary": "The lesson conflates whether angels knew about future harm with whether their question was an objection, by putting the former under 'nature of the angels’ question'; 1.4 then correctly says these are separate questions.",
+   "decision": "fixed",
+   "reason": "The table now has separate rows for how the angels knew (epistemic) and whether their question was an objection (rhetorical and theological), with prose explaining the difference; al-Qurtubi's own derivation of the duty (P) is coded separately from the agreement he reports with al-Asamm's exception (R); the q2 match was updated.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-014",
+   "severity": "medium",
+   "location": "1.3 pp. 41–43, al-Razi question list",
+   "summary": "The lesson tells learners that the language-origin question has four empty cells and that Razi's questions include particular answers, but describes the contents as expectations, not checked records. It also treats Razi'",
+   "decision": "fixed",
+   "reason": "The al-Razi row now describes the question as the origin of language (divine institution, tawqif, versus human convention, istilah), not individual acquisition, as readers describe it and to confirm on his page; the 'four none cells' claim now requires reading the other four commentators first. q3 item and card changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-015",
+   "severity": "medium",
+   "location": "1.4 pp. 52–54, worked example and q6 model",
+   "summary": "The model says C treats the question at 'greater length', although the table records only number of views, not length. This contradicts 1.1's explicit warning that a table cannot show length.",
+   "decision": "fixed",
+   "reason": "The q6 model now says C records three views rather than two and adds a rejection; 'greater length' was removed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-016",
+   "severity": "medium",
+   "location": "2.1 pp. 57, 61, Asas al-balagha",
+   "summary": "It is described and tested as a dictionary arranged by meaning. It is an alphabetically root-arranged lexicon which distinguishes literal and figurative usages, not a thematic thesaurus.",
+   "decision": "fixed",
+   "reason": "Asas al-balagha is now described as arranged alphabetically by root with literal uses set before figurative ones (verified by web search of descriptions of the work, including its Shamela listing); the q2 key was corrected.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-017",
+   "severity": "medium",
+   "location": "2.1 pp. 57–63, 2.3 pp. 72–79",
+   "summary": "The Kashshaf is given only an abbreviated title as its 'full title', and the example says Baydawi leaves out its Mu'tazili positions in general. The latter overstates the extent of doctrinal rewriting and ignores positio",
+   "decision": "fixed",
+   "reason": "The Kashshaf title is marked as the usual abbreviated form, with the full title to be taken from the edition; al-Baydawi's use of the Kashshaf is described as selective (some Mu'tazili positions recast or omitted, others retained or disputed) in 2.1 and 2.3.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-018",
+   "severity": "medium",
+   "location": "2.1 p. 58, illustration of 'those who believe'",
+   "summary": "The phrase is identified as a definite plural although no actual Arabic construction is provided; a relative expression and a definite plural noun have different grammatical analyses. It is also introduced as wording of",
+   "decision": "fixed",
+   "reason": "The 'those who believe' illustration was replaced with an invented non-scriptural Arabic sentence (al-tullabu yanjahuna), explicitly composed for the course, with a note on how a relative expression would differ.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-019",
+   "severity": "high",
+   "location": "2.2 p. 65, What the two verses say; p. 66–69 exercises",
+   "summary": "The prose closely renders 2:6 and 2:7 clause by clause, including warning, nonbelief, hearts, hearing, sight and punishment. This is not reference-only.",
+   "decision": "fixed",
+   "reason": "The clause-by-clause description of 2:6-7 was replaced with references and topic labels (warning, khatm, ghishawa, grammatical subject); the passage note and 'What it shows' were neutralised.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-020",
+   "severity": "medium",
+   "location": "2.2 pp. 66–70, rhetorical reading",
+   "summary": "The account lists majaz and tamthil but omits the explicit alternative of isti'ara (metaphor), a central part of the Kashshaf discussion, and the different explanations of divine attribution are left as possible things t",
+   "decision": "fixed",
+   "reason": "The Kashshaf on 2:7 was read in a free digital copy (quran-tafsir.net): the lesson now records his statement that the sealing is majaz, his two analyses (isti'ara and tamthil) and his five distinct answers on the ascription to God, listed separately without an invented preference; c2, worked step 5, q6 model and summary changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-021",
+   "severity": "high",
+   "location": "2.3 pp. 73–78, Intisaf's objection and q6",
+   "summary": "The specific Ash'ari account that justice is not measured by an outside standard is repeatedly called 'the Sunni view'. This obscures the Maturidi account of rationally knowable moral qualities and intra-Sunni distinctio",
+   "decision": "fixed",
+   "reason": "Ibn al-Munayyir's argument is now attributed to him and the Ash'ari account, not to 'the Sunni view'; the lesson notes that the Maturidi tradition frames moral knowledge and divine justice differently. Worked example, q3 pair, q6 rubric and model changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-022",
+   "severity": "medium",
+   "location": "2.4 pp. 81–86, removal test and c1/q2",
+   "summary": "A binary scheme classifies a remark as purely rhetorical merely because no doctrinal premise is stated, despite acknowledging unstated dependence. 2:6 and 1:5 are described as concerning no disputed matter; both can be r",
+   "decision": "fixed",
+   "reason": "The test now has three named outcomes over four combinations, with 'no doctrinal dependence demonstrated in this extract' replacing 'rhetorical only'; the verse question is put to the argument of the remark, not the verse's subject; q2 now has four pairs and its explanation matches; c1, q5, q6, worked example, summary and cards changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-023",
+   "severity": "high",
+   "location": "2.4 p. 82, A second joined case",
+   "summary": "The first sentence closely renders 75:22–23 in English, followed by a literal gloss of the fronted phrase. The subject can be described without restating the verse.",
+   "decision": "fixed",
+   "reason": "The 75:22-23 rendering was removed; the case is now described grammatically (ila plus a noun before the participle of n-z-r) with al-Zamakhshari's verified reading (ikhtisas; participle as expectation and hope) and a pointer to lesson 6.3.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-024",
+   "severity": "medium",
+   "location": "3.1 pp. 88–96; 1.3, 12.4",
+   "summary": "Al-Razi's organization is portrayed as a universal fixed count/question/aspect/preference pattern. Many passages do not begin with counts or end in a preference. The course itself correctly says 'often' in some places bu",
+   "decision": "fixed",
+   "reason": "partial: 3.1 now calls the count-question-aspect-preference pattern recurrent, not universal, and tells the learner to navigate by verse, edition heading or distinctive phrase where it is absent; pre1 explanation, q6 model and card changed. No verified example page without numbered questions was supplied.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-025",
+   "severity": "high",
+   "location": "3.2 pp. 98–104, opening, parallel verse, review cards",
+   "summary": "The text closely renders 21:22 (including the closing glorification) and 23:91 in English, repeating portions in review cards. Calling them descriptions does not change the rule.",
+   "decision": "fixed",
+   "reason": "The 21:22 and 23:91 renderings were removed from the opening, passage notes, q1, q5 and the review cards; both verses are cited by number with topic labels only.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-026",
+   "severity": "high",
+   "location": "3.2 pp. 98–104, His questions and model answer",
+   "summary": "The lesson's 'three kinds' of questions are presented as the author's structure, whereas the accessible Arabic text explicitly gives two numbered questions: grammatical treatment of the particle, then the theologians' ar",
+   "decision": "fixed",
+   "reason": "Al-Razi on 21:22 was read in a free digital copy (quran-tafsir.net/alrazy/sura21-aya22): the lesson now gives his two questions (grammar of illa taken as ghayr, exception rejected; burhan al-tamanu' with two objections and replies, one reply to the second named strongest) and his further questions on the closing phrase; whether he cross-refers to 23:91 is marked unchecked. Worked steps, q7 model, summary and cards changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-027",
+   "severity": "medium",
+   "location": "3.2 pp. 99–103, Case B and c1",
+   "summary": "The example claims the cases cover every possibility but the same-will branch omits joint partial causation and both wills not being realized; the argument also assumes independent complete efficacy and possible disagree",
+   "decision": "fixed",
+   "reason": "The school form is labelled as a kalam form, not al-Razi's wording and not a proof in the course's voice, and its four assumptions are set out for the learner to locate on the page, with no ruling on them.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-028",
+   "severity": "medium",
+   "location": "3.2 p. 97, opening",
+   "summary": "Saying that no commentary of reports can reason openly with objections is contradicted by the course's own description of al-Tabari's reasoning and preferences.",
+   "decision": "fixed",
+   "reason": "'What no commentary of reports can do' replaced: report-based commentaries also reason, in choices and preferences, but seldom lay out a proof in this form.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-029",
+   "severity": "high",
+   "location": "3.3 p. 105, [setia] bibliography",
+   "summary": "Adi Setia's article is dated Islam and Science 5 (2007). The journal's own record dates it to volume 2, issue 2, December 2004, pp. 161–180.",
+   "decision": "fixed",
+   "reason": "Bibliography corrected to Adi Setia, Islam and Science (Islamic Sciences) 2, no. 2 (December 2004): 161-180, DOI 10.66207/jis.v2i2.46, verified on the journal's own article page (jis.cis-ca.org/jis/article/view/46).",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-030",
+   "severity": "medium",
+   "location": "3.3 pp. 106–107, cosmology",
+   "summary": "The fixed-star sphere is said to be the outermost sphere of the model, without distinguishing Ptolemaic stellar spheres from additional outer spheres in medieval Aristotelian/Islamic cosmology. It is presented as a unive",
+   "decision": "fixed",
+   "reason": "The cosmology is now named as the historical geocentric model joining Ptolemaic astronomy and Aristotelian natural philosophy, with the further starless outer sphere of many medieval schemes and a statement that modern astronomy abandoned it; the c1 match and q2 item changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-031",
+   "severity": "medium",
+   "location": "3.3 pp. 107–112, criticism and defence",
+   "summary": "Unspecified 'later scholars' and 'defenders' are given several arguments and learners are graded on those arguments, but their names and locations are absent. The model response repeats this rather than identifying a hol",
+   "decision": "fixed",
+   "reason": "Unnamed critics and defenders are now either attributed to a named author and work (Ibn Taymiyya's Muqaddima, al-Dhahabi, Jaffer) or labelled as illustrative possible objections or replies composed for the course; the q7 rubric and model now require a named holder or the illustrative label.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-032",
+   "severity": "medium",
+   "location": "3.4 pp. 113–120, tracing saying",
+   "summary": "The objective is to trace who reports the saying about Razi; the lesson instead offers an uncertain attribution to Abu Hayyan or Ibn Taymiyya and no checked classical witness. The answer remains unverifiable as written.",
+   "decision": "fixed",
+   "reason": "partial: no classical witness could be verified (web search found only modern articles reporting conflicting attributions to Abu Hayyan, an unnamed speaker, or Ibn Taymiyya). The lesson now says the course has verified no witness and knows no first attestation, and teaches the learner to separate first attestation, later quotation and anonymous report, with no claim of priority.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-033",
+   "severity": "high",
+   "location": "4.1 pp. 121–128, Read the source; 4.2–4.4; 11.1, 12.4",
+   "summary": "The ablution verse (5:6) is rendered in sequential English descriptions of acts, body parts, limits, purification and exceptions; 11.1's source section explicitly renders the body parts and limits. The descriptions go be",
+   "decision": "fixed",
+   "reason": "5:6 descriptions of the acts and limits were replaced with references and the points discussed (in 4.1 to 4.4 and 11.1 earlier), and the 12.4 passage note and 'What it shows' now cite the verse by number and list only the disputed words.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-034",
+   "severity": "medium",
+   "location": "4.2 pp. 129–137, readers and note",
+   "summary": "The lesson calls canonical readers the transmitters without distinguishing eponymous readers from their named rawis. It lists only seven-reading representatives, including one of Asim's transmitters, although it cites Ib",
+   "decision": "fixed",
+   "reason": "partial: readers distinguished from their transmitters (rawis) and the representative list qualified; the full ten-reader distribution (including Shu'ba) could not be verified and was softened rather than stated.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-035",
+   "severity": "high",
+   "location": "4.2 pp. 133–137, al-Tabari",
+   "summary": "The lesson gives incompatible later descriptions of al-Tabari's conclusion (choice versus washing with rubbing) but never shows what he actually concludes. This is a contested legal attribution with a primary source avai",
+   "decision": "fixed",
+   "reason": "partial: the incompatible later descriptions of al-Tabari's conclusion on the feet are now presented as reports to check against his page; his own conclusion was not verified and is not stated.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-036",
+   "severity": "low",
+   "location": "4.2 p. 129 and Read the source",
+   "summary": "Muslim 242, Abu Hurayra, is broadly correct, but the precise version matching the short quotation is 242c in the numbering used by Sunnah.com. The museum passage ID uses another scheme.",
+   "decision": "fixed",
+   "reason": "Low, fixed as far as can be verified: the citation stays Sahih Muslim no. 242, from Abu Hurayra, which the reviewer accepts as broadly correct; the sub-variant number 242c (another numbering scheme) could not be verified, as sunnah.com refused access, so it was not added. The museum passage numbering is noted under data_side_issues.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-037",
+   "severity": "medium",
+   "location": "4.3 pp. 139–146; 4.4, Hanafi head example",
+   "summary": "The head-wiping chain says 'about a quarter', whereas a minimum threshold is not an approximation; it also compresses the forelock-and-turban report and the derivation from it into a bare claim. The school-specific minim",
+   "decision": "fixed",
+   "reason": "Head-wiping now gives the Hanafi quarter as a minimum in the relied-upon position (not 'about a quarter'), with al-Mughira's report in Sahih Muslim (forelock and turban) and the derivation from it set out step by step; positions checked against the dorar mawsu'a.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-038",
+   "severity": "medium",
+   "location": "4.3 pp. 138–146, order of acts",
+   "summary": "The lesson says the Hanafi and Maliki position must rest on practice alone if the conjunction carries order. This is a false dichotomy: the legal disagreement may depend on other linguistic, legal-theoretical and transmi",
+   "decision": "fixed",
+   "reason": "The false dichotomy was removed: the Hanafi and Maliki position on order is shown resting on the reading of the waw together with other legal-theoretical and transmitted grounds, not on practice alone.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-039",
+   "severity": "high",
+   "location": "5.1 pp. 155–164; 12.3 pp. 424–431",
+   "summary": "Statements reconstruct 2:228's opening clause, including the number and the parties, rather than using the verse reference alone. The legal dispute can be taught without a direct rendering.",
+   "decision": "fixed",
+   "reason": "5.1 verse descriptions replaced with references; scope stated (revocable divorce, consummated, menstruating women); al-Tabari's counting conclusion verified on quran.ksu.edu.sa (the third qar' is the third purity); etymology attributed and marked disputed; 12.3 worked example adjusted.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-040",
+   "severity": "medium",
+   "location": "5.1 pp. 159–164, hadith evidence",
+   "summary": "The account of Ibn Umar's divorce leaves out the intervening further menstrual cycle and purity in the longer Bukhari 5251 version. Other versions have shorter sequences, so the summary needs an explicit version. The irr",
+   "decision": "fixed",
+   "reason": "partial: hadith evidence is attributed and the Ibn 'Umar versions are said to differ; the assessment of the reports names no critic because none was verified, and no grading is given in the course's voice.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-041",
+   "severity": "high",
+   "location": "5.2 pp. 165–173, The evidence each side cites",
+   "summary": "The lesson says the touching side answers that the kissing report is weak in its chain, but names no grading scholar. This is a grading attributed only to an anonymous legal side, contrary to the stated rule, even though",
+   "decision": "fixed",
+   "reason": "The kissing report is now Tirmidhi 86 (checked in a local dataset), with its criticism attributed via al-Tirmidhi to al-Bukhari (Habib ibn Abi Thabit did not hear from 'Urwa) and Yahya al-Qattan; a tirmidhi source was added; the 4:43 rendering was replaced.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-042",
+   "severity": "medium",
+   "location": "5.2 pp. 165–173, school table",
+   "summary": "The Maliki/Hanbali 'middle' account of touching with desire is compressed without differentiating the intent or occurrence of pleasure, contact conditions, and school-specific variants. Legal schools are not simply lexic",
+   "decision": "fixed",
+   "reason": "The school table now carries a caveat that the middle position (touching with desire) is compressed and must be checked in each school's manuals; c1 pair and explain changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-043",
+   "severity": "medium",
+   "location": "5.3 pp. 174–182, homonym rule",
+   "summary": "The course presents many Shafi'i and Hanafi writers' positions on using both senses as school tendencies, not as precisely cited individual positions; students are tested on these broad labels and may miss the distinctio",
+   "decision": "fixed",
+   "reason": "5.3 no longer names an author per position without a source, distinguishes the three questions (simultaneous use, generality, several possible interpretations), and splits the markers into majaz, isti'ara and kinaya.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-044",
+   "severity": "medium",
+   "location": "5.4 pp. 183–191, Two later commentators",
+   "summary": "The lesson promises to compare Razi and Ibn Ashur on the actual disputes, but presents prompts on what one might find and a generic composed preference. The exact views and evidence of the two commentators are not establ",
+   "decision": "fixed",
+   "reason": "partial: an honesty paragraph says the two later commentators' pages were not checked line by line; al-Tabari's verified conclusion is used as the baseline column.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-045",
+   "severity": "medium",
+   "location": "6.1 pp. 192–200, definitions; 6.2–6.4",
+   "summary": "The three approaches (tafwid, ta'wil, ithbat) are treated as mutually exclusive categories with a particular action assigned to each. Ithbat and tafwid of modality coexist; Ash'ari and Maturidi authors affirm attributes",
+   "decision": "fixed",
+   "reason": "6.1 verses described by topic only; definitions of ithbat, tafwid and ta'wil set out with a caution that tradition and method are two axes; 42:11 discussed 'as commentators read it'; note, q4, rubric, model and card changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-046",
+   "severity": "high",
+   "location": "6.1 pp. 193–200; 6.3 pp. 210–218",
+   "summary": "The course describes the halves of 42:11 in close English rendering and opens 6.3 by rendering 75:22–23, including the description of faces and the direction of looking. This duplicates the prohibited wording in 2.4.",
+   "decision": "fixed",
+   "reason": "Verse renderings in 6.1 and 6.3 replaced with references and topics; the government and order of the 75:23 phrase explained grammatically.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-047",
+   "severity": "medium",
+   "location": "6.2 pp. 201–209, Malik's saying",
+   "summary": "Several formulations and attribution to Umm Salama are grouped into the famous four clauses without specifying which witness has which wording or named critics' assessments. The statement that all versions express the sa",
+   "decision": "fixed",
+   "reason": "partial: the Malik versions are separated (the Rabi'a and Umm Salama ascriptions) and none is graded; their exact wording and sources were not verified and are marked to check.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-048",
+   "severity": "medium",
+   "location": "6.2 pp. 201–209, five commentaries",
+   "summary": "The title promises the actual treatment in five works, but the descriptions often say what to expect and ask learners to find whether it is there. Tabari's cross-reference to 2:29 is useful but the exact entry for 20:5 a",
+   "decision": "fixed",
+   "reason": "partial: the al-Tabari and Ibn Kathir 20:5 content was verified on quran.ksu.edu.sa and written in; the other three commentaries are marked as points to confirm.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-049",
+   "severity": "medium",
+   "location": "6.3 pp. 210–218, common ground",
+   "summary": "The Ash'ari proof that existence is the ground for possible visibility is compressed into 'what exists may be seen'; the lesson treats it as a common Sunni reply in parts and fails to distinguish Ash'ari rational demonst",
+   "decision": "fixed",
+   "reason": "The common-ground section now distinguishes what the Sunni traditions share from where they differ, and labels al-Razi's existence argument as his, possibility only, with the Athari and Maturidi distinction.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-050",
+   "severity": "medium",
+   "location": "6.4 pp. 219–227, neutrality exercise",
+   "summary": "The answer key may classify terms as intrinsically partisan, rather than differentiating an attributed historical polemic from the museum adopting it. A Sunni main frame can be explicit without adjudicating internal Sunn",
+   "decision": "fixed",
+   "reason": "Labels quoted from a named author are allowed as reports; the Sunni frame is explicit and the Mu'tazili position labelled non-Sunni; q4 pair and explain changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-051",
+   "severity": "medium",
+   "location": "7.1 pp. 228–236, doctrinal map",
+   "summary": "The Ash'ari/Maturidi contrast reduces kasb to Ash'ari and ikhtiyar to Maturidi, although the lesson later acknowledges Maturidis use kasb too. The explanation of the timing of human power compresses distinctions between",
+   "decision": "fixed",
+   "reason": "7.1's doctrinal map revised: verses as topics, kasb and ikhtiyar shown in both Ash'ari and Maturidi usage, the timing of the created power stated, Ibn Taymiyya named for the two wills; table row labels clarified.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-052",
+   "severity": "high",
+   "location": "7.1–7.4 pp. 228–263; 12.2, pp. 415–423",
+   "summary": "The chart and prose restate 14:4, 76:30, 18:29, 37:95–96 and 2:6–7 in clause-level English, including both parsings of 37:96 as complete English clauses. In 7.2 the 'What it shows' block reproduces the two statements of",
+   "decision": "fixed",
+   "reason": "Across 7.1 to 7.4 the link from school to verse is now a hypothesis to test on the page, not a prediction; verse descriptions are topics; 12.2 and the 12.4 recap now say grammar underdetermines 37:96 and neither parsing is sectarian in itself.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-053",
+   "severity": "medium",
+   "location": "7.2 pp. 237–245, al-Zamakhshari and al-Razi",
+   "summary": "Describing 18:29 as favourable to Mu'tazili doctrine and 76:30 as favourable to Ash'ari doctrine can imply selective allegiance. Both commentators address the contexts and imperative of threat; the lesson sometimes treat",
+   "decision": "fixed",
+   "reason": "The al-Zamakhshari and al-Razi comparison in 7.2 now treats 'favourable verses' as a hypothesis throughout, with passage notes and exercises changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-054",
+   "severity": "medium",
+   "location": "7.3 pp. 246–254, al-Maturidi on sealing",
+   "summary": "The lesson promises an actual passage but lists candidate senses that may not appear in his text and asks learners to determine which do. The model provides a constructed preference rather than verifying the actual argum",
+   "decision": "fixed",
+   "reason": "Al-Maturidi's Ta'wilat on 2:7 was read in a free digital copy (quran-tafsir.net/maturidy/sura2-aya7) and the lesson now gives its actual content: al-Hasan's view reported and judged, the Mu'tazili 'mark' reported and not adopted, his own two senses unranked, and the ground of abandoned reflection.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-055",
+   "severity": "high",
+   "location": "7.4 pp. 255–263; 12.2, relative and verbal parsing",
+   "summary": "The binary says verbal ma is 'the Sunni reading' and relative ma 'the Mu'tazili reading', even though Sunni commentators also accept the relative construction (including the transmission-oriented treatment of the objects",
+   "decision": "fixed",
+   "reason": "Ibn Kathir on 37:96 verified on quran.ksu.edu.sa: he admits both parsings and calls the first more apparent; the lesson now separates syntax from doctrinal inference and says the referent of the relative is inferred from 37:95.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-056",
+   "severity": "high",
+   "location": "8.1 pp. 264–272, What the verse sets out",
+   "summary": "A lengthy close English rendering of 3:7 follows its sequence, including the two types of verse, those who pursue ambiguity, and the declaration of belief. This is prohibited.",
+   "decision": "fixed",
+   "reason": "The 3:7 outline was replaced with terms and topics; the verse is cited by number only.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-057",
+   "severity": "medium",
+   "location": "8.1 pp. 264–272, pause positions",
+   "summary": "Attributions of the pause to Companions and Successors need distinct chains or primary locators, especially Ibn Abbas, from whom differing reports are transmitted. A report about following ambiguous verses does not estab",
+   "decision": "fixed",
+   "reason": "partial: the pause positions now note that the reports from Ibn 'Abbas are on both sides and name the holders the lesson can support; the site-English claim was removed; precise report locations were not added.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-058",
+   "severity": "medium",
+   "location": "8.2 pp. 273–281, three senses",
+   "summary": "12:6 is glossed as 'events' and then treated as simply 'explanation'; the phrase is connected with the interpretation/fulfilment of dreams in context. 'Commentators of every school' agree on 7:53 is a sweeping unsubstant",
+   "decision": "fixed",
+   "reason": "partial: the Qur'anic uses of ta'wil are given as attributed category assignments, 12:6 connected with dreams by commentators, and the c1 sentences replaced with non-Qur'anic ones; critics of the knowable-meaning view must be named by the learner, as no named critic was verified.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-059",
+   "severity": "medium",
+   "location": "8.3 pp. 282–290, al-Suyuti's list",
+   "summary": "The list of fifteen sciences is regrouped and expanded, including stories and Qur'an-by-Qur'an as though each were a separate item in al-Suyuti's enumerated list. His actual list names knowledge of divine principles, usu",
+   "decision": "fixed",
+   "reason": "Al-Suyuti's fifteen sciences are now listed (checked through a Shamela text snippet via web search), with the course's grouping labelled as its own; no volume or page given, and a reviewer reference's 'vol. 4 pp. 185-188' was not used because it could not be verified.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-060",
+   "severity": "medium",
+   "location": "8.3 pp. 282–290, evaluating interpretation",
+   "summary": "The exercise asks learners to test a sample interpretation for meeting conditions but has a risk of treating an invented checklist as an authorization to interpret or grade a view. The course says the bestowal criterion",
+   "decision": "fixed",
+   "reason": "The worked example now checks documentary support for a sample (lexicon, a pairing in the sura, al-Tabari) instead of producing an interpretation, and a step marks conditions such as bestowed knowledge as untestable.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-061",
+   "severity": "medium",
+   "location": "8.4 pp. 291–299, three-class rule",
+   "summary": "The three classes are attributed to Ibn Taymiyya appropriately, but the third class's permission is simplified. The second Bukhari report used to support the rule is not as precisely identified as 3461, and the lesson's",
+   "decision": "fixed",
+   "reason": "Bukhari 4485 (Abu Hurayra, on not affirming or denying the People of the Book) cited at 2:136, verified by web search of hadith sites; the third-class limitation and the marfu'/mawquf/earlier-scripture distinction were added.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-062",
+   "severity": "medium",
+   "location": "9.1 pp. 300–308, historical reception",
+   "summary": "The early al-Naysaburi and Ibn al-Arabi statements and the caution of Ibn Abd al-Salam are presented via later writers, but a learner cannot easily find the exact witnesses or separate historical testimony from later int",
+   "decision": "fixed",
+   "reason": "partial: late-report caveats added to the historical reception in 9.1; the intermediary through whom al-Zarkashi reports al-Naysaburi was not verified and is marked as such.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-063",
+   "severity": "high",
+   "location": "9.2 pp. 309–317; 9.3 pp. 318–325; 9.4 pp. 326–333, outlines and What it shows",
+   "summary": "The text retells 107:1–7, 108:1–3 and 93:1–11 in order, in clauses closely corresponding to the verse sequence. The retellings in 'What it shows' and structural outlines are functional renderings, even though not word-fo",
+   "decision": "fixed",
+   "reason": "Outlines and 'What it shows' in 9.2 to 9.4 now describe formal features and documented commentator claims only; course-voice themes and reasons were removed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-064",
+   "severity": "high",
+   "location": "9.2 pp. 309–317, Reading a short sura",
+   "summary": "The lesson is titled 'al-Biqa'i at work' but uses an invented structural reading and hypothetical questions rather than a documented passage from Nazm al-durar. A learner can complete the exercises without reading any Bi",
+   "decision": "fixed",
+   "reason": "Al-Biqa'i on 107 was read in a free digital copy (quran-tafsir.net/beqaay/sura107-aya1): the lesson now gives his link to 106 and the role of belief in recompense, without the word 'maqsud' and with nothing on 108; worked example and q5 to q6 rewritten.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-065",
+   "severity": "medium",
+   "location": "9.3 pp. 318–325, shortest sura",
+   "summary": "Sura 108 is called 'the shortest' without specifying criterion: several suras have three verses, whereas 108 is conventionally the shortest by words/length.",
+   "decision": "fixed",
+   "reason": "Ibn 'Ashur on 108 verified (quran-tafsir.net/ashour/sura108-aya1): shortest by words and letters, equal in verses to al-'Asr and al-Nasr; his four aims replace a composed theme.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-066",
+   "severity": "medium",
+   "location": "9.4 pp. 326–333, structural outline",
+   "summary": "The learner is asked to construct a new outline and justify it from the Qur'an, then assess two commentators; the course's own sample may be mistaken for an interpretation of divine intention. No actual parallel excerpts",
+   "decision": "fixed",
+   "reason": "The 9.4 structural outline is marked as formal text analysis, the readings note added, and the worked example rewritten with al-Durr al-masun as a place to confirm.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-067",
+   "severity": "high",
+   "location": "10.1 pp. 334–342, ten prefaces",
+   "summary": "The fourth preface is wrongly described as 'what a commentator needs to know' and the purpose of the Qur'an is left for learners to locate. It is expressly the aim of the commentator and includes the purposes of revelati",
+   "decision": "fixed",
+   "reason": "10.1 corrected from Ibn 'Ashur's prefaces, verified on islamweb: the fourth preface is the aim of the commentator, including the purposes of revelation; the eighth and ninth described from the text.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-068",
+   "severity": "high",
+   "location": "10.1 pp. 334–342; 10.2 pp. 343–351; 10.3 pp. 352–360; 10.4 pp. 361–369",
+   "summary": "38:29, 2:256 and 16:89 are rendered in English in source notes and 'What it shows'; 2:256 is also divided into translated clauses and repeated in the rhetoric lesson. The 16:89 passage is particularly close to a standard",
+   "decision": "fixed",
+   "reason": "Renderings of 38:29, 2:256 and 16:89 removed from source notes, 'What it shows' and the rhetoric lesson; verses cited by number with topics.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-069",
+   "severity": "medium",
+   "location": "10.2 pp. 343–351, Tabari's preference and comparison",
+   "summary": "The scope of Tabari's preference concerning noncompulsion is a legal and historical distinction, not merely an unqualified statement against coercion; the lesson compares him with Ibn Ashur in broad terms and asks the le",
+   "decision": "fixed",
+   "reason": "Al-Tabari's preference on 2:256 is now presented with its legal and historical scope, and the comparison with Ibn 'Ashur narrowed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-070",
+   "severity": "medium",
+   "location": "10.3 pp. 352–360, rhetorical practice",
+   "summary": "The exercise asks for three observations and what Ibn Ashur takes from Kashshaf or rejects, yet sample observations are constructed without a source-aligned side-by-side extract. Formal word-order effects alone cannot es",
+   "decision": "fixed",
+   "reason": "partial: the sample observations are labelled as hypotheses needing a side-by-side extract; word order alone is said not to establish borrowing or rejection; no verified extract was added.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-071",
+   "severity": "medium",
+   "location": "10.4 pp. 361–369, Manar commentary",
+   "summary": "The two authors' roles and methodology are discussed together, potentially obscuring the transition from Abduh's lectures to Rida's independent continuation and differences between them. The lesson uses Pink as a broad a",
+   "decision": "fixed",
+   "reason": "partial: the transition from 'Abduh's lectures to Rida's continuation is distinguished; the use of Pink was narrowed to what her book is cited for; details not verified were softened.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-072",
+   "severity": "medium",
+   "location": "11.1 pp. 370–378, author and headings",
+   "summary": "Al-Tabrisi's death year is given 548/1154 in the specification and about 548/1153 in the lesson. This may reflect calendar conversion rather than substantive contradiction. His section order is presented as fixed and the",
+   "decision": "fixed",
+   "reason": "Death date harmonised as 548/1153 or 1154 in course.yaml and the lesson; the order of headings is now the usual order readers describe, not fixed, and the 11.1 objective was revised.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-073",
+   "severity": "medium",
+   "location": "11.1 pp. 370–378, sources and example",
+   "summary": "The account of Twelver interpretation identifies the Imams' reports but the actual legal comparison of al-Tabrisi and Qurtubi on 5:6 is summarized with no precise primary source locations. A school-level account is not a",
+   "decision": "fixed",
+   "reason": "partial: the 5:6 comparison of al-Tabrisi and al-Qurtubi is labelled school-level and to be confirmed at exact locations; no primary locations were added.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-074",
+   "severity": "medium",
+   "location": "11.2 pp. 379–387, method",
+   "summary": "The account says a Sunni transmitted commentary typically places reports first and Qur'an verses after, contradicting the Sunni methodological priority of Qur'an-by-Qur'an described in this same lesson. Presentation orde",
+   "decision": "fixed",
+   "reason": "The order of presentation in a report-based commentary is now separated from the methodological priority of Qur'an by Qur'an.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-075",
+   "severity": "high",
+   "location": "11.2 pp. 382–383, worked example steps 3–6",
+   "summary": "The course constructs an independent argument about whether the Qur'an needs an outside key and tells the learner to draw conclusions and test a hypothetical report against them. Even labelled as a reader's reading, it r",
+   "decision": "fixed",
+   "reason": "The course-constructed argument about an outside key was removed; the worked example now records al-Tabataba'i's stated principle and the learner's task is descriptive.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-076",
+   "severity": "high",
+   "location": "11.3 pp. 388–396, fourfold scheme; 12.4 review",
+   "summary": "The fourfold division of expression, allusion, subtleties and realities is ascribed to al-Qushayri's preface. A well-known textual witness is al-Sulami's Haqa'iq al-tafsir reporting it from Ja'far al-Sadiq (whose attribu",
+   "decision": "fixed",
+   "reason": "partial: the fourfold saying is now of uncertain attribution and not cited as al-Qushayri's until found in his preface; al-Sulami's report from Ja'far al-Sadiq was not verified and is not stated as fact.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-077",
+   "severity": "high",
+   "location": "11.3 pp. 390–396, conditions",
+   "summary": "The four conditions attributed to 'scholars such as al-Shatibi' are a later composite. Al-Shatibi's discussion in al-Muwafaqat gives two explicit conditions: conformity with established Arabic usage and support from anot",
+   "decision": "fixed",
+   "reason": "partial: al-Shatibi is credited with two required conditions (Arabic usage; a supporting witness), checked through a quranpedia search summary; the longer list is labelled a later composite.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-078",
+   "severity": "high",
+   "location": "11.3 pp. 390–396, allusion exercises and worked example p. 392",
+   "summary": "The invented allusion about inward cleansing is declared to meet the conditions, and an invented sentence about 4:82 says reflection is a duty, even though the course says no ruling is being derived. The claim about duty",
+   "decision": "fixed",
+   "reason": "The invented allusion is no longer declared to pass, and the sentence making reflection a duty in the course's voice was removed with the 4:82 rendering.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-079",
+   "severity": "medium",
+   "location": "11.3 pp. 388–396, classification",
+   "summary": "Variant reading and case-ending analysis are labelled 'lexical' in the binary exercise, despite the course distinguishing grammatical, variant-reading and lexical categories. The reading objective does not have an actual",
+   "decision": "fixed",
+   "reason": "Variant reading and case-ending analysis are no longer labelled lexical; the categories match the course's own.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-080",
+   "severity": "high",
+   "location": "11.4 pp. 397–405, 18:83–86 source",
+   "summary": "The passage is sequentially retold in English (question, power, journey, setting of the sun and address). This is a close rendering rather than only a reference.",
+   "decision": "fixed",
+   "reason": "The retelling of 18:83-86 was replaced with a reference and topic labels.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-081",
+   "severity": "medium",
+   "location": "11.4 pp. 397–405, academic approach",
+   "summary": "The contrast risks suggesting the modern university has a single method or set of assumptions, whereas the text later acknowledges overlap with confessional scholarship. Saleh's genealogical account is presented as if ge",
+   "decision": "fixed",
+   "reason": "The academic approach is described as several methods overlapping with confessional scholarship, and Saleh's genealogy is presented as one account.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-082",
+   "severity": "high",
+   "location": "12.1 pp. 406–414, 24:35 source",
+   "summary": "The source paragraph reconstructs the light verse in English, enumerating the imagery and closing statements. It even calls the verse one sentence, a questionable grammatical simplification of multiple clauses.",
+   "decision": "fixed",
+   "reason": "The reconstruction of 24:35 was removed with the 'one sentence' claim; the verse is cited by number.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-083",
+   "severity": "medium",
+   "location": "12.1–12.3 pp. 406–431, authentic task",
+   "summary": "The five-source 2,500–3,000-word assignment requires access to five complete Arabic commentaries, with volume/page for every cell, but the PDF supplies no full worked dossier with real citations or ready access to all ed",
+   "decision": "fixed",
+   "reason": "partial: the authentic task now acknowledges access needs and points to free digital copies; no full worked dossier with real citations was added.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-084",
+   "severity": "medium",
+   "location": "12.2 pp. 415–423, grounds of divergence",
+   "summary": "The course states that different parsings arise because each author reads in light of a doctrinal premise, even when the argument only shows correlation. The opening example risks treating a causal claim about an author'",
+   "decision": "fixed",
+   "reason": "The 12.2 text no longer treats a correlation between parsing and school as a causal claim about motive.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-085",
+   "severity": "medium",
+   "location": "12.3 pp. 424–431, audit",
+   "summary": "The sentence audit covers ranking, attribution and rulings but has no explicit category for verse-text leakage, unattributed hadith grades or new interpretation masquerading as learner inference, despite those being stri",
+   "decision": "fixed",
+   "reason": "The sentence audit in 12.3 now covers verse-text leakage, unattributed hadith grades and new interpretation presented as learner inference.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-086",
+   "severity": "medium",
+   "location": "12.4 pp. 432–440, cumulative review",
+   "summary": "The module says it returns to all modules, but the worked example uses three fabricated stylistic extracts and the fixed author-method matches can be solved by recognizing cues. It does not reliably test an actual unseen",
+   "decision": "fixed",
+   "reason": "partial: 12.4 now labels its extracts as composed, cue-based and easier than a real unseen page, maps its sections to the eight outcomes, says O3 and O8 are not tested by it, and states that the final instrument is not yet published; recaps corrected (head positions with Hanbali, al-Zamakhshari on 75:23, 37:96, module 11 wording, 5:6 note). No real unseen Arabic extracts were added.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-001",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4, Learn — What the saying could mean (pp. 114–116)",
+   "summary": "The lesson asserts that lexical, grammatical and connective explanations count as commentary “on any definition”, but immediately offers a narrower definition limited to transmitted explanation. The two statements contra",
+   "decision": "fixed",
+   "reason": "3.4 now says the literal criticism has counterexamples under a definition that admits lexical and grammatical explanation (as al-Suyuti's list does) and discusses the narrower historical definition separately, marked as a possible definition with no verified named proponent.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-002",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Learn — reconciliation of readings (pp. 132–134)",
+   "summary": "The tag [hallaq] follows the rule comparing two canonical readings to two verses, but the lesson has no [hallaq] entry in Sources listed for this lesson. A programmatic comparison of bracketed citation keys against sourc",
+   "decision": "fixed",
+   "reason": "partial: the stray [hallaq] tag was resolved against the lesson's sources; the comparative rule it supported is now worded so it does not need that work.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-003",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2, Learn — English analogy (pp. 130–131)",
+   "summary": "The cups/plates/sweeping analogy contrasts coordination of two nouns with coordination of two verbs. Neither creates the ambiguity of a noun that could be coordinated with either of two differently governed nouns. It the",
+   "decision": "fixed",
+   "reason": "The cups/plates analogy was replaced with one that reproduces the ambiguity of a noun that could be coordinated with either of two differently governed nouns.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-004",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3, Learn — amount of the head; Module 12, Lesson 12.4 legal recap",
+   "summary": "The amount-of-head table gives three schools but omits the Hanbali school altogether, while presenting these as the positions in the standard accounts. This leaves the learner with no Hanbali entry for the question, unli",
+   "decision": "fixed",
+   "reason": "The Hanbali position (whole head, the position its authors call sound) was added to 4.3's table, summary and cards, checked against the dorar mawsu'a, and to the 12.4 recap.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-005",
+   "severity": "medium",
+   "location": "Module 4, Lessons 4.3–4.4, conjunction and link classification; Module 12, Lesson 12.2, tracing divergence",
+   "summary": "A rule about the conjunction is classified as theoretical in 4.3 and 4.4, but parsing or reading particles is linguistic in the same lessons; 12.2 lists a rule of grammar under theoretical. This makes a single-label exer",
+   "decision": "fixed",
+   "reason": "The classification of the conjunction rule was harmonised as linguistic across 4.3, 4.4 and 12.2.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-006",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.1, Learn — What al-Tabari does with the word (pp. 159–161)",
+   "summary": "The lesson explicitly assigns al-Tabari a preference for menstruation. His actual discussion of 2:228 identifies the third counted period as the third purity and locates the end of the waiting at the onset of the followi",
+   "decision": "fixed",
+   "reason": "Al-Tabari's treatment of the word in 2:228 now follows his page as verified on quran.ksu.edu.sa (third qar' is the third purity; return right in revocable divorce).",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-007",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.1, Learn — The verse and its clauses (pp. 155–157)",
+   "summary": "The course speaks generally of divorced women and says the husband may resume the marriage during the waiting period, without limiting the example to revocable divorce. Al-Tabari explicitly limits his discussion of the r",
+   "decision": "fixed",
+   "reason": "The clause-by-clause description of 2:228 was replaced with a reference and the scope of the ruling discussed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-008",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.1, Learn — One word, two senses; c1 (pp. 156–158)",
+   "summary": "The lexicon explanation and c1 present derivation from gathering as settled, and describe blood as held in the womb during purity. Al-Qurtubi records competing derivations and explicitly endorses Ibn Abd al-Barr’s object",
+   "decision": "fixed",
+   "reason": "The 'one word, two senses' section now attributes the etymologies and marks them disputed; al-Qurtubi's derivations not verified were softened; c1 root pair and explain changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-009",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Learn — grammatical argument from the numeral; c2",
+   "summary": "The text says tuhr is masculine and hayd is not. It does not distinguish the verbal noun hayd from the feminine count noun hayda (a menstrual period). Moreover the gender of the counted word is determined by qur itself,",
+   "decision": "fixed",
+   "reason": "The numeral argument was rewritten (hayda versus tuhr, the gender of the counted noun) and c2 items changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-010",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, Learn — purpose of waiting, verse and hadith argument",
+   "summary": "The explanation of menstruation as showing that the womb is empty three times sounds like a medical claim. Bleeding is not a reliable pregnancy test, and classical legal reasoning should not be presented as medical physi",
+   "decision": "fixed",
+   "reason": "The purpose-of-waiting argument is labelled a jurists' rationale, with physiology marked historical, not medical.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-011",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.2, Learn — The verse and its setting (pp. 166–167)",
+   "summary": "A distinct verse-text breach not specifically listed in round 1: the opening prose reconstructs 4:43 in order, including intoxication, major impurity, the exception, washing, travel, illness, absence of water, the altern",
+   "decision": "fixed",
+   "reason": "The 4:43 setting description was replaced with a reference and topic labels.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-012",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, Learn — The two readings of the word; c1 and recap (pp. 166–169)",
+   "summary": "Both distinct readings are printed with the same romanization lamastum. The prose mentions a long vowel, but the forms themselves do not distinguish short a from long ā. The contrast is invisible to a learner using only",
+   "decision": "fixed",
+   "reason": "The two readings are given as lamastum and laamastum (Form I and Form III), and c1 and the cards changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-013",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, Learn — literal/figurative and evidence; Lesson 5.3, rule of default",
+   "summary": "5.2 says the established figurative usage requires no further indication, while 5.3 states a figurative use requires an indication and says the intercourse side either supplies it or treats that meaning as established. T",
+   "decision": "fixed",
+   "reason": "Literal and figurative now distinguish an established kinaya from a figurative use with an indication, in 5.2 and 5.3, with the evidence attributed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-014",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3, Learn — Where a commentator invokes a rule (pp. 177–179)",
+   "summary": "The marker table groups kinaya and istiara as sufficient markers of majaz. In standard rhetoric kinaya can allow the literal sense alongside the intended implication, while majaz conventionally requires an indication exc",
+   "decision": "fixed",
+   "reason": "5.3 now gives two alternative replies available to the intercourse side, attributed as replies, not a single answer.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-015",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, Learn — The five pages; Ibn Kathir and al-Tabari (pp. 203–205)",
+   "summary": "Ibn Kathir’s actual entry at 20:5 explicitly refers back to al-Araf and gives a concise methodological statement, not merely a possible brief cross-reference. Al-Tabari’s entry at 20:5 explicitly gives two glosses and th",
+   "decision": "fixed",
+   "reason": "Ibn Kathir and al-Tabari on 20:5 verified on quran.ksu.edu.sa (Ibn Kathir refers back to al-A'raf and states the method of the salaf; al-Tabari glosses and refers back to an earlier place); the 2:29 link marked as the reader's inference.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-016",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.3, Learn — al-Zamakhshari’s reading; c1, c2, worked example, q2, q3, q5, q6 and q7 (pp. 211–218)",
+   "summary": "The lesson repeatedly assigns to al-Zamakhshari the argument that ila is a noun meaning a favour rather than a preposition. His actual Kashshaf commentary on 75:23 treats the expression as a fronted complement and argues",
+   "decision": "fixed",
+   "reason": "Al-Zamakhshari on 75:23 verified on quran-tafsir.net: fronting gives ikhtisas and nazar is expectation and hope, with a line of poetry and an anecdote; the ila-noun analysis was removed from his column.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-017",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Learn — The verses and what they say (p. 211)",
+   "summary": "The participle is twice described as followed by the preposition, then the same paragraph correctly states that the prepositional phrase precedes the participle in the actual word order. For a lesson assessing fronting,",
+   "decision": "fixed",
+   "reason": "The verses section of 6.3 now describes topics only.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-018",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.3, Learn — The verses and what they say (p. 211)",
+   "summary": "In addition to 75:22–23 already reported in round 1, the lesson closely renders both 75:24 and 75:25 in the bullet on the contrast, including the facial expression and anticipation of calamity. These additional verse num",
+   "decision": "fixed",
+   "reason": "The 75:22-23 renderings in 6.3 were removed and replaced with references and the grammatical point.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-019",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, Read the source — What it shows (pp. 213–215)",
+   "summary": "The prose independently explains the comparison in the Jarir hadith as a comparison of clarity of seeing, not of God. This is an established explanation in Sunni commentary, but it is not explicitly assigned to any named",
+   "decision": "fixed",
+   "reason": "partial: 'What it shows' no longer attributes a reading of the Jarir report to al-Nawawi, since that could not be verified; the report is cited without a grade.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-020",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, Four positions; c1, Module 12, Lesson 12.4 theological recap",
+   "summary": "The Athari description says the tradition holds its view without a theory of how, yet it draws on the technical distinction between two senses of divine will. Athari scholars, notably Ibn Taymiyya, have extensive argumen",
+   "decision": "fixed",
+   "reason": "The four positions are stated in their holders' terms; the Athari position no longer says 'without theory', and c1 changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-021",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, Four positions — other traditions (pp. 229–231)",
+   "summary": "The sentence treating Twelver and Zaydi theologians collectively as standing with the Mu’tazila on origination of acts collapses historically diverse Zaydi and Imami traditions, including differing accounts of agency. It",
+   "decision": "fixed",
+   "reason": "partial: the Twelver and Zaydi positions are labelled and simplified without stating a doctrine (amr bayn al-amrayn could not be verified, so it is not stated).",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-022",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, Learn — ma and the previous verse; c2 (pp. 256–259)",
+   "summary": "The previous verse is said to name the carved idols directly; in fact the identity of the objects is inferred from context and the commentators’ explanation, not an explicit noun for idols in the clause. The exercise ass",
+   "decision": "fixed",
+   "reason": "The link of ma to the previous verse is now an inference by commentators from 37:95, and c2 changed.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-023",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, Learn — What Ibn Taymiyya does with the distinction (pp. 275–277)",
+   "summary": "The assertion that the meaning of such verses is understood by every Arabic speaker is much stronger than Ibn Taymiyya’s distinction between the knowable meaning and unknowable modality. It erases the need for linguistic",
+   "decision": "fixed",
+   "reason": "Ibn Taymiyya's distinction is now set out as knowable meaning versus unknowable modality, attributed to him.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-024",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.2, Learn — The word, and what the language lets it do (pp. 274–275)",
+   "summary": "Additional close renderings not enumerated in R1-056/058: the discussion gives partial English clause renderings of 12:6, 7:53 and 4:59/17:35, including wording presented in quotations as the best in outcome. Isolated te",
+   "decision": "fixed",
+   "reason": "The word's senses are attributed category assignments, with the Qur'anic uses cited by number and not rendered.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-025",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Learn, Read the source, worked example steps 1–4 and review (pp. 326–333)",
+   "summary": "The outline says 93:6–8 consist of three questions of one form. The interrogative construction occurs in 93:6, while 93:7–8 continue by coordination; they do not each have a separate interrogative construction. A coordin",
+   "decision": "fixed",
+   "reason": "9.4 now distinguishes formal features (one interrogative in 93:6, coordination in 93:7-8, the repetition of yatim), adds a readings note, and revises the worked steps.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-026",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, Learn — first clause of 2:256; Module 10, Lesson 10.3, first observation and c1 (pp. 343–360)",
+   "summary": "10.2 explicitly teaches disputed scope and legal force of the opening construction, but 10.3 calls its first rhetorical observation purely rhetorical because it touches no disputed matter. The construction and the legal",
+   "decision": "fixed",
+   "reason": "10.3 no longer calls the first observation on 2:256 purely rhetorical; it notes the disputed scope taught in 10.2.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-027",
+   "severity": "low",
+   "location": "Module 10, Lesson 10.4, Learn — Manar and c1 (pp. 362–364)",
+   "summary": "The c1 key classifies the work’s ending in the twelfth sura as merely a reader’s description to check, but treats first publication in a periodical as a fact of history. Both are verifiable bibliographic facts, and the d",
+   "decision": "fixed",
+   "reason": "Low, fixed: both the ending in the twelfth sura and the first periodical publication are treated as bibliographic facts to verify.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-028",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1, Learn — one verse where sources matter (pp. 374–375)",
+   "summary": "The 33:33 comparison identifies al-Tabari and al-Tabrisi, but the listed primary references specify al-Tabrisi on 5:6 and do not list al-Tabari at all. The paragraph asserts both authors’ report content outside the cited",
+   "decision": "fixed",
+   "reason": "The 33:33 comparison now lists al-Tabari's source and marks the report content as points to confirm.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-029",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1, Learn — order of headings; c1 (pp. 371–373)",
+   "summary": "The source labels the readings, their arguments, language and grammar as four language sciences. Canonical readings themselves are a transmitted textual discipline, whereas the linguistic justification for a reading is a",
+   "decision": "fixed",
+   "reason": "The canonical readings are separated from their linguistic justification (ihtijaj) in the order of headings and c1.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-030",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4, Learn — academic framing; Read the source (pp. 398–402)",
+   "summary": "The Syriac Alexander-legend comparison is attributed only to unspecified studies and the Encyclopaedia of the Qur’an. The lesson does not name the contributor, article or competing scholarship on dating and direction of",
+   "decision": "fixed",
+   "reason": "partial: the Syriac Alexander-legend comparison is now attributed with the caution that dating and direction of dependence are disputed; no contributor was verified, so none is named.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-031",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1, Learn — six tests for a passage (pp. 407–409)",
+   "summary": "The text permits a candidate that passes four of six criteria well and two modestly, but size and newness are hard conditions in the course specification, not flexible scoring criteria. A learner could infer that an over",
+   "decision": "fixed",
+   "reason": "Size and newness are now hard conditions for choosing a passage, not scoring criteria.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-032",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2, Learn — Test the premise; c2 and worked example (pp. 416–420)",
+   "summary": "The premise-removal test is stated as decisive: if a position falls, the premise was the ground, and if it survives the premise was not carrying it. A premise may be one of multiple independent grounds or may strengthen",
+   "decision": "fixed",
+   "reason": "The premise-removal test is no longer decisive: a premise may be one of several grounds or may only strengthen a position.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-033",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3, Learn — sentence audit (pp. 425–426)",
+   "summary": "The four exclusive labels D/A/Y/J cannot handle a sentence that contains an attributed historical evaluation and a learner’s inference, or an accurate quotation of a scholar’s ruling. It also says every D/A needs volume",
+   "decision": "fixed",
+   "reason": "The audit labels now allow a sentence to carry more than one label, and quotation of a scholar's ruling is handled; the volume-and-page rule was qualified.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  },
+  {
+   "id": "QUR401-R2-034",
+   "severity": "medium",
+   "location": "Modules 3–12, Lessons 3.4–12.4, single-answer choice questions, source exercise blocks",
+   "summary": "A programmatic scan identified 142 single-answer choice blocks containing one correct option; all 142 put the correct option first in the PDF’s source order. This is a systematic answer-position cue across every lesson i",
+   "decision": "rejected",
+   "reason": "The exercises are not shown in source order: the site's exercise renderer shuffles the options of every choice question at display time (src/client/exercises.ts, shuffle at line 20 and const order = shuffle(...) at line 26). The correct option comes first only in the authoring file and the review PDF export, so learners get no answer-position cue.",
+   "commit": "a65d96c5da5c2849ba81a15bd822c0efda4df21e"
+  }
+ ],
+ "data_side_issues": [
+  "Hadith passage numbering: the museum passage record used for the Jarir report (passage/muslim-0633, cited in 6.3 as Muslim no. 633) and the record behind the Abu Hurayra ablution report (Muslim 242) follow a numbering scheme that differs from the sub-variant numbering the reviewer cites (e.g. 242c in the sunnah.com scheme). Not changed in the course; the museum records should state which numbering edition they follow.",
+  "No museum data record was found to be wrong in content; no other data-side issue."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "QUR401 01-01",
+   "QUR401 01-02",
+   "QUR401 01-03",
+   "QUR401 01-04",
+   "QUR401 02-01",
+   "QUR401 02-02",
+   "QUR401 02-03",
+   "QUR401 02-04",
+   "QUR401 03-01",
+   "QUR401 03-02",
+   "QUR401 03-03",
+   "QUR401 04-03",
+   "QUR401 04-04",
+   "QUR401 05-01",
+   "QUR401 05-02",
+   "QUR401 06-01",
+   "QUR401 06-02",
+   "QUR401 06-03",
+   "QUR401 06-04",
+   "QUR401 07-01",
+   "QUR401 07-02",
+   "QUR401 07-03",
+   "QUR401 07-04",
+   "QUR401 08-02",
+   "QUR401 08-03",
+   "QUR401 09-02",
+   "QUR401 09-03",
+   "QUR401 09-04",
+   "QUR401 10-01",
+   "QUR401 10-02",
+   "QUR401 10-03",
+   "QUR401 10-04",
+   "QUR401 11-01",
+   "QUR401 11-02",
+   "QUR401 11-03",
+   "QUR401 12-01",
+   "QUR401 12-02",
+   "QUR401 12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
