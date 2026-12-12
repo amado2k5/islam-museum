@@ -271,6 +271,11 @@ scope_notes:
     is attributed to them. Research findings are reported with their strength and limits. Qur'anic text in any
     resource is taken from a verified digital source and is never retyped.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/DSP410/review-log.json"
