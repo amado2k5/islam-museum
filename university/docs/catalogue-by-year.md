@@ -43,7 +43,7 @@ bridge · 25 hours · 24 lessons, 24 written
 
 *From a clear sentence to a short essay with honest references, one small step at a time.*
 
-This optional unit is for anyone who has never written an essay, has not written one for many years, or writes easily in everyday life but freezes before a formal task. Academic writing is not long words. It is saying something clearly, giving your reasons, and showing where your information came from. The unit builds this in six steps. You write clear sentences, then paragraphs that each make one point. You learn the three honest ways of using what others have written, which are summary, paraphrase and quotation, and what plagiarism is and how to avoid it without anxiety. You learn to tell a claim from its reasons and its evidence. You plan a short essay from the question to an outline, learn how to give references and how the programme writes names, dates and Arabic terms, and then draft, revise and proofread. By the end you have written one complete essay of about 600 words, with references, and you keep a checklist for every essay that follows.
+This optional unit is for anyone who has never written an essay, has not written one for many years, or writes easily in everyday life but freezes before a formal task. Academic writing is not long words. It is saying something clearly, giving your reasons, and showing where your information came from. The unit builds this in six steps. You write clear sentences, then paragraphs that each make one point. You learn the three honest ways of using what others have written, which are summary, paraphrase and quotation, and what plagiarism is and how to avoid it without anxiety. You learn to tell a claim from its reasons and its evidence. You plan a short essay from the question to an outline, learn how to give references and how the programme writes names, dates and Arabic terms, and then draft, revise and proofread. By the end you have written one complete essay of about 600 words, with references, and you keep a checklist for every essay that follows. No earlier bridge unit is required: where a lesson recalls BRG002, BRG003 or BRG004, it restates in a line or two what you need, and a 'Before you start' question you cannot answer is a signal of what to read closely, not a mark against you.
 
 #### BRG006: Mathematical literacy for the labs
 
@@ -767,7 +767,7 @@ This course adds no new subject. It asks what remains of the courses you have ta
 
 #### SKL501: Advanced communication and scholarly criticism
 
-core · 80 hours · 48 lessons, 24 written · requires RES401, SEM501
+core · 80 hours · 48 lessons, 28 written · requires RES401, SEM501
 
 *Review a piece of research fairly, revise your own under review, and say the same thing well to three different audiences.*
 
