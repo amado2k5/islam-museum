@@ -471,7 +471,7 @@ elective, specialization: History and civilization · 80 hours · 48 lessons, 48
 
 *The historians of Iraq, Syria and Egypt, the Maghrib, Iran, the Ottoman lands, India, Africa and Southeast Asia, read as authors with methods, patrons and interests.*
 
-The history courses so far have told you what happened. This course asks who told it, where, in what language and for whom. You begin with the forms of historical writing in the Islamic tradition (the collected report, the annal, the universal chronicle, the dynastic history, the history of a city, the biographical dictionary and the topography) and with two classical defences of history as a discipline. Then you travel region by region: Iraq and the universal chronicle, the city histories, Syria and Egypt under the Ayyubids and Mamluks, al-Andalus and the Maghrib, Ibn Khaldun as a critic of historians, Persian historical writing in Iran and Central Asia, the Ottoman lands, the Indo-Persian tradition, Africa south of the Sahara, and Southeast Asia and China. In each region you read one author closely, in Arabic with support where the text is Arabic and in a named translation where it is Persian, Turkish or Malay, and you ask the same five questions of every chronicle. You end with the modern editing and nationalist rereading of these works, and you write a comparative essay on two traditions.
+The history courses so far have told you what happened. This course asks who told it, where, in what language and for whom. You begin with the forms of historical writing in the Islamic tradition (the collected report, the annal, the universal chronicle, the dynastic history, the history of a city, the biographical dictionary and the topography) and with two classical defences of history as a discipline. Then you travel region by region: Iraq and the universal chronicle, the city histories, Syria and Egypt under the Ayyubids and Mamluks, al-Andalus and the Maghrib, Ibn Khaldun as a critic of historians, Persian historical writing in Iran and Central Asia, the Ottoman lands, the Indo-Persian tradition, Africa south of the Sahara, and Southeast Asia and China. In each region you read one author closely, in Arabic with support where the text is Arabic and in a named translation where it is Persian, Turkish or Malay, and you ask the same five questions of every chronicle. Many lessons practise on short passages composed for the course and labelled as such; they train the method and do not stand in for the real works, which are named for learners who can reach them. You end with the modern editing and nationalist rereading of these works, and you write a comparative essay on two traditions.
 
 #### DSP410: Instructional design: building lessons on evidence
 
@@ -707,7 +707,7 @@ ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. Thi
 
 #### SSP510: Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 36 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 48 written · requires SCI301, SSP410
 
 *Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.*
 
@@ -715,7 +715,7 @@ This course teaches mathematical astronomy as it was practised from the third/ni
 
 #### SSP511: Optics and engineering: light, sight, balances and machines
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 0 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 48 written · requires SCI301, SSP410
 
 *Repeat the experiments of Ibn al-Haytham and Kamal al-Din al-Farisi and work through the machines of the Banu Musa, al-Khazini and al-Jazari, with every result measured or computed and every modern explanation labelled.*
 
@@ -767,7 +767,7 @@ This course adds no new subject. It asks what remains of the courses you have ta
 
 #### SKL501: Advanced communication and scholarly criticism
 
-core · 80 hours · 48 lessons, 32 written · requires RES401, SEM501
+core · 80 hours · 48 lessons, 48 written · requires RES401, SEM501
 
 *Review a piece of research fairly, revise your own under review, and say the same thing well to three different audiences.*
 
@@ -775,7 +775,7 @@ Scholarship advances by criticism: someone reads your work closely, says where i
 
 #### SYN501: Integrative classical text seminar
 
-core · 80 hours · 48 lessons, 0 written · requires ARB401, QUR401, HAD401
+core · 80 hours · 48 lessons, 32 written · requires ARB401, QUR401, HAD401
 
 *One classical passage read slowly with every instrument at once: language, interpretation and the criticism of sources.*
 
@@ -849,7 +849,7 @@ This is the last course of the Qur'an and tafsir track, and it ends in the track
 
 #### SSP512: Architectural geometry and conservation: patterns, vaults and the care of buildings
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 0 written · requires ART301, SSP410, SSP510, SSP511
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 12 written · requires ART301, SSP410, SSP510, SSP511
 
 *Construct star patterns, muqarnas and arches from documented procedures, test the large claims made about them, learn how buildings are recorded and conserved, and complete the track with a reproducible experiment.*
 
