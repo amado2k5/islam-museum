@@ -1,0 +1,1014 @@
+{
+ "course": "SEM501",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 459,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T12:42:58Z",
+  "chat_ended": "2026-12-12T12:59:10Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (74 findings): ChatGPT extracted the complete 459-page PDF; the specification and lessons 1.1-3.3 were inspected closely and lessons 3.4-12.4 selectively. Round 2 (30 findings, ids SEM501-R2-*): a deeper pass at our request; lessons 3.4 and 4.1 read line by line, 4.2-12.4 still selectively. Model not shown in the interface. Documents, codes and narrators suggested by the reviewer were cited only where Claude opened a source (ammanmessage.com, the hadith text, the university radiocarbon page, publisher and Crossref records); unverified pages and dates were softened.",
+  "review_file": "reviews/SEM501/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SEM501/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 43,
+   "medium": 57,
+   "low": 4
+  },
+  "total": 104,
+  "by_decision": {
+   "fixed": 104,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "SEM501-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–21; 1.4; 12.1–12.4",
+   "summary": "The 80-hour budget leaves no room for the readings and the portfolio tasks the course assigns.",
+   "decision": "fixed",
+   "reason": "Partial: formative assessment now says minutes are estimates, that Read the source is the core reading and that library and purchase readings are not supplied; the authentic brief is a self-check with nothing sent. Hours unchanged, and no free reading path was added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-002",
+   "severity": "high",
+   "location": "Specification, pp. 3–21; 2.3, 3.2–3.3, 4.2, 7.2, 8.2",
+   "summary": "Primary readings promise assigned pages or Arabic texts that the specification and lessons do not identify or supply.",
+   "decision": "fixed",
+   "reason": "Partial: module 3 primary_source now says no pages are supplied and the argument is a labelled reconstruction; module 8 now gives the translation's chapters and pages, checked in the IIIT 2006 PDF; module 7 marks traces as parallels. Lessons 3.2, 3.3 and 8.2 have matching caveats. Editions and pages for al-Buti and al-Albani are still not given.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-003",
+   "severity": "medium",
+   "location": "Specification, pp. 18–20; 1.3 and throughout",
+   "summary": "Model answers carry source keys without the precise references the course requires.",
+   "decision": "fixed",
+   "reason": "Partial: a Careful box in 1.3 says later model answers are provisional reconstructions that carry only source keys, and that a portfolio gives edition and page; pages were added where verified (8.2).",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-004",
+   "severity": "high",
+   "location": "Specification, p. 21; 12.1",
+   "summary": "The scope exclusion of extremist material does not cover naming such groups or choosing them as portfolio topics.",
+   "decision": "fixed",
+   "reason": "scope_notes now exclude any material about, from or sympathetic to designated terrorist organisations, name none of them, and bar them as portfolio topics or sources; the 12.1 scope test now says such a topic is replaced, not narrowed.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-005",
+   "severity": "medium",
+   "location": "Specification, pp. 18–19",
+   "summary": "The glossary entry for double movement and ta'wil is oversimplified.",
+   "decision": "fixed",
+   "reason": "The double movement gloss now gives Rahman's present-to-past-to-present direction; the ta'wil gloss is narrowed. No page is cited because none was verified.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-006",
+   "severity": "medium",
+   "location": "Specification, pp. 12–13; 9.1",
+   "summary": "The statement that a fifth of Muslims live as minorities has no year, definition or source.",
+   "decision": "fixed",
+   "reason": "Verified in Pew Research Center, Mapping the Global Muslim Population (2009); the module 9 summary is now dated and attributed.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-007",
+   "severity": "medium",
+   "location": "1.1, pp. 23–25, 29",
+   "summary": "Print is said to have made reading without a teacher possible, ignoring private reading of manuscripts.",
+   "decision": "fixed",
+   "reason": "The 1.1 print paragraph, match pair and model now describe the manuscript market and private reading, and say that print made books cheaper.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-008",
+   "severity": "medium",
+   "location": "1.1, pp. 23–25; 2.1, pp. 58–64; 7.1",
+   "summary": "The contrast between the modern state and the premodern order is too categorical about codification, appointments and endowments.",
+   "decision": "fixed",
+   "reason": "1.1 now mentions kanunnames, appointments and endowments; 2.1 has an earlier-regulation sentence and a revised codification row; 7.1 now says premodern judges were appointed and could be directed by decree, and modern judges interpret.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-009",
+   "severity": "low",
+   "location": "1.1, pp. 26–27",
+   "summary": "The worked example treats 'controversy' as loaded and 'debate' as neutral in themselves.",
+   "decision": "fixed",
+   "reason": "1.1 worked step 5 and the common mistake now judge words by whether they presuppose what the evidence has not shown.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-010",
+   "severity": "high",
+   "location": "1.2, pp. 32–39; repeated throughout",
+   "summary": "The five kinds of disagreement are forced into a fixed ladder, and authority disputes are said to be beyond evidence.",
+   "decision": "fixed",
+   "reason": "1.2 now treats the kinds as overlapping dimensions used as a checklist, splits authority into factual and normative questions, and says values reasoning can err; the 1.2 objective and the explains in 7.4 and 12.4 were revised.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-011",
+   "severity": "medium",
+   "location": "1.2, pp. 35–37, q6 model",
+   "summary": "The q6 model says the parties first part at method although the exchange opens with a factual disagreement.",
+   "decision": "fixed",
+   "reason": "The q6 prompt and model and worked step 6 now say where facts first diverge and where method keeps the parties apart.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-012",
+   "severity": "medium",
+   "location": "1.3, pp. 42–46, worked example and q6",
+   "summary": "The one-claim, one-citation rule conflicts with worked examples that join several propositions.",
+   "decision": "fixed",
+   "reason": "Rule 5 is now claim-to-source mapping; the author's test is the learner's judgment.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-013",
+   "severity": "high",
+   "location": "1.4, pp. 49–56; all uncertainty exercises",
+   "summary": "The four grades lack a place for contradicted claims, and the definitions of probable and unknown are flawed.",
+   "decision": "fixed",
+   "reason": "Probable no longer means a majority view; unknown is defined relative to the sources searched; contradicted claims are graded through their negation. The key idea, match pair, summary and cards were updated.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-014",
+   "severity": "medium",
+   "location": "1.4, pp. 50–53; 3.1, 4.1",
+   "summary": "The continuous-Salafi-movement claim is graded disputed on Lauziere alone, with no counter-author named.",
+   "decision": "fixed",
+   "reason": "Partial: the reason now says only Lauziere was read and tells the learner to find a named defender. No second author was added because none was verified.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-015",
+   "severity": "medium",
+   "location": "1.4, pp. 50–52",
+   "summary": "The dates for the abolition of the caliphate and for the Majalla are called established without citing the official texts.",
+   "decision": "fixed",
+   "reason": "Partial: the law is dated 3 March 1924 and the Majalla row now rests on the histories cited in 7.1. No official text is reproduced.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-016",
+   "severity": "medium",
+   "location": "2.1, pp. 58–65",
+   "summary": "Turkey, Saudi Arabia and Pakistan are attributed to Skovgaard-Petersen, whose study covers Egypt only.",
+   "decision": "fixed",
+   "reason": "Skovgaard-Petersen is now cited for Egypt only; the other countries are labelled as commonly reported in general histories; supporters and critics are labelled hypothetical.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-017",
+   "severity": "high",
+   "location": "2.2, pp. 67–74; 8.4",
+   "summary": "Academy procedures and legal effect are attributed to the academies without statutes or resolutions.",
+   "decision": "fixed",
+   "reason": "Partial: the procedure pattern is attributed to secondary studies with no statute cited; sponsor, membership, constituency and legal effect are distinguished. 8.4 now points to IIFA resolution 52 (3/6), verified by web search.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-018",
+   "severity": "high",
+   "location": "2.2, pp. 69–73, q1 and q7",
+   "summary": "A q1 distractor defines ijma as the whole community's agreement, contradicting the lesson's definition; the ijma debate has no named authors.",
+   "decision": "fixed",
+   "reason": "Partial: the distractor explanation now says ijma is the agreement of the qualified jurists; the ijma debate states that the course has not identified named authors on either side.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-019",
+   "severity": "low",
+   "location": "2.2, p. 66; 9.2",
+   "summary": "Caeiro's doctoral thesis is described vaguely, without its title.",
+   "decision": "fixed",
+   "reason": "Full title, Utrecht University, 2011, confirmed by web search of the repository record.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-020",
+   "severity": "high",
+   "location": "2.3, pp. 75–82, source block, q2/q4/q6, cards; 12.4",
+   "summary": "The official numbered Three Points of the Amman Message are misrepresented.",
+   "decision": "fixed",
+   "reason": "2.3 was rebuilt on the official numbered Three Points (version 1, opened on ammanmessage.com) across the table, exercises, passage, worked example, summary and cards.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-021",
+   "severity": "high",
+   "location": "2.3, pp. 75–78",
+   "summary": "The paraphrase omits the protection of blood, honour and property and the extension to the Ash'ari creed, Sufism and Salafi thought.",
+   "decision": "fixed",
+   "reason": "Point 1 now includes both, as the official text gives them; a note says belonging is not defined by law alone.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-022",
+   "severity": "medium",
+   "location": "2.3, pp. 75–82",
+   "summary": "The definition of 'necessarily known' collapses scholarly and popular knowledge.",
+   "decision": "fixed",
+   "reason": "The term is now defined descriptively, and individual culpability is said to be outside the text.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-023",
+   "severity": "medium",
+   "location": "2.4, pp. 84–91",
+   "summary": "Amr Khaled's training, the murshidat date and the Turkish women deputy muftis are taught as documented facts without sources.",
+   "decision": "fixed",
+   "reason": "Partial: these facts are now flagged as unsourced in the course, the murshidat are dated 'mid-2000s' with a flag, and Bunt 2000 is limited to the early internet.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-024",
+   "severity": "medium",
+   "location": "2.4, pp. 86–87",
+   "summary": "'AI has nobody answerable' collapses a model's lack of religious qualification into an absence of accountability.",
+   "decision": "fixed",
+   "reason": "2.4 now distinguishes religious qualification from developer and publisher responsibility; the Careful box no longer prescribes.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-025",
+   "severity": "high",
+   "location": "3.1, pp. 93–100",
+   "summary": "Zaydism is described as counted by some among Sunni schools.",
+   "decision": "fixed",
+   "reason": "Zaydism is now described as a branch of Shi'i Islam; al-Shawkani's Zaydi training, his later independent ijtihad and his use of Sunni hadith are described.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-026",
+   "severity": "high",
+   "location": "3.1, pp. 94–100; 3.2, pp. 103–108",
+   "summary": "Qur'an 16:43 and 21:7 are rendered in English fragments.",
+   "decision": "fixed",
+   "reason": "All renderings were removed from 3.1 and 3.2 (bullet, note, what it shows, cloze, card, table, rubric, model); verses are now cited by reference only.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-027",
+   "severity": "medium",
+   "location": "3.2, pp. 101–109; 3.4; 12.1–12.3; specification r2",
+   "summary": "1970 is asserted as the first publication of al-Buti's book, but a catalogue records a 1970 second edition.",
+   "decision": "fixed",
+   "reason": "Verified in the Google Books record (1970, second edition, Maktabat al-Farabi); all cites and the 12.2 grade row were updated.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-028",
+   "severity": "medium",
+   "location": "3.2, pp. 103–107, c1",
+   "summary": "c1 classifies the prescription that the unqualified should ask a scholar as a claim about people.",
+   "decision": "fixed",
+   "reason": "Added the category 'An attributed juristic conclusion' and moved the item there.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-029",
+   "severity": "high",
+   "location": "3.2, pp. 103–109; 3.3, pp. 111–118; 3.4",
+   "summary": "Lessons teach from al-Buti and al-Albani pages they admit they have not checked.",
+   "decision": "fixed",
+   "reason": "Partial: reconstruction caveats were added in 3.2 and 3.3, the wording about assigned pages was removed, and al-Albani's audience is marked as unverified. The pages are still not supplied.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-030",
+   "severity": "high",
+   "location": "3.3, pp. 112–118",
+   "summary": "The table of the four imams' sayings uses broad references and merges distinct statements.",
+   "decision": "fixed",
+   "reason": "Partial: the al-Shafi'i statements are split; the table now says the wordings are not traced and the school qualifications not checked. No pages were added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-031",
+   "severity": "medium",
+   "location": "3.4, pp. 119–127; 12.1–12.2",
+   "summary": "Interpretation of the imams' statements is classed as sources although both parties accept the wording.",
+   "decision": "fixed",
+   "reason": "Interpretation is now method and authenticity is sources, in 3.3, 3.4, 12.1 and 12.2 (items, explains, models).",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-032",
+   "severity": "medium",
+   "location": "4.1, pp. 128–136",
+   "summary": "The renewal report and al-Albani's assessment have incomplete references.",
+   "decision": "fixed",
+   "reason": "Partial: the learner is told to cite the edition and number of Abu Dawud used and to check al-Albani's entry; the number was not verified (sunnah.com refused access).",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-033",
+   "severity": "high",
+   "location": "4.2, pp. 137–145",
+   "summary": "The objections to Iqbal are presented as published replies when they are constructed comparisons.",
+   "decision": "fixed",
+   "reason": "Partial: the objections are labelled as constructed comparisons, the transfer of ijtihad is distinguished from assembly ijma, Masud is the source for reception, and the 4.2 objective was revised.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-034",
+   "severity": "medium",
+   "location": "4.3, pp. 146–154",
+   "summary": "Nasr's Traditional Islam is used beside Sunni examples without labelling his standpoint.",
+   "decision": "fixed",
+   "reason": "His standpoint is labelled (Iranian-born; Traditionalist school per Sedgwick; Shi'i and Sufi interests), checked by web search; the Law No. 103 of 1961 wording is checked; 'scholars do not deny' is removed as evidence.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-035",
+   "severity": "high",
+   "location": "4.4, pp. 155–163",
+   "summary": "The Sufism debate merges distinct topics and uses placeholders for references.",
+   "decision": "fixed",
+   "reason": "The scope of Tahdhir al-sajid is limited to graves; tazkiya, tariqas, shrine practices and metaphysics are kept apart; the placeholders are replaced with 'page not located by the course'.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-036",
+   "severity": "medium",
+   "location": "5.1, pp. 164–172",
+   "summary": "The historical-critical method and tafsir are contrasted as uniform, from a limited and dated set of accounts.",
+   "decision": "fixed",
+   "reason": "5.1 adds cautions that neither side is uniform, that the account rests on works from 1860 to 2019 and not the field in 2026, and that bracketing revelation is not denying it.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-037",
+   "severity": "high",
+   "location": "5.2, pp. 174–181",
+   "summary": "The lesson confuses terminus ante quem with terminus post quem.",
+   "decision": "fixed",
+   "reason": "Corrected in the key idea, the q4 cloze and bank, and the summary.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-038",
+   "severity": "medium",
+   "location": "5.2, pp. 175–181",
+   "summary": "The Birmingham radiocarbon range is approximated and the sample is not specified.",
+   "decision": "fixed",
+   "reason": "Verified on the University of Birmingham page: MS 1572, OxA-29418, 568 to 645 CE at 95.4%, tested 2014, announced July 2015; the page does not say which leaf was sampled, and the lesson says so.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-039",
+   "severity": "high",
+   "location": "5.2, pp. 175–178; 5.3",
+   "summary": "The Sana'a lower text is called a Companion's codex, and al-A'zami 2003 is used as a reply to later studies.",
+   "decision": "fixed",
+   "reason": "Partial: the lower text is now a non-'Uthmanic text type in Sadeghi's inference, and al-A'zami is the course's application of his general argument. Hilali's alternative reading is not stated precisely because it was not verified.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-040",
+   "severity": "high",
+   "location": "5.3, pp. 182–190",
+   "summary": "Abu Zayd and Rahman are summarised as holding the text 'divine in source' without a citation, and are not separated from the Sunni baseline.",
+   "decision": "fixed",
+   "reason": "Partial: 5.3 now marks both as course summaries, separates Abu Zayd's self-description from his critics' reading, and labels his approach as modern hermeneutics, not the baseline of Sunni tafsir. No exact passages were added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-041",
+   "severity": "high",
+   "location": "5.4, pp. 191–199",
+   "summary": "The traditional and academic criticisms of Rahman are composite reconstructions, not named objections.",
+   "decision": "fixed",
+   "reason": "Partial: 5.4 now says the usul points are the course's application of classical rules, not quotations of named critics, and asks for a documented critic or a 'constructed comparison' label; the 5.4 objective was revised.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-042",
+   "severity": "medium",
+   "location": "6.1, pp. 200–210",
+   "summary": "The eight-author map compresses different methods into a spectrum and is not dated.",
+   "decision": "fixed",
+   "reason": "6.1 adds cautions: the methods and scopes differ (Schacht covers legal traditions only), roles belong to particular works, and the map is dated to the works cited (latest 2009); the grades rest on the works read, not a search to 2026.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-043",
+   "severity": "high",
+   "location": "6.2, pp. 211–220",
+   "summary": "Qur'an-alone arguments render 6:38 and 6:114 in English and give anonymous replies.",
+   "decision": "fixed",
+   "reason": "The renderings were removed (references only, readings attributed) and the replies attributed to al-Shafi'i and al-Siba'i.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-044",
+   "severity": "high",
+   "location": "6.3, pp. 221–230",
+   "summary": "The fly report could be read as food-safety advice.",
+   "decision": "fixed",
+   "reason": "A scope note says the lesson is not medical, hygiene or food-safety advice; no grading is given and the gradings must be named from editions.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-045",
+   "severity": "high",
+   "location": "6.4, pp. 231–241",
+   "summary": "The second 'published assessment' in 6.4 is the course's own application of the dating method.",
+   "decision": "fixed",
+   "reason": "The second column is now a labelled demonstration of the method, not a published assessment or a course finding; it assigns no origin. Title, objective, module summary, table, model, rubric and cards were updated.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-046",
+   "severity": "medium",
+   "location": "6.4, pp. 232–234",
+   "summary": "Classical hadith criticism is reduced to the assessment of narrators, and common-link independence is assumed.",
+   "decision": "fixed",
+   "reason": "Comparative criticism (shudhudh, 'ilal, comparison of routes and wordings) was added, and the method now requires the branches to be shown independent.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-047",
+   "severity": "high",
+   "location": "7.1, pp. 242–251",
+   "summary": "The Iraqi civil code is said to take effect in 1951.",
+   "decision": "fixed",
+   "reason": "Now Law No. 40 of 1951, in force September 1953, checked by web search (GJPI and trans-lex); enactment and entry into force are now distinguished.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-048",
+   "severity": "medium",
+   "location": "7.1, pp. 243–251",
+   "summary": "The jurist-versus-code-judge contrast is a false binary.",
+   "decision": "fixed",
+   "reason": "The Careful box now describes appointment and directives before codification and interpretation and residual sources after, and frames the change as institutional.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-049",
+   "severity": "high",
+   "location": "7.2, pp. 252–261",
+   "summary": "Articles 14, 21 and 39 are explained in present-tense prescriptions in the museum's voice.",
+   "decision": "fixed",
+   "reason": "The maxims are attributed to the 1876 code and the Hanafi jurists; article 21 is described historically with article 22 and al-Zarqa; a non-guidance line was added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-050",
+   "severity": "medium",
+   "location": "7.2, pp. 252–261",
+   "summary": "The tracing of maxims to Hanafi works is not demonstrated with editions and pages.",
+   "decision": "fixed",
+   "reason": "Partial: the traces are labelled parallels of content, not demonstrated borrowings, and the unchecked wording is flagged. No editions or pages were supplied because none was verified.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-051",
+   "severity": "high",
+   "location": "7.3, pp. 262–270; 7.4, pp. 271–280",
+   "summary": "Al-Qaradawi and Feldman are merged into one advocacy position, and Lombardi is treated as a proponent.",
+   "decision": "fixed",
+   "reason": "7.3 and 7.4 now separate al-Qaradawi (a jurist) and Feldman (a constitutional historian), and use Lombardi as historical evidence; a qaradawi source was added to 7.4.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-052",
+   "severity": "medium",
+   "location": "8.1, pp. 281–289",
+   "summary": "The revival narrative implies that maqasid disappeared after al-Shatibi.",
+   "decision": "fixed",
+   "reason": "Partial: a paragraph on continuities (books of maxims, usul commentaries, Shah Wali Allah) defines 'revival' as a new systematic emphasis; the continuities are not traced page by page.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-053",
+   "severity": "high",
+   "location": "8.2, pp. 290–298",
+   "summary": "The Ibn 'Ashur reading is an unlocated outline that blurs his categories.",
+   "decision": "fixed",
+   "reason": "Checked in El-Mesawi's translation (IIIT 2006 PDF): the preface (pp. xxii to xxiii), chapter 2 (pp. 7 to 12, five modes), chapter 3 (pp. 13 to 20; induction of two types, clear Qur'anic texts, mass-transmitted Sunna of two kinds) and chapter 7 (from p. 52); his proposal is distinguished from usul; pages were added to the citations.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-054",
+   "severity": "high",
+   "location": "8.3, pp. 299–307",
+   "summary": "Auda's cognition feature erases his sharia/fiqh distinction, and al-Buti's conditions are not located.",
+   "decision": "fixed",
+   "reason": "Partial: the cognition feature now concerns fiqh as human understanding, kept apart from the revealed shari'a; al-Buti's conditions are given as the usual five-part summary, attributed, with the pages marked as not located. Auda's book was not reopened.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-055",
+   "severity": "high",
+   "location": "8.4, pp. 308–316",
+   "summary": "The invented academy resolution could be mistaken for a ruling and cannot show how real academies reason.",
+   "decision": "fixed",
+   "reason": "The model is now marked fictional on every operative line and the verse paraphrase was removed; a real-document exercise points to IIFA resolution 52 (3/6), 14 to 20 March 1990, verified by web search.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-056",
+   "severity": "medium",
+   "location": "9.1, pp. 317–325",
+   "summary": "The territorial categories lack school-specific jurists, and the Abyssinia precedent is used as the course's own analogy.",
+   "decision": "fixed",
+   "reason": "Partial: the course's own analogy was removed (its use is attributed to jurists and writers) and Abou El Fadl's chronology added; no exact Ibn Hisham or Musnad passage was added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-057",
+   "severity": "high",
+   "location": "9.2, pp. 326–334",
+   "summary": "The objections to minority fiqh are presented as published positions with no named critic.",
+   "decision": "fixed",
+   "reason": "The first objection is now labelled as reconstructed, with directions to document a named critic; it is distinguished from the objection to terminology; the module 9 practice text was revised.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-058",
+   "severity": "medium",
+   "location": "9.3, pp. 335–343",
+   "summary": "March's reconstruction is treated as a religious position, and 5:1 and 17:34 are given English wording.",
+   "decision": "fixed",
+   "reason": "Partial: March's reconstruction is separated from the jurists he examines, and the verse wording was removed everywhere (references and attributed readings only); the jurists are not named because his article was not opened.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-059",
+   "severity": "high",
+   "location": "9.4, pp. 344–352",
+   "summary": "The festival-greeting comparison lacks dated answers and treats Ibn al-Qayyim's consensus claim as established.",
+   "decision": "fixed",
+   "reason": "Partial: Ibn al-Qayyim is described as a historical source and his consensus claim is attributed to him; the missing fatwa identifiers are flagged as not located.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-060",
+   "severity": "high",
+   "location": "10.1, pp. 353–361",
+   "summary": "The Hanafi guardian rule is compressed and the school's internal disagreement is omitted.",
+   "decision": "fixed",
+   "reason": "Partial: the row is attributed to Abu Hanifa and gives the guardian's right of objection (kafa'a); a note says internal views exist, points to al-Hidaya and separates doctrine from code and courts. No Hanafi pages were verified.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-061",
+   "severity": "high",
+   "location": "10.2, pp. 362–370; 10.4, pp. 380–388",
+   "summary": "Verse 4:34 is rendered in English fragments such as 'in charge', with no content note.",
+   "decision": "fixed",
+   "reason": "Every 'in charge' rendering and the four-part paraphrase were removed (qawwamun, qiwama, nushuz and daraba are used as terms), and content notes were added in 10.2 and 10.4.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-062",
+   "severity": "high",
+   "location": "10.2, pp. 362–370",
+   "summary": "The traditional objection to Wadud is a composite Sunni voice, and Kecia Ali is presented as a direct rebuttal.",
+   "decision": "fixed",
+   "reason": "Partial: the traditional objection is labelled as a course reconstruction, Ali's critique is described as general with the page not located, and the lexical objection is labelled hypothetical; no named traditional critic was added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-063",
+   "severity": "medium",
+   "location": "10.3, pp. 371–379",
+   "summary": "The Moroccan code statements are not limited to the 2004 text and statute is conflated with implementation.",
+   "decision": "fixed",
+   "reason": "Law no. 70-03 and Dahir 1-04-22 of 3 February 2004 are now cited (checked by web search); the table is limited to the 2004 text; statute and implementation are separated; a no-legal-advice line was added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-064",
+   "severity": "high",
+   "location": "10.4, pp. 380–388",
+   "summary": "The sample tie sheet claims precise ties but gives only broad references.",
+   "decision": "fixed",
+   "reason": "It is now presented as an incomplete tie sheet for the learner to repair, in the passage cite and the shows text.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-065",
+   "severity": "high",
+   "location": "11.1, pp. 389–397; specification objective",
+   "summary": "The positions list does not use Malik's four categories and conflates human and Adamic exceptionalism.",
+   "decision": "fixed",
+   "reason": "Malik's four categories (verified on the Taylor & Francis chapter page) were added, human and Adamic exceptionalism are distinguished, and the course map is said to mix axes. The six-item exercise was kept.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-066",
+   "severity": "high",
+   "location": "11.1, pp. 389–397",
+   "summary": "Scientific support for common ancestry is implied to be evenly disputed, and 32:7-9 is said to be cited by every side.",
+   "decision": "fixed",
+   "reason": "The mainstream scientific position is now stated separately; the universal claim was removed; the 32:7-9 stages paraphrase was removed and readings are attributed to positions.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-067",
+   "severity": "medium",
+   "location": "11.2, pp. 398–406",
+   "summary": "Al-Faruqi's work plan is compressed and Islamisation is treated as one programme.",
+   "decision": "fixed",
+   "reason": "Partial: the outline is flagged as unchecked against the 1982 edition, the unities are al-Faruqi's alone, and the two programmes are distinguished. The steps were not verified.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-068",
+   "severity": "medium",
+   "location": "11.3, pp. 407–415",
+   "summary": "The reception of Said is overstated across fields and languages.",
+   "decision": "fixed",
+   "reason": "Partial: the established claim is narrowed to the English and European-language literature, reception in other languages (Arabic included) is marked as not surveyed, and the probable claim is attributed to later writers.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-069",
+   "severity": "high",
+   "location": "11.4, pp. 416–424, Read the source",
+   "summary": "The Bukhari 4986 passage names Khuzayma ibn Thabit, lists the wrong materials and adds a second-witness check.",
+   "decision": "fixed",
+   "reason": "Verified on hadithunlocked: Abu Khuzayma al-Ansari, palm stalks, thin stones and men's memories, the end of Surat al-Tawba; the translation was corrected, the witness claim removed, and the museum record discrepancy noted (also a data-side issue).",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-070",
+   "severity": "medium",
+   "location": "11.4, pp. 416–424",
+   "summary": "The seminary-versus-academy table treats ideal types as definitions, and the criticisms are unattributed.",
+   "decision": "fixed",
+   "reason": "The table is now labelled as ideal types with overlaps noted, and the last row is marked as an unattributed type that must be named to be cited.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-071",
+   "severity": "high",
+   "location": "12.1, pp. 427–430; 12.2, pp. 435–439",
+   "summary": "The al-Albani model in 12.1 and 12.2 contradicts 3.3 and 3.4 on whom the imams' statements address.",
+   "decision": "fixed",
+   "reason": "The audience is now marked as unverified in 3.3, 12.1 and 12.2, and the disagreement is classified as method, consistently.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-072",
+   "severity": "medium",
+   "location": "12.2, pp. 434–441",
+   "summary": "The 12.2 synthesis example uses indicative references and merges admission of evidence with interpretation.",
+   "decision": "fixed",
+   "reason": "Partial: admission (sources) is separated from reading (method), an alternative defensible classification is given, and the example is labelled as a form model with inexact references; no pages were added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-073",
+   "severity": "medium",
+   "location": "12.3, pp. 442–450; specification p. 15",
+   "summary": "The presentation outcome implies that a recording, an audience or real objectors are needed.",
+   "decision": "fixed",
+   "reason": "The assessed product is now a written script plus written replies, recording is optional and no other person is needed; the 12.3 objectives were revised.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-074",
+   "severity": "medium",
+   "location": "12.4, pp. 451–459",
+   "summary": "The final review relies on broad references and may repeat errors from earlier lessons.",
+   "decision": "fixed",
+   "reason": "Partial: the learner is told to record any earlier course error found as a finding; the An-Na'im model is labelled a short demonstration; precise locators were not added.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-001",
+   "severity": "medium",
+   "location": "Module/lesson 3.4, p. 121, c1",
+   "summary": "The 3.4 c1 classification treats claim and premise as exclusive.",
+   "decision": "fixed",
+   "reason": "The categories are now the conclusion of the mapped inference, a supporting premise, a source and a method, with a new prompt and explain.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-002",
+   "severity": "low",
+   "location": "Module/lesson 3.4, pp. 119–120, pre2; 6.2, p. 212, pre2",
+   "summary": "Recall exercises omit the values category.",
+   "decision": "fixed",
+   "reason": "Values pairs were added to 3.4 pre2 and 6.2 pre2.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-003",
+   "severity": "medium",
+   "location": "Module/lesson 4.1, pp. 129, 133, q1 feedback",
+   "summary": "Islah and tajdid are wrongly called verbs.",
+   "decision": "fixed",
+   "reason": "All three are now nouns (masdars versus an inheritance); the q1 explain was changed.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-004",
+   "severity": "medium",
+   "location": "Module/lesson 4.1, pp. 129–130, Classical background; pp. 135–136, review cards",
+   "summary": "The Ahmad ibn Hanbal and al-Suyuti renewer lists are given as fact.",
+   "decision": "fixed",
+   "reason": "Partial: both attributions are flagged as untraced, and the classical lists are noted to include a caliph.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-005",
+   "severity": "medium",
+   "location": "Module/lesson 4.1, p. 131, background on Abduh and Rida",
+   "summary": "Al-Afghani is categorically called Iranian-born.",
+   "decision": "fixed",
+   "reason": "Now: he presented himself as Afghan and his birthplace is disputed.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-006",
+   "severity": "medium",
+   "location": "Module/lesson 4.2, p. 137, source [masud]",
+   "summary": "Masud's 1995 edition has the wrong publishers.",
+   "decision": "fixed",
+   "reason": "Corrected to Iqbal Academy Pakistan and Islamic Research Institute, Lahore and Islamabad, 1995 (OpenLibrary record opened).",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-007",
+   "severity": "medium",
+   "location": "Module/lesson 4.4, p. 155, [rahman]; 5.3, p. 182, [rahmanislam]",
+   "summary": "Rahman's Islam (1966) is assigned to Chicago.",
+   "decision": "fixed",
+   "reason": "Corrected to Holt, Rinehart and Winston, 1966, with the second edition from the University of Chicago Press, 1979 (OpenLibrary and the publisher's page opened), in 4.4 and 5.3.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-008",
+   "severity": "medium",
+   "location": "Module/lesson 4.3, pp. 148–149 and review card, p. 153–154",
+   "summary": "The al-Azhar law is not identified precisely.",
+   "decision": "fixed",
+   "reason": "Law No. 103 of 1961, replacing a 1936 law (checked by web search).",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-009",
+   "severity": "medium",
+   "location": "Module/lesson 5.1, pp. 164–172, source [bukhari] and Read the source",
+   "summary": "5.1 presupposes 'a single year' that the Bukhari report does not state.",
+   "decision": "fixed",
+   "reason": "5.1 now says the report gives no date or duration.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-010",
+   "severity": "medium",
+   "location": "Module/lesson 5.2, pp. 173–181, review card on Birmingham dating",
+   "summary": "The Prophet's-lifetime question is graded disputed on underdetermination alone.",
+   "decision": "fixed",
+   "reason": "Regraded 'Unknown from the radiocarbon test alone' in the table, rubric, model, card and summary.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-011",
+   "severity": "high",
+   "location": "Module/lesson 5.3, p. 182, source [abuzayd]",
+   "summary": "The Abu Zayd entry presents the 2004 English lecture as a translation of Mafhum al-nass.",
+   "decision": "fixed",
+   "reason": "The cite now describes the 2004 work as a separate English inaugural address of 27 May 2004, not a translation (checked by web search); the attributed claims are tied to Mafhum al-nass.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-012",
+   "severity": "medium",
+   "location": "Module/lesson 5.4, pp. 192–193, worked illustration and c1",
+   "summary": "The zakat livestock illustration applies Rahman's method to a ritual obligation.",
+   "decision": "fixed",
+   "reason": "Replaced with a clearly fictional, non-religious town-toll example that derives nothing.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-013",
+   "severity": "medium",
+   "location": "Module/lesson 6.1, pp. 202–203, eight-scholar map",
+   "summary": "6.1 does not name its second surveyor and treats survey and party as exclusive.",
+   "decision": "fixed",
+   "reason": "The count was deleted; roles are now tied to particular works, and survey authors may also argue.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-014",
+   "severity": "medium",
+   "location": "Module/lesson 6.2, source block on Abu Dawud 4604, pp. 215–218",
+   "summary": "The Abu Dawud 4604 excerpt ends mid-clause and the Arabic claim is unclear.",
+   "decision": "fixed",
+   "reason": "The English ends at a complete clause with a continuation marker, and the excerpt boundaries and the museum record's limits are stated.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-015",
+   "severity": "medium",
+   "location": "Module/lesson 6.4, p. 231, source [motzki]",
+   "summary": "The Motzki citation omits the full title and both page ranges.",
+   "decision": "fixed",
+   "reason": "Full title and pages 40 to 80 and 193 to 231 (checked by web search: relbib, Akpinar); the work is described as a methodological reference on Nafi', not a study of this report.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-016",
+   "severity": "medium",
+   "location": "Module/lesson 7.1, p. 247, factual-grade table",
+   "summary": "A conceptual claim about codification is graded instead of mapped.",
+   "decision": "fixed",
+   "reason": "Removed from the grading table and replaced by a gradable institutional claim; a note says the conceptual claim is mapped.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-017",
+   "severity": "medium",
+   "location": "Module/lesson 7.1, pp. 242–251, [shalakany] and account of the Egyptian code",
+   "summary": "The Shalakany account omits Sanhuri's own change of view.",
+   "decision": "fixed",
+   "reason": "Partial: Sanhuri's shift, as given in the article abstract (checked by web search), and the three-way distinction were added; the 1942 and 1962 dates were not verified and are left to Shalakany's references.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-018",
+   "severity": "medium",
+   "location": "Module/lesson 7.1 q7; 7.2 q7; 7.3 extended response, pp. 248–270; 6.1 and 6.4 extended responses",
+   "summary": "Several model answers fall short of the minimum word counts.",
+   "decision": "fixed",
+   "reason": "Every short model (6.1, 7.1 to 7.4, 8.2, 8.3) was extended with substantive sentences; a script check confirms none is below min_words.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-019",
+   "severity": "low",
+   "location": "Module/lesson 7.2, p. 254, In Arabic box",
+   "summary": "The In Arabic box confuses the zero copula with command force.",
+   "decision": "fixed",
+   "reason": "The box now explains the zero copula and separates grammatical form from legal force.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-020",
+   "severity": "medium",
+   "location": "Module/lesson 8.2, pp. 291–292, three situations table and c1",
+   "summary": "8.2 presents three situations as Ibn 'Ashur's whole argument.",
+   "decision": "fixed",
+   "reason": "Checked in the translation: his five modes are now set out (ch. 2, pp. 7 to 12), and the three situations are labelled a simplified grouping.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-021",
+   "severity": "medium",
+   "location": "Module/lesson 9.1, pp. 318–320, classical categories and source [abouelfadl]",
+   "summary": "Abou El Fadl's chronological conclusion is not taught.",
+   "decision": "fixed",
+   "reason": "Added and attributed to him (checked by web search of the article abstract); the volume and issue were corrected.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-022",
+   "severity": "high",
+   "location": "Module/lesson 9.3, pp. 335–343, Read the source on 5:1",
+   "summary": "9.3 quotes Pickthall's 'indentures' and relies on a displayed translation.",
+   "decision": "fixed",
+   "reason": "The translation token and display reliance were removed; the key term 'uqud is described through the commentators, in isolated Arabic.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-023",
+   "severity": "high",
+   "location": "Module/lesson 10.3, p. 371, source [zoglin] and dependent references",
+   "summary": "The Zoglin citation has the wrong title, journal and volume.",
+   "decision": "fixed",
+   "reason": "Corrected from the Crossref record: Katie Zoglin, Human Rights Quarterly 31:4 (November 2009), 964 to 984, DOI 10.1353/hrq.0.0121. The tagged claims were not rechecked against the article.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-024",
+   "severity": "high",
+   "location": "Module/lesson 11.1, p. 389, source [pickthall]",
+   "summary": "11.1 describes 32:7-9 as shown in full with Pickthall's translation.",
+   "decision": "fixed",
+   "reason": "The source cite and the Read the source text now say reference only and no rendering.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-025",
+   "severity": "medium",
+   "location": "Module/lesson 11.1, p. 390, historical background",
+   "summary": "Natural selection is dated to Darwin in 1859 alone.",
+   "decision": "fixed",
+   "reason": "Now: the Darwin and Wallace Linnean Society papers of 1858, then the Origin of 1859.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-026",
+   "severity": "medium",
+   "location": "Module/lesson 11.3, p. 410, c2",
+   "summary": "The c2 item joins three claims about German scholarship and colonies as one fact.",
+   "decision": "fixed",
+   "reason": "The item is split (what the book covers is a fact; the colonies point is Lewis's), and Marchand is used to note imperial ties beyond formal colonies.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-027",
+   "severity": "medium",
+   "location": "Module/lesson 12.1, pp. 426–428, five tests and model choice",
+   "summary": "The rule 'narrow, never abandon' fails for scope and access failures.",
+   "decision": "fixed",
+   "reason": "Repairable failures (breadth, wording) are now distinguished from disqualifying ones (scope, inaccessible sources).",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-028",
+   "severity": "medium",
+   "location": "Module/lesson 12.2, p. 436, section on stating a party",
+   "summary": "12.2 prescribes equal hedging that manufactures symmetry.",
+   "decision": "fixed",
+   "reason": "Now one equal verification standard, with four attribution states disclosed honestly; a hedge does not license an unchecked claim.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-029",
+   "severity": "high",
+   "location": "Module/lesson 12.3, p. 445; 12.4, p. 456, worked example step 5 and review card",
+   "summary": "An outside reader's verdict is treated as proof of neutrality.",
+   "decision": "fixed",
+   "reason": "Replaced by a textual audit against the sources in 12.3 and 12.4 (text, exercises, cloze, model, mistakes).",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  },
+  {
+   "id": "SEM501-R2-030",
+   "severity": "medium",
+   "location": "Module/lesson 12.4, p. 455, constructed position summary, audit checks",
+   "summary": "The An-Na'im model claims 150 to 200 words but has about 120.",
+   "decision": "fixed",
+   "reason": "The audit line now gives about 120 words and labels the model a shorter demonstration, not a compliant summary.",
+   "commit": "d22ebadf546f734bad077c86d8f9895ac8d6596b"
+  }
+ ],
+ "data_side_issues": [
+  "passage/bukhari-4986: the Arabic text reads the materials as الرقاع والأكتاف والعسب وصدور الرجال and names خزيمة بن ثابت with two verses of al-Tawba, and the record has a mentions relation to person/khuzayma-ibn-thabit; al-Bukhari 4986 (verified on hadithunlocked.com) has العسب واللخاف وصدور الرجال and the end of Surat al-Tawba with أبي خزيمة الأنصاري. The record appears to merge another version of the report; its text and the mentions edge need correcting. Lesson 11.4 now follows the Sahih and tells the learner about the difference.",
+  "passage/abudawud-api-4604: the matn excerpt stops in the middle of a sentence ('فإن لم …'). This is not wrong as an excerpt, but the record could mark its boundaries; lesson 6.2 now does so."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-02",
+   "02-03",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "05-02",
+   "06-02",
+   "06-04",
+   "07-04",
+   "08-02",
+   "09-03",
+   "10-01",
+   "10-02",
+   "10-04",
+   "11-03",
+   "12-01",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

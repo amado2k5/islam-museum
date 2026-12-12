@@ -1,0 +1,1179 @@
+{
+ "course": "BRG004",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 106,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T14:08:59Z",
+  "chat_ended": "2026-12-12T14:24:40Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (96 findings): ChatGPT examined the complete extracted text of the 106-page PDF, the specification and all 16 lessons. Round 2 (29 findings, ids BRG004-R2-*): a second pass at our request over every lesson's teaching, sources, exercises, feedback, model responses and review cards. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (Pew 2009 and 2025, the 2023 US State Department report on Oman, NASA's calendar page, Kamali via the IIIT PDF, Hallaq 1986, tanzil.net); unverified hadith numbers and dictionary locators were left out and the text softened.",
+  "review_file": "reviews/BRG004/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/BRG004/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 21,
+   "medium": 89,
+   "low": 15
+  },
+  "total": 125,
+  "by_decision": {
+   "fixed": 124,
+   "rejected": 0,
+   "deferred-low": 1
+  }
+ },
+ "issues": [
+  {
+   "id": "BRG004-001",
+   "severity": "medium",
+   "location": "Spec; 3.3; 3.4; 4.4; module 1 practice",
+   "summary": "Unit claims no prerequisites but lessons assume BRG003/BRG002 and send learners to ISL101.",
+   "decision": "fixed",
+   "reason": "4.4 pre2 no longer cites BRG003 and the 'three questions' are now stated in 4.4 itself; 3.3 and 3.4 references to BRG003/BRG002 were made optional asides earlier (3.3 pre2 and 'if you took BRG003'; 3.4 'you need nothing from it here'); 1.4 no longer depends on another course. The remaining ISL101 mentions are forward pointers for later study, not tasks the learner must complete; the module 1 practice line contains no ISL101 task.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-002",
+   "severity": "medium",
+   "location": "course.yaml assessment.formative",
+   "summary": "Time budget unclear whether practice minutes are additional or double counted.",
+   "decision": "fixed",
+   "reason": "The English formative text now states that each lesson's 40 minutes include its own exercises, that each module's further 40 minutes are for the module practice tasks, partly begun inside the lessons, and that the times are estimates. Numeric minutes fields were left unchanged.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-003",
+   "severity": "high",
+   "location": "course.yaml authentic and final assessment",
+   "summary": "Passage, names, dates, item bank and model submission absent.",
+   "decision": "fixed",
+   "reason": "Partial. The materials cannot be invented, so the English text now says honestly that the set passage with its key is planned and not yet provided (with an interim instruction to choose a programme passage with three names and two double dates), and that the final check's item bank is not yet written and the check is not yet offered, the lessons' exercises and cards serving as self-checks meanwhile. Writing the passage and item bank remains open authoring work.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-004",
+   "severity": "medium",
+   "location": "course.yaml authentic brief",
+   "summary": "'Hand in' implies a recipient; 60 minutes ambitious.",
+   "decision": "fixed",
+   "reason": "Now 'prepare, save and check yourself against the rubric; nothing is handed in or marked'; the glossary is built lesson by lesson and the 60 minutes are for final assembly; meanings are 'about fifteen words' and an attributed standard gloss is allowed.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-005",
+   "severity": "medium",
+   "location": "course.yaml terms (ar:); 4.4",
+   "summary": "Arabic headwords carry the article and some are collective.",
+   "decision": "fixed",
+   "reason": "Partial. 4.4 now explains that the site often shows a term with the article al- and that it is not part of the root, and distinguishes Ibadi (إباضي, person/adjective) from al-Ibadiyya (الإباضية, community); the worked example shows الوقف with 'al-waqf, with the article'. The Arabic headwords in course.yaml are ar: values, which this pass may not edit; changing them to bare singular forms is left to an Arabic-side pass.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-006",
+   "severity": "medium",
+   "location": "course.yaml O1; 4.4 Why this matters",
+   "summary": "O1 promises about sixty terms but the list has forty.",
+   "decision": "fixed",
+   "reason": "O1 (objective text, English) now reads 'the common Islamic terms taught in this unit: the forty in its term list and others introduced in the lessons'; 4.4 no longer says 'about sixty'. A full crosswalk of practice terms to glossary entries was not built.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-007",
+   "severity": "high",
+   "location": "course.yaml r7 note; 4.4 Where to look",
+   "summary": "EI1 called free without rights/territory; no free route for required lookups.",
+   "decision": "fixed",
+   "reason": "Partial. The English note and 4.4 now say EI1 is out of copyright in many countries but free reading of a given volume's scans depends on where the learner lives; 4.4 adds that a learner without a library can complete the tasks with the programme glossary, course term lists and any lawfully readable reference work, saying which was used. No entry URLs or page locators were added, since none were verified; commercial dictionaries remain suggested rather than required.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-008",
+   "severity": "medium",
+   "location": "course.yaml module 3 primary_source",
+   "summary": "Spec promises Arabic beside the Jibril report but lesson shows none.",
+   "decision": "fixed",
+   "reason": "The English primary_source now says the report is read in a course translation and the Arabic is not shown in this unit, and that the learner finds the words or the English that stands for them; 3.4 q6 is a term-to-English concordance (BRG004-072).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-009",
+   "severity": "medium",
+   "location": "course.yaml assessment.formative",
+   "summary": "Immediate feedback and 'every later exercise' spiralling overstated.",
+   "decision": "fixed",
+   "reason": "Formative text now describes the real modes: closed exercises show answer and explanation at once; open responses have rubric and model for self-comparison, marked by nobody; many lessons open with a check on earlier words, though not every exercise revisits them.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-010",
+   "severity": "medium",
+   "location": "All open responses; course.yaml formative",
+   "summary": "60-80 word minimums ill-suited to lists, calculations and glossaries.",
+   "decision": "fixed",
+   "reason": "Partial. The formative text now says word counts are guides and a short list, table or calculation that answers fully is acceptable; 1.4 q6's model is labelled as shortened. The min_words values are structural fields and were left unchanged.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-011",
+   "severity": "low",
+   "location": "course.yaml r7; 4.4 ei1",
+   "summary": "EI1 dates 1913-1936 versus 1913-1938 conventions.",
+   "decision": "deferred-low",
+   "reason": "1913 to 1936 is the publisher's edition label, which the reviewer says may be retained; volume-specific and supplement imprint dates were not verified from a source, and the cite field is not an English-language field, so no change was made.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-012",
+   "severity": "high",
+   "location": "1.1 Why this matters; c3",
+   "summary": "Introduction said Allah, Islam and Muslim all share one root, contradicting the lesson's own teaching.",
+   "decision": "fixed",
+   "reason": "Introduction now says Islam and Muslim share the root with the word for peace while Allah does not; the later correct classification is kept.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-013",
+   "severity": "medium",
+   "location": "1.1 Allah; model, cards",
+   "summary": "Shared word risked implying shared theological conceptions across religions.",
+   "decision": "fixed",
+   "reason": "The Allah section now attributes divine oneness to Muslim belief, says 'God' and 'Allah' are one word in two languages, and adds that a shared word does not mean shared teachings about God, which this unit does not compare; the worked example step on Allah says the same.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-014",
+   "severity": "medium",
+   "location": "1.1 Islam; q3; common mistakes; card",
+   "summary": "Undated, unsourced claim that Indonesia has the largest Muslim population 'today'.",
+   "decision": "fixed",
+   "reason": "Dated to Pew's estimates for 2020 (about 240 million), with a new source line for the Pew report of 9 June 2025, verified by opening the page; q3, its explanation, the common mistake and the card now give the year and stress the stable point (most Muslims are not Arabs). 'Arabs are a minority' became 'most Muslims live outside the Arab world' (Pew: about 1 in 5 Muslims live in the Middle East-North Africa region).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-015",
+   "severity": "low",
+   "location": "1.1 worked example",
+   "summary": "Made-up sentence attributed respect for Islam to whole communities.",
+   "decision": "fixed",
+   "reason": "The sentence now speaks of one Indonesian Muslim and one Arabic-speaking Christian using the word Allah in prayer, with no opinion attributed to any community; steps adjusted.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-016",
+   "severity": "medium",
+   "location": "1.1 Read the source",
+   "summary": "Pickthall's rendering of a word in 3:19 and alternative translations were typed in prose.",
+   "decision": "fixed",
+   "reason": "The quoted rendering and alternatives were removed; the learner is asked to find the word in the translation shown, and the text says only that translators differ in whether they keep or translate it.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-017",
+   "severity": "medium",
+   "location": "1.2 Why spellings vary; c1; card",
+   "summary": "Transliteration conflated with adapted name forms such as Mehmet and English forms such as Shiite.",
+   "decision": "fixed",
+   "reason": "Learn now defines transliteration as representing Arabic letters by a fixed system and distinguishes conventional or adapted forms (Mecca, Koran, Shiite; Mehmet as a Turkish form of the name); the card labels Mohammed as an older English spelling and Mehmet as a Turkish form.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-018",
+   "severity": "medium",
+   "location": "1.2 Learn; c2",
+   "summary": "Qaf described as a deep k and the two h and two s letters hidden as 'kinds'.",
+   "decision": "fixed",
+   "reason": "Learn now shows ح and ه, ص and س as distinct letters and ق as its own consonant beside ك, with no pronunciation demanded; c2's match now reads 'the Arabic letter qaf, a consonant distinct from k' (exercise wording only, no structural change).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-019",
+   "severity": "low",
+   "location": "1.2 Learn",
+   "summary": "Mahomet and Coran given as examples of French 'ou' though neither contains it.",
+   "decision": "fixed",
+   "reason": "The 'ou' example is now Moussa for Musa; Mahomet and Coran are kept separately as established French forms.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-020",
+   "severity": "medium",
+   "location": "1.2 lookup steps; q4; cards",
+   "summary": "Course said the Arabic 'never varies'.",
+   "decision": "fixed",
+   "reason": "Step 3, q4's explanation and the card now say Arabic varies far less than Latin spelling but can differ in vowel marks and a few spellings, and that the meaning must still be checked.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-021",
+   "severity": "medium",
+   "location": "1.2 small marks; throughout",
+   "summary": "Stated scheme marks 'ayn and hamza, yet sharia and 'ulama drop them; local convention could be mistaken for IJMES.",
+   "decision": "fixed",
+   "reason": "Added a note that the programme drops the marks in a few very common words (sharia for shari'a, 'ulama for 'ulama', Mecca) as its own simplified house style, not the IJMES system, with the Arabic shown where it matters; summary and worked example updated.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-022",
+   "severity": "medium",
+   "location": "1.2 lookup method; worked example",
+   "summary": "Lookup swaps partly tautological, worked example hid a vowel change, no fallback given.",
+   "decision": "fixed",
+   "reason": "Partial: the steps are now called search guesses confirmed by meaning, 'dj or j for j' became 'dj for j', the Koran example names both swaps (k to q and o to u), several swaps may be needed, and a fallback to the reference works of 4.4 is given. No tested search URL or variant index was added, since site search behaviour cannot be verified here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-023",
+   "severity": "medium",
+   "location": "1.3 parts of the name; nisba section; c1; q1; worked example; summary; cards",
+   "summary": "Nisba taught as any -i ending while the examples include a feminine -iyya form and the trade name al-Warraq.",
+   "decision": "fixed",
+   "reason": "The nisba is now a word of relation usually ending in -i (feminine -iyya, with al-Makhzumiyya as the example); al-Warraq is explained as a trade name of another pattern, often counted as a laqab, and the text says the ending alone does not prove a nisba. c1, the worked example, q1's explanation, the summary and the card were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-024",
+   "severity": "medium",
+   "location": "1.3 kunya; c1; c3; cards",
+   "summary": "Kunya treated as naming an actual child in the match, card and Abu Hanifa gloss.",
+   "decision": "fixed",
+   "reason": "The kunya is now a name formed with Abu or Umm, often but not always a real child's name, with the note that its literal sense is not a biographical fact; c1, c3's Abu Hanifa explanation, the model, the common mistake and the card were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-025",
+   "severity": "medium",
+   "location": "1.3 The name a person is known by; summary; cards",
+   "summary": "Rule that each scholar has one short name filed under it in all reference works was too rigid; no ism example.",
+   "decision": "fixed",
+   "reason": "Rewritten: most scholars are known by a short conventional name, some have several (Ibn Sina / Avicenna, Salah al-Din / Saladin), reference works and catalogues may use different headings with cross-references, and the ism is rarely enough alone, with Malik ibn Anas as an example known by his ism. Summary and card aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-026",
+   "severity": "medium",
+   "location": "1.3 This module's practice",
+   "summary": "Practice sent learners to ISL101 for four further names and overcounted the local attempts.",
+   "decision": "fixed",
+   "reason": "The practice now counts the three names in the lesson and supplies five more locally (al-Razi, Malik ibn Anas, al-Nawawi, Ibn Rushd, al-Shafi'i) with a self-check key. The full names, kunyas and the origins of al-Razi (Rayy), al-Nawawi (Nawa) and al-Asbahi (a Yemeni tribe) were checked on the Wikipedia articles for each person; the origin of the nisba al-Shafi'i could not be confirmed there, so the key only refers back to the lesson's existing explanation.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-027",
+   "severity": "high",
+   "location": "1.4 Why this matters; pre2; Reading a double date; summary; common mistakes; 2.3",
+   "summary": "Double dates described as 'the same year', and 505/1111-12 called more exact than 505/1111.",
+   "decision": "fixed",
+   "reason": "The lesson now says the two numbers date one event in two calendars whose years do not line up; Hijri 505 is shown to overlap 1111 and 1112, and 505/1111 versus 505/1111-12 are explained as saying different things (event year known versus Hijri year only). pre2's options and explanation, the summary and the common mistake were aligned. Lesson 2.3 does not repeat the 'same year' claim; its worked example was revised under BRG004-046.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-028",
+   "severity": "high",
+   "location": "1.4 Hijri calendar; c1; q3; cards",
+   "summary": "Months said to begin with the 'new moon', which can mean astronomical conjunction rather than the first visible crescent.",
+   "decision": "fixed",
+   "reason": "Learn now says months of 29 or 30 days traditionally begin with the first crescent seen after the new moon, or after thirty days, that this differs from the astronomers' new moon, and that some calendars use calculated tables (checked against the NASA calendar page, added as a source). c1, q3 (same answer word), its explanation and the card were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-029",
+   "severity": "medium",
+   "location": "1.4 Hijri calendar",
+   "summary": "Calendar epoch conflated with the migration event.",
+   "decision": "fixed",
+   "reason": "Learn now says the count starts from the beginning of the Arabic year of the emigration, not the day of the journey, with 1 Muharram 1 corresponding by convention to mid-July 622 in the Julian calendar, verified on the NASA page the reviewer cited (civil epoch 16 July 622 Julian).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-030",
+   "severity": "medium",
+   "location": "1.4 estimating; worked example; c3; q6",
+   "summary": "Approximation presented as independent verification; vague quick rule.",
+   "decision": "fixed",
+   "reason": "The estimate is now labelled orientation only, not a check; the worked example compares with the source rather than 'checking twice'; c3's last step and q6's prompt, rubric and model now point to a conversion table for exact years (model marked as shortened). The vague 'add about 600 / 580 to 590' rule was replaced by the gap at known dates in the lesson (621, 614, 606, 598, 578), each computed from the lesson's own double dates.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-031",
+   "severity": "low",
+   "location": "1.4 practice; worked example; q6; specification practice",
+   "summary": "Mandatory reading aloud not needed; q6 demanded prose for a calculation.",
+   "decision": "fixed",
+   "reason": "Practice now says aloud or silently, say or write; the worked example says 'say or write'; q6 makes reading aloud optional and accepts short calculations and lists. The module 1 practice line in course.yaml was aligned, and the five extra dates now come from the lesson's own timeline instead of ISL101.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-032",
+   "severity": "medium",
+   "location": "2.1 What the pillars are; c1; q1; summary",
+   "summary": "Every list said to have the same five, and a single 'usual' order scored, although the lesson's own Bukhari 8 orders hajj before fasting.",
+   "decision": "fixed",
+   "reason": "The list is now labelled the Sunni five-pillar framework; the text says reports differ in order (Bukhari 8 versus the report of Jibril) and that Shi'i traditions have their own ways of listing essentials, described later. q1 now asks for the order of the report of Jibril (lesson 3.4), a named source, with feedback that knowing the five names matters most; summary aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-033",
+   "severity": "high",
+   "location": "2.1 Zakat; c1; worked example; model; summary; cards; spec glossary",
+   "summary": "Zakat defined as annual alms on all wealth above a minimum, with 2.5% as a general rate.",
+   "decision": "fixed",
+   "reason": "Zakat is now 'obligatory almsgiving on specified kinds of wealth, under conditions that Sunni jurists set out', with Qur'an 9:60 by reference; the year of holding is limited to some kinds of wealth, crops at harvest and zakat al-fitr noted, and the one-fortieth rate on savings attributed to jurists and marked as description, not a calculation. c1, the worked example, the model, the summary, the card and the course.yaml glossary gloss were aligned. Qur'an 6:141 was not added.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-034",
+   "severity": "medium",
+   "location": "2.1 Zakat; c2; q2; model; cards; 3.4 pre1",
+   "summary": "Sadaqa taught as categorically voluntary.",
+   "decision": "fixed",
+   "reason": "Sadaqa now 'usually means voluntary charity' in everyday usage, with a note that the word can also name obligatory alms in the Qur'an and in law (sadaqat al-fitr); c2, q2 (same answer), the model, the common mistake, the summary and the card were aligned. 3.4 pre1 was aligned in that lesson.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-035",
+   "severity": "medium",
+   "location": "2.1 Salat; c1; cards; spec glossary",
+   "summary": "Salat and du'a defined too narrowly; postures implied universal physical ability.",
+   "decision": "fixed",
+   "reason": "Salat is now the ritual prayer, with five prescribed daily prayers and also voluntary prayers, its usual postures described with a note that the schools describe adaptations for those who cannot stand or bow; du'a is supplication in one's own or handed-down words. c1, the common mistake, the summary, the card and the course.yaml glossary glosses for salat and du'a were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-036",
+   "severity": "medium",
+   "location": "2.1 Hajj; c2; q3; common mistakes; summary",
+   "summary": "'Umra described as possible at any time and implicitly optional.",
+   "decision": "fixed",
+   "reason": "'Umra is now 'normally possible outside the fixed days of the hajj', not one of the five pillars, with the note that this does not make it simply optional since the Sunni schools differ on its legal status; c2, q3's feedback, the common mistake and the summary were aligned. The hajj obligation is now attributed to Muslim scholars.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-037",
+   "severity": "low",
+   "location": "2.1 worked example",
+   "summary": "Bowl 'given as zakat' blurred an object donation with a legal form of almsgiving.",
+   "decision": "fixed",
+   "reason": "The label is now marked as made up for the lesson and records a payment its owner made as zakat; step 3 notes it is the label that names it and that the unit draws no legal conclusion.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-038",
+   "severity": "high",
+   "location": "2.2 Words around the prayer; c2; q5; summary; cards; spec glossary",
+   "summary": "Wudu described as washing before every prayer.",
+   "decision": "fixed",
+   "reason": "Wudu is now the minor ritual washing associated with the state of ritual purity for prayer, with the note that in Sunni teaching the state lasts until broken, so it is not necessarily repeated before every prayer, and that details and accommodations are for FIQ101. c2, q5's feedback, the summary, the card and the course.yaml glossary gloss were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-039",
+   "severity": "medium",
+   "location": "2.2 adhan, jumu'a; prayer times",
+   "summary": "Adhan said to be before each prayer; jumu'a said to replace zuhr universally.",
+   "decision": "fixed",
+   "reason": "Adhan is now the call for each of the five prescribed prayers; jumu'a takes the place of zuhr for those who attend, with attendance left to FIQ101; a sentence notes that some Sunni schools allow two prayers to be joined in circumstances such as travel. q5 and the card were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-040",
+   "severity": "medium",
+   "location": "2.2 jumu'a; c2; q5; summary",
+   "summary": "Khutba forced into a Friday-only category.",
+   "decision": "fixed",
+   "reason": "Khutba is now a sermon in general, with the Friday and festival sermons named; c2's match reads 'a sermon, as at the Friday prayer'; q5's prompt is qualified 'in this lesson' and its feedback notes festival sermons. Lesson 4.2's khatib line was checked under BRG004-081.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-041",
+   "severity": "medium",
+   "location": "2.2 Mosque and its parts",
+   "summary": "'There are no seats' is false for many mosques.",
+   "decision": "fixed",
+   "reason": "Now: many prayer halls have open floor space with rows, and chairs are often provided for those who cannot stand or sit on the floor.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-042",
+   "severity": "medium",
+   "location": "2.2 practice; q6",
+   "summary": "Plan task has no diagram; rubric asks for Arabic names while the model uses English for some features.",
+   "decision": "fixed",
+   "reason": "Partial: the practice now says plainly that there is no drawn plan, that Read the source describes one in words to sketch or list, and that q6's model is the key; q6 accepts a labelled list, asks for the Arabic name in Latin letters only where the lesson gives one, and says Arabic script is not needed; the rubric was aligned. No schematic image was added; min_words was kept.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-043",
+   "severity": "medium",
+   "location": "2.3 Ramadan and Eid al-Fitr; hajj and Eid al-Adha; common mistakes",
+   "summary": "Fasting and festivals described as universal individual behaviour; sacrifice and zakat al-fitr without juristic qualification.",
+   "decision": "fixed",
+   "reason": "Now 'Muslims who observe the fast', festival customs 'widely', Eid al-Adha marked by Muslims in many lands with many offering a sacrifice, and who is expected to sacrifice left to the schools in FIQ101; zakat al-fitr reworded under R2-013. The common mistake was aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-044",
+   "severity": "medium",
+   "location": "2.3 twelve months; q3; card",
+   "summary": "Moon-sighting differences reduced to calculation versus sighting; 'method, not error' overstated.",
+   "decision": "fixed",
+   "reason": "Learn now names local sighting, a sighting from elsewhere and calculation, plus weather and witnesses, notes completion at thirty days, and says a different date is not by itself evidence of a mistake; q3's correct option and distractor feedback, the explanation and the card were aligned (option wording only).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-045",
+   "severity": "medium",
+   "location": "2.3 Eid al-Adha; c2; summary",
+   "summary": "Ram and 'Abraham's sacrifice' stated without distinguishing Qur'an from commentary.",
+   "decision": "fixed",
+   "reason": "Now Abraham's readiness to sacrifice his son and the substitute sacrifice, with Qur'an 37:100-113 by reference and the note that the Qur'an names neither the son nor the animal, the ram coming from the commentary tradition and the son's identity discussed by scholars. c2 and the summary say 'readiness to sacrifice'. No al-Tabari locator was added, since it could not be verified here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-046",
+   "severity": "medium",
+   "location": "2.3 worked example",
+   "summary": "Caravan timing and purpose inferred as fact.",
+   "decision": "fixed",
+   "reason": "Step 3 now says the dates set an upper limit on the journey, and step 4 that the caravan may have been travelling for the hajj, the sentence not saying so, with the kind of evidence that would confirm it.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-047",
+   "severity": "medium",
+   "location": "2.3 sacred months",
+   "summary": "'Fighting was traditionally forbidden' unqualified.",
+   "decision": "fixed",
+   "reason": "Now: the four months are called sacred in Islamic tradition, the Qur'an speaks of four sacred months at 9:36 (by reference), and the tradition links them with a restriction on fighting whose history and scholarly understanding are left to later courses, with no rule stated. Bukhari 3197 was not cited because it could not be opened to verify.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-048",
+   "severity": "high",
+   "location": "2.4 Four common phrases; Read the source; q3; card",
+   "summary": "Full English rendering of the basmala typed and tied to 1:1, repeated in q3 and the card.",
+   "decision": "fixed",
+   "reason": "The English rendering of the full formula was removed from Learn, q3 and the card. bismillah keeps its everyday lexical meaning; the basmala is now described by name as the formula that adds two of the names of God, referenced at 1:1 and shown only from the fixed copy. q3 now asks for the name of the fuller formula (same answer).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-049",
+   "severity": "medium",
+   "location": "2.4 summary; card",
+   "summary": "Summary and card dropped the one-sura exception for the basmala.",
+   "decision": "fixed",
+   "reason": "Learn, summary and card now say all but one sura, naming sura 9 as the exception; Learn also notes the internal occurrence at 27:30 by reference and that in this programme's numbering the basmala is 1:1. (The sura 9 exception and 27:30 come from the reviewer; they are standard and were not separately opened at a source here.)",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-050",
+   "severity": "high",
+   "location": "2.4 Halal and haram; c2; q3; summary; cards",
+   "summary": "Other categories placed 'between halal and haram', implying obligatory and recommended acts are outside halal.",
+   "decision": "fixed",
+   "reason": "Rewritten from Kamali's paper, opened and read at the cited pages: the five values (wajib, mandub, mubah, makruh, haram) as the common Sunni scale; halal is the Qur'an and hadith word, fiqh prefers mubah or ja'iz, and broad halal covers all that is not forbidden (pp. 2-3); jurists also speak of the disliked as between halal and haram (p. 22); the Hanafis divide the disliked in two (p. 22). c2's feedback, the common mistake, the summary and the card were aligned. 4.1 pre2 was checked and does not repeat the claim.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-051",
+   "severity": "high",
+   "location": "2.4 Halal and haram, food",
+   "summary": "Meat permissibility stated as a museum rule; 'alcohol' too broad.",
+   "decision": "fixed",
+   "reason": "Food examples are now attributed: Kamali describes pork and intoxicating drinks as standard examples of what jurists forbid (pp. 14, 17) and sets out jurists' requirements for a valid slaughter (from p. 35); which animals are permitted and the conditions of slaughter are said to be discussed by jurists, with schools differing, and the passage is marked as description, not a ruling on any product. A note that some halal labels are the seller's own claim was added.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-052",
+   "severity": "medium",
+   "location": "2.4 etymology",
+   "summary": "Simplified spelling collapsed haram (forbidden) and haram (sanctuary).",
+   "decision": "fixed",
+   "reason": "The two words are now shown as حرام with a long second a and الحرم with a short a, called different words from the root h-r-m; summary aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-053",
+   "severity": "low",
+   "location": "2.4 phrases; table; Why this matters",
+   "summary": "Hamdala said to 'open the first sura'; usage overly categorical.",
+   "decision": "fixed",
+   "reason": "The hamdala now 'appears at the start of 1:2 (by reference)', with its table meaning marked as everyday sense, not a verse rendering; in sha' Allah is 'often' said of the future; 'all Muslims / every language' softened to 'many'. The reviewer's point about non-Muslim Arabic speakers was not added, as it was not verified at a source.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-054",
+   "severity": "medium",
+   "location": "3.1 Nabi and rasul; q1; q2; model; cards; spec glossary",
+   "summary": "Messenger-to-a-people distinction presented as settled; rasul's wider senses ignored.",
+   "decision": "fixed",
+   "reason": "Partial: rasul is now 'a messenger', with the prophetic sense marked as this lesson's context and a wider sense noted; 'every messenger is a prophet' is labelled a distinction common among Sunni scholars and not the only account. q1, q2's prompt and feedback, the worked example, the model, the summary, the card and the course.yaml glossary gloss carry the qualification. No named theological source was added, since none could be verified here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-055",
+   "severity": "low",
+   "location": "3.1 Nabi and rasul; summary; card",
+   "summary": "'About twenty-five' named prophets taught without making the convention explicit.",
+   "decision": "fixed",
+   "reason": "Now: Muslim scholars conventionally count twenty-five prophets named in the Qur'an, with the status of a few other named figures discussed; the summary and card were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-056",
+   "severity": "medium",
+   "location": "3.1 blessing after the Prophet's name; c3; q4; 2.4",
+   "summary": "Unverified guarantee that the site never omits, misapplies or mistypes honorifics in any language.",
+   "decision": "fixed",
+   "reason": "The guarantee was removed: the site 'is designed to add' the phrases, and a missing or misplaced one can be reported from the lesson page. c3's feedback, q4's correct option and explanation, the summary and the card in 3.1, and the matching sentences in 2.4, were aligned (option wording only).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-057",
+   "severity": "medium",
+   "location": "3.1 Tawhid",
+   "summary": "Tawhid gloss cited only to a modern reference and Murata/Chittick, not a named Sunni source.",
+   "decision": "fixed",
+   "reason": "Added that Sunni statements of belief put tawhid first, with the creed of Abu Ja'far al-Tahawi (Hanafi, tenth-century Egypt) as an example that opens with God's oneness, cited as a new source line; Qur'an 112 by reference; Murata and Chittick are now marked as a modern introduction whose interpretations are their own. The creed's authorship, setting and opening on God's oneness were checked on the Wikipedia article on al-'Aqida al-Tahawiyya; no edition or page locator is given because none was verified (partial).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-058",
+   "severity": "high",
+   "location": "3.2 What the Qur'an is; summary",
+   "summary": "Text said to be 'the same in copies across the world', readings 'differ in small details'.",
+   "decision": "fixed",
+   "reason": "Now: Muslims hold the Qur'an to be one scripture handed down in recognised readings (qira'at) that differ in pronunciation and vowelling and, in places, wording, each printed copy following one; most follow Hafs from 'Asim, others such as Warsh; the programme's Tanzil text encodes the Medina printed copy (confirmed on tanzil.net/docs/uthmani), which follows Hafs, and does not show other readings. Summary aligned. That the Medina copy is the Hafs reading is the reviewer's statement and standard, not separately confirmed on a Tanzil page (partial).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-059",
+   "severity": "high",
+   "location": "3.2 Sura and aya; Reading a reference; summary",
+   "summary": "Verse numbering differences reduced to occasional one-number slips in old editions.",
+   "decision": "fixed",
+   "reason": "Now: classical scholars recorded several verse-counting systems that divide passages differently, some older European editions used their own numbers, so numbers can differ by more than one; the programme follows its Tanzil numbering, 6,236 verses (the count recorded for the frozen Tanzil v1.1 files in the repository's docs/status.md), and learners are told to check which numbering another book uses. The 286-verse count is marked as this numbering. The Kufan label and Farrin's seven systems were not added, as neither was verified here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-060",
+   "severity": "medium",
+   "location": "3.2 Sura and aya",
+   "summary": "Al-Fatiha 'recited in every prayer' unqualified.",
+   "decision": "fixed",
+   "reason": "Now: central to the ritual prayer, with its recitation in particular cases, such as behind an imam, discussed differently by the Sunni schools.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-061",
+   "severity": "high",
+   "location": "3.2 q6 prompt, rubric and model; rules",
+   "summary": "Answer key and model reproduced English renderings of 1:1, 2:255 and 112:1 and trained learners to copy them.",
+   "decision": "fixed",
+   "reason": "All typed translation fragments were removed from q6's model; the prompt now asks for reference, sura name, translator named on the page and a label of where the verse was met, and says not to copy any translation; the rubric rewards copying no verse text. Rule 3 now says explicitly that neither Arabic nor English verse text is typed into lessons, even a short phrase and even with the translator's name. The common mistake was aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-062",
+   "severity": "medium",
+   "location": "3.2 practice; q6",
+   "summary": "Six-verse practice unclear and overlapping.",
+   "decision": "fixed",
+   "reason": "The practice now names six distinct lookups (2:255 in Read the source; 1:1, 2:185, 3:19, 33:40 and 112:1 in q6) with a navigation route, and q6's model is a self-check key of sura and verse identifiers with no quoted translation.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-063",
+   "severity": "medium",
+   "location": "3.3 Sunna and hadith; summary; cards; spec glossary",
+   "summary": "Hadith and Sunna definitions too narrow.",
+   "decision": "fixed",
+   "reason": "A Prophetic hadith is now a report of the Prophet's words, acts, approvals or description, with a note that hadith scholars sometimes use the word for Companion and Follower reports; the Sunna is known mainly through the hadith and, as Sunni scholars also say, through the continuous practice of the community; reports may be quoted without chains. The summary, the card and the course.yaml glossary gloss were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-064",
+   "severity": "high",
+   "location": "3.3 Companions and Followers; c2; worked example; summary; cards; spec glossary",
+   "summary": "Companion and Follower conditions (belief at meeting, dying Muslim) dropped in places.",
+   "decision": "fixed",
+   "reason": "Both definitions are now given in full and labelled as the definitions commonly used by Sunni hadith scholars (Companion: met the Prophet as a believer and died a Muslim; Follower: met a Companion as a believer, not the Prophet, and died a Muslim), and carried into c2, the worked example, the model, the common mistake, the summary, the cards and the course.yaml glossary gloss for sahaba. Partial: no Ibn Hajar edition or locator was added, as none could be verified here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-065",
+   "severity": "medium",
+   "location": "3.3 Read the source",
+   "summary": "Compiler's topic note and grade not separated from the hadith; 'reported the same' overstated.",
+   "decision": "fixed",
+   "reason": "What it shows now splits the passage into chain, Prophetic report, al-Tirmidhi's topic note and his grade, says pieces 3 and 4 are the compiler's words, replaces 'reported the same' with 'reports on the same subject, not necessarily in the same words', and names 'his father' as Sa'id ibn Abi Hind (from the chain's own naming of 'Abd Allah ibn Sa'id ibn Abi Hind). The course translation in the passage was left unchanged, since it already reads 'on this subject'.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-066",
+   "severity": "high",
+   "location": "3.3 worked example",
+   "summary": "Invented grading attributed to the real scholar al-Nawawi.",
+   "decision": "fixed",
+   "reason": "The real name was replaced by an invented commentator, flagged as invented in the task and the note; step 5 now distinguishes a judgment on the chain from a grade of the whole report and warns against turning one into the other.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-067",
+   "severity": "medium",
+   "location": "3.3 grades; q4; summary",
+   "summary": "Hasan 'a little below sahih' sounds like a numeric scale; assessment universality implied.",
+   "decision": "fixed",
+   "reason": "Hasan is now a category hadith critics distinguished from sahih and placed after it; the grades are described as technical categories of named critics defined in classical works read in HAD101, not a universal score, and not every report was assessed by every scholar; chains omitted in some books are noted. q4's match and the summary were aligned (match wording only). Ibn al-Salah was not named with a locator, since none was verified.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-068",
+   "severity": "medium",
+   "location": "3.3 Why this matters; collections",
+   "summary": "'Second great body of texts in Islam' and the six books flattened Sunni/Shi'i/Ibadi corpora and the chronology of writing.",
+   "decision": "fixed",
+   "reason": "Now framed 'for Sunni Muslims', with Shi'i and Ibadi bodies of reports mentioned; reports were memorised and written from early on and compiled into large collections in the second and third centuries; inclusion among the six does not mean every scholar accepted every report.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-069",
+   "severity": "medium",
+   "location": "3.4 Where the report comes from; q2; summary; card",
+   "summary": "Muslim's version implied to have only one narrator.",
+   "decision": "fixed",
+   "reason": "Now 'the version read here' is 'Umar's in Muslim's Sahih, chosen by al-Nawawi, with other versions told by Abu Hurayra, including one in al-Bukhari, and a note to say which narration one cites; q2's prompt and distractor feedback, the summary and the card name the selected narration. Partial: Sahih Muslim 8a and 10 were not cited by number, because sunnah.com refused automated access and the numbers could not be verified.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-070",
+   "severity": "medium",
+   "location": "3.4 c1",
+   "summary": "c1 said the report asks three questions, omitting the Hour and its signs.",
+   "decision": "fixed",
+   "reason": "c1's explanation now says the first three questions concern islam, iman and ihsan and two later ones the Hour and its signs.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-071",
+   "severity": "medium",
+   "location": "3.4 q6; specification",
+   "summary": "Word-finding task cannot be answered literally from the English translation.",
+   "decision": "fixed",
+   "reason": "q6 now asks for terms that appear either as words in the translation or as English for a known term, and to say which; the rubric and the model act as a concordance (for example 'the prayer' for salat, 'the House' for the Ka'ba). The Arabic is not shown in the lesson; the specification's primary_source line was corrected (see BRG004-008).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-072",
+   "severity": "medium",
+   "location": "3.4 Why this matters; What you will not do here; ihsan; c1; summary; card",
+   "summary": "Classical commentary cited generically; ihsan reduced to 'full awareness'.",
+   "decision": "fixed",
+   "reason": "The commentaries are now named: al-Nawawi's commentary on the Sahih of Muslim and Ibn Rajab's Jami' al-'ulum wa-l-hikam, his commentary on the Forty (title, subject and Ibn Rajab's death year 795/1393 checked on the Wikipedia article on Ibn Rajab); 'a summary of the whole religion' is replaced by the report's own closing words plus the commentators' attention. Ihsan now keeps the report's two-part wording in Learn, c1, the common mistake, the summary and the card. Partial: no chapter or page locators were added.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-073",
+   "severity": "medium",
+   "location": "4.1 Fiqh table; model; summary",
+   "summary": "Sharia/fiqh distinction made binary ('one versus many'), implying every fiqh rule is disputed.",
+   "decision": "fixed",
+   "reason": "The distinction is now presented as common in scholarly writing with looser usage noted; the table says fiqh is agreed on many questions and differs on others, and a sentence says some rules rest on clear texts or consensus and are not disputed. The model and summary were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-074",
+   "severity": "medium",
+   "location": "4.1 madhhab; c2; q4; model; summary; card; spec glossary",
+   "summary": "Schools treated as founded directly by single scholars; other senses of madhhab missing.",
+   "decision": "fixed",
+   "reason": "Schools are now named after early jurists and developed over generations, not simply the work of their eponyms; madhhab can also mean a scholar's position or method. c2's explanation, q4's prompt and explanation (same items and order), the model, the summary, the card and the course.yaml glossary gloss were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-075",
+   "severity": "medium",
+   "location": "4.1 schools table; q3",
+   "summary": "Regional distributions undated; q3 asserted Hanbali predominance in the whole Arabian Peninsula.",
+   "decision": "fixed",
+   "reason": "The column is now 'historically widespread in', marked as a rough guide and not a count, Hanbali is 'parts of the Arabian Peninsula', and the text says several schools and Ibadi and Shi'i communities live in each region and no current figures are given. q3 asks where the Maliki school has been historically widespread, with its feedback qualified. The reviewer's 'Saudi Arabia and Qatar' was not added, as it was not verified.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-076",
+   "severity": "medium",
+   "location": "4.1 senses of sunna",
+   "summary": "Sunna equated simply with one of the five categories.",
+   "decision": "fixed",
+   "reason": "Now: in the general fivefold scheme the category is usually called recommended (mandub or mustahabb); some schools use sunna for particular kinds of recommended act and speak of an emphasised sunna; details in FIQ101.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-077",
+   "severity": "medium",
+   "location": "4.1 worked example",
+   "summary": "Headline rewrite assumed one school's fiqh and claimed a state cannot adopt sharia.",
+   "decision": "fixed",
+   "reason": "Steps 2 and 3 now ask what the state actually adopted (a constitutional reference, a code drawing on fiqh, or something else) and which sources it names (one school, several, other sources or a mix); step 5 no longer uses a bracketed template and asks for the actual legal text and its stated sources.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-078",
+   "severity": "high",
+   "location": "4.2 three senses of imam; model; summary; card; 4.3; spec",
+   "summary": "Shi'i Imam defined as a descendant through 'Ali and Fatima, excluding 'Ali and flattening branches.",
+   "decision": "fixed",
+   "reason": "The Shi'i sense is now 'a leader from the Prophet's family, beginning with 'Ali and continuing among his descendants through Fatima', with branches distinguished: Twelvers recognise twelve Imams beginning with 'Ali, held to be divinely guided; Zaydis and Isma'ilis hold other views. The model, summary and card in 4.2 were aligned; 4.3 was revised under BRG004-084. The course.yaml glossary gloss for imam already reads 'for Shi'i Muslims, of the community' and was left unchanged.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-079",
+   "severity": "medium",
+   "location": "4.2 Scholar and teacher; c1; summary; card",
+   "summary": "Ijaza described only as a teaching licence and as the route to recognition.",
+   "decision": "fixed",
+   "reason": "Ijaza is now a teacher's permission or authorisation, often to transmit or teach a particular text, depending on context; scholars were recognised in several ways with no single credential; the text states that this unit and programme issue no ijaza. c1's match, the summary and the card were aligned. The 4.4 example text does not use ijaza.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-080",
+   "severity": "medium",
+   "location": "4.2 Mufti and fatwa; Qadi; c2; worked example; model; card",
+   "summary": "Fatwa reduced to informal advice; court contrast too absolute.",
+   "decision": "fixed",
+   "reason": "Now: in classical Sunni jurisprudence a fatwa is normally a non-binding legal opinion, distinct from a court judgment, not merely personal advice; the standing of modern official fatwa bodies varies; fatwas may answer individual or general questions; muftis could hold official posts and judges sometimes consulted them. c2's feedback, the worked example (step 4), the model and the card were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-081",
+   "severity": "medium",
+   "location": "4.2 Why this matters; three senses of imam; worked example; q4",
+   "summary": "Priest/cleric distinction and the three senses of imam treated as exhaustive.",
+   "decision": "fixed",
+   "reason": "Now: Sunni Islam has no sacramental priesthood or single church but does have scholars, institutions and officials sometimes called 'clergy', and 'cleric' is a broad word; the three senses are the most common ones here, with a note that Sunni and Ibadi writers also used imam for the political leader of the community. The worked example and q4's correct option say 'sacramental priesthood' (option wording only).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-082",
+   "severity": "medium",
+   "location": "4.2 Mufti and fatwa; common mistakes; 2.2; 3.1",
+   "summary": "Language about consulting scholars and teachers or 'assignments' framed as course activity.",
+   "decision": "fixed",
+   "reason": "4.2 now says personal questions and worship instruction are outside the unit and nothing asks the learner to contact, consult or report to anyone; the common mistake was reworded. 2.2's 'their own teachers' and 3.1's 'assignments for the site' were reworded in those lessons.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-083",
+   "severity": "high",
+   "location": "4.3 Sunni Muslims; c1; model; summary",
+   "summary": "Sunni identity defined as requiring adherence to one of four madhhabs, and by succession alone.",
+   "decision": "fixed",
+   "reason": "Now: Sunnis understand their tradition as following the Qur'an, the Prophet's Sunna and the community; they recognise the first four caliphs as rightly guided in order; many follow one of the four schools while some do not tie themselves to one. c1, the model and the summary were aligned. Partial: no al-Tahawi locator for succession was added, since the creed's wording could not be verified here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-084",
+   "severity": "high",
+   "location": "4.3 Shi'i Muslims; pre1; c1; model; summary",
+   "summary": "Twelver source used for a universal Shi'i description; uniform designation and line of Imams.",
+   "decision": "fixed",
+   "reason": "The common description is now broad (leadership belonged to 'Ali and then the Prophet's family through Fatima); designation by the Prophet and twelve divinely guided Imams beginning with 'Ali are attributed to Twelvers, with Momen's book labelled as describing Twelver teaching; Isma'ilis and Zaydis are said to understand the imamate differently, to be described from their own sources later. pre1, c1, the model and the summary were aligned. No Zaydi-specific doctrine was added, as the reviewer's sources were not opened.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-085",
+   "severity": "high",
+   "location": "4.3 Ibadi Muslims; c1; q3; card; model; 4.4",
+   "summary": "Ibadi majority of Oman stated as fact.",
+   "decision": "fixed",
+   "reason": "Now: Oman has a major Ibadi community historically central to the country; the government publishes no figures by sect, and the US State Department's 2023 report estimates Sunnis and Ibadis at about 45 per cent each of the total population (verified on the ecoi.net republication the reviewer cited; added as a source). q3 now matches places to the associations this lesson gives (Oman, Iran, Algeria's Mzab valley), and c1, the card, the model and the summary were aligned. 4.4's model does not mention Oman.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-086",
+   "severity": "medium",
+   "location": "4.3 Sunni Muslims; q2; summary",
+   "summary": "2009 Pew estimate could be misread as a current exhaustive sect census.",
+   "decision": "fixed",
+   "reason": "Added Pew's own caveat (figures approximate, sectarian data rarely collected, Shia estimates from limited sources; checked on the Pew page) and that the figures divide Muslims only into Sunni and Shia, to be read as dated estimates; q2 now says '2009 Pew estimate' and its feedback stresses date and caveat.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-087",
+   "severity": "medium",
+   "location": "4.3 Shi'i population sentence",
+   "summary": "Country-majority claims undated and without denominator.",
+   "decision": "fixed",
+   "reason": "Now attributed and dated: Pew's 2009 estimate found Shi'i Muslims a majority of the total population in Iran, Azerbaijan, Bahrain and Iraq (verified on the Pew page).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-088",
+   "severity": "medium",
+   "location": "4.3 Sufism; c3; model; summary; card",
+   "summary": "Unquantified 'most Sufis' and one uniform path used as proof Sufism is not a sect.",
+   "decision": "fixed",
+   "reason": "Sufism is now a family of spiritual traditions running through Sunni and Shi'i communities; historically many Sufis belonged to the Sunni schools; not every Sufi belonged to an order; practices vary. c3's feedback, the worked example, the model, the summary and the card were aligned. Partial: no Knysh section locator was added, since the book could not be opened.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-089",
+   "severity": "medium",
+   "location": "4.3 worked example",
+   "summary": "Neutral rewriting turned 'clashed' into 'disagreed' without evidence.",
+   "decision": "fixed",
+   "reason": "Steps 3 to 5 now tell the learner to find out from the source whether the clash was verbal or physical, not to soften or harden it, to name groups as the source allows, and to rewrite only what the source supports; the bracketed placeholders were replaced by a worked instance.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-090",
+   "severity": "high",
+   "location": "4.4 c2; Read the source; q6",
+   "summary": "Two-source rule contradicted by models; dervish lacks Arabic; imam entry on one line.",
+   "decision": "fixed",
+   "reason": "q6's prompt and rubric now ask for both places checked, or a statement that a source had no entry or a term no Arabic form; every model entry now names two places; the dervish entry gives درويش and the spellings tried; c2's imam feedback now says the senses are numbered separately (on separate lines in a real glossary). Exact dictionary entry locators were not added because the dictionaries could not be opened; model entries cite the dictionary by title only.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-091",
+   "severity": "medium",
+   "location": "4.4 Writing a glossary entry; summary; cards; course.yaml brief",
+   "summary": "Fifteen-word cap and blanket own-words rule distort precise definitions.",
+   "decision": "fixed",
+   "reason": "Now 'about fifteen words as a guide'; a standard short gloss may be kept if attributed; qualifications go in a separate note; when sources disagree, record both with their sources. Common mistake, summary, card and the course.yaml brief were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-092",
+   "severity": "medium",
+   "location": "4.4 Old and one-sided reference works",
+   "summary": "Age/standpoint substituted for evidence; modern dictionary treated as decisive.",
+   "decision": "fixed",
+   "reason": "Added that modern works have standpoints and limits too, that EI1 is itself a work of its time, and that a newer entry does not settle a question by being newer: compare evidence, context, omissions and purpose; the sample note now says 'compared with' rather than 'checked against'. Partial: no two specific contrasting entries were supplied, since none could be opened and quoted lawfully here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-093",
+   "severity": "medium",
+   "location": "4.4 worked example",
+   "summary": "Waqf defined too narrowly.",
+   "decision": "fixed",
+   "reason": "The worked example now presents the learner's findings as an endowment dedicating property, or its income or use, to a specified purpose under Islamic law, charitable or for a family, with the schools differing on conditions such as permanence; the own-words meaning reflects this with the differences kept in a note. No ruling given. The dictionary's wording is no longer attributed to a specific entry.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-094",
+   "severity": "medium",
+   "location": "4.4 q6 model; Writing a glossary entry",
+   "summary": "Ibadi entry gives the collective al-Ibadiyya for a singular term.",
+   "decision": "fixed",
+   "reason": "Model now gives Ibadi with إباضي and notes the community as al-Ibadiyya (الإباضية); the lesson explains the article al- and the person/community distinction. Arabic inside the English lesson changed (reported). The hafiz example was replaced in the model.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-095",
+   "severity": "medium",
+   "location": "4.4 whole lesson",
+   "summary": "No navigation route, fallback, template or method for determining absence.",
+   "decision": "fixed",
+   "reason": "Added: if a term is not in the glossary, note it with the spellings tried (shown in the dervish example); a no-library fallback using the programme glossary, course term lists and lawfully readable works; a blank glossary template line. Partial: no tested URLs were added, since site availability of the glossary was not verified.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-096",
+   "severity": "low",
+   "location": "4.3 Read the source",
+   "summary": "English words associated with 2:143 given in source commentary.",
+   "decision": "fixed",
+   "reason": "Removed the translator's word for umma and the 'middle' gloss; the learner now finds the translator's word in the translation shown and compares it with the plain meaning; the verse is described only as one Sunni scholars cite when speaking of the community's character.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-001",
+   "severity": "low",
+   "location": "1.1 Allah; c3",
+   "summary": "Etymology from al-ilah presented without noting it is not settled; c3 'Another root' implied an established alternative root.",
+   "decision": "fixed",
+   "reason": "The text now calls the contraction the usual explanation rather than a settled fact and says scholars of Arabic have discussed other accounts; c3's category is renamed 'Not from s-l-m'. The reviewer's specific claim about classical authorities treating Allah as an underived proper name was not added as a cited fact because it was not verified at a source here (partial).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-002",
+   "severity": "low",
+   "location": "1.1 root section; q5",
+   "summary": "Root taught only in Latin letters with no Arabic correspondence.",
+   "decision": "fixed",
+   "reason": "Added the root in Arabic letters and the three words in Arabic script, with a note that no reading or pronunciation is required.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-003",
+   "severity": "medium",
+   "location": "1.2 Finding a word in the glossary",
+   "summary": "Netton cited for the programme's own glossary lookup steps.",
+   "decision": "fixed",
+   "reason": "The [netton] citation was removed from the steps, which are now labelled the programme's own suggested method; Netton remains cited for its note on spellings in Going further.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-004",
+   "severity": "low",
+   "location": "1.2 Going further",
+   "summary": "Unsupported claim that IJMES is the system most English-language scholars use.",
+   "decision": "fixed",
+   "reason": "Now called an influential published system set for that journal, with other publishers using other systems and the programme's simplified style its own.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-005",
+   "severity": "low",
+   "location": "1.3 small words; q2; card",
+   "summary": "Abi presented as a mechanical change after ibn/bint rather than a case form, with Aba omitted.",
+   "decision": "fixed",
+   "reason": "Learn now says Abi is the genitive case form of Abu used after ibn or bint and mentions Aba as a third form, for recognition only; q2's correct option and explanation, the summary and the card were reworded (option text only, no change of key).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-006",
+   "severity": "low",
+   "location": "1.3 q1",
+   "summary": "Short-name identification not assessed in q1.",
+   "decision": "fixed",
+   "reason": "Added q7, a choice item asking by which part Umm Salama is usually known, with feedback that this is a convention to check in a reference work rather than an automatic rule; q1's explanation now focuses on the feminine nisba.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-007",
+   "severity": "medium",
+   "location": "1.4 date-conversion guidance",
+   "summary": "CE treated as a single calendar; exact conversion said to need only month and converter.",
+   "decision": "fixed",
+   "reason": "Added that CE is a year numbering used with the Gregorian calendar today and usually with the Julian calendar for older dates in historical works, and that tabular conversions can differ by a day or two from the observed date, so the table or converter used should be noted. The US Naval Observatory page was not cited because it was not opened here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-008",
+   "severity": "medium",
+   "location": "1.4 sources; Reading a double date; Going further",
+   "summary": "IJMES transliteration guide cited as the authority for AH/CE slash dating.",
+   "decision": "fixed",
+   "reason": "The IJMES source and its citations were removed from this lesson; the Hijri-first slash form is now called the programme's house convention, common in English scholarly books, with other books arranging dates differently. Going further points to the NASA page instead.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-009",
+   "severity": "medium",
+   "location": "2.1 Read the source, What it shows",
+   "summary": "Bukhari 8 cited for 'other versions' that put fasting first, though it gives the opposite order.",
+   "decision": "fixed",
+   "reason": "Bukhari 8 is now cited only for its own order; the other order is attributed to the report of Jibril, whose course translation in lesson 3.4 lists the fast before the pilgrimage. Muslim 16c was not cited because sunnah.com could not be opened here to verify it.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-010",
+   "severity": "medium",
+   "location": "2.1 Shahada",
+   "summary": "Testimony said to be repeated in every prayer.",
+   "decision": "fixed",
+   "reason": "Now: its words are part of the call to prayer and, in common practice, of the tashahhud recited while sitting in the ritual prayer, with wording and legal status left to the schools in FIQ101. No primary reference was added for the formula.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-011",
+   "severity": "medium",
+   "location": "2.2 prayer times; q1",
+   "summary": "'Just after midday' and 'night, after dark' are imprecise anchors.",
+   "decision": "fixed",
+   "reason": "Zuhr is now just after solar noon, when the sun has passed its highest point, not necessarily 12:00 by the clock; 'isha' is after the evening twilight has faded; the schools' exact definitions are deferred to FIQ101. q1's matches and the common mistake were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-012",
+   "severity": "low",
+   "location": "2.2 mosque features; summary",
+   "summary": "Jami' defined by size.",
+   "decision": "fixed",
+   "reason": "A jami' is now a congregational mosque, especially one used for the Friday prayer, often the main mosque of its town, with size not defining it; summary aligned. No Hillenbrand page locator was added, since the page could not be checked.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-013",
+   "severity": "medium",
+   "location": "2.3 Eid al-Fitr",
+   "summary": "Zakat al-fitr called simply a small charity.",
+   "decision": "fixed",
+   "reason": "Now described as what Sunni jurists treat as a prescribed form of almsgiving at the end of Ramadan, distinct from voluntary giving, with its conditions left to the schools in FIQ101. Bukhari 1503 and 1509 were not cited: sunnah.com refused automated access here, so they could not be verified (partial).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-014",
+   "severity": "medium",
+   "location": "2.3 Other days; common mistakes; summary",
+   "summary": "'Ashura' contrast too binary across communities.",
+   "decision": "fixed",
+   "reason": "Now: many Sunnis fast on it; it is the anniversary of al-Husayn's death at Karbala in 61/680; mourning is especially prominent among Twelver Shi'i communities, Sunnis also remember him, and observance varies by community and place. Common mistake and summary aligned. Bukhari 2004 was not cited, as it could not be verified here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-015",
+   "severity": "medium",
+   "location": "2.4 source list; halal/haram",
+   "summary": "Kamali cited only for his introduction though the detailed claims come from other sections.",
+   "decision": "fixed",
+   "reason": "Downloaded the IIIT PDF and checked its contents page and text: the source line now names the introduction (p. 1), 'The Permissible' (pp. 2-3), the swine and intoxicants passages (pp. 14, 17), 'The Reprehensible' (p. 22) and 'Requirements of a Valid Slaughter' (from p. 35), and the inline citations give these printed pages. The reviewer's locators (pp. 2, 22, 35) were confirmed.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-016",
+   "severity": "medium",
+   "location": "2.4 q4",
+   "summary": "Halal label assumed to come from a third-party certifier.",
+   "decision": "fixed",
+   "reason": "q4's correct option now says 'as judged by whoever issued the label', and the feedback teaches checking whether the claim is a named certifying body's or the maker's own, without judging any product; Learn adds the same distinction (option wording only).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-017",
+   "severity": "medium",
+   "location": "3.1 Nabi and rasul; summary",
+   "summary": "Final prophethood stated without its primary reference.",
+   "decision": "fixed",
+   "reason": "Added that the title seal of the prophets comes from the Qur'an at 33:40 (by reference), and labelled the belief as Sunni and shared by most other Muslims; summary and card aligned. No al-Tahawi locator was added for finality, as the creed's wording on this point could not be verified.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-018",
+   "severity": "high",
+   "location": "3.2 q4",
+   "summary": "Rules classification tested only Arabic typing from memory, not copying an attributed English rendering.",
+   "decision": "fixed",
+   "reason": "Added two items to q4: copying Pickthall's English of a verse into a lesson by hand with his name (breaks the rules) and giving the reference so the page shows verse and translation (follows the rules); the explanation was updated. Exercise items changed.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-019",
+   "severity": "medium",
+   "location": "3.3 collections; common mistakes",
+   "summary": "Hadith numbers treated as edition-independent identifiers.",
+   "decision": "fixed",
+   "reason": "Added that numbering differs between editions and websites and a chapter may hold several reports, so a reference should give book or chapter, narrator and the edition or website, never the number alone; a common mistake was added. The Tirmidhi alternative in-book number was not added, since sunnah.com could not be opened here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-020",
+   "severity": "medium",
+   "location": "3.3 q3 distractor feedback",
+   "summary": "Feedback said Sunna and hadith concern the Prophet 'not the Qur'an'.",
+   "decision": "fixed",
+   "reason": "Feedback now says the Qur'an is a distinct scripture and the Sunna and hadith concern the Prophet's practice and reports, including how he explained or recited the Qur'an.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-021",
+   "severity": "medium",
+   "location": "3.4 Learn; q6; summary",
+   "summary": "'The decree' and 'the Hour' given without the Arabic terms qadar and al-sa'a.",
+   "decision": "fixed",
+   "reason": "Added qadar (قدر) and al-sa'a (الساعة) as plain lexical equivalents of 'the decree' and 'the Hour' in this translation, with interpretation left to ISL101; the summary and q6's model include them.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-022",
+   "severity": "medium",
+   "location": "3.4 q6 rubric and model",
+   "summary": "Model lists terms without the plain meanings the rubric requires.",
+   "decision": "fixed",
+   "reason": "q6 now asks for a plain meaning with each term; the model gives more than eight term-meaning pairs, separating words in the translation from English for known terms, with the two questions kept separate.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-023",
+   "severity": "medium",
+   "location": "4.1 Fiqh; Read the source; q6 model; summary",
+   "summary": "Fiqh reduced to direct reading of Qur'an and Sunna.",
+   "decision": "fixed",
+   "reason": "Learn now says Sunni jurists treat the Qur'an and Sunna as foundational and also use consensus (ijma') and analogy (qiyas), citing Hallaq's 'On the Authoritativeness of Sunni Consensus' (IJMES 18:4, 1986, 427-454), whose bibliographic details and opening extract (listing the four sources of Sunni law) were checked on the Cambridge page; added as a source. The course-text passage, the model and the summary were aligned.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-024",
+   "severity": "low",
+   "location": "4.1 q6 prompt",
+   "summary": "Rubric required naming the four schools, which the prompt did not ask.",
+   "decision": "fixed",
+   "reason": "The prompt now asks the learner to name the four Sunni schools.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-025",
+   "severity": "medium",
+   "location": "4.2 Other titles; q1",
+   "summary": "Hafiz's second sense disappears in the matching exercise.",
+   "decision": "fixed",
+   "reason": "The table now explains that al-Hafiz before a hadith scholar's name is an honorific for a master of hadith; q1's match is qualified 'its commonest sense' and its explanation reminds the learner of the second sense (wording only).",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-026",
+   "severity": "medium",
+   "location": "4.2 imam paragraph",
+   "summary": "'Any suitable Muslim may lead the prayer' sounds like an eligibility rule.",
+   "decision": "fixed",
+   "reason": "Replaced with: leading the prayer is a role, not a priestly rank or ordination, and who may lead which congregation is discussed by the schools in FIQ101.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-027",
+   "severity": "medium",
+   "location": "4.3 Ibadi section; describing each in words each would accept; c2",
+   "summary": "Kharijite treated only as a hostile label, obscuring the attributed historical classification.",
+   "decision": "fixed",
+   "reason": "The lesson now distinguishes a label used for living people from the historical question, discussed by classical and modern historians, of how Ibadi origins relate to the early Kharijite movements; Ibadi scholars' rejection of the label is attributed, and the programme reports the question with each view attributed. c2's items remain valid. Partial: Hoffman 2015 and Wilkinson 2010 were not added as sources, since only abstracts were available and they were not opened here.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-028",
+   "severity": "medium",
+   "location": "4.4 Read the source, dervish entry",
+   "summary": "Dervish defined narrowly as a Sufi order member.",
+   "decision": "fixed",
+   "reason": "The entry now gives a contextual own-words meaning (a Persian-origin word often used of Sufis, whose use varies by period and place) and no longer attributes wording to Esposito's entry; the closing question now asks how dervish and Sufi differ across periods. Partial: Algar's Encyclopaedia Iranica entry was not cited because iranicaonline.org returned 403 and the entry could not be verified.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  },
+  {
+   "id": "BRG004-R2-029",
+   "severity": "medium",
+   "location": "4.4 Where to look; c1; q5; summary; cards",
+   "summary": "Fixed lookup order presented as the only method.",
+   "decision": "fixed",
+   "reason": "The order is now called a beginner's default, with guidance to choose a specialist work first for historical usage or a non-Arabic word; c1's prompt and feedback, q5's feedback, the summary and the card were aligned; a new exercise q7 asks the learner to choose a source for a historical question about dervish.",
+   "commit": "014790cc4ca35e17745dac6e2bebba62f22e5fd1"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03: exercise q7 added (Umm Salama short name); practice-name list with key added",
+   "03-02: exercise q4 gained two items",
+   "04-04: exercise q7 added (choose a source for a historical question about dervish); q6 model entries replaced (hajj, zakat, Ibadi, shaykh, qadi, fatwa); Read the source passage text rewritten",
+   "04-03: exercise q3 match pairs changed (Oman/Iran/Algeria's Mzab valley with new right-hand texts); new source usdos added",
+   "01-04, 03-03, 03-04: q6 or match items reworded (03-04 q6 now a term-to-English concordance; 03-03 passage split into four parts)"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

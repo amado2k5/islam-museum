@@ -1,0 +1,1080 @@
+{
+ "course": "CAP501",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 483,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T12:59:14Z",
+  "chat_ended": "2026-12-12T13:15:35Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (67 findings): ChatGPT extracted the complete 483-page PDF; the specification and lessons 1.1-3.2 were inspected in detail, 3.3 partly, and 3.4-12.4 selectively. Round 2 (45 findings, ids CAP501-R2-*): a deeper but not exhaustive pass at our request; lessons 3.3, 3.4, 4.1, 4.2 and 8.2 read in full, the rest still selectively. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (publisher records, MacTutor, ethics.gc.ca, the journal page); unverified page and edition details were left out.",
+  "review_file": "reviews/CAP501/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/CAP501/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 33,
+   "medium": 76,
+   "low": 3
+  },
+  "total": 112,
+  "by_decision": {
+   "fixed": 111,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "CAP501-001",
+   "severity": "medium",
+   "location": "Specification / all modules (pp. 15, 21 onward), reading r4 and [booth]",
+   "summary": "The fourth edition (2016) of The Craft of Research omits its two revisers/coauthors Joseph Bizup and William T. FitzGerald throughout the course. The 1995 first edition has the original three authors.",
+   "decision": "fixed",
+   "reason": "Partial. Booth citation updated to the fourth edition (2016) with Bizup and FitzGerald as co-authors in course.yaml and every lesson that cites it (verified on the University of Chicago Press record via Bibliovault); chapter locators were not added because they could not be verified.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-002",
+   "severity": "medium",
+   "location": "Specification / Modules 1–12, source lists and Read the source blocks",
+   "summary": "Repeated references to entire books or broad topics (Booth, Eco, Bloch, Baker, Turing Way) are insufficiently precise for the advanced course's own verification standards. Many explicitly fictional English models are labelled Course transla",
+   "decision": "fixed",
+   "reason": "Partial. All 42 'Read the source' passages relabelled as original course text, not translations; whole-book citations kept where no page or chapter locator could be verified, rather than inventing one.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-003",
+   "severity": "high",
+   "location": "Specification / 3.3–3.4 / 12.1, 12.4 (pp. 6, 18–19)",
+   "summary": "Minimum 25 annotated items including eight primary sources conflicts with a legitimate single-witness transcription, single-text translation or small reconstruction; 40-item working bibliography is prescribed without enough relevant sources",
+   "decision": "fixed",
+   "reason": "Fixed. The fixed minimum of 25 items with eight primary sources is replaced by a usual size, including the primary sources the question needs, with the number not fixed, so a single-witness project qualifies (course.yaml and the bibliography lessons).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-004",
+   "severity": "medium",
+   "location": "Specification / 5.3 (pp. 4, 8)",
+   "summary": "O5 and practice demand original-language reading and transcription or translation of at least three pages, folios, records or objects even for formats with no textual original (objects, instruments or numerical data).",
+   "decision": "fixed",
+   "reason": "Fixed. O5 and the module 5 practice reworded so original-language work applies to text-based formats; other formats meet it through their own evidence (data, instrument, objects).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-005",
+   "severity": "high",
+   "location": "Specification / 7.3, 9.3, 12.3 (pp. 9–12, 14)",
+   "summary": "The course specification requires a qualified reader for exhibit/module and actively arranging one or two readers, even though the programme is autonomous; elsewhere 12.3 permits delayed self-review and 12.4 says a missing reader is nonbloc",
+   "decision": "fixed",
+   "reason": "Fixed. The specification no longer requires a qualified reader or arranging readers: the default is a written self-audit or staged self-review; an outside reader is optional and recorded truthfully (course.yaml modules 7, 9, 12; objectives 7.3, 9.3, 12.3).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-006",
+   "severity": "medium",
+   "location": "1.1 (pp. 22–29), Learn, Read the source, worked example and review cards",
+   "summary": "The claim most projects fail because they are too large or untested is an empirical majority claim without evidence. A constructed model says manuscript chapter order will be checked while explicitly excluding manuscript work; the worked ex",
+   "decision": "fixed",
+   "reason": "Fixed. The majority claim is softened to a described common pattern, attributed to the cited guidance, with no claim about how many projects fail.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-007",
+   "severity": "medium",
+   "location": "1.2 (pp. 31–37), formats table and worked example",
+   "summary": "Source-table agreement and modern calculation are described as two independent means of validation even when both are derived from the same assumptions; documentation of equal kind does not establish equal difficulty across formats.",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 1.2 now says the source table and a modern calculation are independent only if the calculation does not reuse the table's own parameters.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-008",
+   "severity": "medium",
+   "location": "1.3 (pp. 42–45), Proposal A and worked example step 2",
+   "summary": "The model misquotes A's title as why Baghdad was built where it was; the actual title asks how two historians explain why, consistent with the proposal's narrative question. Marking it vague for that reason teaches erroneous source quotatio",
+   "decision": "fixed",
+   "reason": "Fixed. The model now quotes Proposal A's question as it is written (how two early historians explain why Baghdad was built where it was).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-009",
+   "severity": "high",
+   "location": "1.3 (pp. 42–45), Proposal B, q5–q6",
+   "summary": "The feedback praises a rights check for short quotations as load-bearing for translating six chapters; permission to quote does not necessarily permit publishing a translation. Two pages at 3 hours each also cannot establish six chapters fi",
+   "decision": "fixed",
+   "reason": "Fixed. The feedback on Proposal B no longer treats a short-quotation check as covering a translation of six chapters; translation is a derivative needing permission or an exception, and q5/q6 explanations changed.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-010",
+   "severity": "medium",
+   "location": "1.3 (pp. 43–45), model marking A–C",
+   "summary": "C's promise of a notebook is accepted as reproducibility present despite no corpus, software, versions or analysis; A's table is deemed repeatable even though authors and editions are unnamed. B's explicit alternative-reading policy is over",
+   "decision": "fixed",
+   "reason": "Fixed. A promised notebook is no longer marked as reproducibility present; the marking requires corpus, software, versions and analysis steps.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-011",
+   "severity": "medium",
+   "location": "1.4 (pp. 48–55), statement/log, q6–q7",
+   "summary": "The exercise requires a personal reason and keeping a log that can be shown, and final package attaches it. No early private/public separation, so learners may disclose personal religious, family or location details unnecessarily. Both exam",
+   "decision": "fixed",
+   "reason": "Fixed. The personal reason and the log are now private by default; the learner chooses what to share in the final package.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-012",
+   "severity": "high",
+   "location": "2.1 (pp. 59–64), ruling questions and constructed model",
+   "summary": "The claim that a ruling question has no checkable method misrepresents Islamic legal reasoning, whose usul, evidential arguments and conditions can be studied. A historical question about which Baghdad account is true is wrongly classified ",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 2.1 now says legal reasoning has its own documented method (usul al-fiqh, cited evidence, conditions) that can be studied historically; what the course excludes is issuing a ruling in its own voice. Sunni frame kept.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-013",
+   "severity": "high",
+   "location": "2.2 (pp. 67–75), reach/read/time, worked example and q6",
+   "summary": "Mandatory ten-page trial is incompatible with the 55-minute lesson at the lesson's own 4 pages/hour (150 minutes); the two-source model at 5 and 3 pages/hour requires 320 minutes of reading alone. Page-based timing is also inapplicable to s",
+   "decision": "fixed",
+   "reason": "Fixed. The mandatory ten-page trial is replaced by a short timed trial (the worked example times three pages), which fits the lesson time.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-014",
+   "severity": "medium",
+   "location": "2.2 (pp. 69–75), originality outcomes and q3/q7",
+   "summary": "The answered outcome always directs learner to change the question, excluding replication or checking an earlier analysis as a valuable contribution. The fictional audience sentence asserts no study exists despite warning against universal ",
+   "decision": "fixed",
+   "reason": "Fixed. The 'already answered' outcome now allows replication or a check of an earlier study as a legitimate project.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-015",
+   "severity": "medium",
+   "location": "2.2 (p. 71), worked example steps 3–4",
+   "summary": "Reducing 200 pages to 80 at 6 pages/hour reduces reading from about 33 to 13 hours (20 hours), but total drops 95 to 55 (40 hours) without explaining another 20 hours of savings.",
+   "decision": "fixed",
+   "reason": "Fixed. The worked example's arithmetic reconciled: reading drops by 20 hours and the total is restated to match.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-016",
+   "severity": "medium",
+   "location": "2.3 (pp. 78–84), ladder, worked example, q6",
+   "summary": "Instruction to turn one dial at a time contradicts versions 2 and 5 (multiple dials), and V3 in model q6 says before fifth Hijri century whereas the earlier example says before end of fifth. Worked translation choice claims 10 pages/day wit",
+   "decision": "fixed",
+   "reason": "Fixed. The ladder example now changes one dial per version, and the q6 model's V3 matches.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-017",
+   "severity": "medium",
+   "location": "2.3–2.4 (pp. 78, 88–89), women scholars examples",
+   "summary": "The course treats asking whether al-Sakhawi was fair, complete or representative as inherently impermissible judgment. Source bias and representativeness are legitimate historical questions, not religious rulings.",
+   "decision": "fixed",
+   "reason": "Fixed. Asking whether al-Sakhawi's selection is complete or representative is described as legitimate source criticism needing a defined comparison, not a ruling.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-018",
+   "severity": "medium",
+   "location": "2.4 (pp. 87–95), subquestions, examples and rubric",
+   "summary": "The model repeatedly says one named book/manual or two named historians without actually naming them, yet earns credit for naming evidence; requiring exactly three subquestions and suggesting each must fit one third of the budget is arbitra",
+   "decision": "fixed",
+   "reason": "Fixed. The model names the books and historians it relies on, so the rubric's naming requirement is met.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-019",
+   "severity": "medium",
+   "location": "3.1 (pp. 98–105), Index Islamicus table and cards",
+   "summary": "Index Islamicus is described chiefly as a periodical index of articles and chapters, underplaying its current coverage of monographs, multi-author works and online resources. It is a European-language bibliography, not a substitute for Arab",
+   "decision": "fixed",
+   "reason": "Fixed. Index Islamicus described with its current scope (articles, chapters, books, reviews), verified on Brill's product page.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-020",
+   "severity": "medium",
+   "location": "3.1 (pp. 99–105), Fihrist summary and source paraphrase",
+   "summary": "The ten-discourse outline omits substantial sections (government secretaries, court companions, singers and jesters in III; ascetics and sects in V; India/Indochina/China in IX). The course labels Ibn al-Nadim simply a Muslim bookseller wit",
+   "decision": "fixed",
+   "reason": "Fixed. The Fihrist outline no longer claims to be complete; it names the ten discourses in summary and says sections are compressed (verified against a published table of contents).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-021",
+   "severity": "medium",
+   "location": "3.1 (pp. 99–105), classical tools and worked example step 4",
+   "summary": "The prose says a Fihrist entry establishes that an author existed and wrote titles; a difference between the two lists is treated as a finding about what was known in each century, although different structures, interests, title aliases and",
+   "decision": "fixed",
+   "reason": "Fixed. A Fihrist entry is described as evidence of what the bookseller recorded, not proof of existence or authorship; differences in title are treated as evidence to weigh.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-022",
+   "severity": "medium",
+   "location": "3.2 (pp. 107–114), search mechanics, q3/cards",
+   "summary": "A zero-result search is said to show that a term or tool does not work; catalogues are said to match only given letters. Authority files, stemming, fuzzy matching, indexing coverage, query syntax and filters complicate both claims.",
+   "decision": "fixed",
+   "reason": "Fixed. A zero-result search is no longer said to prove a term or tool fails; catalogue matching is described as tool-dependent (some match subtitles, variants or keywords).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-023",
+   "severity": "medium",
+   "location": "3.2 (pp. 110–113), constructed log and q6–q7",
+   "summary": "The invented Ibn Sahnun search claims a Kashf entry with three later works; the real-title Husn al-muhadara answer says it may name works rather than giving an actual entry. These cannot teach source checking without a locator and verified ",
+   "decision": "fixed",
+   "reason": "Fixed. The constructed search log is labelled invented and the q7 model is a model of form only, telling the learner to read and cite the actual entry; no claim about a real Kashf entry remains.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-024",
+   "severity": "high",
+   "location": "3.3 (pp. 115–122), workshop and model Fihrist citation",
+   "summary": "Twenty checked annotated entries at 10–15 minutes each require 200–300 minutes, far beyond the 80-minute workshop before reading or setup. The model marks CHECKED against title page while saying the course did not check the learner's copy.",
+   "decision": "fixed",
+   "reason": "Fixed. The workshop now completes three to five entries in full and the rest of the twenty are added at the same standard during the module, so the target fits the time.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-025",
+   "severity": "medium",
+   "location": "3.4 (pp. 124–132), working bibliography balance",
+   "summary": "Suggested ranges sum to 30–44, so following the guidance can miss the mandatory 40. Primary source group combines translations and editions without distinguishing source work and witness; final 8-primary rule can incentivize padding.",
+   "decision": "fixed",
+   "reason": "Fixed. Suggested ranges now sum to cover the minimum, and the primary-source group is counted separately.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-026",
+   "severity": "medium",
+   "location": "4.1 (pp. 133–141), literature matrix and constructed example",
+   "summary": "A matrix built around question, sources, method and finding helps compare claims, but a gap in a small selected matrix is not evidence that the field lacks a study. The course must not let an illustrative matrix stand in for field coverage.",
+   "decision": "fixed",
+   "reason": "Fixed. The matrix lesson says a gap in a small selected set is a gap in that set, to be checked by further search before it is claimed.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-027",
+   "severity": "medium",
+   "location": "4.2 (pp. 142–150), seven purposes and cited works",
+   "summary": "The list is presented in a reordered sequence with vague justification that order varies, although a specific edition is cited; the promised Arabic reading has no precise Arabic edition/page and the Risala and Fath al-bari classifications h",
+   "decision": "fixed",
+   "reason": "Partial. The order of the seven purposes now follows the cited source's sequence as given in the verified article (Abdullah 2025, Al-Shajarah, on Muqaddimah VI:33, added as source 'abdullah'); no edition page of the Muqaddimah was added because none was verified.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-028",
+   "severity": "medium",
+   "location": "4.2–4.4 (pp. 142–168), purposes and contribution",
+   "summary": "To invent is said to require demonstrating that nothing similar exists; search cannot establish a universal negative. The classical purposes are a useful historical taxonomy but not a complete modern test of research contribution.",
+   "decision": "fixed",
+   "reason": "Fixed. 'Invent' now means no similar work was found after a documented search, not a proof that none exists.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-029",
+   "severity": "medium",
+   "location": "4.3 (pp. 151–159), writing the review",
+   "summary": "Organizing by position is useful but insufficient for a historical review if the same publication appears under multiple positions or if apparent disagreements reflect different periods/corpora. Constructed examples are not actual literatur",
+   "decision": "fixed",
+   "reason": "Fixed. A study that does two things is placed under both positions and counted once.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-030",
+   "severity": "medium",
+   "location": "4.4 (pp. 160–168), gap and failure conditions",
+   "summary": "A contribution claim that a table or transcription adds something is different from an empirical hypothesis and may not have a single disconfirming finding; a newly found duplicate can change novelty without making the work invalid.",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 4.4 separates a contribution claim from an empirical hypothesis and gives each its own failure condition.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-031",
+   "severity": "medium",
+   "location": "5.1 (pp. 169–177), editions and Fihrist source list",
+   "summary": "Flügel's Arabic edition and Dodge's English translation are described as two editions as a model of choosing between them, rather than different kinds of source. The glossary defines every edition as a text established from manuscripts, exc",
+   "decision": "fixed",
+   "reason": "Partial. Flugel's Arabic edition and Dodge's English translation are now described as an edition and a translation, not two editions; no further edition details were added because none were verified.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-032",
+   "severity": "medium",
+   "location": "5.2 (pp. 178–186), rights/provenance",
+   "summary": "The rights table correctly separates layers but treats asking the holder as the route when terms are unknown, with no robust autonomous path for inaccessible holders; ownership does not establish copyright or authority to license.",
+   "decision": "fixed",
+   "reason": "Fixed. The rights lesson says unknown terms mean the use is not cleared; asking the holder is one route, and the default is not to publish.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-033",
+   "severity": "medium",
+   "location": "5.3 (pp. 187–196), sample workshop",
+   "summary": "Three sampled units and measured pace can establish initial feasibility but cannot establish corpus-level representativeness or transcription accuracy. Page counts and script-based tasks cannot be mandatory for object/data-only projects.",
+   "decision": "fixed",
+   "reason": "Fixed. The sample is said to establish initial feasibility only, not representativeness of the corpus.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-034",
+   "severity": "medium",
+   "location": "5.4 (pp. 197–206), inventory table",
+   "summary": "A complete inventory early in a historical project is a snapshot, not an exhaustive claim. The table needs a distinct stable identifier and version for a dataset or mutable image, in addition to access/provenance.",
+   "decision": "fixed",
+   "reason": "Fixed. The inventory is dated and described as a snapshot.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-035",
+   "severity": "medium",
+   "location": "6.1 (pp. 207–216), historical argument",
+   "summary": "A claim supported by multiple source accounts need not have independent witnesses; dependence on common lost sources or copying can make agreement misleading. Avoid equating older/majority accounts with truth.",
+   "decision": "fixed",
+   "reason": "Fixed. Multiple accounts are said to be independent only if they do not share a source; dependence is checked before counting witnesses.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-036",
+   "severity": "medium",
+   "location": "6.2 (pp. 217–226), translation methods and constructed example",
+   "summary": "Baker's equivalence is repeatedly summarized as a choice of sense/form/effect as though a comprehensive account of her framework, rather than a pedagogical simplification. A fictional English model without actual Arabic does not let a learn",
+   "decision": "fixed",
+   "reason": "Partial. Baker is no longer summarised as a complete account; the text says it draws on one strand of her discussion. No chapter locator added (not verified).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-037",
+   "severity": "medium",
+   "location": "6.3 (pp. 227–236), transcription table",
+   "summary": "TEI terms corrected and expansion are presented as the standard equivalents of scribal correction and expansion. Actual TEI elements are corr/sic for editorial correction, add/del/subst for source changes, abbr/expan for abbreviations; the ",
+   "decision": "fixed",
+   "reason": "Fixed. TEI terms are presented as one encoding convention with approximate correspondence to scribal practice.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-038",
+   "severity": "high",
+   "location": "6.3 (pp. 227–236), religious or legal text handling",
+   "summary": "The general instruction to transcribe a text as it appears does not expressly except embedded Qur'anic quotations or Qur'anic manuscript projects. An unnamed marginal hadith grading may be copied and described without a named grading schola",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 6.3 now states that embedded Qur'an passages are never transcribed or typed; they are recorded by sura and verse reference only.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-039",
+   "severity": "medium",
+   "location": "6.4 (pp. 237–246), method draft",
+   "summary": "The draft requirements treat a named method/model as sufficient evidence of fit even when the actual edition, corpus or standard remains provisional; a 500-word generic model cannot document all computational or transcription decisions.",
+   "decision": "fixed",
+   "reason": "Fixed. A named method is no longer treated as evidence of fit; the draft must show the method fits the actual edition, data or objects.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-040",
+   "severity": "high",
+   "location": "7.1 (pp. 247–256), specifying analysis",
+   "summary": "Worked operation groups all remaining records by century and then divides each count by the number of entries in that same century, yielding 100% for each nonempty group unless numerator is a defined subset. It teaches an undefined/tautolog",
+   "decision": "fixed",
+   "reason": "Fixed. The worked operation's denominator corrected so shares are computed within each century on the filtered records.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-041",
+   "severity": "medium",
+   "location": "7.1 (pp. 247–256), data and rerun",
+   "summary": "One entry is equated to one person in the example; biographical datasets can contain repeated or ambiguous identities, and death-date grouping is not necessarily the period of an event. Removing missing death dates can create selection bias",
+   "decision": "fixed",
+   "reason": "Fixed. One entry is no longer equated with one person; duplicate and ambiguous identities are handled explicitly.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-042",
+   "severity": "medium",
+   "location": "7.2 (pp. 257–265), al-Khwarizmi source paraphrase",
+   "summary": "The geometrical reason blends rectangles on the sides with a single completing small square. Al-Khwarizmi gives two constructions: four side rectangles and four corner squares, or two rectangles and one corner square. Numerical solution is ",
+   "decision": "fixed",
+   "reason": "Partial. The geometric explanation now follows the four-rectangle construction as described by MacTutor (verified); no edition page of al-Khwarizmi was added.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-043",
+   "severity": "high",
+   "location": "7.3 (pp. 266–274), exhibit/classroom design",
+   "summary": "Required qualified-reader review makes these formats less accessible for an unsupervised learner. Alignment judgment is not actual learning evidence and a reader's prediction cannot establish accessibility or comprehension. The outline does",
+   "decision": "fixed",
+   "reason": "Fixed. Exhibit and classroom formats no longer require a qualified reader; the default is a written audit against stated standards, with an optional outside reader.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-044",
+   "severity": "high",
+   "location": "7.4 (pp. 275–284), validation table",
+   "summary": "Second reading by the same learner, source citations and a notebook rerun are called validation without distinguishing agreement/repeatability from independent accuracy. The table requires human checks for several formats.",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 7.4 distinguishes repeatability checks (same-person second reading, rerun) from independent validation (reference value, independent witness).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-045",
+   "severity": "high",
+   "location": "8.1 (pp. 285–294), definition and four screening questions",
+   "summary": "The four-question heuristic says a living person plus any of interaction, private data or generalisable aim constitutes participation/personal data. Generalisable aim alone does not turn use of anonymous public aggregate data into human-sub",
+   "decision": "fixed",
+   "reason": "Fixed. The screening questions now mark participation correctly (a generalisable aim alone is not participation); TCPS 2 Articles 2.2 and 2.3 cited from the issuing body's own text (verified on ethics.gc.ca); national rules differ and the course rule is stated as a conservative programme policy.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-046",
+   "severity": "high",
+   "location": "8.1 (pp. 285–294), participant vs reviewer, model examples",
+   "summary": "The distinction is based in part on collecting nothing about the reviewer, but collecting and analysing feedback as research data can involve a participant even if unnamed. Published memoirs of living teachers are classified categorically a",
+   "decision": "fixed",
+   "reason": "Fixed. A reviewer's feedback is used only to revise; collecting or analysing it as data makes her a participant. The self-paced pathway does not recruit; examples rewritten to a written audit.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-047",
+   "severity": "medium",
+   "location": "8.2 (pp. 295–304), status of layers and licences",
+   "summary": "The translation author's rights and dataset compiler's default rights are stated categorically; facts may be unprotected, database rights vary, translations may be derivative, assigned or made under contract. Copyright and licence condition",
+   "decision": "fixed",
+   "reason": "Fixed. Rights statements qualified by jurisdiction, contract, data layers and database right; a translation is a derivative.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-048",
+   "severity": "medium",
+   "location": "8.3 (pp. 305–313), FAIR and README",
+   "summary": "FAIR is compressed into open standard format and clear licence; accessibility is not necessarily open access. Restricted data can be FAIR with authentication and access conditions; rich metadata and persistent identifiers matter.",
+   "decision": "fixed",
+   "reason": "Fixed. FAIR is distinguished from open; restricted data can be FAIR.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-049",
+   "severity": "high",
+   "location": "8.4 (pp. 314–323), worked example step 7",
+   "summary": "The learner is explicitly told to copy Qur'anic text from a stable published edition and mark the question accepted for the pilot. This contradicts 6.2 and the reference-only rule; rights clearance cannot authorize a programme-policy violat",
+   "decision": "fixed",
+   "reason": "Fixed. Step 7(b) now states the fixed reference-only Qur'an rule: cite by sura and verse, never type or render the text; display comes only from the programme's fixed copy.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-050",
+   "severity": "medium",
+   "location": "9.1 (pp. 324–332), planning fallacy and scaling",
+   "summary": "The planning-fallacy research is real, but categorical statements such as a learner not being an exception and invisible work taking as long as named jobs overgeneralize empirical findings. A small pilot's speed is not a guaranteed scaling ",
+   "decision": "fixed",
+   "reason": "Fixed. Planning-fallacy claims softened to averages in experiments (Buehler, already cited); no fixed ratio for invisible work; small-trial rates caveated.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-051",
+   "severity": "high",
+   "location": "9.2 (pp. 333–342), scripture and sensitive topics risk",
+   "summary": "The risk response directs learners to quote scripture only from a stable published edition, implying quotation is acceptable. It fails the reference-only policy and does not expressly cover English verse renderings.",
+   "decision": "fixed",
+   "reason": "Fixed. The scripture risk response is reference-only (no quotation), and a risk of typing a verse is added.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-052",
+   "severity": "high",
+   "location": "9.3 (pp. 343–352), finding a reader and using feedback",
+   "summary": "The workshop instructs learners to list and contact real people, request responses, and records feedback as deliverables; access to peers, scholars or a teacher is not guaranteed and can disclose drafts or personal data. No supervisor does ",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 9.3 rewritten around a six-stage self-review; contacting people is no longer required, an outside reader is optional and nothing is collected as data. English title kept unchanged.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-053",
+   "severity": "medium",
+   "location": "9.4 (pp. 353–362), fallback and work plan",
+   "summary": "A fallback corpus or source can change the research question, rights, sample and validity; a decision deadline alone does not establish equivalence. A plan based on the 80-hour total must reserve the Capstone II assessment/audit time separa",
+   "decision": "fixed",
+   "reason": "Partial. The fallback is treated as a change of project with its own rights checks and a versioned question; CAP502's 80 hours are said to include instruction, audits, file and defence (verified in CAP502 course.yaml), but the models still treat all 80 hours as project time for simplicity.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-054",
+   "severity": "medium",
+   "location": "10.1 (pp. 363–371), pilot rationale",
+   "summary": "A pilot that finds a flaw is valuable, but it is not automatically successful at testing the intended method if the trial is aborted or the sample is uninformative. A pilot is not evidence of full-study validity.",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 10.1 keeps execution, information and criteria apart; a pilot that finds a flaw is useful, not automatically successful.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-055",
+   "severity": "high",
+   "location": "10.2 (pp. 372–381), seven pilot designs",
+   "summary": "The 2–5% corpus sample recommendation can be too small to exercise rare cases or too big for a large corpus. The table relies on a human reader for several formats and on a second run for reproducibility.",
+   "decision": "fixed",
+   "reason": "Fixed. The 2-5 per cent rule removed; the sample is sized by hard cases; blind recheck and clean-environment rerun replace the reader.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-056",
+   "severity": "medium",
+   "location": "10.3 (pp. 382–390), success criteria and record",
+   "summary": "Pass marks are presented as fixed before the pilot, but arbitrary thresholds can be mistaken for evidence of truth. The problem log's example relies on later reader assistance; pure elapsed productive time can understate real study time.",
+   "decision": "fixed",
+   "reason": "Fixed. Thresholds carry a stated basis; operational and substantive outcomes separated; unresolved readings allowed; active versus elapsed time defined.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-057",
+   "severity": "high",
+   "location": "10.4 (pp. 391–400), five scope checks",
+   "summary": "Check 5 permits Qur'an quotation from a stable published edition. This is a direct boundary breach in a protocol that is supposed to prevent violations.",
+   "decision": "fixed",
+   "reason": "Fixed. Check 5 is reference-only for the Qur'an and requires every hadith grading to be attributed to a named scholar and work.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-058",
+   "severity": "medium",
+   "location": "11.1 (pp. 401–412), first session and logs",
+   "summary": "The first half is a fixed 90-minute project session; a pilot with unequal unit difficulty or an unforeseen access issue may not complete exactly half. Following protocol should not override safety or rights constraints.",
+   "decision": "fixed",
+   "reason": "Fixed. Session endpoint rule added: cap or units, carry-over, logged extension, early stop for rights or safety.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-059",
+   "severity": "high",
+   "location": "11.2 (pp. 413–424), independent check and q4",
+   "summary": "A second reading by the same learner after two days is treated as independent of the learner's own reasoning. It is a useful repeatability check, not independent accuracy validation; telling a learner to decide which side is right can force",
+   "decision": "fixed",
+   "reason": "Fixed. A same-person second reading is labelled intra-rater (repeatability), not independent; independent checks are a reference value or an optional reader.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-060",
+   "severity": "high",
+   "location": "11.2 (pp. 413–424), scope caution",
+   "summary": "The second pilot session says quote the Qur'an only from a stable published edition and never from memory, again contradicting reference-only handling. The adjacent hadith instruction says report assessments scholars made but should explici",
+   "decision": "fixed",
+   "reason": "Fixed. The Qur'an caution is reference-only; hadith grading names scholar, work and locator and distinguishes chain from report.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-061",
+   "severity": "medium",
+   "location": "11.3 (pp. 425–434), pilot report and diagnosis",
+   "summary": "The categories worked, failed and surprised are not mutually exclusive: a surprising result may also be a failure or success. The q2 classification can imply otherwise; a reader's fast correct response is not evidence of general comprehensi",
+   "decision": "fixed",
+   "reason": "Fixed. The report uses two axes (criterion outcome and observation), with categories 'Met or confirmed', 'Not met or failed', 'Observation with no criterion'.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-062",
+   "severity": "medium",
+   "location": "11.4 (pp. 435–444), revision ladder and not-tested list",
+   "summary": "Changing a method or scope based on the pilot can invalidate the original test; a revised plan must not be described as already tested by the pilot. Merely listing early future tests does not verify the changed design.",
+   "decision": "fixed",
+   "reason": "Fixed. The revised plan is called untested and must be checked; both logs are kept.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-063",
+   "severity": "medium",
+   "location": "12.1 (pp. 445–453), suggested proposal word counts",
+   "summary": "The six proposed counts (250, 450, 500, 250, 200, 350) total 2,000 correctly, but the separately required 150-word abstract has unclear inclusion in the 2,000–2,500 limit. Proposal, report and limitations also repeat material and the nine-h",
+   "decision": "fixed",
+   "reason": "Fixed. The abstract sits outside the word count, the brief does not require one, sums given and the model total corrected.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-064",
+   "severity": "medium",
+   "location": "12.2 (pp. 454–463), reproducibility and limitations",
+   "summary": "Historical source traceability, computational reproducibility and independent validation need distinct language. A document that explains why a source cannot be accessed is transparent but does not make the result reproducible.",
+   "decision": "fixed",
+   "reason": "Fixed. Traceable, rerunnable and independently validated kept distinct; disclosure is not reproducibility.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-065",
+   "severity": "medium",
+   "location": "12.3 (pp. 464–473), self-review and review by reader",
+   "summary": "Delayed self-review is a good autonomous option, but the rubric and change log should not require an actual reader or imply that delayed self-review is an independent outside assessment; reading aloud as a review technique also needs a sile",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 12.3: the default review is a staged self-review recorded as such; an outside reader is optional and not a completion criterion; 'read aloud' became 'slowly, aloud or silently' with a reverse outline; rubric, mistakes, summary and cards updated. English title kept unchanged.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-066",
+   "severity": "high",
+   "location": "12.4 (pp. 474–483), readiness item 5 and scope",
+   "summary": "Readiness specifically checks participants and rights but lacks a dedicated explicit blocking check for all four religious boundaries, including Qur'an reference-only text. Given contradictory earlier pilot instructions, general scope state",
+   "decision": "fixed",
+   "reason": "Fixed. Readiness item 5 now includes the scope boundaries (no credential, no ruling or advice, no authoritative interpretation, named hadith grading source, no typed or English Qur'an).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-067",
+   "severity": "medium",
+   "location": "12.4 (pp. 474–483), readiness item 6",
+   "summary": "The course finally says 80 hours less time for audits and defence, whereas earlier estimates repeatedly compare with 80 total and sometimes use the whole amount including margin. CAP502 allocation is not supplied in this PDF, so precise ava",
+   "decision": "fixed",
+   "reason": "Fixed. Item 6 distinguishes total hours from production hours, cites course.yaml for CAP502, and invents no number.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-001",
+   "severity": "medium",
+   "location": "3.3 (pp. 118–123), annotation procedure, q6–q7 and checkpoint",
+   "summary": "The workshop requires a claim/evidence/use annotation for every item, including the three items the q7 model knows only from catalogue records. Checking bibliographic metadata is not the same as reading an argument; the model cannot support",
+   "decision": "fixed",
+   "reason": "Fixed. Items known only from catalogue records get a 'not yet seen' annotation instead of claim/evidence/use; q7 model and checkpoint aligned.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-002",
+   "severity": "medium",
+   "location": "3.3 (pp. 119, 122–123), export procedure and q7",
+   "summary": "RIS and BibTeX exports are presented as a way for the whole library to survive loss of the reference manager. They may omit attachments, notes, collections, tags or custom fields; they are not a complete tested backup.",
+   "decision": "fixed",
+   "reason": "Fixed. RIS and BibTeX exports are said to carry citation fields only and may drop attachments, notes and tags; the database and annotations are backed up separately.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-003",
+   "severity": "low",
+   "location": "3.4 (p. 125; pp. 129, 132), definition of final bibliography and q2/cards",
+   "summary": "The statement that a final bibliography lists only what is cited is a style convention, not a universal definition. A works-cited list has that restriction; some bibliographies include consulted works not cited in the text.",
+   "decision": "fixed",
+   "reason": "Fixed. The final-bibliography definition is presented as a style convention, with works-cited versus bibliography noted.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-004",
+   "severity": "medium",
+   "location": "3.4 (pp. 127–131), priority scoring and q7",
+   "summary": "The additive 0–2 scoring treats closeness, authority, disagreement, access and cost as exchangeable. A source essential to answering the question can be displaced by cheaper peripheral sources; an item not yet accessible can score highly wi",
+   "decision": "fixed",
+   "reason": "Fixed. Scoring caveated: an essential source is read regardless of score; scores order the rest.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-005",
+   "severity": "medium",
+   "location": "3.4 (pp. 129, 131), worked step 7 and q7 model",
+   "summary": "18 hours plus a quarter is 22.5 hours, not 22. The q7 margin-inclusive amounts are 10 + 8 + 5 + 4 + 1 + 4 + 30 = 62, not the stated 64. Its unrounded base total is 49 hours, giving 61.25 hours with a 25% margin.",
+   "decision": "fixed",
+   "reason": "Fixed. Arithmetic corrected (a quarter on 18 hours is 22.5, rounded up to 23) and the q7 totals recomputed.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-006",
+   "severity": "high",
+   "location": "3.4 (pp. 128, 131), constructed bibliography and reading plan",
+   "summary": "The model allocates 65 hours to the first ten readings, with no clear allocation between CAP501 and CAP502. These readings are presented as preparation for module 4, while CAP501 must also complete the other modules and assessments in 80 ho",
+   "decision": "fixed",
+   "reason": "Fixed. The reading plan now separates hours in Capstone I module 4 from those carried into the Capstone II plan.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-007",
+   "severity": "low",
+   "location": "3.4 (p. 129), q1 status of an abstract-only article",
+   "summary": "An abstract-only record is classified as not yet seen even though a portion of the publication has been inspected. This collapses distinct evidence-access states; the option also refers to contents or conclusion as though articles always ha",
+   "decision": "fixed",
+   "reason": "Fixed. An abstract-only record is classed as abstract seen, full text not seen.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-008",
+   "severity": "medium",
+   "location": "3.4 (p. 131), checkpoint requiring at least one opposing study",
+   "summary": "A learner must tick that at least one study takes a different view. A genuinely small or consensual literature may contain no located opposing study. Making opposition mandatory can reward contrived disagreement or invented citations.",
+   "decision": "fixed",
+   "reason": "Fixed. The checkpoint accepts a documented search that found no opposing study.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-009",
+   "severity": "medium",
+   "location": "4.1 (pp. 133–135, 140–141), reading method and pre1",
+   "summary": "The lesson first requires reading the relevant parts, but then describes one arbitrarily selected middle passage as the step that turns summary into judgment. One example may not test the full argument; the generalization that abstracts sta",
+   "decision": "fixed",
+   "reason": "Fixed. The middle-passage step is described as a check on a summary, after reading the relevant parts, not as the step that replaces reading.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-010",
+   "severity": "high",
+   "location": "4.1 (pp. 135–139), matrix row A, grouping, abstracts and q3",
+   "summary": "A reports five steps in a fixed textual order; the model assigns it a position that the order was fixed in practice. C compares written manuals and calls the order an ideal; that comparison cannot alone establish what happened in classrooms",
+   "decision": "fixed",
+   "reason": "Fixed. Matrix rows and positions corrected so each study's position matches what its abstract reports; q3 aligned.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-011",
+   "severity": "medium",
+   "location": "4.1 (pp. 137–140), abstract F and worked gap statement",
+   "summary": "The model asserts that A and D relied on a misreading corrected by F. D uses an edition from A’s period, not necessarily the identical edition or reading; F is said to identify a misreading, but its correction is not verified. The lesson ch",
+   "decision": "fixed",
+   "reason": "Fixed. The model no longer asserts that A and D used the identical edition; the reliance on the misreading is stated as to be checked.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-012",
+   "severity": "medium",
+   "location": "4.1 (p. 139), q6 model matrix",
+   "summary": "The third row (item 12) gives only the nature of the edition and finding. It omits the explicit question, sources field, method, limits and position or not-applicable markers, contrary to the seven-column exercise rubric.",
+   "decision": "fixed",
+   "reason": "Fixed. The q6 model's third row now has all matrix fields.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-013",
+   "severity": "medium",
+   "location": "4.2 (p. 145), attribution of methodological relationship",
+   "summary": "The statement that Ibn Khaldun’s taxonomy is the premodern ancestor of Booth and colleagues’ advice implies a historical intellectual lineage. The lesson gives no evidence of transmission, influence or citation between the authors.",
+   "decision": "fixed",
+   "reason": "Fixed. The Ibn Khaldun to Booth relation is described as a parallel, not a lineage.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-014",
+   "severity": "medium",
+   "location": "4.2 (pp. 144–148), five published works and q6",
+   "summary": "The heading promises five published works, but the fifth is a hypothetical critical edition. The q6 model also asks for three named published works and gives an unnamed modern edition as its third. It does not demonstrate the requested skil",
+   "decision": "fixed",
+   "reason": "Fixed. The heading and q6 model no longer count a hypothetical edition as a published work.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-015",
+   "severity": "medium",
+   "location": "4.2 (pp. 144–145), Risala classification and c2",
+   "summary": "The prose distinguishes earliest surviving systematic work from earlier discussions, yet c2 marks invention as the single answer and says it opened the discipline. Earliest surviving evidence does not establish the first historical treatmen",
+   "decision": "fixed",
+   "reason": "Fixed. c2 and the prose aligned on 'earliest surviving systematic work' versus earlier discussions.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-016",
+   "severity": "medium",
+   "location": "5.1 (p. 173), Edition B, What it does not show",
+   "summary": "The text says a reprint with an unstated manuscript basis cannot be cited as evidence. A reprint can be primary evidence for its own printed wording, chapter arrangement or reception; the unknown editorial basis limits claims about an earli",
+   "decision": "fixed",
+   "reason": "Fixed. A reprint is evidence for its own printed text, not for an unstated manuscript basis.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-017",
+   "severity": "low",
+   "location": "5.1 (p. 175), q4 cloze",
+   "summary": "The response syntax {{claim|question}} gives two possible words, but the bank includes claim only. It is unclear whether the interface accepts the alternate token or renders the separator literally; this is a source-level assessment inconsi",
+   "decision": "rejected",
+   "reason": "Rejected. {{claim|question}} is the established alternative-answer syntax: the renderer splits on '|' and accepts either word (tools/lib/render.mjs), and the checker requires only the first alternative in the bank (tools/lib/lesson.mjs); the same pattern is used in other courses.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-018",
+   "severity": "medium",
+   "location": "5.2 (p. 182), constructed catalogue description",
+   "summary": "The model declares a 112-folio manuscript complete except the last folio, yet reports an ownership note on folio 112 verso and digital images of all folios. It does not distinguish the missing final textual leaf from the final surviving lea",
+   "decision": "fixed",
+   "reason": "Fixed. The catalogue description now states that folio 112 is the last surviving leaf and how much is lost, consistent with the ownership note and images.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-019",
+   "severity": "medium",
+   "location": "6.3 (p. 233), worked example step 8",
+   "summary": "The transcription estimate uses 28 minutes per folio and scales to thirty folios, without clarifying whether the measured unit is one folio side or both recto and verso. A confusion between folio and page can double the planned work.",
+   "decision": "fixed",
+   "reason": "Fixed. The measured unit (minutes per folio) is stated and the scaling uses it consistently.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-020",
+   "severity": "high",
+   "location": "7.1 (pp. 251, 254), disconfirming result and q7 model",
+   "summary": "The region-Z underrepresentation hypothesis is said to fail only when its share is within five percentage points of region Y in every qualifying century. A reversal (Z exceeds Y by more than five points) would not satisfy that test even tho",
+   "decision": "fixed",
+   "reason": "Fixed. The disconfirming rule now defines the contrast (share of Y minus share of Z) with a pre-set threshold, counting a reversal against the expectation; q7 model aligned.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-021",
+   "severity": "medium",
+   "location": "7.1 (p. 251), small-count rule",
+   "summary": "The example suppresses every percentage for a century with fewer than 20 entries. This is a possible presentation rule but not a statistical guarantee that shares above 20 are informative. Suppression could conceal the sparse periods or cha",
+   "decision": "fixed",
+   "reason": "Fixed. The small-count rule is described as a presentation rule chosen in advance, not a statistical test.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-022",
+   "severity": "medium",
+   "location": "7.1 (p. 251), random draw and reproducibility",
+   "summary": "The number 17 is recorded as though a seed alone fixes a spreadsheet random draw. Spreadsheet random functions may recalculate, may not expose seed control, and results depend on the algorithm, input order and tool version.",
+   "decision": "fixed",
+   "reason": "Fixed. The random draw uses a short script with a named generator and seed recorded with the input version; the saved IDs are the record, since spreadsheets recalculate.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-023",
+   "severity": "high",
+   "location": "8.2 (pp. 296–297, 301–303), permission table, q1 and q6",
+   "summary": "The lesson acknowledges jurisdiction and fair practice, but the marked answers tell learners they may quote briefly with citation from a protected edition or translation, without verifying that the applicable exception covers the particular",
+   "decision": "fixed",
+   "reason": "Fixed. Quotation now depends on an exception or a licence, not citation alone; table, q1 and its explanation, q6 and q7 models, passage and summary updated.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-024",
+   "severity": "medium",
+   "location": "8.2 (pp. 298, 303), licence table and review cards",
+   "summary": "The description that ND elements forbid adaptations is too broad. The 4.0 NoDerivatives licences permit making adaptations privately but not sharing adapted material under that licence. CC BY-NC 4.0 is taught but is not listed among the exa",
+   "decision": "fixed",
+   "reason": "Fixed. ND explained accurately (private adaptation allowed, sharing adaptations not); the cc citation lists CC BY-NC 4.0 and CC BY-ND 4.0.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-025",
+   "severity": "high",
+   "location": "8.2 (pp. 298–303), output licence example O1 and q7",
+   "summary": "The essay is assigned CC BY even though it contains third-party quotations used under an exception. That licence cannot authorize downstream reuse of the third-party protected passages. The table of differences is assigned CC0 solely becaus",
+   "decision": "fixed",
+   "reason": "Fixed. O1 carries a notice excluding third-party material; CC0 or CC BY applies only to rights the learner holds.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-026",
+   "severity": "high",
+   "location": "8.2 (pp. 299–302), rights model and worked example steps 3–6",
+   "summary": "The second viewer’s terms permit private study only and require written permission for any other use. The worked example assumes publication of a transcription made from those images is permitted merely because it omits the images. The actu",
+   "decision": "fixed",
+   "reason": "Fixed. Under 'private study only' terms, publishing the transcription is not cleared; worked example steps 3-6 and the result rewritten.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-027",
+   "severity": "medium",
+   "location": "8.3 (pp. 309–310), model README and worked example",
+   "summary": "The README lists S2 images under inputs, then says those images are not in the folder. The worked transcription of twelve folios starts with thirty-six images but does not identify whether these represent folio sides, repeat exposures or un",
+   "decision": "fixed",
+   "reason": "Fixed. The README separates what is in the folder from what is not; the manifest maps 36 images as 24 sides plus 12 raking-light repeats.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-028",
+   "severity": "medium",
+   "location": "9.1 (p. 328), model hours budget",
+   "summary": "The stated cuts save 6 + 22 + 8 = 36 hours from a 94–108-hour initial estimate, leaving 58–72 hours, not the separately itemized 51-hour revised plan. The 7–21-hour unexplained difference is material to the claim that the budget fits.",
+   "decision": "fixed",
+   "reason": "Fixed. Cuts reconciled: savings 43-52 hours, revised plan 51-56 hours, in text and passage.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-029",
+   "severity": "medium",
+   "location": "9.1 (p. 331), q7 model",
+   "summary": "The revised estimate of 58–70 hours straddles the 64-hour working budget, yet the model selects the low estimate and uses the high one as the reason for the margin. This is inconsistent with the instruction to keep a 16-hour reserve for unf",
+   "decision": "fixed",
+   "reason": "Fixed. The q7 model adds a fourth cut so even the high estimate (52-64) fits the 64-hour budget.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-030",
+   "severity": "high",
+   "location": "9.4 (pp. 358–359), worked example fallback step 6",
+   "summary": "If the corpus licence did not permit a study copy, the suggested fallback is to use the 5% already processed. That subset or its derived data may itself be subject to the same restrictions; a changed licence does not necessarily revoke a pr",
+   "decision": "fixed",
+   "reason": "Fixed. The worked example distinguishes the host withdrawing data from a licence change and records the licence version with the acts it permits; already-processed derived data are used only if that licence allows.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-031",
+   "severity": "medium",
+   "location": "10.3 (p. 387), worked example C2",
+   "summary": "The place-name matching criterion uses 45 of 50 records matched correctly without defining what constitutes a correct record (multiple names, no names, spelling variants, ambiguous matches). Overall accuracy can obscure false positives and ",
+   "decision": "fixed",
+   "reason": "Fixed. The unit is defined as a place-name mention with a reference set, false positives, false negatives and unresolved cases.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-032",
+   "severity": "medium",
+   "location": "10.4 (p. 395), protocol C2; 11.2 p. 419; 11.3 p. 430",
+   "summary": "The supposedly fixed criterion is no more than 2 of 20 unclassified differences. When 23 differences occur, the example scales the allowance to 2.3, a denominator rule never stated before the pilot. It calls this not met by one without spec",
+   "decision": "fixed",
+   "reason": "Fixed. C2 is a fixed rule ('no more than 2 unclassed, whatever the total') in 10.3, 10.4, 11.2 and 11.3; 3 of 23 is not met.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-033",
+   "severity": "medium",
+   "location": "11.1 (p. 407), checkpoint 3",
+   "summary": "The problem and decision logs must each have at least one entry, and an empty log is treated as evidence of shallow inspection. A genuinely uneventful pilot may involve no new decision or problem; the requirement incentivizes inventing entr",
+   "decision": "fixed",
+   "reason": "Fixed. Checkpoint 3 accepts a dated 'none observed' entry; the rubric updated.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-034",
+   "severity": "high",
+   "location": "11.1 (p. 407), time log; 11.2 (p. 419), C1; 11.3 (pp. 426, 430)",
+   "summary": "The first session runs 09:00–10:42 (102 minutes), exceeding 90. Comparison is 50 elapsed minutes including a five-minute break, i.e. 45 active minutes; 6.2 minutes per line includes the break. The stated 68 minutes combines 45 active compar",
+   "decision": "fixed",
+   "reason": "Fixed. Time logs rebuilt and reconciled across 11.1-11.3 and 12.x (session 1: 117 elapsed, 112 active; overrun logged as a departure; comparison 112 against 70).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-035",
+   "severity": "high",
+   "location": "11.2 (p. 420), classroom module worked example; 11.3 (pp. 426, 431), estimates",
+   "summary": "The course schedules two sessions of at most 90 minutes, but the classroom example records 130 + 95 = 225 minutes, marks the time criterion met, and does not log the session-duration breaches. The computational example has actuals of 150 + ",
+   "decision": "fixed",
+   "reason": "Fixed. The classroom example's C1 is 225 against 180, not met, with the session overrun logged.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-036",
+   "severity": "medium",
+   "location": "11.2 (pp. 419–420), not-tested list and classroom worked example",
+   "summary": "The primer says whether a second reader would classify as the learner did is not tested, despite recording a method reader’s agreement on four of five classes. The classroom example closes with criteria pending and a self-check that activit",
+   "decision": "fixed",
+   "reason": "Fixed. The not-tested list now says five rows were checked by the optional reader and the rest is unknown.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-037",
+   "severity": "high",
+   "location": "11.3 (p. 431), computational worked example steps 4–7",
+   "summary": "Step 4 calls the second run identical and treats this as evidence of reproducibility; steps 5 and 6 say the two tables differed by one row due to unstable ordering of ties. This is a direct contradiction in an example teaching honest diagno",
+   "decision": "fixed",
+   "reason": "Fixed. The rerun is described as identical as a set but not in order; the tie-break is fixed and rerun; learner time and machine time are kept apart.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-038",
+   "severity": "medium",
+   "location": "11.3 (p. 430), pilot report failure diagnosis",
+   "summary": "The report says the plan did not estimate setup and closing although its own table gives a 20-minute estimate. It attributes 0.2 of the 1.6 comparison-time ratio to a six-minute viewer delay; six divided by the 70-minute comparison estimate",
+   "decision": "fixed",
+   "reason": "Fixed. Set-up was underestimated, not omitted; the viewer accounts for 6 of 42 minutes (about 0.09 of the ratio).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-039",
+   "severity": "medium",
+   "location": "11.4 (p. 440), revised plan and risk register",
+   "summary": "At eight minutes per line, 180 lines take 24 hours; adding the stated 30% margin gives 31.2 hours, which exceeds the 30-hour allowance if that allowance includes the margin. The example also lowers source-unreadability risk to low from one ",
+   "decision": "fixed",
+   "reason": "Fixed. Base and buffered estimates restated (26-30 h base; 33-39 h with 30 per cent margin, drawing 3-9 h from the project margin).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-040",
+   "severity": "high",
+   "location": "12.2 (p. 460), worked example step 3–4",
+   "summary": "Two OCR name errors in eight entries, both caught by the current variant list, are insufficient to grade name recognition as probably good enough without a defined tolerance or representative check. The claim that poorer OCR necessarily mak",
+   "decision": "fixed",
+   "reason": "Fixed. The OCR result is stated as 2 of 8 observed, adequacy unestablished, bias direction unknown, with a sample by period for false positives and negatives.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-041",
+   "severity": "medium",
+   "location": "12.3 (p. 471), q6 model for question/contribution criterion",
+   "summary": "The model first acknowledges two failure conditions in part 2, then says it must add failure conditions to part 2 because part 1 has none. The rubric does not require duplicating failure conditions in part 1; the revision neither resolves t",
+   "decision": "fixed",
+   "reason": "Fixed. The q6 model now checks that part 2's two failure conditions answer the criterion and adds a pointer from part 1 instead of duplicating them; passage and q7 change record aligned.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-042",
+   "severity": "high",
+   "location": "12.4 (pp. 479, 482), model readiness list",
+   "summary": "The readiness models list ready items 1–3 and 6–10 and not yet 11–12, but omit item 5 (ethics and rights) and do not explicitly mark item 4 ready/not yet. In q7, Q9 is thin because image-rights evidence is missing, yet no blocking item is d",
+   "decision": "fixed",
+   "reason": "Fixed. The readiness models mark all twelve items, including 4 and 5.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-043",
+   "severity": "high",
+   "location": "12.4 (p. 479), Q8 model; compare 11.2 p. 419 and 11.3 p. 430",
+   "summary": "The same running primer pilot is reported as C1 met, C2 met, C3 not met, whereas the frozen criteria sheet and report say C1 not met, C2 not met, C3 met. The example also changes the time basis to 2h40 against 1h40 (while comparison was 112",
+   "decision": "fixed",
+   "reason": "Fixed. Q8 corrected to the frozen verdicts (C1 not met, C2 not met, C3 met).",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-044",
+   "severity": "medium",
+   "location": "12.4 (pp. 475, 477–478), precondition on tools and c1",
+   "summary": "The untried tool is classified as proof that the project is infeasible in c1, while item 8 calls it a risk that can be tried early in Capstone II. Unverified feasibility is not the same as demonstrated infeasibility.",
+   "decision": "fixed",
+   "reason": "Fixed. c1 now concerns an essential tool tried and failed, consistent with item 8's treatment of an untried tool as a risk.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  },
+  {
+   "id": "CAP501-R2-045",
+   "severity": "medium",
+   "location": "3.3–12.4, response exercise models (listed below)",
+   "summary": "A systematic text scan found numerous model answers below the configured min_words. Some are explicitly shortened examples, but many are simply labelled model, and learners cannot distinguish an illustration from a response expected to pass",
+   "decision": "fixed",
+   "reason": "Fixed. Every respond model below its min_words is now labelled '(Shortened model: a full answer is longer.)' (36 models labelled across the course, plus three already labelled); q7 models over 200 words trimmed so all are within the 60-200 contract.",
+   "commit": "c7a7fddb747b445ffafb1efc237cf45d3093e6dd"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "CAP501 lesson 01-02: exercise items changed",
+   "CAP501 lesson 02-02: exercise items changed",
+   "CAP501 lesson 03-04: exercise items changed",
+   "CAP501 lesson 04-01: exercise items changed",
+   "CAP501 lesson 04-02: exercise items changed",
+   "CAP501 lesson 07-02: exercise items changed",
+   "CAP501 lesson 07-03: exercise items changed",
+   "CAP501 lesson 07-04: exercise items changed",
+   "CAP501 lesson 08-01: exercise items changed",
+   "CAP501 lesson 08-02: exercise items changed",
+   "CAP501 lesson 08-04: exercise items changed",
+   "CAP501 lesson 09-02: exercise items changed",
+   "CAP501 lesson 09-03: exercise items changed",
+   "CAP501 lesson 10-01: exercise items changed",
+   "CAP501 lesson 10-02: exercise items changed",
+   "CAP501 lesson 10-03: exercise items changed",
+   "CAP501 lesson 10-04: exercise items changed",
+   "CAP501 lesson 11-02: exercise items changed",
+   "CAP501 lesson 11-03: exercise items changed",
+   "CAP501 lesson 11-04: exercise items changed",
+   "CAP501 lesson 12-03: exercise items changed",
+   "CAP501 lesson 12-04: exercise items changed",
+   "CAP501: respond model texts prefixed with a 'Shortened model' label in 36 exercises across most lessons (R2-045); translators should carry the label"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
