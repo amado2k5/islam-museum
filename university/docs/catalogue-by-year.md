@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 32 written · requires HIS201
+core · 80 hours · 48 lessons, 36 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -459,7 +459,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP410: Advanced grammar
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 20 written · requires ARB401
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 28 written · requires ARB401
 
 *The hard chapters of the Alfiyya with its commentaries, and Ibn Hisham's Mughni al-labib, for a reader who must justify every parsing.*
 
@@ -627,7 +627,7 @@ DSP410 ended with a design that was stated to be untested. This course teaches h
 
 #### ESP510: Ethics and pastoral studies: care and the classical literature on the soul
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 16 written · requires ETH101, ETH401, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 28 written · requires ETH101, ETH401, ESP410
 
 *Study the classical literature on the soul, its afflictions and their remedies, the forms that care has taken in Muslim societies, and the modern fields of chaplaincy and Islamic psychology, as a scholar and not as a practitioner.*
 
@@ -651,7 +651,7 @@ FIQ202 showed that the schools differ and USL302 listed the causes. This course 
 
 #### FSP511: Maxims and maqasid: legal maxims and the purposes of the Law
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 4 written · requires USL302, FSP410
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 24 written · requires USL302, FSP410
 
 *The books of legal maxims in each school and the theory of the Law's purposes from al-Juwayni to Ibn 'Ashur, read in Arabic and used with care.*
 
