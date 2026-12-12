@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- Four event pages from the records' own sides and dates: Shanbigazan (1410, the Jalayirids and the Qara Qoyunlu), Seltsou (1804, the Ottomans and the Souliotes), Sebastopolis (692, the Umayyads and Byzantium) and Sembulan (1788, Brunei and Sulu).
 - Open Islamic Education podcast feed: a new public podcast feed (`/podcast/university-feed.xml`) with cover art carries the free course discussion episodes for Apple Podcasts and Spotify, each episode linking to its exact course page at university.islam.museum with the AI-generation disclosure.
 
 ### Fixed
