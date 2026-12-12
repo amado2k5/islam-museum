@@ -1,0 +1,1383 @@
+{
+ "course": "HIS501",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 444,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T12:26:04Z",
+  "chat_ended": "2026-12-12T12:42:54Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT extracted the complete 444-page PDF; the specification and lessons 1.1-3.3 received the most detailed reading and lessons 3.4-12.4 a selective one. Round 2 (61 findings, ids HIS501-R2-*): a deeper pass at our request; lessons 3.4 and 4.1 read line by line, 4.2-12.4 still selectively. Model not shown in the interface. Dates and institutional facts suggested by the reviewer were cited only where Claude found them in a source (institution pages, archive catalogues, reference works); unverified pages, folios and dates were left out or softened.",
+  "review_file": "reviews/HIS501/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HIS501/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 31,
+   "medium": 111,
+   "low": 4
+  },
+  "total": 146,
+  "by_decision": {
+   "fixed": 146,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HIS501-001",
+   "severity": "high",
+   "location": "Specification; 12.3",
+   "summary": "Essay and research do not fit the 80 hours.",
+   "decision": "fixed",
+   "reason": "Partial: the authentic brief now says the 300 minutes are the writing time counted in the course hours, that source finding, reading and revision take longer and are self-paced, and it gives a milestone sequence. The hours field (a number) was not changed, and no source packets were added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-002",
+   "severity": "high",
+   "location": "Specification; modules 7, 10, 12",
+   "summary": "'Every continent' and 'to the present' overpromise.",
+   "decision": "fixed",
+   "reason": "Partial: the description now says the course reaches the twentieth century and covers Africa, Asia, Europe and the Americas through selected cases. Outcomes O1 and O2 and the essay brief now end at 'the late twentieth century'. The scope note says Oceania and Latin America beyond Brazil are not treated, the Americas are mainly the US and Brazil, and the period after 1945 is brief. No new case studies added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-003",
+   "severity": "high",
+   "location": "Specification and readings; lessons 2.4, 3.4, 4.1, 6.2, 6.4, 7.2, 8.2, 9.2, 10.2, 11.3",
+   "summary": "Primary-source commitments exceed the material.",
+   "decision": "fixed",
+   "reason": "Partial: the primary_source texts of modules 2, 3, 4, 6, 7, 8, 9, 10 and 11 now say honestly what each lesson supplies (constructed model passages, summaries in substance, a glossed title), naming the published translation for the real text. The lessons concerned (2.4, 3.4, 9.2, 10.2, 11.3 and others) say the same in their source introductions. No located primary passages added (none verified with page or folio). Objectives revised: 3.2 and 6.4 (earlier) and 9.2.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-004",
+   "severity": "high",
+   "location": "Course-wide Read the source blocks",
+   "summary": "Constructed examples and secondary summaries labelled 'Course translation'.",
+   "decision": "fixed",
+   "reason": "Partial: the 12 constructed passages (1.2, 1.3, 1.4, 2.2, 2.3, 2.4, 3.4, 4.3, 5.1, 5.3, 12.3, 12.4) now carry 'Composed for this course' without the paraphrase flag. The 9 summaries of scholarship or composites (3.1, 3.2, 3.3, 4.4, 5.4, 6.4, 8.2, 9.3, 11.4) now carry 'Course paraphrase'. Primary-text paraphrases keep the flag, which renders 'Paraphrase by the course'. Site-side note: tools/lib/render.mjs tags every non-Qur'an passage with the 'primary' kind label whatever its type. That is code outside this English-only edit and is reported here, not changed.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-005",
+   "severity": "high",
+   "location": "Readings and lesson source lists",
+   "summary": "Book-level references; no pinpoints.",
+   "decision": "fixed",
+   "reason": "Partial: no page numbers were invented. The scope note now says most references are to whole books or chapters, given to find the discussion and not as pinpoint citations. Several lessons now state where no page or locator is given (7.2 Leyden, 7.4 al-Sinkili, 8.2 term table, 10.1 Bilali). Pinpoints were added only where verified (for example 4.1 Gutenberg ebook, earlier).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-006",
+   "severity": "medium",
+   "location": "Glossary; 2.2-2.3",
+   "summary": "Kanun and millet glossed as uniform doctrine.",
+   "decision": "fixed",
+   "reason": "Kanun is now glossed as Ottoman sultanic law on land, taxes and administration that jurists such as Ebussuud sought to present as consistent with the sharia, with debated and varied practice (consistent with 2.2-2.3 and Imber). Millet is glossed with its nineteenth-century administrative sense and the debate over earlier use. There is no dhimma glossary entry; 2.3 already attributes dhimma to the jurists with varied practice.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-007",
+   "severity": "medium",
+   "location": "Specification module 10 summary; 6.3, 10.1",
+   "summary": "'Reached the Americas first in chains' asserts first arrival.",
+   "decision": "fixed",
+   "reason": "The module 10 summary now reads 'Many of the earliest well-documented Muslims in the Americas were enslaved Africans'. Lessons 6.3 and 10.1 make no first-arrival claim beyond this (10.1's comparative paragraph was revised under R2-041).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-008",
+   "severity": "medium",
+   "location": "Specification final; 12.3-12.4",
+   "summary": "Final assessment promises an item bank that is not supplied.",
+   "decision": "fixed",
+   "reason": "Partial: the final description now says the item bank of passages, questions and marking guides is planned and not yet part of the course, and points learners to the module practice sets and lesson 12.4. No item bank written.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-009",
+   "severity": "medium",
+   "location": "1.1 opening",
+   "summary": "Unsupported claim that the sultan had never heard of Tangier; Rihla cannot show colleagues everywhere studied the same texts.",
+   "decision": "fixed",
+   "reason": "Removed the claim about the sultan's knowledge; the shared-learning point is now an interpretation drawn from his appointments, with the limit that the Rihla cannot show identical curricula.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-010",
+   "severity": "medium",
+   "location": "1.1 Mansa Musa and Ming examples",
+   "summary": "Unnamed Mamluk authors; Zheng He's background vs practice.",
+   "decision": "fixed",
+   "reason": "Partial: the Mamluk-era writers are now described as Arabic writers whom the lesson does not quote, with a note that a full study names each author and passage (no edition or locator was added, as none was verified). Zheng He is now 'born into a Muslim family', with a note that family background is better documented than personal practice.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-011",
+   "severity": "medium",
+   "location": "1.1 table, q-model, summary; 1.3 pre1",
+   "summary": "Global history reduced to large scale.",
+   "decision": "fixed",
+   "reason": "Table, model answer and summary now define global history by its perspective on integration (large or small places, often at large scale); the classify exercise feedback accepts justified overlaps; 1.3 pre1 feedback qualified.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-012",
+   "severity": "medium",
+   "location": "1.2 gunpowder section; 1.3 pre2; cards",
+   "summary": "Gunpowder thesis caricatured as a single technological cause.",
+   "decision": "fixed",
+   "reason": "Partial: 1.2 now distinguishes the fuller formulation (firearms tied to military-fiscal institutions and centralisation) from the strong popular one-cause form, says the lesson summarises rather than quotes Hodgson and McNeill (no page references added, none verified); the criticism, classify feedback, summary and 1.3 pre2 are aimed at the strong form.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-013",
+   "severity": "medium",
+   "location": "1.3 worked example step 6; q6 model",
+   "summary": "Al-Sa'di not a Songhay court author; q6 model shifts from Muslims to all communities.",
+   "decision": "fixed",
+   "reason": "Step 6 now says the Ta'rikh al-Sudan was written by a scholar and secretary serving the post-conquest Arma administration, not at the Songhay court; q6 model now keeps the population of the prompt (Muslims outside the official creed: Twelver/Qizilbash in Ottoman lands, Sunnis in Safavid lands).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-014",
+   "severity": "medium",
+   "location": "1.3 Learn, step 7, cloze, q7 model, summary, card",
+   "summary": "Empty cells taught as findings of silence.",
+   "decision": "fixed",
+   "reason": "Cells now carry a status (not yet searched, inaccessible, not applicable, conflicting, silent after a stated search); only the last is a finding. Cloze wording (same blank), q7 rubric and model, summary and card revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-015",
+   "severity": "medium",
+   "location": "1.4 table, routes, review card",
+   "summary": "Inland Ahmadabad called a port on monsoon routes.",
+   "decision": "fixed",
+   "reason": "Ahmadabad is now an inland capital trading through coastal ports such as Cambay (Khambhat); the routes paragraph and card name Cambay instead.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-016",
+   "severity": "medium",
+   "location": "1.4 Timbuktu row",
+   "summary": "Timbuktu c. 1450 under Tuareg, not Mali.",
+   "decision": "fixed",
+   "reason": "Row now says Mali no longer controlled the city by the mid-fifteenth century and Tuareg groups held it until Songhay took it later in the century; no exact dates added (the reviewer's 1433/34 and 1468/69 were not verified from a source, so the wording stays at the level of the century).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-017",
+   "severity": "medium",
+   "location": "1.4 map; 12.4",
+   "summary": "No China or Central Asian anchor; no answer map.",
+   "decision": "fixed",
+   "reason": "Partial: a caution now names what the sample leaves out and suggests Samarqand and Chinese Muslim communities as optional markers; the lesson says no answer map is supplied, how to check against an atlas, and gives a text-only alternative. No labelled model map was added (12.4 handled under HIS501-085).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-018",
+   "severity": "medium",
+   "location": "2.1 timeline, c1, q3, summary; 9.3",
+   "summary": "Kosovo 1389 labelled a clear Ottoman victory.",
+   "decision": "fixed",
+   "reason": "Now described as a hard-fought, costly battle in which both Murad I and Lazar died, whose immediate outcome is described differently, followed by growing Ottoman influence; ordering item, classify item and feedback, summary, and 9.3 narrative and timeline item revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-019",
+   "severity": "medium",
+   "location": "2.1 narrative, q6 model, common mistakes",
+   "summary": "Gallipoli 1354 as first crossing; Balkans wholly held for a century.",
+   "decision": "fixed",
+   "reason": "Text now says Ottoman troops had crossed earlier as allies in Byzantine civil wars and held an earlier foothold before taking Gallipoli; the q6 model and common mistakes speak of the south-eastern Balkans conquered region by region. Tzympe is not named (not verified from a source).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-020",
+   "severity": "high",
+   "location": "2.1 reign of Suleyman",
+   "summary": "North African coast shown as continuous Ottoman holding including Tunis.",
+   "decision": "fixed",
+   "reason": "Holdings are now a discontinuous string (Egypt, Tripoli, Algiers through corsair captains); Tunis changed hands and came under lasting Ottoman rule only after Suleyman's death; Morocco stayed outside. The reviewer's 1574 date was not added as it was not checked against a source.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-021",
+   "severity": "medium",
+   "location": "2.1 q4, common mistakes",
+   "summary": "'No source written in Osman's lifetime survives' too broad.",
+   "decision": "fixed",
+   "reason": "Both now say no Ottoman source of his lifetime survives and the few contemporary mentions are by Byzantine writers. Pachymeres is not named because the lesson's sources were not checked for him.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-022",
+   "severity": "medium",
+   "location": "2.1 conquest symbolism",
+   "summary": "Unnamed hadith on Constantinople.",
+   "decision": "fixed",
+   "reason": "Now 'a report attributed to the Prophet' cited by scholars and Ottoman writers; the lesson states it does not assess authenticity (a matter for hadith specialists) and uses only its circulation as evidence. No collection or number added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-023",
+   "severity": "high",
+   "location": "2.2 Read the source",
+   "summary": "Course composes a fatwa with a ruling and closing formula.",
+   "decision": "fixed",
+   "reason": "The constructed answer and closing formula were removed. The passage is now a constructed question only, with a bracketed course note describing the form of a real answer; the surrounding text says the course issues no legal answer and points to Ebussuud's real answers as presented by Imber. Labelled 'Composed for this course'.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-024",
+   "severity": "medium",
+   "location": "2.2 devshirme; q-model; card",
+   "summary": "Devshirme euphemised; 'bound to him alone'.",
+   "decision": "fixed",
+   "reason": "Now a compulsory levy, boys taken from families, converted, with the legal status of the sultan's slaves (kul), imposed not chosen, with exceptions and regional variation; 'bound to him alone' replaced by dependence on the sultan plus their own ties; model and card revised. 3.2 and 5.1 were checked under their own findings.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-025",
+   "severity": "medium",
+   "location": "2.2 timar, worked example, q-model",
+   "summary": "Two-part army, nonhereditary timar, 'every village'.",
+   "decision": "fixed",
+   "reason": "Timar is not the holder's property, in principle not hereditary but sons often had a conditional claim; register coverage limited to surveyed provinces; the army's two parts are now 'two of the most important components' with other corps named; rubric and option feedback revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-026",
+   "severity": "medium",
+   "location": "2.2 q3",
+   "summary": "Register classified as kanun.",
+   "decision": "fixed",
+   "reason": "Prompt now allows 'or a state document carrying them out'; feedback explains a register is an administrative record, not a law, and distinguishes fatwa, law and register. Key unchanged.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-027",
+   "severity": "medium",
+   "location": "2.2 sources, review card",
+   "summary": "No late Ottoman source; Ebussuud card date ambiguity.",
+   "decision": "fixed",
+   "reason": "Partial: card rewritten as 'Ebussuud (d. 982/1574), chief mufti under Suleyman and Selim II'. No new late-Ottoman source was added (none verified); instead a note says Imber ends in 1650 and the 1695 and 1826 dates come from the general histories, pointing to a dedicated later study.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-028",
+   "severity": "medium",
+   "location": "2.3 dhimma; Arab courts",
+   "summary": "Blanket poll tax; only Hanafi in Arab courts.",
+   "decision": "fixed",
+   "reason": "Adds that in the jurists' doctrine the tax fell on free adult men able to pay with women, children and others exempt and practice varied; the city's chief kadi applied Hanafi doctrine while deputy judges of other schools also heard cases in some provinces.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-029",
+   "severity": "high",
+   "location": "2.3 Read the source, q2",
+   "summary": "Fictional register used as evidence; registers said to hold no orders.",
+   "decision": "fixed",
+   "reason": "'What it shows' now says the constructed entry shows form only and is not evidence; the historical claim rests on real registers (Barkey). q2 prompt says it is about a real register; the distractor about imperial orders was replaced by one about obedience to orders, whose feedback says registers often contain copies of orders. Correct answer unchanged.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-030",
+   "severity": "high",
+   "location": "2.4 source, worked example step 7, q4",
+   "summary": "Invented town said to reveal what a courtier thought.",
+   "decision": "fixed",
+   "reason": "Partial: the drill is labelled preparatory; step 7 and q4 now say an invented passage shows only what the course author modelled and that a real passage (Dankoff and Kim) could answer those questions. No real Evliya passage was added (library edition, not reproduced).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-031",
+   "severity": "medium",
+   "location": "2.4 c1-c2, worked example, cards",
+   "summary": "Categories treated as exclusive; detail 'hard to invent'; units; miracle as invention.",
+   "decision": "fixed",
+   "reason": "Labels now explicitly overlap with mixed/uncertain allowed; detail is not proof; sentence 8 consistently a mixture; houses vs taxable households and register coverage flagged; miracle stories mark genre, not invention, with no judgement on miracle accounts; cards revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-032",
+   "severity": "medium",
+   "location": "3.1 opening",
+   "summary": "'Its religion would be Twelver' implies population-wide conversion.",
+   "decision": "fixed",
+   "reason": "Opening now distinguishes the state's proclamation of Twelver Shi'ism from the uneven, pressured and much slower conversion of the population, which the lesson treats later.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-033",
+   "severity": "high",
+   "location": "3.1 Ottoman reaction, q-classify; 3.3 classify",
+   "summary": "Unattributed collective judgement of 'Ottoman jurists'; Imber article concerns 1565-1585.",
+   "decision": "fixed",
+   "reason": "Text now says some sixteenth-century Ottoman jurists gave such opinions, as their positions in a context of war, not Sunni consensus or a verdict of the course; Imber's article is described as studying the register orders of 1565-1585. Both classify items and feedback (3.1, 3.3) rewritten. No jurist was named, as the specific 1514 texts were not verified.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-034",
+   "severity": "medium",
+   "location": "3.1 Chaldiran, q7, cards",
+   "summary": "'Settled that the Ottomans would not conquer Iran'; 1639 frontier 'fixed'.",
+   "decision": "fixed",
+   "reason": "Now: the battle did not destroy the Safavid state, later Ottoman campaigns occupied Iranian territory including Tabriz, and the 1639 settlement fixed the frontier only in broad outline with exact demarcation much later; rubric, model, option feedback and card revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-035",
+   "severity": "medium",
+   "location": "3.2 reign dates",
+   "summary": "Accession of Abbas I should be 1587; 'two weak decades'.",
+   "decision": "fixed",
+   "reason": "Partial. Kept 996/1588: 996 AH began in late 1587, so 1 October 1587 would fall in 995 AH; a web search showed sources split between 1587 and 1588, with the Encyclopaedia Iranica entry giving 996-1038/1588-1629. The lesson now adds that some accounts date the accession to 1587. 'Two weak decades' corrected to about twelve years of weak rule.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-036",
+   "severity": "medium",
+   "location": "3.2 source blake",
+   "summary": "Blake's Half the World dated 2009.",
+   "decision": "fixed",
+   "reason": "Corrected to Costa Mesa: Mazda, 1999, verified on the publisher's page (mazdapublishers.com/book/half-the-world).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-037",
+   "severity": "medium",
+   "location": "3.2 ghulams, comparison, common mistakes",
+   "summary": "Ghulams called a creation of one reign.",
+   "decision": "fixed",
+   "reason": "Text now says Caucasian captives and converts already served under earlier shahs, notably Tahmasp, and 'Abbas expanded and institutionalised the corps; enslavement is stated; the comparison paragraph and common mistakes revised. 5.1 checked under HIS501-049.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-038",
+   "severity": "medium",
+   "location": "3.2 Armenian removal; 3.4",
+   "summary": "1014/1604-1605 mispaired; 'moved' understates deportation.",
+   "decision": "fixed",
+   "reason": "Date now 1013/1604 (1013 AH began in late May 1604, so an autumn 1604 deportation falls in it); described as a forced deportation with deaths and hardship, followed by resettlement and privileges; exercise prompt, order item, summary, card and 3.4 references revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-039",
+   "severity": "medium",
+   "location": "3.2 plan task; course.yaml objective",
+   "summary": "No plan supplied; later development; 'shrine of religion'.",
+   "decision": "fixed",
+   "reason": "Partial: the source is now named a written description of the layout, not a plan; learners are pointed to a labelled plan in Babaie or Blake; a note says the ensemble was built and altered over decades, partly after 'Abbas; 'shrine of religion' replaced by 'great congregational mosque'. The English objective changed from 'Read the plan' to 'Read the layout'. No plan image was added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-040",
+   "severity": "high",
+   "location": "3.3 jurisprudence; card",
+   "summary": "Living-mujtahid taqlid projected onto all Safavid Twelvers.",
+   "decision": "fixed",
+   "reason": "Taqlid of a living mujtahid is now attributed to the jurists later called Usuli, described as their view and not an instruction, with Akhbari objections stated and the Sunni use of mujtahid distinguished; card revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-041",
+   "severity": "medium",
+   "location": "3.3 Asfar source, card",
+   "summary": "Journeys mapped directly onto book divisions.",
+   "decision": "fixed",
+   "reason": "'What it shows' and the card now say the matching of journeys to subject divisions is the course's simplified summary after Rizvi and an interpretation on which scholars differ. The Iranica entries the reviewer cited were not opened (the site refused automated access), so they are not cited.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-042",
+   "severity": "high",
+   "location": "3.4 worked example steps 6-8",
+   "summary": "Invented event 'confirmed' by Matthee's study of the real Julfa deportation.",
+   "decision": "fixed",
+   "reason": "Steps 6 to 8 rewritten: the invented event cannot be corroborated; Julfa (1013/1604) is a different, real case used to show how a real sentence of this kind would be tested; the result states no verdict for the fiction. No real Iskandar Beg passage was added (copyrighted translation; the practice sends learners to Savory).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-043",
+   "severity": "medium",
+   "location": "3.4 c1, family violence",
+   "summary": "Silence as informative as presence; chronicler 'must' protect honour.",
+   "decision": "fixed",
+   "reason": "c1 feedback now gives the conditions for an argument from silence and says the reason may be unknown; 'must' replaced by 'had strong reasons to', with each author's handling to be read, not assumed.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-044",
+   "severity": "medium",
+   "location": "4.1 primary source",
+   "summary": "Public-domain Beveridge translation not linked or pinpointed.",
+   "decision": "fixed",
+   "reason": "Partial: the passage introduction now names the free Project Gutenberg edition (ebook 44608, verified on gutenberg.org as Beveridge's Babur-nama in English) and points to the events of the year 932 (1525-1526). No exact passage was quoted, as the text was not reproduced from the edition here.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-045",
+   "severity": "medium",
+   "location": "4.2 mahzar",
+   "summary": "Mahzar paraphrase omits the clause on new orders; contested implications.",
+   "decision": "fixed",
+   "reason": "Partial: the body now reports the further clause on new orders agreeing with a text and serving the public good, says scope and the signers' freedom are disputed among historians, and that the lesson neither endorses nor rejects the claim. No exact Bada'uni wording added (no located translation verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-046",
+   "severity": "high",
+   "location": "4.3 constructed grant and summary",
+   "summary": "Fictitious grant may stand for real ones; older theories 'fail'.",
+   "decision": "fixed",
+   "reason": "Partial: the grant is labelled as invented in acreage and conditions and not evidence of real grants; learners are pointed to Eaton's chapter for real grants (no place, date or page added, not verified). The text and summary now say the older theories fail as general explanations of the Bengal pattern but may fit particular cases.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-047",
+   "severity": "medium",
+   "location": "4.3 summary, conversion claims",
+   "summary": "Census and grants cannot show motives or uniform cause; caste claim needs evidence.",
+   "decision": "fixed",
+   "reason": "Summary now frames the agrarian-frontier thesis as Eaton's hypothesis, states the limits of the retrospective 1872 census, and notes critics questioning parts of it including the caste claim; the caste statement in the body is attributed to Eaton's reading. Named critics were not added (no verified reference).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-048",
+   "severity": "medium",
+   "location": "4.4 religious policy, debate source",
+   "summary": "Sarkar and Truschke compressed; unnamed orders and grants.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says it lists no individual orders or grants or page references, that learners cannot test either reading from it, keeps act apart from inferred motive and repeats that it gives no verdict. No document set or pages added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-049",
+   "severity": "medium",
+   "location": "5.1 comparison table",
+   "summary": "Nine-cell table mixes institutions of different moments.",
+   "decision": "fixed",
+   "reason": "Column heads now carry periods, a paragraph states which reigns each column's cells come from and asks the learner to choose a shared period (around 1600) or date each cell and mark cross-period comparisons; checklist item added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-050",
+   "severity": "medium",
+   "location": "5.2 Persianate and local languages",
+   "summary": "Local languages presented as speech only.",
+   "decision": "fixed",
+   "reason": "Adds that Ottoman Turkish, Bengali and Dakhni (an early form of Urdu, written at the Deccan courts) were written literary languages, so Persianate culture sat beside written vernaculars; summary revised. Hodgson's definition is not pinpointed to a page (none verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-051",
+   "severity": "medium",
+   "location": "5.3 company trade, q2, summary, card",
+   "summary": "Companies called traders under licence, obscuring Portuguese and VOC conquest.",
+   "decision": "fixed",
+   "reason": "Within the three empires the licence description stays; elsewhere the text now names Portuguese seizures (Goa, Hormuz, Malacca) and the VOC's seizure of Jayakarta and building of Batavia in 1619 and conquest of Banda by 1621, verified by web search (Wikipedia, 'Dutch conquest of the Banda Islands'); q2 prompt, feedback, rubric, model, common mistakes, summary and card scoped accordingly.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-052",
+   "severity": "medium",
+   "location": "5.4 evidence against, q5",
+   "summary": "Domestic gun production offered as evidence against the thesis.",
+   "decision": "fixed",
+   "reason": "Text and q5 feedback now say Agoston's finding answers a borrowing-and-lag version, not the military-fiscal core, which domestic production fits.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-053",
+   "severity": "medium",
+   "location": "6.1 Askiya and Sunni Ali",
+   "summary": "Chronicles and al-Maghili interchangeable; verdict on Sunni Ali's religion.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now separates the seventeenth-century chronicles from al-Maghili's replies written for the Askiya who displaced Sunni Ali, labels the harsh religious judgements as their authors' in a political setting, says the course does not pronounce on his belief and keeps his acts separate. No pinpoint passages added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-054",
+   "severity": "high",
+   "location": "6.2 chronicle and Arabic reading",
+   "summary": "Hunwick covers only to 1613; no Arabic passage.",
+   "decision": "fixed",
+   "reason": "Partial: the reading section now states that Hunwick's translation stops at 1613, so most of the Arma period is in Houdas's Arabic and French, and that the lesson prints no continuous Arabic passage (glossary plus English paraphrase only). No Houdas passage was added (not located and verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-055",
+   "severity": "medium",
+   "location": "6.3 comparison table, summary",
+   "summary": "Sokoto leadership as simple succession; Gwandu omitted.",
+   "decision": "fixed",
+   "reason": "Table and summary now give two centres after 'Uthman: Muhammad Bello at Sokoto in the east and 'Abd Allah at Gwandu in the west (already stated in the lesson body).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-056",
+   "severity": "high",
+   "location": "6.4 poem source",
+   "summary": "Generic paraphrase cannot establish a poem's diction, genre or audience.",
+   "decision": "fixed",
+   "reason": "Partial: 'What it does not show' now says the summary of a type cannot establish what any particular poem says or how she wrote, that conclusions concern the genre as Boyd and Mack describe it, and what a learner without the edition can do; the English objective now reads 'Read a summary of her teaching poems, and one poem in translation where the edition is available'. No named poem was added (edition not available to verify).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-057",
+   "severity": "medium",
+   "location": "7.1 monsoon, Zanzibar",
+   "summary": "Wind directions only true for one direction of travel; Zanzibar island vs town.",
+   "decision": "fixed",
+   "reason": "Partial: summary, ordering prompt and cloze now name a trader based in Arabia, the Gulf or western India and say an Africa-based voyage used the winds the other way round; Zanzibar is now 'the island, in an archipelago, and the town on it'. No route diagram added; the lesson's text description serves as the accessible version.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-058",
+   "severity": "medium",
+   "location": "7.2 Pasai tomb, Leyden",
+   "summary": "Undefined superlative; Leyden text not pinpointed.",
+   "decision": "fixed",
+   "reason": "Partial: 'earliest dated Muslim royal tomb in the region' is now 'one of the earliest securely dated Muslim royal gravestones in the Malay world, in northern Sumatra' in body, match pair, summary and card; the Leyden note mentions variant recensions, says digitised copies exist, and states that no chapter or page is given (none verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-059",
+   "severity": "medium",
+   "location": "7.3 pesantren",
+   "summary": "Mature pesantren features placed beside early sultanates without dating.",
+   "decision": "fixed",
+   "reason": "A caution now says the described features are documented mainly from the eighteenth and nineteenth centuries and the evidence does not show each existed in the early sultanates; Van Bruinessen's curriculum is dated to the period his evidence covers; summary revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-060",
+   "severity": "high",
+   "location": "7.4 summary",
+   "summary": "Al-Palimbani grouped with seventeenth-century pupils who returned home.",
+   "decision": "fixed",
+   "reason": "Body now says he belongs to a later generation, was not a pupil of al-Qushashi or al-Kurani, worked mainly in Arabia, and that his return and last years are uncertain; the summary separates the generations.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-061",
+   "severity": "medium",
+   "location": "7.4 al-Sinkili source",
+   "summary": "Chain claimed without names; ijaza does not prove in-person study.",
+   "decision": "fixed",
+   "reason": "Partial: the passage introduction says the names and page are not given (consult Azra) and labels the chain as an authorisation in a Sufi path, a historical claim distinct from hadith authentication; ijaza definition revised under R2-030. No chain entries added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-062",
+   "severity": "medium",
+   "location": "8.1 Hui category, Zheng He, summary",
+   "summary": "Ming Muslims called Hui; Zheng He identified as one.",
+   "decision": "fixed",
+   "reason": "Body and summary now say the communities 'later called Hui' took shape, that Huihui/Hui covered varied Muslims and languages and the modern category is twentieth-century (Gladney), and that Zheng He came from a Muslim family, distinguishing documented background from practice and modern labels.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-063",
+   "severity": "medium",
+   "location": "8.2 source and terminology",
+   "summary": "Liu Zhi's metaphysics paraphrased from the introduction; may sound like the course's doctrine.",
+   "decision": "fixed",
+   "reason": "Partial: the passage now marks 'the Real' language as Liu Zhi's 'in his terms'; 'What it shows' says it is a paraphrase of the translators' introduction, not a Chinese passage, and not the course's doctrine or the Sunni consensus. Characters were already in the table; no page references added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-064",
+   "severity": "medium",
+   "location": "8.3 khanates, Kazan",
+   "summary": "Three 'Sunni Hanafi states'; Kazan 1552 vs longer incorporation.",
+   "decision": "fixed",
+   "reason": "Now: rulers and main institutions Sunni and Hanafi with minorities among subjects; Kazan's capture distinguished from the longer incorporation of the Volga-Ural region; summary revised. The example of Shi'i and Jewish communities in Bukhara comes from general knowledge and is offered as an example only.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-065",
+   "severity": "high",
+   "location": "8.4 maktab, Qadimists, summary",
+   "summary": "Maktab as 'memory and little else' repeats reformers' polemic; Qadimists uniform.",
+   "decision": "fixed",
+   "reason": "The maktab description is now attributed to the Jadid reformers as polemic, with variation and different aims noted; 'Qadimist' is described as the reformers' contested label for a varied group; summary revised. Critics' own words are not quoted (no verified source).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-066",
+   "severity": "medium",
+   "location": "9.1 Oran fatwa",
+   "summary": "Paraphrased in imperative form under an anonymous title; attribution should travel with it.",
+   "decision": "fixed",
+   "reason": "Partial: the passage cite names Ahmad ibn Abi Jum'a al-Maghrawi al-Wahrani as the traditional attribution, after Harvey, labels it a historical document and not a ruling for today, and rewrites it in indirect past speech ('the mufti advised the forced converts of his day'). The text notes that his title and office are discussed. No edition or page added (none verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-067",
+   "severity": "high",
+   "location": "9.2 Read the source",
+   "summary": "Only the title supplied; a title cannot support event-level analysis.",
+   "decision": "fixed",
+   "reason": "Partial: no located passage of the edition could be verified, so none was invented. The lesson now says plainly that the title cannot support event analysis and that the module's promise of an Arabic passage read alongside a translation is not met here. The practice uses a labelled constructed passage, and the learner with the edition is pointed to his account of France and the Netherlands. The course.yaml objective and the module 9 primary-source text were softened (see 003).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-068",
+   "severity": "high",
+   "location": "9.3; 12.3; 12.4 Husrev-beg deeds",
+   "summary": "1531 deed credited with the madrasa; the madrasa deed is 1537.",
+   "decision": "fixed",
+   "reason": "Verified by web search (Wikipedia 'Gazi Husrev Bey' and 'Gazi Husrev Bey's Madrasa'; Gazi Husrev-beg Library history page ghb.ba): three deeds, November or December 1531, January 1537 (madrasa) and November 1537. 9.3 body, passage (now a labelled composite), model, card and summary distinguish the 1531 deed and the 1537 madrasa deed and say the editions assign the buildings. The 12.3 plan, model and timeline and the 12.4 spine label were updated (spine date 1531 kept).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-069",
+   "severity": "medium",
+   "location": "9.3 Bektashi, conversion",
+   "summary": "'Plural Islam' unexplained; Bogomil theory rejected without attribution.",
+   "decision": "fixed",
+   "reason": "The summary and body now describe the Bektashi as a distinct Sufi tradition with varied practices, whose relation to Sunni institutions shifted between patronage and suspicion, described without ranking. The rejection of the Bogomil thesis is attributed to Malcolm's argument. No new scholarship cited (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-070",
+   "severity": "medium",
+   "location": "9.4 wooden mosques",
+   "summary": "Kruszyniany and Bohoniki both dated to the eighteenth century.",
+   "decision": "fixed",
+   "reason": "Partial: the heritage register was not opened, so no exact dates were added. Settlement in the late seventeenth century is now kept apart from the present buildings, which are dated differently (Kruszyniany late eighteenth or early nineteenth century; Bohoniki often nineteenth). The order item and summary were softened; the order key is unchanged.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-071",
+   "severity": "medium",
+   "location": "10.1 source counts",
+   "summary": "Database figures are modelled estimates, not counts; 'firmest numbers'.",
+   "decision": "fixed",
+   "reason": "Partial: the text now says the figures are modelled estimates built from documented voyages, that embarkations and disembarkations are modelled totals and not a register of people, that they are revised and rounded, and that the methods and margins are stated on the site; the key idea and exercise feedback were revised. No query date or exact figures added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-072",
+   "severity": "medium",
+   "location": "10.1 Bilali manuscript",
+   "summary": "Relation to the Risala not located; copy vs adaptation.",
+   "decision": "fixed",
+   "reason": "Partial: the text says which parts derive from the Risala, and whether it is a copy, adaptation or text from memory, are questions for the specialist studies; that no catalogue number or page is given; and that the attribution is the scholarship's. No shelfmark added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-073",
+   "severity": "high",
+   "location": "10.2 autobiography source",
+   "summary": "Arabic promised; only English paraphrase; LOC manuscript is online.",
+   "decision": "fixed",
+   "reason": "Partial: verified by web search that the Library of Congress put its Omar Ibn Said Collection online in January 2019 and catalogues the manuscript as '[1831?]' (loc.gov collection page and press release). The lesson now points to it, says no glossed Arabic transcription is given so the module promise is met only by reference, and tells learners to skip the Qur'anic opening, which is cited by chapter only. No folio numbers or transcription added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-074",
+   "severity": "high",
+   "location": "10.3 1965 Act",
+   "summary": "Per-country ceiling stated for every country.",
+   "decision": "fixed",
+   "reason": "Partial: verified by web search (Wikipedia 'Immigration and Nationality Act of 1965' and related pages) that the 20,000 per-country limit applied to the Eastern Hemisphere and the Western Hemisphere had an overall ceiling from 1968. Body, passage and 'What it shows' now say this, and that the Western Hemisphere came under per-country limits only through later amendments. The 1976 date was not confirmed in the search and is not stated; the reviewer's Ford-statement URL was not opened.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-075",
+   "severity": "high",
+   "location": "10.4 Moorish Science Temple",
+   "summary": "Incorporation dated 1925; 1926 per movement.",
+   "decision": "fixed",
+   "reason": "Verified by web search (NYPL archives note: legal corporation in 1926; Wikipedia name sequence 1925-1928): the text now says organised in Chicago about 1925 as the Moorish Temple of Science, incorporated in Illinois in 1926 by most accounts, renamed in 1928, and notes that sources differ. Match pair, summary and card are softened to 'mid-1920s'. The movement's own historical message (reviewer URL) was not opened or cited.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-076",
+   "severity": "medium",
+   "location": "10.4 movements, membership",
+   "summary": "Ahmadiyya branches undistinguished; 'largest part' of NOI without basis.",
+   "decision": "fixed",
+   "reason": "Partial: the text now says the Ahmadiyya later divided into branches with different teachings and that the 1920 mission was sent by the Ahmadiyya Muslim Community under its caliph (verified by web search: Wikipedia 'Ahmadiyya in the United States' and community histories). The branches are not named in detail (not verified independently). The NOI 'largest part' is now 'what historians describe', with no reliable count, in body, summary and card.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-077",
+   "severity": "medium",
+   "location": "11.1 colonial typology",
+   "summary": "Iran, Afghanistan and Ottoman state 'never conquered'.",
+   "decision": "fixed",
+   "reason": "Summary and model answer now say these states were never colonised as whole states, but parts were occupied at times, they lost territory and their sovereignty was constrained by spheres of influence and foreign control.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-078",
+   "severity": "medium",
+   "location": "11.2 family waqf",
+   "summary": "1894 ruling generalised and linked to schools.",
+   "decision": "fixed",
+   "reason": "Verified by web search (case reports on indiankanoon, casemine and islamiclaw.blog; 1896 Lords debate): the case is named Abul Fata Mahomed Ishak v. Russomoy Dhur Chowdhry, noting variant spellings. The holding is now stated (the particular waqf was invalid because its benefit went substantially to the family, with charity remote), with its wider reading, the 1913 Act restoring family waqfs, and the note that it concerned family and not school endowments and is history, not current law. Match pair, card and summary were revised. The reporter citation is omitted because sources disagree (22 IA 76 against 22 IA 412).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-079",
+   "severity": "medium",
+   "location": "11.3 al-Jabarti and al-Tahtawi",
+   "summary": "Promised Arabic comparison replaced; 'paid visitor' label.",
+   "decision": "fixed",
+   "reason": "Partial: no located Arabic passages verified, so the lesson now says the Arabic comparison is left to learners with the editions and that the passages come from different settings and dates. 'Paid visitor' is now 'member and imam of a state-sponsored student mission', and the opening was revised. Also removed, under the Qur'an rule, a close English rendering in the proclamation summary ('God has no son or partner'), which echoes verse wording; it is now described as 'a declaration of God's oneness in Islamic terms' in the body, the passage and the model answer.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-080",
+   "severity": "medium",
+   "location": "11.4; 8.4 Aligarh dates",
+   "summary": "1875 school vs 1877 college.",
+   "decision": "fixed",
+   "reason": "Verified by web search (Wikipedia 'History of Aligarh Muslim University' and 'MAO College'; amu.ac.in history): school from 24 May 1875, college 1877 (Lytton laid the foundation stone on 8 January 1877), university 1920. 11.4 body, timeline label, model, card and summary, and 8.4 table, worked example and model now distinguish them. Classify category labels 'Aligarh, 1875' and the course objective 'Aligarh (1875)' were kept (founding of the school).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-081",
+   "severity": "medium",
+   "location": "11.4 Amadu Bamba",
+   "summary": "Greater jihad in summary/card may read as universal classification.",
+   "decision": "fixed",
+   "reason": "Summary, card and worked example now attribute 'greater jihad' to Bamba's followers' tradition as Babou describes it. No hadith is cited or graded.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-082",
+   "severity": "medium",
+   "location": "12.1 decolonisation",
+   "summary": "1945-1962 wave as 'most regions'; later independences omitted.",
+   "decision": "fixed",
+   "reason": "Verified by web search (EBSCO and US State Department histories: Bahrain 15 August 1971, Qatar 3 September 1971, UAE December 1971; Wikipedia and EBSCO: Bangladesh declared 26 March 1971, war ended 16 December 1971). Body and summary now add the Gulf states in 1971, Bangladesh's secession in 1971 and the Central Asian republics in 1991, and distinguish independence, partition and dissolution.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-083",
+   "severity": "medium",
+   "location": "12.2 hadith block",
+   "summary": "Rendering matches Muslim 2586; Bukhari 6011 has variant wording.",
+   "decision": "fixed",
+   "reason": "The introduction and cite now say the rendering and the Arabic of the museum record are Muslim's wording (no. 2586) and that al-Bukhari 6011 is a parallel report with different wording. The museum record data/passage/muslim-2586.yaml was checked and carries Muslim's wording. Authenticity stays attributed to the compilers; no grading by the course.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-084",
+   "severity": "medium",
+   "location": "12.3 essay plan",
+   "summary": "Rests on the conflated Sarajevo deed; source list and worked paragraph lacking.",
+   "decision": "fixed",
+   "reason": "Partial: the Sarajevo deed conflation is corrected (1531 and the 1537 madrasa deed; see 068), and the q6 model is labelled as the first page only, with the source inventory coming next. No fully worked comparative paragraph or exact open-text locators added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-085",
+   "severity": "medium",
+   "location": "12.4 spine and map",
+   "summary": "No China or Russia/Central Asia anchors; no map answer.",
+   "decision": "fixed",
+   "reason": "Partial: the text after the spine now tells learners to add Kazan 959/1552, the Qing conquest of the Tarim oases in the 1750s, Tashkent 1865 and Central Asian independence in 1991, all dates already in the course. The anchor table is named as the text answer key for the map. The timeline block itself is unchanged (fourteen items), and no labelled answer map image was added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-001",
+   "severity": "medium",
+   "location": "3.4 worked example step 1",
+   "summary": "Says no praise statement gives a checkable fact.",
+   "decision": "fixed",
+   "reason": "Step 1 now separates event claim (sentence 4) and claimed presence (sentence 7) from the praise and says that in a real chronicle each could be checked, while in this invented text nothing can be.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-002",
+   "severity": "medium",
+   "location": "3.4 q7 model and rubric",
+   "summary": "Misses causal claim; universal negative treated as judgement only.",
+   "decision": "fixed",
+   "reason": "Rubric and model now separate the revenue change, the causal attribution and the universal negative, and call the exercise a test design, not actual corroboration.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-003",
+   "severity": "medium",
+   "location": "3.4 q3 cloze, method, card",
+   "summary": "Modern study as the best test without dependency check.",
+   "decision": "fixed",
+   "reason": "Method step 3, the cloze sentence (same blank) and the card now require checking that the study rests on independent evidence and name contemporary letters, records and firsthand accounts as tests.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-004",
+   "severity": "medium",
+   "location": "4.1 opening, memoir table, q6, card",
+   "summary": "Founders generalised; language equated with candour; audience asserted.",
+   "decision": "fixed",
+   "reason": "Opening now says many founders are known mainly through others and Babur is unusual; the plainness is presented as a feature of this text, not of the language; the audience row is marked as scholars' inference; a note says style proves neither candour nor apology; q6 rubric and model accept that Babur can justify himself.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-005",
+   "severity": "high",
+   "location": "4.1 q3, worked example, What it shows",
+   "summary": "Baths/colleges classed as fact; craftsmen as practical assessment.",
+   "decision": "fixed",
+   "reason": "q3 now has two categories, 'Factual generalisation to test' and 'Judgment of taste': baths/colleges and wealth/craftsmen are generalisations to test, with feedback that the first depends on Babur's standard and that pre-Mughal India had its own schools and centres of learning; worked example step 3, What it shows and q7 rubric revised. Category set changed (structural).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-006",
+   "severity": "low",
+   "location": "4.1 card on Panipat",
+   "summary": "'Defeated and killed Ibrahim Lodi'.",
+   "decision": "fixed",
+   "reason": "Card now says Babur defeated Ibrahim Lodi's army and Lodi was killed in the battle.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-007",
+   "severity": "low",
+   "location": "4.1 geography, Persian translation",
+   "summary": "Farghana as an Uzbek valley; Persian translator unnamed.",
+   "decision": "fixed",
+   "reason": "Partial: the Farghana valley is now described as divided among Uzbekistan, Kyrgyzstan and Tajikistan, and the Persian translation is placed at Akbar's court with an earlier partial attempt noted. Andijan and the translator's name ('Abd al-Rahim Khan-i Khanan) were not added because they were not checked against an opened source.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-008",
+   "severity": "medium",
+   "location": "4.2 mansab, revenue, key idea",
+   "summary": "Whole elite dependent on emperor; dahsala uniform.",
+   "decision": "fixed",
+   "reason": "Imperial rank depended on the emperor, but Rajput chiefs kept hereditary lands (watan jagirs) and zamindars inherited rights; key idea revised; the dahsala is now said to apply mainly in the central provinces with other methods elsewhere; summary revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-009",
+   "severity": "medium",
+   "location": "4.2 Din-i Ilahi",
+   "summary": "Positions of Smith, Athar Ali, Iqtidar Alam Khan without their works.",
+   "decision": "fixed",
+   "reason": "The positions are now explicitly reported through the surveys cited (Richards, Alam), with a statement that the three historians' own works are not cited, and a note that contemporary sources speak of discipleship and that 'Din-i Ilahi' is largely later usage.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-010",
+   "severity": "low",
+   "location": "4.2 Bada'uni paragraph",
+   "summary": "'Published after Akbar's death' conflates circulation and printing.",
+   "decision": "fixed",
+   "reason": "Now: kept hidden in his lifetime and, by later report, became known after Akbar's death; printed edition and translation are modern; option feedback and card aligned.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-011",
+   "severity": "medium",
+   "location": "4.3 Khan Jahan Ali",
+   "summary": "Fifteenth-century figure used for a process documented by later Mughal grants.",
+   "decision": "fixed",
+   "reason": "Khan Jahan is now presented as a sultanate-era figure remembered by tradition as a clearer of forest, whose fifteenth-century monuments differ from the later Mughal grant archive, so he is an analogy and not proof of the same kind of grant.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-012",
+   "severity": "medium",
+   "location": "4.4 explanation one and table",
+   "summary": "Athar Ali and Chandra without works; differing models.",
+   "decision": "fixed",
+   "reason": "Explanation one now rests on Habib with his own citation, reports the association with Athar Ali (nobility) and Satish Chandra (court politics) through Richards's survey, states their works are not cited and their emphases differ; table, summary aligned.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-013",
+   "severity": "medium",
+   "location": "4.4 worked example step 6, table",
+   "summary": "Explanations treated as competing answers to one outcome.",
+   "decision": "fixed",
+   "reason": "Step 6, the table row, q-feedback, summary and card now separate the scale of each explanation (imperial centre vs regions), allow a combined explanation and name evidence that could discriminate particular claims.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-014",
+   "severity": "medium",
+   "location": "5.1 religion row",
+   "summary": "Court creed, policy and population in one category.",
+   "decision": "fixed",
+   "reason": "The table now has separate rows for legal tradition and official patronage, policy towards other communities, and demographic evidence (marked uncertain); the following paragraph and a checklist item keep the three apart and say ruler policy is not subjects' belief.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-015",
+   "severity": "high",
+   "location": "5.2 definition of Persianate",
+   "summary": "All three houses called Turks by descent.",
+   "decision": "fixed",
+   "reason": "Now: Ottoman house Turkic, Mughal house Timurid and Turco-Mongol, early Safavids Turkic-speaking with Turkmen followers but of debated ancestry that many historians think Kurdish in origin; common-mistake line revised. The Iranica pages the reviewer cited could not be opened (403), so they are not cited.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-016",
+   "severity": "medium",
+   "location": "5.2 Persian in the three courts table",
+   "summary": "Persian replaced household Turkic at a fixed moment.",
+   "decision": "fixed",
+   "reason": "Row renamed to distinguish household speech from court writing; Mughal cell says Persian grew as the language of chancery and letters while Turkic stayed known in the household for generations and individuals were multilingual. No named later examples added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-017",
+   "severity": "medium",
+   "location": "5.3 European maritime trade",
+   "summary": "'First Europeans to come by sea were the Portuguese'.",
+   "decision": "fixed",
+   "reason": "Now: the Portuguese pioneered the sustained direct sea route from western Europe round the Cape to India at the end of the fifteenth century, with earlier contact by older routes noted.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-018",
+   "severity": "medium",
+   "location": "5.4 evidence against, classification",
+   "summary": "Examples classed as against without testing the thesis's scope.",
+   "decision": "fixed",
+   "reason": "A paragraph asks which claim each example challenges (foundation, expansion, centralisation, durability) and accepts that an example may limit only a stronger technological version; classify feedback and explanation revised (keys unchanged).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-019",
+   "severity": "high",
+   "location": "6.1 subjects taught at Timbuktu",
+   "summary": "Maliki school 'of the whole of North and West Africa'.",
+   "decision": "fixed",
+   "reason": "Now: Maliki jurisprudence predominated in the western Maghribi and West African networks; Egypt's Shafi'i and Hanafi traditions, Ottoman North Africa's Hanafi courts and the Ibadi communities (labelled as not Sunni) are named.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-020",
+   "severity": "medium",
+   "location": "6.1 Songhay succession; summary",
+   "summary": "Askiya Muhammad called Sunni Ali's successor.",
+   "decision": "fixed",
+   "reason": "Text and summary now give Sunni Ali's son Sunni Baru's brief reign and Muhammad's seizure of power founding a new dynasty in 898/1493.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-021",
+   "severity": "medium",
+   "location": "6.1 key idea and q-model",
+   "summary": "Scholarly because trading: single cause.",
+   "decision": "fixed",
+   "reason": "Key idea and model now treat trade as one documented condition beside families, judgeships, patronage and travel, noting other trading towns did not become such centres.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-022",
+   "severity": "medium",
+   "location": "6.2 source types",
+   "summary": "Contemporaneity equated with eyewitness.",
+   "decision": "fixed",
+   "reason": "'Own experience' now requires the author's wording to claim presence; contemporary statements may rest on informants; table row, classify item and feedback revised (key unchanged).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-023",
+   "severity": "medium",
+   "location": "6.3 Masina/Sokoto worked example",
+   "summary": "'Masina drew on the example of Sokoto' asserted as connection.",
+   "decision": "fixed",
+   "reason": "Body, worked example, model and summary now present the link as historians' inference, not documented in the lesson, and state that shared background and vocabulary do not prove influence.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-024",
+   "severity": "medium",
+   "location": "6.4 dates; course.yaml r5",
+   "summary": "1864/1280 given without noting the 1865 discrepancy.",
+   "decision": "fixed",
+   "reason": "The lesson now reports 1864 (Collected Works title) and 1865 (Boyd's biography title, both already in the lesson's sources) and drops the Hijri conversion; summary, card and the r5 and lesson source cites now read 'd. 1864 or 1865'.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-025",
+   "severity": "medium",
+   "location": "7.1 city-state description",
+   "summary": "Every Swahili town treated as an independent city-state.",
+   "decision": "fixed",
+   "reason": "City-state is now the common pattern, with dependence and tribute noted (Kilwa and the Sofala trade, which the lesson already treats) and changing ties of port, island and hinterland; summary and common mistakes revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-026",
+   "severity": "medium",
+   "location": "7.1 Ibn Battuta",
+   "summary": "'Best eyewitness description' unsupported.",
+   "decision": "fixed",
+   "reason": "Now 'one of the important surviving first-person descriptions', mixing observation and report, to be checked against archaeology.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-027",
+   "severity": "high",
+   "location": "7.2 Aceh controversy",
+   "summary": "Wahdat al-wujud defined in the museum's voice.",
+   "decision": "fixed",
+   "reason": "The definition was removed. The doctrine is now described as associated with Ibn 'Arabi's school and contested: critics such as al-Raniri read it as blurring God and the world, defenders held that it kept the Creator-creation distinction, and Sunni scholars took a range of positions. The lesson says it describes the controversy and neither teaches nor judges it, and that al-Sumatra'i's own works are not read here.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-028",
+   "severity": "medium",
+   "location": "7.2 Hamzah Fansuri",
+   "summary": "Origin in Fansur stated without uncertainty.",
+   "decision": "fixed",
+   "reason": "Now: his name links him with Fansur, usually identified with Barus, and his life, origin and dates are uncertain and reconstructed differently. Braginsky's article was not opened, so it is not cited.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-029",
+   "severity": "medium",
+   "location": "7.3 saints' stories, classification",
+   "summary": "Tradition treated as alternative to evidence.",
+   "decision": "fixed",
+   "reason": "Classification feedback and worked example step 5 now name the target claim (event vs circulation of a tradition), allow dual classification with reasons and state the course gives no verdict on any saint or miracle.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-030",
+   "severity": "medium",
+   "location": "7.4 ijaza definition and checks",
+   "summary": "Ijaza defined as record that a pupil studied a book.",
+   "decision": "fixed",
+   "reason": "Ijaza now defined as an authorisation to transmit specified texts (or all), sometimes recording the mode of receipt; general licences noted; bias sentence and classify item revised (key unchanged).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-031",
+   "severity": "medium",
+   "location": "8.1 early Chinese Muslim presence",
+   "summary": "First six centuries 'mostly traders'.",
+   "decision": "fixed",
+   "reason": "Key idea and text now say the surviving Tang and Song sources show mainly merchant communities, that the sources cannot give occupational shares, and that Yuan officials and soldiers came later; exercise feedback revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-032",
+   "severity": "medium",
+   "location": "8.2 term table, worked example",
+   "summary": "Each term given a single gain and loss.",
+   "decision": "fixed",
+   "reason": "Table introduction, gain/risk feedback and the worked-example check now say meanings depend on passage, genre and earlier usage, accept reasoned alternative glosses from the translators' notes, and say the course gloss is not final.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-033",
+   "severity": "medium",
+   "location": "8.3 Kazan opening",
+   "summary": "Russia 'met Muslims first on its northern border'.",
+   "decision": "fixed",
+   "reason": "Now: Rus' knew Muslim neighbours and traders (Volga Bulgaria, the Golden Horde) long before conquest; Kazan, east of Moscow on the Volga, was the first great conquest.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-034",
+   "severity": "medium",
+   "location": "8.3 Spiritual Assembly",
+   "summary": "'Classical Islam had no hierarchy of officials like it'.",
+   "decision": "fixed",
+   "reason": "Now: a distinctively Russian imperial arrangement for supervising Muslim religious personnel, with Muslim states' own hierarchies (Ottoman) acknowledged; exercise feedback revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-035",
+   "severity": "medium",
+   "location": "8.4 Behbudi",
+   "summary": "'First play in Central Asian Turkic' unqualified.",
+   "decision": "fixed",
+   "reason": "Padarkush is now 'written in 1911', with publication and staging following, and 'often described as a pioneering, and perhaps the first, modern play in Uzbek', with a caution about priority claims. Exact publication and staging dates were not added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-036",
+   "severity": "medium",
+   "location": "9.1 legal status after 1526",
+   "summary": "'In law no Muslim in Spain' too absolute.",
+   "decision": "fixed",
+   "reason": "Limited to the free resident Muslim communities the crowns had recognised; enslaved Muslims and foreigners noted as outside; legal label distinguished from actual faith; exercise feedback revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-037",
+   "severity": "medium",
+   "location": "9.1 aljamiado key idea",
+   "summary": "Extrapolates from texts to the whole community.",
+   "decision": "fixed",
+   "reason": "The key idea now says the texts show that some Romance-speaking Muslims and Moriscos preserved religious material in Arabic script, and that knowledge of Arabic and individual practice varied.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-038",
+   "severity": "medium",
+   "location": "9.2 worked example",
+   "summary": "Travel claim treated as independently checked; labels not separated.",
+   "decision": "fixed",
+   "reason": "Step 3 now gives separate labels for function (report) and verification status (checkable in principle, not checked; plausible but uncorroborated). The check notes that polemic can contain reports and that clauses can mix. No documentary evidence for the mission was added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-039",
+   "severity": "high",
+   "location": "9.3 household register worked example",
+   "summary": "New arrivals inferred from totals; 52.5% rounded.",
+   "decision": "fixed",
+   "reason": "Step 2 now lists possible mechanisms (natural increase, household splitting, arrivals, conversion, changed enumeration or boundaries) without choosing one. Step 3 gives the exact arithmetic, 20/300 about 6.7%, 210/400 52.5% and 420/570 about 73.7% (checked), and warns that households are not persons and that denominators must be comparable.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-040",
+   "severity": "medium",
+   "location": "9.4 post-1945 migration",
+   "summary": "Men-to-families sequence presented as the whole European story.",
+   "decision": "fixed",
+   "reason": "Partial: now an important pattern of the guest-worker programmes, not the whole story, with women workers, post-colonial citizens, students and refugees named as other strands under different national laws; card revised. No new sourced case study added (the existing Nielsen citation covers the general statement).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-041",
+   "severity": "medium",
+   "location": "10.1 comparative summary",
+   "summary": "'Few and scattered in every region' conflicts with Bahia.",
+   "decision": "fixed",
+   "reason": "Now describes regional variation: few and scattered in much of North America, concentrated and organised in Bahia, with the overall Atlantic share uncertain and varying.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-042",
+   "severity": "medium",
+   "location": "10.2 constraint discussion",
+   "summary": "Praise and silence read as proof of what he could not say.",
+   "decision": "fixed",
+   "reason": "Constraint is now one reading and an inference; genre, sincere feeling and caution are named as alternatives weighed differently by scholars; the audience paragraph and model answer are hedged.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-043",
+   "severity": "high",
+   "location": "10.3 naturalisation before 1952",
+   "summary": "Ignores 1940s relaxations.",
+   "decision": "fixed",
+   "reason": "Verified by web search (Wikipedia and Immigration History pages on the Luce-Celler Act, 1946): text now says restrictions were relaxed in steps, including the 1946 law for people from India and the Philippines, before the 1952 Act removed race as a general bar, and distinguishes birthright citizenship from naturalisation. The National Archives URL was not opened.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-044",
+   "severity": "high",
+   "location": "10.3 indentured migration",
+   "summary": "Suriname grouped with British colonies from 1838.",
+   "decision": "fixed",
+   "reason": "Verified by web search (Wikipedia 'Indian indenture system'; arrival-day accounts: British Guiana 5 May 1838, Trinidad 30 May 1845, Suriname 5 June 1873). Text now gives British Guiana 1838, Trinidad 1845, and Suriname as a Dutch colony (slavery ended 1863) with organised recruitment from British India from 1873. The 1863 abolition date is widely documented but was not separately opened.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-045",
+   "severity": "medium",
+   "location": "10.3 first mosques",
+   "summary": "Only US institutions despite Americas framing.",
+   "decision": "fixed",
+   "reason": "Partial: the section now states that the US is the course's institutional case study and that Caribbean, Canadian and South American institutions are not covered. No new institution added (none verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-046",
+   "severity": "medium",
+   "location": "10.4 Qur'an 'same in every copy'",
+   "summary": "Absolute textual claim.",
+   "decision": "fixed",
+   "reason": "Removed. The text now says the Circle Seven Koran is a distinct work and not the Qur'an that Sunni Muslims recite, which is transmitted in its recognised canonical readings. No verses are typed.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-047",
+   "severity": "medium",
+   "location": "10.4 Ahmadiyya legal and doctrinal positions",
+   "summary": "1974 amendment and MWL conference cited together; source types blurred.",
+   "decision": "fixed",
+   "reason": "Partial: the text now separates doctrinal positions, a legal classification within one jurisdiction (Pakistan's Second Amendment, 1974) and an organisational resolution (Muslim World League conference), says neither is quoted and Turner is the source, and notes individual self-identification. The statute's wording and the resolution were not added (not opened).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-048",
+   "severity": "medium",
+   "location": "11.1 forms table and exercise",
+   "summary": "Four categories mix dimensions.",
+   "decision": "fixed",
+   "reason": "Partial: a paragraph now explains that the forms answer different questions (land and population, administration, legal status), that a case can fit more than one (Algeria settler and direct; Tunisia protectorate with settlers) and that fit changes with period and level. The classify prompt and feedback were revised to 'most clearly'. The exercise stays single-label (keys unchanged) to keep the format; no three-axis redesign.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-049",
+   "severity": "medium",
+   "location": "11.1 Algerian nationality",
+   "summary": "Status treated as uniform over colonial era.",
+   "decision": "fixed",
+   "reason": "Partial: now 'for most of the colonial period', names the 1865 senatus-consulte and says twentieth-century reforms changed the conditions in several steps, which the course does not trace. No reform dates or legal text added (not verified).",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-050",
+   "severity": "high",
+   "location": "11.2 1837 language change",
+   "summary": "English replaced Persian, neglecting vernaculars.",
+   "decision": "fixed",
+   "reason": "Partial: now says that in 1837 Persian was abolished as the court and revenue language of the Bengal Presidency, replaced largely by regional vernaculars in the lower courts (Bengali, Hindustani, Odia) and English at higher levels, with variation by province. The clerk sentence and the summary were revised. The reviewer's Cambridge and Shah sources were not opened; the vernacular list follows the reviewer and general knowledge and is stated without a specific citation beyond Metcalf.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-051",
+   "severity": "medium",
+   "location": "11.2 Calcutta Madrasa",
+   "summary": "1781 and sole Hastings attribution.",
+   "decision": "fixed",
+   "reason": "Verified by web search (Banglapedia 'Calcutta Madrasa': October 1780 founding, Hastings paying at first, government takeover April 1782; a Taylor and Francis chapter on the September 1780 petition; UK National Archives catalogue on the minute of 17 April 1781). Text now gives the September 1780 petition by Muslim men of learning, opening in 1780, government takeover by 1782, and notes the common 1781 date of the minute. The match pair was revised; the key '1781' label is kept.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-052",
+   "severity": "medium",
+   "location": "11.2 endowments",
+   "summary": "'Lost their income whenever'; waqf definition universal.",
+   "decision": "fixed",
+   "reason": "The waqf definition is attributed to the classical jurists, with variation by school and place. Supervision, seizure, change of beneficiaries and diversion are distinguished as needing case evidence; the Ottoman sentence is attributed to historians and hedged; summary revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-053",
+   "severity": "medium",
+   "location": "11.3 comparison controls",
+   "summary": "Differences may reflect setting, genre, period.",
+   "decision": "fixed",
+   "reason": "Worked-example step 5 now requires naming at least two confounders (setting, date, genre, readership) before attributing differences to the authors; the source introduction says the passages are not two views of the same thing.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-054",
+   "severity": "medium",
+   "location": "11.4 Deoband and Aligarh reading",
+   "summary": "Founding principles treated as single coherent positions.",
+   "decision": "fixed",
+   "reason": "'What it shows' now says these are summaries of stated aims at the founding, not whole positions; both had religious and educational aims, Deoband adopted features of modern schooling and Aligarh kept religious instruction, and both changed over time.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-055",
+   "severity": "medium",
+   "location": "12.1 caliph after 1922",
+   "summary": "'Caliph with no state' implies a caliphate outside any state.",
+   "decision": "fixed",
+   "reason": "Now 'no sovereign or executive power, inside the new political order that the Assembly governed', in the chronology and in the analysis sentence.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-056",
+   "severity": "high",
+   "location": "12.2 MWL and OIC",
+   "summary": "Both called institutions of states.",
+   "decision": "fixed",
+   "reason": "Verified by web search (Wikipedia 'Muslim World League'; UNHCR partner profile; UIA yearbook: founded 18 May 1962 at Mecca, an international non-governmental organisation with UN ECOSOC consultative status). Text now distinguishes the MWL (NGO) from the OIC (intergovernmental, members are states) and separates political weight from legal form. The MWL FAQ page was not opened.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-057",
+   "severity": "medium",
+   "location": "12.2 umma and hadith",
+   "summary": "'Ethical and affective, not territorial or political' generalised.",
+   "decision": "fixed",
+   "reason": "Limited to this report's metaphor; the text says the Qur'an and classical scholars also discuss the umma in connection with law, leadership and governance, with varied usage. No verse is quoted or numbered, because no specific verse was verified. Summary and card revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-058",
+   "severity": "medium",
+   "location": "12.2 wording rule",
+   "summary": "Phrase 'Muslim world' banned except as topic.",
+   "decision": "fixed",
+   "reason": "Summary, card, worked example and common mistake now allow the phrase as a descriptive shorthand with its scope stated, and present Aydin's argument as a criticism of reification, not a ban. The q7 rubric accepts a scoped shorthand. Also corrected the q7 model, which put al-Palimbani among seventeenth-century Jawi scholars (consistent with 060); it now names al-Maqassari.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-059",
+   "severity": "medium",
+   "location": "12.3 q6 model and q7 self-audit",
+   "summary": "q6 lacks source list; q7 quotes wording not shown.",
+   "decision": "fixed",
+   "reason": "Partial: the q6 model is labelled as the first page only, with the source inventory on the next page, and the q7 model says it audits a fuller first draft whose wording it quotes. No full flawed draft or tracked before-and-after added.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-060",
+   "severity": "low",
+   "location": "12.4 retrieval practice",
+   "summary": "Universal claim about retrieval vs rereading.",
+   "decision": "fixed",
+   "reason": "Qualified as an average benefit for later recall under suitable conditions, with checking and correction; rereading kept for first understanding; advice added on correcting a repeated error before retesting; card revised.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  },
+  {
+   "id": "HIS501-R2-061",
+   "severity": "medium",
+   "location": "12.4 link entry",
+   "summary": "No direction or voluntary/forced distinction; Ahmad Baba deported.",
+   "decision": "fixed",
+   "reason": "The link definition, model entry, link table, respond prompt and rubric now ask for direction and circumstances (voluntary study, trade, service, deportation, enslavement, forced migration). Ahmad Baba is described as deported to Marrakesh as a captive.",
+   "commit": "768ee4f7ea33e84b30ca2b6999907e7b94234b4a"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03: choice option text (key unchanged), cloze sentence (same blank), q7 rubric line and a choice prompt reworded.",
+   "02-01: order item 'Victory at Kosovo' now 'The battle of Kosovo (791/1389)'; classify item text and feedback reworded (keys unchanged); a choice option's feedback revised.",
+   "02-02: classify prompt widened; rubric line and option feedback revised (keys unchanged).",
+   "02-03: q2 prompt reworded and one distractor option replaced by a new option text with new feedback.",
+   "02-04: choice prompt reworded; option feedback revised (keys unchanged).",
+   "03-01 and 03-03: classify item text rewritten (key unchanged); 03-01 rubric line revised.",
+   "03-02: order item text and date changed ('Armenians of Julfa deported towards Isfahan (1013/1604)'); two respond/choice prompts reworded.",
+   "03-04: rubric lines, a classify item and the cloze sentence reworded (same blanks).",
+   "04-01: q3 classify categories reduced from three ('Report of fact', 'Judgment of taste', 'Practical assessment') to two ('Factual generalisation to test', 'Judgment of taste'); two items recategorised; rubric lines revised.",
+   "04-02, 05-03, 05-04, 06-02: option, item or rubric text reworded with keys unchanged.",
+   "07-01: order prompt and cloze sentence reworded (same blanks and order).",
+   "07-02: match pair right-hand text changed.",
+   "07-04: classify item text changed (key unchanged).",
+   "09-03: order item text changed ('fight' for 'defeat').",
+   "09-04: order item text changed (Kruszyniany mosque date); order unchanged.",
+   "10-04, 11-02: match pair right-hand texts changed.",
+   "11-01: classify prompt reworded (keys unchanged).",
+   "12-02, 12-04: respond rubric lines and the 12-04 respond prompt extended.",
+   "Course-wide: 'translation:' labels of 20 passage blocks changed (12 constructed to 'Composed for this course' with paraphrase removed, 8 summaries to 'Course paraphrase'); 12-02 passage cite changed (museum record unchanged).",
+   "course.yaml (English only): objectives of 3.2, 6.4 and 9.2 revised; outcomes O1 and O2, description, module 10 summary, nine primary_source texts, glossary kanun and millet, authentic brief, final description and scope note revised. No English titles changed."
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
