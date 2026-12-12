@@ -1,6 +1,6 @@
 {
- "taken": "2026-12-09T14:21:12.358Z",
- "tier": "balanced",
+ "taken": "2026-12-11T23:59:24.852Z",
+ "tier": "low",
  "window": "none (headless Chrome)",
  "backend": "webgpu",
  "thisKeyboardAsTheBrowserTellsIt": {
@@ -100,7 +100,7 @@
    "what": "the diver swims while it is open",
    "ok": true,
    "found": {
-    "metres": 2.68,
+    "metres": 2.64,
     "help": true
    }
   },
@@ -108,11 +108,11 @@
    "what": "it closes by itself after its 10 seconds",
    "ok": true,
    "found": {
-    "shown": 12.535,
-    "due": 22.54,
-    "closed": 22.545,
+    "shown": 11.042,
+    "due": 21.04,
+    "closed": 21.044,
     "pointers": 0,
-    "stayedSeconds": 10.01
+    "stayedSeconds": 10
    }
   },
   {
@@ -123,9 +123,9 @@
     "hidden": true,
     "expanded": "false",
     "pose": {
-     "x": 7.7549626253555095,
-     "y": -10.413880134157209,
-     "z": 461.4314906190941,
+     "x": 7.776616446541185,
+     "y": -10.415348313181381,
+     "z": 461.4675286294076,
      "yaw": 5.742133239061344,
      "pitch": 0.03490658503988659
     },
@@ -141,9 +141,9 @@
     "hidden": false,
     "expanded": "true",
     "pose": {
-     "x": 7.7549626253555095,
-     "y": -10.413880134157209,
-     "z": 461.4314906190941,
+     "x": 7.776616446541185,
+     "y": -10.415348313181381,
+     "z": 461.4675286294076,
      "yaw": 5.742133239061344,
      "pitch": 0.03490658503988659
     },
@@ -160,7 +160,7 @@
    "what": "Space floats the diver up and does not press the button last clicked",
    "ok": true,
    "found": {
-    "rose": 1.99,
+    "rose": 1.95,
     "help": true
    }
   },
@@ -179,9 +179,9 @@
     "hidden": false,
     "expanded": "true",
     "pose": {
-     "x": 7.7549626253555095,
-     "y": -10.3299430020359,
-     "z": 461.4314906190941,
+     "x": 7.776616446541185,
+     "y": -10.365775558497235,
+     "z": 461.4675286294076,
      "yaw": 5.742133239061344,
      "pitch": 0.03490658503988659
     },
@@ -212,9 +212,9 @@
     "hidden": false,
     "expanded": "true",
     "pose": {
-     "x": 7.919119385357835,
-     "y": -10.784907396622486,
-     "z": 461.2780678968238,
+     "x": 7.976625590362887,
+     "y": -10.799587752258786,
+     "z": 461.28574744002606,
      "yaw": 5.742133239061344,
      "pitch": 0.03490658503988659
     },
@@ -238,9 +238,9 @@
     "hidden": true,
     "expanded": "false",
     "pose": {
-     "x": 7.961037887323349,
-     "y": -10.80869853668467,
-     "z": 461.238890401575,
+     "x": 8.024626121579722,
+     "y": -10.82630542294956,
+     "z": 461.242121466289,
      "yaw": 5.742133239061344,
      "pitch": 0.03490658503988659
     },
@@ -270,9 +270,9 @@
    "what": "and closes once the pointer has left it, after the time it still had",
    "ok": true,
    "found": {
-    "shown": 12.315,
-    "due": 34.38,
-    "closed": 34.388,
+    "shown": 11.06,
+    "due": 33.13,
+    "closed": 33.125,
     "pointers": 1
    }
   },
@@ -654,7 +654,7 @@
      "left": 12,
      "top": 66,
      "right": 378,
-     "bottom": 703
+     "bottom": 744
     },
     "window": {
      "w": 390,
@@ -669,9 +669,9 @@
    "found": []
   },
   {
-   "what": "on a screen that is touched it says what a finger can do, and that swimming needs a keyboard",
+   "what": "on a screen that is touched it says how a finger looks around and how the stick and buttons swim",
    "ok": true,
-   "found": "On a touch screen: drag a finger to look around. Swimming needs a keyboard for now."
+   "found": "On a touch screen: drag a finger to look around. Use the stick at the lower left to swim, and the buttons at the lower right to rise, dive and swim faster."
   },
   {
    "what": "a finger dragged across the sea turns the view",
@@ -684,6 +684,28 @@
    }
   },
   {
+   "what": "the stick and the rise, dive and tow buttons are there",
+   "ok": true,
+   "found": {
+    "stick": true,
+    "buttons": 3
+   }
+  },
+  {
+   "what": "a finger pushed up on the stick swims the diver",
+   "ok": true,
+   "found": {
+    "metres": 1.11
+   }
+  },
+  {
+   "what": "the rise button lifts the diver",
+   "ok": true,
+   "found": {
+    "metres": 1.51
+   }
+  },
+  {
    "what": "the page reported no error",
    "ok": true,
    "found": []
@@ -691,59 +713,59 @@
  ],
  "whatHappenedToTheCard": {
   "firstShowing": {
-   "shown": 12.535,
-   "due": 22.54,
-   "closed": 22.545,
+   "shown": 11.042,
+   "due": 21.04,
+   "closed": 21.044,
    "pointers": 0,
-   "stayedSeconds": 10.01,
+   "stayedSeconds": 10,
    "events": [
     [
-     12.535,
+     11.042,
      "help greeting"
     ],
     [
-     13.553,
+     11.951,
      "key KeyW \"w\""
     ],
     [
-     22.545,
+     21.044,
      "help greeting leaving"
     ]
    ]
   },
   "waiting": {
-   "shown": 12.315,
-   "due": 34.38,
-   "closed": 34.388,
+   "shown": 11.06,
+   "due": 33.13,
+   "closed": 33.125,
    "pointers": 1,
-   "stayedSeconds": 22.07,
+   "stayedSeconds": 22.06,
    "events": [
     [
-     12.315,
+     11.06,
      "help greeting"
     ],
     [
-     14.926,
+     13.588,
      "pointer over it, not yet moved"
     ],
     [
-     14.926,
+     13.588,
      "help greeting held"
     ],
     [
-     14.926,
+     13.588,
      "pointer on it"
     ],
     [
-     26.992,
+     25.653,
      "help greeting"
     ],
     [
-     26.992,
+     25.653,
      "pointer left it"
     ],
     [
-     34.388,
+     33.125,
      "help greeting leaving"
     ]
    ]
@@ -2273,7 +2295,7 @@
     ]
    }
   ],
-  "touch": "On a touch screen: drag a finger to look around. Swimming needs a keyboard for now.",
+  "touch": "On a touch screen: drag a finger to look around. Use the stick at the lower left to swim, and the buttons at the lower right to rise, dive and swim faster.",
   "museum": "https://islam.museum/en/",
   "museumText": "Back to the museum",
   "close": "Close",
@@ -2286,7 +2308,7 @@
    "left": 12,
    "top": 66,
    "right": 378,
-   "bottom": 703
+   "bottom": 744
   },
   "window": {
    "w": 390,
