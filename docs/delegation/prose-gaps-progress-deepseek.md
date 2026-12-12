@@ -407,3 +407,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **12 Dec 2026, packet `deepseek-work-142` (4 event pages).** Jaén, the Asturian frontier, the Nafusa mountains and the Maghreb.
 - **12 Dec 2026, packet `deepseek-work-143` (4 event pages).** Cappadocia, Azerbaijan, the Hijaz and Anatolia.
 - **12 Dec 2026, packet `deepseek-work-144` (4 event pages).** The Red Sea coast, central Greece, Sicily and al-Andalus.
+- **12 Dec 2026, packet `deepseek-work-145` (4 event pages).** The Morea, Galilee, Khurasan and the Byzantine frontier.
