@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 44 written · requires HIS201
+core · 80 hours · 48 lessons, 48 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -459,7 +459,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP410: Advanced grammar
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 44 written · requires ARB401
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB401
 
 *The hard chapters of the Alfiyya with its commentaries, and Ibn Hisham's Mughni al-labib, for a reader who must justify every parsing.*
 
@@ -467,7 +467,7 @@ ARB401 kept the Alfiyya and Ibn 'Aqil at hand as a reference while reading prima
 
 #### CSP410: Regional historiography: how the regions of the Muslim world wrote their past
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401
+elective, specialization: History and civilization · 80 hours · 48 lessons, 4 written · requires HIS301, RES401
 
 *The historians of Iraq, Syria and Egypt, the Maghrib, Iran, the Ottoman lands, India, Africa and Southeast Asia, read as authors with methods, patrons and interests.*
 
@@ -627,7 +627,7 @@ DSP410 ended with a design that was stated to be untested. This course teaches h
 
 #### ESP510: Ethics and pastoral studies: care and the classical literature on the soul
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 44 written · requires ETH101, ETH401, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 48 written · requires ETH101, ETH401, ESP410
 
 *Study the classical literature on the soul, its afflictions and their remedies, the forms that care has taken in Muslim societies, and the modern fields of chaplaincy and Islamic psychology, as a scholar and not as a practitioner.*
 
@@ -635,7 +635,7 @@ This is a course of study, not of training. It teaches you to read the classical
 
 #### ESP511: Economics and institutions: rules, contracts and endowments in Muslim societies
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 0 written · requires ECO401, SOC301, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 4 written · requires ECO401, SOC301, ESP410
 
 *Study how taxes, partnerships, endowments, guilds and money actually worked, from documents and data, weigh the debate on long-run economic change, and examine modern Islamic finance and zakat as institutions.*
 
@@ -817,7 +817,7 @@ This is the last course of the Society, ethics and community track and it carrie
 
 #### FSP512: Contemporary published case analysis
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 8 written · requires USL302, FSP410, FSP510, FSP511
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 20 written · requires USL302, FSP410, FSP510, FSP511
 
 *Published resolutions and fatwas read as texts: how they are built, how they reason, and where two of them part. No ruling is given.*
 
