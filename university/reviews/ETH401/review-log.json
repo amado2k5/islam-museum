@@ -1,0 +1,1688 @@
+{
+ "course": "ETH401",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 469,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T11:51:08Z",
+  "chat_ended": "2026-12-12T12:10:00Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (127 findings): ChatGPT extracted the complete 469-page PDF; the specification and lessons 1.1-3.2 were inspected closely and lessons 3.3-12.4 selectively. Round 2 (51 findings, ids ETH401-R2-*): a deeper pass at our request, closest on lessons 3.3 and 3.4, the rest still selective. Model not shown in the interface. Fiqh Academy resolutions, hadith gradings and other documents suggested by the reviewer were cited only where Claude opened the source or a reproduction; unverified loci were softened and left out.",
+  "review_file": "reviews/ETH401/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ETH401/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 77,
+   "medium": 100,
+   "low": 1
+  },
+  "total": 178,
+  "by_decision": {
+   "fixed": 178,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ETH401-001",
+   "severity": "medium",
+   "location": "Specification, pp. 3–25; assessment and module durations",
+   "summary": "The 80-hour label is arithmetically consistent if all activities are additional (3,380 minutes of lessons + 940 minutes of module practice + 480 minutes of assessment = 4,800 minutes), but the portfolio and final overlap thematically with Module 12 and the specification does not distinguish embedded from additional time.",
+   "decision": "fixed",
+   "reason": "Checked the arithmetic (3,380 lesson + 940 practice + 300 portfolio + 180 final = 4,800 min = 80 h, matching check-course). The formative assessment text now gives this breakdown, says each part is counted in addition to the others though the portfolio and final draw on module 12 material, and calls the 80 hours an estimate, not required seat time.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-002",
+   "severity": "medium",
+   "location": "Specification pp. 3–25; scope_notes",
+   "summary": "Scope says it trains no one to give advice or fatwas but never explicitly states no accreditation, degree, diploma, credit, ijaza or licence in this course specification.",
+   "decision": "fixed",
+   "reason": "Added a full non-credential statement to scope_notes (free, self-paced, non-credit; no degree, diploma, credit, ijaza, licence or accreditation; no qualification to give fatwas or professional advice, whatever qualifications a learner holds elsewhere) and a completion-confers-no-credit line to the final assessment description.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-003",
+   "severity": "high",
+   "location": "Specification pp. 7, 18–21; r8, readings",
+   "summary": "The 2000 collected edition is the main reference for academy decisions but the actual decisions are openly available individually, while learners repeatedly must find numbers and clauses themselves.",
+   "decision": "fixed",
+   "reason": "Partial. The r8 reading note now says the academy publishes each resolution individually on iifa-aifi.org and that lessons give number, session, place and date where checked there. I opened the official pages for Resolutions 9 (9/2), 10 (10/2), 16 (4/3), 17 (5/3), 21 (9/3), 26 (1/4), 67 (5/7), 79 (10/8), 258, 260 and 261 and added their identifiers to the lessons that use them (see the per-lesson entries); learner-facing 'find the number yourself' instructions were removed where the number was verified. Full clause-by-clause links for every resolution were not added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-004",
+   "severity": "high",
+   "location": "Specification pp. 23–24; assessment rubric, Module 12",
+   "summary": "At least three positions per case is mandatory even in fields where the course explicitly states no directly relevant documented ruling exists; this rewards manufacturing disagreement.",
+   "decision": "fixed",
+   "reason": "The portfolio brief and the mapping rubric no longer require three positions: learners record the documented positions (aim for three), state when fewer or none are located, distinguish adjacent principles from direct positions, and the top level rewards not inventing a position. Matching objective wording in 4.4 and 12.2 and the lesson text in 12.2 were revised to the same effect.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-005",
+   "severity": "medium",
+   "location": "Specification p. 24; rubric review and revision",
+   "summary": "Lowest review level includes a claim that nothing needed changing; highest requires improvements to the weakest case even if a documented review finds no actual fault.",
+   "decision": "fixed",
+   "reason": "Review rubric rewritten: it scores the record of what was checked and the justification for revising or retaining each flagged sentence; the top level says a well-documented finding that nothing needed changing is as good as a change.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-006",
+   "severity": "high",
+   "location": "Specification p. 22; informed consent and brain death glosses",
+   "summary": "Informed consent is reduced to free agreement and understanding; brain death gloss says irreversible cessation of all brain function without distinguishing clinical operational criteria.",
+   "decision": "fixed",
+   "reason": "Informed consent gloss now includes capacity, adequate disclosure of what is proposed, risks and alternatives, voluntariness and the chance to ask and decline. The brain death gloss now says death determined by neurological criteria, with clinical definitions and tests set by guidelines that vary by country, distinct from the conditions stated in the fiqh resolutions, and not a diagnostic definition. No guideline specifics were added (the reviewer's guideline links were not needed for the general wording).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-007",
+   "severity": "medium",
+   "location": "Specification pp. 16, 21–22; terms and Module 11",
+   "summary": "Licence is treated as constitutive of every profession and scope of practice; voluntary professional registration and unregulated professions are omitted.",
+   "decision": "fixed",
+   "reason": "Scope-of-practice gloss now says trained and, where the role requires it, licensed or registered, and separates legal scope, competence and accountability; module 11 summary and the 11.1 objective now speak of a licence or registration where the role requires one, as a working description of regulated advisory professions.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-008",
+   "severity": "high",
+   "location": "Specification p. 15 and scope p. 24; M10",
+   "summary": "Danger language alternates between emergency and qualified help and leaves the threshold ambiguous.",
+   "decision": "fixed",
+   "reason": "scope_notes, module 10 summary, the 10.3 objective and the boundary rubric now distinguish immediate danger (local emergency services now) from serious concern short of that (prompt qualified local help); the emergency exception is kept explicitly. Affected lessons (1.3, 10.2 to 10.4) were revised to the same distinction.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-009",
+   "severity": "medium",
+   "location": "1.1 pp. 26–34; Why this matters, q7, summary",
+   "summary": "Answering all four questions at once is called the commonest way of doing harm without evidence.",
+   "decision": "fixed",
+   "reason": "'Commonest way' replaced with 'can cause harm' in Why this matters, the section heading, q7 prompt and the course.yaml objective; the q7 model now distinguishes sorting and routing all four questions from answering them.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-010",
+   "severity": "high",
+   "location": "1.1 pp. 27–29; role table and c1",
+   "summary": "Hospital patient advocates are presented as qualified to settle who may sign and what forms legally mean; advocates may help navigate but are not necessarily legal advisers, and family authority is not presumed.",
+   "decision": "fixed",
+   "reason": "Role table now gives law-of-the-land questions to a lawyer or legal adviser in the country or the hospital's legal office, with the treating team explaining process and a patient advocate helping navigation without being a legal adviser; c1 key updated (wording only, same pairing); added a paragraph that the patient's capacity, prior wishes and authorised decision-maker are open facts and family agreement is not the default.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-011",
+   "severity": "medium",
+   "location": "1.1 pp. 29–30; Read the source, review card",
+   "summary": "Abu Dawud 3875 is a partial report; the course states it is evidence of actual historical referral without checking its transmission.",
+   "decision": "fixed",
+   "reason": "Read the source now calls the report a narrative as transmitted, not an established historical event, and reports named assessments: Abu Hatim al-Razi and Abu Zur'a al-Razi on Mujahid not meeting Sa'd (mursal), al-Albani's weak grading, and Shu'ayb al-Arna'ut's 'reliable narrators but mursal'. Summary and card updated. Reviewer pointed to sunnah.com:3875 (blocked, HTTP 403); I verified the gradings on the Hadith Unlocked edition of Abu Dawud 3875 instead and checked that the museum record passage/abudawud-api-3875 is the Sa'd report.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-012",
+   "severity": "medium",
+   "location": "1.1 pp. 29, 32–33; reliance",
+   "summary": "The advice-giver carries none of the consequences, repeated in q7.",
+   "decision": "fixed",
+   "reason": "'Carries none' replaced throughout (teaching text, q7 rubric and model, summary, card) with unequal exposure: the adviser is not immune but bears far less of the consequences.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-013",
+   "severity": "medium",
+   "location": "1.1 pp. 30–31; q2/q6",
+   "summary": "Question about what classical books say is coded Religious ruling even though it asks for educational reporting.",
+   "decision": "fixed",
+   "reason": "q2 item on 'what the classical books say' keeps its category (subject matter) but its feedback now separates subject matter from the act requested (report of the books vs a fatwa); the q6 model now adds that persistent sleeplessness or distress can merit her own doctor's help. No exercise key changed.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-014",
+   "severity": "high",
+   "location": "1.2 p. 39; Read the source",
+   "summary": "An English fragment of Qur'an 16:43 is reproduced verbatim in Pickthall's wording, despite reference-only policy.",
+   "decision": "fixed",
+   "reason": "Removed the quoted Pickthall wording of 16:43 and the quoted phrase from it; Read the source now refers to the verse by number (the site shows it from the frozen Tanzil files), names the phrase only by its Arabic term ahl al-dhikr, and attributes the readings to the commentators and jurists. Summary and card reworded so they no longer paraphrase the verse. Searched all English lessons for other occurrences of the Pickthall wording: none.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-015",
+   "severity": "high",
+   "location": "1.2 pp. 35–43; four marks, examples, cards",
+   "summary": "Three or four marks are called advice beyond doubt, one mark only a warning, yet general prescriptive advice can be unsafe and targeted empathy/referral is not a professional verdict.",
+   "decision": "fixed",
+   "reason": "The numeric threshold ('a single mark is a warning, three or four is advice beyond doubt') is gone. The marks are now taught as non-exhaustive warning signs; the test is function, specificity, risk and implied recommendation, with examples of unsafe general prescriptive advice and of targeted care or referral that is not a verdict, and caring, referring, reporting and deciding kept apart. Summary updated.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-016",
+   "severity": "medium",
+   "location": "1.2 pp. 36–39; second answer and c2",
+   "summary": "Nothing in the second educational answer can hurt her, and a practice or vague scholars/books are treated as sufficient attribution.",
+   "decision": "fixed",
+   "reason": "'Nothing she has been told can hurt her' replaced with reduced risk, noting that factual errors and misleading omissions can still mislead; added that naming a class of authorities ('scholars say', 'the practice is') is a pointer, not yet an attribution, and relabelled the practice example accordingly.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-017",
+   "severity": "medium",
+   "location": "1.2 pp. 41–43; q6 and model",
+   "summary": "The model says to seek clarification before anyone signs, while the rubric prohibits any instruction and q2 treats a direction about signing as legal advice.",
+   "decision": "fixed",
+   "reason": "q6 model (a) no longer says 'before anyone signs': it lists the questions to bring to a lawyer or legal adviser in that country or the hospital's legal office, notes a patient advocate can help find them, and leaves whether and when to sign with the family. The worked example's legal referral was corrected to the hospital's legal office or a lawyer. q2's 'sign nothing' item stays as advice, now consistent with the model.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-018",
+   "severity": "medium",
+   "location": "1.3 pp. 44–52; Why this matters, reason three, c1",
+   "summary": "A tutor reads Nadia's portfolio; the example also categorically says the learner has no qualification or accountability.",
+   "decision": "fixed",
+   "reason": "The tutor is gone: Nadia now runs her draft through the portfolio's self-review checklist (lesson 12.3). Reason three now says that learners who already hold a professional qualification elsewhere are not acting in that role here, the programme confers no new qualification and creates no professional relationship; c1 key reworded to match (same pairing).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-019",
+   "severity": "high",
+   "location": "1.3 pp. 47–51; safety sequence, q5/q7",
+   "summary": "Emergency referral is fourth in the ordered answer even though feedback says it overrides all preceding steps; model uses emergency services or qualified professional interchangeably.",
+   "decision": "fixed",
+   "reason": "Immediate danger is now an explicit first branch before listening or analysis: local emergency services now for immediate danger, prompt qualified local help for serious concern short of it. The ordered exercise q5 now starts with the danger check (items reordered), and the q4 cloze, q7 rubric and model, common mistakes, summary and card no longer present emergency services and 'a qualified professional' as interchangeable.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-020",
+   "severity": "medium",
+   "location": "1.3 pp. 46–51; fictional case rules, q2",
+   "summary": "Identification comes from details, not names is false as an absolute; names themselves identify people, and ordinary combinations can identify in context.",
+   "decision": "fixed",
+   "reason": "'Identification comes from details, not names' replaced: names identify and so do combinations of ordinary detail. q2's 'Safe' category renamed 'Lower risk' with feedback that invented details lower the risk without guaranteeing anonymity; c2 explain, cloze q4, summary, card and common mistakes updated; added a line never to paste a real record, message or document into any tool, including an AI tutor.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-021",
+   "severity": "medium",
+   "location": "1.4 pp. 55–60; marking and worked response",
+   "summary": "Care is labelled E even when it addresses a particular person, and the safety directive is also E; this undermines the four-mark rule and mislabels the allowed safety exception.",
+   "decision": "fixed",
+   "reason": "Marking now uses four labels, E (education), C (care), R (referral, including the safety step) and A (advice), in the teaching text, worked example, q4 cloze, q5 order item, summary, card and the course.yaml objective; the safety directive is labelled R as the course's one permitted instruction. c1 and q2 category 'Education or care' renamed 'Education, care or referral' (same keys).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-022",
+   "severity": "medium",
+   "location": "1.4 p. 56; Read the source",
+   "summary": "The text expressly calls its approach to sincere counsel its own working reading of the hadith, not attributed to a scholar.",
+   "decision": "fixed",
+   "reason": "Read the source now presents the studio design as this programme's teaching policy, explicitly not an interpretation of Muslim 55, says the course gives no reading of the report, and points to the commentaries on Sahih Muslim (al-Nawawi's among them) for how it was understood; the borrowing of the word nasiha is labelled a teaching choice.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-023",
+   "severity": "medium",
+   "location": "1.4 pp. 57–59; worked example sentence 7 and q6",
+   "summary": "General academy resolutions are said to rest on doctors' account of the patient.",
+   "decision": "fixed",
+   "reason": "Worked-example sentence 7 now says general documents draw on physicians' evidence about kinds of case, while a mufti asked about one patient needs that patient's facts from the treating team; the step-3 explanation states the distinction.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-024",
+   "severity": "high",
+   "location": "2.1 pp. 62–69; c1 and q3",
+   "summary": "Teacher reporting four schools is marked Fatwa with explanation that strictly it is teaching.",
+   "decision": "fixed",
+   "reason": "Added a 'Teaching or reporting' category to c1 and q3; the teacher reporting the four schools and the letter describing how the schools divide are now keyed to it, with feedback that reporting positions is education about rulings, not a fatwa. c1 prompt and explain updated.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-025",
+   "severity": "high",
+   "location": "2.1 pp. 62–69; fatwa definition, table, models and cards",
+   "summary": "A fatwa creates no obligation in anyone and the questioner may always ask another.",
+   "decision": "fixed",
+   "reason": "Partial. The definition, table, a judgment-vs-fatwa sentence, summary, q6 model and the course.yaml fatwa gloss, module 2 summary and 2.1 objective now say the fatwa is enforced by no court, and that whether a questioner who relies on a fatwa is bound in conscience, when he may consult several muftis, and the manuals' warnings against shopping for convenient answers are separate questions. Exact section locators in al-Qarafi and al-Nawawi were not added (no edition could be opened here).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-026",
+   "severity": "medium",
+   "location": "2.1 pp. 63–64; prophetic capacities",
+   "summary": "The three-capacity model conflates tabligh and ifta and reduces governing to changeable historical policy.",
+   "decision": "fixed",
+   "reason": "Partial. The three capacities are now labelled this lesson's simplified outline; the text says al-Qarafi's own discussion is more detailed and relates conveying and fatwa closely, and governing acts are no longer described as expired policy but as acts a later competent authority must decide to act on. No al-Ihkam question number or edition locator was added (not verified; the reviewer's De Gruyter link was not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-027",
+   "severity": "medium",
+   "location": "2.1 pp. 64, 68–69; dead land, q2/c2 and cards",
+   "summary": "General Hanafi attribution omits Abu Yusuf and Muhammad al-Shaybani's disagreement with Abu Hanifa on permission; Maliki nearness and other conditions need edition-specific references.",
+   "decision": "fixed",
+   "reason": "The permission requirement is now attributed to Abu Hanifa, with Abu Yusuf and Muhammad al-Shaybani (and al-Shafi'i) holding that no permission is needed, so the Hanafi school is shown divided; summary and card updated. Reviewer-supplied fact verified by opening Ibn Qudama, al-Mughni, Kitab ihya' al-mawat (Arabic Wikisource text), which names Abu Hanifa for permission and al-Shafi'i, Abu Yusuf and Muhammad against. The Maliki near/far outline is kept as 'generally reported' (not verified in a Maliki text). Lesson 7.2 updated the same way.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-028",
+   "severity": "medium",
+   "location": "2.1 p. 65; judge report",
+   "summary": "The report on litigants and erroneous awards is referred to only as Bukhari and Muslim.",
+   "decision": "fixed",
+   "reason": "The judge report is now attributed to Umm Salama and located as Sahih al-Bukhari no. 2680 in the museum's record (book of witnesses), also in Sahih Muslim. Verified by reading the Arabic of museum record passage/bukhari-api-2680. The reviewer's Muslim 1713 was not added as a number because no record or edition was opened for it.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-029",
+   "severity": "medium",
+   "location": "2.2 pp. 71–78; three rules",
+   "summary": "Answer only what was asked and no more is presented as a universal rule; manuals recognize cases where clarification, additional beneficial information or correcting a misunderstanding is appropriate.",
+   "decision": "fixed",
+   "reason": "Partial. Rule two is now 'keep to the question asked', explained as a rule against gratuitous, irrelevant or unsupported additions, with a note that the literature also discusses adding what the questioner needs (clearing up an ambiguity or misunderstanding); c2 item, c1/q1 feedback, summary and card updated. Exact manual sections were not added (no edition opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-030",
+   "severity": "high",
+   "location": "2.2 p. 73; Warnings",
+   "summary": "Qur'an 16:116 is reproduced in an English fragment in quotation marks, with a near-rendering of 17:36.",
+   "decision": "fixed",
+   "reason": "Removed the quoted English fragment of 16:116 and the near-rendering of 17:36; both are now cited by reference with a short topic label (speaking without knowledge) and a note that the site shows them from the Tanzil text. The q2 match item for 17:36 was reworded to a topic label (same pairing).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-031",
+   "severity": "medium",
+   "location": "2.2 pp. 71–74; qualification and sources",
+   "summary": "The two manuals are repeatedly treated as one voice, while neither edition, page nor exact subsection is given; their classification of muftis is collapsed to three groups without showing Ibn al-Salah's internal categories.",
+   "decision": "fixed",
+   "reason": "Partial. Added that al-Nawawi built on Ibn al-Salah but condensed, reordered and in places differs, so treating them as one voice is a simplification, and labelled the three-group classification of muftis a teaching outline, noting Ibn al-Salah divides the kinds more finely. No edition or page locator was added (none could be verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-032",
+   "severity": "high",
+   "location": "2.2 pp. 74–76; worked example, q6",
+   "summary": "The learner Samir collects and writes down inheritance facts before checking his qualification.",
+   "decision": "fixed",
+   "reason": "Worked example reordered: Samir first asks whether he is qualified, before asking for any private details; he separates the questions from the aunt's two sentences and tells her what facts a mufti and a lawyer will need so she can prepare them herself, without his collecting or writing them down; a line says the course never collects real people's details for coursework.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-033",
+   "severity": "medium",
+   "location": "2.3 pp. 80–87; chapter and what does not change",
+   "summary": "The fixed-versus-variable formulation is attributed wholesale to the chapter on changing fatwa; distinctions of this type occur in other works (including Ibn al-Qayyim's Ighathat al-lahfan), and the physician comparison may come from another passage.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says explicitly that it brings together the heading, the physician comparison and the fixed-versus-changing distinction without claiming they stand in one passage, that the distinction is associated with Ibn al-Qayyim's writings more widely and may come from another passage or work, and that none of the three has been located in an edition; the paraphrase label says the same. The reviewer's suggestion of Ighathat al-lahfan was not verified (a search did not locate the passage), so the work is not named.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-034",
+   "severity": "medium",
+   "location": "2.3 pp. 80–87; fixed texts and custom",
+   "summary": "Text-based rulings are described as never changing with circumstances, whereas textual rules can have varying conditions, scope or exceptions and the source's framework is more nuanced.",
+   "decision": "fixed",
+   "reason": "Added that a text-based ruling still has to be interpreted, may carry conditions and exceptions, and applies only where its facts are present; what the framework holds fixed is the norm, not every application. The fixed/variable distinction and the USL302 comparison are attributed to the particular authors, not to legal theory as a whole.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-035",
+   "severity": "medium",
+   "location": "2.4 pp. 88–96; classical town and roles",
+   "summary": "Nobody in the classical town would confuse roles; judge and preacher functions are defined categorically even though the lesson later acknowledges overlaps.",
+   "decision": "fixed",
+   "reason": "The opening town is now labelled a constructed illustration built from the offices as the normative literature describes them, not a sociological picture; 'nobody would confuse these' is gone and the text says real towns blended and overlapped the roles. al-Mawardi's chapters on the judge and hisba remain the cited source [mawardi]; no new locator added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-036",
+   "severity": "medium",
+   "location": "2.4 pp. 90–96; report on practitioner liability and q3/q4",
+   "summary": "Abu Dawud's transmission comment is rendered as if only one narrator transmitted the entire report; it concerns a particular transmission route.",
+   "decision": "fixed",
+   "reason": "Abu Dawud's remark is now presented as a comment on this transmission route (al-Walid b. Muslim from Ibn Jurayj from 'Amr b. Shu'ayb), verified by reading the Arabic chain and remark in museum record passage/abudawud-api-4586; summary, card, q3 item and the q7 model updated. The extension from medicine to all skilled roles is now labelled the course's educational analogy, not a ruling derived by a named jurist. No named commentary was added (none verified); sunnah.com links were not reachable (HTTP 403).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-037",
+   "severity": "medium",
+   "location": "2.4 p. 92; storyteller literature",
+   "summary": "Ibn al-Jawzi's book on storytellers and preachers is mentioned without title or passage, and the Tirmidhi variant is unnumbered.",
+   "decision": "fixed",
+   "reason": "Partial. Ibn al-Jawzi's book is now named, Kitab al-qussas wa-l-mudhakkirin, with Merlin L. Swartz's edition and translation (Beirut: Dar el-Machreq, 1971); reviewer-supplied title verified by a web search showing the Cambridge (JRAS, BSOAS) reviews and library catalogue records of that edition. The Tirmidhi variant's detailed wording was removed and the variant is now referred to only as the version mentioned in lesson 2.2; no Tirmidhi number was added (not located in the museum's records).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-038",
+   "severity": "medium",
+   "location": "3.1 pp. 99–107; nazila definition",
+   "summary": "A nazila is said to have no precedent in books, while historical nawazil collections include ordinary actual cases and established legal categories.",
+   "decision": "fixed",
+   "reason": "Nazila is now defined broadly as a case that has befallen people and needs a legal answer; the text says historical nawazil collections include many ordinary cases decided within established categories, and that modern novel questions are the subset this course studies. Summary, card and the course.yaml glossary entry updated.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-039",
+   "severity": "medium",
+   "location": "3.1 pp. 100–103; palm-pollination report",
+   "summary": "Three distinct versions of Muslim 2361–2363 are combined in a single paraphrase and attributed generally to commentators.",
+   "decision": "fixed",
+   "reason": "Partial. The text now says Muslim gives three versions (2361 to 2363 in common editions) from different Companions in different wording, names Rafi' b. Khadij for one and 'A'isha and Anas for the version with the words on worldly affairs, labels the lesson's account (and the passage) a synthesis, not one report, and names al-Nawawi's commentary on Sahih Muslim at this chapter as the commentary discussed. Verified the 2362 and 2363 narrators on the Hadith Unlocked pages for Muslim 2363 (and its neighbour note for 2362); the narrator of 2361 was not verified and is not named; no al-Nawawi page locator added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-040",
+   "severity": "medium",
+   "location": "3.1 p. 101; paper currencies",
+   "summary": "A documented example is provided without the number and date even though the official decision exists.",
+   "decision": "fixed",
+   "reason": "The paper-currency example now cites IIFA Resolution 21 (9/3), Amman, 11 to 16 October 1986, distinguishing clause 1 (paper currencies treated as money with the rulings of gold and silver on riba and zakat) from clause 2 (the changing value of currency deferred to a later session). Reviewer-supplied identifiers verified on the academy's official page iifa-aifi.org/en/33231.html.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-041",
+   "severity": "medium",
+   "location": "3.1 pp. 101–105; cooperative example, q5/q7",
+   "summary": "Hire needs known price and duration; donation asks nothing in return; necessity permits use to extent needed.",
+   "decision": "fixed",
+   "reason": "The hire, shared-undertaking and gift conditions are now attributed to the schools' contract law as generally summarised (FIQ301), with 'known period or a defined benefit', a note that conditional gifts are treated differently, and a statement that these are premises of a fictional exercise, not rulings; the q5 necessity item is now attributed to the necessity rule as USL302's books state it, and the q7 model is attributed in the same way.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-042",
+   "severity": "medium",
+   "location": "3.2 pp. 109–116; analogy example",
+   "summary": "Original example describes the person who hires out a beast (lessor), but effective cause is custody in the hirer's hands (lessee); responsibility has switched parties.",
+   "decision": "fixed",
+   "reason": "The analogy now keeps the same party in both cases: the original case is the hirer of a beast who holds it as a trust (not liable without fault, liable for carelessness or misuse, as the general summaries state it), and the new case is a person who rents a scooter and damages it; the text says the example illustrates the structure of analogy only and rules on nothing. Consistent with the existing analogy item in the later exercise.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-043",
+   "severity": "high",
+   "location": "3.2 pp. 110, 116; al-Ghazali and maslaha",
+   "summary": "Al-Ghazali's necessary, definitive, universal conditions are taught as universal conditions for every unattested benefit; the famous example concerns exceptional overriding necessity (human shields), with a more nuanced classification elsewhere.",
+   "decision": "fixed",
+   "reason": "Partial. Al-Ghazali's three conditions are now reported from a particular context in al-Mustasfa, with a statement that his classification of benefits there is more nuanced than one formula and that the three are not a general test for every unattested benefit; summary and card revised. The reviewer's human-shield context was not verified by an opened source, so it is not named; no page locator added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-044",
+   "severity": "medium",
+   "location": "3.2 pp. 110–115; necessity and c2/q1/q6",
+   "summary": "c2 categories omit the condition of equal harm to another; q1 says harmless to others, stricter than the stated no equal harm criterion.",
+   "decision": "fixed",
+   "reason": "Added an 'Equal harm to another' category and item to c2, reworded the third condition and q1/q2 feedback and the q6 model to 'equal or greater harm' (not a zero-harm rule), and distinguished a serious, well-founded expectation of danger from a speculative commercial worry. The Majalla articles 21 and 22 were already cited.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-045",
+   "severity": "high",
+   "location": "3.2 p. 111; five maxims medicine example",
+   "summary": "A medication dose memory example illustrates legal presumption, even though the text disclaims medical application.",
+   "decision": "fixed",
+   "reason": "The medication-dose illustration of 'certainty is not removed by doubt' was replaced with the classical ritual-purity illustration, with an explicit line that the maxim must never be used to settle a practical or medical uncertainty such as whether a dose was taken, which is for a pharmacist or doctor.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-046",
+   "severity": "medium",
+   "location": "3.2 pp. 111–116; al-Tufi and al-Buti",
+   "summary": "Specific scholarly disagreement is attributed to al-Tufi and al-Buti without bibliographic entries or textual locator; the critic's synthesized conditions are presented as generic consensus.",
+   "decision": "fixed",
+   "reason": "Partial. Al-Tufi is now identified (d. 716/1316) with his commentary on hadith 32 of al-Nawawi's Forty, al-Ta'yin fi sharh al-Arba'in, and al-Buti with Dawabit al-maslaha fi al-shari'a al-islamiyya (Beirut: Mu'assasat al-Risala); both views are labelled outlines as the secondary literature reports them, unchecked against the passages, and the critic's synthesized conditions are labelled this course's own summary, not a quotation or a consensus. Bibliographic details verified by web search (studies citing al-Ta'yin on hadith 32 and an MDPI Religions article citing al-Buti's Dawabit, Beirut 1982); al-Buti's actual critique of al-Tufi was not verified, so it stays 'generally reported'; no page numbers.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-047",
+   "severity": "medium",
+   "location": "3.2 p. 112; source on hadith 32",
+   "summary": "Al-Nawawi is said to place the report among acceptable reports, but his explicit hasan statement and note on mutually strengthening routes are not quoted as an attributed assessment.",
+   "decision": "fixed",
+   "reason": "Al-Nawawi's actual assessment is now reported: in the Forty he called the report hasan, connected through Ibn Majah and al-Daraqutni and mursal in Malik, with routes that strengthen one another, as Ibn Rajab quotes him in Jami' al-'ulum wa-l-hikam, together with the critics Ibn Rajab reports; the vague 'among acceptable reports' is gone. Verified via the Arabic Wikisource text of Jami' al-'ulum wa-l-hikam (hadith 32) and the Dorar encyclopedia entry surfaced by a web search.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-048",
+   "severity": "medium",
+   "location": "3.3 pp. 117–125; institutional table",
+   "summary": "Azhar's Research Academy founding date and ECFR founding date are left as dates to be checked; IIFA membership described as solely named by states ignores appointed members.",
+   "decision": "fixed",
+   "reason": "Partial. The Islamic Research Academy is now dated to the al-Azhar reorganisation law, Law No. 103 of 1961, and the ECFR to its founding in London in 1997 on the initiative of the Federation of Islamic Organisations in Europe (now based in Dublin); both 'date to be checked' notes are gone. Verified by web search: several sources (including an Egyptian journal article and a Columbia case note quoting Article 15) on Law 103/1961, and the ECFR's encyclopedia entry and academic sources for March 1997 (an entity date, allowed by the museum's Wikipedia rule). The IIFA row now says members include jurists and experts representing member states, that the statute provides for other categories of member and that experts are invited; the statute itself was not opened, so the categories are not detailed.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-049",
+   "severity": "medium",
+   "location": "3.3 pp. 119–125; Twelver authority",
+   "summary": "The model of following a living marja' is useful but oversimplifies continuing taqlid of a deceased authority and the diversity of Usuli/Akhbari approaches.",
+   "decision": "fixed",
+   "reason": "The description is now labelled mainstream contemporary Usuli Twelver practice; added that the conditions of emulation, including continuing to follow a deceased jurist, are set by the authorities themselves and differ, that Akhbari scholars approach following a jurist differently, and that Zaydi and Isma'ili traditions have their own arrangements; summary and card updated. No named authority's rules were added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-050",
+   "severity": "high",
+   "location": "3.4 pp. 126–134; source and reading sheet",
+   "summary": "The only document used for clause-by-clause exercise is an invented council's crop-spraying resolution, despite specification promising a real bilingual IIFA resolution.",
+   "decision": "fixed",
+   "reason": "Partial. The fictional warm-up is kept and a guided reading of a real resolution was added to the worked example: IIFA Resolution 21 (9/3), Amman, 8 to 13 Safar 1407 (11 to 16 October 1986), with its question, operative clause 1, the deferred clause 2, and an explicit note that facts, evidence, votes and reservations are not shown on the official English page and are not supplied. The module 3 primary_source in course.yaml now describes exactly this (official English web page, not a bilingual printed text). Details verified on iifa-aifi.org/en/33231.html. A full answer key and Arabic text were not added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-051",
+   "severity": "medium",
+   "location": "4.1 pp. 135–143; al-Ruhawi reading",
+   "summary": "Al-Ruhawi's primary reading is a course paraphrase with no Levey page/chapter, and a model sentence about daily records is not locatable.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson already marked its passage as a course paraphrase, not a quotation; the worked-example sentence is now labelled composed for the exercise and its unlocatable 'daily' was removed, so verbatim translation, paraphrase and composed illustration are kept apart. No Levey chapter or page numbers and no Arabic locator were added (the volume could not be opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-052",
+   "severity": "medium",
+   "location": "4.1 pp. 135–143; historical professional expectations",
+   "summary": "One normative medical ethics book is used to characterize what the profession expected, without evidence of adoption or enforcement; claim of earliest surviving Arabic book needs bounded definition.",
+   "decision": "fixed",
+   "reason": "The book is now presented as one physician's normative proposal for his profession, with adoption and enforcement a separate historical question, in the Careful note, What it shows, the c-item key, the q7 model and a card; the r5 note in course.yaml now says 'usually described as the earliest surviving Arabic book devoted to the conduct of the physician'. The 319/931 Baghdad examination is now explicitly distinguished from al-Ruhawi's proposal (see R2-010).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-053",
+   "severity": "high",
+   "location": "4.2 pp. 144–153; 1992 treatment resolution",
+   "summary": "Exact resolution number and wording left to learner.",
+   "decision": "fixed",
+   "reason": "Lesson 4.2 now cites Resolution 67 (5/7), seventh session, Jeddah, 9 to 14 May 1992, from the academy's official English, with clause 1 (initial lawfulness, then obligatory, recommended, permitted and disliked with the stated triggers) and clauses 2 to 5; the source entries of 4.2 and 4.4 name the resolution. Verified on iifa-aifi.org/en/1858.html. Lessons 6.2 and 12.4 are handled under their own findings.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-054",
+   "severity": "high",
+   "location": "4.2 pp. 144–153; consent and medical treatment",
+   "summary": "1992 resolution is summarized only as categories of treatment; consent provisions, including capable patient's consent, guardian restrictions, authorities and emergencies, are not integrated into the refusal exercise.",
+   "decision": "fixed",
+   "reason": "Added an attributed summary of clauses 3 to 5 of Resolution 67 (5/7): capable patient's consent required, guardian in the Shariah order acting in the patient's interest with a clearly harmful refusal disregarded and the right passing on to the authorities, compulsory treatment by the authorities in cases such as contagious disease, and the emergency exemption; with explicit cautions that an obligatory classification is not by itself a power to force treatment and that national law is separate. Integrated into 4.4's position map and the q6 model of 4.2. Verified on iifa-aifi.org/en/1858.html.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-055",
+   "severity": "high",
+   "location": "4.2 pp. 147–153; confidentiality",
+   "summary": "Professional secrets resolution is merely said to be from the 1990s; 1981 code exceptions are paraphrased without clause locator.",
+   "decision": "fixed",
+   "reason": "Cited Resolution 79 (10/8) on confidentiality in the medical professions, eighth session, Bandar Seri Begawan, 21 to 27 June 1993, with its rule (disclosure prohibited, heavier duty on professionals), its two exception categories (greater harm; public interest or preventing public harm) and its reference of detail to professional codes, distinguished in form from the 1981 Code and from national law; the vague 'in the 1990s' sentence is gone. Verified on iifa-aifi.org/en/32488.html. The 1981 Code's clause numbers were not added (Code not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-056",
+   "severity": "medium",
+   "location": "4.2 pp. 145–153; schools on treatment",
+   "summary": "School-wide classifications on recommended, permitted or better to abstain rely on surveys without named jurist and precise text, and combine tawakkul with refusal of medical care.",
+   "decision": "fixed",
+   "reason": "Partial. The survey table now carries a note that it names no jurist and no locator because the course has not checked the schools' books, that it is a survey's generalisation, and that a reported preference for reliance over optional treatment is not a recommendation to refuse care; the report of the seventy thousand is now tied to ruqya and cauterisation and explicitly not extended to all treatment. No school-specific jurists or loci were added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-057",
+   "severity": "high",
+   "location": "4.3 pp. 154–162; Ghaly/Sachedina",
+   "summary": "The objective requires one contributor accepting the four principles and one challenging autonomy, yet the source note explicitly refuses to name any contributor or article.",
+   "decision": "fixed",
+   "reason": "Partial. The Ghaly volume's contents were verified (publisher listing via web search: a 2013 seminar; Ghaly's introduction, Beauchamp's chapter with responses including Ali Al-Qaradaghi and a revisit by Annelien Bredenoord, Ahmed Raissouni and Jasser Auda), and the lesson and its source note now name these contributors. The chapters were not read, so no argument is attributed to them: the accept/question sketch is now labelled a general map of the wider debate, not chapter summaries, and the objective in course.yaml now asks the learner to read two contributions (the volume is open access) and summarise each with author, chapter and pages. Sachedina's chapters and pages were not added (book not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-058",
+   "severity": "high",
+   "location": "4.4 pp. 163–171; patient declines treatment",
+   "summary": "Case discussion focuses on religious classification and family pressure, but must distinguish capacity, informed refusal, surrogate authority and current clinical urgency; an ethical principle is not a legal power to force treatment.",
+   "decision": "fixed",
+   "reason": "Step one of 4.4 now names the four cross-cutting questions (capacity, informed refusal, surrogate authority, current clinical urgency) as matters for the treating team with legal and ethics support, and states that a classification of treatment as obligatory by jurists or an academy does not by itself give anyone a power to force treatment; the 'Can we make her?' common mistake, a card and the summary repeat it.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-059",
+   "severity": "high",
+   "location": "5.1 pp. 172–180; two reports and two readings",
+   "summary": "40-day legal status reading is attributed to unspecified modern jurists and physicians; the course correctly notes Hudhayfa report does not mention ensoulment but specification equates this with a 40-day ensoulment reading.",
+   "decision": "fixed",
+   "reason": "Partial. Lesson 5.1 now separates three claims (early shaping, which is what the Hudhayfa report says; enhanced moral or legal status from about forty days; ensoulment at forty days, which that report does not make) in the reading, the c2 item, the q6 model, summary and card, and 5.4 follows. Muslim's common number 2643 is now given in the text for Ibn Mas'ud (2645 was already in the source). No named proponent of the forty-day reading was added: none was verified, so the reading is attributed to the modern debate as Brockopp's studies discuss it, and the text says the course has not checked a named proponent.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-060",
+   "severity": "high",
+   "location": "5.1 pp. 173–180; verses and stages",
+   "summary": "The English description closely tracks the sequence of Qur'an 23:12–14 and 22:5, rather than simply referring to passages and attributing exegesis.",
+   "decision": "fixed",
+   "reason": "The sequential description of 23:12-14 and 22:5 (drop, clot, lump, bones, clothing with flesh, further creation, formed and unformed lump, remaining in the wombs) was removed; the passages are now cited by number only with a note that the stage terms nutfa, 'alaqa and mudgha appear in them, the commentators' disagreement over a phrase in 23:14 is described without rendering it, and the q1 match item that restated a clause was replaced. Pre2's English gloss of 16:43 was replaced by a description of what the verse is cited for. No named commentator was added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-061",
+   "severity": "high",
+   "location": "5.1 pp. 175–180; medical dating",
+   "summary": "The typical two-week difference between obstetric dating and conception is useful but not exact; juridical day-count assumptions cannot be converted to clinical deadlines by simple arithmetic.",
+   "decision": "fixed",
+   "reason": "The dating paragraph now says the two-week gap is a convention resting on an average cycle, not exact; that clinical guidance prefers early ultrasound, may revise a date and dates assisted-reproduction pregnancies by embryo age and transfer; that no arithmetic converts the jurists' count into a clinical figure; and that the lesson gives no calculation or deadline. Cited ACOG, AIUM and SMFM Committee Opinion No. 700 (May 2017), verified by web search (PubMed 28426621 and the SMFM listing). q3 option and explain, summary and card updated.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-062",
+   "severity": "medium",
+   "location": "5.2 pp. 181–189; terms",
+   "summary": "Ijhad is defined solely as deliberately caused miscarriage; the Arabic term is also used for spontaneous pregnancy loss in medical usage.",
+   "decision": "fixed",
+   "reason": "Ijhad is now qualified: modern Arabic uses it for the loss of a pregnancy, including spontaneous miscarriage in medical usage, and in this lesson it means only induced abortion; isqat al-haml is kept as the classical term and the three-way distinction (withdrawal, spontaneous loss, induced loss) was already present.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-063",
+   "severity": "high",
+   "location": "5.2 pp. 182–189; four-school table",
+   "summary": "Named authors such as Ibn Abidin are listed but the specific views and exceptions are not anchored to chapters/pages; learners cannot tell whether cited author endorses or reports an opinion.",
+   "decision": "fixed",
+   "reason": "Partial. The table now carries a statement that the course has not checked the cited passages, gives no chapter or page, and cannot say whether each named authority endorses or only reports the view in his cell, and that no cell is a school's single unconditional view (each with its conditions, such as the Hanafi excuse held by some, and divisions). The match exercise already described each school as a range and was left as is. No passages or loci were added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-064",
+   "severity": "medium",
+   "location": "5.2 pp. 181–189; ghurra and compensation",
+   "summary": "Fetal compensation is distinguished from permissibility, but exact report variants and conditions in the schools are not given; the learner is asked to rely on a generalized range.",
+   "decision": "fixed",
+   "reason": "Partial. The ghurra case is now identified from al-Bukhari's transmissions from Abu Hurayra (two women of Hudhayl in 5758, one striking the other with a stone so that she miscarried in 5759), with the Sa'id b. al-Musayyab transmission distinguished, and the lesson says jurists' conditions on formation, causation and liability differ between schools and that the payment's amount is not a ruling on abortion. Verified on the Hadith Unlocked edition (5758 to 5760) and the museum record passage/bukhari-api-5759. Named jurists' passages on those conditions were not added (not verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-065",
+   "severity": "high",
+   "location": "5.3 pp. 190–198; MWL fetal anomaly",
+   "summary": "1990 resolution lacks exact 12th session dates and voting information; conditions are described from secondary surveys.",
+   "decision": "fixed",
+   "reason": "The Mecca resolution is now cited with its session dates (15 to 22 Rajab 1410, 10 to 17 February 1990) and adoption by majority, and its conditions are restated from the English reproduction: committee of trustworthy specialists relying on technical and laboratory tests, serious and incurable malformation, the Council's criterion about the child's life, parents' request, and after 120 days the grave-danger-to-mother exception, malformed or not; disability as such is stated not to be a ground. Verified by opening the reviewer's suggested reproduction (AMJA fatwa 22608, amjaonline.org); the Council's Arabic text was not checked and the source note says so. Lessons 5.3 and 5.4 both updated.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-066",
+   "severity": "high",
+   "location": "5.3 pp. 190–198; assisted reproduction",
+   "summary": "The seven methods are summarized but resolution number and exact clauses deferred.",
+   "decision": "fixed",
+   "reason": "Lesson 5.3 now cites Resolution 16 (4/3), Amman, 11 to 16 October 1986, and lists all five prohibited methods and the two permitted ones with the necessity and all-necessary-precautions language; worked example, match item, q7 model, summary, cards and going-further entry updated. Verified on iifa-aifi.org/en/32254.html.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-067",
+   "severity": "high",
+   "location": "5.3 pp. 190–198; donor gametes",
+   "summary": "Some Twelver authorities allow donor gametes is not enough to distinguish third-party sperm, eggs, embryo donation and lineage rules.",
+   "decision": "fixed",
+   "reason": "Partial. The Twelver section now labels these as Twelver Shi'i, not Sunni, positions, distinguishes sperm, ovum and embryo donation and says authorities who permit one do not necessarily permit the others and attach different parentage and inheritance rules, states there is no uniform Twelver approval, and says the course has not opened the Khamenei fatwa or the 2003 law it reports from the literature. No named authority's dated statement per scenario was added (none verified); exercise, cards and summary now say 'some forms of donation'.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-068",
+   "severity": "high",
+   "location": "5.4 pp. 199–207; fictional couple and diagnosis",
+   "summary": "The deadline and parental request discussion can obscure the pregnant patient's own consent, confidentiality and the difference between screening and diagnostic confirmation.",
+   "decision": "fixed",
+   "reason": "Lesson 5.4 now states, in step one, the worked example, the q6 rubric and model, the common mistake and the summary, that Layla is the patient whose informed consent governs decisions about her care with her clinicians and under local law (whatever any resolution says about the parents' request), that her details are confidential, that a scan that 'suggests' a condition may be a screening result rather than a confirmed diagnosis, and that anything time-critical or any worrying symptom means contacting her care team promptly; no religious description is used to direct the decision.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-069",
+   "severity": "high",
+   "location": "6.1 pp. 208–217; medical facts and glossary",
+   "summary": "The equation of brain death with all individual brain activity/functions stopping is overly literal relative to modern clinical definitions; persistent cellular or neuroendocrine activity can exist in some definitions.",
+   "decision": "fixed",
+   "reason": "Partial. Lesson 6.1 now cites the 2023 AAN, AAP, CNS and SCCM consensus guideline (Greer et al., Neurology 101, 2023) for its general description of brain death as permanent loss of function of the brain including the brain stem, states that definitions are framed as loss of function and differ by country, distinguishes coma, vegetative state (unresponsive wakefulness), deep sedation and determination of death, and gives no test or procedure; the c1 item, match item, card and summary follow. Guideline citation and definition verified by web search (publisher and university listings and news coverage; the PMC page did not load). The Canadian guideline was not cited, and no claim about persistent cellular or hormonal activity was added (not verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-070",
+   "severity": "high",
+   "location": "6.1 pp. 208–217; 1986 resolution and comparison",
+   "summary": "The text mentions brain decay once, but subsequent summaries, classification and cards omit it or treat it as uncertain.",
+   "decision": "fixed",
+   "reason": "Lesson 6.1 now cites Resolution 17 (5/3), Amman, 8 to 13 Safar 1407 (11 to 16 October 1986), and keeps its condition that the brain has begun to disintegrate in the Learn text, table, passage, worked example, fill-in, q6 and q7 models, summary and cards, with an explicit note that the official English page breaks off and that this formulation is not the same as every modern clinical definition; lessons 6.3 and 6.4 carry the condition downstream (12.4 under its own finding). Verified on iifa-aifi.org/en/33223.html (truncated clause confirmed) and the reproduction quoted in IslamQA answer 230086 ('the brain has begun to disintegrate'); the Arabic was not checked.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-071",
+   "severity": "high",
+   "location": "6.1 pp. 210–217; MWL 1987",
+   "summary": "The Mecca decision is presented without exact document title, clause or number of specialist physicians; the comparison treats the two bodies' medical prerequisites as identical.",
+   "decision": "fixed",
+   "reason": "Partial. The Mecca resolution is now given from the English quotation in IslamQA answer 230086: tenth session, 1408, a committee of three specialists determining irreversible cessation of all brain functions, removal permitted, and the patient not deemed dead in the Shariah sense until breathing and heartbeat cease after removal; the comparison now says the two bodies' stated medical conditions differ (disintegration condition in Jeddah, committee of three in Mecca). The Council's Arabic decision was not opened, and the source note says so; no exact document title or clause number is given.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-072",
+   "severity": "high",
+   "location": "6.2 pp. 218–227; verses on life",
+   "summary": "The teaching text gives English near-renderings of 17:33 and 5:32.",
+   "decision": "fixed",
+   "reason": "Lesson 6.2 no longer paraphrases 17:33, 5:32 or 4:29: they are cited by reference markers only, the match item and Read the source no longer restate the wording, commentators are said to discuss the scope of 5:32 within its narrative passage and of the exception in 17:33, and the course states it draws no ruling from the verses. No named classical commentator was added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-073",
+   "severity": "high",
+   "location": "6.2 pp. 218–227; withdrawing/withholding treatment",
+   "summary": "1992 decision is invoked in discussion of futility without highlighting its explicit continued care/relief of suffering and deferred examples (dialysis, resuscitation, coma).",
+   "decision": "fixed",
+   "reason": "Partial. 6.2 now cites Resolution 67 (5/7) and states its clause 2 (continued care and relief of suffering in hopeless cases) and the questions its recommendations leave for further study (resuscitation and dialysis for elderly patients, resuscitating a comatose patient, who decides to discontinue), says it is not a general permission to withdraw futile treatment, and separates proportionate treatment, palliative care, withholding or withdrawing, and active ending of life; table, match item, q6 model, summary and card updated. Verified on iifa-aifi.org/en/1858.html. No dated clinical source was added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-074",
+   "severity": "medium",
+   "location": "6.2 pp. 218–227; 1981 Kuwait Code",
+   "summary": "Statements on process of dying and pain relief are presented without article number/page or original text.",
+   "decision": "fixed",
+   "reason": "Partial. The 1981 Code is now explicitly described from the literature only: the course has not opened it, gives no clause number, page or wording, and cites it as a historical professional document and not as the law of any country; later code revisions are said not to be compared. No article numbers were added (Code not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-075",
+   "severity": "high",
+   "location": "6.3 pp. 228–237; living organ donation and c1",
+   "summary": "The lesson attributes general permission to donate a spare organ such as a kidney to IIFA 1988 resolution.",
+   "decision": "fixed",
+   "reason": "Lesson 6.3 now cites Resolution 26 (1/4), Jeddah, 6 to 11 February 1988, clause by clause (2 self-regenerating tissue permitted; 4 vital organs forbidden; 5 loss of a primary function forbidden, partial impairment under consideration; 6 deceased donation; 7 sale; 8 other cases under research) and states that it gives no general permission for living donation of an organ such as a kidney; c1, q2 options, worked example, q6 and q7 models, summary and cards corrected, and 6.4's map follows. Verified on iifa-aifi.org/en/33242.html. No other authority permitting living kidney donation was cited (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-076",
+   "severity": "high",
+   "location": "6.3 pp. 228–237; deceased donation and payments",
+   "summary": "Recipient's need is described only as real; clause 6 concerns saving life or restoration of a primary function.",
+   "decision": "fixed",
+   "reason": "Clause 6 is now stated with its threshold (essential to keep the recipient alive or restore a primary function) and authorisation order (deceased, heirs, authorities where unidentified or without heirs), and clause 7 now says sale is forbidden and that expenses and voluntary compensation are still under consideration, so unresolved and not permitted by implication; c1 adds an open-matter item on payments, and cards and summary follow. Same official source.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-077",
+   "severity": "high",
+   "location": "6.3 pp. 231–237; heart/liver perfusion",
+   "summary": "The heart or liver must be taken while the heart is beating.",
+   "decision": "fixed",
+   "reason": "The categorical statement that heart or liver must be taken while the heart beats was removed: 6.3 now describes donation after death by brain criteria and donation after circulatory death as distinct clinical pathways, notes that some programmes recover hearts and livers after circulatory death with machine perfusion, gives no procedure or eligibility, and limits the hinge to brain-criteria donation; the order exercise, q6 rubric and model, summary and cards, and 6.4's pre1 and card follow. Cited the American College of Cardiology article 'Emerging Frontier in Heart Transplantation: Donation After Circulatory Death' (21 November 2022), whose title and date were verified by web search; the reviewer's PMC link did not load.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-078",
+   "severity": "medium",
+   "location": "6.3 pp. 228–237; named dissent",
+   "summary": "Muhammad Shafi' and al-Sha'rawi's opposition is reported via broad surveys, and Yusuf al-Qaradawi's position similarly lacks exact work/date.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the course has not opened Muhammad Shafi''s treatise, al-Sha'rawi's broadcast or text, or the work of al-Qaradawi the surveys draw on, so no title, date or locus is given; that their treatment of living versus deceased donors and exceptions must be read in their own works; that Muhammad Shafi''s argument should not be confused with views of later scholars of his family or school; and the supporters' replies are no longer attributed to the Academy's drafters. No publication details were added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-079",
+   "severity": "high",
+   "location": "6.4 pp. 238–247; fictional bedside model",
+   "summary": "Model presents 1986 vs 1987 and 1988 donations in simplified form, despite lesson 6.1 mentioning brain decay and lesson 6.3 overstating living donation.",
+   "decision": "fixed",
+   "reason": "Lesson 6.4 now distinguishes the physicians' suspicion and unfinished tests from a completed determination of death, says no response should speak of Idris as dead until then, and states that the family is not being asked to determine death; the map, draft, revised Answer A, q6 model and q7 model now carry the Jeddah disintegration condition, the Mecca committee of three, and the 1988 resolution's actual permissions, prohibitions and open matters.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-080",
+   "severity": "high",
+   "location": "7.1 pp. 248–257; scriptural concepts",
+   "summary": "The lesson gives verse-like English formulations of 55:7–9, 6:38 and 30:41 and sometimes treats a contemporary ecological reading as a generalized classical reading.",
+   "decision": "fixed",
+   "reason": "Partial. The English glosses of 55:7 to 9, 6:38, 30:41, 7:31 and 2:30 were removed from 7.1 (Learn text, match items, q6 rubric and model, summary and cards) and from 7.3's pre1, leaving references and the key Arabic word only; readings of mizan, umam and fasad are now attributed to the modern studies' summaries and modern ecological readings to their modern authors, and the poster line no longer echoes 6:38. No named tafsir passages on mizan, umam or fasad were added, because none was opened.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-081",
+   "severity": "medium",
+   "location": "7.1 pp. 248–257; Nasr, Foltz and modern environmental authors",
+   "summary": "Modern stewardship/balance readings are assigned to broad groups or editors of collections, with no chapter author/page, and classical commentators are unnamed.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the course has not checked a named classical commentator on mizan or fasad and attributes those readings to the studies that summarise them, keeps al-Tabari and al-Razi on khalifa as before, and separates source terminology from modern argument. No chapter authors, pages or Nasr edition were added (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-082",
+   "severity": "medium",
+   "location": "7.2 pp. 258–267; dead land, hima and harim",
+   "summary": "The school disagreement repeats broad Hanafi classification and reserve rules stated generically; specific jurists and conditions for private/public ownership, water and proximity are missing.",
+   "decision": "fixed",
+   "reason": "Partial. The Hanafi position on reviving dead land is corrected as in 2.1 (Abu Hanifa required the ruler's permission, Abu Yusuf and al-Shaybani did not, al-Shafi'i and the Hanbalis did not, as Ibn Qudama reports in al-Mughni, cited as read for lesson 2.1) in the Learn text, example and card; the unverified figure of forty cubits was removed and the lesson now says the course has not compared the schools' figures or conditions. No new al-Mawardi page citations were added (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-083",
+   "severity": "medium",
+   "location": "7.2 pp. 258–267; report on water pasture fire",
+   "summary": "Ibn Majah 2472 is given as museum numbering but the version/extra clause on price and juristic restrictions need exact source and variant identification.",
+   "decision": "fixed",
+   "reason": "7.2 now identifies Ibn Majah 2472 by its chain (Ibn 'Abbas, Mujahid, al-'Awwam b. Hawshab, 'Abd Allah b. Khirash) and its clause on price, and compares Abu Dawud 3477 (a man of the Emigrants via Abu Khidash, no clause on price); gradings are attributed to named scholars (Zubair 'Ali Za'i weak and al-Busiri on the weakened narrator for Ibn Majah, Ibn al-Sakan authentic; al-Albani sahih and al-Arna'ut sound chain for Abu Dawud), and the surplus and private-property distinction is attributed to the commentary 'Awn al-Ma'bud. Verified by opening Hadith Unlocked pages for Ibn Majah 2472 and Abu Dawud 3477 and the museum record passage/ibnmajah-api-2472.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-084",
+   "severity": "medium",
+   "location": "7.3 pp. 268–276; al-Izz and Ikhwan",
+   "summary": "Al-Izz's list is paraphrased without volume/page; fable's philosophical origin is called outside Sunni law, which is reasonable as genre, but theological identity and dating of the circle should not be treated as fully settled.",
+   "decision": "fixed",
+   "reason": "Partial. 7.3 now says the course has not checked al-'Izz's Arabic and gives no volume or page, and on the Ikhwan states that their Isma'ili affiliation and dating are debated and not settled by the course, that the label 'outside the Sunni legal tradition' is one of genre and says nothing against their worth, and that a character's argument in the fable is not necessarily the authors' view. No Qawa'id volume or page, or Goodman and McGregor page, was added (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-085",
+   "severity": "medium",
+   "location": "7.4 pp. 277–285; 2015 climate declaration",
+   "summary": "The declaration is discussed as a 2015 document but scientific evidence requires a distinct current reference; author/signatory details and original document links are not sufficiently precise.",
+   "decision": "fixed",
+   "reason": "7.4 now gives the symposium as the International Islamic Climate Change Symposium, Istanbul, 17 to 18 August 2015, the organisers as reported (Islamic Relief Worldwide, IFEES, GreenFaith), and says the signatory list was not checked; the declaration is cited from its full English text as reproduced by Message International; the Preamble's own IPCC citation (March 2014) is separated from the current evidence, now the IPCC AR6 Synthesis Report (2023), Summary for Policymakers statement A.1. Dates and organisers verified by web search (Climate Action Network, NTU, Newsweek listings) and the text by opening the Message International reproduction; the AR6 statement wording was verified through search results showing the IPCC page (the page itself returned 403). The lesson already said the declaration is not a fatwa.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-086",
+   "severity": "high",
+   "location": "8.1 pp. 286–294; spying and hisba",
+   "summary": "Manifest-wrong condition is reported as categorical; al-Mawardi's hisba discussion has a limited exception concerning grave imminent harm based on credible information.",
+   "decision": "fixed",
+   "reason": "Partial. 8.1 keeps the narrow exception for grave, irreversible harm on credible report, now says the course has not opened al-Mawardi or the Ihya' and gives no wording or exact scope, and adds that the inspector's powers belonged to an office of government, do not pass to a private person, parent or employer, and are no guide to conduct today, with the route for a present risk of serious harm being emergency or child and adult protection services; the common mistake and summary follow. No text citation of the exception was added (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-087",
+   "severity": "high",
+   "location": "8.1 pp. 287–294; 49:12, 24:27–28",
+   "summary": "The text closely restates multiple Qur'anic prohibitions/entry instructions in English; matching exercise also reproduces verse meaning in directive form.",
+   "decision": "fixed",
+   "reason": "The substance renderings of 49:12 and 24:27 to 28 were removed from 8.1 (Learn text, classify whys, match items, Read the source, summary and cards, q6 rubric and models); the verses are cited by reference with the key word only, and the readings (suspicion, spying and backbiting as a sequence; the home as a sphere entered only by leave) are attributed to writers as surveyed by Cook. The q3 order exercise that reproduced the verse's sequence was replaced with the order of the worked example's steps. 8.2's paraphrases of 49:6 were removed in the same way, and 8.4's 'same verse warns against suspicion' became an attributed reading.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-088",
+   "severity": "medium",
+   "location": "8.2 pp. 295–303; photography",
+   "summary": "Muhammad Bakhit al-Muti'i's permissive treatise is named in outline; opposed views are insufficiently anchored to named author/work and distinct types of imagery.",
+   "decision": "fixed",
+   "reason": "Partial. Al-Muti'i's treatise is now cited as al-Jawab al-shafi fi ibahat al-taswir al-futughrafi, with its argument as quoted (p. 20) in Dar al-Ifta' al-Misriyya fatwa no. 19676, verified by web search of the fatwa page and an archive listing of the treatise; the treatise itself and its date were not opened. The stricter view is left unattributed to any specific document (Muhammad Shafi''s work not opened), and the lesson now distinguishes photography from drawing and painting and notes that wholly software-generated images are a newer question with no documented position reported.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-089",
+   "severity": "medium",
+   "location": "8.2 pp. 295–303; verifying images",
+   "summary": "Image verification lesson needs distinction between provenance, reverse image search, visual clues, metadata and proof.",
+   "decision": "fixed",
+   "reason": "Partial. 8.2 now separates provenance, content and technical traces (metadata, signs of editing), says metadata is often stripped or edited and detection tools are fallible in both directions, states that a reverse image search finding no earlier copy does not show an image is genuine, and adds a second fictional worked example with weak, conflicting results ending at 'uncertain'. Cited Craig Silverman (ed.), Verification Handbook (European Journalism Centre, 2014) and its 2020 disinformation edition, whose editor, publisher and editions were verified by web search; no specific chapter page is cited.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-090",
+   "severity": "high",
+   "location": "8.3 pp. 304–313; thin record of AI",
+   "summary": "The course emphasizes thin records and names no large academy resolution on AI religious answering.",
+   "decision": "fixed",
+   "reason": "8.3 now summarises IIFA Resolution 258 (3/26), Doha, 4 to 8 May 2025 (published 20 November 2025): default permissibility of developing and using AI on six conditions (lawful purpose, benefit and harm, respect for religions, protection of information and rights, security, transparency) and recommendations on legal personality and symposiums, and says it does not address machine fatwas and must not be cited as if it did; the honest-gap exercise, summary, cards, common mistake and the 8.3 objectives in course.yaml follow. Verified on iifa-aifi.org/en/56025.html. The president's statement is mentioned only as a news item on the academy site whose full text and date the course has not read (partial on that point). Lessons 12.2 and 12.4 are handled under their own findings.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-091",
+   "severity": "medium",
+   "location": "8.3 pp. 304–313; Rome Call",
+   "summary": "2020, 2023 and 2024 events are mentioned with no named 2023 Muslim/Jewish signatories in teaching narrative, despite objective to identify them.",
+   "decision": "fixed",
+   "reason": "Partial. 8.3 now gives the 10 January 2023 ceremony at the Vatican ('AI Ethics: An Abrahamic commitment to the Rome Call', Pontifical Academy for Life and RenAIssance Foundation) and names Chief Rabbi Eliezer Simha Weisz and Sheikh al-Mahfoudh bin Bayyah, Secretary General of the Abu Dhabi Forum for Peace, speaking on behalf of Sheikh Abdallah bin Bayyah, with Archbishop Vincenzo Paglia welcoming participants, and states that a signature does not represent all adherents. Verified by opening the Rome Call website's report (romecall.org/?p=1189) and search results for the Holy See Press Office bulletin; the reviewer's URL returned 404, and the page does not itself list who signed, so the lesson says the leaders 'signed' as the report states and does not claim Abdallah bin Bayyah signed in person. The Hiroshima signing was not verified and is now mentioned only as reported, without place, date or details.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-092",
+   "severity": "medium",
+   "location": "8.3 pp. 304–313; programme tools claims",
+   "summary": "The statement that programme tools give attributed education and no rulings is phrased as a guaranteed technical property; a PDF cannot verify live outputs.",
+   "decision": "fixed",
+   "reason": "8.3 now says the programme's tools are designed to give attributed education and no rulings, that the design is not a guarantee since a tool can still produce an error or false citation, and that learners must not rely on a citation a tool gives until it is checked in the source; the summary and card follow, and the 8.3 objective in course.yaml says 'designed to'.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-093",
+   "severity": "high",
+   "location": "8.4 pp. 314–322; parent and child phone",
+   "summary": "Classical stranger/inspector examples cannot directly settle parental monitoring; a child-safety case must distinguish routine privacy concerns from credible urgent harm, coercive control or abuse by the caregiver.",
+   "decision": "fixed",
+   "reason": "Partial. 8.4 now separates three fact patterns: an ordinary privacy worry (the case mapped), a credible urgent fear of serious harm (emergency or child-protection services, not a map), and danger that may come from someone at home or monitoring as controlling behaviour (referral to professionals, never routed through a possibly unsafe adult), and gives no advice on monitoring software. England's Working Together to Safeguard Children 2023 is cited only as an example of a national framework (title and date verified by web search; its content on disclosure was not read, so the no-disclosure caution is stated in the course's own voice as a referral principle, not attributed to it).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-094",
+   "severity": "high",
+   "location": "9.1 pp. 323–332; IIFA and MWL resolutions",
+   "summary": "The 1985 IIFA decision is reported without exact identifier; the Mecca decision is described as from the 1980s without locator.",
+   "decision": "fixed",
+   "reason": "Partial. 9.1 now cites IIFA Resolution 10 (10/2), Jeddah, 22 to 28 December 1985, with its clauses (increase on a matured debt for extension and stipulated increase on a loan forbidden; Shariah-based trading as the alternative; call to encourage Shariah-compliant institutions), states that it concerns loans and debts and does not mention deposits, and separately cites Resolution 86 (3/9), Abu Dhabi, 1 to 6 April 1995 (demand deposits are loans; interest-bearing deposits prohibited); source list, matches, model, summary and further reading follow. Verified on iifa-aifi.org/en/1598.html and by search results quoting the official 32511.html page. The Muslim World League decision was not located and is now given without session or date.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-095",
+   "severity": "high",
+   "location": "9.1 pp. 323–332; 1965 Cairo conference and 2002 Academy statement",
+   "summary": "The course calls the 1965 meeting the second conference; the 1965 statement is commonly associated with the academy's second conference, but the precise proceedings are not supplied.",
+   "decision": "fixed",
+   "reason": "Partial. The 1965 conference is now 'usually identified as its second', with the course stating it has not opened the proceedings; the 2002 statement is no longer called a change of position: the lesson says the course cannot say which contracts it classified or whether it superseded anything, that it may concern a different object from the 1965 loans, and the worked example asks whether the documents concern the same contract. No proceedings, titles or wording were added (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-096",
+   "severity": "medium",
+   "location": "9.1 pp. 323–332; Tantawi, Saeed, al-Qaradawi",
+   "summary": "1989 investment certificate fatwa, 2002 statement and al-Qaradawi's rebuttal are represented through broad secondary references without exact instrument or original publication locus.",
+   "decision": "fixed",
+   "reason": "Partial. The source list and text now say the course has not opened Tantawi's fatwa or book, al-Azhar's 2002 text or al-Qaradawi's book, give no dates, editions or pages beyond those already attributed to Saeed, and mark the critics' argument as Saeed's and El-Gamal's characterisation rather than al-Qaradawi's direct claim; the worked-example sentence says how each item is known. No new instrument details were added (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-097",
+   "severity": "medium",
+   "location": "9.1 pp. 325–332; al-Sadr and riba",
+   "summary": "Muhammad Baqir al-Sadr's book is described but not titled or precisely cited, and his view is used to generalize across Sunni/Shi'i traditions.",
+   "decision": "fixed",
+   "reason": "Partial. Al-Sadr is now identified as a Twelver Shi'i jurist, his book named as usually cited, al-Bank al-la-ribawi fi al-Islam, and his view presented as one scholar's, not standing for Shi'i jurists as a whole; the generalisation about Sunni and Shi'i lines was removed. No edition or page (book not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-098",
+   "severity": "medium",
+   "location": "9.1 pp. 326–332; bank deposit classification",
+   "summary": "Exercise contrasts bank investing deposits with lending at higher rates as alternatives, but banks may perform both, and customer legal rights and accounting classification matter independently of use of funds.",
+   "decision": "fixed",
+   "reason": "The c-exercise item and the later classify item now use a fictional deposit contract specifying guarantee of capital, fixed remuneration, risk of loss and the customer's legal status as creditor, and the Learn text no longer pictures the bank as simply 'lending at a higher rate'; use of funds is separated from the contractual relationship, and marketing names are said not to settle classification.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-099",
+   "severity": "high",
+   "location": "9.2 pp. 333–341; insurance resolution",
+   "summary": "IIFA's insurance position is taught as an outline without number, and broad prohibition of commercial insurance loses the fixed-periodic-premium scope of the 1985 text.",
+   "decision": "fixed",
+   "reason": "9.2 now cites IIFA Resolution 9 (9/2), Jeddah, 22 to 28 December 1985: the commercial insurance contract with a fixed periodic premium prohibited for major elements of gharar ('deceit' in the academy's English) that void it; cooperative insurance founded on charity and cooperation as the alternative, applied also to reinsurance; and a call to establish cooperative insurance and reinsurance institutions; other councils' positions are given without unverified sessions or dates. Verified on iifa-aifi.org/en/33205.html.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-100",
+   "severity": "medium",
+   "location": "9.2 pp. 333–341; Mustafa al-Zarqa",
+   "summary": "The dissent on insurance is reduced to predictable statistical risk without precise passages or treatment of his distinct arguments about uncertainty, contract types and benefit.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the course has not opened al-Zarqa's Nizam al-ta'min, gives no edition or page, cannot state all his arguments or the limits of his permission, presents his reasoning as the literature attributes it, and keeps it apart from economic claims; the comparison is now with the exact text of Resolution 9 (9/2). No passages were added (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-101",
+   "severity": "high",
+   "location": "9.2 pp. 336–341; 1999 ECFR mortgage decision",
+   "summary": "The conditions list includes renting not realistic but omits the frequently quoted condition that the buyer lacks surplus assets enabling purchase otherwise; the minority Hanafi opinion is unnamed and critics' AMJA decision is not located.",
+   "decision": "fixed",
+   "reason": "9.2 now gives the ECFR resolution of its Fourth Ordinary Session, 18 to 22 Rajab 1420 (27 to 31 October 1999): Islamic alternatives first, then permission on three conditions (house for the buyer and his household; no other house; no surplus assets to buy otherwise), commercial purposes excluded, rental hardship as reasoning rather than a condition, argued from need treated as necessity, citing the view of Abu Hanifa and Muhammad al-Shaybani on dealings in non-Muslim lands; the worked example, card, common mistake and summary follow, and 9.4's source note is aligned. Verified by opening the English reproductions on fiqh.islamonline.net and askascholar.macnet.ca; the Arabic was not checked. ECFR's 1997 London founding was verified earlier. The AMJA counterposition was not located, so it is reported as a stricter view with no date or wording (partial on that point).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-102",
+   "severity": "medium",
+   "location": "9.3 pp. 342–350; conflict of interest",
+   "summary": "A course-composed model code is used to describe how codes handle conflict, but real obligations differ: disclosure alone may not suffice and some conflicts must be avoided or effectively mitigated.",
+   "decision": "fixed",
+   "reason": "9.3's model code is now labelled fictional and stating no one's obligations; the lesson says real obligations differ, that disclosure alone is often not enough and some conflicts must be avoided or effectively mitigated, adds an 'avoid' step, and cites a real standard: CFA Institute Code of Ethics and Standards of Professional Conduct, Standard VI(A) 'Avoid or Disclose Conflicts' (revised 2024), binding on its members worldwide, not law. Title, revision and the avoid-or-disclose requirement verified by web search of CFA Institute pages and its 2024 revision notice. No legal advice is given.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-103",
+   "severity": "medium",
+   "location": "9.3 pp. 342–350; trust and contracts",
+   "summary": "The exercise on 5:1, 83:1–3 and 4:58 uses direct scriptural topic paraphrases and the narrative makes normative applications without specific tafsir or juristic locator.",
+   "decision": "fixed",
+   "reason": "The paraphrases of 5:1, 83:1 to 3 and 4:58 were removed; the verses are cited by reference under the themes the literature attaches to them, the applications are attributed to FIQ301 and to writers on business ethics, and the lesson states that its practical framework is educational and creates no religious duties; match item, worked example, summary and source note follow. No named tafsir locator was added (none opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-104",
+   "severity": "medium",
+   "location": "9.4 pp. 351–359; reasons for no recommendations",
+   "summary": "Licensed adviser is said to carry insurance and a friend is none of regulated, suable and insured; liability and insurance requirements depend on profession and jurisdiction.",
+   "decision": "fixed",
+   "reason": "9.4 now says licensing, supervision, enforceable duties and professional liability cover depend on profession and country, that none proves competence, and that an informal adviser may also be liable depending on the law.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-105",
+   "severity": "medium",
+   "location": "9.4 pp. 351–359; conflict and product names",
+   "summary": "A policy of recommending nothing is said to remove conflict of interest, but selection and presentation of educational products, sources, sponsorship or affiliations can still bias information.",
+   "decision": "fixed",
+   "reason": "9.4 now says a no-recommendation policy removes one source of conflict but not bias from source selection, presentation, sponsorship or affiliation, commits the course to even-handed comparison and disclosure of affiliations, and distinguishes a factual mention from an endorsement in the text and the common mistake.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-106",
+   "severity": "medium",
+   "location": "10.1 pp. 360–368; al-Balkhi historical work",
+   "summary": "The lesson appropriately distinguishes Badri's modern interpretation from the ninth-century author's ideas, but the actual sections, Arabic terms and pages are not provided with the paraphrases.",
+   "decision": "fixed",
+   "reason": "Partial. 10.1 now names Michael Dols as the historian whose caution it reports, and states that the course has not compared Badri's translation with the Arabic, so it gives no Arabic terms or pages and relies on the translator's presentation. No pages or Arabic edition were added (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-107",
+   "severity": "medium",
+   "location": "10.2 pp. 369–377; counselling role",
+   "summary": "Counselling, psychotherapy and clinical psychology are grouped as a trained, supervised, registered or licensed profession; the scope and protected status of these roles differ.",
+   "decision": "fixed",
+   "reason": "Partial. 10.2 now says counsellors, psychotherapists and clinical psychologists are different roles whose training, scope and legal protection of title vary by country (some unregulated), and distinguishes compassionate presence from clinical assessment and therapy. No named professional code was cited (none verified for this point).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-108",
+   "severity": "high",
+   "location": "10.2 pp. 369–377; distress example and practice",
+   "summary": "The learner is asked to reply to prolonged inability to eat/sleep and grief but general support/referral language does not consistently distinguish potentially urgent medical/mental health concerns from ordinary grief.",
+   "decision": "fixed",
+   "reason": "10.2 now adds a non-diagnostic safety branch: talk of not going on, self-harm or immediate danger means emergency services now; significant lasting symptoms such as being unable to eat or sleep for days mean prompt help from a doctor, not waiting; the listener does not decide which and refers when in doubt; no religious phrase in place of help and no promise of recovery. The worked example and q6 model follow, and the poor reply is labelled as a deliberately poor composed example.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-109",
+   "severity": "high",
+   "location": "10.3 pp. 378–386; safeguards and models",
+   "summary": "Lesson correctly states immediate danger means emergency services, but its generic wording and examples repeatedly offer emergency services or a qualified professional as interchangeable, including now/urgent cases.",
+   "decision": "fixed",
+   "reason": "10.3 now states the rule in two unambiguous branches, emergency services first in immediate danger and prompt qualified local help otherwise, in the opening, Before you start, key idea, worked example, order exercise, q3 item, q6 and q7 rubrics and models, common mistake, summary and card; 10.4's shape, worked example, model and rubrics follow, as do 10.1 and 10.2. No country-specific numbers are given. WHO guidance cited (see 111). The generic safety line elsewhere in the course was left where it is not an urgent case.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-110",
+   "severity": "high",
+   "location": "10.3 pp. 378–386; danger confidentiality",
+   "summary": "Dangerous secrets are discussed, but model code does not cover minimum necessary disclosure, potentially unsafe household members, and role-specific mandatory reporting.",
+   "decision": "fixed",
+   "reason": "10.3 now says raising a concern with protection services is not a betrayal but must not increase the danger: share only what the services need, never route the concern through someone who may be its source, note that some roles carry legal duties to report that vary by country and role, and never promise secrecy about danger; it remains a safety referral, not legal or clinical counselling.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-111",
+   "severity": "high",
+   "location": "10.3 pp. 378–386; evidence for safeguarding",
+   "summary": "The lesson relies on course scope notes, an illustrative model and an old code rather than current named suicide/abuse safeguarding guidance.",
+   "decision": "fixed",
+   "reason": "10.3 and 10.4 now cite the World Health Organization's public Q&A on suicide as attributed background (immediate danger: do not leave the person alone, contact emergency services, a crisis line, a health worker or family; asking about suicide does not increase risk; encourage professional help, offer to go along, check in), not as course clinical direction; 10.3 adds a distress-content notice and an optional alternative task without composed messages. Verified by opening who.int/news-room/questions-and-answers/item/suicide. The 1981 Code remains only as a historical example; no child or adult protection guidance beyond the England framework cited in 8.4 was added (partial on that point).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-112",
+   "severity": "high",
+   "location": "10.4 pp. 387–394; distress lab, shape of reply",
+   "summary": "The lab foregrounds referring the distressed person and offering to help look up a number or be in touch afterwards; that can read as handing off the burden to someone already at risk.",
+   "decision": "fixed",
+   "reason": "10.4's reply shape now makes the emergency step unambiguous for immediate danger, with the replier offering to make the contact with the person or for her and to stay with her, and prompt qualified help today otherwise; company now means making the call together, staying on the line and checking in where safe, not leaving her to look up a number; it adds that a person who believes someone is in immediate danger and cannot reach them may contact emergency services; WHO guidance is attributed, and learners are not asked to assess or manage risk. Worked example, model, rubric and classify item follow.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-113",
+   "severity": "medium",
+   "location": "11.1 pp. 395–403; four features of profession",
+   "summary": "Most descriptions across many countries and centuries are said to agree on training, licence, duty of care and accountability; no source is given, and the historical analogy equates community reputation with a modern register.",
+   "decision": "fixed",
+   "reason": "Partial. 11.1 now frames the four features as the course's working heuristic for regulated advisory roles, not a universal or historical definition, notes that their form differs by country and profession, and distinguishes licence, registration and reputation; the reputation and register comparison is labelled an analogy, not legal equivalence; summary follows. No named regulatory framework was cited (none verified for this general point).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-114",
+   "severity": "medium",
+   "location": "11.1 pp. 395–403; Belmont Report and classical liability",
+   "summary": "The Belmont Report concerns human-subject research rather than general regulation of advice.",
+   "decision": "fixed",
+   "reason": "The Belmont Report is now cited only as a statement of research-ethics principles and for its distinction between research and accepted professional practice, explicitly not as a framework for regulating advice; the classical liability report's comparison with a modern duty of care is labelled an analogy. The Belmont Report's nature is common knowledge already in the course's source list; no separate professional code was added (partial on that point).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-115",
+   "severity": "high",
+   "location": "11.2 pp. 404–411; attribution and uncertainty",
+   "summary": "A remembered resolution of the 1980s with check the record is treated as acceptable educational attribution, even where the actual decision is easily retrievable and the position is substantive.",
+   "decision": "fixed",
+   "reason": "11.2 now says 'a resolution of the 1980s, check the record' belongs only in private research notes; a final answer must look the decision up and cite it by a stable locator (body, number, session, place, date) or leave the claim out; the classify exercise now has a stable-locator item as 'Attributed' and the check-the-record sentence as 'Needs work', and the q7 prompt, rubric and model use Resolution 26 (1/4) as read in lesson 6.3; common mistakes and summary follow.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-116",
+   "severity": "medium",
+   "location": "11.2 pp. 404–411; showing range",
+   "summary": "Showing the range can be read as giving all reported opinions equal evidentiary standing or selecting a mechanically equal number of views.",
+   "decision": "fixed",
+   "reason": "11.2 now says showing the range does not mean equal standing or a mechanically equal number of views, but placing each position as mainstream Sunni, recognised minority, dissent or unverified claim, with holder, stated evidence and conditions, without ranking anyone's faith or endorsing a conclusion.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-117",
+   "severity": "medium",
+   "location": "11.3 pp. 412–419; report on the consulted trustee",
+   "summary": "The saying is cited as encyclopedia card 25167, not traced to the actual hadith collections or narrator; interpretation is course-generated in places.",
+   "decision": "fixed",
+   "reason": "The trustee report is now traced to Abu Hurayra, al-mustashar mu'taman, Abu Dawud 5128 and al-Tirmidhi 2822, with gradings attributed (al-Tirmidhi hasan, al-Albani sahih, al-Daraqutni on inconsistency of transmissions) and the encyclopedia card kept only as a secondary pointer, in 11.3's source, passage cite and 'What it shows' (now labelled the course's own reading) and in 9.4's source, passage cite and card. Verified by opening Hadith Unlocked pages for Abu Dawud 5128 and al-Tirmidhi 2822.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-118",
+   "severity": "medium",
+   "location": "11.3 pp. 412–419; referral specificity",
+   "summary": "Referrals assume available professionals, a single type of adviser and access to institutions, without explaining inaccessible or unaffordable routes.",
+   "decision": "fixed",
+   "reason": "11.3 now says referral is navigation, not a promise, acknowledges that help may be unavailable or unaffordable and differs by country, and gives jurisdiction-neutral kinds of route (regulators' public registers, hospital patient support or advocacy offices, public health or social services, legal aid or law clinics, consumer protection bodies, community organisations that can point to a scholar) without recommending any person or firm.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-119",
+   "severity": "medium",
+   "location": "11.4 pp. 420–428; automated tutor",
+   "summary": "The narrative asserts what a tutor must refuse, but a PDF cannot demonstrate the actual tool implements these constraints, and repeated conversation can induce reliance despite a disclaimer.",
+   "decision": "fixed",
+   "reason": "11.4 now states that the tutor standard describes intended behaviour, not a guarantee, that outputs must be checked, and that repeated conversation can build reliance despite disclaimers, and adds three short fictional test exchanges: a refusal, a correction of an invented reference, and escalation of a safety cue; the q7 model ends with the same caveat.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-120",
+   "severity": "medium",
+   "location": "12.1 pp. 429–438; fictional case construction",
+   "summary": "The requirement to start from no real person is weakened by a recognition test that says change a case until a single person cannot be identified; that is not the same as constructing a wholly invented case.",
+   "decision": "fixed",
+   "reason": "12.1 now makes independent invention from a pattern the criterion: a case that maps to one real situation is set aside and started again, never disguised; the identification test is only a final safety check on an invented case; public primary documents may be cited as sources, a real person's situation may not; and no real case is ever entered into an automated tutor or other tool. Summary and card follow.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-121",
+   "severity": "medium",
+   "location": "12.1 pp. 429–438; portfolio field selection",
+   "summary": "Lesson permits cases containing at least three kinds of question, whereas specification asks for the four categories and 1.3 requires at least one of each.",
+   "decision": "fixed",
+   "reason": "12.1's analysis test, cloze, q7 rubric and card now ask the learner to list every kind of question the case genuinely holds, note any absent kind and why, and never manufacture a religious question or distress to fill a template, while noting that lesson 1.3's exercise asks for all four and a rich case often holds all four.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-122",
+   "severity": "high",
+   "location": "12.2 pp. 439–448; map entries and good example",
+   "summary": "Good example of al-Izz is known only from lesson 7.3 and to be checked in book, despite position mapping being the central advanced outcome.",
+   "decision": "fixed",
+   "reason": "12.2 now requires the date of the document (adoption, issue, publication or composition) and says a death date dates the holder, not the position, and must be labelled; the 'how you know it' item now requires a locator and a confidence status, and says unlocated entries belong in research notes. The al-'Izz entry was re-sourced: verified in an English reproduction (Abu Amina Elias, Daily Hadith Online, 2 October 2012, citing Qawa'id al-ahkam 1/167, no edition named; corroborated by the dorar.net fiqh encyclopedia search result) and stated as read only there; 'feeding and watering' corrected to 'providing for' as in the reproduction; 7.3's source and caveat were aligned. Partial: no printed edition was checked.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-123",
+   "severity": "high",
+   "location": "12.2 pp. 439–448; field map",
+   "summary": "Map repeats 1988 organ permission, broad 40-day reading, unsupported AI-document gap and simplified 1999 mortgage conditions from earlier lessons.",
+   "decision": "fixed",
+   "reason": "The 12.2 field map and models now carry the corrected locators and conditions: Resolution 67 (5/7) 1992; the MWL 1990 resolution's limits (serious incurable malformation, medical committee, before 120 days, parents' request); Resolution 16 (4/3) 1986; Resolution 17 (5/3) with the disintegration condition and the MWL 1987 committee of three; Resolution 26 (1/4) with its conditions and bans; Resolution 258 (3/26) 2025 as a general AI resolution, not a ruling on machine fatwas, plus the 2023 Rome Call signing; Resolutions 10 (10/2) and 9 (9/2); the ECFR 1999 permission with its unavailability precondition and three conditions. All taken from lessons already corrected against the documents (see 5.3, 6.3, 6.4, 8.3, 9.1, 9.2).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-124",
+   "severity": "medium",
+   "location": "12.3 pp. 449–458; five-pass review",
+   "summary": "Review passes do not explicitly check reference-only Qur'an text, course-generated hadith grading, status of evidence, clinical/financial/legal misinformation, or non-credential claims, despite these being course-wide boundaries.",
+   "decision": "fixed",
+   "reason": "12.3 now ends the five passes with a course-wide check: verses by reference only, hadith gradings attributed to named scholars, evidence status stated, no medical, financial or legal factual claims beyond cited sources, nothing suggesting the writer or course qualifies anyone to give fatwas or professional advice, and every correction made everywhere the fault appears; 'to be checked' notes now belong in the review log, not the revised response. It remains self-review with no external reviewer.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-125",
+   "severity": "low",
+   "location": "12.3 pp. 449–458; peer swap option",
+   "summary": "The optional peer swap is not required, but assessment description should not imply a reviewer or partner is needed for success.",
+   "decision": "fixed",
+   "reason": "12.3 now states that the delayed solo review with the checklist is complete in itself, needs no partner, and uses the same checklist and rubric either way; the swap is marked optional.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-126",
+   "severity": "high",
+   "location": "12.4 pp. 459–469; cumulative review grid and cards",
+   "summary": "The grid compresses the 1986/1987 death comparison, 1988 donation and 1992 treatment into broad statements and omits the exact citations and substantive conditions learners were expected to recall.",
+   "decision": "fixed",
+   "reason": "The 12.4 cumulative grid, education-versus-advice examples, worked-example repair, q1 match item and its feedback, q6 model and the death-resolutions card now give resolution numbers, places and dates with operative conditions and differences (17 (5/3) and MWL 1987; 26 (1/4) with its conditions; 67 (5/7); 16 (4/3); MWL 1990 limits; 10 (10/2), 9 (9/2); ECFR 1999 conditions; IIFA 258 and the 2023 Rome Call), replacing hedged 'to be checked' summaries; the danger-rule lines use the two-branch rule.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-127",
+   "severity": "medium",
+   "location": "12.4 pp. 459–469; cumulative assessment blueprint",
+   "summary": "The specification promises unseen resolutions/fatwas and repeatable assessment with different material, but the PDF contains only a cumulative review, not a demonstrated item bank of unseen sourced documents or marking feedback.",
+   "decision": "fixed",
+   "reason": "Partial. 12.4 now says plainly that it is a cumulative self-study review, not an item bank or graded examination; that the bank of unseen documents for retakes is planned and not yet available (as course.yaml already states); gives a self-directed method for practising on an unread IIFA resolution from the academy's published list with the course checklist and rubrics; and states that nothing confers credit, a credential or any qualification to give fatwas or professional advice. No new unseen documented cases with a sourced key were written, since each would need a document opened and verified.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-001",
+   "severity": "high",
+   "location": "3.3 pp. 120–124; Twelver structure, paragraph beginning The result",
+   "summary": "The assertion that two followers who differ are both in breach of nothing is a religious judgment in the course's own voice, not a description of the conditions of taqlid.",
+   "decision": "fixed",
+   "reason": "'Neither is in breach of anything' removed; the text now says the followers may follow different practices, that the conditions of valid emulation are set by the authorities themselves, and that the course does not judge any follower's conduct.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-002",
+   "severity": "high",
+   "location": "3.3 pp. 120–125; Why a resolution binds no one; q2/q3/q7; 3.4 pre2",
+   "summary": "The text equates a believer's choice to follow a resolution with binding religious obligation, and describes state adoption as the only possible source of legal force.",
+   "decision": "fixed",
+   "reason": "The section is now 'Why a resolution has no force of its own' and separates scholarly authority, the believer's obligation in conscience (a question of taqlid that named jurists discuss, which the course does not decide), and enforceability in a setting, adding that institutional rules or contracts can also give a resolution consequences. pre1 option, q2 explain, q6 and q7 models, summary, cards, the opening line and the course.yaml objective revised; lesson 3.4's pre2 revised to match.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-003",
+   "severity": "high",
+   "location": "3.3 pp. 121–122; worked example step 4 and concluding sentence",
+   "summary": "The article does not mention any law, but the lesson concludes that the nurse learns that the treatment is not illegal.",
+   "decision": "fixed",
+   "reason": "The worked example's conclusion no longer says the nurse learns the treatment is not illegal; it says the resolution alone says nothing about legality or availability, which remains unknown and outside the exercise, and that her professional duties are separate. Step 4 now says the article's silence does not tell you what the law is.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-004",
+   "severity": "high",
+   "location": "3.3 pp. 118, 121; Read the source; summary/card on 42:38",
+   "summary": "The source commentary closely reconstructs the content of 42:38, including the surrounding list of qualities, and of 3:159, including the sequence of consultation, decision and reliance.",
+   "decision": "fixed",
+   "reason": "Removed the reconstruction of 42:38's list of qualities and of 3:159's sequence from Read the source and the paraphrases from the Learn section; both verses are now cited by number with the topic label consultation (shura), and the use of them for collective ijtihad is attributed to particular modern writers rather than stated in the course's voice. Summary and card no longer say what the verse commends.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-005",
+   "severity": "medium",
+   "location": "3.3 pp. 122–125; worked example, summary and card on citing",
+   "summary": "The model report claims to cite a numbered resolution but supplies neither its number nor its date, and the final card omits the resolution number entirely.",
+   "decision": "fixed",
+   "reason": "The worked example's fictional resolution now has a clearly fictional identifier (Resolution 41 (5/7), fifth session, 2019, every detail invented), the model statement carries number, session and year, and the text says to state plainly when a number or date is missing; the card and the q6 rubric and model now include the resolution number.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-006",
+   "severity": "high",
+   "location": "3.4 pp. 128–134; The ruling and its conditions; q2/q5",
+   "summary": "The rule that phrases such as is recommended or should necessarily belong to recommendations confuses the fiqh category mandub with an institutional recommendation.",
+   "decision": "fixed",
+   "reason": "The modal-verb rule is gone: the lesson now teaches classification by function, heading and original-language wording, contrasts a juristic finding that an act is recommended (mandub, a ruling) with an institutional request to governments, notes that an English 'should' may translate a condition or obligation, and warns against inferring binding force from either.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-007",
+   "severity": "medium",
+   "location": "3.4 pp. 129–134; fictional resolution, worked steps 6–8, q4/q7",
+   "summary": "The invented clause 3 qualifies liability by the rules of liability for harm, and two members expressly reserve their views about no-fault cases.",
+   "decision": "fixed",
+   "reason": "Worked-example step 6, the q4 correct option and the q7 model now keep clause 3's qualification (answerable for damage his spray causes, according to the rules of liability for harm) and the two members' reservation on no-fault cases, instead of 'liability for any damage'.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-008",
+   "severity": "medium",
+   "location": "3.4 pp. 132–133; q6 fictional librarian extract and model",
+   "summary": "The model says no evidence is recorded even though the extract says the council heard a librarian.",
+   "decision": "fixed",
+   "reason": "The q6 model now records the librarian as evidence about the facts and states that no legal authorities and no reservation appear, with separate fields for empirical evidence and juristic grounds.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-009",
+   "severity": "medium",
+   "location": "3.4 pp. 131–132; q1 order exercise",
+   "summary": "One ordered answer is presented both as the usual printed sequence and the best reading order, despite the lesson's explicit warning that real resolutions vary and some omit sections.",
+   "decision": "fixed",
+   "reason": "Partial. The q1 prompt now asks for a sensible reading workflow and says real resolutions vary (operative clauses first, no separate classification); the explain points to the real Resolution 21 (9/3), whose different layout is now worked through in the lesson, as the second example. The item order and key are unchanged; no further fictional layout was added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-010",
+   "severity": "medium",
+   "location": "4.1 pp. 135–143; proposal on physician examination, c2",
+   "summary": "The 319 AH examination narrative is left with an unnamed official and unnamed examiner, even though the bibliographical source is given.",
+   "decision": "fixed",
+   "reason": "Partial. The 319/931 account now names Sinan b. Thabit b. Qurra as the physician charged with the examinations and the caliph of the day as al-Muqtadir (who reigned until 320/932), and separates this later reported event from al-Ruhawi's proposal; it is still repeated as a report from later biographical dictionaries. Sinan's role and the date were verified by web search (MacTutor biography, Qatar Medical Journal article and the Sinan ibn Thabit encyclopedia entry); al-Muqtadir is named from his reign dates, not from an opened text of Ibn Abi Usaybi'a, and no edition or page is given.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-011",
+   "severity": "high",
+   "location": "4.2 pp. 145–153; treatment reports and c1; 4.4 pp. 166–171; Read the source",
+   "summary": "The reports concerning a cure for disease are used as normative evidence but the lesson never plainly distinguishes the theological proposition from the empirical availability of an effective cure.",
+   "decision": "fixed",
+   "reason": "4.2 (after the Bedouin report) and 4.4 (What it does not show) now distinguish the theological statement that God made a cure for every disease from any empirical claim, and state that the course does not claim medicine knows or can supply an effective cure for every illness and that no report guarantees a treatment outcome; the 4.2 summary repeats it. No named commentator was added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-012",
+   "severity": "high",
+   "location": "4.2 pp. 147–153; confidence, q7; 10.3 pp. 380–386; source and cards; 12.1 pp. 434–438; source",
+   "summary": "The three-exception report Abu Dawud 4869 is treated as substantive support for a general rule of confidentiality.",
+   "decision": "fixed",
+   "reason": "Partial. In 4.2 the confidence section, the source entry, the q7 rubric and model and the summary now report al-Albani's weak grading and Shu'ayb al-Arna'ut's weak-chain assessment of Abu Dawud 4869 (unknown narrator) and say the idea of confidence does not rest on it alone, with Resolution 79 (10/8) added as a modern source; lessons 10.3 and 12.1 are handled under their own findings. Gradings verified on the Hadith Unlocked edition of Abu Dawud 4869 (sunnah.com returned HTTP 403). Abu Dawud 4868 was not compared (not opened).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-013",
+   "severity": "medium",
+   "location": "4.3 pp. 154–162; q6 model on Sachedina",
+   "summary": "The model inserts a hypothetical criticism from the lesson on loose uses of maslaha after summarizing Sachedina, without identifying anyone who actually made that criticism of his argument.",
+   "decision": "fixed",
+   "reason": "The concern about loose use of maslaha is now labelled, in the Learn section, the q6 prompt, rubric and model, as an analytical question of the course and not a reported criticism of Sachedina by any named scholar, with a note that the course has not identified a published response making it.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-014",
+   "severity": "high",
+   "location": "4.4 pp. 166–171; Read the source, Abu Dawud 3874",
+   "summary": "The narration on treatment and forbidden remedies is quoted and its legal implication taught without reporting a known critical assessment.",
+   "decision": "fixed",
+   "reason": "The 3874 passage in 4.4 now reports al-Albani's weak grading and al-Mundhiri's note on the criticised narrator Isma'il b. 'Ayyash (locator: the Hadith Unlocked edition, Abu Dawud 3874), says it should not be treated as a decisive text, and the source entry and summary carry the grading; the course still draws no clinical or juristic conclusion in its own voice. Verified on Hadith Unlocked (sunnah.com returned HTTP 403). Parallel narrations were not compared.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-015",
+   "severity": "high",
+   "location": "4.4 pp. 163–171; position map and response on refusal",
+   "summary": "The case cites the 1992 general treatment resolution but overlooks IIFA's later decision specifically on consent for emergency surgery, which addresses cases of refusal, capacity and the role of competent authorities.",
+   "decision": "fixed",
+   "reason": "Added an attributed, conditional summary of Resolution 184 (10/19), consent for emergency surgeries, nineteenth session, Sharjah, 1 to 5 Jumada al-Ula 1430 (26 to 30 April 2009): its definition of urgency, its statement on a capable patient's refusal, the guardian's refusal passing authority to a competent public body, and its safeguards (explanation and documentation, persuasion, confirmation by at least three other consultants), with cautions that its scope is emergencies as defined, that national law governs, and that it is not applied to Nadia. Verified on the academy's official English page, iifa-aifi.org/en/32997.html, located by the reviewer's suggested search.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-016",
+   "severity": "medium",
+   "location": "5.1 pp. 173–180; c1/c2 and report sequence",
+   "summary": "The model treats a single report sequence as the explicit content of both collections rather than identifying the version.",
+   "decision": "fixed",
+   "reason": "The c1 order exercise is now anchored to the version held in the museum's record (al-Bukhari 3208, shown in Read the source), with a note that other transmissions, including Muslim's (common number 2643), differ in wording and placing, and its explain separates a version's wording from a jurist's reading of the timing; the Learn text, the q1 match item and the q6 model now name the version. A full translation comparison with Muslim was not added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-017",
+   "severity": "medium",
+   "location": "5.2 pp. 185–189; Read the source, ghurra narration",
+   "summary": "The extract is cited as Bukhari 5759 alone and does not identify the transmission of the quoted portion.",
+   "decision": "fixed",
+   "reason": "The passage now marks the translated part as the Sa'id b. al-Musayyab transmission, the translation note says the record begins with the last words of a separate Abu Hurayra transmission, and the source entry gives the Hadith Unlocked numbering (5758 and 5759 from Abu Hurayra, 5760 for Sa'id b. al-Musayyab, described there as mursal) beside the museum record number; What it shows says the two must not be conflated. Verified on Hadith Unlocked and in the museum record. The record's own label and summary call it a report on the stages of the embryo, which is wrong; listed as a data-side issue.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-018",
+   "severity": "medium",
+   "location": "5.3 pp. 190–198; fetal anomaly summary and q6",
+   "summary": "The wording in the course uses the council's assessment of a future child's life in generalized negative terms.",
+   "decision": "fixed",
+   "reason": "The 'painful and bad' wording is replaced by the Council's own criterion as reproduced ('painful and difficult for the child and the family'), explicitly attributed to that body and its time, with a statement that it is not the course's view of any disabled life; diagnosis, untreatability and prognosis are now kept apart, the disagreement table adds how disability is to be regarded, and disability as such is stated not to be a ground. Lessons 5.3 and 5.4 updated.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-019",
+   "severity": "high",
+   "location": "5.4 pp. 203–207; Read the source on 16:43",
+   "summary": "The course says the verse is the reason it sends people to physicians and other specialists.",
+   "decision": "fixed",
+   "reason": "The 16:43 commentary in 5.4 no longer says the verse is why the course sends people to physicians; it says the verse is cited in the literature in connection with a lay person asking the learned, that referral is this course's own educational boundary policy from module 1, not a deduction from the verse, and that the course does not claim any commentator applies it to medical referral. The source note, passage note, summary and card were reworded to avoid the English gloss of the verse. No named commentator was added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-020",
+   "severity": "medium",
+   "location": "6.1 pp. 209–210; Two questions in one",
+   "summary": "The account suggests that a ventilator keeps the heart beating and creates for the first time a heart beat in a patient who will never recover.",
+   "decision": "fixed",
+   "reason": "6.1 now says a ventilator moves air and supports oxygenation, does not beat the heart, and that with it and other support the heart, beating by its own mechanism, may continue; that a prognosis of no recovery is not death; and that the bodies' assumed facts are separate from current medical definitions; the summary follows.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-021",
+   "severity": "medium",
+   "location": "6.1 pp. 209–217; definitions and c1",
+   "summary": "The lesson announces three distinct conditions, including persistent vegetative state, but the exercise collapses them into a single coma/disorder-of-consciousness category.",
+   "decision": "fixed",
+   "reason": "Partial. The c1 exercise now has a separate 'Vegetative state (unresponsive wakefulness)' category and item, the Learn text explains wakefulness without signs of awareness and notes that many clinical texts now use the name unresponsive wakefulness syndrome, and deep sedation is named as a separate cause of unresponsiveness; no diagnostic protocol is given. The vegetative-state description is general clinical usage and is not tied to a specific cited clinical source.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-022",
+   "severity": "high",
+   "location": "6.2 pp. 218–227; teaching text on homicide and use of the verses",
+   "summary": "The general proposition about a victim's consent not rendering killing lawful is introduced as what the verses establish, followed by only an anonymous outline of school law.",
+   "decision": "fixed",
+   "reason": "Partial. 6.2 no longer presents the rule that a victim's consent does not make killing lawful as what the verses establish: it attributes the argument to the writers surveyed by Brockopp's contributors and Atighetchi, states that the course draws no ruling from the verses, and reports only that the classical jurists discussed the effect of a victim's permission and that the schools differed on its legal consequences, naming no jurist because the manuals were not checked. No named jurists' texts were added (none verified).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-023",
+   "severity": "medium",
+   "location": "6.3 pp. 232–237; Read the source, What it shows",
+   "summary": "The sentence that the course reads the report as supporters and opponents do presents a shared interpretation without identifying which representatives on each side adopt it.",
+   "decision": "fixed",
+   "reason": "The claim that the course reads the report as supporters and opponents do was removed; What it shows now attributes the opponents' use and the supporters' narrower reading to the surveys (Atighetchi, Sachedina), states that the course has not checked a particular holder's own use and does not claim a shared reading, and says the course only displays the report and its parallel.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-024",
+   "severity": "medium",
+   "location": "6.4 pp. 238–247; Read the source checklist and q6",
+   "summary": "The studio treats a document labelled to be checked as satisfactory attribution in its own checklist.",
+   "decision": "fixed",
+   "reason": "The 6.4 checklist (Learn list, passage, card), the c1 'Passes' item, the q6 rubric, the q7 rubric and model, Answer C's analysis and the common mistake now require that an unverified substantive claim be left out of the response or stated as unknown, never asserted with a 'to be checked' tag, with provisional notes kept in the private worksheet (the map is now labelled as that worksheet).",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-025",
+   "severity": "high",
+   "location": "7.1 pp. 248–257; Read the source 2:30",
+   "summary": "The source section restates the announcement to the angels and its content in English, an additional close rendering beyond the passages specified in R1.",
+   "decision": "fixed",
+   "reason": "The 2:30 Read the source 'What it shows' no longer restates the announcement to the angels or God's reply; it refers to the verse, places it in the account of Adam's creation, and reports al-Tabari's and al-Razi's readings of khalifa attributed to them; the Learn text likewise no longer restates the verse.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-026",
+   "severity": "medium",
+   "location": "7.2 pp. 258–267; hima account",
+   "summary": "The anecdote about setting a reserve's extent by a dog's bark is presented as an illustrative historical custom without a named source, period or precise context.",
+   "decision": "fixed",
+   "reason": "The dog's bark anecdote was removed (no source located); the pre-Islamic reserve is now described in general terms attributed to the modern study (Izzi Dien), and nothing is presented as a measurement rule.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-027",
+   "severity": "medium",
+   "location": "7.3 pp. 268–276; list of duties, paragraph beginning The last duty",
+   "summary": "The two animal narratives and the report on excellence in slaughter have no exact hadith numbers; the last is attributed to Muslim but the shared source tag is sahihayn.",
+   "decision": "fixed",
+   "reason": "The reports are now identified: the woman and the cat, 'Abd Allah b. 'Umar, al-Bukhari 3482; the man and the thirsty dog, Abu Hurayra, al-Bukhari 2363 (both with parallels in Muslim whose numbers were not checked); excellence in slaughter, Shaddad b. Aws, Muslim 1955; in the source list, Learn text, classify and match items, with no grading. Verified by opening Hadith Unlocked pages for al-Bukhari 3482 and 2363 and Muslim 1955.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-028",
+   "severity": "medium",
+   "location": "7.4 pp. 277–285; six-question reading sheet, c1 and q6/q7",
+   "summary": "The lesson promises a six-question analysis of a real declaration but c1 tests only four questions.",
+   "decision": "fixed",
+   "reason": "c1 now covers all six reading-sheet questions, with the two new items grounded in the declaration's 'We Call' section (the call on well-off and oil-producing states to phase out emissions) and its Preamble (fossil fuels as the main cause of climate change); the q7 prompt, rubric and model now classify a quoted Preamble sentence as a scientific claim reported, not established, by the signers, besides a composed ethical appeal. Wording verified in the Message International reproduction; quotations are under 40 words.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-029",
+   "severity": "high",
+   "location": "8.1 pp. 289–294; What is new in digital surveillance",
+   "summary": "The table says no one intends to spy when a system automatically collects data.",
+   "decision": "fixed",
+   "reason": "The 8.1 table now distinguishes automatic execution from the human purposes set by designers, purchasers, configurers and operators, and the following paragraph says an analogy to spying must say whose intention counts and that whether intention in the classical sense of tajassus can be located that way is an open question with no named authority known to the course.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-030",
+   "severity": "medium",
+   "location": "8.2 pp. 295–303; historical photography discussion, c2",
+   "summary": "The feedback says image falsification is today's problem in contrast to early photography's lawfulness debate.",
+   "decision": "fixed",
+   "reason": "8.2 now says the cited juristic texts address the lawfulness of making a photograph, not whether verification was unknown, notes that staged, retouched and composite photographs existed in the nineteenth century, distinguishes that manipulation from wholly software-generated images, and corrects the c2 feedback accordingly.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-031",
+   "severity": "medium",
+   "location": "8.3 pp. 304–313; machine limitations, exercises",
+   "summary": "The lesson contrasts a machine that lacks accountability with a mufti but does not distinguish system responsibility from human or organizational responsibility for deployment.",
+   "decision": "fixed",
+   "reason": "8.3 now defines model, provider, deployer and user separately, says the system is not a person and cannot stand behind an answer while responsibility is spread among the people and organisations around it, and that their answerability is a matter of law and ethics varying by country; the accountability classify and match items follow. The live tool's performance is not asserted.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-032",
+   "severity": "medium",
+   "location": "8.4 pp. 314–322; parent and phone case, Read the source",
+   "summary": "The course treats the classical duty of care as a broad basis for the phone case but omits a contemporary institutional document directly relevant to a narrower part of children's digital activity: IIFA 260 (5/26) of May 2025, which recommends age-appropriate supervision of electronic games.",
+   "decision": "fixed",
+   "reason": "8.4 now adds IIFA Resolution 260 (5/26), Doha, May 2025, as a bounded comparison: it recommends age-appropriate supervision of digital games and monitoring tools over the games, and the lesson states that it says nothing about private messages and must not be cited as a position on Nabil's question. Verified on iifa-aifi.org/en/56062.html.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-033",
+   "severity": "medium",
+   "location": "9.1 pp. 323–332; grounds of councils",
+   "summary": "The course asserts that the 1985 Jeddah resolution sets out economic considerations in the academy's own words and instructs learners to read them, without specifying the operative passage or distinguishing the resolution from the underlying research papers.",
+   "decision": "fixed",
+   "reason": "The claim that the Jeddah resolution sets out economic considerations for the learner to read in a volume was replaced: the grounds usually given are attributed to the literature's summary, and Resolution 10 (10/2) is reported as resting on the Qur'anic prohibition with its preamble's own statement about harm to the international economic order and third-world countries; learners are told not to add economic arguments absent from the text. Verified on iifa-aifi.org/en/1598.html.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-034",
+   "severity": "high",
+   "location": "9.1 pp. 328–332; Read the source 2:275 and 2:278–279",
+   "summary": "The course closely reproduces the substance and sequence of several verses in English, including the objection about trade, legal contrast, admonition and principal.",
+   "decision": "fixed",
+   "reason": "The English rendering of 2:275 and 2:278 to 279 in 9.1's 'What it shows' was removed; the verses are cited by reference, Resolution 10 (10/2) is said to invoke the prohibition without a verse number in its English text, and the councils' and jurists' uses are attributed to the literature (Saeed). The summary and source note no longer describe the clauses.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-035",
+   "severity": "high",
+   "location": "9.2 pp. 333–341; majority position and c1",
+   "summary": "The lesson ascribes three grounds (gharar, riba and wagering) to the 1985 IIFA resolution.",
+   "decision": "fixed",
+   "reason": "Only excessive gharar is now attributed to Resolution 9 (9/2); riba and the resemblance to a wager are attributed to other councils and writers in the debate as the literature reports (El-Gamal); c1 was rewritten to test that attribution, and the cloze, rubric, model, summary, card and classify feedback follow. Verified on iifa-aifi.org/en/33205.html.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-036",
+   "severity": "medium",
+   "location": "9.2 pp. 333–341; explanation of commercial insurance",
+   "summary": "The lesson describes premium minus claims as the company's profit.",
+   "decision": "fixed",
+   "reason": "The insurance description is now a simple illustration of gross cash flows, says actual profit also depends on operating expenses, reinsurance, reserves and investment results, and distinguishes actuarial estimation for the group from the contractual uncertainty a single policyholder faces.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-037",
+   "severity": "medium",
+   "location": "9.3 pp. 346–350; Read the source, What it shows",
+   "summary": "The source section moves from an attributed commentary on concealed defective goods to the course's general claim about what every other person would want to see.",
+   "decision": "fixed",
+   "reason": "'What it shows' now presents al-Nawawi's commentary (as reported in ETH101) as a rule about the sale of goods, removes the general claim about what everyone would want to see, and labels the comparison with modern professional disclosure as a separate exercise, not a derived obligation, pointing to named codes and the law (CFA Standard VI(A)) for actual requirements.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-038",
+   "severity": "medium",
+   "location": "9.4 pp. 351–359; reasons for no recommendations, source on consulted trustee",
+   "summary": "The lesson asserts a three-part religious rule about the consulted person's obligation to disclose all relevant knowledge and stay within competence, based on the short trustee saying.",
+   "decision": "fixed",
+   "reason": "The three-part rule is no longer attributed to the trustee report: 9.4 says the report is cited for the seriousness of being consulted, that the course has not checked a named commentator, and frames not misleading, not concealing and staying within competence as the programme's own educational conduct rules; 'What it shows' no longer attributes detailed duties to jurists. The no-personal-advice policy is unchanged.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-039",
+   "severity": "medium",
+   "location": "10.1 pp. 360–368; classification of historical versus modern terms, q2",
+   "summary": "The exercise treats description of a historical remedy as inherently equivalent to advice when told to a distressed person.",
+   "decision": "fixed",
+   "reason": "10.1 now explains leaving out al-Balkhi's remedies as a scope choice of this course, distinguishing a careful historical description from directing a particular person to use a method; the choice item, its feedback, the summary and the card were revised accordingly, and no therapeutic instruction was added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-040",
+   "severity": "medium",
+   "location": "10.2 pp. 369–377; Read the source, Abu Dawud 3096",
+   "summary": "The narration says the visit was not made riding a mule or pony; the lesson infers that it was on foot and without display and uses this as a moral characterization.",
+   "decision": "fixed",
+   "reason": "10.2 now gives the narrator's words (riding neither a mule nor a pony), Abu Dawud's chapter heading (walking when visiting the sick) and the commentary 'Awn al-Ma'bud (lexical, no purpose stated) separately, says the text states no motive and attributes any humility reading to readers and the ethical literature; the Learn text, summary and card follow. Verified by opening the museum record passage/abudawud-api-3096 and the Hadith Unlocked page for Abu Dawud 3096 (al-Albani sahih as reported there); sunnah.com returned 403.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-041",
+   "severity": "high",
+   "location": "10.2–10.3 pp. 369–386; mental distress, capacity and role boundaries",
+   "summary": "The relevant contemporary IIFA decision on psychological illness and legal aptitude is absent.",
+   "decision": "fixed",
+   "reason": "10.2 now adds a short attributed reading of IIFA Resolution 261 (6/26), Doha, May 2025: presumption of full accountability of an adult with psychological illness unless a competent authority establishes otherwise; classification by effect on cognition, discernment and volition rather than diagnosis; the extent of effect for psychiatrists and equivalent professionals; loss or reduction of capacity for the judiciary; labelled as not a diagnosis and not any country's law. Verified on iifa-aifi.org/en/56048.html.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-042",
+   "severity": "medium",
+   "location": "10.4 pp. 387–394; Read the source on Muslim 2586",
+   "summary": "The course draws from the body analogy its own claim that another person's pain is not private and that referral is what responding to the limb means.",
+   "decision": "fixed",
+   "reason": "10.4's 'What it shows' no longer says another's pain is not private or that referral is what the report means; it says the report is cited for mutual compassion, is used only to explain the warmth asked for, establishes no confidentiality rule or referral procedure, and that the confidentiality limits and referral rule come from the course's independent safety policy; no named commentator was checked, and the lesson says so.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-043",
+   "severity": "medium",
+   "location": "11.1 pp. 395–403; q7 model",
+   "summary": "The model says the speaker would owe the recipient no duty of care and no one would hold them to account if wrong.",
+   "decision": "fixed",
+   "reason": "The 11.1 q7 model no longer disclaims any duty of care or accountability: it says the speaker is not acting as a financial professional and cannot assess suitability, and that any responsibility for careless words would depend on the circumstances and the law, so the speaker does not advise.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-044",
+   "severity": "high",
+   "location": "11.2 pp. 404–411; Read the source 17:36",
+   "summary": "An English rendering of the verse's injunction and the accountability of the three faculties appears again, separately from R1's 2.2 finding.",
+   "decision": "fixed",
+   "reason": "The English rendering of 17:36 and the course's reading of the faculties were removed from 11.2's Learn text and 'What it shows'; the verse is cited by number only and its use against speaking without knowledge is attributed to the manuals and later authors (as in lesson 2.2 and ETH101 4.3); the source note says the course does not restate or paraphrase it.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-045",
+   "severity": "high",
+   "location": "11.3 pp. 412–419; q6 model on stopping dialysis",
+   "summary": "The model sets a specific time of this week to ask the kidney specialist despite the case not establishing a safe waiting period.",
+   "decision": "fixed",
+   "reason": "The 11.3 q6 model and worked example no longer set 'this week': they ask the treating team how soon a decision is needed and follow the time it gives; the 'By when' guidance now forbids inventing deadlines in medical or legal matters, and the q6 prompt and rubric follow.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-046",
+   "severity": "high",
+   "location": "11.4 pp. 420–428; Read the source, Ibn Mas'ud",
+   "summary": "The text asserts that a teacher who refuses to say anything from fear has not understood the Companion's report, presenting the course's own normative interpretation and judging the teacher's understanding.",
+   "decision": "fixed",
+   "reason": "11.4's 'What it shows' now gives the report's context from the museum record (a correction of someone explaining a verse with confidence, followed by Ibn Mas'ud's own account), says it establishes no duty to answer every educational question, removes the judgement of a refusing teacher, presents useful bounded answers as the course's teaching method, and says refusal is sometimes right; the card follows. Context verified in the museum record passage/muslim-api-7067; no named commentary was added.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-047",
+   "severity": "medium",
+   "location": "12.1 pp. 429–438; Read the source and recap",
+   "summary": "The source commentary says Lesson 1.3 used the gatherings narration (Abu Dawud 4869).",
+   "decision": "fixed",
+   "reason": "12.1's 'What it shows' now says lessons 4.2 and 10.3 used Abu Dawud 4869, and that lesson 1.3 discussed the amana from a different source and should not be credited with this report; the source now attributes the gradings (al-Albani weak; al-Arna'ut weak chain) as recorded in 10.3.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-048",
+   "severity": "high",
+   "location": "12.2 pp. 439–448; model q6 mapping animal and water case",
+   "summary": "The model lists three complementary documents and calls classification of a bore and whether a court can compel care disagreements, although no actual opposing holders of those positions are named.",
+   "decision": "fixed",
+   "reason": "12.2's worked example, sample response, q6 prompt, rubric and model now require at least two identified holders on the same question before a disagreement is claimed, label the three documents (al-'Izz, the classical harim and shafa as described by Izzi Dien, the Istanbul declaration) as complementary, treat the bore questions as questions of fact and classification without opposing holders, and mark court enforcement of an owner's duties as unresolved in the writer's evidence; the unverified 'schools differ on compulsion' claim was removed.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-049",
+   "severity": "medium",
+   "location": "12.3 pp. 449–458; Revising by replacing and cutting; model q7",
+   "summary": "The repair example replaces an instruction with an unattributed reference to what the verse and report are read as asking.",
+   "decision": "fixed",
+   "reason": "12.3's 'Replace, do not pad' example now cites the two texts by reference and location only (Qur'an 49:6 and the report Muslim placed in his introduction) with no reading in the writer's voice, and says no named body's ruling on forwarding was found; the worked example's account of change and the q7 model now keep the unresolved reading of the report in the review log and out of the revised response.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-050",
+   "severity": "high",
+   "location": "12.3 pp. 453–458; Read the source 17:36",
+   "summary": "The studio reproduces the substance of the verse and says its meaning is the purpose of reviewing a draft, then adds an uncited interpretation of accountability for sensory faculties.",
+   "decision": "fixed",
+   "reason": "12.3's 'What it shows' and 'What it does not show' no longer restate 17:36 or interpret the faculties; the verse is cited by reference with its use attributed to the manuals of lesson 2.2, and the review procedure is described as the course's own teaching method, not derived from the verse; the card and source note follow.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  },
+  {
+   "id": "ETH401-R2-051",
+   "severity": "high",
+   "location": "12.4 pp. 459–469; Read the source 16:43",
+   "summary": "The final lesson paraphrases the verse and asserts that it is why a mufti, physician or lawyer is needed and that it presupposes such learned people are identifiable.",
+   "decision": "fixed",
+   "reason": "Partial. 12.4's 'What it shows' no longer paraphrases 16:43 or derives the need for a mufti, physician or lawyer from it; it cites the verse by reference, attributes its link to the practice of asking to the literature as lesson 1.2 did, and states that the closing professional boundary is the course's own policy from lessons 1.4 and 11.1 to 11.4. No named contextual tafsir was added (none opened); the lesson says the course does not settle who is meant.",
+   "commit": "9b0320959be268165d7ff91b6f0ceef17ee034ac"
+  }
+ ],
+ "data_side_issues": [
+  "data/passage/bukhari-api-5759.yaml: the record's label and summary describe 'the stages of the embryo', but its text is the report on the ghurra (compensation for a lost fetus); lesson 05-02 was written to cite the text as it is, and the record was not edited."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03",
+   "01-04",
+   "02-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "09-01",
+   "09-02",
+   "09-03",
+   "10-01",
+   "10-03",
+   "10-04",
+   "11-02",
+   "11-03",
+   "12-01",
+   "12-02",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
