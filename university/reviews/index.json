@@ -945,6 +945,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "SEM501",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/SEM501/review-log.json",
+   "review_file": "reviews/SEM501/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 43,
+     "medium": 57,
+     "low": 4
+    },
+    "total": 104,
+    "by_decision": {
+     "fixed": 104,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
