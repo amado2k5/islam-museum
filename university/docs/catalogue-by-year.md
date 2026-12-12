@@ -471,7 +471,7 @@ elective, specialization: History and civilization · 80 hours · 48 lessons, 48
 
 *The historians of Iraq, Syria and Egypt, the Maghrib, Iran, the Ottoman lands, India, Africa and Southeast Asia, read as authors with methods, patrons and interests.*
 
-The history courses so far have told you what happened. This course asks who told it, where, in what language and for whom. You begin with the forms of historical writing in the Islamic tradition (the collected report, the annal, the universal chronicle, the dynastic history, the history of a city, the biographical dictionary and the topography) and with two classical defences of history as a discipline. Then you travel region by region: Iraq and the universal chronicle, the city histories, Syria and Egypt under the Ayyubids and Mamluks, al-Andalus and the Maghrib, Ibn Khaldun as a critic of historians, Persian historical writing in Iran and Central Asia, the Ottoman lands, the Indo-Persian tradition, Africa south of the Sahara, and Southeast Asia and China. In each region you read one author closely, in Arabic with support where the text is Arabic and in a named translation where it is Persian, Turkish or Malay, and you ask the same five questions of every chronicle. You end with the modern editing and nationalist rereading of these works, and you write a comparative essay on two traditions.
+The history courses so far have told you what happened. This course asks who told it, where, in what language and for whom. You begin with the forms of historical writing in the Islamic tradition (the collected report, the annal, the universal chronicle, the dynastic history, the history of a city, the biographical dictionary and the topography) and with two classical defences of history as a discipline. Then you travel region by region: Iraq and the universal chronicle, the city histories, Syria and Egypt under the Ayyubids and Mamluks, al-Andalus and the Maghrib, Ibn Khaldun as a critic of historians, Persian historical writing in Iran and Central Asia, the Ottoman lands, the Indo-Persian tradition, Africa south of the Sahara, and Southeast Asia and China. In each region you read one author closely, in Arabic with support where the text is Arabic and in a named translation where it is Persian, Turkish or Malay, and you ask the same five questions of every chronicle. Many lessons practise on short passages composed for the course and labelled as such; they train the method and do not stand in for the real works, which are named for learners who can reach them. You end with the modern editing and nationalist rereading of these works, and you write a comparative essay on two traditions.
 
 #### DSP410: Instructional design: building lessons on evidence
 
@@ -775,7 +775,7 @@ Scholarship advances by criticism: someone reads your work closely, says where i
 
 #### SYN501: Integrative classical text seminar
 
-core · 80 hours · 48 lessons, 24 written · requires ARB401, QUR401, HAD401
+core · 80 hours · 48 lessons, 28 written · requires ARB401, QUR401, HAD401
 
 *One classical passage read slowly with every instrument at once: language, interpretation and the criticism of sources.*
 
