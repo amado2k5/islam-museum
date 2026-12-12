@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- University, SKL501 (Scholarly criticism) module 6, four lessons on writing the review report: the parts of a report; sorting observations into major and minor; tone and the reviewer's duties, with COPE in outline; and drafting a full model review of the constructed sample paper. Written in full; review by AI is pending.
 - University, SKL501 (Scholarly criticism) module 5, four lessons on judging a paper: the criteria and a reviewer's rubric; fallacies a reviewer meets; the biases of those who judge, after Mahoney, Peters and Ceci and Tomkins and colleagues, each reported with the caution due to a single study; and a lab scoring the constructed sample paper. Written in full; review by AI is pending.
 - University, SKL501 (Scholarly criticism) module 4, four lessons on models of criticism in the tradition: al-Daraqutni as a critic of the two Sahihs and Ibn Hajar's reply in the Hady al-sari, studied for their manner on constructed entries about a library loan, with no real report cited or graded; refutation, supplement and gloss; and what made the exchange good criticism. Written in full; review by AI is pending.
 - University, SKL501 (Scholarly criticism) module 3, four lessons on reading as a reviewer, the sources: checking citations; auditing quotations, translations and derived dates; asking whether the evidence bears the weight put on it; and a lab auditing fifteen citations of the constructed sample paper. Written in full; review by AI is pending.
