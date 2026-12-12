@@ -849,7 +849,7 @@ This is the last course of the Qur'an and tafsir track, and it ends in the track
 
 #### SSP512: Architectural geometry and conservation: patterns, vaults and the care of buildings
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 0 written · requires ART301, SSP410, SSP510, SSP511
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 4 written · requires ART301, SSP410, SSP510, SSP511
 
 *Construct star patterns, muqarnas and arches from documented procedures, test the large claims made about them, learn how buildings are recorded and conserved, and complete the track with a reproducible experiment.*
 
