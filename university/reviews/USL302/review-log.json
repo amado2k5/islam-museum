@@ -1,0 +1,1514 @@
+{
+ "course": "USL302",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-11",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 369,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T13:00:06Z",
+  "chat_ended": "2026-12-11T13:45:00Z",
+  "model": null,
+  "note": "Two rounds in one chat (thread 6b1bf3c8-b018-83ea-9603-b82ce086889d). Round 1 produced 99 findings; round 2 produced 58 further findings (ids USL302-R2-*). ChatGPT reported full coverage of the specification and early lessons in round 1, then a targeted second pass over the remaining modules; its own round-2 note says independent source collation was incomplete and no lesson should be treated as error-free merely because no additional issue was recorded. Times are approximate because the interface does not expose machine-readable timestamps; model not shown in the interface.",
+  "review_file": "reviews/USL302/chatgpt-review-2026-12-11.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/USL302/chatgpt-review-2026-12-11-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 39,
+   "medium": 113,
+   "low": 5
+  },
+  "total": 157,
+  "by_decision": {
+   "fixed": 156,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "partial_fixes": [
+  "USL302-003",
+  "USL302-009"
+ ],
+ "data_side_issues": [],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale. Exercise content changed in all 48 lessons, including deterministic reordering of choice options so correct answers are no longer predictably first; all translations therefore need structural/ordering updates, not only wording updates."
+ },
+ "issues": [
+  {
+   "id": "USL302-001",
+   "severity": "medium",
+   "location": "Course specification, pp. 3–21; O2, module 1 practice and 12.4 retrieval grid",
+   "summary": "Course specification, pp. 3–21; O2, module 1 practice and 12.4 retrieval grid",
+   "decision": "fixed",
+   "reason": "Fixed. O2 now asks for principal associated rules and distinctions, while the retrieval grid separates genuine sub-maxims from classifications, conditions and limits.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-002",
+   "severity": "medium",
+   "location": "Course specification, pp. 3–21; module practice and assessment",
+   "summary": "Course specification, pp. 3–21; module practice and assessment",
+   "decision": "fixed",
+   "reason": "Fixed. The specification now states that the 80 hours are an estimate including lesson work, practice and assessment; module 1 practice was corrected to the fifteen rulings actually supplied.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-003",
+   "severity": "high",
+   "location": "Course specification, readings r1–r22, pp. 15–18; recurring lesson source lists",
+   "summary": "Course specification, readings r1–r22, pp. 15–18; recurring lesson source lists",
+   "decision": "fixed",
+   "reason": "Fixed in substance and partial in form. Legally material passages were narrowed, labelled as quotation, translation, paraphrase or course synthesis, and several stable chapter/page or numbered-report locators were added. Edition-level pinning was added only where verified; no locator was invented.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-004",
+   "severity": "medium",
+   "location": "Course specification, readings and assessment, pp. 15–21",
+   "summary": "Course specification, readings and assessment, pp. 15–21",
+   "decision": "fixed",
+   "reason": "Fixed as far as the review evidence permits. Required classical texts are presented through course-prepared excerpts and references to publicly transmitted editions; modern academic books remain background reading rather than evidence needed to complete exercises.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-005",
+   "severity": "high",
+   "location": "Course specification, key term hila (p. 19); lesson 6.4 definition and cards",
+   "summary": "Course specification, key term hila (p. 19); lesson 6.4 definition and cards",
+   "decision": "fixed",
+   "reason": "Fixed. Hila is now defined neutrally as a legal device or stratagem, with blameworthy evasions distinguished from permissible devices and their conditions.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-006",
+   "severity": "medium",
+   "location": "Course specification, key terms darura, daruriyyat and ijtihad, pp. 18–19",
+   "summary": "Course specification, key terms darura, daruriyyat and ijtihad, pp. 18–19",
+   "decision": "fixed",
+   "reason": "Fixed. The glossary separates emergency darura from the maqasid level of daruriyyat and defines the field of ijtihad by absence of definitive determination, distinguishing transmission from indication.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-007",
+   "severity": "medium",
+   "location": "Course specification, prerequisites p. 3; 1.1, 2.2, 3.3 and 8.4",
+   "summary": "Course specification, prerequisites p. 3; 1.1, 2.2, 3.3 and 8.4",
+   "decision": "fixed",
+   "reason": "Fixed. The scope note now says the course assumes the earlier fiqh courses and HAD301 as background while USL301 remains the formal prerequisite.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-008",
+   "severity": "medium",
+   "location": "Course specification, authentic assessment pp. 20–21; 12.3",
+   "summary": "Course specification, authentic assessment pp. 20–21; 12.3",
+   "decision": "fixed",
+   "reason": "Fixed. The paper brief and rubric now require students to record the documented absence of a maxim or purpose rather than invent one, and to label later analytical mapping separately.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-009",
+   "severity": "high",
+   "location": "Course-wide, all lessons; source blocks, exercises and feedback",
+   "summary": "Course-wide, all lessons; source blocks, exercises and feedback",
+   "decision": "fixed",
+   "reason": "Fixed in substance and partial in form. Keyed legal claims were narrowed, attributed by school or author, labelled as composed examples where invented, and tied to the strongest locators that could be verified; broad references were not expanded by guesswork.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-010",
+   "severity": "medium",
+   "location": "Course-wide, formative assessment and accessibility; specification pp. 20–21",
+   "summary": "Course-wide, formative assessment and accessibility; specification pp. 20–21",
+   "decision": "fixed",
+   "reason": "Fixed. The specification now describes written answers as rubric/model self-checks rather than machine grading, and all choice blocks were structurally varied so the correct answer is not predictably first.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-011",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1, pp. 23–24, fifteen rulings and c2",
+   "summary": "Module 1, lesson 1.1, pp. 23–24, fifteen rulings and c2",
+   "decision": "fixed",
+   "reason": "Fixed. The debtor example now distinguishes an alleged debt from an admitted debt and disputed repayment.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-012",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1, pp. 23–28, sorting and q6",
+   "summary": "Module 1, lesson 1.1, pp. 23–28, sorting and q6",
+   "decision": "fixed",
+   "reason": "Fixed. Travel examples now avoid requiring actual hardship as a universal condition and distinguish the schools' formulations.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-013",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1 p. 24, sorted list, ruling 11",
+   "summary": "Module 1, lesson 1.1 p. 24, sorted list, ruling 11",
+   "decision": "fixed",
+   "reason": "Fixed. Ruling 11 was corrected and its classification tied to the intended maxim rather than the former ambiguous wording.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-014",
+   "severity": "high",
+   "location": "Module 1, lesson 1.1 p. 25; 2.1–4.1 source lists and summaries",
+   "summary": "Module 1, lesson 1.1 p. 25; 2.1–4.1 source lists and summaries",
+   "decision": "fixed",
+   "reason": "Fixed. Ibn Nujaym's six maxims now appear in the correct order: reward/intention, purposes, certainty, hardship, harm and custom.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-015",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1 p. 22; repeated Kamali references including 1.2 p. 30 and 2.1 p. 51",
+   "summary": "Module 1, lesson 1.1 p. 22; repeated Kamali references including 1.2 p. 30 and 2.1 p. 51",
+   "decision": "fixed",
+   "reason": "Fixed. The questionable “1990s” article dependence was removed; the lessons use Kamali's identified introductory book and chapter-level descriptions rather than an unverifiable article citation.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-016",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2 pp. 31–36, definition and q3/q7/cards",
+   "summary": "Module 1, lesson 1.2 pp. 31–36, definition and q3/q7/cards",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson now presents kulliyya/aghlabiyya as a definitional discussion and does not key universal exceptionality as an undisputed fact.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-017",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2 p. 31, chapter rule, c1",
+   "summary": "Module 1, lesson 1.2 p. 31, chapter rule, c1",
+   "decision": "fixed",
+   "reason": "Fixed. The purification example was narrowed to a school-specific purity/purifying distinction instead of an unqualified water rule.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-018",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2 p. 34, worked example A",
+   "summary": "Module 1, lesson 1.2 p. 34, worked example A",
+   "decision": "fixed",
+   "reason": "Fixed. The possession example now distinguishes unexplained possession as evidence from admitted custodial possession.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-019",
+   "severity": "medium",
+   "location": "Module 1, lessons 1.2 pp. 32–35 and 4.4 pp. 129–136",
+   "summary": "Module 1, lessons 1.2 pp. 32–35 and 4.4 pp. 129–136",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 4.4 now labels the three positions as a course taxonomy and distinguishes text-based maxims from induced maxims; lesson 1.2 no longer states one universal rule.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-020",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3 p. 39, timeline; q3 and q4",
+   "summary": "Module 1, lesson 1.3 p. 39, timeline; q3 and q4",
+   "decision": "fixed",
+   "reason": "Fixed. Timeline dates are explicitly author death dates, except the Majalla compilation range, and exercises no longer treat death year as composition year.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-021",
+   "severity": "low",
+   "location": "Module 1, lesson 1.3 pp. 37–39, introduction and timeline",
+   "summary": "Module 1, lesson 1.3 pp. 37–39, introduction and timeline",
+   "decision": "fixed",
+   "reason": "Fixed. The unmeasured “peak” claim was removed; the ten works are presented as a selected sample with overlapping genres.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-022",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3 pp. 40–42, worked example and q7",
+   "summary": "Module 1, lesson 1.3 pp. 40–42, worked example and q7",
+   "decision": "fixed",
+   "reason": "Fixed. The Majalla is now described as a state civil code unlike a scholar's compilation, while the authority of an underlying rule is kept separate from state enforceability.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-023",
+   "severity": "high",
+   "location": "Module 1, lesson 1.4 pp. 44–50, reading, q2, q6 and review cards",
+   "summary": "Module 1, lesson 1.4 pp. 44–50, reading, q2, q6 and review cards",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 1.4 now supplies connected Arabic reading material and presents the five-part scheme as a course teaching template, not al-Suyuti's invariant structure.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-024",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4 pp. 45–49, move 2, q5/q7",
+   "summary": "Module 1, lesson 1.4 pp. 45–49, move 2, q5/q7",
+   "decision": "fixed",
+   "reason": "Fixed. The four-to-five tradition is reported cautiously with attribution limited to what the source establishes; no unverified name was invented.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-025",
+   "severity": "low",
+   "location": "Module 1, lesson 1.4 p. 47, Arabic reading method",
+   "summary": "Module 1, lesson 1.4 p. 47, Arabic reading method",
+   "decision": "fixed",
+   "reason": "Fixed. Arabic-reading instructions and the review card now distinguish verbal and nominal sentence structure rather than requiring a verb in every sentence.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-026",
+   "severity": "high",
+   "location": "Module 2, lesson 2.1 pp. 52–57, worship from habit, c1, q6",
+   "summary": "Module 2, lesson 2.1 pp. 52–57, worship from habit, c1, q6",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson now states the Hanafi validity/reward distinction for ablution and bathing and avoids a four-school “no intention, no worship” rule.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-027",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 p. 53, fasting row",
+   "summary": "Module 2, lesson 2.1 p. 53, fasting row",
+   "decision": "fixed",
+   "reason": "Fixed. The fasting row now records school-specific differences over timing and one intention for an uninterrupted Ramadan.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-028",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 pp. 52–57, source, sub-maxims and worked example",
+   "summary": "Module 2, lesson 2.1 pp. 52–57, source, sub-maxims and worked example",
+   "decision": "fixed",
+   "reason": "Fixed. The intentions report is tied to al-Nawawi no. 1, Bukhari 1 and Muslim 1907, and the zakat contrast is now obligatory zakat versus voluntary gift rather than worship versus non-worship.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-029",
+   "severity": "medium",
+   "location": "Module 2, lessons 2.1 and 2.4 pp. 53–57, 73–78, zakat claims and keys",
+   "summary": "Module 2, lessons 2.1 and 2.4 pp. 53–57, 73–78, zakat claims and keys",
+   "decision": "fixed",
+   "reason": "Fixed. The zakat intention rule is now stated as the usual requirement with school-specific exceptions and qualifications.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-030",
+   "severity": "high",
+   "location": "Module 2, lesson 2.2 pp. 59–63, attribution and q5",
+   "summary": "Module 2, lesson 2.2 pp. 59–63, attribution and q5",
+   "decision": "fixed",
+   "reason": "Fixed. The unverified first-person al-Shafi'i quotation and memorization item were removed in favour of attributed paraphrase.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-031",
+   "severity": "high",
+   "location": "Module 2, lesson 2.2 pp. 60–64, 'ina positions and model q6",
+   "summary": "Module 2, lesson 2.2 pp. 60–64, 'ina positions and model q6",
+   "decision": "fixed",
+   "reason": "Fixed. The 'ina discussion was narrowed to a defined case form, separates validity, prohibition and blame, and no longer merges internal school positions.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-032",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.2 pp. 60–64, reasons and q7",
+   "summary": "Module 2, lesson 2.2 pp. 60–64, reasons and q7",
+   "decision": "fixed",
+   "reason": "Fixed. Evaluative phrases were removed or attributed, and one side's disputed premise is no longer presented as a shared limit.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-033",
+   "severity": "high",
+   "location": "Module 2, lesson 2.3 pp. 65–71, source and worked example",
+   "summary": "Module 2, lesson 2.3 pp. 65–71, source and worked example",
+   "decision": "fixed",
+   "reason": "Fixed. The debt example is split between denial of liability and admission plus claimed repayment, with proof and oath qualifications separated.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-034",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3 pp. 66–68, c3 and q4",
+   "summary": "Module 2, lesson 2.3 pp. 66–68, c3 and q4",
+   "decision": "fixed",
+   "reason": "Fixed. Classification exercises now allow the most specific applicable maxim or overlapping logic rather than forcing exactly one category.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-035",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3 pp. 65–71, hadith citation",
+   "summary": "Module 2, lesson 2.3 pp. 65–71, hadith citation",
+   "decision": "fixed",
+   "reason": "Fixed. The ablution report is identified through its narrator and standard collection references, and feedback no longer makes sound or smell exclusive criteria.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-036",
+   "severity": "high",
+   "location": "Module 2, lesson 2.4 pp. 73–79, case 11/c2/q6 and cards",
+   "summary": "Module 2, lesson 2.4 pp. 73–79, case 11/c2/q6 and cards",
+   "decision": "fixed",
+   "reason": "Fixed. The Maliki discussion now includes habitual/obsessive doubt and related qualifications rather than a blanket renewal rule.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-037",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4 pp. 73–78, case 9, c1, q1",
+   "summary": "Module 2, lesson 2.4 pp. 73–78, case 9, c1, q1",
+   "decision": "fixed",
+   "reason": "Fixed. Divorce-in-jest is tied to the specific Abu Dawud/Tirmidhi/Ibn Majah report family and a named juristic context, with express and allusive wording distinguished.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-038",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4 pp. 73–76, twelve cases and c1",
+   "summary": "Module 2, lesson 2.4 pp. 73–76, twelve cases and c1",
+   "decision": "fixed",
+   "reason": "Fixed. Cases are labelled as author-classified or course analysis, and defensible alternative classifications are acknowledged.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-039",
+   "severity": "high",
+   "location": "Module 3, lesson 3.1 pp. 81, 84; lesson 3.4 p. 102",
+   "summary": "Module 3, lesson 3.1 pp. 81, 84; lesson 3.4 p. 102",
+   "decision": "rejected",
+   "reason": "Rejected as a lesson-source defect. The authored Markdown uses structured quran references and cites verses by number; the Arabic in the PDF is renderer expansion, not typed Qur'an text in the lesson source. The reference-only wording in the course was nevertheless made more explicit."
+  },
+  {
+   "id": "USL302-040",
+   "severity": "high",
+   "location": "Module 3, lesson 3.1 pp. 82–86, six kinds and summary",
+   "summary": "Module 3, lesson 3.1 pp. 82–86, six kinds and summary",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson now gives Izz al-Din's six kinds of relief and al-Ala'i's seventh, changing form, as a reported addition rather than an edition-variant conjecture.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-041",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1 p. 82, seven causes, deficiency row",
+   "summary": "Module 3, lesson 3.1 p. 82, seven causes, deficiency row",
+   "decision": "fixed",
+   "reason": "Fixed. The historical al-naqs category is explained in its legal-capacity context and uses careful modern English rather than an unqualified “deficiency” label.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-042",
+   "severity": "high",
+   "location": "Module 3, lesson 3.1 pp. 82–85, forgetfulness, c2, q6",
+   "summary": "Module 3, lesson 3.1 pp. 82–85, forgetfulness, c2, q6",
+   "decision": "fixed",
+   "reason": "Fixed. Forgetful eating now includes the Maliki distinction between absence of sin/expiation and making up a compulsory fast.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-043",
+   "severity": "high",
+   "location": "Module 3, lesson 3.2 pp. 88–93, levels of hardship, c1/q4/worked example",
+   "summary": "Module 3, lesson 3.2 pp. 88–93, levels of hardship, c1/q4/worked example",
+   "decision": "fixed",
+   "reason": "Fixed. Cold-water and headache examples are restricted to mild non-dangerous discomfort, and the worked example no longer declares “no concession” in the museum's voice.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-044",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2 pp. 89–92, limits and q7",
+   "summary": "Module 3, lesson 3.2 pp. 89–92, limits and q7",
+   "decision": "fixed",
+   "reason": "Fixed. The sinful-travel model now names or attributes the relevant school positions rather than relying only on “some” and “others.”",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-045",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 pp. 94–99, source and Ibn Rajab paraphrase",
+   "summary": "Module 3, lesson 3.3 pp. 94–99, source and Ibn Rajab paraphrase",
+   "decision": "fixed",
+   "reason": "Fixed. Darar and dirar are distinguished carefully, and the Ibn Rajab synthesis is labelled as an outline rather than a precise quotation.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-046",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 p. 96, second sub-maxim and c2",
+   "summary": "Module 3, lesson 3.3 p. 96, second sub-maxim and c2",
+   "decision": "fixed",
+   "reason": "Fixed. Private/public harm and heavier/lighter harm are now treated as distinct propositions rather than interchangeable formulations.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-047",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 p. 94 opening, pp. 96–99 composed legal examples",
+   "summary": "Module 3, lesson 3.3 p. 94 opening, pp. 96–99 composed legal examples",
+   "decision": "fixed",
+   "reason": "Fixed. Composed examples were converted to attributed hypothetical cases and stripped of second-person legal advice.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-048",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4 pp. 102–107, first and second sub-maxims",
+   "summary": "Module 3, lesson 3.4 pp. 102–107, first and second sub-maxims",
+   "decision": "fixed",
+   "reason": "Fixed. Majalla article 22 is no longer quoted with the wrong classical wording; the related formulations are distinguished.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-049",
+   "severity": "high",
+   "location": "Module 3, lesson 3.4 pp. 103–106, salam and ijara, q6",
+   "summary": "Module 3, lesson 3.4 pp. 103–106, salam and ijara, q6",
+   "decision": "fixed",
+   "reason": "Fixed. Salam and ijara are now presented as textually recognized contracts whose need-based explanation is not their operative proof.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-050",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4 pp. 104–106, limits 4–5 and q4",
+   "summary": "Module 3, lesson 3.4 pp. 104–106, limits 4–5 and q4",
+   "decision": "fixed",
+   "reason": "Fixed. The coercion example now specifies an innocent protected person and separates self-defence from taking an innocent life under coercion.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-051",
+   "severity": "high",
+   "location": "Module 3, lesson 3.4 pp. 104–107, judging necessity",
+   "summary": "Module 3, lesson 3.4 pp. 104–107, judging necessity",
+   "decision": "fixed",
+   "reason": "Fixed. The necessity discussion now distinguishes immediate emergency action from later legal assessment and does not reserve every judgement exclusively to a mufti.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-052",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 pp. 109–114, Ibn Mas'ud report",
+   "summary": "Module 4, lesson 4.1 pp. 109–114, Ibn Mas'ud report",
+   "decision": "fixed",
+   "reason": "Fixed. The Ibn Mas'ud report is identified as a Companion report with cautious wording about its context and relation to custom.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-053",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 pp. 110–113, porter example, article 37",
+   "summary": "Module 4, lesson 4.1 pp. 110–113, porter example, article 37",
+   "decision": "fixed",
+   "reason": "Fixed. The porter example no longer shifts the object of the question, and Majalla article 37 is described as people's usage rather than “use of a text.”",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-054",
+   "severity": "high",
+   "location": "Module 4, lesson 4.1 pp. 111–114, q3 and key idea",
+   "summary": "Module 4, lesson 4.1 pp. 111–114, q3 and key idea",
+   "decision": "fixed",
+   "reason": "Fixed. The analysis order now places mandatory rules and valid express terms before custom, which fills gaps and cannot override either.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-055",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2 pp. 116–121, two kinds of ruling, q6",
+   "summary": "Module 4, lesson 4.2 pp. 116–121, two kinds of ruling, q6",
+   "decision": "fixed",
+   "reason": "Fixed. The two kinds of ruling are no longer presented as exhaustive or mutually exclusive, and consensus is not simply called a text.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-056",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2 pp. 117–121, Ali Haydar commentary and worked example",
+   "summary": "Module 4, lesson 4.2 pp. 117–121, Ali Haydar commentary and worked example",
+   "decision": "fixed",
+   "reason": "Fixed. Ali Haydar is used only for what can be attributed, and the later load example is framed as a new contract under new usage, not retroactive reinterpretation.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-057",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3 pp. 123–124, table and explanation 4",
+   "summary": "Module 4, lesson 4.3 pp. 123–124, table and explanation 4",
+   "decision": "fixed",
+   "reason": "Fixed. Articles 51 and 67 now mark omissions and qualifications rather than presenting abbreviated wording as complete.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-058",
+   "severity": "high",
+   "location": "Module 4, lesson 4.3 p. 124, explanations 2–3; lesson 12.2 p. 350",
+   "summary": "Module 4, lesson 4.3 p. 124, explanations 2–3; lesson 12.2 p. 350",
+   "decision": "fixed",
+   "reason": "Fixed. Article 86 is no longer treated as an automatic wage/liability rule; the craftsman analysis separates actor-caused loss, custody loss and later Majalla systematization.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-059",
+   "severity": "high",
+   "location": "Module 4, lesson 4.4 pp. 129–136, positions and source block",
+   "summary": "Module 4, lesson 4.4 pp. 129–136, positions and source block",
+   "decision": "fixed",
+   "reason": "Fixed. The three positions are explicitly labelled a course taxonomy, and the Hamawi passage is treated as an unverified lead rather than quoted evidence.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-060",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1 pp. 137–143, wine example and worked example",
+   "summary": "Module 5, lesson 5.1 pp. 137–143, wine example and worked example",
+   "decision": "fixed",
+   "reason": "Fixed. The wine/intellect explanation now uses intoxicating character in the juristic analysis rather than the drinker's actual subjective state.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-061",
+   "severity": "high",
+   "location": "Module 5, lesson 5.2 pp. 145–147, al-Juwayni division, exercises/cards",
+   "summary": "Module 5, lesson 5.2 pp. 145–147, al-Juwayni division, exercises/cards",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Juwayni's division is now given as five classes, including the recommended-purpose class exemplified by kitaba and the unintelligible class.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-062",
+   "severity": "high",
+   "location": "Module 5, lesson 5.2 pp. 144–150, reading and worked example",
+   "summary": "Module 5, lesson 5.2 pp. 144–150, reading and worked example",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 5.2 now includes connected Arabic for the core Mustasfa definition with segmented rendering, rather than isolated vocabulary alone.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-063",
+   "severity": "high",
+   "location": "Module 5, lesson 5.2 pp. 146–147, unattested benefit; 7.4 source block",
+   "summary": "Module 5, lesson 5.2 pp. 146–147, unattested benefit; 7.4 source block",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Ghazali's necessary/certain/universal conditions are restricted to the exceptional unattested-benefit discussion and are not made a universal test for every benefit.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-064",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3 pp. 151–157, three levels, precedence and worked example",
+   "summary": "Module 5, lesson 5.3 pp. 151–157, three levels, precedence and worked example",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson no longer assigns whole chapters mechanically to necessity; it distinguishes the protected object from the level of a particular measure.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-065",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4 pp. 158–164, benefits and harms",
+   "summary": "Module 5, lesson 5.4 pp. 158–164, benefits and harms",
+   "decision": "fixed",
+   "reason": "Fixed. Balancing language now includes epistemic uncertainty, incommensurate interests and source attribution rather than a mechanical scale.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-066",
+   "severity": "low",
+   "location": "Module 6, lesson 6.1 pp. 165–171, five books and source block",
+   "summary": "Module 6, lesson 6.1 pp. 165–171, five books and source block",
+   "decision": "fixed",
+   "reason": "Fixed. The five-part outline now distinguishes the introductory propositions from the named books of the Muwafaqat and labels synthesis as such.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-067",
+   "severity": "high",
+   "location": "Module 6, lesson 6.2 pp. 172–178, primary source reading",
+   "summary": "Module 6, lesson 6.2 pp. 172–178, primary source reading",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 6.2 now supplies Arabic opening material with a glossary and clear edition caution, instead of only an English outline.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-068",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3 pp. 179–185, universals/induction and cards",
+   "summary": "Module 6, lesson 6.3 pp. 179–185, universals/induction and cards",
+   "decision": "fixed",
+   "reason": "Fixed. Induction is now presented as a wide, non-selective survey with counter-evidence caveats, not as automatic certainty from any collection of probable examples.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-069",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4 pp. 186–192, stratagems and intentions",
+   "summary": "Module 6, lesson 6.4 pp. 186–192, stratagems and intentions",
+   "decision": "fixed",
+   "reason": "Fixed. The stratagem discussion now separates religious blame, outward validity and proof of motive, and includes original versus subordinate purposes.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-070",
+   "severity": "high",
+   "location": "Module 7, lesson 7.1 pp. 193–199, general purposes table, question on Ibn 'Ashur",
+   "summary": "Module 7, lesson 7.1 pp. 193–199, general purposes table, question on Ibn 'Ashur",
+   "decision": "fixed",
+   "reason": "Fixed. Ibn 'Ashur's general purposes are now presented as a mapped synthesis of themes rather than a verbatim fixed list, and other routes to identifying purposes are noted.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-071",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2 pp. 200–206, al-Fasi and al-Raysuni",
+   "summary": "Module 7, lesson 7.2 pp. 200–206, al-Fasi and al-Raysuni",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Fasi and al-Raysuni are no longer reduced to popularizer/limiter caricatures; publication dates and roles are stated with edition distinctions.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-072",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3 pp. 207–213, wider role position and worked example",
+   "summary": "Module 7, lesson 7.3 pp. 207–213, wider role position and worked example",
+   "decision": "fixed",
+   "reason": "Fixed. The wider-role position is now explicitly labelled a course grouping, with changed facts, specification and setting aside a definitive text carefully distinguished.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-073",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3 pp. 207–213, al-Tufi and replies",
+   "summary": "Module 7, lesson 7.3 pp. 207–213, al-Tufi and replies",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Tufi is framed as prioritizing benefit in transactions and customs with exceptions, not as abrogating revelation; replies are attributed cautiously.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-074",
+   "severity": "high",
+   "location": "Module 7, lesson 7.4 pp. 214–220, six arguments and checklist",
+   "summary": "Module 7, lesson 7.4 pp. 214–220, six arguments and checklist",
+   "decision": "fixed",
+   "reason": "Fixed. The objective now says six composed arguments and the checklist tests form and missing evidence rather than pretending to document publication authorship.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-075",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1 pp. 221–227, title and six causes",
+   "summary": "Module 8, lesson 8.1 pp. 221–227, title and six causes",
+   "decision": "fixed",
+   "reason": "Fixed. The title translation is explained and the six-cause table now includes composite ambiguity and the subdivisions of figurative meaning.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-076",
+   "severity": "high",
+   "location": "Module 8, lesson 8.1 pp. 221–227, reading objective and source block",
+   "summary": "Module 8, lesson 8.1 pp. 221–227, reading objective and source block",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 8.1 now includes a connected Arabic passage of Ibn Rushd's introduction and no longer claims every disagreement mechanically maps to one cause.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-077",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2 p. 230, ten reasons and subsequent exercises",
+   "summary": "Module 8, lesson 8.2 p. 230, ten reasons and subsequent exercises",
+   "decision": "fixed",
+   "reason": "Fixed. Ibn Taymiyya's reasons were reordered and corrected so weakness under contemporary criticism, forgetfulness and the conflict categories are not conflated.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-078",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2 pp. 228–234; specification lesson 8.2",
+   "summary": "Module 8, lesson 8.2 pp. 228–234; specification lesson 8.2",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson now distinguishes knowing a report's authenticity from accepting its binding indication in a case and attributes the sound-report maxim cautiously.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-079",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3 pp. 235–242, ahl al-hadith and ahl al-ra'y",
+   "summary": "Module 8, lesson 8.3 pp. 235–242, ahl al-hadith and ahl al-ra'y",
+   "decision": "fixed",
+   "reason": "Fixed. The Hijaz/Iraq account is qualified as a historical simplification and Shah Wali Allah's distinctions are not flattened into a binary ranking claim.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-080",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.4 pp. 243–250, classifications",
+   "summary": "Module 8, lesson 8.4 pp. 243–250, classifications",
+   "decision": "fixed",
+   "reason": "Fixed. The workshop now distinguishes Ibn Rushd's stated cause from the course's analytical classification.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-081",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1 pp. 251–257, two positions",
+   "summary": "Module 9, lesson 9.1 pp. 251–257, two positions",
+   "decision": "fixed",
+   "reason": "Fixed. Taswib and takhti'a are separated more carefully, and the mistaken-but-excused formulation is not presented as an independent third school without qualification.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-082",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2 pp. 258–264, no condemnation",
+   "summary": "Module 9, lesson 9.2 pp. 258–264, no condemnation",
+   "decision": "fixed",
+   "reason": "Fixed. No condemnation is now tied to admissible ijtihad disagreement, proof and modes of objection, using the Ibn Taymiyya/Ibn al-Qayyim qualification.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-083",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3 pp. 265–271, talfiq",
+   "summary": "Module 9, lesson 9.3 pp. 265–271, talfiq",
+   "decision": "fixed",
+   "reason": "Fixed. Talfiq now uses narrow and broad definitions and does not define the permissive position as permitting the narrow invalid composite it prohibits.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-084",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3 pp. 265–271, mura'at al-khilaf and khuruj",
+   "summary": "Module 9, lesson 9.3 pp. 265–271, mura'at al-khilaf and khuruj",
+   "decision": "fixed",
+   "reason": "Fixed. Mura'at al-khilaf and khuruj min al-khilaf are separated, with the Maliki consequences and conditions stated cautiously.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-085",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4 pp. 272–278, fairness test and source",
+   "summary": "Module 9, lesson 9.4 pp. 272–278, fairness test and source",
+   "decision": "fixed",
+   "reason": "Fixed. The holder's test and even-space rules are now explicitly instructional fairness devices rather than evidence of truth.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-086",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1 pp. 279–286, field and conditions",
+   "summary": "Module 10, lesson 10.1 pp. 279–286, field and conditions",
+   "decision": "fixed",
+   "reason": "Fixed. Integrity is separated from the intellectual ability conditions of ijtihad, and definitive transmission versus probable indication is explicit.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-087",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2 pp. 288–290, Ibn al-Salah/al-Nawawi ladder",
+   "summary": "Module 10, lesson 10.2 pp. 288–290, Ibn al-Salah/al-Nawawi ladder",
+   "decision": "fixed",
+   "reason": "Fixed. The modern five-tier ladder is explicitly approximate and mapped cautiously to Ibn al-Salah and al-Nawawi rather than presented as their exact count.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-088",
+   "severity": "high",
+   "location": "Module 10, lesson 10.2 pp. 289–294, Ibn Kamal ranks",
+   "summary": "Module 10, lesson 10.2 pp. 289–294, Ibn Kamal ranks",
+   "decision": "fixed",
+   "reason": "Fixed. Ibn Kamal's seven ranks are no longer applied mechanically; internal contestation and the limits of rank ordering are stated.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-089",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3 pp. 295–302, collective resolutions",
+   "summary": "Module 10, lesson 10.3 pp. 295–302, collective resolutions",
+   "decision": "fixed",
+   "reason": "Fixed. Claims about academies are now institution-specific or generalized cautiously, without attributing a common resolution none of them issued.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-090",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4 pp. 303–310, Hallaq article",
+   "summary": "Module 10, lesson 10.4 pp. 303–310, Hallaq article",
+   "decision": "fixed",
+   "reason": "Fixed. Hallaq's article is tied to the debate over the gate of ijtihad with response literature and no simple legal-stasis thesis.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-091",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1 pp. 311–317, taqlid critics and model",
+   "summary": "Module 11, lesson 11.1 pp. 311–317, taqlid critics and model",
+   "decision": "fixed",
+   "reason": "Fixed. The critics now distinguish rejection of taqlid as a principle from asking knowledgeable people, with Ibn Hazm's Zahiri framework and critics' practical objection stated.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-092",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2 pp. 318–324, school of the layperson and concession-seeking",
+   "summary": "Module 11, lesson 11.2 pp. 318–324, school of the layperson and concession-seeking",
+   "decision": "fixed",
+   "reason": "Fixed. The aphorism is presented as one reported position, and movement/concession rules now distinguish lay following, juristic tarjih, rukhsa and concession-hunting.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-093",
+   "severity": "high",
+   "location": "Module 11, lesson 11.3 pp. 325–331, primary reading and qualifications",
+   "summary": "Module 11, lesson 11.3 pp. 325–331, primary reading and qualifications",
+   "decision": "fixed",
+   "reason": "Fixed. Lesson 11.3 now includes connected Arabic excerpts from al-Nawawi and identifies the “signatory” formula carefully rather than treating Ibn al-Qayyim's title as al-Nawawi's wording.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-094",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4 pp. 332–339, fatwa/verdict distinction",
+   "summary": "Module 11, lesson 11.4 pp. 332–339, fatwa/verdict distinction",
+   "decision": "fixed",
+   "reason": "Fixed. Judicial removal of disagreement is limited to a valid judgment within jurisdiction for that case, and general versus particular fatwas are distinguished.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-095",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1 pp. 340–347, anatomy of argument",
+   "summary": "Module 12, lesson 12.1 pp. 340–347, anatomy of argument",
+   "decision": "fixed",
+   "reason": "Fixed. The anatomy framework is labelled a course-created analytical sequence, and the invented sale example is explicitly marked as invented throughout.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-096",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2 pp. 349–355, craftsman positions and proofs",
+   "summary": "Module 12, lesson 12.2 pp. 349–355, craftsman positions and proofs",
+   "decision": "fixed",
+   "reason": "Fixed. The craftsman workshop now separates modes of loss, internal school reports and uncertain narrations instead of merging all liability positions into one rule.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-097",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2 pp. 350–355, proofs, public benefit and cause",
+   "summary": "Module 12, lesson 12.2 pp. 350–355, proofs, public benefit and cause",
+   "decision": "fixed",
+   "reason": "Fixed. Majalla maxims and maqasid levels are labelled later conceptual comparisons, and Ibn Rushd's historical arguments are reported first without declaring public benefit decisive.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-098",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3 pp. 356–362, paper planning and source table",
+   "summary": "Module 12, lesson 12.3 pp. 356–362, paper planning and source table",
+   "decision": "fixed",
+   "reason": "Fixed. The paper planner now requires a provisional evidence table, permits “cause not yet established,” and separates source-stated arguments from later mapping.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-099",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4 pp. 363–369, cumulative retrieval",
+   "summary": "Module 12, lesson 12.4 pp. 363–369, cumulative retrieval",
+   "decision": "fixed",
+   "reason": "Fixed. The retrieval grid now uses corrected maxim order, qualified Maliki material, distinct sub-maxims and explicit limits rather than carrying earlier inaccuracies.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-001",
+   "severity": "medium",
+   "location": "Specification p. 20, formative assessment; 4.3–12.4 (practice vs lesson activities)",
+   "summary": "Specification p. 20, formative assessment; 4.3–12.4 (practice vs lesson activities)",
+   "decision": "fixed",
+   "reason": "Fixed. The specification now describes the same repeatable items honestly and distinguishes lesson exercises from module practice.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-002",
+   "severity": "medium",
+   "location": "Specification p. 19, key terms shakk and yaqin; 2.3 definitions",
+   "summary": "Specification p. 19, key terms shakk and yaqin; 2.3 definitions",
+   "decision": "fixed",
+   "reason": "Fixed. Shakk and yaqin glossary definitions now distinguish doubt, certainty and the operative legal default.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-003",
+   "severity": "medium",
+   "location": "4.3 pp. 123–124, Arabic reading instructions",
+   "summary": "4.3 pp. 123–124, Arabic reading instructions",
+   "decision": "fixed",
+   "reason": "Fixed. Arabic-reading instructions now distinguish nominal and verbal sentences and caution about edition differences.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-004",
+   "severity": "medium",
+   "location": "4.3 p. 123, explanation 1 (article 60), q1 and q6",
+   "summary": "4.3 p. 123, explanation 1 (article 60), q1 and q6",
+   "decision": "fixed",
+   "reason": "Fixed. Article 60 is now explained in its own terms rather than being forced into an overbroad silence rule.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-005",
+   "severity": "medium",
+   "location": "4.3 pp. 124–128, q2, worked example and q6 (article 87)",
+   "summary": "4.3 pp. 124–128, q2, worked example and q6 (article 87)",
+   "decision": "fixed",
+   "reason": "Fixed. Article 87 is separated from article 86 and no longer treated as automatic proof of liability in every custody arrangement.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-006",
+   "severity": "medium",
+   "location": "4.3 pp. 124–128, Read the source; q7 rubric/model, summary and cards",
+   "summary": "4.3 pp. 124–128, Read the source; q7 rubric/model, summary and cards",
+   "decision": "fixed",
+   "reason": "Fixed. The Majalla source block, rubric and cards now distinguish article wording, commentary and course explanation.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-007",
+   "severity": "low",
+   "location": "4.3 p. 128, summary “Six explained” and p. 123–124 headings",
+   "summary": "4.3 p. 128, summary “Six explained” and p. 123–124 headings",
+   "decision": "fixed",
+   "reason": "Fixed. The summary and headings were aligned so the count and list of explained maxims match.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-008",
+   "severity": "medium",
+   "location": "4.4 pp. 130–134, second position/table, c2 and q2/q6",
+   "summary": "4.4 pp. 130–134, second position/table, c2 and q2/q6",
+   "decision": "fixed",
+   "reason": "Fixed. The second position in 4.4 is explicitly a course grouping, not a forged historical school, and exercises reflect that taxonomy.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-009",
+   "severity": "medium",
+   "location": "5.1 pp. 139–143, effective cause/wisdom, q2, q6 and review cards",
+   "summary": "5.1 pp. 139–143, effective cause/wisdom, q2, q6 and review cards",
+   "decision": "fixed",
+   "reason": "Fixed. Effective cause and wisdom are distinguished, and the wine example no longer equates the subjective state with the operative cause.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-010",
+   "severity": "medium",
+   "location": "5.2 pp. 146–150, categories of benefit, c3 and q7",
+   "summary": "5.2 pp. 146–150, categories of benefit, c3 and q7",
+   "decision": "fixed",
+   "reason": "Fixed. Categories of benefit are now tied to al-Ghazali's attested/rejected/unattested scheme and strict exceptional conditions.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-011",
+   "severity": "medium",
+   "location": "5.3 p. 153, five necessities and proposed sixth; c2, q7, 12.4 recap",
+   "summary": "5.3 p. 153, five necessities and proposed sixth; c2, q7, 12.4 recap",
+   "decision": "fixed",
+   "reason": "Fixed. The five necessities and proposed sixth are stated with the inclusion debate and without treating every measure as automatically necessary.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-012",
+   "severity": "high",
+   "location": "5.3 p. 153, complement of a need; q7 model and 12.4 complement concept",
+   "summary": "5.3 p. 153, complement of a need; q7 model and 12.4 complement concept",
+   "decision": "fixed",
+   "reason": "Fixed. The complement concept now explains lesser perfecting rules and the prohibition on cancelling the higher level.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-013",
+   "severity": "medium",
+   "location": "5.4 pp. 159–160, weighing rule 1 and rules 4–5; c1, q6",
+   "summary": "5.4 pp. 159–160, weighing rule 1 and rules 4–5; c1, q6",
+   "decision": "fixed",
+   "reason": "Fixed. Weighing rules now include certainty, gravity and type of interest rather than simple numerical balancing.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-014",
+   "severity": "medium",
+   "location": "5.4 pp. 160–164, al-Qarafi's two rules, c2 and q7",
+   "summary": "5.4 pp. 160–164, al-Qarafi's two rules, c2 and q7",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Qarafi's ends/means rules are distinguished and attributed without collapsing them into one test.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-015",
+   "severity": "medium",
+   "location": "6.1 pp. 166–171, biography and introduction, c1 and q5",
+   "summary": "6.1 pp. 166–171, biography and introduction, c1 and q5",
+   "decision": "fixed",
+   "reason": "Fixed. The biography and five-part structure now avoid calling introductory propositions a separate book.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-016",
+   "severity": "medium",
+   "location": "6.2 pp. 173–178, aspect 2 and q6 model",
+   "summary": "6.2 pp. 173–178, aspect 2 and q6 model",
+   "decision": "fixed",
+   "reason": "Fixed. Aspect two is stated as the Lawgiver's intent in making the law understandable and known, not reduced to a slogan.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-017",
+   "severity": "medium",
+   "location": "6.2 pp. 173–178, aspect 3, c1/c2, q6",
+   "summary": "6.2 pp. 173–178, aspect 3, c1/c2, q6",
+   "decision": "fixed",
+   "reason": "Fixed. Aspect three now presents imposition according to capacity and distinguishes intended from incidental hardship.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-018",
+   "severity": "medium",
+   "location": "6.3 pp. 180–185, Worked example on preservation of life; q6 and 12.1 mutual checking",
+   "summary": "6.3 pp. 180–185, Worked example on preservation of life; q6 and 12.1 mutual checking",
+   "decision": "fixed",
+   "reason": "Fixed. The induction example now identifies independent proofs, qualifications and the non-independence of a maxim induced from the same evidence.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-019",
+   "severity": "medium",
+   "location": "6.4 pp. 187–192, “accord of intents,” q6, comparison table and review cards",
+   "summary": "6.4 pp. 187–192, “accord of intents,” q6, comparison table and review cards",
+   "decision": "fixed",
+   "reason": "Fixed. Original and subordinate purposes are distinguished, and exercises no longer require mind-reading every mixed motive.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-020",
+   "severity": "medium",
+   "location": "7.1 pp. 194–199, independent science rationale and q6 model",
+   "summary": "7.1 pp. 194–199, independent science rationale and q6 model",
+   "decision": "fixed",
+   "reason": "Fixed. Ibn 'Ashur's rationale is now paraphrased cautiously and separated from the course's own characterization of earlier usul.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-021",
+   "severity": "medium",
+   "location": "7.2 pp. 200–206, al-Raysuni publication date and c1/q cards",
+   "summary": "7.2 pp. 200–206, al-Raysuni publication date and c1/q cards",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Raysuni's 1991/1992 Arabic editions and the 2005 English translation are now distinguished.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-022",
+   "severity": "high",
+   "location": "7.2 p. 202, Auda systems approach point 1; q6/q7 and comparison",
+   "summary": "7.2 p. 202, Auda systems approach point 1; q6/q7 and comparison",
+   "decision": "fixed",
+   "reason": "Fixed. Auda's cognition/revelation distinction is now attributed explicitly rather than reduced to “knowledge and understanding,” and exercises test that distinction.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-023",
+   "severity": "medium",
+   "location": "7.2 pp. 202–206, Auda's widening and critics, c3",
+   "summary": "7.2 pp. 202–206, Auda's widening and critics, c3",
+   "decision": "fixed",
+   "reason": "Fixed. Auda's proposals, surveys and syntheses are separated, and bibliographic identification is no longer treated as full attribution.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-024",
+   "severity": "medium",
+   "location": "7.3 pp. 209–213, al-Tufi publication history",
+   "summary": "7.3 pp. 209–213, al-Tufi publication history",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Tufi publication history is qualified and the lesson no longer depends on a single unverified edition claim.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-025",
+   "severity": "high",
+   "location": "7.4 pp. 216–220, cases A/F, c2 and q1",
+   "summary": "7.4 pp. 216–220, cases A/F, c2 and q1",
+   "decision": "fixed",
+   "reason": "Fixed. Cases A and F no longer smuggle in unsupported facts; the checklist requires missing evidence to be identified.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-026",
+   "severity": "medium",
+   "location": "7.4 pp. 216–218, case B and E, worked example E, q1",
+   "summary": "7.4 pp. 216–218, case B and E, worked example E, q1",
+   "decision": "fixed",
+   "reason": "Fixed. Cases B and E now separate explicit textual evidence from inference and label the course analysis.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-027",
+   "severity": "medium",
+   "location": "8.1 pp. 222–227, six-cause table, cause 6 and USL301 mapping",
+   "summary": "8.1 pp. 222–227, six-cause table, cause 6 and USL301 mapping",
+   "decision": "fixed",
+   "reason": "Fixed. The six-cause table and USL301 mapping now include composite expression, inflection and figurative subtypes accurately.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-028",
+   "severity": "medium",
+   "location": "8.2 pp. 230–234, reason 9/10 and assessment feedback on report conflict",
+   "summary": "8.2 pp. 230–234, reason 9/10 and assessment feedback on report conflict",
+   "decision": "fixed",
+   "reason": "Fixed. Ibn Taymiyya's reasons 9 and 10 and feedback on conflict of reports were corrected and separated.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-029",
+   "severity": "medium",
+   "location": "8.3 pp. 236–242, explanations of Companion disagreement; c1, q6 and cards",
+   "summary": "8.3 pp. 236–242, explanations of Companion disagreement; c1, q6 and cards",
+   "decision": "fixed",
+   "reason": "Fixed. Companion disagreement explanations are attributed cautiously and not reduced to one geographic or methodological cause.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-030",
+   "severity": "high",
+   "location": "8.4 pp. 244–249, case 1 reciting al-Fatiha; grid, c2 and related key",
+   "summary": "8.4 pp. 244–249, case 1 reciting al-Fatiha; grid, c2 and related key",
+   "decision": "fixed",
+   "reason": "Fixed. The al-Fatiha case no longer treats a contested ritual requirement as a simple contradiction-proof example; grid and keys were revised.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-031",
+   "severity": "medium",
+   "location": "8.4 pp. 244–250, cases 3 and 10, grid and exercises",
+   "summary": "8.4 pp. 244–250, cases 3 and 10, grid and exercises",
+   "decision": "fixed",
+   "reason": "Fixed. Cases 3 and 10 were reclassified with their conditions and no longer forced into single simplistic causes.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-032",
+   "severity": "medium",
+   "location": "8.4 pp. 244–250, case 8 “Does a prohibition make a sale invalid?”; grid H",
+   "summary": "8.4 pp. 244–250, case 8 “Does a prohibition make a sale invalid?”; grid H",
+   "decision": "fixed",
+   "reason": "Fixed. The prohibition/invalidity sale case now distinguishes linguistic, legal-effect and conflict analyses.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-033",
+   "severity": "medium",
+   "location": "8.4 pp. 245–246, c1 category “General or qualified” and c2",
+   "summary": "8.4 pp. 245–246, c1 category “General or qualified” and c2",
+   "decision": "fixed",
+   "reason": "Fixed. “General or qualified” now has clear criteria and exercises accept primary and secondary classifications.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-034",
+   "severity": "medium",
+   "location": "9.1 pp. 252–257, the two rewards report, reasons, c2 and q6",
+   "summary": "9.1 pp. 252–257, the two rewards report, reasons, c2 and q6",
+   "decision": "fixed",
+   "reason": "Fixed. The two-rewards report is attributed, its use by both sides explained, and exercises no longer overstate what it proves.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-035",
+   "severity": "medium",
+   "location": "9.2 pp. 259–264, no condemnation and model applications",
+   "summary": "9.2 pp. 259–264, no condemnation and model applications",
+   "decision": "fixed",
+   "reason": "Fixed. No condemnation is applied only within admissible disagreement and with the classical qualifications stated.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-036",
+   "severity": "medium",
+   "location": "9.3 pp. 265–271, khuruj min al-khilaf and practice distinctions",
+   "summary": "9.3 pp. 265–271, khuruj min al-khilaf and practice distinctions",
+   "decision": "fixed",
+   "reason": "Fixed. Khuruj min al-khilaf, caution and talfiq are now distinct practice categories with conditions.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-037",
+   "severity": "medium",
+   "location": "9.4 pp. 274–278, invented Alpha/Beta/Gamma paragraph, analysis and c3",
+   "summary": "9.4 pp. 274–278, invented Alpha/Beta/Gamma paragraph, analysis and c3",
+   "decision": "fixed",
+   "reason": "Fixed. The Alpha/Beta/Gamma paragraph is explicitly invented and used only to diagnose unfair reporting moves.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-038",
+   "severity": "medium",
+   "location": "10.1 pp. 281–286, list of conditions, c2 and review cards",
+   "summary": "10.1 pp. 281–286, list of conditions, c2 and review cards",
+   "decision": "fixed",
+   "reason": "Fixed. Ijtihad conditions now separate intellectual ability, legal accountability and acceptability for fatwa.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-039",
+   "severity": "medium",
+   "location": "10.2 pp. 289–294, seven Hanafi ranks, comparison and q7",
+   "summary": "10.2 pp. 289–294, seven Hanafi ranks, comparison and q7",
+   "decision": "fixed",
+   "reason": "Fixed. The Hanafi seven-rank comparison now records contestation and avoids mechanical preference by rank alone.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-040",
+   "severity": "medium",
+   "location": "10.3 pp. 296–302, three positions on partial ijtihad, c1 and q6",
+   "summary": "10.3 pp. 296–302, three positions on partial ijtihad, c1 and q6",
+   "decision": "fixed",
+   "reason": "Fixed. Positions on partial ijtihad are separated and attributed rather than merged into one linear scale.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-041",
+   "severity": "medium",
+   "location": "10.3 p. 297, institutions table and q4/cards",
+   "summary": "10.3 p. 297, institutions table and q4/cards",
+   "decision": "fixed",
+   "reason": "Fixed. Institution descriptions are now qualified and no longer imply that every academy claims the same legal authority.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-042",
+   "severity": "medium",
+   "location": "10.4 pp. 306–310, classical debate on absence of a mujtahid, q7",
+   "summary": "10.4 pp. 306–310, classical debate on absence of a mujtahid, q7",
+   "decision": "fixed",
+   "reason": "Fixed. The classical absence-of-a-mujtahid debate is distinguished from Hallaq's modern historiographical debate.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-043",
+   "severity": "high",
+   "location": "11.1 p. 312, Mainstream position, reason 1 (new Quran-policy breach)",
+   "summary": "11.1 p. 312, Mainstream position, reason 1 (new Quran-policy breach)",
+   "decision": "fixed",
+   "reason": "Fixed. The authored text now cites 16:43 and 21:7 by reference only and says they share closely similar wording rather than identical wording; PDF Arabic is renderer expansion of structured references.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-044",
+   "severity": "medium",
+   "location": "11.1 pp. 312–317, Mainstream position, reason 1; q2 feedback",
+   "summary": "11.1 pp. 312–317, Mainstream position, reason 1; q2 feedback",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson now distinguishes the verses' immediate Qur'anic context from the later usul application and attributes that application to al-Ghazali and later jurists.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-045",
+   "severity": "medium",
+   "location": "11.1 pp. 313–317, four critics, Ibn Hazm section and c3",
+   "summary": "11.1 pp. 313–317, four critics, Ibn Hazm section and c3",
+   "decision": "fixed",
+   "reason": "Fixed. “More radical” and unsupported causal claims were removed; Ibn Hazm's text/opinion distinction and Zahiri framework are stated with the critics' practical objection.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-046",
+   "severity": "medium",
+   "location": "11.2 pp. 320–324, moving between schools and concession-seeking; c2 and q7",
+   "summary": "11.2 pp. 320–324, moving between schools and concession-seeking; c2 and q7",
+   "decision": "fixed",
+   "reason": "Fixed. Movement between schools now separates lay following, juristic tarjih, established rukhsa and disputed concession-hunting.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-047",
+   "severity": "medium",
+   "location": "11.3 pp. 327–331, “I do not know,” q7 model and review cards",
+   "summary": "11.3 pp. 327–331, “I do not know,” q7 model and review cards",
+   "decision": "fixed",
+   "reason": "Fixed. Unnamed Companion and famous-jurist anecdotes were removed; the excerpt now identifies Ahmad, Malik, al-Athram and al-Haytham ibn Jamil as transmitted in the manual.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-048",
+   "severity": "medium",
+   "location": "11.3 pp. 327–331, questioner's duties, q2 and q6; 11.4 pp. 333–337",
+   "summary": "11.3 pp. 327–331, questioner's duties, q2 and q6; 11.4 pp. 333–337",
+   "decision": "fixed",
+   "reason": "Fixed. Asking another mufti is now framed within disputed classical rules, not as unrestricted answer-shopping.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-049",
+   "severity": "medium",
+   "location": "11.4 pp. 333–339, al-Qarafi's roles of the Prophet and source block",
+   "summary": "11.4 pp. 333–339, al-Qarafi's roles of the Prophet and source block",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Qarafi's Prophetic capacities are no longer reduced to “a mufti's role”; conveyance, particular answer, judgement and rule are distinguished.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-050",
+   "severity": "medium",
+   "location": "11.4 p. 333, verdict and false evidence paragraph",
+   "summary": "11.4 p. 333, verdict and false evidence paragraph",
+   "decision": "fixed",
+   "reason": "Fixed. The false-evidence report is identified as the Umm Salama report in Bukhari and Muslim with numbering caveat, and enforceability is distinguished from religious entitlement.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-051",
+   "severity": "medium",
+   "location": "12.1 pp. 341–347, composed sale before possession, c2 and q6",
+   "summary": "12.1 pp. 341–347, composed sale before possession, c2 and q6",
+   "decision": "fixed",
+   "reason": "Fixed. The invented sale example now uses custom to define constructive possession rather than fill an unidentified contractual gap, and the analogy's limited-scope role is explicit.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-052",
+   "severity": "medium",
+   "location": "12.1 pp. 341–347, order of reasoning, q3/q7 model and cards",
+   "summary": "12.1 pp. 341–347, order of reasoning, q3/q7 model and cards",
+   "decision": "fixed",
+   "reason": "Fixed. The reasoning order is explicitly a course-created analytical sequence rather than a claim about a fixed order in Ibn Rushd.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-053",
+   "severity": "medium",
+   "location": "12.2 pp. 350–355, cause classification, c3, q7 and model",
+   "summary": "12.2 pp. 350–355, cause classification, c3, q7 and model",
+   "decision": "fixed",
+   "reason": "Fixed. Ibn Taymiyya's three explanations are no longer used to classify this dispute absent a supplied Prophetic report and evidence of how jurists handled it.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-054",
+   "severity": "medium",
+   "location": "12.3 pp. 357–362, outline and q6 planning model",
+   "summary": "12.3 pp. 357–362, outline and q6 planning model",
+   "decision": "fixed",
+   "reason": "Fixed. The planning model now makes “cause not yet established” valid, requires evidence first and removes unsupported assumptions about custom in 'ina.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-055",
+   "severity": "medium",
+   "location": "12.4 pp. 364–369, retrieval grid row 3 and row 5, q5 rubric",
+   "summary": "12.4 pp. 364–369, retrieval grid row 3 and row 5, q5 rubric",
+   "decision": "fixed",
+   "reason": "Fixed. The retrieval grid now lists actual sub-maxims and labels classifications/conditions separately; q5 and its rubric measure the corrected outcome.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-056",
+   "severity": "medium",
+   "location": "12.4 pp. 365–369, Part C five unseen disagreements, c3 and q7",
+   "summary": "12.4 pp. 365–369, Part C five unseen disagreements, c3 and q7",
+   "decision": "fixed",
+   "reason": "Fixed. Part C now includes composed inflection and literal/figurative cases and no longer presents abstract definitions as real unseen school disputes.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-057",
+   "severity": "low",
+   "location": "5.3 q6; 8.1 q6; 11.3 q6; 12.4 q6 and q7 (minimum word counts)",
+   "summary": "5.3 q6; 8.1 q6; 11.3 q6; 12.4 q6 and q7 (minimum word counts)",
+   "decision": "fixed",
+   "reason": "Fixed. The affected minimum word counts were lowered or aligned with the substantive model answers rather than padding them with filler.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  },
+  {
+   "id": "USL302-R2-058",
+   "severity": "medium",
+   "location": "Lessons 4.3–12.4, all choice blocks (source order)",
+   "summary": "Lessons 4.3–12.4, all choice blocks (source order)",
+   "decision": "fixed",
+   "reason": "Fixed. Every choice block in the English lessons was deterministically reordered; correct answers are no longer uniformly first in the exported source while correct/feedback associations remain attached to their options.",
+   "commit": "f92b06da0ed6a1221d9f4622f7d06490f3dede95"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-11",
+  "signed_off_by": "Devin (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Devin (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

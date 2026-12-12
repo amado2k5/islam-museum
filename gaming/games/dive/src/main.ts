@@ -17,6 +17,8 @@ import { Help } from "./ui/help";
 import { does, kickOf } from "./ui/keys";
 import { Plaques, type Strings } from "./ui/plaques";
 import { Sound } from "./ui/sound";
+import { mergeKicks, TouchInput } from "./ui/touch";
+import { TouchControls } from "./ui/touch-controls";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
 import { Media } from "./view/media";
 import { Governor, Screen } from "./view/govern";
@@ -312,6 +314,24 @@ async function start(): Promise<void> {
     hud.append(radar.element);
     graphics?.addShown("radar", t.gfx_radar!, true, (on) => (radar.visible = on));
   }
+  // the touch controls, on a phone at once and on another touch screen after its first touch. The radar keeps the
+  // corner above the stick rather than being hidden by it.
+  const touch = new TouchInput();
+  let touchControls: TouchControls | undefined;
+  const showTouchControls = (): void => {
+    if (!withHud || touchControls) return;
+    touchControls = new TouchControls(hud, touch, t);
+    hud.classList.add("with-touch");
+  };
+  if (matchMedia("(pointer: coarse)").matches) showTouchControls();
+  else {
+    const firstTouch = (e: PointerEvent): void => {
+      if (e.pointerType !== "touch") return;
+      showTouchControls();
+      removeEventListener("pointerdown", firstTouch, true);
+    };
+    addEventListener("pointerdown", firstTouch, { capture: true, passive: true });
+  }
   // the animals: they are told where the rock is, and which rocks are homes (?life=off leaves the sea empty of them)
   await progress.step("load_life");
   const life = query.get("life") === "off" ? undefined : await Life.create({
@@ -384,16 +404,30 @@ async function start(): Promise<void> {
     else if (e.code === "Escape" && help.open) help.close();
   });
   addEventListener("keyup", (e: KeyboardEvent) => keys.delete(e.code));
-  // (a key held when the window loses the keyboard is never seen to rise)
-  addEventListener("blur", () => keys.clear());
-  let drag: { x: number; y: number } | null = null;
-  canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY }; canvas.setPointerCapture(e.pointerId); });
-  canvas.addEventListener("pointerup", () => (drag = null));
+  // (input held when the window loses the keyboard, or a touch is never seen to end, is never seen to rise)
+  let drag: { id: number; x: number; y: number } | null = null;
+  addEventListener("blur", () => {
+    keys.clear();
+    touch.reset();
+    drag = null;
+  });
+  canvas.addEventListener("pointerdown", (e) => {
+    if (drag || (e.pointerType === "mouse" && e.button !== 0)) return;
+    e.preventDefault();
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    canvas.setPointerCapture(e.pointerId);
+  });
+  const endDrag = (e: PointerEvent): void => {
+    if (drag?.id === e.pointerId) drag = null;
+  };
+  canvas.addEventListener("pointerup", endDrag);
+  canvas.addEventListener("pointercancel", endDrag);
+  canvas.addEventListener("lostpointercapture", endDrag);
   canvas.addEventListener("pointermove", (e) => {
-    if (!drag) return;
+    if (!drag || e.pointerId !== drag.id) return;
     pose.yaw += (e.clientX - drag.x) * 0.004;
     pose.pitch = Math.max(-1.5, Math.min(1.5, pose.pitch - (e.clientY - drag.y) * 0.004));
-    drag = { x: e.clientX, y: e.clientY };
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
   });
   addEventListener("resize", () => stage.resize());
   // The diver is a body in the water (ui/diver.ts): it gathers speed and glides, and the seabed, the rock of the
@@ -414,8 +448,8 @@ async function start(): Promise<void> {
     reef.solids(pose.x, pose.y, pose.z, reach, close);
     diver.step(pose, kick, dt, waters);
   };
-  // (which key does what is one table, ui/keys.ts: the card of controls is written from the same one)
-  const step = (dt: number) => move(kickOf(keys), dt);
+  // (which key does what is one table, ui/keys.ts: the card of controls is written from the same one; touch joins it here)
+  const step = (dt: number) => move(mergeKicks(kickOf(keys), touch.kick()), dt);
   // ---- the levers that move while the diver swims, and the governor that moves them when the level is left to
   // the page (view/govern.ts). A lever the visitor set by hand stays where they set it.
   let governor = drawn.governed ? new Governor(drawn.target, drawn.free) : undefined;

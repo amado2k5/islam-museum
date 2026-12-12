@@ -79,7 +79,7 @@ export class Help {
     });
     actions.append(museum, close);
     card.append(title, this.keys);
-    // a screen that is touched: say what a finger can do there, and what it cannot yet
+    // a screen that is touched: say how a finger looks around and swims there
     if (matchMedia("(any-pointer: coarse)").matches) card.append(el("p", "help-touch", t.help_touch));
     const time = el("span", "help-time");
     time.setAttribute("aria-hidden", "true");

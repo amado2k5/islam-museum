@@ -588,6 +588,132 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "FIQ202",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/FIQ202/review-log.json",
+   "review_file": "reviews/FIQ202/chatgpt-review-2026-12-11.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 20,
+     "medium": 118,
+     "low": 17
+    },
+    "total": 155,
+    "by_decision": {
+     "fixed": 155,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "USL302",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/USL302/review-log.json",
+   "review_file": "reviews/USL302/chatgpt-review-2026-12-11.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 39,
+     "medium": 113,
+     "low": 5
+    },
+    "total": 157,
+    "by_decision": {
+     "fixed": 156,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SCI301",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/SCI301/review-log.json",
+   "review_file": "reviews/SCI301/chatgpt-review-2026-12-11.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 33,
+     "medium": 128,
+     "low": 9
+    },
+    "total": 170,
+    "by_decision": {
+     "fixed": 170,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "SOC301",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/SOC301/review-log.json",
+   "review_file": "reviews/SOC301/chatgpt-review-2026-12-11.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 30,
+     "medium": 115,
+     "low": 16
+    },
+    "total": 161,
+    "by_decision": {
+     "fixed": 161,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "RES401",
+   "released": "2026-12-11",
+   "release_status": "released",
+   "log": "reviews/RES401/review-log.json",
+   "review_file": "reviews/RES401/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 38,
+     "medium": 98,
+     "low": 4
+    },
+    "total": 140,
+    "by_decision": {
+     "fixed": 140,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "ARB401",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/ARB401/review-log.json",
+   "review_file": "reviews/ARB401/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 54,
+     "medium": 95,
+     "low": 6
+    },
+    "total": 155,
+    "by_decision": {
+     "fixed": 155,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }

@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 12 written · requires HAD201
+core · 80 hours · 48 lessons, 16 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -341,7 +341,7 @@ core · 80 hours · 48 lessons, 48 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
-This course studies what the scientists of Islamic civilization did, by doing some of it again. It follows the main fields from the eighth to the fifteenth century: reckoning, algebra, geometry and trigonometry, the measurement of the Earth, astronomy, optics, medicine and engineering. In each you start from a documented text in translation, with its key terms in Arabic: a problem of al-Khwarizmi solved in words, al-Biruni's account of measuring the Earth from a mountain, Ibn al-Haytham's experiment with lamps and an aperture, a machine of al-Jazari. You work the method as its author did, restate it in modern notation, and keep the two apart. In the laboratories you run deterministic simulations, in which the same inputs always give the same outputs, validate them against the figures in the source, and test how sensitive each result is to its measurements. The second thread is judgment: you learn to grade claims of priority, of influence and of decline against their evidence, and to rewrite an overstated claim so that it says what the sources support. The course ends with a validated simulation and a lab report. The optional bridge unit BRG006 refreshes the school mathematics the laboratories use.
+This course studies what the scientists of Islamic civilization did, by doing some of it again. It follows the main fields from the eighth to the fifteenth century: reckoning, algebra, geometry and trigonometry, the measurement of the Earth, astronomy, optics, medicine and engineering. In each you start from a documented text in translation, with its key terms in Arabic: a problem of al-Khwarizmi solved in words, al-Biruni's account of measuring the Earth from a mountain, Ibn al-Haytham's experiment with lamps and an aperture, a machine of al-Jazari. You work the method as its author did, restate it in modern notation, and keep the two apart. In the laboratories you run deterministic simulations, in which the same inputs always give the same outputs, validate them against the figures in the source, and test how sensitive each result is to its measurements. The second thread is judgment: you learn to grade claims of priority, of influence and of decline against their evidence, and to rewrite an overstated claim so that it says what the sources support. The course ends with a checked simulation and a lab report. Module 1 includes a scored mathematics readiness diagnostic with solutions and links to BRG006; learners who already command fractions, square roots, similar triangles, circle geometry, basic trigonometry, inverse trigonometric functions, radians and sensitivity analysis may bypass the bridge after passing it.
 
 #### SOC301: Muslim societies, sociology and diaspora studies
 
@@ -349,7 +349,7 @@ core · 80 hours · 48 lessons, 48 written · requires HIS202, SKL101
 
 *Ibn Khaldun, the tools of sociology, and the craft of reading censuses and surveys about Muslim communities, with description kept apart from prescription.*
 
-This course studies Muslims as societies: how many, where, in what kinds of family, institution and community, and how these are changing. It does not say what Muslims ought to do; the normative disciplines of this programme do that, and the first skill taught here is to tell the two kinds of statement apart. You begin with Ibn Khaldun, reading in Arabic his account of why reports go wrong and his science of human society, and weighing how modern scholars use him. You then acquire a working toolkit: the main ideas of the sociology and anthropology of religion with their critics, and the craft of reading numbers, from a census table to a cross-national survey and a population projection, always traced to a named public source. The second half applies the toolkit to institutions, social change, migration and the Muslim communities of Europe, the Americas and the older minorities of Asia and Africa. The course ends with a comparative study of two communities made entirely from public sources, with every figure documented and no research on living persons.
+This course studies Muslims as societies: how many, where, in what kinds of family, institution and community, and how these are changing. It does not say what Muslims ought to do; the programme's fiqh, creed and ethics courses report attributed normative positions and their evidence, and the first skill taught here is to tell description from such attributed prescription. You begin with Ibn Khaldun, reading in Arabic his account of why reports go wrong and his science of human society, and weighing how modern scholars use him. You then acquire a working toolkit: the main ideas of the sociology and anthropology of religion with their critics, and the craft of reading numbers, from a census table to a cross-national survey and a population projection, always traced to a named public source. The second half applies the toolkit to institutions, social change, migration and the Muslim communities of Europe, the Americas and the older minorities of Asia and Africa. The course ends with a comparative study of two communities made entirely from public sources, with every figure documented and no research on living persons.
 
 #### USL302: Usul al-fiqh II: legal maxims, maqasid and disagreement
 
@@ -357,7 +357,7 @@ core · 80 hours · 48 lessons, 48 written · requires USL301
 
 *The five great maxims, al-Shatibi's purposes of the law, why jurists differ, and what ijtihad, taqlid and fatwa are, each studied with its limits.*
 
-USL301 studied the proofs one at a time. This course studies how jurists think across cases. It has four parts. The first is the legal maxims: starting from rulings you already know, you see how jurists gathered them under short general statements, and you study the five great maxims one by one with their sources, their sub-maxims and their exceptions, reading al-Suyuti, Ibn Nujaym and the opening articles of the Majalla in Arabic. The second is the purposes of the law: how the idea grew out of the theory of the effective cause in al-Juwayni and al-Ghazali, what al-Shatibi built in the Muwafaqat, read in Arabic in selections, and how modern writers have used and disputed it. The third is disagreement: its causes as Ibn Rushd, Ibn Taymiyya and Shah Wali Allah list them, mapped onto the chapters of USL301, and the ethics the jurists developed for living with it. The fourth is the jurist: ijtihad and its ranks, taqlid and its critics, the fatwa and the conduct of the mufti. Each tool is studied together with its limits, and every position is attributed. You write a comparative paper. You issue no ruling.
+USL301 studied the proofs one at a time. This course studies how jurists think across cases. It has four parts. The first is the legal maxims: starting from rulings you already know, you see how jurists gathered them under short general statements, and you study the five great maxims one by one with their sources, their sub-maxims and their exceptions, reading al-Suyuti, Ibn Nujaym and the opening articles of the Majalla in Arabic. The second is the purposes of the law: how the idea grew out of the theory of the effective cause in al-Juwayni and al-Ghazali, what al-Shatibi built in the Muwafaqat, read in Arabic in selections, and how modern writers have used and disputed it. The third is disagreement: its causes as Ibn Rushd, Ibn Taymiyya and Shah Wali Allah list them, mapped onto the chapters of USL301, and the ethics the jurists developed for living with it. The fourth is the jurist: ijtihad and its ranks, taqlid and its critics, the fatwa and the conduct of the mufti. Each tool is studied together with its limits, and every position is attributed. You write a comparative paper. You issue no ruling. The stated 80 hours include lesson work, practice and assessment estimates.
 
 ## Year 4
 
@@ -401,7 +401,7 @@ core · 80 hours · 48 lessons, 48 written · requires HIS301, SKL101
 
 *How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.*
 
-This course teaches you to work as a historian works. It starts with a case and not a definition: the founding of Baghdad as three writers tell it, and the question of what you can responsibly say happened. From there you sort the kinds of evidence a historian of Muslim societies meets (narrative, documentary, material) and learn what each can and cannot establish. You read the Arabic historians on their own craft: al-Tabari on transmitting reports, the biographical dictionaries as stores of data, Ibn Khaldun on why historians err and al-Sakhawi in defence of the discipline. You then learn source criticism step by step, read documents, find and assess editions with the standard bibliographic tools, and turn reading notes into evidence tables. The last third of the course is design: how to frame a question that sources can answer, how to argue without overclaiming, and how to write a protocol that records every decision, so that another reader can repeat your search and check your conclusions. You finish by writing a research protocol and auditing your own source list.
+This course teaches you to work as a historian works. It starts with a case and not a definition: the founding of Baghdad as three writers tell it, and the question of what you can responsibly say happened. From there you sort the kinds of evidence a historian of Muslim societies meets (narrative, documentary, material) and learn what each can and cannot establish. You read the Arabic historians on their own craft: al-Tabari on transmitting reports, the biographical dictionaries as stores of data, Ibn Khaldun on why historians err and al-Sakhawi in defence of the discipline. You then learn source criticism step by step, read documents, find and assess editions with the standard bibliographic tools, and turn reading notes into evidence tables. Several named bibliographic tools are commercial or library-based; where a learner cannot reach one, the protocol may use a freely reachable catalogue, manuscript record or edition, provided the substitution and access route are documented and checked rather than treated as the same source. The last third of the course is design: how to frame a question that sources can answer, how to argue without overclaiming, and how to write a protocol that records every decision, so that another reader can repeat your search and check your conclusions. You finish by writing a research protocol and auditing your own source list.
 
 #### THE401: Philosophy, kalam and epistemology
 
@@ -441,7 +441,7 @@ People bring their hardest questions to anyone who has studied: about a parent o
 
 #### HER401: Manuscripts, codicology and digital preservation
 
-core · 80 hours · 48 lessons, 0 written · requires ARB302, RES401
+core · 80 hours · 48 lessons, 8 written · requires ARB302, RES401
 
 *Reading a digitised Arabic manuscript as an object and as a text: describing it, transcribing it with every doubt marked, and checking what its images and metadata may be used for.*
 
@@ -499,7 +499,7 @@ The core fiqh courses met a first primer from each school. This course goes deep
 
 #### HSP410: Collection methods: how the hadith compilers worked
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 36 written · requires HAD202, HAD401
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 48 written · requires HAD202, HAD401
 
 *The method of each great compiler, read from his own preface, letter or chapter headings and from the scholars who studied him.*
 
@@ -611,7 +611,7 @@ This course studies the institutions through which Muslim societies organised pr
 
 #### DSP510: Corpus and graph methods: counting texts and mapping transmission
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 0 written · requires RES401, RES402
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 4 written · requires RES401, RES402
 
 *Learn to prepare Arabic texts as data, to count, compare and trace them, to model scholars and chains of transmission as graphs, and to validate every result against close reading, publishing your data and method.*
 

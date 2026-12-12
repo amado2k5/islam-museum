@@ -1,0 +1,1642 @@
+{
+ "course": "SCI301",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 358,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T06:30:00Z",
+  "chat_ended": "2026-12-11T07:45:00Z",
+  "model": null,
+  "note": "Two rounds in one ChatGPT chat. Round 1 produced 99 findings across the specification and modules, with deeper coverage of the early modules; round 2 produced 71 further findings targeted at lessons 5.1-12.4. ChatGPT stated that it extracted the whole PDF but did not independently collate every primary edition, inspect every rendered page or run the live laboratories. Times are approximate because the interface does not expose machine-readable timestamps; model not shown in the interface.",
+  "review_file": "reviews/SCI301/chatgpt-review-2026-12-11.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SCI301/chatgpt-review-2026-12-11-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 33,
+   "medium": 128,
+   "low": 9
+  },
+  "total": 170,
+  "by_decision": {
+   "fixed": 170,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "partial_fixes": [
+  "SCI301-001",
+  "SCI301-002",
+  "SCI301-006",
+  "SCI301-021",
+  "SCI301-024",
+  "SCI301-054",
+  "SCI301-072",
+  "SCI301-074",
+  "SCI301-080",
+  "SCI301-085",
+  "SCI301-088",
+  "SCI301-R2-053"
+ ],
+ "data_side_issues": [],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale. Lesson content, worked examples, exercises, answer keys, model answers or review cards changed in all 48 lessons; all translations therefore need structural review and updating, not only wording updates."
+ },
+ "issues": [
+  {
+   "id": "SCI301-001",
+   "severity": "high",
+   "location": "Spec pp. 3–23",
+   "summary": "Source access and fidelity",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The specification now distinguishes careful paraphrase from licensed translation, marks access limits, narrows tasks to what is supplied and does not pretend that every reader can independently inspect purchase-only editions; it does not invent open excerpts that are unavailable.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-002",
+   "severity": "high",
+   "location": "Spec pp. 16–19; all modules",
+   "summary": "Citation traceability",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. Broad work/chapter citations were narrowed where verified and verification-limited claims are labelled, but no edition, page, folio or quotation was invented where collation was not possible.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-003",
+   "severity": "medium",
+   "location": "Spec pp. 21–22; all modules",
+   "summary": "Classification of sources",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-004",
+   "severity": "high",
+   "location": "Spec pp. 21–22; 12.1–12.3",
+   "summary": "Assessment validity",
+   "decision": "fixed",
+   "reason": "Fixed. Validation, implementation checking, derived verification cases and negative-domain rejection are now separate categories, so invented cases are not misrepresented as agreement with source observations.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-005",
+   "severity": "medium",
+   "location": "Spec pp. 3–4, 21–23",
+   "summary": "Mathematical preparation",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-006",
+   "severity": "medium",
+   "location": "Spec pp. 4–16, 21–22",
+   "summary": "Self-paced accessibility",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The English text now corrects, narrows or honestly labels the point, while exact source collation or implementation evidence that could not be verified was not invented.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-007",
+   "severity": "medium",
+   "location": "1.1 pp. 25–27; 3.1",
+   "summary": "Dirham terminology",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-008",
+   "severity": "medium",
+   "location": "1.1 p. 25; 3.2 pp. 88–90",
+   "summary": "Scope of six types",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-009",
+   "severity": "medium",
+   "location": "1.2 pp. 32–36",
+   "summary": "Historical anachronism in anti-anachronism lesson",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-010",
+   "severity": "high",
+   "location": "1.2 pp. 35–36",
+   "summary": "Wrong generalization in model answer q7",
+   "decision": "fixed",
+   "reason": "Fixed. The model answer no longer generalizes beyond the evidence and now separates the documented case from broader historical claims.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-011",
+   "severity": "medium",
+   "location": "1.2 p. 33",
+   "summary": "Unsupported geodetic accuracy",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-012",
+   "severity": "medium",
+   "location": "1.3 pp. 39–44; 7.1",
+   "summary": "Geographical ambiguity",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-013",
+   "severity": "medium",
+   "location": "1.3 pp. 39–43",
+   "summary": "Unsubstantiated demographic claim",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-014",
+   "severity": "medium",
+   "location": "1.3 pp. 39–42; 7.3; 8.4; 9.3",
+   "summary": "Faith and school labels",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-015",
+   "severity": "high",
+   "location": "1.4 pp. 46–51; 11.1",
+   "summary": "Evidence category error",
+   "decision": "fixed",
+   "reason": "Fixed. The evidence grading now distinguishes the existence of a late report from the truth of the event it reports.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-016",
+   "severity": "medium",
+   "location": "1.4 pp. 46–48; 11.2",
+   "summary": "Evidence grading rules",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-017",
+   "severity": "medium",
+   "location": "1.4 pp. 46–50; 3.1; 11.1",
+   "summary": "Algebra priority overreach",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-018",
+   "severity": "medium",
+   "location": "1.4 pp. 47–50; 8.1",
+   "summary": "Optical priority inference",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-019",
+   "severity": "low",
+   "location": "1.4 pp. 47–51; 11.1 pp. 304–309",
+   "summary": "Inconsistent interval",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-020",
+   "severity": "medium",
+   "location": "2.1 pp. 53–57; 2.3",
+   "summary": "Universal notation claim",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-021",
+   "severity": "medium",
+   "location": "2.1 pp. 53–55",
+   "summary": "Reconstruction not supplied",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The English text now corrects, narrows or honestly labels the point, while exact source collation or implementation evidence that could not be verified was not invented.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-022",
+   "severity": "high",
+   "location": "2.2 pp. 60–62",
+   "summary": "Wrong organization of al-Uqlidisi's treatise",
+   "decision": "fixed",
+   "reason": "Fixed. The treatise is now described in the four-part structure reported by Saidan, and the composition date is not conflated with the surviving copy.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-023",
+   "severity": "high",
+   "location": "2.2 pp. 61–65",
+   "summary": "Historical procedure substituted",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson now follows the historical procedure rather than replacing it with a modern shortcut presented as the author's method.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-024",
+   "severity": "medium",
+   "location": "2.2 pp. 60–65",
+   "summary": "Manuscript mark and dating",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The English text now corrects, narrows or honestly labels the point, while exact source collation or implementation evidence that could not be verified was not invented.",
+   "commit": "aa2ee25920ff60758dabf9669d17e6d162ad88c4"
+  },
+  {
+   "id": "SCI301-025",
+   "severity": "medium",
+   "location": "2.2 pp. 62–65",
+   "summary": "Priority beyond evidence",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-026",
+   "severity": "medium",
+   "location": "2.3 pp. 67–72",
+   "summary": "Dimensional confusion",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-027",
+   "severity": "medium",
+   "location": "2.3 pp. 68–69",
+   "summary": "Precision vs accuracy",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-028",
+   "severity": "low",
+   "location": "2.4 p. 73",
+   "summary": "Wrong elapsed time",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-029",
+   "severity": "medium",
+   "location": "2.4 pp. 74–78",
+   "summary": "Precision of pi representation",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-030",
+   "severity": "low",
+   "location": "2.4 pp. 75–79",
+   "summary": "Off-by-one count",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-031",
+   "severity": "medium",
+   "location": "2.4 pp. 74–78",
+   "summary": "Unqualified superlative",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-032",
+   "severity": "medium",
+   "location": "3.1 p. 82; 3.2 pp. 89–93",
+   "summary": "Incorrect unconditional normalization",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-033",
+   "severity": "medium",
+   "location": "3.1 p. 82",
+   "summary": "Malformed balancing exercise",
+   "decision": "fixed",
+   "reason": "Fixed. The objective, exercise, model answer or grading vocabulary now measures the intended historical reasoning without leakage, contradiction or an invalid category.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-034",
+   "severity": "medium",
+   "location": "3.3 pp. 95–100; 4.1",
+   "summary": "Unqualified first proof",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-035",
+   "severity": "medium",
+   "location": "3.4 pp. 103–105",
+   "summary": "Geometry condition missing",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-036",
+   "severity": "medium",
+   "location": "3.4 pp. 103–107",
+   "summary": "Higher degree chronology",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-037",
+   "severity": "medium",
+   "location": "4.1 pp. 108–114",
+   "summary": "Inconsistent elapsed chronology",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-038",
+   "severity": "medium",
+   "location": "4.1 p. 110",
+   "summary": "Dating of al-Samaw'al",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-039",
+   "severity": "medium",
+   "location": "4.1 p. 110",
+   "summary": "Incomplete attributed example",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-040",
+   "severity": "high",
+   "location": "4.2 pp. 115–120; 4.3; spec p. 17",
+   "summary": "Contradictory death dates",
+   "decision": "fixed",
+   "reason": "Fixed. Narrative and bibliographic references now use the same cautious death-date convention, noting older scholarship where relevant.",
+   "commit": "39ea9110a0d24c431cb93b53f48eb8b46901ac74"
+  },
+  {
+   "id": "SCI301-041",
+   "severity": "medium",
+   "location": "4.2 pp. 116–119",
+   "summary": "Cubic classification ambiguity",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-042",
+   "severity": "medium",
+   "location": "4.2 pp. 117–120; 4.3 pp. 122–127",
+   "summary": "Unspecified trivial intersection",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-043",
+   "severity": "medium",
+   "location": "4.3 pp. 122–126",
+   "summary": "Visual accessibility and precision",
+   "decision": "fixed",
+   "reason": "Fixed. The text now supplies inspectable/manual alternatives or states the implementation-access limitation rather than assuming inaccessible interactive behaviour.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-044",
+   "severity": "low",
+   "location": "4.3 pp. 122–126",
+   "summary": "Answer leakage and simulated observation",
+   "decision": "fixed",
+   "reason": "Fixed. The objective, exercise, model answer or grading vocabulary now measures the intended historical reasoning without leakage, contradiction or an invalid category.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-045",
+   "severity": "medium",
+   "location": "4.4 pp. 129–133",
+   "summary": "Misleading non-Euclidean consistency attribution",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-046",
+   "severity": "medium",
+   "location": "4.4 pp. 130–133",
+   "summary": "Transmission overstatement",
+   "decision": "fixed",
+   "reason": "Fixed. The passage now names the evidence, witness or transmission chain more precisely, distinguishes verified text from inference, and avoids unsupported bibliographic detail.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-047",
+   "severity": "medium",
+   "location": "5.1 pp. 135–141",
+   "summary": "Historical sine table example",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-048",
+   "severity": "medium",
+   "location": "5.2 pp. 142–148",
+   "summary": "Worldwide trigonometry first",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-049",
+   "severity": "high",
+   "location": "5.2 pp. 143–148; 7.2",
+   "summary": "Sunni legal attribution incomplete",
+   "decision": "fixed",
+   "reason": "Fixed. The asr shadow rule now gives the majority one-length position, the two-length position attributed to Abu Hanifa, and intra-Hanafi variation through Abu Yusuf and Muhammad al-Shaybani without issuing a ruling.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-050",
+   "severity": "medium",
+   "location": "5.3 pp. 149–155",
+   "summary": "Ambiguous flat approximation",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-051",
+   "severity": "high",
+   "location": "5.4 pp. 156–162",
+   "summary": "Missing actual historical laboratory data",
+   "decision": "fixed",
+   "reason": "Fixed. The laboratory now supplies the historical Ghazna/Mecca inputs and output, including the printed/reconstructed longitude discrepancy, instead of relying only on invented practice values.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-052",
+   "severity": "high",
+   "location": "5.4 pp. 156–160",
+   "summary": "Bearing quadrant and sign convention",
+   "decision": "fixed",
+   "reason": "Fixed. The bearing calculation now uses a two-argument arctangent, explicit sign and quadrant conventions, and a stated conversion from mathematical angle to compass bearing.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-053",
+   "severity": "medium",
+   "location": "5.4 pp. 157–162",
+   "summary": "Predetermined outcome and partner dependence",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "21cf6e74e935c23005e9ddfbcf89297ab27e5ca7"
+  },
+  {
+   "id": "SCI301-054",
+   "severity": "medium",
+   "location": "6.1 pp. 163–169",
+   "summary": "Unspecified units provenance",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The English text now corrects, narrows or honestly labels the point, while exact source collation or implementation evidence that could not be verified was not invented.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-055",
+   "severity": "high",
+   "location": "6.2 pp. 170–176; 6.3–6.4",
+   "summary": "Historical radius withheld",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Biruni's stated radius and the modern recomputation are now reported separately rather than withholding or replacing the historical output.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-056",
+   "severity": "high",
+   "location": "6.2 pp. 170–176",
+   "summary": "Instrument and height method attribution",
+   "decision": "fixed",
+   "reason": "Fixed. The instrument, mountain-height method and resulting calculation are now attributed with appropriate caution rather than treated as a single unqualified instrumental measurement.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-057",
+   "severity": "medium",
+   "location": "6.2 pp. 173–176; 6.4",
+   "summary": "Uncertainty of radius in km",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-058",
+   "severity": "high",
+   "location": "6.3 pp. 177–183",
+   "summary": "Historical vs modern arithmetic",
+   "decision": "fixed",
+   "reason": "Fixed. Historical table-rounded arithmetic and modern recomputation are now separated, including the small-denominator sensitivity that explains the different radius values.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-059",
+   "severity": "high",
+   "location": "6.4 pp. 184–190; 12.1",
+   "summary": "False validation statement",
+   "decision": "fixed",
+   "reason": "Fixed. The simulation is now described as checked against independent modern computation; agreement with al-Biruni's inputs is not falsely called validation of his historical observation.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-060",
+   "severity": "medium",
+   "location": "6.4 pp. 184–190",
+   "summary": "Refraction model not reproducible",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "c174f2b6106bed0afc017387b5960e81dfddc741"
+  },
+  {
+   "id": "SCI301-061",
+   "severity": "medium",
+   "location": "7.1 pp. 191–197",
+   "summary": "Zij catalogue exercise incomplete",
+   "decision": "fixed",
+   "reason": "Fixed. The objective, exercise, model answer or grading vocabulary now measures the intended historical reasoning without leakage, contradiction or an invalid category.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-062",
+   "severity": "high",
+   "location": "7.2 pp. 198–204",
+   "summary": "Astrolabe worked example underdetermined",
+   "decision": "fixed",
+   "reason": "Fixed. The astrolabe example now supplies latitude, declination/date, branch and a reproducible geometric check rather than deriving time from altitude alone.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-063",
+   "severity": "medium",
+   "location": "7.2 pp. 200–204",
+   "summary": "Prayer-time attribution",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-064",
+   "severity": "medium",
+   "location": "7.3 pp. 205–211; 7.4",
+   "summary": "Tusi couple angular speeds",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-065",
+   "severity": "medium",
+   "location": "7.4 pp. 212–218",
+   "summary": "Copernicus inference made mandatory",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-066",
+   "severity": "medium",
+   "location": "8.1 pp. 219–225",
+   "summary": "Overbroad priority statement",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-067",
+   "severity": "high",
+   "location": "8.2 pp. 226–232",
+   "summary": "Overstated observation",
+   "decision": "fixed",
+   "reason": "Fixed. The Samarqand catalogue is no longer described as wholly new observation: the southern-star exceptions and inherited material are explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-068",
+   "severity": "medium",
+   "location": "8.3 pp. 233–239",
+   "summary": "Incomplete finite-source model",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-069",
+   "severity": "medium",
+   "location": "8.4 pp. 240–246",
+   "summary": "Latin transmission citation precision",
+   "decision": "fixed",
+   "reason": "Fixed. The passage now names the evidence, witness or transmission chain more precisely, distinguishes verified text from inference, and avoids unsupported bibliographic detail.",
+   "commit": "5c5067a391e818c6a483a309e64b3f675ebce36a"
+  },
+  {
+   "id": "SCI301-070",
+   "severity": "high",
+   "location": "9.1 pp. 247–253",
+   "summary": "Hospital foundation vs actual practice",
+   "decision": "fixed",
+   "reason": "Fixed. Endowment-deed rules, narrative reports and actual institutional practice are now separated, and foundation details are not treated as uniform evidence of later operation.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-071",
+   "severity": "medium",
+   "location": "9.1 pp. 248–253",
+   "summary": "Waqf legal statement in museum voice",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-072",
+   "severity": "medium",
+   "location": "9.2 pp. 254–260",
+   "summary": "Historical clinical signs not individually anchored",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The English text now corrects, narrows or honestly labels the point, while exact source collation or implementation evidence that could not be verified was not invented.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-073",
+   "severity": "medium",
+   "location": "9.2 pp. 256–260",
+   "summary": "Meat-site anecdote",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "9b72b30afd4f8663f51426ff04d3b4e32beca408"
+  },
+  {
+   "id": "SCI301-074",
+   "severity": "high",
+   "location": "9.3 pp. 261–267; 12.4",
+   "summary": "Weak primary evidence for seven conditions",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The Canon drug-testing conditions are now separated from modern control, randomization and blinding; because an exact collated translation was not available, the lesson labels the evidential limit rather than inventing one.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-075",
+   "severity": "medium",
+   "location": "9.3 pp. 263–267; 12.4",
+   "summary": "Clinical trial definition too narrow",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-076",
+   "severity": "medium",
+   "location": "9.4 pp. 268–274",
+   "summary": "Rediscovery chronology",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-077",
+   "severity": "medium",
+   "location": "9.4 pp. 269–274",
+   "summary": "Alpago transmission specificity",
+   "decision": "fixed",
+   "reason": "Fixed. The passage now names the evidence, witness or transmission chain more precisely, distinguishes verified text from inference, and avoids unsupported bibliographic detail.",
+   "commit": "c174f2b6106bed0afc017387b5960e81dfddc741"
+  },
+  {
+   "id": "SCI301-078",
+   "severity": "medium",
+   "location": "10.1 pp. 275–281",
+   "summary": "Exact device count unsupported",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-079",
+   "severity": "medium",
+   "location": "10.1 pp. 276–281",
+   "summary": "Siphon/float idealization",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-080",
+   "severity": "medium",
+   "location": "10.1 pp. 275–281",
+   "summary": "Unidentified historical device",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The English text now corrects, narrows or honestly labels the point, while exact source collation or implementation evidence that could not be verified was not invented.",
+   "commit": "97eb210de343b5843129628424da0b91bb64b8c2"
+  },
+  {
+   "id": "SCI301-081",
+   "severity": "high",
+   "location": "10.2 pp. 282–288",
+   "summary": "Clock reconstruction lacks a source-specific design",
+   "decision": "fixed",
+   "reason": "Fixed. The reconstruction exercise now identifies Category I, Chapter 1 and gives source-specific pages and mechanism distinctions instead of using a generic clock.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-082",
+   "severity": "medium",
+   "location": "10.2 pp. 283–288",
+   "summary": "Crank claim imprecision",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-083",
+   "severity": "medium",
+   "location": "10.3 pp. 289–295",
+   "summary": "Specific weight terminology",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-084",
+   "severity": "medium",
+   "location": "10.3 p. 290; 12.4; earlier modules",
+   "summary": "Conflicting death date for al-Biruni",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-085",
+   "severity": "high",
+   "location": "10.4 pp. 296–302",
+   "summary": "Missing historical comparison data",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. Historical reported values are now distinguished from modern density-table values and conversion assumptions are stated; exact Khanikoff page collation remains the learner's verification task rather than being invented.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-086",
+   "severity": "medium",
+   "location": "10.4 pp. 297–302",
+   "summary": "Alloy identification inference",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-087",
+   "severity": "medium",
+   "location": "10.4 pp. 297–302",
+   "summary": "Simulation determinism and reproducibility",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "c174f2b6106bed0afc017387b5960e81dfddc741"
+  },
+  {
+   "id": "SCI301-088",
+   "severity": "medium",
+   "location": "11.1 pp. 303–309",
+   "summary": "Ibn Firnas source gap",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The English text now corrects, narrows or honestly labels the point, while exact source collation or implementation evidence that could not be verified was not invented.",
+   "commit": "9b72b30afd4f8663f51426ff04d3b4e32beca408"
+  },
+  {
+   "id": "SCI301-089",
+   "severity": "medium",
+   "location": "11.2 pp. 310–316",
+   "summary": "Transmission case rubric contradiction",
+   "decision": "fixed",
+   "reason": "Fixed. The objective, exercise, model answer or grading vocabulary now measures the intended historical reasoning without leakage, contradiction or an invalid category.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-090",
+   "severity": "high",
+   "location": "11.3 pp. 317–323",
+   "summary": "Decline argument overstates falsification",
+   "decision": "fixed",
+   "reason": "Fixed. Decline claims are now graded as historical arguments with indicators and counterexamples, not as a falsifiable single-cause certainty.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-091",
+   "severity": "high",
+   "location": "11.3 pp. 318–323",
+   "summary": "Al-Ghazali scope and Sunni representation",
+   "decision": "fixed",
+   "reason": "Fixed. Al-Ghazali's actual scope, Sunni framing and competing historical interpretations are attributed rather than using him as a simple cause of scientific decline.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-092",
+   "severity": "medium",
+   "location": "11.4 pp. 324–330",
+   "summary": "Jabir corpus attribution",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-093",
+   "severity": "low",
+   "location": "11.4 pp. 324–330",
+   "summary": "Scope statement wording",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-094",
+   "severity": "high",
+   "location": "12.1 pp. 331–337",
+   "summary": "Confusing failed validation and correct rejection",
+   "decision": "fixed",
+   "reason": "Fixed. Correct rejection of impossible input is now a pass, distinct from failed validation of a model that should produce a result.",
+   "commit": "39ea9110a0d24c431cb93b53f48eb8b46901ac74"
+  },
+  {
+   "id": "SCI301-095",
+   "severity": "medium",
+   "location": "12.1 pp. 332–337",
+   "summary": "Incomplete mismatch taxonomy",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-096",
+   "severity": "medium",
+   "location": "12.2 pp. 338–344",
+   "summary": "Limited test coverage",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-097",
+   "severity": "medium",
+   "location": "12.2 pp. 339–344",
+   "summary": "Incomplete source references in validation table",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "39ea9110a0d24c431cb93b53f48eb8b46901ac74"
+  },
+  {
+   "id": "SCI301-098",
+   "severity": "medium",
+   "location": "12.3 pp. 345–351",
+   "summary": "Reproducibility specification gaps",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-099",
+   "severity": "medium",
+   "location": "12.4 pp. 352–358",
+   "summary": "Review is not unseen or aligned",
+   "decision": "fixed",
+   "reason": "Fixed. The objective, exercise, model answer or grading vocabulary now measures the intended historical reasoning without leakage, contradiction or an invalid category.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-001",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, PDF pp. 135–141",
+   "summary": "Length versus angle",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-002",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1, PDF pp. 135–141",
+   "summary": "Table-size claim",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-003",
+   "severity": "low",
+   "location": "Module 5, Lesson 5.1, PDF pp. 135–141",
+   "summary": "Overstated universality",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "7e290173161e918d85326dd265be433d244a1dd9"
+  },
+  {
+   "id": "SCI301-R2-004",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, PDF pp. 142–148",
+   "summary": "Misrounded sine in worked example",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-005",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, PDF pp. 142–148",
+   "summary": "Wall shadow formula conditions",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-006",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2, PDF pp. 142–148",
+   "summary": "Flattened priority dispute",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-007",
+   "severity": "low",
+   "location": "Module 5, Lesson 5.2, PDF pp. 142–148",
+   "summary": "Wrong cross-reference",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-008",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3, PDF pp. 149–155",
+   "summary": "Unqualified exactness",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-009",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, PDF pp. 156–162",
+   "summary": "Signed difference error",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-010",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, PDF pp. 156–162",
+   "summary": "Sensitivity of a nonlinear bearing",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-011",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4, PDF pp. 156–162",
+   "summary": "Longitude diagnostic absolute",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-012",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, PDF pp. 163–169",
+   "summary": "Precision mistaken for accuracy",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-013",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, PDF pp. 163–169",
+   "summary": "Misleading conversion comparison",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-014",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2, PDF pp. 170–176",
+   "summary": "Unsubstantiated observation-error bound",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-015",
+   "severity": "low",
+   "location": "Module 6, Lesson 6.3, PDF pp. 177–183",
+   "summary": "Worked approximation arithmetic",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "7e290173161e918d85326dd265be433d244a1dd9"
+  },
+  {
+   "id": "SCI301-R2-016",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3, PDF pp. 177–183",
+   "summary": "Sensitivity sign",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-017",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, PDF pp. 184–190",
+   "summary": "Unsupported comparative instrument conclusion",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-018",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, PDF pp. 184–190",
+   "summary": "Error-cancellation inference",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-019",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4, PDF pp. 184–190",
+   "summary": "Unbalanced five-minute error example",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-020",
+   "severity": "low",
+   "location": "Module 6, Lesson 6.4, PDF pp. 184–190",
+   "summary": "Wrong module reference",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-021",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, PDF pp. 191–197",
+   "summary": "Star catalogue observation overstatement",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-022",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, PDF pp. 191–197",
+   "summary": "Missing epoch position in algorithm",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-023",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1, PDF pp. 191–197",
+   "summary": "Precision versus instrument size",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-024",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2, PDF pp. 198–204",
+   "summary": "Solar observing safety",
+   "decision": "fixed",
+   "reason": "Fixed. Solar work is explicitly simulated or instrument-only, with direct solar observation prohibited in the exercise.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-025",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, PDF pp. 198–204",
+   "summary": "Time definition",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-026",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, PDF pp. 198–204",
+   "summary": "Sundial survival",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "9ee4b36ff4b09d2e567a28336ad478e387578243"
+  },
+  {
+   "id": "SCI301-R2-027",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3, PDF pp. 205–211",
+   "summary": "Incorrect statement of the Urdi lemma",
+   "decision": "fixed",
+   "reason": "Fixed. The Urdi lemma is now stated with equal segments on the same side at equal corresponding angles; equal speed alone is no longer treated as sufficient.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-028",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, PDF pp. 205–211",
+   "summary": "Historical physical assumption stated as fact",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-029",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3–7.4, PDF pp. 205–218",
+   "summary": "Exact equivalence of planetary predictions asserted",
+   "decision": "fixed",
+   "reason": "Fixed. Exact geometrical correspondence is distinguished from model-by-model astronomical equivalence, so planetary predictions are not declared exactly equivalent without qualification.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-030",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, PDF pp. 212–218",
+   "summary": "Unreproducible hypocycloid classification",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-031",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, PDF pp. 212–218",
+   "summary": "Contradictory simulation settings",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-032",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, PDF pp. 212–218",
+   "summary": "Specific bibliographic records missing",
+   "decision": "fixed",
+   "reason": "Fixed. The passage now names the evidence, witness or transmission chain more precisely, distinguishes verified text from inference, and avoids unsupported bibliographic detail.",
+   "commit": "9ee4b36ff4b09d2e567a28336ad478e387578243"
+  },
+  {
+   "id": "SCI301-R2-033",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, PDF pp. 212–218",
+   "summary": "Manuscript route not sufficiently identifiable",
+   "decision": "fixed",
+   "reason": "Fixed. The passage now names the evidence, witness or transmission chain more precisely, distinguishes verified text from inference, and avoids unsupported bibliographic detail.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-034",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.1, PDF pp. 219–225",
+   "summary": "Incorrect perpendicular-ray wording",
+   "decision": "fixed",
+   "reason": "Fixed. The perpendicular-ray wording now states the correct directional condition and avoids reversing the ray geometry.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-035",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.2, PDF pp. 226–232",
+   "summary": "Wrong book chapter for candle passage",
+   "decision": "fixed",
+   "reason": "Fixed. The several-candle passage is now located in Book I, chapter 6 and distinguished from earlier straight-ray tests.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-036",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2, PDF pp. 226–232",
+   "summary": "Restatement confused with directly reported observation",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-037",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, PDF pp. 233–239",
+   "summary": "Brightness contradiction",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-038",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, PDF pp. 233–239",
+   "summary": "Overlap does not imply indistinguishability",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-039",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.3, PDF pp. 233–239",
+   "summary": "Unqualified claim that extended-image work came later",
+   "decision": "fixed",
+   "reason": "Fixed. Claims about later extended-image work are now qualified by text and evidence rather than asserted as an unqualified chronological fact.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-040",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.4, PDF pp. 240–246",
+   "summary": "Inapplicable cited translation",
+   "decision": "fixed",
+   "reason": "Fixed. Sabra's Books I-III translation is no longer cited as direct evidence for the Book VII refraction apparatus; the lesson states the collation limit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-041",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, PDF pp. 240–246",
+   "summary": "Manuscript titles and witnesses",
+   "decision": "fixed",
+   "reason": "Fixed. The passage now names the evidence, witness or transmission chain more precisely, distinguishes verified text from inference, and avoids unsupported bibliographic detail.",
+   "commit": "9ee4b36ff4b09d2e567a28336ad478e387578243"
+  },
+  {
+   "id": "SCI301-R2-042",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4, PDF pp. 240–246",
+   "summary": "Scaled rainbow model ignores glass",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-043",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, PDF pp. 247–253",
+   "summary": "Different historical humoral frameworks collapsed",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-044",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.2, PDF pp. 254–260",
+   "summary": "Incorrect comparative symptom attribution",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-045",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, PDF pp. 254–260",
+   "summary": "Translation lineage reduced",
+   "decision": "fixed",
+   "reason": "Fixed. The passage now names the evidence, witness or transmission chain more precisely, distinguishes verified text from inference, and avoids unsupported bibliographic detail.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-046",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, PDF pp. 261–267",
+   "summary": "Incomplete three-column comparison",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-047",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, PDF pp. 261–267",
+   "summary": "Overgeneralized modern drug testing pathway",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-048",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, PDF pp. 268–274",
+   "summary": "Historical claim about Harvey needs distinction",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-049",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, PDF pp. 268–274",
+   "summary": "Pulmonary nourishment claim requires source correction",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "21cf6e74e935c23005e9ddfbcf89297ab27e5ca7"
+  },
+  {
+   "id": "SCI301-R2-050",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1, PDF pp. 275–281",
+   "summary": "Automatic control defined too narrowly",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-051",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1, PDF pp. 275–281",
+   "summary": "Priority claims about extent",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-052",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, PDF pp. 282–288",
+   "summary": "Elephant clock conflation",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-053",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, PDF pp. 282–288",
+   "summary": "Reconstruction claim not reproducibly sourced",
+   "decision": "fixed",
+   "reason": "Fixed with a stated limitation. The English text now corrects, narrows or honestly labels the point, while exact source collation or implementation evidence that could not be verified was not invented.",
+   "commit": "9ee4b36ff4b09d2e567a28336ad478e387578243"
+  },
+  {
+   "id": "SCI301-R2-054",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3, PDF pp. 289–295",
+   "summary": "Hydrostatic weighing approximation unstated",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-055",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, PDF pp. 296–302",
+   "summary": "Reference table incomplete for brass",
+   "decision": "fixed",
+   "reason": "Fixed. The passage now names the evidence, witness or transmission chain more precisely, distinguishes verified text from inference, and avoids unsupported bibliographic detail.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-056",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, PDF pp. 296–302",
+   "summary": "Modern values treated as ratios without reference temperature",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-057",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4, PDF pp. 296–302",
+   "summary": "Alloy volume additivity not justified",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-058",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1, PDF pp. 303–309",
+   "summary": "Inconsistent application of five-part grading",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-059",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1, PDF pp. 303–309",
+   "summary": "Irrelevant comparator for earlier priority",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-060",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2, PDF pp. 310–316",
+   "summary": "Pantegni presented as a full equivalent",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-061",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2, PDF pp. 310–316",
+   "summary": "Absolute etymology-to-teacher inference",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-062",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3, PDF pp. 317–323",
+   "summary": "Unsupported universal contrast with Greek timekeeping",
+   "decision": "fixed",
+   "reason": "Fixed. The claim is now corrected or graded within the course's evidence categories, with attribution and uncertainty stated rather than a broader assertion.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-063",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3, PDF pp. 317–323",
+   "summary": "Unmeasured comparative historical conclusion",
+   "decision": "fixed",
+   "reason": "Fixed. The teaching text, worked example, exercise or model answer was corrected or qualified in accordance with the verified evidence.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-064",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4, PDF pp. 324–330",
+   "summary": "Photographic camera chronology",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-065",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4, PDF pp. 324–330",
+   "summary": "Inconsistent grading vocabulary",
+   "decision": "fixed",
+   "reason": "Fixed. The objective, exercise, model answer or grading vocabulary now measures the intended historical reasoning without leakage, contradiction or an invalid category.",
+   "commit": "9ee4b36ff4b09d2e567a28336ad478e387578243"
+  },
+  {
+   "id": "SCI301-R2-066",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1, PDF pp. 331–337",
+   "summary": "Determinism treated as reproducibility",
+   "decision": "fixed",
+   "reason": "Fixed. The activity now distinguishes source data, composed teaching inputs, model implementation and reproducible output, with assumptions and scope stated.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-067",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1, PDF pp. 331–337",
+   "summary": "Choice of reference tolerance",
+   "decision": "fixed",
+   "reason": "Fixed. The objective, exercise, model answer or grading vocabulary now measures the intended historical reasoning without leakage, contradiction or an invalid category.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-068",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2, PDF pp. 338–344",
+   "summary": "Approximation rejected without a tolerance rule",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-069",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3, PDF pp. 345–351",
+   "summary": "Limits model overstates radius error",
+   "decision": "fixed",
+   "reason": "Fixed. The computation, units, rounding, sign, tolerance or sensitivity wording was corrected and the conditions of the numerical comparison are now explicit.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-070",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.4, PDF pp. 352–358",
+   "summary": "Broken displayed quadratic formula",
+   "decision": "fixed",
+   "reason": "Fixed. The source formula and regenerated review PDF were checked; the quadratic restatement now renders with the correct plus sign inside the root and subtraction outside it.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  },
+  {
+   "id": "SCI301-R2-071",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4, PDF pp. 352–358",
+   "summary": "Ambiguous timeline ordering by event type",
+   "decision": "fixed",
+   "reason": "Fixed. The chronology, interval, cross-reference or ordering is now corrected and the applicable dating or ordering convention is stated consistently.",
+   "commit": "881a3076461ea0b40bec9b6560f7bf9ddad776dd"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-11",
+  "signed_off_by": "Devin (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Devin (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
