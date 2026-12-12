@@ -140,6 +140,11 @@ scope_notes:
     not verdicts. Research method and citation are taught in SKL101. The unit is optional, lies outside the
     programme's hours, and gives no credit, certificate or licence.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/BRG003/review-log.json"
