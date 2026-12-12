@@ -1,0 +1,1205 @@
+{
+ "course": "EDU401",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 449,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T05:11:58Z",
+  "chat_ended": "2026-12-12T04:15:47Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (79 findings, 11 December 2026 UTC): ChatGPT read the specification and lessons 1.1-3.3 closely and lessons 3.4-12.4 selectively. Round 2 (45 findings, ids EDU401-R2-*, 12 December 2026 UTC, in the same chat after a pause when the conversation would not load): further targeted reading of lessons 4.1-12.4, not fully line by line. Model not shown in the interface. Dates, studies and standards suggested by the reviewer were cited only where Claude opened a source.",
+  "review_file": "reviews/EDU401/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/EDU401/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 17,
+   "medium": 103,
+   "low": 4
+  },
+  "total": 124,
+  "by_decision": {
+   "fixed": 123,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "EDU401-001",
+   "severity": "high",
+   "location": "Spec, pp. 21–22; 11.4",
+   "summary": "Credential boundary",
+   "decision": "fixed",
+   "reason": "course.yaml portfolio brief and 11.4 no longer say either route 'earns the same credit'; both now say the routes fulfil the same self-study activity and neither awards academic credit or a credential; course description adds 'awards no credit'.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-002",
+   "severity": "high",
+   "location": "Spec pp. 3–5, 12, 15–22; 1.4, 8.4, 11.2–11.4, 12.1–12.3",
+   "summary": "Accessibility and delivery",
+   "decision": "fixed",
+   "reason": "A complete written route added: course description, O1, O9, module 1, 8, 11 and 12 summaries and studio objectives (1.4, 8.4, 11.4, 12.2) now offer a script/page route; lessons 1.4, 8.4, 11.2, 11.4 and 12.2 describe it in full and label written evidence as written communication, not oral delivery.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-003",
+   "severity": "medium",
+   "location": "Spec p. 3 and pp. 5–22",
+   "summary": "Workload",
+   "decision": "fixed",
+   "reason": "Formative text in course.yaml now states the 80 hours as separate planned allocations with the breakdown 3,380 + 940 + 300 + 180 = 4,800 minutes, and that they are planning estimates, not time limits.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-004",
+   "severity": "low",
+   "location": "Spec pp. 3–4 and 23; 1.1 opening",
+   "summary": "Adult learner assumptions",
+   "decision": "fixed",
+   "reason": "Course description, 1.1 opening and 1.2 no longer assume four years of prior study ('If you have come through this programme...'). Refresher links and a diagnostic path not added (outside a text fix).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-005",
+   "severity": "high",
+   "location": "Spec pp. 11–12; 8.2",
+   "summary": "Qur'an boundary",
+   "decision": "fixed",
+   "reason": "Module 8 summary, 8.2 objective and lesson 8.2 (Learn, q5, common mistake, summary, card) now say a verse appears only as its sura and verse reference, never typed, pasted or translated by the author, with the renderer supplying text from a frozen copy; external reading is distinguished from authoring.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-006",
+   "severity": "high",
+   "location": "Spec pp. 21–22; 9.4; 12.1–12.3",
+   "summary": "Rubric and safeguarding",
+   "decision": "fixed",
+   "reason": "Portfolio brief now sets five non-negotiable boundary checks (scope statement, no rulings or advice, no assessment of belief or piety, no hadith graded in the author's voice, verses by reference only); a failure is marked as needing correction and cannot be offset. Rubric level 3 for sources now requires the scope statement; the assessment level that 'grades belief' is moved to the boundary check.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-007",
+   "severity": "medium",
+   "location": "Spec pp. 17, 19; 1.3, 11.1, 11.2, 11.4",
+   "summary": "Bibliography",
+   "decision": "rejected",
+   "reason": "The editor's name is correctly 'Merlin L. Swartz': the reviews of the 1971 edition in JRAS and BSOAS (cambridge.org) name him so; the 'S.' initial appears only in a later catalogue record. No change made.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-008",
+   "severity": "medium",
+   "location": "Spec pp. 17–18; 2.1, 3.2–3.3",
+   "summary": "Source access",
+   "decision": "fixed",
+   "reason": "Reading r9 note and lesson 2.1 now state what Cook's compendium contains (Ibn Sahnun and an abridged al-Qabisi trans. Fishbein, abridged Ibn Jama'a, al-Zarnuji, Ibn Khaldun selections, al-Ghazali's O Son!, which is not the Book of Knowledge of the Ihya'), verified on the University of Chicago Press page for the book.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-009",
+   "severity": "medium",
+   "location": "Spec pp. 17–19; all historical modules",
+   "summary": "Citation reproducibility",
+   "decision": "fixed",
+   "reason": "Partial: lessons now say where locators are and are not given and mark summaries as course summaries to be checked; verified locators added where they could be opened (Bukhari nos. 61, 62, 68, 70, 95; Faris pp. 138-145; Muslim no. 55). No page numbers were invented for Rosenthal, Swartz, Makdisi or Sayeed.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-010",
+   "severity": "medium",
+   "location": "1.1 pp. 24–32",
+   "summary": "Hadith source coverage",
+   "decision": "fixed",
+   "reason": "1.1 now labels the passages as four excerpts, notes that the iman and ihsan exchanges are omitted, and points to Muslim no. 8 / ISL101 1.2 for the full report.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-011",
+   "severity": "low",
+   "location": "1.1 pp. 26–31",
+   "summary": "Hadith interpretation",
+   "decision": "fixed",
+   "reason": "Low, fixed: 1.1 describes the fourth answer as a statement of the limits of knowledge, not a 'refusal', and separates the Hour from the follow-up on its signs (four topics, five prompts).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-012",
+   "severity": "medium",
+   "location": "1.1 pp. 25–31",
+   "summary": "Learning-science inference",
+   "decision": "fixed",
+   "reason": "1.1 no longer claims the order makes each question 'easier' or the list 'easiest to hold'; these are labelled the course's design interpretation, and confirmation by the questioner is distinguished from checking listeners, who are not assessed.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-013",
+   "severity": "medium",
+   "location": "1.2 pp. 34–41",
+   "summary": "Pedagogical overstatement",
+   "decision": "fixed",
+   "reason": "1.2 qualifies the retrieval claim (advantage after a delay of days; rereading can match on a test minutes later), makes the example 'usually worth including' with exceptions, and labels the table column as one possible result.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-014",
+   "severity": "medium",
+   "location": "1.2 pp. 37–39",
+   "summary": "Assessment alignment",
+   "decision": "fixed",
+   "reason": "1.2 separates check from practice, rewrites q5's key as a first hypothesis and q6's prompt and model; the worked example now reads dual dates rather than converting them.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-015",
+   "severity": "high",
+   "location": "1.3 pp. 43–46, 49–50",
+   "summary": "Qur'an reference-only",
+   "decision": "fixed",
+   "reason": "English near-renderings of 16:43 and 16:125 removed from 1.3; the 49:6 teaching sentence is attributed via ETH101 and commentators cite 16:125 by reference only. The Arabic verse text in the review PDF came from the [[quran:]] renderer markers drawing on the frozen Tanzil files, not typed lesson text, so that part is not a lesson defect.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-016",
+   "severity": "medium",
+   "location": "1.3 pp. 43–50",
+   "summary": "Sunni terminology",
+   "decision": "fixed",
+   "reason": "1.3 adds a paragraph that nasiha is broader than advice (Muslim, Book of Faith, no. 55 in 'Abd al-Baqi numbering, report 7 of al-Nawawi's Forty; verified from the museum's passage record and its scan provenance) and that a fatwa can answer general or hypothetical questions; table row, match item and cloze updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-017",
+   "severity": "medium",
+   "location": "1.3 pp. 43–49",
+   "summary": "Reasoning and attribution",
+   "decision": "fixed",
+   "reason": "1.3 reframes 'each can be wrong' within the Sunni frame (a teacher's report can be mistaken; revelation is not in question), rewords checkability and removes restatement from 'What it shows'.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-018",
+   "severity": "medium",
+   "location": "1.4 pp. 53–58",
+   "summary": "Factual example",
+   "decision": "fixed",
+   "reason": "1.4's cloudy-day north example replaced by estimating east and west with a stick on a sunny day (Learn, q4, q6 model, with the method's limitation).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-019",
+   "severity": "medium",
+   "location": "1.4 pp. 52–59; 8.4; 11.4",
+   "summary": "Adult learning and accessibility",
+   "decision": "fixed",
+   "reason": "1.4, 8.4 and 11.4 now accept an outline or a full script equally, the speech rate is a planning figure, and predicted barriers are separated from observed ones (8.4 adds 'predicted' and 'observed' labels).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-020",
+   "severity": "medium",
+   "location": "1.4 pp. 54, 57",
+   "summary": "Assessment validity",
+   "decision": "fixed",
+   "reason": "1.4 q1 and q5 rewritten so the script option is balanced and the 'barrier' answer is a hypothesis; common mistake, summary and card aligned.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-021",
+   "severity": "high",
+   "location": "2.1 pp. 60–69",
+   "summary": "Safeguarding",
+   "decision": "fixed",
+   "reason": "2.1 adds a safeguarding box under 'What these works are not, and a safeguarding note' and states the treatises are history, not a model for discipline.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-022",
+   "severity": "medium",
+   "location": "2.1 pp. 62–68; 2.4 pp. 89–95",
+   "summary": "Historical inference",
+   "decision": "fixed",
+   "reason": "2.1 and 2.4 now say a rule shows the author's concern, not how often it was broken; pay is scoped to 'the arrangement these treatises address', with endowed schools differing.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-023",
+   "severity": "medium",
+   "location": "2.1 pp. 63–68; specification p. 6",
+   "summary": "Missing primary evidence",
+   "decision": "fixed",
+   "reason": "Partial: 2.1 softens the regulator claim and the punishment objective/practice in course.yaml now read 'identify the kinds of limits ... as history and not as a model'; no new primary passage was added because none could be verified for direct quotation.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-024",
+   "severity": "medium",
+   "location": "2.2 pp. 70–77",
+   "summary": "Unsupported educational prescription",
+   "decision": "fixed",
+   "reason": "2.2: repetition count is not mastery; copying before understanding is attributed to al-Zarnuji with the note that writing can aid understanding; the worked example is labelled a hypothetical restatement, not best practice.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-025",
+   "severity": "medium",
+   "location": "2.3 pp. 79–86",
+   "summary": "Historical nuance",
+   "decision": "fixed",
+   "reason": "2.3 says the manuals describe the learner 'these particular manuals idealise', an audience not a census (women in 4.2, institutions in 4.1); silence in the manuals is not proof (scholars had trades, libraries existed).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-026",
+   "severity": "high",
+   "location": "2.3 pp. 80–86",
+   "summary": "Safeguarding and attribution",
+   "decision": "fixed",
+   "reason": "2.3 adds a safety box: no obligation to remain in an unsafe or coercive teaching relationship, and no spiritual consequence attached to leaving one.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-027",
+   "severity": "medium",
+   "location": "2.3 pp. 82, 85–86",
+   "summary": "Qur'an and tafsir boundary",
+   "decision": "fixed",
+   "reason": "Partial: 35:28 is cited by reference with no rendering in 'What it shows'; no named commentator was added because none could be verified in the time.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-028",
+   "severity": "medium",
+   "location": "2.4 pp. 88–95",
+   "summary": "Chronology and source criticism",
+   "decision": "fixed",
+   "reason": "2.4 gives the span as about four and a half centuries (870-1333), more than five with Ibn Khaldun, and notes death dates are not composition dates.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-029",
+   "severity": "medium",
+   "location": "2.4 pp. 89–95",
+   "summary": "Historical evidence",
+   "decision": "fixed",
+   "reason": "2.4 says deeds and manuals are prescriptions and evidence closer to practice is payrolls, appointment records and court cases; q7 rubric/model, mistakes and cards aligned.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-030",
+   "severity": "medium",
+   "location": "3.1 pp. 96–104",
+   "summary": "Factual error",
+   "decision": "fixed",
+   "reason": "3.1 corrects the Book of Knowledge to the third book (book 3) of al-Bukhari's collection, verified on a numbered online edition.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-031",
+   "severity": "medium",
+   "location": "3.1 pp. 97–104",
+   "summary": "Hadith attribution",
+   "decision": "fixed",
+   "reason": "3.1 separates Ibn Mas'ud's no. 68 (heading on spacing) from no. 70 (Thursday practice), and notes the heading echoes a purpose already in report no. 95; verified on en.tohed.com.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-032",
+   "severity": "medium",
+   "location": "3.1 pp. 97–104",
+   "summary": "Hadith method",
+   "decision": "fixed",
+   "reason": "Partial: 3.1 gives the technical sense of mu'allaq (chain dropped at the compiler's end), distinguishes athar from marfu' and states the course grades no report; no Ibn al-Salah locator added.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-033",
+   "severity": "medium",
+   "location": "3.1 pp. 98–100",
+   "summary": "Source detail",
+   "decision": "fixed",
+   "reason": "3.1 table now gives nos. 95, 62 (also 61) and 68, and the father detail is placed in another unnumbered version; verified on en.tohed.com.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-034",
+   "severity": "medium",
+   "location": "3.1 pp. 96–104",
+   "summary": "Citation precision",
+   "decision": "fixed",
+   "reason": "Partial: report numbers given only where verified (61, 62, 68, 70, 95) with a note on the 'Abd al-Baqi common numbering; others left without numbers.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-035",
+   "severity": "high",
+   "location": "3.2 pp. 106–112",
+   "summary": "Misrepresentation of al-Ghazali",
+   "decision": "fixed",
+   "reason": "3.2 corrects duty 2 to 'no remuneration, reward or thanks' and cites Faris pp. 138-145, verified by OCR of the ghazali.org copy of Faris's translation; duties numbered 1-8.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-036",
+   "severity": "medium",
+   "location": "3.2 pp. 107–111",
+   "summary": "Exercise attribution",
+   "decision": "fixed",
+   "reason": "3.2 c2 explanation and Layla's third reply are now labelled a modern adaptation that departs from the seventh duty.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-037",
+   "severity": "medium",
+   "location": "3.2 pp. 106–112; 3.3 pp. 114–120",
+   "summary": "Source and learner dignity",
+   "decision": "fixed",
+   "reason": "3.2 and 3.3 add a terminology note (Faris's 'backward'; modern wording 'a learner who needs more time or support') and the 3.3 objective now reads 'the student he calls slow'.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-038",
+   "severity": "medium",
+   "location": "3.3 pp. 114–120",
+   "summary": "Misattribution and omission",
+   "decision": "fixed",
+   "reason": "Partial: 3.3 labels before/during/after as the course's grouping, names Fishbein's abridged translation in Cook and rewrites worked steps 1 and 5; no point numbers given since none could be verified.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-039",
+   "severity": "high",
+   "location": "3.4 pp. 121–128; 4.2 pp. 137–144; 12.4",
+   "summary": "Ijaza misdefinition",
+   "decision": "fixed",
+   "reason": "Ijaza redefined throughout as a teacher's permission to transmit, which in hadith could be granted without audition, distinct from a record of audition and from permission to teach or give legal answers: 3.4, 4.2, 5.4, 6.4, 8.1, 8.2, 8.4, 9.1, 9.2, 9.3, 12.1, 12.4 and the course.yaml term gloss and 4.2 objective, including keys, rubrics and cards.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-040",
+   "severity": "medium",
+   "location": "3.4 pp. 122–128",
+   "summary": "Transmission methods",
+   "decision": "fixed",
+   "reason": "Partial: 3.4 corrects audition (includes dictation; hearing another reader is classed with reading back), dictation (copies need collation), mudhakara (not only unaided) and commentary; no Ibn al-Salah locators added.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-041",
+   "severity": "medium",
+   "location": "4.1 pp. 129–136",
+   "summary": "Historical law and institutions",
+   "decision": "fixed",
+   "reason": "4.1: kuttab as one common base with other paths, halqa as typical not open admission, waqf as an ideal type with exceptions; madrasa definition attributed to Makdisi.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-042",
+   "severity": "medium",
+   "location": "4.2 pp. 139–144",
+   "summary": "Historical generalization",
+   "decision": "fixed",
+   "reason": "Partial: 4.2 scopes Sayeed's periods to the surviving record of hadith transmission and 'fewer links than most living transmitters'; dates kept as 'usually given'; no Sayeed page numbers added.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-043",
+   "severity": "medium",
+   "location": "4.3 pp. 145–152",
+   "summary": "Regional evidence",
+   "decision": "fixed",
+   "reason": "Partial: 4.3 calls the Dars-i Nizami outline one commonly reported version with no dated syllabus, separates early Farangi Mahall from later Deoband versions, and marks the Mauritania material provisional (Ware is chiefly Senegambia); no Mauritania source added.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-044",
+   "severity": "medium",
+   "location": "4.4 pp. 153–160",
+   "summary": "Source criticism",
+   "decision": "fixed",
+   "reason": "Partial: 4.4 now states Bruner's spiral curriculum is an educational proposal, not an experimental finding, and distinguishes three sequential passes from spaced revisiting; it says no volume or page locators are given for each argument rather than inventing Rosenthal pages.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-045",
+   "severity": "medium",
+   "location": "5.1 pp. 161–169; spec p. 8",
+   "summary": "Date inconsistency",
+   "decision": "fixed",
+   "reason": "5.1 and course.yaml module 5 summary now give the Madarsatul Uloom (24 May 1875), the MAO College (7 January 1877) and AMU (1920), verified on amu.ac.in History and Facts pages, which are cited as a new source; table, order exercise (new item), summary and 12.4 updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-046",
+   "severity": "medium",
+   "location": "5.1 pp. 162–169",
+   "summary": "Source gap",
+   "decision": "fixed",
+   "reason": "Partial: 5.1 says the Dar al-'Ulum details rest on no dedicated history or institutional document listed here and are to be checked; the aim statements were already labelled invented sketches. No new source added (none verified).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-047",
+   "severity": "medium",
+   "location": "5.2 pp. 170–178",
+   "summary": "Legal and historical evidence",
+   "decision": "fixed",
+   "reason": "5.2 identifies Law No. 103 of 1961 (verified as listed in the Egyptian legal database manshurat.org via search), says earlier laws are given by year only, and states that the invented passage and summarised arguments are not evidence of what named participants said.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-048",
+   "severity": "medium",
+   "location": "5.3 pp. 179–186",
+   "summary": "Time-sensitive source",
+   "decision": "fixed",
+   "reason": "5.3 dates the scope of its claims (1982 constitution, 2007 and 2014 judgments, 2007/2010 books), says it does not describe the current curriculum, points to the ministry's current site, and adds Mansur Yalcin and Others v. Turkey (16 September 2014, final 16 February 2015), verified from multiple reports of the judgment.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-049",
+   "severity": "medium",
+   "location": "5.4 pp. 187–194",
+   "summary": "Learning-science evidence",
+   "decision": "fixed",
+   "reason": "5.4 states the Community of Inquiry work concerns text-based computer conferencing in higher education with an instructor and a group, and is not evidence that solitary self-study gives the same interaction.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-050",
+   "severity": "medium",
+   "location": "6.1 pp. 195–203; 1.2",
+   "summary": "Evidence scope",
+   "decision": "fixed",
+   "reason": "1.2 and 6.1 now state Roediger and Karpicke's contrast: rereading did slightly better at five minutes, retrieval better after two days and a week (verified from the PubMed/WUSTL abstract).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-051",
+   "severity": "medium",
+   "location": "6.2 pp. 204–213",
+   "summary": "Memory overstatement",
+   "decision": "fixed",
+   "reason": "6.2 replaces 'without effort, as a whole' with probabilistic wording, distinguishes chunking from automaticity, and says neither Miller's nor Cowan's figure converts into a lesson-design rule.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-052",
+   "severity": "medium",
+   "location": "6.3 pp. 214–222",
+   "summary": "False equivalence of rehearsal and rereading",
+   "decision": "fixed",
+   "reason": "6.3 separates restudy vs recall and massed vs spaced; reciting from memory is retrieval even when massed; c1 item explanation, summary, mistake and card updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-053",
+   "severity": "medium",
+   "location": "6.4 pp. 223–231",
+   "summary": "Adult learning generalizations",
+   "decision": "fixed",
+   "reason": "6.4 turns Knowles's assumptions into three design questions, removes the unsourced 'abandoned sooner' claim (now a design assumption), and calls limited time a common circumstance.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-054",
+   "severity": "medium",
+   "location": "6.4 pp. 223–231; 12.2",
+   "summary": "Assessment inference",
+   "decision": "fixed",
+   "reason": "6.4 no longer ranks the four kinds of evidence as a single ladder: each answers a different question, and which fits depends on the intended interpretation; classify explanation, summary and card updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-055",
+   "severity": "medium",
+   "location": "7.1 pp. 232–240",
+   "summary": "Taxonomy and credential language",
+   "decision": "fixed",
+   "reason": "'Promise' replaced by 'intended (demonstrable) ability/result' in 1.2, 1.4, 7.1 and 9.1; 7.1 calls the taxonomy a classification not a strict ladder and places outcomes on the knowledge dimension too.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-056",
+   "severity": "medium",
+   "location": "7.2 pp. 241–249; 12.4",
+   "summary": "Alignment oversimplification",
+   "decision": "fixed",
+   "reason": "7.2 and 12.4: a new case is 'usually the clearest evidence' for apply and above, not the only way; what must be taught is the concept and kind of practice, not every detail of the evidence case.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-057",
+   "severity": "high",
+   "location": "7.3 pp. 250–258; 8.2, 12.1",
+   "summary": "Boundary enforcement",
+   "decision": "fixed",
+   "reason": "7.3 now requires verse identifiers only in authored text with commentary attributed to a named commentator, says 'scholars say' is not a starting citation, and that an unfound grading is reported as not reported, never self-assigned.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-058",
+   "severity": "medium",
+   "location": "7.4 pp. 259–267; 12.1",
+   "summary": "Source access",
+   "decision": "fixed",
+   "reason": "7.4 makes one primary and two secondary a default, not a fixed count; asks for open alternatives where sources are library-only; and requires 'page to check' items to be verified, labelled unverified or removed by the finished portfolio.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-059",
+   "severity": "medium",
+   "location": "8.1 pp. 268–276",
+   "summary": "Pedagogical generalization",
+   "decision": "fixed",
+   "reason": "8.1 presents case-first as one useful design for beginners, rule-first with examples as also sound, and the q6 rubric accepts a reasoned alternative order; summary and card updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-060",
+   "severity": "medium",
+   "location": "8.2 pp. 277–285",
+   "summary": "Arabic accessibility",
+   "decision": "fixed",
+   "reason": "8.2 makes the three levels selectable layers offered side by side, not grades of reader, with a common source locator and the provenance of the Arabic; the Qur'an is excluded from authored layers.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-061",
+   "severity": "medium",
+   "location": "8.3 pp. 286–294",
+   "summary": "Multimedia inference",
+   "decision": "fixed",
+   "reason": "8.3 replaces 'can attend to only one at a time' with split visual attention, states the modality effect is conditional (mainly system-paced) and stresses integrated text and learner control for this self-paced programme.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-062",
+   "severity": "medium",
+   "location": "8.4 pp. 295–303",
+   "summary": "Evidence and ethical correction",
+   "decision": "fixed",
+   "reason": "8.4 adds the written before/after route, a duty to correct promptly any inaccuracy told to a listener, predicted vs observed barrier labels, and says the change log shows a change in the explanation, not learning.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-063",
+   "severity": "medium",
+   "location": "9.1 pp. 304–312; 12.3",
+   "summary": "Assessment research",
+   "decision": "fixed",
+   "reason": "9.1, 8.4 and 12.3 separate the definition of formative use from the empirical claim, describe varied results, and say a feelings-only reflection does not document use, which is not proof none occurred.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-064",
+   "severity": "medium",
+   "location": "9.2 pp. 313–322",
+   "summary": "Question accessibility",
+   "decision": "fixed",
+   "reason": "9.2 now prefers positive stems and, where negation is essential, explicit wording with semantic emphasis checked in a screen reader, not capitals.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-065",
+   "severity": "medium",
+   "location": "9.3 pp. 323–332; spec p. 20",
+   "summary": "Validity and reliability",
+   "decision": "fixed",
+   "reason": "9.3 adds items as a source of measurement error, says constant scores are not evidence of useful reliability and cannot yield the usual estimates, and that agreement does not establish validity; course.yaml validity gloss and 9.3 objective updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-066",
+   "severity": "medium",
+   "location": "9.4 pp. 333–341",
+   "summary": "Assessment ethics",
+   "decision": "fixed",
+   "reason": "9.4 replaces 'Full credit' with 'meets this criterion' and defines the failure rule as 'the outcome was not demonstrated', a fact about a result, not a learner; q5 prompt reworded.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-067",
+   "severity": "medium",
+   "location": "10.1 pp. 342–350",
+   "summary": "Inclusion and Sunni frame",
+   "decision": "fixed",
+   "reason": "Partial: 10.1 says its tradition sketches cite no source, that a named in-tradition work, a historical study and named Sunni scholars are needed, that no individual speaks for a tradition, and that the Sunni frame is stated without demanding assent; no denominational sources were added.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-068",
+   "severity": "medium",
+   "location": "10.2 pp. 351–359",
+   "summary": "Framework version and evidence",
+   "decision": "fixed",
+   "reason": "CAST cited as Universal Design for Learning Guidelines version 3.0 (2024) in 8.2, 10.2-10.4 and r22, verified on udlguidelines.cast.org; 10.2 objective and q7 now say 'can benefit many learners' and the curb-cut claim is softened.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-069",
+   "severity": "medium",
+   "location": "10.3 pp. 360–369; 10.4 pp. 370–378",
+   "summary": "Accessibility standards",
+   "decision": "fixed",
+   "reason": "10.3 adds that tabbing does not test accessible names/states, adds 2.5.7 Dragging Movements, 200% resize without loss of functionality, reflow (1.4.10), and labels the checks an introductory checklist, not conformance (criteria text verified on W3C Understanding pages).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-070",
+   "severity": "medium",
+   "location": "10.4 pp. 370–378",
+   "summary": "Accessibility self-audit",
+   "decision": "fixed",
+   "reason": "10.4 adds 'not tested' as a fifth status distinct from partly and not applicable, with reason, remediation and test environment; rubrics, summary and card updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-071",
+   "severity": "medium",
+   "location": "11.1 pp. 379–386",
+   "summary": "Qur'an and source boundary",
+   "decision": "fixed",
+   "reason": "Partial: 11.1 replaces the 49:6/17:36 paraphrases in text and card with commentator attribution and references only, cites 16:125 via commentators; Swartz locators not added (no access), and the lesson says so.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-072",
+   "severity": "medium",
+   "location": "11.2 pp. 387–395",
+   "summary": "Communication accessibility",
+   "decision": "fixed",
+   "reason": "11.2 adds a written route (script with source notes, written Q&A), makes the three minutes planning information, and distinguishes rehearsal from public preaching.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-073",
+   "severity": "high",
+   "location": "11.3 pp. 396–404",
+   "summary": "Safeguarding and referral",
+   "decision": "fixed",
+   "reason": "11.3 adds a triage step before sorting: urgent risk to emergency or support services, non-urgent health/legal to professionals, no private details, no promise of secrecy, no ruling; the ill-father item now notes the safety-first case.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-074",
+   "severity": "medium",
+   "location": "11.4 pp. 405–413",
+   "summary": "Assessment sample",
+   "decision": "fixed",
+   "reason": "Partial: 11.4 q7 model and checklist note revised (item 1 met at 0:40, optional improvement; naming a source is not verification); overlapping exhortation/ruling classification not restructured.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-075",
+   "severity": "medium",
+   "location": "12.1 pp. 414–422",
+   "summary": "Claim verification",
+   "decision": "fixed",
+   "reason": "12.1 says a course lesson is not an independent source, requires the inspected source and exact locator per claim, and that marked claims are verified, labelled unverified or omitted in the finished package; sample rows updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-076",
+   "severity": "high",
+   "location": "12.2 pp. 423–431",
+   "summary": "Assessment validity",
+   "decision": "fixed",
+   "reason": "12.2 solo routes now use a parallel version, criterion-based marking accepting equivalent wording, frame the result as evidence only of the author's own delayed performance, and treat a miss as a prompt for hypotheses.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-077",
+   "severity": "medium",
+   "location": "12.2 pp. 424–429; 1.4, 9.4, 11.4",
+   "summary": "Privacy and consent",
+   "decision": "fixed",
+   "reason": "12.2, 11.4 and 1.4 now specify private storage on the learner's own device, no uploads, no names, deletion after review or on withdrawal, and no collection of belief, practice or health details; the solo text route is offered.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-078",
+   "severity": "medium",
+   "location": "12.3 pp. 432–440; spec p. 21",
+   "summary": "Internal inconsistency",
+   "decision": "fixed",
+   "reason": "Reflection length harmonised to about 200 to 300 words (a guide) in 12.3 Learn, 12.3 q7 and the portfolio brief (was 400); 'not attempted' moved from 'not met' to 'not shown'.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-079",
+   "severity": "medium",
+   "location": "12.4 pp. 441–449",
+   "summary": "Cumulative assessment coverage",
+   "decision": "fixed",
+   "reason": "Final assessment description now has a fourth part, a written communication task (outline a short talk, answer two scenario questions including an honest I do not know or referral) aligned to the revised O9; 12.4 cards updated for the ijaza and alignment corrections.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-001",
+   "severity": "medium",
+   "location": "3.4 (pp. 121–128), pre2, c1, q5–q7 and review cards",
+   "summary": "Taxonomy of methods mixes overlapping categories and counts",
+   "decision": "fixed",
+   "reason": "3.4 marks the licence as not a method of the six, distinguishes solo recall with review cards from mutual recall, and fixes the q5 items and q7 rubric and model.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-002",
+   "severity": "high",
+   "location": "3.4 (pp. 121–128), Learn, Disputation and commentary; 8.1 (pp. 268–276), Analogy and its limits",
+   "summary": "Additional verse-reference violations",
+   "decision": "fixed",
+   "reason": "3.4's 16:125 near-rendering removed (verse cited by reference, marker kept); 8.1's unattributed statement on 42:11 replaced by a pointer to a named creed (the Tahawi creed's articles on God's oneness) to be checked, marked partial as no locator was verified. The Arabic in the PDF came from the [[quran:42:11]] renderer marker, not authored text.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-003",
+   "severity": "medium",
+   "location": "3.4 (pp. 121–128), pre2; Commentary on a base text",
+   "summary": "Matn treated as necessarily short and authoritative",
+   "decision": "fixed",
+   "reason": "3.4 pre2 key and explanation and the commentary paragraph now say a matn is a base text, often but not necessarily short; course.yaml term gloss adds the hadith sense of matn.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-004",
+   "severity": "medium",
+   "location": "4.1 (pp. 129–136), The children's school, The study circle, summary and cards",
+   "summary": "Access and educational pathway universalised",
+   "decision": "fixed",
+   "reason": "4.1 makes the kuttab one common base among other paths and the halqa's admission typical, not universal.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-005",
+   "severity": "low",
+   "location": "4.1 (pp. 129–136), q7 model",
+   "summary": "Relative chronology wrong for the Nizamiyya",
+   "decision": "fixed",
+   "reason": "Low, fixed: 4.1 q7 model now says the claim projects a modern university onto an eleventh-century institution.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-006",
+   "severity": "medium",
+   "location": "4.2 (pp. 137–144), Women who taught, q7 and source list",
+   "summary": "Evidence of surviving records versus historical participation",
+   "decision": "fixed",
+   "reason": "4.2 scopes Sayeed's periods to the surviving record and adds al-Sakhawi's al-Daw' al-lami', whose twelfth and final volume is on women, verified on the AUB Press page for Renate Jacobi's 2024 study.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-007",
+   "severity": "medium",
+   "location": "4.3 (pp. 145–152), c2 and q7 model",
+   "summary": "Nonexclusive curriculum features are keyed as exclusive",
+   "decision": "fixed",
+   "reason": "4.3 c1/c2 prompts and explanations, table and q2 key now treat curriculum features as shared and the contrast as non-exclusive.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-008",
+   "severity": "medium",
+   "location": "4.4 (pp. 153–160), What he says the teachers do wrong",
+   "summary": "Two sciences in one sitting narrows Ibn Khaldun's argument",
+   "decision": "fixed",
+   "reason": "4.4 rephrases the point as teaching two whole sciences together before one is mastered, not a single-sitting timetable rule, and not evidence against interleaving within one subject.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-009",
+   "severity": "medium",
+   "location": "5.1 (pp. 161–169), Print and the authority of the teacher; q7 model",
+   "summary": "Pre-print manuscript access falsely requires a teacher",
+   "decision": "fixed",
+   "reason": "5.1 now says manuscripts circulated without teachers (markets, libraries, lending, copying) and that print changed scale and cost; q5 key and why, q7 model and card updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-010",
+   "severity": "medium",
+   "location": "5.2 (pp. 170–178), 1961 reform and q6 model",
+   "summary": "Women’s education chronology needs distinction",
+   "decision": "fixed",
+   "reason": "Partial: 5.2 says the 1961 women's college does not mean women's organised study began then and that earlier provision is not dated here; the 1954 date was not added because it could not be verified.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-011",
+   "severity": "medium",
+   "location": "5.3 (pp. 179–186), Turkey and weekend school sections",
+   "summary": "Minority education typology is not jurisdiction-specific",
+   "decision": "fixed",
+   "reason": "5.3 says minority provision differs by country and system (no teaching, general RE, Islamic RE in public schools, funded faith schools) and presents Britain (chiefly England, as of 2010) as one dated case.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-012",
+   "severity": "medium",
+   "location": "5.4 (pp. 187–194), What a programme should say about itself, q7",
+   "summary": "Disclosure claims and certificate confusion",
+   "decision": "fixed",
+   "reason": "5.4 points to the course page's review notice for version-specific status, labels the q7 model status as assumed for practice, and states this programme issues no certificate or credential.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-013",
+   "severity": "medium",
+   "location": "6.1 (pp. 195–203), Five principles, success-rate paragraph",
+   "summary": "Universal causal reading of success rates",
+   "decision": "fixed",
+   "reason": "6.1 makes the eighty per cent a rough guide for practice during teaching, not a pass mark, and reads all-wrong and all-right results diagnostically, including a valid essential item everyone gets right.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-014",
+   "severity": "medium",
+   "location": "6.1 (pp. 195–203), Learn, interleaving definition and classification",
+   "summary": "Interleaving conflated with arbitrary topic mixing",
+   "decision": "fixed",
+   "reason": "6.1 redefines interleaving as mixing confusable kinds so the learner must discriminate, calls unrelated mixing cumulative review, and revises the c1 item.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-015",
+   "severity": "medium",
+   "location": "6.2 (pp. 204–213), q7 model, pre-check on waqf",
+   "summary": "Unnecessary autobiographical disclosure in diagnostic task",
+   "decision": "fixed",
+   "reason": "6.2 q7 model replaces the autobiographical question with an invented endowment case, makes any personal analogy optional, adds a rubric line against personal questions, and says a blank on the term is not lack of reasoning.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-016",
+   "severity": "high",
+   "location": "6.3 (pp. 214–222), Summary",
+   "summary": "Core evidence rule is reversed",
+   "decision": "fixed",
+   "reason": "6.3 summary now reads 'the strength of a claim must not exceed the strength of its evidence'; no other English occurrence of the reversed wording was found.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-017",
+   "severity": "medium",
+   "location": "6.4 (pp. 223–231), How would you know whether it worked?",
+   "summary": "Usage and distractor data overinterpreted",
+   "decision": "fixed",
+   "reason": "6.4 says the log observes events, not reasons; no tracking set up just for the exercise; a popular distractor is a hypothesis followed by a written diagnostic question; the delayed check is an optional, announced self-check (q2, q7 model updated).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-018",
+   "severity": "medium",
+   "location": "7.1 (pp. 232–240), Action, conditions and standard; objective sample table",
+   "summary": "Quantity mistaken for accuracy standard",
+   "decision": "fixed",
+   "reason": "7.1 standard is now three things correctly stated from a taught set with equivalent wording accepted; the outcome is an intended demonstrable result and a miss is 'not demonstrated on that occasion', not an enduring inability.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-019",
+   "severity": "medium",
+   "location": "7.2 (pp. 241–249), Evidence table and assessment design",
+   "summary": "One response format equated with cognitive demand",
+   "decision": "fixed",
+   "reason": "7.2 says format does not decide the level (a choice item can test reasoning; writing can be rote), and requires written explanation only where the outcome is to produce one.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-020",
+   "severity": "medium",
+   "location": "7.3 (pp. 250–258), Attributing every claim and source types",
+   "summary": "Primary/secondary status confused with trustworthiness",
+   "decision": "fixed",
+   "reason": "7.3 makes primary/secondary relative to the question, separates provenance, evidential role and credibility, and adds the counterexample of a modern post as primary evidence of modern discourse.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-021",
+   "severity": "low",
+   "location": "7.4 (pp. 259–267), A sequence that adds up",
+   "summary": "Model plan contradicts its own margin rule",
+   "decision": "fixed",
+   "reason": "Low, fixed: 7.4 sequence now has a one-minute buffer (close 1 minute, buffer 1 minute) and durations are labelled indicative; summary updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-022",
+   "severity": "medium",
+   "location": "8.1 (pp. 268–276), Examples that earn their place and near-miss rationale",
+   "summary": "Inference about learning boundaries too absolute",
+   "decision": "fixed",
+   "reason": "8.1 uses probabilistic wording (examples alone may lead a learner to take an incidental feature as essential), shows two near misses removing different features, and tests with a new case.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-023",
+   "severity": "medium",
+   "location": "8.2 (pp. 277–285), Introducing a term",
+   "summary": "Polysemy suppressed in an advanced source-reading course",
+   "decision": "fixed",
+   "reason": "8.2 keeps one label within a defined sense but adds that historical terms have several senses (matn, ijaza), asks for labelled senses in the term list, and accepts accurate synonyms in learners' answers.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-024",
+   "severity": "medium",
+   "location": "8.3 (pp. 286–294), What the research claims",
+   "summary": "Dual-channel account reduced to sensory inputs",
+   "decision": "fixed",
+   "reason": "8.3 distinguishes input modality from processing (printed words can be processed verbally) and describes the visual-pictorial and auditory-verbal channels; summary and card updated. The DOI was not added; the existing Mayer citation already names the third edition.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-025",
+   "severity": "medium",
+   "location": "8.3 (pp. 286–294), Coherence and redundancy sections",
+   "summary": "Educational relevance treated as the only reason for an element",
+   "decision": "fixed",
+   "reason": "8.3 distinguishes distractors from orientation, navigation, needed context and access support, states the tested conditions of the seductive-details study, and asks for each element's function.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-026",
+   "severity": "medium",
+   "location": "8.4 (pp. 295–303), q7 and checklist; 11.4 q7",
+   "summary": "Source accuracy cannot be checked by hearing a citation",
+   "decision": "fixed",
+   "reason": "8.4 adds a written claim-to-source audit with exact locators separate from the attribution lens; 11.4 checklist and q7 model say naming a book is not verification.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-027",
+   "severity": "medium",
+   "location": "9.1 (pp. 304–312), formative/summative comparison; 9.3, classical forms",
+   "summary": "Authorization treated as historical assessment of attainment",
+   "decision": "fixed",
+   "reason": "9.1 and 9.3 label the ijaza and the Bukhari question as limited analogies, say what extra evidence would support an assessment reading, and revise the match item, summary and course.yaml module 9 summary/objective.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-028",
+   "severity": "medium",
+   "location": "9.2 (pp. 313–322), A question is a piece of evidence; worked example",
+   "summary": "Question confused with evidence; discrimination confused with mastery",
+   "decision": "fixed",
+   "reason": "9.2 distinguishes item, response and inference, and says an essential item everyone answers correctly can show criterion attainment and need not be dropped for a high success rate.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-029",
+   "severity": "high",
+   "location": "9.2 (pp. 313–322), definition of key, item rules; all 37 target lessons",
+   "summary": "Systematic correct-option position bias",
+   "decision": "fixed",
+   "reason": "Partial: the site shuffles choice options at runtime (src/client/exercises.ts), so learners do not see author order; 9.2 now says so and tells authors to vary key position by hand in printed or exported copies. The 140 source blocks were not reordered.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-030",
+   "severity": "medium",
+   "location": "9.2 (pp. 313–322), worked example steps 6–7",
+   "summary": "Rubric does not match the constructed-response requirement",
+   "decision": "fixed",
+   "reason": "9.2 worked example now requires the permission to transmit as the essential positive point plus a correctly stated limit, and says a two-element question needs both in the checklist; key and model answer updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-031",
+   "severity": "medium",
+   "location": "9.3 (pp. 323–332), Levels: describing, not grading",
+   "summary": "Four levels presented as a universal precision limit",
+   "decision": "fixed",
+   "reason": "9.3 presents four levels as the course's default for a self-audit, not a measurement rule, with anchoring examples and same-criterion levels; summary updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-032",
+   "severity": "medium",
+   "location": "9.4 (pp. 333–341), failure rule and evidence map",
+   "summary": "Precommitment is presented as mechanically causal",
+   "decision": "fixed",
+   "reason": "9.4 makes the response in a failure rule a trigger for investigation (item, key, wording, access, prior knowledge) before choosing a revision, calls the threshold a planning convention, and allows transparent change of an unsound rule.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-033",
+   "severity": "medium",
+   "location": "10.1 (pp. 342–350), describing traditions, q7 model",
+   "summary": "Specific denominational claims lack appropriate sources",
+   "decision": "fixed",
+   "reason": "Partial: 10.1 marks its Ibadi, Sufi, Wahhabi and Ahmadiyya sketches as unsourced illustrations requiring named sources, attributes disputes to named holders, and rewrites the q7 model to keep only general points until sources are cited; no denominational sources added.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-034",
+   "severity": "high",
+   "location": "10.2 (pp. 351–359), The same content in two forms; q6 model",
+   "summary": "Choice routes do not actually measure equivalent outcomes",
+   "decision": "fixed",
+   "reason": "10.2 makes every route require both classification and reason, makes recordings optional and never required, and replaces the page-plus-recording example with a page plus table and long description (c2 key, q6 model, worked steps).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-035",
+   "severity": "medium",
+   "location": "10.3 (pp. 360–369), contrast paragraph and c2 feedback",
+   "summary": "Contrast thresholds lack actionable large-text definition",
+   "decision": "fixed",
+   "reason": "10.3 defines large text as 18 point or 14 point bold (about 24 and 18.7 CSS px), verified on the W3C Understanding page for 1.4.3, and the c2 prompt now states 12 point regular text.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-036",
+   "severity": "medium",
+   "location": "10.3 (pp. 360–369), Colour never alone; size paragraph",
+   "summary": "Visual bold and resize checks do not guarantee accessibility",
+   "decision": "fixed",
+   "reason": "10.3 requires a text label or definition markup beside colour and bold, and tests 200% resize for content and functionality, with reflow tested separately (verified on W3C Understanding 1.4.4).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-037",
+   "severity": "medium",
+   "location": "10.4 (pp. 370–378), q6 and q7 model answers",
+   "summary": "Accessibility test result reported as pass without verifying actual reading order",
+   "decision": "fixed",
+   "reason": "10.4 q6 model now records the narrower passed checks (real text, language/direction markup), partly checked bidi order in one browser, and screen-reader behaviour as not tested.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-038",
+   "severity": "medium",
+   "location": "11.1 (pp. 379–386), What he requires of a preacher; q7 model",
+   "summary": "Historical criticism reduced to a generic fact-checking checklist",
+   "decision": "fixed",
+   "reason": "11.1 says the four headings are the course's grouping, not his numbered list, notes the storyteller and reminder distinction, and states learners report named assessments and never grade hadith themselves (Learn and q7 model).",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-039",
+   "severity": "high",
+   "location": "11.2 (pp. 387–395), q7 model",
+   "summary": "Unverified religious anecdote may be preserved by labelling",
+   "decision": "fixed",
+   "reason": "11.2 now says an untraceable story is left out of a teaching example (a disclaimer does not verify it), an openly invented case may replace it, and misinformation may be discussed without telling it as a report; c2, cloze, q7, mistakes, summary and card updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-040",
+   "severity": "medium",
+   "location": "11.3 (pp. 396–404), Saying I do not know, fourth step",
+   "summary": "Collecting contact details for promised follow-up",
+   "decision": "fixed",
+   "reason": "11.3 no longer asks for a way to reach the questioner; it forbids collecting personal details, says the programme offers no personal follow-up, and gives a written unresolved-status ending; q5 key updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-041",
+   "severity": "medium",
+   "location": "11.4 (pp. 405–413), question bank #5 and q7 model",
+   "summary": "Memory of numbers treated as mandatory ignorance; model self-review contradiction",
+   "decision": "fixed",
+   "reason": "11.4 accepts an accurate number given with its edition, or an honest 'not by heart'; the q7 model labels 0:40 as meeting item 1 with an optional improvement.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-042",
+   "severity": "medium",
+   "location": "12.1 (pp. 414–422), claim-check sheet, q7 model",
+   "summary": "Claim marked stands despite source not inspected",
+   "decision": "fixed",
+   "reason": "12.1 row 1 is now 'marked, pending independent verification' and uses the corrected ijaza wording; the q7 accessibility model no longer promises a contact service.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-043",
+   "severity": "medium",
+   "location": "12.2 (pp. 423–431), q6 feedback/model",
+   "summary": "Open comments can become leading diagnostic probes",
+   "decision": "fixed",
+   "reason": "12.2 q6 model records the follow-up as asked and its answer as 'not yet known' if none, with a conditional example, and no invented comment attributed to the listener.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-044",
+   "severity": "medium",
+   "location": "12.3 (pp. 432–440), revision rule and review card on few changes; q7",
+   "summary": "Small number of changes cannot identify cause",
+   "decision": "fixed",
+   "reason": "12.3 says few changes give a traceable comparison of versions, not proof of effect, lists the confounds, and harmonises the reflection length to about 200 to 300 words in Learn, q7 and the portfolio brief.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  },
+  {
+   "id": "EDU401-R2-045",
+   "severity": "medium",
+   "location": "12.4 (pp. 441–449), historical map, source sample and worked example",
+   "summary": "Review task and alignment diagnosis contradict the displayed material",
+   "decision": "fixed",
+   "reason": "12.4 retrieval map now asks for dates, places and content with a harder version hiding the author; the sample evaluation no longer invents an outcome for item 2, which is aligned only if an outcome is explicitly added and taught; worked step and card updated.",
+   "commit": "a98d70f53ab90eb28bc44b6ce4c5b8212b0082b8"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "EDU401 01-01",
+   "EDU401 01-02",
+   "EDU401 01-03",
+   "EDU401 01-04",
+   "EDU401 02-03",
+   "EDU401 02-04",
+   "EDU401 03-01",
+   "EDU401 03-02",
+   "EDU401 03-04",
+   "EDU401 04-01",
+   "EDU401 04-02",
+   "EDU401 04-03",
+   "EDU401 05-01",
+   "EDU401 05-04",
+   "EDU401 06-01",
+   "EDU401 06-02",
+   "EDU401 06-03",
+   "EDU401 06-04",
+   "EDU401 07-01",
+   "EDU401 07-02",
+   "EDU401 07-03",
+   "EDU401 07-04",
+   "EDU401 08-01",
+   "EDU401 08-02",
+   "EDU401 08-04",
+   "EDU401 09-01",
+   "EDU401 09-03",
+   "EDU401 09-04",
+   "EDU401 10-01",
+   "EDU401 10-02",
+   "EDU401 10-03",
+   "EDU401 10-04",
+   "EDU401 11-01",
+   "EDU401 11-02",
+   "EDU401 11-03",
+   "EDU401 11-04",
+   "EDU401 12-01",
+   "EDU401 12-02",
+   "EDU401 12-03",
+   "EDU401 12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
