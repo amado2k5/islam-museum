@@ -251,7 +251,7 @@ QUR102 let you read a commentary; this course teaches you to see how one is made
 
 #### THE201: Theology II: Sunni traditions and historical debates
 
-core · 80 hours · 48 lessons, 4 written · requires THE101, LOG201
+core · 80 hours · 48 lessons, 8 written · requires THE101, LOG201
 
 *The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.*
 
@@ -483,7 +483,7 @@ Instructional design is the craft of arranging what a learner meets, in what ord
 
 #### ESP410: Sociology of Muslim societies: theories, debates and evidence
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 28 written · requires SOC301, RES401
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 40 written · requires SOC301, RES401
 
 *Read Ibn Khaldun closely, test the great sociological theories of religion against Muslim societies and their critics, and learn to weigh rival explanations with published studies and public data.*
 
@@ -743,7 +743,7 @@ Core courses:
 
 #### CAP502: Capstone II: research, writing and defence
 
-capstone · 80 hours · 48 lessons, 24 written · requires CAP501, RES501
+capstone · 80 hours · 48 lessons, 32 written · requires CAP501, RES501
 
 *Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.*
 
