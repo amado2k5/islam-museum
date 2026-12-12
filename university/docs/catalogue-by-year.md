@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 32 written · requires HAD201
+core · 80 hours · 48 lessons, 36 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -667,7 +667,7 @@ A chain says only "Sufyan" or "Hammad" or "a man", and two famous scholars bore 
 
 #### HSP511: Variant transmission analysis
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 8 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 12 written · requires HAD401, HSP410
 
 *Gather every route of a report, find where the transmitters part in chain and wording, and read what the critics made of it.*
 
