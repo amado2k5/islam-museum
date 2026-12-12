@@ -11,7 +11,7 @@ bridge · 30 hours · 32 lessons, 32 written
 
 *Meet the twenty-eight Arabic letters one small family at a time, until you can say, read and write each of them.*
 
-This optional unit is for anyone who has never read Arabic, or who tried once and gave up. It assumes nothing and hurries no one. You begin with how Arabic writing works: it runs from right to left, its letters join, it has no capitals, and dots tell apart letters that share a shape. Then you meet the twenty-eight letters in small families, a few at a time. For each letter you hear its sound, say it, see its shape alone and at the start, middle and end of a word, trace it and write it. The sounds that English does not have are given extra time, with plain directions for where in the mouth or throat each is made. The three short vowel marks are used from the first week, so that you read real syllables from the start, and the sign for no vowel completes the set. By the end you can name any letter, pronounce it, write it joined, and read short words marked with vowels, which is where ARB101 begins.
+This optional unit is for anyone who has never read Arabic, or who tried once and gave up. It assumes nothing and hurries no one. You begin with how Arabic writing works: it runs from right to left, its letters join, it has no capitals, and dots tell apart letters that share a shape. Then you meet the twenty-eight letters in small families, a few at a time. For each letter you read how its sound is made, try saying it, see its shape alone and at the start, middle and end of a word, trace it and write it. The sounds that may be new to an English speaker are given extra time, with plain directions for where in the mouth or throat each is made. The three short vowel marks are used from the first week, so that you read real syllables from the start, and the sign for no vowel completes the set. By the end you can name any letter, describe its sound, write it joined, and read short words marked with vowels, which is where ARB101 begins. The unit has no recordings and cannot hear you: what it checks is done in writing, and pronunciation is your own optional practice.
 
 #### BRG002: Reading and note-taking
 
@@ -759,7 +759,7 @@ HER401 taught you to describe a manuscript and EDU401 to design a lesson. This c
 
 #### LIF501: Cumulative mastery and lifelong study plan
 
-core · 80 hours · 48 lessons, 28 written
+core · 80 hours · 48 lessons, 32 written
 
 *Bring five years back to mind, show what has stayed, and plan the study that comes next.*
 
