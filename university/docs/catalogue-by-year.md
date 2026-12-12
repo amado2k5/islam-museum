@@ -243,7 +243,7 @@ HIS201 ended about 390/1000 with one caliphate become several states. In the fiv
 
 #### QUR202: Qur'anic sciences II: methods of tafsir and an overview of the readings
 
-core · 80 hours · 48 lessons, 16 written · requires QUR201
+core · 80 hours · 48 lessons, 20 written · requires QUR201
 
 *How commentators work and why they differ, from two classical treatises on principles, and what the canonical readings are, described with care.*
 
@@ -467,7 +467,7 @@ ARB401 kept the Alfiyya and Ibn 'Aqil at hand as a reference while reading prima
 
 #### CSP410: Regional historiography: how the regions of the Muslim world wrote their past
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 36 written · requires HIS301, RES401
+elective, specialization: History and civilization · 80 hours · 48 lessons, 48 written · requires HIS301, RES401
 
 *The historians of Iraq, Syria and Egypt, the Maghrib, Iran, the Ottoman lands, India, Africa and Southeast Asia, read as authors with methods, patrons and interests.*
 
@@ -531,7 +531,7 @@ SCI301 let you reproduce a few famous results. This course makes you a careful w
 
 #### TSP410: Classical creed texts
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 32 written · requires THE201, THE401
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 48 written · requires THE201, THE401
 
 *The short texts in which each tradition stated its creed, read in Arabic with their commentaries and compared clause by clause without ranking.*
 
@@ -635,7 +635,7 @@ This is a course of study, not of training. It teaches you to read the classical
 
 #### ESP511: Economics and institutions: rules, contracts and endowments in Muslim societies
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 32 written · requires ECO401, SOC301, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 40 written · requires ECO401, SOC301, ESP410
 
 *Study how taxes, partnerships, endowments, guilds and money actually worked, from documents and data, weigh the debate on long-run economic change, and examine modern Islamic finance and zakat as institutions.*
 
