@@ -842,6 +842,27 @@
    }
   },
   {
+   "course": "RES402",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/RES402/review-log.json",
+   "review_file": "reviews/RES402/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 42,
+     "medium": 83,
+     "low": 13
+    },
+    "total": 138,
+    "by_decision": {
+     "fixed": 138,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
    "course": "HER401",
    "released": "2026-12-10",
    "release_status": "released",
