@@ -531,7 +531,7 @@ SCI301 let you reproduce a few famous results. This course makes you a careful w
 
 #### TSP410: Classical creed texts
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 44 written · requires THE201, THE401
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 48 written · requires THE201, THE401
 
 *The short texts in which each tradition stated its creed, read in Arabic with their commentaries and compared clause by clause without ranking.*
 
