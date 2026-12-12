@@ -785,7 +785,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP512: Translation seminar
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 4 written · requires ARB302, ASP410, ASP510, ASP511
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 8 written · requires ARB302, ASP410, ASP510, ASP511
 
 *Translating classical Arabic across its genres, with lexica, a terms policy and notes, ending in an annotated bilingual portfolio.*
 
