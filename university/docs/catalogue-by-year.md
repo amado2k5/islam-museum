@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 40 written · requires HAD201
+core · 80 hours · 48 lessons, 48 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 0 written · requires HIS201
+core · 80 hours · 48 lessons, 32 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -377,7 +377,7 @@ core · 80 hours · 48 lessons, 48 written · requires THE201
 
 *Other religious traditions described as their own adherents would recognise them, and the classical Muslim writers on religions read as historical sources.*
 
-This course has two tasks and keeps them apart. The first is literacy: to describe Judaism, Christianity, Zoroastrianism, the Hindu traditions, Buddhism and others accurately, from their own scriptures and in terms their adherents would recognise. The second is historical: to read what Muslim scholars wrote about other religions, above all al-Biruni, al-Shahrastani and Ibn Hazm, as sources that show what was known, how it was learned and what purposes the writing served. You begin with al-Biruni's statement of method in his book on India, which sets the standard for the whole course. You then study each tradition through a primary text and a reliable modern introduction, with attention to its internal diversity and to the communities that lived in Muslim societies. The later modules read the Muslim comparative literature closely, distinguish description from refutation within it, and test its accounts against what the traditions say of themselves. The course ends with the modern study of religion, documents of interfaith encounter, and a comparative essay built on texts. It teaches you to describe and to compare. It does not adjudicate between religions, and it is not a course in debate.
+This course has two tasks and keeps them apart. The first is literacy: to describe Judaism, Christianity, Zoroastrianism, the Hindu traditions, Buddhism and others accurately, from their own scriptures and in terms their adherents would recognise. The second is historical: to read what Muslim scholars wrote about other religions, above all al-Biruni, al-Shahrastani and Ibn Hazm, as sources that show what was known, how it was learned and what purposes the writing served. You begin with al-Biruni's statement of method in his book on India, which sets the standard for the whole course. You then study each tradition through a primary text and a reliable modern introduction, with attention to its internal diversity and to the communities that lived in Muslim societies. The later modules read the Muslim comparative literature closely, distinguish description from refutation within it, and test its accounts against what the traditions say of themselves. The course ends with the modern study of religion, documents of interfaith encounter, and a comparative essay built on texts. It teaches you to describe and to compare. It does not adjudicate between religions, and it is not a course in debate. Where a lesson cannot give a source's original wording, it labels its text as a course summary or illustration; a check that needs an unavailable library book is recorded as not verified.
 
 #### HAD401: Advanced hadith research seminar
 
@@ -393,7 +393,7 @@ core · 80 hours · 48 lessons, 48 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
-QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi closely. This seminar adds three commentators whose methods differ sharply, al-Zamakhshari, Fakhr al-Din al-Razi and Ibn 'Ashur, and turns from reading one commentary to comparing several on passages where the difficulty is real. You start by building the instrument of the course, a comparison table, on a single passage. You then study each of the three new commentators through his own preface and practice. The middle modules take legal verses, where grammar, variant readings and hadith feed different derivations in the schools, and theological verses, where Athari, Ash'ari, Maturidi and Mu'tazili readers part ways. A module on Qur'an 3:7 asks where interpretation stops, and one on coherence asks how commentators relate a verse to its surroundings. You meet other voices, Shi'i, Sufi and academic, in their own terms, and finish with an extended comparative analysis of a passage of your choice. No verse is typed in Arabic in this course: passages are cited by number and displayed from the site's copy.
+QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi closely. This seminar adds three commentators whose methods differ sharply, al-Zamakhshari, Fakhr al-Din al-Razi and Ibn 'Ashur, and turns from reading one commentary to comparing several on passages where the difficulty is real. You start by building the instrument of the course, a comparison table, on a single passage. You then study each of the three new commentators through his own preface and practice. The middle modules take legal verses, where grammar, variant readings and hadith feed different derivations in the schools, and theological verses, where Athari, Ash'ari, Maturidi and Mu'tazili readers part ways. A module on Qur'an 3:7 asks where interpretation stops, and one on coherence asks how commentators relate a verse to its surroundings. You meet a Twelver Shi'i tradition, the allusive method practised by Sunni Sufis and the academic study of the Qur'an, in their own terms, and finish with an extended comparative analysis of a passage of your choice. No verse is typed in any language, whole or in part, and no lesson renders or closely paraphrases a verse: passages are cited by number and shown from the site's copy. Most commentary extracts are English summaries or labelled compositions; the Arabic is read in the editions or free digital copies the lessons name, and many statements about a page are reports to confirm there.
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
@@ -449,7 +449,7 @@ Almost everything you have read in this programme reached print from handwritten
 
 #### RES402: Research methods II: quantitative and computational humanities
 
-core · 80 hours · 48 lessons, 4 written · requires RES401
+core · 80 hours · 48 lessons, 48 written · requires RES401
 
 *Building a dataset from historical sources, counting honestly, documenting bias, and leaving a notebook that someone else can rerun.*
 
@@ -459,7 +459,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP410: Advanced grammar
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 0 written · requires ARB401
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 16 written · requires ARB401
 
 *The hard chapters of the Alfiyya with its commentaries, and Ibn Hisham's Mughni al-labib, for a reader who must justify every parsing.*
 
@@ -491,7 +491,7 @@ SOC301 introduced Ibn Khaldun, the founders of modern sociology and the reading 
 
 #### FSP410: School-specific classical reading
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 0 written · requires FIQ301, USL302
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 48 written · requires FIQ301, USL302
 
 *Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic.*
 
@@ -611,7 +611,7 @@ This course studies the institutions through which Muslim societies organised pr
 
 #### DSP510: Corpus and graph methods: counting texts and mapping transmission
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 40 written · requires RES401, RES402
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 48 written · requires RES401, RES402
 
 *Learn to prepare Arabic texts as data, to count, compare and trace them, to model scholars and chains of transmission as graphs, and to validate every result against close reading, publishing your data and method.*
 
@@ -619,7 +619,7 @@ RES402 introduced tables, counting, text corpora, graphs and reproducible notebo
 
 #### DSP511: Assessment research: measuring learning honestly
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 0 written · requires EDU401, RES402, DSP410
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 48 written · requires EDU401, RES402, DSP410
 
 *Learn what it takes to claim that someone has learned something, from validity and reliability to item analysis, feedback research and the design of studies, and build a short test with its evidence and a plan to evaluate a unit.*
 
@@ -627,7 +627,7 @@ DSP410 ended with a design that was stated to be untested. This course teaches h
 
 #### ESP510: Ethics and pastoral studies: care and the classical literature on the soul
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 0 written · requires ETH101, ETH401, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 12 written · requires ETH101, ETH401, ESP410
 
 *Study the classical literature on the soul, its afflictions and their remedies, the forms that care has taken in Muslim societies, and the modern fields of chaplaincy and Islamic psychology, as a scholar and not as a practitioner.*
 
@@ -643,7 +643,7 @@ ECO401 introduced Muslim economic thought, market supervision, the endowment and
 
 #### FSP510: Comparative legal methods
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 0 written · requires USL302, FSP410
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 48 written · requires USL302, FSP410
 
 *How each school reasons from the sources, read in its own books of legal theory, and how differences of method produce differences of law.*
 
@@ -825,7 +825,7 @@ This course closes the fiqh track. Its material is published documents only: the
 
 #### HSP512: Historical hadith research
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 0 written · requires HAD401, HSP410, HSP510, HSP511
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 48 written · requires HAD401, HSP410, HSP510, HSP511
 
 *The history of hadith transmission and criticism as a research field, ending in a reproducible comparison of what named scholars have judged.*
 
