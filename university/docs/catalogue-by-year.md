@@ -825,7 +825,7 @@ This course closes the fiqh track. Its material is published documents only: the
 
 #### HSP512: Historical hadith research
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 16 written · requires HAD401, HSP410, HSP510, HSP511
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 20 written · requires HAD401, HSP410, HSP510, HSP511
 
 *The history of hadith transmission and criticism as a research field, ending in a reproducible comparison of what named scholars have judged.*
 
