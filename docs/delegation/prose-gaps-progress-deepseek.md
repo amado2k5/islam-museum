@@ -316,3 +316,38 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **9 Dec 2026, packet `deepseek-work-51` (4 event pages).** Two modern campaigns and two medieval battles.
 - **9 Dec 2026, packet `deepseek-work-52` (4 event pages).** Early conquest, crusade and two later wars.
 - **9 Dec 2026, packet `deepseek-work-53` (4 event pages).** The final train of this 100-round budget.
+- **9 Dec 2026, packet `deepseek-work-54` (4 event pages).** Resumed at the 120-round budget; Morocco, Egypt and the Caucasus.
+- **9 Dec 2026, packet `deepseek-work-55` (4 event pages).** Palestine, Moldavia, Cilicia and the Maghreb.
+- **9 Dec 2026, packet `deepseek-work-56` (4 event pages).** Central Asia, Georgia, Egypt and the Crusades.
+- **9 Dec 2026, packet `deepseek-work-57` (4 event pages).** Ottoman, Hungarian and crusade battles.
+- **9 Dec 2026, packet `deepseek-work-58` (4 event pages).** Caucasus, Khwarazm and the Abbasid Jazira.
+- **9 Dec 2026, packet `deepseek-work-59` (4 event pages).** The Rif, Melilla, Mesopotamia and Upper Hungary.
+- **9 Dec 2026, packet `deepseek-work-60` (4 event pages).** Thessaly, Mesopotamia and Palestine.
+- **9 Dec 2026, packet `deepseek-work-61` (4 event pages).** Albania, Aragon, the Rif and Transjordan.
+- **9 Dec 2026, packet `deepseek-work-62` (4 event pages).** Nigeria, Palestine, Gallipoli and Thessaly.
+- **9 Dec 2026, packet `deepseek-work-63` (4 event pages).** Greece, Palestine, Bosnia and Mallorca.
+- **9 Dec 2026, packet `deepseek-work-64` (4 event pages).** Greece, Anatolia, Borneo and Hungary.
+- **9 Dec 2026, packet `deepseek-work-65` (4 event pages).** Gallipoli, Anatolia, Azerbaijan and Eritrea.
+- **9 Dec 2026, packet `deepseek-work-66` (4 event pages).** The Aegean, Spain, Sinai and Kandahar.
+- **9 Dec 2026, packet `deepseek-work-67` (4 event pages).** Mesopotamia, Macedonia, Iraq and the Maghreb.
+- **9 Dec 2026, packet `deepseek-work-68` (4 event pages).** Greece, Transylvania, Croatia and Nigeria.
+- **9 Dec 2026, packet `deepseek-work-69` (4 event pages).** Poland, the Caucasus, Armenia and al-Andalus.
+- **9 Dec 2026, packet `deepseek-work-70` (4 event pages).** A travel account and three battles.
+- **9 Dec 2026, packet `deepseek-work-71` (4 event pages).** Anatolia, Georgia, Morocco and the Maghreb.
+- **9 Dec 2026, packet `deepseek-work-72` (4 event pages).** Antioch, Murcia, Mount Lebanon and Macedonia.
+- **9 Dec 2026, packet `deepseek-work-73` (4 event pages).** Slavonia, Aragon, Iraq and Syria.
+- **9 Dec 2026, packet `deepseek-work-74` (4 event pages).** The final train of this 120-round budget.
+- **9 Dec 2026, packet `deepseek-work-75` (4 event pages).** Resumed at the 140-round budget; the Caucasus, Georgia, Azerbaijan and Palestine.
+- **9 Dec 2026, packet `deepseek-work-76` (4 event pages).** India, the Morea, Transoxiana and Armenia.
+- **9 Dec 2026, packet `deepseek-work-77` (4 event pages).** Macedonia, Georgia, Ifriqiya and Croatia.
+- **9 Dec 2026, packet `deepseek-work-78` (4 event pages).** Hungary, Syria and Ifriqiya.
+- **9 Dec 2026, packet `deepseek-work-79` (4 event pages).** Ghazna, Portugal and Mesopotamia.
+- **9 Dec 2026, packet `deepseek-work-80` (4 event pages).** Hungary, Libya and Palestine.
+- **9 Dec 2026, packet `deepseek-work-81` (4 event pages).** Afghanistan, Thrace, Albania and Lebanon.
+- **9 Dec 2026, packet `deepseek-work-82` (4 event pages).** Georgia, Oman, Palestine and the Aegean.
+- **9 Dec 2026, packet `deepseek-work-83` (4 event pages).** Two anachronistic source lists corrected to Wikidata.
+- **9 Dec 2026, packet `deepseek-work-84` (4 event pages).** Wallachia, India, Portugal and Georgia.
+- **9 Dec 2026, packet `deepseek-work-85` (4 event pages).** Khurasan, Ifriqiya and Azerbaijan.
+- **9 Dec 2026, packet `deepseek-work-86` (4 event pages).** Two more anachronistic source lists corrected to Wikidata.
+- **9 Dec 2026, packet `deepseek-work-87` (4 event pages).** Ghazna, the Yamama, Georgia and the Sudan.
+- **9 Dec 2026, packet `deepseek-work-88` (4 event pages).** One more anachronistic source list corrected to Wikidata.

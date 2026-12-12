@@ -8,7 +8,7 @@
 //     where it stretches the floor is dim, and where it folds over itself the folds add. That is the geometry of
 //     real caustics, and the total light is conserved: the texture's mean is one.
 import * as THREE from "three/webgpu";
-import { cos, cross, dFdx, dFdy, float, log2, max, mx_noise_float, normalize, positionGeometry, sin, texture, uv, varying, vec2, vec3, vec4 } from "three/tsl";
+import { cos, cross, dFdx, dFdy, float, log2, max, mix, mx_noise_float, normalize, positionGeometry, sin, smoothstep, texture, uv, varying, vec2, vec3, vec4 } from "three/tsl";
 import type { Medium } from "./optics";
 import type { F, V2, V3 } from "./tsl";
 import { CASCADE_TILE, TILE, type Ripple, type SeaState } from "./waves";
@@ -191,11 +191,42 @@ export class Caustics {
   }
 }
 
-/** How blurred and how strong the focused light is at a depth: the sun is a disc and the water scatters. */
-const causticLod = (size: number, depth: F, extra: F | number): F => log2(depth.mul(0.0034).add(0.012).add(extra).div(TILE / size).add(1));
-const causticKeep = (m: Medium, depth: F): F => depth.mul(-0.021).exp().mul(depth.mul(0.9).clamp(0, 1)).mul(m.shimmer);
+/**
+ * The numbers of the waves' light (review of 8 December 2026, D10 and D11: "too strong and too broad", "stretches
+ * into stripes on steep faces", "some light shafts are banded").
+ *
+ * `sun`: from physics. The sun is a disc 0.53 degrees across, 0.40 in water, so a line of focused light is smeared
+ * by 0.0035 m of radius for each metre of water it has come down through.
+ * `scatter`: chosen. The water turns light a little aside as it passes, which smears the lines more; how much was
+ * not measured; this is the further smear for each metre that was chosen by eye for the court's floor, ten metres
+ * down.
+ * `fade`: chosen. The share of the pattern's contrast lost with each metre of depth (it was 0.021).
+ * `steep`, `least`: chosen. On a face that lies nearly along the sun's ray the pattern is drawn out into long
+ * streaks. That is what the geometry gives on a perfectly flat face, and no face under the sea is one: below
+ * `steep[0]` of the cosine between the face and the ray the pattern keeps `least` of its contrast, above `steep[1]`
+ * all of it.
+ * `gather`: chosen. As the longer waves pass, the light is gathered more over one stretch and less over the next, in
+ * patches `gather.across` metres across that drift: the floor's pattern is stronger and weaker by `gather.floor`,
+ * and a shaft in the water stands where the light is gathered and is all but gone where it is not, so that the
+ * shafts are not a comb of equal beams.
+ */
+export const CAUSTIC = { sun: 0.0035, scatter: 0.003, fade: 0.04, steep: [0.1, 0.5], least: 0.35, gather: { across: 22, floor: 0.34, shaft: [-0.3, 0.45, 1.4] } } as const;
+
 /** Where the sun's ray through a point under water entered the sea, in tiles. */
 const causticEntry = (m: Medium, world: V3, depth: F): V2 => vec2(world.x, world.z).add(vec2(m.sunWater.x, m.sunWater.z).mul(depth.div(m.sunWater.y))).div(TILE);
+/** How blurred and how strong the focused light is at a depth: the sun is a disc and the water scatters. */
+const causticLod = (size: number, depth: F, extra: F | number): F => log2(depth.mul(CAUSTIC.sun + CAUSTIC.scatter).add(0.012).add(extra).div(TILE / size).add(1));
+const causticKeep = (m: Medium, depth: F): F => depth.mul(-CAUSTIC.fade).exp().mul(depth.mul(0.9).clamp(0, 1)).mul(m.shimmer);
+/** Where the light is gathered as the longer waves pass: −1 to 1, in patches that drift, asked where the sun's ray entered the sea (metres). */
+const gathered = (m: Medium, entry: V2): F => {
+  const k = 1 / CAUSTIC.gather.across;
+  return mx_noise_float(vec3(entry.x.add(m.time.mul(0.9)).mul(k), entry.y.add(m.time.mul(0.55)).mul(k), m.time.mul(0.05))) as unknown as F;
+};
+/** How strongly a shaft of light stands in the water over a place: none where the light is spread, most where it is gathered. */
+export function shaftGather(m: Medium, world: V3, depth: F): F {
+  const [from, to, most] = CAUSTIC.gather.shaft;
+  return smoothstep(from, to, gathered(m, causticEntry(m, world, depth).mul(TILE))).mul(most) as unknown as F;
+}
 
 /**
  * The focused light at a point under water, as a multiple of the mean daylight there (1 where nothing is focused).
@@ -211,8 +242,9 @@ export function causticLight(m: Medium, caustic: THREE.Texture, size: number, wo
  * `blur` is a further softening in metres (the size of one pixel on the lit surface, so that far ground does not
  * sparkle with a pattern too fine for the picture). The strength is not the same everywhere: as the longer waves
  * pass, the light is gathered more over one stretch of floor and less over the next, in patches that drift.
+ * `facing` is the cosine between the lit face and the sun's ray, where the caller knows it (see `CAUSTIC.steep`).
  */
-export function causticColour(m: Medium, caustic: THREE.Texture, size: number, world: V3, depth: F, blur: F | number = 0): V3 {
+export function causticColour(m: Medium, caustic: THREE.Texture, size: number, world: V3, depth: F, blur: F | number = 0, facing?: F): V3 {
   const at = causticEntry(m, world, depth);
   const lod = causticLod(size, depth, blur);
   // (kept slight: at these depths the sun's own width blurs the lines more than the colours part, and a fringe
@@ -221,7 +253,7 @@ export function causticColour(m: Medium, caustic: THREE.Texture, size: number, w
   const g = texture(caustic, at).level(lod).x;
   const r = texture(caustic, at.sub(fringe)).level(lod).x;
   const b = texture(caustic, at.add(fringe)).level(lod).x;
-  const drift = vec2(m.time.mul(0.9), m.time.mul(0.55));
-  const patches = mx_noise_float(vec3(world.x.add(drift.x).mul(0.045), world.z.add(drift.y).mul(0.045), m.time.mul(0.05))).mul(0.34).add(1);
-  return vec3(r, g, b).sub(1).mul(causticKeep(m, depth)).mul(patches).add(1).max(0);
+  const patches = gathered(m, at.mul(TILE)).mul(CAUSTIC.gather.floor).add(1);
+  const onFace = facing ? mix(float(CAUSTIC.least), float(1), smoothstep(CAUSTIC.steep[0], CAUSTIC.steep[1], facing)) : float(1);
+  return vec3(r, g, b).sub(1).mul(causticKeep(m, depth)).mul(patches).mul(onFace).add(1).max(0);
 }

@@ -23,7 +23,8 @@ export default defineConfig({
     poolOptions: { forks: ci ? { minForks: 1, maxForks: 1, execArgv: ["--max-old-space-size=12288"] } : {} },
     testTimeout: 300_000,
     hookTimeout: 60_000,
-    exclude: [...configDefaults.exclude, "workers/**/test/**"],
+    // university/ is a workspace of its own with its own vitest config and CI (see university/README.md).
+    exclude: [...configDefaults.exclude, "workers/**/test/**", "university/**"],
     // Gives the event loop a turn before every test, so long synchronous tests cannot starve vitest's own messages
     // ("Timeout calling onTaskUpdate"). See scripts/vitest-setup.ts.
     setupFiles: ["./scripts/vitest-setup.ts"],

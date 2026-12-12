@@ -1,0 +1,276 @@
+id: ART301
+kind: core
+title:
+  en: "Islamic art, architecture and material culture"
+  ar: "الفن الإسلامي والعمارة والثقافة المادية"
+short:
+  en: Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.
+  ar: مبانٍ وخطوط وزخارف وتحف من قرطبة إلى دلهي، توصف بدقة وتُقارن بحسب الأقاليم وتُنسب إلى رعاتها وصنّاعها.
+domain: arts
+domains: [arts, history]
+year: 3
+semester: 6
+hours: 80
+requires: [HIS202]
+concurrent: []
+description:
+  en: >-
+    This course teaches you to look at the things Muslims made and built, and to say accurately what you see. It
+    begins with one bowl and the discipline of describing before interpreting, and with the debate over what the
+    label Islamic art covers. It then works through architecture and the media in turn: the early mosque; writing
+    as art, from Kufic to the proportioned scripts; geometric ornament, which you construct yourself with compass
+    and straightedge; ceramics, glass and metalwork; textiles, carpets, wood and ivory; and the painted book. Two
+    modules compare regional styles from the Maghrib and West Africa to Iran, the Ottoman lands, India and
+    beyond. The last part turns to people and institutions: patrons, workshops and money; and museums, provenance
+    and the ethics of collecting. Throughout, an inscription, a signature or a document counts for more than an
+    impression, and claims about meaning are graded by their evidence. The course ends with a study of one
+    object, made either in the museum's immersive gallery, DIVE, or by a non-immersive route from records and
+    images, and assessed by the same rubric.
+why:
+  en: >-
+    SSP512 requires this course for its architectural experiments. HER401 moves from objects to manuscripts, and
+    HER501 from analysing objects to writing public records of them. It is a foundation course of the science
+    and architecture track and is listed as useful for another. HIS202 told the history of the dynasties whose
+    buildings and objects are studied here, and this course gives every learner a trained eye for museum
+    collections.
+outcomes:
+  - { id: ART301.O1, level: analyze, text: { en: "Analyse an object or building by its form, material, technique, inscription, regional style, patronage and geometry, in the vocabulary of the field." } }
+  - { id: ART301.O2, level: remember, text: { en: "Identify major monuments, objects, media and dynasties from the seventh to the eighteenth century, with their dates and places." } }
+  - { id: ART301.O3, level: understand, text: { en: "Explain how the main media were made: brick, stucco and tile; ceramic bodies and glazes; inlaid metal; knotted carpets; ink, pigment and paper." } }
+  - { id: ART301.O4, level: apply, text: { en: "Describe an unseen object systematically and read its museum record: number, date, place, materials, dimensions and provenance." } }
+  - { id: ART301.O5, level: apply, text: { en: "Construct geometric patterns with compass and straightedge and identify the grid and symmetry of an existing pattern." } }
+  - { id: ART301.O6, level: analyze, text: { en: "Read an inscription or signature on a building or object as evidence of date, patron and maker, and identify its script." } }
+  - { id: ART301.O7, level: evaluate, text: { en: "Assess claims about attribution, meaning and provenance, and about the category of Islamic art itself, against the evidence offered for them." } }
+  - { id: ART301.O8, level: create, text: { en: "Produce a study of one object with description, technique, comparison, context and sources, by the immersive or the non-immersive route." } }
+modules:
+  - n: 1
+    title: { en: "Looking at an object", ar: "النظر إلى التحفة" }
+    summary: { en: "You begin with a single tenth-century bowl from eastern Iran, inscribed with a proverb, and spend a whole lesson describing it before any label is read. You then learn to read a museum record, meet the debate over what the label Islamic art covers and who made and used the things it names, and write a first description to a template. You also try both routes of study, immersive and non-immersive, and choose the one that suits you." }
+    outcomes: [ART301.O1, ART301.O4, ART301.O7]
+    practice_minutes: 80
+    practice: { en: "Describe three further objects in 150 words each before reading their labels, then compare; extract eight fields from five museum records; sort twelve statements into description, interpretation and guess; summarise two views of the category Islamic art in 150 words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Slow looking: describe before you interpret", ar: "النظر المتأني: الوصف قبل التأويل" }, objectives: ["Describe a bowl in a fixed order: shape, size, material, surface, decoration, inscription, condition", "Separate what is seen from what is inferred", "State three questions the object raises that looking alone cannot answer"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Reading a museum record", ar: "قراءة بطاقة المتحف" }, objectives: ["Identify the fields of a museum record: number, title, date, place, materials, dimensions, credit line, provenance", "Explain what attributed to, probably and circa mean in a record", "Find what a record does not say"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What is Islamic art? A category and its critics", ar: "ما الفن الإسلامي؟ المصطلح ونقّاده" }, objectives: ["Explain how the term came to cover religious and secular things made across fourteen centuries", "Summarise the criticism of Blair and Bloom that the field is an unwieldy one", "Recognise that Christian, Jewish and other craftsmen and patrons took part in this material culture"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: a first description", ar: "ورشة: وصف أول" }, objectives: ["Write a description of 200 words of one object from the template", "Try the immersive gallery and the non-immersive record view and choose a route", "Revise the description after comparing it with the museum record"] }
+  - n: 2
+    title: { en: "The mosque and early architecture", ar: "المسجد والعمارة المبكرة" }
+    summary: { en: "The first monuments set the terms for what followed. You study the Dome of the Rock, with its dated inscription of 72/691 to 692, and the hall of columns with a courtyard as it appears at Damascus, Qayrawan and Cordoba, learning the parts of a mosque as you go. You follow the change of scale and decoration at Samarra and in the mosque of Ibn Tulun in Cairo, and learn to read a plan." }
+    outcomes: [ART301.O1, ART301.O2, ART301.O3]
+    practice_minutes: 70
+    practice: { en: "Label the parts of four mosque plans; place ten early monuments on a timeline and map with patron and date; compare two mosques in a table of plan, supports, materials and decoration; explain the three Samarra stucco styles from displayed panels." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Dome of the Rock", ar: "قبة الصخرة" }, objectives: ["Describe the plan, the dome and the mosaics of the Dome of the Rock", "State what its inscription dates and names, citing any Qur'anic passages by number only", "Compare two scholarly explanations of why it was built"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The hall of columns: Damascus, Qayrawan, Cordoba", ar: "المسجد ذو الأروقة: دمشق والقيروان وقرطبة" }, objectives: ["Identify the mihrab, minbar, minaret, courtyard and prayer hall in a plan", "Describe the Umayyad mosque of Damascus, completed about 96/715, and its mosaics", "Describe the growth of the mosque of Cordoba from 169/785 and the mihrab of al-Hakam II"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Samarra and the mosque of Ibn Tulun", ar: "سامراء وجامع ابن طولون" }, objectives: ["Describe the great mosque of Samarra, built 234 to 237/848 to 852, and its spiral minaret", "Distinguish the three styles of Samarra stucco, including the bevelled style", "Explain what the mosque of Ibn Tulun in Cairo, built 263 to 265/876 to 879, takes from Samarra"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: reading a plan", ar: "ورشة: قراءة المخطط المعماري" }, objectives: ["Read scale, orientation and supports from a plan and a section", "Compare the plans of two mosques and list what is shared", "Write a description of 150 words of a building from its plan and two photographs"] }
+  - n: 3
+    title: { en: "Writing as art", ar: "الخط فنًّا" }
+    summary: { en: "No art is more widely shared across the Islamic lands than fine writing. You follow the angular early scripts, the reform of proportion associated with Ibn Muqla, the hands of Ibn al-Bawwab and Yaqut, and the regional styles of the Maghrib, Iran and the Ottoman lands. Inscriptions on buildings and objects are then read as evidence: they date, name a patron, record a maker. The study of manuscripts as books belongs to HER401." }
+    outcomes: [ART301.O2, ART301.O3, ART301.O6]
+    practice_minutes: 70
+    practice: { en: "Identify the script of fifteen samples; place eight calligraphers and scripts on a timeline; extract date, patron and maker from five further inscriptions transcribed for you; sort ten inscriptions by content, citing any Qur'anic text by number only." }
+    primary_source: { en: "The section on calligraphy among the crafts in chapter 5 of Ibn Khaldun's Muqaddima, in Arabic with a glossary: you list what he says about how the craft is learned and why it flourishes in large cities." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From Kufic to the proportioned scripts", ar: "من الكوفي إلى الخط المنسوب" }, objectives: ["Describe the angular scripts of early manuscripts and inscriptions", "State what tradition attributes to Ibn Muqla and what survives from the hand of Ibn al-Bawwab, such as the manuscript dated 391/1000 to 1001", "Name the six pens associated with Yaqut al-Musta'simi"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Regional hands and the tools of the scribe", ar: "خطوط الأقاليم وأدوات الخطاط" }, objectives: ["Recognise the Maghribi hand, nasta'liq and the Ottoman school of naskh and thuluth", "Describe the reed pen, the ink and the prepared paper, recalling the letter shapes of ARB101", "Explain how a calligrapher was trained and licensed"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Inscriptions on buildings and objects", ar: "الكتابات على المباني والتحف" }, objectives: ["Sort inscriptions by content: scripture, foundation text, good wishes, poetry, signature", "Read a foundation inscription in transcription and extract date, patron and titles", "State what an inscription proves and what it does not"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: script, date, patron, maker", ar: "مختبر: الخط والتاريخ والراعي والصانع" }, objectives: ["Identify the script of five inscriptions in the inspection tool", "Extract the date, the patron and the maker from each transcription", "Record each reading with its degree of certainty"] }
+  - n: 4
+    title: { en: "Geometry and ornament", ar: "الهندسة والزخرفة" }
+    summary: { en: "Ornament in this tradition is of three families: geometric, vegetal and written. You learn to tell them apart and then make geometric patterns yourself, from a circle divided with a compass to star patterns on a grid, following a tenth-century text written for craftsmen. You study pattern scrolls and the muqarnas, and end with a seminar on a famous modern claim about quasi-crystals, graded by its evidence. Architectural geometry in depth belongs to SSP512." }
+    outcomes: [ART301.O1, ART301.O5, ART301.O7]
+    practice_minutes: 70
+    practice: { en: "Construct a regular hexagon, a six-pointed and an eight-pointed star pattern with compass and straightedge; find the grid and the repeat unit in six photographed patterns; classify the ornament on ten objects by family; summarise the quasi-crystal debate in 200 words with a grade." }
+    primary_source: { en: "A passage of Abu al-Wafa' al-Buzjani's book on the geometric constructions a craftsman needs, in Arabic with a glossary and a translation: you carry out one construction as he describes it and note how he speaks of craftsmen and geometers." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three families of ornament", ar: "أنواع الزخرفة الثلاثة" }, objectives: ["Distinguish geometric, vegetal and written ornament on five objects", "Describe how the three are combined on one surface", "Summarise Oleg Grabar's question of what ornament does for a viewer"] }
+      - { n: 2, kind: lab, minutes: 80, title: { en: "Laboratory: compass and straightedge", ar: "مختبر: الفرجار والمسطرة" }, objectives: ["Divide a circle into six and into eight with a compass", "Construct a six-pointed star pattern and repeat it on a grid", "Carry out one construction from Abu al-Wafa' as he gives it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Grids, stars and the muqarnas", ar: "الشبكات والنجوم والمقرنصات" }, objectives: ["Find the underlying grid and the repeat unit of a star pattern", "Describe the Topkapi scroll as a designer's document", "Explain the muqarnas as geometry in three dimensions and read its plan"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Seminar: the quasi-crystal claim", ar: "حلقة نقاش: دعوى أشباه البلورات" }, objectives: ["State what Lu and Steinhardt showed in 2007 about a set of tiles and a shrine in Isfahan", "Distinguish what the patterns have from what the designers are claimed to have known", "Grade the claim as documented, probable, possible or unsupported and give reasons"] }
+  - n: 5
+    title: { en: "Arts of fire: ceramics, glass and metalwork", ar: "فنون النار: الخزف والزجاج والمعادن" }
+    summary: { en: "Potters, glassmakers and metalworkers turned cheap materials into luxury. You learn the ceramic bodies and glazes, with lustre as the thread from Abbasid Iraq to Egypt, Iran and Spain, and read a treatise of 700/1301 by a member of a family of potters. You study inlaid brass, with the ewer made in Mosul in 629/1232 as the example, and Mamluk enamelled glass, and you inspect one object closely for evidence of how it was made." }
+    outcomes: [ART301.O3, ART301.O4, ART301.O6]
+    practice_minutes: 70
+    practice: { en: "Identify body and glaze type for twelve ceramics from close images; order the steps of making a lustre bowl and an inlaid ewer; read the signatures and dates on four metal objects from transcriptions; write a condition note of 100 words for two objects." }
+    primary_source: { en: "Passages of Abu al-Qasim of Kashan's treatise on ceramics of 700/1301 in J. W. Allan's translation, with key terms in the original: you list the materials he names and reconstruct the order of work for one kind of ware." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ceramic bodies and glazes", ar: "عجائن الخزف وطلاءاته" }, objectives: ["Distinguish earthenware from the stonepaste body developed from the twelfth century", "Explain the opaque white glaze, lustre and painting under the glaze", "Trace lustre from Abbasid Iraq to Fatimid Egypt, Kashan and Spain"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "A potter's treatise of 700/1301", ar: "رسالة خزّاف من سنة ٧٠٠ للهجرة" }, objectives: ["Read passages of Abu al-Qasim's treatise in translation", "List the materials and steps he gives for one kind of ware", "State what a text by a practitioner adds to what the objects show"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Inlaid metalwork and enamelled glass", ar: "المعادن المكفّتة والزجاج المموّه بالمينا" }, objectives: ["Explain how brass was inlaid with silver and copper", "Describe the ewer signed by Shuja' ibn Man'a of Mosul and dated 629/1232, and what its inscription tells", "Describe a Mamluk enamelled glass lamp and how its inscription names a patron"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Laboratory: inspecting an object closely", ar: "مختبر: فحص التحفة عن قرب" }, objectives: ["Inspect one object at high magnification in the inspection tool", "Record the evidence of technique: tool marks, joins, glaze flaws, lost inlay", "Distinguish original work from later repair where the images allow"] }
+  - n: 6
+    title: { en: "Textiles, carpets, wood and ivory", ar: "النسيج والسجاد والخشب والعاج" }
+    summary: { en: "Textiles were the most valuable manufactured goods of the medieval economy, and the least well preserved. You study inscribed textiles from state workshops, the structure and design of the knotted carpet with the Ardabil carpet as the example, and the carved wood and ivory of the Islamic West. A workshop follows one motif across four media to show how designs travelled between crafts." }
+    outcomes: [ART301.O1, ART301.O2, ART301.O3]
+    practice_minutes: 70
+    practice: { en: "Read the name, place and date from three inscribed textiles in transcription; diagram the layout of two carpets; compare the carving of two ivories or wooden panels in a table; trace a second motif across media with dated examples." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Textiles and the tiraz", ar: "المنسوجات والطراز" }, objectives: ["Explain the tiraz as an inscribed textile and as the workshop that made it", "Read what a tiraz inscription names: ruler, place and year", "Explain why textiles counted as wealth, recalling HIS202"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Carpets", ar: "السجاد" }, objectives: ["Explain warp, weft and knot, and how knot count affects a design", "Describe the Ardabil carpet, with its inscription dated 946/1539 to 1540 and its signature", "Distinguish court carpets made from a designer's drawing from village and nomadic weaving"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Wood and ivory", ar: "الخشب والعاج" }, objectives: ["Describe the minbar made in Cordoba from 532/1137 for the mosque of Marrakesh, and its joinery", "Describe the ivory box made for al-Mughira in 357/968 and the debate over its imagery", "Explain what is known of the workshops from signatures and inscriptions"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: one motif across four media", ar: "ورشة: عنصر زخرفي واحد في أربع خامات" }, objectives: ["Follow one motif on a textile, a ceramic, a metal object and a carved panel", "Explain how each material changes the motif", "Propose, with evidence, in which direction the design travelled"] }
+  - n: 7
+    title: { en: "The arts of the book and figural painting", ar: "فنون الكتاب والتصوير" }
+    summary: { en: "Pictures of people and animals are absent from mosques and from copies of the Qur'an, and present in books of literature, science and history made for courts and cities. You study the illustrated Arabic book of the thirteenth century and the court painting of Iran, India and the Ottoman lands, then examine in a seminar what the sources say about images, each position attributed. The manuscript as a physical book belongs to HER401." }
+    outcomes: [ART301.O1, ART301.O2, ART301.O7]
+    practice_minutes: 70
+    practice: { en: "Describe two painted pages in 150 words each; match six paintings to school and century with a reason; attribute eight statements about images to the source or scholar who makes them; relate text and image on one page in a labelled diagram." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The illustrated Arabic book", ar: "الكتاب العربي المصوَّر" }, objectives: ["Describe the copy of al-Hariri's Maqamat written and painted by al-Wasiti in 634/1237", "Explain what kinds of text were illustrated: science, fables and literature", "Read one of its scenes as evidence of city life, with caution"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Court painting in Iran, India and the Ottoman lands", ar: "تصوير البلاط في إيران والهند والدولة العثمانية" }, objectives: ["Describe the royal workshop of the book in Timurid and Safavid Iran and the reputation of Bihzad", "Distinguish Persian, Mughal and Ottoman court painting by three features each", "Explain what Qadi Ahmad's treatise tells of how calligraphers and painters were remembered"] }
+      - { n: 3, kind: seminar, minutes: 80, title: { en: "Seminar: attitudes to images", ar: "حلقة نقاش: المواقف من التصوير" }, objectives: ["Report the hadith reports on image-makers and the range of juristic positions built on them, each attributed", "State where figural images are found and where they are not, as a matter of record", "Explain why this course reports the positions and gives no ruling"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: reading a painted page", ar: "ورشة: قراءة صفحة مصوَّرة" }, objectives: ["Describe the composition of one page: figures, setting, colour and line", "Relate the image to the text on the same page", "Identify what cannot be known without examining the whole manuscript"] }
+  - n: 8
+    title: { en: "Regional styles I: Egypt, Syria, the Maghrib and Africa", ar: "الطرز الإقليمية ١: مصر والشام والمغرب وإفريقيا" }
+    summary: { en: "From here the course compares regions. Cairo offers a thousand years of building in one city, and al-Maqrizi's description of it lets you read a monument beside a contemporary text. The Maghrib and al-Andalus developed the horseshoe arch, carved stucco and tile mosaic to an extreme of refinement. In West and East Africa, mosques of earth and of coral stone answer the same needs in local materials." }
+    outcomes: [ART301.O1, ART301.O2]
+    practice_minutes: 70
+    practice: { en: "Assign twelve photographed buildings to region and period with two reasons each; label the parts of a Mamluk complex on a plan; compare a Cairene and a Maghribi minaret in a table; explain in 150 words how an earthen mosque is maintained." }
+    primary_source: { en: "Al-Maqrizi's description of the mosque and madrasa of Sultan Hasan in al-Khitat, in Arabic with a glossary: you list what he reports of its cost, size and history and compare this with the plan and photographs." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Fatimid and Ayyubid Cairo", ar: "القاهرة الفاطمية والأيوبية" }, objectives: ["Describe the mosque of al-Azhar, founded 359 to 361/970 to 972, and the facade of the mosque of al-Aqmar of 519/1125", "Identify the features of Fatimid decoration in stone and stucco", "Describe the Ayyubid introduction of the madrasa to Cairo"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Mamluk Cairo, with al-Maqrizi as guide", ar: "القاهرة المملوكية بدلالة المقريزي" }, objectives: ["Read al-Maqrizi's description of the complex of Sultan Hasan, built 757 to 764/1356 to 1363", "Identify the four iwans, the mausoleum and the portal on its plan", "Explain why Mamluk founders joined a tomb to a mosque or madrasa"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Maghrib and al-Andalus", ar: "المغرب والأندلس" }, objectives: ["Identify the horseshoe arch, the square minaret, carved stucco and tile mosaic", "Describe the Almohad minarets of Marrakesh, Seville and Rabat", "Describe the palaces of the Alhambra of the fourteenth century and their inscriptions"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "West and East Africa", ar: "غرب إفريقيا وشرقها" }, objectives: ["Describe the earthen mosques of the Niger bend, including the mosque of Djenné as rebuilt in 1907", "Explain how an earthen building is maintained by its community each year", "Describe the coral-stone mosques of the Swahili coast, such as the great mosque of Kilwa"] }
+  - n: 9
+    title: { en: "Regional styles II: from Iran to the Ottoman lands, India and beyond", ar: "الطرز الإقليمية ٢: من إيران إلى الدولة العثمانية والهند وما وراءها" }
+    summary: { en: "In Iran and Central Asia the brick dome, the four-iwan court and glazed tile define a tradition that reaches India. The Ottomans made the single great dome their subject, above all in the work of Sinan. You study Safavid Isfahan and the Mughal tomb garden, look briefly at mosques in China and Southeast Asia built in local forms, and practise the central skill of the module: saying why a building belongs where and when it does." }
+    outcomes: [ART301.O1, ART301.O2]
+    practice_minutes: 70
+    practice: { en: "Assign fifteen photographed buildings to region and period with two reasons each; compare the plans of the Suleymaniye and the Selimiye; label the parts of a tomb garden on a plan; write 200 words comparing two mosques of different regions that serve the same function." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Iran and Central Asia", ar: "إيران وآسيا الوسطى" }, objectives: ["Describe the four-iwan plan and the Seljuk domes of the Friday mosque of Isfahan, dated 479 and 481, that is 1086 to 1088", "Describe the brick tomb tower of Gunbad-i Qabus of 397/1006 to 1007", "Describe Timurid tilework in Samarqand and the patronage of the court"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Ottoman domed mosque and Sinan", ar: "المسجد العثماني ذو القبة وسنان" }, objectives: ["Explain the problem of covering a large prayer hall with one dome", "Compare the Suleymaniye in Istanbul, completed in 964/1557, with the Selimiye in Edirne, completed in 982/1574", "Describe the parts of an Ottoman complex around its mosque"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Safavid Isfahan and Mughal India", ar: "أصفهان الصفوية والهند المغولية" }, objectives: ["Describe the great square of Isfahan and the two mosques on it, begun in the early eleventh/seventeenth century", "Describe the tomb garden from Humayun's tomb to the Taj Mahal, begun in 1041/1632", "Identify what Mughal building takes from Iran and what from India"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: China, Southeast Asia and the comparison of styles", ar: "ورشة: الصين وجنوب شرق آسيا ومقارنة الطرز" }, objectives: ["Describe a mosque in Chinese timber style, such as the great mosque of Xi'an, and a Javanese mosque with a tiered roof", "Compare four mosques of four regions by plan, structure, material and decoration", "State what is constant across them and what is local"] }
+  - n: 10
+    title: { en: "Patrons, makers and money", ar: "الرعاة والصنّاع والمال" }
+    summary: { en: "Behind every building and object stand someone who paid and someone who made. You study the kinds of patron, including women such as Gawhar Shad, and their motives; the court workshop and the market; the signatures of craftsmen; and the endowment that kept a building alive. You read the architect Sinan in his own dictated words, and learn to weigh an attribution by the kinds of evidence behind it." }
+    outcomes: [ART301.O1, ART301.O6, ART301.O7]
+    practice_minutes: 70
+    practice: { en: "Identify patron, maker and motive for ten works from their inscriptions and records; rank the evidence behind eight attributions and grade each; diagram how one complex was funded by its endowment; list what Sinan's text can and cannot prove." }
+    primary_source: { en: "A passage from one of the autobiographical texts dictated by the architect Sinan, in the translation of Crane and Akin: you list the buildings he claims, the patrons he names and how he describes his own skill." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Who paid, and why", ar: "مَن دفع ولماذا" }, objectives: ["List the kinds of patron: rulers, viziers, royal women, officers, merchants and communities", "Describe the patronage of Gawhar Shad at Mashhad and Herat", "Distinguish piety, legitimacy, memory and display as motives in the evidence"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Workshops and signatures", ar: "الورش والتواقيع" }, objectives: ["Describe the court workshop of the book and the Ottoman corps of court architects", "Read the formula of a craftsman's signature and what a name such as al-Mawsili implies", "Explain how designs moved between crafts on paper"] }
+      - { n: 3, kind: reading, minutes: 80, title: { en: "An architect speaks: Sinan", ar: "معماري يتحدث: سنان" }, objectives: ["Read a passage of Sinan's autobiographical texts in translation", "List what he says of his training, his patrons and his buildings", "Explain how an endowment paid for the upkeep of a complex, recalling HIS202 and FIQ301"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Workshop: weighing an attribution", ar: "ورشة: وزن النسبة" }, objectives: ["Rank kinds of evidence: dated inscription, signature, document, technical analysis, style", "Grade six attributions from the evidence supplied", "Rewrite two museum labels so that they claim only what the evidence supports"] }
+  - n: 11
+    title: { en: "Museums, collecting and ethics", ar: "المتاحف والاقتناء وأخلاقياته" }
+    summary: { en: "Most of the objects in this course are known through museums, and how they arrived there is part of their history. You study collecting, excavation and the trade from the nineteenth century, the idea of provenance and the 1970 UNESCO convention, the choices a gallery makes in display, and the open-access collections that let anyone study an object from good images. The last lesson plans your object study by either route." }
+    outcomes: [ART301.O4, ART301.O7]
+    practice_minutes: 70
+    practice: { en: "Read five provenance statements and mark the gaps in each; sort ten acquisition histories by the questions they raise; compare how two museums display similar objects; cite five objects correctly from open-access records with their image licences." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How objects reached museums", ar: "كيف وصلت التحف إلى المتاحف" }, objectives: ["Describe the routes: purchase, gift, excavation with division of finds, and the trade", "Describe the Munich exhibition of 1910 and the founding of the museums of Cairo and Berlin", "Explain how these routes shaped what is and is not in collections"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Provenance and the law", ar: "تاريخ الملكية والقانون" }, objectives: ["Define provenance and read a provenance statement", "State what the 1970 UNESCO convention on illicit trade in cultural property asks of states", "List signs that an object's history needs more questions"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Display, open access and citing an object", ar: "العرض والإتاحة المفتوحة وتوثيق التحفة" }, objectives: ["Compare how two galleries group and label similar objects", "Name museums with open-access programmes, such as the Metropolitan Museum of Art since 2017 and the Smithsonian since 2020, and what their licences allow", "Cite an object: museum, number, title, date and image credit"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: planning the object study by either route", ar: "ورشة: التخطيط لدراسة التحفة بأحد المسارين" }, objectives: ["Plan a session in the immersive gallery or a study from records and images, or a museum visit", "List what each route lets you observe and what it does not", "Confirm that both routes meet the same rubric"] }
+  - n: 12
+    title: { en: "The object study, and review", ar: "دراسة التحفة والمراجعة" }
+    summary: { en: "You choose your object and two works to compare it with, move from description to an argument about where, when, by whom and for whom it was made, and learn to caption and credit images properly. The course closes with a cumulative review of monuments, media, scripts, patterns and regions, and a last unseen object to describe and place." }
+    outcomes: [ART301.O1, ART301.O4, ART301.O8]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of monuments, dates, media and terms; describe and place two unseen objects in 200 words each; identify the script and the pattern grid on one of them; draft the comparison section of the object study and check it against the rubric." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Workshop: choosing the object and its comparisons", ar: "ورشة: اختيار التحفة ونظائرها" }, objectives: ["Choose one object from the set list and state why", "Find two comparable works with records that can be cited", "State what each comparison is meant to show"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Workshop: from description to argument", ar: "ورشة: من الوصف إلى الاستدلال" }, objectives: ["Turn observations into claims about date, place, maker and use", "Attach the evidence to each claim and grade it", "Remove or qualify every claim that rests on impression alone"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Captions, credits and sources", ar: "التعليقات والحقوق والمصادر" }, objectives: ["Write a full caption for an image of an object or building", "Give the image credit and licence correctly", "Cite museum records, primary texts and scholarship in one consistent form"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Place twenty monuments and objects on a timeline and map without notes", "Explain how three media were made", "Describe one unseen object and assign it to a region and period with reasons"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "D. Fairchild Ruggles (ed.), Islamic Art and Visual Culture: An Anthology of Sources (Wiley-Blackwell, 2011).", note: { en: "Translated primary texts on buildings, crafts, patrons and images. The source book for the readings of several modules." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, chapter 5, on the crafts. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "On architecture, carpentry, weaving and calligraphy as crafts of settled life. The section on calligraphy is read in Arabic in module 3." } }
+  - { id: r3, kind: primary, access: library, cite: "Abu al-Wafa' al-Buzjani (d. 388/998), Kitab fi ma yahtaju ilayhi al-sani' min a'mal al-handasa.", note: { en: "A mathematician's handbook of constructions for craftsmen. A passage is read and one construction carried out in module 4." } }
+  - { id: r4, kind: primary, access: library, cite: "J. W. Allan, 'Abu'l-Qasim's Treatise on Ceramics', Iran 11 (1973).", note: { en: "A translation of the chapter on ceramics written in 700/1301 by a member of a family of Kashan potters. Read in module 5." } }
+  - { id: r5, kind: primary, access: library, cite: "Qadi Ahmad Qummi (d. after 1015/1606), Gulistan-i hunar. English: Calligraphers and Painters, trans. V. Minorsky (Washington: Freer Gallery of Art, 1959).", note: { en: "A Safavid treatise on the lives of calligraphers and painters. Used in modules 3 and 7." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "al-Maqrizi (d. 845/1442), al-Mawa'iz wa-l-i'tibar fi dhikr al-khitat wa-l-athar, known as al-Khitat.", note: { en: "A topographical history of Cairo and its buildings. The description of the complex of Sultan Hasan is read in Arabic in module 8." } }
+  - { id: r7, kind: primary, access: library, cite: "Howard Crane and Esra Akin, Sinan's Autobiographies: Five Sixteenth-Century Texts (Brill, 2006).", note: { en: "The texts dictated by the Ottoman architect, with translation. A passage is read in module 10." } }
+  - { id: r8, kind: secondary, access: purchase, cite: "Jonathan Bloom and Sheila Blair, Islamic Arts (London: Phaidon, 1997).", note: { en: "A well-illustrated one-volume survey. The course textbook, to be read alongside every module." } }
+  - { id: r9, kind: secondary, access: library, cite: "Richard Ettinghausen, Oleg Grabar and Marilyn Jenkins-Madina, Islamic Art and Architecture 650-1250 (Yale University Press, 2001).", note: { en: "The standard detailed survey of the early and middle periods. Consult for modules 2 to 6." } }
+  - { id: r10, kind: secondary, access: library, cite: "Sheila S. Blair and Jonathan M. Bloom, The Art and Architecture of Islam 1250-1800 (Yale University Press, 1994).", note: { en: "The standard detailed survey of the later periods. Consult for modules 7 to 9." } }
+  - { id: r11, kind: secondary, access: library, cite: "Oleg Grabar, The Formation of Islamic Art (Yale University Press, 1973; revised ed. 1987).", note: { en: "A classic argument about how a new art took shape in the first centuries. Read for modules 1 and 2." } }
+  - { id: r12, kind: secondary, access: library, cite: "Sheila S. Blair and Jonathan M. Bloom, 'The Mirage of Islamic Art: Reflections on the Study of an Unwieldy Field', The Art Bulletin 85 (2003).", note: { en: "A survey of the field and of the problems with its name. Read for module 1." } }
+  - { id: r13, kind: secondary, access: library, cite: "Robert Hillenbrand, Islamic Architecture: Form, Function and Meaning (Edinburgh University Press, 1994).", note: { en: "Arranged by building type: mosque, minaret, madrasa, mausoleum, palace. Consult for modules 2, 8 and 9." } }
+  - { id: r14, kind: secondary, access: library, cite: "Sheila S. Blair, Islamic Calligraphy (Edinburgh University Press, 2006).", note: { en: "The fullest history of the scripts and their makers. Read for module 3." } }
+  - { id: r15, kind: secondary, access: library, cite: "Gulru Necipoglu, The Topkapi Scroll: Geometry and Ornament in Islamic Architecture (Santa Monica: Getty Center for the History of Art and the Humanities, 1995).", note: { en: "Publishes a designer's scroll of patterns and discusses how geometry was used and understood. Read for module 4." } }
+  - { id: r16, kind: secondary, access: purchase, cite: "Eric Broug, Islamic Geometric Patterns (London: Thames and Hudson, 2008).", note: { en: "Step-by-step constructions with compass and straightedge. The practical companion to the laboratory of module 4." } }
+  - { id: r17, kind: secondary, access: library, cite: "Peter J. Lu and Paul J. Steinhardt, 'Decagonal and Quasi-Crystalline Tilings in Medieval Islamic Architecture', Science 315 (2007).", note: { en: "The article behind the quasi-crystal claim. Read for the seminar of module 4, with its critics." } }
+  - { id: r18, kind: secondary, access: library, cite: "Oliver Watson, Ceramics from Islamic Lands (London: Thames and Hudson, 2004).", note: { en: "A catalogue of a large collection with a clear account of bodies, glazes and techniques. Read for module 5." } }
+  - { id: r19, kind: secondary, access: library, cite: "Gulru Necipoglu, The Age of Sinan: Architectural Culture in the Ottoman Empire (London: Reaktion, 2005).", note: { en: "On Sinan's mosques and the patrons who ordered them. Read for modules 9 and 10." } }
+  - { id: r20, kind: secondary, access: library, cite: "Christiane Gruber (ed.), The Image Debate: Figural Representation in Islam and Across the World (London: Gingko, 2019).", note: { en: "Essays on attitudes to images in several traditions. Read for the seminar of module 7." } }
+  - { id: r21, kind: reference, access: library, cite: "Jonathan M. Bloom and Sheila S. Blair (eds), The Grove Encyclopedia of Islamic Art and Architecture, 3 vols (Oxford University Press, 2009).", note: { en: "Look up any monument, medium, dynasty or term here first." } }
+  - { id: r22, kind: reference, access: library, cite: "Finbarr Barry Flood and Gulru Necipoglu (eds), A Companion to Islamic Art and Architecture, 2 vols (Wiley Blackwell, 2017).", note: { en: "Recent essays by specialists on every period and on the state of the field. Further reading for any module." } }
+terms:
+  - { term: mihrab, ar: المحراب, gloss: { en: "The niche in a mosque wall that marks the direction of prayer." } }
+  - { term: minbar, ar: المنبر, gloss: { en: "The stepped pulpit from which the Friday sermon is given." } }
+  - { term: "mi'dhana", ar: المئذنة, gloss: { en: "The minaret: the tower from which the call to prayer is given." } }
+  - { term: sahn, ar: الصحن, gloss: { en: "The open courtyard of a mosque or house." } }
+  - { term: iwan, ar: الإيوان, gloss: { en: "A vaulted hall open at one end onto a court." } }
+  - { term: qubba, ar: القبة, gloss: { en: "A dome; also a domed tomb." } }
+  - { term: hypostyle, gloss: { en: "Having a roof carried on many columns or piers." } }
+  - { term: muqarnas, ar: المقرنص, gloss: { en: "Tiers of small niches that fill a vault or a transition, like a honeycomb." } }
+  - { term: khatt, ar: الخط, gloss: { en: "Writing; calligraphy as an art." } }
+  - { term: kufi, ar: الخط الكوفي, gloss: { en: "The family of angular early scripts." } }
+  - { term: naskh, ar: خط النسخ, gloss: { en: "A small rounded script used for copying books." } }
+  - { term: thuluth, ar: خط الثلث, gloss: { en: "A large rounded script used for headings and inscriptions." } }
+  - { term: "nasta'liq", ar: خط النستعليق, gloss: { en: "The hanging script developed in Iran for Persian." } }
+  - { term: al-khatt al-maghribi, ar: الخط المغربي, gloss: { en: "The family of scripts of the Islamic West." } }
+  - { term: al-khatt al-mansub, ar: الخط المنسوب, gloss: { en: "Proportioned script, its letters measured by the dot of the pen." } }
+  - { term: zakhrafa, ar: الزخرفة, gloss: { en: "Ornament applied to a surface." } }
+  - { term: tawriq, ar: التوريق, gloss: { en: "Vegetal ornament of scrolling stems and leaves; the arabesque." } }
+  - { term: girih, gloss: { en: "Persian for knot: an interlaced geometric pattern of stars and polygons." } }
+  - { term: zillij, ar: الزليج, gloss: { en: "Mosaic of cut glazed tile in the Maghrib and al-Andalus." } }
+  - { term: qashani, ar: القاشاني, gloss: { en: "Glazed tile, named after the town of Kashan." } }
+  - { term: khazaf, ar: الخزف, gloss: { en: "Ceramics: pottery and tile." } }
+  - { term: lustre, ar: البريق المعدني, gloss: { en: "A metallic sheen fired onto a glazed surface in a second firing." } }
+  - { term: stonepaste, gloss: { en: "A hard white ceramic body made mostly of ground quartz; also called fritware." } }
+  - { term: takfit, ar: التكفيت, gloss: { en: "Inlay of silver, gold or copper into brass or bronze." } }
+  - { term: tiraz, ar: الطراز, gloss: { en: "An inscribed textile, and the state workshop that made it." } }
+  - { term: mashrabiyya, ar: المشربية, gloss: { en: "A window screen of turned wood." } }
+  - { term: "'amal", ar: عمل, gloss: { en: "Work of: the word that opens a craftsman's signature." } }
+  - { term: waqf, ar: الوقف, gloss: { en: "An endowment whose income maintains a building and its staff." } }
+  - { term: kitabkhana, gloss: { en: "The royal library and workshop where books were copied, painted and bound." } }
+  - { term: provenance, gloss: { en: "The recorded history of an object's ownership and movement." } }
+  - { term: accession number, gloss: { en: "The number a museum gives an object when it enters the collection." } }
+  - { term: attribution, gloss: { en: "The assignment of a work to a maker, place or date, with its grounds." } }
+  - { term: comparandum, gloss: { en: "A work used for comparison to date or place another." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on monuments, dates, media or terms and closes with an object or building to describe or place, with feedback on each point. Every module ends with a mixed set of unseen images. None of it is timed and all of it can be repeated; later attempts show different works." }
+  authentic:
+    title: { en: "A museum object study, by the immersive or the non-immersive route" }
+    minutes: 300
+    brief: { en: "Choose one object from the set list of twelve, or with approval an object in an open-access museum collection or a museum you can visit. Study it by one of two routes. Route A, immersive: examine it in the museum's immersive gallery, DIVE, using its tools for measuring, lighting and comparison. Route B, non-immersive: examine it from its record and high-resolution images in the artifact inspection laboratory, from an open-access museum record, or in person. Both routes are assessed by the same rubric and neither is preferred. Write 1,500 to 1,800 words in these parts: an identification line in the form of a museum record; a formal description written before reading the label; materials and technique, with the evidence you can see; inscriptions, transcribed and translated, any Qur'anic text identified by number only; the ornament, with the grid of one pattern drawn; two comparable works and what they show of date and region; patron, maker and use; provenance as far as the record gives it, and what is unknown; sources and image credits. Say which route you used and what it did not let you observe." }
+    rubric:
+      - { criterion: "Description", levels: ["Impressions and praise in place of description", "A description with gaps or with interpretation mixed in", "A complete, ordered description that separates seeing from inferring", "As before, precise enough that a reader could pick the object out among similar ones"] }
+      - { criterion: "Materials and technique", levels: ["Not addressed or wrong", "Named from the label without visible evidence", "Material and technique explained with evidence seen on the object", "As before, with repairs, losses or uncertainties noted"] }
+      - { criterion: "Inscription and ornament", levels: ["Ignored", "Mentioned without reading or analysis", "Inscription read and used as evidence; the script named; one pattern analysed with its grid drawn", "As before, with certainty stated for each reading and Qur'anic text cited by number only"] }
+      - { criterion: "Comparison and context", levels: ["No comparison", "Comparisons that are named but not used", "Two comparisons that support a region, a period and a kind of patron", "As before, with the limits of each comparison stated and attribution graded by its evidence"] }
+      - { criterion: "Provenance, sources and honesty", levels: ["No sources or credits", "Sources listed loosely; provenance not considered", "Record, sources and image credits cited; provenance reported with its gaps", "As before, with the chosen route and what it could not show stated plainly"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: monuments, objects, media and terms; two unseen works to describe and assign to region and period with reasons; one inscription to read from a transcription and one pattern to analyse or construct; and two claims, one of attribution and one of provenance or meaning, to grade. It is not timed and can be retaken with different works." }
+    blueprint:
+      - { outcome: ART301.O1, weight: 20, demand: analyze }
+      - { outcome: ART301.O2, weight: 10, demand: remember }
+      - { outcome: ART301.O3, weight: 10, demand: understand }
+      - { outcome: ART301.O4, weight: 15, demand: apply }
+      - { outcome: ART301.O5, weight: 10, demand: apply }
+      - { outcome: ART301.O6, weight: 10, demand: analyze }
+      - { outcome: ART301.O7, weight: 15, demand: evaluate }
+      - { outcome: ART301.O8, weight: 10, demand: create }
+labs: [artifact-inspection, geometric-design, arabic-script, timeline-atlas]
+scope_notes:
+  en: >-
+    This course teaches looking, describing and comparing. It does not teach the manuscript as a physical book
+    (HER401), the writing of public museum records (HER501) or architectural geometry in depth (SSP512). No
+    Qur'anic text is typed: an inscription that carries it is identified by number. On images the course reports
+    positions with attribution and gives no ruling, and it displays no depiction of the Prophet. It does not
+    authenticate or value objects and gives no advice on buying. It does not treat Islamic art as one uniform
+    style or as religious art only, and it does not teach calligraphy as a practical craft.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

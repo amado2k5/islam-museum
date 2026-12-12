@@ -1,0 +1,272 @@
+id: ESP410
+kind: elective
+track: society-ethics-community
+elective_index: 1
+title:
+  en: "Sociology of Muslim societies: theories, debates and evidence"
+  ar: "علم اجتماع المجتمعات المسلمة: النظريات والجدالات والأدلة"
+short:
+  en: Read Ibn Khaldun closely, test the great sociological theories of religion against Muslim societies and their critics, and learn to weigh rival explanations with published studies and public data.
+  ar: اقرأ ابن خلدون قراءة متأنية، واختبر النظريات الاجتماعية الكبرى في الدين على المجتمعات المسلمة وعلى نقّادها، وتعلّم وزن التفسيرات المتنافسة بالدراسات المنشورة والبيانات العامة.
+domain: sociology
+domains: [sociology, history]
+year: 4
+semester: 8
+hours: 80
+requires: [SOC301, RES401]
+concurrent: []
+description:
+  en: >-
+    SOC301 introduced Ibn Khaldun, the founders of modern sociology and the reading of social data. This course
+    takes each further and adds the debates. You read the Muqaddima closely for its concepts and then ask what
+    modern sociologists have made of it. You study what Durkheim and Weber said about religion, what Weber said
+    about Islam, and the criticisms of Turner, Rodinson and Said. You examine Gellner's model of Muslim society
+    and Geertz's comparison of Morocco and Indonesia with the replies of Zubaida and Asad, and the debate on the
+    anthropology of Islam from el-Zein and Asad to Mahmood and Schielke. Later modules treat religious
+    authority, secularisation, family and population, movements and welfare, and Muslim minorities, each with
+    rival explanations and the evidence for them. The last module turns to sociologists who wrote from within
+    Muslim societies, such as al-Wardi, Bennabi and Alatas, and to the limits of measurement. Throughout, the
+    unit of study is a society at a time and place, never Islam as one actor.
+why:
+  en: >-
+    This is the first course of the Society, ethics and community track. It supplies the theories and the habits
+    of comparison that the next three courses use: ESP510 studies care and the soul as social practice as well
+    as text, ESP511 studies economic institutions, and ESP512 completes the track with a research case study
+    that depends on the weighing of evidence learned here.
+outcomes:
+  - { id: ESP410.O1, level: understand, text: { en: "Explain the main theoretical approaches to religion and society treated in the course (Ibn Khaldun, Durkheim, Weber, Gellner, Geertz, Asad) and what each claims." } }
+  - { id: ESP410.O2, level: analyze, text: { en: "Analyse a passage of the Muqaddima for its concepts and argument, and distinguish Ibn Khaldun's own claims from modern uses of them." } }
+  - { id: ESP410.O3, level: apply, text: { en: "Apply a theoretical framework to a documented case, using evidence from published studies and stating what the framework leaves out." } }
+  - { id: ESP410.O4, level: evaluate, text: { en: "Evaluate a generalisation about Muslim society against comparative evidence and the criticisms of named scholars." } }
+  - { id: ESP410.O5, level: analyze, text: { en: "Interpret cross-national survey tables on religion, family and attitudes, identifying the limits of measurement and comparison." } }
+  - { id: ESP410.O6, level: evaluate, text: { en: "Compare rival explanations of a social change and judge between them on stated evidence." } }
+  - { id: ESP410.O7, level: create, text: { en: "Write an analytical essay that applies two frameworks to one case from published studies and public data, keeping description apart from prescription." } }
+  - { id: ESP410.O8, level: understand, text: { en: "Describe the contributions of sociologists writing from within Muslim societies and the debate on the autonomy of social knowledge." } }
+modules:
+  - n: 1
+    title: { en: "The sociological study of Muslim societies", ar: "الدراسة الاجتماعية للمجتمعات المسلمة" }
+    summary: { en: "Sociology explains patterns in how people live together. Applied to Muslims it meets a first difficulty: what is the thing being explained? A religion does not act; people, groups and institutions do. You learn to name the unit of analysis, to recognise essentialism (explaining everything by Islam) and its opposite error (explaining nothing by it), to separate describing from prescribing, and to state your own position as an observer." }
+    outcomes: [ESP410.O1, ESP410.O4]
+    practice_minutes: 80
+    practice: { en: "Rewrite ten sentences that make Islam the subject of a verb so that a group, an institution or a period is the subject; classify eight claims as descriptive, explanatory or prescriptive; state the unit of analysis of four published studies from their abstracts." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What sociology explains", ar: "ما الذي يفسّره علم الاجتماع" }, objectives: ["Distinguish a social pattern from an individual event", "Distinguish description, explanation and prescription", "State what SOC301 covered and what this course adds"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The unit of analysis", ar: "وحدة التحليل" }, objectives: ["Name the unit of analysis of a study: person, household, group, institution or state", "Rewrite a sentence with Islam as actor so that people or institutions act", "Explain why a finding about countries says nothing certain about persons"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Essentialism and its opposite", ar: "النزعة الجوهرانية ونقيضها" }, objectives: ["Define essentialism in the study of religion", "Summarise Said's criticism of Orientalist generalisation", "Explain the opposite error of treating religion as never a cause"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The observer's position", ar: "موقع الباحث" }, objectives: ["Explain what reflexivity asks of a researcher", "Distinguish a believer's commitment from an analyst's method without opposing them", "State the boundary of this track: to describe and analyse, not to advise"] }
+  - n: 2
+    title: { en: "Ibn Khaldun read closely", ar: "قراءة متأنية في ابن خلدون" }
+    summary: { en: "The Muqaddima sets out a science of human society. You read its core chapters for their concepts: social organisation as a necessity, group feeling and where it comes from, the contrast of desert and settled life, the restraining authority, the rise and decay of dynasties over generations, the ways of making a living, and the place of religion in enlarging group feeling. You reconstruct his arguments step by step before judging them." }
+    outcomes: [ESP410.O2, ESP410.O1]
+    practice_minutes: 80
+    practice: { en: "Outline the argument of three chapters of the Muqaddima in numbered steps; define six of its concepts from his own words with the passage cited; list the evidence Ibn Khaldun gives for the cycle of dynasties and what kind of evidence it is." }
+    primary_source: { en: "Chapters from the first three parts of Ibn Khaldun's Muqaddima on social organisation, desert and settled life, group feeling and the life of dynasties, in Arabic extracts with Rosenthal's translation: the learner outlines each argument in numbered steps." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "A new science and its subject", ar: "علم جديد وموضوعه" }, objectives: ["State what Ibn Khaldun says the subject of his new science is", "Explain his argument that social organisation is necessary", "Identify his criticism of historians who do not know the nature of society"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Group feeling and the two ways of life", ar: "العصبية والبداوة والحضارة" }, objectives: ["Define group feeling from his own text and state its sources", "Contrast desert and settled life as he describes them", "Explain why he holds that group feeling aims at rule"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The life of a dynasty", ar: "أعمار الدول" }, objectives: ["Outline the stages through which he says a dynasty passes", "Explain the part of luxury, taxation and hired soldiers in its decline", "State the span of generations he assigns and the evidence he offers"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Religion, livelihood and the argument as a whole", ar: "الدين والمعاش وبناء الحجة كلها" }, objectives: ["Explain how he says religious mission enlarges group feeling", "List the ways of making a living that he distinguishes", "Draw a map of the argument that links the main concepts"] }
+  - n: 3
+    title: { en: "Ibn Khaldun among the sociologists", ar: "ابن خلدون بين علماء الاجتماع" }
+    summary: { en: "Ottoman historians read Ibn Khaldun for statecraft; European scholars of the nineteenth century presented him as a forerunner of sociology. You follow that reception, weigh the claim that he founded the discipline, study Syed Farid Alatas's attempt to build a working Khaldunian sociology, and read how the Iraqi sociologist 'Ali al-Wardi used the contrast of nomadic and settled values to interpret his own society." }
+    outcomes: [ESP410.O2, ESP410.O4, ESP410.O8]
+    practice_minutes: 80
+    practice: { en: "Sort ten statements into what Ibn Khaldun wrote and what later readers attributed to him; apply the Khaldunian model to one dynasty from HIS courses and record where it fits and where it fails; summarise al-Wardi's thesis and one criticism in a paragraph." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From Ottoman statecraft to European discovery", ar: "من الفكر السياسي العثماني إلى الاكتشاف الأوروبي" }, objectives: ["Describe the Ottoman reading of Ibn Khaldun and its interests", "Describe the nineteenth-century European editions and translations", "Explain how each reception selected what it needed"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "Founder of sociology?", ar: "هل هو مؤسس علم الاجتماع؟" }, objectives: ["State the case for calling Ibn Khaldun a founder of sociology", "State the objections: no school, no method of inquiry passed on, a different purpose", "Rewrite the claim as a careful statement the evidence supports"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Applying the model", ar: "تطبيق النموذج" }, objectives: ["Summarise how Alatas turns Khaldunian concepts into a research framework", "Apply the model to one historical case", "Record where the case does not fit the model"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Al-Wardi on Iraqi society", ar: "علي الوردي وطبيعة المجتمع العراقي" }, objectives: ["Summarise al-Wardi's thesis of a conflict between nomadic and settled values", "Explain his idea of a doubled personality", "State one criticism of generalising from his observations"] }
+  - n: 4
+    title: { en: "Durkheim, Weber and their critics", ar: "دوركهايم وفيبر ونقّادهما" }
+    summary: { en: "Durkheim explained religion by what it does for the group; Weber asked how religious ideas shape economic and political conduct. Weber's scattered remarks on Islam, on warriors, on patrimonial rule and on the judge who decides case by case, became a framework for later writers. You learn the theories, then the criticisms: Turner on Weber's sources and reasoning, Rodinson on capitalism, and Said on the wider habit of thought." }
+    outcomes: [ESP410.O1, ESP410.O3, ESP410.O4]
+    practice_minutes: 80
+    practice: { en: "Define five concepts of Weber and two of Durkheim with an example each; list three claims Weber makes about Islam and set Turner's reply beside each; apply the concept of routinised charisma to one documented case and state what it leaves unexplained." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Durkheim: religion and the group", ar: "دوركهايم: الدين والجماعة" }, objectives: ["State Durkheim's definition of religion by the sacred and the community", "Explain what Durkheim means by collective effervescence", "Name one thing a functional account of ritual cannot tell us"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Weber: ideas, conduct and authority", ar: "فيبر: الأفكار والسلوك والسلطة" }, objectives: ["State the thesis of The Protestant Ethic in two sentences", "Define ideal type, charisma, routinisation and patrimonialism", "Explain what Weber meant by rationalisation"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Weber on Islam, and Turner's reply", ar: "فيبر عن الإسلام وردّ ترنر" }, objectives: ["List Weber's main claims about Islam and where he makes them", "Summarise Turner's criticism of Weber's sources and argument", "State Rodinson's argument that doctrine did not block capitalism"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Using a flawed classic", ar: "الإفادة من عمل كلاسيكي فيه خلل" }, objectives: ["Separate Weber's usable concepts from his dated claims", "Apply one concept to a documented case", "State what the concept leaves unexplained"] }
+  - n: 5
+    title: { en: "Tribes, saints and scholars: Gellner, Geertz and the replies", ar: "القبائل والأولياء والعلماء: غلنر وغيرتز والردود عليهما" }
+    summary: { en: "Gellner proposed one model for Muslim society: a swing between the scripturalist religion of towns and the saint-centred religion of tribes, built on Ibn Khaldun and on fieldwork in the Atlas. Geertz compared Morocco and Indonesia and found two styles of one faith. You learn both, then the replies of Zubaida and Asad, who ask whether such a thing as Muslim society exists to be modelled." }
+    outcomes: [ESP410.O1, ESP410.O4, ESP410.O6]
+    practice_minutes: 80
+    practice: { en: "Draw Gellner's model as a diagram with its assumptions listed; test it against two societies from HIS courses and record the misfits; set out Zubaida's and Asad's objections in a table and say which you find strongest and why." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Gellner's model", ar: "نموذج غلنر" }, objectives: ["Describe the segmentary tribe as Gellner presents it", "Explain his swing between two styles of religion", "List the assumptions on which the model rests"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Geertz: Morocco and Indonesia", ar: "غيرتز: المغرب وإندونيسيا" }, objectives: ["Summarise Geertz's contrast of the two religious styles", "Identify the figures he uses to stand for each", "State what the comparison shows against a single model"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Is there a Muslim society? Zubaida's reply", ar: "هل ثمة مجتمع مسلم واحد؟ ردّ زبيدة" }, objectives: ["Summarise Zubaida's objections to Gellner's model", "Give two historical cases he sets against it", "Explain his alternative of studying particular political and economic histories"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Testing a model against cases", ar: "اختبار نموذج على الحالات" }, objectives: ["Test Gellner's model against two societies and record the misfits", "Decide whether a misfit refutes or refines a model", "State what a good comparative generalisation looks like"] }
+  - n: 6
+    title: { en: "The debate on the anthropology of Islam", ar: "الجدل حول أنثروبولوجيا الإسلام" }
+    summary: { en: "How should the many ways Muslims live be related to the one name? El-Zein doubted that Islam could be a single object of study. Asad answered that it is a discursive tradition, in which practices are argued over by reference to founding texts. Mahmood studied a women's piety movement in Cairo and rethought agency; Schielke replied that ordinary lives are more mixed than studies of the pious suggest. You set the positions side by side." }
+    outcomes: [ESP410.O1, ESP410.O4, ESP410.O3]
+    practice_minutes: 80
+    practice: { en: "State the position of el-Zein, Asad, Mahmood and Schielke in three sentences each; identify which position four short study abstracts assume; apply Asad's concept to one documented dispute over a practice and state what it helps to see." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "One Islam or many? El-Zein's question", ar: "إسلام واحد أم إسلامات؟ سؤال الزين" }, objectives: ["State el-Zein's doubt about Islam as a single object of study", "Explain the distinction earlier writers drew between scholarly and popular religion", "State the difficulty his position creates for believers and for analysts"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Asad: a discursive tradition", ar: "أسد: تقليد خطابي" }, objectives: ["Define a discursive tradition in Asad's sense", "Explain his criticism of Gellner and Geertz", "Explain why argument and disagreement belong inside a tradition on this view"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Mahmood on piety and agency", ar: "صبا محمود في التقوى والفاعلية" }, objectives: ["Describe the movement Mahmood studied and her method", "Explain her criticism of defining agency only as resistance", "State one objection raised against her account"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Schielke and everyday ambivalence", ar: "شيلكه والتردد في الحياة اليومية" }, objectives: ["Summarise Schielke's findings on young men in Ramadan", "Explain his worry about studying only the committed", "Compare what each position would lead a researcher to look for"] }
+  - n: 7
+    title: { en: "Religious authority and knowledge", ar: "السلطة الدينية والمعرفة" }
+    summary: { en: "Who is listened to on religious matters, and why? You study the scholars as a social group with its institutions, Zaman's account of how they have adapted to the modern state and to new media, and Eickelman and Piscatori's argument that mass schooling and print made religion an object that ordinary people discuss, so that authority is shared and contested. You examine the evidence for fragmentation and for continuity." }
+    outcomes: [ESP410.O3, ESP410.O6]
+    practice_minutes: 80
+    practice: { en: "List the sources of religious authority at work in three described cases; set the evidence for fragmentation of authority against the evidence for continuity in a table; apply Weber's types of authority to one case and say where they fail." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The scholars as a social group", ar: "العلماء فئةً اجتماعية" }, objectives: ["Describe the sources of the scholars' standing: learning, lineage of teachers, office and endowment", "Explain how state control of endowments and schools changed their position", "Distinguish authority from power"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Zaman: custodians of change", ar: "زمان: أمناء على التغيير" }, objectives: ["Summarise Zaman's thesis that the scholars adapted and did not simply decline", "Give two of his cases from South Asia", "Identify the evidence he uses"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Mass education, media and new voices", ar: "التعليم الجماهيري والإعلام والأصوات الجديدة" }, objectives: ["Explain what Eickelman and Piscatori mean by the objectification of religion", "Describe how print, broadcast and the internet widened who can speak", "State why wider access does not by itself change who is trusted"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Fragmentation or continuity?", ar: "تفتّت أم استمرار؟" }, objectives: ["State the two rival accounts of religious authority today", "List the kind of evidence that would support each", "Judge between them for one documented setting"] }
+  - n: 8
+    title: { en: "Secularisation and public religion", ar: "العلمنة والدين في المجال العام" }
+    summary: { en: "The old theory held that modern societies grow less religious. Casanova divided it into three separate claims (the separation of spheres, the decline of belief and practice, and the retreat of religion into private life) and showed that they do not travel together. Asad questioned the category of the secular itself, and Stepan asked what religion and state must grant each other. You test the claims on survey evidence from several countries." }
+    outcomes: [ESP410.O5, ESP410.O6, ESP410.O1]
+    practice_minutes: 80
+    practice: { en: "State which of Casanova's three claims each of eight findings supports or weakens; read two survey tables on practice and on the importance of religion across six countries and write what they do and do not show; summarise Asad's objection in five sentences." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The secularisation thesis taken apart", ar: "تفكيك أطروحة العلمنة" }, objectives: ["State the classical thesis and Berger's later change of mind", "Distinguish Casanova's three claims", "Explain why one can hold without the others"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Reading survey tables on religion", ar: "قراءة جداول المسوح عن التديّن" }, objectives: ["Read a cross-national table on prayer, fasting and the stated importance of religion", "Distinguish belief, practice, belonging and salience as measures", "State two reasons the figures of different countries may not be comparable"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Asad on the secular", ar: "أسد في مفهوم العلماني" }, objectives: ["Summarise Asad's argument that the secular has its own history", "Explain why he doubts a neutral line between religion and politics", "State one reply to his position"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Religion and state: comparing arrangements", ar: "الدين والدولة: مقارنة الترتيبات" }, objectives: ["State Stepan's idea of the twin tolerations", "Compare the arrangements of three Muslim-majority states from published descriptions", "Explain why the same constitutional words can work differently"] }
+  - n: 9
+    title: { en: "Family, kinship, gender and population", ar: "الأسرة والقرابة والنوع الاجتماعي والسكان" }
+    summary: { en: "Family life is where large explanations are most tempting and most often wrong. You study Kandiyoti's idea that women strategise within the rules of a given family system, Charrad's account of why three neighbouring states wrote different family codes, and the fall of fertility across Muslim-majority countries, steepest in Iran, which no account based on doctrine predicted. Each topic is treated with its rival explanations and its data." }
+    outcomes: [ESP410.O5, ESP410.O6, ESP410.O4]
+    practice_minutes: 80
+    practice: { en: "Read fertility series for six countries and compute the change over thirty years; list three rival explanations of fertility decline and the evidence each needs; apply Kandiyoti's concept to one published case study and state its limits." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Bargaining within a family system", ar: "التفاوض داخل نظام الأسرة" }, objectives: ["Define the patriarchal bargain in Kandiyoti's sense", "Contrast the two family systems she compares", "Explain how the concept avoids treating women as only victims or only free"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kinship, state and family law", ar: "القرابة والدولة وقانون الأسرة" }, objectives: ["Summarise Charrad's explanation of the different family codes of Tunisia, Algeria and Morocco", "Identify the part of kin groups in her account", "State what her comparison holds constant"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "The fall of fertility", ar: "انخفاض الخصوبة" }, objectives: ["Define the total fertility rate and replacement level", "Compute the change in fertility for six countries from a published series", "Describe the decline in Iran from more than six children per woman in the mid-1980s to about two within twenty years"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Explaining the decline", ar: "تفسير الانخفاض" }, objectives: ["State three rival explanations: schooling of girls, health services and the economy of households", "Say what evidence would support each", "Explain why an explanation from doctrine fails the comparison"] }
+  - n: 10
+    title: { en: "Movements, welfare and everyday life", ar: "الحركات والعمل الخيري والحياة اليومية" }
+    summary: { en: "Sociologists explain collective action by resources, openings and the way a cause is framed, not by belief alone. You learn these concepts and apply them to peaceful religious, charitable and civic activity. You study Bayat's account of a post-Islamist turn and of the quiet, uncoordinated actions of ordinary people, and Clark's study of charitable clinics that serve the middle class more than the poor. The module analyses; it endorses no movement." }
+    outcomes: [ESP410.O3, ESP410.O6]
+    practice_minutes: 80
+    practice: { en: "Identify resources, opportunities and frames in two published case descriptions; summarise Bayat's argument and one criticism; state Clark's finding and the evidence for it, and say what a rival explanation would predict." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How sociologists explain collective action", ar: "كيف يفسّر علماء الاجتماع العمل الجماعي" }, objectives: ["Define resource mobilisation, political opportunity and framing", "Explain why grievance alone does not predict action", "Apply the three concepts to a described civic campaign"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Bayat: the post-Islamist turn and quiet encroachment", ar: "بيات: التحوّل ما بعد الإسلاموي والزحف الهادئ" }, objectives: ["State what Bayat means by post-Islamism", "Explain his concept of the unorganised actions of ordinary people", "State one criticism of his account"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Charity and class", ar: "العمل الخيري والطبقة" }, objectives: ["Summarise Clark's finding on who is served by charitable clinics", "Identify her evidence and method", "Explain how networks of the middle class shape charitable work"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Analysing without endorsing", ar: "التحليل دون تأييد" }, objectives: ["Distinguish explaining why people join a cause from judging the cause", "State the limits of this module: peaceful activity, published studies, no advocacy", "Compare two explanations of one case on their evidence"] }
+  - n: 11
+    title: { en: "Minorities, migration and prejudice: the evidence", ar: "الأقليات والهجرة والتحيّز: ما تقوله الأدلة" }
+    summary: { en: "SOC301 described Muslim diasporas. Here you study explanations and measurement. Roy argues that migration detaches religion from inherited culture and makes it a matter of personal choice. Field experiments measure discrimination directly: in one French study, matched job applications differing only in a religious signal received very different responses. You learn how such studies are designed, what they can prove, and how prejudice has been defined and counted." }
+    outcomes: [ESP410.O5, ESP410.O6, ESP410.O3]
+    practice_minutes: 80
+    practice: { en: "Describe the design of one correspondence experiment and state what it holds constant; compute the ratio of callback rates from its published figures; set Roy's account beside one rival account of religious change among the children of migrants and list the evidence each cites." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Roy: religion without a homeland", ar: "روا: دين بلا موطن" }, objectives: ["Summarise Roy's argument about religion detached from inherited culture", "Give two kinds of evidence he uses", "State one criticism of generalising from his cases"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Measuring discrimination by experiment", ar: "قياس التمييز بالتجربة" }, objectives: ["Describe the design of a correspondence experiment", "Compute the ratio of callback rates from published counts", "State what such an experiment proves and what it cannot show"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Defining and counting prejudice", ar: "تعريف التحيّز وإحصاؤه" }, objectives: ["Describe how the Runnymede report of 1997 defined hostility toward Muslims", "Distinguish attitudes measured in surveys from acts recorded by the police", "Explain why recorded incidents rise when reporting improves"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Integration: what is being measured?", ar: "الاندماج: ما الذي يُقاس؟" }, objectives: ["List the indicators used for integration: work, schooling, language, marriage and civic life", "Explain how the choice of indicator shapes the conclusion", "Compare two published findings that seem to disagree and explain why"] }
+  - n: 12
+    title: { en: "Whose sociology? Autonomy, measurement and your essay", ar: "علم اجتماع من؟ الاستقلال المعرفي والقياس ومقالتك" }
+    summary: { en: "Syed Hussein Alatas described a captive mind that applies imported theory without testing it; Bennabi analysed why societies become open to domination; al-Faruqi and al-Attas called, in different ways, for an Islamic reshaping of knowledge, and Fazlur Rahman and others replied. You study the debate fairly, return to the limits of surveys of religion, and plan the analytical essay that completes the course." }
+    outcomes: [ESP410.O8, ESP410.O5, ESP410.O7]
+    practice_minutes: 80
+    practice: { en: "Summarise the positions of Alatas, Bennabi, al-Faruqi and a critic in a table; list five weaknesses of one survey question on religion and rewrite it; draft the plan of your essay with its case, two frameworks and sources, and complete a cumulative retrieval set." }
+    primary_source: { en: "A published cross-national survey report on religion among Muslims with its questionnaire and methods appendix, beside an extract from Malek Bennabi's Shurut al-nahda: the learner checks how three reported figures were produced and outlines Bennabi's argument." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The captive mind and the conditions of renewal", ar: "العقل الأسير وشروط النهضة" }, objectives: ["Define the captive mind in Alatas's sense", "Summarise Bennabi's analysis of the conditions of a civilisation's renewal", "Explain what each asks of a social scientist"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "The reshaping of knowledge: a debate", ar: "إعادة صياغة المعرفة: جدل" }, objectives: ["State al-Faruqi's programme and how al-Attas's differs", "State the objections of Fazlur Rahman and of later critics", "Identify what all sides agree a good social science must do"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "What a survey of religion can and cannot tell", ar: "ما يقوله مسح التديّن وما لا يقوله" }, objectives: ["Check how a reported figure was produced from the questionnaire and the sample", "Identify problems of wording, translation and the wish to give an approved answer", "Rewrite a weak question and state what it would now measure"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the essay, and review", ar: "تخطيط المقالة والمراجعة" }, objectives: ["Choose a documented case and two frameworks to apply to it", "List the published studies and public data to be used", "Recall the theories, critics and findings of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah: An Introduction to History, trans. Franz Rosenthal, 3 vols (Princeton University Press, 1958).", note: { en: "The base text of modules 2 and 3. The lessons give Arabic extracts with support." } }
+  - { id: r2, kind: primary, access: library, cite: "'Ali al-Wardi (d. 1995), Dirasa fi tabi'at al-mujtama' al-'iraqi (Baghdad, 1965).", note: { en: "A sociologist's interpretation of his own society with Khaldunian concepts. Read in extract in module 3." } }
+  - { id: r3, kind: primary, access: library, cite: "Malek Bennabi (d. 1973), Shurut al-nahda, first published in French as Les conditions de la renaissance (Algiers, 1949).", note: { en: "An analysis of the conditions of social renewal. Read in extract in module 12." } }
+  - { id: r4, kind: primary, access: library, cite: "Max Weber, The Protestant Ethic and the Spirit of Capitalism, trans. Talcott Parsons (London: Allen and Unwin, 1930).", note: { en: "The classic statement of Weber's thesis on religion and conduct. Used in module 4." } }
+  - { id: r5, kind: primary, access: open, cite: "Public cross-national surveys with their questionnaires and methods: Pew Research Center, The World's Muslims: Unity and Diversity (2012) and The World's Muslims: Religion, Politics and Society (2013); World Values Survey, waves 1 to 7 (1981 to 2022); Arab Barometer, survey waves from 2006.", note: { en: "Public survey reports and data used in modules 8, 9 and 12, always read with their methods appendices." } }
+  - { id: r6, kind: secondary, access: library, cite: "Janine A. Clark, Islam, Charity, and Activism: Middle-Class Networks and Social Welfare in Egypt, Jordan, and Yemen (Indiana University Press, 2004).", note: { en: "A study of charitable clinics and the networks behind them. Read in module 10." } }
+  - { id: r7, kind: secondary, access: library, cite: "Syed Hussein Alatas, 'The Captive Mind and Creative Development', International Social Science Journal 26 (1974).", note: { en: "The statement of the concept discussed in module 12." } }
+  - { id: r8, kind: secondary, access: library, cite: "Syed Farid Alatas, Applying Ibn Khaldun: The Recovery of a Lost Tradition in Sociology (Routledge, 2014).", note: { en: "An attempt to build a working Khaldunian sociology. Used in module 3." } }
+  - { id: r9, kind: secondary, access: library, cite: "Bryan S. Turner, Weber and Islam: A Critical Study (London: Routledge and Kegan Paul, 1974).", note: { en: "The standard critical study of Weber's remarks on Islam. The basis of module 4." } }
+  - { id: r10, kind: secondary, access: library, cite: "Edward W. Said, Orientalism (New York: Pantheon, 1978).", note: { en: "The criticism of essentialist scholarship referred to in modules 1 and 4. Read with its own critics in mind." } }
+  - { id: r11, kind: secondary, access: library, cite: "Ernest Gellner, Muslim Society (Cambridge University Press, 1981).", note: { en: "The model examined and tested in module 5." } }
+  - { id: r12, kind: secondary, access: library, cite: "Sami Zubaida, 'Is There a Muslim Society? Ernest Gellner's Sociology of Islam', Economy and Society 24 (1995).", note: { en: "The main reply to Gellner, read in module 5." } }
+  - { id: r13, kind: secondary, access: library, cite: "Clifford Geertz, Islam Observed: Religious Development in Morocco and Indonesia (Yale University Press, 1968).", note: { en: "A comparison of two religious styles. Read in module 5." } }
+  - { id: r14, kind: secondary, access: library, cite: "Talal Asad, The Idea of an Anthropology of Islam (Washington: Center for Contemporary Arab Studies, Georgetown University, 1986).", note: { en: "The essay that proposed the concept of a discursive tradition. Read in module 6." } }
+  - { id: r15, kind: secondary, access: library, cite: "Saba Mahmood, Politics of Piety: The Islamic Revival and the Feminist Subject (Princeton University Press, 2005).", note: { en: "A study of a women's piety movement in Cairo. Read in extract in module 6." } }
+  - { id: r16, kind: secondary, access: library, cite: "Samuli Schielke, 'Being Good in Ramadan: Ambivalence, Fragmentation, and the Moral Self in the Lives of Young Egyptians', Journal of the Royal Anthropological Institute 15 (2009).", note: { en: "A reply from the study of everyday life. Read in module 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "Dale F. Eickelman and James Piscatori, Muslim Politics (Princeton University Press, 1996).", note: { en: "On mass education, media and the sharing of authority. Used in module 7." } }
+  - { id: r18, kind: secondary, access: library, cite: "Muhammad Qasim Zaman, The Ulama in Contemporary Islam: Custodians of Change (Princeton University Press, 2002).", note: { en: "On how the scholars adapted to modern conditions. Read in module 7." } }
+  - { id: r19, kind: secondary, access: library, cite: "Jose Casanova, Public Religions in the Modern World (University of Chicago Press, 1994).", note: { en: "Divides the secularisation thesis into three claims. The basis of module 8." } }
+  - { id: r20, kind: secondary, access: library, cite: "Deniz Kandiyoti, 'Bargaining with Patriarchy', Gender and Society 2 (1988).", note: { en: "The article that introduced the concept applied in module 9." } }
+  - { id: r21, kind: secondary, access: library, cite: "Asef Bayat, Making Islam Democratic: Social Movements and the Post-Islamist Turn (Stanford University Press, 2007).", note: { en: "The account of social movements and post-Islamism studied in module 10." } }
+  - { id: r22, kind: secondary, access: library, cite: "Claire L. Adida, David D. Laitin and Marie-Anne Valfort, 'Identifying Barriers to Muslim Integration in France', Proceedings of the National Academy of Sciences 107 (2010).", note: { en: "The field experiment whose design and figures are worked through in module 11." } }
+terms:
+  - { term: "'umran", ar: "العمران", gloss: { en: "Ibn Khaldun's term for human social organisation and civilisation." } }
+  - { term: "'asabiyya", ar: "العصبية", gloss: { en: "Group feeling: the solidarity that binds a group and enables common action." } }
+  - { term: "badawa", ar: "البداوة", gloss: { en: "Desert or rural life, simple and bound by strong group feeling." } }
+  - { term: "hadara", ar: "الحضارة", gloss: { en: "Settled urban life with its crafts, sciences and luxury." } }
+  - { term: "mulk", ar: "المُلك", gloss: { en: "Royal authority: rule that rests on superior force." } }
+  - { term: "dawla", ar: "الدولة", gloss: { en: "A dynasty and its turn in power; in modern usage, the state." } }
+  - { term: "wazi'", ar: "الوازع", gloss: { en: "The restraining authority that keeps people from harming one another." } }
+  - { term: "ma'ash", ar: "المعاش", gloss: { en: "Livelihood: the ways in which people earn their living." } }
+  - { term: "'ulama'", ar: "العلماء", gloss: { en: "The scholars of religion, studied here as a social group." } }
+  - { term: "unit of analysis", gloss: { en: "The kind of thing a study describes: person, household, group or state." } }
+  - { term: "essentialism", gloss: { en: "Explaining what people do by a fixed inner nature of their religion or culture." } }
+  - { term: "reflexivity", gloss: { en: "A researcher's account of how their own position shapes what they see." } }
+  - { term: "ideal type", gloss: { en: "Weber's term for a simplified model used to compare real cases." } }
+  - { term: "charisma", gloss: { en: "Authority that rests on the extraordinary qualities attributed to a person." } }
+  - { term: "routinisation", gloss: { en: "The turning of personal charisma into offices and rules." } }
+  - { term: "patrimonialism", gloss: { en: "Rule in which the state is treated as the ruler's household." } }
+  - { term: "collective effervescence", gloss: { en: "Durkheim's term for the shared intensity of people gathered in ritual." } }
+  - { term: "segmentary lineage", gloss: { en: "A tribal order of nested kin groups that balance one another without a ruler." } }
+  - { term: "discursive tradition", gloss: { en: "Asad's term for a tradition as ongoing argument that refers to founding texts." } }
+  - { term: "agency", gloss: { en: "A person's capacity to act, however it is shaped by their setting." } }
+  - { term: "objectification", gloss: { en: "The process by which religion becomes an object people consciously discuss and define." } }
+  - { term: "secularisation", gloss: { en: "A set of distinct claims about the changing place of religion in modern societies." } }
+  - { term: "differentiation", gloss: { en: "The separation of spheres such as state, economy and science from religious institutions." } }
+  - { term: "patriarchal bargain", gloss: { en: "The strategies women use within the rules of a given family system." } }
+  - { term: "total fertility rate", gloss: { en: "The average number of children a woman would have at current rates." } }
+  - { term: "resource mobilisation", gloss: { en: "The explanation of collective action by the means that groups can gather." } }
+  - { term: "framing", gloss: { en: "The way a cause is presented so that people see it as theirs." } }
+  - { term: "post-Islamism", gloss: { en: "Bayat's term for a turn from religious politics of duty toward rights and plurality." } }
+  - { term: "correspondence experiment", gloss: { en: "A study that sends matched applications differing in one signal to measure discrimination." } }
+  - { term: "operationalisation", gloss: { en: "Turning a concept into something that can be measured." } }
+  - { term: "social desirability bias", gloss: { en: "The tendency of respondents to give the answer they think is approved." } }
+  - { term: "ecological fallacy", gloss: { en: "The error of drawing conclusions about persons from data about groups." } }
+  - { term: "captive mind", gloss: { en: "Alatas's term for scholarship that applies imported theory without testing it." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task on a text, a case or a table, checked against a model answer that attributes each position. Every module ends with a mixed set that includes one generalisation to test. Nothing is timed and everything can be repeated; later attempts use different cases and tables." }
+  authentic:
+    title: { en: "An analytical essay: two frameworks, one documented case" }
+    minutes: 300
+    brief: { en: "Choose one documented case in a Muslim society or community at a stated time and place: for example the fall of fertility in one country, a change in religious authority, a pattern of charitable provision, or the measured experience of a minority. Using only published studies and public data, write an essay of 1,800 to 2,200 words. Describe the case with its evidence. Apply two theoretical frameworks from this course, one after the other, and show what each explains and what each leaves out. Present at least one table of public data with its source, its question wording or definition, and its limits. Weigh the two accounts and reach a qualified conclusion. Name the unit of analysis, keep description apart from prescription, attribute every position to its author, and do not generalise from your case to Muslims at large. Carry out no interviews, surveys or observation of people." }
+    rubric:
+      - { criterion: "Use of theory", levels: ["Theories are named but not applied", "One framework is applied loosely", "Two frameworks are applied accurately to the case", "As before, with a clear account of what each framework cannot explain"] }
+      - { criterion: "Evidence and data", levels: ["Assertions without sources", "Sources are cited but data are used uncritically", "Published studies and a sourced table support the argument", "As before, with question wording, sample and limits of the data stated"] }
+      - { criterion: "Unit of analysis and generalisation", levels: ["Islam is treated as the actor and the case is generalised to all Muslims", "The unit is unclear in places", "The unit is named and the conclusion is limited to the case", "As before, with rival explanations weighed and a qualified conclusion"] }
+      - { criterion: "Fair attribution and separation of description from prescription", levels: ["Positions are misattributed or the essay advocates", "Attribution is uneven; some advice is offered", "Positions are attributed accurately and the essay describes and analyses", "As before, with opposing scholars presented in terms they would accept"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of theories, concepts and critics; analysis of an unseen passage of the Muqaddima and of two unseen survey tables with their methods notes; and one extended answer that evaluates a generalisation about Muslim society and compares two explanations of a stated change. It is not timed and can be retaken after review with different material." }
+    blueprint:
+      - { outcome: ESP410.O1, weight: 15, demand: understand }
+      - { outcome: ESP410.O2, weight: 10, demand: analyze }
+      - { outcome: ESP410.O3, weight: 15, demand: apply }
+      - { outcome: ESP410.O4, weight: 15, demand: evaluate }
+      - { outcome: ESP410.O5, weight: 15, demand: analyze }
+      - { outcome: ESP410.O6, weight: 10, demand: evaluate }
+      - { outcome: ESP410.O7, weight: 10, demand: create }
+      - { outcome: ESP410.O8, weight: 10, demand: understand }
+labs: [source-comparison, argument-map, evidence-inspector]
+scope_notes:
+  en: >-
+    This course describes and analyses; it does not train counsellors, chaplains or advisers, and it gives no
+    guidance on how any community should organise itself. It treats no society as an instance of a single
+    Muslim type and makes no claim about Muslims at large from one case. It rules on no question of law or
+    creed: practices are studied as social facts, with their rulings left to the courses on law. Movements are
+    analysed from published scholarship and only in their peaceful forms; none is endorsed. The learner carries
+    out no interviews, surveys or observation of people; all work uses published studies and public data.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

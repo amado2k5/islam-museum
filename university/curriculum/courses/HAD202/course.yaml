@@ -1,0 +1,279 @@
+id: HAD202
+kind: core
+title:
+  en: "Hadith III: narrator studies and the major collections"
+  ar: "الحديث ٣: علم الرجال ودواوين السنة"
+short:
+  en: Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.
+  ar: من هم الرواة وكيف نعرفهم. الأسماء والطبقات وأئمة الجرح والتعديل وألفاظهم وكتب الرجال، وكيف صُنّفت دواوين السنة ورُويت.
+domain: hadith
+domains: [hadith]
+year: 2
+semester: 4
+hours: 80
+requires: [HAD201]
+concurrent: []
+description:
+  en: >-
+    HAD201 taught the terms by which reports are classified; most of those terms rest on judgments about people.
+    This course studies the people. You learn how a transmitter is named and how names are confused, how
+    transmitters are sorted into generations, and why scholars held it a duty to record who was reliable and who
+    was not. You learn the critics, their vocabulary and its ranks, and the rules for reading assessments that
+    conflict. You then learn the reference works: from the Tabaqat of Ibn Sa'd and the Tarikh of al-Bukhari to
+    Tahdhib al-Kamal of al-Mizzi (d. 742/1341) and the handbooks Ibn Hajar (d. 852/1449) made from it. A lab
+    trains you to tell apart two transmitters who share a name. The second half turns from persons to books: how
+    the Muwatta', the Musnad of Ahmad and each of the six books was compiled, arranged and transmitted, and how
+    the idea of six books arose. You finish by investigating the identity of a transmitter in a real chain. You
+    report what the critics said; you do not grade any report.
+why:
+  en: >-
+    HAD301 traces a report through the sources and builds its chain tree, which cannot be done without
+    identifying each transmitter and knowing which recension of which book is in hand. The hadith track's courses
+    on narrator disambiguation and variant transmission build directly on the skills practised here.
+outcomes:
+  - { id: HAD202.O1, level: apply, text: { en: "Use the biographical dictionaries to find a transmitter named in a chain, read his entry, and report the critics' assessments of him with their sources; compare the transmission data of the major collections." } }
+  - { id: HAD202.O2, level: remember, text: { en: "Recall the principal biographical dictionaries and collections with their authors, death dates, scope and arrangement." } }
+  - { id: HAD202.O3, level: understand, text: { en: "Explain the parts of a transmitter's name and the kinds of confusion that arise among names." } }
+  - { id: HAD202.O4, level: understand, text: { en: "Explain how transmitters are sorted into generations, how a Companion is defined, and the twelve generations Ibn Hajar uses in the Taqrib." } }
+  - { id: HAD202.O5, level: understand, text: { en: "Explain the discipline of criticism and accreditation: its justification and ethics, its leading critics, its vocabulary and ranks, and the rules scholars state for conflicting assessments." } }
+  - { id: HAD202.O6, level: analyze, text: { en: "Distinguish two transmitters who share a name by teachers, students, place, dates and generation, stating the evidence and the doubt that remains." } }
+  - { id: HAD202.O7, level: understand, text: { en: "Describe how the Muwatta', the Musnad of Ahmad and each of the six books was compiled, arranged and transmitted." } }
+  - { id: HAD202.O8, level: analyze, text: { en: "Compare the transmission data of one report in two or more collections or recensions: the transmitters, their generations, the wording of transmission and the point where the chains meet." } }
+  - { id: HAD202.O9, level: evaluate, text: { en: "Judge whether an identification of a transmitter or a summary of the critics' assessments is supported by the sources cited, and state its limits." } }
+modules:
+  - n: 1
+    title: { en: "Why transmitters are studied, and how to read an entry", ar: "لماذا يُدرس الرواة؟ وكيف تُقرأ الترجمة" }
+    summary: { en: "The conditions of a sound report in HAD201 named two qualities, uprightness and accuracy, and both belong to persons. To apply any of those terms, scholars had to know thousands of transmitters: who they were, when they lived, whom they met, how well they kept what they heard. That knowledge is stored in biographical entries. You learn what an entry contains and begin at once to read the most compressed kind, a line of Ibn Hajar's Taqrib, with its symbols, its rank word and its generation number." }
+    outcomes: [HAD202.O1, HAD202.O2]
+    practice_minutes: 80
+    practice: { en: "Label the fields in ten biographical entries; decode the symbols, rank word and generation number of twenty lines of the Taqrib; match each symbol to its collection from memory; find five named transmitters in the Taqrib by its alphabetical order." }
+    primary_source: { en: "The preface of Taqrib al-Tahdhib of Ibn Hajar, in which he explains his aim, his twelve ranks, his twelve generations and his symbols, in Arabic with a facing translation: you tabulate the three lists." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From the conditions of a report to the people who carry it", ar: "من شروط الحديث إلى رواته" }, objectives: ["Recall the conditions of a sound report and say which concern the transmitter", "Explain why knowledge of dates and meetings is needed to judge whether a chain connects", "State what this course will and will not ask the learner to do with a report"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "What a biographical entry contains", ar: "عناصر الترجمة" }, objectives: ["List the fields of a full entry: name, teachers, students, assessments, dates", "Distinguish a critic's assessment from the compiler's own summary", "Explain why an entry lists teachers and students at length"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A line of the Taqrib: symbols, rank and generation", ar: "سطر من تقريب التهذيب: الرموز والمرتبة والطبقة" }, objectives: ["Read the symbols for the six books and their related works", "Find the rank word and the generation number in a line", "Use the generation number to estimate when the transmitter died, as the preface instructs"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Ten entries decoded", ar: "عشر تراجم مقروءة" }, objectives: ["Write out ten lines of the Taqrib in full sentences", "Look up the same transmitters in a fuller dictionary and note what is added", "List the abbreviations you had to check"] }
+  - n: 2
+    title: { en: "Names", ar: "أسماء الرواة: الاسم والكنية والنسبة واللقب" }
+    summary: { en: "A transmitter may appear in chains under his given name, his father's name, a name formed with abu, a name of origin or trade, or a nickname, and different chains choose differently. Two men may share every part of a name, and two names may be written alike and pronounced differently. The scholars made a science of each difficulty. You learn the parts of a name and the classical categories of confusion, and you practise turning the name in a chain into a record that can be searched." }
+    outcomes: [HAD202.O3, HAD202.O6]
+    practice_minutes: 80
+    practice: { en: "Split thirty full names into their parts; match twenty transmitters known by a kunya or nickname to their given names; classify fifteen pairs of names under the category of confusion each shows; turn ten names as they stand in chains into searchable records." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The parts of a name", ar: "أجزاء الاسم" }, objectives: ["Define the given name, the lineage, the kunya, the name of relation and the nickname", "Split ten full names into their parts", "Explain what a name of relation may refer to: tribe, city, trade or patron"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Known by another name", ar: "من اشتهر بغير اسمه" }, objectives: ["Give five transmitters better known by a kunya and five by a nickname, with their given names", "Explain why some are named after a mother or a grandfather", "Define the unnamed person in a chain or a text and say where scholars identify such persons"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The kinds of confusion among names", ar: "أنواع الاشتباه في الأسماء" }, objectives: ["Define names that agree in writing and speech but belong to different persons", "Define names that agree in writing and differ in pronunciation", "Define the unspecified name, such as a bare given name shared by two contemporaries"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "From the name in a chain to a record", ar: "من الاسم في السند إلى بطاقة الراوي" }, objectives: ["Record for each name in a chain what is given and what is missing", "List the candidates a dictionary offers for an incomplete name", "State which further facts would decide among them"] }
+  - n: 3
+    title: { en: "Generations", ar: "الطبقات: الصحابة والتابعون ومن بعدهم" }
+    summary: { en: "A generation is a group of transmitters close in age who shared teachers. Sorting by generation, with dates of death, lets a scholar test whether two people in a chain could have met. You learn how a Companion is defined and how companionship is established, the Successors and those after them, the first great work arranged by generation and city, the Tabaqat of Ibn Sa'd (d. 230/845), and the scheme of twelve generations that Ibn Hajar uses in the Taqrib." }
+    outcomes: [HAD202.O4, HAD202.O2]
+    practice_minutes: 80
+    practice: { en: "State Ibn Hajar's definition of a Companion and apply it to six described cases; assign twenty well-known transmitters to one of the twelve generations; test ten claimed meetings against dates of death; describe the arrangement of the Tabaqat of Ibn Sa'd from its table of contents." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a generation is, and why dates matter", ar: "معنى الطبقة وأهمية التواريخ" }, objectives: ["Define a generation as the scholars of hadith use the word", "Report the saying of Sufyan al-Thawri on using dates against false claims", "Test a claimed meeting against two dates of death"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Companions", ar: "الصحابة" }, objectives: ["State Ibn Hajar's definition of a Companion and one earlier definition", "List the ways companionship is established", "State the Sunni principle on the uprightness of the Companions as transmitters and note that other Muslim traditions assess them individually", "Name three dictionaries of the Companions with their authors"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Successors and after: Ibn Sa'd's Tabaqat", ar: "التابعون ومن بعدهم: طبقات ابن سعد" }, objectives: ["Define a Successor and the transmitter who lived in both eras without meeting the Prophet", "Describe how Ibn Sa'd arranges his work by city and generation", "Find a named Successor in the Tabaqat by city"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "The twelve generations of the Taqrib", ar: "الطبقات الاثنتا عشرة في التقريب" }, objectives: ["List the twelve generations with one example of each from the preface", "Explain how the scheme divides the Successors and their followers into senior, middle and junior", "Assign ten transmitters to a generation and check against the Taqrib"] }
+  - n: 4
+    title: { en: "Criticism and accreditation: its justification and its critics", ar: "الجرح والتعديل: مشروعيته وأئمته" }
+    summary: { en: "To record that a man was careless or untruthful is to speak ill of him, and the scholars knew it. They held that protecting the Sunna made such speech a duty within strict limits, and they warned one another of its danger. You study that justification and its ethics, then the critics themselves, from Shu'ba and Malik through Yahya ibn Ma'in and Ahmad to al-Daraqutni, and the observation of al-Dhahabi that some critics were severe, some moderate and some lenient, which matters whenever their words are weighed." }
+    outcomes: [HAD202.O5, HAD202.O2]
+    practice_minutes: 80
+    practice: { en: "Summarise in one hundred words the justification scholars gave for criticism and the limits they set; place fifteen critics on a timeline with their cities; sort twelve critics into severe, moderate and lenient as al-Dhahabi does; identify in six quotations which critic is speaking from the entry that cites him." }
+    primary_source: { en: "Selections from the introduction of Muslim to his Sahih on the duty to distinguish reliable transmitters from others and on the classes of transmitters he draws on, in Arabic with a facing translation: you outline his argument and his classes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Why it was held a duty, and within what limits", ar: "لماذا عُدّ واجبًا وما حدوده" }, objectives: ["State the argument that criticism of transmitters protects the Sunna and is not backbiting", "Report the warning of Ibn Daqiq al-'Id about the honour of Muslims", "List three limits scholars set: need, fairness and no more than is required"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The critics, generation by generation", ar: "أئمة النقد طبقةً بعد طبقة" }, objectives: ["Name four critics of the second century and four of the third with their death dates", "Trace teacher and student links among Yahya al-Qattan, Ibn Ma'in, Ibn al-Madini, Ahmad and al-Bukhari", "Name three critics of the fourth century and the work of each"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Severe, moderate and lenient", ar: "المتشدد والمعتدل والمتساهل" }, objectives: ["Report al-Dhahabi's division of the critics by temperament with two names in each class", "Explain how a severe critic's praise and a lenient critic's praise are weighed differently", "Explain why the division is a guide for reading and not a verdict on the critics"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Muslim's introduction on examining transmitters", ar: "مقدمة صحيح مسلم في نقد الرواة" }, objectives: ["Outline Muslim's argument for examining transmitters", "State the classes of transmitters he describes", "Quote in translation one early saying he cites on the importance of the chain"] }
+  - n: 5
+    title: { en: "The vocabulary of the critics, its ranks, and conflicting assessments", ar: "ألفاظ الجرح والتعديل ومراتبها وقواعد التعارض" }
+    summary: { en: "The critics spoke briefly, and their words form a graded scale. Ibn Abi Hatim (d. 327/938) first set out four ranks of praise and four of criticism; later scholars refined them, and Ibn Hajar's Taqrib uses twelve. Some critics also used a common word in a sense of their own. When critics disagree about a man, the manuals state rules: explained criticism is weighed against praise, rivalry is discounted, and the critic's own habits are taken into account. You learn the scale and the rules in order to report accurately, not to decide." }
+    outcomes: [HAD202.O5, HAD202.O1, HAD202.O9]
+    practice_minutes: 80
+    practice: { en: "Rank thirty expressions of praise and criticism on Ibn Hajar's scale; explain five expressions that a named critic used in a special sense; for six transmitters with conflicting assessments, tabulate who said what and which rule the later summarisers applied; correct six careless summaries of an entry." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The ranks of Ibn Abi Hatim", ar: "مراتب ابن أبي حاتم" }, objectives: ["List the four ranks of praise with their expressions", "List the four ranks of criticism with their expressions", "State what Ibn Abi Hatim says is done with the reports of each rank"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The twelve ranks of the Taqrib", ar: "المراتب الاثنتا عشرة في التقريب" }, objectives: ["List the twelve ranks of the preface in order", "Explain the ranks of the truthful transmitter with reservations and of the one accepted when supported", "Distinguish the transmitter whose state is unknown from the one who is unknown as a person"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Special usages of individual critics", ar: "اصطلاحات خاصة لبعض الأئمة" }, objectives: ["Explain what Yahya ibn Ma'in reportedly meant by saying there is no harm in a man", "Explain the weight of al-Bukhari's phrases that a man is open to question or that they were silent about him", "Explain why an expression must be read in the usage of the critic who spoke it"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "When the critics disagree", ar: "تعارض الجرح والتعديل" }, objectives: ["State the rule that explained criticism is given precedence and the qualifications attached to it", "Explain why criticism between rivals and contemporaries is treated with caution", "Report how al-Mizzi, al-Dhahabi and Ibn Hajar each summarise one disputed transmitter, without adding a verdict of your own"] }
+  - n: 6
+    title: { en: "The biographical dictionaries", ar: "كتب الرجال" }
+    summary: { en: "The reference shelf has a history and an order. The earliest works are lists and histories by the critics themselves: Ibn Sa'd, al-Bukhari, Ibn Abi Hatim, Ibn Hibban, Ibn 'Adi. In the sixth century 'Abd al-Ghani al-Maqdisi gathered the transmitters of the six books into one work; al-Mizzi rebuilt it as Tahdhib al-Kamal, and al-Dhahabi and Ibn Hajar abridged and supplemented that. Other works cover the weak, the Companions, or a city. You learn which book answers which question and how to move from the short entry to the long." }
+    outcomes: [HAD202.O2, HAD202.O1]
+    practice_minutes: 80
+    practice: { en: "Draw the family tree of works descending from al-Kamal; match fifteen dictionaries to author, scope and arrangement; decide for twelve research questions which dictionary to open first; follow three transmitters from the Taqrib to Tahdhib al-Tahdhib to Tahdhib al-Kamal and record what each level adds." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The early works: lists, histories and questions", ar: "المصنفات الأولى: الطبقات والتواريخ والسؤالات" }, objectives: ["Describe al-Bukhari's al-Tarikh al-kabir and Ibn Abi Hatim's al-Jarh wa-l-ta'dil and how they relate", "Name the works of Ibn Hibban and Ibn 'Adi on reliable and weak transmitters and the method of each", "Explain what a book of questions put to a critic is"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "From al-Kamal to the Taqrib", ar: "من الكمال إلى تقريب التهذيب" }, objectives: ["Name the main works of this family in order with their authors and death dates", "Describe what al-Mizzi added in Tahdhib al-Kamal: full lists of teachers and students and the critics' words with chains", "Explain how Tahdhib al-Tahdhib and the Taqrib differ in purpose"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Beyond the six books", ar: "ما وراء رجال الكتب الستة" }, objectives: ["Describe Mizan al-i'tidal and Lisan al-Mizan and whom they include", "Name two city histories that serve as biographical dictionaries, with authors", "Describe al-Dhahabi's Siyar a'lam al-nubala' and when to use it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Which book answers which question, and the use of databases", ar: "أي كتاب يجيب عن أي سؤال، واستعمال قواعد البيانات" }, objectives: ["Choose the right dictionary for ten kinds of question", "Follow one transmitter through three levels of the Kamal family", "State two cautions for digital search: check the printed entry and beware of merged or split persons"] }
+  - n: 7
+    title: { en: "Telling transmitters apart", ar: "تمييز الرواة: مختبر تطبيقي" }
+    summary: { en: "A chain says only Sufyan or Hammad, and two great scholars of the same period bore each name. The identification is made from evidence: who is narrating from him, whom he narrates from, the city, the generation, and rules that earlier scholars drew up from long acquaintance with the chains. You learn the method, work the two classic cases, and write an identification note that shows its evidence and admits what cannot be settled. This is the central skill of the course." }
+    outcomes: [HAD202.O6, HAD202.O1, HAD202.O9]
+    practice_minutes: 80
+    practice: { en: "Identify the Sufyan in twelve chains and the Hammad in twelve from the student and the teacher, checking each against the dictionaries; work four further cases of shared names from supplied entries; write three identification notes of one hundred words with evidence and remaining doubt." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The method: five kinds of evidence", ar: "المنهج: خمسة أنواع من القرائن" }, objectives: ["List the five kinds of evidence: student, teacher, city, generation and the stated rules of the scholars", "Explain why the student is usually the strongest evidence", "Explain when the identification makes no difference to the standing of the chain and when it does"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "The two Sufyans", ar: "السفيانان: الثوري وابن عيينة" }, objectives: ["Give the city and death date of Sufyan al-Thawri and of Sufyan ibn 'Uyayna", "Apply the rule that distinguishes them by the generation of the student", "Identify the Sufyan in six chains and cite the entry that confirms each"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "The two Hammads", ar: "الحمّادان: ابن زيد وابن سلمة" }, objectives: ["Give the city and death date of Hammad ibn Zayd and of Hammad ibn Salama", "Use the lists of students in Tahdhib al-Kamal to find who narrates from which", "Identify the Hammad in six chains and state where the evidence is not decisive"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing an identification note", ar: "كتابة تقرير في تعيين راوٍ" }, objectives: ["State the candidates and the evidence for and against each", "Give the conclusion with its degree of confidence", "Cite the dictionaries by entry so that a reader can check"] }
+  - n: 8
+    title: { en: "The Muwatta' and the Musnad: compilation and transmission", ar: "الموطأ والمسند: التصنيف والرواية" }
+    summary: { en: "A collection is also a transmitted thing, with compilers, students and versions. You begin with the kinds of collection and what each arrangement is for. The Muwatta' of Malik (d. 179/795) was taught for decades and survives in several recensions that differ in content and order. The Musnad of Ahmad (d. 241/855), arranged by Companion, reached later generations through his son 'Abd Allah, who added reports of his own. You learn each history and compare one report across two recensions of the Muwatta'." }
+    outcomes: [HAD202.O7, HAD202.O8]
+    practice_minutes: 80
+    practice: { en: "Match eight kinds of collection to their arrangement and purpose; name five recensions of the Muwatta' with their transmitters; draw the chain by which the Musnad was transmitted for four generations; tabulate the differences between two recensions of the Muwatta' for three reports." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Kinds of collection and what each is for", ar: "أنواع المصنفات الحديثية وأغراضها" }, objectives: ["Define the collection by topic, the collection by Companion, the comprehensive collection and the collection of legal reports", "Explain what each arrangement makes easy and what it makes hard", "Assign ten named collections to their kind"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Muwatta' and its recensions", ar: "الموطأ ورواياته" }, objectives: ["Describe the contents of the Muwatta': connected reports, reports without full chains, views of Companions and Successors, and Malik's own statements", "Name five transmitters of the Muwatta' and say how the recension of al-Shaybani differs from that of Yahya al-Laythi", "Explain why a book taught over many years exists in differing versions"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Musnad of Ahmad and its transmission", ar: "مسند أحمد وروايته" }, objectives: ["Describe the arrangement of the Musnad by Companion and its approximate size", "Trace its transmission from Ahmad through his son 'Abd Allah and al-Qati'i", "Distinguish Ahmad's own reports from the additions of his son in a supplied page"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "One report in two recensions of the Muwatta'", ar: "حديث واحد في روايتين للموطأ" }, objectives: ["Tabulate the chain and the wording of one report in two recensions", "Describe each difference without judging between them", "State what a reader must cite to make clear which Muwatta' is meant"] }
+  - n: 9
+    title: { en: "The two Sahihs", ar: "الصحيحان" }
+    summary: { en: "Al-Bukhari (d. 256/870) and Muslim (d. 261/875) each set out to gather only sound reports, and they built very different books. Al-Bukhari divides and repeats reports under chapter headings that carry his legal reasoning; Muslim gathers all the routes of a report in one place. Each book came down through a few named transmitters, and the printed texts rest on collated recensions. You study the making and the handing down of both, and how the community of scholars came to give them their standing, including the criticisms that were part of that history." }
+    outcomes: [HAD202.O7, HAD202.O8, HAD202.O2]
+    practice_minutes: 80
+    practice: { en: "Compare the arrangement of one report in al-Bukhari and in Muslim; draw the transmission of al-Bukhari's book from al-Firabri to the recension of al-Yunini; state the condition of meeting attributed to each author; summarise in one hundred and fifty words how the two books gained their standing, with attribution." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Bukhari's book: title, conditions and chapter headings", ar: "صحيح البخاري: عنوانه وشرطه وتراجمه" }, objectives: ["Give the full title of the book and what each word of it claims", "Explain how the chapter headings express al-Bukhari's own understanding", "Define the suspended report in his book and say why it is not counted among his main reports"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The transmission of al-Bukhari's book", ar: "روايات صحيح البخاري" }, objectives: ["Name al-Firabri and three who transmitted the book from him", "Describe the role of Abu Dharr al-Harawi and of Karima al-Marwaziyya", "Explain what al-Yunini's collated recension is and its relation to the printed text"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Muslim's book: arrangement, introduction and transmission", ar: "صحيح مسلم: ترتيبه ومقدمته وروايته" }, objectives: ["Describe how Muslim gathers the routes of a report and marks differences of wording", "State the difference later scholars describe between the two authors on proof of meeting", "Name the principal transmitter of the book from Muslim and say who wrote the chapter headings now printed"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "How the two books gained their standing", ar: "كيف تبوّأ الصحيحان منزلتهما" }, objectives: ["Report the statement of Ibn al-Salah on the community's acceptance of the two books", "Describe the critical notes of al-Daraqutni on some of their chains and how later scholars answered", "Summarise one academic account of the process, with attribution"] }
+  - n: 10
+    title: { en: "The four Sunan and the idea of six books", ar: "السنن الأربعة وفكرة الكتب الستة" }
+    summary: { en: "Four further collections, arranged by legal topic, complete the six. Abu Dawud described his own book in a letter to the people of Makka. Al-Tirmidhi grades each report, records what the jurists did with it and ends with a book on hidden defects. Al-Nasa'i's work exists in a larger and a smaller form, and Ibn Majah's adds reports found in none of the other five. That these six form a set was settled only gradually, and some scholars counted a different sixth. You learn each book, its transmitters and the history of the set." }
+    outcomes: [HAD202.O7, HAD202.O2]
+    practice_minutes: 80
+    practice: { en: "Complete a table of the six books with author, dates, arrangement, stated aim and principal transmitter; summarise what Abu Dawud says of his book in his letter; identify from unlabelled pages which of the four Sunan each is and give the reason; order the stages by which the six became a set." }
+    primary_source: { en: "The letter of Abu Dawud to the people of Makka describing his Sunan, in Arabic with a facing translation: you list what he says about his selection, about the reports he comments on and about those on which he is silent." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Abu Dawud and his letter", ar: "أبو داود ورسالته إلى أهل مكة" }, objectives: ["State the aim Abu Dawud gives for his book", "Report what he says about reports with serious weakness and about those on which he is silent", "Name three transmitters of the Sunan from him"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Al-Tirmidhi's Jami'", ar: "جامع الترمذي" }, objectives: ["Describe the three things al-Tirmidhi usually does after a report", "Recall from HAD201 the discussion of his combined grading terms", "Explain what the closing book on defects contains"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Al-Nasa'i and Ibn Majah", ar: "النسائي وابن ماجه" }, objectives: ["Distinguish the larger and the smaller Sunan of al-Nasa'i and report the two views on who made the smaller", "Describe what the additional reports of Ibn Majah are and why scholars examined them separately", "Name the principal transmitter of each book"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "How six became a set", ar: "كيف صارت الكتب ستة" }, objectives: ["Name the scholar usually credited with first adding Ibn Majah to the five", "Name two other works that some scholars counted as the sixth", "Explain how the dictionaries and indexes of al-Mizzi fixed the set of six for later scholarship"] }
+  - n: 11
+    title: { en: "Comparing transmission data", ar: "مقارنة بيانات الرواية" }
+    summary: { en: "Put the two halves of the course together and a chain becomes a row of data: each transmitter identified, with generation, city and assessments; each link with its wording of transmission; the whole placed in a named recension of a named book. Set two or three such rows side by side and you can see where chains meet and where they part. You learn to build that table, look at who transmitted the books themselves, women among them, and read how modern studies use the same data. Full tracing of a report belongs to HAD301." }
+    outcomes: [HAD202.O8, HAD202.O6, HAD202.O9]
+    practice_minutes: 80
+    practice: { en: "Build a data table for three supplied chains of one report: identify every transmitter, add generation, city and the Taqrib rank, mark the wording of each link and find the point where the chains meet; write one hundred and fifty words describing what the table shows, without grading the report." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "A chain as data", ar: "السند بوصفه بيانات" }, objectives: ["List the data fields of a link: transmitter, generation, city, assessment, wording of transmission", "Recall from HAD201 the difference between wordings that state hearing and the ambiguous wording", "Record the book and recension from which a chain is taken"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "One report in three collections", ar: "حديث واحد في ثلاثة مصنفات" }, objectives: ["Tabulate three chains of one report link by link", "Identify the transmitter at whom the chains meet", "Describe the table accurately without drawing a grading from it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Those who transmitted the books, and women transmitters", ar: "رواة الكتب والنساء الراويات" }, objectives: ["Explain what a certificate of audition on a manuscript records", "Describe the place of women in the transmission of collections, with three named examples", "Report al-Dhahabi's remark about women transmitters in the Mizan"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "How modern studies use the same data", ar: "استعمال الدراسات الحديثة لهذه البيانات" }, objectives: ["Summarise what one academic study says about the generation of Ibn Sa'd, Ibn Ma'in and Ahmad, with attribution", "Describe in outline what common-link analysis looks for and one objection raised against it", "State that the fuller debate belongs to HAD401"] }
+  - n: 12
+    title: { en: "The narrator-identity investigation: integration and review", ar: "بحث في تعيين راوٍ: تطبيق جامع ومراجعة" }
+    summary: { en: "The assignment gives you a chain with a name that could belong to more than one person and asks you to find out who he is, what the critics said of him, and how the same link appears elsewhere. It ends with a report that shows its evidence and does not go beyond it. The module teaches the design of the evidence table, works one investigation with guidance, practises reporting assessments without grading, and reviews the names, generations, ranks, dictionaries and collections of the course." }
+    outcomes: [HAD202.O1, HAD202.O6, HAD202.O8, HAD202.O9]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: parts of a name, the twelve generations, the twelve ranks, the Kamal family, the six books and their transmitters; then a complete practice investigation on a supplied chain, checked against a worked key." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Designing the investigation", ar: "تصميم البحث" }, objectives: ["Lay out an evidence table with a row for each candidate", "Decide the order in which to consult the dictionaries", "Plan how the conclusion will state its degree of confidence"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A guided investigation", ar: "بحث بإرشاد" }, objectives: ["List the candidates for an ambiguous name in a supplied chain", "Fill the evidence table from three dictionaries", "Reach an identification or state exactly why none can be reached"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Reporting the critics without grading the report", ar: "نقل أقوال النقاد من غير حكم على الحديث" }, objectives: ["Summarise the assessments of one transmitter from three sources with each critic named", "Note where they conflict and how the summarisers resolved it", "Remove any sentence that grades the report itself"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the twelve generations and twelve ranks of the Taqrib without notes", "Name the dictionary to open for six kinds of question", "State what HAD301 will ask you to do with these skills"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Taqrib al-Tahdhib.", note: { en: "The one-line handbook of the transmitters of the six books. Its preface is read in module 1 and it is used in every module after." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Tahdhib al-Tahdhib.", note: { en: "The middle-length dictionary between the Taqrib and al-Mizzi. Used from module 6 onward." } }
+  - { id: r3, kind: primary, access: library, cite: "Jamal al-Din al-Mizzi (d. 742/1341), Tahdhib al-Kamal fi asma' al-rijal, ed. Bashshar 'Awwad Ma'ruf.", note: { en: "The full dictionary of the transmitters of the six books, with lists of teachers and students. Essential for modules 6, 7 and 12." } }
+  - { id: r4, kind: primary, access: library, cite: "Shams al-Din al-Dhahabi (d. 748/1348), Mizan al-i'tidal fi naqd al-rijal.", note: { en: "A dictionary of transmitters about whom any criticism was made, including many who are reliable. Used in modules 5, 6 and 11." } }
+  - { id: r5, kind: primary, access: library, cite: "Shams al-Din al-Dhahabi (d. 748/1348), al-Kashif fi ma'rifat man lahu riwaya fi al-kutub al-sitta.", note: { en: "Al-Dhahabi's own one-line handbook, useful to set beside the Taqrib when the two summaries differ." } }
+  - { id: r6, kind: primary, access: library, cite: "Shams al-Din al-Dhahabi (d. 748/1348), Siyar a'lam al-nubala'.", note: { en: "Biographies of eminent figures arranged by generation, for the lives of the critics and compilers in modules 4, 8, 9 and 10." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn Abi Hatim al-Razi (d. 327/938), al-Jarh wa-l-ta'dil, with its introduction, the Taqdima.", note: { en: "The assessments of Abu Hatim and Abu Zur'a, with the earliest statement of the ranks. Read in module 5." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Bukhari (d. 256/870), al-Tarikh al-kabir.", note: { en: "The earliest large alphabetical dictionary of transmitters. Described in module 6." } }
+  - { id: r9, kind: primary, access: library, cite: "Ibn Sa'd (d. 230/845), al-Tabaqat al-kubra.", note: { en: "Biographies by generation and city. Its arrangement is studied in module 3." } }
+  - { id: r10, kind: primary, access: library, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), al-Isaba fi tamyiz al-sahaba.", note: { en: "The fullest dictionary of the Companions; its introduction defines a Companion. Used in module 3." } }
+  - { id: r11, kind: primary, access: onsite, cite: "Muslim ibn al-Hajjaj (d. 261/875), the introduction to his Sahih.", note: { en: "An early statement of why and how transmitters are examined. Read in module 4." } }
+  - { id: r12, kind: primary, access: onsite, cite: "Abu Dawud al-Sijistani (d. 275/889), Risala ila ahl Makka fi wasf Sunanihi.", note: { en: "A compiler describing his own book. Read in module 10." } }
+  - { id: r13, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Nuzhat al-nazar fi tawdih Nukhbat al-fikar.", note: { en: "The backbone of HAD201. Its closing sections on names, generations and the ranks of criticism are reread in modules 2, 3 and 5." } }
+  - { id: r14, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Garnet).", note: { en: "The types on names, kunyas, nicknames, generations and confused names give the classical categories of module 2." } }
+  - { id: r15, kind: primary, access: library, cite: "'Abd al-Hayy al-Lakhnawi (d. 1304/1886), al-Raf' wa-l-takmil fi al-jarh wa-l-ta'dil.", note: { en: "A clear later treatise on the rules for reading and weighing the critics' words. Used in module 5." } }
+  - { id: r16, kind: primary, access: library, cite: "Malik ibn Anas (d. 179/795), al-Muwatta', in the recensions of Yahya ibn Yahya al-Laythi and of Muhammad ibn al-Hasan al-Shaybani.", note: { en: "Two recensions are compared in module 8." } }
+  - { id: r17, kind: primary, access: library, cite: "Ahmad ibn Hanbal (d. 241/855), al-Musnad.", note: { en: "The great collection arranged by Companion. Its transmission is studied in module 8." } }
+  - { id: r18, kind: secondary, access: library, cite: "Jonathan A. C. Brown, The Canonization of al-Bukhari and Muslim: The Formation and Function of the Sunni Hadith Canon (Brill, 2007).", note: { en: "An academic history of how the two Sahihs gained their standing. Reported with attribution in module 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "Scott C. Lucas, Constructive Critics, Hadith Literature, and the Articulation of Sunni Islam: The Legacy of the Generation of Ibn Sa'd, Ibn Ma'in, and Ibn Hanbal (Brill, 2004).", note: { en: "A study of the third-century critics and of al-Dhahabi's view of them. Further reading for modules 4 and 11." } }
+  - { id: r20, kind: secondary, access: library, cite: "Eerik Dickinson, The Development of Early Sunnite Hadith Criticism: The Taqdima of Ibn Abi Hatim al-Razi (Brill, 2001).", note: { en: "A study of the introduction read in module 5 and of the critics it presents." } }
+  - { id: r21, kind: secondary, access: library, cite: "Asma Sayeed, Women and the Transmission of Religious Knowledge in Islam (Cambridge University Press, 2013).", note: { en: "A history of women as transmitters of reports and of books across the centuries. Further reading for module 11." } }
+  - { id: r22, kind: secondary, access: purchase, cite: "Jonathan A. C. Brown, Hadith: Muhammad's Legacy in the Medieval and Modern World (Oneworld, 2009).", note: { en: "A general introduction whose chapters on the collections and on criticism give context for the whole course." } }
+terms:
+  - { term: "'ilm al-rijal", ar: علم الرجال, gloss: { en: "The study of the transmitters of reports: who they were and how reliable." } }
+  - { term: tarjama, ar: الترجمة, gloss: { en: "A biographical entry on a transmitter or scholar." } }
+  - { term: rawi, ar: الراوي, gloss: { en: "A transmitter of a report." } }
+  - { term: ism, ar: الاسم, gloss: { en: "The given name of a person." } }
+  - { term: nasab, ar: النسب, gloss: { en: "Lineage: the names of father and forefathers joined by ibn." } }
+  - { term: kunya, ar: الكنية, gloss: { en: "A name formed with abu or umm." } }
+  - { term: nisba, ar: النسبة, gloss: { en: "A name of relation to a tribe, place, trade or patron." } }
+  - { term: laqab, ar: اللقب, gloss: { en: "A nickname or title by which a person is known." } }
+  - { term: muhmal, ar: المهمل, gloss: { en: "A name left unspecified in a chain, shared by more than one possible transmitter." } }
+  - { term: mubham, ar: المبهم, gloss: { en: "A person referred to in a chain or text without being named." } }
+  - { term: al-muttafiq wa-l-muftariq, ar: المتفق والمفترق, gloss: { en: "Names identical in writing and speech that belong to different persons." } }
+  - { term: al-mu'talif wa-l-mukhtalif, ar: المؤتلف والمختلف, gloss: { en: "Names written alike but pronounced differently." } }
+  - { term: tabaqa, ar: الطبقة, gloss: { en: "A generation: transmitters close in age who shared teachers." } }
+  - { term: sahabi, ar: الصحابي, gloss: { en: "A Companion, as the scholars of hadith define the term." } }
+  - { term: tabi'i, ar: التابعي, gloss: { en: "A Successor: one who met a Companion." } }
+  - { term: mukhadram, ar: المخضرم, gloss: { en: "One who lived before and after the coming of Islam but did not meet the Prophet." } }
+  - { term: wafayat, ar: الوفيات, gloss: { en: "Dates of death, and the books that record them." } }
+  - { term: jarh, ar: الجرح, gloss: { en: "Criticism: a statement that impugns a transmitter's reliability." } }
+  - { term: ta'dil, ar: التعديل, gloss: { en: "Accreditation: a statement that affirms a transmitter's reliability." } }
+  - { term: "'adala", ar: العدالة, gloss: { en: "Uprightness of religion and conduct in a transmitter." } }
+  - { term: dabt, ar: الضبط, gloss: { en: "Accuracy in retaining and conveying what was heard." } }
+  - { term: thiqa, ar: ثقة, gloss: { en: "Reliable: upright and accurate, a high term of accreditation." } }
+  - { term: saduq, ar: صدوق, gloss: { en: "Truthful: a rank below reliable in the scale of the Taqrib." } }
+  - { term: maqbul, ar: مقبول, gloss: { en: "Acceptable when supported: Ibn Hajar's sixth rank." } }
+  - { term: mastur, ar: مستور, gloss: { en: "One from whom more than one person narrates but whose reliability no critic has attested." } }
+  - { term: majhul, ar: مجهول, gloss: { en: "Unknown: a transmitter from whom only one person narrates and whom no critic has attested." } }
+  - { term: matruk, ar: متروك, gloss: { en: "Abandoned: a severe term of criticism." } }
+  - { term: jarh mufassar, ar: الجرح المفسَّر, gloss: { en: "Criticism whose reason is stated." } }
+  - { term: ikhtilat, ar: الاختلاط, gloss: { en: "Confusion that came upon a transmitter late in life." } }
+  - { term: su'alat, ar: السؤالات, gloss: { en: "Questions put by a student to a critic about transmitters, with the answers." } }
+  - { term: rumuz, ar: الرموز, gloss: { en: "The symbols by which a dictionary marks the collections a transmitter appears in." } }
+  - { term: musnad, ar: المسند, gloss: { en: "A collection arranged by the Companion who narrates each report." } }
+  - { term: musannaf, ar: المصنَّف, gloss: { en: "A collection arranged by topic that includes the views of early authorities." } }
+  - { term: jami', ar: الجامع, gloss: { en: "A comprehensive collection covering all the main subjects." } }
+  - { term: sunan, ar: السنن, gloss: { en: "A collection of reports arranged by the chapters of law." } }
+  - { term: al-kutub al-sitta, ar: الكتب الستة, gloss: { en: "The six books: the two Sahihs and the four Sunan." } }
+  - { term: riwaya, ar: الرواية, gloss: { en: "Here, a recension: a book as transmitted by one named student of its author." } }
+  - { term: zawa'id, ar: الزوائد, gloss: { en: "Reports found in one collection and not in a given set of others." } }
+  - { term: sama', ar: السماع, gloss: { en: "Audition: hearing a text read, and the note on a manuscript that records it." } }
+  - { term: madar, ar: المدار, gloss: { en: "The transmitter on whom several chains of one report converge." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier names, ranks, generations and books and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set, and from module 1 onward each set includes looking up real entries. None of it is timed and all of it can be repeated with different transmitters." }
+  authentic:
+    title: { en: "A narrator-identity investigation on a supplied chain" }
+    minutes: 300
+    brief: { en: "Choose one of four chains supplied from the six books. Each contains one name that more than one transmitter could bear and one transmitter given only by a kunya. Investigate in six steps. One: list every candidate for the ambiguous name from the Taqrib, with symbols, rank and generation. Two: build an evidence table for the candidates from Tahdhib al-Kamal or Tahdhib al-Tahdhib: teachers, students, city, dates. Three: weigh the evidence and identify the transmitter, or state exactly why the sources do not allow it. Four: identify the transmitter given by kunya. Five: for the transmitter you identified, report the critics' assessments from at least three sources, each critic named, noting any conflict and how the summarisers resolved it. Six: find the same link in a second supplied chain of the report and compare the transmission data. Write 500 to 700 words presenting the finding, the evidence and the remaining doubt. Do not grade the report." }
+    rubric:
+      - { criterion: "Candidates and evidence", levels: ["One candidate is assumed without search", "Candidates are listed; the evidence table is thin or from one source", "All candidates are listed and the table is filled from the dictionaries with entries cited", "Complete and cited, and the evidence is sorted by strength"] }
+      - { criterion: "Identification", levels: ["The identification contradicts the evidence", "A plausible identification with little reasoning", "A reasoned identification that follows from the table", "A reasoned identification with its degree of confidence and the doubt that remains"] }
+      - { criterion: "Report of the critics", levels: ["Assessments are given without names or sources", "Some critics are named; conflicts are ignored", "Three or more sources are reported with each critic named and conflicts noted", "Reported with special usages and the critics' temperaments taken into account, and no verdict added"] }
+      - { criterion: "Transmission data and restraint", levels: ["No comparison is made, or the report is graded", "A comparison is made but the book or recension is not stated", "The two chains are compared field by field with book and recension stated", "Compared accurately, the meeting point is identified, and the limits of what the data show are stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: recall of dictionaries, collections, critics and dates; lines of the Taqrib to decode and expressions of the critics to rank; two short cases of shared names to resolve from supplied entries; and a table comparing the transmission data of two supplied chains. It is not timed and can be retaken with different transmitters." }
+    blueprint:
+      - { outcome: HAD202.O1, weight: 18, demand: apply }
+      - { outcome: HAD202.O2, weight: 10, demand: remember }
+      - { outcome: HAD202.O3, weight: 8, demand: understand }
+      - { outcome: HAD202.O4, weight: 8, demand: understand }
+      - { outcome: HAD202.O5, weight: 14, demand: understand }
+      - { outcome: HAD202.O6, weight: 14, demand: analyze }
+      - { outcome: HAD202.O7, weight: 12, demand: understand }
+      - { outcome: HAD202.O8, weight: 8, demand: analyze }
+      - { outcome: HAD202.O9, weight: 8, demand: evaluate }
+labs: [narrator-identity, hadith-chain-explorer, intellectual-lineage]
+scope_notes:
+  en: >-
+    The learner does not grade any report in this course and does not issue a verdict on any transmitter. The
+    work is to identify transmitters and to report accurately what the critics said, with sources. The rules for
+    weighing conflicting assessments are learned in order to read the dictionaries, not to overrule them. Full
+    tracing of a report through the sources belongs to HAD301, hidden defects and the modern debates on hadith to
+    HAD401. Where other Muslim traditions assess transmitters by different principles, the difference is stated
+    accurately and not judged.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

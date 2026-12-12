@@ -1,0 +1,277 @@
+id: ESP510
+kind: elective
+track: society-ethics-community
+elective_index: 2
+title:
+  en: "Ethics and pastoral studies: care and the classical literature on the soul"
+  ar: "الأخلاق ودراسات الرعاية الروحية: الرعاية وتراث تهذيب النفس"
+short:
+  en: Study the classical literature on the soul, its afflictions and their remedies, the forms that care has taken in Muslim societies, and the modern fields of chaplaincy and Islamic psychology, as a scholar and not as a practitioner.
+  ar: ادرس تراث النفس وعللها وعلاجها، وصور الرعاية في المجتمعات المسلمة، وميدانَي الإرشاد الديني في المؤسسات وعلم النفس الإسلامي حديثًا، دراسة الباحث لا ممارسة المعالج.
+domain: psychology
+domains: [psychology, ethics]
+year: 5
+semester: 9
+hours: 80
+requires: [ETH101, ETH401, ESP410]
+concurrent: []
+description:
+  en: >-
+    This is a course of study, not of training. It teaches you to read the classical literature on the soul
+    and to understand pastoral care as a subject of scholarship; it does not teach counselling or chaplaincy
+    and gives no clinical or professional credential. You begin with the vocabulary of the soul and its use by
+    Sufis, theologians, philosophers and physicians. You then read the main genres in their own words:
+    al-Muhasibi on examining motives, al-Kindi, Abu Bakr al-Razi and Abu Zayd al-Balkhi on sorrow, fear and
+    obsessive thoughts, Miskawayh and al-Ghazali on the refinement of character, Ibn al-Jawzi and Ibn Qayyim on
+    the diseases of the heart, and the literature of patience and consolation. A module on madness, melancholy
+    and the hospital follows Dols. You then study who gave care in Muslim societies, the modern institution of
+    chaplaincy from published research, and the young field of Islamic psychology with its critics. The last
+    module treats the ethics of care, above all the limits of competence, and prepares a comparative study.
+why:
+  en: >-
+    The course gives the Society, ethics and community track its study of the inner life and of care. It builds
+    on the virtue ethics of ETH101 and ETH401 and on the sociology of ESP410, and it prepares the research case
+    study of ESP512, where questions of harm, consent and competence return in the design of research.
+outcomes:
+  - { id: ESP510.O1, level: understand, text: { en: "Explain the classical vocabulary of the soul (nafs, qalb, ruh, 'aql) and how spiritual, philosophical and medical writers use it differently." } }
+  - { id: ESP510.O2, level: analyze, text: { en: "Analyse a classical text on an affliction of the soul for its concepts, the causes it names and the remedies it proposes, with exact citation." } }
+  - { id: ESP510.O3, level: analyze, text: { en: "Compare the treatment of one topic, such as grief, anger or fear of death, across authors and genres, attributing each view." } }
+  - { id: ESP510.O4, level: understand, text: { en: "Describe the historical forms of care in Muslim societies and the modern institution of chaplaincy as published research presents them." } }
+  - { id: ESP510.O5, level: evaluate, text: { en: "Evaluate a claim that a classical author anticipated a modern concept or therapy, separating what the text says from a retrospective reading." } }
+  - { id: ESP510.O6, level: evaluate, text: { en: "Evaluate a published study on religion, coping and wellbeing for its design, its measures and the limits of its conclusions." } }
+  - { id: ESP510.O7, level: apply, text: { en: "Apply the ethical principles of care (competence, confidentiality, consent, avoidance of harm, referral) to written case descriptions, identifying where an untrained person's role ends." } }
+  - { id: ESP510.O8, level: create, text: { en: "Write a comparative study of one affliction of the soul in two classical texts and in modern research, labelled as such and offering no guidance to any person." } }
+modules:
+  - n: 1
+    title: { en: "What this course is and is not", ar: "ما هذا المقرر وما ليس هو" }
+    summary: { en: "Pastoral care is a term from Christian ministry now used for the support that Muslim scholars, chaplains and volunteers give in hospitals, prisons and communities. You study the term, its fit and misfit with Islamic vocabulary, and the difference between studying care and practising it. The classical law is clear that whoever treats without competence answers for the harm; that principle sets the boundary of the course." }
+    outcomes: [ESP510.O4, ESP510.O7]
+    practice_minutes: 80
+    practice: { en: "Sort twelve activities into study of care, lay kindness that anyone may offer, and practice that requires training and supervision; write the boundary of this course in your own words; list the Arabic terms nearest to pastoral care and say what each covers." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The term pastoral care and its history", ar: "مصطلح الرعاية الروحية وتاريخه" }, objectives: ["Explain the origin of the term in Christian ministry", "Describe how the term came to be used for Muslim settings", "State one reservation scholars have raised about the term"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Islamic vocabulary of care", ar: "ألفاظ الرعاية في التراث الإسلامي" }, objectives: ["Define sincere counsel, visiting the sick, consolation and companionship as the sources use them", "Explain the image of the shepherd responsible for a flock in the hadith literature", "Compare these terms with the modern term"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Competence and liability", ar: "الأهلية والضمان" }, objectives: ["State the principle in the hadith literature that one who treats without known competence is liable", "Explain how the jurists applied liability to physicians", "Apply the principle to the giving of help in distress"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Study, kindness and practice: three different things", ar: "الدراسة والمواساة والممارسة: ثلاثة أمور مختلفة" }, objectives: ["Distinguish the study of care from lay kindness and from trained practice", "Sort described activities among the three", "State what this course does not qualify anyone to do"] }
+  - n: 2
+    title: { en: "The map of the soul", ar: "خريطة النفس" }
+    summary: { en: "Four words recur: nafs, qalb, ruh and 'aql. Al-Ghazali opens his book on the marvels of the heart by showing that each has two meanings, a bodily one and a subtle one. You learn his definitions, the three states of the soul named in the tradition, and the philosophers' account of faculties as Ibn Sina sets it out, and you note where spiritual writers and philosophers mean different things by the same word." }
+    outcomes: [ESP510.O1, ESP510.O2]
+    practice_minutes: 80
+    practice: { en: "Tabulate the two meanings al-Ghazali gives to each of the four terms, with the passage cited; assign ten sentences from classical authors to the sense of nafs each uses; draw Ibn Sina's scheme of faculties and label it as philosophical tradition." }
+    primary_source: { en: "The opening section of the Book of the Marvels of the Heart, Book 21 of al-Ghazali's Ihya' 'ulum al-din, where he defines nafs, ruh, qalb and 'aql, in Arabic with a translation: the learner tabulates the two senses of each term." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Al-Ghazali's four terms", ar: "الألفاظ الأربعة عند الغزالي" }, objectives: ["State the two meanings al-Ghazali gives to qalb and to ruh", "State the two meanings he gives to nafs and to 'aql", "Explain why he says most confusion comes from these words"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Three states of the soul", ar: "أحوال النفس الثلاثة" }, objectives: ["Name the commanding, the self-reproaching and the tranquil soul as the tradition presents them", "Explain how writers on spiritual training use the three as stages", "Distinguish this scheme from a theory of personality"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The philosophers' faculties", ar: "قوى النفس عند الفلاسفة" }, objectives: ["Outline Ibn Sina's vegetative, animal and rational faculties", "List the internal senses he distinguishes", "State that this is a philosophical psychology with Greek sources, accepted in part and criticised in part by theologians"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Same word, different meanings", ar: "لفظ واحد ومعانٍ مختلفة" }, objectives: ["Identify the sense of nafs in ten sentences from different authors", "Explain why a translation of nafs must vary", "Record cases where the sense cannot be decided from the sentence"] }
+  - n: 3
+    title: { en: "Examining the self: al-Muhasibi", ar: "محاسبة النفس: المحاسبي" }
+    summary: { en: "Al-Harith al-Muhasibi of Baghdad earned his name from the calling of the self to account. His Ri'aya, written as answers to a student, analyses hidden motives with great exactness: acting to be seen, self-admiration, pride, envy and self-deception, each with its signs and its treatment. You read chapters closely, map his method of question and answer, and note the reserve some scholars of hadith of his time showed toward his approach." }
+    outcomes: [ESP510.O2, ESP510.O1]
+    practice_minutes: 80
+    practice: { en: "Outline al-Muhasibi's analysis of acting to be seen in numbered steps: definition, kinds, signs, causes and treatment; distinguish self-admiration from pride from his text; summarise the criticism reported from Ahmad ibn Hanbal and how later scholars assessed it." }
+    primary_source: { en: "Chapters on acting to be seen and on self-admiration from al-Muhasibi's al-Ri'aya li-huquq Allah, in Arabic extracts with a translation: the learner outlines each analysis as definition, kinds, signs, causes and treatment." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Muhasibi and his setting", ar: "المحاسبي وعصره" }, objectives: ["Describe al-Muhasibi's life in third/ninth-century Baghdad", "Explain the form of the Ri'aya as answers to a questioner", "Report the reserve of Ahmad ibn Hanbal toward him and how later scholars weighed it"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Acting to be seen", ar: "الرياء" }, objectives: ["Define acting to be seen from his text", "List the kinds and signs he distinguishes", "Outline the treatment he proposes"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Self-admiration, pride and self-deception", ar: "العُجب والكِبر والغِرّة" }, objectives: ["Distinguish self-admiration from pride in his definitions", "Explain what he means by self-deception", "Identify how each fault hides behind a good act"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The method of self-examination", ar: "منهج المحاسبة" }, objectives: ["Describe his method of examining an intention before, during and after an act", "Map one chapter as a sequence of question and answer", "State the debt of al-Ghazali to this book"] }
+  - n: 4
+    title: { en: "Medicine of the soul: al-Kindi, al-Razi, al-Balkhi", ar: "الطب الروحاني: الكندي والرازي والبلخي" }
+    summary: { en: "Philosophers and physicians wrote on distress as something to be understood and treated. Al-Kindi argues that sorrow comes from loss of what we love or failure to get what we seek, and can be reduced by changing what we value. Abu Bakr al-Razi sets reason over passion, chapter by chapter. Abu Zayd al-Balkhi writes on the health of souls beside that of bodies and distinguishes kinds of sadness and of intrusive thoughts. You read each in his own terms." }
+    outcomes: [ESP510.O2, ESP510.O3, ESP510.O5]
+    practice_minutes: 80
+    practice: { en: "Outline al-Kindi's argument on sorrow in numbered steps; compare the remedies for grief in al-Kindi, al-Razi and al-Balkhi in a table with citations; list the modern terms Badri uses in translating al-Balkhi and find the Arabic expression behind each." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Al-Kindi on dispelling sorrows", ar: "الكندي في الحيلة لدفع الأحزان" }, objectives: ["State al-Kindi's definition of sorrow and its two causes", "Outline his argument that sorrow is not necessary by nature", "List three of the remedies he proposes"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Razi's Spiritual Medicine", ar: "الطب الروحاني للرازي" }, objectives: ["Explain al-Razi's rule of reason over passion", "Summarise his chapters on grief and on the fear of death", "Note that his philosophical views were criticised and that this book is an ethical work"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Al-Balkhi on the health of souls", ar: "البلخي ومصالح الأنفس" }, objectives: ["Explain al-Balkhi's parallel between the care of bodies and of souls", "State the kinds of sadness he distinguishes and their causes", "Describe his account of intrusive thoughts and his advice on them"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Reading without importing modern terms", ar: "القراءة دون إسقاط المصطلحات الحديثة" }, objectives: ["List the modern clinical terms used in one translation", "Find the author's own expression behind each term", "Explain the risk of presentism in translating old texts on distress"] }
+  - n: 5
+    title: { en: "The refinement of character: Miskawayh and al-Ghazali", ar: "تهذيب الأخلاق: مسكويه والغزالي" }
+    summary: { en: "ETH401 treated the theory of virtue. Here you study the practical programme for changing character. Miskawayh describes virtue as a mean, the health and sickness of the soul, and how habits are formed. Al-Ghazali, in his book on training the soul, argues against those who say character cannot change, describes treatment by opposites and by gradual steps, discusses the need for a guide and gives a chapter to the upbringing of children." }
+    outcomes: [ESP510.O2, ESP510.O3]
+    practice_minutes: 80
+    practice: { en: "Outline al-Ghazali's argument that character can change and the objection he answers; tabulate five faults with the opposite act he prescribes for each; compare Miskawayh and al-Ghazali on how habits form, with passages cited." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Miskawayh: the health of the soul", ar: "مسكويه: صحة النفس" }, objectives: ["Explain virtue as a mean between two faults in Miskawayh", "Describe his account of preserving and restoring the health of the soul", "Summarise his treatment of the fear of death"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Ghazali: can character change?", ar: "الغزالي: هل تتغيّر الأخلاق؟" }, objectives: ["State the objection that character is fixed by nature", "Outline al-Ghazali's reply and his examples", "Explain his definition of good character as a settled state of the soul"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Treatment by opposites and by degrees", ar: "العلاج بالضد وبالتدرّج" }, objectives: ["Explain the principle of treating a fault by its opposite act", "Explain why he prescribes gradual steps", "Give his examples for miserliness and for pride"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The guide and the child", ar: "المرشد والصبي" }, objectives: ["Summarise al-Ghazali's account of how a person may come to know his own faults", "Summarise his chapter on the upbringing of children", "Identify what in these chapters is advice for his time and what is principle"] }
+  - n: 6
+    title: { en: "Diseases of the heart in the later Sunni tradition", ar: "أمراض القلوب في التراث السني المتأخر" }
+    summary: { en: "Ibn al-Jawzi wrote a Spiritual Medicine of his own and a long book against passion; Ibn Taymiyya wrote a treatise on the diseases of hearts and their cure; Ibn Qayyim classified those diseases as arising from doubts or from desires and wrote at length on whispering doubts in worship. You read their analyses, compare them with the philosophers of module 4, and note what they share and where they deliberately differ." }
+    outcomes: [ESP510.O2, ESP510.O3, ESP510.O1]
+    practice_minutes: 80
+    practice: { en: "Tabulate Ibn Qayyim's classification of the diseases of the heart with one example each; compare Ibn al-Jawzi's and al-Razi's books of the same title on three topics; summarise Ibn Qayyim's advice on whispering doubts and say what he treats as illness beyond the reach of advice." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Ibn al-Jawzi's Spiritual Medicine", ar: "الطب الروحاني لابن الجوزي" }, objectives: ["Describe the plan of Ibn al-Jawzi's book", "Summarise his chapters on anger and on envy", "Compare his starting point with that of al-Razi's book of the same name"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Doubts and desires: Ibn Taymiyya and Ibn Qayyim", ar: "الشبهات والشهوات: ابن تيمية وابن القيم" }, objectives: ["State the division of the diseases of the heart into those of doubt and those of desire", "Explain the image of the heart as sound, dead or sick", "Give one example of each kind of disease with its remedy"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Whispering doubts", ar: "الوسواس" }, objectives: ["Summarise Ibn Qayyim's description of obsessive doubt in purification and prayer", "State the advice he gives and its basis in the practice of the early generations", "Note where the tradition recognises illness that excuses a person"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Philosophers and scholars of hadith compared", ar: "مقارنة بين الفلاسفة وأهل الحديث" }, objectives: ["List what the two traditions share in their account of the passions", "State where the later Sunni writers ground remedies differently", "Attribute each position without ranking the authors"] }
+  - n: 7
+    title: { en: "Grief, patience and consolation", ar: "الحزن والصبر والتعزية" }
+    summary: { en: "A large literature addresses the bereaved and the afflicted. Ibn Abi l-Dunya collected reports on sorrow and on relief after hardship; al-Tanukhi gathered stories of deliverance; al-Manbiji wrote to console those struck by loss, at a time of plague; al-Ghazali analysed patience and gratitude. You study the genres, what they permit and discourage in mourning, and, in a seminar, a modern model of grief set beside them and labelled as modern." }
+    outcomes: [ESP510.O3, ESP510.O2, ESP510.O5]
+    practice_minutes: 80
+    practice: { en: "Classify eight passages by genre (report, story, treatise, letter of condolence); compare the consolations offered by al-Kindi, al-Ghazali and al-Manbiji in a table; state two points where a modern model of bereavement and the classical literature describe similar things in different terms, and one where they differ." }
+    primary_source: { en: "Stories from al-Tanukhi's al-Faraj ba'd al-shidda in Arabic with Bray's translation, beside extracts from al-Manbiji's Tasliyat ahl al-masa'ib: the learner identifies the genre, the affliction and the consolation offered in each passage." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The literature of relief and consolation", ar: "أدب الفرج والتسلية" }, objectives: ["Name the main works on sorrow, relief after hardship and consolation with their authors", "Distinguish collected reports, stories and reasoned treatises", "Explain how plague and the loss of children shaped the later works"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Stories of deliverance", ar: "قصص الفرج بعد الشدة" }, objectives: ["Summarise two stories from al-Tanukhi", "Identify how each story moves from distress to relief", "Explain what such stories were meant to do for their readers"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Al-Ghazali on patience", ar: "الغزالي في الصبر" }, objectives: ["State al-Ghazali's definition of patience and its kinds", "Explain his account of why patience is hard and how it is strengthened", "Distinguish patience from the denial of sorrow, noting that weeping is reported of the best of people"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "A modern model of grief, labelled", ar: "نموذج حديث للحزن مع تمييزه" }, objectives: ["Summarise the dual process model of coping with bereavement as modern psychology", "Compare it with the classical movement between sorrow and consolation", "State why similarity of description is not identity of theory"] }
+  - n: 8
+    title: { en: "Madness, melancholy and the hospital", ar: "الجنون والماليخوليا والبيمارستان" }
+    summary: { en: "Medieval Muslim societies had several ways of understanding the mad person: the physician's, the jurist's, the storyteller's and the saint's. You study the medical account of melancholy from Ishaq ibn 'Imran onward, the hospitals that kept wards for the insane in Baghdad, Damascus, Cairo and Edirne, the legal standing of one without reason, and the figure of the wise fool. Dols is the guide, and historical medicine is kept apart from modern psychiatry." }
+    outcomes: [ESP510.O4, ESP510.O5, ESP510.O1]
+    practice_minutes: 80
+    practice: { en: "Place four hospitals on a timeline with what the sources report of their care for the insane; sort ten statements about treatment in the hospitals into attested by a source, inferred, and unsupported; summarise the legal standing of one without reason in five sentences." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The physicians on melancholy", ar: "الأطباء والماليخوليا" }, objectives: ["Describe the humoral account of melancholy inherited from Greek medicine", "Summarise what Ishaq ibn 'Imran says of its symptoms and treatment", "State, labelled as modern, that this account is not that of present-day psychiatry"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The hospital and its ward for the insane", ar: "البيمارستان وقسم المجانين" }, objectives: ["Name the hospitals of Baghdad, Damascus, Cairo and Edirne with their dates", "Report what endowment deeds and travellers say of the care given", "Distinguish what is documented from later embellishment"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The jurists on one without reason", ar: "الفقهاء والمجنون" }, objectives: ["Explain the lifting of legal responsibility from one without reason", "Describe guardianship over person and property", "State how the jurists treated intermittent states"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The wise fool, and weighing popular claims", ar: "عقلاء المجانين ووزن الدعاوى الشائعة" }, objectives: ["Describe the literature of the wise fool and what it shows about attitudes", "Weigh the popular claim about music therapy in the hospitals against the sources Dols cites", "Rewrite one popular claim as a statement the evidence supports"] }
+  - n: 9
+    title: { en: "Who gave care? Roles and relationships", ar: "من كان يرعى؟ الأدوار والعلاقات" }
+    summary: { en: "No single office held the care of souls. Families and neighbours, the imam of a mosque, the jurist asked for an opinion, the judge, the physician, the endowed hospital and the Sufi master each had a part. You study the conduct of visiting the sick and attending the dying from al-Nawawi, the relation of master and disciple, and the letters of spiritual direction written by Ibn 'Abbad of Ronda, with the safeguards scholars set for such relationships." }
+    outcomes: [ESP510.O4, ESP510.O2, ESP510.O7]
+    practice_minutes: 80
+    practice: { en: "Map the roles that gave care in one described city, with the source of each role's authority; summarise the conduct of visiting the sick from al-Nawawi in ten points; analyse one letter of Ibn 'Abbad for the problem put to him and the manner of his reply." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Family, neighbour, imam, jurist, judge", ar: "الأسرة والجار والإمام والمفتي والقاضي" }, objectives: ["Describe the duties of care the sources assign to kin and neighbours", "Explain how asking a jurist for an opinion could serve as counsel", "Distinguish advice from a binding judgment"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Visiting the sick and attending the dying", ar: "عيادة المريض وحضور المحتضر" }, objectives: ["Summarise the conduct of visiting the sick in al-Nawawi's Adhkar", "Summarise the conduct recommended at a deathbed and in condolence", "Identify the concern for the comfort and dignity of the sick person"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Master and disciple", ar: "الشيخ والمريد" }, objectives: ["Describe the relation of master and disciple in the manuals of conduct", "State the qualities al-Ghazali requires of a guide", "List the safeguards and the criticisms scholars voiced about abuse of the relation"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Letters of spiritual direction", ar: "رسائل في الإرشاد" }, objectives: ["Describe Ibn 'Abbad of Ronda and the setting of his letters", "Analyse one letter for the difficulty raised and the answer given", "Explain what a letter shows that a treatise does not"] }
+  - n: 10
+    title: { en: "Chaplaincy as a modern institution", ar: "الإرشاد الديني في المؤسسات الحديثة" }
+    summary: { en: "Muslim chaplains now work in hospitals, prisons, universities and armed forces, above all in Britain and North America. You study the institution from published research: how the role emerged, who holds it, what chaplains report doing, how they are trained and accredited, and the debates about authority, gender and the relation to the state and to the mosque. You learn about the profession; you are not being prepared for it." }
+    outcomes: [ESP510.O4, ESP510.O6]
+    practice_minutes: 80
+    practice: { en: "Summarise three findings of the British study of Muslim chaplaincy with the evidence for each; compare two first-person accounts from the North American volume by setting, task and difficulty; list the stages of training and accreditation that a published source describes for one country." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How the role emerged", ar: "كيف نشأ هذا الدور" }, objectives: ["Describe the growth of Muslim chaplaincy in prisons, hospitals and universities", "Explain the part of law and public institutions in creating the posts", "State how the role differs from that of a mosque imam"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "What the research found", ar: "ما الذي وجدته الدراسات" }, objectives: ["Summarise the method of the study by Gilliat-Ray, Ali and Pattison", "State three of its findings about who chaplains are and what they do", "Identify the limits the authors state"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Chaplains' own accounts", ar: "شهادات المرشدين أنفسهم" }, objectives: ["Summarise two first-person accounts from Mantle of Mercy", "Identify the setting, the task and the difficulty in each", "Explain why first-person accounts are evidence of experience and not of outcomes"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Debates: authority, gender, state and training", ar: "جدالات: المرجعية والنوع الاجتماعي والدولة والتأهيل" }, objectives: ["State the debate on whether the chaplain is a new kind of religious authority", "Describe the place of women in the profession as the research reports it", "Describe in outline how training and accreditation work, as knowledge about the profession"] }
+  - n: 11
+    title: { en: "Islamic psychology and the evidence on religion and coping", ar: "علم النفس الإسلامي وأدلة التديّن والتكيّف" }
+    summary: { en: "Malik Badri argued in 1979 that Muslim psychologists had adopted theories uncritically. Since then writers have proposed models built on the classical vocabulary, and clinicians have described integrated therapies. Alongside, the psychology of religion has measured religious coping and its links with wellbeing. You study both as fields with claims to be tested: what is proposed, what is measured, what designs can show, and what critics say." }
+    outcomes: [ESP510.O6, ESP510.O5]
+    practice_minutes: 80
+    practice: { en: "Summarise Badri's argument and one criticism of it; read the abstract and method of two published studies on religious coping and state the design, the measure, the sample and what cannot be concluded; evaluate one claim that a classical author anticipated a named modern therapy." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Badri's dilemma", ar: "مأزق علماء النفس المسلمين عند بدري" }, objectives: ["Summarise Badri's criticism of uncritical borrowing", "State what he proposed instead", "State one criticism of his own position"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Models and integrated therapies", ar: "النماذج والعلاجات التكاملية" }, objectives: ["Describe Rothman's model of the soul built from interviews with scholars and clinicians", "Describe the integrated approach set out by Keshavarzi and his colleagues", "State what evidence each offers and what remains to be tested"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Reading a study of religious coping", ar: "قراءة دراسة في التكيّف الديني" }, objectives: ["Explain Pargament's distinction between positive and negative religious coping", "Identify design, measure and sample in a published study", "Explain why a correlation in a survey does not show that religion caused the outcome"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Did the classical authors anticipate modern therapy?", ar: "هل سبق القدماءُ العلاجَ الحديث؟" }, objectives: ["State a published claim of anticipation and the passages cited for it", "Separate what the text says from the modern framework read into it", "Write a careful statement of the resemblance and its limits"] }
+  - n: 12
+    title: { en: "The ethics of care, the limits of competence, and your study", ar: "أخلاقيات الرعاية وحدود الأهلية ودراستك" }
+    summary: { en: "The tradition asks the one who helps to keep confidences, conceal faults, seek the other's good and not go beyond what he knows. Modern professional codes add consent, boundaries, safeguarding and referral. You apply both to written cases, with attention to the harm done when illness is treated only as a spiritual fault or when a helper exceeds his competence. The module ends with the planning of your comparative study and a review." }
+    outcomes: [ESP510.O7, ESP510.O8]
+    practice_minutes: 80
+    practice: { en: "Analyse four written case descriptions for the ethical principles at stake and the point where an untrained person's role ends; draft the plan of your comparative study with its two texts and modern sources; complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Trust, concealment and sincere counsel", ar: "الأمانة والستر والنصيحة" }, objectives: ["Explain the duty to keep what is said in confidence as a trust", "Explain the duty to conceal faults and its limit where others are in danger", "State the conditions the scholars set for giving counsel"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Consent, boundaries, safeguarding and referral", ar: "الرضا والحدود والحماية والإحالة" }, objectives: ["Describe consent, boundaries and safeguarding as professional codes state them", "Explain why relations of unequal power need safeguards", "State that distress beyond ordinary sorrow is to be referred to qualified help"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Where an untrained person's role ends", ar: "أين ينتهي دور غير المختص" }, objectives: ["Analyse four written cases for the principles at stake", "Identify in each the point at which only trained help is appropriate", "Explain the harm of treating illness only as a spiritual fault"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the study, and review", ar: "تخطيط الدراسة والمراجعة" }, objectives: ["Choose one affliction and two classical texts that treat it", "List the modern studies to be set beside them, labelled as modern", "Recall the authors, works and concepts of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "al-Harith al-Muhasibi (d. 243/857), al-Ri'aya li-huquq Allah, ed. Margaret Smith (London: Luzac, 1940).", note: { en: "The base text of module 3, read in Arabic extracts with support." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Kindi (d. c. 256/870), Risala fi al-hila li-daf' al-ahzan. English in Peter Adamson and Peter E. Pormann, The Philosophical Works of al-Kindi (Oxford University Press, 2012).", note: { en: "The treatise on dispelling sorrows, read in module 4." } }
+  - { id: r3, kind: primary, access: library, cite: "Abu Bakr al-Razi (d. 313/925), al-Tibb al-ruhani. English: The Spiritual Physick of Rhazes, trans. A. J. Arberry (London: John Murray, 1950).", note: { en: "A physician's ethics of reason and passion. Read in module 4." } }
+  - { id: r4, kind: primary, access: library, cite: "Abu Zayd al-Balkhi (d. 322/934), Masalih al-abdan wa-l-anfus. English of the part on souls: Malik Badri, Abu Zayd al-Balkhi's Sustenance of the Soul: The Cognitive Behavior Therapy of a Ninth Century Physician (International Institute of Islamic Thought, 2013).", note: { en: "Read in module 4. The modern clinical terms of the title and translation are the translator's and are examined as such." } }
+  - { id: r5, kind: primary, access: library, cite: "Miskawayh (d. 421/1030), Tahdhib al-akhlaq. English: The Refinement of Character, trans. Constantine K. Zurayk (American University of Beirut, 1968).", note: { en: "The philosophical programme for character. Read in module 5." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, Books 21 (the marvels of the heart), 22 (training the soul) and 32 (patience and thankfulness). English of Books 22 and 23: Al-Ghazali on Disciplining the Soul and on Breaking the Two Desires, trans. T. J. Winter (Islamic Texts Society, 1995).", note: { en: "The centre of modules 2, 5 and 7. The lessons give Arabic extracts with support." } }
+  - { id: r7, kind: primary, access: onsite, cite: "Ibn al-Jawzi (d. 597/1201), al-Tibb al-ruhani.", note: { en: "A short Sunni counterpart to al-Razi's book of the same title. Read in module 6." } }
+  - { id: r8, kind: primary, access: onsite, cite: "Ibn Qayyim al-Jawziyya (d. 751/1350), Ighathat al-lahfan min masayid al-shaytan.", note: { en: "On the diseases of the heart and on whispering doubts. Read in extract in module 6." } }
+  - { id: r9, kind: primary, access: library, cite: "al-Tanukhi (d. 384/994), al-Faraj ba'd al-shidda. English selection: Stories of Piety and Prayer: Deliverance Follows Adversity, ed. and trans. Julia Bray (New York University Press, 2019).", note: { en: "Stories of relief after hardship. Read in module 7." } }
+  - { id: r10, kind: primary, access: onsite, cite: "al-Manbiji (d. 785/1383), Tasliyat ahl al-masa'ib.", note: { en: "A book of consolation written in an age of plague. Read in extract in module 7." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn 'Abbad al-Rundi (d. 792/1390), al-Rasa'il al-sughra. English: Ibn 'Abbad of Ronda: Letters on the Sufi Path, trans. John Renard (Paulist Press, 1986).", note: { en: "Letters of spiritual direction. One is analysed in module 9." } }
+  - { id: r12, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Adhkar, chapters on illness, death and condolence.", note: { en: "The conduct of visiting the sick and consoling the bereaved. Read in module 9." } }
+  - { id: r13, kind: secondary, access: library, cite: "Michael W. Dols, Majnun: The Madman in Medieval Islamic Society, ed. Diana E. Immisch (Oxford: Clarendon Press, 1992).", note: { en: "The standard history of madness in medicine, law, religion and literature. The guide to module 8." } }
+  - { id: r14, kind: secondary, access: library, cite: "Majid Fakhry, Ethical Theories in Islam (Brill, 1991).", note: { en: "A survey of scriptural, theological, philosophical and religious ethics. Background for modules 2 to 6." } }
+  - { id: r15, kind: secondary, access: library, cite: "Sophie Gilliat-Ray, Mansur Ali and Stephen Pattison, Understanding Muslim Chaplaincy (Ashgate, 2013).", note: { en: "A research study of Muslim chaplains in Britain. The basis of module 10." } }
+  - { id: r16, kind: secondary, access: library, cite: "Muhammad A. Ali, Omer Bajwa, Sondos Kholaki and Jaye Starr (eds), Mantle of Mercy: Islamic Chaplaincy in North America (Templeton Press, 2022).", note: { en: "First-person accounts by chaplains, read in module 10 as evidence of experience." } }
+  - { id: r17, kind: secondary, access: library, cite: "Malik Badri, The Dilemma of Muslim Psychologists (London: MWH London Publishers, 1979).", note: { en: "The founding criticism discussed in module 11." } }
+  - { id: r18, kind: secondary, access: library, cite: "Abdallah Rothman, Developing a Model of Islamic Psychology and Psychotherapy: Islamic Theology and Contemporary Understandings of Psychology (Routledge, 2021).", note: { en: "A model of the soul drawn from interviews. Studied as a proposal in module 11." } }
+  - { id: r19, kind: secondary, access: library, cite: "Hooman Keshavarzi, Fahad Khan, Bilal Ali and Rania Awaad (eds), Applying Islamic Principles to Clinical Mental Health Care: Introducing Traditional Islamically Integrated Psychotherapy (Routledge, 2020).", note: { en: "Studied in module 11 as a description of an approach, not as a manual for the learner." } }
+  - { id: r20, kind: secondary, access: library, cite: "Amber Haque, 'Psychology from Islamic Perspective: Contributions of Early Muslim Scholars and Challenges to Contemporary Muslim Psychologists', Journal of Religion and Health 43 (2004).", note: { en: "A widely cited survey whose claims of anticipation are examined in module 11." } }
+  - { id: r21, kind: secondary, access: library, cite: "Kenneth I. Pargament, The Psychology of Religion and Coping: Theory, Research, Practice (Guilford Press, 1997).", note: { en: "The source of the concept of religious coping used in module 11." } }
+  - { id: r22, kind: secondary, access: library, cite: "Margaret Stroebe and Henk Schut, 'The Dual Process Model of Coping with Bereavement: Rationale and Description', Death Studies 23 (1999).", note: { en: "The modern model set beside the classical literature, and labelled as modern, in module 7." } }
+terms:
+  - { term: "nafs", ar: "النفس", gloss: { en: "The soul or self; in spiritual writing often the lower self that must be trained." } }
+  - { term: "qalb", ar: "القلب", gloss: { en: "The heart; in al-Ghazali the subtle reality that knows and is addressed." } }
+  - { term: "ruh", ar: "الروح", gloss: { en: "The spirit; used both for a bodily vapour and for the subtle reality of the person." } }
+  - { term: "'aql", ar: "العقل", gloss: { en: "Reason or intellect, the faculty of understanding and restraint." } }
+  - { term: "ammara, lawwama, mutma'inna", gloss: { en: "The three states of the soul in the tradition: commanding to evil, self-reproaching and tranquil." } }
+  - { term: "tazkiya", ar: "التزكية", gloss: { en: "The purification and growth of the soul." } }
+  - { term: "tahdhib al-akhlaq", ar: "تهذيب الأخلاق", gloss: { en: "The refinement of character; the title of Miskawayh's book." } }
+  - { term: "khuluq", ar: "الخُلُق", gloss: { en: "Character: a settled state of the soul from which acts come easily." } }
+  - { term: "riyada", ar: "الرياضة", gloss: { en: "Training of the soul by practice." } }
+  - { term: "mujahada", ar: "المجاهدة", gloss: { en: "Striving against the lower inclinations of the self." } }
+  - { term: "muhasaba", ar: "المحاسبة", gloss: { en: "Calling oneself to account for motives and acts." } }
+  - { term: "muraqaba", ar: "المراقبة", gloss: { en: "Watchfulness over the heart in awareness of God." } }
+  - { term: "riya'", ar: "الرياء", gloss: { en: "Acting in order to be seen and praised by people." } }
+  - { term: "'ujb", ar: "العُجب", gloss: { en: "Self-admiration; being pleased with one's own state or deeds." } }
+  - { term: "kibr", ar: "الكِبر", gloss: { en: "Pride; regarding oneself as above others." } }
+  - { term: "hasad", ar: "الحسد", gloss: { en: "Envy; wishing that another's blessing be removed." } }
+  - { term: "hawa", ar: "الهوى", gloss: { en: "Passion or caprice that pulls against reason and revelation." } }
+  - { term: "waswas", ar: "الوسواس", gloss: { en: "Whispering doubt; intrusive, repeated thoughts, especially in worship." } }
+  - { term: "huzn", ar: "الحزن", gloss: { en: "Sorrow or grief over what has been lost." } }
+  - { term: "sabr", ar: "الصبر", gloss: { en: "Patience; steadiness under hardship and in obedience." } }
+  - { term: "shukr", ar: "الشكر", gloss: { en: "Thankfulness, paired with patience in the literature." } }
+  - { term: "ta'ziya", ar: "التعزية", gloss: { en: "Condolence; consoling the bereaved." } }
+  - { term: "'iyadat al-marid", ar: "عيادة المريض", gloss: { en: "Visiting the sick, with its recommended conduct." } }
+  - { term: "nasiha", ar: "النصيحة", gloss: { en: "Sincere counsel given for the good of the one advised." } }
+  - { term: "suhba", ar: "الصحبة", gloss: { en: "Companionship, especially of a disciple with a master." } }
+  - { term: "sitr", ar: "السَّتر", gloss: { en: "Concealing the faults of another." } }
+  - { term: "amana", ar: "الأمانة", gloss: { en: "A trust; what is confided is held as a trust." } }
+  - { term: "daman", ar: "الضمان", gloss: { en: "Liability for harm, including that of an unqualified practitioner." } }
+  - { term: "al-tibb al-ruhani", ar: "الطب الروحاني", gloss: { en: "Medicine of the soul; a genre and the title of books by al-Razi and Ibn al-Jawzi." } }
+  - { term: "malikhuliya", ar: "الماليخوليا", gloss: { en: "Melancholy in the humoral medicine inherited from the Greeks." } }
+  - { term: "bimaristan", ar: "البيمارستان", gloss: { en: "A hospital, usually supported by an endowment." } }
+  - { term: "majnun", ar: "المجنون", gloss: { en: "One without reason, a category with consequences in law." } }
+  - { term: "chaplaincy", gloss: { en: "Religious and pastoral support given within an institution such as a hospital or prison." } }
+  - { term: "religious coping", gloss: { en: "The use of religious beliefs and practices in facing hardship, as measured in psychology." } }
+  - { term: "presentism", gloss: { en: "Reading a past text through the concepts of the present." } }
+  - { term: "referral", gloss: { en: "Directing a person to qualified help beyond one's own competence." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task on a text or a published study, checked against a model answer with citations. Every module ends with a mixed set that includes one claim to test against a text. Case descriptions are written cases only. Nothing is timed and everything can be repeated with different passages." }
+  authentic:
+    title: { en: "A comparative study of one affliction of the soul in two classical texts and in modern research" }
+    minutes: 300
+    brief: { en: "Choose one affliction treated in this course, such as grief, anger, envy, fear of death or whispering doubt, and two classical texts of different genres that treat it. Write a study of 1,800 to 2,200 words. Present each author's account from the text itself, with exact citations: how he defines the affliction, what causes he names and what remedies he proposes, in his own terms and with the sense of each key word stated. Compare the two accounts and explain their differences by genre, aim and tradition. Then set beside them one or two published modern studies or models, labelled as modern, and state carefully where the descriptions resemble each other and where the concepts differ, without claiming that the classical author anticipated the modern one unless the text supports it. End with a statement of limits. The study is scholarship: it gives no advice to any person, describes no real individual, and says so." }
+    rubric:
+      - { criterion: "Reading of the classical texts", levels: ["Texts are paraphrased loosely or without citation", "Accounts are summarised with some citation and some error", "Both accounts are presented accurately with exact citations", "As before, with key terms defined in each author's own sense and the argument of each reconstructed"] }
+      - { criterion: "Comparison", levels: ["The two texts are described separately", "Similarities are listed without explanation", "Similarities and differences are identified and explained", "As before, with differences traced to genre, aim and tradition and each view fairly attributed"] }
+      - { criterion: "Historical and modern kept apart", levels: ["Modern concepts are attributed to the classical authors", "Modern material is present but not clearly marked", "Modern studies are labelled and compared with care", "As before, with resemblance distinguished from identity and any claim of anticipation tested against the text"] }
+      - { criterion: "Boundary and limits", levels: ["The study gives advice or describes a real person", "The boundary is respected but not stated", "The study states that it is scholarship and gives no guidance", "As before, with the limits of the texts, the translations and the modern evidence stated plainly"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of authors, works, terms and institutions; analysis of two unseen passages on an affliction of the soul, with comparison; and two extended answers, one evaluating a claim of anticipation or a published study on religion and coping, the other analysing a written case for the ethical principles at stake and the limit of an untrained person's role. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: ESP510.O1, weight: 15, demand: understand }
+      - { outcome: ESP510.O2, weight: 15, demand: analyze }
+      - { outcome: ESP510.O3, weight: 15, demand: analyze }
+      - { outcome: ESP510.O4, weight: 10, demand: understand }
+      - { outcome: ESP510.O5, weight: 15, demand: evaluate }
+      - { outcome: ESP510.O6, weight: 10, demand: evaluate }
+      - { outcome: ESP510.O7, weight: 10, demand: apply }
+      - { outcome: ESP510.O8, weight: 10, demand: create }
+labs: [source-comparison, ethical-case-studio, argument-map]
+scope_notes:
+  en: >-
+    This course is the study of pastoral care and of the classical literature on the soul. It is not counselling
+    or chaplaincy training, it includes no supervised practice, and it gives no clinical or professional
+    credential. It describes and analyses; it does not train counsellors, chaplains or advisers. Nothing in it
+    is medical or psychological advice, and it diagnoses no one. A person in distress should be helped to reach
+    qualified medical or psychological care, and this course does not replace that. Historical medicine is
+    presented as history and kept apart from modern psychiatry. Modern models and therapies are described as
+    proposals with their evidence and critics, and no benefit is claimed for any of them. Cases are written
+    cases only.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

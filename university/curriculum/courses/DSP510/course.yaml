@@ -1,0 +1,282 @@
+id: DSP510
+kind: elective
+track: education-computational
+elective_index: 2
+title:
+  en: "Corpus and graph methods: counting texts and mapping transmission"
+  ar: "مناهج المدوّنات النصية والشبكات: إحصاء النصوص ورسم خرائط الرواية"
+short:
+  en: Learn to prepare Arabic texts as data, to count, compare and trace them, to model scholars and chains of transmission as graphs, and to validate every result against close reading, publishing your data and method.
+  ar: تعلّم إعداد النصوص العربية بياناتٍ، وإحصاءها ومقارنتها وتتبّعها، وتمثيل العلماء وسلاسل الرواية شبكاتٍ، والتحقق من كل نتيجة بالقراءة المتأنية، مع نشر بياناتك ومنهجك.
+domain: research
+domains: [research, arabic]
+year: 5
+semester: 9
+hours: 80
+requires: [RES401, RES402]
+concurrent: []
+description:
+  en: >-
+    RES402 introduced tables, counting, text corpora, graphs and reproducible notebooks. This course turns them
+    into working methods for Islamic studies. The first half treats text. You learn how choices of
+    normalisation and tokenisation change every count in Arabic, what the open corpora contain and how to
+    document a corpus, and how to compute and read frequency, concordance, collocation and keyness. You examine
+    what automatic morphological analysis gets right and wrong on classical Arabic, and you study the detection
+    of text reuse and the measurement of style. The second half treats people and relations. You learn the
+    structure of Arabic names, how biographical dictionaries become data, and the mathematics of graphs: degree,
+    paths, components, centrality and communities. You then model chains of transmission, teacher and student
+    relations and citations as graphs, and learn what such a picture shows and what it leaves to the specialist.
+    Every method is validated against close reading, and every exercise publishes its data and method. The
+    course names only tools and datasets that exist and are openly available.
+why:
+  en: >-
+    The course supplies the Education and computational humanities track with its handling of sources as data.
+    A learning resource built in DSP512 may draw on a corpus or a graph prepared with these methods, and the
+    habits practised here of stating every choice, measuring error and publishing the data are the same habits
+    that DSP511 applies to the measurement of learning.
+outcomes:
+  - { id: DSP510.O1, level: understand, text: { en: "Explain what corpus and graph methods can and cannot establish about texts and their transmission, with the main concepts of each." } }
+  - { id: DSP510.O2, level: apply, text: { en: "Prepare Arabic text for analysis by documented choices of normalisation and tokenisation, and show the effect of those choices on counts." } }
+  - { id: DSP510.O3, level: apply, text: { en: "Compute and interpret frequency, concordance, collocation, keyness and similarity measures for a stated corpus." } }
+  - { id: DSP510.O4, level: apply, text: { en: "Build a graph from structured data and compute degree, density, paths, components and centrality, by hand for small graphs and with a tool for larger ones." } }
+  - { id: DSP510.O5, level: analyze, text: { en: "Analyse the output of morphological analysis, text-reuse detection or stylometry by measuring its error against a checked sample and by close reading." } }
+  - { id: DSP510.O6, level: analyze, text: { en: "Model persons, works and transmissions from a biographical or hadith source as data, recording ambiguous identities as ambiguous." } }
+  - { id: DSP510.O7, level: evaluate, text: { en: "Evaluate a published computational study for its data, its method, its validation and the reach of its claims." } }
+  - { id: DSP510.O8, level: create, text: { en: "Produce a small reproducible corpus or graph study with its data, method and documentation published." } }
+modules:
+  - n: 1
+    title: { en: "From reading to counting", ar: "من القراءة إلى الإحصاء" }
+    summary: { en: "Computation lets a scholar ask questions of more text than a lifetime can read, and it answers only the question exactly as posed. You learn the workflow of question, data, method, validation and publication, the hopes placed in reading at a distance, and the criticism that many computational findings are either obvious or fragile. The rule of the track is applied: data and method are published, and no finding is claimed beyond what was measured." }
+    outcomes: [DSP510.O1, DSP510.O7]
+    practice_minutes: 80
+    practice: { en: "Rewrite five research interests as questions a count or a graph could answer and state what would validate each; summarise Da's criticism in five sentences and one reply to it; list for one published study the data, the method and the validation it reports." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a count can answer", ar: "ما الذي يجيب عنه الإحصاء" }, objectives: ["Distinguish a question a count can answer from one that needs interpretation", "State the five steps of the workflow", "Explain why a result needs validation by reading"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Early quantitative work in Islamic history", ar: "بدايات المنهج الكمّي في التاريخ الإسلامي" }, objectives: ["Describe Bulliet's use of names in biographical dictionaries", "State the assumptions his curve depends on", "List the criticisms made of the method"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Reading at a distance and its critics", ar: "القراءة عن بُعد ونقّادها" }, objectives: ["State the case for studying many texts together as Underwood makes it", "State Da's criticism of computational literary studies", "Identify what both sides require of a sound study"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A study plan that can be checked", ar: "خطة دراسة قابلة للتحقق" }, objectives: ["Write a question with the data and method that would answer it", "State how the result will be validated", "State what will be published"] }
+  - n: 2
+    title: { en: "Arabic text as data", ar: "النص العربي بياناتٍ" }
+    summary: { en: "Before anything is counted, someone has decided what a word is. In Arabic the decision is hard: particles and pronouns attach to words, vowels are usually unwritten, and spelling varies between editions. You learn the common normalisations and what each destroys, the difference between splitting on spaces and separating attached particles, and regular expressions for finding patterns. You measure how the same text yields different counts under different rules." }
+    outcomes: [DSP510.O2]
+    practice_minutes: 80
+    practice: { en: "Count tokens and types in a 300-word passage under three stated tokenisation rules and tabulate the differences; write a normalisation table and list what each rule loses; write regular expressions for five patterns and test them on a sample." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What is a word in Arabic?", ar: "ما الكلمة في العربية؟" }, objectives: ["Distinguish token, type and lemma", "Explain how attached particles and pronouns complicate counting", "Explain why unwritten vowels make one written form stand for several words"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Normalisation and what it costs", ar: "التوحيد الإملائي وكلفته" }, objectives: ["List the common normalisations of alif, hamza, final ya' and ta' marbuta", "State what distinction each normalisation removes", "Record every normalisation applied to a text"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Three ways to tokenise", ar: "ثلاث طرائق لتقطيع النص" }, objectives: ["Tokenise a passage by spaces, by separating attached particles and by lemma", "Count tokens and types under each rule", "Explain why counts from different studies cannot be compared without their rules"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Finding patterns with regular expressions", ar: "البحث عن الأنماط بالتعبيرات النمطية" }, objectives: ["Write a regular expression for a word with optional prefixes", "Write one for a formula of transmission", "Test an expression for false matches and missed matches"] }
+  - n: 3
+    title: { en: "Corpora for Islamic studies", ar: "المدوّنات النصية في الدراسات الإسلامية" }
+    summary: { en: "A corpus is a collection of texts gathered on stated principles. You study the OpenITI corpus of premodern Arabic and Persian texts with its identifiers, metadata and markup, and its known limits: uneven editions, duplicates and digitisation errors. You study the Tanzil text of the Qur'an and the manually checked annotation of the Quranic Arabic Corpus as verified data. You then learn to document a corpus so that others know what it can support." }
+    outcomes: [DSP510.O2, DSP510.O7, DSP510.O1]
+    practice_minutes: 80
+    practice: { en: "Read the metadata of ten OpenITI texts and record author, death date, title, edition and any quality note; draw a sample of thirty texts by a stated rule and describe what it does and does not represent; write a one-page datasheet for a small corpus." }
+    primary_source: { en: "The OpenITI corpus with its metadata and release notes, and the Tanzil text of the Qur'an with its documentation: the learner reads the documentation of each, records how texts are identified and what quality statements are made, and builds a small documented sample." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a corpus is and is not", ar: "ما المدوّنة النصية وما ليست هي" }, objectives: ["Define a corpus and distinguish it from a library", "Explain representativeness and balance", "State why what survives and what was digitised shape every result"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Inside the OpenITI corpus", ar: "داخل مدوّنة OpenITI" }, objectives: ["Read a text identifier made of death date, author and title", "Find the edition and the quality notes in the metadata", "List three known limits of the corpus from its own documentation"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Verified data for the Qur'an", ar: "بيانات موثّقة للقرآن الكريم" }, objectives: ["Describe the Tanzil text and how it was verified", "Describe the annotation of the Quranic Arabic Corpus", "State the rule that Qur'anic text is used from verified sources and never retyped"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Documenting a corpus", ar: "توثيق مدوّنة" }, objectives: ["State the questions a datasheet answers: purpose, composition, collection, preprocessing and licence", "Write a datasheet for a small corpus", "State what the corpus should not be used for"] }
+  - n: 4
+    title: { en: "Frequency, concordance, collocation and keyness", ar: "التكرار والكشّاف السياقي والتلازم اللفظي والتميّز" }
+    summary: { en: "The basic instruments of corpus study are four: how often a word occurs, where it occurs with its context, which words keep company with it, and which words mark one corpus off from another. You compute each by hand on small figures and with a concordancer on a real corpus, learn why raw counts must be normalised, and read the lines behind every number before interpreting it." }
+    outcomes: [DSP510.O3]
+    practice_minutes: 80
+    practice: { en: "Compute frequencies per million for six words in two corpora of different size; compute the mutual information of three word pairs from given counts; read fifty concordance lines of one term and classify its senses, then compare your classification with the collocates." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Frequency and its normalisation", ar: "التكرار وتوحيد قياسه" }, objectives: ["Compute frequency per million words", "Explain why a few words account for most of any text", "Compare two corpora of different size fairly"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "The concordance", ar: "الكشّاف السياقي" }, objectives: ["Produce a concordance of a term with its context on both sides", "Sort the lines by the word before and the word after", "Classify the senses of a term from fifty lines"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Collocation", ar: "التلازم اللفظي" }, objectives: ["Define a collocate and the window in which it is counted", "Compute mutual information for a word pair from given counts", "Explain why mutual information favours rare pairs and how a frequency floor corrects this"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Keyness: what marks a corpus", ar: "التميّز: ما الذي يميّز مدوّنة" }, objectives: ["Compare the frequency of a word in a study corpus and a reference corpus", "Interpret a keyness list produced by a tool", "Check a key word by reading its lines before interpreting it"] }
+  - n: 5
+    title: { en: "Morphology by machine", ar: "التحليل الصرفي الآلي" }
+    summary: { en: "Arabic words are built from roots and patterns with attached particles, so useful counting often needs the lemma or the root. Analysers such as the Buckwalter analyser and the toolkits CAMeL Tools and Farasa propose analyses, and were built mainly for modern standard Arabic. You learn how they work in outline, run one on classical text, and measure its precision and recall against a sample you check by hand." }
+    outcomes: [DSP510.O5, DSP510.O2]
+    practice_minutes: 80
+    practice: { en: "Check by hand the lemma and root proposed by an analyser for one hundred tokens of classical text; compute precision, recall and the combined score for three categories of error; list the five commonest kinds of error and say how each would distort a count." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Root, pattern, lemma and attached particles", ar: "الجذر والوزن والمدخل المعجمي واللواصق" }, objectives: ["Distinguish root, pattern and lemma with examples", "List the particles and pronouns that attach to words", "Explain why one written form may have several analyses"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How analysers work, and what they were trained on", ar: "كيف تعمل المحلِّلات وعلى أي نصوص دُرّبت" }, objectives: ["Describe in outline how an analyser proposes and ranks analyses", "Name the Buckwalter analyser, CAMeL Tools and Farasa and what each offers", "Explain why tools built for modern text err on classical text"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Measuring an analyser", ar: "قياس دقة المحلِّل" }, objectives: ["Build a checked sample of one hundred tokens", "Compute precision and recall from counts of correct, wrong and missed analyses", "Compute the combined score and state it with the sample size"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Errors and their consequences", ar: "الأخطاء وعواقبها" }, objectives: ["Classify the errors of an analyser by kind", "Predict how each kind distorts a frequency or a collocation", "Decide whether the tool is fit for a stated purpose"] }
+  - n: 6
+    title: { en: "Comparing texts and detecting reuse", ar: "مقارنة النصوص وكشف الاقتباس" }
+    summary: { en: "Premodern Arabic authors built books from earlier books, by quotation, abridgement and compilation. Text-reuse detection finds passages shared between works across a whole corpus. You learn the measures of similarity, how shared runs of words are found and aligned, and how projects have applied the passim software to Arabic. You then read the aligned passages, because the machine finds overlap and only a reader can say what kind." }
+    outcomes: [DSP510.O3, DSP510.O5]
+    practice_minutes: 80
+    practice: { en: "Compute the Jaccard and cosine similarity of three short text pairs by hand; align two versions of one passage and mark insertions, omissions and substitutions; classify ten detected overlaps as quotation, abridgement, formula or shared source after reading them." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Measures of similarity", ar: "مقاييس التشابه" }, objectives: ["Compute the Jaccard similarity of two sets of words", "Compute the cosine similarity of two frequency vectors", "Explain how weighting by rarity changes a comparison"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How reuse is detected", ar: "كيف يُكشف الاقتباس" }, objectives: ["Explain how shared runs of words are found across many texts", "Describe alignment of two passages", "State the settings that decide what counts as a match"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Reading aligned passages", ar: "قراءة المقاطع المتقابلة" }, objectives: ["Mark insertions, omissions and substitutions in an alignment", "Classify an overlap as quotation, abridgement, formula or shared source", "Record overlaps that are artefacts of editions or of digitisation"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What reuse shows about how books were made", ar: "ماذا يكشف الاقتباس عن صناعة الكتب" }, objectives: ["Explain how compilation was a normal mode of authorship", "State what a reuse count can show about a work's sources", "State what it cannot show without reading: intention and attitude"] }
+  - n: 7
+    title: { en: "Style, authorship and topics", ar: "الأسلوب ونسبة النصوص والموضوعات" }
+    summary: { en: "Stylometry compares writers by habits they do not notice, above all their use of common words. Burrows's Delta is the standard measure, and you compute it by hand on a small table. You learn its conditions: texts long enough, of one genre, in comparable editions. Topic models, which group words that occur together, are explained in outline with their limits. Claims about the authorship of classical works are treated with great caution." }
+    outcomes: [DSP510.O5, DSP510.O7, DSP510.O3]
+    practice_minutes: 80
+    practice: { en: "Compute Delta between one disputed sample and three candidates from a table of standardised frequencies of ten common words; list the conditions under which the result would be unreliable; evaluate one published attribution study against those conditions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Style as measurable habit", ar: "الأسلوب عادةً قابلة للقياس" }, objectives: ["Explain why common words carry an author's habits", "Describe how frequencies are standardised across texts", "State the conditions a comparison requires"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Computing Delta", ar: "حساب مقياس دلتا" }, objectives: ["Standardise the frequencies of ten words across a set of texts", "Compute Delta as the mean absolute difference of the standardised values", "Rank three candidates by their distance from a sample"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "When attribution fails", ar: "متى تخفق نسبة النص إلى مؤلفه" }, objectives: ["List the effects of genre, quotation and edition on a stylometric result", "Explain why heavy reuse of sources blurs an author's signal", "State what an attribution study must report to be credible"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Topic models in outline", ar: "نماذج الموضوعات بإيجاز" }, objectives: ["Explain the idea of a topic as a group of words that occur together", "State that the number of topics is chosen by the analyst", "List two reasons to treat topic labels with caution"] }
+  - n: 8
+    title: { en: "From text to data about people", ar: "من النص إلى بيانات عن الأشخاص" }
+    summary: { en: "Biographical dictionaries record tens of thousands of scholars with their names, places, teachers and dates. A classical name is itself data: a given name, a name of fatherhood, a chain of ancestors, honorifics, and attributions to places, tribes, schools and trades. You learn this structure, how Romanov extracted dates and attributions from al-Dhahabi's history, and the hard problem of deciding when two names are one person." }
+    outcomes: [DSP510.O6, DSP510.O5]
+    practice_minutes: 80
+    practice: { en: "Parse twenty full names into their parts and tag each attribution as place, tribe, school or trade; extract name, death date and teachers from ten biographical entries into a table; resolve five pairs of similar names and record your evidence and your remaining doubt." }
+    primary_source: { en: "Ten biographical entries from Ibn Khallikan's Wafayat al-a'yan or al-Dhahabi's Ta'rikh al-Islam in Arabic: the learner parses each name, extracts dates, places and teachers into a table, and marks every doubtful identification." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The parts of a name", ar: "أجزاء الاسم العربي" }, objectives: ["Distinguish the given name, the name of fatherhood, the chain of ancestors, the honorific and the attribution", "Tag an attribution as place, tribe, school or trade", "Explain why one person appears under several forms of name"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A biographical collection as data", ar: "كتاب تراجم بوصفه بيانات" }, objectives: ["Summarise how Romanov tagged dates, places and attributions in a large collection", "State two patterns he reports and the evidence for them", "List the limits he states for the method"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Extracting entries into a table", ar: "استخراج التراجم إلى جدول" }, objectives: ["Extract name, dates, places and teachers from an entry", "Record the source and location of each value", "Leave a field empty when the entry does not state it"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "One person or two?", ar: "شخص واحد أم اثنان؟" }, objectives: ["List the evidence that distinguishes two people of similar name", "Decide five cases and record the evidence", "Record an unresolved case as unresolved, with a shared identifier withheld"] }
+  - n: 9
+    title: { en: "Graphs: the basic mathematics", ar: "الشبكات: الرياضيات الأساسية" }
+    summary: { en: "A graph is a set of things and the relations between them. You learn directed and undirected, weighted and two-mode graphs, their representation as a list of edges or as a matrix, and the basic measures computed by hand on graphs of a dozen nodes: degree, density, shortest path and connected components. You then load an edge list into NetworkX or Gephi and check that the tool gives the figures you computed." }
+    outcomes: [DSP510.O4]
+    practice_minutes: 80
+    practice: { en: "Compute by hand the degree of every node, the density, three shortest paths and the components of two small graphs; convert a two-mode graph of scholars and books into a graph of scholars who share a book; load both graphs into a tool and confirm your figures." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Nodes, edges and kinds of graph", ar: "العُقَد والروابط وأنواع الشبكات" }, objectives: ["Define node and edge and distinguish directed from undirected graphs", "Explain weighted and two-mode graphs with examples", "Decide what the nodes and edges are for a stated question"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Degree and density", ar: "الدرجة والكثافة" }, objectives: ["Compute the degree of each node, and in-degree and out-degree in a directed graph", "Compute the density of a graph from its nodes and edges", "Write a graph as an edge list and as a matrix"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Paths and components", ar: "المسارات والمكوّنات" }, objectives: ["Find the shortest path between two nodes", "Identify the connected components of a graph", "Explain what an isolated node means in data from sources"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "From hand to tool", ar: "من الحساب اليدوي إلى الأداة" }, objectives: ["Load an edge list into NetworkX or Gephi", "Confirm that the tool reproduces figures computed by hand", "Project a two-mode graph onto one kind of node and state what is lost"] }
+  - n: 10
+    title: { en: "Centrality, communities and chance", ar: "المركزية والتجمّعات والمصادفة" }
+    summary: { en: "Which nodes matter, and are there groups? You compute degree, closeness and betweenness centrality by hand, learn what each means and when it misleads, and study how community detection divides a graph. Two cautions follow. A pattern must be compared with what chance would produce in a graph of the same size. And a graph made from surviving sources over-represents whoever the sources cared about." }
+    outcomes: [DSP510.O4, DSP510.O7]
+    practice_minutes: 80
+    practice: { en: "Compute degree, closeness and betweenness centrality for every node of a ten-node graph and rank the nodes under each; interpret a community division of a small scholarly graph after reading who the members are; list three ways the sources bias a given graph." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Three kinds of centrality", ar: "ثلاثة أنواع من المركزية" }, objectives: ["Compute degree centrality and closeness centrality for a small graph", "Compute betweenness centrality by counting shortest paths", "Explain what each measure means for a network of scholars"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Finding communities", ar: "اكتشاف التجمّعات" }, objectives: ["Explain the idea of groups with more links inside than between", "Describe modularity in outline", "State why a division must be interpreted by reading who is in each group"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Is it more than chance?", ar: "هل هو أكثر من مصادفة؟" }, objectives: ["Explain comparison with random graphs of the same size and degrees", "State why a striking picture is not a finding", "Describe one check that a pattern is robust to missing data"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What the sources left out", ar: "ما الذي أغفلته المصادر" }, objectives: ["List who is over-represented and under-represented in biographical sources", "Explain how an author's interests shape the graph made from his book", "State the limits to place on any claim of importance drawn from centrality"] }
+  - n: 11
+    title: { en: "Graphs of transmission", ar: "شبكات الرواية والنقل" }
+    summary: { en: "A chain of transmitters is a path, and many chains for one report form a graph that converges on certain names. Western scholars built theories on such pictures: Juynboll on the common link, Motzki on combining the analysis of chains with that of texts. You draw such graphs from a source, learn what they record, and keep the boundary: a graph describes what a book reports and grades nothing. You also meet knowledge graphs made of triples." }
+    outcomes: [DSP510.O6, DSP510.O4, DSP510.O1]
+    practice_minutes: 80
+    practice: { en: "Draw the graph of eight chains for one report from a stated source and compute the in-degree and out-degree of each transmitter; state what Juynboll and what Motzki would each infer from the picture; write five statements about a scholar as triples and one query that retrieves his teachers." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Chains as paths, bundles as graphs", ar: "الأسانيد مساراتٍ ومجموعها شبكةً" }, objectives: ["Represent a chain as a directed path", "Merge several chains for one report into one graph", "Compute the in-degree and out-degree of each transmitter"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "The common link debate", ar: "الجدل حول مدار الإسناد" }, objectives: ["State Juynboll's interpretation of the transmitter on whom chains converge", "State Motzki's criticisms and his method of combining chains with texts", "State that the classical critics assessed transmitters by other evidence, studied in the hadith courses"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Teachers, students and citations", ar: "الشيوخ والتلاميذ والاستشهادات" }, objectives: ["Build a graph of teacher and student relations from biographical entries", "Build a graph of which work cites which", "Explain why the two graphs answer different questions"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Knowledge graphs and triples", ar: "شبكات المعرفة والثلاثيات" }, objectives: ["Write a fact as a triple of subject, relation and object", "Explain the use of shared identifiers such as those of Wikidata", "Write a simple query that retrieves the teachers of a scholar, with the source of each relation"] }
+  - n: 12
+    title: { en: "Validation, publication and your study", ar: "التحقق والنشر ودراستك" }
+    summary: { en: "A computational result is finished when someone else can repeat it and when its errors are known. You learn to validate by sampling and reading, to report error rates, to keep data, code and documentation together under version control with a licence and a persistent identifier, and to write a limits section that is honest about the corpus. The module ends with the planning of your small study and a review." }
+    outcomes: [DSP510.O8, DSP510.O7]
+    practice_minutes: 80
+    practice: { en: "Validate one earlier result by reading a random sample of thirty cases and compute its error rate; assemble a small project folder with data, method, read-me file and licence; draft the plan of your study and complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Validation by sampling and reading", ar: "التحقق بالعيّنة والقراءة" }, objectives: ["Draw a random sample of results", "Read each case and judge it correct or not", "Report the error rate with the sample size"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Good enough practice", ar: "الممارسة الكافية الجيدة" }, objectives: ["List the practices Wilson and his colleagues recommend for data, software and organisation", "Explain why raw data are kept unchanged", "Explain the use of version control and a read-me file"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Publishing data and method", ar: "نشر البيانات والمنهج" }, objectives: ["Choose a licence compatible with the sources of the data", "Write the citation with version and identifier", "Write a limits section that states what the corpus cannot support"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the study, and review", ar: "تخطيط الدراسة والمراجعة" }, objectives: ["Choose a question, a dataset and a method", "Plan the validation and the files to be published", "Recall the measures, tools and cautions of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: open, cite: "Open Islamicate Texts Initiative (OpenITI), OpenITI: A Machine-Readable Corpus of Islamicate Texts, versioned releases deposited on Zenodo, with metadata and release notes.", note: { en: "The main corpus used in modules 2 to 8." } }
+  - { id: r2, kind: primary, access: open, cite: "Tanzil Project, Tanzil Quran Text, with its documentation of verification.", note: { en: "The verified text of the Qur'an used wherever Qur'anic data are needed. Never retyped." } }
+  - { id: r3, kind: primary, access: open, cite: "Kais Dukes, The Quranic Arabic Corpus (University of Leeds), morphological and syntactic annotation.", note: { en: "Manually checked annotation, used in module 3 and as a standard of comparison in module 5." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "Ibn Khallikan (d. 681/1282), Wafayat al-a'yan wa-anba' abna' al-zaman. English: Ibn Khallikan's Biographical Dictionary, trans. William MacGuckin de Slane, 4 vols (Paris, 1842 to 1871).", note: { en: "A source of biographical entries for the labs of module 8." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Dhahabi (d. 748/1348), Ta'rikh al-Islam wa-wafayat al-mashahir wa-l-a'lam.", note: { en: "The large biographical history analysed by Romanov. Entries are used in module 8." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Malik ibn Anas (d. 179/795), al-Muwatta'.", note: { en: "A source of chains of transmission for the graphs of module 11, described and not graded." } }
+  - { id: r7, kind: secondary, access: library, cite: "Nizar Y. Habash, Introduction to Arabic Natural Language Processing (Morgan and Claypool, 2010).", note: { en: "The standard introduction to the computational handling of Arabic. Background for modules 2 and 5." } }
+  - { id: r8, kind: secondary, access: library, cite: "Tony McEnery and Andrew Hardie, Corpus Linguistics: Method, Theory and Practice (Cambridge University Press, 2012).", note: { en: "The methods of module 4 with their theory and limits." } }
+  - { id: r9, kind: secondary, access: open, cite: "Ossama Obeid and others, 'CAMeL Tools: An Open Source Python Toolkit for Arabic Natural Language Processing', Proceedings of the Language Resources and Evaluation Conference (2020).", note: { en: "Describes one of the toolkits evaluated in module 5." } }
+  - { id: r10, kind: secondary, access: library, cite: "Maxim Romanov, 'Algorithmic Analysis of Medieval Arabic Biographical Collections', Speculum 92, supplement 1 (2017).", note: { en: "The study read in module 8." } }
+  - { id: r11, kind: secondary, access: library, cite: "Richard W. Bulliet, Conversion to Islam in the Medieval Period: An Essay in Quantitative History (Harvard University Press, 1979).", note: { en: "An early quantitative use of biographical dictionaries, examined with its critics in module 1." } }
+  - { id: r12, kind: secondary, access: library, cite: "David A. Smith, Ryan Cordell and Abby Mullen, 'Computational Methods for Uncovering Reprinted Texts in Antebellum Newspapers', American Literary History 27 (2015).", note: { en: "Describes the passim method of text-reuse detection, later applied to Arabic. Used in module 6." } }
+  - { id: r13, kind: secondary, access: library, cite: "John Burrows, 'Delta: A Measure of Stylistic Difference and a Guide to Likely Authorship', Literary and Linguistic Computing 17 (2002).", note: { en: "The measure computed by hand in module 7." } }
+  - { id: r14, kind: secondary, access: open, cite: "David M. Blei, Andrew Y. Ng and Michael I. Jordan, 'Latent Dirichlet Allocation', Journal of Machine Learning Research 3 (2003).", note: { en: "The founding paper of topic modelling, described in outline in module 7." } }
+  - { id: r15, kind: secondary, access: library, cite: "M. E. J. Newman, Networks: An Introduction (Oxford University Press, 2010).", note: { en: "The reference for the mathematics of modules 9 and 10." } }
+  - { id: r16, kind: secondary, access: open, cite: "Ruth Ahnert, Sebastian E. Ahnert, Catherine Nicole Coleman and Scott B. Weingart, The Network Turn: Changing Perspectives in the Humanities (Cambridge University Press, 2020).", note: { en: "A short open-access account of what networks offer the humanities and where they mislead." } }
+  - { id: r17, kind: secondary, access: library, cite: "G. H. A. Juynboll, Muslim Tradition: Studies in Chronology, Provenance and Authorship of Early Hadith (Cambridge University Press, 1983).", note: { en: "The source of the common link theory discussed, with its critics, in module 11." } }
+  - { id: r18, kind: secondary, access: library, cite: "Harald Motzki, 'Dating Muslim Traditions: A Survey', Arabica 52 (2005).", note: { en: "A survey and criticism of dating methods, set against Juynboll in module 11." } }
+  - { id: r19, kind: secondary, access: library, cite: "Nan Z. Da, 'The Computational Case against Computational Literary Studies', Critical Inquiry 45 (2019).", note: { en: "The criticism weighed in module 1 and applied throughout." } }
+  - { id: r20, kind: secondary, access: library, cite: "Ted Underwood, Distant Horizons: Digital Evidence and Literary Change (University of Chicago Press, 2019).", note: { en: "The case for studying many texts together, read beside Da." } }
+  - { id: r21, kind: secondary, access: library, cite: "Timnit Gebru and others, 'Datasheets for Datasets', Communications of the ACM 64 (2021).", note: { en: "The model for documenting a corpus in module 3." } }
+  - { id: r22, kind: secondary, access: open, cite: "Greg Wilson and others, 'Good Enough Practices in Scientific Computing', PLOS Computational Biology 13 (2017).", note: { en: "Practical habits for data, code and project organisation. Used in module 12." } }
+terms:
+  - { term: "corpus", ar: "المدوّنة النصية", gloss: { en: "A collection of texts gathered on stated principles for study." } }
+  - { term: "token", gloss: { en: "One occurrence of a word in a text." } }
+  - { term: "type", gloss: { en: "A distinct word form, however many times it occurs." } }
+  - { term: "lemma", gloss: { en: "The dictionary form under which a word's forms are grouped." } }
+  - { term: "jidhr", ar: "الجذر", gloss: { en: "The root: the consonants that carry the core meaning of a family of words." } }
+  - { term: "wazn", ar: "الوزن", gloss: { en: "The pattern into which a root is set to form a word." } }
+  - { term: "clitic", gloss: { en: "A particle or pronoun written attached to another word." } }
+  - { term: "normalisation", gloss: { en: "Replacing variant spellings by one form before counting." } }
+  - { term: "tokenisation", gloss: { en: "Dividing a text into the units that will be counted." } }
+  - { term: "regular expression", gloss: { en: "A formal pattern used to find strings in text." } }
+  - { term: "concordance", gloss: { en: "A list of every occurrence of a term with its context." } }
+  - { term: "collocate", gloss: { en: "A word that occurs near another more often than chance predicts." } }
+  - { term: "mutual information", gloss: { en: "A measure of how strongly two words are associated." } }
+  - { term: "keyness", gloss: { en: "How strongly a word marks one corpus off from a reference corpus." } }
+  - { term: "precision", gloss: { en: "The share of a tool's answers that are correct." } }
+  - { term: "recall", gloss: { en: "The share of the correct answers that a tool finds." } }
+  - { term: "gold standard", gloss: { en: "A sample checked by hand against which a tool is measured." } }
+  - { term: "text reuse", gloss: { en: "The presence of the same passage in more than one work." } }
+  - { term: "alignment", gloss: { en: "Setting two passages side by side so that matching words correspond." } }
+  - { term: "stylometry", gloss: { en: "The measurement of style, often to compare authors." } }
+  - { term: "Delta", gloss: { en: "Burrows's measure of stylistic distance based on common words." } }
+  - { term: "topic model", gloss: { en: "A statistical model that groups words which tend to occur together." } }
+  - { term: "ism", ar: "الاسم", gloss: { en: "The given name of a person." } }
+  - { term: "kunya", ar: "الكنية", gloss: { en: "A name of the form father of or mother of someone." } }
+  - { term: "nasab", ar: "النسب", gloss: { en: "The chain of ancestors in a name: son of, son of." } }
+  - { term: "laqab", ar: "اللقب", gloss: { en: "An honorific or nickname." } }
+  - { term: "nisba", ar: "النسبة", gloss: { en: "An attribution to a place, tribe, school or trade." } }
+  - { term: "tarjama", ar: "الترجمة", gloss: { en: "A biographical entry in a dictionary of scholars." } }
+  - { term: "isnad", ar: "الإسناد", gloss: { en: "The chain of transmitters through whom a report is passed on." } }
+  - { term: "prosopography", gloss: { en: "The study of a group through the collected facts of its members' lives." } }
+  - { term: "graph", ar: "الشبكة", gloss: { en: "A set of nodes and the edges that connect them." } }
+  - { term: "node", gloss: { en: "A thing in a graph, such as a person or a work." } }
+  - { term: "edge", gloss: { en: "A relation between two nodes in a graph." } }
+  - { term: "degree", gloss: { en: "The number of edges that meet at a node." } }
+  - { term: "density", gloss: { en: "The share of possible edges that are present in a graph." } }
+  - { term: "betweenness centrality", gloss: { en: "How often a node lies on the shortest paths between others." } }
+  - { term: "community", gloss: { en: "A group of nodes more linked to each other than to the rest." } }
+  - { term: "two-mode graph", gloss: { en: "A graph with two kinds of node, such as scholars and books." } }
+  - { term: "triple", gloss: { en: "A fact stated as subject, relation and object." } }
+  - { term: "reproducibility", gloss: { en: "The ability of another person to obtain the same result from the same data and method." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a computation or a data task whose result is checked against a known value or a checked sample. Every module ends with a mixed set that includes one result to validate by reading. Nothing is timed and everything can be repeated; later attempts use different passages and graphs." }
+  authentic:
+    title: { en: "A small reproducible corpus or graph study" }
+    minutes: 300
+    brief: { en: "Carry out one small study with either a corpus method or a graph method. State a question that a count, a comparison or a graph can answer. Assemble the data from open sources whose licence allows reuse: for example a documented sample of texts from an open corpus, or a table of persons and relations extracted from a biographical or hadith source. Document every choice of normalisation, tokenisation, extraction and identity. Apply the method and present the result in one table or figure. Validate it by reading a random sample of at least thirty cases and report the error rate. Write a report of 1,500 to 2,000 words: question, data, method, result, validation, and limits of the corpus and the method. Publish the data, the method or code, a read-me file, a licence and a citation with version, so that another person can repeat the work. Grade no hadith, draw no ruling, and claim nothing beyond what you measured." }
+    rubric:
+      - { criterion: "Question and data", levels: ["No clear question; data of unknown origin", "A question is stated; data are undocumented", "An answerable question with documented, lawfully reusable data", "As before, with a datasheet that states what the data cannot support"] }
+      - { criterion: "Method and correctness", levels: ["The method is misapplied or results are wrong", "The method is applied with undocumented choices", "The method is applied correctly with every choice documented", "As before, with the effect of at least one alternative choice shown"] }
+      - { criterion: "Validation", levels: ["No validation", "Results are spot-checked without a sample", "A random sample is read and an error rate reported", "As before, with errors classified and their effect on the conclusion assessed"] }
+      - { criterion: "Publication and reproducibility", levels: ["Nothing is published", "Data or method is published, not both", "Data, method, read-me, licence and citation are published", "As before, and a second run from the published files reproduces the result"] }
+      - { criterion: "Limits and reach of claims", levels: ["Claims go beyond the data", "Limits are mentioned in general terms", "Claims are confined to what was measured, with limits stated", "As before, with source bias, missing data and the boundary on hadith grading addressed"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of concepts, measures, tools and cautions; computations by hand (normalised frequency, mutual information, similarity, precision and recall, Delta, degree, density and centrality on small graphs) with interpretation; and one extended answer evaluating a short published computational study supplied with its data description. It is not timed and can be retaken after review with different figures." }
+    blueprint:
+      - { outcome: DSP510.O1, weight: 10, demand: understand }
+      - { outcome: DSP510.O2, weight: 10, demand: apply }
+      - { outcome: DSP510.O3, weight: 15, demand: apply }
+      - { outcome: DSP510.O4, weight: 15, demand: apply }
+      - { outcome: DSP510.O5, weight: 15, demand: analyze }
+      - { outcome: DSP510.O6, weight: 10, demand: analyze }
+      - { outcome: DSP510.O7, weight: 15, demand: evaluate }
+      - { outcome: DSP510.O8, weight: 10, demand: create }
+labs: [research-graph, quran-word-explorer, hadith-chain-explorer, narrator-identity]
+scope_notes:
+  en: >-
+    This course publishes its data and method and claims nothing it has not measured. It grades no hadith and
+    derives no ruling: a graph of chains describes what a source records, and judgments about transmitters and
+    reports belong to the hadith courses and to qualified scholars. Counts made on the Qur'an use verified
+    digital text, are presented as description of language, and support no argument about doctrine. The course
+    is not a programming course and not a course in machine learning; statistical models are explained in
+    outline. It names only tools and datasets that are openly available, and it uses each under its licence.
+    Attribution of classical works by stylometry is treated as a hypothesis to be tested, never as a verdict.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

@@ -1,0 +1,272 @@
+id: CAP501
+kind: capstone
+title:
+  en: "Capstone I: question, proposal and pilot"
+  ar: "المشروع الختامي الأول: السؤال والمقترح والتجربة الأولية"
+short:
+  en: Turn an interest into a question one person can answer, plan the work, test the plan on a small scale and write the proposal.
+  ar: حوِّل اهتمامك إلى سؤال يستطيع باحث واحد أن يجيب عنه، وضع خطة العمل، وجرّبها في نطاق صغير، واكتب المقترح.
+domain: research
+domains: [research]
+year: 5
+semester: 9
+hours: 80
+requires: [RES401, RES402]
+concurrent: []
+description:
+  en: >-
+    The capstone is one project carried out over two courses and 160 hours. This first course takes you from an
+    interest to a proposal that has been tested. Its twelve modules are the stages of the work, and each gives
+    the instruction a researcher working alone needs at that stage, followed by time on your own project. You
+    choose one of seven formats of equal rigour: a historical essay, a source-annotated translation, a
+    rights-cleared manuscript transcription, a reproducible computational study, a validated scientific
+    reconstruction, a museum exhibit or a classroom module. You form a question, search the literature and build
+    an annotated bibliography, establish what has been done and what you can honestly add, inventory your primary
+    sources and work on a sample of them, choose and justify a method, screen the design for ethics and rights,
+    plan the time and the risks, and run a pilot on a small slice. You finish with a proposal, a pilot report, a
+    bibliography and a statement of limitations. No research with human participants is done without ethics
+    approval and trained oversight.
+why:
+  en: >-
+    Capstone II executes what this course plans, and it requires this course. Everything written here (question,
+    source inventory, method statement, work plan, pilot) is carried forward into the final project. The course
+    draws on RES401 and RES402 for method and runs beside RES501, which deepens the ethics, rights and
+    reproducibility work begun in module 8.
+outcomes:
+  - { id: CAP501.O1, level: create, text: { en: "Formulate a feasible, original research or educational project: a question, a format, a method and a plan that one person can carry out in the time of Capstone II." } }
+  - { id: CAP501.O2, level: understand, text: { en: "Describe the seven capstone formats and the requirements common to all: question, method, source inventory, uncertainty, reproducibility statement, contribution and limitations." } }
+  - { id: CAP501.O3, level: apply, text: { en: "Search the literature systematically and build an annotated bibliography that records how each item was found and what it is used for." } }
+  - { id: CAP501.O4, level: analyze, text: { en: "Analyse the state of a question from the literature and identify the gap the project addresses and the contribution it can honestly claim." } }
+  - { id: CAP501.O5, level: apply, text: { en: "Compile a source inventory with the access, rights and provenance of every primary source, and work on a sample of those sources in the original language." } }
+  - { id: CAP501.O6, level: evaluate, text: { en: "Choose and justify a method suited to the question and the format, and screen the design for human participants, personal data and rights." } }
+  - { id: CAP501.O7, level: apply, text: { en: "Design and run a pilot on a small slice of the project, record what happened and revise the plan in the light of it." } }
+  - { id: CAP501.O8, level: evaluate, text: { en: "Assess the feasibility, risks and limitations of the project and judge whether the proposal is ready to proceed." } }
+modules:
+  - n: 1
+    title: { en: "The capstone and its seven formats", ar: "المشروع الختامي وصوره السبع" }
+    summary: { en: "What the capstone asks of you and what it gives in return. You learn the seven formats, the seven requirements every project must meet whatever its format, and what a thesis of 5,000 to 8,000 words is equivalent to when the project is an exhibit, a notebook or a transcription. You read sample proposals, write a statement of interest and open the research log you will keep to the end." }
+    outcomes: [CAP501.O2, CAP501.O1]
+    practice_minutes: 60
+    practice: { en: "Match ten sketched project ideas to the format that suits each and say why; check three sample proposals against the seven common requirements and list what each lacks." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "What a capstone is, and what it is not", ar: "ما المشروع الختامي وما ليس هو" }, objectives: ["State what the two capstone courses ask for and the hours each gives", "Explain that the capstone record is a record of study and not a degree, a credit or an ijaza", "List the seven requirements common to every project"] }
+      - { n: 2, kind: lesson, minutes: 55, title: { en: "Seven formats, one standard", ar: "سبع صور ومعيار واحد" }, objectives: ["Describe each of the seven formats and its final deliverable", "Explain what equivalent to 5,000 to 8,000 words means for a project that is not an essay", "Match six sketched ideas to the format that suits each"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Reading sample proposals in three formats", ar: "ورشة: قراءة نماذج مقترحات في ثلاث صور" }, objectives: ["Identify the question, the method and the source inventory in three sample proposals", "Mark the strongest and the weakest part of each against the common requirements", "Note two features you will imitate and one you will avoid"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "A statement of interest and a research log", ar: "مشروع: بيان الاهتمام وسجل البحث" }, objectives: ["Write a 300-word statement of what you want to work on and why", "Open a dated research log and make your first three entries", "List the courses and the specialization work your project will build on"] }
+  - n: 2
+    title: { en: "From interest to question", ar: "من الاهتمام إلى السؤال" }
+    summary: { en: "A topic is not a question. You learn to move from a subject you care about to a problem worth solving and then to a question that evidence can answer. You test the question twice, for feasibility and for originality, narrow it through five versions, and fix a first wording. Questions that ask for a religious ruling are outside the capstone; questions about how scholars reasoned are inside it." }
+    outcomes: [CAP501.O1, CAP501.O4]
+    practice_minutes: 60
+    practice: { en: "Sort twelve sample sentences into topics, problems and questions; rewrite four over-broad questions so that one person could answer them; recast two questions that ask for a ruling as questions about documented scholarly reasoning." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "Topic, problem, question", ar: "الموضوع والمشكلة والسؤال" }, objectives: ["Distinguish a topic, a research problem and a research question", "Turn a topic into three questions of different kinds: descriptive, comparative and explanatory", "Explain why a question that asks for a religious ruling is outside the capstone"] }
+      - { n: 2, kind: lesson, minutes: 55, title: { en: "Feasible and original: two tests", ar: "الإمكان والجِدّة: اختباران" }, objectives: ["Test a question for feasibility: sources you can reach, languages you can read and time you have", "Test it for originality with a quick search of the literature", "State who would care about the answer and why"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Narrowing: five versions of one question", ar: "ورشة: التضييق: خمس صياغات لسؤال واحد" }, objectives: ["Write five progressively narrower versions of one question", "Identify for each version the evidence that would answer it", "Choose the version one person can answer in the time of Capstone II"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Your question, version one", ar: "مشروع: سؤالك في صياغته الأولى" }, objectives: ["State your question in one sentence and its sub-questions in three", "Name the format that fits it and say why", "Record in the log what you still do not know about the question"] }
+  - n: 3
+    title: { en: "Searching the literature", ar: "البحث في الدراسات السابقة" }
+    summary: { en: "You cannot add to a conversation you have not heard. This module teaches where the literature of Islamic studies is found, in the classical bio-bibliographical works and in the modern indexes, how to search in Arabic, in transliteration and in English, and how to keep a log so that the search can be repeated. You set up a reference manager and build the working bibliography of the project." }
+    outcomes: [CAP501.O3]
+    practice_minutes: 60
+    practice: { en: "Find literature on a set author using one classical and two modern tools and record each step in a search log; write five annotations from supplied articles; correct ten faulty bibliography entries against images of the title pages." }
+    primary_source: { en: "Entries from Ibn al-Nadim's Fihrist and Hajji Khalifa's Kashf al-zunun for one author or title chosen by the learner, read in Arabic: the learner extracts what each entry records and compares it with the entry in a modern reference work." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "Where the literature is: catalogues, indexes and bibliographies", ar: "أين تجد الدراسات: الفهارس والكشافات والببليوغرافيات" }, objectives: ["Name the main bibliographic tools for Islamic studies and what each covers", "Use a classical bio-bibliographical work and a modern index to find literature on one author", "Distinguish a library catalogue, a periodical index and a subject bibliography"] }
+      - { n: 2, kind: lesson, minutes: 55, title: { en: "A search strategy and a search log", ar: "خطة البحث في المصادر وسجلها" }, objectives: ["Write a search strategy with terms in Arabic, in variant transliterations and in English", "Keep a log of where you searched, with what terms and what you found", "Follow citations backwards and forwards from one key study"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "The reference manager and the annotated entry", ar: "ورشة: برنامج إدارة المراجع والبطاقة المشروحة" }, objectives: ["Enter twenty items in a reference manager with complete fields", "Write an annotation that states an item's claim, its evidence and its use for your project", "Check every entry against the item itself and not against another bibliography"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "The working bibliography", ar: "مشروع: قائمة المراجع العاملة" }, objectives: ["Assemble a working bibliography of at least forty items", "Mark each item as read, skimmed or not yet seen", "Identify the ten items you must read first"] }
+  - n: 4
+    title: { en: "The state of the question and your contribution", ar: "حال المسألة وإضافتك" }
+    summary: { en: "Reading the literature for its arguments, not its contents. You build a matrix of what each study asked, used and found, and locate what none has done. To decide what counts as a contribution you read Ibn Khaldun's list of the purposes for which a book deserves to be written. You then write the review that ends at your gap, and a contribution claim modest enough to defend." }
+    outcomes: [CAP501.O4, CAP501.O3]
+    practice_minutes: 60
+    practice: { en: "Fill a literature matrix for six supplied abstracts and state the gap they leave; classify eight well-known works by Ibn Khaldun's purposes of authorship; rewrite three inflated contribution claims as claims that the evidence could support." }
+    primary_source: { en: "Ibn Khaldun's section on the purposes of authorship in chapter 6 of the Muqaddima, read in Arabic with support: the learner translates the list of purposes, classifies published works by it, and states which purpose the capstone project serves." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "Reading for the argument: the literature matrix", ar: "القراءة من أجل الحجة: جدول الدراسات" }, objectives: ["Build a matrix with a row for each study and columns for question, sources, method and finding", "Group the studies by the position they take", "Identify what none of them has done"] }
+      - { n: 2, kind: reading, minutes: 55, title: { en: "What counts as a contribution: Ibn Khaldun on the purposes of authorship", ar: "ما الذي يُعدّ إضافة: ابن خلدون ومقاصد التأليف" }, objectives: ["Read in Arabic Ibn Khaldun's list of the purposes of authorship and translate it", "Classify five published works by the purpose each serves", "State which purpose your own project serves and what it does not claim"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Writing the review of the literature", ar: "ورشة: كتابة عرض الدراسات السابقة" }, objectives: ["Organise a review by question or position and not by author", "Write a 600-word review that ends at the gap your project addresses", "Represent each study fairly, including those you will disagree with"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Gap and contribution statement", ar: "مشروع: بيان الثغرة والإضافة" }, objectives: ["State the gap in two sentences", "State your expected contribution in terms modest enough to defend", "List what would have to be true for the contribution to fail"] }
+  - n: 5
+    title: { en: "Primary sources and the source inventory", ar: "المصادر الأصلية وجرد المصادر" }
+    summary: { en: "Every format rests on primary sources: texts in an edition, manuscripts, datasets, instruments or objects. You choose them, record how each is reached, on what terms and with what history, and then do what no plan can replace: sit with a sample of your own sources in the original language and find out how hard they are. The module ends with the source inventory, a required part of every capstone." }
+    outcomes: [CAP501.O5]
+    practice_minutes: 60
+    practice: { en: "Compare two editions of one short text and justify a choice between them; complete inventory rows for six sample sources of different kinds, including rights and provenance; describe what one sample source can and cannot establish." }
+    primary_source: { en: "The primary sources of the learner's own project: a sample of at least three pages, folios, records or objects is read in the original language, transcribed or translated in part, and described for what it can and cannot establish." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "Choosing primary sources: editions, manuscripts, data, objects", ar: "اختيار المصادر الأصلية: الطبعات والمخطوطات والبيانات والمقتنيات" }, objectives: ["Choose the best available edition of a text and justify the choice", "Decide whether your project needs manuscripts, datasets or objects, and which", "Record why each source bears on the question"] }
+      - { n: 2, kind: lesson, minutes: 55, title: { en: "Access, rights and provenance, source by source", ar: "الإتاحة والحقوق وتاريخ المصدر: مصدرًا مصدرًا" }, objectives: ["Record for each source where it is held, how you reach it and on what terms", "Determine the likely rights status of each edition, translation, image or dataset", "Note the provenance of each manuscript, object or dataset as far as it is documented"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Close work on a sample of your own sources", ar: "ورشة: قراءة فاحصة لعيّنة من مصادرك" }, objectives: ["Read a sample of your primary sources in the original language and transcribe or translate a passage", "Describe what kind of source each is and what it can and cannot establish", "Record the difficulties you met and the tools you used"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "The source inventory", ar: "مشروع: جرد المصادر" }, objectives: ["Complete the source inventory as a table with one row for each source", "Mark the sources you have in hand, those you can obtain and those you cannot", "Revise the question if an essential source is out of reach"] }
+  - n: 6
+    title: { en: "Method I: essay, translation, transcription", ar: "المنهج 1: المقالة والترجمة ونسخ المخطوط" }
+    summary: { en: "A method is a stated way of getting from sources to conclusions that another person could follow and check. This module sets out the method proper to the three text-centred formats: the historical essay, the source-annotated translation and the rights-cleared manuscript transcription. Study all three, since each sharpens the others, then draft the method statement for your own project." }
+    outcomes: [CAP501.O6, CAP501.O2]
+    practice_minutes: 60
+    practice: { en: "Write a translation policy for a supplied passage and apply it to five sentences; write a transcription policy for a supplied folio image and apply it to ten lines; identify the missing counter-evidence in a short sample historical argument." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Method for a historical essay", ar: "منهج المقالة التاريخية" }, objectives: ["State how a historical argument moves from sources to claims", "Plan how you will look for evidence against your own thesis", "Decide how you will report sources that conflict"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Method for a source-annotated translation", ar: "منهج الترجمة المشروحة الموثقة" }, objectives: ["State a translation policy: source text and edition, treatment of terms and names, and how alternatives are shown", "Plan the annotations: sources identified, variants noted and difficulties explained", "Explain how Qur'anic verses are cited by number and shown from the fixed copy, never retyped"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Method for a rights-cleared manuscript transcription", ar: "منهج نسخ مخطوط مستوفي الحقوق" }, objectives: ["State a transcription policy: what is reproduced, normalised, expanded and marked as uncertain", "Plan the description of the manuscript and the record of its rights", "Decide how a second reading of doubtful words will be obtained"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Method statement, first draft", ar: "مشروع: بيان المنهج في مسودته الأولى" }, objectives: ["Write the method statement for your format in 500 words", "Name the standard or the model your method follows", "List what the method cannot deliver"] }
+  - n: 7
+    title: { en: "Method II: computation, reconstruction, exhibit, classroom module", ar: "المنهج 2: الدراسة الحاسوبية وإعادة البناء العلمي والمعرض والوحدة التعليمية" }
+    summary: { en: "The method proper to the other four formats: the reproducible computational study, the validated scientific reconstruction, the museum exhibit and the classroom module. For each you learn what makes it checkable. An exhibit or a lesson is reviewed by a qualified reader against stated standards; trying it on visitors or pupils is research with human participants and is not done here without ethics approval and trained oversight." }
+    outcomes: [CAP501.O6, CAP501.O2]
+    practice_minutes: 60
+    practice: { en: "Specify data, analysis and a disconfirming result for a sample computational question; plan the validation of a sample reconstruction against its source text and against modern calculation; write a review plan for a sample lesson that involves no pupils." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 60, title: { en: "Method for a reproducible computational study", ar: "منهج الدراسة الحاسوبية القابلة للإعادة" }, objectives: ["Specify the data, how it is built, its known biases and the analysis to be run", "Plan the notebook, the versions and the fixed inputs that make the study rerunnable", "State what result would count against your expectation"] }
+      - { n: 2, kind: lesson, minutes: 60, title: { en: "Method for a validated scientific reconstruction", ar: "منهج إعادة بناء علمي متحقَّق منه" }, objectives: ["Identify the historical text or instrument and the procedure it documents", "Plan how the reconstruction will be validated against the source and against modern calculation", "Keep the historical method and the modern check apart and labelled"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Method for a museum exhibit or a classroom module", ar: "منهج المعرض المتحفي أو الوحدة التعليمية" }, objectives: ["State the main idea, audience and objects of an exhibit, or the outcomes, lessons and assessment of a classroom module", "Plan a review by a qualified reader in place of testing on visitors or pupils", "Explain why trying the work on people is research with human participants and needs approval and trained oversight"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Method statement, revised, with a validation plan", ar: "مشروع: بيان المنهج منقّحًا مع خطة التحقق" }, objectives: ["Revise the method statement in the light of both method modules", "Add a validation plan that says how a reader can check the work", "Name the checks you will run in the pilot"] }
+  - n: 8
+    title: { en: "Ethics, rights and data", ar: "الأخلاقيات والحقوق والبيانات" }
+    summary: { en: "A screening that every capstone must pass before work begins. The rule is fixed: no research with human participants without ethics approval and trained oversight; a learner who has neither redesigns the project to use published sources. You check the rights in your sources and choose licences for your outputs, and draft a first plan for data and documentation. RES501 treats all of this in depth." }
+    outcomes: [CAP501.O6, CAP501.O5]
+    practice_minutes: 60
+    practice: { en: "Screen six sample capstone designs and redesign the two that involve participants; complete a rights table for a sample source inventory; draft a README for a sample project folder." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "Human participants: the rule and the redesign", ar: "المشاركون من الناس: القاعدة وإعادة التصميم" }, objectives: ["State the rule on human participants, ethics approval and trained oversight", "Decide whether any part of your design involves participants or personal data", "Redesign any such part to use published sources, or record the approval and supervision you hold"] }
+      - { n: 2, kind: lesson, minutes: 55, title: { en: "Rights and licences for sources and outputs", ar: "حقوق المصادر والمخرجات ورخصها" }, objectives: ["List the permissions your sources require", "Choose the licence under which each output will be released", "Identify any source whose rights status blocks the project and replace it"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "A first data and documentation plan", ar: "ورشة: خطة أولى للبيانات والتوثيق" }, objectives: ["Decide what data and files the project will produce and how they will be named and stored", "Draft the README that will accompany them", "Plan the backups and test one"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Ethics and rights screening of your project", ar: "مشروع: الفرز الأخلاقي والحقوقي لمشروعك" }, objectives: ["Complete the ethics and rights screening form for your project", "Record the open questions to be settled in RES501", "Enter each decision in the research log with its reason"] }
+  - n: 9
+    title: { en: "Feasibility: scope, time and risk", ar: "إمكان التنفيذ: النطاق والوقت والمخاطر" }
+    summary: { en: "Most projects fail by being too large. You estimate the hours each part will take, cut the scope until it fits the time of Capstone II with a margin, and say honestly what the cut removes. You set milestones, list the risks and your answer to each, and arrange what a lone researcher most needs: one or two people able to read the work critically." }
+    outcomes: [CAP501.O8, CAP501.O1]
+    practice_minutes: 60
+    practice: { en: "Estimate the hours for a sample project plan and cut it to fit eighty; write a risk register of six risks for a sample project; draft a request for feedback that states exactly what the reader is asked to judge." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "Scoping the work to the hours you have", ar: "تحديد النطاق على قدر الساعات المتاحة" }, objectives: ["Estimate the hours each part of the work will take and total them", "Cut the scope until the total fits the hours of Capstone II with a margin", "State what the cut removes from the question"] }
+      - { n: 2, kind: lesson, minutes: 55, title: { en: "Milestones, timetable and risk register", ar: "المراحل والجدول الزمني وسجل المخاطر" }, objectives: ["Break the work into milestones with a product and a date for each", "List the main risks with their likelihood, their effect and your response", "Identify the earliest sign that each risk is occurring"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Working alone: finding a reader and using feedback", ar: "ورشة: العمل منفردًا: القارئ الناقد والإفادة من ملاحظاته" }, objectives: ["Identify one or two people able to read your work critically and ask them properly", "Write a request for feedback that says what you need to know", "Record the feedback received and what you did with it"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Work plan and risk register", ar: "مشروع: خطة العمل وسجل المخاطر" }, objectives: ["Write the work plan for Capstone II with its milestones", "Complete the risk register", "Decide what you will do if the essential source or tool fails"] }
+  - n: 10
+    title: { en: "Designing the pilot", ar: "تصميم التجربة الأولية" }
+    summary: { en: "A pilot is the whole project in miniature: a few pages translated, ten lines transcribed, one table analysed, one construction rebuilt, one label or one lesson written. It tests your sources, your method, your tools and your estimates of time before you depend on them. You choose the slice that tests the riskiest part of the plan, set criteria of success and write a one-page protocol." }
+    outcomes: [CAP501.O7]
+    practice_minutes: 60
+    practice: { en: "Propose a pilot for each of seven sample projects, one in each format; rewrite five vague success criteria so that they can be checked; find the faults in a sample pilot protocol." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "What a pilot is for", ar: "ما الغاية من التجربة الأولية" }, objectives: ["Explain what a pilot tests: sources, method, tools and your own estimates of time", "Distinguish a pilot from a first chapter", "State what you would change if the pilot failed"] }
+      - { n: 2, kind: lesson, minutes: 55, title: { en: "Pilot designs for each format", ar: "تصاميم التجربة الأولية بحسب صورة المشروع" }, objectives: ["Describe a suitable pilot for each of the seven formats", "Choose a slice of your project that is small and representative", "State why that slice tests the riskiest part of the plan"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Success criteria and the record you will keep", ar: "ورشة: معايير النجاح والسجل الذي ستدوّنه" }, objectives: ["Write three success criteria that can be checked", "Decide what you will record: time spent, problems met and decisions taken", "Prepare the templates for the record"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "The pilot protocol", ar: "مشروع: بروتوكول التجربة الأولية" }, objectives: ["Write the pilot protocol in one page", "Check the protocol against the ethics and rights screening", "Schedule the pilot sessions"] }
+  - n: 11
+    title: { en: "Running the pilot and learning from it", ar: "تنفيذ التجربة الأولية والإفادة منها" }
+    summary: { en: "You carry out the pilot as the protocol states, recording time, problems and decisions as you go, and you produce an output a reader can inspect. Then you compare what you expected with what happened. A pilot that exposes a flaw has succeeded. You write the pilot report and revise the question, the method, the scope or the timetable accordingly, and you say what the pilot could not test." }
+    outcomes: [CAP501.O7, CAP501.O8]
+    practice_minutes: 60
+    practice: { en: "Analyse a sample pilot record: compare estimates with actual times, list what worked and what failed, and propose three revisions to the plan with a reason for each." }
+    lessons:
+      - { n: 1, kind: project, minutes: 90, title: { en: "Running the pilot: first session", ar: "مشروع: تنفيذ التجربة: الجلسة الأولى" }, objectives: ["Carry out the first half of the pilot as the protocol states", "Record time, problems and decisions as you go", "Note any departure from the protocol and its reason"] }
+      - { n: 2, kind: project, minutes: 90, title: { en: "Running the pilot: second session", ar: "مشروع: تنفيذ التجربة: الجلسة الثانية" }, objectives: ["Complete the pilot as the protocol states", "Produce the pilot output in a form a reader can inspect", "Check the output against the success criteria"] }
+      - { n: 3, kind: workshop, minutes: 55, title: { en: "What the pilot showed", ar: "ورشة: ما الذي أظهرته التجربة" }, objectives: ["Compare the estimated with the actual time and effort", "Identify what worked, what failed and what surprised you", "Write the pilot report in 800 to 1,000 words"] }
+      - { n: 4, kind: lesson, minutes: 45, title: { en: "Revising the question, the method and the plan", ar: "تنقيح السؤال والمنهج والخطة" }, objectives: ["Revise the question, the method or the scope in the light of the pilot", "Update the work plan and the risk register", "State what the pilot could not test"] }
+  - n: 12
+    title: { en: "The proposal", ar: "المقترح" }
+    summary: { en: "The earlier drafts come together in one document. You learn the parts of a proposal, write the statements that readers look for first (limitations, uncertainty, reproducibility), review the whole against the rubric yourself and through a reader, and revise. The module ends with a readiness check: twelve standard questions about your own proposal, answered in writing, and a decision to proceed, revise or change the project." }
+    outcomes: [CAP501.O1, CAP501.O8, CAP501.O4]
+    practice_minutes: 60
+    practice: { en: "Mark a sample proposal against the rubric and write its author a short review; rewrite a sample limitations statement that hides its limits; recall the seven common requirements and check your own draft against each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 55, title: { en: "The parts of a proposal", ar: "أجزاء المقترح" }, objectives: ["List the parts of a proposal and what each must contain", "Assemble your earlier drafts into the structure of the proposal", "Write the abstract in 150 words"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "Limitations, uncertainty and the reproducibility statement", ar: "ورشة: الحدود ومواضع الشك وبيان إعادة الإنتاج" }, objectives: ["Write the limitations statement: what the project will not show and why", "Write a first reproducibility statement for the planned work", "State the uncertainties in your sources and your method"] }
+      - { n: 3, kind: workshop, minutes: 90, title: { en: "Self-review and review by a reader", ar: "ورشة: المراجعة الذاتية ومراجعة القارئ الناقد" }, objectives: ["Review your proposal against the rubric and mark each criterion", "Obtain a reader's comments or, failing that, review the proposal again after two days", "Revise the proposal and record each change made"] }
+      - { n: 4, kind: review, minutes: 55, title: { en: "Readiness check for Capstone II", ar: "مراجعة: التحقق من الجاهزية للمشروع الختامي الثاني" }, objectives: ["Check the proposal against the readiness list for Capstone II", "Answer in writing the twelve standard questions about your proposal", "Decide whether to proceed, to revise or to change the project"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, chapter 6, the section on the purposes of authorship. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "The classical list of what makes a book worth writing. Read in Arabic in module 4; the translation is in copyright and is quoted only briefly." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn al-Nadim (d. c. 385/995), al-Fihrist. English: The Fihrist of al-Nadim, trans. Bayard Dodge (Columbia University Press, 1970).", note: { en: "The tenth-century catalogue of books in Arabic, used in module 3 as a source and as a search tool." } }
+  - { id: r3, kind: primary, access: library, cite: "Hajji Khalifa (Katib Çelebi, d. 1067/1657), Kashf al-zunun 'an asami al-kutub wa-l-funun.", note: { en: "The great bibliographical dictionary of titles. Entries are read in module 3." } }
+  - { id: r4, kind: secondary, access: purchase, cite: "Wayne C. Booth, Gregory G. Colomb and Joseph M. Williams, The Craft of Research (University of Chicago Press, 1995; 4th ed. 2016).", note: { en: "From topic to question to argument. The companion to modules 2 and 4." } }
+  - { id: r5, kind: secondary, access: purchase, cite: "Umberto Eco, How to Write a Thesis, trans. Caterina Mongiat Farina and Geoff Farina (MIT Press, 2015).", note: { en: "Practical advice for a student working with few resources. Further reading for modules 2, 3 and 9." } }
+  - { id: r6, kind: secondary, access: library, cite: "Marc Bloch, The Historian's Craft, trans. Peter Putnam (Knopf, 1953).", note: { en: "On evidence and its criticism. Further reading for the historical essay in module 6." } }
+  - { id: r7, kind: secondary, access: purchase, cite: "Mona Baker, In Other Words: A Coursebook on Translation (Routledge, 1992; 3rd ed. 2018).", note: { en: "Kinds of equivalence and how to state a translation policy. Further reading for the translation format in module 6." } }
+  - { id: r8, kind: reference, access: library, cite: "Adam Gacek, Arabic Manuscripts: A Vademecum for Readers (Brill, 2009).", note: { en: "The handbook for describing and reading Arabic manuscripts. For the transcription format in modules 5 and 6." } }
+  - { id: r9, kind: reference, access: open, cite: "TEI Consortium, TEI P5: Guidelines for Electronic Text Encoding and Interchange.", note: { en: "The standard for encoding a transcription. Consulted for the transcription format in module 6." } }
+  - { id: r10, kind: secondary, access: open, cite: "The Turing Way Community, The Turing Way: A Handbook for Reproducible, Ethical and Collaborative Research (first released 2019).", note: { en: "Project design and reproducibility for the computational format in module 7." } }
+  - { id: r11, kind: secondary, access: library, cite: "J. L. Berggren, Episodes in the Mathematics of Medieval Islam (Springer, 1986; 2nd ed. 2016).", note: { en: "Worked historical procedures; a model for the scientific reconstruction format in module 7." } }
+  - { id: r12, kind: secondary, access: library, cite: "Beverly Serrell, Exhibit Labels: An Interpretive Approach, 2nd ed. (Rowman and Littlefield, 2015).", note: { en: "How an exhibit is built around one main idea. For the exhibit format in module 7." } }
+  - { id: r13, kind: secondary, access: library, cite: "Grant Wiggins and Jay McTighe, Understanding by Design, expanded 2nd ed. (Association for Supervision and Curriculum Development, 2005).", note: { en: "Designing teaching backwards from outcomes. For the classroom module format in module 7." } }
+  - { id: r14, kind: reference, access: public-domain, cite: "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, The Belmont Report (Washington, 1979).", note: { en: "The principles behind the rule on human participants stated in module 8." } }
+  - { id: r15, kind: reference, access: library, cite: "Index Islamicus (Leiden: Brill), a bibliography of publications on Islam and the Muslim world from 1906 onward.", note: { en: "The standard index of modern scholarship in European languages. Used in module 3." } }
+  - { id: r16, kind: reference, access: library, cite: "Carl Brockelmann, Geschichte der arabischen Litteratur, 2nd ed. with supplements (Leiden: Brill, 1937 to 1949). English: History of the Arabic Written Tradition, trans. Joep Lameer (Brill, 2016 to 2018).", note: { en: "The reference list of Arabic authors, works and manuscripts. Used in module 3." } }
+  - { id: r17, kind: reference, access: library, cite: "Fuat Sezgin, Geschichte des arabischen Schrifttums (Leiden: Brill, 1967 onward).", note: { en: "For authors up to about 430/1040, by discipline, with manuscripts listed. Used in module 3." } }
+  - { id: r18, kind: reference, access: library, cite: "Khayr al-Din al-Zirikli (d. 1396/1976), al-A'lam.", note: { en: "A biographical dictionary in Arabic with the works of each author listed. A first stop in module 3." } }
+  - { id: r19, kind: reference, access: library, cite: "The Encyclopaedia of Islam, New Edition, ed. H. A. R. Gibb and others (Leiden: Brill, 1954 to 2005).", note: { en: "Articles with bibliographies on persons, places and concepts. A starting point for the search in module 3." } }
+  - { id: r20, kind: reference, access: purchase, cite: "Kate L. Turabian, A Manual for Writers of Research Papers, Theses, and Dissertations, 9th ed. (University of Chicago Press, 2018).", note: { en: "Citation forms and the layout of a research paper. Used from module 3 to the end of Capstone II." } }
+terms:
+  - { term: capstone project, ar: المشروع الختامي, gloss: { en: "One sustained piece of original work that draws the programme together." } }
+  - { term: research question, ar: سؤال البحث, gloss: { en: "A question specific enough that evidence could answer it." } }
+  - { term: research problem, ar: مشكلة البحث, gloss: { en: "The gap or difficulty in present knowledge that makes the question worth asking." } }
+  - { term: feasibility, ar: إمكان التنفيذ, gloss: { en: "Whether the work can be done with the sources, skills and time available." } }
+  - { term: contribution, ar: الإضافة العلمية, gloss: { en: "What the project adds that was not available before it." } }
+  - { term: maqasid al-ta'lif, ar: مقاصد التأليف, gloss: { en: "The purposes of authorship: the classical list of reasons a book deserves to be written." } }
+  - { term: state of the question, ar: حال المسألة, gloss: { en: "What scholarship has established, disputed and left undone on a question." } }
+  - { term: literature review, ar: عرض الدراسات السابقة, gloss: { en: "An organised account of earlier studies that leads to the gap a project fills." } }
+  - { term: literature matrix, gloss: { en: "A table comparing studies by question, sources, method and finding." } }
+  - { term: annotated bibliography, ar: قائمة المراجع المشروحة, gloss: { en: "A list of sources, each with a note on its claim, evidence and use." } }
+  - { term: search log, ar: سجل البحث في المصادر, gloss: { en: "A record of where one searched, with which terms and with what result." } }
+  - { term: fihrist, ar: الفهرست, gloss: { en: "A catalogue or index of books; the title of Ibn al-Nadim's work." } }
+  - { term: primary source, ar: المصدر الأصلي, gloss: { en: "The text, record, dataset or object that the project studies directly." } }
+  - { term: secondary source, ar: المرجع الثانوي, gloss: { en: "A study about the primary sources or about the question." } }
+  - { term: source inventory, ar: جرد المصادر, gloss: { en: "A table of every primary source with its location, access, rights and provenance." } }
+  - { term: edition, ar: الطبعة المحققة, gloss: { en: "A published form of a text established by an editor from manuscripts." } }
+  - { term: method, ar: المنهج, gloss: { en: "A stated way from sources to conclusions that another person could follow." } }
+  - { term: method statement, gloss: { en: "A short account of what will be done to the sources and why." } }
+  - { term: translation policy, gloss: { en: "The stated rules a translator follows for terms, names, structure and alternatives." } }
+  - { term: transcription policy, gloss: { en: "The stated rules for what a transcriber reproduces, normalises and marks as uncertain." } }
+  - { term: validation, ar: التحقق, gloss: { en: "Checking that an output is right by a means independent of how it was made." } }
+  - { term: pilot, ar: التجربة الأولية, gloss: { en: "A small-scale trial of the whole plan before the main work." } }
+  - { term: protocol, ar: البروتوكول, gloss: { en: "A written statement of exactly what will be done and recorded." } }
+  - { term: success criterion, gloss: { en: "A checkable condition that says whether a step has worked." } }
+  - { term: human participants, ar: المشاركون في البحث, gloss: { en: "Living people from whom a study obtains data; not permitted here without approval and oversight." } }
+  - { term: ethics approval, ar: الموافقة الأخلاقية, gloss: { en: "Permission from an ethics review board to carry out a study with participants." } }
+  - { term: rights clearance, ar: استيفاء الحقوق, gloss: { en: "Establishing that every source may lawfully be used and shared as planned." } }
+  - { term: reproducibility statement, ar: بيان إعادة الإنتاج, gloss: { en: "What is provided, where and how, so that a reader can repeat or check the work." } }
+  - { term: limitations, ar: حدود البحث, gloss: { en: "What the project cannot show, stated by its author." } }
+  - { term: scope, ar: نطاق البحث, gloss: { en: "The boundaries of what the project covers and leaves out." } }
+  - { term: milestone, gloss: { en: "A dated point at which a named product is finished." } }
+  - { term: risk register, ar: سجل المخاطر, gloss: { en: "A list of what could go wrong, how likely it is and what will be done." } }
+  - { term: research log, ar: سجل البحث, gloss: { en: "A dated notebook of what was done, found and decided." } }
+  - { term: proposal, ar: مقترح البحث, gloss: { en: "The document that states the question, the method and the plan before the work is done." } }
+assessment:
+  formative: { en: "Each module ends with a checkpoint: a product for the project (a question, a bibliography, an inventory, a method statement, a protocol) checked against a list, with a model to compare. Practice sets use sample projects in all seven formats. The research log is reviewed at modules 4, 8 and 12. Nothing is timed and every checkpoint can be repeated." }
+  authentic:
+    title: { en: "Proposal, pilot report, annotated bibliography and statement of limitations" }
+    minutes: 540
+    brief: { en: "Submit one package for the project you will carry out in Capstone II. It contains four parts. First, a proposal of 2,000 to 2,500 words: the question and the format; the state of the question and your expected contribution; the method statement with its validation plan; a summary of the source inventory; the ethics and rights screening; and the work plan with milestones and a risk register. Second, a pilot report of 800 to 1,000 words with the pilot output and the record you kept. Third, an annotated bibliography of at least twenty-five items, of which at least eight are primary sources, with the search log. Fourth, a statement of limitations of about 400 words: what the project will not show, what remains uncertain, and what a reader will and will not be able to check. Attach the full source inventory and the research log. If any part of the design would involve human participants, the package must show the ethics approval and the trained oversight in place, or a redesign that needs neither." }
+    rubric:
+      - { criterion: "Question and contribution", levels: ["A topic without a question", "A question that is too broad or already answered", "A feasible, original question with a defensible contribution claim", "As before, placed precisely in the literature, with what would defeat the claim stated"] }
+      - { criterion: "Literature and bibliography", levels: ["A list of titles", "Relevant items, thinly annotated, search not recorded", "A systematic, logged search with useful annotations and the main studies present", "As before, with primary and secondary literature in Arabic and other languages and each study fairly represented"] }
+      - { criterion: "Sources and method", levels: ["Sources are unnamed or out of reach; no method", "Sources are named but the method does not fit the question or the format", "A complete inventory and a method that fits, with a validation plan", "As before, with the method tested on the learner's own sources and its limits stated"] }
+      - { criterion: "Pilot", levels: ["No pilot, or a pilot with no record", "A pilot was run but nothing was learned from it", "A recorded pilot checked against criteria, with the plan revised accordingly", "As before, with estimates compared to results and what the pilot could not test stated"] }
+      - { criterion: "Ethics, rights, feasibility and limitations", levels: ["Not considered", "Considered in part; the plan does not fit the time", "Screening complete, plan fits the time, limitations stated", "Complete and candid, with risks anticipated and a fallback for the main one"] }
+  final:
+    minutes: 180
+    description: { en: "A written defence of the proposal in two parts. In the first you answer twelve standard questions about your own proposal, among them why this question, why this method, what would show you to be wrong and what you will not be able to show. In the second you answer short questions on the seven formats, the common requirements and the methods proper to formats other than your own. It is not timed and can be retaken after revision." }
+    blueprint:
+      - { outcome: CAP501.O1, weight: 20, demand: create }
+      - { outcome: CAP501.O2, weight: 10, demand: understand }
+      - { outcome: CAP501.O3, weight: 10, demand: apply }
+      - { outcome: CAP501.O4, weight: 15, demand: analyze }
+      - { outcome: CAP501.O5, weight: 10, demand: apply }
+      - { outcome: CAP501.O6, weight: 15, demand: evaluate }
+      - { outcome: CAP501.O7, weight: 10, demand: apply }
+      - { outcome: CAP501.O8, weight: 10, demand: evaluate }
+labs: [research-graph, review-studio, manuscript-workspace]
+scope_notes:
+  en: >-
+    This course plans and tests a project; the project itself is carried out in Capstone II. No research with
+    human participants may be done without ethics approval and trained oversight, and this course grants neither.
+    A capstone may study how scholars reasoned; it may not issue a fatwa, grade a hadith on its own authority or
+    advise any person. The programme provides no supervisor: the learner works alone with the guidance written
+    here and whatever readers they can find. The capstone record is a record of study, not a degree, a thesis
+    examined by a university, a credit, an ijaza or a licence.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

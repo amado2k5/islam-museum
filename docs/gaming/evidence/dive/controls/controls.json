@@ -1,0 +1,2299 @@
+{
+ "taken": "2026-12-09T14:21:12.358Z",
+ "tier": "balanced",
+ "window": "none (headless Chrome)",
+ "backend": "webgpu",
+ "thisKeyboardAsTheBrowserTellsIt": {
+  "KeyW": "w",
+  "KeyA": "a",
+  "KeyQ": "q",
+  "KeyM": "m"
+ },
+ "greetingSeconds": 10,
+ "checks": [
+  {
+   "what": "the card is open as the sea first shows",
+   "ok": true,
+   "found": {
+    "help": true,
+    "hidden": false,
+    "expanded": "true",
+    "pose": {
+     "x": 10.5,
+     "y": -10.6,
+     "z": 466,
+     "yaw": 5.742133239061344,
+     "pitch": 0.03490658503988659
+    },
+    "focus": "BODY",
+    "sound": "false"
+   }
+  },
+  {
+   "what": "it names the keys that swim forward and back",
+   "ok": true,
+   "found": [
+    [
+     "W",
+     "↑"
+    ],
+    [
+     "S",
+     "↓"
+    ]
+   ]
+  },
+  {
+   "what": "it names the keys that rise and dive",
+   "ok": true,
+   "found": [
+    [
+     "Space",
+     "E"
+    ],
+    [
+     "C",
+     "Q"
+    ]
+   ]
+  },
+  {
+   "what": "it says the mouse looks around",
+   "ok": true,
+   "found": {
+    "keys": [
+     "Mouse"
+    ],
+    "does": "Hold the button and drag to look around",
+    "at": [
+     [
+      887,
+      329
+     ]
+    ]
+   }
+  },
+  {
+   "what": "it has ten lines and no line for a touch screen at a desk",
+   "ok": true,
+   "found": {
+    "lines": 10,
+    "touch": null
+   }
+  },
+  {
+   "what": "its way back goes to the museum in the reader's language",
+   "ok": true,
+   "found": "https://islam.museum/en/"
+  },
+  {
+   "what": "it stands under the bar, inside the window, without a scroll bar",
+   "ok": true,
+   "found": {
+    "left": 868,
+    "top": 66,
+    "right": 1268,
+    "bottom": 607
+   }
+  },
+  {
+   "what": "the diver swims while it is open",
+   "ok": true,
+   "found": {
+    "metres": 2.68,
+    "help": true
+   }
+  },
+  {
+   "what": "it closes by itself after its 10 seconds",
+   "ok": true,
+   "found": {
+    "shown": 12.535,
+    "due": 22.54,
+    "closed": 22.545,
+    "pointers": 0,
+    "stayedSeconds": 10.01
+   }
+  },
+  {
+   "what": "when it has gone the card is out of the page's reading and the button says so",
+   "ok": true,
+   "found": {
+    "help": false,
+    "hidden": true,
+    "expanded": "false",
+    "pose": {
+     "x": 7.7549626253555095,
+     "y": -10.413880134157209,
+     "z": 461.4314906190941,
+     "yaw": 5.742133239061344,
+     "pitch": 0.03490658503988659
+    },
+    "focus": "BODY",
+    "sound": "false"
+   }
+  },
+  {
+   "what": "the ? opens it again, and the keyboard is given back to the sea",
+   "ok": true,
+   "found": {
+    "help": true,
+    "hidden": false,
+    "expanded": "true",
+    "pose": {
+     "x": 7.7549626253555095,
+     "y": -10.413880134157209,
+     "z": 461.4314906190941,
+     "yaw": 5.742133239061344,
+     "pitch": 0.03490658503988659
+    },
+    "focus": "sea",
+    "sound": "false"
+   }
+  },
+  {
+   "what": "asked for, it stays",
+   "ok": true,
+   "found": ""
+  },
+  {
+   "what": "Space floats the diver up and does not press the button last clicked",
+   "ok": true,
+   "found": {
+    "rose": 1.99,
+    "help": true
+   }
+  },
+  {
+   "what": "C dives",
+   "ok": true,
+   "found": {
+    "fell": 1.07
+   }
+  },
+  {
+   "what": "after the sound is turned on with the pointer, Space does not turn it off",
+   "ok": true,
+   "found": {
+    "help": true,
+    "hidden": false,
+    "expanded": "true",
+    "pose": {
+     "x": 7.7549626253555095,
+     "y": -10.3299430020359,
+     "z": 461.4314906190941,
+     "yaw": 5.742133239061344,
+     "pitch": 0.03490658503988659
+    },
+    "focus": "sea",
+    "sound": "true"
+   }
+  },
+  {
+   "what": "Esc closes it",
+   "ok": true,
+   "found": ""
+  },
+  {
+   "what": "H opens it",
+   "ok": true,
+   "found": ""
+  },
+  {
+   "what": "? on the keyboard closes it",
+   "ok": true,
+   "found": ""
+  },
+  {
+   "what": "Enter on the ? opens it and the keyboard stays on the button",
+   "ok": true,
+   "found": {
+    "help": true,
+    "hidden": false,
+    "expanded": "true",
+    "pose": {
+     "x": 7.919119385357835,
+     "y": -10.784907396622486,
+     "z": 461.2780678968238,
+     "yaw": 5.742133239061344,
+     "pitch": 0.03490658503988659
+    },
+    "focus": "hud-button hud-help",
+    "sound": "false"
+   }
+  },
+  {
+   "what": "Tab goes from the ? to the way back to the museum, then to Close",
+   "ok": true,
+   "found": [
+    "help-museum",
+    "help-close"
+   ]
+  },
+  {
+   "what": "Close, pressed from the keyboard, closes it and puts the keyboard back on the ?",
+   "ok": true,
+   "found": {
+    "help": false,
+    "hidden": true,
+    "expanded": "false",
+    "pose": {
+     "x": 7.961037887323349,
+     "y": -10.80869853668467,
+     "z": 461.238890401575,
+     "yaw": 5.742133239061344,
+     "pitch": 0.03490658503988659
+    },
+    "focus": "hud-button hud-help",
+    "sound": "false"
+   }
+  },
+  {
+   "what": "it waits while the pointer is on it",
+   "ok": true,
+   "found": {
+    "help": true,
+    "hidden": false,
+    "expanded": "true",
+    "pose": {
+     "x": 10.5,
+     "y": -10.6,
+     "z": 466,
+     "yaw": 5.742133239061344,
+     "pitch": 0.03490658503988659
+    },
+    "focus": "BODY",
+    "sound": "false"
+   }
+  },
+  {
+   "what": "and closes once the pointer has left it, after the time it still had",
+   "ok": true,
+   "found": {
+    "shown": 12.315,
+    "due": 34.38,
+    "closed": 34.388,
+    "pointers": 1
+   }
+  },
+  {
+   "what": "with ?help=off it does not open by itself, and H still opens it",
+   "ok": true,
+   "found": {
+    "help": false,
+    "hidden": true,
+    "expanded": "false",
+    "pose": {
+     "x": 10.5,
+     "y": -10.6,
+     "z": 466,
+     "yaw": 5.742133239061344,
+     "pitch": 0.03490658503988659
+    },
+    "focus": "BODY",
+    "sound": "false"
+   }
+  },
+  {
+   "what": "en: the card is whole, reads left to right, fits the window and links to the museum in en",
+   "ok": true,
+   "found": {
+    "dir": "ltr",
+    "box": {
+     "left": 868,
+     "top": 66,
+     "right": 1268,
+     "bottom": 594
+    },
+    "scrolls": false,
+    "wide": false,
+    "museum": "https://islam.museum/en/",
+    "lines": 10
+   }
+  },
+  {
+   "what": "en: A, D and the two arrows stand in the keyboard's order, on one line",
+   "ok": true,
+   "found": {
+    "keys": [
+     "A",
+     "D",
+     "←",
+     "→"
+    ],
+    "does": "Swim to the left or the right",
+    "at": [
+     [
+      887,
+      183
+     ],
+     [
+      923,
+      183
+     ],
+     [
+      959,
+      183
+     ],
+     [
+      995,
+      183
+     ]
+    ]
+   }
+  },
+  {
+   "what": "ar: the card is whole, reads right to left, fits the window and links to the museum in ar",
+   "ok": true,
+   "found": {
+    "dir": "rtl",
+    "box": {
+     "left": 12,
+     "top": 66,
+     "right": 412,
+     "bottom": 556
+    },
+    "scrolls": false,
+    "wide": false,
+    "museum": "https://islam.museum/ar/",
+    "lines": 10
+   }
+  },
+  {
+   "what": "ar: A, D and the two arrows stand in the keyboard's order, on one line",
+   "ok": true,
+   "found": {
+    "keys": [
+     "A",
+     "D",
+     "←",
+     "→"
+    ],
+    "does": "اسبح يميناً أو يساراً",
+    "at": [
+     [
+      254,
+      183
+     ],
+     [
+      290,
+      183
+     ],
+     [
+      326,
+      183
+     ],
+     [
+      362,
+      183
+     ]
+    ]
+   }
+  },
+  {
+   "what": "ur: the card is whole, reads right to left, fits the window and links to the museum in ur",
+   "ok": true,
+   "found": {
+    "dir": "rtl",
+    "box": {
+     "left": 12,
+     "top": 66,
+     "right": 412,
+     "bottom": 556
+    },
+    "scrolls": false,
+    "wide": false,
+    "museum": "https://islam.museum/ur/",
+    "lines": 10
+   }
+  },
+  {
+   "what": "ur: A, D and the two arrows stand in the keyboard's order, on one line",
+   "ok": true,
+   "found": {
+    "keys": [
+     "A",
+     "D",
+     "←",
+     "→"
+    ],
+    "does": "دائیں یا بائیں تیریں",
+    "at": [
+     [
+      254,
+      183
+     ],
+     [
+      290,
+      183
+     ],
+     [
+      326,
+      183
+     ],
+     [
+      362,
+      183
+     ]
+    ]
+   }
+  },
+  {
+   "what": "fr: the card is whole, reads left to right, fits the window and links to the museum in fr",
+   "ok": true,
+   "found": {
+    "dir": "ltr",
+    "box": {
+     "left": 868,
+     "top": 66,
+     "right": 1268,
+     "bottom": 672
+    },
+    "scrolls": false,
+    "wide": false,
+    "museum": "https://islam.museum/fr/",
+    "lines": 10
+   }
+  },
+  {
+   "what": "fr: A, D and the two arrows stand in the keyboard's order, on one line",
+   "ok": true,
+   "found": {
+    "keys": [
+     "A",
+     "D",
+     "←",
+     "→"
+    ],
+    "does": "Nager vers la gauche ou la droite",
+    "at": [
+     [
+      887,
+      193
+     ],
+     [
+      923,
+      193
+     ],
+     [
+      959,
+      193
+     ],
+     [
+      995,
+      193
+     ]
+    ]
+   }
+  },
+  {
+   "what": "es: the card is whole, reads left to right, fits the window and links to the museum in es",
+   "ok": true,
+   "found": {
+    "dir": "ltr",
+    "box": {
+     "left": 868,
+     "top": 66,
+     "right": 1268,
+     "bottom": 692
+    },
+    "scrolls": false,
+    "wide": false,
+    "museum": "https://islam.museum/es/",
+    "lines": 10
+   }
+  },
+  {
+   "what": "es: A, D and the two arrows stand in the keyboard's order, on one line",
+   "ok": true,
+   "found": {
+    "keys": [
+     "A",
+     "D",
+     "←",
+     "→"
+    ],
+    "does": "Nadar hacia la izquierda o la derecha",
+    "at": [
+     [
+      887,
+      193
+     ],
+     [
+      923,
+      193
+     ],
+     [
+      959,
+      193
+     ],
+     [
+      995,
+      193
+     ]
+    ]
+   }
+  },
+  {
+   "what": "tr: the card is whole, reads left to right, fits the window and links to the museum in tr",
+   "ok": true,
+   "found": {
+    "dir": "ltr",
+    "box": {
+     "left": 868,
+     "top": 66,
+     "right": 1268,
+     "bottom": 631
+    },
+    "scrolls": false,
+    "wide": false,
+    "museum": "https://islam.museum/tr/",
+    "lines": 10
+   }
+  },
+  {
+   "what": "tr: A, D and the two arrows stand in the keyboard's order, on one line",
+   "ok": true,
+   "found": {
+    "keys": [
+     "A",
+     "D",
+     "←",
+     "→"
+    ],
+    "does": "Sola ya da sağa yüz",
+    "at": [
+     [
+      887,
+      183
+     ],
+     [
+      923,
+      183
+     ],
+     [
+      959,
+      183
+     ],
+     [
+      995,
+      183
+     ]
+    ]
+   }
+  },
+  {
+   "what": "id: the card is whole, reads left to right, fits the window and links to the museum in id",
+   "ok": true,
+   "found": {
+    "dir": "ltr",
+    "box": {
+     "left": 868,
+     "top": 66,
+     "right": 1268,
+     "bottom": 672
+    },
+    "scrolls": false,
+    "wide": false,
+    "museum": "https://islam.museum/id/",
+    "lines": 10
+   }
+  },
+  {
+   "what": "id: A, D and the two arrows stand in the keyboard's order, on one line",
+   "ok": true,
+   "found": {
+    "keys": [
+     "A",
+     "D",
+     "←",
+     "→"
+    ],
+    "does": "Berenang ke kiri atau ke kanan",
+    "at": [
+     [
+      887,
+      193
+     ],
+     [
+      923,
+      193
+     ],
+     [
+      959,
+      193
+     ],
+     [
+      995,
+      193
+     ]
+    ]
+   }
+  },
+  {
+   "what": "on a French keyboard the card shows the letters printed there: Z to swim forward, Q and D to the sides, A to dive, and M still M",
+   "ok": true,
+   "found": [
+    "Z ↑",
+    "S ↓",
+    "Q D ← →",
+    "Espace E",
+    "C A",
+    "Maj",
+    "Souris",
+    "Entrée F",
+    "M",
+    "? H"
+   ]
+  },
+  {
+   "what": "on a narrow screen it fits the width and can be read to its end",
+   "ok": true,
+   "found": {
+    "box": {
+     "left": 12,
+     "top": 66,
+     "right": 378,
+     "bottom": 703
+    },
+    "window": {
+     "w": 390,
+     "h": 844
+    },
+    "scrolls": false
+   }
+  },
+  {
+   "what": "on a narrow screen no line's keys break onto a second line",
+   "ok": true,
+   "found": []
+  },
+  {
+   "what": "on a screen that is touched it says what a finger can do, and that swimming needs a keyboard",
+   "ok": true,
+   "found": "On a touch screen: drag a finger to look around. Swimming needs a keyboard for now."
+  },
+  {
+   "what": "a finger dragged across the sea turns the view",
+   "ok": true,
+   "found": {
+    "yaw": [
+     5.74,
+     6.32
+    ]
+   }
+  },
+  {
+   "what": "the page reported no error",
+   "ok": true,
+   "found": []
+  }
+ ],
+ "whatHappenedToTheCard": {
+  "firstShowing": {
+   "shown": 12.535,
+   "due": 22.54,
+   "closed": 22.545,
+   "pointers": 0,
+   "stayedSeconds": 10.01,
+   "events": [
+    [
+     12.535,
+     "help greeting"
+    ],
+    [
+     13.553,
+     "key KeyW \"w\""
+    ],
+    [
+     22.545,
+     "help greeting leaving"
+    ]
+   ]
+  },
+  "waiting": {
+   "shown": 12.315,
+   "due": 34.38,
+   "closed": 34.388,
+   "pointers": 1,
+   "stayedSeconds": 22.07,
+   "events": [
+    [
+     12.315,
+     "help greeting"
+    ],
+    [
+     14.926,
+     "pointer over it, not yet moved"
+    ],
+    [
+     14.926,
+     "help greeting held"
+    ],
+    [
+     14.926,
+     "pointer on it"
+    ],
+    [
+     26.992,
+     "help greeting"
+    ],
+    [
+     26.992,
+     "pointer left it"
+    ],
+    [
+     34.388,
+     "help greeting leaving"
+    ]
+   ]
+  }
+ },
+ "languages": {
+  "en": {
+   "dir": "ltr",
+   "lang": "en",
+   "title": "How to move",
+   "lines": [
+    {
+     "keys": [
+      "W",
+      "↑"
+     ],
+     "does": "Swim forward",
+     "at": [
+      [
+       887,
+       115
+      ],
+      [
+       923,
+       115
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "S",
+      "↓"
+     ],
+     "does": "Swim backward",
+     "at": [
+      [
+       887,
+       149
+      ],
+      [
+       923,
+       149
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "A",
+      "D",
+      "←",
+      "→"
+     ],
+     "does": "Swim to the left or the right",
+     "at": [
+      [
+       887,
+       183
+      ],
+      [
+       923,
+       183
+      ],
+      [
+       959,
+       183
+      ],
+      [
+       995,
+       183
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Space",
+      "E"
+     ],
+     "does": "Float up",
+     "at": [
+      [
+       887,
+       217
+      ],
+      [
+       950,
+       217
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "C",
+      "Q"
+     ],
+     "does": "Dive down",
+     "at": [
+      [
+       887,
+       251
+      ],
+      [
+       923,
+       251
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Shift"
+     ],
+     "does": "Hold to swim faster",
+     "at": [
+      [
+       887,
+       285
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Mouse"
+     ],
+     "does": "Hold the button and drag to look around",
+     "at": [
+      [
+       887,
+       329
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Enter",
+      "F"
+     ],
+     "does": "Show more or less of a record's card",
+     "at": [
+      [
+       887,
+       381
+      ],
+      [
+       944,
+       381
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "M"
+     ],
+     "does": "Turn the sound on or off",
+     "at": [
+      [
+       887,
+       424
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "?",
+      "H"
+     ],
+     "does": "Show or hide these controls",
+     "at": [
+      [
+       887,
+       458
+      ],
+      [
+       923,
+       458
+      ]
+     ]
+    }
+   ],
+   "touch": null,
+   "museum": "https://islam.museum/en/",
+   "museumText": "Back to the museum",
+   "close": "Close",
+   "hint": "The ? button at the top opens this again at any time.",
+   "button": {
+    "text": "?",
+    "label": "Controls, and the way back to the museum"
+   },
+   "box": {
+    "left": 868,
+    "top": 66,
+    "right": 1268,
+    "bottom": 594
+   },
+   "window": {
+    "w": 1280,
+    "h": 800
+   },
+   "scrolls": false,
+   "wide": false
+  },
+  "ar": {
+   "dir": "rtl",
+   "lang": "ar",
+   "title": "كيف تتحرك",
+   "lines": [
+    {
+     "keys": [
+      "W",
+      "↑"
+     ],
+     "does": "اسبح إلى الأمام",
+     "at": [
+      [
+       326,
+       115
+      ],
+      [
+       362,
+       115
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "S",
+      "↓"
+     ],
+     "does": "اسبح إلى الخلف",
+     "at": [
+      [
+       326,
+       149
+      ],
+      [
+       362,
+       149
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "A",
+      "D",
+      "←",
+      "→"
+     ],
+     "does": "اسبح يميناً أو يساراً",
+     "at": [
+      [
+       254,
+       183
+      ],
+      [
+       290,
+       183
+      ],
+      [
+       326,
+       183
+      ],
+      [
+       362,
+       183
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "المسافة",
+      "E"
+     ],
+     "does": "اصعد إلى أعلى",
+     "at": [
+      [
+       303,
+       217
+      ],
+      [
+       362,
+       217
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "C",
+      "Q"
+     ],
+     "does": "اغطس إلى أسفل",
+     "at": [
+      [
+       326,
+       251
+      ],
+      [
+       362,
+       251
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Shift"
+     ],
+     "does": "استمرّ في الضغط لتسبح أسرع",
+     "at": [
+      [
+       344,
+       285
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "الفأرة"
+     ],
+     "does": "اضغط الزر واسحب لتنظر حولك",
+     "at": [
+      [
+       347,
+       319
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Enter",
+      "F"
+     ],
+     "does": "أظهر المزيد من بطاقة السجل أو أقل",
+     "at": [
+      [
+       303,
+       352
+      ],
+      [
+       362,
+       352
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "M"
+     ],
+     "does": "شغّل الصوت أو أوقفه",
+     "at": [
+      [
+       362,
+       386
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "؟",
+      "H"
+     ],
+     "does": "أظهر هذه المفاتيح أو أخفها",
+     "at": [
+      [
+       326,
+       420
+      ],
+      [
+       362,
+       420
+      ]
+     ]
+    }
+   ],
+   "touch": null,
+   "museum": "https://islam.museum/ar/",
+   "museumText": "العودة إلى المتحف",
+   "close": "إغلاق",
+   "hint": "زر علامة الاستفهام في الأعلى يفتح هذه البطاقة من جديد في أي وقت.",
+   "button": {
+    "text": "؟",
+    "label": "مفاتيح التحكم، وطريق العودة إلى المتحف"
+   },
+   "box": {
+    "left": 12,
+    "top": 66,
+    "right": 412,
+    "bottom": 556
+   },
+   "window": {
+    "w": 1280,
+    "h": 800
+   },
+   "scrolls": false,
+   "wide": false
+  },
+  "ur": {
+   "dir": "rtl",
+   "lang": "ur",
+   "title": "حرکت کیسے کریں",
+   "lines": [
+    {
+     "keys": [
+      "W",
+      "↑"
+     ],
+     "does": "آگے تیریں",
+     "at": [
+      [
+       326,
+       115
+      ],
+      [
+       362,
+       115
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "S",
+      "↓"
+     ],
+     "does": "پیچھے تیریں",
+     "at": [
+      [
+       326,
+       149
+      ],
+      [
+       362,
+       149
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "A",
+      "D",
+      "←",
+      "→"
+     ],
+     "does": "دائیں یا بائیں تیریں",
+     "at": [
+      [
+       254,
+       183
+      ],
+      [
+       290,
+       183
+      ],
+      [
+       326,
+       183
+      ],
+      [
+       362,
+       183
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "اسپیس",
+      "E"
+     ],
+     "does": "اوپر اٹھیں",
+     "at": [
+      [
+       303,
+       217
+      ],
+      [
+       362,
+       217
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "C",
+      "Q"
+     ],
+     "does": "نیچے غوطہ لگائیں",
+     "at": [
+      [
+       326,
+       251
+      ],
+      [
+       362,
+       251
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Shift"
+     ],
+     "does": "تیز تیرنے کے لیے دبائے رکھیں",
+     "at": [
+      [
+       344,
+       285
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "ماؤس"
+     ],
+     "does": "بٹن دبا کر گھسیٹیں اور اردگرد دیکھیں",
+     "at": [
+      [
+       347,
+       319
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Enter",
+      "F"
+     ],
+     "does": "ریکارڈ کے کارڈ کا زیادہ یا کم حصہ دکھائیں",
+     "at": [
+      [
+       303,
+       352
+      ],
+      [
+       362,
+       352
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "M"
+     ],
+     "does": "آواز چلائیں یا بند کریں",
+     "at": [
+      [
+       362,
+       386
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "؟",
+      "H"
+     ],
+     "does": "یہ کنٹرول دکھائیں یا چھپائیں",
+     "at": [
+      [
+       326,
+       420
+      ],
+      [
+       362,
+       420
+      ]
+     ]
+    }
+   ],
+   "touch": null,
+   "museum": "https://islam.museum/ur/",
+   "museumText": "میوزیم میں واپس",
+   "close": "بند کریں",
+   "hint": "اوپر سوالیہ نشان کا بٹن اسے کسی بھی وقت دوبارہ کھول دیتا ہے۔",
+   "button": {
+    "text": "؟",
+    "label": "کنٹرول، اور میوزیم واپس جانے کا راستہ"
+   },
+   "box": {
+    "left": 12,
+    "top": 66,
+    "right": 412,
+    "bottom": 556
+   },
+   "window": {
+    "w": 1280,
+    "h": 800
+   },
+   "scrolls": false,
+   "wide": false
+  },
+  "fr": {
+   "dir": "ltr",
+   "lang": "fr",
+   "title": "Comment se déplacer",
+   "lines": [
+    {
+     "keys": [
+      "W",
+      "↑"
+     ],
+     "does": "Nager vers l'avant",
+     "at": [
+      [
+       887,
+       115
+      ],
+      [
+       923,
+       115
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "S",
+      "↓"
+     ],
+     "does": "Nager vers l'arrière",
+     "at": [
+      [
+       887,
+       149
+      ],
+      [
+       923,
+       149
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "A",
+      "D",
+      "←",
+      "→"
+     ],
+     "does": "Nager vers la gauche ou la droite",
+     "at": [
+      [
+       887,
+       193
+      ],
+      [
+       923,
+       193
+      ],
+      [
+       959,
+       193
+      ],
+      [
+       995,
+       193
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Espace",
+      "E"
+     ],
+     "does": "Remonter",
+     "at": [
+      [
+       887,
+       236
+      ],
+      [
+       957,
+       236
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "C",
+      "Q"
+     ],
+     "does": "Plonger",
+     "at": [
+      [
+       887,
+       270
+      ],
+      [
+       923,
+       270
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Maj"
+     ],
+     "does": "Maintenir pour nager plus vite",
+     "at": [
+      [
+       887,
+       313
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Souris"
+     ],
+     "does": "Maintenir le bouton et faire glisser pour regarder autour de soi",
+     "at": [
+      [
+       887,
+       377
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Entrée",
+      "F"
+     ],
+     "does": "Afficher plus ou moins de la fiche",
+     "at": [
+      [
+       887,
+       440
+      ],
+      [
+       952,
+       440
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "M"
+     ],
+     "does": "Activer ou couper le son",
+     "at": [
+      [
+       887,
+       483
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "?",
+      "H"
+     ],
+     "does": "Afficher ou masquer ces commandes",
+     "at": [
+      [
+       887,
+       526
+      ],
+      [
+       923,
+       526
+      ]
+     ]
+    }
+   ],
+   "touch": null,
+   "museum": "https://islam.museum/fr/",
+   "museumText": "Retour au musée",
+   "close": "Fermer",
+   "hint": "Le bouton ? en haut rouvre cette carte à tout moment.",
+   "button": {
+    "text": "?",
+    "label": "Les commandes, et le retour au musée"
+   },
+   "box": {
+    "left": 868,
+    "top": 66,
+    "right": 1268,
+    "bottom": 672
+   },
+   "window": {
+    "w": 1280,
+    "h": 800
+   },
+   "scrolls": false,
+   "wide": false
+  },
+  "es": {
+   "dir": "ltr",
+   "lang": "es",
+   "title": "Cómo moverse",
+   "lines": [
+    {
+     "keys": [
+      "W",
+      "↑"
+     ],
+     "does": "Nadar hacia delante",
+     "at": [
+      [
+       887,
+       115
+      ],
+      [
+       923,
+       115
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "S",
+      "↓"
+     ],
+     "does": "Nadar hacia atrás",
+     "at": [
+      [
+       887,
+       149
+      ],
+      [
+       923,
+       149
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "A",
+      "D",
+      "←",
+      "→"
+     ],
+     "does": "Nadar hacia la izquierda o la derecha",
+     "at": [
+      [
+       887,
+       193
+      ],
+      [
+       923,
+       193
+      ],
+      [
+       959,
+       193
+      ],
+      [
+       995,
+       193
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Espacio",
+      "E"
+     ],
+     "does": "Subir",
+     "at": [
+      [
+       887,
+       236
+      ],
+      [
+       961,
+       236
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "C",
+      "Q"
+     ],
+     "does": "Sumergirse",
+     "at": [
+      [
+       887,
+       270
+      ],
+      [
+       923,
+       270
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Mayús"
+     ],
+     "does": "Mantener pulsada para nadar más rápido",
+     "at": [
+      [
+       887,
+       313
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Ratón"
+     ],
+     "does": "Mantener pulsado el botón y arrastrar para mirar alrededor",
+     "at": [
+      [
+       887,
+       377
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Intro",
+      "F"
+     ],
+     "does": "Mostrar más o menos de la tarjeta del registro",
+     "at": [
+      [
+       887,
+       440
+      ],
+      [
+       940,
+       440
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "M"
+     ],
+     "does": "Activar o apagar el sonido",
+     "at": [
+      [
+       887,
+       483
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "?",
+      "H"
+     ],
+     "does": "Mostrar u ocultar estos controles",
+     "at": [
+      [
+       887,
+       526
+      ],
+      [
+       923,
+       526
+      ]
+     ]
+    }
+   ],
+   "touch": null,
+   "museum": "https://islam.museum/es/",
+   "museumText": "Volver al museo",
+   "close": "Cerrar",
+   "hint": "El botón ? de arriba vuelve a abrir esta tarjeta en cualquier momento.",
+   "button": {
+    "text": "?",
+    "label": "Los controles y la vuelta al museo"
+   },
+   "box": {
+    "left": 868,
+    "top": 66,
+    "right": 1268,
+    "bottom": 692
+   },
+   "window": {
+    "w": 1280,
+    "h": 800
+   },
+   "scrolls": false,
+   "wide": false
+  },
+  "tr": {
+   "dir": "ltr",
+   "lang": "tr",
+   "title": "Nasıl hareket edilir",
+   "lines": [
+    {
+     "keys": [
+      "W",
+      "↑"
+     ],
+     "does": "İleri yüz",
+     "at": [
+      [
+       887,
+       115
+      ],
+      [
+       923,
+       115
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "S",
+      "↓"
+     ],
+     "does": "Geri yüz",
+     "at": [
+      [
+       887,
+       149
+      ],
+      [
+       923,
+       149
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "A",
+      "D",
+      "←",
+      "→"
+     ],
+     "does": "Sola ya da sağa yüz",
+     "at": [
+      [
+       887,
+       183
+      ],
+      [
+       923,
+       183
+      ],
+      [
+       959,
+       183
+      ],
+      [
+       995,
+       183
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Boşluk",
+      "E"
+     ],
+     "does": "Yukarı çık",
+     "at": [
+      [
+       887,
+       217
+      ],
+      [
+       954,
+       217
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "C",
+      "Q"
+     ],
+     "does": "Aşağı dal",
+     "at": [
+      [
+       887,
+       251
+      ],
+      [
+       923,
+       251
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Shift"
+     ],
+     "does": "Daha hızlı yüzmek için basılı tut",
+     "at": [
+      [
+       887,
+       294
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Fare"
+     ],
+     "does": "Düğmeyi basılı tutup sürükleyerek çevrene bak",
+     "at": [
+      [
+       887,
+       347
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Enter",
+      "F"
+     ],
+     "does": "Kayıt kartının daha fazlasını ya da daha azını göster",
+     "at": [
+      [
+       887,
+       399
+      ],
+      [
+       944,
+       399
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "M"
+     ],
+     "does": "Sesi aç ya da kapat",
+     "at": [
+      [
+       887,
+       442
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "?",
+      "H"
+     ],
+     "does": "Bu kontrolleri göster ya da gizle",
+     "at": [
+      [
+       887,
+       485
+      ],
+      [
+       923,
+       485
+      ]
+     ]
+    }
+   ],
+   "touch": null,
+   "museum": "https://islam.museum/tr/",
+   "museumText": "Müzeye dön",
+   "close": "Kapat",
+   "hint": "Üstteki ? düğmesi bu kartı istediğin zaman yeniden açar.",
+   "button": {
+    "text": "?",
+    "label": "Kontroller ve müzeye dönüş"
+   },
+   "box": {
+    "left": 868,
+    "top": 66,
+    "right": 1268,
+    "bottom": 631
+   },
+   "window": {
+    "w": 1280,
+    "h": 800
+   },
+   "scrolls": false,
+   "wide": false
+  },
+  "id": {
+   "dir": "ltr",
+   "lang": "id",
+   "title": "Cara bergerak",
+   "lines": [
+    {
+     "keys": [
+      "W",
+      "↑"
+     ],
+     "does": "Berenang maju",
+     "at": [
+      [
+       887,
+       115
+      ],
+      [
+       923,
+       115
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "S",
+      "↓"
+     ],
+     "does": "Berenang mundur",
+     "at": [
+      [
+       887,
+       149
+      ],
+      [
+       923,
+       149
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "A",
+      "D",
+      "←",
+      "→"
+     ],
+     "does": "Berenang ke kiri atau ke kanan",
+     "at": [
+      [
+       887,
+       193
+      ],
+      [
+       923,
+       193
+      ],
+      [
+       959,
+       193
+      ],
+      [
+       995,
+       193
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Spasi",
+      "E"
+     ],
+     "does": "Naik ke atas",
+     "at": [
+      [
+       887,
+       236
+      ],
+      [
+       945,
+       236
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "C",
+      "Q"
+     ],
+     "does": "Menyelam ke bawah",
+     "at": [
+      [
+       887,
+       270
+      ],
+      [
+       923,
+       270
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Shift"
+     ],
+     "does": "Tahan untuk berenang lebih cepat",
+     "at": [
+      [
+       887,
+       313
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Mouse"
+     ],
+     "does": "Tahan tombolnya lalu seret untuk melihat sekeliling",
+     "at": [
+      [
+       887,
+       366
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "Enter",
+      "F"
+     ],
+     "does": "Tampilkan lebih banyak atau lebih sedikit dari kartu catatan",
+     "at": [
+      [
+       887,
+       429
+      ],
+      [
+       944,
+       429
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "M"
+     ],
+     "does": "Nyalakan atau matikan suara",
+     "at": [
+      [
+       887,
+       483
+      ]
+     ]
+    },
+    {
+     "keys": [
+      "?",
+      "H"
+     ],
+     "does": "Tampilkan atau sembunyikan kontrol ini",
+     "at": [
+      [
+       887,
+       526
+      ],
+      [
+       923,
+       526
+      ]
+     ]
+    }
+   ],
+   "touch": null,
+   "museum": "https://islam.museum/id/",
+   "museumText": "Kembali ke museum",
+   "close": "Tutup",
+   "hint": "Tombol ? di atas membuka kartu ini lagi kapan saja.",
+   "button": {
+    "text": "?",
+    "label": "Kontrol, dan jalan kembali ke museum"
+   },
+   "box": {
+    "left": 868,
+    "top": 66,
+    "right": 1268,
+    "bottom": 672
+   },
+   "window": {
+    "w": 1280,
+    "h": 800
+   },
+   "scrolls": false,
+   "wide": false
+  }
+ },
+ "narrow": {
+  "dir": "ltr",
+  "lang": "en",
+  "title": "How to move",
+  "lines": [
+   {
+    "keys": [
+     "W",
+     "↑"
+    ],
+    "does": "Swim forward",
+    "at": [
+     [
+      31,
+      115
+     ],
+     [
+      67,
+      115
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "S",
+     "↓"
+    ],
+    "does": "Swim backward",
+    "at": [
+     [
+      31,
+      149
+     ],
+     [
+      67,
+      149
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "A",
+     "D",
+     "←",
+     "→"
+    ],
+    "does": "Swim to the left or the right",
+    "at": [
+     [
+      31,
+      193
+     ],
+     [
+      67,
+      193
+     ],
+     [
+      103,
+      193
+     ],
+     [
+      139,
+      193
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "Space",
+     "E"
+    ],
+    "does": "Float up",
+    "at": [
+     [
+      31,
+      236
+     ],
+     [
+      94,
+      236
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "C",
+     "Q"
+    ],
+    "does": "Dive down",
+    "at": [
+     [
+      31,
+      270
+     ],
+     [
+      67,
+      270
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "Shift"
+    ],
+    "does": "Hold to swim faster",
+    "at": [
+     [
+      31,
+      304
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "Mouse"
+    ],
+    "does": "Hold the button and drag to look around",
+    "at": [
+     [
+      31,
+      347
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "Enter",
+     "F"
+    ],
+    "does": "Show more or less of a record's card",
+    "at": [
+     [
+      31,
+      399
+     ],
+     [
+      88,
+      399
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "M"
+    ],
+    "does": "Turn the sound on or off",
+    "at": [
+     [
+      31,
+      442
+     ]
+    ]
+   },
+   {
+    "keys": [
+     "?",
+     "H"
+    ],
+    "does": "Show or hide these controls",
+    "at": [
+     [
+      31,
+      485
+     ],
+     [
+      67,
+      485
+     ]
+    ]
+   }
+  ],
+  "touch": "On a touch screen: drag a finger to look around. Swimming needs a keyboard for now.",
+  "museum": "https://islam.museum/en/",
+  "museumText": "Back to the museum",
+  "close": "Close",
+  "hint": "The ? button at the top opens this again at any time.",
+  "button": {
+   "text": "?",
+   "label": "Controls, and the way back to the museum"
+  },
+  "box": {
+   "left": 12,
+   "top": 66,
+   "right": 378,
+   "bottom": 703
+  },
+  "window": {
+   "w": 390,
+   "h": 844
+  },
+  "scrolls": false,
+  "wide": false
+ },
+ "errors": []
+}

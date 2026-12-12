@@ -1,0 +1,286 @@
+id: DSP512
+kind: elective
+track: education-computational
+elective_index: 4
+title:
+  en: "Open educational software: building, releasing and evaluating a learning resource"
+  ar: "البرمجيات التعليمية المفتوحة: بناء مورد تعليمي ونشره وتقويمه"
+short:
+  en: "Build and release a small open learning resource with sound licences, correct Arabic on the screen, tested accessibility, a build that others can repeat, and an honest evaluation that claims no benefit it has not measured."
+  ar: "ابنِ موردًا تعليميًا مفتوحًا صغيرًا وانشره بتراخيص سليمة ونص عربي صحيح على الشاشة وإتاحة وصول مختبَرة وبناء يستطيع غيرك إعادته وتقويم أمين لا يدّعي فائدة لم تُقَس."
+domain: research
+domains: [research, education]
+year: 5
+semester: 10
+hours: 80
+requires: [EDU401, RES402, DSP410, DSP510, DSP511]
+concurrent: []
+description:
+  en: >-
+    This course completes the Education and computational humanities track. DSP410 produced a design, DSP510
+    prepared sources as data, and DSP511 taught how learning is measured; here you build something real and
+    release it. The resource may be modest: a small set of web pages, a notebook or a deck of review cards with
+    its source data. The standard is high whatever the form. You study what open means in software and in
+    educational content, the licences that make reuse lawful, and the standards by which learning content and
+    records are exchanged. You learn to set Arabic and bilingual text correctly on a screen and to take sacred
+    text by reference from a verified source without altering it. You study accessibility in depth against the
+    Web Content Accessibility Guidelines, usability and the needs of learners with slow networks and old
+    devices, and the engineering habits that let another person rebuild your work: version control, pinned
+    dependencies, automated checks, documentation, versioned release, citation and archiving. The final two
+    modules are the stages of the culminating work: an accessible, reproducible educational resource with its
+    evaluation. The course is not a programming course, and it claims no learning benefit for anything it builds
+    unless that benefit has been measured.
+why:
+  en: >-
+    This is the fourth and final course of the Education and computational humanities track and carries its
+    culminating work. It gathers the design of DSP410, the data methods of DSP510 and the measurement of DSP511
+    into one released resource. The track's aim, a maker of open, tested learning resources and datasets, is
+    shown here, and its boundary is kept: data and method are published and no unmeasured benefit is claimed.
+outcomes:
+  - { id: DSP512.O1, level: understand, text: { en: "Explain the definitions of open source and of open educational resources, the main families of licence, and the standards for learning content, with what each permits or requires." } }
+  - { id: DSP512.O2, level: apply, text: { en: "Make a rights inventory for a project, choosing compatible licences for code, content, fonts and data and recording them with standard identifiers." } }
+  - { id: DSP512.O3, level: apply, text: { en: "Set Arabic and bilingual text correctly on the web (encoding, direction, language and fonts), with sacred text taken by reference from a verified source and checked for integrity." } }
+  - { id: DSP512.O4, level: apply, text: { en: "Build a small project that another person can rebuild from a fresh copy, with version control, pinned dependencies, automatic checks, documentation, a versioned release and a citation file." } }
+  - { id: DSP512.O5, level: analyze, text: { en: "Analyse a resource against the Web Content Accessibility Guidelines 2.2 at level AA by automated and manual testing, recording each failure with its success criterion." } }
+  - { id: DSP512.O6, level: analyze, text: { en: "Analyse the usability of a resource by heuristic inspection and under constraints of bandwidth, device and offline use." } }
+  - { id: DSP512.O7, level: evaluate, text: { en: "Evaluate a claim made for a piece of educational software (openness, accessibility, reproducibility or learning benefit) against the evidence offered for it." } }
+  - { id: DSP512.O8, level: create, text: { en: "Produce an accessible, reproducible educational resource with its evaluation report, publishing data and method and claiming no learning benefit that has not been measured." } }
+modules:
+  - n: 1
+    title: { en: "Software as a teaching instrument: promises and evidence", ar: "البرمجيات أداةً للتعليم: الوعود والأدلة" }
+    summary: { en: "For a century each new machine has been announced as the thing that will transform education: Pressey's testing machine in the 1920s, Skinner's teaching machines in the 1950s, the PLATO system from 1960, and the open online courses of 2012. You study what happened to each promise, the debate between Clark and Kozma on whether the medium or the method produces learning, and Reich's finding that new technology tends to help the already advantaged most. From this comes the rule that governs the course: no benefit is claimed that has not been measured." }
+    outcomes: [DSP512.O7, DSP512.O1]
+    practice_minutes: 75
+    practice: { en: "Trace three claims made for an educational technology to the evidence offered for each and record what was measured; set out the positions of Clark and of Kozma in a table; rewrite the description of one learning application so that it claims only what its evidence supports." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "A century of teaching machines", ar: "قرن من آلات التعليم" }, objectives: ["Describe the machines of Pressey and Skinner and the idea of programmed instruction", "Describe the PLATO system and computer-assisted instruction", "Identify the promise that recurs with each new technology"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Medium or method? Clark and Kozma", ar: "الوسيلة أم الطريقة؟ كلارك وكوزما" }, objectives: ["State Clark's argument that media deliver instruction without causing learning", "State Kozma's reply that the capabilities of a medium can matter", "Explain what the debate implies for comparing a new tool with an old one"] }
+      - { n: 3, kind: reading, minutes: 65, title: { en: "Learning at scale: what was found", ar: "التعلّم على نطاق واسع: ما الذي تبيّن" }, objectives: ["Summarise what Reich reports about completion and participation in open online courses", "Explain his observation that new technology tends to benefit the already advantaged", "List the kinds of learning that automatic assessment handles well and badly"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "How this course judges its own work", ar: "كيف يحكم هذا المقرر على عمله" }, objectives: ["State the four tests a resource must pass here: open, accessible, reproducible and evaluated", "Distinguish what a resource does from what a learner gains from it", "State the rule that no learning benefit is claimed without measurement"] }
+  - n: 2
+    title: { en: "What open means", ar: "ما معنى الانفتاح" }
+    summary: { en: "Open is a word with definitions. The Free Software Foundation states four freedoms: to run, study, share and change a program. The Open Source Initiative lists ten criteria a licence must meet. For content, Wiley names five permissions and UNESCO defines the open educational resource. You read the definitions and test claims of openness against them. You also read how the scholarly tradition treated books as things to be lent, endowed and faithfully attributed, a resemblance of spirit and not an early licence." }
+    outcomes: [DSP512.O1, DSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Test five licences or terms of use against the ten criteria of the Open Source Definition and record which criterion each fails; classify six resources by which of the five permissions they grant; summarise Ibn Jama'a's advice on lending and borrowing books in ten lines." }
+    primary_source: { en: "The Open Source Definition of the Open Source Initiative, read whole, and the chapter on conduct with books in Ibn Jama'a's Tadhkirat al-sami' wa-l-mutakallim in Arabic: the learner lists the ten criteria with a licence term each excludes, and extracts what Ibn Jama'a says of lending, borrowing and copying books." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 65, title: { en: "The four freedoms and the ten criteria", ar: "الحريات الأربع والمعايير العشرة" }, objectives: ["State the four freedoms of free software", "List the ten criteria of the Open Source Definition", "Explain why a licence that forbids commercial use is not open source"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Open content and the five permissions", ar: "المحتوى المفتوح والأذونات الخمسة" }, objectives: ["Name the five permissions: retain, reuse, revise, remix and redistribute", "State how the UNESCO Recommendation defines an open educational resource", "Explain why free of charge is not the same as open"] }
+      - { n: 3, kind: reading, minutes: 65, title: { en: "Books lent, endowed and attributed", ar: "الكتب بين الإعارة والوقف والعزو" }, objectives: ["Summarise what Ibn Jama'a says about lending and borrowing books", "Describe the endowment of books and libraries for students and readers", "Explain the scholars' insistence on attributing a statement to its author", "State why these practices resemble openness without being licences"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Open in name only", ar: "انفتاح بالاسم فقط" }, objectives: ["Find the actual licence or terms of a resource that calls itself open", "Test the terms against a stated definition", "Report which permissions are missing from the terms"] }
+  - n: 3
+    title: { en: "Licences and rights", ar: "التراخيص والحقوق" }
+    summary: { en: "Copyright arises automatically, so without a licence nobody may reuse your work. You learn the families of software licence, permissive (MIT, Apache 2.0) and copyleft (the GNU General Public License and its relatives), the Creative Commons licences for content, the SIL Open Font License for fonts, and the special case of data. You learn which licences can be combined, how to record them with SPDX identifiers, and how to make a rights inventory. Sacred text has its own terms: the Tanzil text may be copied verbatim with attribution and may not be changed. This is orientation and not legal advice." }
+    outcomes: [DSP512.O2, DSP512.O1]
+    practice_minutes: 75
+    practice: { en: "Make a rights inventory for a sample project with code, text, two images, a font and a data file, giving the SPDX identifier and attribution for each; decide for four pairs of licences whether material under one can be included in a work under the other; write the attribution notice for the Tanzil text as its terms require." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Copyright and the licence as permission", ar: "حق المؤلف والترخيص بوصفه إذنًا" }, objectives: ["Explain why a work without a licence may not be reused", "Distinguish the public domain, an open licence and all rights reserved", "State what attribution requires in practice"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Software licences: permissive and copyleft", ar: "تراخيص البرمجيات: المتساهلة وتراخيص الحقوق المتروكة" }, objectives: ["Distinguish permissive from copyleft licences with an example of each", "State what the Apache licence adds about patents", "Explain what copyleft requires of someone who distributes a modified version"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Content, fonts and data", ar: "المحتوى والخطوط والبيانات" }, objectives: ["Name the elements of the Creative Commons licences and say which combinations are open", "State what the SIL Open Font License permits", "Explain why facts and databases are treated differently from creative text", "State the terms under which the Tanzil text may be used"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "The rights inventory", ar: "جرد الحقوق" }, objectives: ["List every third-party item in a project with its source and licence", "Record each licence with its SPDX identifier", "Check that the licences can be combined under the project's own licence"] }
+  - n: 4
+    title: { en: "Standards and formats for learning content and records", ar: "معايير المحتوى التعليمي وسجلاته وصيغه" }
+    summary: { en: "Content locked in one system dies with it. You learn why plain, documented formats come first, and the standards built for learning: SCORM packages and the LTI protocol for placing content in a learning platform, the H5P framework for interactive content, QTI for questions, Open Badges for credentials, and the Experience API, which records what a learner did as statements of actor, verb and object. You then ask what should be recorded at all, and apply the principle of collecting as little as possible." }
+    outcomes: [DSP512.O1, DSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Write five Experience API statements for events in a lesson and say where each would be stored; compare three ways of delivering one quiz (plain HTML, an H5P content type, a QTI item) on portability and accessibility; list the data a sample application collects and strike out what it does not need." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Plain formats first", ar: "الصيغ البسيطة أولًا" }, objectives: ["Explain why open, documented formats outlive the tools that made them", "Compare HTML, Markdown, CSV and JSON for a stated purpose", "Identify lock-in in a described system"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Placing content in a platform: SCORM, LTI and H5P", ar: "إدراج المحتوى في المنصّات: SCORM و LTI و H5P" }, objectives: ["Describe a SCORM package and what it reports to a platform", "Explain how LTI launches an external tool from a platform", "Describe H5P content types and how they are reused"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Recording activity: the Experience API", ar: "تسجيل النشاط: واجهة xAPI" }, objectives: ["Write a statement of actor, verb and object", "Explain the role of a learning record store", "State what a record of activity does not show about learning"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Questions, credentials and how little to collect", ar: "الأسئلة والشهادات وأقلّ ما يُجمع من البيانات" }, objectives: ["Describe what QTI and Open Badges each standardise", "State the principle of data minimisation", "Design a resource that keeps a learner's records on the learner's own device"] }
+  - n: 5
+    title: { en: "Arabic and sacred text on the screen", ar: "العربية والنص المقدّس على الشاشة" }
+    summary: { en: "Arabic text on a screen goes wrong in known ways: broken direction, disconnected letters, misplaced vowel marks, a missing language tag. You learn how Unicode encodes the script, how the bidirectional algorithm orders mixed text and how HTML and CSS let you state direction and language, and you choose and test open fonts such as Amiri, Noto Naskh Arabic and Scheherazade New. Sacred text has stricter rules: Qur'anic text is taken by reference from the verified Tanzil text, stored unchanged, checked for integrity at every build, and displayed in a font that carries its marks." }
+    outcomes: [DSP512.O3]
+    practice_minutes: 75
+    practice: { en: "Correct six samples of faulty bilingual markup and explain each fault; test three open Arabic fonts on a vowelled passage and record how each renders stacked marks; write and test the integrity check that confirms a stored sacred text file is unchanged." }
+    primary_source: { en: "The Tanzil text of the Qur'an with its documentation and terms of use: the learner reads the terms, identifies the text types offered, computes a checksum of the downloaded file, and writes the rule by which a resource displays passages by reference without altering them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Unicode and the Arabic script", ar: "يونيكود والخط العربي" }, objectives: ["Explain how letters and vowel marks are encoded as separate characters", "Explain why the joined shapes of letters are the font's work and not separate characters", "State why text must be stored in one normalisation form"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Direction and language in HTML and CSS", ar: "الاتجاه واللغة في HTML و CSS" }, objectives: ["Set the direction and language of a page and of a passage within it", "Isolate a phrase of the other direction so that punctuation and numbers fall correctly", "Replace left and right in a style sheet with logical properties"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Fonts, vowels and marks", ar: "الخطوط والحركات والعلامات" }, objectives: ["Choose an open Arabic font and state its licence", "Test the rendering of vowel marks, doubled letters and line height", "Explain why letter spacing must not be applied to Arabic"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Sacred text by reference", ar: "النص المقدّس بالإحالة" }, objectives: ["State the rule that Qur'anic text is fetched by chapter and verse number from a verified file", "Write an integrity check that fails the build if the file has changed", "Separate the text displayed from the simplified form used only for search"] }
+  - n: 6
+    title: { en: "Accessibility in depth", ar: "إتاحة الوصول بالتفصيل" }
+    summary: { en: "DSP410 introduced the four principles; here you work with the standard itself. The Web Content Accessibility Guidelines 2.2 set testable success criteria at three levels, and level AA is the usual target. You learn the criteria that matter most for a text-rich learning resource, the use of native HTML before ARIA, and testing: automated tools such as axe, WAVE, Lighthouse and Pa11y find only part of the failures, so you also test with the keyboard and with a screen reader such as NVDA, VoiceOver or TalkBack." }
+    outcomes: [DSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Audit a supplied lesson page with one automated tool, then with the keyboard alone, then with a screen reader, and record each failure with its success criterion and level; fix five of the failures and test again; compare what the tool found with what the manual tests found." }
+    primary_source: { en: "The Web Content Accessibility Guidelines 2.2 of the World Wide Web Consortium: the learner reads the success criteria at levels A and AA, records for twenty of them what is required and how it is tested, and audits a supplied page against them." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 65, title: { en: "How WCAG 2.2 is built", ar: "بنية إرشادات WCAG 2.2" }, objectives: ["Distinguish principles, guidelines and success criteria", "State what levels A, AA and AAA mean for conformance", "Name the criteria that version 2.2 added on focus, target size and authentication"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Native HTML first", ar: "عناصر HTML الأصلية أولًا" }, objectives: ["Structure a page with headings, landmarks and lists", "Write text alternatives that convey the purpose of an image", "State the first rule of ARIA and apply it to a custom control"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Keyboard, focus, forms and contrast", ar: "لوحة المفاتيح والتركيز والنماذج والتباين" }, objectives: ["Operate every control of a page with the keyboard alone", "Label form fields and report errors in text", "Check text contrast against the ratios required at level AA"] }
+      - { n: 4, kind: lab, minutes: 65, title: { en: "Testing with tools and with a screen reader", ar: "الاختبار بالأدوات وبقارئ الشاشة" }, objectives: ["Run an automated checker and interpret its report", "Listen to a page with a screen reader, including its Arabic passages", "Record failures the tool missed and explain why it missed them"] }
+  - n: 7
+    title: { en: "Usability, constraints and localisation", ar: "سهولة الاستعمال والقيود والتوطين اللغوي" }
+    summary: { en: "A resource can meet every accessibility criterion and still be hard to use. You learn Nielsen's ten heuristics and how to inspect an interface against them, how to watch a consenting adult think aloud while using it, and how to score the System Usability Scale, which measures perceived usability and not learning. You then design for the learner with a slow network and an old phone: light pages, offline use and progressive enhancement. Finally you learn to localise properly, with separate strings, correct plurals and mirrored layout." }
+    outcomes: [DSP512.O6]
+    practice_minutes: 75
+    practice: { en: "Inspect a sample resource against the ten heuristics and rate the severity of each problem; score five completed System Usability Scale forms; measure the weight of three pages and their behaviour on a throttled connection and offline, and propose three reductions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Ten heuristics and the expert inspection", ar: "القواعد العشر والفحص الخبير" }, objectives: ["List Nielsen's ten usability heuristics", "Inspect an interface against them and record each problem with its heuristic", "Rate the severity of a problem on a stated scale"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Watching someone use it", ar: "مشاهدة شخص يستعمله" }, objectives: ["State the rules for a think-aloud session: consent, adults only, no personal data and freedom to stop", "Write three tasks for a session without leading the participant", "Score the System Usability Scale and state what the score does not measure"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Slow networks, old phones and offline use", ar: "الشبكات البطيئة والهواتف القديمة والعمل دون اتصال" }, objectives: ["Measure the weight of a page and the requests it makes", "Explain progressive enhancement and how a service worker allows offline use", "Reduce the weight of a page without removing content"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Localisation done properly", ar: "التوطين اللغوي على وجهه الصحيح" }, objectives: ["Explain why interface strings are kept apart from code", "State the plural categories of Arabic in the Unicode locale data and why joined strings fail", "List what must be mirrored and what must not in a right-to-left layout"] }
+  - n: 8
+    title: { en: "Engineering for reproducibility", ar: "هندسة تضمن إعادة الإنتاج" }
+    summary: { en: "A resource is reproducible when a stranger can take its source and build the same thing. You learn the habits that make this possible: every change recorded in version control, a predictable project layout, dependencies pinned to exact versions, a build that runs with one documented command, and automatic checks that run on every change. Content is treated as data with a schema and a validator, so that a faulty lesson file is caught before a learner meets it." }
+    outcomes: [DSP512.O4]
+    practice_minutes: 75
+    practice: { en: "Set up a small project under version control with a pinned dependency and a one-command build; build it from a fresh copy in a second environment (another machine, account or container) using only the read-me file, and record every point of failure; write a validator rule that rejects a lesson file with a missing field." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Version control and project layout", ar: "إدارة النُّسخ وتنظيم المشروع" }, objectives: ["Record changes as small commits with clear messages", "Lay out source, content, tests and documentation predictably", "Explain why raw data and generated files are kept apart"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Dependencies and the clean-machine test", ar: "الاعتماديات واختبار الجهاز النظيف" }, objectives: ["Pin dependencies to exact versions with a lock file", "Build the project from a fresh copy by one documented command", "Record and fix every step that worked only on the author's machine"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Tests and automatic checks", ar: "الاختبارات والفحوص الآلية" }, objectives: ["Write a test for one function and one for a rendered page", "Add link, accessibility and integrity checks to the build", "Explain what continuous integration does on every change"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Content as data", ar: "المحتوى بوصفه بيانات" }, objectives: ["Separate lesson content from the code that displays it", "Write a schema for a lesson file", "Write a validator that reports each fault with its location"] }
+  - n: 9
+    title: { en: "Documentation, release, citation and preservation", ar: "التوثيق والإصدار والاستشهاد والحفظ" }
+    summary: { en: "Software without documentation is closed in practice. You learn four kinds of documentation and what a read-me file must say, how to state changes in a changelog and number releases by semantic versioning, and how to make the work citable with a citation file and a persistent identifier from an archive such as Zenodo. You study the principles of software citation and the FAIR principles for research software, and the archiving of source code by Software Heritage, so that the work can outlive its author's interest." }
+    outcomes: [DSP512.O4, DSP512.O2]
+    practice_minutes: 75
+    practice: { en: "Write a read-me file for a sample project that a stranger can follow; decide the next version number for six described changes; write a citation file with authors, title, version, licence and date, and the citation a user should give." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 65, title: { en: "Four kinds of documentation", ar: "أربعة أنواع من التوثيق" }, objectives: ["Distinguish tutorial, how-to guide, reference and explanation", "List what a read-me file must tell a new user", "Write contribution guidelines and a statement of expected conduct"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Versions and changelogs", ar: "أرقام الإصدارات وسجلّ التغييرات" }, objectives: ["State the meaning of the three numbers in a semantic version", "Decide what counts as a breaking change in a learning resource", "Write a changelog entry that a user can act on"] }
+      - { n: 3, kind: reading, minutes: 65, title: { en: "Citation and persistent identifiers", ar: "الاستشهاد والمعرّفات الدائمة" }, objectives: ["State the six software citation principles", "Write a citation file in the Citation File Format", "Explain why a specific version is cited and how an archive gives it an identifier"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Findable and preserved", ar: "قابلية العثور والحفظ" }, objectives: ["State the four FAIR principles as applied to research software", "Describe what Zenodo and Software Heritage each preserve", "List what must be archived besides code: content, data, fonts and licences"] }
+  - n: 10
+    title: { en: "Sustaining a project and evaluating it honestly", ar: "استدامة المشروع وتقويمه بأمانة" }
+    summary: { en: "Most open projects are kept alive by very few people, as Eghbal showed, and Fogel describes how projects organise decisions and contributions. You plan for maintenance from the start. You then bring DSP511 to bear: a resource can offer four kinds of evidence, about its engineering, its accessibility, its usability and the learning of those who use it, and only the last supports a claim of benefit. You read what research on open resources has and has not shown, and write an evaluation plan." }
+    outcomes: [DSP512.O7, DSP512.O8]
+    practice_minutes: 75
+    practice: { en: "Write a maintenance statement for a small project: who maintains it, how to report an error in content, and what happens if the maintainer stops; classify ten statements from product pages by the kind of evidence each would need; draft the evaluation plan for your resource." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 65, title: { en: "The people behind open software", ar: "الناس الذين يقفون وراء البرمجيات المفتوحة" }, objectives: ["Summarise Eghbal's account of how open infrastructure is maintained", "Describe the forms of project governance Fogel sets out", "Write a maintenance statement for a small project"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Four kinds of evidence", ar: "أربعة أنواع من الأدلة" }, objectives: ["Distinguish evidence about engineering, accessibility, usability and learning", "State which kind supports a claim of learning benefit", "Explain why usage figures and satisfaction scores are not evidence of learning"] }
+      - { n: 3, kind: seminar, minutes: 65, title: { en: "What research on open resources shows", ar: "ماذا تُظهر البحوث عن الموارد المفتوحة" }, objectives: ["Summarise Hilton's review of studies comparing open and commercial textbooks", "State the weaknesses of design he notes in those studies", "State what may and may not be concluded about open resources and learning"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "The evaluation plan", ar: "خطة التقويم" }, objectives: ["Plan the accessibility audit, the rebuild test and the usability inspection", "Bring forward the pre-specified plan for measuring learning from DSP511", "State in advance which results would count as failure"] }
+  - n: 11
+    title: { en: "Project stage one: specification, build and audit", ar: "المشروع، المرحلة الأولى: المواصفات والبناء والتدقيق" }
+    summary: { en: "The first stage of the culminating work. You fix the specification of your resource from the design made in DSP410: the learner, the outcomes, the content, its sources and their rights. You build it in the form you have chosen, with content kept as data, Arabic and bilingual text set correctly and any sacred text taken by reference. You audit it for accessibility and correct the failures, then prove that it rebuilds from a fresh copy and tag a release candidate." }
+    outcomes: [DSP512.O8, DSP512.O3, DSP512.O4]
+    practice_minutes: 75
+    practice: { en: "Complete the rights inventory and the check of your resource's content against its cited sources; record every accessibility failure found and the fix applied; keep a dated log of decisions and problems for the evaluation report." }
+    lessons:
+      - { n: 1, kind: project, minutes: 65, title: { en: "Specification and rights", ar: "المواصفات والحقوق" }, objectives: ["Fix the learner, the outcomes and the scope of the resource", "List every source and its licence in a rights inventory", "Choose the licences for the code and the content"] }
+      - { n: 2, kind: project, minutes: 65, title: { en: "Building the resource", ar: "بناء المورد" }, objectives: ["Build the resource with its content kept as validated data", "Set Arabic and bilingual text with correct direction, language and fonts", "Take any sacred text by reference with an integrity check"] }
+      - { n: 3, kind: workshop, minutes: 65, title: { en: "Accessibility audit and fixes", ar: "تدقيق الإتاحة وإصلاح العيوب" }, objectives: ["Audit the resource with an automated tool, the keyboard and a screen reader", "Record each failure with its success criterion", "Fix the failures and test again"] }
+      - { n: 4, kind: project, minutes: 65, title: { en: "Clean rebuild and release candidate", ar: "إعادة البناء من نسخة نظيفة والإصدار التجريبي" }, objectives: ["Rebuild the resource from a fresh copy in a second environment", "Write the read-me file, the changelog and the citation file", "Tag a numbered release candidate"] }
+  - n: 12
+    title: { en: "Project stage two: evaluation, publication and review", ar: "المشروع، المرحلة الثانية: التقويم والنشر والمراجعة" }
+    summary: { en: "The second stage. You evaluate the release candidate by the plan made in module 10: a usability inspection, tests on a slow connection and offline, an optional think-aloud session under the stated rules, and whatever measurement of learning you can honestly make, which may be your own record alone. You write the evaluation report with a statement of claims that separates what was measured from what was not. You then publish and archive the release, and review the track." }
+    outcomes: [DSP512.O8, DSP512.O5, DSP512.O6, DSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Complete the tables of the evaluation report: accessibility criteria, rebuild steps, usability problems with severity, page weight and offline behaviour; write the limits section; complete a cumulative retrieval set for the whole track." }
+    lessons:
+      - { n: 1, kind: project, minutes: 65, title: { en: "Usability and constraint tests", ar: "اختبارات سهولة الاستعمال والقيود" }, objectives: ["Inspect the release candidate against the ten heuristics", "Test it on a throttled connection, a small screen and offline", "Record findings of any think-aloud session anonymously and under the stated rules"] }
+      - { n: 2, kind: project, minutes: 65, title: { en: "Measuring what can be measured", ar: "قياس ما يمكن قياسه" }, objectives: ["Keep a dated record of your own retrieval of the content and state how little one participant shows", "Report any figures with the number of participants and their limits", "State the pre-specified study that a wider evaluation would need"] }
+      - { n: 3, kind: workshop, minutes: 65, title: { en: "The evaluation report and statement of claims", ar: "تقرير التقويم وبيان الدعاوى" }, objectives: ["Report each evaluation with its method, result and data", "Separate what was measured from what was not", "Write a statement of claims that asserts no unmeasured benefit"] }
+      - { n: 4, kind: review, minutes: 65, title: { en: "Release, archive and review of the track", ar: "الإصدار والأرشفة ومراجعة المسار" }, objectives: ["Publish the release with its licence, citation file and evaluation data", "Deposit the release in an archive and record its identifier", "Recall the principles of design, data, assessment and open software from the four courses"] }
+readings:
+  - { id: r1, kind: primary, access: open, cite: "Open Source Initiative, The Open Source Definition; with Free Software Foundation, 'What is Free Software?' (the four freedoms).", note: { en: "The two definitions read in module 2 and applied throughout." } }
+  - { id: r2, kind: primary, access: open, cite: "World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation (2023).", note: { en: "The standard against which every resource in the course is audited." } }
+  - { id: r3, kind: primary, access: open, cite: "Tanzil Project, Tanzil Quran Text, with its documentation and terms of use.", note: { en: "The verified text used by reference wherever Qur'anic text appears. Never altered or retyped." } }
+  - { id: r4, kind: primary, access: open, cite: "Creative Commons, Attribution 4.0 International and Attribution-ShareAlike 4.0 International, legal codes; SIL International, SIL Open Font License, version 1.1.", note: { en: "Licence texts read in module 3 for what they permit and require." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim, chapter on conduct with books.", note: { en: "On lending, borrowing, copying and caring for books. Read in module 2." } }
+  - { id: r6, kind: reference, access: open, cite: "Advanced Distributed Learning Initiative, Experience API (xAPI) Specification, version 1.0.3 (2016).", note: { en: "The specification of statements and record stores used in module 4." } }
+  - { id: r7, kind: reference, access: open, cite: "The Unicode Consortium, Unicode Standard Annex 9: Unicode Bidirectional Algorithm; and World Wide Web Consortium, Text Layout Requirements for the Arabic Script.", note: { en: "The rules behind the handling of direction and Arabic typography in module 5." } }
+  - { id: r8, kind: reference, access: open, cite: "UNESCO, Recommendation on Open Educational Resources (Paris, 2019).", note: { en: "The international definition of open educational resources. Used in module 2." } }
+  - { id: r9, kind: secondary, access: open, cite: "David Wiley, 'Defining the Open in Open Content and Open Educational Resources' (essay published on opencontent.org).", note: { en: "The source of the five permissions discussed in module 2." } }
+  - { id: r10, kind: secondary, access: library, cite: "Konrad Hirschler, The Written Word in the Medieval Arabic Lands: A Social and Cultural History of Reading Practices (Edinburgh University Press, 2012).", note: { en: "On endowed libraries and their readers. Background for module 2." } }
+  - { id: r11, kind: secondary, access: library, cite: "Justin Reich, Failure to Disrupt: Why Technology Alone Can't Transform Education (Harvard University Press, 2020).", note: { en: "A sober account of learning at scale. Read in module 1." } }
+  - { id: r12, kind: secondary, access: library, cite: "Richard E. Clark, 'Reconsidering Research on Learning from Media', Review of Educational Research 53 (1983); and Robert B. Kozma, 'Learning with Media', Review of Educational Research 61 (1991).", note: { en: "The two sides of the debate read in module 1." } }
+  - { id: r13, kind: secondary, access: library, cite: "John Hilton III, 'Open Educational Resources and College Textbook Choices: A Review of Research on Efficacy and Perceptions', Educational Technology Research and Development 64 (2016).", note: { en: "The review weighed in module 10." } }
+  - { id: r14, kind: secondary, access: library, cite: "Jakob Nielsen, Usability Engineering (Academic Press, 1993).", note: { en: "The heuristics and methods of inspection used in module 7." } }
+  - { id: r15, kind: secondary, access: library, cite: "John Brooke, 'SUS: A Quick and Dirty Usability Scale', in Patrick W. Jordan and others (eds), Usability Evaluation in Industry (Taylor and Francis, 1996).", note: { en: "The source of the System Usability Scale scored in module 7." } }
+  - { id: r16, kind: secondary, access: open, cite: "Greg Wilson and others, 'Best Practices for Scientific Computing', PLOS Biology 12 (2014).", note: { en: "The engineering habits of module 8, with the reasons for each." } }
+  - { id: r17, kind: secondary, access: open, cite: "Geir Kjetil Sandve, Anton Nekrutenko, James Taylor and Eivind Hovig, 'Ten Simple Rules for Reproducible Computational Research', PLOS Computational Biology 9 (2013).", note: { en: "A short checklist applied in module 8." } }
+  - { id: r18, kind: secondary, access: open, cite: "The Turing Way Community, The Turing Way: A Handbook for Reproducible, Ethical and Collaborative Research (Zenodo).", note: { en: "An open handbook consulted for modules 8 and 9." } }
+  - { id: r19, kind: secondary, access: open, cite: "Karl Fogel, Producing Open Source Software: How to Run a Successful Free Software Project (O'Reilly, 2005; revised edition published online by the author).", note: { en: "On governance, contribution and releases. Read in module 10." } }
+  - { id: r20, kind: secondary, access: open, cite: "Nadia Eghbal, Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure (Ford Foundation, 2016).", note: { en: "On who maintains open software and at what cost. Read in module 10." } }
+  - { id: r21, kind: secondary, access: open, cite: "Arfon M. Smith, Daniel S. Katz, Kyle E. Niemeyer and the FORCE11 Software Citation Working Group, 'Software Citation Principles', PeerJ Computer Science 2 (2016).", note: { en: "The six principles read in module 9." } }
+  - { id: r22, kind: secondary, access: open, cite: "Michelle Barker and others, 'Introducing the FAIR Principles for Research Software', Scientific Data 9 (2022).", note: { en: "The FAIR principles as applied to software. Used in module 9." } }
+terms:
+  - { term: "waqf", ar: "الوقف", gloss: { en: "An endowment; books and libraries were often endowed for students." } }
+  - { term: "i'ara", ar: "الإعارة", gloss: { en: "The lending of a thing, here of books, for use and return." } }
+  - { term: "'azw", ar: "العزو", gloss: { en: "Attributing a statement to the person or book it comes from." } }
+  - { term: "amana 'ilmiyya", ar: "الأمانة العلمية", gloss: { en: "Scholarly integrity in quoting, attributing and reporting." } }
+  - { term: "mushaf", ar: "المصحف", gloss: { en: "A written copy of the Qur'an." } }
+  - { term: "rasm", ar: "الرسم", gloss: { en: "The consonantal written form of the Qur'anic text in the codex." } }
+  - { term: "tashkil", ar: "التشكيل", gloss: { en: "The vowel and other marks written above and below Arabic letters." } }
+  - { term: "open source", gloss: { en: "Software whose licence meets the ten criteria of the Open Source Definition." } }
+  - { term: "free software", gloss: { en: "Software that gives its users the four freedoms to run, study, share and change it." } }
+  - { term: "permissive licence", gloss: { en: "A licence that allows reuse with few conditions beyond attribution." } }
+  - { term: "copyleft", gloss: { en: "A licence condition that modified versions be shared under the same terms." } }
+  - { term: "open educational resource", gloss: { en: "A learning resource that anyone may freely use, adapt and share under an open licence." } }
+  - { term: "rights inventory", gloss: { en: "A list of every item in a project with its source and licence." } }
+  - { term: "SPDX identifier", gloss: { en: "A short standard name for a licence, such as MIT or CC-BY-4.0." } }
+  - { term: "licence compatibility", gloss: { en: "Whether material under one licence may be combined with material under another." } }
+  - { term: "Unicode", gloss: { en: "The standard that assigns a number to every character of every script." } }
+  - { term: "bidirectional text", gloss: { en: "Text that mixes right-to-left and left-to-right scripts." } }
+  - { term: "logical property", gloss: { en: "A style rule stated by start and end instead of left and right." } }
+  - { term: "integrity check", gloss: { en: "A test that a stored file is byte for byte unchanged." } }
+  - { term: "success criterion", gloss: { en: "A testable requirement of the accessibility guidelines." } }
+  - { term: "conformance level", gloss: { en: "One of the three levels, A, AA and AAA, at which criteria are set." } }
+  - { term: "semantic HTML", gloss: { en: "Markup that states what each part of a page is, not how it looks." } }
+  - { term: "WAI-ARIA", gloss: { en: "A set of attributes that describe custom controls to assistive technology." } }
+  - { term: "screen reader", gloss: { en: "Software that reads a screen aloud for people who cannot see it." } }
+  - { term: "text alternative", gloss: { en: "Words that convey the purpose of an image to someone who cannot see it." } }
+  - { term: "heuristic evaluation", gloss: { en: "Inspection of an interface against a list of usability principles." } }
+  - { term: "think-aloud test", gloss: { en: "Watching a person use a product while they say what they are thinking." } }
+  - { term: "System Usability Scale", gloss: { en: "A ten-item questionnaire that scores perceived usability from 0 to 100." } }
+  - { term: "progressive enhancement", gloss: { en: "Building a page that works in its simplest form and improves where it can." } }
+  - { term: "localisation", gloss: { en: "Adapting a product to a language and region, beyond translating its words." } }
+  - { term: "version control", gloss: { en: "A system that records every change to a set of files." } }
+  - { term: "lock file", gloss: { en: "A file that fixes the exact version of every dependency." } }
+  - { term: "continuous integration", gloss: { en: "Automatic building and checking of a project on every change." } }
+  - { term: "reproducible build", gloss: { en: "A build that another person can repeat from the source to the same result." } }
+  - { term: "semantic versioning", gloss: { en: "A numbering of releases that signals breaking changes, additions and fixes." } }
+  - { term: "persistent identifier", gloss: { en: "A lasting reference, such as a DOI, to one version of a work." } }
+  - { term: "xAPI statement", gloss: { en: "A record of an event in the form actor, verb, object." } }
+  - { term: "data minimisation", gloss: { en: "Collecting only the personal data a purpose strictly requires." } }
+  - { term: "bus factor", gloss: { en: "The number of people whose loss would halt a project." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a practical task checked against a model or by a test that passes or fails. Every module ends with a mixed set that brings back earlier standards and includes one claim to check against evidence. Nothing is timed and everything can be repeated. In modules 11 and 12 the checks are the project's own: the audit table, the rebuild log and the evaluation plan." }
+  authentic:
+    title: { en: "An accessible, reproducible educational resource with its evaluation" }
+    minutes: 600
+    brief: { en: "Build and release a small open educational resource giving one to two hours of self-study on a topic from this programme, preferably the unit you designed in DSP410 with the test you made in DSP511, and drawing on data prepared in DSP510 where it fits. It may be a set of web pages, a notebook or a deck of review cards with its source data. It must be open: code, content, fonts and data under stated, compatible licences, with a rights inventory. It must be accessible: level AA of the Web Content Accessibility Guidelines 2.2, correct Arabic and bilingual text, and any sacred text taken by reference from a verified source with an integrity check. It must be reproducible: a public history of changes, pinned dependencies, a one-command build, automatic checks, a read-me file, a changelog, a version number and a citation file, deposited in a public archive with a persistent identifier or, if you cannot deposit, supplied as a complete archive file with its checksum. With it submit an evaluation report of 2,500 to 3,000 words: the accessibility audit by tool, keyboard and screen reader; a rebuild in a second environment; a heuristic usability inspection with page weight and offline tests; a check of the content against its cited sources; the pre-specified plan for measuring learning and any measurement actually made, with its figures and limits; and a statement of claims that separates what was measured from what was not. Publish all evaluation data. Claim no learning benefit that you have not measured." }
+    rubric:
+      - { criterion: "Openness and rights", levels: ["Licences are missing or sources are used without permission", "A licence is stated; the rights inventory is incomplete", "Compatible licences for code, content, fonts and data with a complete rights inventory", "As before, with standard identifiers throughout and sacred text used strictly within its terms"] }
+      - { criterion: "Accessibility and bilingual text", levels: ["Fails basic criteria; Arabic is broken or sacred text is retyped", "Passes an automated check only; direction or language tagging is faulty", "Meets level AA by automated and manual testing, with correct bilingual text and sacred text by reference", "As before, with a published audit table, screen reader results for Arabic passages and an integrity check in the build"] }
+      - { criterion: "Reproducibility and release", levels: ["Cannot be rebuilt by another person", "Rebuilds with undocumented steps; no versioned release", "Rebuilds from a fresh copy by documented steps, with tests, read-me, changelog, version and citation file", "As before, with a successful rebuild recorded in a second environment and the release archived"] }
+      - { criterion: "Evaluation", levels: ["No evaluation is reported", "Evaluation is anecdotal or has no data", "Accessibility, rebuild and usability evaluations are reported with method, results and data, and a pre-specified plan for measuring learning", "As before, with failures reported as fully as successes and every data file published"] }
+      - { criterion: "Honesty of claims and fitness for the learner", levels: ["A learning benefit is claimed without measurement", "No false claim, but measured and unmeasured are not distinguished", "A statement of claims separates what was measured from what was not; the resource serves its stated outcomes", "As before, with limits, maintenance and the next study stated, and content checked against cited sources"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of definitions, licences, standards, success criteria and practices; applied tasks (a rights inventory with licence identifiers, the correction of faulty bilingual markup, an accessibility audit of a supplied page, a System Usability Scale score, a version number decision and a citation file); and one extended answer evaluating the claims made for a described piece of educational software against the evidence offered. It is not timed and can be retaken after review with different materials." }
+    blueprint:
+      - { outcome: DSP512.O1, weight: 10, demand: understand }
+      - { outcome: DSP512.O2, weight: 10, demand: apply }
+      - { outcome: DSP512.O3, weight: 10, demand: apply }
+      - { outcome: DSP512.O4, weight: 15, demand: apply }
+      - { outcome: DSP512.O5, weight: 15, demand: analyze }
+      - { outcome: DSP512.O6, weight: 10, demand: analyze }
+      - { outcome: DSP512.O7, weight: 15, demand: evaluate }
+      - { outcome: DSP512.O8, weight: 15, demand: create }
+labs: [teaching-studio, review-studio, arabic-script, evidence-inspector]
+scope_notes:
+  en: >-
+    This course publishes its data and method and claims no learning benefit it has not measured: a resource
+    built here is described by what was tested, and a benefit to learners is asserted only where a measurement
+    supports it. The course is not a programming course and does not train professional developers,
+    accessibility auditors or lawyers; what it says about licences is orientation and not legal advice. It
+    collects no personal data, tests nothing on children, and allows the observation of adult volunteers only
+    with their consent and anonymously. It builds nothing that issues religious rulings, grades hadith or
+    generates sacred text. Qur'anic text is taken unaltered from a verified source under its terms and is never
+    retyped. The resemblance between the tradition's care for books and modern openness is noted as a
+    resemblance and is not presented as a legal equivalence.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

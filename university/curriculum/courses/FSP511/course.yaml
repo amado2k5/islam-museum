@@ -1,0 +1,280 @@
+id: FSP511
+kind: elective
+track: fiqh-usul
+elective_index: 3
+title:
+  en: "Maxims and maqasid: legal maxims and the purposes of the Law"
+  ar: "القواعد الفقهية ومقاصد الشريعة"
+short:
+  en: "The books of legal maxims in each school and the theory of the Law's purposes from al-Juwayni to Ibn 'Ashur, read in Arabic and used with care."
+  ar: "كتب القواعد الفقهية في كل مذهب ونظرية المقاصد من الجويني إلى ابن عاشور، قراءةً بالعربية واستعمالًا منضبطًا."
+domain: usul
+domains: [usul, fiqh]
+year: 5
+semester: 9
+hours: 80
+requires: [USL302, FSP410]
+concurrent: []
+description:
+  en: >-
+    USL302 introduced the five great maxims and a first outline of al-Shatibi. This course opens the two
+    literatures behind them. In the first half you read the books in which jurists gathered thousands of cases
+    under short general statements: al-Karkhi, Ibn Nujaym and the Ottoman Majalla for the Hanafis, al-Qarafi and
+    al-Wansharisi for the Malikis, al-'Izz, al-Subki and al-Suyuti for the Shafi'is, Ibn Rajab for the Hanbalis. You
+    go beyond the five to the forty general maxims of al-Suyuti, the maxims the schools dispute, the exceptions
+    every maxim carries, and the question the jurists themselves asked: may a ruling rest on a maxim alone? In the
+    second half you follow the idea that the Law has purposes, from al-Juwayni and al-Ghazali through al-'Izz and
+    al-Qarafi to its full statement in al-Shatibi's Muwafaqat, which you read at length, and on to Ibn 'Ashur. You
+    then study the conditions classical theorists set on arguments from interest and purpose, and the published
+    criticisms of their modern use. The course teaches you to recognise and test such arguments. It does not
+    train you to make them for any real case.
+why:
+  en: >-
+    Modern published fatwas and academy resolutions, which FSP512 analyses, appeal constantly to maxims and
+    purposes. A reader who knows where a maxim comes from, what exceptions it carries and what conditions the
+    theorists placed on arguments from interest can tell a careful use from a careless one.
+outcomes:
+  - { id: FSP511.O1, level: remember, text: { en: "Recall the principal works on maxims and on the purposes of the Law in each school, with authors and death dates, and the Arabic wording of thirty maxims." } }
+  - { id: FSP511.O2, level: understand, text: { en: "Explain the difference between a legal maxim, a controller, a principle of legal theory and a distinction, and what jurists say about the probative value of maxims." } }
+  - { id: FSP511.O3, level: apply, text: { en: "Read entries in the classical books of maxims in Arabic and state the maxim, its evidence, its cases and its exceptions." } }
+  - { id: FSP511.O4, level: analyze, text: { en: "Analyse how a maxim is worded and applied in different schools and explain why some maxims are disputed." } }
+  - { id: FSP511.O5, level: understand, text: { en: "Explain al-Shatibi's theory of the purposes of the Law: the Lawgiver's four kinds of purpose, the three ranks, induction and the ways purposes are known." } }
+  - { id: FSP511.O6, level: analyze, text: { en: "Trace the development of the theory of purposes from al-Juwayni to Ibn 'Ashur and identify what each author added or changed." } }
+  - { id: FSP511.O7, level: evaluate, text: { en: "Assess a published argument that appeals to a maxim or a purpose against the conditions the classical theorists set for such arguments." } }
+  - { id: FSP511.O8, level: create, text: { en: "Produce a documented dossier on one maxim and an analysis of one published purposive argument that attributes every step and gives no ruling." } }
+modules:
+  - n: 1
+    title: { en: "The genres: maxims, controllers, resemblances and distinctions", ar: "الفنون: القواعد والضوابط والأشباه والنظائر والفروق" }
+    summary: { en: "Jurists wrote in several related forms. A maxim gathers cases from many chapters; a controller gathers the cases of one chapter; a principle of legal theory governs how texts are read; a distinction explains why two cases that look alike are ruled differently. You learn to tell these apart, read al-Qarafi's preface on the two kinds of foundation the Law has, study the saying on likes and resemblances that al-Suyuti places at the head of his book, and learn the anatomy of an entry." }
+    outcomes: [FSP511.O2, FSP511.O3]
+    practice_minutes: 60
+    practice: { en: "Classify twenty statements as maxim, controller, principle of legal theory or distinction; set out one of the five great maxims from al-Suyuti's entry as wording, evidence, cases and exceptions; summarise al-Qarafi's preface in 150 words." }
+    primary_source: { en: "al-Qarafi, al-Furuq, the author's preface: read in Arabic, stating the two kinds of foundation he distinguishes, why he values the maxims and what his book sets out to do." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Maxim, controller and principle of legal theory", ar: "القاعدة الفقهية والضابط والقاعدة الأصولية" }, objectives: ["Define a legal maxim and distinguish it from a controller", "Distinguish a legal maxim from a principle of legal theory by subject and use", "Classify ten statements correctly"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Qarafi's preface to the Furuq", ar: "مقدمة الفروق للقرافي" }, objectives: ["Read the preface in Arabic", "State the two kinds of foundation of the Law he names", "Explain what he says a jurist gains from the maxims and loses without them"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Resemblances and distinctions", ar: "الأشباه والنظائر والفروق" }, objectives: ["Define the literature of resemblances and the literature of distinctions", "Report the saying on knowing likes and resemblances that al-Suyuti cites as the root of the genre", "Explain why the two literatures need each other"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "The anatomy of an entry", ar: "أجزاء مادة القاعدة" }, objectives: ["Identify wording, evidence, cases and exceptions in al-Suyuti's entry on one of the five great maxims", "List the subsidiary maxims placed under it", "Record how the author marks an exception"] }
+  - n: 2
+    title: { en: "History I: the Hanafi line and the Majalla", ar: "التاريخ: الحنفية ومجلة الأحكام العدلية" }
+    summary: { en: "The earliest collections are Hanafi. You study the short list of principles attributed to al-Karkhi, the story of Abu Tahir al-Dabbas and his seventeen maxims as later authors tell it, and al-Dabusi's book. You then read from Ibn Nujaym's al-Ashbah wa-l-naza'ir, the model for later Hanafi work, and from the ninety-nine maxims that open the Ottoman Majalla, with the explanation of Ahmad al-Zarqa. The Majalla is read as a document of legal history." }
+    outcomes: [FSP511.O1, FSP511.O3, FSP511.O4]
+    practice_minutes: 60
+    practice: { en: "Memorise the Arabic wording of ten maxims from the Majalla and explain each in two lines with a case from the commentary; set out the plan of Ibn Nujaym's book; compare the wording of three maxims in al-Karkhi, Ibn Nujaym and the Majalla." }
+    primary_source: { en: "Majallat al-ahkam al-'adliyya, articles 2 to 100, a selection of ten with Ahmad al-Zarqa's Sharh al-qawa'id al-fiqhiyya: read in Arabic, giving for each the sense, a case and an exception the commentator notes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Karkhi, al-Dabbas and al-Dabusi", ar: "الكرخي والدبّاس والدبوسي" }, objectives: ["Describe al-Karkhi's list of principles and its form", "Retell the story of al-Dabbas as al-Suyuti and Ibn Nujaym report it", "State how al-Dabusi's book differs in aim from al-Karkhi's"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn Nujaym's al-Ashbah wa-l-naza'ir", ar: "الأشباه والنظائر لابن نجيم" }, objectives: ["Describe the seven parts of the book", "Read one maxim with its cases in Arabic", "Note what al-Hamawi's commentary adds or corrects"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The Majalla and its ninety-nine maxims", ar: "المجلة وقواعدها التسع والتسعون" }, objectives: ["Describe when, why and by whom the Majalla was compiled", "Report what its introductory report says about judging by the maxims alone", "Name three commentaries on its maxims"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "Ten articles with Ahmad al-Zarqa", ar: "عشر مواد مع شرح أحمد الزرقا" }, objectives: ["Read ten articles and their commentary in Arabic", "Give a case for each from the commentary", "Record an exception the commentator notes for three of them"] }
+  - n: 3
+    title: { en: "History II: Shafi'i, Maliki and Hanbali collections", ar: "التاريخ: كتب الشافعية والمالكية والحنابلة" }
+    summary: { en: "The Shafi'i line runs from al-'Izz b. 'Abd al-Salam, who brought all of the Law under the gaining of benefit and the averting of harm, through Ibn al-Wakil, al-Subki and al-Zarkashi to al-Suyuti. The Malikis have al-Qarafi's distinctions, al-Maqqari's maxims and al-Wansharisi's, many of them phrased as open questions. The Hanbalis have Ibn Rajab's hundred and sixty maxims. You learn each book's plan and read one entry from three of them." }
+    outcomes: [FSP511.O1, FSP511.O3]
+    practice_minutes: 60
+    practice: { en: "Place fourteen works on maxims on a timeline by school; describe in three lines each the plans of the books of al-Suyuti, al-Wansharisi and Ibn Rajab; summarise the three entries read as wording, cases and exceptions." }
+    primary_source: { en: "al-Suyuti, al-Ashbah wa-l-naza'ir, the preface and the plan of the seven books; al-Wansharisi, Idah al-masalik, one maxim; Ibn Rajab, al-Qawa'id, one maxim: each read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Shafi'i line from al-'Izz to al-Suyuti", ar: "الشافعية من العزّ إلى السيوطي" }, objectives: ["Name the five main Shafi'i authors with death dates and works", "State al-'Izz's thesis about benefit and harm", "Describe the seven books of al-Suyuti's work"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Suyuti's preface and plan", ar: "خطبة الأشباه والنظائر للسيوطي وخطتها" }, objectives: ["Read the preface in Arabic", "State what he says of the worth of the discipline", "List the contents of the first three books"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The Maliki books: al-Qarafi, al-Maqqari, al-Wansharisi", ar: "كتب المالكية: القرافي والمقّري والونشريسي" }, objectives: ["Describe the form of each of the three books", "Read one maxim of al-Wansharisi in Arabic", "Explain why he words many maxims as questions"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "Ibn Rajab's maxims", ar: "قواعد ابن رجب" }, objectives: ["Describe the plan and aim of the book", "Read one maxim with its cases in Arabic", "State how he uses the transmissions and views of the Hanbali school under the maxim"] }
+  - n: 4
+    title: { en: "Beyond the five: al-Suyuti's general maxims", ar: "ما وراء القواعد الخمس: القواعد الكلية عند السيوطي" }
+    summary: { en: "After the five great maxims al-Suyuti sets out forty general maxims from which countless cases are drawn. You study a selection in groups: maxims on independent reasoning and doubt, including the maxim that fixed penalties are averted by doubts, whose history Rabb has written; maxims on public authority and liability; and maxims on speech and on what follows something else. You read one entry in full and learn each maxim in its Arabic wording with its evidence and its limits." }
+    outcomes: [FSP511.O1, FSP511.O3, FSP511.O4]
+    practice_minutes: 60
+    practice: { en: "Memorise the Arabic wording of twelve general maxims; give for each its evidence as al-Suyuti states it, two cases and one exception; summarise Rabb's account of how the maxim on doubt in fixed penalties came to be treated as a report." }
+    primary_source: { en: "al-Suyuti, al-Ashbah wa-l-naza'ir, the second book, the entry on the maxim that what can be done is not dropped because of what cannot: read in Arabic in full." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Maxims on reasoning and doubt", ar: "قواعد في الاجتهاد والشبهة" }, objectives: ["State the maxim that one exercise of reasoning is not overturned by another, with its evidence and limits", "State the maxim that fixed penalties are averted by doubts and its evidence", "Summarise Rabb's history of the second maxim"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Maxims on public authority and liability", ar: "قواعد في الولاية والضمان" }, objectives: ["State the maxim that the ruler's dealings with his subjects depend on their interest, and its source", "State the maxim that yield goes with liability and the report behind it", "Give two cases and one exception for each"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Maxims on speech and on what follows", ar: "قواعد في الكلام والتوابع" }, objectives: ["State the maxim that giving speech effect is better than voiding it", "State the maxim that no statement is attributed to one who is silent, with its exceptions", "State the maxim that what follows takes the ruling of what it follows"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "One entry in full", ar: "قراءة قاعدة كاملة" }, objectives: ["Read the entry in Arabic", "Identify the evidence al-Suyuti gives for the maxim", "List the cases and the cases he says fall outside it"] }
+  - n: 5
+    title: { en: "Disputed and school-specific maxims", ar: "القواعد المختلف فيها والقواعد المذهبية" }
+    summary: { en: "Not every maxim is common property. al-Suyuti lists twenty on which Shafi'i jurists themselves divide and words them as questions, such as whether contracts are judged by their forms or by their meanings. The Majalla states the answer to that question as a settled rule. al-Wansharisi's Maliki maxims are mostly open questions of the same kind. You read the same issue in two schools' books, learn why a maxim may be firm in one school and open in another, and compare wordings in the lab without ranking." }
+    outcomes: [FSP511.O3, FSP511.O4]
+    practice_minutes: 60
+    practice: { en: "List ten of al-Suyuti's disputed maxims in Arabic with the two answers to each; compare the treatment of forms and meanings in contracts in al-Suyuti and in the Majalla with its commentary; find one maxim of al-Wansharisi with a counterpart in another school." }
+    primary_source: { en: "al-Suyuti, al-Ashbah wa-l-naza'ir, the third book, the maxim on the forms and meanings of contracts, with article 3 of the Majalla and its commentary: read in Arabic and compared." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Suyuti's twenty disputed maxims", ar: "القواعد العشرون المختلف فيها عند السيوطي" }, objectives: ["Explain why these maxims are worded as questions", "State ten of them with both answers", "Explain how a different answer in different cases is accounted for"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Forms or meanings? One question in two schools", ar: "العبرة بالألفاظ أم بالمعاني؟ مسألة في مذهبين" }, objectives: ["Read al-Suyuti's entry and the Majalla article with its commentary in Arabic", "State how each book frames the question", "List the cases each brings and where they would differ"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Maliki maxims as open questions", ar: "قواعد المالكية بصيغة الاستفهام" }, objectives: ["State five of al-Wansharisi's maxims with both answers", "Explain how regard for disagreement appears among them", "Identify the Maliki sources of method that lie behind two of them"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Comparison studio: one maxim in four wordings", ar: "مختبر المقارنة: قاعدة واحدة بأربع صياغات" }, objectives: ["Set out the wording of one maxim in a book of each school", "Mark the differences of wording that carry a difference of scope", "Describe the differences without preferring a school"] }
+  - n: 6
+    title: { en: "Exceptions, distinctions and probative value", ar: "المستثنيات والفروق وحجّية القاعدة" }
+    summary: { en: "Every maxim has exceptions, and the jurists debated whether maxims hold universally or only for the most part. You study how exceptions are explained, read al-Qarafi's famous distinction among the Prophet's acts as conveyer of the Law, as judge and as head of the community, and then face the central question of use: can a ruling rest on a maxim alone? You read the caution reported from Ibn Nujaym and repeated in the Majalla's report beside the more confident statements of al-Qarafi and others." }
+    outcomes: [FSP511.O2, FSP511.O3, FSP511.O7]
+    practice_minutes: 60
+    practice: { en: "List the exceptions to three maxims with the reason given for each; summarise al-Qarafi's distinction with his three examples; set out in a table the statements of four authors on whether a ruling may rest on a maxim, with references." }
+    primary_source: { en: "al-Qarafi, al-Furuq, the thirty-sixth distinction, on the Prophet's acts as judge, as giver of fatwa and as head of the community: read in Arabic, stating each capacity, its mark and its legal effect." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Universal or for the most part?", ar: "كلية أم أغلبية؟" }, objectives: ["State the two views on whether maxims are universal", "Classify the reasons for which a case is excepted from a maxim", "Explain why al-Shatibi says a scattered exception does not undo a universal"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Qarafi's distinction among the Prophet's capacities", ar: "الفرق السادس والثلاثون عند القرافي" }, objectives: ["Read the distinction in Arabic", "State the legal effect of each capacity", "Explain his three examples and the schools' disagreement on each as he reports it"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "May a ruling rest on a maxim alone?", ar: "هل يصحّ الاستدلال بالقاعدة وحدها؟" }, objectives: ["Report the caution attributed to Ibn Nujaym and the statement of the Majalla's report", "Report al-Qarafi's statement on a judgment that contradicts a sound maxim", "Distinguish a maxim that restates a text from one gathered by induction from cases"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Careful and careless use", ar: "الاستعمال المنضبط وغير المنضبط" }, objectives: ["State four checks before a maxim is cited: wording, source, scope and exceptions", "Apply the checks to three short published passages that cite a maxim", "Say for each what the passage would need to show"] }
+  - n: 7
+    title: { en: "The purposes of the Law before al-Shatibi", ar: "المقاصد قبل الشاطبي" }
+    summary: { en: "The theory grew inside the discussion of analogy, where jurists asked what makes a ground suitable for a ruling. al-Juwayni sorted the grounds by their ends; al-Ghazali named the five things the Law protects and the three ranks of interest, and set strict conditions on acting on an interest that no text attests. al-'Izz and al-Qarafi developed the weighing of benefits and harms. You read al-Ghazali's passage and study al-Tufi's much-debated statement on interest, with what Ibn Taymiyya and Ibn al-Qayyim wrote on the wisdom of the Law." }
+    outcomes: [FSP511.O1, FSP511.O6]
+    practice_minutes: 60
+    practice: { en: "Set out al-Ghazali's five protected things and three ranks with his examples; list his conditions for acting on an unattested interest; write a table showing what al-Juwayni, al-Ghazali, al-'Izz, al-Qarafi and al-Tufi each contributed." }
+    primary_source: { en: "al-Ghazali, al-Mustasfa, the section on seeking the interest: read in Arabic, extracting his definition of interest, the five protected things, the three ranks and his conditions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "From suitability in analogy to purposes", ar: "من المناسبة في القياس إلى المقاصد" }, objectives: ["Explain how the question of a suitable ground led to talk of purposes", "State al-Juwayni's division of grounds by their ends", "Name the works in which al-Juwayni and al-Ghazali treat the subject"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Ghazali on interest", ar: "الغزالي في الاستصلاح" }, objectives: ["Read the section in Arabic", "State his definition of interest as protecting the purpose of the Law", "List the five protected things, the three ranks and his conditions"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "al-'Izz and al-Qarafi: weighing benefits and harms", ar: "العزّ والقرافي: الموازنة بين المصالح والمفاسد" }, objectives: ["State al-'Izz's rules for a clash of benefits, of harms, and of benefit with harm", "Explain al-Qarafi's distinction of ends and means", "Report the addition of honour to the five as al-Qarafi records it"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "al-Tufi's statement and the Hanbali writers on wisdom", ar: "كلام الطوفي في المصلحة وكلام ابن تيمية وابن القيم في الحكمة" }, objectives: ["State al-Tufi's position in his commentary on the report about harm, in his own terms", "Report the main objections later scholars made to it", "Summarise Ibn al-Qayyim's passage on the Law as justice, mercy, benefit and wisdom"] }
+  - n: 8
+    title: { en: "al-Shatibi I: the Lawgiver's purposes", ar: "الشاطبي: قصد الشارع" }
+    summary: { en: "al-Shatibi of Granada made the purposes a part of legal theory with its own book in his Muwafaqat. You place him in his setting, then read from the Book of Purposes. The Lawgiver's purpose is of four kinds: in laying down the Law for people's interests in this life and the next; in laying it down to be understood; in laying it down as obligation within human capacity; and in bringing the person under its rule and out of the rule of caprice. You study the three ranks, their complements, and how induction yields certainty." }
+    outcomes: [FSP511.O3, FSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Draw the plan of the Book of Purposes; state the four kinds of the Lawgiver's purpose with one consequence of each; explain with al-Shatibi's examples how the three ranks depend on one another; summarise his argument from induction in 200 words." }
+    primary_source: { en: "al-Shatibi, al-Muwafaqat, the Book of Purposes, the opening of the first kind: read in Arabic, extracting the three ranks, the five necessities, the complements and the rules that relate the ranks." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Shatibi and the plan of the Muwafaqat", ar: "الشاطبي وخطة الموافقات" }, objectives: ["Place al-Shatibi in Granada of the eighth century with his teachers and concerns", "Name the five parts of the Muwafaqat", "Summarise Masud's account of the problems the book answers"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The three ranks and their relations", ar: "الضروريات والحاجيات والتحسينيات وما بينها" }, objectives: ["Read the opening of the first kind in Arabic", "Define the three ranks and the complement of each", "State the rules by which a lower rank serves a higher"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Induction and certainty", ar: "الاستقراء والقطع" }, objectives: ["Explain how al-Shatibi grounds the universals in induction from many particulars", "State why he holds the foundations of legal theory to be certain", "Explain his claim that a particular exception does not undo a universal"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "To be understood, to oblige, to bring under its rule", ar: "قصد الإفهام وقصد التكليف وقصد الامتثال" }, objectives: ["Read a passage from each of the second, third and fourth kinds in Arabic", "State what follows from the Law being set down in the language of its first hearers", "Explain his teaching that hardship is not itself intended by the Law"] }
+  - n: 9
+    title: { en: "al-Shatibi II: the person's purposes and how purposes are known", ar: "الشاطبي: قصد المكلَّف وطرق معرفة المقاصد" }
+    summary: { en: "The second half of the Book of Purposes turns to the person who acts. His purpose in acting should agree with the Lawgiver's purpose in legislating, and an act done to defeat that purpose is void. From this comes the treatment of legal stratagems. You then read the closing section on how the Lawgiver's purposes are known, and the passages of the Book of Reasoning on verifying the ground in a case and on weighing the consequences of acts." }
+    outcomes: [FSP511.O3, FSP511.O5, FSP511.O7]
+    practice_minutes: 60
+    practice: { en: "State al-Shatibi's rule on an act done against the Lawgiver's purpose with two of his examples; list the ways by which purposes are known with an example of each; explain what he means by weighing consequences and name two established doctrines he connects with it." }
+    primary_source: { en: "al-Shatibi, al-Muwafaqat, the close of the Book of Purposes on how the Lawgiver's purpose is known: read in Arabic, listing each way with his explanation and example." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The purpose of the one who acts", ar: "قصد المكلَّف" }, objectives: ["State the rule that the person's purpose should agree with the Lawgiver's", "Explain the consequence for an act whose aim opposes the purpose of the rule", "Relate this to the maxim that acts are judged by their purposes"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Legal stratagems", ar: "الحِيَل" }, objectives: ["Read al-Shatibi's treatment of stratagems in Arabic", "State his division of stratagems into kinds", "Report how the schools differ over stratagems, as he and others describe it"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "How the purposes are known", ar: "بماذا يُعرف مقصود الشارع" }, objectives: ["Read the closing section in Arabic", "List the ways he gives, from the plain command to the Lawgiver's silence", "Explain how he places himself between the literalist and the one who looks only to meanings"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Verifying the ground and weighing consequences", ar: "تحقيق المناط واعتبار المآلات" }, objectives: ["Define verifying the ground in a case and its kinds", "State his principle that the outcomes of acts are to be considered", "Name the established doctrines he connects with it, such as blocking the means"] }
+  - n: 10
+    title: { en: "After al-Shatibi: Ibn 'Ashur and the twentieth century", ar: "بعد الشاطبي: ابن عاشور والقرن العشرون" }
+    summary: { en: "The Muwafaqat was little taught until it was printed in Tunis in the late nineteenth century, after which it became central to legal thought. Ibn 'Ashur of Tunis wrote the first modern book on the purposes as a discipline of their own, with new stress on the innate human constitution, magnanimity, equality and freedom, and on separating the Prophet's different kinds of statement. 'Allal al-Fasi followed. You read Ibn 'Ashur and compare him with al-Shatibi." }
+    outcomes: [FSP511.O1, FSP511.O6]
+    practice_minutes: 60
+    practice: { en: "Summarise Ibn 'Ashur's definition of the general purposes and his list of them; compare his plan with al-Shatibi's in a table; list three things he adds and one criticism he makes of earlier writers, with page references." }
+    primary_source: { en: "Ibn 'Ashur, Maqasid al-shari'a al-islamiyya, the chapters on the need for knowledge of the purposes and on the general purpose of legislation: read in Arabic, with the English translation of El-Mesawi as an aid." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The printing and reception of the Muwafaqat", ar: "طباعة الموافقات وتلقّيها" }, objectives: ["Describe the first printing of the book and its later editions", "Explain why reformers of the period turned to it", "Name the editor whose notes most later readers use"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn 'Ashur on why the purposes must be known", ar: "ابن عاشور وحاجة الفقيه إلى معرفة المقاصد" }, objectives: ["Read the chapter in Arabic", "List the tasks of a jurist for which he says the purposes are needed", "State his reason for wanting a discipline apart from legal theory"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The general purposes in Ibn 'Ashur", ar: "المقاصد العامة عند ابن عاشور" }, objectives: ["Read his statement of the general purpose of legislation in Arabic", "Explain the place he gives to the innate constitution and to magnanimity", "State his list of the Prophet's capacities and its debt to al-Qarafi"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "What changed between al-Shatibi and Ibn 'Ashur", ar: "ما الذي تغيّر بين الشاطبي وابن عاشور" }, objectives: ["Name three differences of aim or emphasis between the two", "Describe 'Allal al-Fasi's book and its setting", "Report proposals to add to the five necessities and the objections to them"] }
+  - n: 11
+    title: { en: "Uses and misuses of purposive argument", ar: "استعمال المقاصد وإساءة استعمالها" }
+    summary: { en: "An argument from purpose can do careful work or can dissolve the texts. The classical theorists knew this and set conditions. You return to al-Ghazali's conditions and study al-Buti's five controls on interest, follow the modern debate over al-Tufi, and read the academic critics: Hallaq on what he calls religious utilitarianism, and Opwis on interest and legal change. The workshop tests one published purposive argument against the classical conditions. It asks whether the argument is well made, not what the ruling is." }
+    outcomes: [FSP511.O6, FSP511.O7]
+    practice_minutes: 60
+    practice: { en: "State al-Buti's five controls with one line each; set out the modern debate over al-Tufi with two voices on each side; test a supplied published argument against al-Ghazali's conditions and al-Buti's controls and record which it meets, with reasons." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The classical conditions and al-Buti's controls", ar: "شروط المتقدمين وضوابط المصلحة عند البوطي" }, objectives: ["Restate al-Ghazali's conditions for acting on an unattested interest", "List al-Buti's five controls on interest", "Explain what each control is meant to prevent"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The modern debate over al-Tufi", ar: "الجدل الحديث حول رأي الطوفي" }, objectives: ["Describe how al-Tufi's text was republished in the early twentieth century and by whom", "State the reading of those who welcomed it and of those who rejected it", "Report Opwis's analysis of what al-Tufi does and does not claim"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Academic critiques", ar: "دراسات نقدية أكاديمية" }, objectives: ["State Hallaq's distinction between two modern trends and his criticism of each", "Summarise Opwis's account of interest as a vehicle of legal change", "Identify one point where a traditional scholar and an academic critic agree"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Testing a published argument", ar: "اختبار استدلال منشور" }, objectives: ["Identify the purpose or interest a published argument appeals to", "Test it against the classical conditions one by one", "Report the result without stating what the ruling should be"] }
+  - n: 12
+    title: { en: "Maxims and purposes together; synthesis", ar: "القواعد والمقاصد معًا وخلاصة جامعة" }
+    summary: { en: "The two halves of the course meet. Many maxims are compact statements of a purpose, such as the removal of harm and the bringing of ease, and al-'Izz and al-Qarafi stand in both literatures. You study how the two relate and where they must be kept apart, map a purposive argument step by step in the argument lab, draft the dossier and review the works, the wordings and the theory." }
+    outcomes: [FSP511.O2, FSP511.O7, FSP511.O8]
+    practice_minutes: 60
+    practice: { en: "Retrieve thirty maxims in Arabic from memory with one case each; pair six maxims with the purpose each serves and justify the pairing from a source; map the steps of one purposive argument and mark the step that carries the most weight." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "How maxims and purposes relate", ar: "العلاقة بين القواعد والمقاصد" }, objectives: ["Explain how a maxim can state a purpose in compact form", "Distinguish the purposes of persons in the first great maxim from the purposes of the Law", "Name two authors who belong to both literatures and say why"] }
+      - { n: 2, kind: lab, minutes: 75, title: { en: "Argument studio: mapping a purposive argument", ar: "مختبر الحِجاج: رسم استدلال مقاصدي" }, objectives: ["Break a published purposive argument into its premises and steps", "Mark which premises are textual, which inductive and which factual", "Identify the step an objector would challenge first"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "Drafting the dossier", ar: "صياغة الملف" }, objectives: ["Set out your maxim with wording, sources, cases and exceptions from three schools' books", "Draft the analysis of your chosen published argument", "Check that every statement is attributed"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and published documents next", ar: "المراجعة والوثائق المنشورة بعدها" }, objectives: ["Recall the works and authors of both literatures without notes", "Restate al-Shatibi's theory in outline from memory", "Explain how these tools will be used to read published documents in FSP512"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Jalal al-Din al-Suyuti (d. 911/1505), al-Ashbah wa-l-naza'ir fi qawa'id wa-furu' fiqh al-Shafi'iyya.", note: { en: "The central book of the first half. Read in modules 1 and 3 to 5." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Ibn Nujaym (d. 970/1563), al-Ashbah wa-l-naza'ir, with Ahmad al-Hamawi (d. 1098/1687), Ghamz 'uyun al-basa'ir.", note: { en: "The Hanafi counterpart and its commentary. Read in modules 2 and 6." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Abu al-Hasan al-Karkhi (d. 340/952), Usul al-Karkhi, printed with Abu Zayd al-Dabusi (d. 430/1039), Ta'sis al-nazar.", note: { en: "The earliest surviving list of Hanafi principles. Used in module 2." } }
+  - { id: r4, kind: primary, access: library, cite: "Majallat al-ahkam al-'adliyya, articles 2 to 100, with Ahmad al-Zarqa (d. 1357/1938), Sharh al-qawa'id al-fiqhiyya.", note: { en: "The ninety-nine maxims of the Ottoman code with a standard commentary. Read in modules 2 and 5." } }
+  - { id: r5, kind: reference, access: public-domain, cite: "C. R. Tyser, D. G. Demetriades and Ismail Haqqi Efendi (trans.), The Mejelle (Nicosia, 1901).", note: { en: "An old English version of the Majalla, as an aid to the Arabic." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Shihab al-Din al-Qarafi (d. 684/1285), al-Furuq.", note: { en: "The preface is read in module 1 and the thirty-sixth distinction in module 6." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "'Izz al-Din b. 'Abd al-Salam (d. 660/1262), Qawa'id al-ahkam fi masalih al-anam.", note: { en: "On benefit and harm as the ground of the Law. Used in modules 3 and 7." } }
+  - { id: r8, kind: primary, access: library, cite: "Taj al-Din al-Subki (d. 771/1370), al-Ashbah wa-l-naza'ir; Badr al-Din al-Zarkashi (d. 794/1392), al-Manthur fi al-qawa'id.", note: { en: "Two Shafi'i collections before al-Suyuti. Reference for module 3." } }
+  - { id: r9, kind: primary, access: library, cite: "Ahmad al-Wansharisi (d. 914/1508), Idah al-masalik ila qawa'id al-Imam Malik.", note: { en: "The Maliki maxims, many worded as questions. Read in modules 3 and 5." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "Ibn Rajab al-Hanbali (d. 795/1393), Taqrir al-qawa'id wa-tahrir al-fawa'id, known as al-Qawa'id.", note: { en: "The Hanbali collection of maxims. One maxim is read in module 3." } }
+  - { id: r11, kind: primary, access: public-domain, cite: "al-Ghazali (d. 505/1111), al-Mustasfa min 'ilm al-usul, the section on seeking the interest; and Shifa' al-ghalil.", note: { en: "The classical statement of the five protected things and the conditions. Read in module 7." } }
+  - { id: r12, kind: primary, access: library, cite: "Abu Ishaq al-Shatibi (d. 790/1388), al-Muwafaqat, ed. 'Abd Allah Diraz. English: The Reconciliation of the Fundamentals of Islamic Law, trans. Imran Ahsan Khan Nyazee, 2 vols (Reading: Garnet, 2011 to 2014).", note: { en: "The central book of the second half. Read at length in modules 8 and 9." } }
+  - { id: r13, kind: primary, access: library, cite: "Najm al-Din al-Tufi (d. 716/1316), al-Ta'yin fi sharh al-Arba'in, the commentary on the thirty-second report.", note: { en: "The much-debated statement on interest. Studied in modules 7 and 11." } }
+  - { id: r14, kind: primary, access: public-domain, cite: "Ibn Qayyim al-Jawziyya (d. 751/1350), I'lam al-muwaqqi'in 'an Rabb al-'alamin.", note: { en: "For the passage on the Law as justice, mercy, benefit and wisdom. Used in module 7." } }
+  - { id: r15, kind: primary, access: library, cite: "Muhammad al-Tahir Ibn 'Ashur (d. 1393/1973), Maqasid al-shari'a al-islamiyya. English: Treatise on Maqasid al-Shari'ah, trans. Mohamed El-Tahir El-Mesawi (International Institute of Islamic Thought, 2006).", note: { en: "The first modern book on the purposes as a discipline. Read in module 10." } }
+  - { id: r16, kind: secondary, access: library, cite: "'Allal al-Fasi (d. 1394/1974), Maqasid al-shari'a al-islamiyya wa-makarimuha.", note: { en: "A Moroccan scholar's account of the purposes. Used in module 10." } }
+  - { id: r17, kind: secondary, access: library, cite: "Muhammad Sa'id Ramadan al-Buti (d. 1434/2013), Dawabit al-maslaha fi al-shari'a al-islamiyya.", note: { en: "The five controls on arguments from interest. Read for module 11." } }
+  - { id: r18, kind: secondary, access: library, cite: "Intisar A. Rabb, Doubt in Islamic Law: A History of Legal Maxims, Interpretation, and Islamic Criminal Law (Cambridge University Press, 2015).", note: { en: "The history of one maxim told in full. Read for module 4." } }
+  - { id: r19, kind: secondary, access: library, cite: "Wolfhart Heinrichs, 'Qawa'id as a Genre of Legal Literature', in Bernard G. Weiss (ed.), Studies in Islamic Legal Theory (Brill, 2002).", note: { en: "The standard short account of the genres studied in module 1." } }
+  - { id: r20, kind: secondary, access: library, cite: "Felicitas Opwis, Maslaha and the Purpose of the Law: Islamic Discourse on Legal Change from the 4th/10th to 8th/14th Century (Brill, 2010).", note: { en: "The main history of the idea before and including al-Shatibi. Read for modules 7 and 11." } }
+  - { id: r21, kind: secondary, access: library, cite: "Muhammad Khalid Masud, Shatibi's Philosophy of Islamic Law (Islamabad: Islamic Research Institute, 1995).", note: { en: "The main English study of al-Shatibi. Read for module 8." } }
+  - { id: r22, kind: secondary, access: library, cite: "Wael B. Hallaq, A History of Islamic Legal Theories: An Introduction to Sunni Usul al-Fiqh (Cambridge University Press, 1997), chapters 5 and 6.", note: { en: "On al-Shatibi and on modern uses of interest. Read for modules 8 and 11." } }
+terms:
+  - { term: qa'ida fiqhiyya, ar: القاعدة الفقهية, gloss: { en: "A legal maxim: a general statement that gathers cases from many chapters." } }
+  - { term: dabit, ar: الضابط, gloss: { en: "A controller: a general statement that gathers the cases of one chapter." } }
+  - { term: qa'ida usuliyya, ar: القاعدة الأصولية, gloss: { en: "A principle of legal theory governing how evidence is read." } }
+  - { term: ashbah wa-naza'ir, ar: الأشباه والنظائر, gloss: { en: "Resemblances and likes: cases alike in form and ruling, and the books that gather them." } }
+  - { term: furuq, ar: الفروق, gloss: { en: "Distinctions: why cases that look alike are ruled differently." } }
+  - { term: qawa'id kulliyya, ar: القواعد الكلية, gloss: { en: "General maxims from which many particular cases are drawn." } }
+  - { term: mustathnayat, ar: المستثنيات, gloss: { en: "The cases excepted from a maxim." } }
+  - { term: aghlabiyya, ar: أغلبية, gloss: { en: "Holding for the most part, not universally." } }
+  - { term: far', ar: الفرع, gloss: { en: "A particular case brought under a maxim." } }
+  - { term: shubha, ar: الشبهة, gloss: { en: "A doubt or semblance, by which a fixed penalty is averted." } }
+  - { term: daman, ar: الضمان, gloss: { en: "Liability for loss or damage." } }
+  - { term: tasarrufat al-nabi, ar: تصرفات النبي, gloss: { en: "The Prophet's acts as conveyer of the Law, as judge and as head of the community." } }
+  - { term: maqasid al-shari'a, ar: مقاصد الشريعة, gloss: { en: "The purposes the Law is understood to serve." } }
+  - { term: maslaha, ar: المصلحة, gloss: { en: "An interest or benefit, defined by al-Ghazali as protecting the Law's purpose." } }
+  - { term: mafsada, ar: المفسدة, gloss: { en: "A harm that the Law seeks to avert." } }
+  - { term: daruriyyat, ar: الضروريات, gloss: { en: "The necessities, without which life and religion fall into ruin." } }
+  - { term: hajiyyat, ar: الحاجيات, gloss: { en: "The needs, whose loss brings hardship but not ruin." } }
+  - { term: tahsiniyyat, ar: التحسينيات, gloss: { en: "The refinements, which belong to good character and custom." } }
+  - { term: mukammilat, ar: المكمِّلات, gloss: { en: "The complements that complete each of the three ranks." } }
+  - { term: al-kulliyyat al-khams, ar: الكليات الخمس, gloss: { en: "The five universals protected by the Law: religion, life, intellect, lineage and property." } }
+  - { term: munasaba, ar: المناسبة, gloss: { en: "The suitability of a ground to the ruling attached to it." } }
+  - { term: maslaha mursala, ar: المصلحة المرسلة, gloss: { en: "An interest that no particular text affirms or cancels." } }
+  - { term: istiqra', ar: الاستقراء, gloss: { en: "Induction from many particulars to a universal." } }
+  - { term: qasd al-shari', ar: قصد الشارع, gloss: { en: "The purpose of the Lawgiver in laying down the Law." } }
+  - { term: qasd al-mukallaf, ar: قصد المكلَّف, gloss: { en: "The purpose of the person who acts under the Law." } }
+  - { term: hiyal, ar: الحِيَل, gloss: { en: "Legal stratagems, some of which defeat the purpose of a rule." } }
+  - { term: ma'alat al-af'al, ar: مآلات الأفعال, gloss: { en: "The outcomes of acts, which al-Shatibi says must be considered." } }
+  - { term: tahqiq al-manat, ar: تحقيق المناط, gloss: { en: "Verifying that the ground of a rule is present in a case." } }
+  - { term: wasa'il, ar: الوسائل, gloss: { en: "Means, which take the ruling of the ends they lead to." } }
+  - { term: fitra, ar: الفطرة, gloss: { en: "The innate human constitution, central to Ibn 'Ashur's account." } }
+  - { term: samaha, ar: السماحة, gloss: { en: "Magnanimity or ease, which Ibn 'Ashur names as a mark of the Law." } }
+  - { term: dawabit al-maslaha, ar: ضوابط المصلحة, gloss: { en: "The controls that limit arguments from interest." } }
+  - { term: raf' al-haraj, ar: رفع الحرج, gloss: { en: "The removal of hardship as a purpose of the Law." } }
+  - { term: darar, ar: الضرر, gloss: { en: "Harm, which the fourth great maxim says is to be removed." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on wordings, works and definitions and closes with practice on entries or passages, with model answers for self-correction. Every module ends with a practice set, and the wording of maxims returns at widening intervals. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A dossier on one maxim and an analysis of one published purposive argument" }
+    minutes: 300
+    brief: { en: "Part one. Choose from the course list a maxim outside the five great ones. Give its Arabic wording in the books of at least three schools and note any difference of wording that changes its scope. State its evidence as the authors give it, six cases placed under it, its exceptions with the reason for each, whether it is agreed or disputed, and what the jurists say about resting a ruling on it. Part two. Take one of the supplied published texts that argues from a purpose of the Law or from interest. Set out its argument step by step, identify the purpose or interest it appeals to, and test it against al-Ghazali's conditions and al-Buti's controls. Say which it meets and which it does not show that it meets. Write 2,000 to 2,500 words in all. Attribute every statement. Do not say what the ruling on the question is, and do not apply either part to any person's case." }
+    rubric:
+      - { criterion: "Documentation of the maxim", levels: ["Wording or sources are missing or second-hand", "Wording from one school with some cases", "Wording, evidence, cases and exceptions from three schools' books with references", "Differences of wording and scope are analysed and the maxim's history is traced to its earliest source"] }
+      - { criterion: "Reading of Arabic entries", levels: ["Entries are paraphrased from secondary works", "Entries are read with errors of sense", "Entries are read correctly and quoted with references", "Commentaries are used to resolve difficulties and disagreements among them are noted"] }
+      - { criterion: "Analysis of the purposive argument", levels: ["The argument is summarised without analysis", "Steps are listed; the appeal to purpose is not isolated", "The argument is set out step by step and tested against each classical condition", "The test is precise about what the text shows, what it assumes and what an objector would say"] }
+      - { criterion: "Attribution and restraint", levels: ["States what the ruling is or should be", "Mostly attributed, with some verdicts of the writer's own", "Everything is attributed and no ruling is stated", "The limits of the analysis are stated and the authors studied are represented in terms they would accept"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of works, authors and the Arabic wording of maxims; reading of an unseen entry from a book of maxims and an unseen passage of al-Shatibi; and assessment of a short published argument from interest against the classical conditions. It is not timed and can be retaken after review, with different material." }
+    blueprint:
+      - { outcome: FSP511.O1, weight: 15, demand: remember }
+      - { outcome: FSP511.O2, weight: 10, demand: understand }
+      - { outcome: FSP511.O3, weight: 20, demand: apply }
+      - { outcome: FSP511.O4, weight: 10, demand: analyze }
+      - { outcome: FSP511.O5, weight: 15, demand: understand }
+      - { outcome: FSP511.O6, weight: 10, demand: analyze }
+      - { outcome: FSP511.O7, weight: 15, demand: evaluate }
+      - { outcome: FSP511.O8, weight: 5, demand: create }
+labs: [fiqh-comparison, argument-map]
+scope_notes:
+  en: >-
+    This course studies how jurists reasoned with maxims and purposes; it gives no ruling for any person's case and
+    ranks no school. It teaches the learner to recognise and test such arguments in published texts, not to
+    construct them for real questions. A maxim or a purpose is never used here to set aside a text, and the
+    jurists' own cautions about resting a ruling on a maxim alone are part of the course. Modern proposals and
+    their critics are both reported in their own terms. The Majalla is read as a historical document.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

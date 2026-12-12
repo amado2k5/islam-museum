@@ -2008,6 +2008,10 @@ explore:
       title: Explorateur des paroles
       desc: Le majlis des paroles du musée — les mots célèbres du Prophète, des Compagnons, des savants et des souverains, filtrables par voix et par forme, chacun ouvrant sur sa page de preuves.
       menu: Le majlis des paroles
+    muqattaat:
+      title: Les lettres disjointes
+      desc: 'Catalogue du musée des quatorze ouvertures en lettres disjointes de vingt-neuf sourates et des tentatives pour les comprendre — transmises, rhétoriques, ésotériques, modernes, académiques et numériques — chacune attribuée, sans verdict du musée.'
+      menu: Explorateur des muqattaʿat
     aayad:
       title: Navigateur des fêtes et occasions islamiques
       desc: Ramadan et les deux Aïds, le hajj et ses rites, les cérémonies de la Kaaba,
@@ -13823,3 +13827,46 @@ qex:
   any_mode: toute forme
   showing: '{n} paroles sur {total}'
   none: Aucune parole ne correspond — relâchez la recherche, la forme ou la voix.
+muqattaat:
+  badge: Explorateur des muqattaʿat
+  title: Les lettres disjointes
+  lede: Catalogue du musée des quatorze ouvertures en lettres disjointes de vingt-neuf sourates et des
+    tentatives pour les comprendre — transmises, rhétoriques, ésotériques, modernes, académiques et numériques
+    — chacune attribuée, sans verdict du musée.
+  status: '{c} combinations · {s} surahs'
+  combinations_title: The fourteen combinations
+  surah_count: '{n} surah(s)'
+  method_title: Method
+  method: Occurrences are checked against the frozen Tanzil passage records. The verse text is never retyped
+    here; references link to the fixed passage records.
+  neutral: Interpretations are attributed to their authors and schools. Contested academic, esoteric and
+    numerical claims are labelled as such; the museum gives no verdict.
+  api: The machine-readable catalogue is available at
+  combination_label: Disjoined opening
+  occurrences_title: Occurrences
+  occurrences_note: 'Reference passages in the frozen mushaf data:'
+  interpretations_title: Interpretation attempts
+  interpretations_note: A chronological catalogue of major positions. Combination-specific reports are
+    added as their primary passages are verified.
+  sources_label: 'Sources:'
+  record_title: Graph record
+  record_link: Open the canonical museum record
+  translation_note: Arabic and English prose are landed first; the remaining museum languages are recorded
+    translation debt under the founder's December 2026 relaxation.
+  frames:
+    early: Early reports
+    classical: Classical tafsir and Qur'anic sciences
+    sufi: Sufi and letter-science traditions
+    modern-muslim: Modern Muslim writers
+    academic: Academic and textual-historical theories
+    numerical: Numerical claims
+
+# The "Learn as a university student" banner on the landing page (site/src/components/UniversityFront.astro). The
+# open-learning programme has a host of its own (university.islam.museum) and grants no degree; these strings are
+# read by the landing page only.
+university:
+  eyebrow: "Gratuit · Ouvert · À votre rythme"
+  title: "Apprenez comme un étudiant d’université"
+  lede: "Des cours ordonnés, des sources que vous pouvez vérifier, une pratique qui reste. Sans frais ni compte."
+  go: "Entrer à l’université"
+  note: "Un programme d’apprentissage ouvert et indépendant d’islam.museum. Il ne délivre ni diplôme ni crédit universitaire."

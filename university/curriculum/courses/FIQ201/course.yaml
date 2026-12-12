@@ -1,0 +1,274 @@
+id: FIQ201
+kind: core
+title:
+  en: "Fiqh II: fasting, zakat and pilgrimage"
+  ar: "الفقه ٢: الصيام والزكاة والحج"
+short:
+  en: The fast, the alms and the pilgrimage as the four Sunni schools set them out in their primers, with their exceptions, and zakat worked out on fictional figures.
+  ar: الصيام والزكاة والحج كما تعرضها متون المذاهب الأربعة، مع الرخص والاستثناءات، وحساب الزكاة على أرقام افتراضية.
+domain: fiqh
+domains: [fiqh]
+year: 2
+semester: 3
+hours: 80
+requires: [FIQ101]
+concurrent: []
+description:
+  en: >-
+    FIQ101 took you through purification and prayer in the four schools. This course completes the acts of
+    worship with the same four primers open side by side: the Mukhtasar of al-Quduri for the Hanafis, the Risala
+    of Ibn Abi Zayd for the Malikis, the Matn of Abu Shuja' for the Shafi'is and 'Umdat al-fiqh of Ibn Qudama for
+    the Hanbalis. You study fasting first: who must fast, how the month begins, the intention, what breaks the
+    fast and what is then owed, and the dispensations for the traveller, the sick and others. Then zakat: its
+    conditions, the threshold and the year, the kinds of wealth, the recipients, with every calculation worked on
+    plainly fictional figures. Then pilgrimage: the obligation, the state of ihram, the rites in order, and how
+    each school ranks them as pillar, obligation or recommended act. For disputed points you read Ibn Rushd
+    (d. 595/1198) on the evidence each side cites. You learn to apply a named school's rule to a fictional case,
+    and to say where study ends and a ruling for a real person would begin.
+why:
+  en: >-
+    FIQ202 asks why the schools differ and how each was formed, and it draws its examples from the rules learned
+    here and in FIQ101. FIQ301 builds the law of transactions on the same habits of comparison and calculation,
+    and FIQ302 depends on the exact arithmetic first practised here on zakat.
+outcomes:
+  - { id: FIQ201.O1, level: analyze, text: { en: "Compare the rules of the four Sunni schools on a question of fasting, zakat or pilgrimage, attributing each rule to its primer, and identify the exceptions and dispensations each school recognises." } }
+  - { id: FIQ201.O2, level: remember, text: { en: "Define the vocabulary of fasting, zakat and pilgrimage in Arabic and English and recall the fixed quantities: the thresholds, the rates and the stations." } }
+  - { id: FIQ201.O3, level: understand, text: { en: "Explain the conditions and nullifiers of the fast as each primer states them and what is owed when a fast is broken or missed: make-up, expiation or ransom." } }
+  - { id: FIQ201.O4, level: apply, text: { en: "Calculate the zakat due on money, gold and silver, trade goods, livestock and crops for fictional figures under the rules of a named school, showing every step and stating every assumption." } }
+  - { id: FIQ201.O5, level: understand, text: { en: "Describe the eight categories of recipients and the conditions of a valid payment of zakat and of zakat al-fitr as each school states them." } }
+  - { id: FIQ201.O6, level: understand, text: { en: "Describe the rites of hajj and 'umra in order and classify each as pillar, obligation or recommended act according to each school, with the consequence of omitting it." } }
+  - { id: FIQ201.O7, level: apply, text: { en: "Apply the rule of a named school to a fictional case in fasting or pilgrimage: identify the facts that matter, the exception that applies and the consequence the primer states." } }
+  - { id: FIQ201.O8, level: analyze, text: { en: "Trace a difference among the schools on a question of this course to the evidence and reasoning each side cites, as Ibn Rushd reports them." } }
+  - { id: FIQ201.O9, level: evaluate, text: { en: "Judge where a written answer crosses from describing the law to ruling for a person, and state the limits within which this course works." } }
+modules:
+  - n: 1
+    title: { en: "Fasting: what it is, when it begins and who must fast", ar: "الصيام: حقيقته ووقته ومن يجب عليه" }
+    summary: { en: "The jurists define the fast as abstaining, with intention, from the things that break it, from true dawn to sunset. You read the Qur'anic passage on fasting by its verse numbers, learn the conditions that make the fast obligatory and those that make it valid, and study how the month of Ramadan is established: sighting the crescent or completing thirty days, with the schools' differing requirements for witnesses and their positions on a sighting made elsewhere. The module ends with the intention, where the four primers differ on its time and on whether one intention can serve the whole month." }
+    outcomes: [FIQ201.O1, FIQ201.O2, FIQ201.O3]
+    practice_minutes: 80
+    practice: { en: "Match twelve terms of fasting to their definitions; sort ten fictional persons by whether the fast is obligatory on them and valid from them in each school; complete a four-column table on the intention from the primers; attribute four positions on establishing the month." }
+    primary_source: { en: "The opening of the chapter on fasting in each of the four primers, in Arabic with a facing translation: you copy each primer's opening rules and its rule on the intention into a comparison table." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The fast defined", ar: "تعريف الصيام" }, objectives: ["Define sawm lexically and legally as the jurists do", "Locate the passage on fasting at Qur'an 2:183 to 2:187 and list what it establishes", "Distinguish the obligatory, the vowed and the voluntary fast"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Conditions of obligation and of validity", ar: "شروط الوجوب وشروط الصحة" }, objectives: ["List the conditions that make the fast obligatory", "List the conditions for a fast to be valid", "Explain the difference between the two lists with one fictional example"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How the month begins", ar: "ثبوت دخول الشهر" }, objectives: ["State the two ways the month is established in all four primers", "Compare the number of witnesses each school requires for the crescent of Ramadan", "Attribute the classical positions on a sighting made in another land and on astronomical calculation, and name one modern position reported with its source"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The intention in four primers", ar: "النية في المتون الأربعة" }, objectives: ["State when the intention must be made for a Ramadan fast in each school", "State which school accepts one intention for the whole month and which require one for each night", "Compare the rule for a voluntary fast with the rule for Ramadan"] }
+  - n: 2
+    title: { en: "What breaks the fast, and what follows", ar: "مفسدات الصوم وما يترتب عليها" }
+    summary: { en: "Each primer lists what invalidates a fast, and the lists agree on the core and differ at the edges. More important is what follows a broken fast. Every school requires a day to be made up; the heavy expiation is required by the Shafi'i and Hanbali schools for intercourse alone and by the Hanafi and Maliki schools for deliberate eating and drinking as well. On eating out of forgetfulness three schools hold the fast intact and the Maliki school requires a make-up day. You learn the rules, then apply them to fictional cases." }
+    outcomes: [FIQ201.O1, FIQ201.O3, FIQ201.O7]
+    practice_minutes: 80
+    practice: { en: "Classify twenty acts under each school as leaving the fast intact, requiring a make-up day, or requiring make-up and expiation; put the three forms of expiation in the order each school gives; resolve six fictional cases under a named school with the primer cited." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The nullifiers in the four primers", ar: "المفطرات في المتون الأربعة" }, objectives: ["List the nullifiers on which the four primers agree", "Identify three acts on which the primers differ and state each position", "Explain the idea of something reaching the body cavity as the jurists use it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Make-up and expiation", ar: "القضاء والكفارة" }, objectives: ["Distinguish qada' from kaffara", "State what triggers the expiation in each school", "State the three forms of expiation and whether each school orders them or gives a choice"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Forgetting, mistake and compulsion", ar: "النسيان والخطأ والإكراه" }, objectives: ["State each school's rule on eating out of forgetfulness and the report cited for it", "State each school's rule on eating in the mistaken belief that the sun has set", "Explain how the primers treat an act done under compulsion"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Fictional cases on a broken fast", ar: "مسائل افتراضية في فساد الصوم" }, objectives: ["Extract from a fictional case the facts that change the rule", "State the outcome under each of the four schools with the primer cited", "Mark the point at which the schools part"] }
+  - n: 3
+    title: { en: "Exceptions and dispensations in fasting", ar: "الأعذار والرخص في الصيام" }
+    summary: { en: "The Qur'anic passage itself names the sick and the traveller. The jurists worked out who else may or must leave the fast and what each owes afterwards: a make-up day, a ransom of food, both, or nothing. The schools differ on the pregnant and the nursing woman and on the one who delays a make-up past the next Ramadan. You tabulate the positions and then read Ibn Rushd on one disputed question to see how he reduces a disagreement to the evidence behind it." }
+    outcomes: [FIQ201.O1, FIQ201.O3, FIQ201.O8]
+    practice_minutes: 80
+    practice: { en: "Complete a table of eight excused persons against what each owes in each school; resolve six fictional cases of travel, illness and delayed make-up; summarise Ibn Rushd's account of one disagreement in one hundred words, naming the evidence on each side." }
+    primary_source: { en: "The discussion in Bidayat al-mujtahid of whether expiation is owed for deliberately eating in Ramadan, in Arabic with a facing translation: you list the report each side relies on and the reasoning Ibn Rushd names as the cause of the difference." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The traveller and the sick", ar: "المسافر والمريض" }, objectives: ["State the conditions under which a traveller may leave the fast in each school", "Compare the schools on whether fasting or not fasting is better on a journey", "Define the illness that permits leaving the fast as the primers describe it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Pregnancy, nursing, old age and lasting illness", ar: "الحامل والمرضع والشيخ الكبير والمريض المزمن" }, objectives: ["Define fidya and state its amount as each school gives it", "Compare what the pregnant and the nursing woman owe in each school", "State what the very old and the incurably ill owe in each school"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Menstruation, and the delayed make-up", ar: "الحيض وتأخير القضاء" }, objectives: ["State the agreed rule on fasting during menstruation and postnatal bleeding", "Compare the schools on a make-up delayed past the next Ramadan without excuse", "State the positions on fasting owed by a person who has died"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Reading Ibn Rushd on a disputed question of fasting", ar: "قراءة في بداية المجتهد: مسألة خلافية في الصيام" }, objectives: ["Identify the question, the positions and their holders in the passage", "Identify the report and the analogy each side uses", "Restate the cause of the disagreement in your own words without choosing a side"] }
+  - n: 4
+    title: { en: "The end of Ramadan and the other fasts", ar: "ختام رمضان وسائر أنواع الصيام" }
+    summary: { en: "Around the obligatory fast stand other acts. You study the voluntary fasts the primers recommend, the days on which fasting is forbidden or disliked, and Malik's reservation about the six days of Shawwal as the Muwatta' records it. You study the retreat in the mosque and the schools' difference on whether it requires fasting. You study zakat al-fitr: who owes it, for whom, how much, of what, and whether its value in money may be given. A review lesson gathers fasting into one comparative table." }
+    outcomes: [FIQ201.O1, FIQ201.O2, FIQ201.O5]
+    practice_minutes: 80
+    practice: { en: "Sort fifteen days of the year into recommended, permitted, disliked and forbidden for fasting in each school; compare the conditions of the retreat in four columns; work four fictional households through zakat al-fitr under two named schools; rebuild the fasting table from memory." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Voluntary fasts, and days when fasting is forbidden or disliked", ar: "صيام التطوع والأيام المنهي عن صومها" }, objectives: ["List the voluntary fasts the primers recommend with the report cited for each", "List the days on which fasting is forbidden by agreement", "State the positions on the day of doubt and on the six days of Shawwal"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The retreat in the mosque", ar: "الاعتكاف" }, objectives: ["Define i'tikaf and state its conditions in each school", "Compare the schools on whether the retreat requires fasting and on its shortest length", "List what ends or invalidates a retreat"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Zakat al-fitr", ar: "زكاة الفطر" }, objectives: ["State who owes zakat al-fitr and on whose behalf in each school", "State the amount and the kinds of food each primer names", "Compare the schools on giving its value in money and on the time of payment"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Fasting on one page", ar: "أحكام الصيام في جدول واحد" }, objectives: ["Rebuild the comparative table of fasting from memory", "Recall which points are agreed and which are differed over", "Explain three differences by the evidence cited for each side"] }
+  - n: 5
+    title: { en: "Zakat: the idea and its conditions", ar: "الزكاة: معناها وشروط وجوبها" }
+    summary: { en: "Zakat is a fixed share of certain kinds of wealth owed to named classes of people. Before any calculation you need four ideas: the owner on whom it falls, full ownership, the threshold below which nothing is owed, and the passing of a lunar year. The schools differ on the wealth of a child and on how a debt affects what is owed. You learn the five kinds of wealth the primers treat and read the report of the sending of Mu'adh to Yemen, which the jurists cite for the outline of the duty." }
+    outcomes: [FIQ201.O1, FIQ201.O2, FIQ201.O4]
+    practice_minutes: 80
+    practice: { en: "Define ten terms of zakat; decide for twelve fictional holdings whether the four conditions are met under each school; attribute the positions on the wealth of a minor and on debt; convert the classical thresholds into grams using a stated conversion and say whose it is." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Zakat in the sources", ar: "الزكاة في القرآن والسنة" }, objectives: ["Give the lexical and the legal meaning of zakat", "Cite by number three verses on zakat and say what each establishes", "Summarise the report of the sending of Mu'adh to Yemen and where it is transmitted"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "On whom zakat falls", ar: "من تجب عليه الزكاة" }, objectives: ["List the conditions on the owner in the four primers", "Compare the schools on the wealth of a child and of a person without reason", "Explain what full ownership excludes"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The threshold, the year and the five kinds of wealth", ar: "النصاب والحول وأصناف الأموال الزكوية" }, objectives: ["Define nisab and hawl and say which kinds of wealth need no year", "Name the five kinds of wealth the primers treat", "State the classical thresholds for gold and silver and a present-day conversion with its source"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Debts owed and debts owing", ar: "الدَّين وأثره في الزكاة" }, objectives: ["State each school's position on whether a debt owed by the owner reduces the wealth subject to zakat", "State how the primers treat money owed to the owner by others", "Apply both rules to a fictional balance under one named school"] }
+  - n: 6
+    title: { en: "Zakat on gold, silver, money and trade goods", ar: "زكاة الذهب والفضة والنقود وعروض التجارة" }
+    summary: { en: "The rate on gold, silver and trade goods is one fortieth once the threshold is reached and a year has passed. The details are where the schools differ: whether gold and silver are added together to reach the threshold, whether jewellery that is worn is subject to zakat, how a merchant's stock is valued, and the Maliki distinction between the trader who turns stock over and the one who holds it for a better price. You then work full calculations on a fictional shop, stating each assumption." }
+    outcomes: [FIQ201.O4, FIQ201.O1, FIQ201.O2]
+    practice_minutes: 80
+    practice: { en: "Twelve graded calculations on fictional figures: cash alone, cash with gold, gold with silver under two schools, worn jewellery under two schools, and a trader's stock with receivables and debts; each answer shows the threshold used, the steps and the assumptions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Gold and silver: threshold and rate", ar: "زكاة الذهب والفضة: النصاب والمقدار" }, objectives: ["State the thresholds of twenty mithqals of gold and two hundred dirhams of silver and the rate of one fortieth", "Calculate the zakat on a fictional holding of gold above the threshold", "Explain how contemporary bodies extend the rule to paper money, with one attributed statement"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Jewellery, and adding gold to silver", ar: "زكاة الحلي وضمّ الذهب إلى الفضة" }, objectives: ["State the Hanafi position on worn jewellery and the position of the other three schools", "State each school's position on adding gold to silver to reach the threshold", "Calculate one fictional holding under two schools and explain the different results"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Trade goods", ar: "زكاة عروض التجارة" }, objectives: ["State the conditions that make goods trade goods in the primers", "Explain how and when stock is valued", "Explain the Maliki distinction between the trader who turns over stock and the one who holds it"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Calculations on a fictional shop", ar: "حساب زكاة متجر افتراضي" }, objectives: ["List the assets and liabilities of a fictional shop that enter the calculation under a named school", "Compute the zakat step by step with the threshold stated", "Recompute under a second school and explain each line that changes"] }
+  - n: 7
+    title: { en: "Zakat on livestock, crops and what comes from the earth", ar: "زكاة الأنعام والزروع والمعادن والركاز" }
+    summary: { en: "For livestock the shares are fixed by number in a letter that Abu Bakr wrote for his collectors, which al-Bukhari transmits. You read it and learn the tables for camels, cattle and sheep, the condition of pasturing that three schools require and the Maliki school does not, and the effect of mixing herds. For crops you learn the threshold of five wasqs that most jurists require and Abu Hanifa does not, the tenth and the half-tenth, and which crops each school includes. Minerals and buried treasure close the module." }
+    outcomes: [FIQ201.O4, FIQ201.O1, FIQ201.O8]
+    practice_minutes: 80
+    practice: { en: "Read the due from the tables for fifteen fictional herds; decide under each school whether eight fictional herds meet the conditions; calculate the due on six fictional harvests with different irrigation; attribute the positions on which crops are subject to zakat." }
+    primary_source: { en: "The letter of Abu Bakr on the zakat of livestock as transmitted from Anas in the Sahih of al-Bukhari, the Book of Zakat, in Arabic with a facing translation: you turn its prose into the table of camels and the table of sheep." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Reading the letter of Abu Bakr", ar: "قراءة كتاب أبي بكر في الصدقات" }, objectives: ["Extract from the letter the dues on camels from five to one hundred and twenty", "Extract the dues on sheep and goats from forty upward", "State what the letter says about combining and separating herds"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Camels, cattle and sheep: tables and conditions", ar: "زكاة الإبل والبقر والغنم: المقادير والشروط" }, objectives: ["Use the three tables to find the due on a fictional herd", "State the condition of pasturing and the Maliki position on fodder-fed and working animals", "Explain the effect of mixed herds in the schools that recognise it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Crops and fruits", ar: "زكاة الزروع والثمار" }, objectives: ["State the threshold of five wasqs, who requires it and a present-day conversion with its source", "Apply the tenth and the half-tenth to fictional harvests by the kind of irrigation", "Compare the schools on which crops are subject to zakat"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Minerals, buried treasure and mixed calculations", ar: "المعادن والركاز وحسابات متنوعة" }, objectives: ["Distinguish minerals from buried treasure as the primers do", "State the due of one fifth on buried treasure and the positions on minerals", "Work three mixed fictional cases of herd and harvest under a named school"] }
+  - n: 8
+    title: { en: "Recipients, payment and a household's zakat", ar: "مصارف الزكاة وأداؤها وزكاة أسرة افتراضية" }
+    summary: { en: "Qur'an 9:60 names eight classes of recipients, and the jurists define each. You learn the definitions, who may not receive zakat, the Shafi'i requirement to spread it over the classes present and the other schools' permission to give it to one, and the rules of payment: intention, timing, paying in advance, moving zakat to another place, and the historical role of the collector. The module ends with a workshop on a fictional household whose wealth is of several kinds." }
+    outcomes: [FIQ201.O5, FIQ201.O4, FIQ201.O1]
+    practice_minutes: 80
+    practice: { en: "Match the eight classes to their definitions in each school; decide for twelve fictional recipients whether they may receive zakat under each school; resolve six fictional questions of timing and transfer; complete a full household calculation with a written list of assumptions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The eight classes of Qur'an 9:60", ar: "الأصناف الثمانية في آية الصدقات" }, objectives: ["Name the eight classes in the order of the verse", "Compare the schools' definitions of the poor and the needy", "State the main classical and one attributed modern reading of the class called in the way of God"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Who may not receive, and how zakat is spread", ar: "من لا تُدفع إليه الزكاة وتوزيعها على الأصناف" }, objectives: ["List those to whom the primers say zakat may not be given", "State the Shafi'i rule on covering the classes and the rule of the other schools", "Apply both rules to a fictional distribution"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Paying: intention, timing, advance and transfer", ar: "أداء الزكاة: النية والوقت والتعجيل والنقل" }, objectives: ["State the rule on intention at the time of payment", "Compare the schools on paying before the year is complete", "Compare the schools on moving zakat away from the place of the wealth"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A fictional household's zakat", ar: "ورشة: زكاة أسرة افتراضية" }, objectives: ["Sort a fictional household's assets by kind of wealth", "Compute the zakat on each kind under a named school with the steps shown", "Write the list of assumptions and the questions the figures leave open"] }
+  - n: 9
+    title: { en: "Hajj and 'umra: obligation and preparation", ar: "الحج والعمرة: الوجوب والاستعداد" }
+    summary: { en: "Pilgrimage is owed once in a lifetime by the one who is able, and the first questions are who that is and when it must be done. The schools differ on whether the duty is immediate, on the meaning of ability, on the conditions for a woman's journey and on whether 'umra is an obligation or a recommended act. You learn the stations at which pilgrims enter the sacred state, the months of hajj, and the three ways of combining hajj with 'umra, each preferred by a different school." }
+    outcomes: [FIQ201.O1, FIQ201.O2, FIQ201.O6]
+    practice_minutes: 80
+    practice: { en: "Decide for ten fictional persons whether hajj is obligatory under each school; label the five stations on a map with the regions each serves; compare the three ways of performing hajj in a table and state which each school prefers and which require a sacrifice." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The obligation and its conditions", ar: "وجوب الحج وشروطه" }, objectives: ["Cite Qur'an 3:97 by number and state the conditions of obligation in the primers", "Compare the schools on the meaning of ability and on the conditions for a woman's journey", "State which schools hold the duty immediate and which allow delay"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "'Umra: its status and its acts", ar: "العمرة: حكمها وأعمالها" }, objectives: ["State the status of 'umra in each school", "List the acts of 'umra in order", "Distinguish the pillars of 'umra from its obligations in one named school"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The stations of place and time", ar: "المواقيت المكانية والزمانية" }, objectives: ["Name the five stations and the direction each serves", "State the months of hajj as the primers give them", "State what a pilgrim owes for passing a station without entering the sacred state"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Three ways of performing hajj", ar: "أنواع النسك: الإفراد والتمتع والقران" }, objectives: ["Define ifrad, tamattu' and qiran", "State which way each school prefers and the report each cites", "State which ways require a sacrifice and what replaces it for one who cannot afford it"] }
+  - n: 10
+    title: { en: "Ihram and the rites in order", ar: "الإحرام والمناسك على ترتيبها" }
+    summary: { en: "From the station to the farewell circuit the pilgrimage is a sequence, and the clearest account of it is the long report of Jabir ibn 'Abd Allah on the Prophet's pilgrimage in the Sahih of Muslim. You learn how the sacred state is entered and what it forbids, read the report of Jabir as a map of the rites, study the circuits of the House and the walk between Safa and Marwa with the conditions each school sets, and follow the days from the eighth to the thirteenth of Dhu al-Hijja on a map." }
+    outcomes: [FIQ201.O6, FIQ201.O2, FIQ201.O1]
+    practice_minutes: 80
+    practice: { en: "Order twenty rites in sequence; label each with its day and place; list the prohibitions of the sacred state from one primer and compare with a second; extract ten rites from the report of Jabir with the wording that describes each." }
+    primary_source: { en: "The report of Jabir ibn 'Abd Allah on the Prophet's pilgrimage in the Sahih of Muslim, the Book of Pilgrimage, in Arabic with a facing translation: you mark each rite in the text and place it on a day-by-day map." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Entering the sacred state, and what it forbids", ar: "الإحرام ومحظوراته" }, objectives: ["Describe how the sacred state is entered: intention, dress and the talbiya", "List the prohibitions of the sacred state in the primers", "State the rule of the talbiya in each school"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading the report of Jabir", ar: "قراءة حديث جابر في صفة الحج" }, objectives: ["Retell the sequence of the pilgrimage as the report gives it", "Identify five rules the jurists draw from particular phrases of the report", "State who narrates the report and where Muslim places it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The circuits and the walk", ar: "الطواف والسعي" }, objectives: ["Name the three circuits of hajj and the status of each", "Compare the schools on ritual purity as a requirement of the circuits", "Compare the schools on the status of the walk between Safa and Marwa"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "From the eighth to the thirteenth: the days on a map", ar: "من يوم التروية إلى أيام التشريق على الخريطة" }, objectives: ["Place Mina, 'Arafa and Muzdalifa on a map and give the day of each rite", "State the time of the standing at 'Arafa as the schools define it", "Describe the stoning, the sacrifice, the shaving and the order between them on the tenth day"] }
+  - n: 11
+    title: { en: "Pillars, obligations and repairs", ar: "الأركان والواجبات وجبر النقص" }
+    summary: { en: "Every school sorts the rites into three ranks. Without a pillar there is no pilgrimage; a missed obligation is repaired by a sacrifice; a missed recommended act costs nothing. The schools draw the lines differently, so the same omission can void one pilgrim's hajj and cost another a sacrifice. You compare the lists in the four primers and then study what the jurists say of violations of the sacred state, of missing the standing at 'Arafa, of being prevented from completing, and of performing hajj on behalf of another." }
+    outcomes: [FIQ201.O6, FIQ201.O1, FIQ201.O7]
+    practice_minutes: 80
+    practice: { en: "Build the table of pillars and obligations from the four primers; classify fifteen omissions by their consequence in each school; resolve eight fictional cases of violation, prevention and late arrival under a named school with the primer cited." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three ranks and why they matter", ar: "الركن والواجب والسنة في الحج" }, objectives: ["Define pillar, obligation and recommended act in the chapter of pilgrimage", "State the consequence of omitting each", "Explain how this differs from the use of the same words in prayer"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The lists of the four primers compared", ar: "مقارنة أركان الحج وواجباته في المتون الأربعة" }, objectives: ["List the pillars of hajj as each primer counts them", "Identify the rites that are a pillar in one school and an obligation in another", "Explain why the count of pillars differs even where the rites are the same"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Violations, compensation and sacrifice", ar: "محظورات الإحرام والفدية والهدي" }, objectives: ["State the compensation of choice at Qur'an 2:196 and the penalty for hunting at Qur'an 5:95 by number", "Distinguish the kinds of sacrifice owed in pilgrimage", "State the consequence the primers give for intercourse before the first release from the sacred state"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Missing 'Arafa, being prevented, and hajj for another", ar: "الفوات والإحصار والحج عن الغير" }, objectives: ["State what the primers require of one who misses the standing at 'Arafa", "State what one who is prevented from completing must do in each school", "Compare the schools on performing hajj on behalf of another"] }
+  - n: 12
+    title: { en: "Cases, calculations and limits: integration and review", ar: "المسائل والحسابات وحدود الدراسة: تطبيق جامع ومراجعة" }
+    summary: { en: "The last module joins the three chapters and fixes the boundary of the course. You learn a routine for reading any fictional case: the facts, the question, the school, the rule, the exception, the consequence. You work three cases across the four schools, then study the line the classical manuals themselves draw between knowing the law and answering a real person, and why this programme stays on the near side of it. A cumulative review covers the vocabulary, the quantities, the tables and the comparative points." }
+    outcomes: [FIQ201.O7, FIQ201.O9, FIQ201.O1, FIQ201.O4]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: terms, thresholds, rates, stations and the comparative tables; then two full fictional cases and one mixed zakat calculation, checked against a worked key with the reasoning for each step." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Reading a case: facts, question, school, rule, exception", ar: "قراءة المسألة: الوقائع والسؤال والمذهب والحكم والاستثناء" }, objectives: ["Apply the six-step routine to a short fictional case", "Separate the facts that change the rule from those that do not", "Cite the primer for each rule you state"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Three fictional cases across the four schools", ar: "ثلاث مسائل افتراضية في المذاهب الأربعة" }, objectives: ["Resolve one case each in fasting, zakat and pilgrimage under all four schools", "Identify the exception or dispensation each school applies", "Present the results in a table without preferring a school"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Where study stops", ar: "حدود الدراسة: بين العلم بالحكم والفتوى" }, objectives: ["Explain the difference between describing a school's rule and issuing a fatwa, as the manuals on the conduct of the mufti describe it", "Identify in five written answers the sentence that crosses the line", "Write a scope note for a calculation of your own"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the fixed quantities of the course without notes", "Rebuild the comparative table of one chapter from memory", "State what FIQ202 will ask about the differences you have recorded"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Quduri (d. 428/1037), Mukhtasar al-Quduri: the books of zakat, fasting and pilgrimage.", note: { en: "The Hanafi primer of the fiqh courses. The relevant chapters are read in Arabic with a facing translation." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Abi Zayd al-Qayrawani (d. 386/996), al-Risala: the chapters on fasting, the retreat, zakat and pilgrimage.", note: { en: "The Maliki primer of the fiqh courses, read in Arabic with a facing translation." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Abu Shuja' al-Isfahani (d. after 500/1107), Matn al-Ghaya wa-l-taqrib: the books of zakat, fasting and pilgrimage.", note: { en: "The Shafi'i primer of the fiqh courses, read in Arabic with a facing translation." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Ibn Qudama (d. 620/1223), 'Umdat al-fiqh: the books of zakat, fasting and pilgrimage.", note: { en: "The Hanbali primer of the fiqh courses, read in Arabic with a facing translation." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, 2 vols (Garnet, 1994 to 1996).", note: { en: "Sets out the positions of the jurists on each question with the evidence for each. Selected passages are read in modules 3 and 7; FIQ202 studies the work as a whole." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Muslim ibn al-Hajjaj (d. 261/875), Sahih, Kitab al-Hajj: the report of Jabir ibn 'Abd Allah on the Prophet's pilgrimage.", note: { en: "The fullest single account of the rites in order. Read in full in module 10." } }
+  - { id: r7, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), Sahih, Kitab al-Zakat: the letter of Abu Bakr on the zakat of livestock, transmitted from Anas ibn Malik.", note: { en: "The source of the tables for camels and sheep. Read in module 7." } }
+  - { id: r8, kind: primary, access: library, cite: "Malik ibn Anas (d. 179/795), al-Muwatta': the books of fasting, zakat and pilgrimage.", note: { en: "The reports and the practice of Madina behind the Maliki positions, including Malik's remark on the six days of Shawwal. Consulted in modules 4 and 7." } }
+  - { id: r9, kind: primary, access: library, cite: "Abu 'Ubayd al-Qasim ibn Sallam (d. 224/838), Kitab al-Amwal.", note: { en: "An early work on public revenues that gathers the reports and opinions on zakat. Background for modules 5 to 8." } }
+  - { id: r10, kind: primary, access: library, cite: "al-Nawawi (d. 676/1277), Kitab al-Idah fi manasik al-hajj wa-l-'umra.", note: { en: "A classical handbook of the rites by a Shafi'i authority, useful for the sequence and for the ranks of the rites. Consulted in modules 10 and 11." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn Qudama (d. 620/1223), al-Mughni.", note: { en: "A large Hanbali work that records the positions of the other schools with their evidence. Used to check an attributed position." } }
+  - { id: r12, kind: primary, access: purchase, cite: "Ahmad ibn Naqib al-Misri (d. 769/1368), 'Umdat al-salik. English: Reliance of the Traveller, ed. and trans. Nuh Ha Mim Keller (Amana Publications, revised ed. 1994).", note: { en: "A Shafi'i manual with Arabic text and English translation. Optional reading for a learner following the Shafi'i texts." } }
+  - { id: r13, kind: secondary, access: library, cite: "'Abd al-Rahman al-Jaziri (d. 1360/1941), al-Fiqh 'ala al-madhahib al-arba'a.", note: { en: "A modern work that sets the four schools side by side question by question. Used to check the comparison tables." } }
+  - { id: r14, kind: secondary, access: library, cite: "Wahba al-Zuhayli (d. 1436/2015), al-Fiqh al-islami wa-adillatuhu (Damascus: Dar al-Fikr).", note: { en: "A modern comparative encyclopaedia of the law with the evidence for each position and present-day conversions of weights and measures." } }
+  - { id: r15, kind: reference, access: library, cite: "al-Mawsu'a al-fiqhiyya, 45 vols (Kuwait: Ministry of Awqaf and Islamic Affairs).", note: { en: "An encyclopaedia of the law arranged by term, giving the positions of the four schools with references. The first place to check a term." } }
+  - { id: r16, kind: secondary, access: library, cite: "F. E. Peters, The Hajj: The Muslim Pilgrimage to Mecca and the Holy Places (Princeton University Press, 1994).", note: { en: "A history of the pilgrimage through travellers' accounts. Background reading for modules 9 and 10; not a source for the law." } }
+terms:
+  - { term: sawm, ar: الصوم, gloss: { en: "Fasting: abstaining with intention from the nullifiers from dawn to sunset." } }
+  - { term: niyya, ar: النية, gloss: { en: "Intention: the resolve of the heart that makes an act an act of worship." } }
+  - { term: mufattir, ar: المفطِّر, gloss: { en: "A nullifier: something that breaks the fast." } }
+  - { term: qada', ar: القضاء, gloss: { en: "Making up a missed or broken act of worship after its time." } }
+  - { term: kaffara, ar: الكفارة, gloss: { en: "Expiation: a heavy act owed for certain violations, such as fasting two months in a row." } }
+  - { term: fidya, ar: الفدية, gloss: { en: "Ransom: food given in place of a fast, or compensation for a violation in pilgrimage." } }
+  - { term: rukhsa, ar: الرخصة, gloss: { en: "Dispensation: an easing of the rule granted for an excuse." } }
+  - { term: i'tikaf, ar: الاعتكاف, gloss: { en: "Retreat: staying in a mosque with the intention of worship." } }
+  - { term: zakat al-fitr, ar: زكاة الفطر, gloss: { en: "The alms given at the end of Ramadan for each member of a household." } }
+  - { term: sa', ar: الصاع, gloss: { en: "A measure of volume used for zakat al-fitr; four double handfuls." } }
+  - { term: zakat, ar: الزكاة, gloss: { en: "The fixed share of certain wealth owed to the classes named in Qur'an 9:60." } }
+  - { term: nisab, ar: النصاب, gloss: { en: "The threshold of wealth below which no zakat is owed." } }
+  - { term: hawl, ar: الحول, gloss: { en: "The lunar year that must pass over wealth before zakat is owed on it." } }
+  - { term: milk tamm, ar: الملك التام, gloss: { en: "Full ownership: wealth owned and at the owner's disposal." } }
+  - { term: "'urud al-tijara", ar: عروض التجارة, gloss: { en: "Trade goods: things held for sale at a profit." } }
+  - { term: sa'ima, ar: السائمة, gloss: { en: "Livestock that graze on open pasture for most of the year." } }
+  - { term: khulta, ar: الخلطة, gloss: { en: "Mixing: herds of different owners kept as one, which some schools treat as one herd." } }
+  - { term: wasq, ar: الوسق, gloss: { en: "A measure of sixty sa'; five of them are the threshold for crops in most schools." } }
+  - { term: "'ushr", ar: العشر, gloss: { en: "The tenth owed on crops watered without cost; half of it when watered by labour." } }
+  - { term: rikaz, ar: الركاز, gloss: { en: "Buried treasure from before Islam, on which one fifth is owed." } }
+  - { term: ma'din, ar: المعدن, gloss: { en: "A mineral extracted from the earth." } }
+  - { term: masarif al-zakat, ar: مصارف الزكاة, gloss: { en: "The eight classes to whom zakat is paid." } }
+  - { term: faqir and miskin, ar: الفقير والمسكين, gloss: { en: "The poor and the needy: the first two classes, defined differently by the schools." } }
+  - { term: hajj, ar: الحج, gloss: { en: "The pilgrimage to Makka in its appointed days." } }
+  - { term: "'umra", ar: العمرة, gloss: { en: "The lesser pilgrimage, performed at any time of the year." } }
+  - { term: istita'a, ar: الاستطاعة, gloss: { en: "Ability: the means and the safe way that make pilgrimage obligatory." } }
+  - { term: miqat, ar: الميقات, gloss: { en: "A station of place or time at which the sacred state is entered." } }
+  - { term: ihram, ar: الإحرام, gloss: { en: "The sacred state of the pilgrim, entered by intention, with its prohibitions." } }
+  - { term: talbiya, ar: التلبية, gloss: { en: "The pilgrim's call that begins with labbayk." } }
+  - { term: tawaf, ar: الطواف, gloss: { en: "Seven circuits around the Ka'ba." } }
+  - { term: sa'y, ar: السعي, gloss: { en: "Walking seven times between Safa and Marwa." } }
+  - { term: wuquf, ar: الوقوف بعرفة, gloss: { en: "The standing at 'Arafa on the ninth of Dhu al-Hijja." } }
+  - { term: ifrad, ar: الإفراد, gloss: { en: "Performing hajj alone, without joining an 'umra to it." } }
+  - { term: tamattu', ar: التمتع, gloss: { en: "Performing 'umra in the months of hajj, leaving the sacred state, then performing hajj the same year." } }
+  - { term: qiran, ar: القران, gloss: { en: "Joining hajj and 'umra in one sacred state." } }
+  - { term: rukn, ar: الركن, gloss: { en: "A pillar: a rite without which the pilgrimage does not exist." } }
+  - { term: wajib, ar: الواجب, gloss: { en: "In pilgrimage, an obligation whose omission is repaired by a sacrifice." } }
+  - { term: hady, ar: الهدي, gloss: { en: "An animal offered in the sacred precinct during pilgrimage." } }
+  - { term: ihsar, ar: الإحصار, gloss: { en: "Being prevented from completing the pilgrimage after entering the sacred state." } }
+  - { term: fawat, ar: الفوات, gloss: { en: "Missing the pilgrimage by missing the standing at 'Arafa." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier rules and quantities and closes with practice that gives feedback on each answer, with the primer cited. Every module ends with a mixed practice set of comparison items, fictional cases and calculations. None of it is timed and all of it can be repeated; later attempts draw different cases and figures." }
+  authentic:
+    title: { en: "A reviewed fictional case and zakat calculations, with a statement of scope" }
+    minutes: 300
+    brief: { en: "The work has three parts and every person and figure in it is fictional. Part one: choose one of two supplied cases, one in fasting and one in pilgrimage. Set out the facts that matter and the question, then state the rule of each of the four schools with the primer cited, the exception or dispensation each applies, and the consequence. Part two: calculate the zakat of a supplied fictional household that holds cash, worn gold jewellery, a shop's stock with money owed to it and by it, a small flock and a harvest. Do it under two named schools, show every step, and list your assumptions, including the conversion used for the threshold. Part three: write 150 to 200 words on the limits of what you have done and what a real person in a similar position would need to ask a qualified scholar. Then check all three parts against the review checklist, correct them, and submit your list of corrections with the final version." }
+    rubric:
+      - { criterion: "Accuracy and attribution of the rules", levels: ["Rules are wrong or assigned to the wrong school", "Mostly right; primers are not cited or exceptions are missed", "Each school's rule and exception is right and cited to its primer", "Right, cited, and the point at which the schools part is identified with the evidence reported"] }
+      - { criterion: "Calculation", levels: ["Thresholds or rates are wrong", "Right method with arithmetic slips or missing steps", "Correct under both schools with every step shown", "Correct, with each line that differs between the schools explained"] }
+      - { criterion: "Assumptions and scope", levels: ["No assumptions or limits are stated", "Some assumptions are listed; the scope note is generic", "All assumptions are listed and the scope note fits the case", "Complete, and the note separates what the primers settle from what needs a scholar's judgment"] }
+      - { criterion: "Fairness and review", levels: ["A school is preferred, or a ruling is given to a person", "Neutral in the main; no evidence of review", "Neutral throughout, with a list of corrections made after review", "Neutral, carefully reviewed, and the corrections show what was learned"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: recall of terms and fixed quantities; comparison items on attributed rules and exceptions; three calculations on fictional figures; and one fictional case answered under two named schools with a scope note. It is not timed and can be retaken after review, with different cases and figures." }
+    blueprint:
+      - { outcome: FIQ201.O1, weight: 20, demand: analyze }
+      - { outcome: FIQ201.O2, weight: 8, demand: remember }
+      - { outcome: FIQ201.O3, weight: 12, demand: understand }
+      - { outcome: FIQ201.O4, weight: 18, demand: apply }
+      - { outcome: FIQ201.O5, weight: 8, demand: understand }
+      - { outcome: FIQ201.O6, weight: 12, demand: understand }
+      - { outcome: FIQ201.O7, weight: 10, demand: apply }
+      - { outcome: FIQ201.O8, weight: 6, demand: analyze }
+      - { outcome: FIQ201.O9, weight: 6, demand: evaluate }
+labs: [fiqh-comparison, timeline-atlas]
+scope_notes:
+  en: >-
+    This course describes what four primers and their schools say. It issues no ruling, prefers no school and does
+    not blend the schools into one answer. Every case is plainly fictional and every zakat calculation uses
+    fictional figures; a calculation here is an exercise and not a statement of what any real person owes, and
+    nothing in it is financial advice. Present-day conversions of weights and measures are attributed to the
+    sources that give them. Questions of personal practice belong with a qualified scholar. Why the schools
+    differ and how they formed is the subject of FIQ202; the theory of evidence is USL301.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

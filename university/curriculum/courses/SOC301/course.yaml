@@ -1,0 +1,275 @@
+id: SOC301
+kind: core
+title:
+  en: "Muslim societies, sociology and diaspora studies"
+  ar: "المجتمعات المسلمة: علم الاجتماع ودراسات المهجر"
+short:
+  en: Ibn Khaldun, the tools of sociology, and the craft of reading censuses and surveys about Muslim communities, with description kept apart from prescription.
+  ar: ابن خلدون وأدوات علم الاجتماع، ومهارة قراءة التعدادات والاستطلاعات عن الجماعات المسلمة، مع الفصل بين الوصف والحكم المعياري.
+domain: sociology
+domains: [sociology, history]
+year: 3
+semester: 6
+hours: 80
+requires: [HIS202, SKL101]
+concurrent: []
+description:
+  en: >-
+    This course studies Muslims as societies: how many, where, in what kinds of family, institution and
+    community, and how these are changing. It does not say what Muslims ought to do; the normative disciplines of
+    this programme do that, and the first skill taught here is to tell the two kinds of statement apart. You
+    begin with Ibn Khaldun, reading in Arabic his account of why reports go wrong and his science of human
+    society, and weighing how modern scholars use him. You then acquire a working toolkit: the main ideas of the
+    sociology and anthropology of religion with their critics, and the craft of reading numbers, from a census
+    table to a cross-national survey and a population projection, always traced to a named public source. The
+    second half applies the toolkit to institutions, social change, migration and the Muslim communities of
+    Europe, the Americas and the older minorities of Asia and Africa. The course ends with a comparative study of
+    two communities made entirely from public sources, with every figure documented and no research on living
+    persons.
+why:
+  en: >-
+    ECO401 and HIS501 require this course: the first for reading economic and social data, the second for the
+    present-day side of its global synthesis. It is a foundation course of the society, ethics and community
+    track, where ESP410 takes sociology further, and RES402 builds quantitative methods on the reading of data
+    begun here. It uses the source skills of SKL101 and the history of HIS202.
+outcomes:
+  - { id: SOC301.O1, level: analyze, text: { en: "Interpret social data about Muslim communities, such as a census table, a survey result or a projection, and distinguish description from prescription in what is said about them." } }
+  - { id: SOC301.O2, level: remember, text: { en: "Identify the main public sources of data on Muslim populations, what each measures and its limits, and the outline of where Muslims live." } }
+  - { id: SOC301.O3, level: understand, text: { en: "Explain Ibn Khaldun's main concepts from the Arabic text of the Muqaddima, and how modern scholars have used and criticised them." } }
+  - { id: SOC301.O4, level: understand, text: { en: "Explain core ideas of the sociology and anthropology of religion as applied to Muslim societies, with the main criticisms of each." } }
+  - { id: SOC301.O5, level: apply, text: { en: "Read a statistical table or chart correctly, attending to definition, sample, base, margin of error, question wording and comparability." } }
+  - { id: SOC301.O6, level: analyze, text: { en: "Compare two Muslim communities or societies from several public sources, taking account of history, institutions and internal diversity." } }
+  - { id: SOC301.O7, level: evaluate, text: { en: "Assess a claim about Muslims in the media or in scholarship for the quality of its data, the reach of its generalisation and any prescription hidden in it." } }
+  - { id: SOC301.O8, level: create, text: { en: "Design and write a comparative desk study from public sources, with every figure documented and its limits stated." } }
+modules:
+  - n: 1
+    title: { en: "Description and prescription", ar: "الوصف والحكم المعياري" }
+    summary: { en: "You begin with one published table about one community and four sentences written about it: one describes, one explains, one predicts and one says what ought to be. Learning to tell these apart is the first skill of the course. You then distinguish what the normative disciplines of this programme teach from what people are observed to do, ask who is counted as Muslim in a given source, and practise finding the ought hidden inside sentences that look like description." }
+    outcomes: [SOC301.O1, SOC301.O7]
+    practice_minutes: 80
+    practice: { en: "Sort thirty sentences into descriptive, explanatory, predictive and normative; state for six data sources who is counted as Muslim and how; find the hidden prescription in ten sentences from news reports and rewrite each as plain description." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "One table, four kinds of sentence", ar: "جدول واحد وأربعة أنواع من الجمل" }, objectives: ["Read a published table on religion from a national census", "Sort sentences about it into descriptive, explanatory, predictive and normative", "Explain why no number of descriptive sentences yields a normative one"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Islam and Muslims: what the texts teach and what people do", ar: "الإسلام والمسلمون: ما تعلّمه النصوص وما يفعله الناس" }, objectives: ["Distinguish the question of what the sources teach, which fiqh and creed answer, from the question of what people do, which observation answers", "Explain why a sociologist gives no ruling and a jurist takes no census", "Give two examples of confusion between the two questions"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Who counts as Muslim in a data source?", ar: "مَن يُعدّ مسلمًا في مصدر البيانات؟" }, objectives: ["Distinguish counting by self-identification, by family origin and by practice", "Explain how each definition changes a figure", "Find the definition used in three published sources"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: finding the hidden ought", ar: "ورشة: كشف الحكم المضمر" }, objectives: ["Recognise loaded words, unstated norms and generalisations from one group to all", "Rewrite six sentences as plain description", "State separately, and attribute, the normative claim each sentence carried"] }
+  - n: 2
+    title: { en: "Ibn Khaldun I: a science of society", ar: "ابن خلدون ١: علم العمران" }
+    summary: { en: "ISL101 and HIS301 met Ibn Khaldun as a classifier of the sciences. Here he is read as a student of society. You learn who he was and how the Muqaddima is built, read in Arabic his account of why historical reports go wrong, and read his definition of a new science whose subject is human society. A last lesson places him in his own century so that he is not turned into a modern sociologist." }
+    outcomes: [SOC301.O1, SOC301.O3]
+    practice_minutes: 70
+    practice: { en: "Outline the six chapters of the Muqaddima from its own headings; list his causes of error and find a modern example of each; restate his definition of the new science in your own words; mark in a passage which sentences describe and which advise." }
+    primary_source: { en: "The passages of the introduction to Ibn Khaldun's Muqaddima on the causes of error in reports and on the new science of human society, in Arabic with a glossary: you list the causes he names and the subject and problems he assigns to his science." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The man and the book", ar: "الرجل والكتاب" }, objectives: ["Outline the life of Ibn Khaldun from Tunis in 732/1332 to Cairo in 808/1406", "State when and where the Muqaddima was drafted, in 779/1377, and how it relates to his history", "Name the six chapters of the Muqaddima and the subject of each"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Why reports go wrong", ar: "لماذا يتطرق الكذب إلى الخبر" }, objectives: ["Read in Arabic his list of the causes of falsehood in reports", "Explain the cause he ranks first: ignorance of the nature of conditions in society", "Give a present-day example of three of his causes"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The new science", ar: "العلم الجديد" }, objectives: ["Read in Arabic his statement that he has founded a science with its own subject and problems", "Define 'umran as he uses it", "Explain how the new science is meant to serve the testing of reports"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Reading him in his own time", ar: "قراءته في سياق عصره" }, objectives: ["Describe his training as a Maliki jurist and his career as a judge and official", "Summarise Aziz al-Azmeh's caution against reading him as a modern social scientist", "State what in his book is description and what is counsel to rulers"] }
+  - n: 3
+    title: { en: "Ibn Khaldun II: group feeling, the desert and the city", ar: "ابن خلدون ٢: العصبية والبداوة والحضارة" }
+    summary: { en: "The heart of Ibn Khaldun's model is a relation between two ways of life and the solidarity that lets a group take power and then lose it. You read his chapter on group feeling in Arabic, follow his account of desert life, settled life and the life span of a dynasty, and study how Ernest Gellner and Syed Farid Alatas put the model to modern use. A seminar tests where it explains and where it does not." }
+    outcomes: [SOC301.O3, SOC301.O7]
+    practice_minutes: 70
+    practice: { en: "Define five of his terms from the Arabic passages; diagram his cycle of a dynasty with its stages; apply the model to one dynasty from HIS202 and list what fits and what does not; grade three modern claims made about him." }
+    primary_source: { en: "Passages from the second chapter of the Muqaddima on group feeling and on desert and settled life, in Arabic with a glossary: you define his terms from his own sentences and outline the argument that links them." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Group feeling", ar: "العصبية" }, objectives: ["Read in Arabic passages of the second chapter on group feeling", "Define 'asabiyya from his own usage and compare three English renderings", "Explain how he ties group feeling to kinship, alliance and leadership"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Desert life, settled life and the life of a dynasty", ar: "البداوة والحضارة وأعمار الدول" }, objectives: ["Distinguish badawa from hadara as ways of making a living", "Describe his account of how a dynasty rises, settles and weakens over about three generations", "Identify the part he gives to taxation, luxury and the army"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Modern uses of Ibn Khaldun", ar: "ابن خلدون في الدراسات الحديثة" }, objectives: ["Summarise Ernest Gellner's model of Muslim society and what it takes from Ibn Khaldun", "Summarise Syed Farid Alatas's argument for applying Ibn Khaldun's concepts in sociology today", "Evaluate the claim that he founded sociology"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Seminar: what the model explains and what it does not", ar: "حلقة نقاش: ما يفسّره النموذج وما لا يفسّره" }, objectives: ["Apply the model to one dynasty of North Africa studied in HIS202", "Name two kinds of society the model fits poorly", "State what evidence would count against the model"] }
+  - n: 4
+    title: { en: "The sociologist's toolkit", ar: "عُدّة عالم الاجتماع" }
+    summary: { en: "Modern social science brought its own concepts to the study of religion, and its own blind spots. You learn what Durkheim and Weber asked about religion and what Weber wrote about Islam; the thesis that modern societies grow less religious, with its critics; Edward Said's criticism of how the West represented the East; and the debate among anthropologists over how to study the unity and diversity of Muslims. Each idea is learned with the strongest objection to it." }
+    outcomes: [SOC301.O4, SOC301.O7]
+    practice_minutes: 70
+    practice: { en: "Match fifteen statements to the thinker who made them; apply three senses of secularisation to short descriptions of three countries; find the assumption in six sentences about the East; summarise two approaches to diversity in 150 words each, fairly." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Durkheim and Weber on religion", ar: "دوركايم وفيبر في الدين" }, objectives: ["State Durkheim's question about what religion does for a group", "State Weber's question about religion and economic conduct, and what he wrote about Islam", "Summarise Bryan Turner's criticism of Weber's account of Islam"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Secularisation: a thesis and its critics", ar: "العلمنة: مقولة ونقّادها" }, objectives: ["State the thesis that modern societies become less religious", "Distinguish three senses: separation of institutions, decline of belief and practice, and privacy of religion", "Name the kinds of evidence that led sociologists to revise the thesis"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Orientalism and the problem of representation", ar: "الاستشراق ومشكلة التمثيل" }, objectives: ["Summarise the argument of Edward Said's Orientalism", "State two criticisms made of the book", "Apply the question of who describes whom, and for what purpose, to a data source"] }
+      - { n: 4, kind: seminar, minutes: 80, title: { en: "Seminar: how scholars study unity and diversity", ar: "حلقة نقاش: كيف يدرس الباحثون تنوّع المسلمين؟" }, objectives: ["Describe Clifford Geertz's comparison of Morocco and Indonesia", "State Talal Asad's proposal to study Islam as a discursive tradition", "Explain why a description of diversity is not a judgment on what is correct"] }
+  - n: 5
+    title: { en: "Counting: demography and its sources", ar: "العدّ: السكان ومصادر البيانات" }
+    summary: { en: "How many Muslims are there, and how does anyone know? You read the global picture from published estimates, then go behind it: which national censuses ask about religion, how the question is worded and who may decline it; how estimates are made where no census asks; and how a projection is built from births, deaths, age and migration. In the laboratory you trace a number from a news story back to the table it came from." }
+    outcomes: [SOC301.O2, SOC301.O5]
+    practice_minutes: 70
+    practice: { en: "Rank the ten countries with the largest Muslim populations from a published table and note the year; find the wording of the religion question in three censuses; list the assumptions of one projection; trace four quoted figures to their original tables and record what was lost on the way." }
+    primary_source: { en: "The religion table and question of the 2021 Census of England and Wales from the Office for National Statistics: you record the wording of the question, that it was voluntary, the base, and the share who gave no answer." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Where Muslims live", ar: "أين يعيش المسلمون" }, objectives: ["Read from a Pew Research Center table the regions and countries with the largest Muslim populations", "State that most Muslims live in Asia and that Arabs are a minority of Muslims", "Distinguish a Muslim-majority country from a country with a large Muslim minority, with India as the example"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The census and the question of religion", ar: "التعداد السكاني وسؤال الدين" }, objectives: ["Name censuses that ask about religion: England and Wales 2021, Canada 2021, Australia 2021, India 2011 and Indonesia 2010", "Name countries whose census does not ask, such as the United States and France", "Explain how a voluntary question and the option of no answer affect the figures"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Estimates and projections", ar: "التقديرات والإسقاطات السكانية" }, objectives: ["Explain how an estimate is built from surveys and origin data where no census asks", "List the inputs of the Pew projections to 2050: fertility, age structure, mortality, migration and change of religion", "State why a projection is a calculation from assumptions and not a forecast"] }
+      - { n: 4, kind: lab, minutes: 80, title: { en: "Laboratory: tracing a number to its source", ar: "مختبر: تتبّع الرقم إلى مصدره" }, objectives: ["Take a figure quoted in a news report and find the original table", "Record the producer, the year, the definition and the base", "State what the report changed, dropped or added"] }
+  - n: 6
+    title: { en: "Reading survey data", ar: "قراءة بيانات الاستطلاعات" }
+    summary: { en: "A census counts; a survey asks. You learn what a sample can and cannot show, how the wording and translation of a question shape its answers, and what is involved in comparing countries and years, with the Pew surveys of Muslims in thirty-nine countries as the worked example and other survey programmes introduced. A workshop collects the ways in which a perfectly true number can still mislead." }
+    outcomes: [SOC301.O1, SOC301.O5, SOC301.O7]
+    practice_minutes: 70
+    practice: { en: "Compute the difference in percentage points and its meaning for ten pairs of results; decide in eight cases whether a difference exceeds the stated margin of error; compare the wording of one question in two surveys; identify the fault in twelve misleading uses of true figures." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Samples and margins of error", ar: "العيّنات وهوامش الخطأ" }, objectives: ["Explain how a sample stands for a population and when it does not", "Read a margin of error and decide whether two results really differ", "Explain why results for a small subgroup are less certain"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Questions and answers", ar: "الأسئلة والأجوبة" }, objectives: ["Show how the wording of a question changes its answers", "Explain the effect of translation, of the interviewer and of the wish to give an approved answer", "Find the exact question behind a reported result"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Comparing across countries and years", ar: "المقارنة بين البلدان والسنوات" }, objectives: ["Describe the Pew surveys published in 2012 and 2013 as The World's Muslims and how they were carried out", "Name other survey programmes: the World Values Survey, the Arab Barometer, the Afrobarometer and the European Social Survey", "State three conditions for comparing a result across countries or years"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: how a true number misleads", ar: "ورشة: كيف يضلّل الرقم الصحيح" }, objectives: ["Recognise a missing base, a confusion of per cent with percentage points and a selective choice of years", "Distinguish correlation from cause, and a finding about groups from a finding about persons", "Rewrite four misleading statements so that they say only what the data support"] }
+  - n: 7
+    title: { en: "Institutions", ar: "المؤسسات" }
+    summary: { en: "Societies are held together by institutions, and these differ from one Muslim society to another. You look at the family and the household as the data show them; at the mosque, the endowment, the Sufi order and the scholars as social institutions with a history you know from HIS202; at how modern states organise religious affairs; and at mass organisations such as the Muhammadiyah and Nahdlatul Ulama of Indonesia. What the law schools teach about the family belongs to FIQ302." }
+    outcomes: [SOC301.O4, SOC301.O6]
+    practice_minutes: 70
+    practice: { en: "Compare household indicators for three countries from a published survey; describe the functions of four institutions in one society; compare how two states organise religious affairs in a table; summarise the work of one mass organisation from a scholarly source in 150 words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Family and household in the data", ar: "الأسرة والمعيشة في البيانات" }, objectives: ["Read indicators of household size, age at marriage and fertility from the Demographic and Health Surveys", "Show that these vary widely among Muslim-majority countries and within them", "Distinguish what the data describe from what the law schools teach, which FIQ302 studies"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Mosque, endowment, Sufi order and scholars", ar: "المسجد والوقف والطريقة والعلماء" }, objectives: ["Describe each as a social institution with members, roles and resources", "Recall from HIS202 how endowments paid for schools, hospitals and mosques", "Explain how a sociologist would study a mosque congregation without judging it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The state and religious affairs", ar: "الدولة والشأن الديني" }, objectives: ["Describe ministries of endowments and official bodies for religious affairs, with Turkey's Directorate of Religious Affairs of 1924 as an example", "Describe the reorganisation of al-Azhar by Egyptian law in 1961", "Compare two states' arrangements without ranking them"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Mass organisations", ar: "الجمعيات الجماهيرية" }, objectives: ["Describe the Muhammadiyah, founded in 1912, and Nahdlatul Ulama, founded in 1926, and their schools, clinics and membership", "Summarise Robert Hefner's account of their part in Indonesian public life", "Explain what such organisations show about religion outside the state"] }
+  - n: 8
+    title: { en: "Social change", ar: "التغيّر الاجتماعي" }
+    summary: { en: "Within three generations most Muslim societies have moved from the countryside to the city, from large families to smaller ones and from limited to mass schooling. You read these changes in United Nations population data, follow the argument that mass education and new media changed who speaks with religious authority, and consider what a close study of everyday piety adds to the numbers. Change is described here, not welcomed or regretted." }
+    outcomes: [SOC301.O1, SOC301.O4]
+    practice_minutes: 70
+    practice: { en: "Chart fertility and median age for four countries from United Nations data and describe the change in 150 words; summarise Eickelman's argument and one objection; list what an ethnography can show that a survey cannot, and the reverse." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Cities, births and the young", ar: "المدن والمواليد والشباب" }, objectives: ["Read from United Nations population data the change in fertility and median age in three Muslim-majority countries", "Explain the demographic transition in outline", "Describe what a young age structure means for schools, work and housing"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Mass education and religious authority", ar: "التعليم الجماهيري والمرجعية الدينية" }, objectives: ["Summarise Dale Eickelman's argument that mass schooling changed how believers relate to religious knowledge", "Explain what Eickelman and Piscatori mean by saying that religion became an object of conscious discussion", "State one objection to the argument"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Media, old and new", ar: "وسائل الإعلام قديمها وحديثها" }, objectives: ["Trace the channels of religious communication from print and the cassette to satellite television and the internet", "Explain how new channels multiply the voices that claim to speak for the tradition", "Identify what public data can and cannot show about media use"] }
+      - { n: 4, kind: seminar, minutes: 80, title: { en: "Seminar: what an ethnography adds to the numbers", ar: "حلقة نقاش: ما تضيفه الدراسة الميدانية إلى الأرقام" }, objectives: ["Summarise Saba Mahmood's study of a women's piety movement in Cairo and its main argument", "Compare what her method shows with what a survey shows", "Distinguish the author's description from her argument with other scholars"] }
+  - n: 9
+    title: { en: "Migration and diaspora", ar: "الهجرة والمهجر" }
+    summary: { en: "About a fifth of Muslims live as minorities, some in communities many centuries old and some formed within living memory. You fix the vocabulary of diaspora, minority and generation, then outline three histories: Muslims in the Americas, from enslaved West Africans to the migrations after 1965; labour migration to western Europe after 1945 and the settlement that followed; and the old minorities of the Balkans, Russia, India, China and southern Africa. HIS501 tells these histories in depth." }
+    outcomes: [SOC301.O2, SOC301.O6]
+    practice_minutes: 70
+    practice: { en: "Apply Brubaker's three criteria of a diaspora to four communities; place fifteen events in the history of Muslim communities in the Americas and Europe on a timeline; classify ten communities as old minority, labour migration, refugee settlement or conversion, noting where a community fits more than one." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Diaspora, minority, generation", ar: "المهجر والأقلية والجيل" }, objectives: ["Define diaspora by Rogers Brubaker's three criteria: dispersion, orientation to a homeland and boundary maintenance", "Distinguish a minority from a migrant community", "Explain why Muslim is one identity among several that a person holds, beside nation, language and class"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Americas", ar: "الأمريكتان" }, objectives: ["Describe the evidence for Muslims among enslaved West Africans, including the Arabic autobiography of Omar ibn Said of 1831", "Outline immigrant communities before 1965 and the effect of the United States immigration law of that year", "Outline the history of African American Muslims in the twentieth century"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Western Europe since 1945", ar: "أوروبا الغربية منذ عام ١٩٤٥" }, objectives: ["Describe labour migration to Britain, France and Germany, including the German agreement with Turkey of 1961", "Explain the passage from temporary labour to settled families after the halt to recruitment in the 1970s", "Name earlier institutions, such as the mosque at Woking of 1889 and the Paris mosque of 1926"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Old minorities", ar: "الأقليات القديمة" }, objectives: ["Locate long-settled Muslim communities in the Balkans, Russia, India, China and southern Africa", "Explain why India's Muslims are a minority of very great size and long history", "State why the experience of an old minority differs from that of a community formed by recent migration"] }
+  - n: 10
+    title: { en: "Communities compared", ar: "مقارنة بين الجماعات" }
+    summary: { en: "Comparison is the central method of the course. You decide what can be compared and from which sources, then set two censuses that ask about religion side by side. You learn how to work where the census is silent, as in the United States and France, and how to read surveys of discrimination and of public attitudes without sliding from description to prescription. Diversity inside each community, by origin, generation, class and sex, is kept in view." }
+    outcomes: [SOC301.O1, SOC301.O5, SOC301.O6]
+    practice_minutes: 70
+    practice: { en: "Build a six-indicator table for two communities from two censuses, with a source for every cell; state an uncertainty range for one estimate where no census asks; describe one finding of a discrimination survey in 150 words without recommendation; list three differences inside one community." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What can be compared", ar: "ما الذي يمكن مقارنته" }, objectives: ["List indicators with a public source: size, age, place of birth, education, work, housing and practice", "Check that two sources define an indicator in the same way", "Decide which comparisons the sources do not allow"] }
+      - { n: 2, kind: workshop, minutes: 80, title: { en: "Workshop: two censuses side by side", ar: "ورشة: تعدادان جنبًا إلى جنب" }, objectives: ["Extract comparable figures from the 2021 censuses of England and Wales and of Canada", "Build a table with a source and a definition for every cell", "Describe three differences and offer two possible explanations for each"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Where the census is silent", ar: "حين يسكت التعداد" }, objectives: ["Describe how the Pew Research Center survey of 2017 estimates and describes Muslims in the United States", "Describe how estimates are made for France and Germany from surveys and origin data", "State an estimate with its range and its method"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Seminar: discrimination and attitudes in the data", ar: "حلقة نقاش: التمييز والمواقف في البيانات" }, objectives: ["Read findings of the European Union survey of minorities published in 2017 on experiences of discrimination", "Distinguish a survey of a minority from a survey of the majority's attitudes", "Describe a finding without adding a recommendation, and say why policy belongs elsewhere"] }
+  - n: 11
+    title: { en: "Method and ethics of desk research", ar: "منهج البحث المكتبي وأخلاقياته" }
+    summary: { en: "A desk study uses what others have published. You learn to frame a question that public data can answer, to choose cases that make a comparison worth having, to keep a log in which every figure has its producer, year, table and definition, and to write findings in which description, interpretation and other people's normative views sit in separate places. The ethics are simple and strict: aggregate public data only, and no research on living persons." }
+    outcomes: [SOC301.O7, SOC301.O8]
+    practice_minutes: 70
+    practice: { en: "Turn six vague topics into questions that named sources can answer; complete a data log for ten figures; mark eight research plans as within or outside the ethical limits of the course and say why; rewrite a mixed paragraph into separate description and interpretation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "A question that data can answer", ar: "سؤال تستطيع البيانات أن تجيب عنه" }, objectives: ["Turn a topic into a question with named indicators and sources", "Choose two cases whose comparison can teach something", "State in advance what result would surprise you"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Documenting sources", ar: "توثيق المصادر" }, objectives: ["Record for each figure its producer, title, year, table, definition and date of access", "Keep a data log with the skills of SKL101", "Note the licence under which a source may be reused"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Research ethics", ar: "أخلاقيات البحث" }, objectives: ["State the limits of this course: published aggregate data only, no interviews, no surveys of your own, no personal data from social media", "Explain how a careless description can harm a community", "Choose wording that neither stereotypes nor flatters"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: writing findings", ar: "ورشة: كتابة النتائج" }, objectives: ["Write findings in three separate layers: description, interpretation, and normative views reported as other people's", "Write a limitations paragraph that names what the sources cannot show", "Remove every generalisation that goes beyond the cases studied"] }
+  - n: 12
+    title: { en: "The comparative community study, and review", ar: "الدراسة المقارنة للجماعات والمراجعة" }
+    summary: { en: "You choose two communities and the sources that will carry the comparison, build the table on which the study rests, and audit your own draft for unsupported generalisation and for prescription passing as description. The course closes with a cumulative review of Ibn Khaldun's concepts, the toolkit, the sources and the skills of reading data." }
+    outcomes: [SOC301.O1, SOC301.O6, SOC301.O8]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of concepts, sources and definitions; read two unseen tables and write a descriptive paragraph on each; audit a sample study for five planted faults; check the outline of your own study against the rubric." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Workshop: choosing communities and sources", ar: "ورشة: اختيار الجماعتين والمصادر" }, objectives: ["Choose two communities from the set pairs or propose a pair with sources", "Confirm that at least four public sources of two kinds are available", "State who is counted as Muslim in each source"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Workshop: building the comparison table", ar: "ورشة: بناء جدول المقارنة" }, objectives: ["Fill a table of at least six indicators with a source for every cell", "Mark the cells where definitions differ or data are missing", "Draft three descriptive findings from the table"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Workshop: self-audit", ar: "ورشة: التدقيق الذاتي" }, objectives: ["Check every figure against its source", "Mark each sentence as description, interpretation or reported norm", "Remove or qualify what the evidence does not carry"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Explain four of Ibn Khaldun's concepts and one modern use of each, without notes", "Name six public data sources with what each measures and one limit", "Read an unseen table and state what it shows and what it does not"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima. English: The Muqaddimah: An Introduction to History, trans. Franz Rosenthal, 3 vols (Princeton University Press, 1958).", note: { en: "The set text of modules 2 and 3. The passages on error in reports, the new science and group feeling are read in Arabic." } }
+  - { id: r2, kind: primary, access: open, cite: "Pew Research Center, The Future of World Religions: Population Growth Projections, 2010-2050 (2015); Europe's Growing Muslim Population (2017).", note: { en: "Estimates and projections with their methods set out. Used in modules 5 and 10 as data and as examples of how a projection is built." } }
+  - { id: r3, kind: primary, access: open, cite: "Pew Research Center, The World's Muslims: Unity and Diversity (2012); The World's Muslims: Religion, Politics and Society (2013).", note: { en: "Reports of a survey in thirty-nine countries, with question wording and methods. The worked example of module 6." } }
+  - { id: r4, kind: primary, access: open, cite: "Pew Research Center, U.S. Muslims Concerned About Their Place in Society, but Continue to Believe in the American Dream: Findings from Pew Research Center's 2017 Survey of U.S. Muslims (2017).", note: { en: "The main source for a country whose census does not ask about religion. Used in module 10." } }
+  - { id: r5, kind: primary, access: open, cite: "Office for National Statistics, Religion, England and Wales: Census 2021 (2022).", note: { en: "The census bulletin and tables on religion. Read as a primary source in module 5 and used in the workshop of module 10." } }
+  - { id: r6, kind: primary, access: open, cite: "Statistics Canada, 2021 Census of Population: data tables on religion (2022).", note: { en: "Canada asks about religion every ten years. Used beside the census of England and Wales in module 10." } }
+  - { id: r7, kind: primary, access: open, cite: "Office of the Registrar General and Census Commissioner, India, Census of India 2011: Population by Religious Community.", note: { en: "The latest Indian census with figures by religion. Used in modules 5 and 9." } }
+  - { id: r8, kind: primary, access: open, cite: "European Union Agency for Fundamental Rights, Second European Union Minorities and Discrimination Survey: Muslims. Selected Findings (2017).", note: { en: "A survey of Muslims of immigrant background in European Union states. Read for the seminar of module 10." } }
+  - { id: r9, kind: secondary, access: library, cite: "Syed Farid Alatas, Applying Ibn Khaldun: The Recovery of a Lost Tradition in Sociology (Routledge, 2014).", note: { en: "Argues that Ibn Khaldun's concepts can be used in sociology today, with worked cases. Read for module 3." } }
+  - { id: r10, kind: secondary, access: library, cite: "Ernest Gellner, Muslim Society (Cambridge University Press, 1981).", note: { en: "A model of Muslim society built in part on Ibn Khaldun. Read for module 3 with its critics in mind." } }
+  - { id: r11, kind: secondary, access: library, cite: "Clifford Geertz, Islam Observed: Religious Development in Morocco and Indonesia (Yale University Press, 1968).", note: { en: "A short and influential comparison of two societies. Read for the seminar of module 4." } }
+  - { id: r12, kind: secondary, access: library, cite: "Talal Asad, The Idea of an Anthropology of Islam (Washington: Center for Contemporary Arab Studies, Georgetown University, 1986).", note: { en: "The essay that proposed studying Islam as a discursive tradition. Read for the seminar of module 4." } }
+  - { id: r13, kind: secondary, access: purchase, cite: "Edward W. Said, Orientalism (New York: Pantheon, 1978).", note: { en: "On how European scholarship and letters represented the East. Read in part for module 4." } }
+  - { id: r14, kind: secondary, access: library, cite: "Dale F. Eickelman and James Piscatori, Muslim Politics (Princeton University Press, 1996).", note: { en: "On mass education, new media and the question of who speaks with authority. Read for module 8." } }
+  - { id: r15, kind: secondary, access: library, cite: "Robert W. Hefner, Civil Islam: Muslims and Democratization in Indonesia (Princeton University Press, 2000).", note: { en: "On the mass organisations of Indonesia and public life. Read for module 7." } }
+  - { id: r16, kind: secondary, access: library, cite: "Saba Mahmood, Politics of Piety: The Islamic Revival and the Feminist Subject (Princeton University Press, 2005).", note: { en: "An ethnography of a women's piety movement in Cairo. Read for the seminar of module 8 as an example of method." } }
+  - { id: r17, kind: secondary, access: library, cite: "Sylviane A. Diouf, Servants of Allah: African Muslims Enslaved in the Americas (New York University Press, 1998).", note: { en: "The standard study of Muslims among enslaved Africans. Read for module 9." } }
+  - { id: r18, kind: secondary, access: library, cite: "Kambiz GhaneaBassiri, A History of Islam in America: From the New World to the New World Order (Cambridge University Press, 2010).", note: { en: "A full history from the colonial period to the present. Read for module 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "Sophie Gilliat-Ray, Muslims in Britain: An Introduction (Cambridge University Press, 2010).", note: { en: "History, institutions and present life of one national community. A model of description for the final study." } }
+  - { id: r20, kind: reference, access: library, cite: "Jocelyne Cesari (ed.), The Oxford Handbook of European Islam (Oxford University Press, 2014).", note: { en: "Country chapters with data and bibliography. Start here for any European case." } }
+  - { id: r21, kind: secondary, access: library, cite: "Rogers Brubaker, The 'Diaspora' Diaspora, Ethnic and Racial Studies 28 (2005).", note: { en: "A short article that fixes what the word diaspora should and should not mean. Read for module 9." } }
+  - { id: r22, kind: secondary, access: purchase, cite: "Darrell Huff, How to Lie with Statistics (New York: Norton, 1954).", note: { en: "A short, old and still useful guide to the ways numbers mislead. Read for the workshop of module 6." } }
+terms:
+  - { term: "'umran", ar: العمران, gloss: { en: "Human society and settled life as the subject of Ibn Khaldun's science." } }
+  - { term: "'asabiyya", ar: العصبية, gloss: { en: "Group feeling: the solidarity that binds a group and lets it act together." } }
+  - { term: badawa, ar: البداوة, gloss: { en: "Desert or rural life, limited to necessities." } }
+  - { term: hadara, ar: الحضارة, gloss: { en: "Settled urban life, with its crafts, comforts and luxuries." } }
+  - { term: dawla, ar: الدولة, gloss: { en: "A dynasty or state, with a life span in Ibn Khaldun's account." } }
+  - { term: mulk, ar: المُلك, gloss: { en: "Royal authority: rule that rests on power." } }
+  - { term: "ma'ash", ar: المعاش, gloss: { en: "Livelihood: the ways in which people earn their living." } }
+  - { term: description, ar: الوصف, gloss: { en: "A statement of what is the case, open to checking against evidence." } }
+  - { term: prescription, ar: الحكم المعياري, gloss: { en: "A statement of what ought to be the case; a normative claim." } }
+  - { term: census, ar: التعداد السكاني, gloss: { en: "A count of a whole population by the state." } }
+  - { term: sample, ar: العيّنة, gloss: { en: "The part of a population that a survey actually questions." } }
+  - { term: margin of error, ar: هامش الخطأ, gloss: { en: "The range within which a survey result is likely to lie." } }
+  - { term: estimate, ar: التقدير, gloss: { en: "A figure built from partial data by a stated method." } }
+  - { term: projection, ar: الإسقاط السكاني, gloss: { en: "A calculation of future population from stated assumptions." } }
+  - { term: fertility rate, ar: معدل الخصوبة, gloss: { en: "The average number of children born to a woman over her life." } }
+  - { term: median age, ar: العمر الوسيط, gloss: { en: "The age that divides a population into two equal halves." } }
+  - { term: self-identification, gloss: { en: "Counting people by the religion they themselves report." } }
+  - { term: indicator, ar: المؤشر, gloss: { en: "A measured quantity used to describe a population." } }
+  - { term: base, gloss: { en: "The number of people of whom a percentage is taken." } }
+  - { term: percentage point, gloss: { en: "The unit of difference between two percentages." } }
+  - { term: ecological fallacy, gloss: { en: "Inferring something about persons from a finding about groups." } }
+  - { term: institution, ar: المؤسسة, gloss: { en: "A lasting pattern of roles and rules, such as the family or the mosque." } }
+  - { term: secularisation, ar: العلمنة, gloss: { en: "The thesis that religion loses social weight in modern societies, in several senses." } }
+  - { term: Orientalism, ar: الاستشراق, gloss: { en: "European study of the East; in Said's sense, a way of representing it." } }
+  - { term: discursive tradition, gloss: { en: "Asad's term for Islam as an ongoing argument tied to founding texts." } }
+  - { term: ethnography, gloss: { en: "A study based on long, close observation of a community." } }
+  - { term: diaspora, ar: المهجر, gloss: { en: "A dispersed population that keeps a tie to a homeland and a boundary." } }
+  - { term: aqalliyya, ar: الأقلية, gloss: { en: "A minority: a group smaller than the majority in a state." } }
+  - { term: hijra, ar: الهجرة, gloss: { en: "Migration; in sociology, the movement of people between countries." } }
+  - { term: generation, ar: الجيل, gloss: { en: "People born in the same period; also first, second and later generations after migration." } }
+  - { term: tariqa, ar: الطريقة, gloss: { en: "A Sufi order, studied here as a social institution." } }
+  - { term: waqf, ar: الوقف, gloss: { en: "An endowment that funds a religious or charitable purpose." } }
+  - { term: desk research, ar: البحث المكتبي, gloss: { en: "Research that uses only material already published." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on concepts, sources or definitions and closes with a table, chart or sentence to read or sort, with feedback on each answer. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated; later attempts draw different tables and statements." }
+  authentic:
+    title: { en: "A comparative study of two communities from public sources" }
+    minutes: 300
+    brief: { en: "Choose one of the set pairs, or propose a pair with its sources for approval: Muslims in England and Wales and in Canada, from the two censuses of 2021; Muslims in the United States and in France, from survey-based estimates; or the Muslims of India and of Indonesia, from the censuses of 2011 and 2010. Use at least four public sources of at least two kinds: census, survey, projection or scholarly study. Write 1,800 to 2,200 words: the research question; the sources and who is counted as Muslim in each; a comparison table of at least six indicators with a source for every cell; findings stated as description; interpretation, with at least two possible explanations for each main difference; what cannot be compared and why; and limitations. If you report any normative view, place it in a separate section and attribute it. Attach the data log. Use published aggregate data only: no interviews, no survey of your own and no personal data." }
+    rubric:
+      - { criterion: "Question and design", levels: ["A topic without a question", "A question the chosen sources cannot answer", "A clear question matched to two cases and named sources", "As before, with the reason for the pairing and an expected result stated in advance"] }
+      - { criterion: "Sources and definitions", levels: ["Sources are unnamed or second-hand", "Sources are named; definitions are ignored", "Four public sources of two kinds, with who is counted as Muslim stated for each", "As before, with differences of definition carried through to the findings"] }
+      - { criterion: "Reading of the data", levels: ["Figures are misread or unsourced", "Figures are right but bases, years or margins are missing", "Every figure is correct, sourced and given with its base and year", "As before, with uncertainty stated wherever the source gives it"] }
+      - { criterion: "Comparison and interpretation", levels: ["Two separate descriptions with no comparison", "Differences are listed without explanation", "Differences are described and two explanations are weighed for each", "As before, with internal diversity shown and what cannot be compared stated"] }
+      - { criterion: "Description and prescription kept apart", levels: ["Judgments and advice run through the findings", "Mostly descriptive, with loaded wording", "Description, interpretation and reported norms are in separate places", "As before, with no generalisation beyond the cases and fair wording throughout"] }
+      - { criterion: "Documentation and ethics", levels: ["No data log", "A partial log; some figures cannot be traced", "A complete log; only published aggregate data used", "As before, with licences noted and limitations stated plainly"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: Ibn Khaldun's concepts and the ideas of the toolkit; data sources and what each measures; two unseen tables or charts to read, with sentences about them to sort into description and prescription; and one published claim about a Muslim community to assess, with a short comparison of two communities from supplied tables. It is not timed and can be retaken with different tables and claims." }
+    blueprint:
+      - { outcome: SOC301.O1, weight: 20, demand: analyze }
+      - { outcome: SOC301.O2, weight: 10, demand: remember }
+      - { outcome: SOC301.O3, weight: 10, demand: understand }
+      - { outcome: SOC301.O4, weight: 10, demand: understand }
+      - { outcome: SOC301.O5, weight: 15, demand: apply }
+      - { outcome: SOC301.O6, weight: 15, demand: analyze }
+      - { outcome: SOC301.O7, weight: 15, demand: evaluate }
+      - { outcome: SOC301.O8, weight: 5, demand: create }
+labs: [evidence-inspector, source-comparison, timeline-atlas]
+scope_notes:
+  en: >-
+    This course describes and analyses; it does not prescribe. It gives no religious ruling and no policy advice,
+    and it does not train counsellors, community workers or pollsters. It does not study political movements,
+    security or extremism, and it does not view Muslim communities through that lens. It draws no conclusion
+    about Muslims as a whole from one community and treats no society as uniform. Its research uses published
+    aggregate data only: no interviews, no surveys of your own and no personal data. Sociology in depth belongs
+    to ESP410, quantitative methods to RES402, the history of the modern communities to HIS501, and juristic
+    arguments about minorities and citizenship to SEM501.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

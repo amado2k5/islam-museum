@@ -1,0 +1,272 @@
+id: SSP511
+kind: elective
+track: science-architecture
+elective_index: 3
+title:
+  en: "Optics and engineering: light, sight, balances and machines"
+  ar: "البصريات والهندسة الميكانيكية: الضوء والإبصار والموازين والآلات"
+short:
+  en: Repeat the experiments of Ibn al-Haytham and Kamal al-Din al-Farisi and work through the machines of the Banu Musa, al-Khazini and al-Jazari, with every result measured or computed and every modern explanation labelled.
+  ar: أعِد تجارب ابن الهيثم وكمال الدين الفارسي وادرس آلات بني موسى والخازني والجزري، مع قياس كل نتيجة أو حسابها وتمييز كل تفسير حديث.
+domain: science
+domains: [science, history]
+year: 5
+semester: 9
+hours: 80
+requires: [SCI301, SSP410]
+concurrent: []
+description:
+  en: >-
+    This course has two halves joined by one method: read the description, rebuild the experiment or the device,
+    measure or compute, and only then compare with modern physics, labelled as modern. The first half is optics.
+    You begin with the theories of sight that Ibn al-Haytham inherited, then study the plan and method of his
+    Book of Optics, his account of vision, his experiments with apertures and the dark chamber, the law of
+    reflection and the problem of finding the point of reflection on a spherical mirror, burning mirrors and Ibn
+    Sahl's lenses, refraction from Ptolemy's tables onward, and Kamal al-Din al-Farisi's explanation of the
+    rainbow with a glass sphere full of water. The second half is mechanics and machines: the steelyard and the
+    law of the lever in Thabit ibn Qurra, specific gravity and al-Khazini's Balance of Wisdom, the siphons,
+    valves and automatic vessels of the Banu Musa, and the clocks and water-raising machines of al-Jazari, ending
+    with water supply and power. All experiments use simple, safe materials, and none requires looking at the
+    Sun.
+why:
+  en: >-
+    This course gives the Science and architecture track its experimental practice. SSP512 builds on its geometry
+    of light for the study of buildings and on its discipline of the laboratory report, and the reproducible
+    experiment that completes the track may be an optical experiment or a working model from this course. It
+    also prepares a capstone in the form of a validated scientific reconstruction.
+outcomes:
+  - { id: SSP511.O1, level: apply, text: { en: "Reproduce documented optical experiments and constructions on aperture images, reflection, refraction and burning mirrors, and verify each result by measurement or calculation." } }
+  - { id: SSP511.O2, level: apply, text: { en: "Compute the working of documented devices (lever, steelyard, hydrostatic balance, siphon, float valve, water clock, gear train, pump) from their descriptions, with stated assumptions." } }
+  - { id: SSP511.O3, level: understand, text: { en: "Describe the principal authors and works of optics and mechanics from the third/ninth to the tenth/sixteenth century, with dates, contents and their Greek sources and Latin reception." } }
+  - { id: SSP511.O4, level: analyze, text: { en: "Separate a historical theory or explanation from the modern account of the same phenomenon, stating which is which and where they differ." } }
+  - { id: SSP511.O5, level: analyze, text: { en: "Read a technical description with its figure and reconstruct the parts of the device and the sequence of its operation." } }
+  - { id: SSP511.O6, level: evaluate, text: { en: "Evaluate a claim of first discovery or invention against the text, the surviving evidence and the positions of named scholars." } }
+  - { id: SSP511.O7, level: create, text: { en: "Write a reproducible laboratory report on one reconstructed experiment or device, with method, data, checks, sources of error and limits." } }
+modules:
+  - n: 1
+    title: { en: "Light and sight before Ibn al-Haytham", ar: "الضوء والإبصار قبل ابن الهيثم" }
+    summary: { en: "Ibn al-Haytham inherited three accounts of sight: the mathematicians' cone of rays leaving the eye, the physicians' visual spirit, and the philosophers' forms received by the eye. You learn each from Euclid, Ptolemy, Galen through Hunayn ibn Ishaq, and Aristotle, compute with Euclid's visual angle, and read al-Kindi's demonstrations that light travels in straight lines. Each theory is labelled historical, and the modern account is stated once for comparison." }
+    outcomes: [SSP511.O3, SSP511.O4]
+    practice_minutes: 80
+    practice: { en: "Assign twelve statements about sight to the mathematicians', physicians' or philosophers' account; compute the visual angle of four objects and rank their apparent sizes as Euclid would; reproduce one of al-Kindi's shadow arguments with a drawing." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three accounts of sight", ar: "ثلاثة مذاهب في الإبصار" }, objectives: ["State the extramission account of the mathematicians and the intromission account of the natural philosophers", "State the physicians' account as transmitted by Hunayn ibn Ishaq", "Name one difficulty each account could not answer"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Euclid's visual cone and the visual angle", ar: "مخروط البصر وزاوية الإبصار عند أقليدس" }, objectives: ["State Euclid's postulates of the visual cone", "Compute the visual angle subtended by an object of given size and distance", "Explain why equal objects at unequal distances appear unequal on this account"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Al-Kindi on straight rays", ar: "الكندي واستقامة الأشعة" }, objectives: ["Summarise al-Kindi's argument from the shape of shadows", "Reproduce his argument from light passing through an opening", "Explain his claim that every point of a luminous body radiates in every direction"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The eye in the medical tradition", ar: "العين في التراث الطبي" }, objectives: ["Name the coats and humours of the eye as Hunayn's treatise lists them", "State which part the tradition held to be the seat of sight", "State, as modern anatomy labelled as such, which part receives the image"] }
+  - n: 2
+    title: { en: "Ibn al-Haytham and the Book of Optics", ar: "ابن الهيثم وكتاب المناظر" }
+    summary: { en: "SCI301 introduced Ibn al-Haytham through a single experiment. Here you study the whole design of the Book of Optics in seven books, its preface on doubt and method, the meaning of the term he uses for testing by experiment, his demonstration that light travels in straight lines from every point of a shining body, and the path of the book into Latin. A seminar weighs the common claim that he founded the scientific method." }
+    outcomes: [SSP511.O1, SSP511.O3, SSP511.O6]
+    practice_minutes: 80
+    practice: { en: "Outline the seven books of the Optics from memory; reproduce the sighting-tube experiment on straight-line propagation and record the result; rewrite three popular claims about Ibn al-Haytham's method as statements the text supports." }
+    primary_source: { en: "The preface and the experiments on the straight-line propagation of light in Book I of Ibn al-Haytham's Kitab al-Manazir, in Arabic extracts with Sabra's translation: the learner lists the steps of each experiment and what each is meant to exclude." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The plan of the Optics and its journey into Latin", ar: "خطة كتاب المناظر ورحلته إلى اللاتينية" }, objectives: ["State the subject of each of the seven books", "Describe the Latin translation and its printing in 1572", "Name two Latin authors who built on it"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The preface: doubt, mathematics and nature", ar: "مقدمة الكتاب: الشك والتعاليم والطبيعة" }, objectives: ["Summarise what Ibn al-Haytham says about the disagreement of earlier scholars", "Explain his plan to join mathematical and natural inquiry", "Identify the rule of method he sets for himself"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Testing the straight path of light", ar: "اعتبار استقامة الضوء" }, objectives: ["Reproduce the sighting-tube experiment with simple materials", "Record what happens when the straight path is blocked at any point", "State what alternative the experiment is designed to exclude"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Experiment in Ibn al-Haytham: what the term means", ar: "الاعتبار عند ابن الهيثم: معنى المصطلح" }, objectives: ["Explain the term he uses for testing as Sabra analyses it", "Give one experiment that tests a hypothesis and one that only displays a known fact", "Evaluate the claim that he founded the scientific method, stating what the text supports"] }
+  - n: 3
+    title: { en: "A new theory of vision", ar: "نظرية جديدة في الإبصار" }
+    summary: { en: "If every point of an object sends light to every point of the eye, why is the image not a blur? Ibn al-Haytham's answer selects the one ray from each point that meets the eye at right angles. You follow the argument, read his account of how sight occurs, study the part he gives to recognition and inference in perception, and then mark exactly where the modern account, from Kepler's retinal image onward, differs from his." }
+    outcomes: [SSP511.O3, SSP511.O4, SSP511.O5]
+    practice_minutes: 80
+    practice: { en: "Draw the point-by-point correspondence between an object and the surface of the eye by perpendicular rays; classify eight perceptual judgments as sensation, recognition or inference in his terms; list three points where the modern account of the eye differs." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The problem of confusion and the perpendicular ray", ar: "مشكلة الاختلاط والشعاع العمودي" }, objectives: ["State the problem that arises when every point radiates to every point of the eye", "Explain how the perpendicular rays give one point of the eye for each point of the object", "Identify the assumption about refracted rays on which the solution depends"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "How sight occurs: reading Book I", ar: "كيفية الإبصار: قراءة في المقالة الأولى" }, objectives: ["Follow his synthesis of the mathematicians' cone with the reception of forms", "Identify the role he gives to the crystalline humour", "Summarise the argument in six numbered steps"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Perception, recognition and inference", ar: "الإدراك والمعرفة والقياس" }, objectives: ["Distinguish pure sensation, recognition and inference in his account of perception", "Describe his explanation of why the Moon looks larger near the horizon", "Explain why errors of sight belong to judgment and not to light"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "His eye and the modern eye", ar: "العين عنده والعين في العلم الحديث" }, objectives: ["Mark on a diagram where he places the formation of the image", "State Kepler's account of the inverted image on the retina, labelled as later science", "List what in his theory was kept and what was replaced"] }
+  - n: 4
+    title: { en: "The dark chamber and images through an aperture", ar: "البيت المظلم والصور النافذة من الثقب" }
+    summary: { en: "Ibn al-Haytham placed several candles before a small opening and found their lights separate and reversed on the far wall. In a later treatise he asked why a partly eclipsed Sun shows a crescent through a small round hole but a round patch through a larger one. You repeat the candle experiment, read the treatise on the shape of the eclipse, compute image size and blur, and weigh the claims about who invented the camera obscura." }
+    outcomes: [SSP511.O1, SSP511.O5, SSP511.O6]
+    practice_minutes: 80
+    practice: { en: "Repeat the experiment of several lights before an aperture and record the order of the images; compute image size and blur for four combinations of aperture and distance; compute the size of a projected solar image at three distances, using projection only." }
+    primary_source: { en: "Ibn al-Haytham's treatise on the shape of the eclipse in Raynaud's edition and translation, with the passage on several candles from the Optics: the learner states the conditions he gives for a sharp image and tests them by calculation." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Several candles and one opening", ar: "عدة شموع وثقب واحد" }, objectives: ["Set several small lights before an opening in a darkened box", "Record the positions and order of the patches of light on the screen", "Explain what the result shows about lights crossing without mixing"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "On the shape of the eclipse", ar: "مقالة في صورة الكسوف" }, objectives: ["State the question the treatise sets out to answer", "Explain his account of the image as an overlap of many round patches", "State the conditions on the size of the opening and the distances that he derives"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The geometry of the aperture image", ar: "هندسة الصورة النافذة من الثقب" }, objectives: ["Compute the size of an image from object size and the two distances", "Compute the blur caused by an opening of given width", "Compute the diameter of a projected image of the Sun at a given distance and state the safety rule of projection only"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Who invented the camera obscura?", ar: "من اخترع الغرفة المظلمة؟" }, objectives: ["List earlier notices of images through openings in Greek and Chinese sources", "State what is new in Ibn al-Haytham's treatment", "Rewrite the claim of invention as a careful statement with its evidence"] }
+  - n: 5
+    title: { en: "Reflection and the problem of the spherical mirror", ar: "الانعكاس ومسألة المرآة الكرية" }
+    summary: { en: "Books IV to VI of the Optics treat mirrors of seven shapes. You verify the equal-angle law by experiment, locate images in plane and spherical mirrors by the rule of the perpendicular, and study the problem later named after him: given the eye and the object, find the point on a spherical mirror where the reflection occurs. You follow the idea of his solution by conic sections and, labelled as modern, the proof that ruler and compass cannot solve it." }
+    outcomes: [SSP511.O1, SSP511.O4, SSP511.O5]
+    practice_minutes: 80
+    practice: { en: "Measure angles of incidence and reflection for five rays on a plane mirror; locate the image of a point in a plane and in a convex mirror by construction; verify numerically that a given point on a circular mirror satisfies the equal-angle condition for stated positions of eye and object." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "The law of reflection by experiment", ar: "قانون الانعكاس بالتجربة" }, objectives: ["Describe the apparatus Ibn al-Haytham built to test reflection in seven kinds of mirror", "Measure incidence and reflection for five rays on a plane mirror", "State the law and the plane in which the two rays lie"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Where the image appears", ar: "موضع الخيال" }, objectives: ["State the rule that the image lies where the reflected ray meets the perpendicular from the object", "Locate the image of a point in a plane mirror by construction", "Locate the image of a point in a convex spherical mirror by construction"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The problem of the point of reflection", ar: "مسألة نقطة الانعكاس" }, objectives: ["State the problem for a spherical mirror with given positions of eye and object", "Describe the lemmas and the conic section he uses to solve it", "Explain why the problem may have more than one solution"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The modern treatment, labelled", ar: "المعالجة الحديثة مميَّزةً عن التاريخية" }, objectives: ["Verify numerically that a given point satisfies the equal-angle condition", "State, as modern mathematics, that the problem leads to an equation of the fourth degree", "Report Neumann's proof that the general case cannot be solved with ruler and compass"] }
+  - n: 6
+    title: { en: "Burning mirrors and lenses", ar: "المرايا المحرقة والعدسات" }
+    summary: { en: "A mirror that gathers sunlight to a point set a precise geometrical problem. You verify the focal property of the parabola, study Ibn Sahl's treatise of about 374/984 on burning mirrors and lenses with the ratio that Rashed reads as equivalent to the sine law of refraction, and compute with Ibn al-Haytham how a spherical mirror fails to bring rays to one point. All burning experiments are done on paper and by calculation." }
+    outcomes: [SSP511.O1, SSP511.O4, SSP511.O6]
+    practice_minutes: 80
+    practice: { en: "Construct a parabola from focus and directrix and verify the reflection of three parallel rays to the focus; compute where parallel rays at four heights cross the axis of a spherical mirror; weigh the claim that Ibn Sahl discovered the law of refraction in a paragraph with scholars named." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "The parabola and its focus", ar: "القطع المكافئ ونقطة الاحتراق" }, objectives: ["Construct a parabola from its focus and directrix", "Verify by the equal-angle law that rays parallel to the axis reflect to the focus", "Describe the Greek treatise of Diocles that survives only in Arabic"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn Sahl on burning instruments", ar: "ابن سهل وكتاب الحرّاقات" }, objectives: ["Describe the mirrors and the lenses Ibn Sahl treats", "Identify the constant ratio he uses in constructing a lens", "State Rashed's reading of the ratio and say what the text itself does and does not state"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Why a spherical mirror does not focus to a point", ar: "لماذا لا تجمع المرآة الكرية الأشعة في نقطة" }, objectives: ["Compute where a ray parallel to the axis at a given height crosses the axis after reflection", "Tabulate the crossing points for four heights on a mirror of radius one hundred units", "Compare with the single focus of the modern small-angle approximation, labelled as modern"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "From theory to craft: were lenses made?", ar: "من النظرية إلى الصنعة: هل صُنعت العدسات؟" }, objectives: ["State the evidence for magnifying stones and worked rock crystal", "Explain why a geometrical theory of lenses did not at once produce optical instruments", "Distinguish what a text proves possible from what is attested as made"] }
+  - n: 7
+    title: { en: "Refraction", ar: "الانعطاف" }
+    summary: { en: "Ptolemy measured how light bends between air, water and glass and gave tables. Ibn al-Haytham repeated and extended the experiments in Book VII and stated rules without reaching a single law. You study the pattern in Ptolemy's figures, read the description of the apparatus, compare the figures with the sine law, labelled as modern, and compute the height of the atmosphere from twilight as Ibn Mu'adh of Jaen did." }
+    outcomes: [SSP511.O1, SSP511.O3, SSP511.O4]
+    practice_minutes: 80
+    practice: { en: "Tabulate Ptolemy's angles of refraction from air to water and compute their first and second differences; compute the same angles from the sine law with a modern index, labelled as modern, and plot the differences; repeat Ibn Mu'adh's computation of the height of the atmosphere." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Ptolemy's tables and their pattern", ar: "جداول بطلميوس ونسقها" }, objectives: ["Tabulate Ptolemy's angles of refraction from air to water at every ten degrees", "Compute first and second differences and describe the pattern", "Discuss what the pattern suggests about how the table was made"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn al-Haytham's refraction experiments", ar: "تجارب ابن الهيثم في الانعطاف" }, objectives: ["Describe the instrument he used to measure refraction", "State the qualitative rules of refraction he gives", "Note that he states no single quantitative law"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "The historical figures and the sine law", ar: "الأرقام التاريخية وقانون الجيوب" }, objectives: ["Compute angles of refraction from the sine law with a modern index for water, labelled as modern", "Compare them with Ptolemy's figures angle by angle", "Identify where the historical figures are close and where they drift"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Twilight and the height of the air", ar: "الشفق وارتفاع الهواء" }, objectives: ["Report Sabra's finding that the Latin treatise on twilight is by Ibn Mu'adh and not by Ibn al-Haytham", "Reproduce the computation of the height of the atmosphere from the depression of the Sun at twilight", "Compare the result with a modern figure and explain the difference"] }
+  - n: 8
+    title: { en: "The rainbow", ar: "قوس قزح" }
+    summary: { en: "Around 700/1300 Kamal al-Din al-Farisi, revising the Optics, modelled a raindrop with a glass sphere full of water in a dark room and traced the rays: two refractions and one reflection inside for the first bow, two reflections for the second. Theodoric of Freiberg reached the same account in the same years. You read the experiment, trace rays through a sphere yourself, and examine the evidence on whether the two discoveries were independent." }
+    outcomes: [SSP511.O1, SSP511.O4, SSP511.O6]
+    practice_minutes: 80
+    practice: { en: "Trace six rays through a circle representing a drop, with one internal reflection, using the sine law labelled as modern; find the angle of least deviation and the radius of the bow; set out the evidence for and against independent discovery in a table." }
+    primary_source: { en: "Kamal al-Din al-Farisi's account of the experiment with the water-filled sphere in the Tanqih al-Manazir, in Arabic extract with a translation: the learner draws the path of the rays he describes for the first and the second bow." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The rainbow before al-Farisi", ar: "قوس قزح قبل الفارسي" }, objectives: ["State Aristotle's account of the rainbow as reflection from a cloud", "Describe Ibn Sina's observations and his admitted dissatisfaction", "Describe Ibn al-Haytham's treatise on the burning sphere as the tool al-Farisi used"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The glass sphere in the dark room", ar: "الكرة الزجاجية في البيت المظلم" }, objectives: ["Describe the experimental arrangement al-Farisi reports", "Draw the path he gives for the first bow and for the second", "Explain how he accounts for the order of the colours"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Tracing rays through a drop", ar: "تتبّع الأشعة في القطرة" }, objectives: ["Trace six rays through a circle with two refractions and one reflection", "Find the angle at which the emerging rays crowd together", "Compare the result with the observed radius of about forty-two degrees, with the calculation labelled as modern"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Al-Farisi and Theodoric: one discovery or two?", ar: "الفارسي وثيودوريك: اكتشاف واحد أم اكتشافان؟" }, objectives: ["Describe Theodoric of Freiberg's account and its date", "Identify the common source both authors had in the Optics", "State what evidence would show dependence and report that none is known"] }
+  - n: 9
+    title: { en: "Weights and balances", ar: "الأثقال والموازين" }
+    summary: { en: "The science of weights dealt with the lever, the balance and the centre of gravity. You work the law of the lever on the unequal-armed steelyard as Thabit ibn Qurra treats it, including the weight of the beam itself, and study al-Khazini's Balance of Wisdom of 515/1121, with its history of the water balance and its tables of specific gravity taken from al-Biruni. You solve the classic problem of the alloy by weighing in air and in water." }
+    outcomes: [SSP511.O2, SSP511.O3, SSP511.O4]
+    practice_minutes: 80
+    practice: { en: "Solve six steelyard problems, three of them with the weight of the beam included; compute the specific gravity of three solids from their weights in air and in water; find the proportions of two metals in an alloy and compare the historical table values with modern ones, labelled as modern." }
+    primary_source: { en: "Extracts from al-Khazini's Kitab mizan al-hikma in Khanikoff's edition and translation of 1859, with his table of specific gravities: the learner follows his description of the balance and recomputes three entries of the table." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "The lever and the steelyard", ar: "العتلة والقرسطون" }, objectives: ["State the law of the lever as an inverse proportion of weights and distances", "Solve three problems on a weightless steelyard", "Graduate the long arm of a steelyard for a given counterweight"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Thabit ibn Qurra on the weight of the beam", ar: "ثابت بن قرة ووزن العمود" }, objectives: ["Explain why the weight of the beam matters on an unequal-armed balance", "Follow Thabit's treatment of a heavy beam as a weight at its middle", "Solve three steelyard problems with the beam's weight included"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "The Balance of Wisdom and specific gravity", ar: "ميزان الحكمة والثقل النوعي" }, objectives: ["Describe al-Khazini's balance with its five pans", "Compute a specific gravity from weights in air and in water", "Compare three entries of his table with modern values and state the percentage difference"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The problem of the alloy", ar: "مسألة السبيكة المخلوطة" }, objectives: ["State the principle of Archimedes as the texts use it", "Find the proportions of two metals in an alloy from its weights in air and in water", "State the assumption about volumes on which the method rests"] }
+  - n: 10
+    title: { en: "The Banu Musa: ingenious devices", ar: "بنو موسى وكتاب الحيل" }
+    summary: { en: "About 235/850 the three sons of Musa ibn Shakir described some hundred devices in Baghdad, most of them vessels that pour, fill or stop by themselves. They drew on Philo and Hero and went beyond them in the use of small pressure differences, conical valves and float controls. You learn the working principles, read one device from Hill's translation and predict its behaviour state by state, and weigh the claim that these are early feedback controls." }
+    outcomes: [SSP511.O2, SSP511.O5, SSP511.O6]
+    practice_minutes: 80
+    practice: { en: "Predict the behaviour of three vessels with siphons and air holes through a table of states; identify the parts and sequence of one device from its description and figure; assess two devices against a stated definition of feedback control." }
+    primary_source: { en: "The description and figure of one automatic vessel from the Banu Musa's Kitab al-hiyal in Hill's translation: the learner lists the parts, numbers the steps of its operation and builds a table of its states." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Greek pneumatics in Baghdad", ar: "علم الهواء اليوناني في بغداد" }, objectives: ["Name Philo of Byzantium and Hero of Alexandria and what the Banu Musa took from them", "Describe the three brothers and the setting of their work", "List the kinds of device the book contains"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Siphons, air holes and valves", ar: "السيفونات وثقوب الهواء والصمامات" }, objectives: ["State the conditions under which a siphon starts and stops", "Explain how closing an air hole stops a flow", "Describe the conical valve and why it seals well"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reading one device from text and figure", ar: "قراءة آلة واحدة من النص والشكل" }, objectives: ["List the parts of the device with the letters of the figure", "Number the steps of its operation in order", "Build a table of states and predict what happens at each"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Are these feedback controls?", ar: "هل هذه أنظمة تحكّم بالتغذية الراجعة؟" }, objectives: ["State Mayr's definition of feedback control", "Test a float-controlled vessel against the definition", "Distinguish a device that regulates a level from one that only switches a flow"] }
+  - n: 11
+    title: { en: "Al-Jazari: clocks and water-raising machines", ar: "الجزري: الساعات وآلات رفع الماء" }
+    summary: { en: "In 602/1206 al-Jazari completed, for the Artuqid ruler of Diyar Bakr, a book of fifty devices in six categories, described so that a craftsman could build them. You study his methods of construction, the regulation of flow in his water clocks, the sinking bowl that times the elephant clock, and the water-raising machines, among them a pump with two opposed cylinders driven through a gear and a crank. You compute gear ratios, timings and displacements." }
+    outcomes: [SSP511.O2, SSP511.O3, SSP511.O5]
+    practice_minutes: 80
+    practice: { en: "Compute the gear ratios and the output speed of one water-raising machine; compute the fall of the float in a constant-head clock over twelve hours; plot the displacement of a piston driven by a crank and slotted rod for one turn and identify the parts from the figure." }
+    primary_source: { en: "Al-Jazari's description of the pump with two cylinders and of one water clock in Hill's translation, with the original figures: the learner lists the parts, the materials and the sequence of motion, and computes one cycle." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The book of 602/1206 and its maker", ar: "كتاب سنة 602 وصانعه" }, objectives: ["Describe al-Jazari's service at the Artuqid court and why the book was written", "List the six categories of device", "Describe his methods of making: templates, laminated timber, casting in closed mould boxes, testing and calibration"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Keeping the flow constant: the water clock", ar: "تثبيت الجريان: الساعة المائية" }, objectives: ["Explain how a float chamber with a conical valve keeps a constant head", "Compute the fall of a float over twelve hours for a constant outflow", "Explain, as modern physics labelled as such, why outflow from a simple vessel is not constant"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The pump with two cylinders", ar: "المضخة ذات الأسطوانتين" }, objectives: ["List the parts of the pump from text and figure", "Trace the motion from the water wheel through the gears and the slotted rod to the pistons", "Explain the action of the suction pipes and the valves in one cycle"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Gears, cams and cranks", ar: "المسنّنات والكامات والمرافق" }, objectives: ["Compute the ratio and output speed of a pair of meshing gears", "Describe how pegs on a shaft time the movements of figures in a clock", "Plot the displacement of a piston driven by a crank for one turn"] }
+  - n: 12
+    title: { en: "Water, power, the weighing of claims, and your report", ar: "الماء والطاقة ووزن الدعاوى وتقريرك" }
+    summary: { en: "Behind the court devices stood the technology that fed cities: underground channels surveyed as al-Karaji describes, wheels, dams and mills driven by river, tide and wind. You survey these from texts and standing remains, read later engineers such as Taqi al-Din, and practise weighing claims of first invention against what a text states and what survives. The module ends with the planning of your laboratory report and a review." }
+    outcomes: [SSP511.O3, SSP511.O6, SSP511.O7]
+    practice_minutes: 80
+    practice: { en: "Compute the slope and discharge assumptions for a short underground channel from stated figures; rewrite four claims of first invention as careful statements with evidence; draft the plan of your report and complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Underground channels, wheels and mills", ar: "القنوات والنواعير والطواحين" }, objectives: ["Describe the surveying of an underground channel as al-Karaji sets it out", "Describe the water-lifting wheel, the animal-driven chain of pots and the river mill", "Describe the vertical-axis windmills of Sistan from the geographers' reports"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "After al-Jazari: Taqi al-Din and others", ar: "بعد الجزري: تقي الدين وغيره" }, objectives: ["Describe the six-cylinder pump in Taqi al-Din's book on machines", "Describe his treatise on mechanical clocks", "State what is and is not known about how far such designs were built"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Weighing claims of first invention", ar: "وزن دعاوى الأسبقية في الاختراع" }, objectives: ["Distinguish first description, first surviving example and first use", "Rewrite four popular claims about the crank, the pump and automata as careful statements", "State what evidence would change each statement"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the report, and review", ar: "تخطيط التقرير والمراجعة" }, objectives: ["Choose an experiment or a device to reconstruct and name its source", "Plan the measurements, the checks and the safety rules", "Recall the authors, works and principles of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn al-Haytham (d. c. 430/1040), Kitab al-Manazir. English: The Optics of Ibn al-Haytham, Books I-III: On Direct Vision, trans. A. I. Sabra, 2 vols (London: Warburg Institute, 1989).", note: { en: "The base text of modules 2 to 4. The lessons give Arabic extracts with support." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn al-Haytham (d. c. 430/1040), Maqala fi surat al-kusuf. Edition and English: Dominique Raynaud, A Critical Edition of Ibn al-Haytham's On the Shape of the Eclipse: The First Experimental Study of the Camera Obscura (Springer, 2016).", note: { en: "The treatise on aperture images, read in module 4." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Kamal al-Din al-Farisi (d. c. 718/1319), Tanqih al-Manazir li-dhawi l-absar wa-l-basa'ir.", note: { en: "The revision of the Optics that contains the experiment on the rainbow, read in extract in module 8." } }
+  - { id: r4, kind: primary, access: library, cite: "Ptolemy, Optics. English: A. Mark Smith, Ptolemy's Theory of Visual Perception: An English Translation of the Optics (American Philosophical Society, 1996).", note: { en: "The source of the refraction tables studied in module 7. The work survives only in a Latin version made from Arabic." } }
+  - { id: r5, kind: primary, access: library, cite: "Banu Musa (third/ninth century), Kitab al-hiyal. English: The Book of Ingenious Devices, trans. Donald R. Hill (Reidel, 1979).", note: { en: "One device is read from text and figure in module 10." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Jazari (fl. 602/1206), al-Jami' bayna al-'ilm wa-l-'amal al-nafi' fi sina'at al-hiyal. English: The Book of Knowledge of Ingenious Mechanical Devices, trans. Donald R. Hill (Reidel, 1974).", note: { en: "The pump and a water clock are read in module 11." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "al-Khazini (fl. 515/1121), Kitab mizan al-hikma. Extracts in Arabic and English: N. Khanikoff, 'Analysis and Extracts of Kitab Mizan al-Hikma (Book of the Balance of Wisdom)', Journal of the American Oriental Society 6 (1859).", note: { en: "The description of the balance and the tables of specific gravity, used in module 9." } }
+  - { id: r8, kind: primary, access: library, cite: "Thabit ibn Qurra (d. 288/901), Kitab al-qarastun. Edition and French: Le livre du qarastun de Thabit ibn Qurra, ed. Khalil Jaouiche (Brill, 1976).", note: { en: "The treatise on the steelyard. The lessons of module 9 reproduce the propositions needed." } }
+  - { id: r9, kind: primary, access: library, cite: "Diocles, On Burning Mirrors: The Arabic Translation of the Lost Greek Original, ed. and trans. G. J. Toomer (Springer, 1976).", note: { en: "The Greek background to module 6, preserved only in Arabic." } }
+  - { id: r10, kind: primary, access: onsite, cite: "al-Karaji (d. after 410/1019), Inbat al-miyah al-khafiyya.", note: { en: "On finding and channelling underground water. Summarised in module 12." } }
+  - { id: r11, kind: secondary, access: library, cite: "Roshdi Rashed, 'A Pioneer in Anaclastics: Ibn Sahl on Burning Mirrors and Lenses', Isis 81 (1990).", note: { en: "The publication and interpretation of Ibn Sahl's treatise. Used, with attribution, in module 6." } }
+  - { id: r12, kind: secondary, access: library, cite: "David C. Lindberg, Theories of Vision from al-Kindi to Kepler (University of Chicago Press, 1976).", note: { en: "The standard history of the theories met in modules 1 and 3." } }
+  - { id: r13, kind: secondary, access: library, cite: "A. Mark Smith, From Sight to Light: The Passage from Ancient to Modern Optics (University of Chicago Press, 2015).", note: { en: "A long view from Ptolemy to Kepler that places Ibn al-Haytham within it. Background for modules 1 to 7." } }
+  - { id: r14, kind: secondary, access: library, cite: "A. I. Sabra, Optics, Astronomy and Logic: Studies in Arabic Science and Philosophy (Variorum, 1994).", note: { en: "Collected studies, including those on experiment in Ibn al-Haytham used in module 2." } }
+  - { id: r15, kind: secondary, access: library, cite: "A. I. Sabra, 'The Authorship of the Liber de crepusculis, an Eleventh-Century Work on Atmospheric Refraction', Isis 58 (1967).", note: { en: "The attribution of the twilight treatise to Ibn Mu'adh. Used in module 7." } }
+  - { id: r16, kind: secondary, access: library, cite: "Peter M. Neumann, 'Reflections on Reflection in a Spherical Mirror', American Mathematical Monthly 105 (1998).", note: { en: "The modern proof about ruler and compass, reported in module 5 and labelled as modern." } }
+  - { id: r17, kind: secondary, access: library, cite: "Carl B. Boyer, The Rainbow: From Myth to Mathematics (New York: Yoseloff, 1959).", note: { en: "A history of rainbow theory that covers al-Farisi and Theodoric. Used in module 8." } }
+  - { id: r18, kind: secondary, access: library, cite: "Donald R. Hill, A History of Engineering in Classical and Medieval Times (Croom Helm, 1984).", note: { en: "The standard survey of machines, clocks and water supply. Companion to modules 10 to 12." } }
+  - { id: r19, kind: secondary, access: library, cite: "Ahmad Y. al-Hassan and Donald R. Hill, Islamic Technology: An Illustrated History (Cambridge University Press, 1986).", note: { en: "An illustrated survey of mechanical, civil and chemical technology. Further reading for module 12." } }
+  - { id: r20, kind: secondary, access: library, cite: "Otto Mayr, The Origins of Feedback Control (MIT Press, 1970).", note: { en: "The source of the definition tested in the seminar of module 10." } }
+terms:
+  - { term: "'ilm al-manazir", ar: "علم المناظر", gloss: { en: "Optics: the science of sight and of light." } }
+  - { term: "basar", ar: "البصر", gloss: { en: "Sight, and the eye as the organ of sight." } }
+  - { term: "shu'a'", ar: "الشعاع", gloss: { en: "A ray, of sight in the older theories and of light in Ibn al-Haytham." } }
+  - { term: "daw'", ar: "الضوء", gloss: { en: "Light, as a property that spreads from shining bodies." } }
+  - { term: "sura", ar: "الصورة", gloss: { en: "The form of light and colour that reaches the eye from each point of an object." } }
+  - { term: "i'tibar", ar: "الاعتبار", gloss: { en: "Testing by controlled observation; Ibn al-Haytham's term for experiment." } }
+  - { term: "al-bayt al-muzlim", ar: "البيت المظلم", gloss: { en: "The dark chamber into which light enters through a small opening." } }
+  - { term: "thaqb", ar: "الثقب", gloss: { en: "The aperture or opening through which light is admitted." } }
+  - { term: "in'ikas", ar: "الانعكاس", gloss: { en: "Reflection of light from a polished surface." } }
+  - { term: "in'itaf", ar: "الانعطاف", gloss: { en: "Refraction: the bending of light between two transparent bodies." } }
+  - { term: "khayal", ar: "الخيال", gloss: { en: "The image seen in a mirror or through a refracting body." } }
+  - { term: "mushiff", ar: "المُشِفّ", gloss: { en: "Transparent; a body through which light passes." } }
+  - { term: "al-jalidiyya", ar: "الرطوبة الجليدية", gloss: { en: "The crystalline humour of the eye, held in the tradition to be the seat of sight." } }
+  - { term: "mir'at muhriqa", ar: "المرآة المحرقة", gloss: { en: "A burning mirror that gathers sunlight to a point or a line." } }
+  - { term: "qaws quzah", ar: "قوس قزح", gloss: { en: "The rainbow, explained by al-Farisi through a model drop." } }
+  - { term: "'ilm al-athqal", ar: "علم الأثقال", gloss: { en: "The science of weights: levers, balances and centres of gravity." } }
+  - { term: "qarastun", ar: "القرسطون", gloss: { en: "The steelyard, a balance with unequal arms and a sliding weight." } }
+  - { term: "mizan al-hikma", ar: "ميزان الحكمة", gloss: { en: "The balance of wisdom, al-Khazini's hydrostatic balance and the title of his book." } }
+  - { term: "al-thiql al-naw'i", ar: "الثقل النوعي", gloss: { en: "Specific gravity: the weight of a body relative to an equal volume of water." } }
+  - { term: "markaz al-thiql", ar: "مركز الثقل", gloss: { en: "The centre of gravity of a body." } }
+  - { term: "'ilm al-hiyal", ar: "علم الحيل", gloss: { en: "The science of ingenious devices: mechanics and machines." } }
+  - { term: "saqiya", ar: "الساقية", gloss: { en: "A geared water-raising machine driven by an animal." } }
+  - { term: "na'ura", ar: "الناعورة", gloss: { en: "A large wheel turned by the current that lifts water in pots on its rim." } }
+  - { term: "qanat", ar: "القناة", gloss: { en: "An underground channel that brings groundwater to the surface by gravity." } }
+  - { term: "tarjahar", ar: "الطرجهارة", gloss: { en: "A bowl with a small hole that sinks in a fixed time, used as a timer." } }
+  - { term: "siphon", gloss: { en: "A bent tube that carries liquid over a rise once it has been filled." } }
+  - { term: "float valve", gloss: { en: "A valve opened and closed by a float so as to hold a liquid at a set level." } }
+  - { term: "constant head", gloss: { en: "A fixed height of water above an outlet, which keeps the outflow steady." } }
+  - { term: "camera obscura", gloss: { en: "The Latin name, later than the Arabic texts, for the dark chamber as an image-forming device." } }
+  - { term: "spherical aberration", gloss: { en: "The modern name for the failure of a spherical mirror or lens to bring all rays to one point." } }
+  - { term: "sine law of refraction", gloss: { en: "The modern law relating the sines of the angles of incidence and refraction; used here only as a labelled check." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with an experiment, a construction or a computation whose result is checked against a known value. Every module ends with a mixed set in which each historical explanation must be followed by the modern one, labelled as modern. Nothing is timed and everything can be repeated; later attempts draw different figures." }
+  authentic:
+    title: { en: "A reconstructed experiment or device, with a laboratory report" }
+    minutes: 300
+    brief: { en: "Choose one documented experiment or device from this course and reconstruct it with simple, safe materials or as a scaled working drawing with computations: images through an aperture, the law of reflection, the crossing points of rays in a spherical mirror, rays through a model drop, a graduated steelyard, a specific-gravity determination, a vessel with a siphon, or a constant-head water clock. Name the source and the translation. Write a laboratory report of 1,000 to 1,400 words: the historical description and what it claims, your method and materials, your measurements or computed results in a table, a comparison with the historical statement, a comparison with modern physics labelled as modern, the sources of error, and the limits of what you have shown. Do not look at the Sun or concentrate sunlight on anything; solar work is by projection or on paper only. Another reader must be able to repeat the work from your report." }
+    rubric:
+      - { criterion: "Fidelity to the source", levels: ["No source is named or the reconstruction ignores it", "A source is named but the reconstruction departs from it without notice", "The reconstruction follows the documented description", "As before, with each necessary departure from the source recorded and justified"] }
+      - { criterion: "Measurement and computation", levels: ["No data or wrong computations", "Some data, with gaps or unchecked steps", "Complete data and correct computations", "Complete data, correct computations and a quantified estimate of error"] }
+      - { criterion: "Historical and modern kept apart", levels: ["The modern explanation is attributed to the historical author", "Modern explanation is given but not clearly marked", "Historical statement and modern account are separate and labelled", "As before, and the exact point where they differ is identified"] }
+      - { criterion: "Reproducibility, safety and limits", levels: ["The work cannot be repeated or is unsafe", "Steps are recorded in part; safety is not addressed", "Steps, materials and safety rules allow safe repetition", "As before, with the limits of the reconstruction stated and no claim beyond them"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of authors, works, terms and principles; six problems of optics and mechanics to be worked from a short historical description with a labelled modern check; and one extended answer weighing a claim of first discovery or invention. It is not timed and can be retaken after review with different problems." }
+    blueprint:
+      - { outcome: SSP511.O1, weight: 20, demand: apply }
+      - { outcome: SSP511.O2, weight: 20, demand: apply }
+      - { outcome: SSP511.O3, weight: 10, demand: understand }
+      - { outcome: SSP511.O4, weight: 15, demand: analyze }
+      - { outcome: SSP511.O5, weight: 15, demand: analyze }
+      - { outcome: SSP511.O6, weight: 10, demand: evaluate }
+      - { outcome: SSP511.O7, weight: 10, demand: create }
+labs: [science-lab, geometric-design, artifact-inspection]
+scope_notes:
+  en: >-
+    This course reconstructs historical optics and mechanics and keeps the reconstruction apart from modern
+    physics, saying which is which: no modern law is attributed to a historical author, and every modern check is
+    labelled. Claims of first discovery are weighed against texts and named scholarship and are not asserted. The
+    course is not a modern physics or engineering course and trains no one to design or build load-bearing or
+    pressurised equipment. Experiments use simple household materials; none requires looking at the Sun or
+    concentrating sunlight, and burning mirrors are studied on paper only. The medical tradition on the eye is
+    described as history and is not medical advice.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

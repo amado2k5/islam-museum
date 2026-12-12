@@ -11,7 +11,7 @@
 // bright disc with its dancing edge is what the refraction of the sky through the moving waves gives.
 import * as THREE from "three/webgpu";
 import { dot, float, frontFacing, max, mix, normalize, positionGeometry, positionWorld, pow, reflect, refract, select, smoothstep, uniform, varying, vec2, vec3 } from "three/tsl";
-import { IOR, type Medium, crossingLevel, fresnel, openWater, skyRadiance, startsUnder, throughAir, throughWater } from "./optics";
+import { CAPILLARY, IOR, type Medium, crossingLevel, fresnel, openWater, skyRadiance, startsUnder, throughAir, throughWater } from "./optics";
 import { surfacePoint, waveOffset } from "./sea";
 import type { F, V3 } from "./tsl";
 import type { SeaState } from "./waves";
@@ -118,12 +118,19 @@ export class SeaSurface {
     // critical angle), and the width of the edge is the spread of the slopes the pixel has lost.
     const cosIn = max(dot(ray, n), 0);
     const inside = float(1).sub(float(IOR * IOR).mul(float(1).sub(cosIn.mul(cosIn))));
-    const edge = point.lost.max(0).sqrt().mul(2.6).add(0.035).min(0.5);
+    // (and the ripples no texture carries are lost to every pixel: review of 8 December 2026, D11, "large bright
+    // blots like a texture": the patches of window and of mirror met along knife edges)
+    const spread = point.lost.max(0).add(CAPILLARY * CAPILLARY).sqrt();
+    const edge = spread.mul(2.6).add(0.035).min(0.5);
     const open = smoothstep(edge.negate(), edge, inside);
     const mirrorBelow = mix(float(1), select(trapped, float(1), fresnel(leaving)), open);
     // (a facet just past the angle shows what the ones beside it show: the sky low on the horizon, that way)
     const skyWay = select(trapped, normalize(vec3(ray.x, 0.03, ray.z)), normalize(vec3(out.x, max(out.y, 0.002), out.z)));
-    const sky = skyRadiance(m, skyWay, true, detail.cloud);
+    // (the same ripples smear the sky seen through them, least straight overhead and most toward the window's edge,
+    // where a small tilt of the water swings the line of sight far across the sky: a cloud is a soft brightness up
+    // there, not a cut-out)
+    const smear = smoothstep(0.03, 0.3, spread.div(max(leaving, 0.12)));
+    const sky = skyRadiance(m, skyWay, true, Math.min(detail.cloud, 2), smear);
     const back = reflect(ray, down);
     const mirrored = openWater(m, float(0), normalize(vec3(back.x, back.y.min(-0.03), back.z)));
     const under: V3 = mix(sky.mul(0.92), mirrored, select(trapped, float(1).sub(open.mul(0.5)), mirrorBelow));

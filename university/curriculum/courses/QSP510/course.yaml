@@ -1,0 +1,271 @@
+id: QSP510
+kind: elective
+track: quran-tafsir
+elective_index: 2
+title:
+  en: "Thematic interpretation of the Qur'an"
+  ar: "التفسير الموضوعي"
+short:
+  en: "How commentators, old and new, have read the Qur'an by word, by topic and by sura, and how to test such a reading."
+  ar: "كيف قرأ المفسرون قديمًا وحديثًا القرآن بحسب اللفظة والموضوع والسورة، وكيف تُختبر هذه القراءة."
+domain: quran
+domains: [quran, arabic]
+year: 5
+semester: 9
+hours: 80
+requires: [QUR401, QSP410]
+concurrent: []
+description:
+  en: >-
+    A verse-by-verse commentary follows the order of the written copy. Thematic interpretation gathers instead: all
+    the occurrences of one word, all the verses on one subject, or one sura read as a whole. The name is modern,
+    but the practice has old roots, and this course studies both. You begin with the classical precursors: the
+    books on words with several senses, al-Raghib's lexicon, the monographs on oaths, parables and legal verses,
+    the principle of explaining the Qur'an by the Qur'an, and the science of connections between verses and suras
+    with the objections it drew. You then read the modern statements of method, from Amin al-Khuli and Bint
+    al-Shati' to al-Farmawi and Mustafa Muslim, alongside al-Farahi, Draz, Izutsu and Fazlur Rahman, and you learn
+    what each claims and what critics answer. Three workshops follow in which you carry the steps out yourself on a
+    word, a topic and a sura, always reporting what named commentators say. The course ends with the typical faults
+    of thematic reading and a checklist for judging a published study.
+why:
+  en: >-
+    Thematic work is the commonest form of modern writing on the Qur'an and the easiest to do badly. This course
+    gives the track its discipline of collection and context, which QSP512 needs for the comparative commentary
+    dossier, and it prepares the careful use of thematic studies in SYN501 and in a capstone project.
+outcomes:
+  - { id: QSP510.O1, level: apply, text: { en: "Carry out the steps of a term-based thematic study: collect every occurrence with a concordance, order and group them, and document what named commentators say about each group." } }
+  - { id: QSP510.O2, level: understand, text: { en: "Explain the three kinds of thematic interpretation (by term, by topic and by sura) and the classical genres from which each grew." } }
+  - { id: QSP510.O3, level: remember, text: { en: "Name the principal classical and modern works of the field with their authors, dates and methods." } }
+  - { id: QSP510.O4, level: analyze, text: { en: "Reconstruct the verse inventory, the ordering and the steps of a published thematic study and identify what it selects and what it omits." } }
+  - { id: QSP510.O5, level: analyze, text: { en: "Compare how classical and modern authors describe the purpose and the structure of one sura, and account for their differences." } }
+  - { id: QSP510.O6, level: understand, text: { en: "State the case for and the case against seeking connections between verses and suras, each in the words of its holders." } }
+  - { id: QSP510.O7, level: evaluate, text: { en: "Evaluate a thematic claim against the context of each verse it cites and against the commentary tradition, naming the specific fault where there is one." } }
+  - { id: QSP510.O8, level: create, text: { en: "Compile an attributed thematic dossier on one Qur'anic term that reports and compares what commentators wrote and advances no interpretation of your own." } }
+modules:
+  - n: 1
+    title: { en: "What thematic interpretation is", ar: "ما التفسير الموضوعي" }
+    summary: { en: "Definitions and tools. You set thematic commentary beside the analytic, the summary and the comparative kinds as al-Farmawi distinguishes them, and separate its three forms: the study of a term, of a topic and of a single sura. You reread the passage of Ibn Taymiyya's Muqaddima that calls explaining the Qur'an by the Qur'an the best way, as the root from which the method claims descent. The workshop teaches the concordance, the tool everything else depends on." }
+    outcomes: [QSP510.O1, QSP510.O2, QSP510.O3]
+    practice_minutes: 60
+    practice: { en: "Classify ten described studies as analytic, summary, comparative or thematic and by sub-kind; use the concordance to list every occurrence of three roots by sura and verse number and check the count against a second tool." }
+    primary_source: { en: "Ibn Taymiyya, Muqaddima fi usul al-tafsir, the passage on the best ways of commentary: reread in Arabic, isolating what it says about explaining one verse by another." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Four ways of writing commentary", ar: "أربعة أساليب في كتابة التفسير" }, objectives: ["Define the analytic, summary, comparative and thematic kinds as al-Farmawi sets them out", "Give one classical or modern example of each", "Explain what the thematic kind gives up by leaving the order of the written copy"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Three kinds of thematic study: term, topic, sura", ar: "ثلاثة ألوان: اللفظة والموضوع والسورة" }, objectives: ["Distinguish a term study, a topic study and a sura study", "State what counts as the evidence base in each", "Assign five published titles to the right kind"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The root of the method: the Qur'an explained by the Qur'an", ar: "أصل المنهج: تفسير القرآن بالقرآن" }, objectives: ["Reread the passage of the Muqaddima in Arabic and restate its order of sources", "Explain how modern authors appeal to this passage", "State one difference between explaining a verse by another and gathering all verses on a subject"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "The concordance and the word explorer", ar: "المعجم المفهرس ومستكشف الألفاظ" }, objectives: ["Find every occurrence of a root in al-Mu'jam al-mufahras", "Record occurrences by sura and verse number, with the form of the word", "Name two ways a digital search can mislead and how to check for them"] }
+  - n: 2
+    title: { en: "Classical precursors: words and their senses", ar: "أصول الفن عند المتقدمين: الوجوه والنظائر والمفردات" }
+    summary: { en: "The oldest gathering of verses is lexical. Books of wujuh and naza'ir, from Muqatil b. Sulayman to Ibn al-Jawzi, list the senses a Qur'anic word is said to carry and the verses for each. Al-Raghib al-Isfahani's lexicon works the other way, from a root meaning to its uses. You read an entry of each in Arabic and then test the senses claimed for one word against the commentaries, since a list of senses is itself a set of interpretations." }
+    outcomes: [QSP510.O2, QSP510.O3, QSP510.O4]
+    practice_minutes: 60
+    practice: { en: "Tabulate the senses and verse references in one entry of Ibn al-Jawzi and one of al-Raghib for the same word; check four of the claimed senses in two commentaries and record agreement or disagreement with page references." }
+    primary_source: { en: "Ibn al-Jawzi, Nuzhat al-a'yun al-nawazir, the preface and the entry on guidance: read in Arabic, listing each sense with the verses cited for it by number." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Wujuh and naza'ir from Muqatil to Ibn al-Jawzi", ar: "الوجوه والنظائر من مقاتل إلى ابن الجوزي" }, objectives: ["Define wujuh and naza'ir as Ibn al-Jawzi defines them and note the other definition reported by al-Zarkashi", "Name five works of the genre with authors and dates", "Explain how later works depend on earlier ones"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "An entry of Ibn al-Jawzi's Nuzhat", ar: "قراءة مادة من نزهة الأعين النواظر" }, objectives: ["Read the entry in Arabic and list each sense", "Record the verses cited for each sense by sura and verse number", "Identify senses that rest on a named early authority"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Raghib's Mufradat: preface and an entry", ar: "مفردات الراغب: المقدمة ومادة منها" }, objectives: ["Read the preface in Arabic and state the place al-Raghib gives lexical study among the Qur'anic sciences", "Describe his movement from a root meaning to its uses", "Compare his treatment of one word with Ibn al-Jawzi's"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Testing a list of senses against the commentaries", ar: "اختبار الوجوه المذكورة على كتب التفسير" }, objectives: ["Check three claimed senses of one word in al-Tabari and al-Zamakhshari", "Record where the commentators report a different sense or more than one", "Explain why a list of senses is a set of interpretations and not raw data"] }
+  - n: 3
+    title: { en: "Classical precursors: monographs on Qur'anic topics", ar: "أصول الفن عند المتقدمين: المصنفات المفردة في موضوعات القرآن" }
+    summary: { en: "Classical scholars also isolated subjects: the abrogating and the abrogated, the legal verses, the oaths, the parables, the narratives, figurative usage. You survey these monographs, read the opening of Ibn al-Qayyim's book on the oaths of the Qur'an, and study the parables as a topic treated by al-Hakim al-Tirmidhi, Ibn al-Qayyim and al-Suyuti. The closing workshop asks what such a monograph does and what the modern thematic study adds or changes." }
+    outcomes: [QSP510.O2, QSP510.O3, QSP510.O4]
+    practice_minutes: 60
+    practice: { en: "Match twelve classical monographs to their topics and authors; outline the plan of Ibn al-Qayyim's book from its opening pages; list three differences of aim between a classical topical monograph and a modern thematic study." }
+    primary_source: { en: "Ibn al-Qayyim, al-Tibyan fi aqsam al-Qur'an, the opening pages: read in Arabic, noting how he defines the topic, orders the material and states what an oath is sworn by and for." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The topics the early scholars isolated", ar: "الموضوعات التي أفردها المتقدمون بالتصنيف" }, objectives: ["List six topics with a classical monograph on each", "Relate each topic to a chapter of al-Suyuti's Itqan", "Explain why these topics and not others were isolated"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn al-Qayyim on the oaths of the Qur'an", ar: "ابن القيم في أقسام القرآن" }, objectives: ["Read the opening pages in Arabic and state the author's plan", "Identify how he gathers and orders the verses", "Note where he reports earlier opinions and where he argues his own"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The parables as a classical topic", ar: "أمثال القرآن موضوعًا عند المتقدمين" }, objectives: ["Describe the treatment of the parables by al-Hakim al-Tirmidhi, Ibn al-Qayyim and al-Suyuti", "Distinguish the explicit parable from the implied one as al-Suyuti reports the division", "Record the verses each author includes by number"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "What a classical monograph does and does not do", ar: "ما يصنعه المصنَّف المفرد وما لا يصنعه" }, objectives: ["Compare the aims of a classical monograph and a modern thematic study of the same topic", "Identify whether each claims to be complete", "State what the modern study owes to the older one"] }
+  - n: 4
+    title: { en: "The Qur'an explained by the Qur'an", ar: "تفسير القرآن بالقرآن" }
+    summary: { en: "The principle is old, but al-Shinqiti made it the announced method of a whole commentary. You study the kinds of explanation he lists in his preface: the summary clarified, the unrestricted restricted, the general specified, a story told briefly in one place and fully in another. You map the cross-references in a worked passage. The seminar then asks a careful question: when is the link between two verses given by the text and when is it the commentator's own reasoning?" }
+    outcomes: [QSP510.O1, QSP510.O4, QSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Classify fifteen cross-references from Adwa' al-bayan by the kind of explanation al-Shinqiti names; for five of them, record whether two other commentators make the same link; write a paragraph on one link that others do not make." }
+    primary_source: { en: "al-Shinqiti, Adwa' al-bayan, the author's preface: read in Arabic, listing the kinds of explanation of the Qur'an by the Qur'an that he sets out, with his examples by verse number." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Kinds of explanation within the text", ar: "أنواع بيان القرآن للقرآن" }, objectives: ["Name the pairs summary and clarified, unrestricted and restricted, general and specific, using the terms of USL301", "Give one example of each by verse number from a named commentator", "Distinguish explanation by a nearby verse from explanation by a distant one"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Shinqiti's preface", ar: "مقدمة أضواء البيان" }, objectives: ["Read the preface in Arabic and list the kinds of explanation he names", "State the two aims he gives for the book", "Note how he says he will handle the readings and the legal verses"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Mapping the cross-references in a passage", ar: "رسم الإحالات في مقطع من التفسير" }, objectives: ["Record every verse al-Shinqiti brings to explain one passage", "Label each link by its kind", "Check each link in one earlier commentary"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "When is a cross-reference the commentator's own reasoning?", ar: "متى تكون الإحالة اجتهادًا من المفسر؟" }, objectives: ["Distinguish a link stated in a transmitted report from one inferred by a commentator", "Explain why agreement among commentators strengthens a link without making it certain", "Assess three links as transmitted, widely shared or individual"] }
+  - n: 5
+    title: { en: "Connections between verses and suras", ar: "علم المناسبات" }
+    summary: { en: "Why does this verse follow that one? You read how al-Zarkashi and al-Suyuti present the science of connections, then the preface of al-Biqa'i's Nazm al-durar, the largest work on the subject, with the rule he reports for finding the purpose of a sura. You look at connections between whole suras. The seminar gives the objections full weight: the reservation reported from 'Izz al-Din b. 'Abd al-Salam and the sharp criticism of al-Shawkani, with the replies made to them." }
+    outcomes: [QSP510.O3, QSP510.O5, QSP510.O6]
+    practice_minutes: 60
+    practice: { en: "Summarise the connection al-Biqa'i gives at four transitions in one sura and set al-Razi's beside it; write half a page stating the objection to the science and half a page stating the reply, each as its author would put it." }
+    primary_source: { en: "al-Biqa'i, Nazm al-durar, the author's preface: read in Arabic, extracting the rule for finding a sura's purpose and his account of his predecessors." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The science of connections in al-Zarkashi and al-Suyuti", ar: "علم المناسبة عند الزركشي والسيوطي" }, objectives: ["Define munasaba and name its kinds", "State who is credited with first teaching it, as al-Zarkashi reports", "List the works on connections that al-Suyuti names, including his own"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Biqa'i's preface to Nazm al-durar", ar: "مقدمة نظم الدرر للبقاعي" }, objectives: ["Read the preface in Arabic and state the rule for finding the purpose of a sura", "Explain how he links a sura's name to its purpose", "Report the opposition his work met in his lifetime"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "From one sura to the next", ar: "التناسب بين السور" }, objectives: ["Describe the aim of Ibn al-Zubayr al-Gharnati's book on the order of the suras", "Relate the question to the debate on whether the order of suras is fixed by revelation, met in QUR201", "Give two examples of connections proposed between neighbouring suras, with their authors"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "The objections and the replies", ar: "الاعتراضات والأجوبة" }, objectives: ["State the reservation reported from 'Izz al-Din b. 'Abd al-Salam and its reasoning", "Summarise al-Shawkani's criticism in his commentary", "State the replies of the defenders without deciding the question"] }
+  - n: 6
+    title: { en: "The sura as a unity", ar: "وحدة السورة" }
+    summary: { en: "From connections between neighbours it is a further step to say that a sura has one purpose that organises all of it. You trace the idea from al-Shatibi's remark and al-Biqa'i's book on the purposes of the suras to Shaltut and Draz, and read Draz's demonstration on the longest sura. You study al-Farahi's central theme and Islahi's development of it through Mir's account, then structure studies in Western scholarship. That different analysts divide the same sura differently is kept in view as evidence about the method." }
+    outcomes: [QSP510.O3, QSP510.O5, QSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Set side by side the divisions of one sura proposed by three authors and mark where they agree; state each author's criterion for a division; write a paragraph on what the disagreement shows about the method." }
+    primary_source: { en: "Muhammad 'Abd Allah Draz, al-Naba' al-'azim, the section on the unity of the second sura: read in Arabic, outlining the introduction, the four aims and the conclusion into which he divides it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "From the purposes of the suras to their unity", ar: "من مقاصد السور إلى وحدتها" }, objectives: ["Report al-Shatibi's remark that a sura is to be viewed as a whole", "Describe al-Biqa'i's book on the purposes of the suras", "Explain how Shaltut applied the idea in his commentary"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Draz on the second sura", ar: "دراز ووحدة سورة البقرة" }, objectives: ["Read the section in Arabic and outline the parts Draz identifies", "State the image he uses for the unity of a sura revealed over years", "Identify what kind of evidence he offers for each transition"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "al-Farahi and Islahi: the central theme", ar: "الفراهي والإصلاحي: عمود السورة" }, objectives: ["Define the central theme and the ordered structure in al-Farahi's sense", "Describe Islahi's sura pairs and groups as Mir presents them", "State one criticism Mir himself raises"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Structure studies in Western scholarship", ar: "دراسات البنية في البحث الغربي" }, objectives: ["Summarise the approaches of Neuwirth, Robinson, Cuypers and El-Awa in two sentences each", "Compare two published divisions of the same sura", "Assess what agreement and disagreement among analysts can establish"] }
+  - n: 7
+    title: { en: "The modern method stated", ar: "المنهج الحديث وخطواته" }
+    summary: { en: "In the twentieth century the method was written down as steps. You study the programme of Amin al-Khuli and the four rules by which Bint al-Shati' applied it, and read her preface with a sample from a short sura. You then set out the steps listed by al-Farmawi and the manual of Mustafa Muslim, look at Muhammad al-Ghazali's commentary by sura, and study the distinction drawn by Muhammad Baqir al-Sadr, a Twelver scholar, between the piecemeal and the unifying approach." }
+    outcomes: [QSP510.O1, QSP510.O2, QSP510.O3]
+    practice_minutes: 60
+    practice: { en: "Write out from memory the steps of the method as al-Farmawi lists them and the four rules of Bint al-Shati'; apply her rules to one word in a short sura and compare your notes with her published treatment." }
+    primary_source: { en: "Bint al-Shati', al-Tafsir al-bayani li-l-Qur'an al-karim, the preface and her treatment of one short sura: read in Arabic, identifying each of her rules at work." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Amin al-Khuli's programme and Bint al-Shati''s rules", ar: "منهج أمين الخولي وضوابط بنت الشاطئ" }, objectives: ["State al-Khuli's two stages: study around the text and study of the text", "List the four rules Bint al-Shati' gives in her preface", "Explain her position on synonymy in the Qur'an"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Reading Bint al-Shati' on a short sura", ar: "قراءة في التفسير البياني لسورة قصيرة" }, objectives: ["Read the preface and one treatment in Arabic", "Show where she gathers all the occurrences of a word", "Identify where she departs from earlier commentators and how she says so"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The steps: al-Farmawi and Mustafa Muslim", ar: "الخطوات: الفرماوي ومصطفى مسلم" }, objectives: ["List the steps of a topic study as al-Farmawi gives them", "Describe the plan of Mustafa Muslim's manual", "Describe the aim of Muhammad al-Ghazali's commentary by sura"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "al-Sadr: the piecemeal and the unifying approach", ar: "الصدر: الاتجاه التجزيئي والاتجاه التوحيدي" }, objectives: ["State the distinction al-Sadr draws in his lectures", "Explain what he means by beginning from lived questions and bringing them to the text", "Compare his account of the method with al-Farmawi's"] }
+  - n: 8
+    title: { en: "Semantic fields and major themes", ar: "الحقول الدلالية والمحاور الكبرى" }
+    summary: { en: "Two influential studies written in English. Toshihiko Izutsu analysed the Qur'an's key terms as a system, each word defined by its neighbours and its opposites. Fazlur Rahman wrote a synthetic account of the major themes. You learn Izutsu's working concepts, read one of his analyses, study Rahman's stated method and the criticisms made of both, and then compare three ways of treating the same word: a wujuh entry, Bint al-Shati''s rules and a semantic field." }
+    outcomes: [QSP510.O3, QSP510.O4, QSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Draw the semantic field of one key term as Izutsu presents it, with its neighbours and opposites; list the verses Rahman cites in one section and note two relevant verses he does not cite; compare three treatments of one word in a table." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Izutsu's method: key terms and semantic fields", ar: "منهج إيزوتسو: الألفاظ المفتاحية والحقول الدلالية" }, objectives: ["Define basic meaning, relational meaning, key term and semantic field", "Explain how Izutsu compares pre-Islamic and Qur'anic usage", "State one limit he acknowledges in his own method"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Reading one of Izutsu's analyses", ar: "قراءة تحليل من تحليلات إيزوتسو" }, objectives: ["Reconstruct the field of one term from his chapter", "List the verses he cites as evidence by number", "Identify one inference that goes beyond what the cited verses show"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Fazlur Rahman's Major Themes", ar: "المحاور الكبرى عند فضل الرحمن" }, objectives: ["State the method Rahman describes in his introduction", "Outline the themes he selects", "Report two criticisms of the book from published reviews or studies"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "One word, three methods", ar: "لفظة واحدة وثلاثة مناهج" }, objectives: ["Set a wujuh entry, a treatment by Bint al-Shati' and a semantic field side by side", "Record what each method notices that the others miss", "Explain which claims in each rest on the commentary tradition"] }
+  - n: 9
+    title: { en: "Workshop A: a term study", ar: "ورشة أولى: دراسة لفظة قرآنية" }
+    summary: { en: "You now do the work yourself, on the word for patience and its root. The four lessons follow the steps in order: a complete inventory of occurrences and forms; ordering by sura with honest handling of what is known about chronology; grouping by sense and context using named commentators; and writing a report that says what the commentators hold and where they differ. You record every verse by number and every explanation with its source." }
+    outcomes: [QSP510.O1, QSP510.O4, QSP510.O8]
+    practice_minutes: 60
+    practice: { en: "Complete the inventory table for the root begun in the lessons, with form, sura, verse, traditional Makkan or Madinan label and the gloss of two commentators for each of ten key verses." }
+    primary_source: { en: "The entries for the root in al-Raghib's Mufradat and in one work of wujuh, with al-Tabari and Ibn 'Ashur on four key verses: read in Arabic and entered in the inventory with page references." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "Building a complete inventory", ar: "بناء الجرد الكامل للمواضع" }, objectives: ["List every occurrence of the root from the concordance by sura and verse number", "Record the grammatical form of each occurrence", "Verify the count against the word explorer lab"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Ordering the material and the limits of chronology", ar: "ترتيب المادة وحدود الترتيب الزمني" }, objectives: ["Label each occurrence Makkan or Madinan from a traditional list and name the list", "Explain why a precise order of revelation is uncertain", "Decide and justify an order of presentation"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Grouping by sense and context with the commentators", ar: "التصنيف بحسب المعنى والسياق مع المفسرين" }, objectives: ["Group the occurrences by the senses given in two lexical works", "Check each group against two commentaries", "Record disagreements among the commentators with page references"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Writing the term report", ar: "كتابة تقرير اللفظة" }, objectives: ["Draft 600 words that report what the commentators hold about the term", "Attribute every explanation to a named work", "Mark what remains uncertain or disputed"] }
+  - n: 10
+    title: { en: "Workshop B: a topic study", ar: "ورشة ثانية: دراسة موضوع قرآني" }
+    summary: { en: "A topic is harder than a term because no concordance draws its edge. Working on the parables, you define the topic, cast a search beyond one word, and decide what to include and why. You see where reports of occasions and hadith enter and learn to cite the gradings scholars have published for them. You map two published studies of the topic against your own inventory and draft an outline, checking each verse in its context before it enters." }
+    outcomes: [QSP510.O1, QSP510.O4, QSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Finish the inclusion table for the topic, with a reason for each verse kept or left out; compare your inventory with those of two published studies and explain three differences." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "Defining a topic and casting the net", ar: "تحديد الموضوع وتوسيع دائرة البحث" }, objectives: ["Write a definition of the topic that says what is in and what is out", "Search by several words and by classical lists of the verses", "Record each candidate verse by number with the reason for considering it"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Occasions and hadith in a topic study", ar: "أسباب النزول والأحاديث في الدراسة الموضوعية" }, objectives: ["Find the occasion reports commentators attach to three of the verses", "Cite the published grading of each report with its source", "Explain why you report gradings and do not issue them"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Mapping two published studies", ar: "مقارنة دراستين منشورتين" }, objectives: ["Reconstruct the verse inventory of each study", "Identify verses one includes and the other omits", "State each study's organising principle"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Outline, with every verse checked in context", ar: "المخطط مع مراجعة سياق كل آية" }, objectives: ["Read the verses before and after each included verse in two commentaries", "Remove or flag any verse whose context does not support its inclusion", "Draft an outline that follows the material and not a prior scheme"] }
+  - n: 11
+    title: { en: "Workshop C: a sura study", ar: "ورشة ثالثة: دراسة سورة" }
+    summary: { en: "The third form of thematic work reads one sura whole. On Qur'an 49, a Madinan sura of eighteen verses, you read how al-Biqa'i states its purpose and how Ibn 'Ashur lists its aims at its head, then compare the divisions proposed by three authors. In the comparison lab you align the commentators on its transitions. The task is to describe how named authors have read the sura as a unit, and to say where their accounts part." }
+    outcomes: [QSP510.O5, QSP510.O6, QSP510.O7]
+    practice_minutes: 60
+    practice: { en: "Complete a table of the sura's sections as divided by three authors with each one's stated reason; write 400 words comparing two accounts of its purpose without choosing between them." }
+    primary_source: { en: "al-Biqa'i, Nazm al-durar, and Ibn 'Ashur, al-Tahrir wa-l-tanwir, the opening remarks on Qur'an 49: read in Arabic, recording how each states the purpose and aims of the sura." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "al-Biqa'i on the purpose of the sura", ar: "مقصود السورة عند البقاعي" }, objectives: ["Read his opening remarks on Qur'an 49 in Arabic", "State the purpose he assigns and how he ties it to the sura's name", "Follow his connection at two transitions inside the sura"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn 'Ashur on the aims of the sura", ar: "أغراض السورة عند ابن عاشور" }, objectives: ["Read his list of aims at the head of the sura in Arabic", "Compare his aims with al-Biqa'i's single purpose", "Note what he says about the occasion and the date of the sura"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Three divisions of one sura", ar: "ثلاثة تقسيمات لسورة واحدة" }, objectives: ["Tabulate the sections proposed by three authors", "State each author's criterion for a break", "Identify the breaks on which all three agree"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Comparison studio: the transitions of the sura", ar: "مختبر المقارنة: مواضع الانتقال في السورة" }, objectives: ["Align four commentators at three transitions in the comparison lab", "Record which commentators explain the transition and which pass over it", "Describe the differences without resolving them"] }
+  - n: 12
+    title: { en: "Faults, criticism and synthesis", ar: "المزالق والنقد والخلاصة" }
+    summary: { en: "Thematic reading has typical faults: choosing only the verses that suit, cutting a verse from its context, laying a modern category over the text, flattening the order of revelation, and treating a translation as if it were the text. You learn to name each, apply a checklist to a published study, and assemble your own dossier so that it avoids them. The review gathers the course and looks ahead to the comparative dossier of QSP512." }
+    outcomes: [QSP510.O4, QSP510.O6, QSP510.O7, QSP510.O8]
+    practice_minutes: 60
+    practice: { en: "Cumulative retrieval across the course; identify the fault in eight short extracts from thematic writing and say how it could be repaired; revise the term report from module 9 against the checklist." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Five typical faults", ar: "خمسة مزالق شائعة" }, objectives: ["Name and define five typical faults of thematic reading", "Recognise each in a short extract", "State the check that guards against each"] }
+      - { n: 2, kind: seminar, minutes: 75, title: { en: "Judging a published thematic study", ar: "تقويم دراسة موضوعية منشورة" }, objectives: ["Apply a ten-point checklist to one published study", "Separate the study's attributed claims from its own inferences", "Write a fair one-page assessment with examples"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Assembling the dossier", ar: "تجميع الملف الموضوعي" }, objectives: ["Organise inventory, groupings, commentary evidence and comparison into one document", "Give edition, volume and page for every citation", "Write a statement of scope that says what the dossier does not claim"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and from theme to comparison", ar: "المراجعة ومن الموضوع إلى المقارنة" }, objectives: ["Recall the works, authors and steps of the course without notes", "Explain how thematic collection serves comparative commentary", "List the skills you will carry into QSP512"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Taymiyya (d. 728/1328), Muqaddima fi usul al-tafsir.", note: { en: "The passage on the best ways of commentary, reread in module 1." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn al-Jawzi (d. 597/1201), Nuzhat al-a'yun al-nawazir fi 'ilm al-wujuh wa-l-naza'ir.", note: { en: "The fullest classical book of words with several senses. Read in module 2." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "al-Raghib al-Isfahani (d. c. 502/1108), Mufradat alfaz al-Qur'an.", note: { en: "The classical lexicon of Qur'anic vocabulary, used in modules 2 and 9." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Zarkashi (d. 794/1392), al-Burhan fi 'ulum al-Qur'an, the chapter on connections between verses.", note: { en: "The classical statement of the science of connections, with the reported objection. Read in module 5." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Suyuti (d. 911/1505), al-Itqan fi 'ulum al-Qur'an, the chapters on wujuh and naza'ir, on connections and on the parables.", note: { en: "Used in modules 2, 3 and 5 as the tradition's summary of each topic." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Biqa'i (d. 885/1480), Nazm al-durar fi tanasub al-ayat wa-l-suwar.", note: { en: "The largest classical work on connections. Preface read in module 5; Qur'an 49 in module 11." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Ibn al-Qayyim (d. 751/1350), al-Tibyan fi aqsam al-Qur'an.", note: { en: "A classical monograph on one Qur'anic topic. Opening pages read in module 3." } }
+  - { id: r8, kind: primary, access: library, cite: "Muhammad al-Amin al-Shinqiti (d. 1393/1974), Adwa' al-bayan fi idah al-Qur'an bi-l-Qur'an.", note: { en: "Preface and a worked passage, read in module 4." } }
+  - { id: r9, kind: primary, access: library, cite: "Muhammad 'Abd Allah Draz (d. 1377/1958), al-Naba' al-'azim: nazarat jadida fi al-Qur'an.", note: { en: "The section on the unity of the second sura is read in module 6." } }
+  - { id: r10, kind: primary, access: library, cite: "'A'isha 'Abd al-Rahman Bint al-Shati' (d. 1419/1998), al-Tafsir al-bayani li-l-Qur'an al-karim, 2 vols (Cairo: Dar al-Ma'arif).", note: { en: "Preface and one short sura, read in module 7." } }
+  - { id: r11, kind: primary, access: library, cite: "Muhammad al-Tahir Ibn 'Ashur (d. 1393/1973), al-Tahrir wa-l-tanwir.", note: { en: "For the aims he lists at the head of each sura. Used in modules 9 and 11." } }
+  - { id: r12, kind: secondary, access: library, cite: "'Abd al-Hayy al-Farmawi, al-Bidaya fi al-tafsir al-mawdu'i: dirasa manhajiyya mawdu'iyya.", note: { en: "The best-known statement of the four kinds of commentary and of the steps of a topic study." } }
+  - { id: r13, kind: secondary, access: library, cite: "Mustafa Muslim, Mabahith fi al-tafsir al-mawdu'i (Damascus: Dar al-Qalam).", note: { en: "A teaching manual of the method and source of the threefold division used in module 1." } }
+  - { id: r14, kind: secondary, access: library, cite: "Muhammad Baqir al-Sadr (d. 1400/1980), al-Madrasa al-Qur'aniyya.", note: { en: "Lectures by a Twelver scholar distinguishing the piecemeal and the unifying approach. Studied in module 7." } }
+  - { id: r15, kind: secondary, access: library, cite: "Toshihiko Izutsu, God and Man in the Koran: Semantics of the Koranic Weltanschauung (Tokyo: Keio Institute of Cultural and Linguistic Studies, 1964).", note: { en: "The fullest statement of the semantic-field method. Studied in module 8." } }
+  - { id: r16, kind: secondary, access: library, cite: "Toshihiko Izutsu, Ethico-Religious Concepts in the Qur'an (Montreal: McGill University Press, 1966).", note: { en: "Analyses of single terms; one chapter is read in module 8." } }
+  - { id: r17, kind: secondary, access: purchase, cite: "Fazlur Rahman, Major Themes of the Qur'an (Minneapolis: Bibliotheca Islamica, 1980).", note: { en: "A synthetic thematic account, studied in module 8 with its critics." } }
+  - { id: r18, kind: secondary, access: library, cite: "Mustansir Mir, Coherence in the Qur'an: A Study of Islahi's Concept of Nazm in Tadabbur-i Qur'an (Indianapolis: American Trust Publications, 1986).", note: { en: "The standard English account of al-Farahi and Islahi. Used in module 6." } }
+  - { id: r19, kind: secondary, access: library, cite: "Neal Robinson, Discovering the Qur'an: A Contemporary Approach to a Veiled Text (London: SCM Press, 1996).", note: { en: "Structure studies of Makkan and Madinan suras. Used in the seminar of module 6." } }
+  - { id: r20, kind: secondary, access: library, cite: "Salwa M. S. El-Awa, Textual Relations in the Qur'an: Relevance, Coherence and Structure (Routledge, 2006).", note: { en: "A linguistic approach to the unity of the sura, with a review of earlier approaches. Used in module 6." } }
+  - { id: r21, kind: reference, access: library, cite: "Muhammad Fu'ad 'Abd al-Baqi, al-Mu'jam al-mufahras li-alfaz al-Qur'an al-karim.", note: { en: "The standard concordance by root, used in every workshop." } }
+terms:
+  - { term: tafsir mawdu'i, ar: التفسير الموضوعي, gloss: { en: "Thematic interpretation: study of the Qur'an by term, by topic or by whole sura." } }
+  - { term: tafsir tahlili, ar: التفسير التحليلي, gloss: { en: "Analytic commentary that follows the verses in the order of the written copy." } }
+  - { term: tafsir ijmali, ar: التفسير الإجمالي, gloss: { en: "Summary commentary that gives the general sense of each passage briefly." } }
+  - { term: tafsir muqaran, ar: التفسير المقارن, gloss: { en: "Comparative commentary that sets commentators side by side on the same verses." } }
+  - { term: tafsir al-Qur'an bi-l-Qur'an, ar: تفسير القرآن بالقرآن, gloss: { en: "Explaining one verse by another verse." } }
+  - { term: wujuh, ar: الوجوه, gloss: { en: "The several senses one Qur'anic word is said to carry in different places." } }
+  - { term: naza'ir, ar: النظائر, gloss: { en: "Parallels: in Ibn al-Jawzi, the same word recurring in different places; defined otherwise by some authors." } }
+  - { term: mufradat, ar: المفردات, gloss: { en: "The single words of the Qur'an, and the lexicons devoted to them." } }
+  - { term: mushtarak, ar: المشترك اللفظي, gloss: { en: "A homonym: one word used for more than one meaning." } }
+  - { term: taraduf, ar: الترادف, gloss: { en: "Synonymy, whose presence in the Qur'an is debated." } }
+  - { term: siyaq, ar: السياق, gloss: { en: "Context: what comes before and after a verse and bears on its sense." } }
+  - { term: munasaba, ar: المناسبة, gloss: { en: "The connection between a verse or sura and what stands next to it." } }
+  - { term: tanasub, ar: التناسب, gloss: { en: "Mutual fit among the parts of a sura or among suras." } }
+  - { term: nazm, ar: النظم, gloss: { en: "Ordered arrangement; in al-Farahi, the coherent structure of a sura." } }
+  - { term: "'amud", ar: العمود, gloss: { en: "The central theme of a sura in al-Farahi's terminology; literally a pillar." } }
+  - { term: maqsud al-sura, ar: مقصود السورة, gloss: { en: "The purpose of a sura, around which al-Biqa'i says all its parts turn." } }
+  - { term: aghrad al-sura, ar: أغراض السورة, gloss: { en: "The aims of a sura, as Ibn 'Ashur lists them at its head." } }
+  - { term: wahda mawdu'iyya, ar: الوحدة الموضوعية, gloss: { en: "The thematic unity claimed for a sura." } }
+  - { term: makki and madani, ar: المكي والمدني, gloss: { en: "Revealed before or after the Hijra, on the commonest definition." } }
+  - { term: tartib al-nuzul, ar: ترتيب النزول, gloss: { en: "The order in which the suras were revealed, known only approximately." } }
+  - { term: mujmal and mubayyan, ar: المجمل والمبيَّن, gloss: { en: "The summary expression and the one that clarifies it." } }
+  - { term: mutlaq and muqayyad, ar: المطلق والمقيَّد, gloss: { en: "The unrestricted expression and the restricted one." } }
+  - { term: amthal al-Qur'an, ar: أمثال القرآن, gloss: { en: "The parables and similitudes of the Qur'an, a classical topic of study." } }
+  - { term: aqsam al-Qur'an, ar: أقسام القرآن, gloss: { en: "The oaths sworn in the Qur'an, a classical topic of study." } }
+  - { term: haql dalali, ar: الحقل الدلالي, gloss: { en: "A semantic field: a group of words that define one another." } }
+  - { term: istiqra', ar: الاستقراء, gloss: { en: "Induction: surveying all the instances before stating a general claim." } }
+  - { term: mu'jam mufahras, ar: المعجم المفهرس, gloss: { en: "A concordance: an index of every occurrence of every word." } }
+  - { term: takalluf, ar: التكلّف, gloss: { en: "Forcing: the charge that a connection or theme is strained." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice on real verse references and commentary passages, with feedback on each answer. Every module ends with a practice set, and the three workshop modules build one inventory step by step. Nothing is timed and all of it can be repeated." }
+  authentic:
+    title: { en: "An attributed thematic dossier on one Qur'anic term" }
+    minutes: 300
+    brief: { en: "Choose one term from the course list, other than the one worked in module 9. Build a complete inventory of its occurrences by sura and verse number, with the form of each and a traditional Makkan or Madinan label whose source you name. Group the occurrences by the senses given in two classical lexical works. For four key verses, report what three commentators of different currents say, with edition, volume and page. Then compare your inventory and groupings with one modern thematic study of the same term and say what it selects and omits. Write 1,500 to 1,800 words in all. Do not type any verse: cite by number. Do not offer an interpretation of your own. State what is uncertain and what the dossier does not claim." }
+    rubric:
+      - { criterion: "Completeness and accuracy of the inventory", levels: ["Occurrences are missing or wrongly referenced", "Most occurrences are listed; forms or labels are unreliable", "Every occurrence is listed with correct reference, form and sourced label", "Complete, verified against a second tool, with doubtful cases flagged"] }
+      - { criterion: "Use of the classical sources", levels: ["Lexical works and commentaries are not used", "Sources are cited at second hand", "Two lexical works and three commentaries are read and cited by page", "Sources are read closely and their disagreements are set out precisely"] }
+      - { criterion: "Analysis of the modern study", levels: ["The study is only summarised", "Some selections are noticed", "Its inventory and steps are reconstructed and its omissions identified", "Its method is assessed fairly, with examples and with its strengths stated"] }
+      - { criterion: "Context and restraint", levels: ["Verses are cut from context or an own interpretation is advanced", "Context is checked for some verses", "Every key verse is read in context and every claim is attributed", "Context is checked throughout and the limits of the dossier are stated"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of works, authors, terms and steps; a short term inventory and grouping carried out on an unseen root with the tools provided; and a written evaluation of an extract from a thematic study. It is not timed and can be retaken after review, with different material." }
+    blueprint:
+      - { outcome: QSP510.O1, weight: 20, demand: apply }
+      - { outcome: QSP510.O2, weight: 10, demand: understand }
+      - { outcome: QSP510.O3, weight: 10, demand: remember }
+      - { outcome: QSP510.O4, weight: 15, demand: analyze }
+      - { outcome: QSP510.O5, weight: 10, demand: analyze }
+      - { outcome: QSP510.O6, weight: 10, demand: understand }
+      - { outcome: QSP510.O7, weight: 20, demand: evaluate }
+      - { outcome: QSP510.O8, weight: 5, demand: create }
+labs: [quran-word-explorer, tafsir-comparison]
+scope_notes:
+  en: >-
+    This course studies how commentators have read the Qur'an by theme and trains you to collect, order and compare
+    what they wrote. It does not produce a new authoritative interpretation, and the dossier reports and compares
+    without adding a reading of its own. It grades no hadith: gradings are quoted from the scholars who published
+    them. It draws no ruling from any verse. No verse is typed here; verses are cited by number. Authors of other
+    Muslim traditions are labelled accurately and described in their own terms.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

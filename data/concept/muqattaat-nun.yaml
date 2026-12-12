@@ -1,0 +1,65 @@
+id: concept/muqattaat-nun
+class: concept
+kind: term
+sensitivity: contested
+label:
+  ar: ن
+  en: Nūn
+  ur: ن
+  fr: Nūn
+  es: Nūn
+  tr: Nūn
+  id: Nūn
+summary:
+  ar: 'افتتاح مقطع يقف في أول سورة واحدة: 68. يعرض المتحف أقوال المفسرين والباحثين فيه منسوبة إليهم، بلا ترجيح.'
+  en: 'A disjoined opening at the start of one surah: 68. The museum presents the positions of exegetes and researchers
+    with attribution and no verdict.'
+  ur: سورت نمبر 68 کے آغاز کا منقطع حرفی مجموعہ۔ عجائب گھر مفسرین اور محققین کی آراء ان ہی کے نام سے پیش کرتا ہے،
+    بغیر کسی فیصلے کے۔
+  fr: 'Ouverture disjointe au début de une sourate: 68. Le musée présente les positions des exégètes et chercheurs
+    avec attribution, sans verdict.'
+  es: 'Apertura inconexa al comienzo de una sura: 68. El museo presenta las posiciones de exegetas e investigadores
+    con atribución y sin veredicto.'
+  tr: 68 numaralı surenin/surelerin başındaki ayrık harf açılışı. Müze, müfessir ve araştırmacıların görüşlerini
+    kaynaklarıyla aktarır; hüküm vermez.
+  id: Pembuka huruf terputus pada awal surah 68. Museum menampilkan pandangan para mufasir dan peneliti dengan atribusi,
+    tanpa vonis.
+term:
+  ar: ن
+  transliteration: Nūn
+  letters: '1'
+  surahs: '68'
+parent_concept: concept/al-muqattaat
+wings:
+- words
+- ideas
+themes:
+- scripture-and-its-sciences
+periods:
+- period/prophetic-era
+tags:
+- muqattaat-browser
+- muqattaat-combination
+relations:
+- type: related_to
+  target: concept/al-muqattaat
+  sources:
+  - source/qurancomplex-mushaf-madina
+- type: related_to
+  target: passage/quran-68-1
+  sources:
+  - source/qurancomplex-mushaf-madina
+sources:
+- source/qurancomplex-mushaf-madina
+- source/burhan-dar-al-hadith-2006
+- source/tafsir-tabari-shakir-v01
+provenance:
+  layer: own-research
+  source: Frozen Tanzil passage records plus the classical catalog already surveyed in concept/al-muqattaat; occurrence
+    list checked programmatically against the mushaf data
+  generated_by: Devin (SWE-2.1 Medium)
+  run: muqattaat-browser-1
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin (SWE-2.1 Medium); occurrence list computed, interpretation catalog in first draft

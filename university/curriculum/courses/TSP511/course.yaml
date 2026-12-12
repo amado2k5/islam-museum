@@ -1,0 +1,286 @@
+id: TSP511
+kind: elective
+track: theology-intellectual-history
+elective_index: 3
+title:
+  en: "Philosophy and epistemology"
+  ar: "الفلسفة ونظرية المعرفة"
+short:
+  en: "What knowledge is and how it is reached, as the logicians, philosophers, theologians and their critics argued it in Arabic."
+  ar: "ما العلم وكيف يُنال، كما بحثه المناطقة والفلاسفة والمتكلمون ونقّادهم بالعربية."
+domain: philosophy
+domains: [philosophy, theology]
+year: 5
+semester: 9
+hours: 80
+requires: [THE401, LOG201, TSP410]
+concurrent: []
+description:
+  en: >-
+    THE401 surveyed the philosophers, al-Ghazali's Incoherence and Ibn Rushd's reply. This course returns to that
+    ground with one question in hand: what is knowledge, and by what means is anything known with certainty? You
+    start with the theologians' definitions and the advanced logic taught in the colleges through al-Katibi's
+    Shamsiyya, where premises are graded by the certainty they give. You then read the philosophers on their own
+    terms: al-Farabi on the sciences, language and certitude; Ibn Sina on the soul, the intellect and the necessary
+    existent; al-Ghazali's doubt in the Munqidh and his arguments on God's knowledge and on causality; Ibn Rushd on
+    the Law's call to demonstration; the later synthesis of the commentators on Ibn Sina; and al-Suhrawardi on
+    knowledge by presence. You give equal care to the critics from within: Ibn Taymiyya on definition and
+    syllogism, Ibn Khaldun on the limits of metaphysics. The course ends with testimony and mass transmission,
+    the source of knowledge on which religion depends. Twelver, Mu'tazili and other authors are labelled as such,
+    every position is stated as its holders would state it, and none is ranked.
+why:
+  en: >-
+    Arguments in creed, legal theory and hadith all rest on claims about what counts as knowledge and what yields
+    certainty. The track's culminating essay in TSP512 asks the learner to follow modern debates in which these
+    classical positions are constantly invoked, and to attribute them correctly.
+outcomes:
+  - { id: TSP511.O1, level: remember, text: { en: "Recall the principal philosophers, logicians and critics studied, with death dates, chief works and the edition or translation of each used in the course." } }
+  - { id: TSP511.O2, level: understand, text: { en: "Explain the definitions, divisions and sources of knowledge given by theologians, philosophers and Sufi authors in terms each would accept." } }
+  - { id: TSP511.O3, level: apply, text: { en: "Classify the premises of an argument by the grade of certainty the logicians assign and identify which of the five arts an argument belongs to." } }
+  - { id: TSP511.O4, level: apply, text: { en: "Read a passage of philosophical Arabic and state its thesis, its argument and the position it answers." } }
+  - { id: TSP511.O5, level: analyze, text: { en: "Analyse an argument of Ibn Sina, al-Ghazali or Ibn Rushd into its premises and trace how later authors accepted, revised or rejected it." } }
+  - { id: TSP511.O6, level: analyze, text: { en: "Compare the accounts of certainty by demonstration, by mass transmission, by unveiling and by presence, and identify what each claims and requires." } }
+  - { id: TSP511.O7, level: evaluate, text: { en: "Evaluate the critiques of logic and philosophy made by Ibn Taymiyya and Ibn Khaldun together with the replies to them, without ranking the traditions." } }
+  - { id: TSP511.O8, level: create, text: { en: "Produce a critical analysis of one argument about knowledge from its Arabic text, with later responses fairly attributed." } }
+modules:
+  - n: 1
+    title: { en: "Knowledge defined", ar: "تعريف العلم" }
+    summary: { en: "The theologians tried many definitions of knowledge and found fault with each; al-Razi concluded that knowledge is too evident to be defined. You study the main definitions and the two divisions that organise everything after: conception and assent, from the logicians, and necessary and acquired knowledge, from the theologians. You read al-Iji with al-Jurjani on the question, and take stock with Rosenthal of how central the idea of knowledge was to the civilisation that asked it." }
+    outcomes: [TSP511.O1, TSP511.O2]
+    practice_minutes: 60
+    practice: { en: "Tabulate six definitions of knowledge with their authors and the objection raised to each; classify twenty items as conception or assent and as necessary or acquired; summarise al-Razi's argument that knowledge cannot be defined in 150 words." }
+    primary_source: { en: "al-Iji, al-Mawaqif, with al-Jurjani's commentary, the section on the definition of knowledge: read in Arabic, listing the positions reported and the objection to each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Definitions and their difficulties", ar: "التعريفات وما يرد عليها" }, objectives: ["State four classical definitions of knowledge with their authors", "Give the objection raised against each", "State al-Razi's position that knowledge is known without definition"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Iji and al-Jurjani on defining knowledge", ar: "الإيجي والجرجاني في حدّ العلم" }, objectives: ["Read the section in Arabic", "List the three positions on whether knowledge can be defined", "State the definition the commentator prefers and why"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Two divisions of knowledge", ar: "تقسيمان للعلم" }, objectives: ["Define conception and assent", "Define necessary and acquired knowledge", "Explain how the two divisions cross and why acquired knowledge must end in necessary knowledge"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Knowledge at the centre of a civilisation", ar: "العلم في مركز الحضارة" }, objectives: ["Summarise Rosenthal's thesis about the place of knowledge in Islamic culture", "Distinguish the senses of knowledge he finds in law, theology, philosophy and Sufism", "Identify which of these senses this course studies"] }
+  - n: 2
+    title: { en: "Advanced logic as an instrument", ar: "المنطق آلةً" }
+    summary: { en: "LOG201 taught argument in general. The colleges taught logic from al-Katibi's Shamsiyya with Qutb al-Din al-Razi's commentary. You study the plan of the book and concentrate on its last part, the matter of the syllogism: the six kinds of premise that yield certainty, the lesser kinds that yield opinion or persuasion, and the five arts that result, namely demonstration, dialectic, rhetoric, poetics and sophistry. The lab applies the classification to arguments from earlier courses." }
+    outcomes: [TSP511.O1, TSP511.O3, TSP511.O4]
+    practice_minutes: 60
+    practice: { en: "Classify thirty premises under the kinds listed in the Shamsiyya; assign ten short arguments to one of the five arts with a reason; draw the plan of the Shamsiyya and place the topics of LOG201 in it." }
+    primary_source: { en: "al-Katibi, al-Risala al-Shamsiyya, the closing section on the matter of syllogisms, with Qutb al-Din al-Razi's commentary: read in Arabic, listing each kind of premise with its definition and example." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The Shamsiyya and the logic of the colleges", ar: "الرسالة الشمسية ومنطق المدارس" }, objectives: ["Describe the plan of the Shamsiyya in its introduction, three treatises and conclusion", "Name three other logic texts taught beside it with authors", "Explain what the later logicians added to the syllogistic of the earlier"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The six certain premises", ar: "اليقينيات الست" }, objectives: ["Read the closing section in Arabic", "Define first principles, observations, things tested, intuited matters, mass-transmitted reports and propositions that carry their proof", "Give the example the commentary offers for each"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The five arts", ar: "الصناعات الخمس" }, objectives: ["Define each of the five arts by the kind of premise it uses", "Name the premises of dialectic and of rhetoric", "List three kinds of sophistical fallacy"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Logic studio: grading premises", ar: "مختبر المنطق: تمييز مراتب المقدمات" }, objectives: ["Classify the premises of three arguments from earlier courses", "Assign each argument to one of the five arts", "Explain how the grade of the weakest premise limits the conclusion"] }
+  - n: 3
+    title: { en: "The sources of knowledge and the challenge of doubt", ar: "أسباب العلم وتحدّي الشك" }
+    summary: { en: "The Nasafi creed opens by affirming that things have realities and that knowledge of them is possible, against the sophists, and names three sources: sound senses, true report and reason. You read al-Taftazani's commentary on this. Then you read al-Ghazali's account in the Munqidh of how he came to doubt the senses and then reason itself, and how certainty returned. You study what the theologians say of report and of inspiration as sources, and how al-Ghazali's doubt has been read." }
+    outcomes: [TSP511.O2, TSP511.O4, TSP511.O6]
+    practice_minutes: 60
+    practice: { en: "State the three kinds of sophist al-Taftazani describes and the reply to each; set out al-Ghazali's two stages of doubt as arguments and state how he says each was resolved; state the creed's position on inspiration as a source and one Sufi author's different view." }
+    primary_source: { en: "al-Taftazani, Sharh al-'Aqa'id al-Nasafiyya, the opening on the realities of things and the sources of knowledge, and al-Ghazali, al-Munqidh min al-dalal, the section on the approaches of sophistry and the denial of knowledge: read in Arabic." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "al-Taftazani on the sophists and the three sources", ar: "التفتازاني في السوفسطائية وأسباب العلم" }, objectives: ["Read the opening of the commentary in Arabic", "Describe the three kinds of sophist and the reply to each", "State the three sources and the two kinds of true report"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Ghazali's doubt", ar: "شكّ الغزالي" }, objectives: ["Read the section of the Munqidh in Arabic", "Set out the argument against the senses and the argument against reason", "State how he describes the return of certainty"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Report and inspiration as sources", ar: "الخبر والإلهام" }, objectives: ["Explain why the theologians count true report as a source beside sense and reason", "State the creed's position on inspiration and its reason", "State how Sufi authors describe inspiration, in terms they would accept"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Reading the Munqidh", ar: "قراءة المنقذ من الضلال" }, objectives: ["State two scholarly readings of the Munqidh, as autobiography and as a shaped argument", "Identify what the four classes of seekers are meant to exhaust", "Explain the caution needed in comparing his doubt with later European philosophy"] }
+  - n: 4
+    title: { en: "al-Farabi: the sciences, language and certitude", ar: "الفارابي: العلوم واللغة واليقين" }
+    summary: { en: "al-Farabi ordered the sciences in a book that shaped later curricula, and set logic above the grammar of any one language. That claim had been fought over in Baghdad, in the debate between the grammarian al-Sirafi and the logician Matta that al-Tawhidi records. You read the debate, study al-Farabi's account of how language, religion and philosophy arise, reported as his view, and his conditions for certitude, which Black has analysed." }
+    outcomes: [TSP511.O2, TSP511.O4, TSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Draw al-Farabi's classification of the sciences; set out three of al-Sirafi's arguments and Matta's reply to each as al-Tawhidi reports them; list al-Farabi's conditions of certitude from Black's article with a line on each." }
+    primary_source: { en: "Abu Hayyan al-Tawhidi, al-Imta' wa-l-mu'anasa, the eighth night: the debate between Abu Sa'id al-Sirafi and Abu Bishr Matta on logic and grammar, read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The enumeration of the sciences", ar: "إحصاء العلوم" }, objectives: ["List the five chapters of al-Farabi's classification", "State where he places jurisprudence and kalam and how he defines them", "Explain the relation he sets between logic and grammar"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The debate of al-Sirafi and Matta", ar: "مناظرة السيرافي ومتّى" }, objectives: ["Read the debate in Arabic", "Set out three of al-Sirafi's arguments", "State what each party takes logic to be"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Language, religion and philosophy in the Book of Letters", ar: "اللغة والملّة والفلسفة في كتاب الحروف" }, objectives: ["Summarise al-Farabi's account of how the arts of reasoning arise in a nation", "State his claim about the relation of religion to philosophy as his own view", "Report why the theologians rejected that claim"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "The conditions of certitude", ar: "شرائط اليقين" }, objectives: ["List al-Farabi's conditions of absolute certitude following Black", "Distinguish absolute certitude from the lesser kinds he allows", "Compare his conditions with the logicians' six certain premises"] }
+  - n: 5
+    title: { en: "Ibn Sina I: soul and intellect", ar: "ابن سينا: النفس والعقل" }
+    summary: { en: "For Ibn Sina knowing is an activity of a soul that is not a body. You study his account of the outer and inner senses, including the estimative faculty; his thought experiment of the suspended man, who would affirm his own existence without any awareness of a body; the stages of the intellect from pure potential to acquired; the role he gives the Active Intellect; and intuition, whose highest degree he connects with prophecy. You read the passages and meet the scholarly debate on how he thinks universals are acquired." }
+    outcomes: [TSP511.O4, TSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Draw the faculties of the soul as Ibn Sina orders them; reconstruct the suspended man passage as an argument and state what it is meant to show; list the four stages of the intellect with his own analogy for each." }
+    primary_source: { en: "Ibn Sina, al-Shifa', the book of the soul, the passage on the suspended man, and al-Isharat wa-l-tanbihat, the parallel passage: read in Arabic and reconstructed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The senses, outer and inner", ar: "الحواس الظاهرة والباطنة" }, objectives: ["List the five inner senses and the work of each", "Define the estimative faculty and its judgments", "Explain why the logicians distrust estimative premises in matters beyond sense"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The suspended man", ar: "الرجل المعلَّق في الهواء" }, objectives: ["Read the two passages in Arabic", "Reconstruct the argument as premises and conclusion", "State what Ibn Sina himself says the passage is for"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "The stages of the intellect, intuition and prophecy", ar: "مراتب العقل والحدس والنبوة" }, objectives: ["Define the four stages of the human intellect", "State the role of the Active Intellect in his account", "Explain how he relates strong intuition to prophecy and how the theologians responded"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "How are universals acquired?", ar: "كيف تُكتسب الكليات؟" }, objectives: ["State the reading on which the intellect abstracts universals from images", "State the reading on which it receives them from the Active Intellect", "Identify a passage each reading relies on"] }
+  - n: 6
+    title: { en: "Ibn Sina II: being, necessity and God's knowledge", ar: "ابن سينا: الوجود والوجوب وعلم الله" }
+    summary: { en: "Ibn Sina's metaphysics gave later theology much of its vocabulary. You study the distinction of existence from essence and of the necessary from the possible, read his proof of the necessary existent from reflection on existence itself, and read his statement that the necessary existent knows particulars in a universal way, which al-Ghazali would attack. The seminar asks what the theologians took over from him and what they refused, and why." }
+    outcomes: [TSP511.O4, TSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Define essence, existence, the necessary and the possible from Ibn Sina's text; reconstruct his proof of the necessary existent; state in his own terms what knowing particulars in a universal way means, with his example of the eclipse." }
+    primary_source: { en: "Ibn Sina, al-Isharat wa-l-tanbihat, the fourth part, the proof of the necessary existent, and al-Shifa', the Metaphysics, book eight, the chapter on the necessary existent's knowledge: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Existence and essence, necessary and possible", ar: "الوجود والماهية والواجب والممكن" }, objectives: ["State the distinction of existence from essence", "Define the necessary through itself, the necessary through another and the possible", "Explain why this vocabulary appealed to the later theologians"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The proof of the necessary existent", ar: "برهان واجب الوجود" }, objectives: ["Read the proof in the Isharat in Arabic", "Reconstruct it as premises and conclusion", "State why he ranks it above proofs that begin from the world"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Knowing particulars in a universal way", ar: "العلم بالجزئيات على وجه كلي" }, objectives: ["Read the chapter in Arabic", "State his position and the reason he gives from changelessness", "Explain his example of the eclipse"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "What the theologians took and what they refused", ar: "ما أخذه المتكلمون وما ردّوه" }, objectives: ["Name three Avicennan ideas adopted in later kalam", "Name three the theologians rejected and their grounds", "State each side in terms it would accept"] }
+  - n: 7
+    title: { en: "al-Ghazali's Incoherence in depth", ar: "تهافت الفلاسفة: قراءة متأنية" }
+    summary: { en: "THE401 gave the plan of the Incoherence. Here you read two of its discussions closely. The thirteenth answers Ibn Sina on God's knowledge of particulars. The seventeenth denies that the link between what is habitually called cause and effect is necessary, and offers two accounts of how fire and burning are related. You study what al-Ghazali says his method is, his own logical works, in which he draws the forms of syllogism from the Qur'an, and Griffel's reading of his view of causes." }
+    outcomes: [TSP511.O4, TSP511.O5, TSP511.O6]
+    practice_minutes: 60
+    practice: { en: "Reconstruct al-Ghazali's main argument in the thirteenth discussion; set out the two accounts of causal relation in the seventeenth and say what each concedes; list the five scales of the Qistas with the syllogistic form each corresponds to." }
+    primary_source: { en: "al-Ghazali, Tahafut al-falasifa, the thirteenth and seventeenth discussions: read in Arabic with Marmura's translation as an aid, each reconstructed as position, objection and reply." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The method of the Incoherence", ar: "منهج التهافت" }, objectives: ["State what al-Ghazali says in his prefaces the book does and does not attempt", "Explain why he argues from the philosophers' own premises", "Recall the three questions on which he charges unbelief and the seventeen on which he does not"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The thirteenth discussion", ar: "المسألة الثالثة عشرة" }, objectives: ["Read the discussion in Arabic", "State the philosophers' position as he reports it and check it against Ibn Sina's text", "Reconstruct his main objection"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The seventeenth discussion", ar: "المسألة السابعة عشرة" }, objectives: ["Read the discussion in Arabic", "State his claim about the connection of habitual causes and effects", "Distinguish the two accounts he offers and what each preserves"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "al-Ghazali's logic and the debate over his view of causes", ar: "منطق الغزالي والخلاف في مذهبه في السببية" }, objectives: ["Describe the Mi'yar and the Qistas and the purpose of each", "State the reading of al-Ghazali as denying secondary causes and Griffel's different reading", "Identify the passages each reading stresses"] }
+  - n: 8
+    title: { en: "Ibn Rushd and Ibn Tufayl", ar: "ابن رشد وابن طفيل" }
+    summary: { en: "In the Muslim West the argument took another turn. Ibn Rushd, a judge, argues as a jurist that the Law itself obliges those who are able to study demonstration, that people differ in the kind of argument that convinces them, and that truth does not contradict truth. You read the Decisive Treatise and his reply on causality in the Incoherence of the Incoherence. Ibn Tufayl's tale of a man who grows up alone tests how far unaided reason can go." }
+    outcomes: [TSP511.O4, TSP511.O5, TSP511.O6]
+    practice_minutes: 60
+    practice: { en: "Reconstruct Ibn Rushd's legal argument for the study of philosophy; state his three classes of people and the kind of argument fitted to each; set out his reply to al-Ghazali on causality and say which of al-Ghazali's two accounts it addresses." }
+    primary_source: { en: "Ibn Rushd, Fasl al-maqal, the opening argument and the section on interpretation, and Tahafut al-Tahafut, the reply to the seventeenth discussion: read in Arabic." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "The Decisive Treatise", ar: "فصل المقال" }, objectives: ["Read the opening argument in Arabic", "Reconstruct the argument that the Law obliges the study of demonstration", "State his rule for interpreting a text whose apparent sense conflicts with demonstration"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Three kinds of assent and the limits of interpretation", ar: "طرق التصديق الثلاث وحدود التأويل" }, objectives: ["State the three kinds of argument and the people suited to each", "State what he says must not be disclosed to the public and why", "Explain why the phrase double truth misdescribes his position"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The reply on causality", ar: "الجواب في مسألة السببية" }, objectives: ["Read the reply in Arabic", "State his argument that denying causes denies knowledge", "Identify what he concedes to al-Ghazali about miracles"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Ibn Tufayl's Hayy ibn Yaqzan", ar: "حيّ بن يقظان لابن طفيل" }, objectives: ["Summarise the stages by which Hayy comes to know", "State what the ending says about reason, revelation and the many", "Compare the tale's claim with the theologians' position on knowing God before revelation"] }
+  - n: 9
+    title: { en: "The later synthesis", ar: "التركيب المتأخر: شُرّاح الإشارات والحكمة" }
+    summary: { en: "After al-Ghazali, philosophy did not end; it changed form. Fakhr al-Din al-Razi wrote a critical commentary on Ibn Sina's Isharat and Nasir al-Din al-Tusi, a Twelver scholar, answered it, and the pair were studied together for centuries. Handbooks of philosophy such as al-Abhari's entered the colleges beside kalam. You read the two commentators on one passage, study the question of mental existence and how what does not exist can be known, and weigh Griffel's account of the period." }
+    outcomes: [TSP511.O1, TSP511.O4, TSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Set out al-Razi's objection and al-Tusi's reply on one passage of the Isharat in parallel; state the problem of mental existence and two positions on it; summarise Griffel's thesis on the books of philosophy written after al-Ghazali in 200 words." }
+    primary_source: { en: "Ibn Sina, al-Isharat wa-l-tanbihat, one passage with the commentaries of Fakhr al-Din al-Razi and Nasir al-Din al-Tusi: read in Arabic, setting objection against reply." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "al-Razi and al-Tusi on the Isharat", ar: "الرازي والطوسي على الإشارات" }, objectives: ["Describe the aim and tone of each commentary", "Name the later work that judges between them", "Explain how a critical commentary can be a vehicle of philosophy"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "One passage, two commentators", ar: "موضع واحد وشارحان" }, objectives: ["Read the passage and both commentaries in Arabic", "State al-Razi's objection as an argument", "State al-Tusi's reply and what it concedes"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Mental existence and knowing what is not", ar: "الوجود الذهني والعلم بالمعدوم" }, objectives: ["State the problem of how a non-existent thing can be an object of knowledge", "State the philosophers' doctrine of mental existence and the theologians' objections", "Explain what the question shows about knowledge as a relation or as a form"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Philosophy in the colleges", ar: "الحكمة في المدارس" }, objectives: ["Describe al-Abhari's handbook and its commentaries", "State Griffel's thesis about the two kinds of book the same authors wrote", "Assess one objection to the older claim that philosophy ended with al-Ghazali"] }
+  - n: 10
+    title: { en: "Illumination, presence and unveiling", ar: "الإشراق والعلم الحضوري والكشف" }
+    summary: { en: "Is all knowledge a concept or a judgment? al-Suhrawardi argued that definition cannot do what the Peripatetics ask of it and that the soul knows itself and what is present to it directly, without a form. Mulla Sadra, a Twelver philosopher of Safavid Iran, built on him. Sufi authors speak of unveiling and tasting. The theologians set limits: such knowledge may be real for the one who has it and is not a proof for others. You read al-Suhrawardi and compare the claims." }
+    outcomes: [TSP511.O2, TSP511.O4, TSP511.O6]
+    practice_minutes: 60
+    practice: { en: "Reconstruct al-Suhrawardi's objection to essential definition; define knowledge by presence and knowledge by acquired form with his example of self-awareness; tabulate what the philosophers of illumination, the Sufi authors and the theologians each say about the proof value of unveiling." }
+    primary_source: { en: "al-Suhrawardi, Hikmat al-ishraq, the critique of definition in the first part and the passage on self-awareness: read in Arabic with the translation of Walbridge and Ziai as an aid." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "al-Suhrawardi on definition and self-awareness", ar: "السهروردي في الحدّ وإدراك الذات" }, objectives: ["Read the two passages in Arabic", "Reconstruct his objection to essential definition", "State his argument that the self is known without a form"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Knowledge by presence after al-Suhrawardi", ar: "العلم الحضوري بعد السهروردي" }, objectives: ["Define knowledge by presence and knowledge by acquired form", "Describe Mulla Sadra's setting and his use of the distinction", "Name the commentators through whom al-Suhrawardi was read"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Unveiling and tasting, and their limits", ar: "الكشف والذوق وحدودهما" }, objectives: ["State what al-Ghazali says in the Munqidh that tasting gives and argument cannot", "State the theologians' rule that unveiling is no proof against another", "State Ibn Taymiyya's test of unveiling by the Book and the Sunna"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Can direct knowledge be argued for?", ar: "هل يُستدل على المعرفة المباشرة؟" }, objectives: ["Identify the kind of argument al-Suhrawardi uses for a knowledge that is not by argument", "Compare the claim of presence with the logicians' category of inner observation", "State each view in terms its holders would accept"] }
+  - n: 11
+    title: { en: "The critique of logic and philosophy from within", ar: "نقد المنطق والفلسفة من الداخل" }
+    summary: { en: "Scholars differed over logic itself: Ibn al-Salah forbade it, al-Ghazali required it, and al-Akhdari's primer records three positions. Ibn Taymiyya's criticism is philosophical. He denies that definition gives knowledge of essences and that the syllogism yields anything not already known through particulars, and he defends analogy. You read him in al-Suyuti's abridgement, weigh the replies, and read Ibn Khaldun's chapter on why metaphysics exceeds what the intellect can reach." }
+    outcomes: [TSP511.O4, TSP511.O6, TSP511.O7]
+    practice_minutes: 60
+    practice: { en: "Reconstruct Ibn Taymiyya's argument against the logicians' account of definition and his argument about the syllogism; state one reply a logician would make to each; summarise Ibn Khaldun's chapter as claim, grounds and limits." }
+    primary_source: { en: "Ibn Taymiyya's critique of the logicians in al-Suyuti's abridgement, the sections on definition and on the syllogism, and Ibn Khaldun, al-Muqaddima, the chapter refuting philosophy: read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The legal status of logic", ar: "حكم الاشتغال بالمنطق" }, objectives: ["Report Ibn al-Salah's ruling and al-Ghazali's contrary statement", "State the three positions al-Akhdari records", "Explain how logic nonetheless entered the curriculum of legal theory and kalam"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn Taymiyya on definition", ar: "ابن تيمية في الحدّ" }, objectives: ["Read the section in Arabic", "Reconstruct his argument that definition does not give conception of an essence", "State what he says definition does achieve"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn Taymiyya on the syllogism", ar: "ابن تيمية في القياس" }, objectives: ["Read the section in Arabic", "Reconstruct his argument that the universal premise rests on knowledge of particulars", "State his defence of analogy and one reply to it"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Ibn Khaldun on the limits of metaphysics", ar: "ابن خلدون وحدود النظر في الإلهيات" }, objectives: ["Read the chapter in Arabic and state its central claim", "Identify what he grants to logic and to natural science", "Evaluate the strength of his argument against metaphysics without ranking the parties"] }
+  - n: 12
+    title: { en: "Testimony, mass transmission and certainty; synthesis", ar: "الخبر والتواتر واليقين وخلاصة جامعة" }
+    summary: { en: "Religion is known by report, so the course ends where the three sources of the creed left off. You study how the theologians and legal theorists explain the certainty that mass transmission gives, whether that knowledge is necessary or acquired, and when a report short of mass transmission can yield knowledge with supporting indications. You set the routes to certainty of the whole course side by side, draft the essay, and review." }
+    outcomes: [TSP511.O6, TSP511.O7, TSP511.O8]
+    practice_minutes: 60
+    practice: { en: "State the conditions of mass transmission and the two positions on the kind of knowledge it gives; tabulate demonstration, mass transmission, unveiling and presence by what each claims and requires; retrieve from memory the authors, works and dates of the course." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Mass transmission as a source of certainty", ar: "التواتر سببًا لليقين" }, objectives: ["State the conditions of mass transmission as al-Ghazali gives them", "State the positions that the knowledge it yields is necessary or acquired", "Explain why no fixed number of reporters is required"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Reports short of mass transmission", ar: "ما دون التواتر من الأخبار" }, objectives: ["State the majority position that a solitary report yields probability", "State the position that it can yield knowledge with supporting indications, and who holds it", "Relate the disagreement to the six certain premises of the logicians"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "Drafting the analysis", ar: "صياغة التحليل" }, objectives: ["Reconstruct your chosen argument from its Arabic text", "Grade its premises and attach two later responses", "Check each attribution against its source"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Routes to certainty compared, and review", ar: "موازنة طرق اليقين ومراجعة" }, objectives: ["Compare four routes to certainty by what each claims and requires", "Recall the authors, works and dates of the course without notes", "Explain how these positions are invoked in the modern debates of TSP512"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Najm al-Din al-Katibi (d. 675/1276), al-Risala al-Shamsiyya, with Qutb al-Din al-Razi (d. 766/1365), Tahrir al-qawa'id al-mantiqiyya.", note: { en: "The logic text of the colleges with its standard commentary. Read in module 2." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "'Adud al-Din al-Iji (d. 756/1355), al-Mawaqif, with al-Sayyid al-Sharif al-Jurjani (d. 816/1413), Sharh al-Mawaqif; and Sa'd al-Din al-Taftazani (d. 793/1390), Sharh al-'Aqa'id al-Nasafiyya.", note: { en: "For the theologians' definitions and sources of knowledge. Read in modules 1 and 3." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), al-Munqidh min al-dalal. English: Richard J. McCarthy, Freedom and Fulfillment (Boston: Twayne, 1980).", note: { en: "His account of doubt and certainty. Read in modules 3 and 10." } }
+  - { id: r4, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Tahafut al-falasifa. English: The Incoherence of the Philosophers, ed. and trans. Michael E. Marmura (Brigham Young University Press, 1997; 2nd ed. 2000). Also his Mi'yar al-'ilm and al-Qistas al-mustaqim.", note: { en: "Two discussions are read closely in module 7, with his logical works." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Farabi (d. 339/950), Ihsa' al-'ulum, and Kitab al-Huruf, ed. Muhsin Mahdi (Beirut: Dar al-Mashriq, 1969).", note: { en: "On the order of the sciences and on language, religion and philosophy. Used in module 4." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Abu Hayyan al-Tawhidi (d. 414/1023), al-Imta' wa-l-mu'anasa, the eighth night. English: D. S. Margoliouth, 'The Discussion between Abu Bishr Matta and Abu Sa'id al-Sirafi on the Merits of Logic and Grammar', Journal of the Royal Asiatic Society (1905).", note: { en: "The debate on logic and grammar. Read in module 4." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn Sina (d. 428/1037), al-Isharat wa-l-tanbihat, with the commentaries of Fakhr al-Din al-Razi (d. 606/1210) and Nasir al-Din al-Tusi (d. 672/1274), ed. Sulayman Dunya (Cairo: Dar al-Ma'arif).", note: { en: "Read in modules 5, 6 and 9, with both commentators." } }
+  - { id: r8, kind: primary, access: library, cite: "Ibn Sina (d. 428/1037), al-Shifa': al-Ilahiyyat. English: The Metaphysics of The Healing, ed. and trans. Michael E. Marmura (Brigham Young University Press, 2005). Also Fazlur Rahman, Avicenna's Psychology (Oxford University Press, 1952).", note: { en: "For the metaphysics read in module 6 and the psychology of module 5." } }
+  - { id: r9, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Fasl al-maqal. English: Decisive Treatise and Epistle Dedicatory, trans. Charles E. Butterworth (Brigham Young University Press, 2001).", note: { en: "The legal argument for demonstration. Read in module 8." } }
+  - { id: r10, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Tahafut al-Tahafut. English: Averroes' Tahafut al-Tahafut (The Incoherence of the Incoherence), trans. Simon van den Bergh, 2 vols (London: Luzac, 1954).", note: { en: "His reply on causality is read in module 8." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn Tufayl (d. 581/1185), Hayy ibn Yaqzan. English: Ibn Tufayl's Hayy Ibn Yaqzan: A Philosophical Tale, trans. Lenn Evan Goodman (University of Chicago Press, 2009).", note: { en: "The tale of knowledge reached alone. Studied in module 8." } }
+  - { id: r12, kind: primary, access: library, cite: "Shihab al-Din al-Suhrawardi (d. 587/1191), Hikmat al-ishraq. English: The Philosophy of Illumination, ed. and trans. John Walbridge and Hossein Ziai (Brigham Young University Press, 1999).", note: { en: "On definition and knowledge by presence. Read in module 10." } }
+  - { id: r13, kind: primary, access: library, cite: "Ibn Taymiyya (d. 728/1328), al-Radd 'ala al-mantiqiyyin, in the abridgement of al-Suyuti. English: Wael B. Hallaq, Ibn Taymiyya Against the Greek Logicians (Oxford: Clarendon Press, 1993).", note: { en: "The critique of definition and syllogism. Read in module 11." } }
+  - { id: r14, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, the chapters on logic and on the refutation of philosophy. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "On the limits of metaphysics. Read in module 11." } }
+  - { id: r15, kind: reference, access: purchase, cite: "Jon McGinnis and David C. Reisman (eds and trans.), Classical Arabic Philosophy: An Anthology of Sources (Hackett, 2007).", note: { en: "Reliable English versions of many passages read, as an aid to the Arabic." } }
+  - { id: r16, kind: secondary, access: library, cite: "Peter Adamson and Richard C. Taylor (eds), The Cambridge Companion to Arabic Philosophy (Cambridge University Press, 2005).", note: { en: "Chapters on each philosopher studied, for orientation." } }
+  - { id: r17, kind: secondary, access: library, cite: "Khaled El-Rouayheb and Sabine Schmidtke (eds), The Oxford Handbook of Islamic Philosophy (Oxford University Press, 2016).", note: { en: "Studies of single works, including several read in this course." } }
+  - { id: r18, kind: secondary, access: library, cite: "Dimitri Gutas, Avicenna and the Aristotelian Tradition: Introduction to Reading Avicenna's Philosophical Works (Brill, 1988; 2nd ed. 2014).", note: { en: "The standard guide to Ibn Sina's works and his theory of knowledge. Read for modules 5 and 6." } }
+  - { id: r19, kind: secondary, access: library, cite: "Frank Griffel, Al-Ghazali's Philosophical Theology (Oxford University Press, 2009).", note: { en: "For the debate over al-Ghazali's view of causes. Read for module 7." } }
+  - { id: r20, kind: secondary, access: library, cite: "Frank Griffel, The Formation of Post-Classical Philosophy in Islam (Oxford University Press, 2021).", note: { en: "On philosophy after al-Ghazali. Read for module 9." } }
+  - { id: r21, kind: secondary, access: library, cite: "Franz Rosenthal, Knowledge Triumphant: The Concept of Knowledge in Medieval Islam (Brill, 1970).", note: { en: "The classic survey of the idea of knowledge. Read for module 1." } }
+  - { id: r22, kind: secondary, access: library, cite: "Deborah L. Black, 'Knowledge ('ilm) and Certitude (yaqin) in al-Farabi's Epistemology', Arabic Sciences and Philosophy 16 (2006).", note: { en: "On al-Farabi's conditions of certitude. Read for module 4." } }
+terms:
+  - { term: "'ilm", ar: العلم, gloss: { en: "Knowledge, variously defined by the theologians and philosophers." } }
+  - { term: yaqin, ar: اليقين, gloss: { en: "Certainty: firm assent that matches the fact and cannot be shaken." } }
+  - { term: zann, ar: الظن, gloss: { en: "Probable opinion, with the opposite still possible." } }
+  - { term: shakk, ar: الشك, gloss: { en: "Doubt: suspension between two equal possibilities." } }
+  - { term: tasawwur, ar: التصوّر, gloss: { en: "Conception: grasping a thing without affirming or denying anything of it." } }
+  - { term: tasdiq, ar: التصديق, gloss: { en: "Assent: judging that something is or is not so." } }
+  - { term: daruri, ar: الضروري, gloss: { en: "Necessary knowledge, which arises without inference." } }
+  - { term: nazari, ar: النظري, gloss: { en: "Acquired knowledge, reached by inference." } }
+  - { term: hadd, ar: الحدّ, gloss: { en: "A definition by genus and specific difference." } }
+  - { term: burhan, ar: البرهان, gloss: { en: "Demonstration: a syllogism from certain premises." } }
+  - { term: jadal, ar: الجدل, gloss: { en: "Dialectic: argument from generally accepted or conceded premises." } }
+  - { term: khataba, ar: الخطابة, gloss: { en: "Rhetoric: argument from persuasive premises." } }
+  - { term: safsata, ar: السفسطة, gloss: { en: "Sophistry: argument that only appears sound." } }
+  - { term: awwaliyyat, ar: الأوّليات, gloss: { en: "First principles, to which the mind assents on grasping their terms." } }
+  - { term: mushahadat, ar: المشاهدات, gloss: { en: "Observations of the outer senses or of inner awareness." } }
+  - { term: mujarrabat, ar: المجرَّبات, gloss: { en: "Things known by repeated experience." } }
+  - { term: hadsiyyat, ar: الحدسيات, gloss: { en: "Matters grasped by intuition of the middle term." } }
+  - { term: mutawatirat, ar: المتواترات, gloss: { en: "Reports transmitted by so many that collusion is ruled out." } }
+  - { term: sufista'iyya, ar: السوفسطائية, gloss: { en: "The sophists, who deny or doubt that anything can be known." } }
+  - { term: khabar sadiq, ar: الخبر الصادق, gloss: { en: "True report, the third source of knowledge in the Nasafi creed." } }
+  - { term: ilham, ar: الإلهام, gloss: { en: "Inspiration cast into the heart, whose proof value is disputed." } }
+  - { term: mahiyya, ar: الماهية, gloss: { en: "Essence or quiddity: what a thing is." } }
+  - { term: wujud, ar: الوجود, gloss: { en: "Existence, distinguished by Ibn Sina from essence." } }
+  - { term: wajib al-wujud, ar: واجب الوجود, gloss: { en: "The necessary existent, whose non-existence is impossible." } }
+  - { term: mumkin, ar: الممكن, gloss: { en: "The possible, which needs another in order to exist." } }
+  - { term: al-'aql al-fa''al, ar: العقل الفعّال, gloss: { en: "The Active Intellect in the philosophers' account of knowing." } }
+  - { term: al-'aql al-mustafad, ar: العقل المستفاد, gloss: { en: "The acquired intellect, the highest stage of the human intellect in Ibn Sina." } }
+  - { term: hads, ar: الحدس, gloss: { en: "Intuition: hitting on the middle term without search." } }
+  - { term: al-quwwa al-wahmiyya, ar: القوة الوهمية, gloss: { en: "The estimative faculty, which judges particular meanings not sensed." } }
+  - { term: al-wujud al-dhihni, ar: الوجود الذهني, gloss: { en: "Mental existence: the being a thing has in the mind." } }
+  - { term: "'ilm huduri", ar: العلم الحضوري, gloss: { en: "Knowledge by presence, without a mediating form." } }
+  - { term: "'ilm husuli", ar: العلم الحصولي, gloss: { en: "Knowledge by a form acquired in the mind." } }
+  - { term: ishraq, ar: الإشراق, gloss: { en: "Illumination, the name of al-Suhrawardi's philosophy." } }
+  - { term: kashf, ar: الكشف, gloss: { en: "Unveiling: knowledge that Sufi authors say is given, not inferred." } }
+  - { term: dhawq, ar: الذوق, gloss: { en: "Tasting: direct experience of a state." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpretation of a text beyond its apparent sense, on stated conditions." } }
+  - { term: tawatur, ar: التواتر, gloss: { en: "Mass transmission of a report." } }
+  - { term: hikma, ar: الحكمة, gloss: { en: "Wisdom; in later usage, philosophy as taught in the colleges." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on terms, authors and positions and closes with practice in reading or reconstructing an argument, with model answers for self-correction. Every module ends with a practice set. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A critical analysis of one argument about knowledge" }
+    minutes: 300
+    brief: { en: "Choose one argument from the course list, for example the suspended man, al-Ghazali on the connection of causes and effects, Ibn Rushd's legal argument for demonstration, al-Suhrawardi on knowledge by presence, or Ibn Taymiyya on definition. Quote the Arabic passage from a named edition and translate it. Reconstruct the argument as premises and conclusion, and grade each premise by the logicians' kinds. Say what the argument is meant to establish and for whom. Then give two responses to it by later authors of different outlook, each from its own text with a reference, and say which premise each response attacks or accepts. Evaluate the argument: is it valid, which premise bears the weight, and what does each side need to be true? Write 2,000 to 2,500 words. Label every author's school accurately, state each position in words its holders would accept, and rank no tradition." }
+    rubric:
+      - { criterion: "Reading and reconstruction", levels: ["The argument is taken from a summary", "The passage is quoted but the reconstruction does not match it", "The argument is reconstructed faithfully from the quoted Arabic", "The reconstruction also marks supplied premises and notes a variant statement of the argument elsewhere in the author"] }
+      - { criterion: "Use of logical tools", levels: ["No grading of premises", "Premises are graded with errors", "Each premise is correctly graded and the art of the argument identified", "The grading is used to show exactly how much the conclusion can claim"] }
+      - { criterion: "Later responses", levels: ["No responses, or unattributed ones", "Responses are reported at second hand", "Two responses of different outlook are given from their own texts and tied to premises", "The responses are set against each other and what each concedes is shown"] }
+      - { criterion: "Evaluation with fairness", levels: ["Declares a tradition right or misstates a position", "Evaluates loosely, with some loaded wording", "Evaluates validity and weight-bearing premises, with every position fairly stated", "The evaluation makes plain what remains disputed and the limits of the analysis"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of authors, works and terms; grading of the premises of two supplied arguments and reading of an unseen passage of philosophical Arabic for its thesis and argument; and a short evaluative comparison of two routes to certainty with each position fairly stated. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: TSP511.O1, weight: 10, demand: remember }
+      - { outcome: TSP511.O2, weight: 15, demand: understand }
+      - { outcome: TSP511.O3, weight: 15, demand: apply }
+      - { outcome: TSP511.O4, weight: 20, demand: apply }
+      - { outcome: TSP511.O5, weight: 15, demand: analyze }
+      - { outcome: TSP511.O6, weight: 10, demand: analyze }
+      - { outcome: TSP511.O7, weight: 10, demand: evaluate }
+      - { outcome: TSP511.O8, weight: 5, demand: create }
+labs: [logic-lab, argument-map]
+scope_notes:
+  en: >-
+    This course explains the Athari, Ash'ari and Maturidi traditions and their debates without ranking them, and
+    it extends the same fairness to the philosophers, the Sufi authors and the Twelver thinkers it reads, each of
+    whom is labelled accurately. Reading a philosopher is not endorsing him: the theologians' objections and the
+    charges al-Ghazali brought are part of the course. Evaluating an argument means testing whether it is valid and
+    what it needs, not deciding which creed is true. The course does not teach Sufi practice and makes no claim
+    about anyone's inner states.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

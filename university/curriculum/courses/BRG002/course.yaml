@@ -1,0 +1,140 @@
+id: BRG002
+kind: bridge
+title:
+  en: Reading and note-taking
+  ar: القراءة وتدوين الملاحظات
+short:
+  en: Learn to read a study text so that it stays with you, and to keep notes you can trust later.
+  ar: تعلّم كيف تقرأ نصًا دراسيًا فيبقى معك، وكيف تدوّن ملاحظات تثق بها فيما بعد.
+domain: research
+domains: [research, education]
+hours: 15
+requires: []
+concurrent: []
+description:
+  en: >-
+    This optional unit is for anyone who has not studied for a long time, or who was never shown how. Reading
+    to learn is a different activity from reading a story, and it can be taught. In four short modules you
+    learn to look a text over before reading it, to ask questions of it, to find the main idea of a paragraph,
+    and to keep going when a passage is hard. You learn to summarise in your own words, and to make notes that
+    are brief, organised and always marked with where they came from, so that months later you can tell what
+    the author said from what you thought. Finally you learn two habits that the evidence supports better than
+    any other, recalling from a blank page and spacing your review, and you plan a weekly routine that fits
+    your real life. Every exercise uses short passages of the kind you will meet in Year 1.
+why:
+  en: >-
+    The programme asks for about 4,800 hours of study done alone. A learner who reads with a purpose, keeps
+    trustworthy notes and reviews on a schedule will get far more from those hours. SKL101 teaches study and
+    research skills in full; this unit gives the few habits needed to begin it without strain. It lies outside
+    the programme's hours.
+outcomes:
+  - { id: BRG002.O1, level: apply, text: { en: "Read a study text with a purpose: preview it, ask questions of it and state the main idea of each part." } }
+  - { id: BRG002.O2, level: apply, text: { en: "Summarise a passage accurately in one's own words, keeping the author's claims apart from one's own thoughts." } }
+  - { id: BRG002.O3, level: apply, text: { en: "Make brief, organised notes that record the source and the page of everything noted and mark every copied phrase." } }
+  - { id: BRG002.O4, level: understand, text: { en: "Explain why recalling from memory and spacing one's review hold knowledge better than rereading does." } }
+  - { id: BRG002.O5, level: create, text: { en: "Plan a realistic weekly routine with set times for reading, making notes and reviewing." } }
+modules:
+  - n: 1
+    title: { en: "Reading with a purpose", ar: "القراءة لغاية" }
+    summary: { en: "Good readers do not start at the first word and hope. They decide what kind of reading the task needs, look the text over, and go in with questions. You learn to tell skimming from studying, to preview a chapter in five minutes, and to turn headings into questions. Then you read a first passage this way and notice the difference." }
+    outcomes: [BRG002.O1]
+    practice_minutes: 40
+    practice: { en: "Say which kind of reading fits each of eight tasks; preview three short chapters and write one sentence on what each seems to be about; write three questions for each of two passages before reading them, then read and answer." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Three kinds of reading: skimming, studying, looking up", ar: "ثلاثة أنواع من القراءة: التصفح والدراسة والبحث عن معلومة" }, objectives: ["Distinguish skimming a text, studying it and looking something up in it", "Choose the kind of reading that fits a given task", "Explain why studying a page takes several times longer than reading a story"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Looking before you read", ar: "النظر قبل القراءة" }, objectives: ["Preview a chapter in five minutes from its title, headings, opening and closing", "Say in one sentence what the chapter seems to be about", "Predict two things the chapter will tell you"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Asking questions of a text", ar: "مساءلة النص" }, objectives: ["Turn each heading of a text into a question to be answered", "Write three questions before reading a passage", "Check after reading which questions were answered and which were not"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "A first passage, read with a purpose", ar: "ورشة: نص أول يُقرأ لغاية" }, objectives: ["Preview, question and then read a passage of about 600 words", "Answer your own questions from the passage", "Note how long the reading took and what slowed you down"] }
+  - n: 2
+    title: { en: "Understanding a hard text", ar: "فهم النص الصعب" }
+    summary: { en: "Everyone meets passages they do not understand at first; what differs is what they do next. You learn to find the point of a paragraph, to deal with new words and unfamiliar names without stopping at every one, and to repair your understanding when it breaks: slow down, reread, mark the place, move on, come back. You end by summarising a passage in your own words." }
+    outcomes: [BRG002.O1, BRG002.O2]
+    practice_minutes: 40
+    practice: { en: "State the main idea of eight paragraphs in one sentence each; look up six transliterated terms in the programme's glossary and write a plain meaning for each; summarise two passages of 400 words in 60 words each and check them against the originals." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Finding the main idea of a paragraph", ar: "استخراج الفكرة الرئيسة من الفقرة" }, objectives: ["Find the sentence that states the point of a paragraph, or state the point yourself when no sentence does", "Tell the main idea from the examples that support it", "State the main idea of five paragraphs in one sentence each"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "New words and unfamiliar names", ar: "الكلمات الجديدة والأسماء غير المألوفة" }, objectives: ["Guess a word from its surroundings and then confirm it in a dictionary", "Keep a personal list of new terms with a plain meaning for each", "Recognise an Arabic name or term written in Latin letters and look it up in the glossary"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "When you do not understand", ar: "حين لا تفهم" }, objectives: ["Mark the exact sentence where your understanding stops", "Try three repairs: read the sentence aloud, read on to the end of the paragraph, and look up one word", "Write down a question to return to instead of giving up"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Summarising in your own words", ar: "ورشة: التلخيص بعبارتك" }, objectives: ["Summarise a passage of 500 words in 80 words without looking at it", "Check the summary against the passage for anything added or left out", "Keep what the author says apart from what you think about it"] }
+  - n: 3
+    title: { en: "Making notes", ar: "تدوين الملاحظات" }
+    summary: { en: "Notes serve two purposes: making them helps you understand now, and keeping them lets you find things later. You learn what to note and what to leave, a simple page layout with room for cue questions and a summary, and the rule that protects you for the rest of the programme: every note says where it came from, and every copied phrase sits inside quotation marks." }
+    outcomes: [BRG002.O3, BRG002.O2]
+    practice_minutes: 40
+    practice: { en: "Reduce three paragraphs to short notes in your own words; repair a faulty page of notes that lacks sources and mixes copied words with comments; write cue questions for a page of notes and answer them the next day without looking." }
+    primary_source: { en: "Two or three short sayings on writing knowledge down, as gathered by al-Khatib al-Baghdadi in Taqyid al-'ilm, read in English with the Arabic beside it: the learner says in a sentence what each advises and notes who is reported to have said it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Why make notes, and what to leave out", ar: "لماذا ندوّن وماذا نترك" }, objectives: ["Explain two purposes of notes: to understand now and to find again later", "Decide what is worth noting: main ideas, definitions, names with dates, and your own questions", "Explain why copying out whole sentences teaches little"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "A page layout that works: notes, cues, summary", ar: "تخطيط نافع للصفحة: ملاحظات وأسئلة وخلاصة" }, objectives: ["Rule a page into a notes area, a cue column and a summary line, as in the Cornell method", "Write notes as short phrases in your own words", "Add cue questions in the margin after reading"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Always write down where it came from", ar: "دوّن دائمًا من أين أخذت" }, objectives: ["Record the author, the title and the page for every note", "Put quotation marks around copied words so that they are never mistaken for your own", "Mark your own thoughts with a sign of their own"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "A page of notes on a real lesson", ar: "ورشة: صفحة ملاحظات على درس حقيقي" }, objectives: ["Make one page of notes on a supplied passage or on a lesson of ISL101", "Check the page for sources, quotation marks and marked comments", "Use the cue column to test yourself the following day"] }
+  - n: 4
+    title: { en: "Remembering and keeping going", ar: "التذكر والمواظبة" }
+    summary: { en: "Reading a page again feels like learning, and mostly is not. Closing the book and writing down what you remember feels harder, and works. You learn this habit and its partner, spacing: a little, often, and again later. A manual for students written eight centuries ago says much the same. Then you plan a weekly routine that fits the hours you really have, and what to do when a week goes wrong." }
+    outcomes: [BRG002.O4, BRG002.O5]
+    practice_minutes: 40
+    practice: { en: "Recall yesterday's lesson onto a blank page and check it against your notes; set return dates for four lessons on a calendar; draft a weekly routine, try it for a week, and note what had to change." }
+    primary_source: { en: "al-Zarnuji's advice on repeating earlier lessons in Ta'lim al-muta'allim, read in English translation with the Arabic beside it: the learner lays his scheme out as a calendar and compares it with the spacing taught in the lesson." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Why rereading is not enough: recall from a blank page", ar: "لماذا لا تكفي إعادة القراءة: الاسترجاع على صفحة بيضاء" }, objectives: ["Explain why rereading feels like learning and leaves little behind", "Recall a lesson onto a blank page and then check what was missed", "Use the cue column of your notes to test yourself"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Spacing: a little, often, and again later", ar: "المباعدة: قليل متكرر ثم عودة بعد حين" }, objectives: ["Explain why short sessions spread over days hold better than one long session", "Set return dates for a lesson: the next day, three days later, a week later, a month later", "Compare this schedule with al-Zarnuji's advice on repeating earlier lessons"] }
+      - { n: 3, kind: workshop, minutes: 40, title: { en: "A weekly routine you can keep", ar: "ورشة: نظام أسبوعي تقدر على الالتزام به" }, objectives: ["Find the hours you really have in an ordinary week", "Plan a weekly routine with fixed times for reading, making notes and reviewing", "Decide in advance what to do when a week goes wrong"] }
+      - { n: 4, kind: review, minutes: 40, title: { en: "Review, and a check on your notes", ar: "مراجعة وفحص لملاحظاتك" }, objectives: ["Recall the steps of reading with a purpose without looking", "Check a week of your own notes against the list of good practice", "State which habit helped most and which you will change"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Zarnuji (d. c. 620/1223), Ta'lim al-muta'allim tariq al-ta'allum. English: Instruction of the Student: The Method of Learning, trans. G. E. von Grunebaum and Theodora M. Abel (King's Crown Press, 1947).", note: { en: "A short classical manual for students. A few lines on repetition are read in module 4." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), Taqyid al-'ilm.", note: { en: "A collection of early reports for and against writing knowledge down. Two or three short sayings are read in module 3." } }
+  - { id: r3, kind: secondary, access: purchase, cite: "Mortimer J. Adler and Charles Van Doren, How to Read a Book, revised ed. (Simon and Schuster, 1972).", note: { en: "The classic guide to reading for understanding. Optional further reading for modules 1 and 2." } }
+  - { id: r4, kind: secondary, access: library, cite: "Francis P. Robinson, Effective Study (Harper and Brothers, 1946).", note: { en: "The source of the survey, question, read, recite, review method behind module 1." } }
+  - { id: r5, kind: secondary, access: library, cite: "Walter Pauk, How to Study in College (Houghton Mifflin, 1962, and later editions).", note: { en: "The source of the Cornell page layout taught in module 3." } }
+  - { id: r6, kind: secondary, access: purchase, cite: "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, Make It Stick: The Science of Successful Learning (Harvard University Press, 2014).", note: { en: "A readable account of recall and spacing. Optional further reading for module 4." } }
+  - { id: r7, kind: secondary, access: library, cite: "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan and Daniel T. Willingham, 'Improving Students' Learning With Effective Learning Techniques', Psychological Science in the Public Interest 14, no. 1 (2013), 4 to 58.", note: { en: "The research review behind the advice of module 4. For the curious; the lesson summarises it." } }
+terms:
+  - { term: skimming, ar: التصفح, gloss: { en: "Reading quickly to find out what a text is about." } }
+  - { term: previewing, gloss: { en: "Looking over the title, headings, opening and closing of a text before reading it." } }
+  - { term: main idea, ar: الفكرة الرئيسة, gloss: { en: "The one point a paragraph or passage is there to make." } }
+  - { term: supporting detail, gloss: { en: "An example, fact or reason given to back up a main idea." } }
+  - { term: summary, ar: التلخيص, gloss: { en: "A short account of a text's main points in one's own words." } }
+  - { term: paraphrase, gloss: { en: "A restatement of a sentence or passage in different words at about the same length." } }
+  - { term: quotation, ar: الاقتباس, gloss: { en: "Another person's exact words, placed inside quotation marks." } }
+  - { term: source, ar: المصدر, gloss: { en: "The book, article or lesson from which a note is taken." } }
+  - { term: page reference, gloss: { en: "The page number that lets a note be traced back to its place." } }
+  - { term: cue question, gloss: { en: "A question written in the margin of one's notes for later self-testing." } }
+  - { term: Cornell method, gloss: { en: "A way of ruling a page into notes, cue questions and a summary." } }
+  - { term: glossary, ar: المسرد, gloss: { en: "A list of terms with their meanings, kept by the programme and by the learner." } }
+  - { term: taqyid al-'ilm, ar: تقييد العلم, gloss: { en: "Binding knowledge by writing it down; also the title of a book by al-Khatib al-Baghdadi." } }
+  - { term: mutala'a, ar: المطالعة, gloss: { en: "Private reading and study of a book." } }
+  - { term: takrar, ar: التكرار, gloss: { en: "Repetition of a lesson until it settles." } }
+  - { term: recall, ar: الاسترجاع, gloss: { en: "Bringing something back to mind without looking at it." } }
+  - { term: spaced review, ar: المراجعة المتباعدة, gloss: { en: "Returning to material at widening intervals of days and weeks." } }
+  - { term: weekly routine, ar: النظام الأسبوعي, gloss: { en: "Fixed times in the week set aside for study." } }
+assessment:
+  formative: { en: "Each lesson ends with a short task on a real passage and a model to compare with your own work. Checklists for previewing, summarising and note-making let you mark your own pages. Earlier habits return in later practice. Nothing is timed, and everything can be repeated." }
+  authentic:
+    title: { en: "Notes, a summary and a study routine" }
+    minutes: 60
+    brief: { en: "Using the passage of about 800 words provided, hand in four things. One: a single page of notes in the layout taught, in your own words, with the source and page recorded and any copied phrase inside quotation marks. Two: a summary of about 100 words written with the passage closed, then checked against it and corrected in a different colour. Three: five cue questions from your notes, answered the next day without looking, with the answers checked. Four: a weekly routine for your first month of study, showing when you will read, when you will make notes and when you will review, and what you will do if a week goes wrong. There is no single right answer to any part; honest work that shows the habits is what matters." }
+    rubric:
+      - { criterion: "Notes", levels: ["Sentences copied out, with no source", "Notes in own words, but source or quotation marks missing", "Brief notes in own words with source, page and marked quotations", "Brief, well ordered, fully sourced, with cue questions and marked comments"] }
+      - { criterion: "Summary", levels: ["Copies the passage or misses its point", "States the topic but not the main points", "Gives the main points accurately in own words", "Accurate and complete at the set length, with nothing added"] }
+      - { criterion: "Self-testing", levels: ["No questions, or answers copied from the notes", "Questions written but not answered from memory", "Questions answered from memory and checked", "Answered from memory, checked, and the misses scheduled for review"] }
+      - { criterion: "Study routine", levels: ["No routine, or one that ignores the learner's real week", "Times for reading only", "Realistic times for reading, notes and review", "Realistic, with spaced review and a plan for a week that goes wrong"] }
+  final:
+    minutes: 40
+    description: { en: "A short check on an unseen passage of about 500 words: preview it and write two questions, state the main idea of three paragraphs, write a summary of 60 words, and make half a page of notes with the source marked. Two short questions ask why recall and spacing work, and one asks for a small review schedule. It is not timed and can be retaken." }
+    blueprint:
+      - { outcome: BRG002.O1, weight: 25, demand: apply }
+      - { outcome: BRG002.O2, weight: 25, demand: apply }
+      - { outcome: BRG002.O3, weight: 25, demand: apply }
+      - { outcome: BRG002.O4, weight: 15, demand: understand }
+      - { outcome: BRG002.O5, weight: 10, demand: create }
+labs: []
+scope_notes:
+  en: >-
+    This unit teaches a few habits of reading, note-making and review. It does not teach research methods,
+    citation styles or essay writing: SKL101 and BRG005 do. It does not teach English or Arabic. It is not a
+    remedy for a reading difficulty that needs specialist help, though its habits may be useful beside such
+    help. It is optional, lies outside the programme's hours, and gives no credit, certificate or licence.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

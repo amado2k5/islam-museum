@@ -43,6 +43,11 @@ born:
   derived: true
   note: "Born September 1964 in Dar es Salaam, Tanganyika (now Tanzania), as given by the English Wikipedia article, which cites Companies House for the birth name and month, and by Wikidata Q3595388's September 1964 value at month precision, which agree. Wikidata also carries a rival value of 1 January 1962 at day precision; it is not followed and is disclosed in the Wikidata source file. No place entity for Dar es Salaam exists in data/place/, so no born_in edge is written. The Hijri year (1384) is derived by tabular conversion."
   sources: [source/wikipedia-abdur-raheem-green-en, source/wikidata-abdur-raheem-green]
+story_roles:
+  - role: convert
+    start: { edtf: "1988", calendar: gregorian, precision: year, status: historical }
+    note: "The English Wikipedia article states that he embraced Islam in 1988; this structured role records that conversion date without adding a school or madhhab."
+    sources: [source/wikipedia-abdur-raheem-green-en]
 faith:
   - value: unknown
     basis: unknown

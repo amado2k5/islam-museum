@@ -1,0 +1,276 @@
+id: MSP511
+kind: elective
+track: manuscripts-digital-heritage
+elective_index: 3
+title:
+  en: "Digital editions and OCR: from the witnesses to a published text"
+  ar: "النشرات الرقمية والتعرّف الآلي على النصوص: من النسخ إلى نص منشور"
+short:
+  en: Learn how a text is established from its witnesses, in the classical tradition and in modern textual criticism, then encode a transcription and apparatus in TEI, link it to images, and measure what automatic transcription really delivers.
+  ar: تعلّم كيف يُقام النص من نسخه في التقليد القديم وفي نقد النصوص الحديث، ثم رمِّز النسخ وجهاز الفروق بمعيار TEI واربطه بالصور، وقِس ما يقدّمه التعرّف الآلي على الخطوط فعلًا.
+domain: manuscripts
+domains: [manuscripts, research]
+year: 5
+semester: 9
+hours: 80
+requires: [HER401, RES402, MSP410]
+concurrent: []
+description:
+  en: >-
+    An edition is an argument about what a text says, and a digital edition is the same argument in a form that
+    a reader can inspect and a machine can process. The course has three parts. The first is textual criticism:
+    the kinds of edition, the collation and correction practised by Muslim scholars and seen at its height in
+    al-Yunini's work on Sahih al-Bukhari, the collation of witnesses, the classification of variants, the
+    method of common errors with its limits, and the modern Arabic manuals of editing. The second is encoding:
+    Arabic script in Unicode, transcription and critical apparatus in the Text Encoding Initiative, and the
+    linking of text to image regions through IIIF. The third is automation: how optical and handwritten text
+    recognition work in outline, how to make ground truth, how to compute a character error rate, how to correct
+    machine output with a log, and how to check an automatic collation. You finish by publishing a small edition
+    with its principles, its data and its rights statement.
+why:
+  en: >-
+    This course turns the transcription rules of MSP410 into a method for establishing and publishing a text.
+    The culminating work of the track in MSP512, a rights-cleared edition or transcription with uncertainty
+    annotations, is prepared with the encoding, the measurement and the editorial statement learned here, and a
+    capstone in the form of an edition depends on all three parts.
+outcomes:
+  - { id: MSP511.O1, level: understand, text: { en: "Explain the kinds of edition and the classical and modern methods of establishing a text from its witnesses, with their main authorities." } }
+  - { id: MSP511.O2, level: apply, text: { en: "Collate two or more witnesses of a passage, classify the variants, and record them in a critical apparatus." } }
+  - { id: MSP511.O3, level: analyze, text: { en: "Analyse the relations among witnesses from their shared errors, draw a stemma where the evidence allows, and state where contamination or revision prevents one." } }
+  - { id: MSP511.O4, level: apply, text: { en: "Encode a transcription and an apparatus in valid TEI, with uncertainty, scribal corrections, editorial interventions and responsibility recorded." } }
+  - { id: MSP511.O5, level: apply, text: { en: "Handle Arabic-script text as data (code points, normalisation, direction) and link passages of text to regions of IIIF images." } }
+  - { id: MSP511.O6, level: evaluate, text: { en: "Evaluate the output of automatic transcription by character and word error rates on a held-out sample and judge its fitness for a stated purpose." } }
+  - { id: MSP511.O7, level: evaluate, text: { en: "Evaluate a printed or digital edition for its witnesses, its method, its apparatus and its transparency about editorial changes." } }
+  - { id: MSP511.O8, level: create, text: { en: "Produce a small documented digital edition of a passage, with editorial principles, data, version and rights statement." } }
+modules:
+  - n: 1
+    title: { en: "What an edition is", ar: "ما النشرة العلمية" }
+    summary: { en: "A facsimile shows a witness, a diplomatic edition transcribes it, a critical edition reconstructs a text from several, and a best-text edition follows one and reports the others. Each makes different claims and owes the reader different evidence. You learn the kinds, the parts of a scholarly edition, Sahle's definition of a digital scholarly edition, and how the rule of this track applies to editors: every change is visible and attributed." }
+    outcomes: [MSP511.O1, MSP511.O7]
+    practice_minutes: 80
+    practice: { en: "Classify eight editions from their title pages and prefaces by kind; list the parts of a scholarly edition and find each in one printed and one digital edition; find three places where a commercial edition changes its source without notice." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Facsimile, diplomatic, critical and best-text editions", ar: "النشرة المصوّرة والحرفية والنقدية ونشرة النسخة الأم" }, objectives: ["Define the four kinds of edition and what each claims", "State what evidence each kind owes its reader", "Classify an edition from its preface"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The parts of a scholarly edition", ar: "أجزاء النشرة العلمية" }, objectives: ["List the parts: introduction, description of witnesses, principles, text, apparatus, notes and indexes", "Explain the function of the list of sigla", "Find each part in a published edition"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "What makes an edition digital", ar: "ما الذي يجعل النشرة رقمية" }, objectives: ["State Sahle's distinction between a digitised edition and a digital one", "Explain what is lost when a digital edition is printed", "Summarise Pierazzo's account of the edition as a model of the document"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The editor's duty of visibility", ar: "واجب المحقق في إظهار كل تغيير" }, objectives: ["State the rule that no editorial change is made without a visible record", "Find silent changes in a commercial edition by comparison with its source", "Explain why a silent correction cannot be checked or undone"] }
+  - n: 2
+    title: { en: "The classical craft of establishing a text", ar: "صنعة ضبط النص عند القدماء" }
+    summary: { en: "Muslim scholars transmitted books through named chains, checked copies against their models and recorded the variants of other transmissions in the margins. The fullest example is the work of al-Yunini, who in Damascus in the 660s of the Hijra collated Sahih al-Bukhari from several transmissions, with the grammarian Ibn Malik present, and marked each variant with a letter. You study the system from the Bulaq printing that reproduces it." }
+    outcomes: [MSP511.O1, MSP511.O2]
+    practice_minutes: 80
+    practice: { en: "Decode the marginal sigla on two pages of the Bulaq printing and list the variants each records; compare al-Yunini's procedure with a modern apparatus in a table; summarise Ibn al-Salah's rules for collation in six points." }
+    primary_source: { en: "Two pages of Sahih al-Bukhari in al-Yunini's recension as printed with his sigla and marginal variants in the Sultaniyya edition of Bulaq: the learner decodes the sigla and lists which transmission carries which reading." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Transmission, collation and the recorded variant", ar: "الرواية والمقابلة وإثبات الفروق" }, objectives: ["Explain how a book was transmitted through named chains", "Describe collation against the model and its notes", "Explain how variants of other transmissions were recorded in the margin"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Yunini and his sigla", ar: "اليونيني ورموزه" }, objectives: ["Describe al-Yunini's collation sessions as Quiring-Zoche reconstructs them", "Name the transmissions he compared", "Explain how a letter beside a word records which transmission has it"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Decoding a page of the Bulaq printing", ar: "قراءة صفحة من الطبعة السلطانية" }, objectives: ["Decode the sigla on a printed page", "List each variant with the transmissions that carry it", "Record a siglum you cannot resolve as unresolved"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Classical collation and modern criticism compared", ar: "مقابلة القدماء ونقد النصوص الحديث" }, objectives: ["Compare the aims of the classical collator with those of the modern critical editor", "State what the classical method preserves that a reconstructed text can hide", "State Rosenthal's assessment of the scholars' care for accuracy"] }
+  - n: 3
+    title: { en: "Witnesses, collation and kinds of variant", ar: "النسخ والمقابلة وأنواع الفروق" }
+    summary: { en: "Editing begins with finding every witness, giving each a siglum and describing it. Collation then compares them word by word against a base. You learn to build a collation table, to separate differences of spelling from differences of substance, and to recognise the usual causes of error: confusion of dots, the eye skipping between similar words, repetition, omission, transposition and a marginal note drawn into the text." }
+    outcomes: [MSP511.O2, MSP511.O3]
+    practice_minutes: 80
+    practice: { en: "Collate three witnesses of a fifteen-line passage in a table; classify each variant as orthographic or substantive and by cause; count the variants of each kind and report the totals." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Finding and naming the witnesses", ar: "حصر النسخ وتسميتها" }, objectives: ["List the tools for finding the witnesses of a work", "Assign sigla and write a list of witnesses", "Explain the place of indirect witnesses such as quotations and commentaries"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "The collation table", ar: "جدول المقابلة" }, objectives: ["Choose a base for collation and state why", "Record every difference of three witnesses in a table", "Keep the spelling of each witness in the table"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Causes of scribal error", ar: "أسباب أخطاء النسّاخ" }, objectives: ["Define the error of dots and the error of letter shape", "Recognise an omission caused by the eye skipping between similar endings", "Recognise repetition, transposition and an intruded gloss"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Classifying variants", ar: "تصنيف الفروق" }, objectives: ["Separate orthographic from substantive variants", "Assign a likely cause to each substantive variant", "Mark the variants that could have arisen independently in more than one copy"] }
+  - n: 4
+    title: { en: "The method of common errors and its limits", ar: "طريقة الأخطاء المشتركة وحدودها" }
+    summary: { en: "The method associated with Lachmann and set out by Maas groups witnesses by the errors they share and draws their family tree, so that readings can be chosen by descent and not by taste. You build stemmas from tables of errors, then study the objections: Bedier's preference for one good manuscript, contamination between branches, and, for Arabic, authors who revised their own books and scholars who collated across lines, as Witkam stresses." }
+    outcomes: [MSP511.O3, MSP511.O1]
+    practice_minutes: 80
+    practice: { en: "Build a stemma for five witnesses from a table of twelve shared errors and state which witnesses can be set aside; identify the reading of the archetype at four points; explain in a paragraph why a second table, with crossing agreements, allows no stemma." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Shared errors and the family tree", ar: "الأخطاء المشتركة وشجرة النسخ" }, objectives: ["Distinguish an error that joins witnesses from one that separates them", "Explain why shared correct readings prove nothing about descent", "Define archetype and hyparchetype"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Building a stemma from a table", ar: "بناء شجرة النسخ من جدول" }, objectives: ["Group five witnesses by their shared errors", "Draw the stemma and identify any copy made from a surviving copy", "Choose the reading of the archetype at four points by the stemma"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Objections: Bedier, contamination and revision", ar: "الاعتراضات: بيدييه واختلاط الروايات ومراجعات المؤلف" }, objectives: ["State Bedier's objection to two-branched stemmas and his alternative", "Explain how collation between branches defeats the method", "Explain how an author's successive versions produce variants that are not errors"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Is the stemma a fact or a fiction for Arabic texts?", ar: "شجرة النسخ في النصوص العربية: حقيقة أم وهم؟" }, objectives: ["Summarise Witkam's doubts about stemmas for Arabic traditions", "Identify the features of Arabic transmission on which he relies", "State when an editor should decline to draw a stemma"] }
+  - n: 5
+    title: { en: "Modern Arabic editing and the judging of editions", ar: "التحقيق العربي الحديث وتقويم النشرات" }
+    summary: { en: "In the twentieth century Arabic editing acquired its own manuals: Bergstrasser's Cairo lectures, 'Abd al-Salam Harun's book of 1954 and al-Munajjid's rules. You compare their positions on choosing a base copy, on combining readings, on what goes in the apparatus and on the editor's introduction and indexes. You then apply stated criteria to judge two published editions fairly, naming what each does well." }
+    outcomes: [MSP511.O1, MSP511.O7]
+    practice_minutes: 80
+    practice: { en: "Tabulate the positions of Harun, al-Munajjid and Bergstrasser on five questions of method; evaluate two editions of the same text against a list of eight criteria; write a fair review of 300 words of the weaker edition." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Harun and al-Munajjid on the editor's task", ar: "هارون والمنجد في عمل المحقق" }, objectives: ["Summarise Harun's definition of establishing a text", "State al-Munajjid's rules for ranking witnesses", "Identify where the two differ"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Base copy or combined text", ar: "النسخة الأم أم النص المختار" }, objectives: ["Explain the method of following one base copy and reporting the rest", "Explain the method of choosing among readings and its risks", "State what each method requires in the apparatus"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Apparatus, introduction and indexes", ar: "الهوامش والمقدمة والفهارس" }, objectives: ["Distinguish an apparatus that reports all witnesses from one that reports only departures", "List what the introduction must state about method", "Explain the treatment of quotations from the Qur'an and hadith by reference"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Judging an edition", ar: "تقويم نشرة" }, objectives: ["Apply eight stated criteria to a published edition", "Support each judgment with a cited page", "Write a review that is fair to the editor's stated aims"] }
+  - n: 6
+    title: { en: "Arabic script as data: Unicode", ar: "الخط العربي بيانات: يونيكود" }
+    summary: { en: "A computer stores characters, not shapes. You learn how Unicode encodes Arabic script in reading order and leaves joining to the font, why letters that look alike may be different characters, how the bidirectional algorithm lays out mixed text, and what normalisation does. You then separate two needs that pull apart: fidelity in a transcription and tolerance in a search, and you record every normalisation you apply." }
+    outcomes: [MSP511.O5]
+    practice_minutes: 80
+    practice: { en: "List the code points of ten Arabic words, including look-alike letters, and say which pairs are different characters; predict the result of composing and decomposing normalisation on five strings; write a normalisation table for search and state what each rule loses." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Characters, code points and glyphs", ar: "المحارف ورموزها وأشكالها" }, objectives: ["Distinguish a character from a glyph", "Explain that Arabic text is stored in reading order and shaped by the font", "State why the presentation forms should not be used in a transcription"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Look-alike letters", ar: "الحروف المتشابهة في الشكل" }, objectives: ["Distinguish the Arabic, the Persian and the dotless forms of final ya' by code point", "Distinguish the two forms of kaf and the forms of ha'", "Detect mixed look-alikes in a sample text"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Direction and normalisation", ar: "اتجاه الكتابة والتوحيد القياسي" }, objectives: ["Explain what the bidirectional algorithm does with mixed Arabic and Latin text", "Distinguish the composed and decomposed normalisation forms", "Predict the normalised form of a letter with a combining hamza"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Fidelity for transcription, tolerance for search", ar: "الأمانة في النسخ والتسامح في البحث" }, objectives: ["Explain why a transcription keeps what a search index removes", "Write a normalisation table for search with what each rule loses", "Record every normalisation applied to a text in its documentation"] }
+  - n: 7
+    title: { en: "Encoding a transcription in TEI", ar: "ترميز النسخ بمعيار TEI" }
+    summary: { en: "The Guidelines of the Text Encoding Initiative give names to the things an editor records. You learn the structure of a TEI document, with a header that describes the source and a body that carries the text, and the elements for line and page breaks, unclear and lost text, additions, deletions and substitutions by the scribe, and corrections or regularisations by the editor, each with its degree of certainty and the person responsible. Files are validated against a schema." }
+    outcomes: [MSP511.O4]
+    practice_minutes: 80
+    practice: { en: "Encode a twelve-line diplomatic transcription from MSP410 in TEI with page and line breaks, unclear readings, gaps, scribal corrections and editorial notes; validate the file and fix every error; write the header with the source, the rights statement and your responsibility." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The structure of a TEI document", ar: "بنية وثيقة TEI" }, objectives: ["Describe the header and the text as the two parts of a TEI document", "State what the description of the source in the header records", "Explain elements, attributes and nesting in XML"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Encoding what the page has", ar: "ترميز ما في الصفحة" }, objectives: ["Encode page breaks, line breaks and divisions", "Encode unclear readings and gaps with their reason and certainty", "Encode damage and illegible text without supplying it silently"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Encoding the scribe's and the editor's changes", ar: "ترميز تصرّف الناسخ وتصرّف المحقق" }, objectives: ["Encode additions, deletions and substitutions made by the scribe", "Encode an editorial correction beside the original reading so that both survive", "Record who is responsible for each intervention"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Validation and documentation", ar: "التحقق من الصحة والتوثيق" }, objectives: ["Validate a file against a schema and read the error messages", "Write the editorial declaration that states the conventions used", "Explain why a customised schema documents an edition's choices"] }
+  - n: 8
+    title: { en: "Encoding the apparatus, names and references", ar: "ترميز جهاز الفروق والأعلام والإحالات" }
+    summary: { en: "TEI encodes a critical apparatus as a set of readings, each tied to its witnesses, with or without a preferred reading. You encode the collation of module 3 by the parallel segmentation method with a list of witnesses, tag persons, places and dates with identifiers, and encode quotations from the Qur'an by reference to sura and verse, taking the wording from a verified digital text and recording any difference in the manuscript in a note." }
+    outcomes: [MSP511.O4, MSP511.O2]
+    practice_minutes: 80
+    practice: { en: "Encode a fifteen-line collation of three witnesses with a list of witnesses and apparatus entries; tag ten names and five dates with identifiers and both calendars; encode three Qur'anic quotations by reference without retyping their text." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Readings and witnesses in TEI", ar: "القراءات والنسخ في TEI" }, objectives: ["Describe the elements for an apparatus entry, a preferred reading and a variant reading", "Declare witnesses in a list and point to them from readings", "State the three methods of linking apparatus to text"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Encoding a collation", ar: "ترميز مقابلة" }, objectives: ["Encode fifteen lines of three witnesses by parallel segmentation", "Record the type and cause of a variant as an attribute", "Check that every witness is accounted for at every entry"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Names, dates and identifiers", ar: "الأعلام والتواريخ والمعرّفات" }, objectives: ["Tag persons and places and link them to an identifier", "Encode a date with both calendars", "Explain the value of shared identifiers for linking editions"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Quotations by reference", ar: "الاقتباسات بالإحالة" }, objectives: ["Encode a quotation from the Qur'an by sura and verse", "Take its wording from a verified digital text and never from retyping", "Record in a note where the manuscript differs in spelling from that text"] }
+  - n: 9
+    title: { en: "Images and text together: IIIF", ar: "الصورة والنص معًا: معيار IIIF" }
+    summary: { en: "HER401 introduced IIIF as a way to view images. Here you use it as an editor. You read a manifest, address a region of a page by its coordinates through the Image API, record zones in the TEI file and tie lines of transcription to them, so that a reader can check every reading against the page. Rights and attribution travel in the manifest, and you carry them into your edition." }
+    outcomes: [MSP511.O5, MSP511.O4]
+    practice_minutes: 80
+    practice: { en: "Read a manifest and list its canvases, labels and rights statement; write the image request for five line regions from their coordinates and check each; link ten transcribed lines to their zones and test the links." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Manifest, canvas and image service", ar: "ملف العرض والصفحة وخدمة الصور" }, objectives: ["Describe what a manifest, a canvas and an image service are", "Find the label, the attribution and the rights statement in a manifest", "Explain why IIIF lets an edition use images it does not host"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Addressing a region of a page", ar: "تحديد منطقة من الصفحة" }, objectives: ["State the parts of an Image API request: region, size, rotation, quality and format", "Write the request for a region from its pixel coordinates", "Check the returned region against the full page"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Linking lines to zones", ar: "ربط الأسطر بمناطقها" }, objectives: ["Record surfaces and zones in the facsimile section of a TEI file", "Point from each line of transcription to its zone", "Test that each link shows the right line"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Rights and attribution in the edition", ar: "الحقوق والنسبة في النشرة" }, objectives: ["Carry the rights statement of each image into the edition", "Distinguish the rights in the images from the rights in your transcription", "State what to do when a manifest gives no rights statement"] }
+  - n: 10
+    title: { en: "Automatic transcription: how it works and what it needs", ar: "النسخ الآلي: كيف يعمل وماذا يحتاج" }
+    summary: { en: "Recognition software finds the lines on a page and then predicts their characters with a model trained on examples. You learn the steps in outline, the open tools Kraken and eScriptorium, the Transkribus platform and the Tesseract engine, and the meaning of ground truth: transcriptions made by rule, on which a model is trained and against which it is tested. You write transcription rules for ground truth and prepare a small set." }
+    outcomes: [MSP511.O6, MSP511.O5]
+    practice_minutes: 80
+    practice: { en: "Correct the line segmentation of two pages in the workspace; write one page of transcription rules for ground truth, covering dots, vowels, abbreviations and corrections; transcribe thirty lines to those rules and set ten aside as a test set." }
+    primary_source: { en: "Page images of one openly published manuscript and the thirty lines of ground truth the learner makes from them, with the machine output supplied for the same lines: the learner works on these as the data of modules 10 and 11." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From page to lines to characters", ar: "من الصفحة إلى الأسطر إلى الحروف" }, objectives: ["Describe layout analysis, line segmentation and recognition as separate steps", "Explain in outline that a recognition model learns from transcribed examples", "State why connected script and dots make Arabic harder for recognition"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The tools and their formats", ar: "الأدوات وصيغ ملفاتها" }, objectives: ["Name Kraken, eScriptorium, Transkribus and Tesseract and state which are open source", "Describe the ALTO and PAGE formats that store lines with their coordinates", "Summarise the results reported by Romanov and his colleagues for printed Arabic"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Rules for ground truth", ar: "قواعد بيانات التدريب المرجعية" }, objectives: ["Explain why ground truth must follow written rules", "Decide how to transcribe vowels, abbreviations and corrections for training", "Explain why a test set must be kept apart from the training set"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Segmenting and transcribing a sample", ar: "تقطيع عيّنة ونسخها" }, objectives: ["Correct the line segmentation of a page", "Transcribe thirty lines to the written rules", "Set ten lines aside as a test set before any model is run"] }
+  - n: 11
+    title: { en: "Measuring and correcting machine output", ar: "قياس الناتج الآلي وتصحيحه" }
+    summary: { en: "A claim that a model is accurate means nothing without a number, a sample and a method. You compute edit distance by hand, derive character and word error rates, see why a small character error rate still leaves many wrong words, classify the errors, and judge fitness for a purpose: search tolerates what an edition cannot. Machine output is corrected against the image with a log, and is never published as an edition uncorrected." }
+    outcomes: [MSP511.O6, MSP511.O8]
+    practice_minutes: 80
+    practice: { en: "Compute the edit distance and character error rate of five line pairs by hand; compute the character and word error rates of the supplied machine output on your ten test lines; correct twenty lines against the image and log every change by type." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Edit distance and error rates", ar: "مسافة التحرير ومعدلات الخطأ" }, objectives: ["Compute the edit distance between two short strings by a table", "Compute the character error rate as edit distance divided by the length of the reference", "Compute the word error rate for the same lines"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "What an error rate means", ar: "ما معنى معدّل الخطأ" }, objectives: ["Estimate the share of wrong words implied by a given character error rate and word length", "Explain why a rate measured on the training pages is not evidence", "State the sample, the method and the normalisation with every rate reported"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Classifying and correcting errors", ar: "تصنيف الأخطاء وتصحيحها" }, objectives: ["Classify machine errors as dots, similar shapes, spacing or missed lines", "Correct output against the image and log each change", "Mark readings that remain uncertain after correction"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Fit for what purpose?", ar: "صالح لأي غرض؟" }, objectives: ["Judge whether a given error rate is fit for search, for reading or for an edition", "Explain why uncorrected machine output must be labelled as such", "State the honest wording for reporting the accuracy of a published text"] }
+  - n: 12
+    title: { en: "Automatic collation, publication, and your edition", ar: "المقابلة الآلية والنشر ونشرتك" }
+    summary: { en: "Collation software such as CollateX splits texts into tokens, normalises them and aligns them; the editor must still check the alignment and decide what counts as a variant. You run and check a collation, then learn what publication requires: a version, a licence, a citation, a persistent identifier through a repository such as Zenodo, and a statement of editorial principles. The module ends with the planning of your edition and a review." }
+    outcomes: [MSP511.O2, MSP511.O8, MSP511.O7]
+    practice_minutes: 80
+    practice: { en: "Check a machine alignment of two witnesses against your hand collation and count the disagreements; write the editorial principles and the citation of your edition; complete the release checklist and a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Tokenise, normalise, align", ar: "التقطيع والتوحيد والمحاذاة" }, objectives: ["Describe the three steps of automatic collation", "Show how the choice of normalisation changes the variants reported", "Compare a machine alignment with a hand collation and count the disagreements"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Version, licence, citation and identifier", ar: "الإصدار والترخيص والاستشهاد والمعرّف الدائم" }, objectives: ["Explain why an edition needs numbered versions and a record of changes", "Choose a licence for your own transcription and state the rights in the images separately", "Write a citation that includes version and persistent identifier"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The statement of editorial principles", ar: "بيان منهج التحقيق" }, objectives: ["State the witnesses, the kind of edition and the conventions", "State every normalisation and every use of automatic tools with measured error rates", "State what was not done"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the edition, and review", ar: "تخطيط النشرة والمراجعة" }, objectives: ["Choose a passage and two witnesses with clear rights statements", "Plan the files of the edition and their checks", "Recall the methods, elements and measures of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih, in the recension of Sharaf al-Din al-Yunini (d. 701/1302), printed with his sigla and marginal variants in the Sultaniyya edition, 9 parts (Bulaq, 1311 to 1313 AH).", note: { en: "The printed record of a medieval critical collation. Two pages are decoded in module 2." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, known as the Muqaddima. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Garnet, 2006).", note: { en: "The rules of collation and correction met in MSP410, reread here as editorial method." } }
+  - { id: r3, kind: primary, access: open, cite: "Open Islamicate Texts Initiative (OpenITI), OpenITI: A Machine-Readable Corpus of Islamicate Texts, versioned releases deposited on Zenodo.", note: { en: "An open corpus of digitised Arabic and Persian texts. Used as data for normalisation and collation exercises, with its own statements of text quality." } }
+  - { id: r4, kind: secondary, access: library, cite: "'Abd al-Salam Muhammad Harun, Tahqiq al-nusus wa-nashruha (Cairo, 1954).", note: { en: "The first Arabic manual of editing. Read in module 5." } }
+  - { id: r5, kind: secondary, access: library, cite: "Salah al-Din al-Munajjid, 'Qawa'id tahqiq al-makhtutat', Majallat Ma'had al-Makhtutat al-'Arabiyya 1 (1955).", note: { en: "A short set of rules for editors, later reprinted as a booklet. Read beside Harun in module 5." } }
+  - { id: r6, kind: secondary, access: library, cite: "Gotthelf Bergstrasser, Usul naqd al-nusus wa-nashr al-kutub, ed. Muhammad Hamdi al-Bakri (Cairo, 1969).", note: { en: "Lectures given in Cairo in 1931 and 1932, which brought the method of common errors into Arabic. Used in modules 4 and 5." } }
+  - { id: r7, kind: secondary, access: library, cite: "Ramadan 'Abd al-Tawwab, Manahij tahqiq al-turath bayna al-qudama' wa-l-muhdathin (Cairo: Maktabat al-Khanji, 1985).", note: { en: "Compares the methods of the classical scholars with those of modern editors. Background for modules 2 and 5." } }
+  - { id: r8, kind: secondary, access: library, cite: "Paul Maas, Textual Criticism, trans. Barbara Flower (Oxford: Clarendon Press, 1958).", note: { en: "The classic short statement of the method of common errors. The basis of module 4." } }
+  - { id: r9, kind: secondary, access: library, cite: "Martin L. West, Textual Criticism and Editorial Technique Applicable to Greek and Latin Texts (Stuttgart: Teubner, 1973).", note: { en: "A practical guide that treats contaminated traditions. Read beside Maas." } }
+  - { id: r10, kind: secondary, access: library, cite: "Sebastiano Timpanaro, The Genesis of Lachmann's Method, ed. and trans. Glenn W. Most (University of Chicago Press, 2005).", note: { en: "The history of the method and of its critics, including Bedier. Background for module 4." } }
+  - { id: r11, kind: secondary, access: library, cite: "Jan Just Witkam, 'Establishing the Stemma: Fact or Fiction?', Manuscripts of the Middle East 3 (1988).", note: { en: "Doubts about stemmas in Arabic traditions. Read in module 4." } }
+  - { id: r12, kind: secondary, access: library, cite: "Rosemarie Quiring-Zoche, 'How al-Buhari's Sahih Was Edited in the Middle Ages: 'Ali al-Yunini and His Rumuz', Bulletin d'etudes orientales 50 (1998).", note: { en: "Reconstructs al-Yunini's collation and his sigla. The basis of module 2." } }
+  - { id: r13, kind: secondary, access: library, cite: "Franz Rosenthal, The Technique and Approach of Muslim Scholarship (Rome: Pontificium Institutum Biblicum, 1947).", note: { en: "On the scholars' care for accurate texts. Used in the seminar of module 2." } }
+  - { id: r14, kind: secondary, access: library, cite: "Adam Gacek, 'Taxonomy of Scribal Errors and Corrections in Arabic Manuscripts', in Judith Pfeiffer and Manfred Kropp (eds), Theoretical Approaches to the Transmission and Edition of Oriental Manuscripts (Beirut and Wurzburg: Ergon, 2007).", note: { en: "The classification of errors used in module 3." } }
+  - { id: r15, kind: secondary, access: library, cite: "Elena Pierazzo, Digital Scholarly Editing: Theories, Models and Methods (Ashgate, 2015).", note: { en: "A theory of the digital edition as a model of the document. Used in modules 1 and 7." } }
+  - { id: r16, kind: secondary, access: open, cite: "Matthew James Driscoll and Elena Pierazzo (eds), Digital Scholarly Editions: Theories and Practices (Open Book Publishers, 2016).", note: { en: "An open-access volume that includes Sahle's definition of the digital scholarly edition, read in module 1." } }
+  - { id: r17, kind: secondary, access: open, cite: "Maxim Romanov, Matthew Thomas Miller, Sarah Bowen Savant and Benjamin Kiessling, 'Important New Developments in Arabographic Optical Character Recognition (OCR)', al-'Usur al-Wusta 25 (2017).", note: { en: "Reports measured accuracy for printed Arabic with stated samples and method. A model of honest reporting for modules 10 and 11." } }
+  - { id: r18, kind: secondary, access: open, cite: "Alessandro Bausi and others (eds), Comparative Oriental Manuscript Studies: An Introduction (Hamburg: COMSt, 2015).", note: { en: "Its chapter on textual criticism and text editing gives worked cases from several traditions, Arabic among them." } }
+  - { id: r19, kind: reference, access: open, cite: "TEI Consortium, TEI P5: Guidelines for Electronic Text Encoding and Interchange, chapters on the header, the representation of primary sources, the critical apparatus and manuscript description.", note: { en: "The standard followed in modules 7 and 8. Consult the current release." } }
+  - { id: r20, kind: reference, access: open, cite: "The Unicode Consortium, The Unicode Standard, section on Arabic, with Unicode Standard Annex 9 (Unicode Bidirectional Algorithm) and Annex 15 (Unicode Normalization Forms).", note: { en: "The authority for module 6. Consult the current version." } }
+  - { id: r21, kind: reference, access: open, cite: "IIIF Consortium, International Image Interoperability Framework: Image API and Presentation API specifications.", note: { en: "The specifications behind the manifests and image requests of module 9." } }
+terms:
+  - { term: "tahqiq", ar: "التحقيق", gloss: { en: "The scholarly establishing and editing of a text." } }
+  - { term: "muhaqqiq", ar: "المحقِّق", gloss: { en: "The editor who establishes a text from its witnesses." } }
+  - { term: "nuskha", ar: "النسخة", gloss: { en: "A copy of a text; a witness." } }
+  - { term: "al-nuskha al-umm", ar: "النسخة الأم", gloss: { en: "The base copy that an edition follows." } }
+  - { term: "riwaya", ar: "الرواية", gloss: { en: "A transmission of a book through a named chain, with its own readings." } }
+  - { term: "muqabala", ar: "المقابلة", gloss: { en: "Collation: comparing a copy with its model or with other copies." } }
+  - { term: "ramz", ar: "الرمز", gloss: { en: "A siglum: a letter or sign that stands for a witness." } }
+  - { term: "furuq al-nusakh", ar: "فروق النسخ", gloss: { en: "The variant readings of the witnesses." } }
+  - { term: "tashif", ar: "التصحيف", gloss: { en: "An error arising from the confusion of dots." } }
+  - { term: "tahrif", ar: "التحريف", gloss: { en: "An error arising from the confusion of letter shapes." } }
+  - { term: "saqt", ar: "السقط", gloss: { en: "An omission in a copy." } }
+  - { term: "witness", gloss: { en: "Any manuscript, print or quotation that carries the text." } }
+  - { term: "variant", gloss: { en: "A reading in which one witness differs from another." } }
+  - { term: "lemma", gloss: { en: "The reading in the text to which an apparatus entry refers." } }
+  - { term: "critical apparatus", ar: "جهاز الفروق", gloss: { en: "The record of variant readings that accompanies an edited text." } }
+  - { term: "archetype", gloss: { en: "The lost copy from which all surviving witnesses descend." } }
+  - { term: "stemma", ar: "شجرة النسخ", gloss: { en: "A family tree of the witnesses, drawn from shared errors." } }
+  - { term: "conjunctive error", gloss: { en: "An error shared by witnesses that shows they have a common source." } }
+  - { term: "contamination", gloss: { en: "The mixing of readings from more than one line of descent." } }
+  - { term: "emendation", gloss: { en: "A correction proposed by the editor against all witnesses." } }
+  - { term: "diplomatic edition", gloss: { en: "An edition that reproduces one witness as it stands." } }
+  - { term: "TEI", gloss: { en: "The Text Encoding Initiative and its guidelines for encoding texts in XML." } }
+  - { term: "XML", gloss: { en: "A markup language in which named elements enclose parts of a text." } }
+  - { term: "schema", gloss: { en: "A formal statement of which elements a document may contain." } }
+  - { term: "Unicode", gloss: { en: "The standard that gives every character of every script a number." } }
+  - { term: "code point", gloss: { en: "The number that Unicode assigns to one character." } }
+  - { term: "normalisation", gloss: { en: "Replacing equivalent forms of a text by one standard form." } }
+  - { term: "bidirectional algorithm", gloss: { en: "The rules by which software lays out mixed right-to-left and left-to-right text." } }
+  - { term: "IIIF", gloss: { en: "The International Image Interoperability Framework for serving and describing images." } }
+  - { term: "manifest", gloss: { en: "The IIIF document that describes an object and lists its images." } }
+  - { term: "OCR", gloss: { en: "Optical character recognition: automatic transcription of printed text." } }
+  - { term: "HTR", gloss: { en: "Handwritten text recognition: automatic transcription of handwriting." } }
+  - { term: "ground truth", gloss: { en: "Transcriptions made by rule, used to train and to test a model." } }
+  - { term: "edit distance", gloss: { en: "The least number of insertions, deletions and substitutions that turn one string into another." } }
+  - { term: "character error rate", gloss: { en: "Edit distance divided by the number of characters in the reference text." } }
+  - { term: "persistent identifier", gloss: { en: "A lasting reference, such as a DOI, to one version of a published resource." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task whose result can be checked: a collation table against a model, a file that validates, an error rate computed twice. Every module ends with a mixed set that returns to earlier material. Nothing is timed and everything can be repeated with different passages." }
+  authentic:
+    title: { en: "A small digital edition of a passage from two witnesses" }
+    minutes: 300
+    brief: { en: "Choose a passage of twenty to thirty lines of a non-Qur'anic Arabic text that survives in two witnesses you may use: two openly published manuscripts, or one such manuscript and a printed edition in the public domain. Record the citation and rights statement of each. Transcribe both witnesses diplomatically and encode them in valid TEI with page and line breaks, unclear readings, gaps and scribal corrections, each with certainty and responsibility. Collate them, classify the variants and encode the apparatus. Link at least ten lines to their image regions. Compute the character error rate of the supplied machine transcription against ten of your lines and say what it would be fit for. Write a statement of editorial principles of 500 to 700 words: witnesses, kind of edition, conventions, normalisations, tools, measured accuracy, licence of your own work, and what you did not do. Quotations from the Qur'an are encoded by reference only. Mark every doubtful reading and make no silent correction." }
+    rubric:
+      - { criterion: "Transcription and marking of doubt", levels: ["Inaccurate, with doubts hidden or silent corrections", "Mostly accurate; doubts marked inconsistently", "Accurate, with every doubt and scribal correction encoded", "As before, with certainty and responsibility recorded for each intervention"] }
+      - { criterion: "Collation and apparatus", levels: ["No collation or an incomplete one", "Variants are recorded but not classified", "A complete collation with classified variants in an encoded apparatus", "As before, with a reasoned account of the relation between the two witnesses and its limits"] }
+      - { criterion: "Encoding and validity", levels: ["The file does not validate", "Validates, but elements are misused", "Valid TEI with elements used as the Guidelines define them", "As before, with a header and editorial declaration that document every convention"] }
+      - { criterion: "Measurement and honest reporting", levels: ["Accuracy is claimed without a number", "A rate is given without sample or method", "Error rate computed correctly with sample, method and normalisation stated", "As before, with a justified judgment of fitness for purpose and no claim beyond the sample"] }
+      - { criterion: "Rights, principles and limits", levels: ["Sources and rights are not recorded", "Sources are cited; rights or principles are incomplete", "Citations, rights statements and editorial principles are complete", "As before, with image rights kept apart from the licence of the transcription and limits stated plainly"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of terms, methods and standards; practical tasks (a collation with classified variants, a stemma from a table of errors, the encoding of a short passage with its apparatus, an edit distance and error rate); and one extended answer evaluating a published edition against stated criteria. It is not timed and can be retaken after review with different passages." }
+    blueprint:
+      - { outcome: MSP511.O1, weight: 10, demand: understand }
+      - { outcome: MSP511.O2, weight: 15, demand: apply }
+      - { outcome: MSP511.O3, weight: 15, demand: analyze }
+      - { outcome: MSP511.O4, weight: 15, demand: apply }
+      - { outcome: MSP511.O5, weight: 10, demand: apply }
+      - { outcome: MSP511.O6, weight: 15, demand: evaluate }
+      - { outcome: MSP511.O7, weight: 10, demand: evaluate }
+      - { outcome: MSP511.O8, weight: 10, demand: create }
+labs: [manuscript-workspace, source-comparison, research-graph]
+scope_notes:
+  en: >-
+    This course marks every doubtful reading and corrects nothing silently, in a file as on paper. It does not
+    edit the text of the Qur'an or establish any reading of it: quotations are encoded by reference and their
+    wording is taken from a verified digital text. It does not grade hadith; al-Yunini's work is studied as a
+    method of collation. Recognition models are explained in outline as modern technology, and the course does
+    not teach machine learning. No accuracy is claimed for any tool beyond what was measured on a stated sample,
+    and uncorrected machine output is never presented as an edition. Images are used only under the terms their
+    holding institutions state.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

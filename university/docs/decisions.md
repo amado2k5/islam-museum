@@ -1,0 +1,74 @@
+# Decisions
+
+Each decision states what was chosen, why, and what would make us change it. Items marked **for the founder** are choices an agent made so that work could continue; they stand until the founder confirms or changes them.
+
+## 1. A workspace of its own inside the museum's repository
+
+**Chosen.** Everything lives under `university/`, with its own `package.json`, lockfile, tests, checkers, build and CI workflow. It reads three read-only inputs from the museum (`data/work/quran-source/`, `data/passage/`) and imports none of the museum's code. The museum's root test run excludes `university/**`.
+
+**Why.** The commission asks for a programme that is built, tested and released independently, yet the hard rules of the museum (Qur'an text only by reference, verified wording of passages) are enforced by files that live in the museum's repository. One repository keeps those files one checkout away; a separate workspace keeps a failure on either side from blocking the other.
+
+**Would change if** the founder wants a separate repository. Nothing here assumes the shared one beyond the two data folders, which could be vendored as a release artefact.
+
+## 2. A small static generator, not a framework
+
+**Chosen.** `tools/build.mjs` (Node, ESM) turns YAML and Markdown into static HTML. Scripts are TypeScript bundled by esbuild into one entry and lazy chunks. No framework, no runtime dependency in the browser. Fonts are self-hosted (Inter, Source Serif 4, Noto Naskh Arabic, Amiri Quran, all under the SIL Open Font Licence).
+
+**Why.** The site is several thousand long reading pages with a few interactive islands. A generator of a few hundred lines builds the whole site in seconds, produces pages that read without scripts, and leaves nothing to upgrade. The museum's own site stack (Astro, Svelte) is not shared, so the two can change independently.
+
+**Would change if** authoring needs outgrow Markdown with fenced blocks, or build time passes a few minutes.
+
+## 3. The name, and what the programme does not claim
+
+**Chosen.** The public name is "Open Islamic Education" in every language. No page calls the programme a university, college or academy. Every page footer, the home page and the About page state that it grants no degree, academic credit, ijaza or licence. Records of completion are called records, never certificates or diplomas, and exist only in the learner's browser.
+
+**Why.** The commission's naming gate. "University" in most jurisdictions is a protected title, and a degree claim would mislead learners.
+
+**The address.** `university.islam.museum` was the founder's choice of host name. The holding page and the site use the open-learning name under that address. **For the founder:** whether the host name itself should change before release.
+
+## 4. Two build targets; nothing unreviewed in a release
+
+**Chosen.** `preview` builds everything on disk that passes the automatic checks, puts a draft band on every page and tells search engines to stay away. `release` builds only units whose `review.status` is `approved`, and exits with an error while there are none. Every specification and lesson carries `review: { status: draft, authored_by: … }`.
+
+**Why.** The commission requires qualified human review of religious content before publication. An agent cannot perform that review. The build makes the rule mechanical instead of relying on memory.
+
+**For the founder.** Who the reviewers are, what a sign-off record looks like, and whether a partial release (for example the Arabic and study-skills courses first) is wanted.
+
+## 5. Content policy
+
+1. **Sunni mainstream at the centre, every tradition described accurately.** Where the four Sunni schools or the theological schools differ, each position is reported with its attribution and none is ranked. Other Muslim traditions are described in terms their own adherents would recognise.
+2. **Description, not ruling.** Lessons and labs teach how to find, read and attribute. They do not issue fatwas, grade hadith on their own authority, or assess anyone's faith. Each course specification has a `scope_notes` field saying what it does not do.
+3. **Sources.** Every lesson lists at least two real sources and cites them inline. No source is invented; an author who cannot verify a detail leaves it out or marks the uncertainty in the lesson's draft notes.
+4. **Qur'an.** Never typed. Lessons reference verses; the build inserts the frozen Tanzil text (Uthmani for display) and Pickthall's 1930 translation, which is in the public domain. The checker rejects any five consecutive Arabic words that match the Qur'an.
+5. **Hadith and other passages.** Arabic wording comes from a museum passage record by id (`museum: "passage/…"`), or the passage is given in English as a marked paraphrase or the course's own translation.
+6. **Honorifics.** Not typed in any script, following the museum's rule. The museum's renderer adds them on its own pages; this site does not yet do so. **For the founder:** whether the programme should render them and by what rule.
+7. **No content from, or sympathetic to, listed terrorist organisations.** The museum's hard block applies unchanged.
+8. **Languages.** Interface in seven languages. Course texts in English first, with Arabic titles, terms and passages. Translation of lessons is a later phase and should start from reviewed English text, not from drafts.
+
+## 6. Licences
+
+**Chosen, for the founder to confirm.** Course texts: CC BY-SA 4.0, matching the museum's articles. Code: MIT. Qur'an text: Tanzil Project, used unchanged under its terms, with the notice reproduced on the About page. Translation: Pickthall 1930, public domain. Fonts: SIL OFL.
+
+`docs/research/rights-register-notes.md` lists what was checked about other texts. Anything not cleared there is cited and paraphrased, never reproduced.
+
+## 7. The learner's record
+
+**Chosen.** One JSON document in the browser's IndexedDB (localStorage as a fallback). Nothing is sent anywhere; there is no account, no analytics and no cookie. Export and import are plain files. Mastery states are derived from the record: not started, learning, practised (lesson marked complete), demonstrated and retained (the lesson's review cards have reached the third and fifth boxes of a Leitner schedule with gaps of 1, 3, 7, 14, 30 and 90 days), and needs review (a card has lapsed or is long overdue).
+
+**Why.** The commission asks for local-first progress, and a site with no accounts has nothing to leak. Deriving states instead of storing them means a rule can be corrected without migrating anyone's data.
+
+**Cost.** A learner who clears the browser loses the record unless they exported it. The dashboard says so.
+
+## 8. Hosting
+
+**Chosen.** One Cloudflare Worker with static assets, `islam-museum-university`, on the custom domain `university.islam.museum`. It serves a holding page today (`hosting/README.md`). The built site is a folder of files and can be uploaded to the same Worker.
+
+**Not done, deliberately.** No deploy workflow exists and no agent deploys. The CI workflow builds the preview and keeps it as an artefact for seven days. **For the founder:** a release workflow that only the founder can run, and the choice between uploading the preview (labelled, not indexed) or waiting for a reviewed release.
+
+**Known limit.** Lesson pages are generated once, under `/en/`, to keep the site near 5,000 lesson files instead of 35,000. Cloudflare's limit for static assets is 20,000 files on the free plan and 100,000 on the paid plan.
+
+## 9. How content is written
+
+**Chosen.** Authors, human or AI, write to two contracts (`docs/authoring/course-spec.md`, `docs/authoring/lesson.md`) and two checkers enforce them. A file counts as written only if its checker passes. Courses are written in dependency order. Parallel authors each own a disjoint set of files.
+
+**What the checkers cannot see.** Whether a statement is true. They enforce structure, length, the presence of sources, exercises and review cards, and the hard rules above. Correctness is the reviewers' work, which is why nothing is released on a checker's word.

@@ -519,9 +519,13 @@ export function brass(m: Medium, face?: Pattern, back?: Pattern, worn = 0.5, out
   // Brass that has lain in the sea is not bright all over. Most of it has gone to a brown-black tarnish that
   // hardly shines; the bright metal is left where it stands proud and is rubbed, along the rims and the raised
   // lines. That, and not one gold colour, is what makes it read as old metal.
-  const film = smoothstep(-0.28, 0.3, mx_fractal_noise_float(pw.mul(2.6).add(vec3(4.2, 1.1, 7.7)), 3, 2, 0.55).add(fine.sub(0.5).mul(0.3)));
+  // (the tarnish ends in a ragged edge, not in a soft cloud: read as a cloud it lay on the metal as flat patches
+  // of brown paint. It creeps in tongues a few millimetres long, and within it the film is thick and thin.)
+  const tongues = mx_noise_float(pw.mul(26).add(vec3(7.7, 2.2, 5.1))).mul(0.2).add(mx_noise_float(pw.mul(88).add(vec3(1.4, 6.6, 3.2))).mul(0.1));
+  const film = smoothstep(-0.16, 0.12, mx_fractal_noise_float(pw.mul(2.6).add(vec3(4.2, 1.1, 7.7)), 3, 2, 0.55).add(fine.sub(0.5).mul(0.3)).add(tongues));
+  const thick = mx_fractal_noise_float(pw.mul(11).add(vec3(2.9, 8.3, 0.7)), 3, 2.1, 0.55).mul(0.5).add(0.5);
   const tarnish = mix(film.mul(float(1).sub(smoothstep(0.72, 0.98, proud).mul(0.35))).mul(0.55 + worn * 0.4).clamp(0, 1), film.mul(0.25).add(0.75), hollow) as unknown as F;
-  colour = mix(colour, mix(vec3(0.2, 0.125, 0.05), vec3(0.3, 0.2, 0.08), fine), tarnish.mul(0.86)) as unknown as V3;
+  colour = mix(colour, mix(mix(vec3(0.15, 0.09, 0.04), vec3(0.3, 0.2, 0.08), fine), vec3(0.24, 0.17, 0.1), thick.mul(0.5)), tarnish.mul(thick.mul(0.3).add(0.62))) as unknown as V3;
   // (verdigris comes in small blooms with hard edges, thickest where water lies still, not in soft clouds)
   const bloom = mx_fractal_noise_float(pw.mul(17).add(vec3(3.3, 9.1, 5.7)), 4, 2.1, 0.6);
   const patch = smoothstep(0.46, 0.56, bloom.add(mx_noise_float(pw.mul(3.1)).mul(0.22)));
@@ -539,8 +543,8 @@ export function brass(m: Medium, face?: Pattern, back?: Pattern, worn = 0.5, out
   c = mix(c, vec3(0.07, 0.05, 0.03), pits.mul(0.7 * worn + 0.25));
   c = mix(c, vec3(0.36, 0.35, 0.3), lime);
   material.colorNode = c;
-  material.metalnessNode = float(0.82).sub(tarnish.mul(0.46)).mul(float(1).sub(green)).mul(float(1).sub(pits.mul(0.8))).mul(float(1).sub(lime));
-  const roughness = mix(mix(mix(rough.add(tarnish.mul(0.26)).min(0.95), float(0.92), green), float(0.9), pits), float(0.95), lime) as unknown as F;
+  material.metalnessNode = float(0.82).sub(tarnish.mul(thick.mul(0.2).add(0.36))).mul(float(1).sub(green)).mul(float(1).sub(pits.mul(0.8))).mul(float(1).sub(lime));
+  const roughness = mix(mix(mix(rough.add(tarnish.mul(thick.mul(0.16).add(0.18))).min(0.95), float(0.92), green), float(0.9), pits), float(0.95), lime) as unknown as F;
   material.roughnessNode = roughness;
   material.normalNode = transformNormalToView(normal);
   material.envNode = surroundings(m, roughness);

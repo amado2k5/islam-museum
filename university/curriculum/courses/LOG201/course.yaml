@@ -1,0 +1,279 @@
+id: LOG201
+kind: core
+title:
+  en: "Logic I: argumentation and reasoning"
+  ar: "المنطق ١: الحجة والاستدلال"
+short:
+  en: How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.
+  ar: كيف تستخرج الحجة وترسم خريطتها وتختبر صورتها وتزن أدلتها، بمتن إيساغوجي والأدوات الحديثة جنبًا إلى جنب.
+domain: philosophy
+domains: [philosophy, theology, usul]
+year: 2
+semester: 3
+hours: 80
+requires: [SKL101]
+concurrent: []
+description:
+  en: >-
+    Every discipline you will study from here on argues. This course teaches you to see the argument. You begin
+    with real passages: finding the conclusion and the reasons, writing them in standard form, drawing a map that
+    shows which reasons work together and which stand alone, and supplying what the author left unsaid. You learn
+    what makes an inference valid, why a valid argument can still be false, and how to prove that a form of
+    argument is invalid by building a counterexample. Then you study the logic that was taught for centuries in
+    the Muslim schools, through the short primer of al-Abhari (d. 663/1265) called Isaghuji: how words signify,
+    the five universals, definition, propositions, contradiction and conversion, the syllogism in its figures,
+    conditional reasoning, and the kinds of premise from the certain to the merely persuasive. Each classical
+    topic is paired with its modern counterpart. You finish with the fallacies and with a full analysis of an
+    argument that you map, test and weigh yourself.
+why:
+  en: >-
+    THE201 and THE401 state their arguments in the terms taught here, USL301 defines its concepts and builds
+    its analogies with them, and ARB301 assumes the vocabulary of signification. The research courses (RES401
+    and after) depend on the habit of asking what follows from what and on what evidence.
+outcomes:
+  - { id: LOG201.O1, level: analyze, text: { en: "Distinguish in a passage the premises, the conclusion and the inference that joins them; say whether the inference is valid or merely strong; and say what evidence each premise would need." } }
+  - { id: LOG201.O2, level: remember, text: { en: "Define the terms of logic in English and in Arabic as the Isaghuji gives them: signification, universal and particular, the five universals, definition, proposition, contradiction, conversion and syllogism." } }
+  - { id: LOG201.O3, level: understand, text: { en: "Describe how logic entered the Islamic curriculum, who adopted it, who objected and on what grounds, and how later disciplines use it." } }
+  - { id: LOG201.O4, level: apply, text: { en: "Put an argument into standard form, supply its unstated premises, and draw its map with linked and convergent support, intermediate conclusions, objections and replies." } }
+  - { id: LOG201.O5, level: apply, text: { en: "Classify a term among the five universals, and construct and test a definition by the classical rules and by the modern kinds of definition." } }
+  - { id: LOG201.O6, level: apply, text: { en: "Classify a proposition by kind, quality and quantity, and derive its contradictory, its relations on the square of opposition and its converse." } }
+  - { id: LOG201.O7, level: apply, text: { en: "Test a categorical syllogism for validity by figure, by rule or by diagram, and test a conditional or disjunctive argument by its form." } }
+  - { id: LOG201.O8, level: analyze, text: { en: "Show that an invalid argument is invalid by constructing a counterexample of the same form with true premises and a false conclusion." } }
+  - { id: LOG201.O9, level: analyze, text: { en: "Identify the common fallacies of form, of language, of presumption and of relevance in a passage and explain exactly what goes wrong in each." } }
+  - { id: LOG201.O10, level: evaluate, text: { en: "Assess the matter of an argument: grade its premises by the classical classes of premise and by present-day standards of evidence, and judge how far the conclusion is supported." } }
+modules:
+  - n: 1
+    title: { en: "Arguments: claims, reasons and conclusions", ar: "الحجة: الدعوى والدليل والنتيجة" }
+    summary: { en: "An argument is a set of statements in which some are offered as reasons for another. Most of what you read is not argument: it reports, describes, explains or commands. You learn to tell the difference, to find the conclusion first and then the reasons, to use the small words that signal each, and to rewrite a passage in standard form with numbered premises and a conclusion. You practise on passages from the kinds of text you met in year 1." }
+    outcomes: [LOG201.O1, LOG201.O4]
+    practice_minutes: 80
+    practice: { en: "Sort twenty-five short passages into argument and non-argument with a reason; underline the conclusion and number the premises in fifteen arguments; rewrite ten of them in standard form, reading each as its author would wish it read." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What an argument is, and what it is not", ar: "ما الحجة وما ليس بحجة" }, objectives: ["Define argument, premise and conclusion", "Distinguish an argument from a report, a description, an explanation and a command", "Classify ten short passages and justify each answer"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Finding the conclusion and the premises", ar: "استخراج النتيجة والمقدمات" }, objectives: ["Use indicator words to locate conclusions and premises", "Find the conclusion of a passage that has no indicator words by asking what the author wants you to accept", "Recognise a passage with more than one argument"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Standard form", ar: "الصورة القياسية للحجة" }, objectives: ["Write an argument as numbered premises and a conclusion", "Remove repetition and rhetoric without changing what is claimed", "Apply the principle of charity when a passage can be read in two ways"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Arguments in the texts you already know", ar: "الحجج في نصوص سبقت دراستها" }, objectives: ["Extract the argument from a jurist's stated reason, a line of a creed commentary and a newspaper opinion, each given in translation", "Write each in standard form", "State one thing the author assumes without saying"] }
+  - n: 2
+    title: { en: "Argument mapping", ar: "خرائط الحجاج" }
+    summary: { en: "Standard form lists the premises; a map shows how they work. Two premises may need each other to support a conclusion, or each may support it alone. A conclusion may become the premise of a further step. An author may leave a premise unsaid because it seems obvious, and the argument cannot be judged until it is written in. Objections and replies attach to particular points. You learn to draw all of this, by hand and in the argument-map lab." }
+    outcomes: [LOG201.O4, LOG201.O1]
+    practice_minutes: 80
+    practice: { en: "Map twelve arguments of rising length; decide in each whether premises are linked or convergent by removing one and seeing what remains; supply the unstated premise of ten short arguments; attach three objections and their replies to a given map." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Linked and convergent premises", ar: "المقدمات المترابطة والمقدمات المستقلة" }, objectives: ["Distinguish premises that support a conclusion together from premises that support it separately", "Apply the removal test to decide which is which", "Draw both structures with the standard symbols"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Chains and intermediate conclusions", ar: "سلاسل الاستدلال والنتائج الوسيطة" }, objectives: ["Identify an intermediate conclusion in a passage", "Map an argument of three steps", "Explain why a chain is only as strong as its weakest step"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Unstated premises", ar: "المقدمات المطوية" }, objectives: ["Recognise an argument with a missing premise", "Supply the weakest premise that makes the argument work", "Distinguish supplying a premise the author holds from inventing one the author would reject"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Objections and replies on the map", ar: "الاعتراضات والأجوبة على الخريطة" }, objectives: ["Attach an objection to the premise or the inference it attacks", "Map a passage written in the classical pattern of if it is said and we say", "Distinguish an objection to a premise from an objection to an inference"] }
+  - n: 3
+    title: { en: "Validity, soundness and the counterexample", ar: "صحة الاستدلال وصدق المقدمات والمثال المضاد" }
+    summary: { en: "Statements are true or false; inferences are valid or invalid. An argument is valid when its conclusion cannot be false if its premises are true, and that depends on its form, not on its subject. So a valid argument can have a false conclusion, and an invalid one a true conclusion. The surest way to show that a form is invalid is to fill the same form with matter that gives true premises and a false conclusion. You learn the method, and the different standard that applies to arguments that aim only at probability." }
+    outcomes: [LOG201.O1, LOG201.O8]
+    practice_minutes: 80
+    practice: { en: "Judge twenty arguments as valid or invalid, then separately judge the truth of their premises; extract the form of fifteen arguments with letters for terms; build a counterexample for each of ten invalid forms; classify twelve arguments as deductive or inductive in aim." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Truth belongs to statements, validity to inferences", ar: "الصدق للقضايا والصحة للاستدلال" }, objectives: ["Define validity and soundness", "Give a valid argument with a false conclusion and an invalid one with a true conclusion", "Explain why knowing the conclusion is true does not show the argument is good"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Form and matter", ar: "صورة الحجة ومادتها" }, objectives: ["Replace the terms of an argument with letters to show its form", "Recognise two arguments on different subjects as having one form", "Explain the classical distinction between the form and the matter of a syllogism"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The method of counterexample", ar: "طريقة المثال المضاد" }, objectives: ["State the three steps: extract the form, keep it, substitute terms that make the premises true and the conclusion false", "Build a counterexample to a given invalid argument", "Explain why failing to find a counterexample does not prove validity"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Arguments that aim at probability", ar: "الاستدلال الظني وقوته" }, objectives: ["Distinguish deductive validity from inductive strength", "Judge an inductive argument as strong or weak and say what would strengthen it", "Explain why a counterexample does not refute a claim of probability"] }
+  - n: 4
+    title: { en: "Logic in the Islamic curriculum, and the Isaghuji", ar: "المنطق في مناهج التعليم الإسلامي ومتن إيساغوجي" }
+    summary: { en: "The logic taught in the Muslim schools descends from Aristotle's works and from Porphyry's introduction to them, the Isagoge, translated into Arabic in the Abbasid period. Al-Farabi and Ibn Sina reworked it; al-Ghazali argued that the religious sciences needed it; others, among them Ibn al-Salah and Ibn Taymiyya, rejected or criticised it. By the thirteenth century short primers carried it into the curriculum, and al-Abhari's kept Porphyry's title for a much wider book. You learn this history with each position attributed, then the plan of the science: conceptions reached by definition, assents reached by argument." }
+    outcomes: [LOG201.O3, LOG201.O2]
+    practice_minutes: 80
+    practice: { en: "Place eight logicians and critics on a timeline with one work each; attribute six statements for and against the study of logic to those who made them; outline the parts of the Isaghuji in order from its text; sort ten mental acts into conception and assent." }
+    primary_source: { en: "The opening and the table of topics of the Isaghuji of al-Abhari, in Arabic with a facing translation: you list its parts in order and mark which lead to definition and which to argument." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From the Organon to Ibn Sina", ar: "من كتب أرسطو إلى ابن سينا" }, objectives: ["Describe how the logical works of Aristotle and the Isagoge of Porphyry reached Arabic", "State what al-Farabi and Ibn Sina each contributed, in two sentences each", "Explain why later logic in Arabic follows Ibn Sina more than Aristotle, as historians of logic describe it"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "Al-Ghazali's adoption and the critics", ar: "موقف الغزالي من المنطق ومواقف المعترضين" }, objectives: ["State what al-Ghazali says about logic at the head of al-Mustasfa and name two of his logical works", "Summarise the legal opinion of Ibn al-Salah and the main lines of Ibn Taymiyya's critique", "Present both sides in words their holders would accept, without ruling between them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Al-Abhari, his primer and the books taught after it", ar: "الأبهري ومتنه وما يُدرَّس بعده" }, objectives: ["State who al-Abhari was and what the Isaghuji contains", "Name two commentaries on it and three other texts of the classical logic curriculum with their authors", "Explain how a primer, a commentary and a gloss were used together"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Conception and assent: the plan of the science", ar: "التصور والتصديق وخطة علم المنطق" }, objectives: ["Define tasawwur and tasdiq and give three examples of each", "Explain that definition leads to unknown conceptions and argument to unknown assents", "Map the parts of the Isaghuji onto these two aims"] }
+  - n: 5
+    title: { en: "Words, what they signify, and the five universals", ar: "الألفاظ ودلالاتها والكليات الخمس" }
+    summary: { en: "The primer starts with words, because reasoning is carried in language. A word can signify the whole of its meaning, a part of it, or something that follows from it. A term is universal if it can be said of many and particular if it cannot. Universals are of five kinds: genus, species, difference, property and common accident. With these five you can say what kind of answer a question is asking for, and you have the materials of definition." }
+    outcomes: [LOG201.O2, LOG201.O5]
+    practice_minutes: 80
+    practice: { en: "Classify the signification of fifteen expressions; sort thirty terms into universal and particular; assign twenty predicates to one of the five universals relative to a named subject; build a tree of genera and species for three subjects." }
+    primary_source: { en: "The sections of the Isaghuji on signification and on the five universals, in Arabic with a facing translation: you copy each definition and attach an example of your own that is not in the text." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three ways a word signifies", ar: "أقسام الدلالة: المطابقة والتضمن والالتزام" }, objectives: ["Define signification by correspondence, by inclusion and by implication", "Classify the signification in ten examples", "Explain why a definition may not rely on implication alone"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Simple and compound, universal and particular", ar: "المفرد والمركب والكلي والجزئي" }, objectives: ["Distinguish a simple expression from a compound one by whether its parts signify parts of the meaning", "Define universal and particular and classify twenty terms", "Distinguish essential from accidental universals"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The five universals", ar: "الكليات الخمس" }, objectives: ["Define genus, species, difference, property and common accident as al-Abhari does", "State the question each one answers", "Assign ten predicates of one subject to the five"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Trees of genus and species", ar: "شجرة الأجناس والأنواع" }, objectives: ["Arrange a set of terms from highest genus to lowest species", "Identify the difference that divides each genus", "Explain that the same term is a species relative to what is above it and a genus relative to what is below"] }
+  - n: 6
+    title: { en: "Definition", ar: "التعريف: الحد والرسم" }
+    summary: { en: "To define is to make a conception known. The primer distinguishes four grades: the complete definition by near genus and difference, the incomplete definition, and the complete and incomplete description that use a property in place of the difference. The classical rules ask that a definition include all it should and exclude all it should not, that it be clearer than what it defines, and that it not turn in a circle. You compare these with the modern kinds of definition and test definitions taken from your other courses." }
+    outcomes: [LOG201.O5, LOG201.O2]
+    practice_minutes: 80
+    practice: { en: "Classify fifteen definitions among the four classical grades; find the fault in twelve defective definitions; write a complete definition and a description for five terms; identify six disputes as verbal or real and say what definition would settle the verbal ones." }
+    primary_source: { en: "The section of the Isaghuji on the explanatory statement, in Arabic with a facing translation, with three definitions quoted from manuals of hadith and law: you grade each definition by the primer's own scheme." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The four grades: definition and description", ar: "الحد التام والناقص والرسم التام والناقص" }, objectives: ["State what each of the four grades is composed of", "Classify eight given definitions", "Explain why the complete definition is the hardest to reach"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Rules and faults of definition", ar: "شروط التعريف وعيوبه" }, objectives: ["State the rule that a definition must be inclusive and exclusive", "Identify definitions that are too wide, too narrow, circular or more obscure than what they define", "Repair a faulty definition"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Modern kinds of definition, and verbal disputes", ar: "أنواع التعريف الحديثة والخلاف اللفظي" }, objectives: ["Distinguish reported, stipulated, sharpening and operational definitions", "Recognise a dispute that rests on two senses of one word", "State when stipulating a definition is legitimate and when it hides a claim"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Testing definitions from your other courses", ar: "اختبار تعريفات من مقررات أخرى" }, objectives: ["Analyse the definition of the sound report into genus and restrictions", "Test a jurist's definition of an act of worship for inclusion and exclusion", "Explain what each restriction in a definition is there to exclude"] }
+  - n: 7
+    title: { en: "Propositions", ar: "القضايا وأقسامها" }
+    summary: { en: "A proposition is a statement that can be called true or false. The categorical proposition says one thing of another: it has a subject, a predicate and a link, a quality that is affirmative or negative, and a quantity that is universal or particular, marked by a quantifying word. That gives the four forms on which the rest of the course is built. The conditional proposition joins two statements as if and then, and the disjunctive sets them as alternatives, in three strengths. You learn to turn ordinary sentences into these forms." }
+    outcomes: [LOG201.O6, LOG201.O2]
+    practice_minutes: 80
+    practice: { en: "Mark subject, predicate, quality and quantity in thirty propositions; rewrite twenty ordinary sentences in one of the four standard forms; identify antecedent and consequent in ten conditionals; classify ten disjunctions by which combinations they exclude." }
+    primary_source: { en: "The section of the Isaghuji on propositions, in Arabic with a facing translation: you draw its division of propositions as a tree and add an English and an Arabic example at each leaf." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The parts of a proposition", ar: "أجزاء القضية" }, objectives: ["Distinguish a proposition from a question, a command and a wish", "Identify subject, predicate and link in ten categorical propositions", "Explain why Arabic often leaves the link unexpressed"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Quality and quantity: the four forms", ar: "الكيف والكم والمحصورات الأربع" }, objectives: ["Define the universal affirmative, universal negative, particular affirmative and particular negative", "Identify the quantifying word of each in English and in Arabic", "Classify singular and unquantified propositions and say how logicians treat them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Conditional and disjunctive propositions", ar: "القضايا الشرطية المتصلة والمنفصلة" }, objectives: ["Identify the antecedent and the consequent of a conditional", "Distinguish the three kinds of disjunction by whether both parts can be true and whether both can be false", "Give an example of each kind"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "From ordinary sentences to logical form", ar: "من الجملة العادية إلى الصورة المنطقية" }, objectives: ["Translate sentences with only, none but, not all and unless into standard form", "Detect a sentence whose quantity is ambiguous and state both readings", "Check each translation by asking what would make the sentence false"] }
+  - n: 8
+    title: { en: "Opposition and conversion", ar: "التناقض والعكس" }
+    summary: { en: "From one proposition others follow at once, without a second premise. Two propositions contradict each other when one must be true and the other false; the primer sets the conditions, including the unities that both must share. The square of opposition adds contraries, subcontraries and subalterns. Conversion swaps subject and predicate while keeping truth, and it works differently for each of the four forms. These are the tools used to refute a claim exactly and to reduce one syllogism to another." }
+    outcomes: [LOG201.O6, LOG201.O2]
+    practice_minutes: 80
+    practice: { en: "Write the contradictory of thirty propositions, including conditionals; complete the square of opposition for ten propositions and state what follows from the truth or falsity of each corner; convert twenty propositions or say that no valid converse exists." }
+    primary_source: { en: "The sections of the Isaghuji on contradiction and on conversion, in Arabic with a facing translation: you test each rule it states on two examples of your own." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Contradiction and its conditions", ar: "التناقض وشروطه" }, objectives: ["Define contradiction as difference in quality and quantity such that one is true and the other false", "Give the contradictory of each of the four forms", "List the unities two propositions must share to contradict, with an example of an apparent contradiction that fails one"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The square of opposition", ar: "مربع التقابل" }, objectives: ["Draw the square and label its four relations", "State what can be inferred from the truth and from the falsity of each form", "Distinguish contraries from contradictories in a dispute"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Conversion", ar: "العكس المستوي" }, objectives: ["State the converse of each form that has one", "Explain why the universal affirmative converts only to a particular", "Explain why the particular negative has no valid converse, with a counterexample"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Immediate inferences, and the question of empty terms", ar: "الاستدلال المباشر ومسألة الحدود الفارغة" }, objectives: ["Carry out twenty immediate inferences in the logic lab", "Explain the modern objection about terms that refer to nothing", "State which relations of the square survive on the modern reading"] }
+  - n: 9
+    title: { en: "The categorical syllogism", ar: "القياس الاقتراني" }
+    summary: { en: "A syllogism, in the primer's words, is a statement composed of statements such that, when they are granted, another statement follows from them necessarily. The categorical syllogism has three terms; the middle term appears in both premises and disappears in the conclusion, and its position gives four figures. You learn the first figure and its four productive moods as al-Abhari sets them out, then general methods that test any syllogism in any figure: the rules of distribution, and diagrams. Invalid moods are exposed by counterexample." }
+    outcomes: [LOG201.O7, LOG201.O8, LOG201.O2]
+    practice_minutes: 80
+    practice: { en: "Identify the three terms, the two premises, the figure and the mood of twenty-five syllogisms; test each by rule and by diagram; give a counterexample for every invalid one; complete ten syllogisms from which the conclusion or a premise is missing." }
+    primary_source: { en: "The section of the Isaghuji on the syllogism, in Arabic with a facing translation: you write out its four moods of the first figure with its own examples and then with examples of yours." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Terms and premises: minor, major, middle", ar: "حدود القياس ومقدمتاه" }, objectives: ["Quote al-Abhari's definition of the syllogism in translation and explain each clause", "Identify the minor, major and middle terms and the minor and major premises", "Put a syllogism found in prose into standard order"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The four figures", ar: "الأشكال الأربعة" }, objectives: ["Define each figure by the place of the middle term", "Assign fifteen syllogisms to their figure", "State what al-Abhari says of the fourth figure"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The first figure and its four moods", ar: "الشكل الأول وضروبه الأربعة المنتجة" }, objectives: ["State the two conditions of the first figure", "Write the four productive moods with an example of each", "Explain why the first figure is called self-evident"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Testing any syllogism: rules, diagrams, counterexamples", ar: "اختبار أي قياس: القواعد والرسوم والأمثلة المضادة" }, objectives: ["Apply the rules of distribution to decide validity", "Test a syllogism with a three-circle diagram", "Name the fallacy of an invalid syllogism and refute it by counterexample"] }
+  - n: 10
+    title: { en: "Conditional and disjunctive reasoning", ar: "القياس الاستثنائي" }
+    summary: { en: "Much real argument runs through if and either. The primer calls this the exceptive syllogism: one premise is a conditional or a disjunction and the other affirms or denies one of its parts. Two conditional forms are valid and two are tempting and invalid. Disjunctive arguments depend on which kind of disjunction is in play. You add the dilemma and the reduction to absurdity, and then find all of these forms in a short theological argument of the kind you will study in THE201, here only for its shape." }
+    outcomes: [LOG201.O7, LOG201.O8, LOG201.O1]
+    practice_minutes: 80
+    practice: { en: "Name the form of thirty conditional and disjunctive arguments and judge each valid or invalid; give a counterexample for each invalid one; reconstruct four arguments by reduction to absurdity in numbered steps; map one dilemma and the three ways of answering it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Affirming the antecedent, denying the consequent", ar: "استثناء عين المقدَّم واستثناء نقيض التالي" }, objectives: ["State the two valid forms in the primer's terms and in their modern names", "Recognise each in prose", "Build a chain of conditionals and draw its conclusion"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Two invalid forms and their counterexamples", ar: "صورتان غير منتجتين ومثالهما المضاد" }, objectives: ["Identify affirming the consequent and denying the antecedent", "Refute each with a counterexample", "Explain when the form becomes valid because the conditional holds in both directions"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Disjunctive arguments and the dilemma", ar: "القياس المنفصل والإحراج" }, objectives: ["State which inferences each of the three kinds of disjunction allows", "Recognise a false disjunction that omits an alternative", "Set out a dilemma and the three ways to answer it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Reduction to absurdity, and the forms in a theological passage", ar: "قياس الخلف وصور الاستدلال في نص كلامي" }, objectives: ["Set out an argument by reduction to absurdity in numbered steps", "Identify the conditional, disjunctive and reductive steps in a short translated passage of kalam", "State the form of the passage without judging the truth of its premises"] }
+  - n: 11
+    title: { en: "The matter of arguments: premises and evidence", ar: "مادة القياس: المقدمات والأدلة" }
+    summary: { en: "A valid form guarantees nothing if the premises are weak. The primer ends by sorting arguments by the strength of their premises into five arts: demonstration, dialectic, rhetoric, poetry and sophistry. Demonstration uses only certain premises, of which it lists six kinds, from first principles to what is widely and concurrently reported. You study these classes, then induction and analogy, the classical name for the reasoning jurists call qiyas, and then the standards of evidence used in present-day inquiry, building on what SKL101 taught about weighing a claim." }
+    outcomes: [LOG201.O10, LOG201.O1, LOG201.O2]
+    practice_minutes: 80
+    practice: { en: "Assign twenty premises to the classical classes; judge ten inductive generalisations and ten analogies as strong or weak with a reason; for eight claims state what evidence would support them and who bears the burden of showing it." }
+    primary_source: { en: "The closing section of the Isaghuji on demonstration and the five arts, in Arabic with a facing translation: you list the six kinds of certain premise with its examples and place the other arts on a scale." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The five arts", ar: "الصناعات الخمس" }, objectives: ["Name the five arts and the kind of premise each uses", "Distinguish demonstration from dialectic by the status of the premises", "Explain why the same valid form can serve any of the five"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The certain premises and the others", ar: "اليقينيات وغير اليقينيات" }, objectives: ["List the six kinds of certain premise al-Abhari names with an example of each", "Define the widely accepted, the conceded and the presumed premise", "Assign twelve premises to a class and defend each assignment"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Induction and analogy", ar: "الاستقراء والتمثيل" }, objectives: ["Distinguish complete from incomplete induction", "Analyse an analogy into source, target, shared feature and conclusion", "State three questions that test the strength of an analogy"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Evidence today: observation, testimony, best explanation", ar: "الأدلة اليوم: المشاهدة والشهادة وأفضل تفسير" }, objectives: ["Distinguish observation, testimony and inference to the best explanation as sources of support", "State what makes testimony stronger or weaker", "Explain the burden of proof and apply it to four claims"] }
+  - n: 12
+    title: { en: "Fallacies, the full analysis, and review", ar: "المغالطات والتحليل الكامل والمراجعة" }
+    summary: { en: "A fallacy is a pattern of reasoning that persuades more than it should. Some fail in form, some trade on a word used in two senses, some assume what they set out to prove, some change the subject. You learn to name them and, more usefully, to say exactly what has gone wrong. Then you bring the whole course to one passage: map it, put its core in logical form, test the form, build a counterexample if it fails, and weigh the evidence for each premise. A cumulative review closes the course." }
+    outcomes: [LOG201.O9, LOG201.O1, LOG201.O4, LOG201.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules; identify and explain the fallacy in twenty-five short passages, some of which contain none; then one full practice analysis of a passage of about two hundred words, checked against a worked key." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Fallacies of form and of language", ar: "مغالطات الصورة ومغالطات اللفظ" }, objectives: ["Identify the undistributed middle and the syllogism with four terms", "Identify equivocation, ambiguity of structure, and arguing from parts to whole or whole to parts", "Explain in each case which rule or which shift of meaning is at fault"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Fallacies of presumption and of relevance", ar: "مغالطات المصادرة ومغالطات الخروج عن الموضوع" }, objectives: ["Identify begging the question, circular proof, the false alternative, hasty generalisation and false cause", "Identify the attack on the person, the misrepresented opponent and the misplaced appeal to authority or to numbers", "Distinguish a fallacy from a merely weak argument and from a legitimate use of the same pattern"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "A full analysis: map, form, test, evidence", ar: "تحليل كامل: الخريطة والصورة والاختبار والدليل" }, objectives: ["Carry out the five steps of a full analysis on a given passage", "Build a counterexample for an invalid step, or state why none exists", "Write a verdict that separates the form of the argument from the strength of its premises"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the definitions of the Isaghuji in English and in Arabic", "Carry out without notes one inference of each kind taught", "State which later courses use which part of this one"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Athir al-Din al-Abhari (d. 663/1265), Isaghuji. English: Edwin E. Calverley, 'Al-Abhari's Isaghuji fi 'l-Mantiq', in The Macdonald Presentation Volume (Princeton University Press, 1933).", note: { en: "The primer of the course, read section by section in modules 4 to 11 in Arabic with a facing translation of our own." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Zakariyya al-Ansari (d. 926/1520), al-Muttala' sharh Isaghuji.", note: { en: "A short classical commentary on the primer. Selected lines are shown where the primer is too brief to follow alone." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "'Abd al-Rahman al-Akhdari (d. 953/1546), al-Sullam al-munawraq fi 'ilm al-mantiq.", note: { en: "A teaching poem on logic widely memorised after the Isaghuji. Quoted for its statement of the dispute over studying logic and for its mnemonic lines." } }
+  - { id: r4, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Mi'yar al-'ilm fi fann al-mantiq.", note: { en: "Al-Ghazali's manual of logic with examples drawn from law and theology. Consulted in modules 4, 9 and 11." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), al-Mustasfa min 'ilm al-usul: the logical introduction.", note: { en: "The introduction in which al-Ghazali places logic before legal theory. Its opening statement is read in module 4." } }
+  - { id: r6, kind: primary, access: purchase, cite: "Najm al-Din al-Katibi (d. 675/1276), al-Risala al-Shamsiyya. English: The Rules of Logic, ed. and trans. Tony Street (New York University Press, 2024).", note: { en: "The fuller textbook studied after the primers in the classical curriculum. For a learner who wants the next step, with Arabic and English on facing pages." } }
+  - { id: r7, kind: primary, access: library, cite: "Porphyry (d. c. 305 CE), Isagoge. English: Porphyry, Introduction, trans. Jonathan Barnes (Oxford University Press, 2003).", note: { en: "The late antique introduction from which the primer takes its name and its five universals. Background for modules 4 and 5." } }
+  - { id: r8, kind: primary, access: library, cite: "Wael B. Hallaq, Ibn Taymiyya Against the Greek Logicians (Clarendon Press, 1993).", note: { en: "A translation, with introduction, of al-Suyuti's abridgement of Ibn Taymiyya's critique of logic. The source for the critics' side in module 4." } }
+  - { id: r9, kind: secondary, access: library, cite: "Khaled El-Rouayheb, The Development of Arabic Logic (1200 to 1800) (Schwabe Verlag, 2019).", note: { en: "A history of the logic of the period in which the primers were written and taught. Further reading for module 4." } }
+  - { id: r10, kind: secondary, access: library, cite: "Nicholas Rescher, The Development of Arabic Logic (University of Pittsburgh Press, 1964).", note: { en: "An older survey with a register of logicians. Useful for names and dates; check its judgments against later work." } }
+  - { id: r11, kind: secondary, access: library, cite: "Tony Street, 'Arabic and Islamic Philosophy of Language and Logic', The Stanford Encyclopedia of Philosophy.", note: { en: "A specialist's overview of the tradition from the translations to the later textbooks. Free to read online; consult the current version." } }
+  - { id: r12, kind: secondary, access: purchase, cite: "Irving M. Copi, Carl Cohen and Kenneth McMahon, Introduction to Logic, 14th ed. (Pearson, 2011).", note: { en: "A standard modern textbook. Its chapters on categorical propositions, syllogisms and fallacies give many more exercises for modules 7 to 12." } }
+  - { id: r13, kind: secondary, access: purchase, cite: "Anthony Weston, A Rulebook for Arguments (Hackett Publishing).", note: { en: "A very short practical guide to making and judging arguments. Read alongside modules 1 to 3." } }
+  - { id: r14, kind: secondary, access: library, cite: "Stephen E. Toulmin, The Uses of Argument (Cambridge University Press, 1958).", note: { en: "The classic account of how everyday arguments are built from claims, grounds and warrants. Further reading for modules 2 and 11." } }
+  - { id: r15, kind: secondary, access: library, cite: "Douglas Walton, Informal Logic: A Pragmatic Approach, 2nd ed. (Cambridge University Press, 2008).", note: { en: "A careful treatment of the informal fallacies that shows when each pattern is legitimate. Further reading for module 12." } }
+  - { id: r16, kind: secondary, access: open, cite: "P. D. Magnus, forall x: An Introduction to Formal Logic (open textbook under a Creative Commons licence).", note: { en: "A free textbook of modern symbolic logic for a learner who wants to go beyond the syllogism after this course." } }
+terms:
+  - { term: argument, ar: الحجة, gloss: { en: "A set of statements in which some are given as reasons for another." } }
+  - { term: premise, ar: المقدمة, gloss: { en: "A statement offered as a reason; in a syllogism, one of its two propositions." } }
+  - { term: conclusion, ar: النتيجة, gloss: { en: "The statement an argument is meant to establish." } }
+  - { term: inference, gloss: { en: "The step from premises to conclusion." } }
+  - { term: validity, gloss: { en: "The property of an inference whose conclusion cannot be false if its premises are true." } }
+  - { term: soundness, gloss: { en: "The property of a valid argument all of whose premises are true." } }
+  - { term: counterexample, gloss: { en: "An argument of the same form with true premises and a false conclusion, which proves the form invalid." } }
+  - { term: unstated premise, gloss: { en: "A premise the author relies on without writing it." } }
+  - { term: fallacy, ar: المغالطة, gloss: { en: "A pattern of reasoning that persuades more than it should." } }
+  - { term: mantiq, ar: المنطق, gloss: { en: "Logic: the instrument that guards thought from error in reasoning." } }
+  - { term: tasawwur, ar: التصور, gloss: { en: "Conception: grasping a meaning without judging it true or false." } }
+  - { term: tasdiq, ar: التصديق, gloss: { en: "Assent: judging that something is or is not the case." } }
+  - { term: dalala, ar: الدلالة, gloss: { en: "Signification: the way a word points to a meaning." } }
+  - { term: kulli, ar: الكلي, gloss: { en: "A universal: a term that can be said of many." } }
+  - { term: juz'i, ar: الجزئي, gloss: { en: "A particular: a term that can be said of one thing only." } }
+  - { term: jins, ar: الجنس, gloss: { en: "Genus: a universal said of things that differ in species, in answer to what is it." } }
+  - { term: naw', ar: النوع, gloss: { en: "Species: a universal said of things that differ only in number." } }
+  - { term: fasl, ar: الفصل, gloss: { en: "Difference: what sets a species apart within its genus." } }
+  - { term: khassa, ar: الخاصة, gloss: { en: "Property: an accidental feature that belongs to one species only." } }
+  - { term: "'arad 'amm", ar: العرض العام, gloss: { en: "Common accident: an accidental feature shared by more than one species." } }
+  - { term: hadd, ar: الحد, gloss: { en: "A definition by essential features; also a term of a syllogism." } }
+  - { term: rasm, ar: الرسم, gloss: { en: "A description: a definition that uses a property in place of the difference." } }
+  - { term: qadiyya, ar: القضية, gloss: { en: "A proposition: a statement that can be called true or false." } }
+  - { term: mawdu', ar: الموضوع, gloss: { en: "The subject of a categorical proposition." } }
+  - { term: mahmul, ar: المحمول, gloss: { en: "The predicate of a categorical proposition." } }
+  - { term: hamliyya, ar: الحملية, gloss: { en: "A categorical proposition, which says one thing of another." } }
+  - { term: shartiyya, ar: الشرطية, gloss: { en: "A conditional or disjunctive proposition, built from two statements." } }
+  - { term: sur, ar: السور, gloss: { en: "The quantifying word that shows whether a proposition is universal or particular." } }
+  - { term: tanaqud, ar: التناقض, gloss: { en: "Contradiction: opposition such that one proposition is true and the other false." } }
+  - { term: "'aks", ar: العكس, gloss: { en: "Conversion: exchanging subject and predicate while truth is kept." } }
+  - { term: qiyas, ar: القياس, gloss: { en: "Syllogism in logic; the same word names analogy in legal theory." } }
+  - { term: al-hadd al-awsat, ar: الحد الأوسط, gloss: { en: "The middle term, which appears in both premises and not in the conclusion." } }
+  - { term: shakl, ar: الشكل, gloss: { en: "A figure of the syllogism, fixed by the place of the middle term." } }
+  - { term: darb, ar: الضرب, gloss: { en: "A mood: one combination of premise forms within a figure." } }
+  - { term: qiyas istithna'i, ar: القياس الاستثنائي, gloss: { en: "The exceptive syllogism: reasoning from a conditional or a disjunction." } }
+  - { term: qiyas al-khulf, ar: قياس الخلف, gloss: { en: "Reduction to absurdity: proving a claim by showing its denial leads to something false." } }
+  - { term: burhan, ar: البرهان, gloss: { en: "Demonstration: a syllogism built from certain premises." } }
+  - { term: jadal, ar: الجدل, gloss: { en: "Dialectic: argument from premises that are widely accepted or conceded." } }
+  - { term: istiqra', ar: الاستقراء, gloss: { en: "Induction: a general judgment drawn from examined cases." } }
+  - { term: tamthil, ar: التمثيل, gloss: { en: "Analogy: carrying a judgment from one case to a like case." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier definitions and forms and closes with exercises that give feedback on each answer and show the reasoning. Every module ends with a mixed practice set in which earlier skills return. None of it is timed and all of it can be repeated; later attempts draw different passages and arguments." }
+  authentic:
+    title: { en: "An argument map and a counterexample" }
+    minutes: 300
+    brief: { en: "The work has two parts. Part one: choose one of three supplied passages of about three hundred words (a translated passage from a classical work of theology or law, a modern opinion piece, and a piece of popular science). Map its argument in full: the main conclusion, every stated premise, the premises left unstated, intermediate conclusions, and at least two objections with the author's or a possible reply. Put the central step in logical form and say whether it is valid. For each premise say what kind of premise it is and what evidence would support it. End with a verdict of 200 to 300 words that keeps the form of the argument apart from the strength of its matter. Part two: you are given four short invalid arguments on serious subjects. For each, extract the form and build a counterexample with plainly true premises and a plainly false conclusion, then say in one sentence what the original would need in order to be valid. You judge arguments here, not doctrines or persons." }
+    rubric:
+      - { criterion: "Structure of the map", levels: ["Conclusion or premises are misidentified", "Main structure is right; linked and convergent support are confused or hidden premises are missing", "Structure is right with hidden premises and objections correctly attached", "Right throughout, charitable to the author, with intermediate steps and replies placed exactly"] }
+      - { criterion: "Testing the form", levels: ["No logical form is given or the test is wrong", "Form is given; the verdict on validity is unsupported", "Form is correct and validity is tested by a named method", "Correct, tested by two methods, with the precise rule or figure named"] }
+      - { criterion: "Counterexamples", levels: ["The form is changed or the premises are not true", "Some counterexamples work; others have a doubtful premise", "All four keep the form and have true premises and a false conclusion", "All four are exact and obvious, and the repair for each original argument is stated"] }
+      - { criterion: "Weighing the evidence and the verdict", levels: ["Validity and truth are confused", "They are separated, but the premises are not graded", "Each premise is classed and the needed evidence is named", "Classed by the classical and the modern scheme, with a fair verdict that judges the argument and not the author"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: definitions of the classical terms; exercises on propositions, opposition, conversion and syllogisms; identification of fallacies with explanations; and a short passage to map and test, with one counterexample to construct. It is not timed and can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: LOG201.O1, weight: 16, demand: analyze }
+      - { outcome: LOG201.O2, weight: 8, demand: remember }
+      - { outcome: LOG201.O3, weight: 5, demand: understand }
+      - { outcome: LOG201.O4, weight: 12, demand: apply }
+      - { outcome: LOG201.O5, weight: 8, demand: apply }
+      - { outcome: LOG201.O6, weight: 10, demand: apply }
+      - { outcome: LOG201.O7, weight: 13, demand: apply }
+      - { outcome: LOG201.O8, weight: 10, demand: analyze }
+      - { outcome: LOG201.O9, weight: 10, demand: analyze }
+      - { outcome: LOG201.O10, weight: 8, demand: evaluate }
+labs: [logic-lab, argument-map]
+scope_notes:
+  en: >-
+    This course teaches the form and the weighing of arguments. It takes no side in the classical dispute over
+    whether logic should be studied and reports each position with its holder. Theological and legal passages are
+    used as examples of argument shape only: the course does not decide whether their premises are true, and it
+    judges no doctrine, school or person. Modal logic, the full theory of the second to fourth figures and modern
+    symbolic logic are outside it. The philosophers and their critics are studied in THE401, and analogy as a
+    source of law in USL301.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

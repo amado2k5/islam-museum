@@ -1,0 +1,91 @@
+id: person/umar-faruq-abd-allah
+class: person
+label:
+  ar: عمر فاروق عبد الله
+  en: Umar Faruq Abd-Allah
+  ur: عمر فاروق عبد اللہ
+  es: Umar Faruq Abd-Allah
+  fr: Umar Faruq Abd-Allah
+  tr: Umar Faruq Abd-Allah
+  id: Umar Faruq Abd-Allah
+summary:
+  ar: عالم إسلامي أمريكي وُلد سنة 1948 في نبراسكا لأسرة بروتستانتية. قرأ سيرة مالكوم إكس وهو طالب في كورنيل فاعتنق
+    الإسلام في مطلع سنة 1970، ثم درس العربية والدراسات الإسلامية وأصبح لاحقا عالما مقيما في مؤسسة نواوي.
+  en: American Islamic scholar born in Nebraska in 1948 to a Protestant family. After reading The Autobiography
+    of Malcolm X at Cornell he embraced Islam in early 1970, then studied Arabic and Islamic studies and later became
+    scholar-in-residence at the Nawawi Foundation.
+  ur: امریکی اسلامی اسکالر جو 1948 میں نبراسکا میں ایک پروٹسٹنٹ خاندان میں پیدا ہوئے۔ کورنیل میں مالکم ایکس کی خودنوشت
+    سوانح پڑھنے کے بعد وہ 1970 کے آغاز میں مسلمان ہوئے، پھر عربی اور اسلامیات پڑھی اور بعد میں نواوی فاؤنڈیشن میں
+    مقیم اسکالر بنے۔
+  es: Erudito islámico estadounidense nacido en Nebraska en 1948 en una familia protestante. Tras leer The Autobiography
+    of Malcolm X en Cornell abrazó el islam a comienzos de 1970, estudió árabe y estudios islámicos y luego fue
+    scholar-in-residence de la Nawawi Foundation.
+  fr: Savant islamique américain né en Nebraska en 1948 dans une famille protestante. Après avoir lu The Autobiography
+    of Malcolm X à Cornell, il embrassa l’islam au début de 1970, étudia l’arabe et les études islamiques, puis
+    devint scholar-in-residence de la Nawawi Foundation.
+  tr: 1948’de Nebraska’da Protestan bir ailede doğan Amerikalı İslam âlimi. Cornell’de The Autobiography of Malcolm
+    X kitabını okuduktan sonra 1970 başında Müslüman oldu, Arapça ve İslamî ilimler okudu ve daha sonra Nawawi Foundation’da
+    scholar-in-residence oldu.
+  id: Cendekiawan Islam Amerika yang lahir di Nebraska pada 1948 dalam keluarga Protestan. Setelah membaca The Autobiography
+    of Malcolm X di Cornell, ia masuk Islam pada awal 1970, mempelajari bahasa Arab dan kajian Islam, lalu menjadi
+    scholar-in-residence di Nawawi Foundation.
+names:
+- value: Umar Faruq Abd-Allah
+  kind: full
+- value: عمر فاروق عبد الله
+  kind: full
+gender: male
+roles:
+- scholar
+- professor
+- writer
+wings:
+- people
+- living
+regions:
+- americas-oceania
+themes:
+- converts-and-leavers
+born:
+  edtf: '1948'
+  calendar: gregorian
+  precision: year
+  status: historical
+  sources:
+  - source/cornell-daily-sun-umar-faruq-2007
+story_roles:
+- role: convert
+  start:
+    edtf: '1970'
+    calendar: gregorian
+    precision: year
+    status: historical
+  note: The Cornell Daily Sun states that he converted to Islam in early 1970 after reading The Autobiography of
+    Malcolm X; the Cornell Chronicle places the conversion while he was studying English literature at Cornell in
+    the early 1970s.
+  sources:
+  - source/cornell-chronicle-umar-faruq-2007
+  - source/cornell-daily-sun-umar-faruq-2007
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion and later work as an Islamic scholar are documented, but the cited campus reports do not
+    name a school or madhhab for him personally.
+  sources:
+  - source/cornell-chronicle-umar-faruq-2007
+  - source/cornell-daily-sun-umar-faruq-2007
+sources:
+- source/cornell-chronicle-umar-faruq-2007
+- source/cornell-daily-sun-umar-faruq-2007
+provenance:
+  layer: own-research
+  source: Research captured from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited publisher,
+    institutional or reference pages read on 8 December 2026. The person was selected as a documented convert absent
+    from the graph; no existing person or stub matched the name.
+  generated_by: Devin
+  model: swe-2-flash-medium
+  run: dukhul-converts-batch-2
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin

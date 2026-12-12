@@ -1,0 +1,275 @@
+id: HER501
+kind: core
+title:
+  en: "Public heritage, museum scholarship and open education"
+  ar: "التراث العام والبحث المتحفي والتعليم المفتوح"
+short:
+  en: "Turn scholarship into something the public can use: an object record, a label, a lesson, with every right cleared."
+  ar: "حوِّل البحث إلى ما ينتفع به الجمهور: بطاقة مقتنى أو لوحة عرض أو درس، مع استيفاء كل الحقوق."
+domain: manuscripts
+domains: [manuscripts, education, arts]
+year: 5
+semester: 10
+hours: 80
+requires: [HER401, EDU401]
+concurrent: []
+description:
+  en: >-
+    HER401 taught you to describe a manuscript and EDU401 to design a lesson. This course teaches you to give
+    such work to the public in a form others may lawfully reuse. You begin with what heritage is and who decides,
+    read the international definitions, and study how endowed libraries served readers in Islamic history and how
+    modern museums came to hold the objects they hold. You examine provenance and the debate about return, with
+    each side stated fairly. Then you learn the crafts: writing an object record to a published standard,
+    writing labels and web texts around one main idea in English and Arabic, and presenting sacred objects and
+    living traditions with care. The second half is about release: rights in objects, photographs and texts;
+    open licences and the licence audit; what makes a teaching resource open and reusable; accessibility;
+    metadata and where to publish; and review. You finish by assembling a contribution package, for a heritage
+    or a teaching route, in which every component is rights-cleared and the audit is on the table.
+why:
+  en: >-
+    This course closes the heritage strand and turns the programme outward: what you have learned becomes
+    something a museum visitor, a teacher or another learner can use. It supports the manuscripts and digital
+    heritage track and the education and computational track, whose culminating works must be rights-cleared and
+    reusable, and it supplies the exhibit and classroom-module formats of the capstone with their standards.
+outcomes:
+  - { id: HER501.O1, level: create, text: { en: "Prepare a reusable, reviewed contribution to public heritage or to open teaching, with every component rights-cleared and its licences audited." } }
+  - { id: HER501.O2, level: understand, text: { en: "Explain what heritage, museums, archives and open educational resources are, using the international definitions, and how endowed libraries and collections served the public in Islamic history." } }
+  - { id: HER501.O3, level: analyze, text: { en: "Analyse how a collection came to hold its objects through provenance and acquisition, and state the positions in the debate about return fairly." } }
+  - { id: HER501.O4, level: apply, text: { en: "Write a catalogue record, a provenance statement and a metadata record for an object or manuscript to a published standard." } }
+  - { id: HER501.O5, level: apply, text: { en: "Write interpretive text for a stated audience around one main idea, accurate, free of jargon and respectful of living traditions." } }
+  - { id: HER501.O6, level: apply, text: { en: "Determine the rights status of every component of a contribution, apply open licences and attributions correctly, and complete a licence audit." } }
+  - { id: HER501.O7, level: apply, text: { en: "Make a contribution accessible in structure, alternative text, plain language and bilingual presentation, checked against a published standard." } }
+  - { id: HER501.O8, level: evaluate, text: { en: "Review a heritage or teaching contribution against stated criteria, respond to a review of one's own, and document the changes made." } }
+modules:
+  - n: 1
+    title: { en: "Heritage and its publics", ar: "التراث وجمهوره" }
+    summary: { en: "What is being kept, by whom and for whom. You read three international definitions (of a museum, of cultural heritage and of intangible heritage), distinguish the museum, the archive and the library as three ways of keeping, and meet the criticism that official definitions favour some pasts over others. You end by listing the collections you can actually reach, on site and online." }
+    outcomes: [HER501.O2]
+    practice_minutes: 80
+    practice: { en: "Classify fifteen items as tangible or intangible heritage and say who might claim each; match ten functions to museum, archive or library; summarise each of the three definitions in two sentences from memory." }
+    primary_source: { en: "The museum definition adopted by the International Council of Museums in 2022 and the first articles of the UNESCO conventions of 1972 and 2003: the learner restates each definition and lists what it includes and leaves out." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What heritage is, and who decides", ar: "ما التراث ومن يحدده" }, objectives: ["Distinguish heritage from history and from the past", "Explain what Laurajane Smith means by an authorised heritage discourse", "Give an example of one object claimed as heritage by more than one community"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Three international definitions", ar: "ثلاثة تعريفات دولية" }, objectives: ["Restate the museum definition adopted by the International Council of Museums in 2022", "State what the UNESCO convention of 1972 counts as cultural heritage", "State what the UNESCO convention of 2003 adds under intangible heritage"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Museum, archive, library: three ways of keeping", ar: "المتحف والأرشيف والمكتبة: ثلاث طرائق في الحفظ" }, objectives: ["Distinguish what a museum, an archive and a library each collect and how each arranges it", "Explain why a manuscript may sit in any of the three", "Describe how each institution lets the public in"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Mapping the collections you can reach", ar: "ورشة: حصر المجموعات المتاحة لك" }, objectives: ["List the collections of Islamic manuscripts and objects you can visit or consult online", "Record for each its catalogue, its terms of use and its contact", "Choose two collections to work with in this course"] }
+  - n: 2
+    title: { en: "The endowed book and the public: heritage institutions in Islamic history", ar: "الكتاب الموقوف والجمهور: مؤسسات التراث في التاريخ الإسلامي" }
+    summary: { en: "Public access to books and objects is older than the museum. You read a classical chapter on the care and lending of books, study a thirteenth-century Damascus library through its surviving catalogue, and follow the nineteenth-century change by which treasuries, shrines and private collections fed new museums in Istanbul, Cairo and Europe. The seminar examines the label Islamic art itself." }
+    outcomes: [HER501.O2, HER501.O3]
+    practice_minutes: 80
+    practice: { en: "List the duties of borrower and lender in Ibn Jama'a's chapter; describe from the Ashrafiyya catalogue how the library was arranged and what it held; write a fair 200-word summary of the argument that Islamic art is an unwieldy category." }
+    primary_source: { en: "Ibn Jama'a's chapter on conduct with books in Tadhkirat al-sami', read in Arabic with support, and pages of the Ashrafiyya library catalogue in Hirschler's edition: the learner extracts what each shows about who could use books and on what terms." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Endowed libraries, lending and the care of books", ar: "خزائن الكتب الموقوفة والإعارة وآداب الكتاب" }, objectives: ["Read in Arabic Ibn Jama'a's advice on borrowing, lending and handling books", "Explain how an endowment made books available to readers and what conditions founders set", "Recall from HER401 how an endowment note on a manuscript is read"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A library and its catalogue: the Ashrafiyya of Damascus", ar: "مكتبة وفهرسها: الأشرفية بدمشق" }, objectives: ["Describe the Ashrafiyya library and the date and form of its catalogue", "Explain how the catalogue arranges books and what that tells about its users", "State two conclusions Hirschler draws from it and the evidence for each"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "From treasury and shrine to museum", ar: "من الخزانة والمشهد إلى المتحف" }, objectives: ["Describe where precious objects and manuscripts were kept before museums", "Outline the founding of museums in Istanbul and Cairo in the late nineteenth century", "Explain how European museums built collections from Muslim lands in the same decades"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The label Islamic art: what it joins and what it hides", ar: "مصطلح الفن الإسلامي: ما يجمعه وما يحجبه" }, objectives: ["Summarise the argument of Blair and Bloom about the category Islamic art", "List what the label groups together across regions, periods and faiths", "Propose a wording for a gallery title and defend it"] }
+  - n: 3
+    title: { en: "How collections were formed: provenance and return", ar: "كيف تكوّنت المجموعات: تاريخ التملك وردّ المقتنيات" }
+    summary: { en: "Every object in a collection has a history of ownership, and some of those histories are painful. You learn how manuscripts and objects left their places of origin, read the international instruments that now govern acquisition, practise reading and writing provenance statements, and set out the debate about return with its strongest arguments on each side. The course takes no side in particular disputes." }
+    outcomes: [HER501.O3, HER501.O4]
+    practice_minutes: 80
+    practice: { en: "Mark the gaps in six provenance statements and say what each gap might conceal; write a provenance statement from a supplied chain of ownership; summarise the case for retention and the case for return in 150 words each, in terms their holders would accept." }
+    primary_source: { en: "The UNESCO Convention of 1970, Articles 1 to 7, and the sections of the ICOM Code of Ethics for Museums on acquiring collections: the learner lists what each asks of an institution and applies it to a fictional acquisition." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How objects and manuscripts travelled", ar: "كيف انتقلت المقتنيات والمخطوطات" }, objectives: ["List the main routes by which objects left their places of origin: gift, sale, excavation, seizure and theft", "Describe how the dispersal of a library can be traced through ownership notes", "Explain why the date 1970 matters in provenance research"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The 1970 Convention and the ICOM Code of Ethics", ar: "اتفاقية 1970 ومدونة أخلاقيات المتاحف" }, objectives: ["State what the 1970 Convention asks of the states that are party to it", "State what the ICOM Code asks of a museum before it acquires an object", "Apply both to a fictional offer of an unprovenanced manuscript"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Reading and writing a provenance statement", ar: "ورشة: قراءة بيان تاريخ التملك وكتابته" }, objectives: ["Read the conventions of a provenance statement: order, punctuation and marks of uncertainty", "Identify gaps and say what further evidence could fill them", "Write a provenance statement from a supplied chain of ownership"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Return, retention, sharing: the debate stated fairly", ar: "الردّ والاحتفاظ والمشاركة: عرض منصف للجدل" }, objectives: ["State the case for the encyclopaedic museum as Cuno makes it", "State the case for restitution as Hicks makes it", "Describe intermediate arrangements such as long loans, shared custody and digital return, with the limits of each"] }
+  - n: 4
+    title: { en: "The object record", ar: "بطاقة المقتنى" }
+    summary: { en: "A public record is the smallest unit of museum scholarship and the one most reused. You learn what a record must contain, taking the Object ID checklist as the minimum, how names, places and dates are controlled so that records can be found and joined, and how to describe what you see without claiming what you cannot know. ART301 taught analysis; here you write the record itself." }
+    outcomes: [HER501.O4]
+    practice_minutes: 80
+    practice: { en: "Complete records for four objects from images and data sheets (a Qur'an folio, a ceramic bowl, a brass instrument, a coin); correct ten faulty date and name fields; separate observation from attribution in a sample description." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a public record must contain", ar: "ما يجب أن تتضمنه البطاقة العامة" }, objectives: ["List the categories of the Object ID checklist", "Distinguish description, attribution and interpretation within a record", "Mark statements of uncertainty in a record in a consistent way"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Names, dates and places: controlled vocabularies and double dates", ar: "الأعلام والتواريخ والأماكن: المفردات المضبوطة والتاريخ المزدوج" }, objectives: ["Explain what a controlled vocabulary is and why records need one", "Write names with a stated transliteration and dates in the double form 505/1111", "Record a place under both its historical and its present name"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Describing three objects", ar: "مختبر: وصف ثلاثة مقتنيات" }, objectives: ["Describe material, technique, dimensions, inscriptions and condition from images and data", "Transcribe an inscription and mark doubtful readings", "State what cannot be determined from an image"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A catalogue record from first sight to final check", ar: "ورشة: بطاقة فهرسة من النظرة الأولى إلى التدقيق الأخير" }, objectives: ["Write a complete record for one object or manuscript of your choice", "Cite the sources of every attribution in the record", "Check the record against the standard field by field"] }
+  - n: 5
+    title: { en: "Interpretation: writing for visitors", ar: "التفسير المتحفي: الكتابة للزائر" }
+    summary: { en: "A label is read standing up, in half a minute, by someone who did not come to study. You learn the principles of interpretation, how to find the one main idea that a display or a text exists to convey, the kinds and lengths of label, and how to write for a stated reader in English and in Arabic. The last workshop edits for accuracy: what a label must not claim." }
+    outcomes: [HER501.O5]
+    practice_minutes: 80
+    practice: { en: "State the main idea of five sample displays in one sentence each; cut three overlong labels to sixty words without losing accuracy; find the unsupported claims in six sample labels and rewrite them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Tilden's principles and the main idea", ar: "مبادئ تيلدن والفكرة الرئيسة" }, objectives: ["State Tilden's principles of interpretation in your own words", "Write the main idea of a display as one sentence with a subject, a verb and a consequence", "Explain why information alone is not interpretation"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Labels: kinds, lengths and reading levels", ar: "بطاقات العرض: أنواعها وأطوالها ومستويات قراءتها" }, objectives: ["Distinguish title, introductory, group and object labels", "State a working word limit for each kind and the reason for it", "Rewrite a specialist sentence for a general adult reader"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "An object label in English and in Arabic", ar: "ورشة: بطاقة عرض بالإنجليزية والعربية" }, objectives: ["Write a sixty-word label for the object you catalogued, in English", "Write its Arabic counterpart as a text in its own right and not as a word-for-word translation", "Test both on a reader and revise"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Editing for accuracy: what a label may not say", ar: "ورشة: التحرير من أجل الدقة: ما لا يجوز أن تقوله البطاقة" }, objectives: ["Identify claims in a label that the record does not support", "Replace words such as first, unique and typical with what the evidence allows", "Keep attribution and uncertainty visible in a short text"] }
+  - n: 6
+    title: { en: "Sacred objects and living communities", ar: "المقتنيات المقدسة والجماعات الحية" }
+    summary: { en: "Qur'an manuscripts, prayer objects and things made for devotion are not only art. Many visitors hold them sacred, and those visitors are part of the public. You learn the care Muslim readers expect for the Qur'an on display, how to describe belief and practice accurately without ranking traditions or making them exotic, and how consultation with communities works. The cases used are fictional." }
+    outcomes: [HER501.O5, HER501.O3, HER501.O8]
+    practice_minutes: 80
+    practice: { en: "Rewrite six label sentences that exoticise, generalise or rank; draw up a consultation plan for a fictional display; apply an accuracy and sensitivity checklist to two sample web texts and report the findings." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Qur'an manuscripts on display: the care expected", ar: "المصاحف المخطوطة في العرض: ما يُنتظر من رعاية" }, objectives: ["Describe the care Muslim readers expect in the placing, handling and reproduction of the Qur'an", "Explain how this programme shows Qur'anic text unaltered from a fixed copy and never retypes it", "Write display notes for a Qur'an folio that respect these expectations"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Describing belief and practice without ranking or exoticising", ar: "وصف الاعتقاد والعمل بلا مفاضلة ولا تغريب" }, objectives: ["Describe a practice in words its practitioners would accept", "Avoid presenting one school, region or period as the whole of Islam", "Recognise and remove exoticising language in sample texts"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Consultation: three fictional gallery plans", ar: "المشاورة: ثلاث خطط عرض مفترضة" }, objectives: ["Identify who should be consulted about each of three fictional plans", "Distinguish consultation from approval and from decoration", "State what a museum owes the people it consults"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "An accuracy and sensitivity check for your texts", ar: "ورشة: فحص الدقة والحساسية في نصوصك" }, objectives: ["Apply a checklist of accuracy, labels of traditions and respectful wording to your own label and record", "Obtain one reader's comments, or review the texts again after two days", "Record each change and its reason"] }
+  - n: 7
+    title: { en: "Rights I: objects, photographs and open collections", ar: "الحقوق 1: المقتنيات وصورها والمجموعات المفتوحة" }
+    summary: { en: "RES501 taught copyright and the public domain in outline. Here they are applied to heritage, where three layers meet: the object, the photograph of it and the terms on which a collection offers that photograph. You learn how open access collections state their terms, how to find images you may reuse, and how to read a rights statement. None of this is legal advice." }
+    outcomes: [HER501.O6]
+    practice_minutes: 80
+    practice: { en: "Decide for twelve images whether and how each may be reused, citing the rights statement relied on; build a log of ten reusable images for a chosen theme with source, terms and date of access; identify three images that look free but are not." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three layers of rights: object, photograph, terms of use", ar: "ثلاث طبقات من الحقوق: المقتنى وصورته وشروط الاستعمال" }, objectives: ["Distinguish rights in an object, in its photograph and in a collection's terms of use", "Explain why the answer differs between countries and why this course gives no legal advice", "State what you may assume and what you must check"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Open access collections and their terms", ar: "المجموعات المتاحة وشروط استعمالها" }, objectives: ["Describe what an open access policy of a museum or library offers", "Distinguish a public domain dedication, an open licence and free-to-view terms", "Recognise the standard statements of RightsStatements.org"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Finding reusable images and recording their terms", ar: "ورشة: العثور على صور يجوز استعمالها وتدوين شروطها" }, objectives: ["Search two open collections for images on a chosen theme", "Record for each image its source, identifier, rights statement and date of access", "Download or link in the way the terms require"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Reading twelve rights statements", ar: "مختبر: قراءة اثني عشر بيان حقوق" }, objectives: ["Decide for twelve sample items whether reuse, adaptation and commercial use are allowed", "Identify the items whose status is unclear and say what you would ask", "Record each decision with the statement relied on"] }
+  - n: 8
+    title: { en: "Rights II: licences and the audit", ar: "الحقوق 2: الرخص وتدقيقها" }
+    summary: { en: "Your contribution will itself carry a licence, and everything inside it must be compatible with that licence. You choose the licence, write attribution lines that meet the terms of each component, deal with the things people forget (maps, typefaces, audio, a friend's photograph), and carry out a licence audit: a table in which every component has a source, a status, a licence and a decision." }
+    outcomes: [HER501.O6, HER501.O8]
+    practice_minutes: 80
+    practice: { en: "Write correct attribution lines for ten components under different licences; decide which of eight combinations of licences may be released under a chosen licence; audit a sample teaching pack of twenty components and report the faults found." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Choosing the licence for a contribution", ar: "اختيار رخصة المساهمة" }, objectives: ["Choose a licence for a heritage text and for a teaching resource and justify each choice", "Explain how the licences of the components limit the licence of the whole", "State what a licence does not cover: trademarks, privacy and personal images"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Attribution lines and credit panels", ar: "سطور العزو ولوحات الشكر" }, objectives: ["Write an attribution with title, creator, source and licence", "State the changes made to an adapted component", "Lay out credits so that each can be matched to its component"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Maps, typefaces, audio and other things people forget", ar: "الخرائط والخطوط الطباعية والصوتيات وما يُنسى عادة" }, objectives: ["Identify the licence of a base map, a typeface and an audio clip", "Explain why a recitation recording has rights of its own", "Replace a component whose licence does not fit with one that does"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "The licence audit", ar: "مختبر: تدقيق الرخص" }, objectives: ["List every component of a sample contribution in an audit table", "Record source, status, licence, attribution and decision for each", "Report the faults found and the action taken on each"] }
+  - n: 9
+    title: { en: "Open education", ar: "التعليم المفتوح" }
+    summary: { en: "A lesson becomes an open educational resource when others are free to keep, use, change, combine and share it, and when it is built so that they can. You read the UNESCO Recommendation of 2019, learn to design for reuse, and turn the lesson you made in EDU401 into a resource a teacher elsewhere could adapt. You claim no learning benefit that you have not measured." }
+    outcomes: [HER501.O2, HER501.O5, HER501.O1]
+    practice_minutes: 80
+    practice: { en: "Test five sample resources against the five permissions and say which each fails; rewrite the teacher notes of a sample lesson for a teacher who was not there; mark the changes in an adapted resource as its licence requires." }
+    primary_source: { en: "The UNESCO Recommendation on Open Educational Resources of 2019, definition and areas of action, read with the Cape Town Open Education Declaration: the learner states the definition and tests three sample resources against it." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "What makes a resource open", ar: "متى يكون المورد التعليمي مفتوحًا" }, objectives: ["State the definition of open educational resources in the UNESCO Recommendation of 2019", "List the five permissions: keep, use, change, combine and share", "Explain why free to read is not the same as open"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Designing for reuse", ar: "التصميم من أجل إعادة الاستعمال" }, objectives: ["Choose editable, open file formats for text, images and exercises", "Build a resource in parts that can be used separately", "Write notes that tell the next teacher the aims, the timing and the common difficulties"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Turning an EDU401 lesson into an open resource", ar: "ورشة: تحويل درس من مقرر التربية إلى مورد مفتوح" }, objectives: ["Replace or clear every third-party component of your EDU401 lesson", "Add outcomes, teacher notes, an answer key and a source list", "State honestly what has and has not been tried or measured"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Adaptation and translation: making and marking changes", ar: "التكييف والترجمة: إجراء التعديلات وبيانها" }, objectives: ["Adapt an openly licensed resource for a different age or setting", "Mark the changes and credit the original as the licence requires", "Explain what a share-alike condition requires of your adaptation"] }
+  - n: 10
+    title: { en: "Accessibility and two languages", ar: "إتاحة الوصول واللغتان" }
+    summary: { en: "A contribution that some people cannot read is not public. You learn the four principles of accessible content from the Web Content Accessibility Guidelines, write alternative text for objects, manuscript pages and diagrams, and handle Arabic and English on one page: direction, type, transliteration and reading order. The lab runs an accessibility check on your own drafts." }
+    outcomes: [HER501.O7]
+    practice_minutes: 80
+    practice: { en: "Write alternative text for eight images of different kinds; correct the heading structure and reading order of a sample bilingual page; rewrite four paragraphs in plain language and check that nothing accurate was lost." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Four principles of accessible content", ar: "أربعة مبادئ للمحتوى الميسَّر" }, objectives: ["State the four principles: perceivable, operable, understandable and robust", "Give one requirement under each that applies to a text with images", "Explain who benefits from each requirement"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Alternative text for objects, manuscripts and diagrams", ar: "ورشة: النص البديل للمقتنيات والمخطوطات والرسوم" }, objectives: ["Write alternative text that conveys what an image is there to show", "Distinguish alternative text from a caption and from a full description", "Describe a manuscript page for a reader who cannot see it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Arabic and English together: direction, type and transliteration", ar: "العربية والإنجليزية معًا: الاتجاه والحرف الطباعي والنقل الحرفي" }, objectives: ["Mark the language and direction of every passage so that it displays and is read aloud correctly", "Choose a typeface that renders vowelled Arabic legibly", "Apply one transliteration scheme consistently and state which"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "An accessibility check", ar: "مختبر: فحص إتاحة الوصول" }, objectives: ["Check your label, record and lesson page against a list drawn from the guidelines", "Test the page with keyboard only and with text enlarged", "Record each fault and its correction"] }
+  - n: 11
+    title: { en: "Metadata, publication and review", ar: "البيانات الوصفية والنشر والمراجعة" }
+    summary: { en: "To be reused a contribution must be found, and to be trusted it must be reviewed. You describe the contribution itself with standard metadata, choose where to publish it and under what identifier, and then practise review from both sides: writing a review of someone else's contribution against stated criteria, and answering a review of your own with a record of every change." }
+    outcomes: [HER501.O4, HER501.O8, HER501.O1]
+    practice_minutes: 80
+    practice: { en: "Write metadata records for three sample contributions; compare three places of publication for a chosen contribution in a table; write a review of a sample contribution and a point-by-point response to a supplied review." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Metadata for discovery", ar: "البيانات الوصفية من أجل العثور على العمل" }, objectives: ["Describe a contribution with the fifteen Dublin Core elements", "State the licence and the rights holder in machine-readable form", "Recall from HER401 how an IIIF manifest carries description and rights"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Where to publish: repositories, commons and collection platforms", ar: "أين تنشر: المستودعات والمشاعات ومنصات المجموعات" }, objectives: ["Compare a research repository, a media commons and an institution's own platform", "Explain what a persistent identifier and a version number do", "Choose a place of publication for your contribution and justify it"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Reviewing a contribution", ar: "ورشة: مراجعة مساهمة" }, objectives: ["Review a sample contribution for accuracy, clarity, rights and accessibility against stated criteria", "Separate faults that must be fixed from suggestions", "Write the review so that its author can act on it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Responding to review and recording changes", ar: "ورشة: الرد على المراجعة وتدوين التغييرات" }, objectives: ["Answer each point of a review with the action taken or the reason for none", "Keep a change log with dates", "State in the release notes who reviewed the work and how"] }
+  - n: 12
+    title: { en: "The contribution package", ar: "حزمة المساهمة" }
+    summary: { en: "Everything is assembled into one package on the heritage route or the teaching route. You bring together the contribution, its rights table and licence audit, its accessibility check, the review and your response, its metadata and its release notes, and you write a statement of limits that says plainly what the work is and is not. A final review recalls the whole course." }
+    outcomes: [HER501.O1, HER501.O6, HER501.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval of the definitions, standards and licence terms of the course; a complete audit of your own draft package against the contents list; correction of every fault found, logged." }
+    lessons:
+      - { n: 1, kind: project, minutes: 70, title: { en: "Assembling the package", ar: "مشروع: تجميع الحزمة" }, objectives: ["Choose the heritage route or the teaching route and list the parts required", "Bring your earlier drafts to a consistent final form", "Name files and folders so that a stranger can find each part"] }
+      - { n: 2, kind: project, minutes: 70, title: { en: "The final licence audit and rights table", ar: "مشروع: التدقيق النهائي للرخص وجدول الحقوق" }, objectives: ["Complete the audit table for every component of the package", "Resolve or remove every component whose status is unclear", "State the licence of the whole and check that each component permits it"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Release notes, credits and the statement of limits", ar: "ورشة: مذكرة الإصدار والشكر وبيان الحدود" }, objectives: ["Write release notes with version, date, licence, review history and how to report an error", "Write the credits so that each can be matched to the component it covers", "Write a statement of limits: what was not verified, tested or reviewed"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review of the course", ar: "مراجعة المقرر" }, objectives: ["Recall the definitions, standards and licence terms of every module without notes", "Audit an unseen small package and list its faults", "State where your contribution could be published and what it would still need"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim, the chapter on conduct with books.", note: { en: "On borrowing, lending, copying and handling books. Read in Arabic with support in module 2." } }
+  - { id: r2, kind: primary, access: open, cite: "Konrad Hirschler, Medieval Damascus: Plurality and Diversity in an Arabic Library: The Ashrafiya Library Catalogue (Edinburgh University Press, 2016).", note: { en: "An edition and study of a thirteenth-century library catalogue. Published open access; pages of the catalogue are read in module 2." } }
+  - { id: r3, kind: primary, access: onsite, cite: "UNESCO, Convention concerning the Protection of the World Cultural and Natural Heritage (Paris, 1972).", note: { en: "The definition of cultural heritage read in module 1." } }
+  - { id: r4, kind: primary, access: onsite, cite: "UNESCO, Convention for the Safeguarding of the Intangible Cultural Heritage (Paris, 2003).", note: { en: "The definition of intangible heritage read in module 1." } }
+  - { id: r5, kind: primary, access: onsite, cite: "UNESCO, Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property (Paris, 1970).", note: { en: "The reference point of provenance research. Articles 1 to 7 are read in module 3." } }
+  - { id: r6, kind: primary, access: onsite, cite: "International Council of Museums, ICOM Code of Ethics for Museums (revised 2004), and the museum definition adopted at Prague in 2022.", note: { en: "The profession's own standard. Used in modules 1 and 3." } }
+  - { id: r7, kind: primary, access: open, cite: "UNESCO, Recommendation on Open Educational Resources (Paris, 2019).", note: { en: "The agreed international definition of open educational resources. Read in module 9." } }
+  - { id: r8, kind: primary, access: open, cite: "Cape Town Open Education Declaration (drafted 2007, published 2008).", note: { en: "An early statement of the aims of open education. Read beside the UNESCO text in module 9." } }
+  - { id: r9, kind: reference, access: open, cite: "World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2 (W3C Recommendation, 2023).", note: { en: "The standard against which module 10 checks accessibility." } }
+  - { id: r10, kind: reference, access: open, cite: "Creative Commons, Attribution 4.0 International and Attribution-ShareAlike 4.0 International Public Licenses, deeds and legal codes (2013).", note: { en: "The licences most used for open heritage and teaching material. Consulted in modules 8 and 9." } }
+  - { id: r11, kind: reference, access: library, cite: "Robin Thornes, with Peter Dorrell and Henry Lie, Introduction to Object ID: Guidelines for Making Records that Describe Art, Antiques, and Antiquities (Getty Information Institute, 1999).", note: { en: "The minimum standard for describing an object. The basis of module 4." } }
+  - { id: r12, kind: reference, access: open, cite: "Murtha Baca (ed.), Introduction to Metadata, 3rd ed. (Getty Research Institute, 2016).", note: { en: "What metadata is and how standards relate. Consulted in modules 4 and 11." } }
+  - { id: r13, kind: secondary, access: library, cite: "Freeman Tilden, Interpreting Our Heritage (University of North Carolina Press, 1957).", note: { en: "The founding statement of the principles of interpretation. Used in module 5." } }
+  - { id: r14, kind: secondary, access: library, cite: "Beverly Serrell, Exhibit Labels: An Interpretive Approach, 2nd ed. (Rowman and Littlefield, 2015).", note: { en: "The practical guide to labels and the main idea. The companion to module 5." } }
+  - { id: r15, kind: secondary, access: open, cite: "Nina Simon, The Participatory Museum (Museum 2.0, 2010).", note: { en: "On involving visitors and communities. Further reading for module 6; openly licensed online." } }
+  - { id: r16, kind: secondary, access: library, cite: "Laurajane Smith, Uses of Heritage (Routledge, 2006).", note: { en: "The argument about authorised heritage discussed in module 1." } }
+  - { id: r17, kind: secondary, access: library, cite: "Benoît Junod, Georges Khalil, Stefan Weber and Gerhard Wolf (eds), Islamic Art and the Museum: Approaches to Art and Archaeology of the Muslim World in the Twenty-First Century (Saqi, 2012).", note: { en: "Curators and scholars on how such collections are shown. Further reading for modules 2 and 6." } }
+  - { id: r18, kind: secondary, access: library, cite: "Sheila S. Blair and Jonathan M. Bloom, 'The Mirage of Islamic Art: Reflections on the Study of an Unwieldy Field', The Art Bulletin 85, no. 1 (2003), 152 to 184.", note: { en: "The article discussed in the seminar of module 2." } }
+  - { id: r19, kind: secondary, access: library, cite: "Wendy M. K. Shaw, Possessors and Possessed: Museums, Archaeology, and the Visualization of History in the Late Ottoman Empire (University of California Press, 2003).", note: { en: "How the Ottoman state built its own museum. Further reading for module 2." } }
+  - { id: r20, kind: secondary, access: library, cite: "James Cuno, Who Owns Antiquity? Museums and the Battle over Our Ancient Heritage (Princeton University Press, 2008).", note: { en: "The case for the encyclopaedic museum, one side of the debate in module 3. Listing is not endorsement." } }
+  - { id: r21, kind: secondary, access: library, cite: "Dan Hicks, The Brutish Museums: The Benin Bronzes, Colonial Violence and Cultural Restitution (Pluto Press, 2020).", note: { en: "The case for restitution, the other side of the debate in module 3. Listing is not endorsement." } }
+  - { id: r22, kind: secondary, access: open, cite: "Peter B. Hirtle, Emily Hudson and Andrew T. Kenyon, Copyright and Cultural Institutions: Guidelines for Digitization for U.S. Libraries, Archives, and Museums (Cornell University Library, 2009).", note: { en: "A careful guide to rights in collections, written for one country's law. Further reading for modules 7 and 8." } }
+terms:
+  - { term: turath, ar: التراث, gloss: { en: "Heritage: what a community inherits, values and passes on." } }
+  - { term: tangible heritage, ar: التراث المادي, gloss: { en: "Objects, buildings, sites and documents kept as heritage." } }
+  - { term: intangible heritage, ar: التراث غير المادي, gloss: { en: "Practices, skills, recitation and oral traditions kept alive by communities." } }
+  - { term: museum, ar: المتحف, gloss: { en: "A permanent, not-for-profit institution that collects, conserves, interprets and exhibits heritage for the public." } }
+  - { term: archive, ar: الأرشيف, gloss: { en: "The records of a person or body, kept in the order of their making." } }
+  - { term: waqf, ar: الوقف, gloss: { en: "An endowment: property, including books, set aside in perpetuity for a stated benefit." } }
+  - { term: khizana, ar: الخزانة, gloss: { en: "A treasury or book-store; the usual classical word for a library." } }
+  - { term: i'ara, ar: الإعارة, gloss: { en: "The lending of a book, with duties on lender and borrower." } }
+  - { term: provenance, ar: تاريخ التملك, gloss: { en: "The documented chain of ownership of an object from its making to the present." } }
+  - { term: acquisition, ar: الاقتناء, gloss: { en: "The act by which a collection comes to own an object." } }
+  - { term: restitution, ar: ردّ المقتنيات, gloss: { en: "The return of an object to an earlier owner or place of origin." } }
+  - { term: due diligence, gloss: { en: "The checks an institution must make before acquiring or showing an object." } }
+  - { term: catalogue record, ar: بطاقة الفهرسة, gloss: { en: "The structured description of one object in a collection." } }
+  - { term: Object ID, gloss: { en: "An international minimum checklist for describing an object so that it can be identified." } }
+  - { term: controlled vocabulary, ar: المفردات المضبوطة, gloss: { en: "An agreed list of terms or names used so that records match one another." } }
+  - { term: attribution of an object, gloss: { en: "A reasoned statement of an object's maker, place or date, with its grounds." } }
+  - { term: interpretation, ar: التفسير المتحفي, gloss: { en: "Communication that helps visitors find meaning in what they see." } }
+  - { term: main idea, ar: الفكرة الرئيسة, gloss: { en: "The one sentence a display or text exists to convey." } }
+  - { term: label, ar: بطاقة العرض, gloss: { en: "A short text placed with an object or group for visitors to read." } }
+  - { term: consultation, ar: المشاورة, gloss: { en: "Asking the people concerned before decisions about their heritage are made." } }
+  - { term: public domain, ar: الملك العام, gloss: { en: "Works not protected by copyright, free for anyone to use." } }
+  - { term: open access collection, gloss: { en: "A collection whose images and data are offered for reuse under stated open terms." } }
+  - { term: rights statement, ar: بيان الحقوق, gloss: { en: "A standard notice of the copyright status and permitted uses of an item." } }
+  - { term: licence audit, ar: تدقيق الرخص, gloss: { en: "A table recording source, status, licence and decision for every component of a work." } }
+  - { term: attribution line, ar: سطر العزو, gloss: { en: "The credit that names title, creator, source and licence of a reused work." } }
+  - { term: share-alike, gloss: { en: "A licence condition requiring adaptations to carry the same licence." } }
+  - { term: open educational resources, ar: الموارد التعليمية المفتوحة, gloss: { en: "Teaching materials in the public domain or under an open licence that permits reuse and adaptation." } }
+  - { term: five permissions, gloss: { en: "To keep, use, change, combine and share: the freedoms that make a resource open." } }
+  - { term: accessibility, ar: إتاحة الوصول, gloss: { en: "The quality of being usable by people with a wide range of abilities." } }
+  - { term: alternative text, ar: النص البديل, gloss: { en: "A short text that conveys what an image is there to show." } }
+  - { term: plain language, ar: اللغة الواضحة, gloss: { en: "Writing that its intended readers can understand at first reading." } }
+  - { term: metadata, ar: البيانات الوصفية, gloss: { en: "Structured information that describes a resource so that it can be found and used." } }
+  - { term: Dublin Core, gloss: { en: "A standard set of fifteen elements for describing any resource." } }
+  - { term: persistent identifier, ar: المعرّف الدائم, gloss: { en: "A lasting reference to a digital object, such as a DOI." } }
+  - { term: release notes, ar: مذكرة الإصدار, gloss: { en: "A statement of version, date, licence, review history and known limits." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice that gives feedback. Workshops and labs have model answers and checklists to compare with your own work. Each draft for the package (record, label, lesson, audit table) is checked against a list when it is first made. Nothing is timed; everything can be repeated." }
+  authentic:
+    title: { en: "A rights-cleared contribution package" }
+    minutes: 300
+    brief: { en: "Prepare one package on one of two routes. On the heritage route, present one object or manuscript from a collection you can consult: a catalogue record to the standard taught, a provenance statement, an object label of about sixty words and a web text of about 400 words, each in English and in Arabic, with at least three images you are entitled to use. On the teaching route, present one open lesson: learner materials, teacher notes, an answer key, assessment items and a source list. On either route the package must also contain: a rights table and licence audit covering every component; the licence of the whole and the attribution lines; an accessibility check with the faults found and corrected; a review by a reader, or failing that your own review after an interval, with your point-by-point response and change log; a metadata record; and release notes with a statement of limits. Do not test the work on visitors or pupils: that would be research with human participants. Claim no benefit you have not measured." }
+    rubric:
+      - { criterion: "Scholarly accuracy", levels: ["Errors of fact or unsupported claims", "Mostly accurate; some claims exceed the evidence", "Accurate, with attributions sourced and uncertainty marked", "Accurate and precise, with the limits of what is known stated for the audience"] }
+      - { criterion: "Fitness for the audience", levels: ["Written for specialists or for no one in particular", "An audience is named but the text does not fit it", "Clear main idea, right length and level, in both languages", "As before, tested on a reader and revised, with each language a text in its own right"] }
+      - { criterion: "Rights and licence audit", levels: ["Components of unknown status are included", "Most components are documented; some attributions or combinations are faulty", "Every component has a source, a status, a licence and a correct attribution", "Complete and compatible throughout, with doubtful items removed and decisions explained"] }
+      - { criterion: "Accessibility and reusability", levels: ["Not considered", "Some alternative text or structure; formats are closed", "Checked against the standard; open, editable formats; clear notes for reuse", "Checked and tested, with metadata that makes the work findable and adaptable"] }
+      - { criterion: "Review and honesty about limits", levels: ["No review", "A review without a response", "Review, response and change log are present", "A searching review fully answered, with release notes that state plainly what is not verified"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: definitions, standards and licence terms; a rights and accessibility audit of an unseen small package with a written report; and a short piece of interpretive writing in English and Arabic from a supplied object record. It is not timed and can be retaken with different material." }
+    blueprint:
+      - { outcome: HER501.O1, weight: 10, demand: create }
+      - { outcome: HER501.O2, weight: 10, demand: understand }
+      - { outcome: HER501.O3, weight: 10, demand: analyze }
+      - { outcome: HER501.O4, weight: 15, demand: apply }
+      - { outcome: HER501.O5, weight: 15, demand: apply }
+      - { outcome: HER501.O6, weight: 20, demand: apply }
+      - { outcome: HER501.O7, weight: 10, demand: apply }
+      - { outcome: HER501.O8, weight: 10, demand: evaluate }
+labs: [artifact-inspection, manuscript-workspace, teaching-studio, review-studio]
+scope_notes:
+  en: >-
+    This course explains rights and licences in outline and gives no legal advice; the law differs by country.
+    It does not teach physical conservation, and it does not authenticate, date or value objects for anyone. It
+    takes no side in particular disputes about the return of objects. Nothing made here is tested on visitors or
+    pupils, since that is research with human participants and needs ethics approval and trained oversight. It
+    is not a museum or teaching qualification. Completing it is a record of study, not a degree, a credit, an
+    ijaza or a professional licence.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

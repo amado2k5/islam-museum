@@ -1,0 +1,286 @@
+id: EDU401
+kind: core
+title:
+  en: "Islamic education, pedagogy and communication"
+  ar: "التعليم الإسلامي وطرائق التدريس والتواصل"
+short:
+  en: "How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources."
+  ar: "كيف علّم المسلمون وتعلّموا، وما المعروف عن كيفية التعلّم، وكيف تصمّم درسًا واحدًا أمينًا ميسَّرًا موثَّق المصادر ثم تلقيه وتقوّمه."
+domain: education
+domains: [education, history, ethics]
+year: 4
+semester: 8
+hours: 80
+requires: [SKL101, ETH101]
+concurrent: []
+description:
+  en: >-
+    For four years you have been taught. This course turns you round to face the other way. It has a historical
+    half and a practical half, and each tests the other. In the first you study how Muslims have taught: the
+    manuals on the conduct of teachers from Ibn Sahnun to Ibn Jama'a, read this time from the teacher's side; the
+    children's school, the study circle, the college and the licence to transmit; curricula from Lucknow to
+    Mauritania; Ibn Khaldun's sharp criticism of the teaching of his day; and the changes brought by print, the
+    modern state and the screen. In the second you learn the craft: what research shows about how people learn,
+    how to write an outcome that can be tested, how to choose and attribute sources, how to explain a hard idea
+    plainly, how to write a fair assessment, and how to make a lesson usable by people with different abilities,
+    languages and connections. You also study public speaking and the answering of questions. The course ends
+    when you teach a lesson of your own to a real listener or a recording, measure what was learned, and revise.
+    It teaches about religion; it does not train preachers or license teachers.
+why:
+  en: >-
+    HER501 requires this course and turns the lesson you make here into an open resource that others can reuse.
+    The education and computational humanities track starts from it and continues with DSP410 on instructional
+    design and DSP511 on assessment research. The society, ethics and community track lists it as useful
+    preparation, and SKL501 and the capstone expect you to explain your work to more than one audience.
+outcomes:
+  - { id: EDU401.O1, level: create, text: { en: "Design a source-grounded, accessible lesson with aligned outcomes and an assessment, teach it back, and revise it from the evidence of what was learned." } }
+  - { id: EDU401.O2, level: remember, text: { en: "Identify the principal classical works on teaching and learning and the institutions, methods and curricula of Islamic education in history, with dates and regions." } }
+  - { id: EDU401.O3, level: understand, text: { en: "Explain what the classical manuals require of the teacher in conduct and in method, in their own terms and settings." } }
+  - { id: EDU401.O4, level: analyze, text: { en: "Compare classical teaching practices with the findings of modern research on learning, distinguishing agreement supported by evidence from mere resemblance." } }
+  - { id: EDU401.O5, level: apply, text: { en: "Write testable learning outcomes and align activities, sources and assessment to them, with a statement of what the lesson does not do." } }
+  - { id: EDU401.O6, level: apply, text: { en: "Explain a concept clearly to adult beginners through sequence, example and plain language, presenting Arabic terms and texts accessibly and every claim with its source." } }
+  - { id: EDU401.O7, level: apply, text: { en: "Construct assessment items and a rubric that measure the stated outcomes, and interpret the results without grading belief or piety." } }
+  - { id: EDU401.O8, level: evaluate, text: { en: "Evaluate a lesson for accuracy and attribution, alignment, accessibility and respect for the boundary between teaching and ruling or advising." } }
+  - { id: EDU401.O9, level: apply, text: { en: "Give a short public talk and respond to questions by listening, attributing, admitting ignorance and referring." } }
+modules:
+  - n: 1
+    title: { en: "A lesson observed", ar: "درس تحت المشاهدة" }
+    summary: { en: "Before any theory you watch teaching happen. You return to the hadith of Jibril, which ISL101 read for its content, and read it now as a lesson: a questioner who sits close, asks in order and confirms each answer, while the real learners listen. You then take a sample lesson from this programme apart into its working parts. You distinguish teaching from preaching, from ruling and from advising, and you teach for five minutes yourself, so that everything later in the course has an experience to attach to." }
+    outcomes: [EDU401.O3, EDU401.O8]
+    practice_minutes: 60
+    practice: { en: "Label the parts of two further sample lessons and say what each part is for; list five teaching moves in the hadith of Jibril with the words that show each; sort twelve sentences into teaching, exhortation, ruling and advice; review the recording of your five-minute teach against a short checklist." }
+    primary_source: { en: "The hadith of Jibril as transmitted in the Sahih of Muslim, read in Arabic with a facing translation as a teaching dialogue: the learner marks the setting, the order of the questions, the confirmations and the closing statement about its purpose." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "A teaching dialogue: the hadith of Jibril", ar: "حوار تعليمي: حديث جبريل" }, objectives: ["Describe the setting, the posture of the questioner and the order of the questions", "Identify who the lesson was for, from the closing words of the report", "List three teaching moves in the dialogue: sequence, confirmation and the question left open"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The anatomy of a lesson", ar: "تشريح الدرس: أجزاؤه ووظيفة كل جزء" }, objectives: ["Name the parts of a lesson: recall, aim, explanation, example, check, practice and close", "Identify each part in a sample lesson and say what it does for the learner", "Explain what goes wrong when a part is missing"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Teaching and what is not teaching", ar: "التعليم وما ليس تعليمًا: الوعظ والإفتاء والمشورة" }, objectives: ["Distinguish teaching about a subject from exhortation, from a ruling and from advice to a person", "Explain why a teacher in this programme attributes positions and issues none", "Classify ten sentences by these kinds"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Teaching studio: five minutes on something you know", ar: "مرسم التدريس: خمس دقائق تشرح فيها ما تتقنه" }, objectives: ["Teach a familiar idea aloud for five minutes to a listener or a recorder", "Review the recording and note where a listener would have been lost", "Write three things you would change, to revisit in module 12"] }
+  - n: 2
+    title: { en: "The manuals of teachers I: the children's school and the beginner", ar: "كتب آداب المعلمين ١: الكُتّاب والمبتدئ" }
+    summary: { en: "The earliest Muslim writing on teaching concerns the teacher of children. Ibn Sahnun in the ninth century and al-Qabisi a century and a half later, both of Qayrawan, set out the teacher's duties: fairness between rich and poor pupils, what may be taught, fees, holidays and strict limits on punishment. al-Zarnuji, whom you read in SKL101 as a student, is now read for what he asks of a teacher. You learn to read such texts historically: neither as a code to apply nor as a curiosity." }
+    outcomes: [EDU401.O2, EDU401.O3]
+    practice_minutes: 80
+    practice: { en: "List the duties Ibn Sahnun lays on the teacher under five headings; compare his limits on punishment with al-Qabisi's and with Ibn Khaldun's objection to severity; restate three pieces of al-Zarnuji's advice as instructions to a teacher; write 150 words on what these manuals assume about the learner." }
+    primary_source: { en: "Ibn Sahnun, Adab al-mu'allimin, the sections on fairness between pupils and on discipline: read in Arabic with support, the duties listed, and each compared with the fuller treatment in al-Qabisi's treatise." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Ibn Sahnun and al-Qabisi: the teacher of children", ar: "ابن سحنون والقابسي: معلّم الصبيان" }, objectives: ["Summarise Ibn Sahnun's rules on treating pupils equally and on the teacher's presence and attention", "State the limits he and al-Qabisi place on punishment", "Describe what the children's school taught and how the teacher was paid"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "al-Zarnuji from the teacher's side", ar: "الزرنوجي من جهة المعلّم" }, objectives: ["Recall from SKL101 al-Zarnuji's advice on the amount, order and repetition of lessons", "Restate that advice as what it asks of a teacher: begin small, build daily, require repetition and discussion", "Identify the kinds of evidence he offers and what he does not test"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What the manuals assume: the learner and the goal", ar: "ما تفترضه الكتب: من المتعلم وما الغاية" }, objectives: ["Explain the manuals' view that knowledge is sought for practice and for God", "Describe the relation of teacher and student they assume: companionship, respect and long service", "State two respects in which an adult studying alone today differs from the learner they address"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Reading the manuals historically", ar: "قراءة كتب الآداب قراءة تاريخية" }, objectives: ["Place each manual in its time, region and school", "Distinguish what a manual prescribes from what schools actually did, using the source criticism of RES401 where you have it", "Explain how to learn from a historical text without either applying it as a code or dismissing it"] }
+  - n: 3
+    title: { en: "The manuals of teachers II: the scholar's lesson", ar: "كتب آداب المعلمين ٢: مجلس العالِم" }
+    summary: { en: "For advanced teaching the sources are richer. The chapter headings of al-Bukhari's Book of Knowledge read like a teacher's notes: repeating a point three times, questioning students to test them, choosing what suits the hearers, spacing exhortation so that people do not tire. al-Ghazali lists the duties of the teacher, and Ibn Jama'a describes the scholar in his lesson: prepared, audible, orderly, patient with the slow and ready to say I do not know. You end with the named methods of transmission: audition, reading back, dictation, mutual recall and disputation." }
+    outcomes: [EDU401.O2, EDU401.O3]
+    practice_minutes: 80
+    practice: { en: "Match ten chapter headings of the Book of Knowledge to the teaching practice each implies; list al-Ghazali's duties of the teacher in your own words; draw up from Ibn Jama'a a checklist of the teacher's conduct before, during and after a lesson; define eight methods of transmission." }
+    primary_source: { en: "Ibn Jama'a, Tadhkirat al-sami' wa-l-mutakallim, the section on the scholar's conduct in his lesson: read in Arabic with support and turned into a checklist, with the chapter headings of al-Bukhari's Kitab al-'ilm read beside it." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "al-Bukhari's Book of Knowledge as a teacher's handbook", ar: "كتاب العلم من صحيح البخاري: تراجم في فن التعليم" }, objectives: ["Identify six chapter headings that describe a teaching practice", "Summarise the reports under two of them, including the report of Ibn Mas'ud on spacing exhortation", "Explain how a compiler's headings express his own understanding"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Ghazali on the duties of the teacher", ar: "الغزالي: وظائف المعلم المرشد" }, objectives: ["List the duties al-Ghazali lays on the teacher in the Book of Knowledge of the Ihya'", "Explain his rule that the teacher address each student according to his understanding", "Explain his warning to the teacher whose conduct contradicts his teaching"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Ibn Jama'a: the scholar in his lesson", ar: "ابن جماعة: أدب العالم في درسه" }, objectives: ["Summarise Ibn Jama'a's advice on preparing, opening, ordering and closing a lesson", "State what he requires toward the questioner, the slow student and the newcomer", "Turn his section into a checklist a teacher could use today"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Named methods: audition, reading back, dictation, recall, disputation", ar: "طرائق التلقي: السماع والعرض والإملاء والمذاكرة والمناظرة" }, objectives: ["Define audition, reading back to the teacher, dictation, mutual recall, disputation and commentary on a base text", "Describe the place of memorisation and of gradual progress in these methods", "State which of these methods this programme can and cannot reproduce"] }
+  - n: 4
+    title: { en: "Institutions and curricula in history", ar: "المؤسسات والمناهج في التاريخ" }
+    summary: { en: "Teaching needs places and customs. You study the children's school, the study circle in the mosque and the endowed college, and the debate among historians over whether learning lived in institutions or in persons and their licences. You meet women who taught, the curricula that grew up in different regions, from the Dars-i Nizami of India to the desert schools of Mauritania and the Qur'an schools of West Africa, and you read Ibn Khaldun, who criticised the teaching of his time for haste, for abridgements and for harshness." }
+    outcomes: [EDU401.O2, EDU401.O3, EDU401.O4]
+    practice_minutes: 80
+    practice: { en: "Place eight institutions and curricula on a map and timeline; state Makdisi's thesis and the reply of Berkey and Chamberlain in two sentences each; list Ibn Khaldun's criticisms with his reasons; compare his recommended method with one finding of modern research, noting what is shared and what is only similar." }
+    primary_source: { en: "Ibn Khaldun, al-Muqaddima, chapter 6, the sections on the right method of instruction, on the harm of many abridgements and on the harm of severity to students: read in Arabic with support beside Rosenthal's translation, and each criticism set out with its reason." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From the children's school and the circle to the college", ar: "من الكُتّاب والحلقة إلى المدرسة" }, objectives: ["Describe the children's school, the study circle and the endowed college and date the Nizamiyya of Baghdad", "State George Makdisi's account of the college and the reply that learning remained personal and informal", "Explain how endowments paid for teachers and students"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The licence, the teacher and women who taught", ar: "الإجازة والشيخ، والنساء المعلّمات" }, objectives: ["Explain what a licence to transmit certified and what it did not", "Describe, from Asma Sayeed's study, the periods in which women were prominent as teachers of hadith", "Explain why the biography of a scholar lists teachers and not schools"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Curricula of the regions", ar: "مناهج الأقاليم: الدرس النظامي والمحضرة والمدارس القرآنية" }, objectives: ["Describe the Dars-i Nizami and its origin in eighteenth-century Lucknow", "Describe the mahdara of Mauritania and the Qur'an schools of West Africa as Rudolph Ware presents them", "Compare two regional curricula for what they teach first and how"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Ibn Khaldun criticises the teachers", ar: "ابن خلدون ينقد طرائق التعليم" }, objectives: ["Summarise Ibn Khaldun's method of three passes from the general to the detailed", "State his objections to abridgements, to the multiplying of books and to severity", "Summarise his comparison of how children were taught in the Maghrib, al-Andalus and the East"] }
+  - n: 5
+    title: { en: "Modern transformations", ar: "التحولات الحديثة" }
+    summary: { en: "In the nineteenth century print, colonial rule and the modern state changed who taught, what and to whom. New institutions appeared with different answers: Deoband in 1866, the college at Aligarh in 1875, Dar al-'Ulum in Cairo; old ones such as al-Azhar were reformed by stages. Religious education became a school subject under ministries, and Muslim minorities built weekend schools and seminaries. You end with the newest change, learning at a distance and alone, and state honestly what a programme like this one can and cannot give." }
+    outcomes: [EDU401.O2, EDU401.O4]
+    practice_minutes: 80
+    practice: { en: "Place ten institutions and reforms on a timeline; compare the aims of Deoband and Aligarh in a two-column table from their own statements; describe religious education in one country from a public source; list what self-paced online study gains and loses against the classical circle." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "New schools of the nineteenth century", ar: "مدارس جديدة في القرن التاسع عشر: ديوبند وعليكرة ودار العلوم" }, objectives: ["Date and describe the seminary at Deoband, the college at Aligarh and Dar al-'Ulum in Cairo", "State what each kept from the older curriculum and what it changed", "Explain how print changed access to texts and the authority of teachers"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Reforming old institutions: al-Azhar as a case", ar: "إصلاح المؤسسات القديمة: الأزهر مثالًا" }, objectives: ["Describe in outline the reforms of al-Azhar from the 1890s to the law of 1961", "State the arguments of reformers and of their opponents as each put them", "Explain the split between religious and general schooling and its effects, following the studies in Schooling Islam"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Religious education in modern states and among minorities", ar: "التعليم الديني في الدولة الحديثة وفي بلاد الأقليات" }, objectives: ["Describe how religious education is organised as a school subject in one Muslim-majority country", "Describe the weekend school and the seminary in a minority setting", "Distinguish description of these arrangements from judgement of them"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Learning at a distance and alone: what changes", ar: "التعلم عن بُعد والدراسة الذاتية: ما الذي يتغير" }, objectives: ["List what self-paced online study offers: access, pace, repetition, records", "List what it lacks beside the classical lesson: companionship, correction in person, the licence", "State what this programme says it does not provide and why that honesty matters"] }
+  - n: 6
+    title: { en: "How people learn: what the evidence shows", ar: "كيف يتعلم الناس: ما تقوله الأدلة" }
+    summary: { en: "SKL101 taught you to use retrieval and spacing on yourself. Now you use them on others. You study what research supports from the teacher's side: reviewing before new material, small steps, worked examples, frequent checks, attention to what the learner already knows and to how much the mind can hold at once. You then compare, with care. Mutual recall looks like retrieval practice and gradual progress like the management of load, but a resemblance is not a proof, and some classical advice on memory has no evidence behind it." }
+    outcomes: [EDU401.O4, EDU401.O6]
+    practice_minutes: 80
+    practice: { en: "Match ten classroom moves to the principle each applies; redesign a crowded explanation into three steps with a worked example; complete a table of six classical practices against modern findings, marking each as supported, plausible but untested, or unsupported; rewrite a claim that overstates the match." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From the teacher's side: review, small steps, checks", ar: "من جهة المعلّم: المراجعة والخطوات الصغيرة والتحقق من الفهم" }, objectives: ["Recall from SKL101 retrieval practice, spacing and interleaving", "State five of Rosenshine's principles of instruction and the kind of research behind them", "Build a short recall check that opens a lesson"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Load, worked examples and prior knowledge", ar: "الحِمل المعرفي والأمثلة المحلولة والمعرفة السابقة" }, objectives: ["Explain the limits of working memory and what overloading it does", "Explain why worked examples help beginners and may hinder the advanced", "Find out what learners already know before teaching and use it"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Classical practice and modern evidence", ar: "الممارسة التراثية والدليل الحديث: مواضع الاتفاق ومواضع السكوت" }, objectives: ["Compare mutual recall, repetition, gradual progress and memorisation with modern findings", "Distinguish a practice supported by evidence from one that merely resembles a finding", "Identify one piece of classical advice on memory that lacks evidence, and one popular modern belief, learning styles, that reviews have not supported"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Adults who study alone", ar: "الكبار الذين يدرسون وحدهم" }, objectives: ["Describe what adult learners bring: experience, purpose, limited time", "Design a ten-minute segment that respects all three", "State how you would learn whether it worked"] }
+  - n: 7
+    title: { en: "Designing backwards: outcomes, alignment, sources", ar: "التصميم من الغاية: المخرجات والاتساق والمصادر" }
+    summary: { en: "A lesson is designed from its end. You decide what the learner will be able to do, then what would show it, and only then what you will say. You learn to write outcomes as actions that can be tested, at the right level of the revised taxonomy, and to align activity and assessment to each. For a lesson on religion two things are added: sources chosen and attributed with care, disagreement shown fairly, and a statement of scope that says what the lesson does not do. You draft the plan of your own lesson." }
+    outcomes: [EDU401.O5, EDU401.O8]
+    practice_minutes: 80
+    practice: { en: "Rewrite ten vague aims as testable outcomes and assign each a level; find the misalignments in two sample plans and repair them; for a given topic choose one primary and two secondary sources and justify each; write a scope statement for three lessons." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Outcomes that can be tested", ar: "مخرجات تعلّم يمكن اختبارها" }, objectives: ["Write an outcome as an observable action with its conditions", "Assign an outcome to a level of the revised taxonomy of Anderson and Krathwohl", "Replace verbs that cannot be observed, such as know and appreciate"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Alignment: outcome, evidence, activity", ar: "الاتساق: المخرَج والدليل والنشاط" }, objectives: ["State the three stages of backward design in Wiggins and McTighe", "Check that every outcome has an activity and an assessment and that nothing is assessed that was not taught", "Cut material that serves no outcome"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Sources, attribution and fair disagreement", ar: "اختيار المصادر ونسبة الأقوال وعرض الخلاف بإنصاف" }, objectives: ["Choose a primary text and reliable secondary sources for a topic and state why each is reliable", "Attribute every claim, and present a disagreement in terms each side would accept", "Write a scope statement saying what the lesson does not do, including that it gives no ruling"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The lesson plan: a first draft", ar: "خطة الدرس: المسودة الأولى" }, objectives: ["Choose a bounded topic from this programme for a twenty-minute lesson", "Write two or three outcomes, the evidence for each and a timed sequence", "List the sources you will use and what you still need to check"] }
+  - n: 8
+    title: { en: "Explaining", ar: "الشرح" }
+    summary: { en: "Explanation is a craft with rules. You learn to order material from the concrete to the abstract, to choose examples and near misses that mark the edges of a concept, and to handle analogy with care where the subject is God or the unseen. You learn plain language, how to introduce a technical term, and how to put an Arabic text before learners who read little Arabic: script, transliteration and translation together, and Qur'anic text always copied from a verified edition and cited. You learn what research says about words and pictures." }
+    outcomes: [EDU401.O6, EDU401.O8]
+    practice_minutes: 80
+    practice: { en: "Reorder a jumbled explanation; write two examples and one near miss for each of three terms; rewrite a dense paragraph in plain language without losing accuracy; lay out one hadith text for learners at three levels of Arabic; repair three slides that break Mayer's principles." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sequence and example", ar: "الترتيب والأمثلة" }, objectives: ["Order an explanation from a concrete case to the general idea", "Choose examples and near misses that show where a concept ends", "State the limits of an analogy when you use one"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Plain language, terms and Arabic texts", ar: "اللغة الواضحة والمصطلح والنص العربي" }, objectives: ["Rewrite a sentence in plain words and keep its accuracy", "Introduce a technical term with its Arabic, its transliteration and a one-line gloss", "Present an Arabic text for readers of different levels, and cite and copy Qur'anic text from a verified edition instead of typing it from memory"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Words and pictures", ar: "الكلمة والصورة: مبادئ ماير" }, objectives: ["State five of Mayer's principles: coherence, signalling, contiguity, segmenting and modality", "Apply them to a slide or a handout", "Explain why decoration that does not serve the outcome hinders learning"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Teaching studio: one concept in five minutes", ar: "مرسم التدريس: مفهوم واحد في خمس دقائق" }, objectives: ["Explain one concept from your planned lesson aloud in five minutes", "Review the recording for sequence, examples, plain words and attribution", "Revise the explanation and record what you changed"] }
+  - n: 9
+    title: { en: "Assessment", ar: "التقويم" }
+    summary: { en: "You cannot know what was learned unless you ask. You learn the difference between assessment that guides learning and assessment that certifies it, what makes feedback useful, how to write questions with one defensible answer and tasks with a clear rubric, and what validity and reliability mean in plain terms. The classical lesson had its own forms: the teacher's test question and the reading back. One rule is fixed: you assess what a learner can do with knowledge, never the learner's belief, sincerity or piety." }
+    outcomes: [EDU401.O7, EDU401.O8]
+    practice_minutes: 80
+    practice: { en: "Repair ten flawed questions; write six items and one short task for a given outcome, with an answer key; build a rubric of three criteria and four levels; identify in a sample test the items that measure something other than the stated outcome, and any that grade belief." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Why assess: guiding and certifying, and feedback", ar: "لماذا نقوّم: التقويم التكويني والختامي والتغذية الراجعة" }, objectives: ["Distinguish formative from summative assessment by purpose", "Summarise the argument of Black and Wiliam for formative assessment", "Write feedback that says what was right, what was wrong and what to do next"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Writing questions", ar: "كتابة الأسئلة" }, objectives: ["Write a selected-response item with one defensible answer and plausible alternatives", "Write a short constructed-response question with a model answer", "List five common faults in questions and avoid them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Rubrics, validity and reliability", ar: "سلالم التقدير والصدق والثبات" }, objectives: ["Build a rubric with criteria and described levels", "Explain validity as measuring what you claim to measure and reliability as measuring it consistently", "Recognise the classical test question and the reading back as forms of assessment"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The assessment for your lesson, and what is never graded", ar: "تقويم درسك وما لا يُقوَّم أبدًا" }, objectives: ["Write the items and the task that measure each outcome of your lesson", "Check that nothing asks about the learner's belief, sincerity or practice", "Decide in advance what result would tell you the lesson failed"] }
+  - n: 10
+    title: { en: "Accessibility and inclusion", ar: "التيسير والشمول" }
+    summary: { en: "A lesson that some people cannot use is unfinished. You consider who your learners may be: of different ages, languages, schools of law and communities, Muslim and not, sighted and blind, on a fast connection or a weak one. You learn the framework of universal design for learning and the first requirements of accessible digital material: text alternatives, contrast, structure, captions. Arabic adds its own questions of direction, vowelling and transliteration. You audit your own lesson." }
+    outcomes: [EDU401.O1, EDU401.O6, EDU401.O8]
+    practice_minutes: 80
+    practice: { en: "Audit a sample handout and a sample slide set against a ten-point accessibility checklist and repair them; write text alternatives for four images; rewrite five sentences that assume the reader's background; offer the same content in two forms for learners with different needs." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Who are the learners?", ar: "من هم المتعلمون؟" }, objectives: ["Describe the range of learners a public lesson on Islam may reach", "Remove wording that assumes the learner's belief, school, sex or background", "Describe each Muslim tradition in terms its adherents would accept when it comes up"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Universal design for learning", ar: "التصميم الشامل للتعلم" }, objectives: ["State the three principles of the framework: multiple means of engagement, of representation, and of action and expression", "Give one application of each to your lesson", "Explain why designing for the margins helps every learner"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Accessible materials, and Arabic on the page", ar: "مواد ميسَّرة والنص العربي على الصفحة" }, objectives: ["Apply the first requirements of the web accessibility guidelines: text alternatives, contrast, headings, captions and keyboard use", "Set right-to-left text correctly beside left-to-right text and decide when to vowel and when to transliterate", "Prepare a version of your materials that works on a weak connection or in print"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "An accessibility audit of your lesson", ar: "تدقيق درسك من جهة التيسير" }, objectives: ["Audit your plan and materials against the checklist", "Fix what you can and record what you could not", "Write the accessibility note for your portfolio"] }
+  - n: 11
+    title: { en: "Communication beyond the lesson: the talk and the question", ar: "التواصل خارج الدرس: الحديث العام والأسئلة" }
+    summary: { en: "Teaching spills into public speech. You study the tradition of the sermon and of popular preaching as history, through Ibn al-Jawzi, a famous preacher who wrote on the abuses of preachers: invented stories, displays of emotion and reports never checked. You learn to build a short talk around one point with verified material, and then the harder skill of answering questions: hearing what is asked, restating it, attributing what you say, admitting what you do not know and declining to rule. This is practice in communication, not training for the pulpit." }
+    outcomes: [EDU401.O9, EDU401.O8, EDU401.O3]
+    practice_minutes: 80
+    practice: { en: "List Ibn al-Jawzi's requirements of the preacher and his criticisms; outline a three-minute talk with one point, one verified example and a close; write answers to six hard questions, two of which must be an honest I do not know and two a referral; evaluate a sample talk for unverified material." }
+    primary_source: { en: "Ibn al-Jawzi, Kitab al-Qussas wa-l-mudhakkirin, the passages on the qualifications of the preacher and on the faults of storytellers, in Merlin Swartz's edition and translation: read and summarised as a list of requirements and warnings." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Ibn al-Jawzi on preachers and storytellers", ar: "ابن الجوزي في القُصّاص والمذكِّرين" }, objectives: ["Distinguish the Friday sermon, exhortation and storytelling as the sources name them", "Summarise what Ibn al-Jawzi requires of a preacher and what he condemns", "Explain his concern with unverified reports and connect it to the verification skills of earlier courses"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Building a short talk", ar: "بناء حديث عام قصير" }, objectives: ["Build a three-minute talk around one point with an opening, one example and a close", "Verify every report and story before using it and cite its source aloud", "Cut whatever does not serve the point"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Questions and answers", ar: "الأسئلة والأجوبة: الإصغاء والنسبة وقول لا أدري" }, objectives: ["Restate a question before answering to confirm what was asked", "Answer with attribution and say I do not know without embarrassment", "Recognise a request for a ruling or personal advice and refer it to a qualified person"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Teaching studio: three minutes and three hard questions", ar: "مرسم التدريس: حديث في ثلاث دقائق وثلاثة أسئلة صعبة" }, objectives: ["Deliver a three-minute talk to a listener or a recorder", "Answer three hard questions drawn from the course bank", "Review the recording against the checklist and note what to change"] }
+  - n: 12
+    title: { en: "The teach-back, the lesson portfolio and cumulative review", ar: "الدرس التطبيقي وملف الدرس والمراجعة الشاملة" }
+    summary: { en: "You finish the lesson package and then teach it: aloud, in real time, to at least one listener or to a recorder. The listener, or you yourself after an interval, takes the assessment. In the review session you look at what the results and the recording show, revise the lesson and write down honestly what you learned about your own teaching. A cumulative review then returns to every module, from Ibn Sahnun to the rubric." }
+    outcomes: [EDU401.O1, EDU401.O7, EDU401.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: identify works, institutions and methods; summarise a passage of a classical manual; repair a vague outcome, a misaligned plan, a flawed question and an inaccessible handout; and evaluate a short sample lesson against the course checklist." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 80, title: { en: "Completing the lesson package", ar: "إتمام حزمة الدرس" }, objectives: ["Finish the plan, the materials, the assessment with its key and rubric, the source list and the accessibility note", "Check every claim in the materials against its source", "Rehearse once against the clock and cut to time"] }
+      - { n: 2, kind: lab, minutes: 80, title: { en: "Teaching studio: the teach-back", ar: "مرسم التدريس: إلقاء الدرس" }, objectives: ["Teach the lesson in real time to a listener or a recorder", "Give the assessment to the listener, or take it yourself after an interval of days", "Collect the results and the listener's comments without defending the lesson"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Review studio: evidence and revision", ar: "مختبر المراجعة: الأدلة والتنقيح" }, objectives: ["Compare the results with each outcome and identify what was and was not learned", "Revise the plan, an explanation or an item in the light of the evidence", "Write a reflection that claims no benefit you did not measure"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the works, institutions and methods of the historical modules without notes", "Explain backward design, alignment, validity and universal design in your own words", "Name the later courses that build on this one and what each adds"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih, Kitab al-'ilm; Muslim (d. 261/875), Sahih, Kitab al-iman, the hadith of Jibril.", note: { en: "The Book of Knowledge is read in module 3 for its chapter headings and reports on teaching; the hadith of Jibril opens the course." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Sahnun (d. 256/870), Adab al-mu'allimin; al-Qabisi (d. 403/1012), al-Risala al-mufassila li-ahwal al-muta'allimin wa-ahkam al-mu'allimin wa-l-muta'allimin.", note: { en: "The two foundational treatises on the teacher of children, both from Qayrawan. Read in module 2." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Zarnuji (d. c. 620/1223), Ta'lim al-muta'allim tariq al-ta'allum. English: Instruction of the Student: The Method of Learning, trans. G. E. von Grunebaum and Theodora M. Abel (New York: King's Crown Press, 1947).", note: { en: "Read in SKL101 from the student's side and here, in module 2, from the teacher's." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Jami' li-akhlaq al-rawi wa-adab al-sami'; Ibn 'Abd al-Barr (d. 463/1071), Jami' bayan al-'ilm wa-fadlihi.", note: { en: "Two large collections of reports on the conduct of teaching and learning, from Baghdad and from al-Andalus. Consulted in module 3." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, Kitab al-'ilm. English: The Book of Knowledge, trans. Nabih Amin Faris (Lahore: Sh. Muhammad Ashraf, 1962).", note: { en: "The chapter on the duties of student and teacher is read in module 3. The Arabic is given on the site." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim.", note: { en: "The section on the scholar in his lesson is the central classical text of module 3. SKL101 and HER401 read other chapters." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, chapter 6. English: The Muqaddimah, trans. Franz Rosenthal, 3 vols (Princeton University Press, 1958; second edition 1967).", note: { en: "The sections on methods of instruction are read in module 4." } }
+  - { id: r8, kind: primary, access: library, cite: "Ibn al-Jawzi (d. 597/1201), Kitab al-Qussas wa-l-mudhakkirin, ed. and trans. Merlin L. Swartz (Beirut: Dar el-Machreq, 1971).", note: { en: "A preacher's own account of the standards and the abuses of preaching. Read in module 11." } }
+  - { id: r9, kind: primary, access: library, cite: "Bradley J. Cook (ed.), Classical Foundations of Islamic Educational Thought: A Compendium of Parallel English-Arabic Texts (Provo: Brigham Young University Press, 2010).", note: { en: "Facing Arabic and English for several of the manuals read in modules 2 to 4. Useful where no other translation exists." } }
+  - { id: r10, kind: secondary, access: library, cite: "Sebastian Günther, 'Be Masters in That You Teach and Continue to Learn: Medieval Muslim Thinkers on Educational Theory', Comparative Education Review 50 (2006).", note: { en: "A survey article on the classical writers on education. A first orientation for modules 2 and 3." } }
+  - { id: r11, kind: secondary, access: library, cite: "George Makdisi, The Rise of Colleges: Institutions of Learning in Islam and the West (Edinburgh University Press, 1981).", note: { en: "The classic account of the college and its methods. Module 4, read with its critics." } }
+  - { id: r12, kind: secondary, access: library, cite: "Jonathan Berkey, The Transmission of Knowledge in Medieval Cairo: A Social History of Islamic Education (Princeton University Press, 1992); Michael Chamberlain, Knowledge and Social Practice in Medieval Damascus, 1190 to 1350 (Cambridge University Press, 1994).", note: { en: "Two studies arguing that learning was personal and informal more than institutional. Module 4." } }
+  - { id: r13, kind: secondary, access: library, cite: "Asma Sayeed, Women and the Transmission of Religious Knowledge in Islam (Cambridge University Press, 2013).", note: { en: "On women as teachers and transmitters across the centuries. Module 4." } }
+  - { id: r14, kind: secondary, access: library, cite: "Rudolph T. Ware III, The Walking Qur'an: Islamic Education, Embodied Knowledge, and History in West Africa (University of North Carolina Press, 2014).", note: { en: "On the Qur'an schools of West Africa and their understanding of knowledge. Module 4." } }
+  - { id: r15, kind: secondary, access: library, cite: "Robert W. Hefner and Muhammad Qasim Zaman (eds), Schooling Islam: The Culture and Politics of Modern Muslim Education (Princeton University Press, 2007).", note: { en: "Country studies of modern Muslim education. The companion to module 5." } }
+  - { id: r16, kind: secondary, access: library, cite: "Linda G. Jones, The Power of Oratory in the Medieval Muslim World (Cambridge University Press, 2012).", note: { en: "A study of the sermon and of preaching in the medieval west of the Islamic world. Background to module 11." } }
+  - { id: r17, kind: secondary, access: purchase, cite: "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, Make It Stick: The Science of Successful Learning (Harvard University Press, 2014).", note: { en: "Known from SKL101. Reread for module 6, this time as a teacher." } }
+  - { id: r18, kind: secondary, access: open, cite: "Barak Rosenshine, 'Principles of Instruction: Research-Based Strategies That All Teachers Should Know', American Educator 36, no. 1 (2012); John Dunlosky and others, 'Improving Students' Learning with Effective Learning Techniques', Psychological Science in the Public Interest 14 (2013).", note: { en: "A short statement of what effective teachers do, and a review of which study techniques the evidence supports. Module 6." } }
+  - { id: r19, kind: secondary, access: purchase, cite: "Grant Wiggins and Jay McTighe, Understanding by Design (Alexandria, VA: ASCD, 1998; expanded second edition 2005); Lorin W. Anderson and David R. Krathwohl (eds), A Taxonomy for Learning, Teaching, and Assessing (New York: Longman, 2001).", note: { en: "The sources of backward design and of the revised taxonomy used in module 7 and throughout this programme." } }
+  - { id: r20, kind: secondary, access: library, cite: "Richard E. Mayer, Multimedia Learning (Cambridge University Press, 2001; third edition 2020).", note: { en: "The research behind the principles for words and pictures in module 8." } }
+  - { id: r21, kind: secondary, access: library, cite: "Paul Black and Dylan Wiliam, 'Inside the Black Box: Raising Standards Through Classroom Assessment', Phi Delta Kappan 80 (1998).", note: { en: "The short classic on formative assessment. Module 9." } }
+  - { id: r22, kind: reference, access: open, cite: "CAST, Universal Design for Learning Guidelines; World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2 (2023).", note: { en: "The two frameworks applied in module 10. Read the summaries and the quick reference, not the full technical text." } }
+terms:
+  - { term: "ta'lim", ar: "التعليم", gloss: { en: "Teaching; the imparting of knowledge." } }
+  - { term: "ta'allum", ar: "التعلّم", gloss: { en: "Learning; the acquiring of knowledge." } }
+  - { term: "tarbiya", ar: "التربية", gloss: { en: "Upbringing and formation; in modern Arabic, education in the broad sense." } }
+  - { term: "ta'dib", ar: "التأديب", gloss: { en: "The forming of conduct and manners; in older texts also discipline." } }
+  - { term: "adab", ar: "الأدب", gloss: { en: "Right conduct; here the conduct proper to teacher and student." } }
+  - { term: "mu'allim", ar: "المعلّم", gloss: { en: "A teacher; in the early manuals, especially the teacher of children." } }
+  - { term: "muta'allim", ar: "المتعلّم", gloss: { en: "A learner or student." } }
+  - { term: "kuttab", ar: "الكُتّاب", gloss: { en: "The children's school for reading, writing and the Qur'an." } }
+  - { term: "halqa", ar: "الحلقة", gloss: { en: "A study circle gathered around a teacher, usually in a mosque." } }
+  - { term: "madrasa", ar: "المدرسة", gloss: { en: "A college, usually endowed, for the teaching of law and the related sciences." } }
+  - { term: "ijaza", ar: "الإجازة", gloss: { en: "A licence from a teacher to transmit a text or to teach." } }
+  - { term: "sama'", ar: "السماع", gloss: { en: "Audition: learning a text by hearing it read by or before the teacher." } }
+  - { term: "'ard", ar: "العرض", gloss: { en: "Reading a text back to the teacher for correction." } }
+  - { term: "imla'", ar: "الإملاء", gloss: { en: "Dictation by the teacher to students who write." } }
+  - { term: "hifz", ar: "الحفظ", gloss: { en: "Memorisation, and the keeping of what was memorised." } }
+  - { term: "talqin", ar: "التلقين", gloss: { en: "Teaching by having the learner repeat after the teacher." } }
+  - { term: "mudhakara", ar: "المذاكرة", gloss: { en: "Mutual recall and review of what was learned, among students or with a teacher." } }
+  - { term: "munazara", ar: "المناظرة", gloss: { en: "Disputation by rule, used as a method of advanced training." } }
+  - { term: "matn and sharh", ar: "المتن والشرح", gloss: { en: "A concise base text and the commentary that explains it." } }
+  - { term: "tadarruj", ar: "التدرّج", gloss: { en: "Gradual progress from the simple to the difficult." } }
+  - { term: "mukhtasar", ar: "المختصر", gloss: { en: "An abridgement; a kind of textbook Ibn Khaldun criticised when overused." } }
+  - { term: "khutba", ar: "الخطبة", gloss: { en: "The formal sermon, especially that of Friday." } }
+  - { term: "wa'z", ar: "الوعظ", gloss: { en: "Exhortation; preaching that aims to move the hearer." } }
+  - { term: "qass", ar: "القاصّ", gloss: { en: "A storyteller and popular preacher; plural qussas." } }
+  - { term: "learning outcome", gloss: { en: "A statement of what the learner will be able to do, written as an action that can be tested." } }
+  - { term: "backward design", gloss: { en: "Planning from the desired outcome to the evidence for it and only then to the activities." } }
+  - { term: "alignment", gloss: { en: "The agreement of outcomes, activities and assessment with one another." } }
+  - { term: "scope statement", gloss: { en: "A plain statement of what a lesson covers and what it does not do." } }
+  - { term: "retrieval practice", gloss: { en: "Recalling from memory as a way of strengthening learning." } }
+  - { term: "spacing", gloss: { en: "Distributing study and review over time instead of massing them." } }
+  - { term: "cognitive load", gloss: { en: "The demand a task places on the limited capacity of working memory." } }
+  - { term: "worked example", gloss: { en: "A problem shown with every step of its solution, for the learner to study." } }
+  - { term: "formative assessment", gloss: { en: "Assessment used during learning to guide the next step." } }
+  - { term: "summative assessment", gloss: { en: "Assessment at the end of learning that reports what was achieved." } }
+  - { term: "rubric", gloss: { en: "A table of criteria and described levels for judging a piece of work." } }
+  - { term: "validity", gloss: { en: "The degree to which an assessment measures what it claims to measure." } }
+  - { term: "reliability", gloss: { en: "The degree to which an assessment gives consistent results." } }
+  - { term: "universal design for learning", gloss: { en: "A framework for planning lessons that work for learners with different needs from the start." } }
+  - { term: "accessibility", gloss: { en: "The property of materials that people with disabilities and limited means can use." } }
+  - { term: "teach-back", gloss: { en: "Teaching what you have learned to someone else, as a test of your understanding and of your lesson." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task that gives feedback: a passage of a manual to summarise, a claim to compare with evidence, an outcome to rewrite, an explanation to reorder, a question to repair, a handout to make accessible. Three studio sessions have you teach aloud and review a recording against a checklist. None of it is timed and all of it can be repeated." }
+  authentic:
+    title: { en: "A teach-back and lesson portfolio" }
+    minutes: 300
+    brief: { en: "Design, teach and revise a twenty-minute lesson for adult beginners on one bounded topic from this programme that you have studied: a term, a short text, a person, an institution or a method. The portfolio has six parts. First, the plan: the audience, two or three testable outcomes, a scope statement that says what the lesson does not do and that it gives no ruling, and a timed sequence. Second, the materials: a script or outline and a handout or slides, grounded in at least one primary source and two reliable secondary sources, with every claim attributed and Arabic terms and texts presented accessibly. Third, the assessment: six to eight items and one short task with a rubric and an answer key, each tied to an outcome, none touching belief or piety. Fourth, an accessibility note. Fifth, the teach-back: teach the lesson aloud in real time to at least one listener, who then takes the assessment; if you have no listener, record yourself and take the assessment after an interval of days. Either route earns the same credit. Sixth, evidence and revision: report the results against each outcome, revise the lesson, and reflect in 400 words, claiming no benefit you did not measure." }
+    rubric:
+      - { criterion: "Source grounding and accuracy", levels: ["Claims unsourced or inaccurate", "Mostly accurate; sources thin or attribution uneven", "Accurate, with a primary and two secondary sources and every claim attributed", "As before, with disagreement shown fairly and a clear scope statement that gives no ruling"] }
+      - { criterion: "Design and alignment", levels: ["Aims vague; activities unrelated to them", "Outcomes stated; alignment partial", "Testable outcomes with an activity and an assessment for each, and a workable sequence", "Tightly aligned and well timed, with nothing that serves no outcome"] }
+      - { criterion: "Explanation and accessibility", levels: ["Hard to follow; unusable by some learners", "Clear in places; accessibility considered late or in part", "Well sequenced, with examples and plain language; materials meet the checklist", "As before, with Arabic handled well for several levels and alternatives offered for different needs"] }
+      - { criterion: "Assessment", levels: ["No assessment, or one that grades belief or recall of trivia", "Items present; some flawed or untied to outcomes", "Sound items and a rubric tied to each outcome, with a key", "As before, with a result named in advance that would show the lesson had failed"] }
+      - { criterion: "Teach-back, evidence and revision", levels: ["Not taught, or no evidence collected", "Taught; results reported without analysis", "Taught; results compared with each outcome; lesson revised accordingly", "A candid analysis of what was not learned and why, with a revision that addresses it and no unmeasured claims"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: identification of classical works, institutions and methods, with the summary of a passage from a manual; the comparison of a classical practice with modern evidence; and a practical part in which you repair an outcome, a plan, a set of questions and a handout, and evaluate a short sample lesson for accuracy, alignment, accessibility and boundary. It is not timed and can be retaken after review with different material." }
+    blueprint:
+      - { outcome: EDU401.O1, weight: 10, demand: create }
+      - { outcome: EDU401.O2, weight: 10, demand: remember }
+      - { outcome: EDU401.O3, weight: 15, demand: understand }
+      - { outcome: EDU401.O4, weight: 10, demand: analyze }
+      - { outcome: EDU401.O5, weight: 15, demand: apply }
+      - { outcome: EDU401.O6, weight: 10, demand: apply }
+      - { outcome: EDU401.O7, weight: 10, demand: apply }
+      - { outcome: EDU401.O8, weight: 15, demand: evaluate }
+      - { outcome: EDU401.O9, weight: 5, demand: apply }
+labs: [teaching-studio, review-studio]
+scope_notes:
+  en: >-
+    This course studies Islamic education as history and teaches the design of one lesson. It does not license
+    anyone to teach, does not train imams, preachers or teachers of children, and confers no ijaza. It does not
+    teach the recitation of the Qur'an or how to teach it, which needs a qualified teacher in person. Its lessons
+    teach about religion and give no ruling and no personal advice; the boundary is drawn in full in ETH401. It
+    never assesses belief, sincerity or piety. It makes no claim that a classical practice is proven by modern
+    research, or the reverse, beyond what the evidence cited supports. Research on real learners needs ethical
+    review and is left to RES501 and DSP511; instructional design is taken further in DSP410. The teach-back
+    involves a willing adult listener or the learner alone.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

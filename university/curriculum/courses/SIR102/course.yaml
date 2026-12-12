@@ -1,0 +1,283 @@
+id: SIR102
+kind: core
+title:
+  en: "Seerah II: the Madinan period and the early community"
+  ar: "السيرة النبوية ٢: العهد المدني والجماعة الأولى"
+short:
+  en: The ten years from the Hijra to the death of the Prophet, read from the expedition literature, the hadith collections, the documents and the Madinan suras, with every event set in its chronology and context.
+  ar: السنوات العشر من الهجرة إلى وفاة النبي، من كتب المغازي ودواوين الحديث والوثائق والسور المدنية، مع وضع كل حادثة في زمنها وسياقها.
+domain: sira
+domains: [sira, history]
+year: 1
+semester: 2
+hours: 80
+requires: [SIR101]
+concurrent: []
+description:
+  en: >-
+    Seerah I ended on the eve of the Prophet's departure from Makka. This course follows the ten years that
+    came after, from the Hijra in 622 to his death in Madina in 11/632, and it keeps the method of the first:
+    every event is tied to the reports it rests on. You begin with the journey, the Hijri era and the sources
+    for the period, which are richer and more varied than those for Makka: the expedition literature of Ibn
+    Ishaq and al-Waqidi, the hadith collections, documents such as the agreement of Madina and the truce of
+    Hudaybiyya, and the Madinan suras themselves. You study how a community was built in the oasis, then the
+    confrontations with Quraysh at Badr, Uhud and the Trench, the truce, the conquest of Makka, the
+    delegations, the Farewell Pilgrimage and the last illness. Along the way you learn to read an expedition
+    report, to weigh two chronologies, and to write about hard events, among them the fate of the Banu
+    Qurayza, accurately and in their setting. A module on life in Madina sets the expeditions in proportion.
+    You finish with a historical essay in which every statement is annotated with its source.
+why:
+  en: >-
+    The history courses begin where this one stops, at the Saqifa and the first caliphate, and HIS201 assumes the
+    events and the source criticism learned here. The courses on the Qur'an, hadith and fiqh refer constantly to
+    this decade. The annotated essay is your first sustained piece of historical writing, on which HIS201 and
+    the research methods courses build.
+outcomes:
+  - { id: SIR102.O1, level: analyze, text: { en: "Interpret an event of the Madinan period by fixing its place in the chronology, identifying the sources that report it and their kinds, and relating it to its historical context." } }
+  - { id: SIR102.O2, level: remember, text: { en: "Recall the main events from the Hijra to 11/632 in order with their years, and name the principal sources for the period with their compilers and death dates." } }
+  - { id: SIR102.O3, level: understand, text: { en: "Narrate the main events of the Madinan period and attribute each part of the narrative to the sources that report it." } }
+  - { id: SIR102.O4, level: apply, text: { en: "Read an expedition report in translation: mark its chain or combined chain, its narrative, lists, verses and poetry, classify it by type and give a correct reference." } }
+  - { id: SIR102.O5, level: apply, text: { en: "Date a Madinan event by month and year of the Hijra, convert the date to the common era with its margin, and record where Ibn Ishaq and al-Waqidi differ." } }
+  - { id: SIR102.O6, level: analyze, text: { en: "Compare two or three accounts of one event, among them a Qur'anic passage, a narrative report and a document, and record what each contributes and where they differ." } }
+  - { id: SIR102.O7, level: understand, text: { en: "Describe the society of Madina in the Prophet's time: its groups, its agreements, its institutions and its daily life, saying what kind of evidence supports each part." } }
+  - { id: SIR102.O8, level: evaluate, text: { en: "Assess how firmly a claim about the period is supported, reporting the assessments of named scholars, and distinguish historical description from the deriving of rulings." } }
+  - { id: SIR102.O9, level: create, text: { en: "Write a historical essay on a set question in which every factual statement is annotated with its source and uncertainty is stated plainly." } }
+modules:
+  - n: 1
+    title: { en: "The Hijra and the sources for Madina", ar: "الهجرة ومصادر العهد المدني" }
+    summary: { en: "Seerah I stopped on the eve of the departure. You begin with the journey itself, from the cave of Thawr to Quba' and Yathrib, as Ibn Ishaq and the report of 'A'isha in al-Bukhari tell it. You learn how the Hijra later became the start of the Muslim era and what that means for every date in this course. You survey the sources for the Madinan years and build a frame of anchor events." }
+    outcomes: [SIR102.O2, SIR102.O5, SIR102.O3]
+    practice_minutes: 80
+    practice: { en: "A map exercise on the route of the journey; ten Madinan dates converted to the common era with a stated margin; matching eight Madinan suras to the events they refer to; a blank timeline of years 1 to 11 filled from memory." }
+    primary_source: { en: "The report of 'A'isha on the Hijra in the Sahih of al-Bukhari, in Arabic with a facing translation, beside the account of Ibn Ishaq: you list the stages of the journey in each and mark what only one of them reports." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The journey from Makka to Yathrib", ar: "الرحلة من مكة إلى يثرب" }, objectives: ["Narrate the stages of the journey from Ibn Ishaq and from the report of 'A'isha", "Cite Qur'an 9:40 by reference and state what it does and does not narrate", "State the commonly given date of the arrival and the range of other reported dates"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Hijri era and the dating of Madinan events", ar: "التقويم الهجري وتأريخ حوادث العهد المدني" }, objectives: ["Explain when and by whom the Hijra was made the start of the era", "Explain why the era begins in Muharram although the journey took place in Rabi' al-awwal", "Convert a Madinan date to the common era and explain why the practice of intercalation before year 10 adds a margin"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The sources for the Madinan years", ar: "مصادر العهد المدني" }, objectives: ["Name the main narrative sources for the period with their compilers and death dates", "Identify by number the Madinan suras that refer to Badr, Uhud, the Trench, Hudaybiyya and Tabuk", "Explain what documents, lists of names and poetry add to narrative reports"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A frame of eleven years", ar: "إطار زمني لإحدى عشرة سنة" }, objectives: ["Place fifteen anchor events on a timeline of years 1 to 11", "Mark each date as agreed or disputed among the early sources", "Record for each event the source from which its date is taken"] }
+  - n: 2
+    title: { en: "Building a community", ar: "بناء الجماعة" }
+    summary: { en: "The first two years in Madina were years of building. You study the oasis as the emigrants found it, with its two Arab tribes and its Jewish clans, then the mosque, the pairing of emigrants with helpers, and the written agreement that historians call the Constitution of Madina. You read that document closely and meet the scholarly debate about it. You end with the change of the direction of prayer and the first small expeditions." }
+    outcomes: [SIR102.O7, SIR102.O6, SIR102.O3]
+    practice_minutes: 80
+    practice: { en: "A chart of the groups of Madina and their relations; a clause-by-clause table of the document of Madina with the parties and duties in each; a comparison of five clauses in the two transmitted versions; a paragraph on the debate over its date, with each view attributed." }
+    primary_source: { en: "The document of Madina as Ibn Ishaq preserves it in Ibn Hisham, with the version in Abu 'Ubayd's Kitab al-Amwal for comparison, in translation: you list the parties it names and the duties it lays on each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Yathrib on arrival: clans, emigrants and helpers", ar: "يثرب عند القدوم: العشائر والمهاجرون والأنصار" }, objectives: ["Name the two Arab tribes and the three main Jewish clans of the oasis and where each lived", "Define muhajirun and ansar", "Describe the state of the oasis after the war of Bu'ath as the sources report it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The mosque and the brotherhood", ar: "المسجد والمؤاخاة" }, objectives: ["Describe the building of the mosque and the rooms beside it from the sources", "Explain the pairing of emigrants with helpers and what it was meant to solve", "Report how the call to prayer was instituted, with the collection that transmits the report"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The document of Madina", ar: "صحيفة المدينة" }, objectives: ["List the parties the document names and the main duties it sets", "State through which two early works the text has reached us", "Summarise two scholarly views on whether it is one document or several and on its date"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "A new direction of prayer and the first expeditions", ar: "تحويل القبلة والسرايا الأولى" }, objectives: ["Cite Qur'an 2:142-150 by reference and state when the sources place the change of direction", "Cite Qur'an 22:39-40 by reference and report how commentators connect it with the permission to fight", "Summarise the reports on the expedition to Nakhla and the verse connected with it"] }
+  - n: 3
+    title: { en: "Reading an expedition report and ordering the expeditions", ar: "قراءة أخبار المغازي وترتيب الغزوات" }
+    summary: { en: "Method before the battles. You learn the vocabulary of the expedition literature and the lists its authors drew up. You meet the combined report, in which a compiler merges several informants into one continuous narrative, and what the hadith critics said of that practice and of al-Waqidi in particular. You compare the chronologies of Ibn Ishaq and al-Waqidi, which differ on several dates, and set the expeditions on the map." }
+    outcomes: [SIR102.O4, SIR102.O5, SIR102.O6]
+    practice_minutes: 80
+    practice: { en: "Marking chain, narrative, list, verse and poem in five translated reports; a table of eight expeditions with the date each of two sources gives; three combined chains taken apart into their separate informants." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ghazwa and sariyya: the words and the lists", ar: "الغزوة والسرية: اللفظان والقوائم" }, objectives: ["Define ghazwa and sariyya as the expedition authors use them", "State how many of each Ibn Ishaq and al-Waqidi count and why their totals differ", "Explain why most expeditions involved no fighting"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The combined report and its critics", ar: "الإسناد الجمعي ونقاده" }, objectives: ["Recognise a combined chain at the head of a report", "Explain what is gained and what is lost when informants are merged", "Report how named hadith critics assessed Ibn Ishaq and al-Waqidi, without deciding between them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ibn Ishaq and al-Waqidi: two chronologies", ar: "ابن إسحاق والواقدي: ترتيبان زمنيان" }, objectives: ["Give three events that the two authors date differently", "Summarise the findings of J. M. B. Jones on the chronology of the expeditions", "State a disputed date as a range with its sources"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Timeline atlas: the expeditions on the map", ar: "أطلس الزمن: الغزوات على الخريطة" }, objectives: ["Place twelve expeditions on the map and the timeline", "Measure the distance of each from Madina and note its direction", "Describe the pattern that appears: routes, tribes and seasons"] }
+  - n: 4
+    title: { en: "Badr", ar: "بدر" }
+    summary: { en: "In Ramadan of year 2 a small force from Madina met the army of Quraysh at the wells of Badr. You study how the encounter came about, read the accounts of Ibn Ishaq and al-Waqidi side by side, and then read sura 8, most of which commentators connect with the battle, as a source in its own right. You end with the aftermath: the captives, the effect in Makka and the expulsion of the Banu Qaynuqa'." }
+    outcomes: [SIR102.O1, SIR102.O6, SIR102.O3]
+    practice_minutes: 80
+    practice: { en: "A two-column comparison of the accounts of Badr by numbers, persons and sequence; a list of what sura 8 states and what only the narratives supply; a timeline strip from the first expeditions to the expulsion of the Banu Qaynuqa'." }
+    primary_source: { en: "Ibn Ishaq's account of the consultation before Badr, in translation, with Qur'an 8:5-19 and 8:41-44 displayed by the site: you separate what the sura says from what the narrative adds." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The road to Badr", ar: "الطريق إلى بدر" }, objectives: ["Explain the place of the Syrian caravan route in the conflict with Quraysh", "Narrate the events from the news of the caravan to the consultation with the helpers", "Describe the site of Badr and why its wells mattered"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The battle in Ibn Ishaq and al-Waqidi", ar: "المعركة عند ابن إسحاق والواقدي" }, objectives: ["Record the numbers each source gives for the two sides", "Compare the sequence of the day in the two accounts", "Explain what the lists of those present and those killed add as evidence"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Sura 8 as a source", ar: "سورة الأنفال مصدرًا تاريخيًّا" }, objectives: ["List five things the sura says of the battle, each with its verse reference", "Explain how a Qur'anic passage differs from a narrative report as historical evidence", "Report what commentators say of Qur'an 8:67-69 and the captives"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "After Badr: captives, Makka and the Banu Qaynuqa'", ar: "ما بعد بدر: الأسرى ومكة وبنو قينقاع" }, objectives: ["Describe how the captives were treated and ransomed according to the sources", "Describe the effect of the defeat in Makka", "Summarise the reports on the expulsion of the Banu Qaynuqa' and note how the sources date it"] }
+  - n: 5
+    title: { en: "Uhud and the years of trial", ar: "أحد وسنوات الابتلاء" }
+    summary: { en: "A year after Badr the army of Quraysh returned, and at Mount Uhud the Muslims suffered a costly reverse. You study the battle and read the long passage of sura 3 that addresses it. You then follow the difficult period after it: the losses at al-Raji' and Bi'r Ma'una, the expulsion of the Banu al-Nadir, the group the sources call the hypocrites, and the report of the slander against 'A'isha." }
+    outcomes: [SIR102.O1, SIR102.O3, SIR102.O6]
+    practice_minutes: 80
+    practice: { en: "A plan of the field of Uhud annotated from the sources; a table of what the passage of sura 3 says of the reverse; two datings of the expulsion of the Banu al-Nadir with their sources; an outline of the report of the slander in ten points." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Uhud", ar: "غزوة أحد" }, objectives: ["Narrate the battle from the debate over leaving the town to the withdrawal of Quraysh", "Explain the turn of the battle as the sources report it", "Name three of those killed and how the sources remember them"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The passage of sura 3 on Uhud", ar: "آيات آل عمران في أحد" }, objectives: ["Read in translation the passage of sura 3 that begins at verse 121", "List what it says of the causes of the reverse and of the rumour of the Prophet's death", "Compare its account with the narrative of Ibn Ishaq on two points"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Al-Raji', Bi'r Ma'una and the Banu al-Nadir", ar: "الرجيع وبئر معونة وبنو النضير" }, objectives: ["Summarise the reports on the two missions that ended in killing", "Narrate the expulsion of the Banu al-Nadir and cite sura 59 by reference", "Record the two datings of the expulsion and who transmits each"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The hypocrites, al-Muraysi' and the report of the slander", ar: "المنافقون والمريسيع وحديث الإفك" }, objectives: ["Describe who the sources mean by the hypocrites and the place of 'Abd Allah b. Ubayy among them", "Outline the report of 'A'isha on the slander, with its collections, and cite Qur'an 24:11-20 by reference", "Note how the sources differ on the year of the expedition of al-Muraysi'"] }
+  - n: 6
+    title: { en: "The Trench and the Banu Qurayza", ar: "الخندق وبنو قريظة" }
+    summary: { en: "In year 5 a coalition of Quraysh and allied tribes besieged Madina, and the town defended itself behind a ditch. You study the siege from the narratives and from sura 33. You then study what the sources report of the Banu Qurayza, who were accused of breaking their agreement during the siege, and of the judgment passed on them. A seminar examines how historians, classical and modern, have handled this hard event." }
+    outcomes: [SIR102.O1, SIR102.O6, SIR102.O8]
+    practice_minutes: 80
+    practice: { en: "A sketch map of the siege from the sources; a table of the stages of the affair of the Banu Qurayza with the source of each statement; summaries of two modern articles with their arguments set side by side; a paragraph that describes the event with every statement attributed." }
+    primary_source: { en: "The account of Ibn Ishaq of the siege and of the Banu Qurayza, in translation, with Qur'an 33:9-27 displayed by the site: you mark which statements rest on a named informant, which on an unnamed one and which on the verses." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The confederates and the trench", ar: "الأحزاب والخندق" }, objectives: ["Name the groups that joined the coalition and what brought them together", "Report who is said to have proposed the trench and which sources say so", "Cite Qur'an 33:9-27 by reference and list what it says of the siege"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The siege in the sources", ar: "الحصار في المصادر" }, objectives: ["Narrate the siege from Ibn Ishaq: its length, the hardship and how it ended", "Compare the account of al-Waqidi on two points", "Record the dates the early sources give for the siege"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Banu Qurayza: what the sources report", ar: "بنو قريظة: ما ترويه المصادر" }, objectives: ["Summarise the account of Ibn Ishaq: the charge, the surrender, the arbitration of Sa'd b. Mu'adh and the judgment", "Record the numbers the reports give and how far they vary", "State what Qur'an 33:26-27 says and does not say"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "A hard event and its historians", ar: "حادثة عسيرة ومؤرخوها" }, objectives: ["Summarise the reasons W. N. Arafat gave for doubting details of the account and the reply of M. J. Kister", "Report how classical authors understood the judgment as one passed on a particular case in wartime", "Explain why a historian describes the event in its setting and draws from it no rule for anyone today"] }
+  - n: 7
+    title: { en: "Hudaybiyya, the letters and Khaybar", ar: "الحديبية والرسائل وخيبر" }
+    summary: { en: "In year 6 the Prophet set out for Makka as a pilgrim and returned with a truce. You read the principal report of Hudaybiyya as a text and study why sura 48 calls the outcome a victory. You study the letters that the sources say were sent to rulers, and how scholars judge the transmitted texts. You end with Khaybar, the pilgrimage of the following year and the first encounter with a Byzantine force at Mu'ta." }
+    outcomes: [SIR102.O1, SIR102.O4, SIR102.O6]
+    practice_minutes: 80
+    practice: { en: "A list of the terms of the truce with the reaction the report records to each; a table of the letters by recipient, bearer and source; a comparison of two transmitted texts of one letter; a timeline strip from Hudaybiyya to Mu'ta." }
+    primary_source: { en: "The report of al-Miswar b. Makhrama and Marwan b. al-Hakam on Hudaybiyya in the Sahih of al-Bukhari, in Arabic with a facing translation: you list the terms of the agreement and the reactions of those present." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Hudaybiyya", ar: "صلح الحديبية" }, objectives: ["Narrate the journey, the halt, the pledge under the tree and the negotiation", "List the terms of the truce", "Cite Qur'an 48:1 and 48:18 by reference and report how commentators explain the word victory"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The report of al-Miswar and Marwan", ar: "حديث المسور ومروان" }, objectives: ["Mark the chain, the narrative and the quoted words of the agreement in the report", "Describe the reactions of the Companions as the report gives them and the counsel of Umm Salama", "Explain what happened to the clause on returning those who fled, as the report tells it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Letters to rulers", ar: "الرسائل إلى الملوك والأمراء" }, objectives: ["Name four rulers to whom the sources say letters were sent, with the bearer of each", "Summarise the report of Abu Sufyan before Heraclius, with its collection", "Report how scholars assess the transmitted texts and the parchments claimed as originals"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Khaybar, the fulfilled 'umra and Mu'ta", ar: "خيبر وعمرة القضاء ومؤتة" }, objectives: ["Narrate the taking of Khaybar and the arrangement made for its land", "Describe the pilgrimage of year 7 under the terms of the truce", "Narrate the expedition to Mu'ta and name its three commanders"] }
+  - n: 8
+    title: { en: "The conquest of Makka, Hunayn and Ta'if", ar: "فتح مكة وحنين والطائف" }
+    summary: { en: "In Ramadan of year 8 the truce had broken down and the Prophet entered Makka with little fighting. You study the breach, the march and the entry, then what the sources report of the day itself: the amnesty and its few exceptions, and the clearing of the Ka'ba. You follow the campaign that came straight after, at Hunayn and Ta'if, and the division of spoils at al-Ji'rana. A workshop takes a question that historians and jurists share." }
+    outcomes: [SIR102.O1, SIR102.O3, SIR102.O8]
+    practice_minutes: 80
+    practice: { en: "A timeline strip from the breach of the truce to the return to Madina; a table of what was said and done on the day of the conquest with the source and chain of each item; two positions on how Makka was taken, each attributed with its evidence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From the breach of the truce to the entry", ar: "من نقض الهدنة إلى دخول مكة" }, objectives: ["Explain how the fighting between the Banu Bakr and Khuza'a ended the truce", "Narrate the march and the coming of Abu Sufyan to the camp", "Describe the entry into the town and where the sources report fighting"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The day of the conquest", ar: "يوم الفتح" }, objectives: ["Describe the amnesty and the exceptions the sources list", "Narrate the clearing of the Ka'ba of its idols, with a collection that transmits it", "Report how scholars assess the chain of one well-known saying attributed to that day"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Hunayn, Ta'if and the division at al-Ji'rana", ar: "حنين والطائف وقسمة الجعرانة" }, objectives: ["Narrate the battle of Hunayn and cite Qur'an 9:25-26 by reference", "Describe the siege of Ta'if and its outcome", "Explain the gifts to the newly reconciled leaders and the address to the helpers that the sources report"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "By treaty or by force: a question historians and jurists share", ar: "صلحًا أم عنوة: مسألة بين المؤرخين والفقهاء" }, objectives: ["State the two positions on how Makka was taken and attribute each to the scholars who held it", "List the reports each side cites", "Explain why jurists cared about the answer, without drawing any ruling yourself"] }
+  - n: 9
+    title: { en: "Tabuk and the year of delegations", ar: "تبوك وعام الوفود" }
+    summary: { en: "Year 9 looked outward and inward. An expedition marched north to Tabuk on the edge of Byzantine Syria, and sura 9 speaks at length of those who went and those who stayed. You read the first-person report of Ka'b b. Malik, one of the finest narratives in the hadith collections. You then study the delegations that came to Madina from across Arabia, among them the Christians of Najran, and the pilgrimage of that year." }
+    outcomes: [SIR102.O1, SIR102.O4, SIR102.O7]
+    practice_minutes: 80
+    practice: { en: "A map of the delegations by region; an outline of the report of Ka'b b. Malik by scene; a table of five delegations with what each asked and what was agreed, from Ibn Sa'd; a context note on the opening of sura 9." }
+    primary_source: { en: "The report of Ka'b b. Malik on staying behind from Tabuk, in the Sahih of al-Bukhari, in Arabic with a facing translation: you divide it into scenes and mark the passages in which the narrator speaks of his own state." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Tabuk", ar: "غزوة تبوك" }, objectives: ["Explain the setting of the expedition: the season, the distance and the northern frontier", "Narrate the expedition and the agreements made with settlements of the north", "List what sura 9 says of those who stayed behind, with verse references"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The report of Ka'b b. Malik", ar: "حديث كعب بن مالك" }, objectives: ["Outline the report scene by scene", "Explain what it shows of the life of the community that a battle narrative does not", "Cite Qur'an 9:117-118 by reference as the verses the report connects with its end"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The delegations and the envoys", ar: "الوفود والمبعوثون" }, objectives: ["Describe the section on delegations in Ibn Sa'd and what an entry contains", "Summarise the visit of the delegation of Najran and the agreement made with it", "Name two envoys sent to Yemen and their tasks"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The pilgrimage of year 9 and the proclamation", ar: "حج السنة التاسعة وإعلان براءة" }, objectives: ["State who led the pilgrimage of year 9 and who proclaimed the opening of sura 9", "Read Qur'an 9:1-29 in translation with its context as commentators give it", "Explain why a verse of this passage quoted alone misrepresents it, and draw no ruling from it"] }
+  - n: 10
+    title: { en: "Life in Madina", ar: "الحياة في المدينة" }
+    summary: { en: "The expedition books can make ten years look like one long campaign. Most days were not like that. You study the household of the Prophet as Ibn Sa'd and the hadith collections describe it, the society of the town with its mosque, market, teaching and charity, and the literature of the shama'il, which describes his person and manner. A lab asks of each claim about daily life how well it is supported." }
+    outcomes: [SIR102.O7, SIR102.O8, SIR102.O4]
+    practice_minutes: 80
+    practice: { en: "A chart of the household with the source for each entry; ten claims about daily life in Madina rated for support with the evidence named; a summary of four reports from the Shama'il; a paragraph on one institution of the town." }
+    primary_source: { en: "Selections from al-Tirmidhi's al-Shama'il al-Muhammadiyya, among them the reports of Anas b. Malik on his years of service, in Arabic with a facing translation: you note what each report describes and who is in a position to know it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The household", ar: "بيت النبوة" }, objectives: ["Name the wives of the Prophet and the setting in which the sources place each marriage", "Describe the rooms beside the mosque and the manner of life reported there", "Identify the volume of Ibn Sa'd devoted to women and what it contains"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Society and its institutions", ar: "المجتمع ومؤسساته" }, objectives: ["Describe the uses of the mosque: prayer, teaching, council and shelter for the people of the Suffa", "Describe the market, the collection of alms and the use of scribes as the sources report them", "Give three examples of women and three of freedmen whose part in the community the sources record"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The shama'il: describing the person", ar: "الشمائل: وصف الخَلق والخُلق" }, objectives: ["Define shama'il as a genre and name its best-known work", "Summarise four reports on the Prophet's manner with his household and companions", "Explain how this literature differs in aim from the expedition literature"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Evidence inspector: what we can know of daily life", ar: "فاحص الأدلة: ما يمكن أن نعلمه من الحياة اليومية" }, objectives: ["Rate ten claims about daily life as well supported, supported by a single report or unsupported", "Name the evidence behind each rating", "Rewrite two overconfident claims with the confidence they deserve"] }
+  - n: 11
+    title: { en: "The Farewell Pilgrimage and the death of the Prophet", ar: "حجة الوداع ووفاة النبي" }
+    summary: { en: "In year 10 the Prophet led the pilgrimage for the only time. You study it from the long report of Jabir in Muslim, and compare the transmitted versions of the sermon. You study the halt at Ghadir Khumm on the return and how Sunni and Shi'i scholars read what was said there. You then follow the last illness, the death in Rabi' al-awwal of year 11 and, in outline, the meeting at the Saqifa. The caliphate is HIS201." }
+    outcomes: [SIR102.O1, SIR102.O6, SIR102.O8, SIR102.O3]
+    practice_minutes: 80
+    practice: { en: "A table of the versions of the Farewell Sermon by source, place and content; two readings of Ghadir Khumm each summarised in terms its holders would accept; a timeline of the last illness day by day where the sources allow." }
+    primary_source: { en: "The report of Jabir b. 'Abd Allah on the pilgrimage of the Prophet in the Sahih of Muslim, with the versions of the sermon in al-Bukhari and in Ibn Ishaq, in Arabic with a facing translation: you align the versions and mark what each alone contains." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Farewell Pilgrimage", ar: "حجة الوداع" }, objectives: ["Follow the stages of the pilgrimage in the report of Jabir", "Explain why this report became a chief source for the rites, which are studied in FIQ201", "State the date of the pilgrimage and how many are said to have attended"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The sermon and its versions", ar: "خطبة الوداع ورواياتها" }, objectives: ["List the themes common to the versions of the sermon", "Record the three transmitted wordings of the sentence on what is left behind, each with its collection", "Report how scholars assess the chain of each wording, without deciding between them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ghadir Khumm", ar: "غدير خم" }, objectives: ["State what the reports say took place at Ghadir Khumm and which collections transmit them", "Summarise the reading of Sunni scholars and the setting they give the words", "Summarise the reading of Shi'i scholars in terms they would accept, from a Shi'i source"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The last illness, the death and the Saqifa in outline", ar: "المرض الأخير والوفاة والسقيفة إجمالًا" }, objectives: ["Narrate the last illness from the reports of 'A'isha and Ibn 'Abbas, with their collections", "State the reported dates of the death and the place of burial", "Outline the meeting at the Saqifa from the report of 'Umar in al-Bukhari, and state that the succession is studied in HIS201"] }
+  - n: 12
+    title: { en: "Writing history from the sources, and review", ar: "كتابة التاريخ من المصادر والمراجعة" }
+    summary: { en: "The course ends by turning its method into writing. First you learn why this course has described events without deriving rules from them: jurists distinguish the capacities in which the Prophet acted, and deriving law is their work with their tools. Then you learn to move from a historical question to a paragraph in which every statement carries its source, draft your essay, and review the two courses of the sira together." }
+    outcomes: [SIR102.O9, SIR102.O8, SIR102.O1, SIR102.O2]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules and the frame of SIR101: events, dates, sources and terms; five sentences from popular retellings rewritten with attribution and due confidence; a checklist review of the draft essay." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "History is not law: the limits of this course", ar: "التاريخ ليس فقهًا: حدود هذا المقرر" }, objectives: ["Report the distinction al-Qarafi draws between acts of the Prophet as messenger, as judge and as head of the community", "Name the legal genre of siyar and one early work in it", "Explain why an event described in this course is not by itself a rule for anyone"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "From question to annotated paragraph", ar: "من السؤال إلى الفقرة الموثقة" }, objectives: ["Turn a topic into a historical question that the sources can answer", "Write a paragraph in which every factual statement has a note naming its source and kind", "Mark disputed points and state the range of what is reported"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Drafting the essay", ar: "إعداد المقالة" }, objectives: ["Choose a question from the list and gather the sources for it", "Draft the chronology, the comparison of accounts and the section on context", "Draft the closing section on what remains uncertain"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "المراجعة الشاملة" }, objectives: ["Recall the events of years 1 to 11 in order with their sources", "Explain the kinds of source for the period and what each can and cannot show", "State where HIS201 takes up the story"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn Ishaq (d. 150/767), in the recension of Ibn Hisham (d. 218/833), al-Sira al-nabawiyya. English: A. Guillaume, The Life of Muhammad: A Translation of Ishaq's Sirat Rasul Allah (Oxford University Press, 1955).", note: { en: "The principal narrative source, as in SIR101. The translation is in copyright; the lessons summarise it and quote short passages in a translation of our own." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Waqidi (d. 207/823), Kitab al-Maghazi, ed. Marsden Jones, 3 vols (London: Oxford University Press, 1966). English: The Life of Muhammad: Al-Waqidi's Kitab al-Maghazi, ed. Rizwi Faizer (London: Routledge, 2011).", note: { en: "The fullest early book of the expeditions, with its own chronology. Compared with Ibn Ishaq from module 3 onward." } }
+  - { id: r3, kind: primary, access: library, cite: "Ibn Sa'd (d. 230/845), Kitab al-Tabaqat al-kabir, the sections on the expeditions, the delegations, the last illness and the women.", note: { en: "Used for the delegations in module 9, the household in module 10 and the last illness in module 11." } }
+  - { id: r4, kind: primary, access: library, cite: "al-Tabari (d. 310/923), Ta'rikh al-rusul wa-l-muluk. English: The History of al-Tabari, vol. 7, trans. W. Montgomery Watt and M. V. McDonald (1987); vol. 8, trans. Michael Fishbein (1997); vol. 9, trans. Ismail K. Poonawala (1990) (Albany: State University of New York Press).", note: { en: "Arranges the reports year by year and preserves material from several early authors. Useful for seeing how dates were assigned." } }
+  - { id: r5, kind: primary, access: library, cite: "Ma'mar b. Rashid (d. 153/770), The Expeditions: An Early Biography of Muhammad, ed. and trans. Sean W. Anthony (New York University Press, 2014).", note: { en: "An early collection, mostly from al-Zuhri, in Arabic with a facing translation. Its account of Hudaybiyya is read beside al-Bukhari's in module 7." } }
+  - { id: r6, kind: primary, access: onsite, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih, Kitab al-Maghazi, with the reports on the Hijra, on Hudaybiyya in Kitab al-Shurut and of Ka'b b. Malik.", note: { en: "The book of expeditions within the Sahih. Three of its long reports are read as texts in modules 1, 7 and 9." } }
+  - { id: r7, kind: primary, access: onsite, cite: "Muslim b. al-Hajjaj (d. 261/875), Sahih Muslim, Kitab al-Hajj, the report of Jabir b. 'Abd Allah on the pilgrimage of the Prophet.", note: { en: "The longest single report on the Farewell Pilgrimage, read in module 11." } }
+  - { id: r8, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "The Madinan suras are sources for the period. They are shown on the site wherever a lesson cites them; the Arabic is displayed unaltered and is never retyped." } }
+  - { id: r9, kind: primary, access: library, cite: "al-Tirmidhi (d. 279/892), al-Shama'il al-Muhammadiyya.", note: { en: "The best-known work describing the person and manner of the Prophet. Read in selections in module 10." } }
+  - { id: r10, kind: primary, access: library, cite: "Abu 'Ubayd al-Qasim b. Sallam (d. 224/838), Kitab al-Amwal.", note: { en: "A work on public revenue that preserves a second version of the document of Madina and the texts of other agreements. Used in module 2." } }
+  - { id: r11, kind: primary, access: library, cite: "al-Shaykh al-Mufid (d. 413/1022), Kitab al-Irshad. English: The Book of Guidance into the Lives of the Twelve Imams, trans. I. K. A. Howard (London: Muhammadi Trust, 1981).", note: { en: "A classical Twelver Shi'i work. Its account of Ghadir Khumm is the source for the Shi'i reading presented in module 11." } }
+  - { id: r12, kind: reference, access: library, cite: "Muhammad Hamidullah, Majmu'at al-watha'iq al-siyasiyya li-l-'ahd al-nabawi wa-l-khilafa al-rashida.", note: { en: "A collection of the letters and agreements attributed to the period, with their sources. Used in modules 2, 7 and 9." } }
+  - { id: r13, kind: secondary, access: library, cite: "W. Montgomery Watt, Muhammad at Medina (Oxford: Clarendon Press, 1956).", note: { en: "The classic academic study of the period, with long discussions of the tribes, the document of Madina and the expeditions." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "Martin Lings, Muhammad: His Life Based on the Earliest Sources (London: George Allen and Unwin and the Islamic Texts Society, 1983).", note: { en: "A continuous narrative retold from the early sources. Read it for the story; the lessons supply the criticism." } }
+  - { id: r15, kind: secondary, access: library, cite: "Akram Diya' al-'Umari, Madinan Society at the Time of the Prophet, trans. Huda Khattab (Herndon: International Institute of Islamic Thought, 1991).", note: { en: "A study by a Muslim historian who applies the standards of hadith criticism to the reports of the period. Further reading for modules 2 and 10." } }
+  - { id: r16, kind: secondary, access: library, cite: "Michael Lecker, The 'Constitution of Medina': Muhammad's First Legal Document (Princeton: Darwin Press, 2004).", note: { en: "A full study of the document with text, translation and commentary. Read with Serjeant for module 2." } }
+  - { id: r17, kind: secondary, access: library, cite: "R. B. Serjeant, 'The Sunnah Jami'ah, Pacts with the Yathrib Jews, and the Tahrim of Yathrib', Bulletin of the School of Oriental and African Studies 41 (1978).", note: { en: "Argues that the document is a series of separate agreements. One of the two views summarised in module 2." } }
+  - { id: r18, kind: secondary, access: library, cite: "J. M. B. Jones, 'The Chronology of the Maghazi: A Textual Survey', Bulletin of the School of Oriental and African Studies 19 (1957).", note: { en: "Compares the dates the early authors give for each expedition. The basis of the third lesson of module 3." } }
+  - { id: r19, kind: secondary, access: library, cite: "W. N. Arafat, 'New Light on the Story of Banu Qurayza and the Jews of Medina', Journal of the Royal Asiatic Society (1976).", note: { en: "Questions the details of the transmitted account. Read with Kister's reply for the seminar of module 6." } }
+  - { id: r20, kind: secondary, access: library, cite: "M. J. Kister, 'The Massacre of the Banu Qurayza: A Re-examination of a Tradition', Jerusalem Studies in Arabic and Islam 8 (1986).", note: { en: "Replies to Arafat from a wide reading of the sources. The second article of the seminar of module 6." } }
+  - { id: r21, kind: secondary, access: library, cite: "Fred M. Donner, Muhammad and the Believers: At the Origins of Islam (Cambridge, MA: Harvard University Press, 2010).", note: { en: "An academic reinterpretation of the early community and of the document of Madina. Much discussed; read it as one view." } }
+  - { id: r22, kind: secondary, access: library, cite: "Wilferd Madelung, The Succession to Muhammad: A Study of the Early Caliphate (Cambridge: Cambridge University Press, 1997).", note: { en: "An academic study of the events after the death of the Prophet. Background for the last lesson of module 11 and a bridge to HIS201." } }
+terms:
+  - { term: hijra, ar: الهجرة, gloss: { en: "The emigration from Makka to Madina in 622, later the start of the Muslim era." } }
+  - { term: muhajirun, ar: المهاجرون, gloss: { en: "The emigrants: those who left Makka for Madina." } }
+  - { term: ansar, ar: الأنصار, gloss: { en: "The helpers: the people of Madina who received the emigrants." } }
+  - { term: mu'akhat, ar: المؤاخاة, gloss: { en: "The pairing of emigrants and helpers as brothers." } }
+  - { term: sahifa, ar: الصحيفة, gloss: { en: "The written agreement of Madina, often called its constitution." } }
+  - { term: umma, ar: الأمة, gloss: { en: "A community; the word the document of Madina uses for those it binds." } }
+  - { term: maghazi, ar: المغازي, gloss: { en: "The expeditions, and the literature that narrates them." } }
+  - { term: ghazwa, ar: الغزوة, gloss: { en: "An expedition in which the Prophet took part." } }
+  - { term: sariyya, ar: السرية, gloss: { en: "An expedition sent out under another leader." } }
+  - { term: isnad jam'i, ar: الإسناد الجمعي, gloss: { en: "A combined chain: several informants merged into one narrative." } }
+  - { term: nasi', ar: النسيء, gloss: { en: "The pre-Islamic practice of postponing or intercalating months." } }
+  - { term: qibla, ar: القبلة, gloss: { en: "The direction of prayer, changed to the Ka'ba in Madina." } }
+  - { term: munafiqun, ar: المنافقون, gloss: { en: "The hypocrites: those in Madina who professed belief outwardly." } }
+  - { term: ahzab, ar: الأحزاب, gloss: { en: "The confederates who besieged Madina in year 5." } }
+  - { term: khandaq, ar: الخندق, gloss: { en: "The trench dug to defend Madina." } }
+  - { term: tahkim, ar: التحكيم, gloss: { en: "Arbitration: referring a matter to an agreed judge." } }
+  - { term: sulh, ar: الصلح, gloss: { en: "A negotiated settlement or peace." } }
+  - { term: hudna, ar: الهدنة, gloss: { en: "A truce for a stated term." } }
+  - { term: bay'a, ar: البيعة, gloss: { en: "A pledge of allegiance given by hand." } }
+  - { term: "'umra", ar: العمرة, gloss: { en: "The lesser pilgrimage to Makka, outside the days of hajj." } }
+  - { term: fath, ar: الفتح, gloss: { en: "An opening or conquest; used of Makka in year 8." } }
+  - { term: aman, ar: الأمان, gloss: { en: "A grant of safety to a person or group." } }
+  - { term: "'anwa", ar: العنوة, gloss: { en: "By force: said of a town taken without a treaty." } }
+  - { term: ghanima, ar: الغنيمة, gloss: { en: "Spoils taken in battle." } }
+  - { term: fay', ar: الفيء, gloss: { en: "Property gained without fighting." } }
+  - { term: fida', ar: الفداء, gloss: { en: "Ransom paid for the release of a captive." } }
+  - { term: wafd, ar: الوفد, gloss: { en: "A delegation sent by a tribe or town." } }
+  - { term: jizya, ar: الجزية, gloss: { en: "A payment agreed with protected non-Muslim communities." } }
+  - { term: ummahat al-mu'minin, ar: أمهات المؤمنين, gloss: { en: "The Mothers of the Believers: the wives of the Prophet." } }
+  - { term: ahl al-suffa, ar: أهل الصفة, gloss: { en: "The poor who lodged on a shaded bench of the mosque." } }
+  - { term: shama'il, ar: الشمائل, gloss: { en: "The literature describing the person and manner of the Prophet." } }
+  - { term: hajjat al-wada', ar: حجة الوداع, gloss: { en: "The Farewell Pilgrimage of year 10." } }
+  - { term: khutba, ar: الخطبة, gloss: { en: "A sermon or formal public address." } }
+  - { term: mawla, ar: المولى, gloss: { en: "A word of many senses, among them patron, ally, friend and master." } }
+  - { term: saqifa, ar: السقيفة, gloss: { en: "The roofed porch of the Banu Sa'ida where the succession was first discussed." } }
+  - { term: siyar, ar: السير, gloss: { en: "The branch of law on relations in war and peace." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on events, dates and sources from earlier lessons, and closes with a report to mark, a date to fix or two accounts to compare, each with feedback. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different reports." }
+  authentic:
+    title: { en: "A source-annotated historical essay on the Madinan period" }
+    minutes: 360
+    brief: { en: "Choose one question from the list provided, for example: what did the agreement of Madina establish, and for whom; why does sura 48 call the truce of Hudaybiyya a victory; how did Makka come to be taken with so little fighting. Write an essay of 1,200 to 1,500 words. Give every factual statement a note that names its source and the kind of source it is. Include a dated timeline strip for your event, with any disputed date shown as a range. Compare at least two accounts of one episode and say what each contributes. Set the event in its context: the groups involved, what came before and what followed. Close with a section on what remains uncertain and how named scholars have assessed the reports. Do not grade a report yourself, and draw no ruling or rule of conduct from the event." }
+    rubric:
+      - { criterion: "Chronology", levels: ["Events are out of order or undated", "The order is right; dates are unsourced or disputes are ignored", "Events are dated and ordered with sources, and disputed dates are shown as ranges", "As before, and the essay explains what turns on a disputed date"] }
+      - { criterion: "Use of sources", levels: ["Statements are made without sources", "Sources are named for some statements; kinds are not distinguished", "Every statement is annotated with its source and kind, and two accounts are compared", "As before, and the essay shows what a verse, a narrative and a document each can and cannot establish"] }
+      - { criterion: "Context and interpretation", levels: ["The event is retold in isolation", "Some context is given without being used", "The event is explained from its setting: groups, agreements, what preceded and followed", "As before, with a clear answer to the question that does not go beyond the evidence"] }
+      - { criterion: "Limits and attribution", levels: ["The learner grades reports or draws rulings", "Assessments are reported loosely; uncertainty is not stated", "Assessments are attributed to named scholars and uncertainty is stated", "As before, and the differing readings of other traditions or scholars are presented in terms they would accept"] }
+  final:
+    minutes: 120
+    description: { en: "A cumulative assessment in three parts: recall of events, dates, terms and sources; an unseen expedition report to mark, classify, date and reference; and a short written interpretation of one event from two supplied accounts, with a statement of how firmly its main claim is supported. It is not timed. It can be retaken after review, with different reports and events." }
+    blueprint:
+      - { outcome: SIR102.O1, weight: 20, demand: analyze }
+      - { outcome: SIR102.O2, weight: 10, demand: remember }
+      - { outcome: SIR102.O3, weight: 15, demand: understand }
+      - { outcome: SIR102.O4, weight: 10, demand: apply }
+      - { outcome: SIR102.O5, weight: 10, demand: apply }
+      - { outcome: SIR102.O6, weight: 15, demand: analyze }
+      - { outcome: SIR102.O7, weight: 5, demand: understand }
+      - { outcome: SIR102.O8, weight: 10, demand: evaluate }
+      - { outcome: SIR102.O9, weight: 5, demand: create }
+labs: [timeline-atlas, source-comparison, evidence-inspector]
+scope_notes:
+  en: >-
+    This is a course in history. It describes and interprets events from their sources and derives no ruling
+    from any of them; the law of war, of treaties and of the pilgrimage belongs to the jurists and to the fiqh
+    courses. It reports how named scholars have assessed a report and does not grade reports itself. Hard
+    events are described accurately in their seventh-century setting and are not offered as models for anyone
+    today. Where Sunni and Shi'i scholars read an event differently, each reading is given in terms its holders
+    would accept and neither is ranked. The succession and the caliphate are left to HIS201. The Arabic text of
+    the Qur'an is shown by the site and is never typed.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

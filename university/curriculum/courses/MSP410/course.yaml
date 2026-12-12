@@ -1,0 +1,282 @@
+id: MSP410
+kind: elective
+track: manuscripts-digital-heritage
+elective_index: 1
+title:
+  en: "Palaeography: reading Arabic-script hands"
+  ar: "علم الخطوط القديمة: قراءة خطوط المخطوطات العربية"
+short:
+  en: Learn to read, describe and cautiously date the hands of Arabic manuscripts, from early inscriptions and papyri to scholars' naskh, Maghribi, nasta'liq and chancery scripts, marking every doubtful reading.
+  ar: تعلّم قراءة خطوط المخطوطات العربية ووصفها وتأريخها بحذر، من النقوش والبرديات الأولى إلى نسخ العلماء والخط المغربي والنستعليق وخطوط الدواوين، مع تمييز كل قراءة مشكوك فيها.
+domain: manuscripts
+domains: [manuscripts, arabic]
+year: 4
+semester: 8
+hours: 80
+requires: [ARB302, ARB401, RES401]
+concurrent: []
+description:
+  en: >-
+    Palaeography is the skill of reading old handwriting and of describing it precisely enough to compare one
+    hand with another. This course trains that skill on Arabic-script manuscripts, using page images that
+    libraries publish openly, each cited by institution, shelfmark and folio with its rights statement recorded.
+    You begin with method: what to look at in a hand and how to write down a reading you are not sure of. You
+    then follow the scripts in order: the dated inscriptions and papyri of the first century, the early
+    Qur'anic scripts and their modern classification, proportioned script and the six pens, the working naskh of
+    scholars, the Maghribi and West African hands, the Persianate hands, and the chancery and Ottoman scripts.
+    Three modules treat what scribes and readers added to a text: marks of correction and collation,
+    abbreviations and numerals, colophons, dates, ownership notes and audition certificates. The last modules
+    teach how to argue for a date and place, and how to transcribe without silently correcting. Qur'an leaves are
+    described by their letterforms only; their text is never transcribed in this course.
+why:
+  en: >-
+    This is the first course of the Manuscripts and digital heritage track, taken alongside HER401. Nothing
+    later in the track can be done without it: MSP510 describes the books whose hands you learn to read here,
+    MSP511 builds editions on transcriptions made by these rules, and the rights-cleared transcription with
+    uncertainty annotations that completes the track in MSP512 is an extension of this course's final piece of
+    work.
+outcomes:
+  - { id: MSP410.O1, level: understand, text: { en: "Identify the principal families of Arabic-script hands and state the letterforms and habits that distinguish each of them." } }
+  - { id: MSP410.O2, level: apply, text: { en: "Read and transcribe diplomatically a page in scholars' naskh, Maghribi or nasta'liq, marking every uncertain reading and correcting nothing silently." } }
+  - { id: MSP410.O3, level: analyze, text: { en: "Describe a hand systematically by its letterforms, pen, slant, spacing, pointing, vocalisation and layout, so that another reader can compare it." } }
+  - { id: MSP410.O4, level: apply, text: { en: "Recognise and record scribal signs of correction, omission, collation and abbreviation, and the numeral systems used in manuscripts." } }
+  - { id: MSP410.O5, level: apply, text: { en: "Read colophons, dates, ownership statements, endowment notes and audition certificates, and convert their dates with the method stated." } }
+  - { id: MSP410.O6, level: evaluate, text: { en: "Evaluate a proposed date or place of origin for a hand against dated specimens and other evidence, stating a range and a level of confidence." } }
+  - { id: MSP410.O7, level: understand, text: { en: "Explain the history of Arabic scripts from the earliest dated inscriptions to the Ottoman chancery, attributing the main scholarly debates to those who hold them." } }
+  - { id: MSP410.O8, level: create, text: { en: "Produce a palaeographic description and diplomatic transcription of one page from an openly published image, with its citation and rights recorded." } }
+modules:
+  - n: 1
+    title: { en: "What palaeography is and how this course works", ar: "ما علم الخطوط القديمة وكيف يسير هذا المقرر" }
+    summary: { en: "Palaeography reads and compares handwriting; codicology studies the book as an object; philology establishes the text. You learn what each asks, how to find and cite an openly published image with its shelfmark, folio and rights statement (from, among others, the Bibliotheque nationale de France through Gallica, the Staatsbibliothek zu Berlin, Leiden University Libraries, Cambridge University Digital Library, the Qatar Digital Library, the Walters Art Museum and the Library of Congress), what features of a hand to record, and the rule that governs the whole track: every doubtful reading is marked, and nothing in the source is corrected without a visible note." }
+    outcomes: [MSP410.O3, MSP410.O8]
+    practice_minutes: 80
+    practice: { en: "Cite five page images from five named institutions by institution, shelfmark, folio and rights statement; fill a feature sheet for two contrasting hands; transcribe three lines using the course conventions and mark each doubt." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Palaeography, codicology and philology", ar: "علم الخطوط وعلم المخطوطات وتحقيق النصوص" }, objectives: ["Distinguish the questions asked by palaeography, codicology and textual criticism", "Explain why a reading comes before any argument built on a text", "State what a palaeographer can and cannot establish from an image alone"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Finding and citing open images", ar: "العثور على الصور المفتوحة وتوثيقها" }, objectives: ["Name libraries that publish manuscript images openly and state that terms differ item by item", "Cite an image by institution, shelfmark, folio and side", "Record the rights statement of each image before using it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What to look at in a hand", ar: "ما الذي يُنظر إليه في الخط" }, objectives: ["List the test letters used to compare hands: alif, kaf, final ya', ha', lam-alif and the group of jim", "Describe slant, spacing, line and the head-serif", "Fill a feature sheet for a given hand"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Writing down a doubtful reading", ar: "تدوين القراءة المشكوك فيها" }, objectives: ["Apply the course signs for uncertain letters, lost text, illegible text and scribal additions", "Transcribe three lines keeping the line breaks and the spelling of the source", "Record a suggested correction in a note and never in the text"] }
+  - n: 2
+    title: { en: "Before the book: inscriptions and papyri", ar: "قبل الكتاب: النقوش والبرديات" }
+    summary: { en: "The Arabic script grew out of the Nabataean form of Aramaic writing. A few dated inscriptions of the sixth century CE show it before Islam, and dated documents of the first Islamic decades show it in use: a bilingual papyrus of 22/643, a dam inscription of 58/678 and the mosaic text of the Dome of the Rock of 72/692. You study these, read papyrus hands, and correct the old view that rounded scripts descend from angular ones." }
+    outcomes: [MSP410.O1, MSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Place six dated inscriptions and documents on a timeline with their features; fill a feature sheet for one papyrus hand and one inscription; write a paragraph correcting the statement that naskh developed out of Kufic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From Nabataean to Arabic: the dated inscriptions", ar: "من النبطية إلى العربية: النقوش المؤرخة" }, objectives: ["Describe the descent of the Arabic script from Nabataean Aramaic writing", "Name the inscriptions of Zabad, Jabal Usays and Harran with their dates", "Identify letterforms in them that are already Arabic"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The first dated Islamic documents", ar: "أولى الوثائق الإسلامية المؤرخة" }, objectives: ["Describe the bilingual papyrus of 22/643 and what it shows about dots on letters", "Describe the dam inscription of 58/678 and the Dome of the Rock inscription of 72/692", "Explain why dated documents anchor every later argument about script"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Reading a papyrus hand", ar: "قراءة خط البرديات" }, objectives: ["Recognise the rounded, quickly written letterforms of early papyri", "Read the opening and dating formulas of a short document", "Mark each letter that could be read in more than one way"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Did naskh come from Kufic?", ar: "هل نشأ النسخ من الكوفي؟" }, objectives: ["State the old view that rounded scripts developed from angular ones", "State Abbott's and Grohmann's evidence that both existed from the beginning", "Explain the difference between a script used for documents and one used for display"] }
+  - n: 3
+    title: { en: "Early Qur'anic scripts and their classification", ar: "خطوط المصاحف الأولى وتصنيفها" }
+    summary: { en: "The oldest Qur'an leaves are written in slanting hands now called Hijazi, and those of the second/eighth to fourth/tenth centuries in the angular scripts long called Kufic. You learn the features of each, Deroche's classification of the early Abbasid scripts into groups and of the later New Style, and the systems of coloured dots and strokes that marked vowels and distinguished letters. Leaves are described by letterform only." }
+    outcomes: [MSP410.O1, MSP410.O3, MSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Fill feature sheets for one Hijazi and two early Abbasid leaves from open images, describing letterforms without transcribing the text; assign each to a group of Deroche's classification with reasons; describe the system of dots on one leaf." }
+    primary_source: { en: "The passage on the scripts of Mecca and Medina and on the early copyists in the first discourse of Ibn al-Nadim's Fihrist, in Arabic with Dodge's translation: the learner lists what the passage states and compares it with surviving leaves." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Hijazi hands", ar: "الخطوط الحجازية" }, objectives: ["Describe the slanting alif and the irregular line of the Hijazi hands", "Explain where the label comes from and why it names a family and not one script", "State what is and is not known about the dates of the oldest leaves"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Deroche's classification and the problem of the word Kufic", ar: "تصنيف ديروش وإشكال تسمية الكوفي" }, objectives: ["Explain why Kufic is too broad a label for description", "Name the groups of early Abbasid scripts and the New Style in Deroche's classification", "Identify the test letters on which the classification rests"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Dots, strokes and colours", ar: "النقط والشكل والألوان" }, objectives: ["Distinguish marks that tell letters apart from marks that show vowels", "Describe the system of red dots for vowels and the later signs still in use", "Summarise Dutton's observations on dots of other colours"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Describing an early leaf", ar: "وصف ورقة مصحف قديمة" }, objectives: ["Record the format, lines to the page and letterforms of an early leaf", "Assign the hand to a group with the reasons stated", "Describe the leaf without transcribing any of its text"] }
+  - n: 4
+    title: { en: "Proportioned script and the six pens", ar: "الخط المنسوب والأقلام الستة" }
+    summary: { en: "The tradition credits the vizier Ibn Muqla with a system that derives every letter from the dot, the alif and the circle, Ibn al-Bawwab with refining it and Yaqut al-Musta'simi with perfecting the six pens. No autograph of Ibn Muqla survives, so you separate what the sources report from what can be seen, study the Qur'an copied by Ibn al-Bawwab in 391/1000 to 1001, and learn to tell the six pens apart." }
+    outcomes: [MSP410.O1, MSP410.O3, MSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Measure the height of the alif in dots of the pen on three specimens; sort twelve specimens among the six pens and give the deciding feature of each; separate reported tradition from visible evidence in a short account of Ibn Muqla." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ibn Muqla and the proportioned script", ar: "ابن مقلة والخط المنسوب" }, objectives: ["Explain the system of the dot, the alif and the circle", "State that no autograph of Ibn Muqla is known to survive", "Distinguish what later sources report from what specimens show"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "The Qur'an copied by Ibn al-Bawwab", ar: "المصحف الذي كتبه ابن البواب" }, objectives: ["Describe the manuscript in the Chester Beatty Library and its date", "Record its script, format and lines to the page from Rice's study", "Explain why a signed and dated book is a fixed point for comparison"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The six pens", ar: "الأقلام الستة" }, objectives: ["Name the six pens in their three pairs of large and small", "State one distinguishing feature of each pen", "Describe the place of Yaqut al-Musta'simi in the tradition"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Telling the pens apart", ar: "التمييز بين الأقلام" }, objectives: ["Sort specimens between thuluth and naskh, muhaqqaq and rayhan, tawqi' and riqa'", "Use the Mamluk authors' descriptions as Gacek presents them", "Record cases where a specimen cannot be assigned with confidence"] }
+  - n: 5
+    title: { en: "Scholars' naskh: the working book", ar: "نسخ العلماء: الكتاب المتداول" }
+    summary: { en: "Most Arabic manuscripts were written by scholars and students in a quick naskh, not by calligraphers. Dots are often missing, ligatures are personal and space is saved. You learn how such hands differ from the formal pen, how an undotted word opens several readings and how context narrows them, and the signs that mark a letter as deliberately undotted. A lab works on a dated early paper book." }
+    outcomes: [MSP410.O2, MSP410.O3, MSP410.O4]
+    practice_minutes: 80
+    practice: { en: "List every possible reading of ten undotted words and narrow each by grammar and sense, keeping the doubt where it remains; find the signs for undotted letters on a page; transcribe eight lines of a scholar's hand with every uncertainty marked." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The calligrapher's pen and the scholar's hand", ar: "قلم الخطاط ويد العالِم" }, objectives: ["Contrast a formal naskh with a scholar's quick hand on the same letters", "Identify personal ligatures and compressed forms", "Explain why most surviving books are in informal hands"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "The undotted word", ar: "الكلمة المهملة من النقط" }, objectives: ["List the letters that share one undotted shape", "Enumerate the possible readings of an undotted word", "Narrow the readings by grammar and sense and record any remaining doubt"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Signs for undotted letters, hamza and doubling", ar: "علامات الإهمال والهمزة والتشديد" }, objectives: ["Recognise the small letter or sign written to show that a letter is deliberately undotted", "Describe the common ways of writing or omitting the hamza", "Recognise the signs of doubling and of the long alif"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Reading a dated early paper book", ar: "قراءة كتاب ورقي قديم مؤرخ" }, objectives: ["Describe the hand of a dated book of the third/ninth century from its images", "Transcribe eight lines with every uncertainty marked", "Compare the hand with a scholar's hand three centuries later"] }
+  - n: 6
+    title: { en: "Maghribi, Andalusi and West African hands", ar: "الخطوط المغربية والأندلسية وخطوط غرب إفريقيا" }
+    summary: { en: "The western Islamic lands kept a family of scripts of their own. The fa' has its dot below and the qaf one dot above, final letters often lose their dots, and the alphabet has its own order. You learn the features, read the debate on origins from Houdas to van den Boogert and Bongianino, meet the hands of the Sahara and West Africa, and read a page with its numerals." }
+    outcomes: [MSP410.O1, MSP410.O2, MSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Transliterate twenty words written in Maghribi script, with attention to fa' and qaf; fill a feature sheet for one Andalusi and one West African hand; transcribe six lines of a Maghribi page and mark each doubt." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The features of Maghribi script", ar: "خصائص الخط المغربي" }, objectives: ["State the pointing of fa' and qaf in Maghribi script", "Describe the sweeping final letters and the shape of the alif", "State how the western order of the alphabet differs from the eastern"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "Where did Maghribi script come from?", ar: "من أين جاء الخط المغربي؟" }, objectives: ["State Houdas's derivation of Maghribi script from Kufic", "State the revisions proposed by van den Boogert and by Bongianino", "Identify the dated manuscripts on which the argument turns"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Hands of the Sahara and West Africa", ar: "خطوط الصحراء وغرب إفريقيا" }, objectives: ["Describe the hands of West Africa as a family and not a single script", "State that their classification is still being worked out", "Recognise two features common in these hands"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Reading a Maghribi page", ar: "قراءة صفحة بالخط المغربي" }, objectives: ["Transcribe six lines of a Maghribi page with doubts marked", "Read the numerals used in western manuscripts", "Record the features that would mislead a reader trained on eastern hands"] }
+  - n: 7
+    title: { en: "Persianate hands: ta'liq, nasta'liq, shikasta and Bihari", ar: "الخطوط الفارسية: التعليق والنستعليق والشكسته والبهاري" }
+    summary: { en: "From the eighth/fourteenth century the lands from Anatolia to India wrote much of their literature, and many Arabic texts, in hanging scripts. You learn ta'liq and nasta'liq with their stacked and descending words, the additional letters used for Persian, the broken script called shikasta, and the Bihari script of Indian Qur'ans. You read a Safavid author's history of the art as a source with its own purposes." }
+    outcomes: [MSP410.O1, MSP410.O2, MSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Identify the script of ten specimens among ta'liq, nasta'liq, shikasta and Bihari; transcribe six lines of an Arabic text written in nasta'liq with doubts marked; list three claims in Qadi Ahmad's account and say what evidence could test each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ta'liq and nasta'liq", ar: "التعليق والنستعليق" }, objectives: ["Describe the hanging line and the descending words of ta'liq and nasta'liq", "Report the traditional attribution of nasta'liq to Mir 'Ali of Tabriz", "Distinguish ta'liq from nasta'liq on specimens"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A Safavid history of calligraphers", ar: "تاريخ صفوي للخطاطين" }, objectives: ["Summarise how Qadi Ahmad arranges the history of the scripts", "Identify what he reports from tradition and what from his own knowledge", "State why such a work is a source to be tested and not a neutral record"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "An Arabic text in nasta'liq", ar: "نص عربي بخط النستعليق" }, objectives: ["Recognise the four additional letters used for Persian", "Read stacked ligatures and words written above the line", "Transcribe six lines with every uncertainty marked"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Shikasta and the Indian hands", ar: "الشكسته والخطوط الهندية" }, objectives: ["Describe the joined and broken forms of shikasta and why it is hard to read", "Describe the Bihari script and where and when it was used", "State the limits of what a beginner should attempt in shikasta"] }
+  - n: 8
+    title: { en: "Chancery and Ottoman hands", ar: "خطوط الدواوين والخطوط العثمانية" }
+    summary: { en: "States wrote in scripts of their own, partly so that documents would be hard to imitate. You read al-Qalqashandi on the scripts of the Mamluk chancery, follow the Ottoman calligraphic tradition from Shaykh Hamdullah to Hafiz Osman, and learn to recognise diwani, the everyday ruq'a and the finance script siyaqat. A lab reads the frame of a document: invocation, cipher, date and seal, without attempting full diplomatics." }
+    outcomes: [MSP410.O1, MSP410.O5, MSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Identify the script of ten document and book specimens; locate the invocation, the cipher, the date and the seals on three documents; summarise what al-Qalqashandi says about the choice of script and size of sheet." }
+    primary_source: { en: "The section on the scripts of the chancery in al-Qalqashandi's Subh al-a'sha, in Arabic extract with a translation: the learner lists the scripts he names and the uses he assigns to each." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Al-Qalqashandi on the scripts of the chancery", ar: "القلقشندي وأقلام ديوان الإنشاء" }, objectives: ["List the scripts al-Qalqashandi names for chancery use", "Explain the link he reports between script, size of sheet and rank of addressee", "Identify the tools of the scribe that he describes"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Ottoman school: from Shaykh Hamdullah to Hafiz Osman", ar: "المدرسة العثمانية: من الشيخ حمد الله إلى الحافظ عثمان" }, objectives: ["Describe the Ottoman reform of naskh and thuluth", "Explain the calligrapher's licence and the practice of signed exercises", "Recognise an Ottoman naskh among eastern specimens"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Diwani, ruq'a and siyaqat", ar: "الديواني والرقعة والسياقة" }, objectives: ["Recognise diwani and state where it was used", "Recognise ruq'a as the everyday hand of the late Ottoman period", "State why siyaqat needs specialist training"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "The frame of a document", ar: "هيكل الوثيقة" }, objectives: ["Locate the invocation and the ruler's cipher on an Ottoman document", "Locate the date and place formula and read it where the hand allows", "Record seals and signatures without reading beyond what is legible"] }
+  - n: 9
+    title: { en: "The scribe's signs: correction, collation and abbreviation", ar: "علامات الناسخ: التصحيح والمقابلة والاختصار" }
+    summary: { en: "Scholars had settled rules for writing, checking and correcting a copy, and the hadith scholars set them down. You read Ibn al-Salah and al-Qadi 'Iyad on those rules and learn the signs on the page: the mark for an omission and its place in the margin, the stroke of cancellation, erasure, the mark that a reading is correct as it stands, the mark of doubt, notes of collation, variants from another copy and the common abbreviations." }
+    outcomes: [MSP410.O4, MSP410.O2]
+    practice_minutes: 80
+    practice: { en: "Find and classify every scribal intervention on two pages (omission, cancellation, erasure, confirmation, doubt, variant, collation note); expand fifteen abbreviations; transcribe a corrected passage so that both the first and the corrected state can be recovered." }
+    primary_source: { en: "The chapter on the writing of hadith and the manner of fixing and correcting it in Ibn al-Salah's Muqaddima, in Arabic with Dickinson's translation, beside extracts from al-Qadi 'Iyad's al-Ilma': the learner lists each rule and finds it applied on a manuscript page." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Ibn al-Salah on writing and correcting", ar: "ابن الصلاح في كتابة الحديث وضبطه" }, objectives: ["Summarise his rules for pointing and vocalising difficult words", "State his rules for marking an omission and for cancelling an error", "Explain why he prefers cancellation by a stroke to erasure"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Omission, cancellation and the marks of confirmation and doubt", ar: "اللَّحَق والضرب والتصحيح والتضبيب" }, objectives: ["Recognise the curved line that leads from an omission to the margin", "Distinguish cancellation by a stroke from erasure by scraping", "Distinguish the mark of confirmation from the mark set over a doubtful but transmitted reading"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Collation notes, variants and abbreviations", ar: "بلاغات المقابلة وفروق النسخ والاختصارات" }, objectives: ["Recognise notes that record how far a collation or reading reached", "Recognise a variant cited from another copy", "Expand the common abbreviations of transmission formulas and of the change of chain"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Recording every intervention on a page", ar: "تسجيل كل تدخّل في الصفحة" }, objectives: ["Classify every scribal sign on a page", "Transcribe so that the first and the corrected state can both be recovered", "Record a sign you cannot interpret as uninterpreted"] }
+  - n: 10
+    title: { en: "Notes around the text: dates, colophons, owners and readers", ar: "ما حول النص: التواريخ وقيود الفراغ والتملكات والسماعات" }
+    summary: { en: "HER401 introduces the colophon. Here you read colophons and other notes in difficult hands. You learn the ways of writing a date (in words, in numerals, by fractions of the month, by letters with numerical value), convert dates with a stated method, read ownership statements, seals and endowment notes, and take apart an audition certificate: who presided, who read, who listened, where and when, and who wrote the note." }
+    outcomes: [MSP410.O5, MSP410.O4]
+    practice_minutes: 80
+    practice: { en: "Convert ten Hijri dates to Common Era dates with the method stated and the weekday checked where given; compute five dates written in letters with numerical value; extract presiding scholar, reader, listeners, place and date from two audition certificates, marking doubtful names." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Reading and converting dates", ar: "قراءة التواريخ وتحويلها" }, objectives: ["Read a date written in words, in numerals and by a fraction of the month", "Compute a date expressed in letters with numerical value", "Convert a Hijri date and state the possible error of a day or two"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Colophons in difficult hands", ar: "قيود الفراغ بخطوط عسيرة" }, objectives: ["Locate the elements of a colophon: completion, scribe, date and place", "Read a scribe's name with its chain of ancestors and attributions", "Distinguish the date of copying from the date of composition"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Owners, seals and endowment notes", ar: "التملكات والأختام وقيود الوقف" }, objectives: ["Read an ownership statement and its date", "Record a seal impression by its shape, legend and date where legible", "Identify an endowment note and its conditions"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Reading an audition certificate", ar: "قراءة سماع" }, objectives: ["Identify the presiding scholar, the reader, the listeners and the writer of the note", "Read the place and the date of the session", "Explain what a series of certificates shows about the life of a copy"] }
+  - n: 11
+    title: { en: "Dating and placing a hand", ar: "تأريخ الخط وتحديد موطنه" }
+    summary: { en: "An undated hand is dated by comparison with dated ones, and the honest result is a range with a stated confidence. You practise the comparison, learn what paper, ink and decoration can add, and study radiocarbon dating as modern laboratory science that gives a range for the animal skin and not for the writing. A seminar treats the hazards: old-fashioned hands, copied colophons, replaced leaves and forged notes." }
+    outcomes: [MSP410.O6, MSP410.O3]
+    practice_minutes: 80
+    practice: { en: "Compare an undated hand with six dated specimens in a feature table and propose a range with a level of confidence; state what a published radiocarbon range does and does not establish in two cases; list the warning signs on a page with a doubtful colophon." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Comparison with dated specimens", ar: "المقارنة بالنماذج المؤرخة" }, objectives: ["Build a feature table that compares an undated hand with dated ones", "Propose a date as a range and not as a year", "State why a scribe's working life and training widen the range"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Other evidence, and what radiocarbon dates", ar: "قرائن أخرى، وما الذي يؤرخه الكربون المشع" }, objectives: ["List what paper, ink and decoration can add to a dating argument", "Explain that radiocarbon dates the death of the animal or plant and gives a calibrated range", "Report the published range for the Birmingham leaves and the questions scholars raised about it"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Hazards: imitation, replacement and forgery", ar: "المحاذير: المحاكاة والترميم والتزوير" }, objectives: ["Recognise a replaced leaf by its change of hand, paper or layout", "Explain how a colophon copied from the model can mislead", "List warning signs of an added or forged note"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing a dating argument", ar: "كتابة حجة التأريخ" }, objectives: ["State a claim of date and place with its evidence in order of weight", "Cite each specimen compared by institution and shelfmark", "State a level of confidence and what would change it"] }
+  - n: 12
+    title: { en: "The discipline of transcription, and your description", ar: "ضوابط النسخ العلمي ووصفك للخط" }
+    summary: { en: "A diplomatic transcription reproduces what the page has, line by line, with its spelling, its corrections and its gaps; a normalised one adapts it for reading. The first is the foundation of the second. You fix the conventions, transcribe a full passage, check it after an interval and against a printed text without importing readings silently, and plan the palaeographic description that completes the course." }
+    outcomes: [MSP410.O2, MSP410.O8]
+    practice_minutes: 80
+    practice: { en: "Transcribe twelve lines diplomatically from an open image; after a day, check the transcription against the image and log every change; compare with a printed text and record each difference as a note, then complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Diplomatic and normalised transcription", ar: "النسخ الحرفي والنسخ المعدَّل" }, objectives: ["Distinguish diplomatic from normalised transcription", "State the conventions for line breaks, spelling, corrections and gaps", "Explain why a normalised text must rest on a diplomatic one"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Transcribing a passage", ar: "نسخ فقرة كاملة" }, objectives: ["Transcribe twelve lines keeping the features of the source", "Mark uncertain letters, lost text and scribal corrections with the course signs", "Count and report the uncertain readings in the passage"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Checking a transcription", ar: "مراجعة النسخ" }, objectives: ["Check a transcription against the image after an interval and log each change", "Compare with a printed text and record differences without adopting them silently", "Distinguish an error of your own from a real variant"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the description, and review", ar: "تخطيط الوصف والمراجعة" }, objectives: ["Choose a page with a clear rights statement and record its citation", "Plan the sections of the palaeographic description", "Recall the scripts, signs and rules of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn al-Nadim (d. 380/990), al-Fihrist, first discourse. English: The Fihrist of al-Nadim, trans. Bayard Dodge, 2 vols (Columbia University Press, 1970).", note: { en: "The earliest surviving account of the scripts and the early copyists. Read in module 3." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, known as the Muqaddima. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Garnet, 2006).", note: { en: "The chapter on writing and correcting is the base text of module 9." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Qadi 'Iyad (d. 544/1149), al-Ilma' ila ma'rifat usul al-riwaya wa-taqyid al-sama'.", note: { en: "A western scholar's rules for copying, collating and correcting. Read in extract in module 9." } }
+  - { id: r4, kind: primary, access: onsite, cite: "al-Qalqashandi (d. 821/1418), Subh al-a'sha fi sina'at al-insha'.", note: { en: "The Mamluk chancery manual. Its section on scripts is read in module 8." } }
+  - { id: r5, kind: primary, access: library, cite: "Qadi Ahmad (d. after 1015/1606), Gulistan-i hunar. English: Calligraphers and Painters: A Treatise by Qadi Ahmad, Son of Mir Munshi, trans. V. Minorsky (Freer Gallery of Art, 1959).", note: { en: "A Safavid history of the art, read critically in module 7." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Bernhard Moritz (ed.), Arabic Palaeography: A Collection of Arabic Texts from the First Century of the Hidjra till the Year 1000 (Cairo, 1905).", note: { en: "An album of plates of dated specimens. A source of hands for comparison throughout." } }
+  - { id: r7, kind: primary, access: library, cite: "Georges Vajda, Album de paleographie arabe (Paris: Adrien-Maisonneuve, 1958).", note: { en: "Plates of dated manuscripts arranged by region. Used in modules 5, 6 and 11." } }
+  - { id: r8, kind: primary, access: library, cite: "D. S. Rice, The Unique Ibn al-Bawwab Manuscript in the Chester Beatty Library (Dublin: Emery Walker, 1955).", note: { en: "A study with plates of the Qur'an copied in 391/1000 to 1001. The basis of a lab in module 4." } }
+  - { id: r9, kind: reference, access: library, cite: "Adam Gacek, Arabic Manuscripts: A Vademecum for Readers (Brill, 2009).", note: { en: "The desk companion of the course: entries on scripts, signs, abbreviations and dates, with illustrations." } }
+  - { id: r10, kind: reference, access: library, cite: "Adam Gacek, The Arabic Manuscript Tradition: A Glossary of Technical Terms and Bibliography (Brill, 2001).", note: { en: "The standard glossary of the Arabic technical vocabulary used in this course." } }
+  - { id: r11, kind: secondary, access: library, cite: "Francois Deroche, The Abbasid Tradition: Qur'ans of the 8th to the 10th Centuries AD, The Nasser D. Khalili Collection of Islamic Art, vol. 1 (London: Nour Foundation, 1992).", note: { en: "Sets out the classification of early scripts used in module 3." } }
+  - { id: r12, kind: secondary, access: library, cite: "Francois Deroche, Qur'ans of the Umayyads: A First Overview (Brill, 2014).", note: { en: "On the Hijazi hands and the first century of copying. Used in module 3." } }
+  - { id: r13, kind: secondary, access: library, cite: "Nabia Abbott, The Rise of the North Arabic Script and Its Kur'anic Development (University of Chicago Press, 1939).", note: { en: "A founding study of the early script, used with later corrections in modules 2 and 3." } }
+  - { id: r14, kind: secondary, access: library, cite: "Beatrice Gruendler, The Development of the Arabic Scripts: From the Nabatean Era to the First Islamic Century according to Dated Texts (Scholars Press, 1993).", note: { en: "Letter-by-letter tables from dated texts. The basis of module 2." } }
+  - { id: r15, kind: secondary, access: library, cite: "Sheila S. Blair, Islamic Calligraphy (Edinburgh University Press, 2006).", note: { en: "The fullest one-volume history of the scripts, with attention to what the evidence supports." } }
+  - { id: r16, kind: secondary, access: library, cite: "Alain George, The Rise of Islamic Calligraphy (Saqi, 2010).", note: { en: "On proportion in the early scripts and the reform attributed to Ibn Muqla. Used in modules 3 and 4." } }
+  - { id: r17, kind: secondary, access: library, cite: "Adam Gacek, 'Arabic Scripts and Their Characteristics as Seen through the Eyes of Mamluk Authors', Manuscripts of the Middle East 4 (1989).", note: { en: "What the Mamluk writers say distinguishes the pens. Used in the workshop of module 4." } }
+  - { id: r18, kind: secondary, access: library, cite: "N. van den Boogert, 'Some Notes on Maghribi Script', Manuscripts of the Middle East 4 (1989).", note: { en: "A short, precise description of the western scripts. Used in module 6." } }
+  - { id: r19, kind: secondary, access: library, cite: "Umberto Bongianino, The Manuscript Tradition of the Islamic West: Maghribi Round Scripts and the Andalusi Identity (Edinburgh University Press, 2022).", note: { en: "A recent revision of the history of the western scripts, set against Houdas in module 6." } }
+  - { id: r20, kind: secondary, access: library, cite: "Yasin Dutton, 'Red Dots, Green Dots, Yellow Dots and Blue: Some Reflections on the Vocalisation of Early Qur'anic Manuscripts', Journal of Qur'anic Studies 1 (1999) and 2 (2000).", note: { en: "On what the coloured dots of early leaves record. Read in module 3." } }
+  - { id: r21, kind: secondary, access: library, cite: "Franz Rosenthal, The Technique and Approach of Muslim Scholarship (Rome: Pontificium Institutum Biblicum, 1947).", note: { en: "On how scholars copied, collated and corrected. Background for module 9." } }
+  - { id: r22, kind: secondary, access: open, cite: "Alessandro Bausi and others (eds), Comparative Oriental Manuscript Studies: An Introduction (Hamburg: COMSt, 2015).", note: { en: "An open-access handbook. Its chapters on palaeography and on Arabic manuscripts frame modules 1 and 11." } }
+terms:
+  - { term: "khatt", ar: "الخط", gloss: { en: "Handwriting, script, and the art of writing." } }
+  - { term: "qalam", ar: "القلم", gloss: { en: "The reed pen; also a named style of script." } }
+  - { term: "nasikh", ar: "الناسخ", gloss: { en: "The copyist or scribe of a manuscript." } }
+  - { term: "rasm", ar: "الرسم", gloss: { en: "The bare consonantal outline of a word, without dots or vowels." } }
+  - { term: "i'jam", ar: "الإعجام", gloss: { en: "The dots that distinguish letters of the same shape." } }
+  - { term: "ihmal", ar: "الإهمال", gloss: { en: "Leaving a letter undotted, and the sign that shows this is deliberate." } }
+  - { term: "shakl", ar: "الشكل", gloss: { en: "The signs that mark vowels and doubling." } }
+  - { term: "dabt", ar: "الضبط", gloss: { en: "Fixing the exact reading of a word by pointing and vocalising it." } }
+  - { term: "tashif", ar: "التصحيف", gloss: { en: "An error that arises from misplaced or misread dots." } }
+  - { term: "hijazi", ar: "الخط الحجازي", gloss: { en: "The family of slanting hands found in the oldest Qur'an leaves." } }
+  - { term: "kufi", ar: "الخط الكوفي", gloss: { en: "The traditional, imprecise name for the angular early scripts." } }
+  - { term: "al-khatt al-mansub", ar: "الخط المنسوب", gloss: { en: "Proportioned script, in which letters are measured against the alif and the dot." } }
+  - { term: "al-aqlam al-sitta", ar: "الأقلام الستة", gloss: { en: "The six pens: thuluth, naskh, muhaqqaq, rayhan, tawqi' and riqa'." } }
+  - { term: "naskh", ar: "النسخ", gloss: { en: "The rounded bookhand in which most Arabic manuscripts are written." } }
+  - { term: "thuluth", ar: "الثلث", gloss: { en: "A large curved pen used for headings and display." } }
+  - { term: "muhaqqaq", ar: "المحقَّق", gloss: { en: "A large, clear pen with shallow curves, used for fine Qur'ans." } }
+  - { term: "maghribi", ar: "الخط المغربي", gloss: { en: "The family of scripts of the Islamic West." } }
+  - { term: "nasta'liq", ar: "النستعليق", gloss: { en: "The hanging script of the Persianate lands." } }
+  - { term: "shikasta", ar: "الشكسته", gloss: { en: "A broken, heavily joined form of nasta'liq used for letters and documents." } }
+  - { term: "diwani", ar: "الديواني", gloss: { en: "The script of the Ottoman imperial council." } }
+  - { term: "ruq'a", ar: "الرقعة", gloss: { en: "The quick everyday hand of the late Ottoman period." } }
+  - { term: "siyaqat", ar: "السياقة", gloss: { en: "The compressed script of Ottoman financial registers." } }
+  - { term: "lahaq", ar: "اللَّحَق", gloss: { en: "An omitted passage added in the margin, tied to its place by a curved line." } }
+  - { term: "darb", ar: "الضرب", gloss: { en: "Cancellation of a word by a stroke through or over it." } }
+  - { term: "kasht", ar: "الكشط", gloss: { en: "Erasure by scraping the surface of the leaf." } }
+  - { term: "tashih", ar: "التصحيح", gloss: { en: "The mark that confirms a reading is correct as written." } }
+  - { term: "tadbib", ar: "التضبيب", gloss: { en: "The mark set over a reading that is transmitted so but seems doubtful." } }
+  - { term: "muqabala", ar: "المقابلة", gloss: { en: "Collation: checking a copy against its model or another copy." } }
+  - { term: "balagh", ar: "البلاغ", gloss: { en: "A marginal note recording how far a collation or reading has reached." } }
+  - { term: "hashiya", ar: "الحاشية", gloss: { en: "The margin, and a note written in it." } }
+  - { term: "ta'qiba", ar: "التعقيبة", gloss: { en: "A catchword: the first word of the next page written at the foot of a page." } }
+  - { term: "qayd al-faragh", ar: "قيد الفراغ", gloss: { en: "The colophon, recording the completion of the copy." } }
+  - { term: "tamalluk", ar: "التملّك", gloss: { en: "An ownership statement written in a book." } }
+  - { term: "sama'", ar: "السماع", gloss: { en: "An audition certificate recording who heard the book read, and before whom." } }
+  - { term: "ijaza", ar: "الإجازة", gloss: { en: "A licence to transmit a text, often written in the book itself." } }
+  - { term: "hisab al-jummal", ar: "حساب الجُمَّل", gloss: { en: "The use of letters as numbers, by which dates can be written as words." } }
+  - { term: "diplomatic transcription", gloss: { en: "A transcription that reproduces the page as it stands, line by line." } }
+  - { term: "ductus", gloss: { en: "The number, order and direction of the strokes that make a letter." } }
+  - { term: "shelfmark", gloss: { en: "The reference by which a library identifies one manuscript." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a reading exercise on an image, checked against a model transcription that marks its own doubts. Every module ends with a mixed set that brings back hands from earlier modules. Nothing is timed and everything can be repeated; later attempts use different pages." }
+  authentic:
+    title: { en: "A palaeographic description and diplomatic transcription of one page" }
+    minutes: 300
+    brief: { en: "Choose one page of a non-Qur'anic Arabic manuscript from a library that publishes its images openly. Record the institution, shelfmark, folio and side, and copy the rights statement of that item. Write a palaeographic description of 700 to 1,000 words: the script family, a table of test letters, slant, spacing, pointing, vocalisation, signs of correction and collation, abbreviations and numerals, and any notes around the text. Transcribe twelve to fifteen lines diplomatically with the course conventions, marking every uncertain letter, every gap and every scribal correction, and report the count of uncertain readings. Correct nothing silently: put any proposed correction in a note. Propose a range of date and a region, with at least three dated specimens cited by institution and shelfmark for comparison, and state your level of confidence and what the image cannot tell you." }
+    rubric:
+      - { criterion: "Citation and rights", levels: ["The page cannot be found from the citation", "Citation is partial or the rights statement is missing", "Institution, shelfmark, folio and rights statement are recorded", "As before, with the terms of reuse correctly applied to the submitted work"] }
+      - { criterion: "Description of the hand", levels: ["Impressions only", "Some features are named without system", "A systematic description with a table of test letters", "A description precise enough for another reader to identify the same hand elsewhere"] }
+      - { criterion: "Transcription and marking of doubt", levels: ["Many misreadings; doubts are hidden or the text is silently corrected", "Mostly accurate but doubts are marked inconsistently", "Accurate, with every doubt, gap and correction marked", "As before, with the first and corrected states both recoverable and uncertain readings counted"] }
+      - { criterion: "Dating argument and limits", levels: ["A date is asserted without evidence", "A date is given with weak or uncited comparison", "A range is argued from cited dated specimens", "A range with stated confidence, weighed evidence and a clear statement of what cannot be known from the image"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: identification of scripts, signs and abbreviations on unseen images; diplomatic transcription of two short passages in different hands with every doubt marked, together with the reading of a colophon and a date; and one extended answer evaluating a proposed date for a hand. It is not timed and can be retaken after review with different images." }
+    blueprint:
+      - { outcome: MSP410.O1, weight: 10, demand: understand }
+      - { outcome: MSP410.O2, weight: 20, demand: apply }
+      - { outcome: MSP410.O3, weight: 15, demand: analyze }
+      - { outcome: MSP410.O4, weight: 15, demand: apply }
+      - { outcome: MSP410.O5, weight: 10, demand: apply }
+      - { outcome: MSP410.O6, weight: 10, demand: evaluate }
+      - { outcome: MSP410.O7, weight: 10, demand: understand }
+      - { outcome: MSP410.O8, weight: 10, demand: create }
+labs: [manuscript-workspace, arabic-script, evidence-inspector]
+scope_notes:
+  en: >-
+    This course marks every doubtful reading and corrects nothing silently. It teaches reading and description,
+    not the art of calligraphy, and not the physical study of the book (MSP510) or the making of editions
+    (MSP511). Qur'an leaves are described by letterform and layout only; their text is never transcribed here,
+    and no reading of the Qur'an is derived from a leaf. Dates proposed from handwriting are ranges with stated
+    confidence. The course does not qualify anyone to authenticate or value manuscripts for sale, and it works
+    only from images published by their holding institutions, under the terms each states. Shikasta and
+    siyaqat are introduced for recognition only.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

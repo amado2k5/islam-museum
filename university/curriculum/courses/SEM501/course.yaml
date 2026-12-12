@@ -1,0 +1,274 @@
+id: SEM501
+kind: core
+title:
+  en: Contemporary Islamic studies seminar
+  ar: حلقة بحث في الدراسات الإسلامية المعاصرة
+short:
+  en: "Present-day debates in Islamic studies, mapped fairly: who holds what, on what evidence, and what is still uncertain."
+  ar: "قضايا الدراسات الإسلامية اليوم في عرض منصف: من يقول ماذا، وبأي دليل، وما الذي لم يُحسم بعد."
+domain: contemporary
+domains: [contemporary, theology, usul, quran, hadith]
+year: 5
+semester: 9
+hours: 80
+requires: [THE401, USL302]
+concurrent: []
+description:
+  en: >-
+    This is a seminar, not a survey, and it has one rule: it maps debates and endorses no party. You first learn
+    the method. A debate is read by asking who is speaking, from which tradition or discipline, on what evidence,
+    and what kind of disagreement it is: over facts, sources, method, values, or who has the authority to decide.
+    You learn to summarise a position in words its holder would accept and to grade a claim as established,
+    probable, disputed or unknown. Ten arenas follow, each entered through the published work of the parties:
+    religious authority today; following a school or going directly to the texts; reform, renewal and tradition;
+    the Qur'an in contemporary scholarship; hadith and the Sunna; law and the modern state; the purposes of the
+    law and collective ijtihad; Muslims as minorities; gender and family law; and science, knowledge and the study
+    of Islam itself. Throughout you keep a portfolio of notes, position summaries and argument maps. You finish by
+    writing a synthesis of one debate that states its uncertainties plainly.
+why:
+  en: >-
+    THE401 taught you to evaluate arguments and USL302 the theory of disagreement; this seminar applies both to
+    living debates. SKL501 requires it, because criticising and revising research presupposes the fair summary
+    practised here. It also supports the capstone and the fourth elective of every specialization, where
+    present-day scholarship must be reported with attribution and without partisanship.
+outcomes:
+  - { id: SEM501.O1, level: create, text: { en: "Synthesise a contemporary debate in Islamic studies into an attributed account of its positions, their evidence and the stated uncertainties, without endorsing a party." } }
+  - { id: SEM501.O2, level: understand, text: { en: "Describe the main arenas of present-day debate and the principal published voices in each, with accurate labels and dates." } }
+  - { id: SEM501.O3, level: analyze, text: { en: "Map a published argument: its claim, premises, sources and method, and the tradition or discipline from which it speaks." } }
+  - { id: SEM501.O4, level: analyze, text: { en: "Classify a disagreement as one over facts, sources, method, values or authority, and locate the exact step at which the parties part." } }
+  - { id: SEM501.O5, level: evaluate, text: { en: "Weigh the evidence offered for a contested factual claim and grade the claim as established, probable, disputed or unknown, with reasons." } }
+  - { id: SEM501.O6, level: apply, text: { en: "State each party's position in words its holders would accept, citing their own published work for every element." } }
+  - { id: SEM501.O7, level: understand, text: { en: "Explain how seminary scholarship and academic Islamic studies differ in aims, method and standards of proof, and how each reads the other." } }
+  - { id: SEM501.O8, level: apply, text: { en: "Keep a seminar portfolio of dated reading notes, position summaries, argument maps and a running list of open questions." } }
+modules:
+  - n: 1
+    title: { en: "The seminar method: reading a live debate", ar: "منهج الحلقة: قراءة قضية حيّة" }
+    summary: { en: "The tools used in every later module. You learn what makes a debate contemporary, five kinds of disagreement and how to tell them apart, how to write a position summary its author would accept, and how to grade a claim by the state of the evidence. You set up the portfolio that you will keep for the whole seminar." }
+    outcomes: [SEM501.O3, SEM501.O4, SEM501.O6, SEM501.O8]
+    practice_minutes: 80
+    practice: { en: "Classify twelve short exchanges by kind of disagreement; write two position summaries of 150 words from supplied extracts and check each against its author's own wording; grade ten claims by the state of the evidence and give a reason for each grade." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What makes a debate contemporary", ar: "ما الذي يجعل القضية معاصرة" }, objectives: ["List the arenas of debate this seminar covers and one question in each", "Explain how print, mass schooling, the nation state and the internet changed who takes part in religious debate", "Distinguish a new question from an old question asked by new people"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Five kinds of disagreement", ar: "خمسة أنواع من الخلاف" }, objectives: ["Distinguish disagreement over facts, sources, method, values and authority", "Classify eight short exchanges by the kind of disagreement in each", "Explain why a dispute about authority cannot be settled by citing more evidence"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The position summary", ar: "ورشة: تلخيص القول بلسان صاحبه" }, objectives: ["Summarise a published position in 150 words its author would accept", "Cite the author's own work for each element of the summary", "Separate reporting a view from endorsing or refuting it"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Stating uncertainty, and setting up the portfolio", ar: "التصريح بما لم يُحسم، وإعداد ملف الحلقة" }, objectives: ["Grade a claim as established, probable, disputed or unknown and give the reason", "Set up a portfolio with dated notes, position summaries, argument maps and an open-questions list", "State the rule of this seminar: it maps debates and endorses no party"] }
+  - n: 2
+    title: { en: "Who speaks? Religious authority today", ar: "من يتكلم؟ المرجعية الدينية اليوم" }
+    summary: { en: "Many present-day disputes are at root disputes about who may speak. You study how the modern state changed the position of scholars, how councils and academies practise collective ijtihad, and how broadcasting and the internet opened the field to new speakers. You read the Amman Message as a document in which scholars from many schools tried to say who is inside the fold and who may issue a fatwa." }
+    outcomes: [SEM501.O2, SEM501.O3, SEM501.O6]
+    practice_minutes: 80
+    practice: { en: "Sort ten present-day religious authorities by type (state office, academy, seminary, independent scholar, preacher, academic); outline the three points of the Amman Message from memory; write a position summary of one author's account of the scholars' changing role." }
+    primary_source: { en: "The Amman Message and its Three Points of 1426/2005, read in Arabic with the official English alongside: the learner lists the schools and traditions it names, the limits it sets on declaring a Muslim an unbeliever and on issuing fatwas, and what it leaves unsettled." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Scholars and the modern state", ar: "العلماء والدولة الحديثة" }, objectives: ["Describe how ministries of endowments, state muftis and official fatwa offices changed the position of scholars", "Summarise Zaman's argument that the scholars adapted and kept their influence", "Give one example each of a state-appointed and an independent religious authority"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Councils and academies: collective ijtihad", ar: "المجامع والهيئات: الاجتهاد الجماعي" }, objectives: ["Describe what a fiqh academy is and how it reaches a resolution", "Name the academy attached to the Organisation of Islamic Cooperation and the one attached to the Muslim World League", "State what authority a resolution has, and for whom, according to the academies themselves"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Reading the Amman Message", ar: "قراءة في رسالة عمّان" }, objectives: ["State the three points agreed at Amman in 1426/2005", "List the schools of law and the traditions the document names as within Islam", "Identify what the document leaves unsettled"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "New voices: preachers, academics, women scholars and the internet", ar: "أصوات جديدة: الدعاة والأكاديميون والعالمات والشبكة" }, objectives: ["Describe how broadcasting and the internet opened religious debate to speakers without seminary training", "Give documented examples of women's religious teaching and scholarship today", "State the limits of an online answer or an AI system as a source of religious knowledge"] }
+  - n: 3
+    title: { en: "School and text: the debate about following a madhhab", ar: "المذهب والنص: الجدل حول التمذهب" }
+    summary: { en: "One of the sharpest debates inside Sunni Islam in the last century: must a Muslim follow one of the four schools, or go directly to the Qur'an and the Sunna? You read a leading advocate of each side in his own words, map the two arguments side by side, find where they agree, and classify what remains. The seminar does not rule between them." }
+    outcomes: [SEM501.O2, SEM501.O4, SEM501.O6]
+    practice_minutes: 80
+    practice: { en: "Write position summaries of both readings and test each against the author's own sentences; build an argument map with the two cases in parallel columns; list the classical authorities that both sides cite and note how each side reads them." }
+    primary_source: { en: "Selected pages of al-Buti's al-Lamadhhabiyya and of the introduction to al-Albani's Sifat salat al-nabi, read in Arabic with support: the learner states each argument in its author's terms, lists the authorities each cites and marks what each concedes." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The inherited settlement and its modern critics", ar: "الوضع الموروث ومنتقدوه المحدثون" }, objectives: ["Recall from USL302 the classical account of ijtihad, taqlid and the ranks of jurists", "Describe the criticism of school-following made by al-Shawkani (d. 1250/1834) and later writers", "Explain why the question became sharper with print and mass literacy"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The case for following a school: al-Buti", ar: "حجة التمذهب: قراءة في البوطي" }, objectives: ["Summarise al-Buti's argument in al-Lamadhhabiyya in his own terms", "Identify the evidence and the classical authorities he cites", "State what he concedes to his opponents"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The case for direct recourse to the evidence: al-Albani", ar: "حجة الرجوع المباشر إلى الدليل: قراءة في الألباني" }, objectives: ["Summarise the argument of the introduction to Sifat salat al-nabi in its author's terms", "Identify the statements of the four imams he cites and how he uses them", "State what he concedes to the schools"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Mapping the disagreement: evidence, method or authority?", ar: "رسم خريطة الخلاف: دليل أم منهج أم مرجعية؟" }, objectives: ["Map both arguments with premises and conclusions side by side", "Identify the points on which the two parties in fact agree", "Classify the remaining disagreement by kind without ruling between the parties"] }
+  - n: 4
+    title: { en: "Reform, renewal and tradition", ar: "الإصلاح والتجديد والتراث" }
+    summary: { en: "How present-day Muslims argue about the inherited tradition: what must be kept, what may be renewed and who decides. TSP512 owns the history of modern Islamic thought; this module takes the debate as it stands now. You read Iqbal on ijtihad, study the defence of tradition as itself a modern position, and map the dispute over Sufism between its defenders and its critics." }
+    outcomes: [SEM501.O2, SEM501.O3, SEM501.O6]
+    practice_minutes: 80
+    practice: { en: "Define islah, tajdid and turath from two authors who use them differently; map the argument of Iqbal's sixth lecture; write parallel position summaries of a defender and a critic of Sufi practice, each tied to the writer's own text." }
+    primary_source: { en: "Muhammad Iqbal, The Reconstruction of Religious Thought in Islam, lecture 6 on the principle of movement: the learner maps the argument, identifies the proposal about who may exercise ijtihad and lists two published objections to it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Islah, tajdid and the weight of the heritage", ar: "الإصلاح والتجديد وثقل التراث" }, objectives: ["Define islah, tajdid and turath as modern authors use them", "Outline the positions of Muhammad 'Abduh (d. 1323/1905) and Rashid Rida (d. 1354/1935) as background, leaving the depth to TSP512", "Summarise Lauzière's finding on how the meaning of the word Salafism changed in the twentieth century"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Iqbal on ijtihad", ar: "إقبال والاجتهاد" }, objectives: ["Summarise the argument of the sixth lecture of The Reconstruction of Religious Thought in Islam", "Identify what Iqbal proposes about who may exercise ijtihad", "List two objections that scholars raised to his proposal"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Tradition as a modern position", ar: "التمسك بالتراث موقفًا معاصرًا" }, objectives: ["Describe how seminaries such as Deoband and al-Azhar defended inherited methods while their institutions changed", "Explain what present-day writers mean by traditional Islam", "State one criticism of this position made by reformists and one made by Salafis"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Sufism contested", ar: "التصوف بين أنصاره ونقّاده اليوم" }, objectives: ["State the case made by present-day defenders of Sufism in their own terms", "State the case made by its Salafi and modernist critics in their own terms", "Identify which parts of the dispute concern history, which concern texts and which concern authority"] }
+  - n: 5
+    title: { en: "The Qur'an in contemporary scholarship", ar: "القرآن في البحث المعاصر" }
+    summary: { en: "QUR201 taught the traditional account of the text's history. Here you meet the questions academic scholarship puts to the Qur'an, the early manuscripts that have changed the discussion, and the range of Muslim scholarly responses. You practise the seminar's central skill on hard material: grading each claim by the evidence and stating each position as its holders would, including positions the programme's own centre does not share." }
+    outcomes: [SEM501.O2, SEM501.O5, SEM501.O7]
+    practice_minutes: 80
+    practice: { en: "Grade twelve claims about early Qur'an manuscripts as established, probable, disputed or unknown, with the reason for each; write position summaries of one academic and one traditional account of the same question; map the criticisms made of one modern hermeneutical proposal." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The academic study of the Qur'an: what it asks", ar: "الدراسة الأكاديمية للقرآن: أسئلتها" }, objectives: ["Describe the historical-critical method and the questions it puts to the text", "Distinguish its working assumptions from those of tafsir", "Summarise one finding on which academic and traditional accounts agree and one on which they differ"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Early manuscripts: what is established and what is not", ar: "المصاحف المبكرة: ما ثبت وما لم يثبت" }, objectives: ["Describe the Sanaa palimpsest and the Birmingham folios and what has been published about each", "Explain what radiocarbon dating measures and why it dates the parchment and not the writing", "Grade four claims made about these manuscripts by the state of the evidence"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Muslim scholarly engagements", ar: "مواقف العلماء والباحثين المسلمين" }, objectives: ["Summarise al-A'zami's defence of the traditional account of the text's history", "Describe the range of responses among Muslim academics, from rejection to critical use", "State each response in terms its holders would accept"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Modern hermeneutics: Fazlur Rahman and his critics", ar: "التأويل الحديث: فضل الرحمن ونقّاده" }, objectives: ["Explain Fazlur Rahman's double movement", "State two criticisms made of it, one by traditional scholars and one by academics", "Classify the dispute as one of method, of authority or of both"] }
+  - n: 6
+    title: { en: "Hadith and the Sunna in contemporary debate", ar: "الحديث والسنة في الجدل المعاصر" }
+    summary: { en: "HAD401 introduced Western debates on hadith; this module asks where they stand now and how modern Muslims have argued about the authority of the Sunna. You review the authenticity debate, study the range of Muslim positions, look at how readers today handle reports they find difficult, and map one published disagreement between specialists. You report gradings and readings; you issue none." }
+    outcomes: [SEM501.O2, SEM501.O4, SEM501.O5]
+    practice_minutes: 80
+    practice: { en: "Place eight scholars on a map of positions in the authenticity debate with a work for each; classify six modern Muslim positions on the Sunna; chart two published assessments of one report and mark the step at which they diverge." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The authenticity debate: where it stands", ar: "الجدل حول صحة الحديث: أين وصل" }, objectives: ["Recall from HAD401 the theses of Goldziher and Schacht and the main replies", "Describe the combined analysis of chain and text and what Motzki concluded with it", "State what remains disputed among academic specialists"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The authority of the Sunna among modern Muslims", ar: "حجية السنة عند المسلمين المحدثين" }, objectives: ["Describe, following Daniel Brown, the range of modern Muslim positions on the Sunna", "State the position of those who accept the Qur'an alone and the replies made to them", "Explain why most scholars treat this as a dispute over sources and authority"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reading difficult reports today", ar: "قراءة الأحاديث المشكلة اليوم" }, objectives: ["List the classical tools for a report whose meaning troubles readers: context, reconciliation, abrogation and weighing", "Describe, following Jonathan Brown, three modern strategies for such reports", "Report scholars' gradings and readings without issuing one of your own"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Two specialists, one report: mapping a published disagreement", ar: "عالمان وحديث واحد: خريطة خلاف منشور" }, objectives: ["Map two published assessments of the same report with their evidence", "Locate the exact step at which they part", "State what further evidence could narrow the disagreement"] }
+  - n: 7
+    title: { en: "Law and the modern state", ar: "الشريعة والدولة الحديثة" }
+    summary: { en: "When juristic doctrine became statute, something changed, and scholars disagree about what. You study codification from the Ottoman Mecelle to the national codes, read the maxims with which the Mecelle opens, and set three published positions on sharia and the constitutional state side by side. The seminar maps the debate and takes no side; it does not discuss the politics of any present-day country." }
+    outcomes: [SEM501.O2, SEM501.O3, SEM501.O4]
+    practice_minutes: 80
+    practice: { en: "Explain fifteen maxims of the Mecelle in a sentence each; write position summaries of two authors who disagree about sharia and the state; identify the definition of sharia and of state that each one assumes and say how far the disagreement follows from the definitions." }
+    primary_source: { en: "The maxims that open the Mecelle (articles 2 to 100), read in the Arabic version with the public-domain English translation of 1901: the learner explains ten maxims, traces three to the Hanafi works on maxims met in USL302, and says why a code begins with them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Codification: from the Mecelle to the national codes", ar: "التقنين: من مجلة الأحكام العدلية إلى القوانين الوطنية" }, objectives: ["Describe the Mecelle of 1286 to 1293/1869 to 1876 and what was new about it", "Outline the work of 'Abd al-Razzaq al-Sanhuri (d. 1391/1971) on the Egyptian Civil Code of 1949", "Explain what changes when juristic doctrine becomes a statute"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading the opening maxims of the Mecelle", ar: "قراءة في القواعد الكلية في صدر المجلة" }, objectives: ["Read ten of the maxims in Arabic and explain each", "Trace three of them to the Hanafi works on maxims studied in USL302", "Explain why a code opens with maxims"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Sharia and the constitutional state: three published positions", ar: "الشريعة والدولة الدستورية: ثلاثة مواقف منشورة" }, objectives: ["Summarise Hallaq's argument that Islamic governance and the modern state differ in structure", "Summarise An-Na'im's argument for a religiously neutral state", "Summarise the case of those who hold that a modern constitution can give effect to the sharia"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Mapping the debate without taking a side", ar: "رسم خريطة الجدل دون انحياز" }, objectives: ["Identify the definition of sharia and of state that each position assumes", "Classify the disagreements as historical, conceptual or evaluative", "Write a neutral summary of the debate in 300 words"] }
+  - n: 8
+    title: { en: "The purposes of the law and ijtihad today", ar: "مقاصد الشريعة والاجتهاد اليوم" }
+    summary: { en: "USL302 taught al-Shatibi's theory of the purposes of the law. This module follows its twentieth-century revival and the argument it provoked. You read Ibn 'Ashur in Arabic on why a science of purposes is needed, study proposals to enlarge the purposes and the objection that purposes without rules leave the law indeterminate, and see how a fiqh academy builds a resolution. FSP512 analyses such resolutions in depth." }
+    outcomes: [SEM501.O2, SEM501.O3, SEM501.O6]
+    practice_minutes: 80
+    practice: { en: "Summarise Ibn 'Ashur's opening argument in 200 words with references to his text; set a proposal to enlarge the purposes beside an objection to it in an argument map; mark in a sample academy resolution the evidence, the maxims and the purposes it cites." }
+    primary_source: { en: "The opening chapters of Ibn 'Ashur's Maqasid al-shari'a al-islamiyya, read in Arabic with El-Mesawi's translation at hand: the learner summarises the argument, states how a purpose is established according to the author and lists his criticisms of the usul tradition." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The revival of the purposes of the law", ar: "إحياء مقاصد الشريعة" }, objectives: ["Recall al-Shatibi's theory from USL302", "Describe how Ibn 'Ashur (d. 1393/1973) and 'Allal al-Fasi (d. 1394/1974) reopened the subject", "Explain why the purposes became central to twentieth-century legal thought"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn 'Ashur on the need for a science of purposes", ar: "ابن عاشور والحاجة إلى علم المقاصد" }, objectives: ["Read in Arabic the opening of Maqasid al-shari'a al-islamiyya and summarise its argument", "State how Ibn 'Ashur says a purpose of the law is established", "Identify what he criticises in the usul tradition"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Expansions and their critics", ar: "التوسع في المقاصد ونقّاده" }, objectives: ["Describe proposals to enlarge the list of purposes or to treat them as a system", "State the objection that purposes without rules make the law indeterminate", "State the reply made by proponents of the purposes"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "How an academy resolution is built", ar: "كيف يُبنى قرار مجمعي" }, objectives: ["Describe the stages from commissioned papers to a voted text", "Identify in a sample resolution the evidence, the maxims and the purposes cited", "State what is left to FSP512, which analyses such resolutions in depth"] }
+  - n: 9
+    title: { en: "Muslims as minorities", ar: "المسلمون حيث هم أقلية" }
+    summary: { en: "About a fifth of Muslims live as minorities, and jurists have argued about what that means for the law. You study the classical categories as historical constructs, the proposal for a jurisprudence of minorities with the objections made to it from several sides, and published arguments about citizenship. The closing seminar compares several published answers to one documented question and advises no one." }
+    outcomes: [SEM501.O2, SEM501.O4, SEM501.O6]
+    practice_minutes: 80
+    practice: { en: "Write position summaries of a proponent and two critics of a jurisprudence of minorities; classify each objection by kind; compare three published answers to one documented question in a table of evidence, method and conclusion, with no recommendation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Classical categories and their modern reading", ar: "التصنيفات التراثية وقراءتها المعاصرة" }, objectives: ["Describe the juristic categories of territory as historical constructs over which jurists differed", "Summarise the finding of modern studies that pre-modern jurists held a range of views on Muslims living under non-Muslim rule", "Explain why present-day writers dispute whether these categories still apply"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "A jurisprudence of minorities: proponents and critics", ar: "فقه الأقليات: أنصاره ونقّاده" }, objectives: ["Summarise al-Alwani's proposal in Towards a Fiqh for Minorities", "State the objection that a separate jurisprudence divides the law", "State the objection of other writers that the word minority misdescribes citizens"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Citizenship and belonging", ar: "المواطنة والانتماء" }, objectives: ["Summarise March's analysis of how juristic arguments support or resist citizenship in a non-Muslim state", "Describe one published position that grounds civic participation in covenant and contract", "Distinguish the legal question from the sociological one that SOC301 studies"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "One documented question, several published answers", ar: "مسألة موثقة وأجوبة منشورة متعددة" }, objectives: ["Set out three published answers to one documented question with their reasoning", "Identify whether they differ over evidence, method, facts or values", "Write the comparison without advising anyone what to do"] }
+  - n: 10
+    title: { en: "Gender, family and interpretation", ar: "قضايا المرأة والأسرة والتأويل" }
+    summary: { en: "A field in which participants often dispute one another's standing to speak at all. You separate four debates that are usually run together: about the meaning of texts, about juristic doctrine, about state law and about social practice. You study rereadings of the Qur'an with the criticisms made of them from several directions, a documented case of family law reform, and you practise stating every side as it would state itself." }
+    outcomes: [SEM501.O2, SEM501.O4, SEM501.O6]
+    practice_minutes: 80
+    practice: { en: "Sort twelve statements into the four debates (text, doctrine, state law, practice); write position summaries for three participants of different kinds, each tied to a published text; list the premises the three share and the questions that remain open." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The field of debate", ar: "ميدان الجدل" }, objectives: ["Distinguish debates about the meaning of texts, about legal doctrine, about state law and about social practice", "Name the main kinds of participant: traditional scholars, reformist jurists, academic writers and legislators", "Explain why participants often dispute one another's standing to speak"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Rereadings of the Qur'an and their critics", ar: "القراءات الجديدة للقرآن ونقّادها" }, objectives: ["Summarise Wadud's method in Qur'an and Woman", "State the criticisms made by traditional scholars and those made by later academic writers such as Kecia Ali", "Classify each criticism by kind"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Family law reform: a documented case", ar: "إصلاح قانون الأسرة: حالة موثقة" }, objectives: ["Describe the Moroccan family code of 2004 and how its drafters argued for it", "Identify the juristic sources and methods the drafters cited", "State the objections raised from different sides"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Stating each side as it would state itself", ar: "عرض كل قول بلسان أصحابه" }, objectives: ["Write position summaries for three participants that each would accept", "Identify the premises they share", "List the questions that remain open"] }
+  - n: 11
+    title: { en: "Science, knowledge and the study of Islam itself", ar: "العلم والمعرفة ودراسة الإسلام نفسها" }
+    summary: { en: "Four debates about knowledge. How Muslim writers have responded to the theory of evolution; whether modern disciplines need to be rebuilt on Islamic foundations; what the critique of Orientalism did to the academic study of Islam; and how the seminary and the university, each with its own aims and standards of proof, read one another. The last question is your own, since this programme draws on both." }
+    outcomes: [SEM501.O2, SEM501.O5, SEM501.O7]
+    practice_minutes: 80
+    practice: { en: "Place six published positions on evolution in a classification and state the premises of each; summarise two proposals for the Islamisation of knowledge and one criticism; compare in a table how a seminary scholar and an academic would each test the same historical claim." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Science and religion: the evolution debate", ar: "العلم والدين: الجدل حول التطور" }, objectives: ["Describe, following Malik's classification, the main positions Muslim writers take on evolution", "State the scientific, scriptural and theological premises of each position", "Separate the parts of the dispute that concern evidence from those that concern interpretation"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Whose knowledge? The Islamisation of knowledge debate", ar: "معرفة من؟ الجدل حول أسلمة المعرفة" }, objectives: ["Summarise the proposals of al-Faruqi and of al-Attas and how they differ", "State two criticisms made of the project", "Explain what the debate shows about the place of religion in the modern university"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The field examines itself: Orientalism and after", ar: "الميدان يراجع نفسه: الاستشراق وما بعده" }, objectives: ["Summarise Said's argument in Orientalism and two criticisms of it", "Explain Asad's proposal to study Islam as a discursive tradition", "State how these arguments changed the writing of Islamic studies"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Seminary and university: two ways of knowing", ar: "المعهد الشرعي والجامعة: طريقان إلى المعرفة" }, objectives: ["Compare the aims, methods and standards of proof of seminary scholarship and academic Islamic studies", "Describe how each reads the other's work", "State what you take from each in your own study and why"] }
+  - n: 12
+    title: { en: "Synthesis and portfolio", ar: "التركيب وملف الحلقة" }
+    summary: { en: "You choose one debate, from the seminar or close to your specialization, and write its synthesis: the positions in their holders' words, the evidence each offers, the kind of disagreement, and what is established, probable, disputed and unknown. You practise presenting a debate in which you take no side, and you put the portfolio in order." }
+    outcomes: [SEM501.O1, SEM501.O5, SEM501.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval of the arenas, voices and terms of the seminar; a full argument map of your chosen debate; a first draft of the uncertainty statement checked against the four grades; a portfolio audit against the contents list." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Choosing your debate and mapping it", ar: "ورشة: اختيار القضية ورسم خريطتها" }, objectives: ["Choose a debate with at least three published positions you can read", "Draw its map: parties, claims, evidence and points of divergence", "List the sources you still need and where to find them"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Writing the synthesis", ar: "ورشة: كتابة التركيب" }, objectives: ["Order the synthesis by question and not by author", "Write the uncertainty statement using the four grades", "Check every attributed sentence against its source"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Presenting a debate in which you take no side", ar: "عرض قضية دون انحياز" }, objectives: ["Present the debate in ten minutes, recorded or written out", "Answer three prepared objections, one from each party's point of view", "Identify any sentence in which your own preference shows and revise it"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review of the seminar", ar: "مراجعة الحلقة" }, objectives: ["Recall the arenas, the principal voices and the key terms without notes", "Classify five unseen disagreements by kind", "State which open questions you will carry into SKL501 and the capstone"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "The Amman Message (Amman, 1425/2004) and the Three Points of the Amman Message (1426/2005), published by the Royal Aal al-Bayt Institute for Islamic Thought.", note: { en: "A joint statement by scholars of many schools on who is a Muslim and who may issue a fatwa. Read in module 2." } }
+  - { id: r2, kind: primary, access: library, cite: "Muhammad Sa'id Ramadan al-Buti (d. 1434/2013), al-Lamadhhabiyya akhtar bid'a tuhaddid al-shari'a al-islamiyya (Damascus, first published 1970).", note: { en: "The best-known modern defence of following a school. Selected pages are read in module 3." } }
+  - { id: r3, kind: primary, access: library, cite: "Muhammad Nasir al-Din al-Albani (d. 1420/1999), Sifat salat al-nabi, introduction.", note: { en: "A leading statement of the case for following the evidence directly. Read beside al-Buti in module 3." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "Muhammad Iqbal (d. 1357/1938), The Reconstruction of Religious Thought in Islam (Lahore, 1930; Oxford University Press, 1934), lecture 6.", note: { en: "The lecture on ijtihad read in module 4. In the public domain in many countries; check your own." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "Majallat al-ahkam al-'adliyya (the Mecelle), 1286 to 1293/1869 to 1876, articles 1 to 100. English: The Mejelle, trans. C. R. Tyser, D. G. Demetriades and Ismail Haqqi Effendi (Nicosia, 1901).", note: { en: "The Ottoman civil code. Its opening maxims are read in module 7." } }
+  - { id: r6, kind: primary, access: library, cite: "Muhammad al-Tahir ibn 'Ashur (d. 1393/1973), Maqasid al-shari'a al-islamiyya (Tunis, 1946). English: Ibn Ashur: Treatise on Maqasid al-Shari'ah, trans. Mohamed El-Tahir El-Mesawi (International Institute of Islamic Thought, 2006).", note: { en: "The work that reopened the study of the purposes of the law. The opening chapters are read in module 8." } }
+  - { id: r7, kind: primary, access: purchase, cite: "Fazlur Rahman (d. 1408/1988), Islam and Modernity: Transformation of an Intellectual Tradition (University of Chicago Press, 1982).", note: { en: "The statement of the double movement discussed in module 5. One position among several; listing is not endorsement." } }
+  - { id: r8, kind: primary, access: purchase, cite: "Amina Wadud, Qur'an and Woman: Rereading the Sacred Text from a Woman's Perspective (Oxford University Press, 1999).", note: { en: "A rereading discussed with its critics in module 10. One position among several; listing is not endorsement." } }
+  - { id: r9, kind: primary, access: library, cite: "Taha Jabir al-Alwani (d. 1437/2016), Towards a Fiqh for Minorities: Some Basic Reflections (International Institute of Islamic Thought, 2003).", note: { en: "The proposal examined with its critics in module 9." } }
+  - { id: r10, kind: primary, access: library, cite: "Muhammad Mustafa al-A'zami (d. 1439/2017), The History of the Qur'anic Text from Revelation to Compilation: A Comparative Study with the Old and New Testaments (UK Islamic Academy, 2003).", note: { en: "A defence of the traditional account by a hadith scholar. Discussed in module 5." } }
+  - { id: r11, kind: primary, access: library, cite: "Wael B. Hallaq, The Impossible State: Islam, Politics, and Modernity's Moral Predicament (Columbia University Press, 2013).", note: { en: "One of the three positions mapped in module 7; read for its argument, not as a verdict." } }
+  - { id: r12, kind: primary, access: library, cite: "Abdullahi Ahmed An-Na'im, Islam and the Secular State: Negotiating the Future of Shari'a (Harvard University Press, 2008).", note: { en: "A second position mapped in module 7; read for its argument, not as a verdict." } }
+  - { id: r13, kind: secondary, access: library, cite: "Muhammad Qasim Zaman, The Ulama in Contemporary Islam: Custodians of Change (Princeton University Press, 2002).", note: { en: "How the scholars adapted to the modern state. The main study behind module 2." } }
+  - { id: r14, kind: secondary, access: library, cite: "Henri Lauzière, The Making of Salafism: Islamic Reform in the Twentieth Century (Columbia University Press, 2016).", note: { en: "A history of a contested label. Further reading for modules 3 and 4." } }
+  - { id: r15, kind: secondary, access: library, cite: "Daniel W. Brown, Rethinking Tradition in Modern Islamic Thought (Cambridge University Press, 1996).", note: { en: "The modern Muslim debates about the Sunna. The main study behind module 6." } }
+  - { id: r16, kind: secondary, access: purchase, cite: "Jonathan A. C. Brown, Misquoting Muhammad: The Challenge and Choices of Interpreting the Prophet's Legacy (Oneworld, 2014).", note: { en: "How difficult texts have been read, classically and today. Further reading for module 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "Nicolai Sinai, The Qur'an: A Historical-Critical Introduction (Edinburgh University Press, 2017).", note: { en: "A clear account of the academic method and its present results. Further reading for module 5." } }
+  - { id: r18, kind: secondary, access: purchase, cite: "Kecia Ali, Sexual Ethics and Islam: Feminist Reflections on Qur'an, Hadith, and Jurisprudence (Oneworld, 2006).", note: { en: "An academic author who also criticises other rereadings. Further reading for module 10." } }
+  - { id: r19, kind: secondary, access: open, cite: "Shoaib Ahmed Malik, Islam and Evolution: Al-Ghazali and the Modern Evolutionary Paradigm (Routledge, 2021).", note: { en: "A classification of Muslim positions on evolution, used in module 11. Published open access." } }
+  - { id: r20, kind: secondary, access: purchase, cite: "Edward W. Said, Orientalism (Pantheon Books, 1978).", note: { en: "The critique of Western scholarship on the East discussed, with its critics, in module 11." } }
+  - { id: r21, kind: secondary, access: library, cite: "Talal Asad, The Idea of an Anthropology of Islam (Washington: Center for Contemporary Arab Studies, Georgetown University, 1986).", note: { en: "The short paper that proposed studying Islam as a discursive tradition. Read for module 11." } }
+  - { id: r22, kind: secondary, access: library, cite: "Andrew F. March, Islam and Liberal Citizenship: The Search for an Overlapping Consensus (Oxford University Press, 2009).", note: { en: "An analysis of juristic arguments about citizenship. Further reading for module 9." } }
+terms:
+  - { term: islah, ar: الإصلاح, gloss: { en: "Reform: setting right what has gone wrong in belief, practice or society." } }
+  - { term: tajdid, ar: التجديد, gloss: { en: "Renewal: restoring the religion to its vigour, as its advocates understand it." } }
+  - { term: turath, ar: التراث, gloss: { en: "The heritage: the inherited body of Islamic learning and letters." } }
+  - { term: ijtihad, ar: الاجتهاد, gloss: { en: "A qualified jurist's full effort to derive a ruling from the sources." } }
+  - { term: taqlid, ar: التقليد, gloss: { en: "Following the ruling of a qualified jurist without examining his evidence." } }
+  - { term: ijtihad jama'i, ar: الاجتهاد الجماعي, gloss: { en: "Collective ijtihad: reasoning carried out by a council of scholars." } }
+  - { term: majma' fiqhi, ar: المجمع الفقهي, gloss: { en: "A fiqh academy: a standing council that issues resolutions on new questions." } }
+  - { term: fatwa, ar: الفتوى, gloss: { en: "A qualified jurist's non-binding answer to a particular question." } }
+  - { term: marja'iyya, ar: المرجعية, gloss: { en: "Authority of reference: who is to be consulted and followed." } }
+  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law: a method and the tradition built on it." } }
+  - { term: tamadhhub, ar: التمذهب, gloss: { en: "Adhering to one school of law in one's practice and study." } }
+  - { term: la-madhhabiyya, ar: اللامذهبية, gloss: { en: "A critics' name for the rejection of school-following." } }
+  - { term: salafiyya, ar: السلفية, gloss: { en: "A label for those who claim to follow the first generations directly; its meaning has shifted." } }
+  - { term: tasawwuf, ar: التصوف, gloss: { en: "Sufism: the discipline and tradition of spiritual training." } }
+  - { term: takfir, ar: التكفير, gloss: { en: "Declaring a professed Muslim to be an unbeliever." } }
+  - { term: taqnin, ar: التقنين, gloss: { en: "Codification: turning juristic doctrine into numbered statute." } }
+  - { term: qawa'id kulliyya, ar: القواعد الكلية, gloss: { en: "General legal maxims that summarise many particular rulings." } }
+  - { term: maqasid al-shari'a, ar: مقاصد الشريعة, gloss: { en: "The purposes the law is understood to serve." } }
+  - { term: maslaha, ar: المصلحة, gloss: { en: "Benefit or public interest as a consideration in legal reasoning." } }
+  - { term: fiqh al-aqalliyyat, ar: فقه الأقليات, gloss: { en: "A proposed jurisprudence for Muslims living as minorities." } }
+  - { term: muwatana, ar: المواطنة, gloss: { en: "Citizenship: membership of a state with its rights and duties." } }
+  - { term: hujjiyyat al-sunna, ar: حجية السنة, gloss: { en: "The standing of the Sunna as a binding source." } }
+  - { term: mushkil al-hadith, ar: مشكل الحديث, gloss: { en: "Reports whose apparent meaning is found difficult, and the study of them." } }
+  - { term: historical-critical method, gloss: { en: "Study of a text through its language, setting and history, without presupposing its claims." } }
+  - { term: palimpsest, ar: الطِّرس, gloss: { en: "A writing surface whose first text was erased and written over." } }
+  - { term: radiocarbon dating, gloss: { en: "A laboratory method that estimates the age of organic material within a range." } }
+  - { term: isnad-cum-matn analysis, gloss: { en: "Dating a report by comparing its chains and its variant wordings together." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpretation, especially beyond the apparent sense; used today for hermeneutics." } }
+  - { term: double movement, gloss: { en: "Fazlur Rahman's method: from the text to its original setting and back to the present." } }
+  - { term: istishraq, ar: الاستشراق, gloss: { en: "Orientalism: Western scholarship on the East, and the critique of its assumptions." } }
+  - { term: discursive tradition, gloss: { en: "Asad's term for Islam as an ongoing argument tied to founding texts." } }
+  - { term: aslamat al-ma'rifa, ar: أسلمة المعرفة, gloss: { en: "The Islamisation of knowledge: a project to rebuild modern disciplines on Islamic foundations." } }
+  - { term: position summary, gloss: { en: "A short statement of a view in words its holder would accept." } }
+  - { term: uncertainty statement, gloss: { en: "A list of what is established, probable, disputed and unknown in a debate." } }
+assessment:
+  formative: { en: "Every lesson opens with a recall check on the voices and terms met so far. Every reading has guiding questions and a model position summary to compare with your own. Each module ends with a practice set that includes one classification of a disagreement and one graded claim. Nothing is timed; everything can be repeated." }
+  authentic:
+    title: { en: "An evidence-based seminar portfolio" }
+    minutes: 300
+    brief: { en: "Submit the portfolio you have kept through the seminar. It contains: dated reading notes for at least eight of the twelve modules; six position summaries of 150 to 200 words, each tied sentence by sentence to its author's own published work; three argument maps, at least one of which sets two opposed arguments side by side; a synthesis essay of 2,000 to 2,500 words on one debate, ordered by question and not by author, which states the positions, the evidence each offers, the kind of disagreement at each point, and what is established, probable, disputed and unknown; and your running list of open questions. The synthesis must endorse no party. A reader should not be able to tell from it which position, if any, you hold. Every substantive claim needs a reference." }
+    rubric:
+      - { criterion: "Fair statement of positions", levels: ["Positions are caricatured or stated in opponents' words", "Mostly recognisable, with some loaded wording", "Each position is stated as its holders would accept, from their own work", "As before, in its strongest form and with what each concedes"] }
+      - { criterion: "Analysis of the disagreement", levels: ["Positions are listed without analysis", "Differences are noted but not classified", "Each point of divergence is located and classified by kind", "Located, classified, and the consequences of each kind for resolving it are drawn"] }
+      - { criterion: "Evidence and uncertainty", levels: ["Claims are asserted without evidence", "Evidence is cited but not weighed", "Evidence is weighed and each contested claim is graded", "Graded with reasons, and what new evidence would change the grade is stated"] }
+      - { criterion: "Attribution", levels: ["Sources are missing or second-hand", "Sources are named loosely", "Every substantive claim has a precise reference", "Precise throughout, with the standing and limits of each source noted"] }
+      - { criterion: "Neutrality and completeness of the portfolio", levels: ["The author's side is evident, or parts are missing", "Complete, with occasional signs of preference", "Complete, and no party is endorsed", "Complete, even-handed in space and tone, with the open questions well chosen"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: identification of voices, works and terms across the arenas; classification and grading exercises on unseen short exchanges; and a neutral written map of an unseen debate from supplied extracts. It is not timed. It can be retaken after review, with different extracts." }
+    blueprint:
+      - { outcome: SEM501.O1, weight: 15, demand: create }
+      - { outcome: SEM501.O2, weight: 15, demand: understand }
+      - { outcome: SEM501.O3, weight: 15, demand: analyze }
+      - { outcome: SEM501.O4, weight: 15, demand: analyze }
+      - { outcome: SEM501.O5, weight: 15, demand: evaluate }
+      - { outcome: SEM501.O6, weight: 10, demand: apply }
+      - { outcome: SEM501.O7, weight: 10, demand: understand }
+      - { outcome: SEM501.O8, weight: 5, demand: apply }
+labs: [argument-map, source-comparison]
+scope_notes:
+  en: >-
+    This seminar maps debates and endorses no party. It issues no fatwa, grades no hadith, ranks no school or
+    theological tradition, and advises no one how to act. Listing a work is not endorsing it. Material from or
+    sympathetic to violent extremist organisations is excluded. The seminar does not follow the news or the
+    politics of any country, and it does not assess anyone's faith. Completing it is a record of study, not a
+    degree, a credit, an ijaza or a licence to give rulings.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

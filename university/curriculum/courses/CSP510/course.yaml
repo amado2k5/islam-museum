@@ -1,0 +1,274 @@
+id: CSP510
+kind: elective
+track: history-civilization
+elective_index: 2
+title:
+  en: "Networks and mobility: travellers, merchants, pilgrims and scholars on the move"
+  ar: "الشبكات والتنقل: الرحالة والتجار والحجاج والعلماء في حركتهم"
+short:
+  en: How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.
+  ar: كيف تنقّل الناس والبضائع والكتب والأفكار في العالم الإسلامي، يُعاد بناؤه رابطة رابطة من الرحلات والرسائل والإجازات والتراجم.
+domain: history
+domains: [history, research]
+year: 5
+semester: 9
+hours: 80
+requires: [HIS301, RES401, CSP410]
+concurrent: []
+description:
+  en: >-
+    HIS202 showed you that trade and learning tied the medieval Muslim world together. This course teaches you to
+    prove a tie. You start with the vocabulary of networks and with the question every later module repeats: what
+    is the evidence that this person, book or cargo went from here to there? You then work through the sources of
+    mobility one kind at a time: the road books of the geographers, the travel account as a genre with its
+    borrowings and conventions, the scholar's journey recorded in licences and biographical notices, the
+    pilgrimage as a yearly system, merchants' letters from Cairo and the Red Sea, the monsoon world of the Indian
+    Ocean, the Saharan routes, the Sufi orders and scholarly lineages, unfree and forced movement, envoys, posts
+    and plague, and the steamship and the press. In each module you turn a text into a table of dated, located,
+    sourced ties and then draw it, and you test large models of connection against what the sources can bear. You
+    finish by building an evidence-backed network map with a written commentary.
+why:
+  en: >-
+    This course gives the History and civilization track its method for connected history. CSP512 compares regions
+    and needs ties that have been proved, not assumed, and its multi-source study often takes the form of a network
+    or itinerary. The same skills serve HIS501 and any capstone that maps the movement of people or books.
+outcomes:
+  - { id: CSP510.O1, level: analyze, text: { en: "Reconstruct a documented network of trade, learning, pilgrimage or a Sufi order from primary sources, stating for every tie its evidence and its degree of certainty." } }
+  - { id: CSP510.O2, level: understand, text: { en: "Describe the main routes, hubs and seasons of movement and the institutions that sustained them, such as the caravan, the monsoon, the inn, the merchants' agent and the post." } }
+  - { id: CSP510.O3, level: apply, text: { en: "Extract an itinerary from a travel account or a biographical notice and map it with dates, distances and marked gaps." } }
+  - { id: CSP510.O4, level: analyze, text: { en: "Distinguish eyewitness report, hearsay, borrowed text and literary convention within a travel narrative." } }
+  - { id: CSP510.O5, level: apply, text: { en: "Read a merchant's letter, a licence to transmit or a chain of initiation as a document of ties: identify the parties, the places, the obligations and what remains unknown." } }
+  - { id: CSP510.O6, level: evaluate, text: { en: "Judge a model of connection (world system, trading diaspora, institutional coalition, scholarly network) against the evidence and state what the model simplifies." } }
+  - { id: CSP510.O7, level: understand, text: { en: "Explain unfree and forced mobility from documented evidence and attribute the scholarly debates about its scale." } }
+  - { id: CSP510.O8, level: create, text: { en: "Produce an evidence-backed network map with its data table and a written commentary on method and uncertainty." } }
+modules:
+  - n: 1
+    title: { en: "Thinking with networks", ar: "التفكير بالشبكات" }
+    summary: { en: "A network is a claim about ties, and each tie needs evidence. You learn the working vocabulary (node, tie, hub, broker, route, diaspora), survey the kinds of source that record movement, and set up the tie table used in every later module: who, with whom or where, when, what kind of tie, on what evidence, how certain. You also meet the first cautions: silence is not absence, and a drawn line looks more certain than the source behind it." }
+    outcomes: [CSP510.O1, CSP510.O6]
+    practice_minutes: 80
+    practice: { en: "Turn three short narrative passages into tie tables with a certainty grade for each row; classify ten ties by kind; rewrite two overconfident sentences about connection so that they claim only what the source supports." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Nodes, ties, hubs and brokers", ar: "العُقد والروابط والمراكز والوسطاء" }, objectives: ["Define node, tie, hub and broker and give a historical example of each", "Distinguish a route from a network and a network from a diaspora", "Classify ten ties as kinship, teaching, partnership, patronage, initiation or correspondence"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The sources that record movement", ar: "المصادر التي تسجّل الحركة" }, objectives: ["List eight kinds of source for mobility and what each records", "Explain why a name of origin attached to a person is evidence of movement and what it does not prove", "Rank four sources for one journey by nearness to the event"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "From narrative to a table of ties", ar: "من السرد إلى جدول الروابط" }, objectives: ["Build a tie table with columns for parties, place, date, kind, source and certainty", "Grade the certainty of a tie on a stated three-point scale", "Record a gap in the evidence as a gap"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What the network picture hides", ar: "ما تخفيه صورة الشبكة" }, objectives: ["Explain why silence in the sources is not proof of absence", "Identify whose movements the sources record least", "State two ways a diagram can overstate the evidence behind it"] }
+  - n: 2
+    title: { en: "Roads and kingdoms: the geographers", ar: "المسالك والممالك: الجغرافيون" }
+    summary: { en: "From the third/ninth century administrators and travellers wrote books of routes, stages and distances. You study the road book of Ibn Khurradadhbih, the regional geography of al-Istakhri, Ibn Hawqal and al-Muqaddasi, the dictionary of Yaqut, and the state post that the road books first served. You compute journeys in stages and farsakhs and compare the result with a modern map, noting where the two cannot be reconciled." }
+    outcomes: [CSP510.O2, CSP510.O3]
+    practice_minutes: 80
+    practice: { en: "Compute three journeys in stages and farsakhs from a road book and convert them to approximate kilometres with the stated assumptions; map one route; list the kinds of information al-Muqaddasi says he gathered in person." }
+    primary_source: { en: "The preface of al-Muqaddasi's Ahsan al-taqasim on how he gathered his information, in Arabic with a facing translation: the learner lists his methods and the claims he makes for eyewitness knowledge." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Road books and the state post", ar: "كتب المسالك وديوان البريد" }, objectives: ["Describe the road book of Ibn Khurradadhbih and the office its author held", "Explain how the post worked and what it carried", "Read a route as a list of stages with distances"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Muqaddasi on his own method", ar: "المقدسي يصف منهجه" }, objectives: ["List the ways al-Muqaddasi says he gathered his information", "Distinguish what he claims to have seen from what he took from books", "Explain his division of the lands into regions"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Stages, farsakhs and days: computing a journey", ar: "المراحل والفراسخ والأيام: حساب الرحلة" }, objectives: ["Convert stages and farsakhs to approximate distances and state the assumption used", "Compute the length and duration of three documented routes", "Explain why the result is a range and not a single figure"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Mapping a route from Yaqut and the road books", ar: "رسم طريق من ياقوت وكتب المسالك" }, objectives: ["Locate six stations of a route using Yaqut's dictionary and a modern map", "Mark the stations whose location is uncertain", "Compare the mapped route with the stated distances and record the disagreement"] }
+  - n: 3
+    title: { en: "The travel account as a genre", ar: "الرحلة جنسًا أدبيًا" }
+    summary: { en: "A rihla is a shaped book, often dictated or edited years later, and it borrows. You read Ibn Jubayr closely, then study how the travels of Ibn Battuta were put into writing by Ibn Juzayy, which passages are taken from earlier authors, and how scholars differ over the journeys to the Volga and to China. The aim is not to dismiss the text but to know which sentences can carry weight." }
+    outcomes: [CSP510.O3, CSP510.O4]
+    practice_minutes: 80
+    practice: { en: "Mark eyewitness, hearsay, borrowing and convention in two passages; set a passage of Ibn Battuta beside its source in Ibn Jubayr and list the changes; extract a dated itinerary of ten stops and mark its gaps." }
+    primary_source: { en: "Ibn Jubayr's Rihla on the pilgrim road and on Sicily, and a passage of Ibn Battuta that depends on it, in Arabic with facing translations: the learner marks eyewitness, hearsay and borrowed text." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a rihla is and how it was made", ar: "ما الرحلة وكيف تُصنع" }, objectives: ["Describe the western tradition of the pilgrimage travel account from Ibn Jubayr to al-'Abdari", "Explain the roles of traveller, patron and redactor in the making of a rihla", "List four conventions of the genre"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading Ibn Jubayr", ar: "قراءة في رحلة ابن جبير" }, objectives: ["Extract a dated itinerary from a section of the Rihla", "Identify what Ibn Jubayr saw, what he was told and what he judged", "Explain how his account of Sicily reflects his own position"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ibn Battuta, Ibn Juzayy and the borrowed passages", ar: "ابن بطوطة وابن جزي والمقاطع المنقولة" }, objectives: ["Explain how the travels were dictated and edited in Fez", "Compare a passage with its source in Ibn Jubayr and list the changes", "State the scholarly positions on the journeys to the Volga and to China and attribute each"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "How much weight can a sentence carry?", ar: "كم يحتمل النص من استدلال؟" }, objectives: ["Sort ten statements from a rihla by the weight they can bear as evidence", "Justify each sorting with a reason drawn from the text", "Write a short note on using Ibn Battuta for the history of Mali"] }
+  - n: 4
+    title: { en: "The journey in search of knowledge", ar: "الرحلة في طلب العلم" }
+    summary: { en: "HIS301 followed the transmission of knowledge between schools and libraries. Here you measure scholars' movement. You read al-Khatib al-Baghdadi on travelling to hear hadith, treat the licence, the audition note and the list of teachers as evidence of who met whom and where, and learn what historians have counted from biographical dictionaries and how far such counts can be trusted." }
+    outcomes: [CSP510.O1, CSP510.O3, CSP510.O5]
+    practice_minutes: 80
+    practice: { en: "Extract the itinerary of one scholar from his biographical notice; build a tie table of teachers and places from a list of teachers; state for each tie whether meeting in person is attested or only a licence by correspondence." }
+    primary_source: { en: "Reports from al-Khatib al-Baghdadi's al-Rihla fi talab al-hadith and one licence to transmit, in Arabic with support: the learner identifies the parties, the places and the kind of contact each text attests." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Al-Khatib al-Baghdadi on travelling for hadith", ar: "الخطيب البغدادي والرحلة في طلب الحديث" }, objectives: ["Summarise the reasons the text gives for travelling to hear a report", "Explain the value placed on a short chain", "Extract the journeys named in three reports"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Licences, audition notes and lists of teachers as evidence", ar: "الإجازات والسماعات والمشيخات أدلةً" }, objectives: ["Distinguish hearing in person from a licence granted by correspondence", "Identify parties, place and date in an audition note", "Explain what a list of teachers records and what it omits"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Counting scholars on the move", ar: "إحصاء العلماء المتنقلين" }, objectives: ["Describe how Petry used biographical dictionaries to study the origins of Cairo's learned class", "State two biases that affect such counts", "Explain why a name of origin may be inherited and not earned by travel"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "A scholar's itinerary and his teachers", ar: "مسار عالم وشيوخه" }, objectives: ["Map one scholar's journeys from his biographical notice", "Draw his teachers as a lineage with places and dates", "Mark each tie as attested in person, by licence only, or uncertain"] }
+  - n: 5
+    title: { en: "The pilgrimage as a system", ar: "الحج نظامًا للتنقل" }
+    summary: { en: "Every year the pilgrimage moved tens of thousands of people along fixed roads to one place on fixed days, and it made Makka and Madina the great meeting point of scholars. You study the caravans and their organisation, the scholars who stayed on as sojourners, the pilgrimage of Mansa Musa as it appears in the Arabic sources, and the changes brought by the steamship. FIQ201 treats the rites; this course treats the movement." }
+    outcomes: [CSP510.O2, CSP510.O3, CSP510.O6]
+    practice_minutes: 80
+    practice: { en: "Map the four main caravan roads with their stations and seasons; compare three sources on the pilgrimage of 724/1324 and separate what each attests; explain from published figures how steam changed the numbers and origins of pilgrims." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Caravans, roads and their commanders", ar: "القوافل والدروب وأمراؤها" }, objectives: ["Name the Egyptian, Syrian, Iraqi and Yemeni caravans and their main roads", "Describe the office of the commander of the pilgrimage and the ceremonial litter", "Explain how wells, forts and endowments sustained a pilgrim road"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Sojourners in the two sanctuaries", ar: "المجاورون في الحرمين" }, objectives: ["Define the sojourner and explain why scholars stayed on after the pilgrimage", "Describe Makka and Madina as hubs of teaching and licensing", "Give two documented examples of ties formed there between scholars of distant regions"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "The pilgrimage of Mansa Musa in the sources", ar: "حج منسا موسى في المصادر" }, objectives: ["Compare the notices of al-'Umari, Ibn Khaldun and al-Sa'di on the pilgrimage of 724/1324", "Separate what each author attests from later embellishment", "State how far each source stands from the event in time and place"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Steam, quarantine and the modern pilgrimage", ar: "البخار والحجر الصحي والحج الحديث" }, objectives: ["Describe how steamships changed the numbers and origins of pilgrims in the nineteenth century", "Explain why cholera made the pilgrimage a subject of international regulation", "Describe the community of Southeast Asian sojourners in Makka from published studies"] }
+  - n: 6
+    title: { en: "Merchants and their letters", ar: "التجار ورسائلهم" }
+    summary: { en: "The storeroom of a Cairo synagogue and the ruins of a Red Sea port preserved thousands of business letters from the fifth/eleventh to the seventh/thirteenth century. You read a letter as a document of ties, learn the legal forms merchants used and the informal reciprocity they relied on, and weigh three scholars' accounts of how trust worked at a distance. FIQ301 teaches the contracts as law; here they are evidence of relationships." }
+    outcomes: [CSP510.O1, CSP510.O5, CSP510.O6]
+    practice_minutes: 80
+    practice: { en: "Analyse two merchants' letters into parties, places, goods, obligations and unknowns; build the small network each letter implies; summarise the positions of Goitein, Greif and Goldberg on trust in three sentences each." }
+    primary_source: { en: "Two business letters, one from the Cairo Geniza in Goitein's translation and one from the Quseir documents edited by Li Guo: the learner identifies parties, places, goods, obligations and what the letter leaves unknown." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Geniza and the Quseir documents", ar: "وثائق الجنيزة ووثائق القصير" }, objectives: ["Explain what the Cairo Geniza is and why business letters survived in it", "Describe the Quseir documents and the Muslim merchant family they record", "State what kinds of merchant these two finds do not represent"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading a merchant's letter", ar: "قراءة رسالة تاجر" }, objectives: ["Identify sender, recipient, carrier and places in a letter", "List the goods, prices and obligations mentioned", "Record what the letter assumes and does not say"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Partnership, agency and the merchants' representative", ar: "الشركة والوكالة ووكيل التجار" }, objectives: ["Define the commenda, formal partnership and informal reciprocal agency as merchants used them", "Describe the role of the merchants' representative and of the inn for foreign traders", "Explain how a bill of transfer moved value without moving coin"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "How did trust work at a distance? Three answers", ar: "كيف قامت الثقة عن بُعد؟ ثلاثة أجوبة" }, objectives: ["State Goitein's account of informal cooperation among merchants", "State Greif's coalition model and Goldberg's criticism of it", "Judge each account against the two letters read in this module"] }
+  - n: 7
+    title: { en: "The Indian Ocean", ar: "المحيط الهندي" }
+    summary: { en: "The monsoon set the calendar of a trading world that ran from East Africa to China. You study the early Arabic accounts of the sea route, the pilot's manual of Ahmad ibn Majid, the port cities and their Muslim communities, the Hadrami families who settled around the ocean, and the Chinese voyages of the ninth/fifteenth century as recorded by a Muslim interpreter. You compare what texts, a shipwreck and gravestones each attest." }
+    outcomes: [CSP510.O2, CSP510.O4, CSP510.O6]
+    practice_minutes: 80
+    practice: { en: "Plot the monsoon sailing seasons between four ports; sort statements from the Accounts of China and India into observation and report; compare the claims of two models of the Indian Ocean world against three pieces of evidence." }
+    primary_source: { en: "Passages from the Accounts of China and India completed by Abu Zayd al-Sirafi, in Arabic with Mackintosh-Smith's translation: the learner sorts observation from hearsay and extracts the stages of the sea route." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Monsoon, ships and ports", ar: "الرياح الموسمية والسفن والموانئ" }, objectives: ["Explain how the monsoon fixed the sailing seasons", "Name six major ports from the East African coast to the Strait of Melaka and the period of each", "Describe what the ninth-century Belitung wreck shows about cargo and route"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Accounts of China and India", ar: "أخبار الصين والهند" }, objectives: ["Describe the two parts of the work and their dates", "Extract the stages of the sea route from the Gulf to China", "Sort ten statements into observation and report"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Pilots and their science: Ahmad ibn Majid", ar: "الربابنة وعلمهم: أحمد بن ماجد" }, objectives: ["Describe the contents of Ibn Majid's manual of navigation", "Explain how latitude was measured by the height of a star", "State what is and is not established about the pilot who guided Vasco da Gama"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Settled strangers: Hadramis, Malabar and the Chinese voyages", ar: "غرباء مستوطنون: الحضارمة ومليبار والرحلات الصينية" }, objectives: ["Summarise Ho's account of Hadrami genealogy and mobility", "Describe Prange's term monsoon Islam and the evidence he uses", "Describe Ma Huan's record of the ports visited by the Ming fleets"] }
+  - n: 8
+    title: { en: "Across the Sahara and along the Sahel", ar: "عبر الصحراء وعلى امتداد الساحل" }
+    summary: { en: "Caravans crossed the Sahara between Sijilmasa, Ghadames and Tripoli in the north and Awdaghust, Walata, Timbuktu and Kano in the south. You study the routes and their goods, the early role of Ibadi merchants, the trading communities of the Sahel, the book trade, and the paper contracts and letters on which nineteenth-century caravans ran. CSP410 read the chronicles of this region; here you trace its movements." }
+    outcomes: [CSP510.O1, CSP510.O2, CSP510.O5]
+    practice_minutes: 80
+    practice: { en: "Map three Saharan routes with their stations from the Arabic sources; extract ties from a passage of Ibn Battuta on the road to Mali; analyse one nineteenth-century caravan contract as summarised in a published study." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Routes, goods and seasons of the desert", ar: "طرق الصحراء وبضائعها ومواسمها" }, objectives: ["Name the main northern and southern termini of the caravan routes", "Describe the exchange of salt, gold, cloth, copper and books", "Explain the season and the organisation of a caravan"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Bakri and Ibn Battuta on the road south", ar: "البكري وابن بطوطة في الطريق إلى الجنوب" }, objectives: ["Extract the stations and distances al-Bakri gives for one route", "Extract the ties Ibn Battuta records on his journey to Mali", "State which of the two authors travelled the road himself"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Trading communities and scholars of the Sahel", ar: "الجماعات التجارية وعلماء الساحل" }, objectives: ["Describe the early Ibadi merchants of the Saharan trade, labelled accurately", "Describe the Juula traders and the scholarly tradition associated with them in published studies", "Explain how trade and teaching travelled together"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Paper, contracts and the book trade", ar: "الورق والعقود وتجارة الكتب" }, objectives: ["Summarise Lydon's argument about written contracts in Saharan trade", "Describe the trade in manuscripts across the desert", "State what a surviving library can show about routes"] }
+  - n: 9
+    title: { en: "Orders and lineages: Sufi and scholarly networks", ar: "الطرق والأسانيد: شبكات الصوفية والعلماء" }
+    summary: { en: "A Sufi order records itself as a chain of initiation, and a hadith scholar as a chain of teachers. Both can be drawn. You study how the orders spread through lodges, the circle of hadith teachers in the two sanctuaries in the eleventh/seventeenth and twelfth/eighteenth centuries and their students from India, West Africa and Southeast Asia, and the debate over whether these ties add up to a movement." }
+    outcomes: [CSP510.O1, CSP510.O5, CSP510.O6]
+    practice_minutes: 80
+    practice: { en: "Draw one chain of initiation and one chain of teachers as graphs with dates and places; identify the brokers in a published list of teachers and students; summarise the debate over the term neo-Sufism with each position attributed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Chain, order and lodge", ar: "السلسلة والطريقة والزاوية" }, objectives: ["Define chain of initiation, order and lodge", "Describe how the Qadiri, Shadhili, Naqshbandi and Chishti orders spread, with regions and centuries", "Explain what a chain of initiation claims and how a historian tests it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The teachers of the two sanctuaries", ar: "شيوخ الحرمين" }, objectives: ["Name Ibrahim al-Kurani and Muhammad Hayat al-Sindi with their dates and their students", "Describe the students who came from India, West Africa and the Malay world", "Explain how Voll and Azra reconstructed these ties and from what sources"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Drawing a lineage and finding its brokers", ar: "رسم سلسلة وتحديد وسطائها" }, objectives: ["Enter twenty attested teacher and student ties into a graph", "Identify the persons through whom most paths pass", "Mark every tie with its source and certainty"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Do the ties make a movement?", ar: "هل تصنع الروابطُ حركةً؟" }, objectives: ["State the thesis that linked eighteenth-century reformers through a common network", "State the objections of O'Fahey and Radtke to the term neo-Sufism", "Judge what a shared teacher can and cannot prove about shared ideas"] }
+  - n: 10
+    title: { en: "Unfree and forced mobility", ar: "التنقل القسري وغير الحر" }
+    summary: { en: "Much movement was not chosen. You study the slave trades of the Sahara, the Indian Ocean, the Black Sea and the Mediterranean, the military slave system as a form of migration, captivity and ransom, and deportation. You read a legal treatise from Timbuktu on wrongful enslavement and the short Arabic autobiography of a West African scholar enslaved in North America, and you learn how estimates of numbers are made and disputed." }
+    outcomes: [CSP510.O4, CSP510.O7]
+    practice_minutes: 80
+    practice: { en: "Extract the journey and the ties from the autobiography of 'Umar ibn Sa'id; summarise the method behind one published estimate of the scale of a slave trade and one criticism of it; list what the sources for unfree mobility leave unrecorded." }
+    primary_source: { en: "The Arabic autobiography of 'Umar ibn Sa'id written in 1831, with Alryyes's translation, and extracts from Ahmad Baba's Mi'raj al-su'ud: the learner reconstructs the journey and identifies each author's purpose and audience." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The slave trades and their routes", ar: "تجارات الرقيق وطرقها" }, objectives: ["Describe the main routes of the Saharan, Indian Ocean, Black Sea and Mediterranean slave trades", "Explain the military slave system as a form of long-distance migration", "State what kinds of record survive for each trade"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Numbers and how they are estimated", ar: "الأعداد وطرائق تقديرها" }, objectives: ["Explain how Austen built his census of the Saharan trade", "State two criticisms made of such estimates", "Report a contested figure as a range with its source"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Ahmad Baba on wrongful enslavement", ar: "أحمد بابا والاسترقاق بغير حق" }, objectives: ["Summarise the question put to Ahmad Baba and his answer", "Identify the peoples and places the treatise names", "Explain what the treatise shows about the trade and what it takes for granted"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "The autobiography of 'Umar ibn Sa'id", ar: "السيرة الذاتية لعمر بن سعيد" }, objectives: ["Reconstruct the journey from Futa Toro to North Carolina from the text", "Identify the audience the text was written for", "Explain what the text says and withholds about its author's condition"] }
+  - n: 11
+    title: { en: "Envoys, posts and plague", ar: "السفراء والبريد والطاعون" }
+    summary: { en: "States moved information and disease moved with trade. You read Ibn Fadlan's report of an embassy of 309/921, study the post and the use of merchants as informants, the reports of Moroccan and Ottoman envoys to Europe, and the spread of the plague of 748/1347 to 749/1349 along the routes you have mapped, as contemporary Arabic authors described it." }
+    outcomes: [CSP510.O2, CSP510.O3, CSP510.O4]
+    practice_minutes: 80
+    practice: { en: "Extract the itinerary and dates of the embassy from Ibn Fadlan; sort his statements by what he saw and what he was told; trace the dated arrival of the plague in eight cities from the sources given and compare the order with the trade routes." }
+    primary_source: { en: "The report of Ibn Fadlan on the embassy to the Volga Bulghars, in Arabic with Montgomery's translation: the learner extracts the itinerary and separates observation from report and judgment." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "An embassy to the Volga: Ibn Fadlan", ar: "سفارة إلى نهر الفولغا: ابن فضلان" }, objectives: ["Extract the route and dates of the embassy of 309/921", "Separate what Ibn Fadlan saw from what he was told", "Explain how the text survived and what is missing from it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Posts, informants and safe-conduct", ar: "البريد والعيون والأمان" }, objectives: ["Describe the post as a system of intelligence", "Explain the grant of safe-conduct to foreign merchants and envoys", "Give a documented example of a merchant used as an informant"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ambassadors' journeys to Europe", ar: "رحلات السفراء إلى أوروبا" }, objectives: ["Describe the Moroccan ambassadorial travel accounts of the seventeenth century", "Describe the Ottoman embassy report as a genre", "Compare an envoy's report with a pilgrim's account as kinds of evidence"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "The plague on the map, 748/1347 to 749/1349", ar: "الطاعون على الخريطة" }, objectives: ["Plot the dated arrival of the plague in eight cities from the sources given", "Compare the order of arrival with the sea and caravan routes", "Report what Ibn al-Wardi and Ibn al-Khatib say about how it spread, attributing each"] }
+  - n: 12
+    title: { en: "Steam, print and your network map", ar: "البخار والطباعة وخريطة شبكتك" }
+    summary: { en: "In the nineteenth century the steamship, the railway, the telegraph and the press changed the speed and the scale of every network in this course. You study one port city as a hub of print and pilgrimage, then weigh the large models of connection against the evidence you have handled. The module ends with the planning of your network map and a review of the course." }
+    outcomes: [CSP510.O6, CSP510.O8, CSP510.O1]
+    practice_minutes: 80
+    practice: { en: "Compare travel times on one route before and after steam from published figures; test one large model of connection against three ties you documented earlier; draft the data table for your network map and check every row for a source." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Steamship, railway, telegraph and press", ar: "الباخرة والسكة الحديد والبرق والمطبعة" }, objectives: ["Describe how steam and rail changed travel times on two routes", "Explain how printed journals created readerships across regions", "Summarise Green's account of Bombay as a hub of travel and print"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "Weighing the large models", ar: "وزن النماذج الكبرى" }, objectives: ["State Abu-Lughod's thesis of a thirteenth-century world system", "State the idea of a trading diaspora and one criticism of it", "Test one model against three ties documented in this course"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Building the network map", ar: "بناء خريطة الشبكة" }, objectives: ["Choose a network that the available sources can document", "Complete a data table in which every tie has a source and a certainty grade", "Draw the map so that uncertain ties look uncertain"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review: what counts as proof of a tie", ar: "مراجعة: ما الذي يثبت الرابطة" }, objectives: ["Recall the kinds of source for mobility and what each attests", "Grade ten unseen ties for certainty with reasons", "State how the comparative course that follows uses these methods"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Jubayr (d. 614/1217), Rihla. English: The Travels of Ibn Jubayr, trans. R. J. C. Broadhurst (London: Jonathan Cape, 1952).", note: { en: "Selected passages are read in Arabic with support in module 3." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn Battuta (d. 770/1368 or 779/1377), Tuhfat al-nuzzar fi ghara'ib al-amsar. English: The Travels of Ibn Battuta, A.D. 1325-1354, trans. H. A. R. Gibb and C. F. Beckingham, 4 vols (Hakluyt Society, 1958 to 1994).", note: { en: "Read in modules 3 and 8 with attention to redaction and borrowing." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Muqaddasi (d. c. 380/990), Ahsan al-taqasim fi ma'rifat al-aqalim. English: The Best Divisions for Knowledge of the Regions, trans. Basil Collins (Garnet, 1994).", note: { en: "The preface on method is read in module 2." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn Fadlan (fl. 309/921), Risala. English: Mission to the Volga, ed. and trans. James E. Montgomery (Library of Arabic Literature, New York University Press, 2017).", note: { en: "An envoy's report, read in module 11." } }
+  - { id: r5, kind: primary, access: library, cite: "Abu Zayd al-Sirafi (fl. early fourth/tenth century), Akhbar al-Sin wa-l-Hind. English: Accounts of China and India, ed. and trans. Tim Mackintosh-Smith, in Two Arabic Travel Books (Library of Arabic Literature, New York University Press, 2014).", note: { en: "The early Arabic account of the sea route to China, read in module 7." } }
+  - { id: r6, kind: primary, access: onsite, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Rihla fi talab al-hadith.", note: { en: "A short collection of reports on travelling to hear hadith, read in module 4." } }
+  - { id: r7, kind: primary, access: library, cite: "S. D. Goitein (trans.), Letters of Medieval Jewish Traders (Princeton University Press, 1973).", note: { en: "Translated business letters from the Cairo Geniza. One is analysed in module 6." } }
+  - { id: r8, kind: primary, access: library, cite: "Li Guo, Commerce, Culture, and Community in a Red Sea Port in the Thirteenth Century: The Arabic Documents from Quseir (Brill, 2004).", note: { en: "Edited and translated letters of a Muslim merchant family. One is analysed in module 6." } }
+  - { id: r9, kind: primary, access: library, cite: "N. Levtzion and J. F. P. Hopkins (eds), Corpus of Early Arabic Sources for West African History (Cambridge University Press, 1981).", note: { en: "Translations of al-Bakri, al-'Umari, Ibn Battuta and others on West Africa. Used in modules 5 and 8." } }
+  - { id: r10, kind: primary, access: library, cite: "'Umar ibn Sa'id (d. 1864), autobiography in Arabic (1831). Edition and English: A Muslim American Slave: The Life of Omar Ibn Said, ed. and trans. Ala Alryyes (University of Wisconsin Press, 2011).", note: { en: "A short first-person text of forced mobility, read in module 10." } }
+  - { id: r11, kind: primary, access: library, cite: "Ahmad ibn Majid (d. after 906/1500), Kitab al-Fawa'id fi usul 'ilm al-bahr wa-l-qawa'id. English: G. R. Tibbetts, Arab Navigation in the Indian Ocean before the Coming of the Portuguese (Royal Asiatic Society, 1971).", note: { en: "The pilot's manual discussed in module 7. The lessons summarise the parts needed." } }
+  - { id: r12, kind: secondary, access: library, cite: "S. D. Goitein, A Mediterranean Society: The Jewish Communities of the Arab World as Portrayed in the Documents of the Cairo Geniza, 6 vols (University of California Press, 1967 to 1993).", note: { en: "The foundational study of the Geniza world. Volume 1 on economic foundations is used in module 6." } }
+  - { id: r13, kind: secondary, access: library, cite: "Jessica L. Goldberg, Trade and Institutions in the Medieval Mediterranean: The Geniza Merchants and Their Business World (Cambridge University Press, 2012).", note: { en: "A restudy of the letters that criticises the coalition model. Used in the seminar of module 6." } }
+  - { id: r14, kind: secondary, access: library, cite: "K. N. Chaudhuri, Trade and Civilisation in the Indian Ocean: An Economic History from the Rise of Islam to 1750 (Cambridge University Press, 1985).", note: { en: "The standard survey of the ocean as a trading world. Further reading for module 7." } }
+  - { id: r15, kind: secondary, access: library, cite: "Engseng Ho, The Graves of Tarim: Genealogy and Mobility across the Indian Ocean (University of California Press, 2006).", note: { en: "A study of the Hadrami diaspora over five centuries. Used in module 7." } }
+  - { id: r16, kind: secondary, access: library, cite: "Ghislaine Lydon, On Trans-Saharan Trails: Islamic Law, Trade Networks, and Cross-Cultural Exchange in Nineteenth-Century Western Africa (Cambridge University Press, 2009).", note: { en: "On contracts, letters and trust in Saharan caravans. Used in module 8." } }
+  - { id: r17, kind: secondary, access: purchase, cite: "Ross E. Dunn, The Adventures of Ibn Battuta: A Muslim Traveler of the Fourteenth Century (University of California Press, 1986).", note: { en: "A readable guide to the travels and to the scholarly doubts about parts of them. Further reading for module 3." } }
+  - { id: r18, kind: secondary, access: library, cite: "Houari Touati, Islam and Travel in the Middle Ages, trans. Lydia G. Cochrane (University of Chicago Press, 2010).", note: { en: "On travel as a practice of knowledge. Further reading for modules 3 and 4." } }
+  - { id: r19, kind: secondary, access: library, cite: "Azyumardi Azra, The Origins of Islamic Reformism in Southeast Asia: Networks of Malay-Indonesian and Middle Eastern 'Ulama' in the Seventeenth and Eighteenth Centuries (2004).", note: { en: "A reconstruction of scholarly ties between the two sanctuaries and the Malay world. Used in module 9." } }
+  - { id: r20, kind: secondary, access: library, cite: "F. E. Peters, The Hajj: The Muslim Pilgrimage to Mecca and the Holy Places (Princeton University Press, 1994).", note: { en: "A history of the pilgrimage told largely through travellers' accounts. Further reading for module 5." } }
+  - { id: r21, kind: secondary, access: library, cite: "Janet L. Abu-Lughod, Before European Hegemony: The World System A.D. 1250-1350 (Oxford University Press, 1989).", note: { en: "The large model tested against the evidence in module 12." } }
+  - { id: r22, kind: secondary, access: library, cite: "Carl F. Petry, The Civilian Elite of Cairo in the Later Middle Ages (Princeton University Press, 1981).", note: { en: "A quantitative study of scholars' origins from biographical dictionaries. Used in module 4." } }
+terms:
+  - { term: "rihla", ar: "الرحلة", gloss: { en: "A journey, and the written account of one." } }
+  - { term: "talab al-'ilm", ar: "طلب العلم", gloss: { en: "The seeking of knowledge, often by travel to teachers." } }
+  - { term: "ijaza", ar: "الإجازة", gloss: { en: "A licence to transmit, which may be granted in person or by correspondence." } }
+  - { term: "sama'", ar: "السماع", gloss: { en: "Audition: hearing a text read before a teacher, recorded in a dated note." } }
+  - { term: "mashyakha", ar: "المشيخة", gloss: { en: "A scholar's list of his teachers and what he heard from each." } }
+  - { term: "nisba", ar: "النسبة", gloss: { en: "A name of origin or affiliation, such as al-Baghdadi, which may be inherited." } }
+  - { term: "silsila", ar: "السلسلة", gloss: { en: "A chain of initiation linking a Sufi to earlier masters." } }
+  - { term: "tariqa", ar: "الطريقة", gloss: { en: "A Sufi order, organised around a chain and a method." } }
+  - { term: "zawiya", ar: "الزاوية", gloss: { en: "A Sufi lodge, especially in North and West Africa." } }
+  - { term: "khanqah", ar: "الخانقاه", gloss: { en: "An endowed residence for Sufis, especially in Egypt, Syria and Iran." } }
+  - { term: "ribat", ar: "الرباط", gloss: { en: "A frontier post, later a hospice for travellers or Sufis." } }
+  - { term: "funduq", ar: "الفندق", gloss: { en: "An inn and warehouse for merchants, often for those of one origin." } }
+  - { term: "khan", ar: "الخان", gloss: { en: "A caravanserai on a road or in a town." } }
+  - { term: "wakil al-tujjar", ar: "وكيل التجار", gloss: { en: "The merchants' representative in a port, who stored goods and settled disputes." } }
+  - { term: "qirad", ar: "القراض", gloss: { en: "The commenda: one party supplies capital, the other travels and trades, and profit is shared." } }
+  - { term: "suhba", ar: "الصحبة", gloss: { en: "Companionship; in the Geniza letters, informal reciprocal agency between merchants." } }
+  - { term: "suftaja", ar: "السفتجة", gloss: { en: "A bill of transfer that moved value between cities without moving coin." } }
+  - { term: "barid", ar: "البريد", gloss: { en: "The state post and intelligence service." } }
+  - { term: "marhala", ar: "المرحلة", gloss: { en: "A stage: one day's travel on a route." } }
+  - { term: "farsakh", ar: "الفرسخ", gloss: { en: "A measure of distance of about three Arab miles, roughly six kilometres." } }
+  - { term: "al-masalik wa-l-mamalik", ar: "المسالك والممالك", gloss: { en: "Roads and kingdoms: the title and genre of the administrative geographies." } }
+  - { term: "mawsim", ar: "الموسم", gloss: { en: "Season; the sailing season, from which the word monsoon derives." } }
+  - { term: "mahmal", ar: "المحمل", gloss: { en: "The ceremonial litter sent with a state pilgrim caravan." } }
+  - { term: "amir al-hajj", ar: "أمير الحج", gloss: { en: "The commander appointed to lead a pilgrim caravan." } }
+  - { term: "mujawir", ar: "المجاور", gloss: { en: "A sojourner who stays to live near one of the two sanctuaries." } }
+  - { term: "aman", ar: "الأمان", gloss: { en: "A grant of safe-conduct to a foreign merchant, envoy or traveller." } }
+  - { term: "node", gloss: { en: "A person, place or institution in a network." } }
+  - { term: "tie", gloss: { en: "An attested relation between two nodes, with a kind, a date and a source." } }
+  - { term: "broker", gloss: { en: "A node through which otherwise separate parts of a network are joined." } }
+  - { term: "trading diaspora", gloss: { en: "A dispersed community of merchants of common origin settled along a route." } }
+  - { term: "itinerary", gloss: { en: "The ordered list of places and dates of a journey." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice that gives feedback on each answer. Every module ends with a mixed set in which a new text is turned into a table of ties. Nothing is timed and everything can be repeated; later attempts draw different texts." }
+  authentic:
+    title: { en: "An evidence-backed network map with data table and commentary" }
+    minutes: 300
+    brief: { en: "Choose one network that the sources of this course can document: the teachers and journeys of one scholar, the partners of one merchant, the stations of one pilgrim road, one line of a Sufi order, or the stops of one traveller. Build a data table of at least twenty-five ties or stages. Every row must give the parties or places, the date, the kind of tie, the source with its reference, and a certainty grade. Draw the network or route so that uncertain ties look different from attested ones. Then write 1,200 to 1,500 words on what the map shows, what it cannot show, whose movements are missing, and how one large model of connection fares against it. Attribute every modern judgment. The work must be reproducible: another reader given your table and sources should be able to redraw your map." }
+    rubric:
+      - { criterion: "Evidence for each tie", levels: ["Ties are asserted without sources", "Most ties have a source but references are incomplete", "Every tie has a referenced source", "Every tie is referenced and the kind of evidence is weighed"] }
+      - { criterion: "Handling of uncertainty", levels: ["All ties are drawn as certain", "Uncertainty is mentioned but not shown", "Certainty is graded in the table and shown on the map", "Graded, shown and discussed, with gaps and silences named"] }
+      - { criterion: "Commentary and use of models", levels: ["The commentary only describes the picture", "A model is named but not tested", "A model is tested against the documented ties", "The test is fair and states what the model simplifies and what it gets right"] }
+      - { criterion: "Reproducibility", levels: ["The map cannot be redrawn from what is given", "The table is given but its columns are unclear", "Table, sources and method allow the map to be redrawn", "As before, with every decision of method recorded and justified"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of routes, institutions and terms; analysis of an unseen travel passage and an unseen document, each turned into a graded table of ties; and one extended answer that tests a model of connection against evidence. It is not timed and can be retaken after review with different texts." }
+    blueprint:
+      - { outcome: CSP510.O1, weight: 20, demand: analyze }
+      - { outcome: CSP510.O2, weight: 10, demand: understand }
+      - { outcome: CSP510.O3, weight: 15, demand: apply }
+      - { outcome: CSP510.O4, weight: 15, demand: analyze }
+      - { outcome: CSP510.O5, weight: 10, demand: apply }
+      - { outcome: CSP510.O6, weight: 15, demand: evaluate }
+      - { outcome: CSP510.O7, weight: 5, demand: understand }
+      - { outcome: CSP510.O8, weight: 10, demand: create }
+labs: [timeline-atlas, research-graph, intellectual-lineage, evidence-inspector]
+scope_notes:
+  en: >-
+    This course reconstructs movement from evidence; it does not retell the political history of the regions and
+    it treats no civilization as one uniform thing. Every tie on a map must be tied to a source, and a shared
+    teacher or route is never taken as proof of shared ideas. The rites of the pilgrimage belong to FIQ201 and the
+    law of contracts to FIQ301; here they appear only as evidence of movement and relationship. Slavery and forced
+    movement are studied as documented history, with contested figures reported as ranges and attributed. The
+    course does not validate anyone's chain of initiation or licence, and it ranks no order, school or community.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

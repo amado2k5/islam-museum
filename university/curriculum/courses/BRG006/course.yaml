@@ -1,0 +1,171 @@
+id: BRG006
+kind: bridge
+title:
+  en: Mathematical literacy for the labs
+  ar: الثقافة الرياضية للمختبرات
+short:
+  en: Fractions, ratios, angles and graphs, taken slowly, so that the inheritance and science labs hold no fear.
+  ar: الكسور والنسب والزوايا والرسوم البيانية على مهل، حتى لا تخشى مختبرات المواريث والعلوم.
+domain: science
+domains: [science, fiqh, arts]
+hours: 20
+requires: []
+concurrent: []
+description:
+  en: >-
+    This optional unit is for anyone who has not done mathematics since school, or who left school believing
+    they could not do it. It is short, slow and practical, and a calculator is welcome throughout. It teaches
+    only what the programme's labs use. You begin with what a fraction means, then learn to compare, simplify,
+    add and multiply fractions, and to check that a set of shares adds up to one whole, which is the arithmetic
+    behind the inheritance lab. You go on to ratios, proportion and percentages: sharing in the ratio two to
+    one, scaling a drawing, finding two and a half per cent. You measure angles, name the basic shapes, and
+    draw with compass and straightedge as the designers of geometric patterns did. You finish by reading tables
+    and graphs with care, asking what they show and what they do not. Throughout you form one habit: estimate
+    first, calculate, then check. Every problem is worked in full before you try one yourself.
+why:
+  en: >-
+    Three labs of the programme need a little mathematics: the inheritance calculator in FIQ302, the geometric
+    design lab in ART301, and the science lab in SCI301, which names this unit as its bridge. The tables and
+    graphs of SOC301 and RES402 need the last module. A learner who is at ease with these few tools can attend
+    to the law, the art and the history. The unit lies outside the programme's hours.
+outcomes:
+  - { id: BRG006.O1, level: apply, text: { en: "Read, write, compare and simplify fractions, and find a given fraction of an amount." } }
+  - { id: BRG006.O2, level: apply, text: { en: "Add, subtract and multiply fractions using a common denominator, and verify that a set of shares adds up to one whole." } }
+  - { id: BRG006.O3, level: apply, text: { en: "Use ratios, proportions and percentages to divide an amount, to scale it and to convert between units." } }
+  - { id: BRG006.O4, level: apply, text: { en: "Measure and name angles, recognise the basic shapes and their symmetry, and carry out simple constructions with compass and straightedge." } }
+  - { id: BRG006.O5, level: analyze, text: { en: "Read a table and a graph: state what the axes and units show, read off values, and say what the figure does and does not show." } }
+  - { id: BRG006.O6, level: evaluate, text: { en: "Estimate an answer before calculating and judge afterwards whether the result is reasonable." } }
+modules:
+  - n: 1
+    title: { en: "Numbers and fractions", ar: "الأعداد والكسور" }
+    summary: { en: "A fraction is so many equal parts of a whole, and nothing more mysterious than that. After a calm look at whole numbers and factors, with a calculator at hand, you learn what the top and bottom numbers of a fraction mean, see halves, thirds, quarters, sixths and eighths drawn, learn why two quarters and one half are the same amount, and find a fraction of an amount." }
+    outcomes: [BRG006.O1, BRG006.O6]
+    practice_minutes: 40
+    practice: { en: "Shade given fractions of strips and circles; put ten fractions in order of size; simplify fifteen fractions; find a half, a third, a quarter, a sixth, an eighth and two thirds of six different amounts, estimating each answer first." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Whole numbers, and a calm start", ar: "الأعداد الصحيحة وبداية هادئة" }, objectives: ["Add, subtract, multiply and divide whole numbers with a calculator and check by estimating", "Find the factors of a number and say whether one number divides another exactly", "Explain that the skill is knowing what to calculate, and that a calculator is allowed"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "What a fraction means", ar: "ما معنى الكسر" }, objectives: ["Explain a fraction as so many equal parts of a whole, naming the numerator and the denominator", "Show a half, a third, a quarter, a sixth and an eighth on a strip or a circle", "Compare two fractions that share a denominator or share a numerator"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Equal fractions and simplest form", ar: "الكسور المتكافئة وأبسط صورة" }, objectives: ["Explain why two quarters and one half are the same amount", "Simplify a fraction by dividing top and bottom by a common factor", "Rewrite a fraction as an equal one with a given denominator"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "A fraction of an amount", ar: "ورشة: كسر من مقدار" }, objectives: ["Find a half, a third, a quarter, a sixth and an eighth of a given amount", "Find two thirds of an amount in two steps", "Check by adding the parts back up to the whole"] }
+  - n: 2
+    title: { en: "Working with fractions: shares of a whole", ar: "العمل بالكسور: الأنصبة من الكل" }
+    summary: { en: "To add fractions you must first cut the whole into pieces of one size. This one idea, the common denominator, carries the module. With it you add and subtract shares, find what is left, and check that everything adds up to one. The verses on inheritance, Qur'an 4:11, 4:12 and 4:176, name six fractions; you practise the arithmetic of those six on fictional estates. Who receives which share is law, taught in FIQ302." }
+    outcomes: [BRG006.O2, BRG006.O1]
+    practice_minutes: 40
+    practice: { en: "Find the least common multiple of ten pairs and triples of small numbers; add and subtract twelve pairs of fractions; find the remainder after given shares are taken in six problems; divide four fictional estates into given shares and verify that the parts add up to the whole." }
+    primary_source: { en: "A short problem from the last part of al-Khwarizmi's book of algebra, which treats legacies, in Rosen's English translation with the Arabic beside it: the learner identifies the fractions in it and follows the arithmetic, leaving the law to FIQ302." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Common denominators", ar: "توحيد المقامات" }, objectives: ["Find the least common multiple of two or three small numbers", "Rewrite fractions over a common denominator", "Compare fractions that have different denominators"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Adding, subtracting and taking a fraction of a fraction", ar: "الجمع والطرح وكسر الكسر" }, objectives: ["Add and subtract fractions after writing them over a common denominator", "Find what is left of a whole after one or more shares are taken", "Find a fraction of a fraction, such as a third of what remains"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "The six fractions of the inheritance lab", ar: "الكسور الستة في مختبر المواريث" }, objectives: ["Recognise the six fractions used for fixed shares: a half, a quarter, an eighth, two thirds, a third and a sixth", "Find the smallest number of equal parts into which a whole must be cut so that given shares come out as whole numbers", "Explain that who receives which share is a matter of law taught in FIQ302, and that this unit teaches only the arithmetic"] }
+      - { n: 4, kind: lab, minutes: 40, title: { en: "Fictional estates: parts that add up", ar: "مختبر: تركات مفترضة وأجزاء يكتمل بها الكل" }, objectives: ["Divide three fictional estates into given fractional shares and a remainder", "Turn each share into a number of parts and into an amount of money", "Verify that the amounts add up exactly to the estate"] }
+  - n: 3
+    title: { en: "Ratio, proportion and percentage", ar: "النسبة والتناسب والنسبة المئوية" }
+    summary: { en: "A ratio compares parts with parts: two to one means that for every two given here, one is given there. You learn to share an amount in a ratio, to solve a simple proportion, to scale a drawing or read a map scale, and to move between fractions, decimals and percentages. One fortieth, or two and a half per cent, is worked as an example because it returns in the zakat exercises of FIQ201." }
+    outcomes: [BRG006.O3, BRG006.O6]
+    practice_minutes: 40
+    practice: { en: "Share eight amounts in given ratios; solve ten simple proportions; convert twelve values between fraction, decimal and percentage; find two and a half per cent of six amounts; solve four problems that need a change of units, estimating each answer first." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Ratio: sharing in a given proportion", ar: "النسبة: القسمة بنسبة معلومة" }, objectives: ["Write a ratio such as 2 to 1 and explain it as parts", "Share an amount in a given ratio among two or three people", "Tell a ratio from a fraction: 2 to 1 means two thirds and one third of the whole"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Proportion and scale", ar: "التناسب ومقياس الرسم" }, objectives: ["Solve a simple proportion: if three cost twelve, what do five cost", "Enlarge or reduce a drawing by a given factor", "Read a map scale and find a real distance from it"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Percentages and decimals", ar: "النسب المئوية والكسور العشرية" }, objectives: ["Convert between a fraction, a decimal and a percentage for common values", "Find a percentage of an amount", "Recognise one fortieth as two and a half per cent and find it for a given amount"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Mixed problems, with units", ar: "ورشة: مسائل متنوعة بوحداتها" }, objectives: ["Solve six mixed problems using fractions, ratios and percentages", "Carry the units through a calculation and convert between common units", "Estimate each answer first and compare the estimate with the result"] }
+  - n: 4
+    title: { en: "Angles and shapes", ar: "الزوايا والأشكال" }
+    summary: { en: "Geometry here means measuring a turn, naming a shape and drawing with two tools. You measure angles in degrees, meet the triangle, the square and the regular polygons, and learn the parts of a circle. With compass and straightedge you repeat the first construction in Euclid and divide a circle into six, the start of many geometric patterns. You end with symmetry, and with finding a height from a shadow." }
+    outcomes: [BRG006.O4, BRG006.O3]
+    practice_minutes: 40
+    practice: { en: "Measure twelve angles and name the kind of each; find the missing angle of eight triangles; draw a circle and divide it into six and into twelve; count the lines of symmetry of six figures; solve three shadow problems by proportion." }
+    primary_source: { en: "Euclid, Elements, Book I, Proposition 1, the construction of an equilateral triangle on a given line, in Heath's translation: the learner follows the construction step by step with compass and straightedge and says why the three sides are equal." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Angles and degrees", ar: "الزوايا والدرجات" }, objectives: ["Explain an angle as an amount of turn and a full turn as 360 degrees", "Recognise right, acute, obtuse and straight angles", "Measure and draw an angle with a protractor"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Triangles, squares and regular polygons", ar: "المثلثات والمربعات والمضلعات المنتظمة" }, objectives: ["Recall that the angles of a triangle add up to 180 degrees and find a missing angle", "Name equilateral, isosceles and right-angled triangles", "Recognise a regular hexagon and a regular octagon and count the sides of each"] }
+      - { n: 3, kind: lab, minutes: 40, title: { en: "The circle, compass and straightedge", ar: "مختبر: الدائرة والفرجار والمسطرة" }, objectives: ["Name the centre, radius, diameter and circumference of a circle", "Construct an equilateral triangle on a given line with compass and straightedge", "Divide a circle into six equal parts with the compass set to the radius and join the points into a hexagon"] }
+      - { n: 4, kind: lesson, minutes: 40, title: { en: "Symmetry, similar triangles and a shadow", ar: "التناظر وتشابه المثلثات والظل" }, objectives: ["Find the lines of symmetry of a figure and the turns that leave it unchanged", "Explain that similar triangles have equal angles and sides in the same ratio", "Find a height from the length of a shadow by a proportion"] }
+  - n: 5
+    title: { en: "Reading tables and graphs", ar: "قراءة الجداول والرسوم البيانية" }
+    summary: { en: "A table or a graph is an argument in pictures, and it deserves the same careful reading as a paragraph. Before reading any value you ask what each row, column or axis shows and in what units. You read bar charts and line graphs, find an average and learn what it hides, and meet the commonest ways in which a graph misleads. A last review gathers the whole unit." }
+    outcomes: [BRG006.O5, BRG006.O6]
+    practice_minutes: 40
+    practice: { en: "Answer ten questions from two tables, checking one total in each; read values from three bar charts and three line graphs and describe each in two sentences; find the mean of five small sets; say what is misleading in four sample graphs." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Tables: rows, columns, units and totals", ar: "الجداول: الصفوف والأعمدة والوحدات والمجاميع" }, objectives: ["Read a value from a table by its row and its column", "State the unit of each column and check a total", "Notice a missing or doubtful value and say so"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Bar charts and line graphs", ar: "الأعمدة البيانية والخطوط البيانية" }, objectives: ["State what each axis shows and in what units before reading any value", "Read values from a bar chart and from a line graph", "Describe a rise, a fall and a level stretch of a line graph in words"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Averages, and graphs that mislead", ar: "المتوسطات والرسوم المضللة" }, objectives: ["Find the mean of a small set of numbers and say what it hides", "Recognise a graph whose axis does not start at zero or whose scale changes", "Say what a graph does not show: causes, and cases outside its data"] }
+      - { n: 4, kind: review, minutes: 40, title: { en: "Estimate, calculate, check: review of the unit", ar: "مراجعة: قدِّر ثم احسب ثم تحقق" }, objectives: ["Estimate the answer to a problem before calculating it", "Judge whether a result is reasonable and find the slip when it is not", "Recall the methods of the unit on a mixed set of problems"] }
+readings:
+  - { id: r1, kind: reference, access: open, cite: "Lynn Marecek, MaryAnne Anthony-Smith and Andrea Honeycutt Mathis, Prealgebra 2e (OpenStax, Rice University, 2020).", note: { en: "A free textbook with many more worked examples and exercises on fractions, ratios, percentages and graphs. Use it for extra practice." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "al-Khwarizmi (d. c. 235/850), al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala. Edited and translated by Frederic Rosen as The Algebra of Mohammed ben Musa (London: Oriental Translation Fund, 1831).", note: { en: "The book that gave algebra its name; its last part works problems of legacies. One short problem is read in module 2. The translation is old." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Euclid, The Thirteen Books of Euclid's Elements, trans. Thomas L. Heath (Cambridge University Press, 1908), Book I.", note: { en: "The first proposition is followed with compass and straightedge in module 4." } }
+  - { id: r4, kind: primary, access: library, cite: "Abu al-Wafa' al-Buzjani (d. 388/998), Kitab fi ma yahtaju ilayhi al-sani' min al-a'mal al-handasiyya.", note: { en: "A tenth-century handbook of geometric constructions for craftsmen. Background to module 4; not for reading now." } }
+  - { id: r5, kind: secondary, access: library, cite: "J. L. Berggren, Episodes in the Mathematics of Medieval Islam (Springer, 1986; 2nd ed. 2016).", note: { en: "A clear history with worked examples, including inheritance arithmetic and constructions. For after this unit, beside SCI301." } }
+  - { id: r6, kind: secondary, access: purchase, cite: "Eric Broug, Islamic Geometric Patterns (Thames and Hudson, 2008).", note: { en: "Step-by-step drawings of patterns with compass and straightedge. Optional practice for module 4." } }
+  - { id: r7, kind: secondary, access: purchase, cite: "Darrell Huff, How to Lie with Statistics (W. W. Norton, 1954).", note: { en: "A short, old and still useful book on misleading graphs and averages. Optional reading for module 5." } }
+terms:
+  - { term: fraction, ar: الكسر, gloss: { en: "A number that names so many equal parts of a whole." } }
+  - { term: numerator, ar: البسط, gloss: { en: "The top number of a fraction: how many parts are taken." } }
+  - { term: denominator, ar: المقام, gloss: { en: "The bottom number of a fraction: into how many equal parts the whole is cut." } }
+  - { term: equal fractions, ar: الكسور المتكافئة, gloss: { en: "Fractions written differently that name the same amount." } }
+  - { term: simplest form, gloss: { en: "A fraction whose top and bottom share no factor but one." } }
+  - { term: factor, ar: العامل, gloss: { en: "A whole number that divides another exactly." } }
+  - { term: common denominator, ar: المقام المشترك, gloss: { en: "One denominator over which several fractions can all be written." } }
+  - { term: least common multiple, ar: المضاعف المشترك الأصغر, gloss: { en: "The smallest number that each of several numbers divides exactly." } }
+  - { term: share, ar: النصيب, gloss: { en: "The part of a whole that goes to one person." } }
+  - { term: remainder, ar: الباقي, gloss: { en: "What is left of a whole after the stated shares are taken." } }
+  - { term: ratio, ar: النسبة, gloss: { en: "A comparison of parts with parts, such as 2 to 1." } }
+  - { term: proportion, ar: التناسب, gloss: { en: "The equality of two ratios, used to find an unknown amount." } }
+  - { term: scale, ar: مقياس الرسم, gloss: { en: "The ratio between a length on a drawing or map and the real length." } }
+  - { term: percentage, ar: النسبة المئوية, gloss: { en: "A fraction written as so many parts in a hundred." } }
+  - { term: decimal, ar: الكسر العشري, gloss: { en: "A fraction written with a point, in tenths, hundredths and so on." } }
+  - { term: unit, ar: الوحدة, gloss: { en: "The measure in which a quantity is counted, such as grams or metres." } }
+  - { term: estimate, ar: التقدير, gloss: { en: "A rough answer worked out quickly before the exact calculation." } }
+  - { term: angle, ar: الزاوية, gloss: { en: "The amount of turn between two lines that meet." } }
+  - { term: degree, ar: الدرجة, gloss: { en: "The unit of angle; a full turn is 360 degrees." } }
+  - { term: right angle, ar: الزاوية القائمة, gloss: { en: "A quarter turn, an angle of 90 degrees." } }
+  - { term: triangle, ar: المثلث, gloss: { en: "A closed figure with three straight sides." } }
+  - { term: regular polygon, ar: المضلع المنتظم, gloss: { en: "A figure with all sides equal and all angles equal." } }
+  - { term: circle, ar: الدائرة, gloss: { en: "The set of points at one fixed distance from a centre." } }
+  - { term: radius, ar: نصف القطر, gloss: { en: "The distance from the centre of a circle to its edge." } }
+  - { term: diameter, ar: القطر, gloss: { en: "The distance across a circle through its centre." } }
+  - { term: compass, ar: الفرجار, gloss: { en: "The tool for drawing circles and marking off equal lengths." } }
+  - { term: straightedge, ar: المسطرة, gloss: { en: "A ruler used only to draw straight lines, not to measure." } }
+  - { term: symmetry, ar: التناظر, gloss: { en: "The property of a figure that looks the same after a flip or a turn." } }
+  - { term: similar triangles, ar: المثلثات المتشابهة, gloss: { en: "Triangles with the same angles and sides in the same ratio." } }
+  - { term: table, ar: الجدول, gloss: { en: "Numbers set out in rows and columns." } }
+  - { term: graph, ar: الرسم البياني, gloss: { en: "A picture of numbers, such as a bar chart or a line graph." } }
+  - { term: axis, ar: المحور, gloss: { en: "One of the two marked lines against which a graph is read." } }
+  - { term: mean, ar: المتوسط الحسابي, gloss: { en: "The total of a set of numbers divided by how many there are." } }
+assessment:
+  formative: { en: "Every method is shown in a fully worked example before you try one. Each practice problem gives its answer and, when you ask for it, its working. Earlier methods return in later problem sets. Each lesson ends with three questions you mark yourself. Nothing is timed, a calculator is allowed, and any set can be repeated with new numbers." }
+  authentic:
+    title: { en: "A worked problem set for the labs" }
+    minutes: 120
+    brief: { en: "Hand in five worked problems, each with an estimate made first, the full working and a check. One: divide a fictional estate of 24,000 units into an eighth, a sixth and a remainder shared in the ratio 2 to 1 to 1; give each share as a fraction, as a number of parts and as an amount, and verify that the amounts add up to the estate. Two: find two and a half per cent of three given amounts. Three: with compass and straightedge, draw a circle, divide it into six equal parts, join the points into a hexagon and a six-pointed star, and mark one angle and the lines of symmetry; photograph or scan the drawing. Four: a stick one metre tall casts a shadow of a metre and a half while a tower casts thirty metres; find the tower's height by a proportion. Five: from the table and the graph provided, write three statements they support and one they do not. No names of heirs are given: the law of who inherits is not part of this task." }
+    rubric:
+      - { criterion: "Fractions and shares", levels: ["Shares do not add up and no check is made", "Method is right in part; arithmetic slips are unnoticed", "Correct shares as fractions, parts and amounts, with the total verified", "Correct and clearly set out, with the common denominator explained"] }
+      - { criterion: "Ratio, proportion and percentage", levels: ["Ratio is confused with fraction; proportion is not set up", "Set up correctly with errors in working", "Correct answers with working shown", "Correct, with units carried through and each answer compared with its estimate"] }
+      - { criterion: "Geometric construction", levels: ["Drawn freehand or by measuring only", "Compass used; divisions are uneven", "An accurate construction with the angle and symmetry marked", "Accurate and neat, with the steps listed so that another person could repeat it"] }
+      - { criterion: "Reading the table and graph", levels: ["Values are misread or axes ignored", "Values are read correctly; statements go beyond the data", "Three supported statements and one correctly identified as unsupported", "As before, with units given and the limits of the data explained"] }
+      - { criterion: "Estimating and checking", levels: ["No estimates or checks", "Estimates are given but not used", "Each answer is estimated first and checked afterwards", "Estimates and checks are used to catch and correct a slip, and the correction is shown"] }
+  final:
+    minutes: 80
+    description: { en: "A set of twelve short problems across the unit: simplifying and adding fractions, shares and a remainder, a ratio, a proportion, a percentage, three angle and shape questions, and four questions on an unseen table and graph. Working must be shown and each answer estimated first. A calculator is allowed. It is not timed and can be retaken with new numbers." }
+    blueprint:
+      - { outcome: BRG006.O1, weight: 20, demand: apply }
+      - { outcome: BRG006.O2, weight: 20, demand: apply }
+      - { outcome: BRG006.O3, weight: 20, demand: apply }
+      - { outcome: BRG006.O4, weight: 15, demand: apply }
+      - { outcome: BRG006.O5, weight: 15, demand: analyze }
+      - { outcome: BRG006.O6, weight: 10, demand: evaluate }
+labs: [inheritance-calculator, geometric-design, science-lab]
+scope_notes:
+  en: >-
+    This unit teaches only the arithmetic and geometry that the programme's labs use. It does not teach
+    algebra beyond a simple proportion, trigonometry, or statistics beyond the mean. It does not teach the law
+    of inheritance or of zakat: who is owed what is taught in FIQ201 and FIQ302, and nothing here is a ruling
+    or a calculation for a real estate. It is optional, lies outside the programme's hours, and gives no
+    credit, certificate or licence.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

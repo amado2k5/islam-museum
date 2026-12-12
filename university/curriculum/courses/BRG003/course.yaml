@@ -1,0 +1,144 @@
+id: BRG003
+kind: bridge
+title:
+  en: Digital literacy and weighing sources
+  ar: الثقافة الرقمية وتقويم المصادر
+short:
+  en: Keep your study files safe, search well, and learn to ask of anything you find online who says so and how they know.
+  ar: احفظ ملفات دراستك، وأحسن البحث، وتعلّم أن تسأل عن كل ما تجده على الشبكة من قاله وكيف عرفه.
+domain: research
+domains: [research]
+hours: 15
+requires: []
+concurrent: []
+description:
+  en: >-
+    This optional unit is for anyone who is unsure with a computer or a phone as a tool for study, or who uses
+    one every day and has never been shown how to judge what it brings. It starts with the plain mechanics:
+    where to keep your files, how to name and find them, how to keep a second copy, and how to protect your
+    accounts. It goes on to searching: how to ask a better question, how to read a web address and a result
+    before opening it, and where to look beyond a search engine. The third module teaches the central habit:
+    before trusting a page, leave it and find out who is behind it, what evidence it gives and what others say.
+    Early Muslim scholars asked the same question of every report, and you read two of their sayings. The last
+    module applies the habit to Islamic content online, to volunteer-written encyclopedias and to AI assistants,
+    and shows you how to keep a record of where everything came from.
+why:
+  en: >-
+    The whole programme is delivered on a screen, and its first course, ISL101, asks you at once to tell kinds
+    of sources and kinds of claims apart. A learner who can manage files and weigh an online source calmly
+    starts that course on firm ground. SKL101 teaches research literacy in full. This unit lies outside the
+    programme's hours.
+outcomes:
+  - { id: BRG003.O1, level: apply, text: { en: "Manage one's study files safely: name, store, find and back them up, and protect one's accounts." } }
+  - { id: BRG003.O2, level: apply, text: { en: "Find information with a search engine and a library catalogue, and read a web address and a search result before opening it." } }
+  - { id: BRG003.O3, level: evaluate, text: { en: "Weigh an online source by finding out who is behind it, what evidence it gives and what other sources say about it." } }
+  - { id: BRG003.O4, level: understand, text: { en: "Explain what a volunteer-written encyclopedia and an AI assistant can and cannot be relied on for." } }
+  - { id: BRG003.O5, level: apply, text: { en: "Record where each piece of information came from so that it can be found again and credited." } }
+modules:
+  - n: 1
+    title: { en: "Your device, your files, your safety", ar: "جهازك وملفاتك وأمانك" }
+    summary: { en: "Study produces files, and files get lost. You set up a simple home for your work: one folder for the programme, one inside it for each course, and names that tell you what a file is without opening it. You make a second copy somewhere else, because devices fail. You learn to protect your accounts with a long passphrase and to recognise a message that is trying to trick you." }
+    outcomes: [BRG003.O1]
+    practice_minutes: 40
+    practice: { en: "Rename ten badly named files so that content and date are clear; restore a file from your second copy to prove that the copy works; sort eight sample messages into genuine and suspicious, giving the sign you relied on for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Files and folders: a place for everything", ar: "الملفات والمجلدات: لكل شيء مكانه" }, objectives: ["Create a folder for the programme with a folder inside it for each course", "Name a file so that its content and its date are clear from the name", "Find a file again by searching for part of its name"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Backups: two copies in two places", ar: "النسخ الاحتياطي: نسختان في مكانين" }, objectives: ["Explain why one copy of your work is not enough", "Make a second copy on another device or in an online store", "Fix a regular day for backing up and test that the copy opens"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Passphrases and tricks", ar: "كلمات المرور والحيل" }, objectives: ["Make a long passphrase and explain why it should not be used twice", "Explain what a password manager and two-step sign-in do", "Recognise the signs of a message that tries to trick you into giving your details"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Setting up your study space", ar: "ورشة: تهيئة مكان دراستك الرقمي" }, objectives: ["Set up the folders, a notes file and a list of saved pages for your study", "Adjust text size, contrast and reading mode to suit your eyes", "Save a page or a document so that you can read it without a connection"] }
+  - n: 2
+    title: { en: "Searching well", ar: "حسن البحث" }
+    summary: { en: "A search engine is a helpful stranger: quick, tireless, and with no idea whether what it hands you is true. You learn roughly how it works, how to ask it better questions, how to search for an Arabic name that has several spellings, and how to read an address and a result before you open them. Then you look beyond it, to library catalogues and open collections of books." }
+    outcomes: [BRG003.O2]
+    practice_minutes: 40
+    practice: { en: "Rewrite six search questions as key words and compare the results; search for three scholars under two Latin spellings and in Arabic letters; say from the address and snippet alone what kind of site each of ten results leads to." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "How a search engine works, and what it does not know", ar: "كيف يعمل محرك البحث وما الذي لا يعرفه" }, objectives: ["Explain in plain words how a search engine finds pages and puts them in order", "Explain that the first result is not for that reason the most reliable", "Tell an advertisement from an ordinary result"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Better questions: key words, exact phrases, names in two spellings", ar: "أسئلة أفضل: الكلمات المفتاحية والعبارة بنصها والاسم بأكثر من رسم" }, objectives: ["Choose key words instead of typing a whole sentence", "Use quotation marks to search for an exact phrase", "Search for an Arabic name in more than one Latin spelling and in Arabic letters"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Reading an address and a result before you open it", ar: "قراءة العنوان والنتيجة قبل فتحها" }, objectives: ["Find the name of the site inside a web address", "Tell from an address and a snippet what kind of site a result leads to", "Explain that an ending such as org or edu is no guarantee of quality"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Beyond the search engine: catalogues and open collections", ar: "ورشة: ما وراء محرك البحث: الفهارس والمجموعات المفتوحة" }, objectives: ["Search a library catalogue for a book by its author and title", "Find an old book that is in the public domain in an open digital collection", "Explain the difference between a book being findable online and being free to copy"] }
+  - n: 3
+    title: { en: "Weighing a source", ar: "وزن المصدر" }
+    summary: { en: "This is the heart of the unit. A page cannot vouch for itself, however careful it looks. You learn to leave the page and ask three questions elsewhere: who is behind it, what evidence does it give, and what do other sources say? Early Muslim scholars made a discipline of the first question, asking of every report who had passed it on. The lab compares four pages on one topic." }
+    outcomes: [BRG003.O3, BRG003.O5]
+    practice_minutes: 40
+    practice: { en: "For six pages, find out who is behind each by searching elsewhere and write one line on what you found; trace two widely shared claims back toward where they first appeared; sort ten sentences into reports of what a source says and opinions about it." }
+    primary_source: { en: "Two short sayings on asking who transmits a report, from Muhammad ibn Sirin and 'Abd Allah ibn al-Mubarak, as given in the introduction to the Sahih of Muslim, read in English with the Arabic beside them: the learner restates each and notes that they are sayings of scholars, not of the Prophet." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Who is behind it?", ar: "من وراء هذا المصدر؟" }, objectives: ["Find out who wrote or published a page by leaving it and searching for what others say", "Distinguish a scholar, an institution, a journalist, a seller and an anonymous account", "Explain why a site's description of itself is not enough"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "What is the evidence?", ar: "ما الدليل؟" }, objectives: ["Find the source a page gives for a claim, or note that it gives none", "Follow one claim back toward where it first appeared", "Tell a report of what a source says from an opinion about it"] }
+      - { n: 3, kind: reading, minutes: 40, title: { en: "An old question: who told you?", ar: "سؤال قديم: من حدّثك؟" }, objectives: ["Read two short sayings of early scholars on asking who transmits a report", "Explain that these are sayings of scholars and not sayings of the Prophet", "Compare the habit they describe with checking the source of an online claim"] }
+      - { n: 4, kind: lab, minutes: 40, title: { en: "Four pages on one topic compared", ar: "مختبر: مقارنة أربع صفحات في موضوع واحد" }, objectives: ["Compare four pages on one topic for author, evidence and agreement with other sources", "Rank them by how far you would rely on each and give your reasons", "Say what you still cannot tell about each"] }
+  - n: 4
+    title: { en: "Islamic content online, encyclopedias, AI and your own trail", ar: "المحتوى الإسلامي على الشبكة والموسوعات والمساعدات الذكية وسجل مصادرك" }
+    summary: { en: "The habit is now applied where you will need it most. Quotations attributed to scholars travel far online and are often misattributed. Answers to religious questions are posted by people you cannot identify. Volunteer-written encyclopedias are good places to start and poor places to stop. AI assistants write fluently and are sometimes confidently wrong. You end by keeping a simple log of what you found, where and when." }
+    outcomes: [BRG003.O4, BRG003.O3, BRG003.O5]
+    practice_minutes: 40
+    practice: { en: "Check five quotations attributed to scholars and say for each whether a findable source is named; follow the references of one encyclopedia article to two better sources; check every name and date in a sample AI answer against a real source and list the errors; keep a source log for three days." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Islamic content online: quotations, attributions and anonymous answers", ar: "المحتوى الإسلامي على الشبكة: الاقتباسات ونسبتها والأجوبة مجهولة المصدر" }, objectives: ["Check whether a quotation attributed to a scholar or a hadith names a source that can be found", "Explain why a widely shared quotation may still be misattributed", "Explain that an answer found online is not a ruling for your own situation, and that this programme gives none"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Wikipedia: a place to start, not a place to stop", ar: "ويكيبيديا: نقطة بداية لا نقطة نهاية" }, objectives: ["Describe how an encyclopedia written by volunteers is made and corrected", "Use the references of an article to find better sources", "Explain why such an article should not be given as the source for a claim"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "AI assistants: useful, fluent and sometimes wrong", ar: "المساعدات الذكية: نافعة وطليقة ومخطئة أحيانًا" }, objectives: ["Explain in plain words that an AI assistant produces likely text and can state false things with confidence", "Check every name, date, quotation and reference an assistant gives against a real source", "Say when you used an assistant, and never give it as the source of a fact"] }
+      - { n: 4, kind: workshop, minutes: 40, title: { en: "Keeping a trail, and keeping your privacy", ar: "ورشة: سجل المصادر وحفظ الخصوصية" }, objectives: ["Record for each thing you use its author, title, site and the date you read it", "Keep a simple source log for a week of study", "Review what personal details you share online and choose settings that share less"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Muslim ibn al-Hajjaj (d. 261/875), Sahih Muslim, the compiler's introduction, the sayings of Muhammad ibn Sirin (d. 110/729) and 'Abd Allah ibn al-Mubarak (d. 181/797) on the chain of transmission.", note: { en: "Two short sayings of early scholars on asking who passes a report on. Read in module 3." } }
+  - { id: r2, kind: secondary, access: open, cite: "Michael A. Caulfield, Web Literacy for Student Fact-Checkers (self-published open textbook, 2017).", note: { en: "A short, free handbook of the moves taught in module 3. The best single further reading." } }
+  - { id: r3, kind: secondary, access: purchase, cite: "Mike Caulfield and Sam Wineburg, Verified: How to Think Straight, Get Duped Less, and Make Better Decisions about What to Believe Online (University of Chicago Press, 2023).", note: { en: "A fuller and more recent guide by the same author with a historian of education. Optional." } }
+  - { id: r4, kind: secondary, access: library, cite: "Sam Wineburg and Sarah McGrew, 'Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information', Teachers College Record 121, no. 11 (2019).", note: { en: "The study showing that professional fact-checkers leave a page to judge it. For the curious; the lesson summarises it." } }
+  - { id: r5, kind: secondary, access: purchase, cite: "Sam Wineburg, Why Learn History (When It's Already on Your Phone) (University of Chicago Press, 2018).", note: { en: "On reading sources critically in an age of search. Optional further reading for modules 3 and 4." } }
+terms:
+  - { term: file, ar: الملف, gloss: { en: "One saved item on a device, such as a document or a picture." } }
+  - { term: folder, ar: المجلد, gloss: { en: "A named place on a device that holds files and other folders." } }
+  - { term: backup, ar: النسخة الاحتياطية, gloss: { en: "A second copy of your work kept in a different place." } }
+  - { term: passphrase, gloss: { en: "A long password made of several words." } }
+  - { term: two-step sign-in, gloss: { en: "Signing in with a password and a second proof, such as a code." } }
+  - { term: phishing, gloss: { en: "A message that pretends to be from someone you trust in order to steal your details." } }
+  - { term: search engine, ar: محرك البحث, gloss: { en: "A service that finds web pages matching the words you type." } }
+  - { term: key word, ar: الكلمة المفتاحية, gloss: { en: "A word chosen because pages on your topic are likely to contain it." } }
+  - { term: web address, ar: عنوان الموقع, gloss: { en: "The line of text that says where a page lives on the web." } }
+  - { term: sponsored result, gloss: { en: "An advertisement shown among search results because someone paid for it." } }
+  - { term: library catalogue, ar: فهرس المكتبة, gloss: { en: "A searchable list of the books a library or group of libraries holds." } }
+  - { term: public domain, ar: الملك العام, gloss: { en: "Works no longer protected by copyright, free for anyone to copy." } }
+  - { term: source, ar: المصدر, gloss: { en: "Where a piece of information comes from." } }
+  - { term: evidence, ar: الدليل, gloss: { en: "What a source offers to show that its claim is true." } }
+  - { term: lateral reading, gloss: { en: "Leaving a page to see what other sources say about it before trusting it." } }
+  - { term: attribution, ar: النسبة, gloss: { en: "Saying who said or wrote something." } }
+  - { term: misattribution, gloss: { en: "Crediting words to someone who did not say them." } }
+  - { term: isnad, ar: الإسناد, gloss: { en: "The chain of people through whom a report was passed down." } }
+  - { term: encyclopedia, ar: الموسوعة, gloss: { en: "A reference work of short articles on many subjects." } }
+  - { term: AI assistant, ar: المساعد الذكي, gloss: { en: "A program that writes answers by predicting likely text; it can be wrong." } }
+  - { term: fabricated reference, gloss: { en: "A book or article named by an AI assistant that does not exist." } }
+  - { term: source log, ar: سجل المصادر, gloss: { en: "Your own list of what you found, where and on what date." } }
+  - { term: privacy, ar: الخصوصية, gloss: { en: "Control over what others can learn about you." } }
+assessment:
+  formative: { en: "Each lesson ends with a small task done on your own device or on sample pages, and a model answer or checklist to compare. The three questions of module 3 return in every later practice. Nothing is timed, and each task can be repeated with different pages." }
+  authentic:
+    title: { en: "A source log and a short weighing report" }
+    minutes: 60
+    brief: { en: "Take the question provided: when did al-Bukhari die, and where? Find four online sources of different kinds that answer it, for example an encyclopedia article, a library or museum page, a personal site and an AI answer. In a source log, record for each its author or publisher, its title, where you found it and the date you read it. For each source, write two or three lines on who is behind it, what evidence it gives and whether the others agree with it. Then rank the four and write about 150 words on which you would rely on and why, and what you still cannot tell. Add one line confirming that your study folders are set up and that a second copy of your work exists. You are not asked to settle a scholarly question, only to show the habit of weighing." }
+    rubric:
+      - { criterion: "Finding sources", levels: ["One source, or four of the same kind", "Several sources found by a single search", "Four sources of different kinds, found by varied searches", "Four well chosen sources, including one traced through a catalogue or a reference list"] }
+      - { criterion: "Weighing", levels: ["Sources are accepted or rejected on their appearance", "Who is behind each source is stated from the source's own page", "Author, evidence and agreement are checked by looking elsewhere", "Checked elsewhere, with reasons given and remaining doubts stated"] }
+      - { criterion: "Source log", levels: ["No record of where things came from", "Site names only", "Author, title, place and date recorded for each", "Complete and consistent, so that a stranger could find each source again"] }
+      - { criterion: "Honesty about tools", levels: ["An AI answer or encyclopedia is given as the proof", "Tools are used without saying so", "Says which tools were used and checks what they gave", "Says which tools were used, checks them, and reports where they were wrong"] }
+  final:
+    minutes: 40
+    description: { en: "A short check with three unseen sample pages on one topic: say what kind of site each is from its address, find out who is behind each, weigh them and rank them with reasons. Short questions follow on backups, on what an encyclopedia and an AI assistant can be relied on for, and on recording a source. It is not timed and can be retaken with different pages." }
+    blueprint:
+      - { outcome: BRG003.O1, weight: 15, demand: apply }
+      - { outcome: BRG003.O2, weight: 20, demand: apply }
+      - { outcome: BRG003.O3, weight: 35, demand: evaluate }
+      - { outcome: BRG003.O4, weight: 15, demand: understand }
+      - { outcome: BRG003.O5, weight: 15, demand: apply }
+labs: [source-comparison, evidence-inspector]
+scope_notes:
+  en: >-
+    This unit teaches everyday habits for managing files and weighing online sources. It does not teach
+    typing, a particular program or device, or computer security beyond a few basic precautions. It does not
+    teach how hadith are graded, and it gives no list of approved or forbidden websites: it teaches questions,
+    not verdicts. Research method and citation are taught in SKL101. The unit is optional, lies outside the
+    programme's hours, and gives no credit, certificate or licence.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

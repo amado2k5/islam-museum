@@ -1,0 +1,279 @@
+id: MSP512
+kind: elective
+track: manuscripts-digital-heritage
+elective_index: 4
+title:
+  en: "Preservation data and ethics: keeping manuscripts, their images and their rights"
+  ar: "بيانات الحفظ وأخلاقياته: صون المخطوطات وصورها وحقوقها"
+short:
+  en: Learn how manuscripts are lost and kept, how digital files are preserved and described, how rights and provenance are audited, and complete the track with a rights-cleared transcription in which every doubt is annotated.
+  ar: تعلّم كيف تضيع المخطوطات وكيف تُحفظ، وكيف تُصان الملفات الرقمية وتوصف، وكيف تُدقَّق الحقوق ومصدر الملكية، واختم المسار بنسخ علمي مستوفي الحقوق يُعلَّم فيه كل موضع شك.
+domain: manuscripts
+domains: [manuscripts, ethics]
+year: 5
+semester: 10
+hours: 80
+requires: [HER401, RES402, MSP410, MSP510, MSP511]
+concurrent: []
+description:
+  en: >-
+    This is the last course of the Manuscripts and digital heritage track and it carries the track's culminating
+    work: a rights-cleared edition or transcription with uncertainty annotations. The earlier courses taught you
+    to read, describe and edit. This one asks what must be true before such work may be published and how it is
+    kept usable for others. You begin with stewardship, in the classical ethics of books and endowed libraries
+    and in modern codes. You study how manuscripts are lost, through documented cases, and how risk is assessed
+    and reduced. You then treat digitisation and its limits, metadata, and digital preservation: the OAIS model,
+    fixity, packaging with BagIt, copies and identifiers. The FAIR and CARE principles frame the question of who
+    benefits and who decides. Two modules teach the rights audit: the work, the image, the platform and your own
+    contribution, each recorded with a standard rights statement or licence. One module treats provenance and
+    the international instruments on cultural property. The last two modules are stages of your own project. The
+    course gives no legal advice and teaches no conservation treatment.
+why:
+  en: >-
+    The course completes the track by joining its skills to their responsibilities. It takes the transcription
+    of MSP410, the description and history of the copy of MSP510 and the encoding and measurement of MSP511, and
+    requires that the result be lawful to share, honest about its doubts and packaged so that it survives. The
+    finished work can stand alone or serve as the pilot of a capstone edition, and its methods serve HER501.
+outcomes:
+  - { id: MSP512.O1, level: create, text: { en: "Produce a rights-cleared edition or transcription in which every doubtful reading is annotated, packaged for preservation with metadata, checksums, licence, citation and a statement of limits." } }
+  - { id: MSP512.O2, level: apply, text: { en: "Carry out a rights audit of a text, its images and their platform, recording each rights statement, each term of use and each decision taken." } }
+  - { id: MSP512.O3, level: understand, text: { en: "Explain the agents that destroy manuscripts, the principles of preventive conservation, and what digitisation does and does not preserve." } }
+  - { id: MSP512.O4, level: apply, text: { en: "Apply digital preservation practice to a small collection of files: formats, metadata, fixity, packaging, copies and persistent identifiers." } }
+  - { id: MSP512.O5, level: analyze, text: { en: "Analyse the provenance of a manuscript or collection against the international instruments and professional codes, identifying gaps and warning signs." } }
+  - { id: MSP512.O6, level: evaluate, text: { en: "Evaluate a digitisation or data project against the FAIR and CARE principles and stated ethical criteria, weighing open access against the rights of custodians and communities." } }
+  - { id: MSP512.O7, level: apply, text: { en: "Compute and interpret preservation data: risk scores, image resolution and storage needs, and the results of fixity checks." } }
+  - { id: MSP512.O8, level: understand, text: { en: "Explain the classical ethics of books and endowed libraries and the main modern conventions and codes that govern manuscripts and their data." } }
+modules:
+  - n: 1
+    title: { en: "Stewardship: who answers for a manuscript?", ar: "الأمانة على المخطوط: من المسؤول عنه؟" }
+    summary: { en: "A manuscript has owners, keepers, readers and a community whose heritage it is. The classical tradition addressed all of them: books were endowed for readers on stated conditions, and scholars such as Ibn Jama'a wrote on how a book is borrowed, handled, corrected and returned. You read that ethic, compare it with modern professional codes, and extend the rule of this track to data: every statement about a manuscript has a source and a person responsible." }
+    outcomes: [MSP512.O8, MSP512.O6]
+    practice_minutes: 75
+    practice: { en: "List the rules for borrowing and handling books in Ibn Jama'a's chapter and match each to a modern reading-room rule; read the conditions in two endowment notes and state what each allows; map the parties with an interest in one named collection." }
+    primary_source: { en: "The chapter on the proper conduct with books in Ibn Jama'a's Tadhkirat al-sami' wa-l-mutakallim, in Arabic with a translation, beside two endowment notes from openly published manuscripts: the learner lists each rule and each condition." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 65, title: { en: "Ibn Jama'a on the conduct with books", ar: "ابن جماعة في الأدب مع الكتب" }, objectives: ["Summarise his rules for borrowing, lending and returning a book", "State his rules for handling, copying and correcting", "Identify the duty he places on the borrower toward the owner"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Endowed libraries and their conditions", ar: "خزائن الكتب الموقوفة وشروطها" }, objectives: ["Explain how books were endowed for the use of readers", "Read the conditions of an endowment note on lending and place", "Describe the endowed libraries of the central lands as Eche presents them"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Owners, keepers, readers and communities today", ar: "الملّاك والأمناء والقرّاء والجماعات اليوم" }, objectives: ["Distinguish legal ownership, custody and cultural connection", "Describe the duties stated in the code of ethics of the International Council of Museums", "Map the parties with an interest in a named collection"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Responsibility for every statement", ar: "المسؤولية عن كل معلومة" }, objectives: ["Extend the rule against silent correction from text to data", "Record the source and the person responsible for a statement in a record", "Explain why an unattributed statement cannot be corrected later"] }
+  - n: 2
+    title: { en: "How manuscripts are lost", ar: "كيف تضيع المخطوطات" }
+    summary: { en: "Most loss is slow: damp, insects, light, poor handling and the separation of a book from the record of what it is. Some is sudden. You learn the ten agents of deterioration as conservators list them, and study three documented cases: the burning of the Oriental Institute and the National and University Library in Sarajevo in 1992, the losses in Baghdad in 2003, and the removal of the Timbuktu libraries to safety in 2012 and 2013, where reported numbers have been questioned." }
+    outcomes: [MSP512.O3, MSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Assign twelve described cases of damage to their agents of deterioration; build a timeline of one documented loss from two sources and mark where the sources differ; state what was and was not recorded beforehand in each of the three cases." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Ten agents of deterioration", ar: "عوامل التلف العشرة" }, objectives: ["Name the ten agents of deterioration in the Canadian Conservation Institute's framework", "Give an example of each for paper and parchment", "Explain why separation from its record counts as a loss"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Sarajevo, 1992", ar: "سراييفو 1992" }, objectives: ["Describe what was destroyed at the Oriental Institute and the National and University Library", "Summarise Riedlmayer's documentation of the losses", "State what catalogues and copies survived and why that matters"] }
+      - { n: 3, kind: seminar, minutes: 65, title: { en: "Timbuktu, 2012 to 2013: weighing the reports", ar: "تمبكتو 2012 إلى 2013: وزن الروايات" }, objectives: ["Describe the removal of private and public libraries to Bamako as reported", "State the doubts English raises about the reported numbers", "Distinguish what is documented from what rests on a single account"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Slow loss: neglect, trade and dispersal", ar: "الضياع البطيء: الإهمال والاتّجار والتفريق" }, objectives: ["Describe how codices are broken up for the sale of single leaves", "Explain how a private library decays without resources", "State why an uncatalogued book is the easiest to lose"] }
+  - n: 3
+    title: { en: "Preventive conservation and the assessment of risk", ar: "الصيانة الوقائية وتقدير المخاطر" }
+    summary: { en: "Preventive conservation keeps a collection from harm without treating any single item. You learn the effects of temperature, relative humidity and light, the rules of handling and storage, and how to rank risks with the three-part scoring method published by ICCROM and the Canadian Conservation Institute. You also learn the line a non-conservator does not cross: no cleaning, no repair, no adhesive, no treatment." }
+    outcomes: [MSP512.O3, MSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Score six described risks to a small library with the three-part method and rank them; read a month of temperature and humidity figures and identify the dangerous episodes; write the handling rules for a reading session in ten lines." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Climate and light", ar: "المناخ والضوء" }, objectives: ["Explain why swings of relative humidity harm paper, parchment and bindings", "Explain why damage from light adds up and cannot be undone", "State that a stable, cool, moderately dry and dark store slows decay"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Scoring and ranking risks", ar: "تقدير المخاطر وترتيبها" }, objectives: ["Score a risk on the three scales of frequency, loss to each item and share of the collection affected", "Add the scores to a magnitude and rank six risks", "Explain why a rare disaster and a constant small harm may rank alike"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Reading environmental data", ar: "قراءة بيانات المناخ" }, objectives: ["Read a series of temperature and humidity readings", "Identify episodes of high humidity and of rapid change", "State what further data a conservator would ask for"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Handling, storage and the line not to cross", ar: "المناولة والتخزين والحدّ الذي لا يُتجاوز" }, objectives: ["State the rules of clean hands, support and no forced opening", "Describe boxes and shelving that protect a book", "State that cleaning, repair and treatment belong to trained conservators only"] }
+  - n: 4
+    title: { en: "Digitisation and its limits", ar: "الرقمنة وحدودها" }
+    summary: { en: "A good image protects a manuscript by reducing handling and survives it as a record, but it does not preserve the object and it loses what a camera cannot see. You learn how a capture is specified: resolution, bit depth, colour target and scale, as in the guidelines of the Federal Agencies Digital Guidelines Initiative; master and derivative files; and the model of digitising in place used by the Endangered Archives Programme and the Hill Museum and Manuscript Library, where originals stay with their owners." }
+    outcomes: [MSP512.O3, MSP512.O7, MSP512.O4]
+    practice_minutes: 75
+    practice: { en: "Compute the pixel dimensions needed for four leaves at a stated resolution and the storage needed for 300 uncompressed images; assess six images for scale, colour target, focus and completeness; list what the images of one manuscript do not record." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "What an image preserves and what it does not", ar: "ما تحفظه الصورة وما لا تحفظه" }, objectives: ["List what a digital image records of a manuscript", "List what it cannot record: structure, thickness, surface and material", "Explain why digitisation is not a reason to neglect the object"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Resolution, bit depth and storage", ar: "الدقة وعمق الألوان ومساحة التخزين" }, objectives: ["Compute pixel dimensions from the size of a leaf and a resolution in pixels per inch", "Compute the size of an uncompressed image from its pixels and bit depth", "Estimate the storage needed for a volume and for three copies of it"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Capture guidelines, master files and derivatives", ar: "إرشادات التصوير والملفات الأصلية والمشتقة" }, objectives: ["Describe the purpose of the star levels in the federal digitisation guidelines", "Explain the use of a colour target and a scale in every image", "Distinguish a master file from a derivative made for viewing"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Digitising in place", ar: "الرقمنة في موضع المخطوط" }, objectives: ["Describe the model in which originals stay with their owners and copies are shared", "Summarise one project from the volume on the Endangered Archives Programme", "State what agreements with owners such a project needs"] }
+  - n: 5
+    title: { en: "Metadata for preservation", ar: "البيانات الوصفية لأغراض الحفظ" }
+    summary: { en: "A file without a description is an orphan. You learn the four kinds of metadata (descriptive, technical, administrative and structural), the standards that carry them (Dublin Core, the header of a TEI file, the PREMIS dictionary for preservation events, and the IIIF manifest), and the identifiers that keep an object findable. You map one manuscript record into two standards and record the events in the life of a file." }
+    outcomes: [MSP512.O4]
+    practice_minutes: 75
+    practice: { en: "Sort twenty pieces of information about a digitised manuscript into the four kinds of metadata; map a catalogue record from MSP510 into Dublin Core and state what is lost; write the preservation events for one file from capture to deposit." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Four kinds of metadata", ar: "أربعة أنواع من البيانات الوصفية" }, objectives: ["Distinguish descriptive, technical, administrative and structural metadata", "Give two examples of each for a digitised manuscript", "Explain which kind records rights"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Mapping a record into Dublin Core", ar: "تحويل بطاقة إلى معيار دبلن كور" }, objectives: ["Name the fifteen elements of simple Dublin Core in outline", "Map a full catalogue record into them", "State what detail is lost in the mapping and where it is kept instead"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Recording what happens to a file", ar: "تسجيل ما يجري على الملف" }, objectives: ["Describe objects, events, agents and rights in the PREMIS data model", "Write the events of capture, checksum, migration and deposit for one file", "Explain why a preservation record names who did what and when"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Identifiers that last", ar: "معرّفات تدوم" }, objectives: ["Distinguish a shelfmark, a web address and a persistent identifier", "Explain what keeps a persistent identifier working", "Cite a manuscript, an image and a dataset each by the right identifier"] }
+  - n: 6
+    title: { en: "Digital preservation", ar: "الحفظ الرقمي" }
+    summary: { en: "Digital files fail silently: a bit changes, a disk dies, a format is forgotten, an institution closes. You learn the OAIS reference model and its information packages, fixity checking with checksums, packaging with the BagIt format, the practice of several copies in separate places, the choice of open and documented formats, and the levels of practice set out by the National Digital Stewardship Alliance. A lab builds and verifies a package." }
+    outcomes: [MSP512.O4, MSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Build a package of ten files in the BagIt structure with a checksum manifest and verify it; alter one file and show that verification fails; assess a small project against the levels of digital preservation and write the three next steps." }
+    primary_source: { en: "The BagIt File Packaging Format specification, RFC 8493, and a package of the learner's own files built to it: the learner reads the required elements of the specification and checks the package against each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "The OAIS model", ar: "النموذج المرجعي OAIS" }, objectives: ["Name the submission, archival and dissemination information packages", "Explain the idea of a designated community that must be able to understand the data", "List the kinds of preservation description information: reference, provenance, context, fixity and access rights"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Fixity and the BagIt package", ar: "ثبات الملفات وحزمة BagIt" }, objectives: ["Explain what a checksum is and what a changed checksum shows", "Build a package with a declaration, a payload directory and a manifest of checksums", "Verify the package and interpret a failed verification"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Copies, places and formats", ar: "النُّسخ والأماكن والصيغ" }, objectives: ["Explain why copies must be kept in separate places and checked on a schedule", "Give reasons for preferring open, documented and widely used formats", "Distinguish migration from emulation as responses to obsolete formats"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Levels of practice and choosing a repository", ar: "مستويات الممارسة واختيار المستودع" }, objectives: ["Assess a project against the levels of digital preservation by area", "List what to ask of a repository: identifiers, fixity, licences and a commitment over time", "Write three next steps for a small project"] }
+  - n: 7
+    title: { en: "FAIR and CARE: for whose benefit, by whose decision?", ar: "مبادئ FAIR و CARE: لمصلحة من وبقرار من؟" }
+    summary: { en: "The FAIR principles ask that data be findable, accessible, interoperable and reusable. The CARE principles, written for the governance of the data of indigenous peoples, ask about collective benefit, authority to control, responsibility and ethics. Manuscript projects meet both: openness serves scholars everywhere, while families and communities who hold collections have a say in how they are shown. You apply both sets to real project descriptions." }
+    outcomes: [MSP512.O6]
+    practice_minutes: 75
+    practice: { en: "Assess one published manuscript dataset against the fifteen FAIR principles and record the evidence for each; assess one digitisation project description against the four CARE principles; write a paragraph on one point where the two sets pull apart and how you would decide." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 65, title: { en: "Reading the FAIR principles", ar: "قراءة مبادئ FAIR" }, objectives: ["State the four groups of the FAIR principles", "Explain that FAIR does not mean open: access may be restricted with clear conditions", "Find the evidence for three principles in a dataset's landing page"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Reading the CARE principles", ar: "قراءة مبادئ CARE" }, objectives: ["State the four CARE principles and the context for which they were written", "Explain what authority to control means for the holders of a collection", "State with care how far the principles can be applied to manuscript collections of Muslim communities"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "A FAIR assessment", ar: "تقويم وفق مبادئ FAIR" }, objectives: ["Assess a dataset principle by principle", "Record the evidence for each judgment", "List the cheapest three improvements"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Openness and control: weighing a case", ar: "الانفتاح والتحكّم: وزن حالة" }, objectives: ["State the benefits of open access to manuscript images", "State the reasons custodians give for limits on access", "Reach a reasoned decision in one described case and state what would change it"] }
+  - n: 8
+    title: { en: "Rights I: the work, the image and the terms", ar: "الحقوق: المصنَّف والصورة وشروط الاستعمال" }
+    summary: { en: "Three layers must be told apart. The text of an old manuscript is usually out of copyright. The photograph of it may or may not carry rights, depending on the law of the country. The platform that serves it adds terms of use by contract. You learn to read a rights statement, the twelve standard statements of RightsStatements.org, the Creative Commons licences and public domain tools, and the limits of your own knowledge: this is not legal advice." }
+    outcomes: [MSP512.O2]
+    practice_minutes: 75
+    practice: { en: "Record the rights statement and terms of use of one item from each of six institutions and say what each permits; match ten situations to the correct standard rights statement or licence; list three cases in which you would have to ask the institution." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Three layers: work, image, platform", ar: "ثلاث طبقات: المصنَّف والصورة والمنصّة" }, objectives: ["Distinguish rights in a text, rights in a photograph and contractual terms of a platform", "Explain why the law on photographs of old works differs between countries", "State that the course teaches how to record rights and does not give legal advice"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Licences and public domain tools", ar: "التراخيص وأدوات الملك العام" }, objectives: ["State what each element of a Creative Commons licence requires", "Distinguish a licence from a public domain dedication and a public domain mark", "Choose a licence that is compatible with a given source"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Standard rights statements", ar: "بيانات الحقوق الموحّدة" }, objectives: ["Name the three groups of statements of RightsStatements.org", "Explain the difference between a rights statement and a licence", "Match a described situation to the correct statement"] }
+      - { n: 4, kind: lab, minutes: 65, title: { en: "Reading the rights of six institutions", ar: "قراءة حقوق ست مؤسسات" }, objectives: ["Find the rights statement of one item at each of six institutions", "Record what reuse each permits and on what conditions", "Record the date on which each statement was read"] }
+  - n: 9
+    title: { en: "Rights II: the audit", ar: "الحقوق: التدقيق" }
+    summary: { en: "A rights audit is a written record, item by item, of what you checked and what you decided. You learn its steps: identify the work and its status, identify the maker of the images and the rights asserted, read the terms of the platform, look for restrictions set by owners or by the nature of the content, decide, and license your own contribution separately. Where rights cannot be cleared, the answer is to ask, to use another witness or not to publish." }
+    outcomes: [MSP512.O2, MSP512.O6]
+    practice_minutes: 75
+    practice: { en: "Complete the audit form for three items with different outcomes (clear, clear with conditions, not clear); write the attribution lines required by each; draft a short, polite request to an institution for a case that is unclear." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "The steps of an audit", ar: "خطوات التدقيق" }, objectives: ["List the six steps of the rights audit in order", "State what evidence each step records", "Explain why the audit is dated and kept with the edition"] }
+      - { n: 2, kind: workshop, minutes: 65, title: { en: "Three outcomes: clear, conditional, not clear", ar: "ثلاث نتائج: مأذون ومشروط وغير مأذون" }, objectives: ["Complete the audit form for an item whose reuse is clearly permitted", "Complete it for an item with conditions and write the required attribution", "Complete it for an item that cannot be cleared and state the decision"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Licensing your own contribution", ar: "ترخيص إسهامك أنت" }, objectives: ["Separate your transcription and notes from the images they describe", "Choose a licence for your own work that the sources allow", "Write a rights section that states both clearly"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "When rights cannot be cleared", ar: "حين يتعذّر استيفاء الحقوق" }, objectives: ["List the honest options: ask, substitute or refrain", "Explain why reuse without clearance harms the institutions that publish openly", "Draft a request for permission that states the intended use exactly"] }
+  - n: 10
+    title: { en: "Provenance and cultural property", ar: "مصدر الملكية والممتلكات الثقافية" }
+    summary: { en: "Where a manuscript has been matters in law and in ethics. You study the Hague Convention of 1954 on cultural property in armed conflict, the UNESCO Convention of 1970 on illicit import, export and transfer of ownership, and the UNIDROIT Convention of 1995, with what each does and does not cover. You practise due diligence on described cases, and you study the debate on collections taken in colonial wars, such as the library of Segou now in Paris, with the positions fairly attributed." }
+    outcomes: [MSP512.O5, MSP512.O8]
+    practice_minutes: 75
+    practice: { en: "Summarise the scope and limits of the three conventions in a table; apply a due-diligence checklist to four described offers of manuscripts and list the warning signs in each; set out two positions on the return of one colonial-era collection with their arguments." }
+    primary_source: { en: "The texts of the Hague Convention of 1954, the UNESCO Convention of 1970 and the UNIDROIT Convention of 1995: the learner reads the definitions and key articles of each and records what each covers, from what date, and between which parties." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 65, title: { en: "Three conventions", ar: "ثلاث اتفاقيات" }, objectives: ["State the purpose of the Hague Convention of 1954 and its protocols", "State what the UNESCO Convention of 1970 asks of states and that it does not reach back before its entry into force", "State what the UNIDROIT Convention of 1995 adds on stolen and illegally exported objects"] }
+      - { n: 2, kind: workshop, minutes: 65, title: { en: "Due diligence", ar: "العناية الواجبة" }, objectives: ["List the questions to ask about the history of a manuscript offered for sale or study", "Recognise warning signs: no history before a recent date, removed marks, a region in conflict", "State what a scholar should do when asked to study a manuscript of doubtful history"] }
+      - { n: 3, kind: seminar, minutes: 65, title: { en: "Collections taken in colonial wars", ar: "مجموعات أُخذت في الحروب الاستعمارية" }, objectives: ["Describe how the library of Segou came to Paris in 1890", "Summarise the recommendations of the Sarr and Savoy report and the main criticisms made of it", "Set out the arguments for return, for shared custody and for digital access fairly"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Recording provenance and its gaps", ar: "تسجيل مصدر الملكية وثغراته" }, objectives: ["Write a provenance statement from the history of a copy as reconstructed in MSP510", "Mark each gap in the statement plainly", "Explain why a gap is recorded and not filled by assumption"] }
+  - n: 11
+    title: { en: "The ethics of access, and the plan of your project", ar: "أخلاقيات الإتاحة وخطة مشروعك" }
+    summary: { en: "Publication can harm. Private documents name families; the location of an unguarded library can guide a thief; some owners permit study but not display. You learn to weigh such cases, to treat sacred text with care and by reference to a verified digital text, and to respect conditions set by custodians. The second half of the module is the first project stage: choosing the text, auditing its rights and fixing the conventions for uncertainty." }
+    outcomes: [MSP512.O6, MSP512.O2, MSP512.O1]
+    practice_minutes: 75
+    practice: { en: "Decide four described cases of sensitive material and give reasons; complete the rights and provenance audit for your chosen witness; write the conventions for transcription and for annotating uncertainty that your project will follow." }
+    lessons:
+      - { n: 1, kind: seminar, minutes: 65, title: { en: "When publication can harm", ar: "حين تضرّ الإتاحة" }, objectives: ["Identify content that names living persons or recent family matters", "Explain how publishing the location of a private library can expose it", "Decide a described case and state the reasons"] }
+      - { n: 2, kind: lesson, minutes: 65, title: { en: "Conditions set by custodians, and sacred text", ar: "شروط الأمناء والنص المقدّس" }, objectives: ["Record and follow the conditions under which a custodian allows study", "Give the wording of Qur'anic quotations from a verified digital text by reference", "State how a project documents the consent it relies on"] }
+      - { n: 3, kind: project, minutes: 65, title: { en: "Choosing the text and auditing its rights", ar: "اختيار النص وتدقيق حقوقه" }, objectives: ["Choose a short text or passage with a witness you may lawfully reuse", "Complete the rights and provenance audit before transcribing", "Record the decision and any conditions"] }
+      - { n: 4, kind: project, minutes: 65, title: { en: "Fixing the conventions", ar: "تحديد الاصطلاحات" }, objectives: ["State the kind of transcription or edition you will make", "Define the categories of uncertainty and how each is annotated", "Plan the files, the metadata and the package"] }
+  - n: 12
+    title: { en: "The rights-cleared transcription: making, packaging, reviewing", ar: "النسخ المستوفي الحقوق: الإنجاز والتحزيم والمراجعة" }
+    summary: { en: "The second project stage. You make the transcription or edition with every doubtful reading annotated by degree and reason, check it after an interval, describe it with metadata, package it with checksums, write the statement of rights, ethics and limits, and review the whole against the published criteria. The course and the track close with a cumulative review of the methods of all four courses." }
+    outcomes: [MSP512.O1, MSP512.O4]
+    practice_minutes: 75
+    practice: { en: "Check your transcription against the images after an interval and log every change; build and verify the package; review the work against the rubric, revise it, and complete a cumulative retrieval set across the track." }
+    lessons:
+      - { n: 1, kind: project, minutes: 65, title: { en: "Transcribing and annotating doubt", ar: "النسخ وتعليم مواضع الشك" }, objectives: ["Transcribe the passage to the stated conventions", "Annotate each doubtful reading with its degree and its reason", "Record every scribal correction and make no silent change"] }
+      - { n: 2, kind: project, minutes: 65, title: { en: "Describing and packaging", ar: "الوصف والتحزيم" }, objectives: ["Write the descriptive, technical and rights metadata of the work", "Build the package with a manifest of checksums and verify it", "Write the citation with version and date"] }
+      - { n: 3, kind: workshop, minutes: 65, title: { en: "The statement of rights, ethics and limits", ar: "بيان الحقوق والأخلاقيات والحدود" }, objectives: ["State the rights in each source and in your own contribution", "State the ethical questions considered and the decisions taken", "State the limits of the work and the count of uncertain readings"] }
+      - { n: 4, kind: review, minutes: 65, title: { en: "Review of the course and the track", ar: "مراجعة المقرر والمسار" }, objectives: ["Recall the principles, standards and instruments of the twelve modules", "Recall one method from each of the four courses of the track and where it was used", "State what a capstone project would add to this work"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim.", note: { en: "Its chapter on the conduct with books is read in module 1." } }
+  - { id: r2, kind: primary, access: open, cite: "Convention for the Protection of Cultural Property in the Event of Armed Conflict (The Hague, 1954), with its two Protocols (1954 and 1999).", note: { en: "Read in module 10 for its definitions and duties." } }
+  - { id: r3, kind: primary, access: open, cite: "UNESCO, Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property (Paris, 1970).", note: { en: "The central instrument against illicit trade. Read in module 10." } }
+  - { id: r4, kind: primary, access: open, cite: "UNIDROIT, Convention on Stolen or Illegally Exported Cultural Objects (Rome, 1995).", note: { en: "Adds rules on return and on the diligence of buyers. Read in module 10." } }
+  - { id: r5, kind: primary, access: open, cite: "Mark D. Wilkinson and others, 'The FAIR Guiding Principles for Scientific Data Management and Stewardship', Scientific Data 3 (2016).", note: { en: "The original statement of the FAIR principles. Read in module 7." } }
+  - { id: r6, kind: primary, access: open, cite: "Stephanie Russo Carroll and others, 'The CARE Principles for Indigenous Data Governance', Data Science Journal 19 (2020).", note: { en: "The statement of the CARE principles. Read in module 7 with attention to the context for which they were written." } }
+  - { id: r7, kind: primary, access: open, cite: "UNESCO, Recommendation concerning the Preservation of, and Access to, Documentary Heritage Including in Digital Form (Paris, 2015).", note: { en: "An international statement of duties toward documentary heritage. Background for modules 1 and 4." } }
+  - { id: r8, kind: reference, access: open, cite: "J. Kunze and others, The BagIt File Packaging Format (V1.0), RFC 8493 (2018).", note: { en: "The specification followed in the lab of module 6 and in the project." } }
+  - { id: r9, kind: reference, access: open, cite: "Consultative Committee for Space Data Systems, Reference Model for an Open Archival Information System (OAIS), also published as ISO 14721.", note: { en: "The reference model of digital preservation, introduced in module 6." } }
+  - { id: r10, kind: reference, access: open, cite: "PREMIS Editorial Committee, PREMIS Data Dictionary for Preservation Metadata, version 3.0 (Library of Congress, 2015).", note: { en: "The standard for recording preservation events, used in module 5." } }
+  - { id: r11, kind: reference, access: open, cite: "Federal Agencies Digital Guidelines Initiative, Technical Guidelines for Digitizing Cultural Heritage Materials, current edition.", note: { en: "The capture guidelines referred to in module 4." } }
+  - { id: r12, kind: reference, access: open, cite: "National Digital Stewardship Alliance, Levels of Digital Preservation, version 2.0 (2019).", note: { en: "A graded checklist of practice, applied in module 6." } }
+  - { id: r13, kind: reference, access: open, cite: "RightsStatements.org, the standardised rights statements for online cultural heritage; and Creative Commons, the licence suite and public domain tools.", note: { en: "The two vocabularies used to record rights in modules 8 and 9." } }
+  - { id: r14, kind: reference, access: open, cite: "International Council of Museums, ICOM Code of Ethics for Museums.", note: { en: "The professional code compared with the classical ethic of books in module 1." } }
+  - { id: r15, kind: secondary, access: open, cite: "Jose Luiz Pedersoli Jr., Catherine Antomarchi and Stefan Michalski, A Guide to Risk Management of Cultural Heritage (ICCROM and Canadian Conservation Institute, 2016).", note: { en: "Sets out the three-part scoring of risk used in module 3." } }
+  - { id: r16, kind: secondary, access: library, cite: "Trevor Owens, The Theory and Craft of Digital Preservation (Johns Hopkins University Press, 2018).", note: { en: "A clear account of digital preservation as a craft. Companion to modules 5 and 6." } }
+  - { id: r17, kind: secondary, access: open, cite: "Maja Kominko (ed.), From Dust to Digital: Ten Years of the Endangered Archives Programme (Open Book Publishers, 2015).", note: { en: "Case studies of digitising in place. Used in the seminar of module 4." } }
+  - { id: r18, kind: secondary, access: open, cite: "Shamil Jeppie and Souleymane Bachir Diagne (eds), The Meanings of Timbuktu (Cape Town: HSRC Press, 2008).", note: { en: "Essays on the libraries of Timbuktu and their study and conservation. Background for modules 2 and 7." } }
+  - { id: r19, kind: secondary, access: library, cite: "Charlie English, The Book Smugglers of Timbuktu (London: William Collins, 2017).", note: { en: "A journalist's account that questions the reported scale of the evacuation. Weighed in module 2." } }
+  - { id: r20, kind: secondary, access: library, cite: "Andras Riedlmayer, 'Erasing the Past: The Destruction of Libraries and Archives in Bosnia-Herzegovina', Middle East Studies Association Bulletin 29 (1995).", note: { en: "Documentation of the losses of 1992. Read in module 2." } }
+  - { id: r21, kind: secondary, access: open, cite: "Felwine Sarr and Benedicte Savoy, The Restitution of African Cultural Heritage: Toward a New Relational Ethics (report to the President of France, 2018).", note: { en: "The report discussed, with its critics, in the seminar of module 10." } }
+  - { id: r22, kind: secondary, access: library, cite: "Youssef Eche, Les bibliotheques arabes publiques et semi-publiques en Mesopotamie, en Syrie et en Egypte au Moyen Age (Damascus: Institut francais de Damas, 1967).", note: { en: "The standard study of endowed libraries and their rules. Background for module 1." } }
+terms:
+  - { term: "amana", ar: "الأمانة", gloss: { en: "A trust: something held on behalf of another and owed back intact." } }
+  - { term: "waqf", ar: "الوقف", gloss: { en: "An endowment; books were endowed for readers on stated conditions." } }
+  - { term: "khizanat al-kutub", ar: "خزانة الكتب", gloss: { en: "A library, literally a storehouse of books." } }
+  - { term: "'ariya", ar: "العارية", gloss: { en: "The lending of a thing for use, a contract treated by the jurists and applied to books." } }
+  - { term: "hifz", ar: "الحفظ", gloss: { en: "Preservation: keeping a thing from loss and harm." } }
+  - { term: "siyana wiqa'iyya", ar: "الصيانة الوقائية", gloss: { en: "Preventive conservation: reducing risks to a whole collection without treating single items." } }
+  - { term: "tarmim", ar: "الترميم", gloss: { en: "Restoration or repair, the work of trained conservators only." } }
+  - { term: "agent of deterioration", gloss: { en: "One of the ten recognised causes of damage to collections." } }
+  - { term: "relative humidity", gloss: { en: "The moisture in the air as a percentage of the most it could hold at that temperature." } }
+  - { term: "magnitude of risk", gloss: { en: "The sum of three scores that ranks one risk against another." } }
+  - { term: "raqmana", ar: "الرقمنة", gloss: { en: "Digitisation: making digital images or text from an object." } }
+  - { term: "master file", gloss: { en: "The full-quality image kept for preservation." } }
+  - { term: "derivative", gloss: { en: "A smaller copy of an image made for viewing." } }
+  - { term: "resolution", gloss: { en: "The number of pixels recorded for each unit of length of the object." } }
+  - { term: "colour target", gloss: { en: "A card of known colours photographed with the object to check the image." } }
+  - { term: "metadata", ar: "البيانات الوصفية", gloss: { en: "Structured information that describes, locates and manages a resource." } }
+  - { term: "Dublin Core", gloss: { en: "A simple standard set of fifteen descriptive elements." } }
+  - { term: "PREMIS", gloss: { en: "The standard dictionary for metadata about preservation events and rights." } }
+  - { term: "OAIS", gloss: { en: "The reference model that defines the functions of an archive for digital information." } }
+  - { term: "information package", gloss: { en: "Content together with the information needed to preserve and understand it." } }
+  - { term: "fixity", gloss: { en: "The property of a file being unchanged, shown by a matching checksum." } }
+  - { term: "checksum", gloss: { en: "A short value computed from a file that changes if the file changes." } }
+  - { term: "BagIt", gloss: { en: "A simple format for packaging files with a manifest of checksums." } }
+  - { term: "persistent identifier", gloss: { en: "A lasting reference to a resource that survives changes of web address." } }
+  - { term: "FAIR", gloss: { en: "Principles that data be findable, accessible, interoperable and reusable." } }
+  - { term: "CARE", gloss: { en: "Principles of collective benefit, authority to control, responsibility and ethics in data governance." } }
+  - { term: "public domain", ar: "الملك العام", gloss: { en: "The state of a work that is free of copyright." } }
+  - { term: "licence", ar: "الترخيص", gloss: { en: "A permission to use a work on stated conditions." } }
+  - { term: "rights statement", ar: "بيان الحقوق", gloss: { en: "A standard description of the copyright status of an item." } }
+  - { term: "rights audit", ar: "تدقيق الحقوق", gloss: { en: "A dated written record of the rights checked for each item and the decision taken." } }
+  - { term: "provenance", ar: "مصدر الملكية", gloss: { en: "The documented history of ownership and location of an object." } }
+  - { term: "due diligence", ar: "العناية الواجبة", gloss: { en: "The checks a careful person makes on the history of an object before dealing with it." } }
+  - { term: "cultural property", ar: "الممتلكات الثقافية", gloss: { en: "Objects of importance for heritage, as defined in the conventions." } }
+  - { term: "restitution", ar: "الاسترداد", gloss: { en: "The return of an object to the party from whom it was wrongly taken." } }
+  - { term: "digitising in place", gloss: { en: "Making images where a collection is kept, so that originals stay with their owners." } }
+  - { term: "uncertainty annotation", gloss: { en: "A note attached to a reading that states how doubtful it is and why." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task that has a checkable result: a risk ranking, a storage estimate, a verified package, a completed audit form. Modules 1 to 10 end with a mixed set that includes one case to decide with reasons. Modules 11 and 12 are checked against the rubric of the project at each stage. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A rights-cleared edition or transcription with uncertainty annotations" }
+    minutes: 600
+    brief: { en: "Choose a short complete text or a passage of forty to sixty lines of a non-Qur'anic Arabic manuscript whose images you may lawfully reuse. First complete a dated rights and provenance audit: the status of the work, the maker of the images and the rights asserted, the terms of the platform, any conditions set by the custodian, the known history of the copy with its gaps, and your decision. If the rights cannot be cleared, choose another witness and keep the failed audit as part of the record. Then make a diplomatic transcription, or an edition from two witnesses, encoded as in MSP511. Annotate every doubtful reading with its degree of certainty and its reason, record every scribal correction, and correct nothing silently; give the count of uncertain readings. Quotations from the Qur'an are given by reference to a verified digital text. Describe the work with descriptive, technical and rights metadata, choose a licence for your own contribution, write a citation with version, and build a package with a manifest of checksums that verifies. Finish with a statement of 800 to 1,000 words on rights, ethical questions considered, and limits. Claim nothing you did not check." }
+    rubric:
+      - { criterion: "Rights and provenance audit", levels: ["No audit, or reuse is not permitted", "An audit exists but layers are confused or undated", "A dated audit of work, images, platform and conditions with a sound decision", "As before, with provenance gaps marked, attribution exact and unclear points resolved in writing or avoided"] }
+      - { criterion: "Transcription and uncertainty annotations", levels: ["Inaccurate, with doubts hidden or silent corrections", "Mostly accurate; doubts marked without degree or reason", "Accurate, with every doubt annotated by degree and reason", "As before, with scribal corrections recoverable, uncertain readings counted and a second check logged"] }
+      - { criterion: "Metadata and preservation package", levels: ["Loose files without description", "Some metadata; no fixity", "Descriptive, technical and rights metadata with a package that verifies", "As before, with open formats, a version, a citation and a record of preservation events"] }
+      - { criterion: "Ethics of access", levels: ["Ethical questions are not considered", "Questions are named but not decided", "Relevant questions are considered and decided with reasons", "As before, with custodians' conditions honoured and the grounds for each decision documented"] }
+      - { criterion: "Statement of limits", levels: ["Claims go beyond the work done", "Limits are mentioned in general terms", "Limits of images, readings and rights knowledge are stated", "As before, with no legal conclusion asserted beyond what was read and recorded"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of principles, standards, instruments and terms; practical tasks (a risk ranking, a resolution and storage computation, a fixity check, a rights audit of an unseen item, a provenance statement with gaps); and one extended answer evaluating a described digitisation project against FAIR, CARE and ethical criteria. It is not timed and can be retaken after review with different cases." }
+    blueprint:
+      - { outcome: MSP512.O1, weight: 10, demand: create }
+      - { outcome: MSP512.O2, weight: 15, demand: apply }
+      - { outcome: MSP512.O3, weight: 10, demand: understand }
+      - { outcome: MSP512.O4, weight: 15, demand: apply }
+      - { outcome: MSP512.O5, weight: 15, demand: analyze }
+      - { outcome: MSP512.O6, weight: 15, demand: evaluate }
+      - { outcome: MSP512.O7, weight: 10, demand: apply }
+      - { outcome: MSP512.O8, weight: 10, demand: understand }
+labs: [manuscript-workspace, evidence-inspector, ethical-case-studio, review-studio]
+scope_notes:
+  en: >-
+    This course keeps the boundary of its track: every doubtful reading is marked and nothing is corrected
+    silently, in text, in metadata and in statements about rights. It gives no legal advice; it teaches how to
+    read and record rights statements and when to ask. It teaches no conservation treatment: cleaning, repair
+    and any work on an object belong to trained conservators. It does not qualify anyone to authenticate or
+    value manuscripts or to advise on their sale. The CARE principles are presented in their own context and
+    applied to other communities with stated caution. Debates on restitution are reported with attribution and
+    the course takes no side in a particular claim. No Qur'anic text is transcribed.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

@@ -1,0 +1,275 @@
+id: DSP410
+kind: elective
+track: education-computational
+elective_index: 1
+title:
+  en: "Instructional design: building lessons on evidence"
+  ar: "التصميم التعليمي: بناء الدروس على الأدلة"
+short:
+  en: Learn to design self-study instruction in Islamic subjects from clear outcomes, the science of memory and practice, the classical Muslim writers on teaching, and honest evaluation, claiming no benefit that has not been measured.
+  ar: تعلّم تصميم دروس للتعلّم الذاتي في العلوم الإسلامية انطلاقًا من نواتج واضحة وعلم الذاكرة والتمرين وأقوال علماء المسلمين في التعليم والتقويم الأمين، من غير ادّعاء فائدة لم تُقَس.
+domain: education
+domains: [education, research]
+year: 4
+semester: 8
+hours: 80
+requires: [SKL101, RES401]
+concurrent: []
+description:
+  en: >-
+    Instructional design is the craft of arranging what a learner meets, in what order and with what practice,
+    so that a stated outcome becomes likely. This course teaches the craft for a particular case: an adult
+    studying an Islamic subject alone. It is taken alongside EDU401, which gives the history of Islamic
+    education; here you design. You begin with the design cycle and with the classical writers on method, above
+    all Ibn Khaldun and al-Zarnuji. You learn to write measurable outcomes and align assessment and activity
+    with them, and you study the research on working memory and cognitive load, retrieval and spacing, worked
+    examples and guided practice, and the design of text and media. A module is given to claims that the
+    evidence does not support. Later modules treat sequencing and prerequisites, the motivation and
+    self-regulation of a learner who studies alone, accessible and open design, and the evaluation of a design.
+    Every principle is presented with the strength of its evidence, and resemblance between a classical maxim
+    and a modern finding is never offered as proof of either.
+why:
+  en: >-
+    This is the first course of the Education and computational humanities track. The later courses depend on
+    it: DSP510 supplies the texts and data a resource may draw on, DSP511 teaches how to measure whether a
+    design works, and DSP512 completes the track with an accessible, reproducible resource and its evaluation.
+    What you design here is what you will later test.
+outcomes:
+  - { id: DSP410.O1, level: understand, text: { en: "Explain the main findings of learning research used in design (cognitive load, retrieval, spacing, worked examples, multimedia) and the strength of evidence for each." } }
+  - { id: DSP410.O2, level: apply, text: { en: "Write measurable learning outcomes for a topic and build an alignment matrix that ties each outcome to its assessment and activities." } }
+  - { id: DSP410.O3, level: apply, text: { en: "Design explanations, worked examples and practice with a spaced retrieval schedule for a stated topic and learner." } }
+  - { id: DSP410.O4, level: analyze, text: { en: "Analyse the prerequisite structure of a subject and sequence a unit so that nothing is used before it is taught." } }
+  - { id: DSP410.O5, level: analyze, text: { en: "Analyse a classical Muslim text on teaching for its principles, and compare them with modern findings without equating the two." } }
+  - { id: DSP410.O6, level: evaluate, text: { en: "Evaluate a claim about learning against published evidence, and identify claims the evidence does not support." } }
+  - { id: DSP410.O7, level: evaluate, text: { en: "Evaluate a learning resource for accessibility, openness and fairness of representation against stated standards." } }
+  - { id: DSP410.O8, level: create, text: { en: "Produce a design document for one unit of self-study with its evidence table and evaluation plan, making no claim of benefit that has not been measured." } }
+modules:
+  - n: 1
+    title: { en: "Design as a claim to be tested", ar: "التصميم دعوى تحتاج إلى اختبار" }
+    summary: { en: "A design is a prediction that learners who follow it will be able to do something they could not do before. You learn the cycle of analysis, design, development, use and evaluation, the particular needs of an adult who studies alone, and the rule of this track: the method and data of a design are published, and no benefit is claimed until it has been measured. You sort statements about courses into measured, plausible and merely asserted." }
+    outcomes: [DSP410.O6, DSP410.O8]
+    practice_minutes: 80
+    practice: { en: "Sort fifteen statements from course descriptions into measured, supported by cited research, and asserted; describe the target learner of one unit in ten lines; rewrite three promises of benefit as honest statements of intent." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What instructional design is", ar: "ما التصميم التعليمي" }, objectives: ["Define instructional design and distinguish it from teaching and from content", "Name the five stages of the generic design cycle", "Explain why evaluation feeds back into design"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The learner who studies alone", ar: "المتعلّم الذي يدرس وحده" }, objectives: ["List what a learner without a teacher lacks: pacing, correction and encouragement", "Describe what a design must supply in their place", "Write a short profile of a target learner"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Measured, plausible or asserted", ar: "مقيس أم محتمل أم مجرّد دعوى" }, objectives: ["Distinguish a measured result from a claim supported by research elsewhere", "Identify an asserted benefit in a course description", "Rewrite a promise of benefit as a statement of intent"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The design document", ar: "وثيقة التصميم" }, objectives: ["List the parts of a design document", "Explain the purpose of an evidence table", "State what it means to publish the method and data of a design"] }
+  - n: 2
+    title: { en: "The classical writers on method", ar: "علماء المسلمين وطرائق التعليم" }
+    summary: { en: "Muslim scholars reflected on how to teach. Ibn Sahnun and al-Qabisi wrote on the teaching of children, al-Zarnuji on the conduct of the student, Ibn Jama'a on teacher and learner, and Ibn Khaldun on method: teach gradually, in three passes of growing depth, without mixing two subjects, without long gaps, and without harshness. You extract their principles exactly and treat them as proposals from experience, to be compared with evidence later." }
+    outcomes: [DSP410.O5]
+    practice_minutes: 80
+    practice: { en: "List Ibn Khaldun's principles of instruction with the passage for each; outline al-Zarnuji's advice on how much to study and how to repeat; mark for each principle whether it is a claim about memory, about order, about motivation or about conduct." }
+    primary_source: { en: "The sections on the right method of instruction, on abridgements and on severity toward students in the sixth chapter of Ibn Khaldun's Muqaddima, in Arabic extracts with Rosenthal's translation: the learner lists each principle with its passage and reason." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Ibn Khaldun on the right method", ar: "ابن خلدون ووجه الصواب في التعليم" }, objectives: ["State his principle of gradual teaching in three passes", "State his warnings against mixing two subjects and against long gaps", "Explain his criticism of abridgements and of severity"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Zarnuji on the student's method", ar: "الزرنوجي وطريق التعلّم" }, objectives: ["Summarise his advice on choosing a subject, a teacher and companions", "State his advice on the size of a lesson and on repetition", "Identify what he says helps and harms memory, as claims of his tradition"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Teachers of children and the duties of the teacher", ar: "معلّمو الصبيان وآداب المعلّم" }, objectives: ["Describe the concerns of Ibn Sahnun and al-Qabisi in the teaching of children", "List the duties al-Ghazali assigns to the teacher", "Summarise Gunther's overview of these writers"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "From maxim to testable principle", ar: "من الحكمة إلى مبدأ قابل للاختبار" }, objectives: ["Classify each principle as a claim about memory, order, motivation or conduct", "Rewrite a maxim as a statement that could be tested", "Explain why agreement with a modern finding does not prove a maxim, nor the reverse"] }
+  - n: 3
+    title: { en: "Outcomes and alignment", ar: "نواتج التعلّم والاتساق" }
+    summary: { en: "Design starts from the end. Wiggins and McTighe begin with the desired result and the evidence that would show it; Biggs asks that outcomes, activities and assessment line up. You learn to write outcomes as observable actions with the revised taxonomy of Anderson and Krathwohl, to tell an outcome from a topic, and to build an alignment matrix and check it for outcomes never assessed and activities that serve no outcome." }
+    outcomes: [DSP410.O2]
+    practice_minutes: 80
+    practice: { en: "Rewrite twelve vague aims as measurable outcomes and assign each a level of the taxonomy; build an alignment matrix for a six-hour unit and find every gap; write one assessment task for each of three outcomes at different levels." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Beginning from the end", ar: "البدء من الغاية" }, objectives: ["State the three stages of backward design", "Explain what Biggs means by constructive alignment", "Distinguish an outcome from a topic and from an activity"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Writing measurable outcomes", ar: "كتابة نواتج قابلة للقياس" }, objectives: ["Write an outcome as an observable action with its conditions", "Assign an outcome to a level of the revised taxonomy", "Replace verbs that cannot be observed"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "The alignment matrix", ar: "مصفوفة الاتساق" }, objectives: ["Build a matrix of outcomes against assessments and activities", "Find outcomes that are never assessed", "Find activities and assessments that serve no outcome"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Assessment that fits the outcome", ar: "تقويم يناسب الناتج" }, objectives: ["Match the form of a task to the level of an outcome", "Write a task for an outcome of recall, of application and of evaluation", "Explain why a task at the wrong level misleads about learning"] }
+  - n: 4
+    title: { en: "Memory and cognitive load", ar: "الذاكرة والحِمل المعرفي" }
+    summary: { en: "Working memory holds very little for a short time; long-term memory holds organised knowledge that makes new material easier. Sweller's cognitive load theory draws the consequences for instruction: reduce what is needless, manage what is intrinsically hard, and give novices worked examples before problems. You study the main effects with the experiments behind them, and the limits and criticisms of the theory." }
+    outcomes: [DSP410.O1, DSP410.O3]
+    practice_minutes: 80
+    practice: { en: "Identify the sources of needless load in three sample pages and redesign one; turn a solved problem in inheritance shares or in parsing into a worked example with labelled steps; state for four effects the kind of evidence behind each and one limit." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Working memory and long-term memory", ar: "الذاكرة العاملة والذاكرة البعيدة المدى" }, objectives: ["Describe the limits of working memory", "Explain how organised prior knowledge changes what a learner can hold", "Explain why the same page is easy for an expert and hard for a novice"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Cognitive load theory", ar: "نظرية الحِمل المعرفي" }, objectives: ["Distinguish load that belongs to the material from load added by poor design", "Summarise the experiment and argument of Sweller's paper of 1988", "State one criticism of the theory"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Worked examples", ar: "الأمثلة المحلولة" }, objectives: ["Explain the worked example effect and for whom it holds", "Write a worked example with labelled steps", "Explain why the effect reverses for advanced learners"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Removing needless load", ar: "إزالة الحِمل الزائد" }, objectives: ["Identify split attention and redundancy on a page", "Redesign a page to remove them", "State what was not changed because it belongs to the subject"] }
+  - n: 5
+    title: { en: "Retrieval and spacing", ar: "الاسترجاع والمباعدة" }
+    summary: { en: "Two of the best-supported findings in learning research are that recalling material strengthens it more than rereading, and that practice spread over time lasts longer than practice massed together. You read the key studies, learn interleaving and the idea of desirable difficulty, and build a schedule of spaced retrieval. The tradition of memorising texts with regular review is described as practice, with no measured claim attached." }
+    outcomes: [DSP410.O1, DSP410.O3]
+    practice_minutes: 80
+    practice: { en: "Build a schedule of spaced retrieval for forty items over eight weeks and count the reviews each item receives; write twelve retrieval questions for one lesson at three levels; summarise the ratings of ten study techniques in the review by Dunlosky and his colleagues." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The testing effect", ar: "أثر الاختبار في التثبيت" }, objectives: ["Describe the design of Roediger and Karpicke's experiment", "State its result at short and at longer delays", "Explain why learners nevertheless prefer rereading"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Spacing and interleaving", ar: "المباعدة والتنويع" }, objectives: ["State the spacing effect and what the review by Cepeda and his colleagues found", "Distinguish interleaved from blocked practice", "Explain what is meant by a desirable difficulty"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Building a review schedule", ar: "بناء جدول المراجعة" }, objectives: ["Build a schedule with expanding intervals for a set of items", "Count the reviews each item receives over eight weeks", "Adjust the schedule for an item answered wrongly"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Memorisation and review in the tradition", ar: "الحفظ والمراجعة في التقليد العلمي" }, objectives: ["Describe the traditional cycle of new memorisation and review of the old", "Compare it with spaced retrieval without claiming it was tested", "State what a study would have to measure to compare two review cycles"] }
+  - n: 6
+    title: { en: "Explanation, example and guided practice", ar: "الشرح والمثال والتمرين الموجَّه" }
+    summary: { en: "How should new material be presented? Rosenshine gathered principles from research on effective teachers: small steps, modelling, checks for understanding, guided then independent practice, and frequent review. Merrill proposed that instruction centre on real tasks with demonstration and application. You apply both to a lesson, learn to fade support step by step, and study the debate between advocates of explicit guidance and of inquiry, with each side's evidence." }
+    outcomes: [DSP410.O3, DSP410.O1, DSP410.O6]
+    practice_minutes: 80
+    practice: { en: "Plan one lesson with Rosenshine's principles marked at each step; write a sequence of four tasks in which support is withdrawn by stages; set out the positions of Kirschner, Sweller and Clark and of their respondents in a table with the evidence each cites." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Rosenshine's principles", ar: "مبادئ روزنشاين في التدريس" }, objectives: ["List the ten principles", "Identify the sources of evidence Rosenshine draws on", "Mark the principles in a sample lesson"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Merrill's first principles", ar: "المبادئ الأولى عند ميريل" }, objectives: ["State the five principles: task, activation, demonstration, application and integration", "Explain the difference between telling and demonstrating", "Apply the principles to the outline of a unit"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Fading support", ar: "سحب الدعم تدريجيًا" }, objectives: ["Write a sequence from a full worked example to an unaided task", "Decide what support to remove at each step", "Write the check that shows the learner is ready for the next step"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Guidance or inquiry? A debate", ar: "التوجيه أم الاستقصاء؟ جدل" }, objectives: ["State the argument of Kirschner, Sweller and Clark", "State the reply of Hmelo-Silver, Duncan and Chinn", "Identify what the two sides agree on about novices"] }
+  - n: 7
+    title: { en: "Text, image and sound: designing the page", ar: "النص والصورة والصوت: تصميم الصفحة" }
+    summary: { en: "Mayer's experiments show that people learn better from words and pictures designed together than from words alone, under conditions he states as principles: remove decoration, signal structure, keep related words and pictures together, do not read on-screen text aloud, break material into segments. You apply them, and you treat what is special to this programme: right-to-left text, transliteration, and sacred text taken from a verified source and never retyped." }
+    outcomes: [DSP410.O1, DSP410.O3, DSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Assess three sample screens against six of Mayer's principles and redesign one; write a transliteration policy for a unit and apply it to twenty terms; write the rule for quoting sacred text in a resource and check two samples against it." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Mayer's principles", ar: "مبادئ ماير في التعلّم بالوسائط" }, objectives: ["State the coherence, signalling, contiguity, redundancy and segmenting principles", "Describe the kind of experiment behind them", "State the conditions under which a principle weakens"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Assessing and redesigning a screen", ar: "تقويم شاشة وإعادة تصميمها" }, objectives: ["Assess a screen against six principles", "Redesign it and record each change with its reason", "Identify decoration that carries no information"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Arabic and English on one page", ar: "العربية والإنجليزية في صفحة واحدة" }, objectives: ["State the needs of right-to-left and mixed-direction text", "Choose when to give Arabic script, transliteration or both", "Write a consistent transliteration policy"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Sacred text in a learning resource", ar: "النص المقدّس في المورد التعليمي" }, objectives: ["State the rule that Qur'anic text is taken from a verified digital source by reference", "Explain why retyping risks error", "Check a sample resource against the rule"] }
+  - n: 8
+    title: { en: "Claims the evidence does not support", ar: "دعاوى لا تسندها الأدلة" }
+    summary: { en: "Education is full of confident claims. The review by Pashler and his colleagues found no adequate evidence that matching teaching to a learner's preferred style improves learning; the pyramid of retention percentages has no known source in research; and average effect sizes can mislead. You learn a routine for checking a claim: find the original study, the design, the measure, the sample and whether it was repeated." }
+    outcomes: [DSP410.O6]
+    practice_minutes: 80
+    practice: { en: "Apply the checking routine to five popular claims and record what you could and could not trace; summarise what kind of study would be needed to support teaching by learning styles; explain in 200 words why two effect sizes of the same value may not be comparable." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Learning styles", ar: "أنماط التعلّم" }, objectives: ["State the claim that teaching should match a learner's style", "Describe the design that would test it, as Pashler and his colleagues set it out", "State what their review found"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Numbers without a source", ar: "أرقام بلا مصدر" }, objectives: ["Describe the pyramid of retention percentages and the failure to trace its source", "List signs that a figure has no study behind it", "Explain why repetition of a claim is not evidence"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Effect sizes and their limits", ar: "حجم الأثر وحدوده" }, objectives: ["Explain what an effect size expresses", "Give two reasons why effect sizes from different studies may not be comparable", "State the criticism made of rankings of interventions by average effect size"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A routine for checking a claim", ar: "طريقة للتحقق من دعوى" }, objectives: ["Trace a claim to its original study", "Record the design, the measure, the sample and any replication", "State a verdict with its confidence"] }
+  - n: 9
+    title: { en: "Sequence and prerequisites", ar: "الترتيب والمتطلبات السابقة" }
+    summary: { en: "Order matters when later ideas rest on earlier ones. You learn to list the concepts of a unit, draw their dependencies as a graph and derive an order in which nothing is used before it is taught. You study Bruner's spiral, Bloom's mastery learning, and the traditional ladders of texts, in grammar from the Ajurrumiyya to the Alfiyya and in law from a short primer to a full manual, as sequencing designs made by experience." }
+    outcomes: [DSP410.O4, DSP410.O5]
+    practice_minutes: 80
+    practice: { en: "List the concepts of one unit, draw their dependencies and derive a valid teaching order; find the places in a sample unit where a term is used before it is taught; describe one traditional ladder of texts and state what each step adds." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "The prerequisite graph", ar: "مخطط المتطلبات السابقة" }, objectives: ["List the concepts of a unit and the dependencies among them", "Derive a teaching order in which every prerequisite comes first", "Detect a circular dependency and resolve it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Spiral and mastery", ar: "المنهج الحلزوني والتعلّم للإتقان" }, objectives: ["Explain Bruner's idea of returning to a topic at greater depth", "Explain Bloom's proposal that learners reach a standard before moving on", "Relate both to Ibn Khaldun's three passes without equating them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The ladders of texts", ar: "سلالم المتون" }, objectives: ["Describe the ladder of grammar texts from the Ajurrumiyya to the Alfiyya", "Describe one ladder of law texts from primer to full manual", "State what such a ladder assumes about a teacher's commentary"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Auditing a sequence", ar: "مراجعة ترتيب وحدة" }, objectives: ["Find every term used before it is taught in a sample unit", "Propose the smallest reordering that fixes the faults", "Check the new order against the graph"] }
+  - n: 10
+    title: { en: "Motivation and self-regulation", ar: "الدافعية وتنظيم الذات" }
+    summary: { en: "A learner with no class and no deadline must start, continue and judge progress alone. You study what research says about autonomy, competence and belonging as sources of motivation, about planning, monitoring and reflecting, and about the illusion of knowing that fluent rereading produces. You read what the classical writers say about intention, perseverance and conduct, and design supports that a resource can honestly offer." }
+    outcomes: [DSP410.O1, DSP410.O3, DSP410.O5]
+    practice_minutes: 80
+    practice: { en: "Identify in one sample course the features that support or undermine autonomy, competence and belonging; write three prompts that make a learner check understanding before moving on; compare al-Zarnuji's advice on perseverance with one modern concept and say where they differ." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sources of motivation", ar: "مصادر الدافعية" }, objectives: ["State the three needs named in self-determination theory", "Give a design feature that supports each", "Explain why external rewards can weaken interest"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Planning, monitoring, reflecting", ar: "التخطيط والمراقبة والتأمّل" }, objectives: ["Describe the phases of self-regulated learning in Zimmerman's account", "Write a prompt for each phase", "Explain how a resource can support regulation without a teacher"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The illusion of knowing", ar: "وهم المعرفة" }, objectives: ["Explain why fluent rereading feels like learning", "Describe how a retrieval check corrects the illusion", "Design a check that a learner cannot pass by recognition alone"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Intention and perseverance in the classical texts", ar: "النية والمثابرة في كتب آداب المتعلّم" }, objectives: ["Summarise al-Zarnuji on intention, diligence and the use of time", "Compare one piece of his advice with a modern concept", "State why the comparison shows resemblance and not proof"] }
+  - n: 11
+    title: { en: "Accessible, open and fair design", ar: "تصميم ميسّر ومفتوح ومنصف" }
+    summary: { en: "A resource that some people cannot use, or may not reuse, or that misrepresents others, has failed before learning begins. You study the principles of the Web Content Accessibility Guidelines, the framework of Universal Design for Learning with an honest account of its evidence, open licences and the UNESCO Recommendation on Open Educational Resources, and the fair representation of schools and communities other than the author's." }
+    outcomes: [DSP410.O7]
+    practice_minutes: 80
+    practice: { en: "Check a sample lesson against ten accessibility criteria and list the failures; choose a licence for a resource built from three sources with different licences and justify it; review a sample text about another school or community for fairness and rewrite two sentences." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Accessibility: four principles", ar: "إتاحة الوصول: أربعة مبادئ" }, objectives: ["State the four principles: perceivable, operable, understandable and robust", "Give two criteria under each", "Explain why accessibility is designed in and not added later"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Checking a lesson for accessibility", ar: "فحص درس من جهة الإتاحة" }, objectives: ["Check text alternatives, headings, contrast and keyboard use", "Check the declared language and direction of Arabic text", "Record each failure with the criterion it breaks"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Universal design and open resources", ar: "التصميم الشامل والموارد المفتوحة" }, objectives: ["Describe the three principles of Universal Design for Learning and the state of its evidence", "Define an open educational resource as the UNESCO Recommendation does", "Choose a licence compatible with the sources of a resource"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Fair representation", ar: "الإنصاف في عرض الآخرين" }, objectives: ["State the test that a group would recognise itself in the description", "Identify loaded wording in a sample text", "Rewrite a passage so that it attributes views accurately"] }
+  - n: 12
+    title: { en: "Evaluating a design, and your design document", ar: "تقويم التصميم ووثيقة تصميمك" }
+    summary: { en: "Before a design meets many learners it can be improved by expert review, by watching one learner use it and by a small trial. These find faults; they do not prove benefit. You learn the stages of formative evaluation, what each can and cannot show, and how to write an evaluation plan that names what will be measured. The module ends with the planning of your design document and a review." }
+    outcomes: [DSP410.O8, DSP410.O6]
+    practice_minutes: 80
+    practice: { en: "Write an evaluation plan for one unit: what will be measured, how, with whom and what result would count as failure; draft the evidence table for five design decisions with the strength of evidence for each; complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Formative evaluation in three stages", ar: "التقويم التكويني في ثلاث مراحل" }, objectives: ["Describe expert review, one-to-one trial and small-group trial", "State what kind of fault each finds", "Explain why none of them measures learning benefit"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The evaluation plan", ar: "خطة التقويم" }, objectives: ["State what will be measured and with what instrument", "State what result would count against the design", "State what will be published: materials, data and method"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The evidence table", ar: "جدول الأدلة" }, objectives: ["List each design decision with the research cited for it", "Rate the strength of evidence for each as strong, moderate, weak or none", "Mark decisions that rest on tradition or judgment as such"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the document, and review", ar: "تخطيط الوثيقة والمراجعة" }, objectives: ["Choose the topic and the learner for your unit", "Plan the parts of the design document", "Recall the principles, studies and writers of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, chapter 6, sections on instruction. English: The Muqaddimah: An Introduction to History, trans. Franz Rosenthal, 3 vols (Princeton University Press, 1958).", note: { en: "The base text of module 2." } }
+  - { id: r2, kind: primary, access: library, cite: "al-Zarnuji (fl. c. 600/1203), Ta'lim al-muta'allim tariq al-ta'allum. English: Instruction of the Student: The Method of Learning, trans. G. E. von Grunebaum and Theodora M. Abel (New York: King's Crown Press, 1947).", note: { en: "The student's handbook read in modules 2 and 10." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Ibn Sahnun (d. 256/870), Adab al-mu'allimin.", note: { en: "The earliest surviving treatise on the teaching of children. Summarised in module 2." } }
+  - { id: r4, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, Book 1. English: The Book of Knowledge, trans. Kenneth Honerkamp (Fons Vitae, 2015).", note: { en: "Its chapter on the duties of teacher and student is used in module 2." } }
+  - { id: r5, kind: primary, access: library, cite: "Bradley J. Cook (ed.), Classical Foundations of Islamic Educational Thought: A Compendium of Parallel English-Arabic Texts (Brigham Young University Press, 2010).", note: { en: "An anthology of the classical writers with facing translations. A source of texts for modules 2 and 10." } }
+  - { id: r6, kind: secondary, access: library, cite: "Sebastian Gunther, 'Be Masters in That You Teach and Continue to Learn: Medieval Muslim Thinkers on Educational Theory', Comparative Education Review 50 (2006).", note: { en: "An overview of the classical writers on education. Used in module 2." } }
+  - { id: r7, kind: secondary, access: library, cite: "Grant Wiggins and Jay McTighe, Understanding by Design (Association for Supervision and Curriculum Development, 1998).", note: { en: "The source of backward design. Used in module 3." } }
+  - { id: r8, kind: secondary, access: library, cite: "John Biggs, 'Enhancing Teaching through Constructive Alignment', Higher Education 32 (1996).", note: { en: "The statement of constructive alignment. Used in module 3." } }
+  - { id: r9, kind: secondary, access: library, cite: "Lorin W. Anderson and David R. Krathwohl (eds), A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives (Longman, 2001).", note: { en: "The taxonomy used for outcomes throughout this programme." } }
+  - { id: r10, kind: secondary, access: library, cite: "John Sweller, 'Cognitive Load During Problem Solving: Effects on Learning', Cognitive Science 12 (1988).", note: { en: "The founding paper of cognitive load theory. Read in module 4." } }
+  - { id: r11, kind: secondary, access: library, cite: "Henry L. Roediger III and Jeffrey D. Karpicke, 'Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention', Psychological Science 17 (2006).", note: { en: "The experiment read in module 5." } }
+  - { id: r12, kind: secondary, access: library, cite: "Nicholas J. Cepeda, Harold Pashler, Edward Vul, John T. Wixted and Doug Rohrer, 'Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis', Psychological Bulletin 132 (2006).", note: { en: "The review of spacing used in module 5." } }
+  - { id: r13, kind: secondary, access: library, cite: "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan and Daniel T. Willingham, 'Improving Students' Learning With Effective Learning Techniques', Psychological Science in the Public Interest 14 (2013).", note: { en: "Rates ten study techniques by the evidence for each. Used in module 5." } }
+  - { id: r14, kind: secondary, access: library, cite: "Barak Rosenshine, 'Principles of Instruction: Research-Based Strategies That All Teachers Should Know', American Educator 36 (2012).", note: { en: "Ten principles with their sources. Read in module 6." } }
+  - { id: r15, kind: secondary, access: library, cite: "M. David Merrill, 'First Principles of Instruction', Educational Technology Research and Development 50 (2002).", note: { en: "A synthesis of design theories. Used in module 6." } }
+  - { id: r16, kind: secondary, access: library, cite: "Paul A. Kirschner, John Sweller and Richard E. Clark, 'Why Minimal Guidance During Instruction Does Not Work', Educational Psychologist 41 (2006).", note: { en: "One side of the debate in module 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "Cindy E. Hmelo-Silver, Ravit Golan Duncan and Clark A. Chinn, 'Scaffolding and Achievement in Problem-Based and Inquiry Learning: A Response to Kirschner, Sweller, and Clark (2006)', Educational Psychologist 42 (2007).", note: { en: "The reply, read beside the paper it answers." } }
+  - { id: r18, kind: secondary, access: library, cite: "Richard E. Mayer, Multimedia Learning (Cambridge University Press, 2001).", note: { en: "The experiments and principles applied in module 7." } }
+  - { id: r19, kind: secondary, access: library, cite: "Harold Pashler, Mark McDaniel, Doug Rohrer and Robert Bjork, 'Learning Styles: Concepts and Evidence', Psychological Science in the Public Interest 9 (2008).", note: { en: "The review read in module 8." } }
+  - { id: r20, kind: secondary, access: library, cite: "Walter Dick, Lou Carey and James O. Carey, The Systematic Design of Instruction (first published 1978; later editions).", note: { en: "A standard textbook of the design process and of formative evaluation. Used in modules 1 and 12." } }
+  - { id: r21, kind: reference, access: open, cite: "World Wide Web Consortium, Web Content Accessibility Guidelines (WCAG) 2.2 (2023); and CAST, Universal Design for Learning Guidelines.", note: { en: "The accessibility standard and the design framework discussed in module 11." } }
+  - { id: r22, kind: reference, access: open, cite: "UNESCO, Recommendation on Open Educational Resources (Paris, 2019).", note: { en: "Defines open educational resources and the duties of those who make them. Used in module 11." } }
+terms:
+  - { term: "ta'lim", ar: "التعليم", gloss: { en: "Teaching; instruction given to a learner." } }
+  - { term: "ta'allum", ar: "التعلّم", gloss: { en: "Learning; the learner's own acquiring of knowledge." } }
+  - { term: "tadrij", ar: "التدرّج", gloss: { en: "Gradual progress from the simple to the complex." } }
+  - { term: "tikrar", ar: "التكرار", gloss: { en: "Repetition of a lesson to fix it." } }
+  - { term: "hifz", ar: "الحفظ", gloss: { en: "Memorisation, and the keeping of what is memorised." } }
+  - { term: "muraja'a", ar: "المراجعة", gloss: { en: "Review of what was learned before." } }
+  - { term: "malaka", ar: "المَلَكة", gloss: { en: "A settled skill, which Ibn Khaldun says is the aim of instruction." } }
+  - { term: "matn", ar: "المتن", gloss: { en: "A concise base text made to be memorised and explained." } }
+  - { term: "sharh", ar: "الشرح", gloss: { en: "A commentary that explains a base text." } }
+  - { term: "mukhtasar", ar: "المختصر", gloss: { en: "An abridgement; Ibn Khaldun warns against relying on these too early." } }
+  - { term: "adab al-muta'allim", ar: "آداب المتعلّم", gloss: { en: "The conduct proper to a student; a genre of writing." } }
+  - { term: "instructional design", gloss: { en: "The planned arrangement of content, order and practice toward stated outcomes." } }
+  - { term: "learning outcome", gloss: { en: "An observable action that a learner can perform after instruction." } }
+  - { term: "backward design", gloss: { en: "Designing from the desired result and its evidence back to the activities." } }
+  - { term: "constructive alignment", gloss: { en: "The matching of outcomes, activities and assessment." } }
+  - { term: "alignment matrix", gloss: { en: "A table that shows which assessment and activity serve each outcome." } }
+  - { term: "working memory", gloss: { en: "The small, short-lived store in which we hold what we are thinking about." } }
+  - { term: "cognitive load", gloss: { en: "The demand that a task places on working memory." } }
+  - { term: "worked example", gloss: { en: "A problem shown with every step of its solution." } }
+  - { term: "expertise reversal", gloss: { en: "The finding that support which helps novices can hinder advanced learners." } }
+  - { term: "retrieval practice", gloss: { en: "Recalling material from memory as a way of strengthening it." } }
+  - { term: "spacing", gloss: { en: "Spreading practice over time instead of massing it together." } }
+  - { term: "interleaving", gloss: { en: "Mixing kinds of problem within a practice session." } }
+  - { term: "desirable difficulty", gloss: { en: "A difficulty during practice that improves later retention." } }
+  - { term: "fading", gloss: { en: "The gradual withdrawal of support as skill grows." } }
+  - { term: "prerequisite", gloss: { en: "What must be known before a new idea can be learned." } }
+  - { term: "mastery learning", gloss: { en: "The practice of requiring a set standard before a learner moves on." } }
+  - { term: "self-regulated learning", gloss: { en: "A learner's own planning, monitoring and reflecting on study." } }
+  - { term: "effect size", gloss: { en: "A standard measure of how large a difference between groups is." } }
+  - { term: "learning styles", gloss: { en: "The unsupported claim that teaching should match a learner's preferred mode." } }
+  - { term: "accessibility", gloss: { en: "The quality of being usable by people with disabilities and in constrained settings." } }
+  - { term: "open educational resource", gloss: { en: "A learning resource that anyone may freely use, adapt and share under an open licence." } }
+  - { term: "formative evaluation", gloss: { en: "Trying out a design in order to improve it before wide use." } }
+  - { term: "evidence table", gloss: { en: "A list of design decisions with the research behind each and its strength." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a design task checked against a model and a list of criteria. Every module ends with a mixed set that brings back earlier principles and includes one claim to check. Nothing is timed and everything can be repeated. The course applies its own principles and says so, without claiming that this has been measured here." }
+  authentic:
+    title: { en: "A design document for one unit of self-study, with its evidence table and evaluation plan" }
+    minutes: 300
+    brief: { en: "Design one unit of about six hours of self-study on a topic from this programme, for a named kind of adult learner. Write a design document of 1,800 to 2,400 words with these parts: a profile of the learner and the prerequisites assumed; three to five measurable outcomes with their levels; an alignment matrix; the concept graph and the sequence derived from it; one fully written lesson segment with explanation, a worked example, faded practice and retrieval questions; a schedule of spaced review; decisions on text, media, transliteration and sacred text; an accessibility check and a licence; an evidence table that cites the research or the classical source behind each design decision and rates the strength of the evidence; and an evaluation plan that states what would be measured, how, and what result would count as failure. Publish every material needed to reuse the design. Claim no learning benefit: state plainly that the design has not yet been tested." }
+    rubric:
+      - { criterion: "Outcomes and alignment", levels: ["Outcomes are topics or cannot be observed", "Outcomes are measurable but alignment has gaps", "Measurable outcomes with a complete alignment matrix", "As before, with tasks at the right level for each outcome and no orphan activity"] }
+      - { criterion: "Sequence and practice", levels: ["Terms are used before they are taught; no practice design", "A sequence is given without a graph; practice is massed", "A sequence derived from a concept graph, with worked example, faded practice and spaced retrieval", "As before, with the review schedule computed and checks that cannot be passed by recognition"] }
+      - { criterion: "Use of evidence", levels: ["Decisions are unsupported or rest on debunked claims", "Research is cited loosely", "Each decision is tied to cited research or a classical source with its strength rated", "As before, with tradition, judgment and evidence clearly told apart and limits of the studies noted"] }
+      - { criterion: "Accessibility, openness and fairness", levels: ["Not considered", "Mentioned without a check", "An accessibility check, a compatible licence and fair representation", "As before, with failures listed and fixed and sacred text handled by reference"] }
+      - { criterion: "Evaluation plan and honesty of claims", levels: ["Benefit is claimed without measurement", "No benefit is claimed, but no plan to measure", "A plan that names measures and a failure condition; no unmeasured claim", "As before, with all materials published so that another person could run the evaluation"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of findings, studies, terms and classical principles with the strength of evidence for each; design tasks (outcomes and an alignment matrix, a prerequisite order, a worked example with faded practice, a spaced schedule, an accessibility check); and one extended answer evaluating a claim about learning against evidence supplied. It is not timed and can be retaken after review with different topics." }
+    blueprint:
+      - { outcome: DSP410.O1, weight: 15, demand: understand }
+      - { outcome: DSP410.O2, weight: 15, demand: apply }
+      - { outcome: DSP410.O3, weight: 15, demand: apply }
+      - { outcome: DSP410.O4, weight: 10, demand: analyze }
+      - { outcome: DSP410.O5, weight: 10, demand: analyze }
+      - { outcome: DSP410.O6, weight: 15, demand: evaluate }
+      - { outcome: DSP410.O7, weight: 10, demand: evaluate }
+      - { outcome: DSP410.O8, weight: 10, demand: create }
+labs: [teaching-studio, review-studio, evidence-inspector]
+scope_notes:
+  en: >-
+    This course publishes its data and method and claims no learning benefit it has not measured: designs made
+    in it are stated to be untested until DSP511 and DSP512 measure them. It is not teacher training and gives
+    no licence to teach; it does not treat the teaching of children, classroom management or the authority to
+    teach religious subjects. It tests nothing on other people: trials with learners belong to later courses
+    and to their rules. Classical maxims are presented as the experience of their authors, and no modern finding
+    is attributed to them. Research findings are reported with their strength and limits. Qur'anic text in any
+    resource is taken from a verified digital source and is never retyped.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

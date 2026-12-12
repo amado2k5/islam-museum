@@ -1,0 +1,162 @@
+# The programme: ten ordered semesters, sixty course slots of 80 notional hours, 4,800 hours in all.
+# Semesters are reference milestones, not time locks. This file is the spine: the order, the prerequisites and the
+# one-line promise of every slot. The full specification of each course is curriculum/courses/<CODE>/course.yaml.
+#
+# `requires` are prerequisites (they form a graph without cycles, checked by tools/check-curriculum.mjs);
+# `concurrent` may be studied alongside; `bridge` names optional bridge units for a learner who needs them.
+# A learner may open any course at any time: prerequisites guide preparation, they do not lock reading.
+id: open-islamic-education
+version: 0.1.0
+title:
+  en: Open Islamic Education
+  ar: التعليم الإسلامي المفتوح
+status: draft
+hours_per_course: 80
+total_hours: 4800
+disclaimer:
+  en: >-
+    A free, self-paced, non-degree programme of study. It grants no degree, diploma, academic credit, ijaza or
+    licence to give religious rulings. Hours are estimates of workload, not recognised credit.
+
+strands:
+  - { id: arabic, title: { en: Arabic language, ar: اللغة العربية } }
+  - { id: quran, title: { en: Qur'an and tafsir, ar: القرآن والتفسير } }
+  - { id: hadith, title: { en: Hadith, ar: الحديث } }
+  - { id: law, title: { en: Fiqh and usul, ar: الفقه وأصوله } }
+  - { id: creed, title: { en: "Theology, logic and philosophy", ar: العقيدة والمنطق والفلسفة } }
+  - { id: history, title: { en: Sira and history, ar: السيرة والتاريخ } }
+  - { id: society, title: { en: Ethics and society, ar: الأخلاق والمجتمع } }
+  - { id: civilization, title: { en: "Science, art and heritage", ar: العلوم والفنون والتراث } }
+  - { id: scholarship, title: { en: Study and research, ar: الدراسة والبحث } }
+  - { id: specialization, title: { en: Specialization, ar: التخصص } }
+
+years:
+  - n: 1
+    title: { en: Foundations, ar: الأسس }
+    milestone: { en: "Year 1 record: Foundations of Islamic studies", ar: "سجل السنة الأولى: أسس الدراسات الإسلامية" }
+    can_do:
+      en: >-
+        Read vowelled Arabic and parse simple sentences; find any verse or hadith and say what kind of source it is;
+        give an attributed account of core beliefs, worship and the Prophetic biography; study and cite responsibly.
+  - n: 2
+    title: { en: Instruments and texts, ar: الآلات والنصوص }
+    milestone: { en: "Year 2 record: Instruments of the disciplines", ar: "سجل السنة الثانية: علوم الآلة" }
+    can_do:
+      en: >-
+        Read classical Arabic with tools; explain the sciences of the Qur'an and hadith terminology; describe the
+        four Sunni schools of law and the Sunni theological traditions without ranking them; map an argument.
+  - n: 3
+    title: { en: Classical methods and civilization, ar: المناهج والحضارة }
+    milestone: { en: "Year 3 record: Classical methods", ar: "سجل السنة الثالثة: المناهج الأصيلة" }
+    can_do:
+      en: >-
+        Follow a classical commentary and a legal argument in the original; trace a hadith through its sources;
+        explain the principles of legal reasoning; read the science, art and societies of Islamic history from evidence.
+  - n: 4
+    title: { en: Critical scholarship, ar: البحث النقدي }
+    milestone: { en: "Year 4 record: Critical scholarship", ar: "سجل السنة الرابعة: البحث النقدي" }
+    can_do:
+      en: >-
+        Design a reproducible study; read complex primary sources independently; weigh arguments in theology and
+        philosophy fairly; describe a manuscript; begin a specialization.
+  - n: 5
+    title: { en: Specialization and research, ar: التخصص والبحث }
+    milestone: { en: "Year 5 record: Programme completion (non-degree)", ar: "سجل السنة الخامسة: إتمام البرنامج ⁦(بلا شهادة جامعية)⁩" }
+    can_do:
+      en: >-
+        Complete a four-course specialization and an original capstone project; integrate language, interpretation
+        and source criticism on one text; keep learning with a plan of your own.
+
+semesters:
+  - { n: 1, year: 1, title: { en: Foundations, ar: الأسس } }
+  - { n: 2, year: 1, title: { en: Essential disciplines, ar: العلوم الأساسية } }
+  - { n: 3, year: 2, title: { en: Intellectual instruments, ar: علوم الآلة } }
+  - { n: 4, year: 2, title: { en: Texts and comparative foundations, ar: النصوص والأسس المقارنة } }
+  - { n: 5, year: 3, title: { en: Classical methods, ar: المناهج الأصيلة } }
+  - { n: 6, year: 3, title: { en: Society and material civilization, ar: المجتمع والحضارة المادية } }
+  - { n: 7, year: 4, title: { en: Critical scholarship, ar: البحث النقدي } }
+  - { n: 8, year: 4, title: { en: Research tools and application, ar: أدوات البحث والتطبيق } }
+  - { n: 9, year: 5, title: { en: Specialization and independent research, ar: التخصص والبحث المستقل } }
+  - { n: 10, year: 5, title: { en: Integration and lifelong scholarship, ar: التكامل والتعلّم المستمر } }
+
+# kind: core (a fixed course), elective (a slot filled by the learner's track), capstone.
+slots:
+  # Year 1 · Semester 1
+  - { code: ISL101, semester: 1, kind: core, strand: scholarship, requires: [], concurrent: [], bridge: [BRG003, BRG004] }
+  - { code: ARB101, semester: 1, kind: core, strand: arabic, requires: [], concurrent: [], bridge: [BRG001] }
+  - { code: QUR101, semester: 1, kind: core, strand: quran, requires: [], concurrent: [ISL101] }
+  - { code: THE101, semester: 1, kind: core, strand: creed, requires: [], concurrent: [ISL101] }
+  - { code: SIR101, semester: 1, kind: core, strand: history, requires: [], concurrent: [ISL101] }
+  - { code: SKL101, semester: 1, kind: core, strand: scholarship, requires: [], concurrent: [], bridge: [BRG002, BRG005] }
+  # Year 1 · Semester 2
+  - { code: ARB102, semester: 2, kind: core, strand: arabic, requires: [ARB101], concurrent: [] }
+  - { code: QUR102, semester: 2, kind: core, strand: quran, requires: [QUR101], concurrent: [] }
+  - { code: HAD101, semester: 2, kind: core, strand: hadith, requires: [ISL101], concurrent: [] }
+  - { code: FIQ101, semester: 2, kind: core, strand: law, requires: [ISL101], concurrent: [] }
+  - { code: SIR102, semester: 2, kind: core, strand: history, requires: [SIR101], concurrent: [] }
+  - { code: ETH101, semester: 2, kind: core, strand: society, requires: [THE101], concurrent: [] }
+  # Year 2 · Semester 3
+  - { code: ARB201, semester: 3, kind: core, strand: arabic, requires: [ARB102], concurrent: [] }
+  - { code: QUR201, semester: 3, kind: core, strand: quran, requires: [QUR102], concurrent: [] }
+  - { code: HAD201, semester: 3, kind: core, strand: hadith, requires: [HAD101], concurrent: [] }
+  - { code: FIQ201, semester: 3, kind: core, strand: law, requires: [FIQ101], concurrent: [] }
+  - { code: LOG201, semester: 3, kind: core, strand: creed, requires: [SKL101], concurrent: [] }
+  - { code: HIS201, semester: 3, kind: core, strand: history, requires: [SIR102], concurrent: [] }
+  # Year 2 · Semester 4
+  - { code: ARB202, semester: 4, kind: core, strand: arabic, requires: [ARB201], concurrent: [] }
+  - { code: QUR202, semester: 4, kind: core, strand: quran, requires: [QUR201], concurrent: [] }
+  - { code: THE201, semester: 4, kind: core, strand: creed, requires: [THE101, LOG201], concurrent: [] }
+  - { code: FIQ202, semester: 4, kind: core, strand: law, requires: [FIQ201], concurrent: [] }
+  - { code: HAD202, semester: 4, kind: core, strand: hadith, requires: [HAD201], concurrent: [] }
+  - { code: HIS202, semester: 4, kind: core, strand: history, requires: [HIS201], concurrent: [] }
+  # Year 3 · Semester 5
+  - { code: ARB301, semester: 5, kind: core, strand: arabic, requires: [ARB202], concurrent: [] }
+  - { code: USL301, semester: 5, kind: core, strand: law, requires: [FIQ202, LOG201], concurrent: [] }
+  - { code: QUR301, semester: 5, kind: core, strand: quran, requires: [QUR202, ARB202], concurrent: [] }
+  - { code: HAD301, semester: 5, kind: core, strand: hadith, requires: [HAD202, ARB202], concurrent: [] }
+  - { code: FIQ301, semester: 5, kind: core, strand: law, requires: [FIQ202], concurrent: [] }
+  - { code: HIS301, semester: 5, kind: core, strand: history, requires: [HIS202], concurrent: [] }
+  # Year 3 · Semester 6
+  - { code: ARB302, semester: 6, kind: core, strand: arabic, requires: [ARB301], concurrent: [] }
+  - { code: USL302, semester: 6, kind: core, strand: law, requires: [USL301], concurrent: [] }
+  - { code: FIQ302, semester: 6, kind: core, strand: law, requires: [FIQ301, USL301], concurrent: [] }
+  - { code: SCI301, semester: 6, kind: core, strand: civilization, requires: [HIS202], concurrent: [], bridge: [BRG006] }
+  - { code: ART301, semester: 6, kind: core, strand: civilization, requires: [HIS202], concurrent: [] }
+  - { code: SOC301, semester: 6, kind: core, strand: society, requires: [HIS202, SKL101], concurrent: [] }
+  # Year 4 · Semester 7
+  - { code: RES401, semester: 7, kind: core, strand: scholarship, requires: [HIS301, SKL101], concurrent: [] }
+  - { code: ARB401, semester: 7, kind: core, strand: arabic, requires: [ARB302], concurrent: [] }
+  - { code: THE401, semester: 7, kind: core, strand: creed, requires: [THE201, LOG201], concurrent: [] }
+  - { code: QUR401, semester: 7, kind: core, strand: quran, requires: [QUR301, ARB301], concurrent: [] }
+  - { code: HAD401, semester: 7, kind: core, strand: hadith, requires: [HAD301, ARB301], concurrent: [] }
+  - { code: CMP401, semester: 7, kind: core, strand: creed, requires: [THE201], concurrent: [RES401] }
+  # Year 4 · Semester 8
+  - { code: RES402, semester: 8, kind: core, strand: scholarship, requires: [RES401], concurrent: [] }
+  - { code: HER401, semester: 8, kind: core, strand: civilization, requires: [ARB302, RES401], concurrent: [] }
+  - { code: ETH401, semester: 8, kind: core, strand: society, requires: [ETH101, USL302], concurrent: [] }
+  - { code: ECO401, semester: 8, kind: core, strand: society, requires: [FIQ301, SOC301], concurrent: [] }
+  - { code: EDU401, semester: 8, kind: core, strand: society, requires: [SKL101, ETH101], concurrent: [] }
+  - { code: SP401, semester: 8, kind: elective, strand: specialization, elective_index: 1, requires: [], concurrent: [] }
+  # Year 5 · Semester 9
+  - { code: SP501, semester: 9, kind: elective, strand: specialization, elective_index: 2, requires: [SP401], concurrent: [] }
+  - { code: SP502, semester: 9, kind: elective, strand: specialization, elective_index: 3, requires: [SP401], concurrent: [] }
+  - { code: RES501, semester: 9, kind: core, strand: scholarship, requires: [RES402, HER401], concurrent: [] }
+  - { code: HIS501, semester: 9, kind: core, strand: history, requires: [HIS301, SOC301], concurrent: [] }
+  - { code: SEM501, semester: 9, kind: core, strand: scholarship, requires: [THE401, USL302], concurrent: [] }
+  - { code: CAP501, semester: 9, kind: capstone, strand: scholarship, requires: [RES401, RES402], concurrent: [] }
+  # Year 5 · Semester 10
+  - { code: SP503, semester: 10, kind: elective, strand: specialization, elective_index: 4, requires: [SP501, SP502], concurrent: [] }
+  - { code: SYN501, semester: 10, kind: core, strand: scholarship, requires: [ARB401, QUR401, HAD401], concurrent: [] }
+  - { code: HER501, semester: 10, kind: core, strand: civilization, requires: [HER401, EDU401], concurrent: [] }
+  - { code: CAP502, semester: 10, kind: capstone, strand: scholarship, requires: [CAP501, RES501], concurrent: [] }
+  - { code: SKL501, semester: 10, kind: core, strand: scholarship, requires: [RES401, SEM501], concurrent: [] }
+  - { code: LIF501, semester: 10, kind: core, strand: scholarship, requires: [], concurrent: [CAP502] }
+
+# The optional entry bridge, outside the 4,800 hours. Taken as a diagnostic suggests, at any age.
+bridge:
+  - { code: BRG001, hours: 30, title: { en: Arabic script and pronunciation, ar: الخط العربي والنطق } }
+  - { code: BRG002, hours: 15, title: { en: Reading and note-taking, ar: القراءة وتدوين الملاحظات } }
+  - { code: BRG003, hours: 15, title: { en: Digital literacy and weighing sources, ar: الثقافة الرقمية وتقويم المصادر } }
+  - { code: BRG004, hours: 15, title: { en: Orientation to Islamic terms, ar: مدخل إلى المصطلحات الإسلامية } }
+  - { code: BRG005, hours: 25, title: { en: Academic writing, ar: الكتابة الأكاديمية } }
+  - { code: BRG006, hours: 20, title: { en: Mathematical literacy for the labs, ar: الثقافة الرياضية للمختبرات } }

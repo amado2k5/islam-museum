@@ -1,0 +1,281 @@
+id: FIQ202
+kind: core
+title:
+  en: "Fiqh III: schools, legal history and causes of disagreement"
+  ar: "الفقه ٣: المذاهب وتاريخ التشريع وأسباب الخلاف"
+short:
+  en: How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.
+  ar: كيف نشأت المذاهب الأربعة، ومن يمثّل كلًّا منها وفي أي الكتب، وكيف يرتّب المذهب أقواله، ولماذا يختلف الفقهاء، من كتاب ابن رشد.
+domain: fiqh
+domains: [fiqh]
+year: 2
+semester: 4
+hours: 80
+requires: [FIQ201]
+concurrent: []
+description:
+  en: >-
+    FIQ101 and FIQ201 showed you the four schools side by side on worship, and often they differed. This course
+    asks where the schools came from and why they differ. It begins with law among the Companions and in the
+    circles of Madina, Kufa and other cities. It then takes each school in turn: the founder in his place and
+    time, the sources he stressed, the students who carried his teaching, the books in which it is read, and
+    the lands where it spread. You meet the schools that did not last and the Ja'fari, Zaydi and Ibadi schools.
+    You then go inside a school and learn how it ranks its jurists and its opinions, and how to find the position
+    a school relies on. The second half studies the causes of disagreement from the introduction of Bidayat
+    al-mujtahid of Ibn Rushd (d. 595/1198), and applies them to questions you already know. A last module follows
+    the schools through courts, colleges, the debate on ijtihad and modern codification. The course describes
+    every school in its context and ranks none.
+why:
+  en: >-
+    FIQ301 and FIQ302 take the four schools into transactions and family law and assume you can find and cite a
+    school's relied-upon position. USL301 and USL302 study the theory behind the causes of disagreement met here,
+    and the fiqh track reads a school's own books at length.
+outcomes:
+  - { id: FIQ202.O1, level: understand, text: { en: "Describe the Hanafi, Maliki, Shafi'i and Hanbali approaches to law, each in its historical context of founder, region, stressed sources, authorities and books, without ranking them." } }
+  - { id: FIQ202.O2, level: remember, text: { en: "Recall the principal jurists, books, places and dates of the four schools and of the period before them." } }
+  - { id: FIQ202.O3, level: understand, text: { en: "Explain how law was practised and transmitted among the Companions and in the regional circles before the schools took form." } }
+  - { id: FIQ202.O4, level: understand, text: { en: "Explain how a school works from inside: the ranks of its jurists, the ranks of its opinions, and the layers of base text, commentary and gloss." } }
+  - { id: FIQ202.O5, level: analyze, text: { en: "Identify the cause of disagreement on a given question as Ibn Rushd classifies it, citing his text." } }
+  - { id: FIQ202.O6, level: apply, text: { en: "Find the position a school relies on for a given question in an authoritative book of that school and cite it with the school's own term for its rank." } }
+  - { id: FIQ202.O7, level: understand, text: { en: "Describe the schools that did not survive and the Ja'fari, Zaydi and Ibadi schools accurately and in their own terms." } }
+  - { id: FIQ202.O8, level: analyze, text: { en: "Compile a comparison of the four schools on one question that sets out each position, its evidence, its reasoning and the cause of the difference." } }
+  - { id: FIQ202.O9, level: evaluate, text: { en: "Judge whether a statement about a school's position is accurate, drawn from an authoritative source and free of ranking, and correct it where it is not." } }
+modules:
+  - n: 1
+    title: { en: "Law among the Companions", ar: "الفقه في عصر الصحابة" }
+    summary: { en: "A school of law is a method, a body of positions and a chain of teachers. Before there were schools there were Companions who were asked questions and answered them. Some gave many opinions and some few; they knew different reports, weighed them differently, and sometimes disagreed without blaming one another. You learn who the leading jurists among them were, where they settled, how they reasoned when no text was found, and what kinds of difference already appear in their generation." }
+    outcomes: [FIQ202.O3, FIQ202.O2]
+    practice_minutes: 80
+    practice: { en: "Define a school of law in three parts; place twelve Companions known for legal opinions in the cities where they taught; classify eight reported disagreements among Companions by the reason given for each; summarise in one hundred words why Shah Wali Allah says they differed." }
+    primary_source: { en: "The opening chapter of al-Insaf fi bayan sabab al-ikhtilaf of Shah Wali Allah on why the Companions and the Successors differed, in Arabic with a facing translation: you list the reasons he gives and one example of each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a school of law is", ar: "ما المذهب الفقهي؟" }, objectives: ["Define a school as a method, a body of positions and a chain of teachers", "Explain why this course follows two courses on the rulings of worship", "State what the course will not do: rank the schools or give rulings"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The jurists among the Companions", ar: "فقهاء الصحابة" }, objectives: ["Name the seven Companions from whom the most legal opinions are transmitted", "Assign the leading jurist Companions to Madina, Makka, Kufa, Basra, Syria and Egypt", "Explain why the city in which a Companion settled mattered for later law"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How they reasoned and how they differed", ar: "اجتهاد الصحابة واختلافهم" }, objectives: ["Describe consultation and reasoning by likeness in the practice of the first caliphs", "Explain the report of the prayer on the way to Banu Qurayza as a model of accepted difference", "Give three examples of questions on which Companions held different views"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Shah Wali Allah on the first differences", ar: "الدهلوي في أسباب اختلاف الصحابة والتابعين" }, objectives: ["List the reasons the chapter gives for difference among the Companions", "Match each reason to the example he gives", "State which of these reasons reappear in the later schools"] }
+  - n: 2
+    title: { en: "The regional circles", ar: "حلقات الأمصار: المدينة والكوفة وغيرهما" }
+    summary: { en: "The students of the Companions taught in the cities where their teachers had lived, and by the early second century each great city had its own body of legal teaching. Madina had its seven jurists and their heirs; Kufa had the line of Ibn Mas'ud through Ibrahim al-Nakha'i; Makka, Basra, Syria and Egypt had their own masters. Later writers sorted these circles into people of hadith and people of reasoned opinion. You learn the circles and their chains, and you test how far the two labels fit." }
+    outcomes: [FIQ202.O3, FIQ202.O2, FIQ202.O9]
+    practice_minutes: 80
+    practice: { en: "Draw the teaching chain from a Companion to a founder for Madina and for Kufa; name the seven jurists of Madina; match ten Successors to their cities; assess six statements that use the labels people of hadith and people of opinion and correct those that overstate." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Madina: the seven jurists and their heirs", ar: "المدينة: الفقهاء السبعة ومن بعدهم" }, objectives: ["Name the seven jurists of Madina as usually listed", "Trace the chain from the Companions of Madina through al-Zuhri and Rabi'a to Malik", "Explain why the practice of Madina carried weight for its scholars"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kufa: from Ibn Mas'ud to Hammad", ar: "الكوفة: من ابن مسعود إلى حماد بن أبي سليمان" }, objectives: ["Trace the chain from Ibn Mas'ud and 'Ali through 'Alqama, Ibrahim al-Nakha'i and Hammad to Abu Hanifa", "Explain why new cases were more frequent in Iraq", "Describe the Kufan caution about reports whose transmitters were unknown to them"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Makka, Basra, Syria and Egypt", ar: "مكة والبصرة والشام ومصر" }, objectives: ["Name the leading jurist of each of the four centres in the Successor generations", "Place al-Awza'i and al-Layth ibn Sa'd in their regions with their death dates", "Explain how travel for knowledge began to link the centres"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "People of hadith and people of opinion: what the labels meant", ar: "أهل الحديث وأهل الرأي: معنى اللقبين وحدودهما" }, objectives: ["State what each label claimed about method", "Give two examples that do not fit the simple division", "Explain why historians now describe a range and not two camps"] }
+  - n: 3
+    title: { en: "Abu Hanifa and the Hanafi school", ar: "أبو حنيفة والمذهب الحنفي" }
+    summary: { en: "Abu Hanifa (d. 150/767) taught in Kufa by putting questions to a circle of students and arguing them through. His method, as his school reports it, takes the Qur'an, the Sunna and the views of the Companions, and then reasons by analogy and by juristic preference. The school is the work of several hands: Abu Yusuf, who became chief judge, and Muhammad al-Shaybani, who wrote its foundational books. You study the founder, his companions, the books from al-Quduri to Ibn 'Abidin, and the spread of the school under Abbasid, Seljuk, Ottoman and Mughal rule." }
+    outcomes: [FIQ202.O1, FIQ202.O2, FIQ202.O6]
+    practice_minutes: 80
+    practice: { en: "Place ten Hanafi jurists and books on a timeline; state the order of sources attributed to Abu Hanifa; name the six books of the manifest transmission; find one ruling studied in FIQ101 in al-Quduri and in the Hidaya and record how the commentary adds evidence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Abu Hanifa in Kufa", ar: "أبو حنيفة في الكوفة" }, objectives: ["Give the dates, city and principal teacher of Abu Hanifa", "Report the statement attributed to him on the order in which he took his sources", "Define juristic preference as Hanafi authors define it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The companions: Abu Yusuf, al-Shaybani and Zufar", ar: "الأصحاب: أبو يوسف ومحمد بن الحسن وزفر" }, objectives: ["State the role of Abu Yusuf as chief judge and of al-Shaybani as author", "Name the six books of the manifest transmission", "Explain why the school's position is sometimes that of the companions and not of the founder"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The books and the spread of the school", ar: "كتب المذهب وانتشاره" }, objectives: ["Name six Hanafi works from al-Quduri to Ibn 'Abidin with their authors and death dates", "Distinguish a primer, a commentary and a collection of legal opinions among them", "Name the regions where the school is followed today and the dynasties that favoured it"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "From al-Quduri to the Hidaya: finding a Hanafi position", ar: "من القدوري إلى الهداية: الوصول إلى قول الحنفية" }, objectives: ["Locate a question in the primer and in the Hidaya by chapter", "Record the position, the dissent of the companions if any, and the evidence given", "Cite both books correctly"] }
+  - n: 4
+    title: { en: "Malik and the Maliki school", ar: "مالك والمذهب المالكي" }
+    summary: { en: "Malik ibn Anas (d. 179/795) lived and taught in Madina and held that the continuous practice of its people was itself evidence of the Sunna. His Muwatta' joins reports, the views of Companions and Successors, and that practice. His students carried the teaching to Egypt, Qayrawan and al-Andalus, where the Mudawwana of Sahnun became the school's second foundation. You study the founder and his method, the transmissions, the books from the Risala to the Mukhtasar of Khalil, and the school's home in North and West Africa." }
+    outcomes: [FIQ202.O1, FIQ202.O2, FIQ202.O6]
+    practice_minutes: 80
+    practice: { en: "Place ten Maliki jurists and books on a timeline and a map; explain the practice of the people of Madina in your own words with one example; summarise both sides of the correspondence of Malik and al-Layth; find one ruling studied in FIQ201 in the Risala and in a commentary on Khalil." }
+    primary_source: { en: "The letter of Malik to al-Layth ibn Sa'd on following the practice of Madina and the reply of al-Layth, as the classical sources transmit them, in Arabic with a facing translation: you state the claim of each letter and the evidence each offers." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Malik in Madina: the Muwatta' and the practice of its people", ar: "مالك في المدينة: الموطأ وعمل أهل المدينة" }, objectives: ["Give the dates and city of Malik and describe what the Muwatta' contains", "Explain the practice of the people of Madina as a source in his method", "Define consideration of public interest and blocking the means as Maliki authors use them"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Students and transmissions: from Ibn al-Qasim to Sahnun", ar: "التلاميذ والروايات: من ابن القاسم إلى سحنون" }, objectives: ["Name four students of Malik and the region each taught in", "Describe how the Mudawwana was compiled and why it ranks beside the Muwatta'", "Explain why the transmission of Ibn al-Qasim is preferred in the school"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The books and the spread of the school", ar: "كتب المذهب وانتشاره" }, objectives: ["Name six Maliki works from the Risala to the commentaries on Khalil with authors and death dates", "Describe the place of the Mukhtasar of Khalil in later teaching", "Name the regions where the school is followed today"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "Malik and al-Layth: a correspondence on method", ar: "مالك والليث: مراسلة في المنهج" }, objectives: ["State what Malik asks of al-Layth and why", "State the reply of al-Layth and the examples he gives", "Describe the tone of the exchange as a model of scholarly disagreement"] }
+  - n: 5
+    title: { en: "Al-Shafi'i and the Shafi'i school", ar: "الشافعي والمذهب الشافعي" }
+    summary: { en: "Muhammad ibn Idris al-Shafi'i (d. 204/820) studied with Malik in Madina, debated al-Shaybani in Iraq and settled in Egypt, and he knew both methods from inside. In the Risala he set out how the Qur'an and the Sunna are to be understood together, when a single report binds, and what analogy may do. His teaching exists in an old Iraqi and a new Egyptian form. You study his life, read a passage of the Risala, and follow the school through al-Muzani to al-Rafi'i and al-Nawawi and the two great late commentaries." }
+    outcomes: [FIQ202.O1, FIQ202.O2, FIQ202.O6]
+    practice_minutes: 80
+    practice: { en: "Trace the journeys of al-Shafi'i on a map with dates; summarise in one hundred words what the Risala says of the Sunna beside the Qur'an; place ten Shafi'i jurists and books on a timeline; find one ruling studied in FIQ101 in Abu Shuja' and in the Minhaj of al-Nawawi." }
+    primary_source: { en: "A passage of the Risala of al-Shafi'i on the authority of the Sunna and the place of analogy, in Arabic with a facing translation: you outline the argument and note which earlier practice he is answering. Legal theory proper waits for USL301." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Shafi'i between Hijaz, Iraq and Egypt", ar: "الشافعي بين الحجاز والعراق ومصر" }, objectives: ["Give the dates of al-Shafi'i and the stages of his life in order", "Name his principal teachers in Makka, Madina and Iraq", "Explain what the old and the new doctrine are"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The Risala: a first reading in its context", ar: "الرسالة: قراءة أولى في سياقها" }, objectives: ["State the question the Risala was written to answer", "Summarise its position on a sound report from a single transmitter", "State its position on analogy and on juristic preference"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Students, the two routes and the two shaykhs", ar: "التلاميذ والطريقتان والشيخان" }, objectives: ["Name three Egyptian students of al-Shafi'i and the work of each", "Describe the Iraqi and Khurasani routes of transmitting the school", "Explain why the agreement of al-Rafi'i and al-Nawawi settles the school's position for later jurists"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The books and the spread of the school", ar: "كتب المذهب وانتشاره" }, objectives: ["Name six Shafi'i works from the Umm to the two late commentaries on the Minhaj with authors and death dates", "Describe the role of the Minhaj of al-Nawawi in later teaching", "Name the regions where the school is followed today"] }
+  - n: 6
+    title: { en: "Ahmad ibn Hanbal and the Hanbali school", ar: "أحمد بن حنبل والمذهب الحنبلي" }
+    summary: { en: "Ahmad ibn Hanbal (d. 241/855) of Baghdad was first a collector of reports, and he disliked having his opinions written down. His law is known from the questions his students put to him, which al-Khallal gathered a generation later, and it often survives in more than one transmitted answer. Ibn al-Qayyim summed up his method in five principles. You study the founder, the responsa and their collectors, the books from al-Khiraqi and Ibn Qudama to al-Buhuti, and then set all four schools on one map and timeline." }
+    outcomes: [FIQ202.O1, FIQ202.O2, FIQ202.O6]
+    practice_minutes: 80
+    practice: { en: "State the five principles Ibn al-Qayyim attributes to Ahmad; explain why the school often reports two or more transmitted views; place ten Hanbali jurists and books on a timeline; complete a table of the four founders with dates, cities, teachers, stressed sources and first books." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ahmad in Baghdad: reports before opinion", ar: "أحمد في بغداد: الأثر قبل الرأي" }, objectives: ["Give the dates and city of Ahmad and his relation to al-Shafi'i", "State the five principles of his method as Ibn al-Qayyim lists them", "Explain his preference for a Companion's view or a weaker report over analogy, in the sense his school gives it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The responsa and their collectors", ar: "المسائل ورواتها" }, objectives: ["Name four transmitters of the responsa of Ahmad", "Describe what al-Khallal did and why al-Khiraqi's short text matters", "Define a transmitted view and a derived view in Hanbali usage"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The books and the spread of the school", ar: "كتب المذهب وانتشاره" }, objectives: ["Name the four graded works of Ibn Qudama and the reader each was written for", "Name four later works from al-Mardawi to al-Buhuti with authors and death dates", "Name the regions where the school has been followed in the past and today"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Four schools on one map and one timeline", ar: "المذاهب الأربعة في خريطة واحدة وخط زمني واحد" }, objectives: ["Plot the founders, their main students and ten books of each school on a shared timeline", "Mark the regions of each school in the fourth, eighth and fourteenth centuries of the Hijra", "Find three scholars who studied under masters of more than one school"] }
+  - n: 7
+    title: { en: "Schools that did not last, and other living schools", ar: "مذاهب اندثرت ومذاهب أخرى باقية" }
+    summary: { en: "Four schools is the outcome of a history, not its starting point. Al-Awza'i, Sufyan al-Thawri, al-Layth, Abu Thawr and al-Tabari all had followers for a time. The Zahiri school of Dawud, which refused analogy, lasted longest and left the great work of Ibn Hazm. Outside the four, the Ja'fari school of the Twelver Shi'a, the Zaydi school and the Ibadi school have each a continuous tradition of their own. You learn why some schools faded, describe the living ones accurately, and ask how the number four came to be fixed." }
+    outcomes: [FIQ202.O7, FIQ202.O2, FIQ202.O9]
+    practice_minutes: 80
+    practice: { en: "Match eight jurists whose schools faded to their regions and dates; give three reasons historians offer for why a school survived or did not; write a five-sentence accurate outline of each of the Ja'fari, Zaydi and Ibadi schools; correct six inaccurate statements about schools outside the four." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Al-Awza'i, al-Thawri, al-Layth, Abu Thawr and al-Tabari", ar: "الأوزاعي والثوري والليث وأبو ثور والطبري" }, objectives: ["Name the region and death date of each of the five", "Report the saying attributed to al-Shafi'i about al-Layth and his students", "Explain where the opinions of these jurists can still be read"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The Zahiris: Dawud and Ibn Hazm", ar: "الظاهرية: داود وابن حزم" }, objectives: ["State the Zahiri principle of holding to the apparent sense and refusing analogy", "Describe the Muhalla of Ibn Hazm and its method", "Explain why jurists of the four schools still cite Zahiri positions"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The Ja'fari, Zaydi and Ibadi schools", ar: "المذاهب الجعفري والزيدي والإباضي" }, objectives: ["Name the figure each school traces itself to and one of its principal books", "State one feature of method each school names as its own", "Name the regions where each is followed today"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Why four?", ar: "لماذا أربعة؟" }, objectives: ["List three factors historians give for the survival of a school: students, books and public office", "Explain that no single decree fixed the number", "Compare two historians' accounts of when the schools took their classical form"] }
+  - n: 8
+    title: { en: "Inside a school: ranks of jurists and ranks of opinions", ar: "داخل المذهب: طبقات الفقهاء ومراتب الأقوال" }
+    summary: { en: "To say the Shafi'is hold a view is to make a claim about a library. A school is read in base texts, commentaries and glosses, and not every opinion in them is the school's. Each school ranks its jurists, from the founder to those who only transmit, and ranks its opinions with a technical vocabulary: the manifest transmission, the well-known, the more correct, the relied-upon. You learn these systems, read al-Nawawi's own explanation of his terms, and practise the route to the relied-upon position in each school." }
+    outcomes: [FIQ202.O4, FIQ202.O6, FIQ202.O9]
+    practice_minutes: 80
+    practice: { en: "Sort twelve works into base text, commentary and gloss; reproduce one classical ranking of jurists; define ten terms of ranking and assign each to its school; for four questions studied in FIQ101 and FIQ201 find and cite the relied-upon position of each school with its term." }
+    primary_source: { en: "The preface of Minhaj al-talibin of al-Nawawi, in which he defines the terms he uses to rank the views of al-Shafi'i and of the school's jurists, in Arabic with a facing translation: you tabulate each term with what it signals." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Base text, commentary and gloss", ar: "المتن والشرح والحاشية" }, objectives: ["Define the three layers and the abridgement", "Explain why later books of a school are usually the safer guide to its settled position", "Read the layout of a printed page that carries all three layers"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The ranks of jurists", ar: "طبقات الفقهاء" }, objectives: ["List the ranks from the independent jurist to the follower as one classical scheme gives them", "Place six named jurists in a rank and say on whose authority", "Report one classical criticism of such schemes"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The ranks of opinions and their vocabulary", ar: "مراتب الأقوال ومصطلحاتها" }, objectives: ["Define the Hanafi terms for the manifest transmission and the position for legal opinion", "Define the Maliki terms for the well-known and the preponderant", "Explain al-Nawawi's terms for the views of al-Shafi'i and of his school, and the Hanbali terms for transmitted and derived views"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Finding the relied-upon position", ar: "الوصول إلى المعتمد في المذهب" }, objectives: ["Name for each school two books later jurists treat as decisive", "Find the relied-upon position on one question in each of the four schools", "Cite it with the school's term for its rank and note any recorded dissent"] }
+  - n: 9
+    title: { en: "Why jurists disagree I: Ibn Rushd's introduction", ar: "أسباب اختلاف الفقهاء ١: مقدمة بداية المجتهد" }
+    summary: { en: "Ibn Rushd of Cordoba (d. 595/1198), judge and philosopher, wrote Bidayat al-mujtahid to set out the agreed and disputed questions of law with the reason for each dispute. His short introduction names the ways rulings are received from the texts and six kinds of cause for disagreement, from a word with two meanings to a conflict between two proofs. You read the introduction closely, set beside it the accounts of Ibn Taymiyya and Shah Wali Allah, and practise naming causes. The theory behind them is the business of USL301 and USL302." }
+    outcomes: [FIQ202.O5, FIQ202.O2]
+    practice_minutes: 80
+    practice: { en: "List the six causes of Ibn Rushd from memory with an example of each; classify fifteen short described disagreements under one of the six; summarise the three kinds of excuse in Ibn Taymiyya's treatise; compare the three authors' accounts in a table of what each stresses." }
+    primary_source: { en: "The introduction of Bidayat al-mujtahid of Ibn Rushd, read whole in Arabic with a facing translation: you outline the ways rulings are received and copy his list of the six causes of disagreement." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Ibn Rushd and the aim of his book", ar: "ابن رشد وغاية كتابه" }, objectives: ["Give the dates, city and offices of Ibn Rushd and distinguish him from his grandfather the Maliki jurist", "State the aim of the book in his own words", "Describe how each chapter is arranged: the agreed, the disputed, and the cause"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The introduction: how rulings are received and the six causes", ar: "المقدمة: طرق تلقي الأحكام وأسباب الاختلاف الستة" }, objectives: ["State the three ways rulings are received from the Prophet: words, acts and approvals", "List the six causes of disagreement in his order", "Give his example or one of your own for each cause"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Other classical accounts: Ibn Taymiyya and Shah Wali Allah", ar: "تقريرات أخرى: ابن تيمية والدهلوي" }, objectives: ["State the three kinds of excuse Ibn Taymiyya gives for an imam who did not follow a report", "List five of his ten reasons", "Explain what Shah Wali Allah adds about the people of hadith and the people of opinion"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Naming the cause", ar: "تعيين سبب الخلاف" }, objectives: ["Classify ten described disagreements under one of the six causes", "Justify each classification in one sentence", "Mark the cases in which two causes operate together"] }
+  - n: 10
+    title: { en: "Why jurists disagree II: Ibn Rushd on questions you know", ar: "أسباب اختلاف الفقهاء ٢: مسائل سبقت دراستها" }
+    summary: { en: "The causes come alive on questions whose rulings you have already studied. In purification, how much of the head is wiped turns on one particle in a verse, and whether touching breaks ablution turns on a word with a literal and a figurative sense. In prayer, recitation behind the imam turns on reports that seem to conflict. In zakat, whether a child's wealth is liable turns on what zakat is. You read Ibn Rushd on each, then build your first full comparison table. No position is preferred." }
+    outcomes: [FIQ202.O5, FIQ202.O8]
+    practice_minutes: 80
+    practice: { en: "For six questions from FIQ101 and FIQ201 read the passage of Ibn Rushd and record the positions, the jurists he names and the cause he gives; check his report of each school against that school's own primer and note any difference; complete one four-school comparison table." }
+    primary_source: { en: "Passages of Bidayat al-mujtahid on wiping the head, on touching and ablution, on reciting behind the imam and on the zakat of a child's wealth, in Arabic with a facing translation: for each you record the positions and the cause in his words." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Purification: a particle and a word with two senses", ar: "الطهارة: حرف ولفظ مشترك" }, objectives: ["State the positions on how much of the head is wiped and the cause Ibn Rushd gives, citing Qur'an 5:6 by number", "State the positions on touching and ablution and the cause he gives", "Name the kind of cause in each case from his list of six"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Prayer: reports that seem to conflict", ar: "الصلاة: تعارض ظواهر الآثار" }, objectives: ["State the positions on reciting behind the imam with the jurists Ibn Rushd names", "Identify the reports each side relies on, by collection", "Explain how reconciling and preferring produce different positions"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Fasting and zakat: what kind of duty is this?", ar: "الصوم والزكاة: ما حقيقة هذا الواجب؟" }, objectives: ["State the positions on the zakat of a child's wealth and the cause Ibn Rushd gives", "State the positions on whether a sighting in one land binds another and the report at issue", "Explain how a difference about the nature of a duty differs from a difference about a text"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A four-school comparison table with causes", ar: "جدول مقارن للمذاهب الأربعة مع أسباب الخلاف" }, objectives: ["Set out position, evidence and reasoning for each school on one question", "Add the cause of difference with a citation of Ibn Rushd", "Check each school's column against a book of that school"] }
+  - n: 11
+    title: { en: "The schools in history", ar: "المذاهب في التاريخ: القضاء والمدارس والتقليد والتقنين" }
+    summary: { en: "The schools were also institutions. Rulers appointed judges by school, colleges endowed chairs for each, and in 663/1265 Cairo was given four chief judges. Jurists debated who might still reason independently and whether a layman may move between schools, and modern historians debate whether the gate of ijtihad was ever closed. In the nineteenth century states began to turn school law into codes, and in the twentieth, councils of jurists began to deliberate together. You study each as history; the theory of ijtihad and following belongs to USL302." }
+    outcomes: [FIQ202.O1, FIQ202.O4, FIQ202.O9]
+    practice_minutes: 80
+    practice: { en: "Order ten events from the founding of the Nizamiyya to the first fiqh academies; summarise the two sides of the modern debate on the gate of ijtihad with their authors; state three classical positions on moving between schools with attribution; correct six sweeping statements about the schools in history." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Judges, colleges and four chief judges", ar: "القضاء والمدارس وقضاة القضاة الأربعة" }, objectives: ["Explain how appointment to judgeships spread a school", "Describe the college endowed for all four schools in Baghdad in 631/1234", "State what Baybars changed in Cairo in 663/1265 and one explanation historians give for it"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "Ijtihad and following in outline, and a modern debate", ar: "الاجتهاد والتقليد بإيجاز ونقاش حديث" }, objectives: ["Define ijtihad and following as the jurists do", "State the older thesis that the gate of ijtihad closed and the reply of Wael Hallaq", "Explain why the answer depends on what is meant by ijtihad"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Crossing between schools, and the manners of disagreement", ar: "الانتقال بين المذاهب وأدب الخلاف" }, objectives: ["Define combining schools and seeking out concessions and report the positions on each with attribution", "Report three sayings of the imams in praise of one another", "Explain the maxim that a matter of legitimate difference is not to be denounced, and its limits as the jurists state them"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Codification and collective deliberation", ar: "التقنين والاجتهاد الجماعي" }, objectives: ["Describe the Ottoman Mecelle of 1869 to 1876 and the school it drew on", "Explain how twentieth-century family codes selected among the schools", "Name two fiqh academies and describe their published resolutions as documents, not as rulings for the learner"] }
+  - n: 12
+    title: { en: "The comparative issue dossier: integration and review", ar: "ملف المسألة المقارنة: تطبيق جامع ومراجعة" }
+    summary: { en: "A dossier gathers everything a reader needs to understand one disputed question: the positions of the four schools from their own books, the evidence, the reasoning, the cause of the difference and the context that makes each school's answer characteristic of it. It gives no ruling and prefers no school. The module teaches its design, works one dossier with guidance, practises the summary, and reviews the founders, the books, the ranking terms and the six causes." }
+    outcomes: [FIQ202.O8, FIQ202.O6, FIQ202.O5, FIQ202.O9, FIQ202.O1]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: founders and chains, books by school and layer, ranking terms, the six causes; then a complete practice dossier on a question not offered for the assignment, checked against a worked key and a neutrality checklist." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Designing a dossier", ar: "تصميم الملف" }, objectives: ["List the seven parts of a dossier in order", "Choose for each school a book that may speak for it and justify the choice", "Plan how internal disagreement within a school is recorded"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A guided dossier on a question from FIQ101", ar: "ملف بإرشاد في مسألة من الطهارة أو الصلاة" }, objectives: ["Record the relied-upon position of each school with citation and rank term", "Set out evidence and reasoning for each", "State the cause of difference with a citation of Ibn Rushd"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Writing in context, without ranking or ruling", ar: "الكتابة في السياق من غير ترجيح ولا إفتاء" }, objectives: ["Write one paragraph that relates each school's answer to its approach to sources", "Remove wording that prefers a school or advises the reader", "Add a note stating what the dossier does not settle"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة جامعة" }, objectives: ["Recall the founders, their chains and five books of each school without notes", "Define the ranking terms of each school", "Recite the six causes of Ibn Rushd and say what USL301 will add"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, 2 vols (Garnet, 1994 to 1996).", note: { en: "The backbone of the course. The introduction is read whole in module 9 and selected questions in module 10 and in the dossier." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Quduri (d. 428/1037), Mukhtasar al-Quduri.", note: { en: "The Hanafi primer of FIQ101 and FIQ201, used to find and check Hanafi positions." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Ibn Abi Zayd al-Qayrawani (d. 386/996), al-Risala.", note: { en: "The Maliki primer of FIQ101 and FIQ201, used to find and check Maliki positions." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Abu Shuja' al-Isfahani (d. after 500/1107), Matn al-Ghaya wa-l-taqrib.", note: { en: "The Shafi'i primer of FIQ101 and FIQ201, used to find and check Shafi'i positions." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Ibn Qudama (d. 620/1223), 'Umdat al-fiqh.", note: { en: "The Hanbali primer of FIQ101 and FIQ201, used to find and check Hanbali positions." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Shafi'i (d. 204/820), al-Risala. English: Islamic Jurisprudence: Shafi'i's Risala, trans. Majid Khadduri (Johns Hopkins Press, 1961); The Epistle on Legal Theory, ed. and trans. Joseph E. Lowry (New York University Press, 2013).", note: { en: "A passage is read in module 5 in its historical setting. Legal theory proper is USL301." } }
+  - { id: r7, kind: primary, access: library, cite: "Malik ibn Anas (d. 179/795), al-Muwatta', in the transmission of Yahya ibn Yahya al-Laythi.", note: { en: "The founding book of the Maliki school. Its make-up is described in module 4; its transmissions are studied in HAD202." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Marghinani (d. 593/1197), al-Hidaya sharh Bidayat al-mubtadi.", note: { en: "The classic Hanafi commentary, which gives the evidence of the school and of its opponents. Used in the workshop of module 3." } }
+  - { id: r9, kind: primary, access: library, cite: "Khalil ibn Ishaq (d. 776/1374), al-Mukhtasar, with the commentary of al-Dardir (d. 1201/1786), al-Sharh al-kabir.", note: { en: "The base text of later Maliki teaching with a standard commentary. Used in module 4 and for finding the well-known position." } }
+  - { id: r10, kind: primary, access: library, cite: "al-Nawawi (d. 676/1277), Minhaj al-talibin.", note: { en: "The base text of later Shafi'i teaching. Its preface on the terms of ranking is read in module 8." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn Qudama (d. 620/1223), al-Mughni.", note: { en: "A commentary on al-Khiraqi that records the positions and evidence of all the schools. Consulted in modules 6 and 10." } }
+  - { id: r12, kind: primary, access: library, cite: "Ibn 'Abidin (d. 1252/1836), Sharh 'Uqud rasm al-mufti.", note: { en: "A late Hanafi treatise on the ranks of jurists and books and on how the position for legal opinion is found. Used in module 8." } }
+  - { id: r13, kind: primary, access: public-domain, cite: "Ibn Taymiyya (d. 728/1328), Raf' al-malam 'an al-a'imma al-a'lam.", note: { en: "A short treatise on why a great jurist may not have followed a sound report, written in defence of all the imams. Read in module 9." } }
+  - { id: r14, kind: primary, access: public-domain, cite: "Shah Wali Allah al-Dihlawi (d. 1176/1762), al-Insaf fi bayan sabab al-ikhtilaf.", note: { en: "A short history of legal disagreement from the Companions to the schools. Read in modules 1 and 9." } }
+  - { id: r15, kind: primary, access: library, cite: "Ibn Qayyim al-Jawziyya (d. 751/1350), I'lam al-muwaqqi'in 'an Rabb al-'alamin.", note: { en: "Source for the list of Companions who gave legal opinions and for the five principles of Ahmad. Consulted in modules 1 and 6." } }
+  - { id: r16, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, the chapter on jurisprudence. English: The Muqaddimah, trans. Franz Rosenthal, 3 vols (Princeton University Press, 1958).", note: { en: "A historian's account of how the schools formed and where each spread. Read with module 7." } }
+  - { id: r17, kind: secondary, access: library, cite: "Wael B. Hallaq, The Origins and Evolution of Islamic Law (Cambridge University Press, 2005).", note: { en: "An academic history of the period from the Companions to the formed schools. Further reading for modules 1 to 7." } }
+  - { id: r18, kind: secondary, access: library, cite: "Wael B. Hallaq, 'Was the Gate of Ijtihad Closed?', International Journal of Middle East Studies 16 (1984), pp. 3 to 41.", note: { en: "The article that reopened the modern debate. Its argument is reported in module 11." } }
+  - { id: r19, kind: secondary, access: library, cite: "Christopher Melchert, The Formation of the Sunni Schools of Law, 9th to 10th Centuries C.E. (Brill, 1997).", note: { en: "An academic account of when and how the schools took their classical form. Compared with other accounts in module 7." } }
+  - { id: r20, kind: secondary, access: library, cite: "Ahmed El Shamsy, The Canonization of Islamic Law: A Social and Intellectual History (Cambridge University Press, 2013).", note: { en: "A study of al-Shafi'i, his Egyptian students and the making of a school. Further reading for module 5." } }
+  - { id: r21, kind: secondary, access: library, cite: "Knut S. Vikør, Between God and the Sultan: A History of Islamic Law (Hurst, 2005).", note: { en: "A readable general history with chapters on the schools, the courts and modern codification. Further reading for module 11." } }
+  - { id: r22, kind: secondary, access: library, cite: "Muhammad Abu Zahra (d. 1394/1974), Tarikh al-madhahib al-islamiyya.", note: { en: "A widely used modern survey in Arabic of the legal and theological schools, by a leading Egyptian jurist. Further reading for modules 3 to 7." } }
+terms:
+  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law: its method, its positions and its chain of teachers." } }
+  - { term: faqih, ar: الفقيه, gloss: { en: "A jurist: one trained to derive and state legal rulings." } }
+  - { term: ijtihad, ar: الاجتهاد, gloss: { en: "A qualified jurist's full effort to reach a ruling from the sources." } }
+  - { term: mujtahid, ar: المجتهد, gloss: { en: "A jurist qualified to exercise ijtihad, in one of several ranks." } }
+  - { term: taqlid, ar: التقليد, gloss: { en: "Following a qualified jurist's position without examining its evidence." } }
+  - { term: ikhtilaf, ar: الاختلاف, gloss: { en: "Disagreement among jurists; also the genre of books that record it." } }
+  - { term: sabab al-khilaf, ar: سبب الخلاف, gloss: { en: "The cause of a disagreement, which Ibn Rushd names for each question." } }
+  - { term: ahl al-hadith, ar: أهل الحديث, gloss: { en: "The people of hadith: jurists who kept close to transmitted reports." } }
+  - { term: ahl al-ra'y, ar: أهل الرأي, gloss: { en: "The people of reasoned opinion: a label applied chiefly to the jurists of Iraq." } }
+  - { term: al-fuqaha' al-sab'a, ar: الفقهاء السبعة, gloss: { en: "The seven jurists of Madina in the generation of the Successors." } }
+  - { term: qiyas, ar: القياس, gloss: { en: "Analogy: extending a ruling to a new case that shares its cause." } }
+  - { term: istihsan, ar: الاستحسان, gloss: { en: "Juristic preference: leaving an analogy for stronger evidence, used by Hanafis and others." } }
+  - { term: "'amal ahl al-Madina", ar: عمل أهل المدينة, gloss: { en: "The practice of the people of Madina, a source in Malik's method." } }
+  - { term: maslaha mursala, ar: المصلحة المرسلة, gloss: { en: "A public interest that no text specifically affirms or rejects." } }
+  - { term: sadd al-dhara'i', ar: سد الذرائع, gloss: { en: "Blocking the means that lead to a prohibited end." } }
+  - { term: qawl al-sahabi, ar: قول الصحابي, gloss: { en: "The view of a Companion, weighed differently by the schools." } }
+  - { term: zahir, ar: الظاهر, gloss: { en: "The apparent sense of a text, to which the Zahiris held." } }
+  - { term: masa'il, ar: المسائل, gloss: { en: "Responsa: questions put to a master with his answers, as transmitted by a student." } }
+  - { term: riwaya, ar: الرواية, gloss: { en: "A transmitted view of the founder; a school may record more than one." } }
+  - { term: wajh, ar: الوجه, gloss: { en: "A view derived by the school's later jurists on the founder's principles." } }
+  - { term: al-qadim wa-l-jadid, ar: القديم والجديد, gloss: { en: "The old Iraqi and the new Egyptian doctrine of al-Shafi'i." } }
+  - { term: zahir al-riwaya, ar: ظاهر الرواية, gloss: { en: "The manifest transmission: the six books of al-Shaybani that carry the Hanafi school." } }
+  - { term: mashhur, ar: المشهور, gloss: { en: "The well-known position, the usual Maliki term for the school's standard view." } }
+  - { term: mu'tamad, ar: المعتمد, gloss: { en: "The relied-upon position of a school." } }
+  - { term: mufta bihi, ar: المفتى به, gloss: { en: "The position on which legal opinions are given, a Hanafi term." } }
+  - { term: tarjih, ar: الترجيح, gloss: { en: "Weighing the views within a school and stating which prevails." } }
+  - { term: takhrij, ar: التخريج, gloss: { en: "Deriving a ruling for a new case from the founder's stated positions." } }
+  - { term: tabaqat al-fuqaha', ar: طبقات الفقهاء, gloss: { en: "The ranks, or the generations, of the jurists." } }
+  - { term: matn, ar: المتن, gloss: { en: "A concise base text of a school." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary on a base text." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss written on a commentary." } }
+  - { term: mukhtasar, ar: المختصر, gloss: { en: "An abridgement that states the school's rulings in brief." } }
+  - { term: ishtirak, ar: الاشتراك, gloss: { en: "Homonymy: one word with more than one meaning, a cause of disagreement." } }
+  - { term: ta'arud, ar: التعارض, gloss: { en: "Apparent conflict between two proofs." } }
+  - { term: qadi al-qudat, ar: قاضي القضاة, gloss: { en: "The chief judge, who appointed other judges." } }
+  - { term: mufti, ar: المفتي, gloss: { en: "One qualified to give a legal opinion in answer to a question." } }
+  - { term: talfiq, ar: التلفيق, gloss: { en: "Combining the positions of different schools within one act." } }
+  - { term: taqnin, ar: التقنين, gloss: { en: "Codification: drafting school law as numbered articles of a state code." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier jurists, books and terms and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set, and from module 3 onward each set includes finding and citing a position in a school's own book. None of it is timed and all of it can be repeated." }
+  authentic:
+    title: { en: "A comparative issue dossier on one disputed question of worship" }
+    minutes: 300
+    brief: { en: "Choose one of five disputed questions whose rulings you met in FIQ101 or FIQ201; the site lists them with the passages you need. Compile a dossier in seven parts. One: state the question exactly, and what all agree on around it. Two: for each of the four schools give the relied-upon position, quoted from a book of that school, with the school's own term for its rank. Three: give the evidence each school cites. Four: give the reasoning that links evidence to position. Five: state the cause of the difference as Ibn Rushd gives it, with a citation, and name which of his six kinds it is. Six: note any disagreement within a school that its own books record. Seven: write 600 to 800 words that set each answer in the context of its school's approach to the sources. Give no ruling, prefer no school and offer no advice; the dossier is a study of a question in the books, not of any person's own case." }
+    rubric:
+      - { criterion: "Positions from authoritative sources", levels: ["Positions are stated from memory or from another school's books", "Positions are cited for some schools; rank terms are missing", "Each position is quoted from a book of its own school with its rank term", "Each is so quoted, later decisive books are used, and internal disagreement is recorded"] }
+      - { criterion: "Evidence and reasoning", levels: ["Evidence is missing or attached to the wrong school", "Evidence is listed; the reasoning is not shown", "Evidence and reasoning are set out for each school", "Set out for each school, including how each answers the others' evidence, without judging between them"] }
+      - { criterion: "Cause of disagreement", levels: ["No cause is given", "A cause is asserted without a source", "The cause is cited from Ibn Rushd and classified under his six kinds", "Cited, classified, and checked against what the schools' own books say"] }
+      - { criterion: "Context and neutrality", levels: ["A school is ranked, or a ruling or advice is given", "No ruling, but the wording leans toward a school", "Each answer is related to its school's method in neutral, attributed wording", "Neutral and attributed, and the dossier states what it does not settle"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parts: recall of jurists, books, places and dates; the internal working of a school, with ranking terms to define and apply; unseen described disagreements to classify under Ibn Rushd's causes; and a short comparison of the four schools on one question from supplied passages. It is not timed and can be retaken with different questions." }
+    blueprint:
+      - { outcome: FIQ202.O1, weight: 18, demand: understand }
+      - { outcome: FIQ202.O2, weight: 10, demand: remember }
+      - { outcome: FIQ202.O3, weight: 8, demand: understand }
+      - { outcome: FIQ202.O4, weight: 12, demand: understand }
+      - { outcome: FIQ202.O5, weight: 14, demand: analyze }
+      - { outcome: FIQ202.O6, weight: 10, demand: apply }
+      - { outcome: FIQ202.O7, weight: 8, demand: understand }
+      - { outcome: FIQ202.O8, weight: 12, demand: analyze }
+      - { outcome: FIQ202.O9, weight: 8, demand: evaluate }
+labs: [fiqh-comparison, intellectual-lineage, timeline-atlas]
+scope_notes:
+  en: >-
+    This course describes the schools and compares them; it does not rank them, prefer one school's position, or
+    give rulings or personal advice. Every question in it is studied as a case in a book, not as the learner's
+    own. The Ja'fari, Zaydi and Ibadi schools are described accurately in their own terms and in outline only.
+    The theory of the sources and of ijtihad and following belongs to USL301 and USL302, sustained reading of
+    one school's books to FSP410, and the published resolutions of the fiqh academies to FSP512. Modern academic
+    accounts of the schools' formation are reported with attribution, and where they differ the difference is
+    stated.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

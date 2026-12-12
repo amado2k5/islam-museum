@@ -1,0 +1,99 @@
+// The museum's door to its open-learning programme (founder's instructions, 9 December 2026): a banner on the landing
+// page, right below the arcade of doors, "learn as a university student", with a picture of the university and of
+// students behind the words, which takes the visitor to university.islam.museum.
+//
+// The programme itself is built, tested and deployed apart from the website (the university/ workspace and its own
+// workflows), on a host of its own. This file guards the website's side: the banner is on the seven landing pages
+// only, it is switched by one constant, it fetches nothing, it says in seven languages that the programme grants no
+// degree, and the website imports nothing from the programme's workspace.
+import { describe, expect, it } from "vitest";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
+import { join } from "node:path";
+import { parse } from "yaml";
+
+const root = join(import.meta.dirname, "..");
+const read = (path: string) => readFileSync(join(root, path), "utf8");
+const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"];
+const KEYS = ["eyebrow", "title", "lede", "go", "note"];
+
+describe("the university banner on the landing page", () => {
+  it("is named by its own component and the landing page, and by nothing else of the site", () => {
+    const named: string[] = [];
+    const walk = (dir: string) => {
+      for (const entry of readdirSync(dir)) {
+        const path = join(dir, entry);
+        if (statSync(path).isDirectory()) walk(path);
+        else if (/\.(astro|ts|svelte|js|mjs)$/.test(entry) && /university\.islam\.museum|UniversityFront/.test(readFileSync(path, "utf8"))) named.push(path.slice(root.length + 1).replace(/\\/g, "/"));
+      }
+    };
+    walk(join(root, "site/src"));
+    expect(named.sort()).toEqual(["site/src/components/Landing.astro", "site/src/components/UniversityFront.astro"]);
+  });
+
+  it("stands right below the arcade of doors, behind one switch", () => {
+    const landing = read("site/src/components/Landing.astro").replace(/\r\n/g, "\n");
+    expect(landing).toContain('import UniversityFront from "./UniversityFront.astro";');
+    // The website is deployed apart from the programme: the landing page offers the door only when the switch says the
+    // programme is open, never to a holding page.
+    expect(landing).toMatch(/^const UNIVERSITY_IS_LIVE = (true|false);$/m);
+    expect(landing).toMatch(/^ *<ViewpointArcade lang=\{lang\} \/>\n *\{UNIVERSITY_IS_LIVE && <UniversityFront lang=\{lang\} \/>\}$/m);
+  });
+
+  it("is one plain link to the programme's own host, in the visitor's language, and fetches nothing", () => {
+    const banner = read("site/src/components/UniversityFront.astro");
+    expect(banner).toContain('const HOST = "https://university.islam.museum"');
+    expect(banner).toContain("href={`${HOST}/${lang}/`}");
+    // The only address in the component is the host: the picture is drawn in the page, so nothing is fetched and the
+    // page's content policy needs no new source.
+    expect(banner.match(/https?:\/\/[^\s"'`)]+/g)).toEqual(["https://university.islam.museum"]);
+    // (url(#…) is a gradient of the drawing itself, defined in the same <svg>.)
+    expect(banner).not.toMatch(/<img|<picture|<script|url\((?!#)/);
+    expect(read("site/src/components/university-front.css")).not.toMatch(/url\((?!#)|@import|https?:/);
+    // Usable without a script, and the drawing is decoration for a reader who cannot see it.
+    expect(banner).toMatch(/<a class="unf-box" href=/);
+    expect(banner).toMatch(/<svg class="unf-scene"[^>]*aria-hidden="true"/);
+  });
+
+  it("moves only for a reader who has not asked for stillness", () => {
+    const css = read("site/src/components/university-front.css");
+    expect(css).toContain("prefers-reduced-motion: reduce");
+    expect(css).toContain('html[data-motion="reduce"]');
+  });
+
+  it("has its five strings in all seven languages, and says it grants no degree", () => {
+    for (const lang of LANGS) {
+      const block = (parse(read(`i18n/${lang}.yaml`)) as Record<string, Record<string, unknown>>).university;
+      expect(block, `i18n/${lang}.yaml has no university block`).toBeTruthy();
+      expect(Object.keys(block!).sort(), lang).toEqual([...KEYS].sort());
+      for (const key of KEYS) expect(typeof block![key] === "string" && (block![key] as string).trim().length > 3, `${lang}.university.${key}`).toBe(true);
+      expect(block!.note as string, lang).toContain("islam.museum");
+    }
+    const en = (parse(read("i18n/en.yaml")) as Record<string, Record<string, string>>).university!;
+    expect(en.title).toBe("Learn as a university student");
+    expect(en.note).toMatch(/grants no degree/);
+  });
+
+  it("is on the landing pages only: no file that every page carries names it", () => {
+    const shell = read("tools/deploy/shell-paths.list");
+    expect(shell).not.toMatch(/UniversityFront|university-front|Landing\.astro/);
+    // The styles are written into the landing page by the component, not added to the sheet every page inlines.
+    for (const file of readdirSync(join(root, "site/src/styles"))) {
+      if (statSync(join(root, "site/src/styles", file)).isFile()) expect(readFileSync(join(root, "site/src/styles", file), "utf8"), file).not.toMatch(/\.unf-/);
+    }
+  });
+
+  it("the website imports nothing from the programme's workspace", () => {
+    const offenders: string[] = [];
+    const walk = (dir: string) => {
+      for (const entry of readdirSync(dir)) {
+        if (entry === "node_modules" || entry === "dist" || entry.startsWith(".")) continue;
+        const path = join(dir, entry);
+        if (statSync(path).isDirectory()) walk(path);
+        else if (/\.(astro|ts|tsx|js|mjs|svelte|json)$/.test(entry) && /(from\s+|import\(\s*|require\(\s*)["'][^"']*\/university\//.test(readFileSync(path, "utf8"))) offenders.push(path.slice(root.length + 1));
+      }
+    };
+    for (const dir of ["site/src", "workers/site", "workers/r2-sync"]) if (existsSync(join(root, dir))) walk(join(root, dir));
+    expect(offenders).toEqual([]);
+    for (const file of ["package.json", "site/package.json", "site/astro.config.mjs"]) expect(read(file), file).not.toMatch(/["'/]university\//);
+  });
+});

@@ -1,0 +1,251 @@
+id: ISL101
+kind: core
+title:
+  en: Islamic literacy and the map of the disciplines
+  ar: الثقافة الإسلامية وخريطة العلوم
+short:
+  en: The words, the sources and the sciences you need before anything else, and how they fit together.
+  ar: الألفاظ والمصادر والعلوم التي تحتاجها قبل كل شيء، وكيف يتصل بعضها ببعض.
+domain: research
+domains: [research, quran, hadith, fiqh, theology, history]
+year: 1
+semester: 1
+hours: 80
+requires: []
+concurrent: []
+description:
+  en: >-
+    This is the first course of the programme and the one every other course leans on. It gives you the working
+    vocabulary of Islamic studies, shows you the two foundational sources and how a reference to either is read,
+    and teaches the habit the whole programme depends on: before you weigh a statement, ask what kind of source it
+    comes from and who is speaking. You then walk through the sciences that Muslim scholars built around the
+    sources (the sciences of the text, law and its theory, creed and rational argument, ethics and spiritual
+    discipline), learn what question each one answers and which one must be studied before which. You finish with
+    a first chronology, the institutions that carried learning, an accurate and fair vocabulary for the diversity
+    of Muslims, and a concept map of the disciplines that you draw and defend yourself.
+why:
+  en: >-
+    Several later courses start where this one stops: with a reader who can tell a verse from a report from an
+    opinion, and who knows where each discipline sits. The courses that name it as a prerequisite rely on that,
+    and the explorer shows which they are; the Qur'an reading course runs alongside it rather than after it.
+outcomes:
+  - { id: ISL101.O1, level: understand, text: { en: "Define and distinguish the core terms of the field (islam, iman, ihsan, din, sharia, fiqh, sunna, hadith, umma and their neighbours) and use each one accurately in a sentence of your own." } }
+  - { id: ISL101.O2, level: analyze, text: { en: "Identify the source type of a given passage (Qur'an, hadith, commentary, legal opinion, historical report, modern analysis) and state what that type does and does not establish." } }
+  - { id: ISL101.O3, level: apply, text: { en: "Read and write references to the Qur'an (sura and verse) and to hadith collections (collection, book, number), and explain why numbering differs between editions." } }
+  - { id: ISL101.O4, level: understand, text: { en: "Describe the major disciplines of Islamic learning, the question each one answers and the order in which they depend on one another." } }
+  - { id: ISL101.O5, level: apply, text: { en: "Place the major periods, regions and institutions of Islamic history on a timeline and convert approximately between Hijri and Common Era dates." } }
+  - { id: ISL101.O6, level: understand, text: { en: "Describe the four Sunni schools of law, the Sunni theological traditions and the other Muslim traditions with accurate labels and without ranking them." } }
+  - { id: ISL101.O7, level: analyze, text: { en: "Attribute a claim: say who holds it, in which work, in which discipline, and how certain the attribution is." } }
+  - { id: ISL101.O8, level: create, text: { en: "Build a concept map of the disciplines and defend it in an attributed written explanation." } }
+modules:
+  - n: 1
+    title: { en: "Three words: islam, iman, ihsan", ar: "ثلاث كلمات: الإسلام والإيمان والإحسان" }
+    summary: { en: "The course opens with the report known as the hadith of Jibril, which the tradition itself used as a table of contents for the religion. From it you take three words, the practices and beliefs listed under each, and a first sight of how later disciplines grew out of each part." }
+    outcomes: [ISL101.O1, ISL101.O4]
+    practice_minutes: 80
+    practice: { en: "Sorting and matching exercises on the three terms and what the report lists under each; a short written explanation of why one report could serve as an outline of a whole curriculum." }
+    primary_source: { en: "The hadith of Jibril as transmitted in the Sahih of Muslim and as the second report of al-Nawawi's Forty: read in Arabic with a facing translation, with the chain and the text marked apart." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What the word islam means and how it is used", ar: "معنى كلمة الإسلام واستعمالاتها" }, objectives: ["Explain the root and the lexical meaning of islam and how it differs from its use as the name of a religion", "Distinguish Islam, Muslim, Islamic and Islamicate as they are used in scholarship", "Recognise three common misuses of these words and correct them"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading the hadith of Jibril", ar: "قراءة حديث جبريل" }, objectives: ["Identify the chain and the text in the report", "List what the report places under islam, iman and ihsan", "State where the report is found and how it is referenced"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Practice, belief and excellence: three dimensions", ar: "العمل والاعتقاد والإحسان: ثلاثة أبعاد" }, objectives: ["Describe the five practices and the six articles of belief named in the report", "Explain ihsan as the report defines it", "Explain why scholars treated the three as dimensions of one religion and not as three religions"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "From three words to three families of sciences", ar: "من ثلاث كلمات إلى ثلاث أسر من العلوم" }, objectives: ["Match fiqh, creed and the literature of spiritual discipline to the dimension each grew from", "Explain what this mapping simplifies and where it breaks down", "Sketch a first, three-branch map of the disciplines"] }
+  - n: 2
+    title: { en: "The Qur'an at first sight", ar: "القرآن الكريم: نظرة أولى" }
+    summary: { en: "What Muslims mean by the Qur'an, how the written copy is arranged into suras and verses, how a reference is read, and why a translation is studied as a translation and never as the Qur'an itself. You practise finding verses and describing where a verse sits." }
+    outcomes: [ISL101.O1, ISL101.O3]
+    practice_minutes: 80
+    practice: { en: "Reference drills: locate twelve verses from their references, write references for six displayed passages, and classify eight suras as Makkan or Madinan from the headings of a printed copy." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Revelation, recitation and book", ar: "الوحي والتلاوة والكتاب" }, objectives: ["Explain the words Qur'an, mushaf, wahy and tanzil", "Distinguish the recited Qur'an from the written copy", "State in outline how Muslims describe the Qur'an's revelation over about twenty-three years"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Suras, verses and the arrangement of the copy", ar: "السور والآيات وترتيب المصحف" }, objectives: ["Describe the 114 suras and the fact that their order is not the order of revelation", "Use the divisions of the copy (juz', hizb) to find a place", "Explain what Makkan and Madinan mean as labels"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Reading and writing a Qur'an reference", ar: "قراءة الإحالة القرآنية وكتابتها" }, objectives: ["Find a verse from a sura-and-verse reference", "Write a correct reference for a displayed verse", "Explain why verse counts differ slightly between counting traditions"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Why a translation is not the Qur'an", ar: "لماذا لا تكون الترجمة قرآنًا" }, objectives: ["Explain the difference between the Arabic text and a translation of its meanings", "Compare two public-domain English translations of one verse and describe the differences", "State how this programme displays the Arabic text and its translations"] }
+  - n: 3
+    title: { en: "The Sunna and hadith at first sight", ar: "السنة والحديث: نظرة أولى" }
+    summary: { en: "The second source: what Sunna means, what a hadith is, why every report has a chain and a text, what the great collections are and how a report is referenced. Grading is introduced as the work of specialists that a student reports and does not perform." }
+    outcomes: [ISL101.O1, ISL101.O3, ISL101.O7]
+    practice_minutes: 80
+    practice: { en: "Mark the chain and the text in four displayed reports; match six collections to their compilers and dates; write references for three reports and explain a numbering difference between two editions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sunna and hadith: two words that are not synonyms", ar: "السنة والحديث: لفظان غير مترادفين" }, objectives: ["Define sunna and hadith and explain how they relate", "Explain the senses in which jurists, hadith scholars and theologians use the word sunna", "Give an example of a practice known by transmission of practice and one known by a single report"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Chain and text", ar: "الإسناد والمتن" }, objectives: ["Identify the isnad and the matn of a report", "Explain what a chain is for", "Distinguish a narrator from a compiler"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The collections and their compilers", ar: "دواوين الحديث ومصنفوها" }, objectives: ["Name the six books and the Muwatta with their compilers and death dates", "Describe how a sahih, a sunan and a musnad are arranged", "Read a reference to a collection by book and number"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "What grading is, and who does it", ar: "ما الحكم على الحديث ومن يقوم به" }, objectives: ["Explain sahih, hasan and da'if as scholarly judgments", "Explain why gradings can differ between scholars", "Report a grading with its source instead of asserting one"] }
+  - n: 4
+    title: { en: "Kinds of sources, kinds of claims", ar: "أنواع المصادر وأنواع الدعاوى" }
+    summary: { en: "The central skill of the course. Six kinds of text meet a student constantly: scripture, report, commentary, legal opinion, historical narrative and modern analysis. You learn the marks of each, what each can and cannot establish, and how to say exactly what a sentence in front of you is." }
+    outcomes: [ISL101.O2, ISL101.O7]
+    practice_minutes: 80
+    practice: { en: "A source-sorting set of twenty short passages to classify by type with a one-line reason each, then a transfer set in which one topic is shown through four different kinds of text." }
+    primary_source: { en: "One verse, one report, one passage of commentary and one legal opinion on a single subject, set side by side with their references, to be labelled and described." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Six kinds of text", ar: "ستة أنواع من النصوص" }, objectives: ["List six source types met in Islamic studies and one mark of each", "Explain the difference between a primary and a secondary source", "Classify a short passage by type"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "What each kind can establish", ar: "ما الذي يثبته كل نوع" }, objectives: ["Explain what follows and what does not follow from each source type", "Distinguish a statement of scripture from a scholar's reading of it", "Distinguish a description from a prescription"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Who is speaking? Attribution", ar: "من القائل؟ نسبة الأقوال" }, objectives: ["Attribute a claim to a named author and work", "Recognise an unattributed claim and say what is missing", "Write an attributed sentence with a stated degree of certainty"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Source comparison studio: one topic, four texts", ar: "مختبر المقارنة: موضوع واحد وأربعة نصوص" }, objectives: ["Compare four texts of different types on one subject", "Record what each adds and what none of them says", "Explain a disagreement between two of them without resolving it"] }
+  - n: 5
+    title: { en: "The sciences of the text", ar: "علوم النص" }
+    summary: { en: "The first region of the map: the disciplines that make the sources readable. Arabic grammar and morphology, rhetoric, recitation and the readings, the sciences of the Qur'an, commentary, and the sciences of hadith. For each one: the question it answers, a founding figure and a classic work." }
+    outcomes: [ISL101.O4, ISL101.O7]
+    practice_minutes: 80
+    practice: { en: "Match ten questions to the discipline that answers them; order the language sciences as a traditional curriculum takes them; describe two classic works by author, death date and subject." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The language sciences: grammar, morphology, rhetoric", ar: "علوم اللغة: النحو والصرف والبلاغة" }, objectives: ["Say what nahw, sarf and balagha each study", "Explain why the tradition calls them instrumental sciences", "Name one classic primer of each"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Recitation, readings and the sciences of the Qur'an", ar: "التجويد والقراءات وعلوم القرآن" }, objectives: ["Distinguish tajwid, the qira'at and the sciences of the Qur'an", "List four topics treated under the sciences of the Qur'an", "Explain why recitation is learned from a teacher"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Commentary", ar: "التفسير" }, objectives: ["Define tafsir and distinguish commentary by transmission from commentary by reasoned opinion", "Name four major commentaries with their authors and death dates", "Explain why commentators differ"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The sciences of hadith", ar: "علوم الحديث" }, objectives: ["Distinguish the study of reports from the study of narrators", "Say what mustalah, rijal and takhrij each do", "Name one classic manual of hadith terminology"] }
+  - n: 6
+    title: { en: "Law and its theory", ar: "الفقه وأصوله" }
+    summary: { en: "The second region: fiqh as the human effort to understand the sharia, the theory of evidence behind it, the legal maxims and the purposes of the law. The four Sunni schools are introduced as methods with founders, regions and books, and the line between studying law and issuing a ruling is drawn firmly." }
+    outcomes: [ISL101.O1, ISL101.O4, ISL101.O6]
+    practice_minutes: 80
+    practice: { en: "Classify ten acts under the five legal values as a named school classifies them; match the four schools to founders, regions and primers; sort eight sentences into study of law and ruling for a person." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sharia and fiqh", ar: "الشريعة والفقه" }, objectives: ["Distinguish sharia from fiqh", "List the five legal values and give an example of each", "Explain why fiqh contains disagreement"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The four schools", ar: "المذاهب الأربعة" }, objectives: ["Name the four Sunni schools, their eponyms and death dates", "Describe where each school spread", "Explain what following a school meant in the classical system"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Usul, maxims and purposes", ar: "الأصول والقواعد والمقاصد" }, objectives: ["Say what usul al-fiqh studies and name the four agreed sources", "Give two examples of legal maxims", "State the five necessities named in the theory of the purposes of the law"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Study, ruling, judgment", ar: "الدراسة والفتوى والقضاء" }, objectives: ["Distinguish studying fiqh from a fatwa and from a judge's verdict", "Explain who is qualified to issue a fatwa in the classical account", "State the limits this programme keeps in every law course"] }
+  - n: 7
+    title: { en: "Creed, kalam, logic and philosophy", ar: "العقيدة والكلام والمنطق والفلسفة" }
+    summary: { en: "The third region: what creed texts are, how rational theology arose and what it argues about, the three Sunni theological traditions, and the place of logic and philosophy in the classical curriculum. Positions are described with their own vocabulary and none is ranked." }
+    outcomes: [ISL101.O4, ISL101.O6, ISL101.O7]
+    practice_minutes: 80
+    practice: { en: "Attribute eight short statements to the tradition that holds them, citing a text; match logic terms to their definitions; explain in a paragraph why logic was taught before theology and legal theory." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Creed and creed texts", ar: "العقيدة ومتونها" }, objectives: ["Define aqida and name three short creed texts with their authors", "List the subjects a creed text covers", "Explain the difference between a creed and a theological argument"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kalam and the Sunni theological traditions", ar: "علم الكلام ومدارس أهل السنة" }, objectives: ["Explain what kalam is and why it arose", "Describe the Athari, Ash'ari and Maturidi approaches in each one's own terms", "Name one representative work of each"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Logic as an instrument", ar: "المنطق علمَ آلة" }, objectives: ["Define term, proposition and syllogism", "Explain why logic entered the curriculum and who objected", "Name two logic primers taught in the schools"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Philosophy and its critics", ar: "الفلسفة ونقّادها" }, objectives: ["Name four philosophers of the classical period with their death dates", "Summarise the dispute between al-Ghazali and Ibn Rushd in three sentences", "Distinguish falsafa from kalam"] }
+  - n: 8
+    title: { en: "Ethics and spiritual discipline", ar: "الأخلاق والتزكية" }
+    summary: { en: "The fourth region: character, the literature on purifying the soul, the manuals of conduct for students and teachers, and Sufism as a historical tradition with its institutions and its critics. This programme studies the literature; it does not grade anyone's piety." }
+    outcomes: [ISL101.O1, ISL101.O4]
+    practice_minutes: 80
+    practice: { en: "Match ten terms of the ethical literature to definitions; summarise a passage from a classical manual of student conduct in your own words; place four works of the tradition in their century and genre." }
+    primary_source: { en: "A passage on the conduct of the student from al-Zarnuji's Ta'lim al-muta'allim, in Arabic with a facing translation." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Akhlaq and adab", ar: "الأخلاق والأدب" }, objectives: ["Define akhlaq and adab and distinguish them", "Name three genres of ethical writing", "Explain why adab is taught before knowledge in the classical manuals"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Purifying the soul: a literature", ar: "تزكية النفس: أدبياتها" }, objectives: ["Define tazkiya, nafs and qalb as the literature uses them", "Describe the plan of al-Ghazali's Ihya' in four quarters", "Name two other classics of the genre"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Sufism as a historical tradition", ar: "التصوف تقليدًا تاريخيًا" }, objectives: ["Describe how the Sufi orders formed", "Name four major figures with their death dates and regions", "Summarise the main criticisms made of Sufi practices and by whom"] }
+      - { n: 4, kind: reading, minutes: 70, title: { en: "The student's conduct: reading al-Zarnuji", ar: "أدب الطالب: قراءة في الزرنوجي" }, objectives: ["Summarise al-Zarnuji's advice on choosing what to study and with whom", "Relate one piece of his advice to a finding of modern learning science", "State what this programme will and will not assess about your conduct"] }
+  - n: 9
+    title: { en: "Time and place: a first chronology", ar: "الزمان والمكان: تسلسل زمني أول" }
+    summary: { en: "A frame to hang everything else on: the Hijri calendar and how dates are written, the main periods from the Prophetic era to the present, and the regions of the Muslim world. You learn to convert dates approximately and to read a double date." }
+    outcomes: [ISL101.O5]
+    practice_minutes: 80
+    practice: { en: "Convert ten dates between Hijri and Common Era within two years; place fifteen events and dynasties on a timeline; label eight regions on a blank map and name a city of learning in each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The Hijri calendar and the double date", ar: "التقويم الهجري والتاريخ المزدوج" }, objectives: ["Explain how the Hijri calendar is reckoned", "Read and write a date in the form 505/1111", "Convert a date approximately using the 97-to-100 rule and say when the result is uncertain"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Periods: from the Prophetic era to the Abbasids", ar: "العصور: من العهد النبوي إلى العباسيين" }, objectives: ["Order the Prophetic era, the first four caliphs, the Umayyads and the Abbasids with approximate dates", "Name one development in learning from each period", "Explain why period labels are conveniences"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Periods: regional powers to the modern world", ar: "العصور: من الدول الإقليمية إلى العصر الحديث" }, objectives: ["Order the Seljuks, Ayyubids, Mamluks, Ottomans, Safavids and Mughals with approximate dates", "Name the major changes of the nineteenth and twentieth centuries", "Give one example of continuity across a political change"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Timeline and atlas: placing people and books", ar: "الخط الزمني والأطلس: وضع الأعلام والكتب" }, objectives: ["Place twelve scholars on a timeline from their death dates", "Locate eight cities of learning on a map", "Describe one scholar's journey for learning from the evidence given"] }
+  - n: 10
+    title: { en: "People and institutions of learning", ar: "أهل العلم ومؤسساته" }
+    summary: { en: "How knowledge was carried: the scholar and the student, the study circle, the madrasa, the licence to transmit, the endowment that paid for it all, the library and the book trade. You read a licence and an endowment summary as documents." }
+    outcomes: [ISL101.O4, ISL101.O5, ISL101.O7]
+    practice_minutes: 80
+    practice: { en: "Label the parts of a licence to transmit; trace a three-generation chain of teachers; describe what an endowment deed for a school provides for." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Teacher, student and the study circle", ar: "الشيخ والطالب وحلقة العلم" }, objectives: ["Describe how a text was studied with a teacher", "Explain the terms halqa, sama' and qira'a", "Explain why the journey in search of knowledge mattered"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The licence to transmit", ar: "الإجازة" }, objectives: ["Define ijaza and name its main kinds", "Identify the parts of a licence", "Explain what a licence did and did not certify"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Madrasa, endowment and library", ar: "المدرسة والوقف والمكتبة" }, objectives: ["Describe the rise of the madrasa from the eleventh century", "Explain how an endowment funded teachers and students", "Name three famous institutions with their cities and founding centuries"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Women, craftsmen and everyone else who carried knowledge", ar: "النساء وأهل الحِرَف وسائر حملة العلم" }, objectives: ["Give documented examples of women who transmitted hadith", "Describe the role of copyists and booksellers", "Explain what biographical dictionaries record and what they leave out"] }
+  - n: 11
+    title: { en: "Unity and diversity", ar: "الوحدة والتنوع" }
+    summary: { en: "An accurate vocabulary for difference. What Sunni Muslims share and where the schools differ; who the Shi'a traditions and the Ibadis are, in their own terms; how regions shaped practice; and how to describe a disagreement fairly, without flattening it and without ranking the parties." }
+    outcomes: [ISL101.O6, ISL101.O7]
+    practice_minutes: 80
+    practice: { en: "Correct ten mislabelled statements; write a fair two-sided summary of one documented disagreement; sort statements into agreed matters and matters of recognised difference." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What is agreed and what is differed over", ar: "المتفق عليه والمختلف فيه" }, objectives: ["Distinguish matters of consensus from matters of recognised difference", "Explain the classical attitude to difference among the schools", "Give two examples of each kind"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Other Muslim traditions, labelled accurately", ar: "التقاليد الإسلامية الأخرى بأسمائها الدقيقة" }, objectives: ["Describe the Twelver, Isma'ili and Zaydi Shi'a traditions and the Ibadis in outline", "State the historical origin of the Sunni and Shi'a division as each tradition tells it", "Avoid three common labelling errors"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Regions and local practice", ar: "الأقاليم والأعراف المحلية" }, objectives: ["Describe how school and region map onto each other today", "Give examples of local custom recognised by jurists", "Explain why Muslim societies are not one uniform thing"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing about disagreement fairly", ar: "الكتابة المنصفة عن الخلاف" }, objectives: ["State a position in words its holders would accept", "Separate reporting a view from endorsing it", "Revise a biased paragraph into a fair one"] }
+  - n: 12
+    title: { en: "The field today, and your map", ar: "الميدان اليوم وخريطتك" }
+    summary: { en: "How the disciplines are studied now: seminaries, universities and the digital resources that have changed access. Then the synthesis of the course: you draw your concept map of the disciplines, explain every link with an attribution, and plan the route you will take through the programme." }
+    outcomes: [ISL101.O4, ISL101.O7, ISL101.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules, then guided drafting of the concept map with a checklist for every node and link." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Seminary and university: two ways of studying", ar: "المعهد الشرعي والجامعة: طريقتان في الدرس" }, objectives: ["Compare the aims and methods of seminary and academic study", "Describe the Azhar, the Dars-i Nizami and the mahdara models in outline", "State what each kind of study can offer the other"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Reference works and digital tools, used critically", ar: "المراجع والأدوات الرقمية واستعمالها النقدي" }, objectives: ["Name six standard reference works and what each is for", "Check a claim found online against a reference work", "State the limits of an AI assistant for this kind of study"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Drawing the map", ar: "رسم الخريطة" }, objectives: ["Draw a concept map with at least fifteen disciplines and labelled links", "Justify each link with an attributed reason", "Mark the links you are unsure of"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review, and choosing your route", ar: "المراجعة واختيار المسار" }, objectives: ["Recall the key distinctions of every module without notes", "Explain which courses this one unlocks and why", "Choose a pathway or a first set of courses and say why"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "The Qur'an. Arabic text of the Tanzil Project (Uthmani, v1.1); English meanings by Marmaduke Pickthall, The Meaning of the Glorious Koran (1930).", note: { en: "Shown on the site verse by verse wherever a lesson cites it. The Arabic is displayed unaltered." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Nawawi (d. 676/1277), al-Arba'un al-Nawawiyya, report 2 (the hadith of Jibril), from the Sahih of Muslim (d. 261/875).", note: { en: "The opening text of the course, read in full in module 1." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Zarnuji (d. c. 620/1223), Ta'lim al-muta'allim tariq al-ta'allum.", note: { en: "Selected passages on the conduct of the student, read in module 8." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, chapter 6, on the sciences and their kinds. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "The classic survey of the sciences by a fourteenth-century historian. The translation is in copyright; the lessons summarise the chapter and quote only short passages in a translation of our own." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, Book 1: Kitab al-'ilm (The Book of Knowledge).", note: { en: "On the kinds of knowledge and the duties of teacher and student. Summarised in modules 8 and 10." } }
+  - { id: r6, kind: secondary, access: purchase, cite: "Jonathan A. C. Brown, Hadith: Muhammad's Legacy in the Medieval and Modern World (Oneworld, 2009; 2nd ed. 2017).", note: { en: "A clear modern introduction to hadith and its sciences. Further reading for module 3." } }
+  - { id: r7, kind: secondary, access: purchase, cite: "Wael B. Hallaq, An Introduction to Islamic Law (Cambridge University Press, 2009).", note: { en: "A short introduction to the law, its schools and its modern transformation. Further reading for module 6." } }
+  - { id: r8, kind: secondary, access: purchase, cite: "Ingrid Mattson, The Story of the Qur'an: Its History and Place in Muslim Life (Blackwell, 2008; 2nd ed. 2013).", note: { en: "An accessible account of the Qur'an in Muslim life. Further reading for module 2." } }
+  - { id: r9, kind: secondary, access: library, cite: "Marshall G. S. Hodgson, The Venture of Islam: Conscience and History in a World Civilization, 3 vols (University of Chicago Press, 1974).", note: { en: "The source of the terms Islamicate and of much of the periodisation discussed in module 9. A demanding read; consult the introductions." } }
+  - { id: r10, kind: secondary, access: library, cite: "Tim Winter (ed.), The Cambridge Companion to Classical Islamic Theology (Cambridge University Press, 2008).", note: { en: "Chapters by specialists on the theological schools and topics. Further reading for module 7." } }
+  - { id: r11, kind: secondary, access: library, cite: "George Makdisi, The Rise of Colleges: Institutions of Learning in Islam and the West (Edinburgh University Press, 1981).", note: { en: "The standard study of the madrasa, the endowment and the licence. Further reading for module 10." } }
+  - { id: r12, kind: reference, access: library, cite: "The Encyclopaedia of Islam, first edition, ed. M. Th. Houtsma and others, 4 vols and supplement (Leiden: Brill, 1913 to 1936).", note: { en: "Old and in places superseded: historical scholarship, not a current authority. Its copyright status differs by article, author and country, so do not assume it is free to reuse; read it where your library or a lawful scan offers it. Use it for names and dates and check its judgments against later work." } }
+terms:
+  - { term: islam, ar: الإسلام, gloss: { en: "Submission to God; the name of the religion; in the hadith of Jibril, the outward practices." } }
+  - { term: iman, ar: الإيمان, gloss: { en: "Faith; in the hadith of Jibril, the six articles of belief." } }
+  - { term: ihsan, ar: الإحسان, gloss: { en: "Excellence; to worship God as though you see Him." } }
+  - { term: din, ar: الدين, gloss: { en: "Religion as a whole way of life owed to God." } }
+  - { term: Qur'an, ar: القرآن, gloss: { en: "The revelation recited in Arabic; the name means recitation." } }
+  - { term: mushaf, ar: المصحف, gloss: { en: "The written copy of the Qur'an between two covers." } }
+  - { term: sura, ar: السورة, gloss: { en: "One of the 114 named divisions of the Qur'an." } }
+  - { term: aya, ar: الآية, gloss: { en: "A verse of the Qur'an; literally a sign." } }
+  - { term: sunna, ar: السنة, gloss: { en: "The established way of the Prophet: his words, acts and approvals." } }
+  - { term: hadith, ar: الحديث, gloss: { en: "A report that transmits a saying, act or approval, made of a chain and a text." } }
+  - { term: isnad, ar: الإسناد, gloss: { en: "The chain of narrators through whom a report reached its compiler." } }
+  - { term: matn, ar: المتن, gloss: { en: "The text of a report, the thing reported; also the base text of a primer." } }
+  - { term: sharia, ar: الشريعة, gloss: { en: "In the usage of theologians and jurists, the revealed law and way as God intends it; a working definition, used differently in other contexts." } }
+  - { term: fiqh, ar: الفقه, gloss: { en: "The human understanding of the sharia; jurisprudence." } }
+  - { term: usul al-fiqh, ar: أصول الفقه, gloss: { en: "The theory of the sources of law and of how rulings are derived from them." } }
+  - { term: madhhab, ar: المذهب, gloss: { en: "A school of law: a method, its founder's doctrine and the tradition built on it." } }
+  - { term: fatwa, ar: الفتوى, gloss: { en: "A qualified jurist's non-binding answer to a particular question." } }
+  - { term: ijma', ar: الإجماع, gloss: { en: "In the usual definition of the legal theorists, the agreement of the qualified scholars of one generation on a ruling; who counts and how it is known are themselves debated." } }
+  - { term: qiyas, ar: القياس, gloss: { en: "Analogy: extending a ruling to a new case that shares its effective cause." } }
+  - { term: tafsir, ar: التفسير, gloss: { en: "Commentary on the Qur'an; the discipline of explaining its meanings." } }
+  - { term: aqida, ar: العقيدة, gloss: { en: "Creed: what is to be believed, stated in order." } }
+  - { term: kalam, ar: علم الكلام, gloss: { en: "Rational theology: the defence and exposition of creed by argument." } }
+  - { term: tasawwuf, ar: التصوف, gloss: { en: "Sufism: the discipline and tradition of spiritual training." } }
+  - { term: adab, ar: الأدب, gloss: { en: "Right conduct and refinement; also literature." } }
+  - { term: ijaza, ar: الإجازة, gloss: { en: "A teacher's permission to transmit a text, or in some periods to teach a subject; its forms and weight varied by time and field." } }
+  - { term: madrasa, ar: المدرسة, gloss: { en: "A college, usually endowed, for the teaching of law and the related sciences." } }
+  - { term: waqf, ar: الوقف, gloss: { en: "An endowment: property whose use or income is dedicated to a purpose, usually charitable; the schools differ on whether it must be perpetual and on what may be endowed." } }
+  - { term: umma, ar: الأمة, gloss: { en: "The community of Muslims as a whole." } }
+  - { term: hijra, ar: الهجرة, gloss: { en: "The emigration from Makka to Madina in 622, from which the calendar is counted." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on what came before and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set. None of it is timed and all of it can be repeated; later attempts draw different items." }
+  authentic:
+    title: { en: "A concept map of the disciplines, with an attributed explanation" }
+    minutes: 300
+    brief: { en: "Draw a concept map of at least fifteen disciplines of Islamic learning. Every link must carry a label that says how the two disciplines are related (for example: is an instrument for, supplies evidence to, organises the results of). Then write 800 to 1,000 words that explain your map: what question each region answers, which disciplines must come first and why, and where the map simplifies. Every claim about a discipline, a scholar or a work must be attributed to a source named in this course or found in a standard reference work, with the reference given. Mark what you are unsure of. The map is yours: there is no single correct drawing, and it is assessed on accuracy, attribution and reasoning." }
+    rubric:
+      - { criterion: "Accuracy of terms and descriptions", levels: ["Several disciplines are misdescribed or confused", "Most are right; some definitions are vague", "All are accurately described", "Accurate and precise, including what each discipline does not cover"] }
+      - { criterion: "Relations between disciplines", levels: ["Links are missing or unlabelled", "Links are labelled but some are unjustified", "Every link is labelled and justified", "Links are justified and their limits are discussed"] }
+      - { criterion: "Attribution", levels: ["Claims are unattributed", "Some claims are attributed, loosely", "Every substantive claim names a source with a reference", "Sources are named, referenced and their weight is assessed"] }
+      - { criterion: "Fairness and labels", levels: ["Traditions are mislabelled or ranked", "Labels are mostly right; some loaded wording", "Labels are accurate and neutral", "Accurate, neutral and each position is stated as its holders would state it"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall and distinction of terms; classification and referencing of unseen passages; and one extended attributed answer. It is not timed. It can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: ISL101.O1, weight: 15, demand: understand }
+      - { outcome: ISL101.O2, weight: 20, demand: analyze }
+      - { outcome: ISL101.O3, weight: 10, demand: apply }
+      - { outcome: ISL101.O4, weight: 15, demand: understand }
+      - { outcome: ISL101.O5, weight: 10, demand: apply }
+      - { outcome: ISL101.O6, weight: 10, demand: understand }
+      - { outcome: ISL101.O7, weight: 15, demand: analyze }
+      - { outcome: ISL101.O8, weight: 5, demand: create }
+labs: [source-comparison, timeline-atlas]
+scope_notes:
+  en: >-
+    This course describes; it does not rule. It explains what the schools and traditions hold in their own words
+    and does not rank them. It teaches how to find and attribute a report, not how to grade one. Nothing here
+    assesses anyone's faith or practice.
+review:
+  status: draft
+  authored_by: "AI draft (Claude Fable 5.2), 2026-12-09"
+  needs: [subject, pedagogy]

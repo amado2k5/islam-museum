@@ -1,0 +1,101 @@
+id: person/harry-philby
+class: person
+label:
+  ar: هاري فيلبي
+  en: Harry St John Philby
+  ur: ہیری سینٹ جان فلبی
+  es: Harry St John Philby
+  fr: Harry St John Philby
+  tr: Harry St John Philby
+  id: Harry St John Philby
+summary:
+  ar: مستكشف وموظف وكاتب بريطاني، ومستشار لعبد العزيز آل سعود. بعد خيبته من السياسة البريطانية وانجذابه المتزايد
+    إلى الجزيرة العربية أصبح مسلما سنة 1930 واتخذ اسم الحاج عبد الله، وقال تقرير بريطاني إنه لم يدع أن الخطوة كانت
+    روحية.
+  en: British explorer, official and writer, and an adviser to Ibn Saud. Disillusioned with British policy and increasingly
+    drawn to Arabia, he became Muslim in 1930 and took the name Hajj Abdullah; a British report said he made no
+    pretence that the step was spiritual.
+  ur: برطانوی مہم جو، افسر اور مصنف، اور ابن سعود کے مشیر۔ برطانوی پالیسی سے مایوسی اور جزیرہ عرب کی طرف بڑھتی میلان
+    کے بعد وہ 1930 میں مسلمان ہوئے اور حاج عبد اللہ کا نام اختیار کیا؛ ایک برطانوی رپورٹ کے مطابق انہوں نے اس قدم
+    کو روحانی قرار دینے کا دعویٰ نہیں کیا۔
+  es: Explorador, funcionario y escritor británico, consejero de Ibn Saud. Desilusionado con la política británica
+    y cada vez más atraído por Arabia, se hizo musulmán en 1930 y tomó el nombre Hajj Abdullah; un informe británico
+    dijo que no pretendía que el paso fuera espiritual.
+  fr: Explorateur, fonctionnaire et écrivain britannique, conseiller d’Ibn Saud. Désillusionné par la politique
+    britannique et de plus en plus attiré par l’Arabie, il devint musulman en 1930 et prit le nom de Hajj Abdullah;
+    un rapport britannique dit qu’il ne prétendait pas que ce geste fût spirituel.
+  tr: İngiliz kâşif, memur ve yazar; İbn Suud’un danışmanı. İngiliz siyasetinden hayal kırıklığına uğrayarak ve
+    Arabistan’a giderek daha çok bağlanarak 1930’da Müslüman oldu ve Hac Abdullah adını aldı; bir İngiliz raporu
+    bu adımın manevi olduğunu iddia etmediğini söyledi.
+  id: Penjelajah, pejabat, dan penulis Inggris, penasihat Ibn Saud. Kecewa dengan kebijakan Inggris dan semakin
+    tertarik pada Arabia, ia menjadi Muslim pada 1930 dan memakai nama Hajj Abdullah; sebuah laporan Inggris menyebut
+    ia tidak mengaku bahwa langkah itu bersifat spiritual.
+names:
+- value: Harry St John Bridger Philby
+  kind: full
+- value: Hajj Abdullah
+  kind: full
+- value: هاري فيلبي
+  kind: full
+gender: male
+roles:
+- traveler
+- diplomat
+- writer
+wings:
+- people
+regions:
+- andalus-europe
+- arabia
+themes:
+- converts-and-leavers
+born:
+  edtf: '1885'
+  calendar: gregorian
+  precision: year
+  status: historical
+  sources:
+  - source/encyclopedia-harry-philby-columbia
+died:
+  edtf: '1960'
+  calendar: gregorian
+  precision: year
+  status: historical
+  sources:
+  - source/encyclopedia-harry-philby-columbia
+story_roles:
+- role: convert
+  start:
+    edtf: '1930'
+    calendar: gregorian
+    precision: year
+    status: historical
+  note: The Columbia Encyclopedia states that he resigned from the foreign service in 1930, became a Muslim and
+    took the name Hajj Abdullah; Qatar Digital Library quotes a British report that he had deliberated the step
+    for four years and made no pretence that it was spiritual.
+  sources:
+  - source/qdl-harry-philby-loyalties-2019
+  - source/encyclopedia-harry-philby-columbia
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion to Islam is documented, but the cited reference works do not name a school or madhhab for
+    him personally.
+  sources:
+  - source/qdl-harry-philby-loyalties-2019
+  - source/encyclopedia-harry-philby-columbia
+sources:
+- source/qdl-harry-philby-loyalties-2019
+- source/encyclopedia-harry-philby-columbia
+provenance:
+  layer: own-research
+  source: Research captured from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited publisher,
+    institutional or reference pages read on 8 December 2026. The person was selected as a documented convert absent
+    from the graph; no existing person or stub matched the name.
+  generated_by: Devin
+  model: swe-2-flash-medium
+  run: dukhul-converts-batch-2
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin

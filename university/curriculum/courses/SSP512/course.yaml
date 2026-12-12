@@ -1,0 +1,279 @@
+id: SSP512
+kind: elective
+track: science-architecture
+elective_index: 4
+title:
+  en: "Architectural geometry and conservation: patterns, vaults and the care of buildings"
+  ar: "هندسة العمارة وصيانتها: الزخارف الهندسية والقباب والعناية بالمباني"
+short:
+  en: Construct star patterns, muqarnas and arches from documented procedures, test the large claims made about them, learn how buildings are recorded and conserved, and complete the track with a reproducible experiment.
+  ar: ارسم الأطباق النجمية والمقرنصات والعقود بطرائق موثّقة، واختبر الدعاوى الكبيرة حولها، وتعلّم كيف تُوثَّق المباني وتُصان، واختم المسار بتجربة قابلة للإعادة.
+domain: arts
+domains: [arts, science]
+year: 5
+semester: 10
+hours: 80
+requires: [ART301, SSP410, SSP510, SSP511]
+concurrent: []
+description:
+  en: >-
+    This is the last course of the Science and architecture track and it carries the track's culminating work: a
+    reproducible scientific or architectural experiment. ART301 taught you to look at buildings; here you learn
+    how their geometry was made and how it is cared for. You start with the few written sources for workshop
+    geometry (Abu l-Wafa', an anonymous Persian treatise on interlocking figures, al-Kashi and the surviving
+    design scrolls) and with the rule of the track: reconstruct first, analyse with modern tools second, and
+    label each. You then construct star patterns of the four-, six- and five-fold families by compass and by the
+    polygonal technique, and you test claims about proportion, symmetry groups and quasi-periodic tilings
+    against measurement and named critics. You project a muqarnas from its plan as al-Kashi measures it, draw
+    his arches, and study, as modern mechanics, why a masonry dome stands. Further modules treat light,
+    orientation and water, materials and how they decay, the principles and charters of conservation with
+    documented cases, and the recording of a building. The last modules are stages of your own experiment.
+why:
+  en: >-
+    The course completes the track. It applies the constructions of SSP410, the orientation and sundial work of
+    SSP510 and the laboratory discipline of SSP511 to buildings, and it turns them into one independent,
+    reproducible piece of work. That work can stand alone or serve as the pilot of a capstone in the form of a
+    validated scientific reconstruction, and its documentation skills serve HER501.
+outcomes:
+  - { id: SSP512.O1, level: create, text: { en: "Design and carry out a reproducible scientific or architectural experiment that reconstructs a documented historical method, and report it with protocol, data, checks and limits, keeping reconstruction apart from modern analysis." } }
+  - { id: SSP512.O2, level: apply, text: { en: "Construct star-and-polygon patterns of the four-, six- and five-fold families by compass and straightedge and by the polygonal technique, and verify their angles and repeat units by computation." } }
+  - { id: SSP512.O3, level: apply, text: { en: "Draw and compute arches, dome profiles and the projection of a muqarnas from its plan, following documented procedures." } }
+  - { id: SSP512.O4, level: analyze, text: { en: "Analyse a documented panel, scroll drawing or vault for its repeat unit, construction sequence, symmetry and irregularities." } }
+  - { id: SSP512.O5, level: evaluate, text: { en: "Evaluate claims about proportion, symmetry, quasi-periodicity and symbolic meaning in architecture against measurement and the positions of named scholars." } }
+  - { id: SSP512.O6, level: understand, text: { en: "Explain the principles and charters of architectural conservation and compare documented cases of repair, restoration and reconstruction." } }
+  - { id: SSP512.O7, level: analyze, text: { en: "Describe the condition of a building element from images and records, distinguishing original fabric, later repair and reconstruction, and stating what cannot be known without inspection on site." } }
+  - { id: SSP512.O8, level: understand, text: { en: "Describe the materials and techniques of brick, stucco, tile, stone and timber and the written and drawn sources for how designers and craftsmen worked." } }
+modules:
+  - n: 1
+    title: { en: "Geometry in the workshop: the sources", ar: "الهندسة في الورشة: المصادر" }
+    summary: { en: "Almost no builder's manual survives, so claims about how patterns were designed must rest on a small body of evidence. You survey it: Abu l-Wafa' on the constructions craftsmen need and his report of their errors, the anonymous Persian treatise on interlocking figures, al-Kashi's chapter on arches and muqarnas, and the design scrolls of the ninth/fifteenth and tenth/sixteenth centuries. You construct the regular polygons, test an approximate construction, and set the rule of labelling reconstruction and modern analysis." }
+    outcomes: [SSP512.O2, SSP512.O5, SSP512.O8]
+    practice_minutes: 75
+    practice: { en: "Construct regular polygons of three, four, five, six, eight, ten and twelve sides with compass and straightedge; construct Abu l-Wafa's approximate heptagon and compute its error against the exact side; sort ten statements about design practice into attested, inferred and unsupported." }
+    primary_source: { en: "Constructions of regular polygons from Abu l-Wafa' al-Buzjani's book on the geometric constructions needed by craftsmen, in Arabic with a translation: the learner carries out each construction and computes the error of the approximate heptagon." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "What survives: treatises, scrolls and buildings", ar: "ما بقي لنا: الرسائل واللفائف والمباني" }, objectives: ["Name the four main written and drawn sources for workshop geometry with their dates", "Explain why the buildings themselves are the largest body of evidence", "Distinguish what a source attests from what is inferred from a monument"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Abu l-Wafa' between geometers and craftsmen", ar: "أبو الوفاء بين المهندسين والصنّاع" }, objectives: ["Summarise what Abu l-Wafa' reports about the methods of craftsmen and of geometers", "Carry out his constructions of the pentagon and the octagon", "Explain why he insists on proof where craftsmen trusted the eye"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Regular polygons and an approximate heptagon", ar: "المضلعات المنتظمة ومسبّع تقريبي" }, objectives: ["Construct regular polygons of three to twelve sides where an exact construction exists", "Construct the heptagon by taking half the side of the inscribed triangle", "Compute the error of that approximation and state it as a percentage"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Reconstruction, analysis and the limits of evidence", ar: "إعادة البناء والتحليل وحدود الدليل" }, objectives: ["State the rule that a reconstruction follows a documented or defensible historical procedure", "State that modern analysis is labelled and never attributed to the makers", "Sort ten statements into attested, inferred and unsupported"] }
+  - n: 2
+    title: { en: "Proportion, module and the testing of claims", ar: "النِّسب والمقياس واختبار الدعاوى" }
+    summary: { en: "Designers worked with a unit of length and with ratios that come from the square and the triangle. You construct the root-two and root-three rectangles, study modular planning in Timurid buildings as Golombek and Wilber describe it, and learn how to test a claim that a plan follows a proportion: state the claim in advance, use published measurements, allow for tolerance, and count the misses as well as the hits. The golden ratio is the test case." }
+    outcomes: [SSP512.O2, SSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Construct root-two and root-three rectangles from a square and verify the ratios by measurement; test three proportional claims against published dimensions with a stated tolerance; write a note on one claim that fails the test." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Units of length and the design module", ar: "وحدات القياس ومقياس التصميم" }, objectives: ["Explain the use of a cubit or gaz as a design unit and why its value varies", "Describe modular planning on a grid as the Timurid evidence shows it", "Derive the dimensions of a plan from a stated module"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Ratios from the square and the triangle", ar: "نِسَب من المربع والمثلث" }, objectives: ["Construct a root-two rectangle from the diagonal of a square", "Construct a root-three rectangle from an equilateral triangle", "Verify both ratios by measurement and by calculation"] }
+      - { n: 3, kind: workshop, minutes: 65, title: { en: "How to test a proportional claim", ar: "كيف تُختبر دعوى التناسب" }, objectives: ["State a claim and its tolerance before looking at the measurements", "Test the claim against published dimensions of a plan", "Count and report the dimensions that do not fit"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "The golden ratio in mosques: a case to weigh", ar: "النسبة الذهبية في المساجد: حالة للوزن" }, objectives: ["Summarise one published claim that a mosque plan uses the golden ratio", "Apply Markowsky's cautions about such claims", "Judge the claim against the test of the previous lesson"] }
+  - n: 3
+    title: { en: "Star patterns I: the four- and six-fold families", ar: "الأطباق النجمية: الأسرتان الرباعية والسداسية" }
+    summary: { en: "Most geometric ornament repeats on a square or a triangular grid. You learn the vocabulary (star, rosette, repeat unit, strapwork), construct six- and twelve-pointed patterns from circles on a triangular grid and eight-pointed patterns from a square grid, compute the angles of star points, and turn a line drawing into interlace. Constructions follow procedures that the treatises or the scrolls support; where a step is our inference, it is marked." }
+    outcomes: [SSP512.O2, SSP512.O4]
+    practice_minutes: 75
+    practice: { en: "Construct two six-fold and two eight-fold patterns from the grid outward; compute the tip angle of five kinds of star and check on the drawing; find and mark the smallest repeat unit of four given patterns." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Stars, rosettes and the repeat unit", ar: "النجوم والأطباق ووحدة التكرار" }, objectives: ["Define star, rosette, strapwork and repeat unit", "Find the smallest repeat unit of a given pattern", "Compute the tip angle of a star from its number of points and its step"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Six and twelve from the triangular grid", ar: "السداسي والاثنا عشري من الشبكة المثلثة" }, objectives: ["Lay out a triangular grid of circles with one compass opening", "Construct a six-pointed and a twelve-pointed star pattern on it", "Verify the angles of the stars by calculation"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "Eight from the square grid", ar: "الثماني من الشبكة المربعة" }, objectives: ["Construct an eight-pointed star from two squares in a circle", "Extend it to a repeating pattern with crosses between the stars", "Construct an eight-fold rosette and identify its petals"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "From lines to interlace and colour", ar: "من الخطوط إلى التشبيك واللون" }, objectives: ["Widen the lines of a pattern into bands of even width", "Weave the bands over and under without error", "Explain how colouring can hide or show the repeat unit"] }
+  - n: 4
+    title: { en: "Star patterns II: the five-fold family and the polygonal technique", ar: "الأطباق النجمية: الأسرة الخماسية وطريقة المضلعات" }
+    summary: { en: "Five- and ten-fold patterns cannot be laid on a simple grid. Hankin proposed in 1925, and the Topkapi scroll later supported, that designers first tiled the surface with polygons and then drew the pattern lines across the midpoints of their edges. You tile with the decagon, pentagon, elongated hexagon, bow tie and rhombus, derive the four pattern families Bonner describes, and find the faint underlying polygons in a scroll panel." }
+    outcomes: [SSP512.O2, SSP512.O4, SSP512.O8]
+    practice_minutes: 75
+    practice: { en: "State the interior angles of the five polygons and check that three arrangements close around a point; derive a ten-fold pattern from a tiling by drawing lines through edge midpoints at a fixed angle; trace the underlying polygons in one published scroll panel." }
+    primary_source: { en: "Panels of the Topkapi scroll as reproduced by Necipoglu, with figures from the anonymous Persian treatise on interlocking figures: the learner traces the underlying polygons and the pattern lines and records how the two are related." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Polygons in contact: Hankin's proposal", ar: "المضلعات المتماسّة: اقتراح هانكن" }, objectives: ["State the polygonal technique in three steps", "Explain what evidence in the Topkapi scroll supports it", "State that other methods of design are also defended in the literature"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Tiling with five polygons", ar: "التبليط بخمسة مضلعات" }, objectives: ["State the interior angles of the decagon, pentagon, elongated hexagon, bow tie and rhombus", "Check that a chosen arrangement closes around a point by adding angles", "Tile a rectangle with the five polygons without gaps"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "From tiling to pattern: four families", ar: "من التبليط إلى الزخرفة: أربع أُسر" }, objectives: ["Draw pattern lines through the midpoints of the edges at a fixed angle", "Produce the acute and the obtuse pattern from one tiling by changing the angle", "Name the four families in Bonner's classification"] }
+      - { n: 4, kind: lab, minutes: 65, title: { en: "Reading a scroll panel", ar: "قراءة لوحة من اللفيفة" }, objectives: ["Identify the repeat unit drawn on a scroll panel", "Trace the faint underlying polygons where they are visible", "Record what the panel shows about the order of drawing and what it leaves open"] }
+  - n: 5
+    title: { en: "Symmetry and quasi-periodicity: modern mathematics, labelled", ar: "التناظر وشبه الدورية: رياضيات حديثة مميَّزة" }
+    summary: { en: "The classification of plane patterns into seventeen symmetry groups dates from 1891 and Penrose's non-repeating tilings from the 1970s; neither was known to the makers. Used with that label, both are precise tools of description. You classify patterns by a decision chart, examine the claim that all seventeen groups occur in the Alhambra with Grunbaum's criticism, and weigh Lu and Steinhardt's claim of a quasi-crystalline pattern at Isfahan against Cromwell's reply." }
+    outcomes: [SSP512.O4, SSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Classify eight patterns by symmetry group using the decision chart and record each decision; list how the count of groups in the Alhambra changes with the rule for colour and interlace; set out the claim of quasi-periodicity and its criticism in a table with authors named." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Symmetry operations and the seventeen groups", ar: "عمليات التناظر والزُّمر السبع عشرة" }, objectives: ["Define translation, rotation, reflection and glide reflection", "State that plane patterns fall into seventeen groups and that this is a modern result", "Find the highest order of rotation in a given pattern"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Classifying a pattern", ar: "تصنيف زخرفة" }, objectives: ["Classify eight patterns with a decision chart", "Record each decision so that another reader can check it", "Show how ignoring or keeping the interlace changes the group"] }
+      - { n: 3, kind: seminar, minutes: 65, title: { en: "Seventeen groups in the Alhambra?", ar: "سبع عشرة زمرة في الحمراء؟" }, objectives: ["Summarise the claims made for the number of groups present in the Alhambra", "State Grunbaum's criticisms of the question and of the counts", "Explain why the makers cannot be said to have known the classification"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Quasi-crystalline tilings at Isfahan? Claim and criticism", ar: "تبليط شبه بلّوري في أصفهان؟ الدعوى ونقدها" }, objectives: ["State Lu and Steinhardt's claim about the patterns of the Darb-i Imam shrine", "State Cromwell's criticisms of the claim", "Separate what the tile work shows from what the modern concept adds"] }
+  - n: 6
+    title: { en: "Muqarnas", ar: "المقرنص" }
+    summary: { en: "A muqarnas is a vault built of tiers of small cells that project one above another. Al-Kashi defines it, names four kinds and measures its surface from a plan with a fixed module. You learn the elements, read his chapter, project a vault upward tier by tier from a plan in the manner of the incised plaster plate found at Takht-i Sulayman, and weigh Tabbaa's argument about the meaning of early muqarnas domes." }
+    outcomes: [SSP512.O3, SSP512.O4, SSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Compute the plan areas of the square, half-square and rhombus elements for a stated module; raise a given muqarnas plan through three tiers and count the cells of each; summarise Tabbaa's thesis and one objection with attribution." }
+    primary_source: { en: "Al-Kashi's chapter on the measurement of the muqarnas in the Miftah al-hisab, in Arabic extract with the translation and commentary of Dold-Samplonius: the learner lists his definitions and applies his procedure to a small plan." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "What a muqarnas is: cells, tiers and types", ar: "ما المقرنص: البيوت والطبقات والأنواع" }, objectives: ["Define cell, tier, module and intermediate element", "Name the four kinds al-Kashi distinguishes", "Describe the regional traditions in brick, stone, plaster and wood"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Al-Kashi measures a muqarnas", ar: "الكاشي يقيس المقرنص" }, objectives: ["Summarise al-Kashi's definition of the muqarnas", "List the plane figures that appear in the plan of his simple kind", "Apply his procedure to find the surface of a small example from its plan"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "From plan to vault", ar: "من المسقط إلى القبو" }, objectives: ["Read a muqarnas plan as a stack of tiers", "Raise the plan through three tiers and count the cells of each", "Describe the Takht-i Sulayman plate and what Harb's study concluded from it"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Origins and meanings: weighing an interpretation", ar: "النشأة والدلالة: وزن تفسير" }, objectives: ["List the earliest dated examples and their regions", "State Tabbaa's argument about the meaning of the muqarnas dome", "State what kind of evidence an argument about meaning needs"] }
+  - n: 7
+    title: { en: "Arches, vaults and domes", ar: "العقود والأقبية والقباب" }
+    summary: { en: "Al-Kashi gives ways of drawing arches with the compass and rules for measuring arches and domes. You construct pointed arches and compute their rise from the span, study how a square room is carried up to a circular dome by squinches or pendentives, and compare the domes of Sinan from his own accounts. A workshop introduces, as modern mechanics clearly labelled, the line of thrust that explains why a masonry arch stands." }
+    outcomes: [SSP512.O3, SSP512.O8]
+    practice_minutes: 75
+    practice: { en: "Construct three pointed arches on a span of ten units and compute the rise of each; compute the surface of a hemispherical dome and compare with a rule of approximation; sketch a line of thrust in a pointed arch from a hanging-chain model, labelled as modern." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 65, title: { en: "Drawing arches with the compass", ar: "رسم العقود بالفرجار" }, objectives: ["Construct a pointed arch with its two centres at the ends of the span and show that its rise is about 0.866 of the span", "Construct a pointed arch with its centres at the quarter points and compute its rise", "Construct a four-centred arch from a stated procedure"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Al-Kashi on arches and domes", ar: "الكاشي في العقود والقباب" }, objectives: ["Describe the kinds of arch al-Kashi sets out", "Apply his rule for the surface of an arch or dome to one example", "Compare the result with an exact modern calculation, labelled as modern"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "From square to circle: squinch and pendentive", ar: "من المربع إلى الدائرة: الحنايا الركنية والمثلثات الكروية" }, objectives: ["Explain the problem of setting a dome on a square room", "Distinguish the squinch from the pendentive with a dated example of each", "Compare the dimensions of two of Sinan's domes from published figures"] }
+      - { n: 4, kind: workshop, minutes: 65, title: { en: "Why a masonry arch stands: the line of thrust", ar: "لماذا يثبت العقد الحجري: خط الدفع" }, objectives: ["State, as modern mechanics, that an arch stands if a line of thrust lies within its thickness", "Find the form of a hanging chain and invert it", "Explain why a pointed arch thrusts outward less than a round one of the same span"] }
+  - n: 8
+    title: { en: "Light, orientation, air and water", ar: "الضوء والاتجاه والهواء والماء" }
+    summary: { en: "A building is also an instrument. You measure the orientation of a mosque from a published plan and compare it with the qibla computed by the methods of SSP510, noting the other directions that King documents. You compute sunlight and shade for an opening at the solstices, study the screen and the pierced window as geometry of light, and describe wind catchers, bath heating and fountains, with the physics labelled as modern." }
+    outcomes: [SSP512.O3, SSP512.O5, SSP512.O8]
+    practice_minutes: 75
+    practice: { en: "Measure the orientation of two mosques from published plans and compare each with a computed qibla, stating the measurement error; compute the depth of noon shade under an overhang at the two solstices for a given latitude; explain one wind catcher in a labelled diagram." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 65, title: { en: "Measuring the orientation of a mosque", ar: "قياس اتجاه مسجد" }, objectives: ["Measure the axis of a building from a published plan with a north arrow", "Compare it with the qibla computed by a historical and by the modern method", "List explanations for a difference and say which the evidence supports"] }
+      - { n: 2, kind: workshop, minutes: 65, title: { en: "Sun and shade on a facade", ar: "الشمس والظل على الواجهة" }, objectives: ["Compute the noon altitude of the Sun at the solstices for a latitude", "Compute the depth of shade cast by an overhang of given size", "Explain how the depth of a portal or arcade controls the summer sun"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Screens and pierced windows", ar: "المشربيات والشمسيات" }, objectives: ["Describe the turned-wood screen and the pierced plaster window with coloured glass", "Explain how the size of the openings affects light, view and air", "Relate one screen pattern to a construction from module 3"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "Wind catchers, baths and fountains", ar: "الملاقف والحمّامات والأسبلة" }, objectives: ["Describe how a wind catcher moves air, with the physics labelled as modern", "Describe the heating and water supply of a bath house", "Explain the place of the public fountain in the endowment system"] }
+  - n: 9
+    title: { en: "Materials, techniques and decay", ar: "المواد والتقنيات والتلف" }
+    summary: { en: "Geometry had to be made in brick, plaster, tile, stone and wood, and each material sets limits and leaves marks. You study patterned brickwork, carved stucco, the three main techniques of tile, cut-stone interlace and joined woodwork, and the traces of setting-out that survive on walls. Then, as modern conservation science, you learn the main causes of decay: water, salts, movement, living organisms and earlier repairs." }
+    outcomes: [SSP512.O7, SSP512.O8]
+    practice_minutes: 75
+    practice: { en: "Identify the technique of ten details from images and give the visible reason for each identification; list the setting-out marks visible in three images; match eight patterns of damage to their likely causes and state what cannot be decided from an image." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Brick and stucco", ar: "الآجرّ والجصّ" }, objectives: ["Describe patterned brickwork and the square script built in brick", "Describe how stucco is carved and moulded", "Explain how each material limits the fineness of a pattern"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Tile: mosaic, line-separated glaze and painted tile", ar: "القاشاني: المعرَّق والخزف المطليّ" }, objectives: ["Distinguish cut tile mosaic, glazes separated by a resist line, and underglaze painted tile on images", "Describe the hand-cut tile work of Morocco", "Explain why cut mosaic follows a geometric line more exactly"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Stone and wood", ar: "الحجر والخشب" }, objectives: ["Describe two-coloured masonry and interlocking stone voussoirs", "Describe joined woodwork made of small panels held in a frame without glue", "Describe the minbar from the Kutubiyya mosque as a documented example"] }
+      - { n: 4, kind: lesson, minutes: 65, title: { en: "How materials decay", ar: "كيف تتلف المواد" }, objectives: ["Name five causes of decay in masonry and its surfaces, labelled as modern conservation science", "Recognise the usual signs of rising damp, salt damage and structural movement on images", "State what can only be established by inspection and testing on site"] }
+  - n: 10
+    title: { en: "Conservation: history, principles and charters", ar: "الصيانة: تاريخها ومبادئها ومواثيقها" }
+    summary: { en: "Buildings were long maintained through their endowments; modern conservation began in the nineteenth century with bodies such as the committee founded in Cairo in 1881. You follow that history, read the Venice Charter of 1964 and the Nara Document of 1994 as primary documents, learn the working principles (minimum intervention, reversibility, distinguishable repair, documentation) and compare four documented cases where repair, restoration or reconstruction was chosen." }
+    outcomes: [SSP512.O6, SSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Summarise six articles of the Venice Charter in your own words; apply the principles to four short documented cases and say which principle each decision followed or strained; compare the idea of authenticity in the two documents read." }
+    primary_source: { en: "The International Charter for the Conservation and Restoration of Monuments and Sites of 1964 and the Nara Document on Authenticity of 1994: the learner summarises the key articles and applies them to documented cases." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "From the endowment to the conservation committee", ar: "من الوقف إلى لجنة حفظ الآثار" }, objectives: ["Explain how endowments paid for the upkeep of buildings", "Describe the committee for the conservation of monuments founded in Cairo in 1881 and its work", "State the nineteenth-century dispute between restoring to a supposed original and conserving what survives"] }
+      - { n: 2, kind: reading, minutes: 65, title: { en: "Reading the Venice Charter and the Nara Document", ar: "قراءة ميثاق البندقية ووثيقة نارا" }, objectives: ["Summarise the articles of the Venice Charter on restoration, additions and reassembly of fallen parts", "State how the Nara Document relates authenticity to cultural context", "Identify one point on which the two documents differ in emphasis"] }
+      - { n: 3, kind: lesson, minutes: 65, title: { en: "Working principles", ar: "مبادئ العمل" }, objectives: ["Define minimum intervention, reversibility and distinguishable repair", "Explain why documentation before, during and after work is required", "State the difference between conservation, restoration and reconstruction"] }
+      - { n: 4, kind: seminar, minutes: 65, title: { en: "Four cases: Djenne, Delhi, Mostar, Bam", ar: "أربع حالات: جنّي ودلهي وموستار وبم" }, objectives: ["Describe the yearly replastering of the mosque of Djenne as a living practice of maintenance", "Describe the conservation of Humayun's Tomb and the rebuilding of the bridge of Mostar from published accounts", "Compare the choices made at Bam after the earthquake of 2003 with the principles of the charters"] }
+  - n: 11
+    title: { en: "Recording a building, and the design of your experiment", ar: "توثيق المبنى وتصميم تجربتك" }
+    summary: { en: "Recording comes before every other act of conservation and before any analysis of geometry. You learn the conventions of plan, section and elevation, record a geometric panel from photographs with its irregularities kept, write a condition description from images with its limits stated, and then design your own experiment: the question, the documented method, the protocol, the measurements and the checks, all fixed before you begin." }
+    outcomes: [SSP512.O1, SSP512.O4, SSP512.O7]
+    practice_minutes: 75
+    practice: { en: "Rectify a photograph of a panel, find its repeat unit and measure six angles with their spread; write a one-page condition description of an element from images; write the protocol of your experiment with question, method, measurements, checks and stop conditions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 65, title: { en: "Plan, section, elevation and the measured survey", ar: "المسقط والقطاع والواجهة والرفع المساحي" }, objectives: ["Read a plan, a section and an elevation of the same building together", "Describe hand survey and image-based survey and what each records", "State the scale, the north point and the date as required parts of a drawing"] }
+      - { n: 2, kind: lab, minutes: 65, title: { en: "Recording a geometric panel from photographs", ar: "توثيق لوحة هندسية من الصور" }, objectives: ["Correct the perspective of a photograph using a known square or right angle", "Find the repeat unit and measure angles and lengths with their spread", "Record irregularities as evidence and not as errors to be corrected"] }
+      - { n: 3, kind: lab, minutes: 65, title: { en: "A condition description from images", ar: "وصف الحالة من الصور" }, objectives: ["Map visible loss, cracks, staining and repairs on an elevation", "Distinguish original fabric, later repair and reconstruction where the images allow", "List what cannot be known without inspection on site"] }
+      - { n: 4, kind: project, minutes: 65, title: { en: "Designing the experiment", ar: "تصميم التجربة" }, objectives: ["State a question that a reconstruction can answer", "Name the documented method and its source", "Write a protocol that fixes measurements, checks and limits before the work begins"] }
+  - n: 12
+    title: { en: "The reproducible experiment: carrying out, reporting, reviewing", ar: "التجربة القابلة للإعادة: التنفيذ والتقرير والمراجعة" }
+    summary: { en: "The second project stage. You carry out the experiment to its protocol and keep a dated log, analyse the results in two labelled parts (the historical reconstruction and the modern analysis), write the report so that another person can repeat every step, and review it against the published criteria. The course and the track close with a cumulative review of the methods of all four courses." }
+    outcomes: [SSP512.O1, SSP512.O5]
+    practice_minutes: 75
+    practice: { en: "Keep the dated log of your experiment with every measurement and departure from protocol; write the two labelled analyses; review your report against the rubric and revise it, then complete a cumulative retrieval set across the track." }
+    lessons:
+      - { n: 1, kind: project, minutes: 65, title: { en: "Carrying out and logging", ar: "التنفيذ وتدوين السجل" }, objectives: ["Follow the protocol and record each step with its date", "Record every departure from the protocol and its reason", "Keep raw measurements separate from derived values"] }
+      - { n: 2, kind: project, minutes: 65, title: { en: "Two analyses, each labelled", ar: "تحليلان، كلٌّ باسمه" }, objectives: ["Write the reconstruction in the terms of the source", "Write the modern analysis with its tools named and labelled as modern", "State what the experiment does not show"] }
+      - { n: 3, kind: workshop, minutes: 65, title: { en: "Writing for repetition and reviewing the report", ar: "الكتابة من أجل الإعادة ومراجعة التقرير" }, objectives: ["Write a methods section that another person could follow without help", "Attach data, drawings and files with a list of contents", "Review the report against the rubric and plan revisions"] }
+      - { n: 4, kind: review, minutes: 65, title: { en: "Review of the course and the track", ar: "مراجعة المقرر والمسار" }, objectives: ["Recall the constructions, sources and principles of the twelve modules", "Recall one method from each of the four courses of the track and where it was used", "State what a capstone project would add to the experiment"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Abu l-Wafa' al-Buzjani (d. 388/998), Kitab fi ma yahtaju ilayhi al-sani' min a'mal al-handasa.", note: { en: "Geometric constructions for craftsmen. Carried out in module 1 and used throughout." } }
+  - { id: r2, kind: primary, access: library, cite: "Anonymous, Fi tadakhul al-ashkal al-mutashabiha aw al-mutawafiqa (Paris, Bibliotheque nationale de France, MS Persan 169). Facsimile, edition and English in Gulru Necipoglu (ed.), The Arts of Ornamental Geometry: A Persian Compendium on Similar and Complementary Interlocking Figures (Brill, 2017).", note: { en: "The only known treatise that records constructions of geometric ornament step by step. Used in modules 1 and 4." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Kashi (d. 832/1429), Miftah al-hisab, Book IV, chapter on arches, vaults and the muqarnas.", note: { en: "Read in extract in modules 6 and 7, with the studies of Dold-Samplonius." } }
+  - { id: r4, kind: primary, access: library, cite: "The Topkapi scroll (Istanbul, Topkapi Palace Museum Library, MS H. 1956), reproduced in full in Gulru Necipoglu, The Topkapi Scroll: Geometry and Ornament in Islamic Architecture (Getty Center, 1995).", note: { en: "A design scroll of geometric and muqarnas drawings. Panels are analysed in module 4." } }
+  - { id: r5, kind: primary, access: library, cite: "Howard Crane and Esra Akin (eds and trans.), Sinan's Autobiographies: Five Sixteenth-Century Texts, ed. Gulru Necipoglu (Brill, 2006).", note: { en: "The accounts dictated by the architect Sinan (d. 996/1588). Used in module 7." } }
+  - { id: r6, kind: primary, access: onsite, cite: "International Charter for the Conservation and Restoration of Monuments and Sites (the Venice Charter), adopted in Venice in 1964 and by ICOMOS in 1965.", note: { en: "Read in full in module 10 as a primary document of conservation." } }
+  - { id: r7, kind: primary, access: onsite, cite: "The Nara Document on Authenticity (Nara, 1994), prepared with UNESCO, ICCROM and ICOMOS.", note: { en: "Read beside the Venice Charter in module 10." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "J. Bourgoin, Les elements de l'art arabe: le trait des entrelacs (Paris: Firmin-Didot, 1879).", note: { en: "Nearly two hundred plates of patterns drawn in the nineteenth century. A source of patterns to analyse, to be checked against photographs." } }
+  - { id: r9, kind: secondary, access: public-domain, cite: "E. H. Hankin, The Drawing of Geometric Patterns in Saracenic Art, Memoirs of the Archaeological Survey of India 15 (Calcutta, 1925).", note: { en: "The first statement of the polygonal technique. Used in module 4." } }
+  - { id: r10, kind: secondary, access: library, cite: "Jay Bonner, Islamic Geometric Patterns: Their Historical Development and Traditional Methods of Construction (Springer, 2017).", note: { en: "A full account of the polygonal technique and its four families. Companion to modules 3 and 4." } }
+  - { id: r11, kind: secondary, access: library, cite: "Peter J. Lu and Paul J. Steinhardt, 'Decagonal and Quasi-Crystalline Tilings in Medieval Islamic Architecture', Science 315 (2007).", note: { en: "The claim examined in module 5." } }
+  - { id: r12, kind: secondary, access: library, cite: "Peter R. Cromwell, 'The Search for Quasi-Periodicity in Islamic 5-fold Ornament', The Mathematical Intelligencer 31 (2009).", note: { en: "The criticism set against Lu and Steinhardt in module 5." } }
+  - { id: r13, kind: secondary, access: library, cite: "Branko Grunbaum, 'What Symmetry Groups Are Present in the Alhambra?', Notices of the American Mathematical Society 53 (2006).", note: { en: "A mathematician's criticism of a popular claim. Used in module 5." } }
+  - { id: r14, kind: secondary, access: library, cite: "Alpay Ozdural, 'Mathematics and Arts: Connections between Theory and Practice in the Medieval Islamic World', Historia Mathematica 27 (2000).", note: { en: "On the meetings of geometers and craftsmen and the anonymous treatise. Used in module 1." } }
+  - { id: r15, kind: secondary, access: library, cite: "Yvonne Dold-Samplonius, 'Practical Arabic Mathematics: Measuring the Muqarnas by al-Kashi', Centaurus 35 (1992).", note: { en: "Translation of and commentary on al-Kashi's procedure. The basis of module 6." } }
+  - { id: r16, kind: secondary, access: library, cite: "Yasser Tabbaa, 'The Muqarnas Dome: Its Origin and Meaning', Muqarnas 3 (1985).", note: { en: "An interpretation weighed in the seminar of module 6." } }
+  - { id: r17, kind: secondary, access: library, cite: "George Markowsky, 'Misconceptions about the Golden Ratio', The College Mathematics Journal 23 (1992).", note: { en: "Cautions applied to claims of proportion in module 2." } }
+  - { id: r18, kind: secondary, access: library, cite: "Lisa Golombek and Donald Wilber, The Timurid Architecture of Iran and Turan, 2 vols (Princeton University Press, 1988).", note: { en: "Includes a study of geometry and modular design. Used in module 2." } }
+  - { id: r19, kind: secondary, access: library, cite: "Jacques Heyman, The Stone Skeleton: Structural Engineering of Masonry Architecture (Cambridge University Press, 1995).", note: { en: "The modern theory of the masonry arch and dome, used as labelled modern mechanics in module 7." } }
+  - { id: r20, kind: secondary, access: library, cite: "Jukka Jokilehto, A History of Architectural Conservation (Butterworth-Heinemann, 1999).", note: { en: "The standard history of conservation thought. Background for module 10." } }
+  - { id: r21, kind: secondary, access: library, cite: "Bernard M. Feilden, Conservation of Historic Buildings (Butterworth, 1982).", note: { en: "A practitioner's account of causes of decay and principles of repair. Background for modules 9 to 11." } }
+  - { id: r22, kind: reference, access: library, cite: "Robert Hillenbrand, Islamic Architecture: Form, Function and Meaning (Edinburgh University Press, 1994).", note: { en: "The standard survey by building type, for the buildings named in the lessons." } }
+terms:
+  - { term: "handasa", ar: "الهندسة", gloss: { en: "Geometry; also the craft knowledge of the builder." } }
+  - { term: "sani'", ar: "الصانع", gloss: { en: "A craftsman, the reader Abu l-Wafa' wrote his constructions for." } }
+  - { term: "mi'mar", ar: "المعمار", gloss: { en: "A master builder or architect." } }
+  - { term: "girih", gloss: { en: "Persian for knot: geometric strapwork ornament and the design lines behind it." } }
+  - { term: "tastir", ar: "التسطير", gloss: { en: "The Maghribi term for geometric ornament drawn with ruler and compass." } }
+  - { term: "tawriq", ar: "التوريق", gloss: { en: "Ornament of stems and leaves, often set inside a geometric frame." } }
+  - { term: "najma", ar: "النجمة", gloss: { en: "A star, the centre of most geometric patterns." } }
+  - { term: "tabaq najmi", ar: "الطبق النجمي", gloss: { en: "A rosette: a star surrounded by a ring of petals." } }
+  - { term: "repeat unit", ar: "وحدة التكرار", gloss: { en: "The smallest part of a pattern from which the whole can be made by repetition." } }
+  - { term: "polygonal technique", gloss: { en: "A design method that draws pattern lines across the edges of an underlying tiling of polygons." } }
+  - { term: "girih tiles", gloss: { en: "The modern name for five equilateral polygons with angles in multiples of thirty-six degrees." } }
+  - { term: "symmetry group", gloss: { en: "The modern classification of a repeating pattern by the motions that leave it unchanged." } }
+  - { term: "quasi-periodic tiling", gloss: { en: "A modern concept: a tiling with order but no repeating unit." } }
+  - { term: "muqarnas", ar: "المقرنص", gloss: { en: "A vault of tiers of small projecting cells." } }
+  - { term: "bayt", ar: "البيت", gloss: { en: "A cell of a muqarnas in al-Kashi's terminology." } }
+  - { term: "miqyas", ar: "المقياس", gloss: { en: "The module: the fixed length from which a muqarnas is built." } }
+  - { term: "'aqd", ar: "العقد", gloss: { en: "An arch, a curved span of brick or stone over an opening." } }
+  - { term: "qubba", ar: "القبة", gloss: { en: "A dome, or a domed building." } }
+  - { term: "squinch", ar: "الحنية الركنية", gloss: { en: "An arch or niche across the corner of a square room that helps carry a dome." } }
+  - { term: "pendentive", ar: "المثلث الكروي", gloss: { en: "A curved triangle of masonry that carries a dome over a square." } }
+  - { term: "iwan", ar: "الإيوان", gloss: { en: "A vaulted hall open at one end." } }
+  - { term: "mashrabiyya", ar: "المشربية", gloss: { en: "A projecting window screened with turned wood." } }
+  - { term: "malqaf", ar: "الملقف", gloss: { en: "A wind catcher that brings air down into a building." } }
+  - { term: "ablaq", ar: "الأبلق", gloss: { en: "Masonry in alternating courses of two colours." } }
+  - { term: "zellij", ar: "الزليج", gloss: { en: "The hand-cut tile mosaic of Morocco and al-Andalus." } }
+  - { term: "mu'arraq", ar: "المعرَّق", gloss: { en: "Tile mosaic cut from glazed slabs of single colours." } }
+  - { term: "siyana", ar: "الصيانة", gloss: { en: "Conservation: care that keeps what survives." } }
+  - { term: "tarmim", ar: "الترميم", gloss: { en: "Restoration: work that recovers a lost state on the basis of evidence." } }
+  - { term: "asala", ar: "الأصالة", gloss: { en: "Authenticity, as the conservation charters use the word." } }
+  - { term: "minimum intervention", gloss: { en: "The principle of doing no more to a building than its survival requires." } }
+  - { term: "reversibility", gloss: { en: "The principle that a repair should be removable without harm to the original." } }
+  - { term: "anastylosis", gloss: { en: "The reassembly of fallen original parts in their proved places." } }
+  - { term: "line of thrust", gloss: { en: "A modern concept: the path of the compressive force through an arch." } }
+  - { term: "condition description", gloss: { en: "A dated record of the visible state of a building element and its damage." } }
+  - { term: "protocol", gloss: { en: "The written plan of an experiment, fixed before the work begins." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a construction, a computation or an analysis that is checked against a known result or a published drawing. Modules 1 to 10 end with a mixed set that includes one claim to test. Modules 11 and 12 are checked against the rubric of the experiment at each stage. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A reproducible scientific or architectural experiment" }
+    minutes: 600
+    brief: { en: "Design, carry out and report one experiment that reconstructs a documented historical method. You may work in architecture: reconstruct a geometric panel from a named monument or scroll with its full construction sequence, raise a muqarnas from a published plan as a paper or digital model and measure it by al-Kashi's procedure, or draw his arches and study their lines of thrust with a hanging-chain model. Or you may extend a scientific reconstruction from SSP510 or SSP511 into a full experiment. Write the protocol first: question, source and edition, method, materials, measurements, checks and limits. Carry it out and keep a dated log. Report in 2,500 to 3,500 words with drawings and data: the historical reconstruction in the terms of its source; a separate modern analysis, labelled as modern, with its tools named; the comparison of your results with the source and with published measurements, including irregularities; sources of error; and what the experiment does not show. Test at least one published claim about your subject. Attach every file needed to repeat the work. Work only from published images, drawings and texts; do not touch, clean or alter any historic fabric." }
+    rubric:
+      - { criterion: "Protocol and reproducibility", levels: ["No protocol; the work cannot be repeated", "A protocol exists but was written after the work or is incomplete", "A prior protocol, a dated log and attached files allow repetition", "As before, with every departure from protocol recorded and its effect assessed"] }
+      - { criterion: "Fidelity of the reconstruction", levels: ["The method is modern or undocumented", "A source is named but followed loosely", "The reconstruction follows a documented or defended historical procedure", "As before, with each inferred step marked as inference and justified"] }
+      - { criterion: "Reconstruction and modern analysis kept apart", levels: ["Modern concepts are attributed to the makers", "Modern analysis is present but not clearly marked", "The two are in separate, labelled parts", "As before, and the report states exactly what the modern analysis adds"] }
+      - { criterion: "Measurement, checks and error", levels: ["No measurements or checks", "Some measurements; errors not considered", "Results are measured, checked and compared with the source", "As before, with error quantified and irregularities treated as evidence"] }
+      - { criterion: "Testing of a claim and statement of limits", levels: ["Claims are repeated without test", "A claim is mentioned but not tested", "A published claim is tested against the results with scholars named", "As before, and the report states plainly what the experiment does not show"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of sources, terms, techniques and conservation principles; four constructions or computations (a star pattern, a polygonal derivation, an arch and a muqarnas tier) with checks; and one extended answer that evaluates a published claim about geometry or a conservation decision against evidence. It is not timed and can be retaken after review with different material." }
+    blueprint:
+      - { outcome: SSP512.O1, weight: 10, demand: create }
+      - { outcome: SSP512.O2, weight: 20, demand: apply }
+      - { outcome: SSP512.O3, weight: 15, demand: apply }
+      - { outcome: SSP512.O4, weight: 15, demand: analyze }
+      - { outcome: SSP512.O5, weight: 15, demand: evaluate }
+      - { outcome: SSP512.O6, weight: 10, demand: understand }
+      - { outcome: SSP512.O7, weight: 10, demand: analyze }
+      - { outcome: SSP512.O8, weight: 5, demand: understand }
+labs: [geometric-design, science-lab, artifact-inspection]
+scope_notes:
+  en: >-
+    This course keeps historical reconstruction apart from modern science and says which is which. Symmetry
+    groups, quasi-periodic tilings and the line of thrust are modern tools, always labelled, and are never
+    attributed to the makers. Claims about proportion, symmetry and symbolic meaning are tested or reported with
+    attribution and are not asserted. The course teaches the principles of conservation and how to record and
+    describe; it does not train or license conservators, architects or structural engineers, and no learner may
+    intervene on any historic fabric. Structural explanations are for understanding and are not a basis for
+    assessing the safety of any real building. Orientation exercises fix no qibla for anyone's use.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

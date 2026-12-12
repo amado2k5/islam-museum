@@ -1,0 +1,80 @@
+id: person/michel-chodkiewicz
+class: person
+label:
+  ar: ميشيل شودكيفيتش
+  en: Michel Chodkiewicz
+  ur: مشیل چودکیوتش
+  es: Michel Chodkiewicz
+  fr: Michel Chodkiewicz
+  tr: Michel Chodkiewicz
+  id: Michel Chodkiewicz
+summary:
+  ar: ناشر وفيلسوف فرنسي متخصص في التصوف ودراسة ابن عربي. وُلد سنة 1929 ومات سنة 2020، واعتنق الإسلام في السابعة عشرة من عمره، ورأس دار النشر الفرنسية سويي بين 1979 و1989، ثم أصبح مدير دراسات في المدرسة العليا للعلوم الاجتماعية.
+  en: French publisher and philosopher specialising in Sufism and the thought of Ibn Arabi. Born in 1929 and deceased in 2020, he converted to Islam at seventeen, led Éditions du Seuil from 1979 to 1989, and later became a director of studies at the École des hautes études en sciences sociales.
+  ur: فرانسیسی ناشر اور فلسفی، تصوف اور ابن عربی کے فکر کے ماہر۔ 1929 میں پیدا ہوئے اور 2020 میں وفات پائی، سترہ برس کی عمر میں مسلمان ہوئے، 1979 تا 1989 ایڈیشن دے سوی کے صدر رہے، اور بعد میں ایچ ای ایس ایس میں ڈائریکٹر آف اسٹڈیز مقرر ہوئے۔
+  es: Editor y filósofo francés especializado en sufismo y en el pensamiento de Ibn Arabi. Nació en 1929 y murió en 2020, se convirtió al islam a los diecisiete años, dirigió Éditions du Seuil de 1979 a 1989 y después fue director de estudios en la EHESS.
+  fr: Éditeur et philosophe français, spécialiste du soufisme et de la pensée d’Ibn Arabi. Né en 1929 et mort en 2020, il se convertit à l’islam à dix-sept ans, dirigea les Éditions du Seuil de 1979 à 1989 puis devint directeur d’études à l’EHESS.
+  tr: Fransız yayıncı ve filozof; tasavvuf ve İbn Arabi düşüncesi uzmanı. 1929’da doğdu, 2020’de öldü, on yedi yaşında Müslüman oldu, 1979–1989 arasında Éditions du Seuil’in başkanlığını yaptı ve ardından EHESS’te direktör oldu.
+  id: Penerbit dan filsuf Prancis, ahli tasawuf serta pemikiran Ibn Arabi. Lahir pada 1929 dan wafat pada 2020, ia masuk Islam pada usia tujuh belas tahun, memimpin Éditions du Seuil pada 1979–1989, dan kemudian menjadi direktur studi di EHESS.
+names:
+- value: Michel Chodkiewicz
+  kind: full
+- value: ميشيل شودكيفيتش
+  kind: full
+gender: male
+roles:
+- scholar
+- writer
+wings:
+- people
+regions:
+- andalus-europe
+themes:
+- converts-and-leavers
+- spirituality-and-sufism
+born:
+  edtf: '1929'
+  calendar: gregorian
+  precision: year
+  status: historical
+  note: Year implied by the obituary’s death aged 90 in 2020; no exact birth date is asserted here.
+  sources:
+  - source/franceinfo-michel-chodkiewicz-obituary-2020
+died:
+  edtf: '2020-03-31'
+  calendar: gregorian
+  precision: day
+  status: historical
+  note: The Éditions du Seuil statement quoted by franceinfo gives Tuesday 31 March as the date of death.
+  sources:
+  - source/franceinfo-michel-chodkiewicz-obituary-2020
+story_roles:
+- role: convert
+  start:
+    edtf: 1946~
+    calendar: gregorian
+    precision: year
+    status: historical
+    derived: true
+  note: franceinfo says he converted to Islam at seventeen; the approximate year follows from the birth year 1929 and is not a precise attested date.
+  sources:
+  - source/franceinfo-michel-chodkiewicz-obituary-2020
+faith:
+- value: unknown
+  basis: unknown
+  note: His conversion to Islam is documented, but the cited obituary does not name a school or madhhab for him personally. His scholarship on Sufism is not treated as proof of personal affiliation.
+  sources:
+  - source/franceinfo-michel-chodkiewicz-obituary-2020
+sources:
+- source/franceinfo-michel-chodkiewicz-obituary-2020
+- source/wikipedia-michel-chodkiewicz-en
+provenance:
+  layer: own-research
+  source: Research captured from the Reddit/Gemini/ChatGPT dukhul review, then checked against the cited publisher pages read on 8 December 2026. Michel Chodkiewicz was selected as a high-confidence intellectual convert absent from the graph; no existing person or stub matched his name.
+  generated_by: Devin
+  model: swe-2-flash-medium
+  run: dukhul-converts-batch-1
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin

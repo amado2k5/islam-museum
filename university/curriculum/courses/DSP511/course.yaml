@@ -1,0 +1,276 @@
+id: DSP511
+kind: elective
+track: education-computational
+elective_index: 3
+title:
+  en: "Assessment research: measuring learning honestly"
+  ar: "بحوث التقويم: قياس التعلّم بأمانة"
+short:
+  en: Learn what it takes to claim that someone has learned something, from validity and reliability to item analysis, feedback research and the design of studies, and build a short test with its evidence and a plan to evaluate a unit.
+  ar: تعلّم ما يلزم لصحة القول إن أحدًا قد تعلّم شيئًا، من الصدق والثبات إلى تحليل الأسئلة وبحوث التغذية الراجعة وتصميم الدراسات، وابنِ اختبارًا قصيرًا بأدلته وخطةً لتقويم وحدة تعليمية.
+domain: education
+domains: [education, research]
+year: 5
+semester: 9
+hours: 80
+requires: [EDU401, RES402, DSP410]
+concurrent: []
+description:
+  en: >-
+    DSP410 ended with a design that was stated to be untested. This course teaches how a test of it would be
+    made and what such a test could show. You begin with the idea of measurement in education: a score is
+    evidence for a claim about what a person can do, and the claim needs an argument. You study how the Islamic
+    scholarly tradition certified learning, through audition, reading back, licence and disputation. You then
+    learn validity as Messick and Kane frame it, reliability and classical test theory with their calculations,
+    the writing and analysis of items, rubrics and agreement between raters, and the Rasch model in outline. The
+    second half turns to research: what the evidence says about formative assessment, feedback and mastery
+    learning, how a pass mark is set, how a study can show that learning was caused by instruction, and how to
+    read large public datasets. All calculation uses simulated data, published datasets and your own study
+    records; nothing is tested on other people.
+why:
+  en: >-
+    The course gives the Education and computational humanities track its means of knowing whether a resource
+    works. The track's boundary, to claim no learning benefit that has not been measured, cannot be kept without
+    it. DSP512 uses its methods directly: the evaluation that accompanies the final resource is planned and
+    reported by the standards learned here.
+outcomes:
+  - { id: DSP511.O1, level: understand, text: { en: "Explain validity, reliability and fairness, the purposes of assessment, and the difference between performance during study and lasting learning." } }
+  - { id: DSP511.O2, level: apply, text: { en: "Compute item difficulty and discrimination, Cronbach's alpha, the standard error of measurement, Cohen's kappa and a standardised effect size from data." } }
+  - { id: DSP511.O3, level: apply, text: { en: "Write test items and an analytic rubric to published guidelines, aligned with a blueprint of outcomes." } }
+  - { id: DSP511.O4, level: analyze, text: { en: "Analyse the statistics and distractors of a set of items to find faulty items and propose revisions." } }
+  - { id: DSP511.O5, level: analyze, text: { en: "Analyse the classical modes of certifying learning (audition, reading back, licence, disputation) as assessment practices: what each attested and how." } }
+  - { id: DSP511.O6, level: evaluate, text: { en: "Evaluate the validity argument for a stated use of test scores, identifying its weakest inference." } }
+  - { id: DSP511.O7, level: evaluate, text: { en: "Evaluate a published claim of learning benefit for its design, the threats to its conclusion, its effect size and whether it has been repeated." } }
+  - { id: DSP511.O8, level: create, text: { en: "Produce an assessment study: a short test with its analysis, a validity argument and a pre-specified plan for evaluating a unit, with data and method published." } }
+modules:
+  - n: 1
+    title: { en: "What it means to measure learning", ar: "ما معنى قياس التعلّم" }
+    summary: { en: "Learning cannot be seen; it is inferred from what a person does on some tasks on some day. You learn the chain of inference from performance to a claim about ability, the purposes an assessment may serve, and the finding that how well people perform during study is a poor guide to what they will retain. The rule of the track is stated for this course: a claim of benefit needs a measure, a comparison and published data." }
+    outcomes: [DSP511.O1, DSP511.O7]
+    practice_minutes: 80
+    practice: { en: "For five described tests, state the claim the score is meant to support and one reason the claim could fail; classify ten uses of assessment as diagnostic, formative or summative; rewrite three claims of benefit so that each names its measure and comparison." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "From a performance to a claim", ar: "من الأداء إلى الدعوى" }, objectives: ["Explain why a score is evidence for a claim and not the thing claimed", "State the steps from tasks to score to claim to decision", "Identify the step most open to doubt in a described test"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Purposes of assessment", ar: "أغراض التقويم" }, objectives: ["Distinguish diagnostic, formative and summative purposes", "Explain why one test seldom serves all three well", "Match a purpose to a design"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Performance is not learning", ar: "الأداء ليس هو التعلّم" }, objectives: ["Distinguish performance during study from retention and transfer afterwards", "Summarise the evidence that conditions which slow performance can improve learning", "Explain why a test given at once overstates what was learned"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What an honest claim looks like", ar: "كيف تكون الدعوى الأمينة" }, objectives: ["State the three things a claim of benefit needs: a measure, a comparison and published data", "Rewrite an unsupported claim as an honest one", "State what this course uses for data and what it does not"] }
+  - n: 2
+    title: { en: "Certifying learning in the scholarly tradition", ar: "توثيق التحصيل في التقليد العلمي" }
+    summary: { en: "Muslim scholars developed precise ways of attesting what a student had received. The hadith scholars ranked the modes: hearing from the teacher, reading back to him, licence, handing over a book, correspondence, and finding a text. Jurists licensed students to teach and to give legal opinions after study and disputation. You read these as assessment practices, ask what each attested, and note the scholars' own criticism of licences granted without study." }
+    outcomes: [DSP511.O5, DSP511.O1]
+    practice_minutes: 80
+    practice: { en: "Rank the eight modes of receiving from Ibn al-Salah and state what each attests about the student; identify in a published licence what was studied, how, and what is authorised; compare disputation with a modern oral examination on what each can and cannot show." }
+    primary_source: { en: "The chapter on the modes of receiving and transmitting hadith in Ibn al-Salah's Muqaddima, in Arabic with Dickinson's translation: the learner lists the eight modes in his order, with the conditions and the disagreements he reports for each." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The modes of receiving", ar: "طرق التحمّل" }, objectives: ["List the eight modes of receiving in Ibn al-Salah's order", "Explain why hearing and reading back rank above licence", "State the conditions he sets for a valid licence"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Memorisation, precision and the teacher's check", ar: "الحفظ والضبط واختبار الشيخ" }, objectives: ["Describe how a student's memorisation was checked by reading back", "Explain the scholars' concern with precision as well as memory", "Identify what such a check measures and what it leaves unmeasured"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The licence to teach and to give opinions", ar: "الإجازة بالتدريس والإفتاء" }, objectives: ["Describe the licence to teach and give legal opinions as Makdisi presents it", "Explain the part of disputation in showing mastery", "Note that Makdisi's comparison with the European doctorate is debated"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The scholars' own criticism", ar: "نقد العلماء أنفسهم" }, objectives: ["Report the criticism of licences granted without study", "Explain what the criticism shows about the scholars' idea of validity", "Compare the concern with a modern concern about certificates"] }
+  - n: 3
+    title: { en: "Validity", ar: "الصدق" }
+    summary: { en: "Validity is not a property of a test but of an interpretation and use of its scores. Messick joined the evidence and the consequences into one judgment; Kane showed how to write the interpretation as a chain of inferences (scoring, generalisation, extrapolation, decision) and to test each link. You learn the two great threats, measuring too little of the construct and measuring something else as well, and write a validity argument." }
+    outcomes: [DSP511.O6, DSP511.O1]
+    practice_minutes: 80
+    practice: { en: "Write the interpretation and use argument for a short test of Arabic reading in four inferences and name the evidence each needs; find the construct-irrelevant demands in three sample items; identify the weakest inference in two described test uses." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Validity of what?", ar: "صدق ماذا؟" }, objectives: ["Explain why validity belongs to an interpretation and use of scores", "Define a construct and give an example from language learning", "Summarise Messick's unified view of validity"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Kane's argument-based approach", ar: "منهج كين في بناء حجة الصدق" }, objectives: ["Name the inferences of scoring, generalisation, extrapolation and decision", "State the evidence each inference needs", "Explain why the weakest link limits the whole argument"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Two threats", ar: "خطران يهدّدان الصدق" }, objectives: ["Identify under-representation of a construct in a test blueprint", "Identify demands in an item that are irrelevant to the construct", "Revise an item to remove an irrelevant demand"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing a validity argument", ar: "كتابة حجة الصدق" }, objectives: ["State the intended interpretation and use of a test", "List the inferences and the evidence for each", "Identify the weakest inference and what would strengthen it"] }
+  - n: 4
+    title: { en: "Reliability and classical test theory", ar: "الثبات ونظرية الاختبار الكلاسيكية" }
+    summary: { en: "Classical test theory treats every score as a true score plus error. From that one idea come the reliability coefficient, Cronbach's alpha, the standard error of measurement and the rule that longer tests are more reliable. You compute each from small data sets, learn what alpha does and does not mean, and see why a pass or fail decision near the cut score is uncertain however carefully the test was made." }
+    outcomes: [DSP511.O2, DSP511.O1]
+    practice_minutes: 80
+    practice: { en: "Compute Cronbach's alpha for a five-item test from a table of ten respondents; compute the standard error of measurement and the band around three scores; predict the reliability of a test doubled and halved in length." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "True score and error", ar: "الدرجة الحقيقية والخطأ" }, objectives: ["State the model of observed score as true score plus error", "Define reliability as the share of variance that is true variance", "List sources of error: items, occasion and rater"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Computing alpha", ar: "حساب معامل ألفا" }, objectives: ["Compute item variances and total variance from a table of responses", "Compute Cronbach's alpha from them", "State what alpha does not show: that the items measure one thing"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "The standard error of measurement", ar: "الخطأ المعياري للقياس" }, objectives: ["Compute the standard error of measurement from the standard deviation and the reliability", "Place a band of uncertainty around a score", "Explain what the band means for a decision near the pass mark"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Test length and reliability", ar: "طول الاختبار والثبات" }, objectives: ["Apply the Spearman-Brown formula to a change of length", "Compute how many items are needed for a target reliability", "State the assumption that added items are like the old ones"] }
+  - n: 5
+    title: { en: "Writing and analysing items", ar: "كتابة الأسئلة وتحليلها" }
+    summary: { en: "A good item is hard to write and easy to check afterwards. You learn the published guidelines for multiple-choice items, write items to a blueprint, and analyse responses: the proportion who answer correctly, how well the item separates stronger from weaker candidates, and what each wrong option attracted. A wrong key, two right answers and a clue in the wording all leave marks in the statistics." }
+    outcomes: [DSP511.O3, DSP511.O4, DSP511.O2]
+    practice_minutes: 80
+    practice: { en: "Write ten items for a stated blueprint and check each against the guidelines; compute difficulty and discrimination for twelve items from a response table; diagnose four faulty items from their distractor counts and rewrite them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Guidelines for writing items", ar: "إرشادات كتابة الأسئلة" }, objectives: ["State ten guidelines from the review by Haladyna, Downing and Rodriguez", "Identify the fault in a flawed item", "Explain why plausible distractors come from real misconceptions"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Writing to a blueprint", ar: "الكتابة وفق جدول المواصفات" }, objectives: ["Build a blueprint of outcomes by level and weight", "Write items that fill the blueprint", "Check that no outcome is over-tested or untested"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Difficulty and discrimination", ar: "الصعوبة والتمييز" }, objectives: ["Compute the difficulty of an item as the proportion correct", "Compute the discrimination index from upper and lower groups", "Interpret an item with low or negative discrimination"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Reading the distractors", ar: "قراءة المشتِّتات" }, objectives: ["Tabulate how many of the upper and lower groups chose each option", "Recognise a wrong key and an item with two defensible answers", "Rewrite an item whose distractors attract no one"] }
+  - n: 6
+    title: { en: "Rubrics and raters", ar: "سلالم التقدير والمقدِّرون" }
+    summary: { en: "Essays, recitations and projects are judged by people, and people differ. A rubric states the criteria and levels; agreement between raters must then be measured, not assumed. You write an analytic rubric, compute simple agreement and Cohen's kappa, which corrects for agreement by chance, and study how raters are trained and how accurate learners are when they assess themselves." }
+    outcomes: [DSP511.O3, DSP511.O2, DSP511.O4]
+    practice_minutes: 80
+    practice: { en: "Write an analytic rubric of four criteria and four levels for a short written task; compute agreement and kappa for two raters from a table of forty ratings; locate the criterion on which the raters disagree most and rewrite its levels." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Building an analytic rubric", ar: "بناء سلّم تقدير تحليلي" }, objectives: ["Distinguish analytic from holistic rubrics", "Write criteria that are separate and observable", "Write level descriptions that differ in kind and not only in adverbs"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Agreement and kappa", ar: "الاتفاق ومعامل كابا" }, objectives: ["Compute the proportion of agreement between two raters", "Compute the agreement expected by chance", "Compute Cohen's kappa and interpret it with caution"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Training raters and using exemplars", ar: "تدريب المقدِّرين واستعمال النماذج" }, objectives: ["Describe how graded examples calibrate raters", "List common rater effects: severity, halo and drift", "Explain how double marking reduces error"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "How well do learners judge themselves?", ar: "ما مدى دقة تقدير المتعلّم لنفسه؟" }, objectives: ["Summarise what research reports about the accuracy of self-assessment", "Explain how a rubric and exemplars can improve it", "State the limits of self-marking for a learner who studies alone"] }
+  - n: 7
+    title: { en: "Beyond classical theory: the Rasch model in outline", ar: "ما بعد النظرية الكلاسيكية: نموذج راش بإيجاز" }
+    summary: { en: "In classical theory an item's difficulty depends on who took it. Rasch proposed a model in which a person's ability and an item's difficulty lie on one scale, and the chance of a correct answer depends only on the difference between them. You compute that chance for given values, read an item characteristic curve, and learn what the model assumes, what it makes possible, such as tests fitted to the candidate, and where it fails." }
+    outcomes: [DSP511.O2, DSP511.O1]
+    practice_minutes: 80
+    practice: { en: "Compute the probability of a correct answer for six differences between ability and difficulty; sketch the curves of three items of different difficulty; state two assumptions of the model and a situation in which each would fail." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "One scale for persons and items", ar: "مقياس واحد للأشخاص والأسئلة" }, objectives: ["State the limitation of classical item statistics", "Explain the idea of placing ability and difficulty on one scale", "State the Rasch formula in words"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Computing with the model", ar: "الحساب بالنموذج" }, objectives: ["Compute the probability of success when ability equals difficulty", "Compute it when ability exceeds difficulty by one and by two units", "Sketch an item characteristic curve from computed points"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What the model assumes", ar: "ما الذي يفترضه النموذج" }, objectives: ["State the assumptions of one dimension and of independent items", "Explain what misfit of an item means", "Name models that add discrimination and guessing, in outline"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Uses and limits", ar: "الاستعمالات والحدود" }, objectives: ["Explain how an item bank allows different tests on one scale", "Describe adaptive testing in outline", "State why small samples and mixed content defeat the model"] }
+  - n: 8
+    title: { en: "Formative assessment and feedback: what the research shows", ar: "التقويم التكويني والتغذية الراجعة: ماذا تُظهر البحوث" }
+    summary: { en: "Black and Wiliam's review of 1998 argued that assessment used during learning raises achievement, and it changed policy in many countries. Later reviewers, among them Bennett, found the evidence thinner and the term too loose. On feedback, Kluger and DeNisi found that over a third of interventions made performance worse, and Hattie and Timperley, Sadler and Shute described when feedback helps. You weigh the claims." }
+    outcomes: [DSP511.O7, DSP511.O1]
+    practice_minutes: 80
+    practice: { en: "Summarise the claim of Black and Wiliam and Bennett's criticisms in a table; classify twelve pieces of feedback by Hattie and Timperley's levels and predict which would help; rewrite five weak comments so that they meet Sadler's conditions." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Black and Wiliam's review", ar: "مراجعة بلاك ووليام" }, objectives: ["State the main claim of the review of 1998", "Describe the kind of studies it drew on", "List what it meant by formative assessment"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The criticisms", ar: "الانتقادات" }, objectives: ["Summarise Bennett's criticisms of the definition and the evidence", "Explain why a loosely defined practice is hard to test", "State what a later meta-analysis found about the size of the effect"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "When feedback harms and when it helps", ar: "متى تضرّ التغذية الراجعة ومتى تنفع" }, objectives: ["State the finding of Kluger and DeNisi on negative effects", "Describe Hattie and Timperley's three questions and four levels", "State Sadler's three conditions for feedback to work"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Writing feedback for a learner alone", ar: "كتابة تغذية راجعة لمتعلّم يدرس وحده" }, objectives: ["Classify feedback as about the task, the process, self-regulation or the person", "Rewrite comments to point to the gap and the next step", "Design automatic feedback that explains and does not only mark"] }
+  - n: 9
+    title: { en: "Mastery, pass marks and retakes", ar: "الإتقان ودرجات النجاح وإعادة الاختبار" }
+    summary: { en: "Bloom proposed that nearly all learners can reach a high standard given time and correction, and reported very large gains from tutoring with mastery methods. Later syntheses found real but smaller effects. You study the claim and its fate, then the practical question it raises: where to set the standard. You apply the Angoff method to a short test and examine what unlimited retakes do to the meaning of a pass." }
+    outcomes: [DSP511.O7, DSP511.O2, DSP511.O6]
+    practice_minutes: 80
+    practice: { en: "Compute a cut score by the Angoff method from the ratings of five judges on ten items; compare Bloom's reported effect with the figures of two later syntheses; state three ways in which retakes with the same items weaken the claim a pass supports." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Bloom's two sigma problem", ar: "مشكلة السيغماوَين عند بلوم" }, objectives: ["State what Bloom reported for tutoring and for mastery learning", "Describe the studies on which the report rested", "Explain why he called it a problem"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "What later syntheses found", ar: "ماذا وجدت المراجعات اللاحقة" }, objectives: ["State the size of effect reported by a later meta-analysis of mastery learning", "Summarise VanLehn's findings on human and computer tutoring", "Explain why first reports of an effect tend to be larger than later ones"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Setting a pass mark", ar: "تحديد درجة النجاح" }, objectives: ["Describe the borderline candidate that Angoff judges imagine", "Compute a cut score from judges' ratings", "State the uncertainty of the cut score from the spread of the judges"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Retakes and what a pass means", ar: "إعادة الاختبار ومعنى النجاح" }, objectives: ["Explain how repeated attempts on the same items inflate scores", "Describe parallel forms and item pools as remedies", "State what a pass after several attempts does and does not attest"] }
+  - n: 10
+    title: { en: "Did they learn because of it? Designing a study", ar: "هل تعلّموا بسببه؟ تصميم الدراسة" }
+    summary: { en: "A gain from a first test to a second proves little: people mature, practise the test, and extreme scores drift toward the average. You learn the threats to a causal conclusion as Campbell and his successors list them, how random assignment answers most of them, what can be done when it is impossible, and how to express a result as a standardised effect with its uncertainty. You write the plan of a study before any data exist." }
+    outcomes: [DSP511.O7, DSP511.O2, DSP511.O8]
+    practice_minutes: 80
+    practice: { en: "Name the threats to validity in five described studies; compute Cohen's d and an approximate confidence interval from two groups' summary figures; write a one-page pre-specified plan for a comparison of two versions of a unit." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Why a gain is not proof", ar: "لماذا لا يكون التحسّن دليلًا" }, objectives: ["List the threats of history, maturation, testing, regression, selection and attrition", "Explain regression toward the mean with an example", "Identify the threats in a described study"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Random assignment and its substitutes", ar: "التوزيع العشوائي وبدائله" }, objectives: ["Explain what random assignment achieves", "Describe a comparison of non-random groups and its weaknesses", "Describe a design in which each learner serves as their own control"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Effect size and uncertainty", ar: "حجم الأثر ومقدار الشك" }, objectives: ["Compute Cohen's d from two means and a pooled standard deviation", "Compute an approximate confidence interval for a difference", "Explain why a small study gives a wide interval"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "The pre-specified plan", ar: "الخطة المسبقة" }, objectives: ["State the question, the design, the measure and the analysis before data exist", "State what result would count against the expectation", "Explain how a plan fixed in advance guards against selective reporting"] }
+  - n: 11
+    title: { en: "Public data on learning", ar: "البيانات العامة عن التعلّم" }
+    summary: { en: "Large studies publish their data. The international assessments PISA, TIMSS and PIRLS sample pupils in many countries and report scores on common scales; the Open University Learning Analytics Dataset records the activity and results of students in online courses. You learn what each measures and how it samples, why rankings mislead, and the ethical questions of using learners' traces, as Slade and Prinsloo set them out." }
+    outcomes: [DSP511.O7, DSP511.O1]
+    practice_minutes: 80
+    practice: { en: "Read a published table of an international assessment and state which differences between countries exceed their margins of error; describe the tables of the learning analytics dataset and one question they could answer; list the ethical questions raised by one described use of learners' data." }
+    primary_source: { en: "The published documentation and data tables of the Open University Learning Analytics Dataset and of one international assessment: the learner describes what each table records, how the sample was drawn, and what a stated figure does and does not show." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The international assessments", ar: "الاختبارات الدولية" }, objectives: ["State what PISA, TIMSS and PIRLS each assess and at what age or grade", "Describe how schools and pupils are sampled", "Explain why scores are reported with standard errors"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Why rankings mislead", ar: "لماذا تضلّل جداول الترتيب" }, objectives: ["Decide which differences in a published table exceed their margins of error", "Explain why neighbouring ranks are often indistinguishable", "List reasons other than schooling for a difference between countries"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "A learning analytics dataset", ar: "مجموعة بيانات في تحليلات التعلّم" }, objectives: ["Describe the tables of the dataset and how they are linked", "State a question the data could answer and one they could not", "Explain why activity in a system is not the same as learning"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The ethics of learners' data", ar: "أخلاقيات بيانات المتعلّمين" }, objectives: ["Summarise the ethical issues Slade and Prinsloo identify", "Explain consent, transparency and the right to see one's own data", "State the rule of this course on other people's data"] }
+  - n: 12
+    title: { en: "Studying your own learning, and your assessment study", ar: "دراسة تعلّمك أنت، ودراستك في التقويم" }
+    summary: { en: "A learner who studies alone has one consenting participant: himself or herself. You learn what a record of your own retrieval attempts over time can show and how a simple design with alternating conditions works, with its plain limits. You then assemble the assessment study that completes the course: a short test, its analysis on supplied data, a validity argument and a plan for evaluating a unit." }
+    outcomes: [DSP511.O8, DSP511.O6]
+    practice_minutes: 80
+    practice: { en: "Plot four weeks of your own retrieval record for two sets of items studied under different schedules and describe what it shows and cannot show; draft the validity argument for your test; complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "One participant: yourself", ar: "مشارك واحد: أنت" }, objectives: ["Describe a design that alternates two conditions for one learner", "State what such a design can show and why it does not generalise", "Keep a dated record of attempts and results"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Reading your own record", ar: "قراءة سجلّك الخاص" }, objectives: ["Plot retention over time for two sets of items", "Describe the pattern without over-reading it", "List alternative explanations for a difference"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Assembling the study", ar: "تجميع الدراسة" }, objectives: ["Check the test against its blueprint and the item guidelines", "Plan the analysis of the supplied response data", "Outline the validity argument and the evaluation plan"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review", ar: "المراجعة" }, objectives: ["Recall the concepts, formulas and studies of all twelve modules", "State the strength of evidence for formative assessment, feedback and mastery learning", "State what your study will claim and what it will not"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, known as the Muqaddima. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Garnet, 2006).", note: { en: "The chapter on the modes of receiving is the base text of module 2." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Faqih wa-l-mutafaqqih.", note: { en: "On the formation of the jurist, disputation and the conditions for giving opinions. Used in module 2." } }
+  - { id: r3, kind: primary, access: open, cite: "Jakub Kuzilek, Martin Hlosta and Zdenek Zdrahal, 'Open University Learning Analytics Dataset', Scientific Data 4 (2017).", note: { en: "A published, anonymised dataset with its description. Used as data in module 11." } }
+  - { id: r4, kind: primary, access: open, cite: "International assessment databases: OECD, Programme for International Student Assessment (PISA); IEA, Trends in International Mathematics and Science Study (TIMSS) and Progress in International Reading Literacy Study (PIRLS).", note: { en: "Public data and technical reports, read in module 11." } }
+  - { id: r5, kind: reference, access: library, cite: "American Educational Research Association, American Psychological Association and National Council on Measurement in Education, Standards for Educational and Psychological Testing (2014).", note: { en: "The professional standards for validity, reliability and fairness, used as a reference throughout." } }
+  - { id: r6, kind: secondary, access: library, cite: "Samuel Messick, 'Validity', in Robert L. Linn (ed.), Educational Measurement, 3rd edn (Macmillan, 1989).", note: { en: "The unified view of validity introduced in module 3." } }
+  - { id: r7, kind: secondary, access: library, cite: "Michael T. Kane, 'Validating the Interpretations and Uses of Test Scores', Journal of Educational Measurement 50 (2013).", note: { en: "The argument-based approach applied in modules 3 and 12." } }
+  - { id: r8, kind: secondary, access: library, cite: "Lee J. Cronbach, 'Coefficient Alpha and the Internal Structure of Tests', Psychometrika 16 (1951).", note: { en: "The source of the coefficient computed in module 4." } }
+  - { id: r9, kind: secondary, access: library, cite: "Jacob Cohen, 'A Coefficient of Agreement for Nominal Scales', Educational and Psychological Measurement 20 (1960).", note: { en: "The source of kappa, computed in module 6." } }
+  - { id: r10, kind: secondary, access: library, cite: "Thomas M. Haladyna, Steven M. Downing and Michael C. Rodriguez, 'A Review of Multiple-Choice Item-Writing Guidelines for Classroom Assessment', Applied Measurement in Education 15 (2002).", note: { en: "The guidelines applied in module 5." } }
+  - { id: r11, kind: secondary, access: library, cite: "Georg Rasch, Probabilistic Models for Some Intelligence and Attainment Tests (Copenhagen: Danish Institute for Educational Research, 1960).", note: { en: "The origin of the model outlined in module 7." } }
+  - { id: r12, kind: secondary, access: library, cite: "Paul Black and Dylan Wiliam, 'Assessment and Classroom Learning', Assessment in Education 5 (1998).", note: { en: "The review examined in module 8." } }
+  - { id: r13, kind: secondary, access: library, cite: "Randy Elliot Bennett, 'Formative Assessment: A Critical Review', Assessment in Education 18 (2011).", note: { en: "The criticism set against Black and Wiliam in module 8." } }
+  - { id: r14, kind: secondary, access: library, cite: "Avraham N. Kluger and Angelo DeNisi, 'The Effects of Feedback Interventions on Performance: A Historical Review, a Meta-Analysis, and a Preliminary Feedback Intervention Theory', Psychological Bulletin 119 (1996).", note: { en: "The finding that feedback often harms. Used in module 8." } }
+  - { id: r15, kind: secondary, access: library, cite: "John Hattie and Helen Timperley, 'The Power of Feedback', Review of Educational Research 77 (2007).", note: { en: "A model of what feedback addresses. Applied in module 8." } }
+  - { id: r16, kind: secondary, access: library, cite: "D. Royce Sadler, 'Formative Assessment and the Design of Instructional Systems', Instructional Science 18 (1989).", note: { en: "The conditions under which feedback can work. Used in module 8." } }
+  - { id: r17, kind: secondary, access: library, cite: "Benjamin S. Bloom, 'The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring', Educational Researcher 13 (1984).", note: { en: "The claim examined in module 9." } }
+  - { id: r18, kind: secondary, access: library, cite: "Kurt VanLehn, 'The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems', Educational Psychologist 46 (2011).", note: { en: "A later review that revises Bloom's figure. Used in module 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "William R. Shadish, Thomas D. Cook and Donald T. Campbell, Experimental and Quasi-Experimental Designs for Generalized Causal Inference (Houghton Mifflin, 2002).", note: { en: "The standard account of designs and threats to validity. The basis of module 10." } }
+  - { id: r20, kind: secondary, access: library, cite: "Open Science Collaboration, 'Estimating the Reproducibility of Psychological Science', Science 349 (2015).", note: { en: "Why first findings need repeating. Background for modules 9 and 10." } }
+  - { id: r21, kind: secondary, access: library, cite: "George Makdisi, The Rise of Colleges: Institutions of Learning in Islam and the West (Edinburgh University Press, 1981).", note: { en: "On the licence to teach and give opinions and on disputation. Used, with its debated thesis noted, in module 2." } }
+  - { id: r22, kind: secondary, access: library, cite: "Sharon Slade and Paul Prinsloo, 'Learning Analytics: Ethical Issues and Dilemmas', American Behavioral Scientist 57 (2013).", note: { en: "The ethical framework discussed in module 11." } }
+terms:
+  - { term: "ijaza", ar: "الإجازة", gloss: { en: "A licence to transmit a text or to teach a subject." } }
+  - { term: "sama'", ar: "السماع", gloss: { en: "Receiving a text by hearing it from the teacher." } }
+  - { term: "'ard", ar: "العَرْض", gloss: { en: "Reading a text back to the teacher for checking; also called qira'a." } }
+  - { term: "munawala", ar: "المناولة", gloss: { en: "The teacher's handing of his book to the student with permission to transmit." } }
+  - { term: "wijada", ar: "الوِجادة", gloss: { en: "Finding a text in a scholar's handwriting without having received it from him." } }
+  - { term: "tahammul", ar: "التحمّل", gloss: { en: "The receiving of knowledge from a teacher, by one of the recognised modes." } }
+  - { term: "dabt", ar: "الضبط", gloss: { en: "Precision in retaining and conveying what one has learned." } }
+  - { term: "munazara", ar: "المناظرة", gloss: { en: "Formal disputation, by which mastery of a subject was shown." } }
+  - { term: "imtihan", ar: "الامتحان", gloss: { en: "An examination or test of what someone knows." } }
+  - { term: "construct", gloss: { en: "The ability or knowledge that a test is meant to measure." } }
+  - { term: "validity", gloss: { en: "The degree to which evidence supports an interpretation and use of scores." } }
+  - { term: "construct-irrelevant variance", gloss: { en: "Differences in scores caused by something other than the construct." } }
+  - { term: "reliability", gloss: { en: "The consistency of scores across items, occasions or raters." } }
+  - { term: "true score", gloss: { en: "The score a person would average over endless parallel tests." } }
+  - { term: "Cronbach's alpha", gloss: { en: "A coefficient of the internal consistency of a set of items." } }
+  - { term: "standard error of measurement", gloss: { en: "The typical size of the error in one person's score." } }
+  - { term: "blueprint", gloss: { en: "A table that sets how many items test each outcome at each level." } }
+  - { term: "item difficulty", gloss: { en: "The proportion of candidates who answer an item correctly." } }
+  - { term: "discrimination", gloss: { en: "How well an item separates stronger from weaker candidates." } }
+  - { term: "distractor", gloss: { en: "A wrong option in a multiple-choice item." } }
+  - { term: "rubric", gloss: { en: "A statement of criteria and levels for judging a piece of work." } }
+  - { term: "Cohen's kappa", gloss: { en: "A measure of agreement between raters corrected for chance." } }
+  - { term: "Rasch model", gloss: { en: "A model in which success depends on ability minus item difficulty." } }
+  - { term: "cut score", gloss: { en: "The score that separates pass from fail." } }
+  - { term: "Angoff method", gloss: { en: "Setting a cut score from judges' estimates for a borderline candidate." } }
+  - { term: "formative assessment", gloss: { en: "Assessment used during learning to adjust teaching or study." } }
+  - { term: "summative assessment", gloss: { en: "Assessment used to certify what has been learned." } }
+  - { term: "feedback", gloss: { en: "Information about the gap between present work and the standard, with a next step." } }
+  - { term: "mastery learning", gloss: { en: "Requiring a set standard, with correction, before a learner moves on." } }
+  - { term: "control group", gloss: { en: "A group that does not receive the treatment, used for comparison." } }
+  - { term: "random assignment", gloss: { en: "Placing participants in groups by chance so that the groups are alike." } }
+  - { term: "regression toward the mean", gloss: { en: "The drift of extreme scores toward the average on a second measurement." } }
+  - { term: "effect size", gloss: { en: "A standard measure of the size of a difference, such as Cohen's d." } }
+  - { term: "pre-specification", gloss: { en: "Fixing the question and analysis of a study before the data exist." } }
+  - { term: "learning analytics", gloss: { en: "The analysis of data that learners leave in a system." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a calculation or an analysis whose result is checked against a worked answer. Every module ends with a mixed set that brings back earlier formulas and includes one published claim to weigh. All data are simulated, published or the learner's own. Nothing is timed and everything can be repeated with different figures." }
+  authentic:
+    title: { en: "An assessment study: a short test, its analysis, a validity argument and an evaluation plan" }
+    minutes: 300
+    brief: { en: "For one unit of study, such as the unit you designed in DSP410, produce an assessment study. Write a blueprint and a test of twenty items with one task scored by an analytic rubric. Using the response table and the double ratings supplied for a comparable test, compute the difficulty and discrimination of each item, Cronbach's alpha, the standard error of measurement and Cohen's kappa, and diagnose and revise the faulty items. Write the validity argument for one stated use of the scores, with its inferences, the evidence you have, the evidence you lack and the weakest link. Then write a pre-specified plan for a study that could show whether the unit causes learning: design, measure, comparison, analysis, the threats that remain, and the result that would count against the unit. Report in 1,800 to 2,200 words and publish the items, the data, the calculations and the plan. Test nothing on other people, and claim no learning benefit for the unit." }
+    rubric:
+      - { criterion: "Test and blueprint", levels: ["Items do not match outcomes or break the guidelines", "Items mostly follow the guidelines; the blueprint has gaps", "A complete blueprint with items and a rubric that follow the guidelines", "As before, with distractors drawn from stated misconceptions and levels matched to outcomes"] }
+      - { criterion: "Calculations", levels: ["Statistics are missing or wrong", "Some statistics are correct", "All statistics are correctly computed and shown", "As before, with the uncertainty of each stated and the working published"] }
+      - { criterion: "Diagnosis and revision", levels: ["Faulty items are not identified", "Faulty items are flagged without diagnosis", "Faulty items are diagnosed from the statistics and revised", "As before, with each revision justified and its expected effect stated"] }
+      - { criterion: "Validity argument", levels: ["Validity is asserted", "Evidence is listed without an argument", "Inferences, evidence and gaps are set out for a stated use", "As before, with the weakest inference identified and a way to test it"] }
+      - { criterion: "Evaluation plan and honesty of claims", levels: ["Benefit is claimed without a study", "A study is sketched without design or failure condition", "A pre-specified plan with design, measure, analysis and remaining threats; no unmeasured claim", "As before, with everything published so that another person could carry out the study"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of concepts, authorities and the classical modes of certification; calculations (item statistics, alpha, standard error of measurement, test length, kappa, a Rasch probability, an Angoff cut score, an effect size) with interpretation; and one extended answer evaluating a short published claim of learning benefit or a validity argument supplied. It is not timed and can be retaken after review with different figures." }
+    blueprint:
+      - { outcome: DSP511.O1, weight: 10, demand: understand }
+      - { outcome: DSP511.O2, weight: 20, demand: apply }
+      - { outcome: DSP511.O3, weight: 10, demand: apply }
+      - { outcome: DSP511.O4, weight: 15, demand: analyze }
+      - { outcome: DSP511.O5, weight: 10, demand: analyze }
+      - { outcome: DSP511.O6, weight: 10, demand: evaluate }
+      - { outcome: DSP511.O7, weight: 15, demand: evaluate }
+      - { outcome: DSP511.O8, weight: 10, demand: create }
+labs: [review-studio, teaching-studio, evidence-inspector]
+scope_notes:
+  en: >-
+    This course publishes its data and method and claims no learning benefit it has not measured. It tests
+    nothing on other people: all calculation uses simulated data, published datasets and the learner's own
+    records, and any study with other learners would need their informed consent and proper oversight, which
+    this course does not provide. It does not qualify anyone to build high-stakes examinations or to certify
+    others. The classical modes of certification are studied as history; the course grants no licence, judges no
+    one's licence, and grades no hadith. Research findings are reported with their strength, their critics and
+    their limits, and none is presented as settled when it is not.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

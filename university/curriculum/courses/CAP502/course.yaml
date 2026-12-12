@@ -1,0 +1,267 @@
+id: CAP502
+kind: capstone
+title:
+  en: "Capstone II: research, writing and defence"
+  ar: "المشروع الختامي الثاني: البحث والكتابة والمناقشة"
+short:
+  en: Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.
+  ar: نفِّذ المشروع الذي اقترحته، واكتبه، ونقِّحه في ضوء المراجعة، ودافع عن نتائجه وحدوده.
+domain: research
+domains: [research]
+year: 5
+semester: 10
+hours: 80
+requires: [CAP501, RES501]
+concurrent: []
+description:
+  en: >-
+    This course is the second half of the capstone: eighty hours to carry out the project that Capstone I
+    planned and piloted. Its twelve modules are the stages of the work. Each opens with the instruction a
+    researcher working alone needs at that stage and then gives most of its time to the project itself. You
+    turn the proposal into a working routine, gather your sources or data by the method you stated, and work
+    closely on your primary sources in the original language. You move from material to findings, then test
+    those findings against counter-evidence and grade them by how firmly they stand. You plan the final work,
+    draft it, frame it with the statements every capstone must carry (contribution, limitations, uncertainty,
+    reproducibility), and revise it at the levels of structure and sentence in the light of review. You run the
+    final audits, assemble the capstone file, and prepare and give a defence, oral or written. All seven formats
+    are provided for. No research with human participants is done without ethics approval and trained oversight.
+why:
+  en: >-
+    This is the culminating work of the programme. It draws on the method courses, on RES501 for ethics, rights
+    and reproducibility, and on your specialization for its subject. LIF501, taken beside it, builds a plan for
+    continuing study on what the capstone shows you can and cannot yet do. The finished file is the fullest
+    record of your study that the programme keeps.
+outcomes:
+  - { id: CAP502.O1, level: create, text: { en: "Execute the planned research or educational project and present it as a substantial final work of 5,000 to 8,000 words or the equivalent in project documentation, with its conclusions and limitations." } }
+  - { id: CAP502.O2, level: apply, text: { en: "Collect and record the project's sources and data with their provenance, following the stated method and logging every departure from it." } }
+  - { id: CAP502.O3, level: analyze, text: { en: "Analyse the sources or data by the stated method and derive findings that the evidence supports." } }
+  - { id: CAP502.O4, level: evaluate, text: { en: "Test one's own conclusions against counter-evidence and alternative explanations, and grade each by how firmly it stands." } }
+  - { id: CAP502.O5, level: create, text: { en: "Structure and draft a sustained argument or body of documentation in which every claim is tied to evidence with a full reference." } }
+  - { id: CAP502.O6, level: evaluate, text: { en: "Revise a draft in the light of review at the levels of structure, paragraph and sentence, and document the changes made." } }
+  - { id: CAP502.O7, level: apply, text: { en: "Complete the release requirements of a capstone: source inventory, rights and licence audit, reproducibility statement and deposit copy." } }
+  - { id: CAP502.O8, level: evaluate, text: { en: "Defend the project orally or in writing: state its contribution, answer objections and acknowledge its limits accurately." } }
+modules:
+  - n: 1
+    title: { en: "From proposal to work plan", ar: "من المقترح إلى خطة العمل" }
+    summary: { en: "You return to the proposal with fresh eyes, answer the comments it received, and turn its milestones into a routine of working sessions with a log and a weekly review. Before any work on the sources you confirm the ethics and rights screening and the data plan written in RES501. If the design involves human participants and you lack ethics approval and trained oversight, you redesign now." }
+    outcomes: [CAP502.O1, CAP502.O2, CAP502.O7]
+    practice_minutes: 60
+    practice: { en: "Turn a sample proposal's milestones into a session-by-session schedule; write a weekly review for a sample research log; check a sample project against the ethics and rights screening and list what must change before work begins." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "Rereading the proposal after a break", ar: "إعادة قراءة المقترح بعد انقطاع" }, objectives: ["Reread your proposal and mark what no longer seems right", "Answer each comment the proposal received with an action or a reason", "Restate the question in its present form"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "The working routine: sessions, log and weekly review", ar: "نظام العمل: الجلسات والسجل والمراجعة الأسبوعية" }, objectives: ["Plan working sessions of fixed length with a stated task for each", "Keep a log entry for every session: what was done, found and decided", "Review the week against the milestones and adjust"] }
+      - { n: 3, kind: project, minutes: 90, title: { en: "Updating the plan and the screenings", ar: "مشروع: تحديث الخطة والفرز الأخلاقي والحقوقي" }, objectives: ["Update the work plan and the risk register from Capstone I", "Confirm the ethics screening, or record the ethics approval and trained oversight in place", "Bring the RES501 data and provenance plan into the project folder"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "First working session", ar: "مشروع: جلسة العمل الأولى" }, objectives: ["Carry out the first planned task on your sources", "Record the session in the log", "Note how long the task took against your estimate"] }
+  - n: 2
+    title: { en: "Gathering sources and data", ar: "جمع المصادر والبيانات" }
+    summary: { en: "Collection is where projects quietly go wrong: a page number not noted, a quotation half remembered, a table edited by hand. You collect to the method you stated, record the provenance of everything as you take it, and keep notes in which a quotation, a paraphrase and your own thought can never be confused. Two long sessions are given to the collection itself." }
+    outcomes: [CAP502.O2]
+    practice_minutes: 60
+    practice: { en: "Find the faults in a sample set of research notes (missing pages, unmarked quotations, mixed voices) and repair them; add provenance fields to a sample data table; reconstruct a reference from an incomplete note and say what cannot be recovered." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "Collecting to a method", ar: "الجمع وفق المنهج" }, objectives: ["State what you record each time you take something from a source", "Apply the inclusion rules of your method and log every exception", "Record edition, volume, page or folio, and date of access at the moment of collection"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "Notes you can trust", ar: "ملاحظات يُعتمد عليها" }, objectives: ["Mark quotation, paraphrase and your own comment so that they cannot be confused", "Copy Arabic quotations exactly and check them twice", "Keep raw data unchanged and make every alteration in a recorded step"] }
+      - { n: 3, kind: project, minutes: 90, title: { en: "Collection session one", ar: "مشروع: جلسة الجمع الأولى" }, objectives: ["Collect the first planned portion of your sources or data", "Record provenance for every item as it is collected", "Log gaps and problems as they appear"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Collection session two", ar: "مشروع: جلسة الجمع الثانية" }, objectives: ["Complete the planned collection or record what remains", "Update the source inventory with what you now hold", "Decide whether the gaps change the question"] }
+  - n: 3
+    title: { en: "Working on the primary sources", ar: "العمل على المصادر الأصلية" }
+    summary: { en: "The centre of every format is close work on primary sources: reading the Arabic, establishing a text from a folio, checking a figure against its record, examining an object. You verify every quotation against the source itself, and you record the decisions that turn a source into evidence: how you translated a term, how you read a doubtful word, how you measured. A reader must be able to see each decision." }
+    outcomes: [CAP502.O2, CAP502.O3]
+    practice_minutes: 60
+    practice: { en: "Check ten quotations in a sample draft against images of their sources and list the errors; write decision notes for three hard translation or transcription choices in a supplied passage; mark doubtful readings in a sample transcription in a consistent way." }
+    primary_source: { en: "The primary sources of the learner's own project, as listed in the source inventory: they are read in the original language, every quotation is checked against the source itself, and each decision of translation, transcription or measurement is recorded." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "Reading in the original and checking every quotation", ar: "القراءة في الأصل والتحقق من كل اقتباس" }, objectives: ["Check each quotation against the source itself and not against your notes", "Cite Qur'anic verses by number and never retype their text", "Record where you rely on a translation and whose it is"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "Recording decisions: translating, transcribing, measuring", ar: "تدوين القرارات: في الترجمة والنسخ والقياس" }, objectives: ["Write a decision note for a hard choice, with the alternatives you rejected", "Mark uncertainty in a translation, a transcription or a measurement in a consistent way", "Apply your stated policy and record every departure from it"] }
+      - { n: 3, kind: project, minutes: 90, title: { en: "Close work on the sources, part one", ar: "مشروع: القراءة الفاحصة للمصادر: القسم الأول" }, objectives: ["Work through the first portion of your primary sources by your method", "Write decision notes as you go", "Flag passages that need a second reading"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Close work on the sources, part two", ar: "مشروع: القراءة الفاحصة للمصادر: القسم الثاني" }, objectives: ["Complete the planned close work on the sources", "Obtain a second reading of flagged passages, or reread them after an interval", "Record what remains doubtful"] }
+  - n: 4
+    title: { en: "From material to findings", ar: "من المادة إلى النتائج" }
+    summary: { en: "A pile of notes is not a result. You sort and code what you have gathered until patterns appear, then apply the analysis proper to your format: weighing sources for an essay, justifying renderings for a translation, establishing readings for a transcription, running the analysis for a computational study, validating a reconstruction, testing an exhibit or a lesson plan against its stated aims. You end with a list of findings, each tied to its evidence." }
+    outcomes: [CAP502.O3]
+    practice_minutes: 60
+    practice: { en: "Code a sample set of thirty notes and state the three patterns they support; for a sample project in each of three formats, write what would count as a finding and what evidence it would need." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "Sorting, coding and finding the pattern", ar: "الفرز والترميز واستخراج النمط" }, objectives: ["Sort notes or data under headings that come from the question", "Code the material and count what recurs", "State a pattern and the cases that do not fit it"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "Analysis in each format", ar: "التحليل بحسب صورة المشروع" }, objectives: ["State what counts as a finding in your format", "Apply the analysis your method statement names", "Explain how a reader could check each finding"] }
+      - { n: 3, kind: project, minutes: 90, title: { en: "Analysis session one", ar: "مشروع: جلسة التحليل الأولى" }, objectives: ["Carry out the first stage of the analysis on your material", "Record intermediate results and how they were obtained", "Note the surprises and the failures"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Analysis session two", ar: "مشروع: جلسة التحليل الثانية" }, objectives: ["Complete the analysis as planned", "List the findings, each with the evidence that supports it", "Mark the findings that rest on little evidence"] }
+  - n: 5
+    title: { en: "Testing your conclusions", ar: "اختبار نتائجك" }
+    summary: { en: "Before anyone else attacks your findings, you do. You read Ibn Khaldun's account of why reports go wrong, a list of causes of error that still applies, and turn it on your own work. You look for counter-evidence, state the alternative explanations, rerun what can be rerun, and grade each conclusion as established, probable, disputed or unknown. What survives is what you will defend." }
+    outcomes: [CAP502.O4]
+    practice_minutes: 60
+    practice: { en: "Identify which of Ibn Khaldun's causes of error is at work in each of six sample claims; propose an alternative explanation for each of four sample findings; grade ten conclusions from a sample project by the evidence given." }
+    primary_source: { en: "Ibn Khaldun's account of the causes of error in historical reports, in the opening of the Muqaddima, read in Arabic with support: the learner lists the causes he names and tests the findings of the capstone project against each." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 50, title: { en: "Ibn Khaldun on why reports go wrong", ar: "ابن خلدون وأسباب الغلط في الأخبار" }, objectives: ["Read in Arabic Ibn Khaldun's list of the causes of error in reports", "Give a present-day example of three of them", "Name the cause to which your own project is most exposed"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "Counter-evidence, alternative explanations and grades of certainty", ar: "الدليل المخالف والتفسيرات البديلة ودرجات اليقين" }, objectives: ["Search your own material for evidence against each finding", "State at least one alternative explanation for each main finding", "Grade each conclusion as established, probable, disputed or unknown"] }
+      - { n: 3, kind: workshop, minutes: 90, title: { en: "A hostile reading of your own findings", ar: "ورشة: قراءة ناقدة صارمة لنتائجك" }, objectives: ["Write the three strongest objections a critic could make", "Answer each, or change the finding", "Record which findings were weakened, withdrawn or confirmed"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Checks, reruns and second readings", ar: "مشروع: التحقق وإعادة التشغيل والقراءة الثانية" }, objectives: ["Repeat the check proper to your format: a rerun, a second reading, a recalculation or an expert comment", "Compare the result with the first and explain any difference", "Update the list of findings and their grades"] }
+  - n: 6
+    title: { en: "The architecture of the final work", ar: "بناء العمل النهائي" }
+    summary: { en: "Now the work is designed as a whole. You condense the findings into a thesis statement or, for a product, a statement of what it achieves; you learn the outline proper to each format; and you lay the evidence out against the outline so that no section rests on air. Then you draft the first section, choosing the one you know best." }
+    outcomes: [CAP502.O5]
+    practice_minutes: 60
+    practice: { en: "Write thesis statements for three sample sets of findings; put the shuffled sections of a sample final work in order and justify the order; find the sections of a sample outline that have no evidence assigned to them." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "From findings to a thesis statement", ar: "من النتائج إلى أطروحة البحث" }, objectives: ["State the main claim of the project in two sentences", "Check that the claim answers the research question", "List the supporting claims in the order a reader needs them"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "Outlines for each format", ar: "مخططات لكل صورة من صور المشروع" }, objectives: ["Describe the parts of the final work in your format and the purpose of each", "State what the documentation of a product must contain", "Identify the model you will follow and where you depart from it"] }
+      - { n: 3, kind: workshop, minutes: 90, title: { en: "The outline and the evidence board", ar: "ورشة: المخطط ولوحة الأدلة" }, objectives: ["Write the outline to the level of paragraphs or components", "Assign each piece of evidence to a place in the outline", "Remove or support every section that has no evidence"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Drafting the first section", ar: "مشروع: كتابة القسم الأول" }, objectives: ["Draft the section you know best without stopping to polish", "Insert references as you write", "Note what the draft showed you about the outline"] }
+  - n: 7
+    title: { en: "Drafting the body", ar: "كتابة متن العمل" }
+    summary: { en: "Drafting is done in sessions, section by section, to the outline. You learn the paragraph as the unit of argument, one claim with its evidence and its link to the next, and the conventions for quoting, citing and presenting Arabic text, names, dates and transliteration consistently. Most of the module is writing time. Finish the body in rough before improving any part of it." }
+    outcomes: [CAP502.O5]
+    practice_minutes: 60
+    practice: { en: "Rewrite four sample paragraphs so that each makes one claim with evidence and a link forward; correct the citation and transliteration faults in a sample page; convert a list of notes into a paragraph of argument." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "The paragraph as a unit of argument", ar: "الفقرة وحدةً للاستدلال" }, objectives: ["Write a paragraph with one claim, its evidence and a link to the next", "Introduce and comment on a quotation instead of leaving it to speak", "Signpost the argument at the joints between sections"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "Quoting, citing and presenting Arabic", ar: "الاقتباس والتوثيق وعرض النص العربي" }, objectives: ["Apply one citation style throughout", "Present Arabic quotations with their translations and one consistent transliteration scheme", "Write names with death dates and all dates in the double form"] }
+      - { n: 3, kind: project, minutes: 90, title: { en: "Drafting session one", ar: "مشروع: جلسة الكتابة الأولى" }, objectives: ["Draft the next sections of the body to the outline", "Keep references complete as you write", "Log the number of words or components produced"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Drafting session two", ar: "مشروع: جلسة الكتابة الثانية" }, objectives: ["Complete a rough draft of the whole body", "Mark the passages you know to be weak", "Check the draft against the list of findings so that none is lost"] }
+  - n: 8
+    title: { en: "Framing the work: introduction, conclusion and the required statements", ar: "تأطير العمل: المقدمة والخاتمة والبيانات المطلوبة" }
+    summary: { en: "The frame is written when you know what it frames. You write the introduction and conclusion last, and then the statements every capstone must carry whatever its format: the research question, the method, the source inventory, the discussion of uncertainty, the reproducibility statement, and the original contribution with its limitations. You finish with an abstract in English and in Arabic." }
+    outcomes: [CAP502.O5, CAP502.O7, CAP502.O1]
+    practice_minutes: 60
+    practice: { en: "Check three sample final works for the seven required elements and list what each lacks; rewrite an introduction that promises more than its work delivers; shorten a sample abstract to 200 words and write its Arabic counterpart." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "Introductions and conclusions, written last", ar: "المقدمة والخاتمة تُكتبان أخيرًا" }, objectives: ["Write an introduction that states the question, why it matters, what was done and what was found", "Write a conclusion that answers the question and claims no more than the body supports", "Check that introduction and conclusion agree"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "The required statements", ar: "البيانات المطلوبة: الإضافة والحدود والشك وإعادة الإنتاج" }, objectives: ["List the seven elements every capstone must contain", "Write the statement of contribution and its limitations", "Write the discussion of uncertainty and the final reproducibility statement"] }
+      - { n: 3, kind: project, minutes: 90, title: { en: "Drafting the framing sections", ar: "مشروع: كتابة المقدمة والخاتمة والبيانات" }, objectives: ["Draft the introduction and the conclusion", "Draft the method section and the source inventory in their final form", "Place the required statements where a reader will look for them"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "The abstract in English and Arabic", ar: "مشروع: الملخص بالإنجليزية والعربية" }, objectives: ["Write an abstract of 200 words in English", "Write its Arabic counterpart as a text in its own right", "Choose a title and five keywords in both languages"] }
+  - n: 9
+    title: { en: "Review and structural revision", ar: "المراجعة وإعادة البناء" }
+    summary: { en: "A draft is not a work. You read Ibn Jama'a's counsel that an author should not let a composition out of his hands before refining it and going over it again and again, then learn to revise at three levels, beginning with structure. You seek a review from a reader and learn how to use one. A reverse outline shows what the draft really says, and you rebuild where needed." }
+    outcomes: [CAP502.O6]
+    practice_minutes: 60
+    practice: { en: "Make a reverse outline of a sample draft and list its structural faults; sort a sample review's comments into structure, paragraph and sentence; write a response to the review that states the action taken on each comment." }
+    primary_source: { en: "Ibn Jama'a's counsel on authorship in Tadhkirat al-sami', on writing only when qualified and on not releasing a work before it is refined and reviewed, read in Arabic with support: the learner lists his conditions and applies them to the draft." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 50, title: { en: "Not before it is refined: Ibn Jama'a on releasing a work", ar: "لا يُخرَج قبل تهذيبه: ابن جماعة وإخراج التصنيف" }, objectives: ["Read in Arabic Ibn Jama'a's counsel on authorship and summarise it", "Explain the classical distinction between the draft and the fair copy", "State which of his conditions your draft does not yet meet"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "Revising at three levels, and using a review", ar: "التنقيح على ثلاثة مستويات والإفادة من المراجعة" }, objectives: ["Distinguish revision of structure, of paragraphs and of sentences, and take them in that order", "Ask a reader for a review with stated questions", "Sort a review's comments and decide the action on each"] }
+      - { n: 3, kind: workshop, minutes: 90, title: { en: "The reverse outline", ar: "ورشة: المخطط العكسي" }, objectives: ["Write one sentence for what each paragraph or component of your draft does", "Compare the reverse outline with the planned outline", "List the moves, cuts and additions the comparison requires"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Structural revision", ar: "مشروع: إعادة بناء المسودة" }, objectives: ["Carry out the moves, cuts and additions", "Answer each structural comment of your reviewer in a change log", "Check that every finding still has its place and its evidence"] }
+  - n: 10
+    title: { en: "Line revision, audits and assembly", ar: "تنقيح العبارة والتدقيق والتجميع" }
+    summary: { en: "The last pass is for the reader's ease and the record's accuracy. You revise sentences and make terms, names, dates and transliteration consistent. Then come the audits: every citation checked against its source, the rights and licence audit from RES501 completed, the reproducibility statement tested by a clean rerun or a retraced source trail, and accessibility checked. You assemble the capstone file." }
+    outcomes: [CAP502.O6, CAP502.O7]
+    practice_minutes: 60
+    practice: { en: "Edit a sample page for clarity and consistency; audit twenty citations in a sample work against a supplied set of sources; follow a sample reproducibility statement step by step and report where it fails." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "Sentences, terms and consistency", ar: "الجمل والمصطلحات والاتساق" }, objectives: ["Shorten long sentences and put the actor in the subject", "Use each technical term in one sense and gloss it at first use", "Make names, dates and transliteration consistent throughout"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "The final audits", ar: "التدقيقات النهائية" }, objectives: ["Audit every citation and quotation against its source", "Complete the rights and licence audit for every component", "Test the reproducibility statement by a clean rerun or by retracing the source trail"] }
+      - { n: 3, kind: project, minutes: 90, title: { en: "Line revision and citation audit", ar: "مشروع: تنقيح العبارة وتدقيق الإحالات" }, objectives: ["Revise the whole work at the level of the sentence", "Carry out the citation audit and correct every fault", "Record the corrections in the change log"] }
+      - { n: 4, kind: project, minutes: 90, title: { en: "Assembly of the capstone file", ar: "مشروع: تجميع ملف المشروع الختامي" }, objectives: ["Assemble the final work, the source inventory, the audits, the data and the logs in one ordered file", "Write a README for the file", "Check the file against the contents list for your format"] }
+  - n: 11
+    title: { en: "Preparing the defence", ar: "الإعداد للمناقشة" }
+    summary: { en: "A defence is a conversation about what you did, why, and how far it can be trusted. You learn its two forms here, a recorded oral defence and a written one, and how to prepare for either: anticipate the questions, decide what you will concede, and present the limits of the work as part of its strength. You build a ten-minute presentation and rehearse it against prepared questions." }
+    outcomes: [CAP502.O8]
+    practice_minutes: 60
+    practice: { en: "Write ten questions an examiner might put to a sample project and rank them by difficulty; rewrite three defensive answers as direct ones; cut a sample twenty-minute presentation to ten without losing its argument." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 50, title: { en: "What a defence is, oral and written", ar: "ما المناقشة: شفوية ومكتوبة" }, objectives: ["Describe the oral and the written form of the defence and what each must contain", "State what a defence tests that the written work does not", "Choose the form you will use and say why"] }
+      - { n: 2, kind: lesson, minutes: 50, title: { en: "Anticipating questions and presenting limits", ar: "توقع الأسئلة وعرض حدود البحث" }, objectives: ["List the twelve questions most likely to be put to your project", "Decide in advance what you will concede and what you will hold", "State a limitation accurately without overstating or hiding it"] }
+      - { n: 3, kind: workshop, minutes: 90, title: { en: "The ten-minute presentation", ar: "ورشة: العرض في عشر دقائق" }, objectives: ["Plan a presentation of question, method, findings, contribution and limits in ten minutes", "Prepare visual material that a listener can read at a glance", "Record a first run and time it"] }
+      - { n: 4, kind: workshop, minutes: 90, title: { en: "Rehearsal with prepared questions", ar: "ورشة: تمرين على الأسئلة المعدّة" }, objectives: ["Answer eight prepared questions aloud or in writing within set limits", "Review the answers for accuracy, directness and fairness to objections", "Revise the presentation and the weakest answers"] }
+  - n: 12
+    title: { en: "Defence, deposit and after", ar: "المناقشة والإيداع وما بعدهما" }
+    summary: { en: "The last stage. You practise answering objections in writing, make the corrections that rehearsal exposed, and learn what happens to the work afterwards: the licence under which it is released, where a copy is deposited, and what the programme's record of it does and does not say. The final review looks back over both capstone courses and forward to the questions the project has opened." }
+    outcomes: [CAP502.O8, CAP502.O7, CAP502.O1]
+    practice_minutes: 60
+    practice: { en: "Write replies to three sample objections, each conceding what is right and holding what is sound; complete a deposit checklist for a sample capstone file; list three questions a sample project opens for further work." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 90, title: { en: "Answering objections in writing", ar: "ورشة: الجواب عن الاعتراضات كتابةً" }, objectives: ["Restate an objection fairly before answering it", "Answer with evidence from the work and concede what is right", "Keep each written answer within 200 words"] }
+      - { n: 2, kind: project, minutes: 90, title: { en: "Corrections after rehearsal", ar: "مشروع: التصويبات بعد التمرين" }, objectives: ["Correct in the final work whatever the rehearsal showed to be wrong or unclear", "Update the limitations statement if the rehearsal exposed a new limit", "Close the change log and date the final version"] }
+      - { n: 3, kind: lesson, minutes: 50, title: { en: "Deposit, licence and what the record says", ar: "الإيداع والرخصة وما يثبته السجل" }, objectives: ["State the licence of each part of the file and prepare the deposit copy", "Explain what the programme's record of the capstone states and that it is not a degree, a credit or an ijaza", "Describe how to report and correct an error found after deposit"] }
+      - { n: 4, kind: review, minutes: 50, title: { en: "Looking back and looking on", ar: "مراجعة: نظرة إلى الوراء وأخرى إلى الأمام" }, objectives: ["Recall the stages of the project and the main decision taken at each", "State what you would do differently and why", "List three questions the project has opened and carry them into your LIF501 study plan"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, the opening discussion of the causes of error in historical reports. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "A classical checklist of how reports go wrong, turned on your own findings in module 5. The translation is in copyright and is quoted only briefly." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim, the counsel on authorship in the chapter on the scholar's conduct.", note: { en: "On writing when qualified and not releasing a work before it is refined. Read in module 9." } }
+  - { id: r3, kind: secondary, access: library, cite: "Franz Rosenthal, The Technique and Approach of Muslim Scholarship (Rome: Pontificium Institutum Biblicum, 1947).", note: { en: "How classical authors drafted, corrected and published their books. Background for modules 3 and 9." } }
+  - { id: r4, kind: secondary, access: purchase, cite: "Wayne C. Booth, Gregory G. Colomb and Joseph M. Williams, The Craft of Research (University of Chicago Press, 1995; 4th ed. 2016).", note: { en: "On making an argument from evidence and on drafting and revising. The companion to modules 4 to 9." } }
+  - { id: r5, kind: secondary, access: purchase, cite: "Howard S. Becker, Writing for Social Scientists: How to Start and Finish Your Thesis, Book, or Article (University of Chicago Press, 1986).", note: { en: "Plain advice on getting a draft written and then rewriting it. Further reading for modules 7 and 9." } }
+  - { id: r6, kind: secondary, access: purchase, cite: "Joseph M. Williams, Style: Toward Clarity and Grace (University of Chicago Press, 1990).", note: { en: "The principles of the clear sentence and paragraph applied in module 10." } }
+  - { id: r7, kind: secondary, access: purchase, cite: "Gerald Graff and Cathy Birkenstein, They Say / I Say: The Moves That Matter in Academic Writing (W. W. Norton, 2006).", note: { en: "How to place your claim among those of others and answer objections. Further reading for modules 7 and 12." } }
+  - { id: r8, kind: secondary, access: purchase, cite: "Wendy Laura Belcher, Writing Your Journal Article in Twelve Weeks: A Guide to Academic Publishing Success (SAGE, 2009; 2nd ed. University of Chicago Press, 2019).", note: { en: "A staged routine for drafting and revising alone. Further reading for modules 1, 7 and 9." } }
+  - { id: r9, kind: secondary, access: purchase, cite: "Paul J. Silvia, How to Write a Lot: A Practical Guide to Productive Academic Writing (American Psychological Association, 2007).", note: { en: "On scheduled writing sessions. Further reading for module 1." } }
+  - { id: r10, kind: secondary, access: purchase, cite: "Umberto Eco, How to Write a Thesis, trans. Caterina Mongiat Farina and Geoff Farina (MIT Press, 2015).", note: { en: "On note cards, outlines and the final draft. Further reading for modules 2 and 6." } }
+  - { id: r11, kind: reference, access: purchase, cite: "Kate L. Turabian, A Manual for Writers of Research Papers, Theses, and Dissertations, 9th ed. (University of Chicago Press, 2018).", note: { en: "Citation forms and layout. The working reference for modules 7 and 10." } }
+  - { id: r12, kind: reference, access: public-domain, cite: "Library of Congress, ALA-LC Romanization Tables: Arabic.", note: { en: "One standard transliteration scheme; choose it or another and apply it consistently. Used in modules 7 and 10." } }
+  - { id: r13, kind: reference, access: open, cite: "The Turing Way Community, The Turing Way: A Handbook for Reproducible, Ethical and Collaborative Research (first released 2019).", note: { en: "For the computational format and for the reproducibility statement in modules 8 and 10." } }
+  - { id: r14, kind: reference, access: open, cite: "TEI Consortium, TEI P5: Guidelines for Electronic Text Encoding and Interchange.", note: { en: "For the transcription format: encoding readings, uncertainty and editorial decisions." } }
+  - { id: r15, kind: reference, access: library, cite: "Adam Gacek, Arabic Manuscripts: A Vademecum for Readers (Brill, 2009).", note: { en: "For the transcription format: the description of the manuscript and its features." } }
+  - { id: r16, kind: reference, access: purchase, cite: "Mona Baker, In Other Words: A Coursebook on Translation (Routledge, 1992; 3rd ed. 2018).", note: { en: "For the translation format: naming and justifying translation decisions in module 3." } }
+  - { id: r17, kind: reference, access: library, cite: "Beverly Serrell, Exhibit Labels: An Interpretive Approach, 2nd ed. (Rowman and Littlefield, 2015).", note: { en: "For the exhibit format: the main idea and the texts of the display." } }
+  - { id: r18, kind: reference, access: library, cite: "Grant Wiggins and Jay McTighe, Understanding by Design, expanded 2nd ed. (Association for Supervision and Curriculum Development, 2005).", note: { en: "For the classroom module format: aligning outcomes, assessment and lessons." } }
+terms:
+  - { term: finding, ar: النتيجة, gloss: { en: "A result of the analysis, stated with the evidence that supports it." } }
+  - { term: thesis statement, ar: أطروحة البحث, gloss: { en: "The main claim of the work in one or two sentences." } }
+  - { term: evidence, ar: الدليل, gloss: { en: "What in the sources or data supports a claim." } }
+  - { term: counter-evidence, ar: الدليل المخالف, gloss: { en: "What in the sources or data tells against a claim." } }
+  - { term: alternative explanation, gloss: { en: "A different account that would also fit the evidence." } }
+  - { term: coding, ar: الترميز, gloss: { en: "Marking notes or data with labels so that patterns can be counted." } }
+  - { term: decision note, gloss: { en: "A record of a hard choice in translation, transcription or measurement and the alternatives rejected." } }
+  - { term: provenance, ar: توثيق المصدر, gloss: { en: "The record of where each source or datum came from and how it was handled." } }
+  - { term: source inventory, ar: جرد المصادر, gloss: { en: "A table of every primary source with its location, access, rights and provenance." } }
+  - { term: outline, ar: المخطط, gloss: { en: "The planned order of the parts of a work." } }
+  - { term: reverse outline, ar: المخطط العكسي, gloss: { en: "An outline made from a finished draft to show what it really does." } }
+  - { term: topic sentence, gloss: { en: "The sentence that states the one claim of a paragraph." } }
+  - { term: signposting, gloss: { en: "Words that tell the reader where the argument has been and is going." } }
+  - { term: tasnif, ar: التصنيف, gloss: { en: "Authorship: the composing of an ordered work." } }
+  - { term: musawwada, ar: المسوّدة, gloss: { en: "The draft of a work, still open to change." } }
+  - { term: mubayyada, ar: المبيّضة, gloss: { en: "The fair copy made by an author after revision." } }
+  - { term: tahdhib, ar: التهذيب, gloss: { en: "Refining a text: pruning and correcting it before release." } }
+  - { term: revision, ar: التنقيح, gloss: { en: "Changing a draft at the level of structure, paragraph or sentence." } }
+  - { term: change log, ar: سجل التغييرات, gloss: { en: "A dated list of what was altered in a work and why." } }
+  - { term: abstract, ar: الملخص, gloss: { en: "A short summary of question, method, findings and limits." } }
+  - { term: contribution, ar: الإضافة العلمية, gloss: { en: "What the project adds that was not available before it." } }
+  - { term: limitations, ar: حدود البحث, gloss: { en: "What the work cannot show, stated by its author." } }
+  - { term: uncertainty, ar: مواضع الشك, gloss: { en: "The doubt that remains about sources, readings, data or conclusions." } }
+  - { term: reproducibility statement, ar: بيان إعادة الإنتاج, gloss: { en: "What is provided, where and how, so that a reader can repeat or check the work." } }
+  - { term: rights and licence audit, ar: تدقيق الحقوق والرخص, gloss: { en: "A table showing that every component may be used and under what licence." } }
+  - { term: citation audit, ar: تدقيق الإحالات, gloss: { en: "Checking every reference and quotation against the source itself." } }
+  - { term: transliteration, ar: النقل الحرفي, gloss: { en: "Writing Arabic words in Latin letters by a stated scheme." } }
+  - { term: defence, ar: المناقشة, gloss: { en: "The oral or written answering of questions about a finished work." } }
+  - { term: objection, ar: الاعتراض, gloss: { en: "A reasoned challenge to a claim, method or source." } }
+  - { term: concession, gloss: { en: "Granting what is right in an objection without giving up what is sound." } }
+  - { term: deposit copy, ar: نسخة الإيداع, gloss: { en: "The final version of the file lodged where others can find it." } }
+  - { term: research log, ar: سجل البحث, gloss: { en: "A dated notebook of what was done, found and decided." } }
+assessment:
+  formative: { en: "Each module ends with a checkpoint on the project itself: collected material, a list of findings, an outline, a rough draft, a revised draft, an assembled file, a rehearsed presentation. Each is checked against a list, with a model to compare. Practice sets use sample projects in several formats. The research log is reviewed at modules 4, 8 and 12. Nothing is timed." }
+  authentic:
+    title: { en: "The final project and its capstone file" }
+    minutes: 540
+    brief: { en: "Submit the finished project in the format you proposed. A historical essay is a written thesis of 5,000 to 8,000 words. In the other formats the product (a source-annotated translation, a rights-cleared manuscript transcription, a reproducible computational study, a validated scientific reconstruction, a museum exhibit plan with its texts, or a classroom module) is accompanied by a written report of 2,500 to 4,000 words, so that product and report together represent equivalent work. Whatever the format, the file must contain seven elements: the research question; the method; the source inventory; a discussion of uncertainty; a reproducibility statement; a statement of the original contribution; and its limitations. Add an abstract in English and Arabic, the rights and licence audit, the research log, and the change log that shows how you answered review. State whether the project involved human participants; if it did, include the ethics approval and the name of the trained person who oversaw it. Issue no ruling and grade no report on your own authority." }
+    rubric:
+      - { criterion: "Question, method and execution", levels: ["The work does not answer the question, or the method was not followed", "The question is addressed loosely; departures from the method are unrecorded", "The question is answered by the stated method, with departures logged", "Answered rigorously, with the method shown to fit and its weaknesses examined"] }
+      - { criterion: "Use of sources and evidence", levels: ["Claims lack evidence or references", "Evidence is given but quotations and references are unreliable", "Every claim is tied to checked evidence from primary sources in the original language", "As before, with conflicting evidence presented and weighed and every decision visible"] }
+      - { criterion: "Argument and structure", levels: ["No discernible thesis or order", "A thesis is stated but sections do not build toward it", "A clear thesis carried by an ordered argument or documentation", "A sustained, economical argument in which each part is necessary and objections are met"] }
+      - { criterion: "Contribution, uncertainty and limitations", levels: ["Not stated, or overstated", "Stated in general terms", "A defensible contribution, with conclusions graded and limits stated", "Stated precisely, with what would overturn each conclusion and what further work is needed"] }
+      - { criterion: "Reproducibility, rights and presentation", levels: ["A reader cannot check the work; rights are unclear", "Partly checkable; audits incomplete; presentation inconsistent", "Reproducibility statement tested, audits complete, presentation consistent", "A stranger could rerun or retrace the whole; file exemplary in order, licences and clarity"] }
+  final:
+    minutes: 180
+    description: { en: "The defence, in one of two forms. Oral: a recorded presentation of ten to fifteen minutes on question, method, findings, contribution and limits, followed by recorded answers to eight questions drawn from a fixed bank and to any put by a reader. Written: answers of 1,500 to 2,000 words in all to the same questions. In both forms you must state the limitations of the work and respond to at least two substantial objections. It may be repeated after corrections." }
+    blueprint:
+      - { outcome: CAP502.O1, weight: 20, demand: create }
+      - { outcome: CAP502.O2, weight: 5, demand: apply }
+      - { outcome: CAP502.O3, weight: 15, demand: analyze }
+      - { outcome: CAP502.O4, weight: 15, demand: evaluate }
+      - { outcome: CAP502.O5, weight: 10, demand: create }
+      - { outcome: CAP502.O6, weight: 5, demand: evaluate }
+      - { outcome: CAP502.O7, weight: 10, demand: apply }
+      - { outcome: CAP502.O8, weight: 20, demand: evaluate }
+labs: [research-graph, review-studio, manuscript-workspace]
+scope_notes:
+  en: >-
+    This course carries out one project; it teaches no new subject matter. No research with human participants
+    may be done without ethics approval and trained oversight, and the course grants neither. A capstone may
+    study how scholars reasoned; it issues no fatwa, grades no hadith on its own authority and advises no one.
+    The programme provides no supervisor and no examining board: the defence is recorded or written against
+    published criteria. The capstone record is a record of study. It is not a degree, a thesis examined by a
+    university, a credit, an ijaza or a licence, and it must never be presented as one.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

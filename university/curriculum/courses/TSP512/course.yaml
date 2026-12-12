@@ -1,0 +1,274 @@
+id: TSP512
+kind: elective
+track: theology-intellectual-history
+elective_index: 4
+title:
+  en: "Modern intellectual history"
+  ar: "تاريخ الفكر الإسلامي الحديث"
+short:
+  en: "Theological thought from the eighteenth century to the present, read from its texts and their editions, with every current stated in its own terms."
+  ar: "الفكر العقدي من القرن الثامن عشر إلى اليوم، من نصوصه وطبعاتها، مع عرض كل تيار بألفاظ أصحابه."
+domain: theology
+domains: [theology, history, research]
+year: 5
+semester: 10
+hours: 80
+requires: [HIS301, THE401, TSP410, TSP510, TSP511]
+concurrent: []
+description:
+  en: >-
+    This course closes the theology track by following its questions into the modern period. It is intellectual
+    history: it asks what scholars wrote, in what setting, from which teachers and for which readers, and how their
+    texts were printed and received. You begin with method and with the question of whether the centuries before
+    1800 were an age of decline, then study the reforming scholars of the eighteenth century from Delhi to Yemen,
+    Najd and West Africa. You follow the effects of print and new colleges, the reform theology of al-Afghani and
+    'Abduh, the attempts at a new kalam in India and the Ottoman lands and the scholars who opposed them, and the
+    modern form of the debate among Salafi, Ash'ari and Maturidi writers. Later modules treat the heritage debate
+    of al-Jabiri and Taha 'Abd al-Rahman, the meeting with modern science, and the discipline of working with
+    editions. The course carries the track's culminating work: a critical essay grounded in the editions of a
+    text, with fair attribution of every position. It covers theological and philosophical thought, not political
+    movements, and includes nothing from violent or extremist organisations.
+why:
+  en: >-
+    The earlier electives taught the creeds, the arguments and the theory of knowledge. Modern authors invoke all
+    three, often through printed editions that shaped what later readers took the classical positions to be. A
+    learner who can trace a modern claim to its classical source and its edition is ready for the capstone.
+outcomes:
+  - { id: TSP512.O1, level: remember, text: { en: "Recall the principal thinkers, works and institutions of Islamic theological thought since the eighteenth century, with dates and places." } }
+  - { id: TSP512.O2, level: understand, text: { en: "Explain the main currents of modern theological thought and the debates over how to periodise and name them, in terms each current would accept." } }
+  - { id: TSP512.O3, level: apply, text: { en: "Read modern theological prose in Arabic and identify its thesis, its argument and the interlocutors it answers." } }
+  - { id: TSP512.O4, level: analyze, text: { en: "Analyse a modern theological text to show which classical positions it invokes, alters or rejects, with references to the classical sources." } }
+  - { id: TSP512.O5, level: analyze, text: { en: "Trace the transmission and reception of an idea through teachers, institutions and print." } }
+  - { id: TSP512.O6, level: evaluate, text: { en: "Assess the editions of a text, identify where they differ and by whose hand, and judge what follows for its interpretation." } }
+  - { id: TSP512.O7, level: evaluate, text: { en: "Evaluate a historiographical claim about modern Islamic thought against the evidence of the texts and the published scholarship." } }
+  - { id: TSP512.O8, level: create, text: { en: "Produce a critical, edition-based essay on one text that attributes every position fairly." } }
+modules:
+  - n: 1
+    title: { en: "Method and periodisation", ar: "المنهج والتحقيب" }
+    summary: { en: "What intellectual history does and how it differs from theology and from polemic. You study the long-held view that the centuries before 1800 were an age of decline and imitation, and the work of El-Rouayheb and Dallal that has challenged it. You examine the labels historians use, such as reformist, modernist, traditionalist and Salafi, each with its own history, and adopt the rule of preferring the names people gave themselves. You then choose the text and editions for your essay." }
+    outcomes: [TSP512.O2, TSP512.O7]
+    practice_minutes: 60
+    practice: { en: "State the decline thesis and three pieces of evidence brought against it; give for four labels the earliest use historians have documented and who applied it to whom; write a half-page proposal naming a text and at least two of its editions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What intellectual history does", ar: "ما الذي يفعله تاريخ الأفكار" }, objectives: ["Distinguish intellectual history from theology and from polemic", "List the questions it asks of a text: author, setting, sources, readers and transmission", "Explain why describing a position is not endorsing it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The decline thesis and its critics", ar: "أطروحة الانحطاط ونقّادها" }, objectives: ["State the thesis of decline and where it came from", "Summarise El-Rouayheb's evidence from the seventeenth century", "Summarise Dallal's argument about the eighteenth century"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Labels and their histories", ar: "التسميات وتواريخها" }, objectives: ["Give the documented history of the labels reformist, modernist, traditionalist and Salafi", "Explain the risk of reading a later label back into an earlier period", "State the rule of preferring a writer's own description of himself"] }
+      - { n: 4, kind: project, minutes: 70, title: { en: "Choosing a text and its editions", ar: "اختيار النص وطبعاته" }, objectives: ["State four criteria for a workable text", "List the known editions of your chosen text with dates and editors", "Write a provisional proposal for the culminating essay"] }
+  - n: 2
+    title: { en: "The eighteenth century", ar: "القرن الثاني عشر الهجري" }
+    summary: { en: "Before any European challenge was felt, scholars in many regions were rethinking the tradition from within. Shah Wali Allah of Delhi sought the wisdom behind the rulings and a reconciliation of the schools. Ibn 'Abd al-Wahhab in Najd wrote on the oneness owed to God in worship, and drew both followers and critics among the scholars of his time. al-San'ani and al-Shawkani in Yemen argued against imitation. al-Nabulusi and al-Zabidi carried on the tradition of commentary, and 'Uthman dan Fodio wrote in West Africa. Each is read in his own terms." }
+    outcomes: [TSP512.O1, TSP512.O2, TSP512.O3]
+    practice_minutes: 60
+    practice: { en: "Place eight scholars of the century on a map and timeline with one work each; summarise the introduction of Hujjat Allah al-baligha in 200 words; state the argument of Kitab al-Tawhid and two objections of its early critics, each in terms its author would accept." }
+    primary_source: { en: "Shah Wali Allah, Hujjat Allah al-baligha, the author's introduction: read in Arabic, stating the science he says he is founding, its earlier hints and his reasons for writing." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "Shah Wali Allah of Delhi", ar: "شاه ولي الله الدهلوي" }, objectives: ["Read the introduction of Hujjat Allah al-baligha in Arabic", "State what he means by the secrets of the religion", "Describe his effort to reconcile the schools of law and of creed"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Ibn 'Abd al-Wahhab, his critics and his defenders", ar: "ابن عبد الوهاب ومنتقدوه والمدافعون عنه" }, objectives: ["State the argument of Kitab al-Tawhid in terms its author would accept", "State the main objections of scholars who wrote against him in his lifetime, in their terms", "Explain why the theological debate is studied here apart from its political history"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Yemen, Damascus and Cairo", ar: "اليمن ودمشق والقاهرة" }, objectives: ["State al-Shawkani's argument on independent reasoning and imitation", "Describe the work of al-Nabulusi and of al-Zabidi and what each defended", "Explain what these scholars show about the variety of the century"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "West Africa and Southeast Asia", ar: "غرب أفريقيا وجنوب شرق آسيا" }, objectives: ["Describe the writings of 'Uthman dan Fodio and their concerns", "Name two scholars who linked Southeast Asia with the Hijaz and what they taught", "State Dallal's conclusion about the regional variety of reform"] }
+  - n: 3
+    title: { en: "Print, new schools and new publics", ar: "الطباعة والمدارس الجديدة والقرّاء الجدد" }
+    summary: { en: "In the nineteenth century the conditions of scholarship changed. Presses at Bulaq, Istanbul, Lucknow and elsewhere chose which classical works to print, and editors brought forgotten early texts back into circulation, as El Shamsy shows. New colleges appeared beside the old: Deoband, Aligarh and the Nadwa in India, Dar al-'Ulum in Cairo, and reformed curricula at al-Azhar and in Istanbul. Journals created a public that read theology outside the classroom. You map these changes in the timeline lab." }
+    outcomes: [TSP512.O1, TSP512.O5]
+    practice_minutes: 60
+    practice: { en: "List ten classical works with the date and place of their first printing; compare the aims of Deoband, Aligarh and the Nadwa in a table from their founders' statements; map presses, colleges and journals between 1820 and 1920." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Print and the rediscovery of the classics", ar: "الطباعة وإحياء كتب التراث" }, objectives: ["Summarise El Shamsy's account of how editors changed what was read", "Name four early presses and the kinds of work each printed", "Explain how the choice of what to print shaped later views of the tradition"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Deoband, Aligarh and the Nadwa", ar: "ديوبند وعليكره وندوة العلماء" }, objectives: ["State the aims of each institution as its founders gave them", "Summarise Metcalf's account of Deoband's curriculum and outlook", "Describe the theological orientation each is associated with"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Cairo, Istanbul, Tunis and Fez", ar: "القاهرة وإسطنبول وتونس وفاس" }, objectives: ["Describe the main reforms of al-Azhar and the founding of Dar al-'Ulum", "Describe the place of kalam in late Ottoman colleges", "Name the old colleges of Tunis and Fez and one reforming scholar of each"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Timeline studio: presses, colleges and journals", ar: "مختبر الخط الزمني: المطابع والمدارس والمجلات" }, objectives: ["Place presses, colleges and journals on a shared timeline and map", "Link five scholars to the institutions where they taught or published", "Identify one idea whose spread the map helps to explain"] }
+  - n: 4
+    title: { en: "Reform theology: al-Afghani, 'Abduh and Rida", ar: "علم التوحيد الإصلاحي: الأفغاني وعبده ورضا" }
+    summary: { en: "The best-known reforming circle wrote theology with new readers in mind. al-Afghani attacked materialism; his student Muhammad 'Abduh, later mufti of Egypt, wrote a short treatise on the divine unity that returned to the classical questions of reason, human acts and moral value in plain prose; Rashid Rida edited the journal al-Manar and in time drew closer to the Hanbali tradition. You read 'Abduh's treatise against the classical positions you know, and weigh how scholars have classified him." }
+    outcomes: [TSP512.O3, TSP512.O4, TSP512.O7]
+    practice_minutes: 60
+    practice: { en: "Set 'Abduh's statements on human acts and on moral value beside the Ash'ari, Maturidi and Mu'tazili positions from TSP510 and say which each is nearest to; summarise the argument of al-Afghani's refutation; list three scholarly classifications of 'Abduh with the evidence each cites." }
+    primary_source: { en: "Muhammad 'Abduh, Risalat al-tawhid, the chapters on human acts and on good and evil: read in Arabic, comparing each statement with the classical positions on the same question." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "al-Afghani and the refutation of the materialists", ar: "الأفغاني والردّ على الدهريين" }, objectives: ["Describe the occasion and language of the original work and its Arabic version", "State its argument about religion and civilisation", "Explain whom he meant by the naturalists"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "'Abduh's treatise on the divine unity", ar: "رسالة التوحيد لمحمد عبده" }, objectives: ["Read the two chapters in Arabic", "State his position on human acts and on the mind's knowledge of good and evil", "Identify the classical position each statement is nearest to"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Rida and al-Manar", ar: "رشيد رضا ومجلة المنار" }, objectives: ["Describe the journal and the range of its readers", "Describe the change in Rida's theological orientation over time", "State how he presented his teacher's legacy"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "How should 'Abduh be classified?", ar: "كيف يُصنَّف محمد عبده؟" }, objectives: ["State three classifications scholars have given and the evidence for each", "Summarise the readings of Hourani, Haj and Sedgwick", "Evaluate one classification against the chapters read"] }
+  - n: 5
+    title: { en: "A new kalam and its opponents", ar: "علم الكلام الجديد ومعارضوه" }
+    summary: { en: "Around 1900 scholars in several lands called for a kalam that answered new opponents: materialism, positivism and the theory of evolution in place of the old sects. Shibli Nu'mani wrote in Urdu; Izmirli Ismail Hakki in Ottoman Turkish; Husayn al-Jisr of Tripoli wrote a defence of the faith that discusses modern science. Mustafa Sabri, the last Ottoman shaykh al-islam, defended classical kalam against the reformers at length, as did al-Kawthari. You also meet Iqbal's Reconstruction and the writings of Said Nursi." }
+    outcomes: [TSP512.O1, TSP512.O3, TSP512.O4]
+    practice_minutes: 60
+    practice: { en: "Summarise Ozervarli's account of the new kalam in 200 words; state three criticisms Mustafa Sabri makes of the reformers and the classical position he defends in each; outline al-Jisr's treatment of one scientific question and the principle of interpretation he applies." }
+    primary_source: { en: "Husayn al-Jisr, al-Risala al-Hamidiyya, the section on the origin of species, and Mustafa Sabri, Mawqif al-'aql wa-l-'ilm wa-l-'alam, a passage on miracles: read in Arabic, stating each author's argument and opponent." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The call for a new kalam", ar: "الدعوة إلى علم كلام جديد" }, objectives: ["State what Shibli Nu'mani and Izmirli Ismail Hakki said the old kalam lacked", "List the new opponents they named", "Summarise Ozervarli's account of the movement"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Jisr's defence of the faith", ar: "الرسالة الحميدية لحسين الجسر" }, objectives: ["Read the section in Arabic", "State his principle for a text whose apparent sense conflicts with a proven fact", "State what he says would follow if evolution were proven and what would not"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Mustafa Sabri and al-Kawthari", ar: "مصطفى صبري والكوثري" }, objectives: ["Read the passage of Mustafa Sabri in Arabic", "State his criticism of the reformers' treatment of miracles", "Describe al-Kawthari's work as editor and essayist in defence of the classical schools"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Iqbal and Nursi", ar: "إقبال والنورسي" }, objectives: ["State the aim of Iqbal's Reconstruction and the philosophers he engages", "Describe Nursi's writings and his way of arguing from the created world", "Report one criticism each has received from traditional scholars"] }
+  - n: 6
+    title: { en: "Salafi, Ash'ari and Maturidi in the modern period", ar: "السلفية والأشاعرة والماتريدية في العصر الحديث" }
+    summary: { en: "The old debate over the attributes and over kalam itself took a new form once the works of Ibn Taymiyya were printed and widely read. You study the history of the word Salafi as Lauziere has traced it, the scholars who wrote in defence of the Athari creed, and those, such as al-Kawthari and Mustafa Sabri, who defended the Ash'ari and Maturidi schools. You read al-Qasimi's history of the early sects and an essay of al-Kawthari, and practise stating a three-sided modern debate so that each side would recognise itself." }
+    outcomes: [TSP512.O2, TSP512.O4, TSP512.O7]
+    practice_minutes: 60
+    practice: { en: "Summarise Lauziere's account of the term Salafi and one criticism of it; for one disputed question, state the modern Athari, Ash'ari and Maturidi positions from a text of each and identify what is carried over from the classical debate and what is new." }
+    primary_source: { en: "Jamal al-Din al-Qasimi, Tarikh al-Jahmiyya wa-l-Mu'tazila, a chapter, and one essay from Maqalat al-Kawthari: read in Arabic, stating each author's thesis, sources and tone toward those he disagrees with." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The printing of Ibn Taymiyya and the word Salafi", ar: "طباعة كتب ابن تيمية وتاريخ لفظ السلفية" }, objectives: ["Describe when and where the main works of Ibn Taymiyya were first printed", "Summarise Lauziere's history of the term Salafi", "State one objection other scholars have made to his account"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Qasimi on the early sects", ar: "القاسمي وتاريخ الجهمية والمعتزلة" }, objectives: ["Read the chapter in Arabic", "State his thesis about how the early sects should be judged", "Identify the classical authors he relies on"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "An essay of al-Kawthari", ar: "مقالة للكوثري" }, objectives: ["Read the essay in Arabic", "State the position he defends and the classical authorities he cites", "Describe his criticism of his opponents in his own terms"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Stating a three-sided debate fairly", ar: "حكاية خلاف ثلاثي بإنصاف" }, objectives: ["State each side's position on one question in words it would accept", "Separate what continues the classical debate from what is new", "Explain how the track's boundary applies to a living dispute"] }
+  - n: 7
+    title: { en: "Scholars, institutions and authority", ar: "العلماء والمؤسسات والمرجعية" }
+    summary: { en: "Who speaks for the tradition, and from where? You study Zaman's account of the scholars as custodians who also change what they guard, the rise of faculties of theology in state universities beside the old colleges, and the regional worlds of scholarship in West Africa, Southeast Asia and the Volga and Central Asian lands. In the lineage lab you chart the teachers and students of one network and see how an idea travelled along it." }
+    outcomes: [TSP512.O1, TSP512.O5]
+    practice_minutes: 60
+    practice: { en: "Summarise Zaman's thesis in 200 words; compare the creed texts taught in three institutions today or in the last century from their published curricula; chart three generations of teachers and students in one network and mark the works each transmitted." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Custodians of change", ar: "حرّاس التراث ومجدّدوه" }, objectives: ["State Zaman's thesis about the modern scholars", "Give two of his examples of scholars adapting the tradition while defending it", "Explain how commentary continued as a living form"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Old colleges and new faculties", ar: "المدارس العتيقة والكليات الحديثة" }, objectives: ["Describe how faculties of theology were formed in state universities", "Compare the place of creed texts in an old college and a modern faculty", "Explain what the degree thesis did to the forms of theological writing"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Regional worlds of scholarship", ar: "عوالم العلم في الأقاليم" }, objectives: ["Describe the scholarly tradition of West Africa and its core texts", "Describe the reforming scholars of the Volga and Central Asian lands and their aims", "Name the creed texts most taught in Southeast Asia and their tradition"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Lineage studio: a network of teachers and students", ar: "مختبر السلاسل العلمية: شبكة شيوخ وتلاميذ" }, objectives: ["Chart three generations of one scholarly network", "Mark the works transmitted along each link", "Trace one idea along the chart and note where it changed"] }
+  - n: 8
+    title: { en: "Philosophy and the heritage debate", ar: "الفلسفة وسؤال التراث" }
+    summary: { en: "From the middle of the twentieth century Arab thinkers argued over how to read the whole inherited tradition. Mustafa 'Abd al-Raziq located the originality of Islamic philosophy in kalam and legal theory. al-Jabiri divided the tradition into three orders of knowing and favoured the demonstrative; Taha 'Abd al-Rahman replied that such a division cuts the tradition apart and judged it by its own integrated standards. Fazlur Rahman, al-Attas and Twelver philosophers such as Tabataba'i and al-Sadr offered other accounts." }
+    outcomes: [TSP512.O2, TSP512.O3, TSP512.O4]
+    practice_minutes: 60
+    practice: { en: "Define al-Jabiri's three orders of knowing with the classical disciplines he assigns to each; state three of Taha 'Abd al-Rahman's objections; place the classical authors read in TSP511 in al-Jabiri's scheme and note where they do not fit." }
+    primary_source: { en: "Muhammad 'Abid al-Jabiri, Takwin al-'aql al-'arabi, a section setting out his method, and Taha 'Abd al-Rahman, Tajdid al-manhaj fi taqwim al-turath, the opening critique: read in Arabic and set against each other." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Mustafa 'Abd al-Raziq and the history of Islamic philosophy", ar: "مصطفى عبد الرازق وتاريخ الفلسفة الإسلامية" }, objectives: ["State his thesis about where Islamic philosophy is to be found", "Explain what orientalist view he was answering", "Describe his influence on the teaching of philosophy in Egypt"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "al-Jabiri's critique of Arab reason", ar: "نقد العقل العربي عند الجابري" }, objectives: ["Read the section in Arabic", "Define the three orders of explication, gnosis and demonstration", "State his judgment of each and the regional contrast he draws"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Taha 'Abd al-Rahman's reply", ar: "ردّ طه عبد الرحمن" }, objectives: ["Read the opening critique in Arabic", "State his objection to dividing the tradition and to the tools used", "Summarise Hallaq's account of his wider project"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Other accounts: Fazlur Rahman, al-Attas and the Twelver philosophers", ar: "قراءات أخرى: فضل الرحمن والعطّاس وفلاسفة الإمامية" }, objectives: ["State Fazlur Rahman's account of the intellectual tradition and its reform", "State al-Attas's account of knowledge and its critics", "Describe the philosophical work of Tabataba'i and al-Sadr, labelled as Twelver scholars"] }
+  - n: 9
+    title: { en: "Revelation and history as a modern question", ar: "الوحي والتاريخ سؤالًا حديثًا" }
+    summary: { en: "Modern historical thinking raised questions about prophecy and revelation that the classical handbooks had treated differently. This module studies the debate as intellectual history. You learn how the classical doctrine was restated by modern scholars, what proposals a number of twentieth-century writers made about the relation of revelation to its first setting, and how the scholars replied. One documented controversy is studied closely to practise reporting a dispute in which feeling ran high without taking a side." }
+    outcomes: [TSP512.O2, TSP512.O4, TSP512.O7]
+    practice_minutes: 60
+    practice: { en: "State the classical doctrine of revelation from a handbook read in TSP510; summarise one modern proposal and one scholarly reply, each in its author's terms; write a 300-word neutral report of one documented controversy with dates, texts and positions." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The classical doctrine restated", ar: "تقرير المذهب الموروث في الوحي" }, objectives: ["State the classical doctrine of revelation and prophecy from a handbook", "Describe how 'Abduh and Mustafa Sabri each restated it for modern readers", "Identify where their restatements differ"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Twentieth-century proposals", ar: "اجتهادات القرن العشرين" }, objectives: ["State Fazlur Rahman's account of revelation and the Prophet's role in his own terms", "Describe the literary approach to scripture proposed in Cairo and what it claimed", "Separate what each proposal affirms from what its critics say it implies"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The replies of the scholars", ar: "ردود العلماء" }, objectives: ["State the main objections scholars raised to these proposals", "Identify the classical doctrines the objections appeal to", "State the replies in terms their authors would accept"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Reporting a controversy", ar: "حكاية خلاف محتدم" }, objectives: ["Set out the dates, texts and parties of one documented controversy", "Report each party's position from its own writings", "Remove every word in your report that signals a side"] }
+  - n: 10
+    title: { en: "Science, reason and religion", ar: "العلم والعقل والدين" }
+    summary: { en: "The encounter with modern science was a theological event. You study Renan's lecture on Islam and science and al-Afghani's reply, the reception of Darwin in Arabic that Elshakry has traced from the missionary colleges to al-Jisr and beyond, and the dispute over miracles and the laws of nature between the circle of al-Manar and Mustafa Sabri. The classical tools return: the general rule on reason and report, the doctrine of custom, and the conditions of interpretation." }
+    outcomes: [TSP512.O3, TSP512.O4, TSP512.O5]
+    practice_minutes: 60
+    practice: { en: "Summarise Renan's claim and al-Afghani's reply; chart three Arabic responses to Darwin from Elshakry with the theological principle each uses; state the two sides of the dispute over miracles and the classical doctrine each appeals to." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Renan and al-Afghani", ar: "رينان والأفغاني" }, objectives: ["State Renan's claim about Islam and science", "State al-Afghani's reply and what it concedes", "Explain why the reply has been read in opposite ways"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Reading Darwin in Arabic", ar: "قراءة داروين بالعربية" }, objectives: ["Summarise Elshakry's account of how evolution reached Arabic readers", "Compare the responses of three Arabic writers of differing outlook", "Identify the classical principle of interpretation al-Jisr applies"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Miracles and the laws of nature", ar: "المعجزات وسنن الكون" }, objectives: ["State the reading of miracles associated with the circle of al-Manar", "State Mustafa Sabri's reply and its appeal to the doctrine of custom", "Relate the dispute to the seventeenth discussion of the Tahafut"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Old tools in a new debate", ar: "أدوات قديمة في جدل جديد" }, objectives: ["Identify where the general rule on reason and report is invoked in two modern texts", "Evaluate whether each author applies the classical conditions of interpretation", "State both authors' positions in terms they would accept"] }
+  - n: 11
+    title: { en: "Working with editions", ar: "العمل على الطبعات" }
+    summary: { en: "A modern reader meets every text through an edition, and editions differ. You learn what a critical edition is from Harun's handbook, then study two cases. The first edition of 'Abduh's treatise contains a passage on the Qur'an that later editions prepared by Rida omit. Classical works such as al-Ash'ari's Ibana and al-Maturidi's Kitab al-Tawhid reached modern readers in editions of very different quality. In the lab you collate two printings of one passage and record every difference." }
+    outcomes: [TSP512.O5, TSP512.O6]
+    practice_minutes: 60
+    practice: { en: "List the marks of a critical edition from Harun; collate two printings of a passage of your chosen text and classify each difference; write 300 words on what one difference means for interpreting the text." }
+    primary_source: { en: "Muhammad 'Abduh, Risalat al-tawhid, the section on the divine speech in the first edition of 1897 and in a later edition prepared by Rashid Rida: read in Arabic and collated." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What a critical edition is", ar: "ما التحقيق العلمي" }, objectives: ["List the steps of editing a text as Harun sets them out", "Identify the parts of an edition: introduction, sigla, apparatus and indexes", "State four questions to ask of any edition before citing it"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Case: two editions of 'Abduh's treatise", ar: "حالة: طبعتان من رسالة التوحيد" }, objectives: ["Read the passage in both editions in Arabic", "State what the first edition says that the later one omits", "Report the explanation given for the change and by whom"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Case: classical texts in modern editions", ar: "حالة: نصوص قديمة في طبعات حديثة" }, objectives: ["Describe the editions of al-Ibana and why scholars compare them", "Compare the two editions of al-Maturidi's Kitab al-Tawhid and what the later one corrected", "Explain how an edition can shape a modern debate about a classical author"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Source comparison studio: collating two printings", ar: "مختبر مقارنة المصادر: مقابلة طبعتين" }, objectives: ["Collate two printings of one passage line by line", "Classify each difference as of spelling, wording or content", "Record the collation in a table fit for an appendix"] }
+  - n: 12
+    title: { en: "Drafting, fairness audit and defence", ar: "الصياغة وتدقيق الإنصاف والمناقشة" }
+    summary: { en: "The essay is drafted and tested. You fix its structure: the text and its editions, a close reading of a passage, the classical positions it invokes or alters, and its reception by readers of other outlooks. You audit every attribution against its source and every description against the test that its subject would accept it, then prepare for the questions a specialist would ask. The review looks back over the four electives of the track." }
+    outcomes: [TSP512.O6, TSP512.O7, TSP512.O8]
+    practice_minutes: 60
+    practice: { en: "Check every quotation in your draft against the edition cited; apply the fairness test to each description of a position and rewrite those that fail; write answers to six questions a specialist reader might ask about your choice of edition and your attributions." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "The structure of an edition-based essay", ar: "بنية المقال المبني على الطبعات" }, objectives: ["Set out the five parts of the essay", "State what each part must establish", "Fit your collation and close reading into the structure"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The fairness audit", ar: "تدقيق الإنصاف" }, objectives: ["Check each attribution against the edition cited", "Test each description of a position by whether its holder would accept it", "Replace every label a subject would reject with his own description of himself"] }
+      - { n: 3, kind: project, minutes: 70, title: { en: "Completing the essay", ar: "إتمام المقال" }, objectives: ["Write the section on reception by readers of other outlooks", "Add the collation table and the list of editions as appendices", "State the limits of what the essay shows"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Defence and review of the track", ar: "المناقشة ومراجعة المسار" }, objectives: ["Answer in writing six questions a specialist might ask about the essay", "Recall the thinkers, works and institutions of the course without notes", "State how the four electives together prepared this work"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Shah Wali Allah al-Dihlawi (d. 1176/1762), Hujjat Allah al-baligha. English: The Conclusive Argument from God, trans. Marcia K. Hermansen (Brill, 1996).", note: { en: "The introduction is read in module 2." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Muhammad b. 'Abd al-Wahhab (d. 1206/1792), Kitab al-Tawhid; and, among his early critics, Sulayman b. 'Abd al-Wahhab (d. c. 1208/1794), al-Sawa'iq al-ilahiyya.", note: { en: "A text and an early reply to its author, studied together in module 2." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Muhammad b. 'Ali al-Shawkani (d. 1250/1834), al-Qawl al-mufid fi adillat al-ijtihad wa-l-taqlid.", note: { en: "His argument on independent reasoning and imitation. Used in module 2." } }
+  - { id: r4, kind: primary, access: library, cite: "Jamal al-Din al-Afghani (d. 1314/1897), al-Radd 'ala al-dahriyyin, in the Arabic version of Muhammad 'Abduh. English in Nikki R. Keddie, An Islamic Response to Imperialism: Political and Religious Writings of Sayyid Jamal ad-Din al-Afghani (University of California Press, 1968).", note: { en: "The refutation of the materialists and the reply to Renan. Used in modules 4 and 10." } }
+  - { id: r5, kind: primary, access: library, cite: "Muhammad 'Abduh (d. 1323/1905), Risalat al-tawhid, first edition (Bulaq, 1897) and the later editions prepared by Rashid Rida. English: The Theology of Unity, trans. Ishaq Musa'ad and Kenneth Cragg (London: Allen and Unwin, 1966).", note: { en: "Read in module 4; its editions are compared in module 11." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "Husayn al-Jisr (d. 1327/1909), al-Risala al-Hamidiyya fi haqiqat al-diyana al-islamiyya wa-haqqiyyat al-shari'a al-Muhammadiyya.", note: { en: "A defence of the faith that discusses modern science. Read in modules 5 and 10." } }
+  - { id: r7, kind: primary, access: library, cite: "Mustafa Sabri (d. 1373/1954), Mawqif al-'aql wa-l-'ilm wa-l-'alam min Rabb al-'alamin wa-'ibadihi al-mursalin (Cairo, 1950); and Muhammad Zahid al-Kawthari (d. 1371/1952), Maqalat al-Kawthari.", note: { en: "Two defenders of the classical schools. Read in modules 5, 6 and 10." } }
+  - { id: r8, kind: primary, access: public-domain, cite: "Jamal al-Din al-Qasimi (d. 1332/1914), Tarikh al-Jahmiyya wa-l-Mu'tazila.", note: { en: "A reforming scholar's history of the early sects. Read in module 6." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "Muhammad Iqbal (d. 1938), The Reconstruction of Religious Thought in Islam (Lahore, 1930; Oxford University Press, 1934).", note: { en: "Lectures engaging modern philosophy. Studied in module 5." } }
+  - { id: r10, kind: primary, access: library, cite: "Muhammad 'Abid al-Jabiri (d. 2010), Takwin al-'aql al-'arabi (Beirut, 1984); and Taha 'Abd al-Rahman, Tajdid al-manhaj fi taqwim al-turath (1994).", note: { en: "The two poles of the heritage debate. Read in module 8." } }
+  - { id: r11, kind: primary, access: library, cite: "Fazlur Rahman (d. 1988), Islam and Modernity: Transformation of an Intellectual Tradition (University of Chicago Press, 1982).", note: { en: "His account of the intellectual tradition and its reform. Used in modules 8 and 9." } }
+  - { id: r12, kind: reference, access: library, cite: "'Abd al-Salam Muhammad Harun, Tahqiq al-nusus wa-nashruha (Cairo, 1954).", note: { en: "The standard Arabic handbook on editing texts. Read for module 11." } }
+  - { id: r13, kind: reference, access: library, cite: "Charles Kurzman (ed.), Modernist Islam, 1840 to 1940: A Sourcebook (Oxford University Press, 2002).", note: { en: "Translated extracts from many of the authors studied, as an aid to the originals." } }
+  - { id: r14, kind: secondary, access: library, cite: "Albert Hourani, Arabic Thought in the Liberal Age, 1798 to 1939 (Oxford University Press, 1962).", note: { en: "The classic account of the Arab reformers. Read for module 4." } }
+  - { id: r15, kind: secondary, access: library, cite: "Ahmad S. Dallal, Islam without Europe: Traditions of Reform in Eighteenth-Century Islamic Thought (University of North Carolina Press, 2018).", note: { en: "On the variety of eighteenth-century reform. Read for modules 1 and 2." } }
+  - { id: r16, kind: secondary, access: library, cite: "Ahmed El Shamsy, Rediscovering the Islamic Classics: How Editors and Print Culture Transformed an Intellectual Tradition (Princeton University Press, 2020).", note: { en: "On print, editors and the making of the modern canon. Read for modules 3 and 11." } }
+  - { id: r17, kind: secondary, access: library, cite: "Barbara Daly Metcalf, Islamic Revival in British India: Deoband, 1860 to 1900 (Princeton University Press, 1982).", note: { en: "The standard study of Deoband. Read for module 3." } }
+  - { id: r18, kind: secondary, access: library, cite: "Muhammad Qasim Zaman, The Ulama in Contemporary Islam: Custodians of Change (Princeton University Press, 2002).", note: { en: "On the modern scholars and their authority. Read for module 7." } }
+  - { id: r19, kind: secondary, access: library, cite: "Henri Lauziere, The Making of Salafism: Islamic Reform in the Twentieth Century (Columbia University Press, 2016).", note: { en: "A history of the term Salafi and its uses. Read for module 6." } }
+  - { id: r20, kind: secondary, access: library, cite: "Marwa Elshakry, Reading Darwin in Arabic, 1860 to 1950 (University of Chicago Press, 2013).", note: { en: "On the reception of evolution in Arabic. Read for module 10." } }
+  - { id: r21, kind: secondary, access: library, cite: "M. Sait Ozervarli, 'Attempts to Revitalize Kalam in the Late 19th and Early 20th Centuries', The Muslim World 89 (1999).", note: { en: "The main survey of the new kalam. Read for module 5." } }
+  - { id: r22, kind: secondary, access: library, cite: "Wael B. Hallaq, Reforming Modernity: Ethics and the New Human in the Philosophy of Abdurrahman Taha (Columbia University Press, 2019).", note: { en: "A study of Taha 'Abd al-Rahman's project. Read for module 8." } }
+terms:
+  - { term: tajdid, ar: التجديد, gloss: { en: "Renewal of the religion's understanding and practice." } }
+  - { term: islah, ar: الإصلاح, gloss: { en: "Reform, the name many modern scholars gave their own work." } }
+  - { term: ijtihad, ar: الاجتهاد, gloss: { en: "Independent reasoning from the sources." } }
+  - { term: taqlid, ar: التقليد, gloss: { en: "Following an established authority without examining his proof." } }
+  - { term: salafiyya, ar: السلفية, gloss: { en: "Adherence to the way of the early generations; a term with a debated modern history." } }
+  - { term: turath, ar: التراث, gloss: { en: "The inherited tradition of texts and thought." } }
+  - { term: nahda, ar: النهضة, gloss: { en: "The Arab cultural revival of the nineteenth and early twentieth centuries." } }
+  - { term: "'ilm al-kalam al-jadid", ar: علم الكلام الجديد, gloss: { en: "The new kalam called for around 1900 to answer new opponents." } }
+  - { term: dahriyya, ar: الدهرية, gloss: { en: "Materialists, who deny a Creator beyond time and nature." } }
+  - { term: madhhab al-nushu' wa-l-irtiqa', ar: مذهب النشوء والارتقاء, gloss: { en: "The Arabic name given to the theory of evolution." } }
+  - { term: sunan al-kawn, ar: سنن الكون, gloss: { en: "The regular patterns of the created world, in modern usage the laws of nature." } }
+  - { term: mu'jiza, ar: المعجزة, gloss: { en: "A miracle, a break in custom at a prophet's hand." } }
+  - { term: ta'wil, ar: التأويل, gloss: { en: "Interpretation of a text beyond its apparent sense, on stated conditions." } }
+  - { term: bayan, ar: البيان, gloss: { en: "In al-Jabiri, the order of knowing based on the explication of texts." } }
+  - { term: "'irfan", ar: العرفان, gloss: { en: "In al-Jabiri, the order of knowing based on inner illumination." } }
+  - { term: burhan, ar: البرهان, gloss: { en: "In al-Jabiri, the order of knowing based on demonstration." } }
+  - { term: taqwim al-turath, ar: تقويم التراث, gloss: { en: "Assessing the inherited tradition, the task Taha 'Abd al-Rahman addresses." } }
+  - { term: asala, ar: الأصالة, gloss: { en: "Authenticity, set against being contemporary in the heritage debate." } }
+  - { term: "'ulama'", ar: العلماء, gloss: { en: "The scholars trained in the religious sciences." } }
+  - { term: madrasa, ar: المدرسة, gloss: { en: "A college of the religious sciences." } }
+  - { term: ijaza, ar: الإجازة, gloss: { en: "A licence to transmit or teach, by which lineages are traced." } }
+  - { term: matba'a, ar: المطبعة, gloss: { en: "A printing press, or the house that runs one." } }
+  - { term: tahqiq, ar: التحقيق, gloss: { en: "Critical editing of a text from its manuscripts." } }
+  - { term: muhaqqiq, ar: المحقِّق, gloss: { en: "The editor of a critical edition." } }
+  - { term: nuskha, ar: النسخة, gloss: { en: "A manuscript copy of a text." } }
+  - { term: tab'a, ar: الطبعة, gloss: { en: "A printed edition of a text." } }
+  - { term: muqabala, ar: المقابلة, gloss: { en: "Collation: comparing copies or printings line by line." } }
+  - { term: periodisation, gloss: { en: "Dividing history into periods, each division carrying a claim." } }
+  - { term: reception, gloss: { en: "How a text was read, used and answered by later readers." } }
+  - { term: decline thesis, gloss: { en: "The claim that Islamic thought stagnated before the modern period." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on thinkers, works and dates and closes with practice on a text or a claim, with model answers for self-correction. Every module ends with a practice set. From module 1 the culminating essay grows by stages: proposal, list of editions, collation, close reading and reception. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A critical, edition-based essay with fair attribution of every position" }
+    minutes: 540
+    brief: { en: "This is the culminating work of the theology track. Choose from the course list one modern theological text, or one classical creed or kalam text in its modern editions. First establish the text: list its editions with dates and editors, say which you use and why, and collate one passage in at least two editions, recording every difference. Then read a passage of about two pages closely in Arabic: state its thesis and argument and identify each classical position it invokes, alters or rejects, with a reference to the classical source. Then trace its reception: report how at least two readers of other outlooks answered it, from their own writings. Evaluate one claim that modern scholarship has made about the text. Write 3,500 to 4,500 words, with the collation table and list of editions as appendices. State every position in words its holders would accept, use each writer's own name for his outlook, rank no tradition, and leave living disputes undecided." }
+    rubric:
+      - { criterion: "Establishing the text", levels: ["No edition is identified", "One edition is named without comparison", "Editions are listed, the choice is justified and a passage is collated", "The collation is complete, differences are explained by whose hand they came, and their bearing on interpretation is shown"] }
+      - { criterion: "Close reading and classical sources", levels: ["The text is summarised from secondary works", "The passage is read; classical positions are named loosely", "The argument is set out and each classical position is identified with a reference", "The reading shows precisely how the author alters a classical position and whether he says so"] }
+      - { criterion: "Reception", levels: ["No reception is reported", "Reception is reported at second hand", "Two responses of other outlooks are reported from their own writings", "The responses are set against the text and each other, and what each concedes is shown"] }
+      - { criterion: "Fair attribution", levels: ["Positions are stated as opponents state them, or a tradition is ranked", "Mostly fair, with some labels a subject would reject", "Every position is stated in words its holders would accept and none is ranked", "Internal variety within each outlook is shown, and living disputes are left undecided"] }
+      - { criterion: "Historical judgment", levels: ["Claims are made without evidence", "A scholarly claim is repeated without testing", "One scholarly claim is evaluated against the text and the evidence", "The evaluation states what evidence would change the judgment and the limits of the essay"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall and explanation of thinkers, works, institutions and currents; reading of an unseen passage of modern theological Arabic for its argument and the classical positions it invokes; and evaluation of a short historiographical claim with a note on what an edition can and cannot show. It is not timed and can be retaken after review." }
+    blueprint:
+      - { outcome: TSP512.O1, weight: 10, demand: remember }
+      - { outcome: TSP512.O2, weight: 15, demand: understand }
+      - { outcome: TSP512.O3, weight: 15, demand: apply }
+      - { outcome: TSP512.O4, weight: 20, demand: analyze }
+      - { outcome: TSP512.O5, weight: 10, demand: analyze }
+      - { outcome: TSP512.O6, weight: 10, demand: evaluate }
+      - { outcome: TSP512.O7, weight: 15, demand: evaluate }
+      - { outcome: TSP512.O8, weight: 5, demand: create }
+labs: [timeline-atlas, intellectual-lineage, source-comparison]
+scope_notes:
+  en: >-
+    This course explains the Athari, Ash'ari and Maturidi traditions and their modern debates without ranking
+    them. It is a history of theological and philosophical thought: it does not cover the programmes of political
+    movements, and it includes no material from or sympathetic to violent or extremist organisations. Living
+    disputes are reported from each side's own writings and left undecided. Thinkers of every outlook, including
+    Twelver scholars and academic critics, are labelled accurately and described in terms they would accept.
+    Describing a proposal is not endorsing it, and the replies of the scholars are always reported beside it.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

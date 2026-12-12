@@ -1,0 +1,59 @@
+---
+// One disjoined-opening combination (docs/plan/99-muqattaat-browser.md): occurrence references,
+// the interpretation catalogue with attribution, and a link back to the canonical graph record.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { ui, LANGS, type Lang } from "../../../lib/i18n";
+import { byId, href, labelOf, summaryOf } from "../../../lib/graph";
+import { num } from "../../../lib/nav";
+import { muqattaat, MUQATTAAT_INTERPRETATIONS } from "../../../lib/muqattaat";
+export function getStaticPaths() { return LANGS.flatMap((lang) => muqattaat.map((c) => ({ params: { lang, slug: c.slug }, props: { lang, combo: c } }))); }
+const { lang, combo: c } = Astro.props as { lang: Lang; combo: (typeof muqattaat)[number] };
+const T = ui(lang); const M = (T as any).muqattaat;
+const tx = (x: { ar: string; en: string }) => lang === 'ar' ? x.ar : x.en;
+const frames = [...new Set(MUQATTAAT_INTERPRETATIONS.map((i) => i.frame))];
+---
+<BaseLayout lang={lang} title={`${c.letters} — ${M.title}`} description={summaryOf(c.node as any, lang)} path={`/${lang}/muqattaat/${c.slug}/`}>
+  <div class="wrap" style="padding-block:2rem">
+    <nav class="ui muted" aria-label={T.entity.breadcrumb}><a href={`/${lang}/`}>{T.entity.breadcrumb}</a> › <a href={`/${lang}/muqattaat/`}>{M.title}</a> › {c.letters}</nav>
+    <header style="text-align:center;padding-block:1rem 1.5rem" data-pagefind-body>
+      <p class="ui muted" style="margin:0">{M.combination_label}</p>
+      <h1 lang="ar" dir="rtl" style="font-size:4rem;margin:.3rem 0">{c.letters}</h1>
+      <p class="ui muted" style="font-size:1.1rem">{c.transliteration}</p>
+      <p style="font-size:1.12rem;max-width:var(--measure);margin:.8rem auto 0">{summaryOf(c.node as any, lang)}</p>
+    </header>
+
+    <section style="max-width:var(--measure);margin:1rem auto" data-pagefind-body>
+      <h2>{M.occurrences_title}</h2>
+      <p>{M.occurrences_note}</p>
+      <ul class="ui" style="display:flex;flex-wrap:wrap;gap:7px;padding:0;list-style:none">
+        {c.passages.map((p) => <li><a class="chip" href={href(lang, p.id)}>{p.node.data.ref}</a></li>)}
+      </ul>
+    </section>
+
+    <section style="max-width:var(--measure);margin:2rem auto" data-pagefind-body>
+      <h2>{M.interpretations_title}</h2>
+      <p>{M.interpretations_note}</p>
+      {frames.map((f) => (
+        <section style="margin-top:1.4rem">
+          <h3>{M.frames[f] ?? f}</h3>
+          <ol style="padding-inline-start:1.3rem">
+            {MUQATTAAT_INTERPRETATIONS.filter((i) => i.frame === f).map((i) => (
+              <li style="margin-bottom:1rem">
+                <strong>{tx(i.who)}</strong>
+                <p style="margin:.25rem 0">{tx(i.position)}</p>
+                {i.note && <p class="muted" style="margin:.2rem 0">{tx(i.note)}</p>}
+                <p class="ui muted" style="font-size:.86rem;margin:.2rem 0">{M.sources_label} {i.sources.map((s,ix) => (<>{ix > 0 && ' · '}<a href={href(lang, s)}>{byId.get(s) ? labelOf(byId.get(s) as any, lang) : s}</a></>))}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </section>
+
+    <section style="max-width:var(--measure);margin:2rem auto" class="ui">
+      <h2>{M.record_title}</h2>
+      <p><a href={href(lang, c.concept)}>{M.record_link} ←</a></p>
+      <p class="muted">{M.translation_note}</p>
+    </section>
+  </div>
+</BaseLayout>

@@ -1,0 +1,279 @@
+id: MSP510
+kind: elective
+track: manuscripts-digital-heritage
+elective_index: 2
+title:
+  en: "Codicology and bibliography: the book as an object and the text as a work"
+  ar: "علم المخطوطات والببليوغرافيا: الكتاب جسمًا والنص مصنَّفًا"
+short:
+  en: Describe a manuscript as a made object (paper, quires, ruling, ink, binding), trace its life through its notes, identify its text with the classical and modern bibliographical tools, and write a catalogue record that marks every doubt.
+  ar: صِف المخطوط بوصفه مصنوعًا من ورق وكراريس ومسطرة وحبر وتجليد، وتتبّع حياته من قيوده، وعرّف بنصّه بأدوات الفهرسة القديمة والحديثة، واكتب بطاقة فهرسة تميّز كل موضع شك.
+domain: manuscripts
+domains: [manuscripts, history]
+year: 5
+semester: 9
+hours: 80
+requires: [HER401, RES401, MSP410]
+concurrent: []
+description:
+  en: >-
+    HER401 showed you the parts of a codex and a basic catalogue entry, and MSP410 taught you to read its hands.
+    This course makes you able to describe a manuscript fully and to say what work it contains. The first half
+    is codicology, the archaeology of the book: papyrus and parchment, paper with its laid and chain lines and
+    its watermarks, the folding and numbering of quires, ruling and layout, inks and colours, sewing and
+    binding, and decoration treated as evidence. You learn what can be established from published images and
+    what needs the object in the hand, and you say so in every description. The second half is bibliography:
+    reconstructing the history of a copy from its notes and seals, identifying a text from its opening and
+    closing words, using Ibn al-Nadim, Hajji Khalifa, Brockelmann, Sezgin and the catalogues with knowledge of
+    their errors, and writing a record to a stated standard. Images come only from institutions that publish
+    them openly, each cited with its rights statement.
+why:
+  en: >-
+    The course supplies the track with the description on which everything else rests. An edition in MSP511
+    begins with a list of witnesses, each described as you learn to describe here, and the rights audit and
+    provenance questions of MSP512 start from the history of the copy that this course teaches you to
+    reconstruct. It also prepares a capstone in the form of a manuscript description or edition.
+outcomes:
+  - { id: MSP510.O1, level: understand, text: { en: "Describe the materials and techniques of the Islamic manuscript book (supports, inks, quires, ruling, sewing and binding) with their technical terms in Arabic and English." } }
+  - { id: MSP510.O2, level: apply, text: { en: "Describe the structure and layout of a codex from published images, with a collation statement, and state what the images cannot show." } }
+  - { id: MSP510.O3, level: analyze, text: { en: "Analyse the evidence of paper (laid lines, chain lines, watermarks) and of binding for the date and origin of a book, stating the limits of each." } }
+  - { id: MSP510.O4, level: apply, text: { en: "Identify a text and its author from incipit, explicit and title using classical and modern bibliographical tools, and record an uncertain attribution as uncertain." } }
+  - { id: MSP510.O5, level: analyze, text: { en: "Reconstruct the history of a copy from its colophon, certificates, ownership notes, seals, endowment notes and repairs." } }
+  - { id: MSP510.O6, level: evaluate, text: { en: "Evaluate a catalogue entry or a claimed attribution or date against the evidence of the manuscript and the reference literature." } }
+  - { id: MSP510.O7, level: create, text: { en: "Write a full catalogue description of one manuscript to a stated standard, with every doubtful point marked and its sources cited." } }
+  - { id: MSP510.O8, level: understand, text: { en: "Explain the classical and modern traditions of Arabic bibliography, their main works and the known limits of each." } }
+modules:
+  - n: 1
+    title: { en: "The archaeology of the book", ar: "آثار الكتاب: علم المخطوطات" }
+    summary: { en: "Codicology asks how a book was made and what has happened to it since. You review what HER401 gave, learn the order of a full description from the outside in, and set the working rule for this course: you describe from published images, so every statement is sorted into what is seen, what is inferred and what needs the object in the hand, such as thickness, sewing and the direction of fibres." }
+    outcomes: [MSP510.O1, MSP510.O2]
+    practice_minutes: 80
+    practice: { en: "Sort twenty statements from a published description into seen in the images, inferred, and requiring the object; outline the order of a full description from memory; record the citation and rights statement of three digitised manuscripts." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What codicology asks", ar: "ما الذي يسأل عنه علم المخطوطات" }, objectives: ["Define codicology and distinguish it from palaeography and textual criticism", "List the stages in the making of a manuscript book", "Explain why each copy is a unique object with its own history"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The order of a description", ar: "ترتيب الوصف" }, objectives: ["List the sections of a full description from binding to text", "State what each section records", "Compare the order used by two published catalogues"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Working from images: what can and cannot be seen", ar: "العمل من الصور: ما يُرى وما لا يُرى" }, objectives: ["Sort statements into seen, inferred and requiring the object", "Use a scale and colour target in an image where one is present", "Write a statement of limits for a description made from images"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The vocabulary of the book in Arabic and English", ar: "مصطلحات الكتاب بالعربية والإنجليزية" }, objectives: ["Give the Arabic and English terms for the main parts of the codex", "Use Gacek's glossary to resolve a technical term", "Note where Arabic terms vary between regions and periods"] }
+  - n: 2
+    title: { en: "Papyrus and parchment", ar: "البردي والرَّق" }
+    summary: { en: "Before paper, texts were written on papyrus and on parchment. You learn how each was prepared and how to recognise it, the hair and flesh sides of parchment and how they were arranged in early Qur'an quires, pricking and ruling, and the palimpsest, where an erased text lies under a later one. The famous palimpsest of Sanaa is studied as a case of what imaging can recover and what remains uncertain." }
+    outcomes: [MSP510.O1, MSP510.O2]
+    practice_minutes: 80
+    practice: { en: "Identify the support of eight images as papyrus, parchment or paper with the visible reason; mark hair and flesh sides on the images of one parchment quire where they can be told; summarise what the published study of one palimpsest could and could not read." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Papyrus as a writing support", ar: "البردي مادةً للكتابة" }, objectives: ["Describe how a sheet of papyrus is made and how it looks in an image", "State the period in which papyrus was used for Arabic documents and books", "Explain why papyrus favoured the roll and the single sheet"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Parchment: making, sides and ruling", ar: "الرَّق: صناعته ووجهاه وتسطيره" }, objectives: ["Describe the preparation of parchment from skin", "Distinguish hair side from flesh side where an image allows", "Describe pricking and ruling with a dry point"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Telling supports apart on images", ar: "تمييز مواد الكتابة في الصور" }, objectives: ["Identify papyrus, parchment and paper from visible features", "Give the visible reason for each identification", "Record cases where the image does not allow a decision"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "The palimpsest: what imaging recovers", ar: "الطِّرس: ما الذي تستعيده تقنيات التصوير" }, objectives: ["Define a palimpsest and explain how the lower text survives", "Summarise what Sadeghi and Bergmann report on the Sanaa palimpsest", "Distinguish what the published images show from what editors infer"] }
+  - n: 3
+    title: { en: "Paper", ar: "الورق" }
+    summary: { en: "Paper reached the Islamic lands from Central Asia in the second/eighth century and changed the scale of book production. You learn how it was made, how the mould leaves laid and chain lines, how Humbert classified the papers without watermarks, and how European watermarked paper, studied with Briquet's repertory, entered the markets from the eighth/fourteenth century. You measure paper evidence and state how far it can date a book." }
+    outcomes: [MSP510.O3, MSP510.O1]
+    practice_minutes: 80
+    practice: { en: "Measure the width of twenty laid lines and the spacing and grouping of chain lines on three transmitted-light images; match a watermark tracing to a type in Briquet and state the range it suggests; write the limits of each inference." }
+    primary_source: { en: "Transmitted-light images of leaves published by holding libraries, together with plates from Briquet's Les filigranes: the learner measures laid and chain lines, records a watermark by type and position, and states what date range the match can support." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The coming of paper", ar: "دخول الورق" }, objectives: ["Report the tradition that links paper to the battle of Talas in 133/751", "State Bloom's reasons for treating that tradition with caution", "Describe the spread of paper mills from Iraq to the Maghrib"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "How paper was made and what the mould leaves", ar: "صناعة الورق وآثار القالب" }, objectives: ["Describe the making of a sheet from rag pulp on a mould", "Define laid lines and chain lines", "Describe sizing with starch and burnishing and how they affect the surface"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Papers without watermarks", ar: "الورق غير ذي العلامة المائية" }, objectives: ["Measure the width occupied by twenty laid lines", "Record the spacing and grouping of chain lines", "Assign a paper to one of Humbert's types and state the confidence"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Watermarks and their limits", ar: "العلامات المائية وحدودها" }, objectives: ["Record a watermark by motif, size and position between chain lines", "Find a similar mark in Briquet and note the dates of his examples", "Explain why a watermark gives an earliest likely date and not a year of copying"] }
+  - n: 4
+    title: { en: "Quires and collation", ar: "الكراريس وترتيبها" }
+    summary: { en: "A codex is built of folded sheets gathered into quires. You learn the kinds of quire, the regional habits in their size, the devices that kept them in order (quire numbers, catchwords, foliation), and the collation statement that records the structure in one line. From images you learn to detect a missing or misplaced leaf by broken catchwords and broken sense, and to say when structure cannot be established." }
+    outcomes: [MSP510.O2, MSP510.O1]
+    practice_minutes: 80
+    practice: { en: "Write the collation statement of four described books and compute the total of leaves from each; find two breaks in a run of catchwords and propose what is missing; record the foliation of a digitised book and reconcile it with the count of images." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Sheet, bifolium and quire", ar: "الفرخ والورقة المزدوجة والكراسة" }, objectives: ["Define bifolium, quire, quaternion and quinion", "State the quire sizes most often met in different regions, as Deroche reports them", "Explain how a singleton or an added leaf changes a quire"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Keeping the order: quire numbers, catchwords, foliation", ar: "حفظ الترتيب: أرقام الكراريس والتعقيبات والترقيم" }, objectives: ["Recognise quire numbering in words, letters or numerals", "Explain the function of the catchword and when it became common", "Distinguish original foliation from later foliation by a librarian"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "The collation statement", ar: "صيغة ترتيب الكراريس" }, objectives: ["Write a collation statement for a book of regular quires", "Record missing, added and misplaced leaves in the statement", "Compute the number of leaves from a statement and check it against the foliation"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Finding a gap from images", ar: "اكتشاف السقط من الصور" }, objectives: ["Check a run of catchwords across twenty openings", "Detect a break in sense or in catchwords and locate it", "State that the structure of the quires cannot be confirmed without the object"] }
+  - n: 5
+    title: { en: "The page: ruling, layout and measurement", ar: "الصفحة: التسطير والإخراج والقياس" }
+    summary: { en: "Before writing, the scribe prepared the page. You learn the ruling board with its cords, the traces it leaves, the written area and its proportions, the number of lines, margins planned for commentary, rubrication and the layout of text with commentary and gloss. You measure pages from images that carry a scale and record layouts in a standard form." }
+    outcomes: [MSP510.O2, MSP510.O1]
+    practice_minutes: 80
+    practice: { en: "Measure page, written area and line spacing on four images that carry a scale, and compute the proportion of the written area; record the layout of a page with text, commentary and gloss in a labelled sketch; count lines on ten pages and report the range." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The ruling board and its traces", ar: "المسطرة وآثارها" }, objectives: ["Describe the ruling board made of cords on a board", "Recognise the ridges it leaves on a leaf where an image shows them", "Distinguish ruling by board from ruling by dry point or ink"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "Measuring a page", ar: "قياس الصفحة" }, objectives: ["Measure the leaf and the written area from an image with a scale", "Compute the proportion of height to width of the written area", "State the error of a measurement taken from an image"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Text, commentary and gloss on one page", ar: "المتن والشرح والحاشية في صفحة واحدة" }, objectives: ["Describe the layouts used to combine a text with its commentary", "Recognise overlining and red ink as marks of the base text", "Record a complex layout in a labelled sketch"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Rubrics, headings and aids to the reader", ar: "العناوين بالحمرة ووسائل الإرشاد" }, objectives: ["Recognise chapter headings, rubrics and paragraph marks", "Describe tables of contents and running titles where they occur", "Explain what such aids show about how a book was used"] }
+  - n: 6
+    title: { en: "Inks and colours", ar: "الأحبار والألوان" }
+    summary: { en: "Two families of black ink were in use: carbon ink made from soot and gum, and ink made from gall nuts and vitriol, which can turn brown and eat into the leaf. You read recipes in the book attributed to Ibn Badis, learn the common pigments and the use of gold, and separate what the eye can report from an image from what only laboratory analysis, labelled as modern science, can establish." }
+    outcomes: [MSP510.O1, MSP510.O3]
+    practice_minutes: 80
+    practice: { en: "List the ingredients and steps of two ink recipes from Levey's translation and classify each ink; describe the colour and damage of the ink on six images in neutral terms; rewrite four over-confident statements about ink from catalogue entries." }
+    primary_source: { en: "Recipes for black inks from the 'Umdat al-kuttab attributed to Ibn Badis, in Arabic extract with Levey's translation: the learner lists ingredients and steps and classifies each ink as carbon, gall or mixed." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Carbon ink and gall ink", ar: "المداد والحبر" }, objectives: ["Distinguish carbon ink from iron-gall ink by ingredients", "Describe how gall ink browns and can damage the leaf", "State that mixed inks were also made"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Recipes in the book attributed to Ibn Badis", ar: "وصفات في الكتاب المنسوب إلى ابن باديس" }, objectives: ["List the ingredients and steps of two recipes", "Classify each ink by its family", "Note the uncertainty of the attribution of the book"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Pigments and gold", ar: "الأصباغ والذهب" }, objectives: ["Name the common red, blue and green pigments reported in the literature", "Distinguish gold leaf from gold ink in description", "Describe colour in neutral terms without naming a pigment unseen"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "What the eye can say and what the laboratory adds", ar: "ما تقوله العين وما يضيفه المختبر" }, objectives: ["State what can be reported about ink from an image", "Describe in outline what analysis by X-ray fluorescence and Raman spectroscopy can identify, labelled as modern science", "Rewrite an over-confident statement about ink as a careful one"] }
+  - n: 7
+    title: { en: "Sewing and binding", ar: "الخياطة والتجليد" }
+    summary: { en: "The typical Islamic binding has quires sewn with a link stitch without supports, a lined spine, endbands worked in a chevron, and covers that often carry a flap. You learn the structure and its terms, Deroche's three types, the decoration of covers by tooling, stamping and lacquer, and Scheper's findings from the Leiden collection that corrected older accounts. Most books have been rebound, so the binding is dated separately from the text." }
+    outcomes: [MSP510.O1, MSP510.O3]
+    practice_minutes: 80
+    practice: { en: "Label the parts of a binding on six images; assign each to one of Deroche's types and describe its decoration in standard terms; list the signs that a binding is later than its text block in three cases." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The structure of an Islamic binding", ar: "بنية التجليد الإسلامي" }, objectives: ["Describe link-stitch sewing without supports", "Describe the spine lining and the chevron endband", "Name the envelope flap and the fore-edge flap and their function"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A binder's manual and a modern study", ar: "رسالة في التسفير ودراسة حديثة" }, objectives: ["Summarise what Bakr al-Ishbili's treatise covers", "State two findings of Scheper's study of the Leiden bindings", "Explain how the study of objects corrected the earlier model of the case binding"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Covers and their decoration", ar: "الدفّتان وزخرفتهما" }, objectives: ["Assign a binding to one of Deroche's three types", "Distinguish tooled, stamped and lacquered covers", "Describe a central medallion with pendants and corner pieces in standard terms"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Rebinding and repair", ar: "إعادة التجليد والترميم" }, objectives: ["List signs that a binding is later than the text block", "Recognise trimmed margins, guards and replaced leaves", "Explain why binding and text are dated separately"] }
+  - n: 8
+    title: { en: "Decoration as evidence", ar: "الزخرفة دليلًا" }
+    summary: { en: "Illumination is described here as evidence for where and when a book was made and for whom, not as art history. You learn the terms for the decorated opening, the headpiece, the title panel and the medallion that names a patron's library, and the markers in the margins of Qur'ans. You practise neutral description, compare regional habits, and learn how a dedication can anchor a date." }
+    outcomes: [MSP510.O1, MSP510.O3, MSP510.O5]
+    practice_minutes: 80
+    practice: { en: "Describe the decoration of four openings in standard terms; read the dedication in two patron's medallions and state what each establishes; list the features that suggest a region for two illuminated openings, with your confidence." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The decorated opening and the headpiece", ar: "فاتحة الكتاب المزخرفة والعنوان" }, objectives: ["Define frontispiece, headpiece and title panel", "Describe a headpiece by shape, colours and script", "Compare the usual headpiece of two regions"] }
+      - { n: 2, kind: lab, minutes: 70, title: { en: "The patron's medallion and the dedication", ar: "الشمسة والإهداء" }, objectives: ["Recognise a medallion that names the library of a patron", "Read the name and titles in a dedication where the hand allows", "State what a dedication establishes about date and place"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Markers in Qur'an manuscripts", ar: "علامات الأجزاء والأحزاب في المصاحف" }, objectives: ["Recognise markers of verses, of fives and tens, and of the divisions for recitation", "Describe their form and position without transcribing the text", "Explain what their system can suggest about origin"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Describing without interpreting", ar: "الوصف دون تأويل" }, objectives: ["Describe decoration in neutral, repeatable terms", "Separate description from attribution to a school or workshop", "State the confidence of a regional attribution"] }
+  - n: 9
+    title: { en: "The life of a copy", ar: "حياة النسخة" }
+    summary: { en: "MSP410 taught you to read the notes around a text. Here you use them as a series. You order colophon, collation notes, certificates, ownership statements, seals, endowment notes and library marks in time, reconstruct where the book has been, and identify gaps in its history. Hirschler's studies of a Damascus library and of reading certificates show what whole collections of such notes can reveal." }
+    outcomes: [MSP510.O5, MSP510.O6]
+    practice_minutes: 80
+    practice: { en: "Build a dated chain of custody for two manuscripts from their notes and seals, marking each uncertain link; identify the gaps in each chain; summarise one finding of Hirschler's study of the Ashrafiya catalogue and the evidence for it." }
+    primary_source: { en: "The ownership statements, seals, endowment notes and certificates on the opening and closing leaves of two openly published manuscripts: the learner transcribes each note with its doubts and arranges the notes into a dated chain of custody." }
+    lessons:
+      - { n: 1, kind: lab, minutes: 70, title: { en: "Ordering the notes in time", ar: "ترتيب القيود زمنيًا" }, objectives: ["List every note and seal on the opening and closing leaves", "Order the notes by date or by relative position", "Mark each undated or doubtful note as such"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "A chain of custody", ar: "سلسلة انتقال النسخة" }, objectives: ["Reconstruct the owners and places of a copy from its notes", "Identify the gaps in the chain", "Distinguish a documented transfer from an assumed one"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A medieval library and its catalogue", ar: "مكتبة من العصور الوسطى وفهرسها" }, objectives: ["Describe the Ashrafiya library of Damascus and its catalogue", "Summarise what Hirschler concludes about the range of its holdings", "Identify the kind of evidence on which each conclusion rests"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "How collections were formed and moved", ar: "كيف تكوّنت المجموعات وانتقلت" }, objectives: ["Describe endowed libraries and private collections as sources of surviving books", "Describe how collectors, scholars and dealers brought manuscripts to European and American libraries", "Explain why the history of a copy bears on questions of rightful ownership treated in MSP512"] }
+  - n: 10
+    title: { en: "Identifying a text: the classical bibliographers", ar: "التعريف بالنص: أصحاب الفهارس القدماء" }
+    summary: { en: "Many manuscripts lack a title page, carry a wrong title or name no author. A text is identified by its opening words after the praise formula, its closing words, and comparison with the lists of books. You study how Ibn al-Nadim, the western scholars who listed the books they had studied, and Hajji Khalifa recorded works, and you learn the traps: one title for several works, one work under several titles, and false attributions." }
+    outcomes: [MSP510.O4, MSP510.O8]
+    practice_minutes: 80
+    practice: { en: "Extract the incipit and explicit of five texts from images; look up three titles in Kashf al-zunun and record what the entry gives; write up one case of a doubtful attribution with the evidence on each side." }
+    primary_source: { en: "Entries from Hajji Khalifa's Kashf al-zunun in Arabic, with entries from Ibn al-Nadim's Fihrist in Dodge's translation: the learner records what each entry gives (title, author, date, opening words, commentaries) and compares it with a manuscript's own statements." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Incipit, explicit and the title", ar: "أول النص وآخره والعنوان" }, objectives: ["Extract the opening words after the praise formula", "Extract the closing words before the colophon", "Explain why the title on a cover or first leaf may be wrong"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn al-Nadim and the lists of books studied", ar: "ابن النديم وكتب الفهارس والبرامج" }, objectives: ["Describe the plan of the Fihrist in ten discourses", "Describe the western genre in which a scholar lists the books he studied and his chains for them", "State what such lists prove and do not prove about a work"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Using Kashf al-zunun", ar: "استعمال كشف الظنون" }, objectives: ["Find a title in the alphabetical order of Kashf al-zunun", "Record the author, the date and the opening words where the entry gives them", "Use the supplement of Isma'il Pasha al-Baghdadi for later works"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "False and doubtful attributions", ar: "النسبة الخاطئة والمشكوك فيها" }, objectives: ["List the common causes of false attribution", "Weigh the evidence in one documented case", "Record an attribution as certain, probable or doubtful with reasons"] }
+  - n: 11
+    title: { en: "Modern reference tools and their limits", ar: "المراجع الحديثة وحدودها" }
+    summary: { en: "The modern bibliographer works with Brockelmann's history of Arabic literature, Sezgin's continuation for the early centuries, the biographical dictionaries of al-Zirikli and Kahhala, the printed catalogues, the World Survey of collections, and online union catalogues and authority files. You learn to read their entries and abbreviations, and to treat them as leads to be checked: each has known errors, and a catalogue entry is itself a claim." }
+    outcomes: [MSP510.O4, MSP510.O6, MSP510.O8]
+    practice_minutes: 80
+    practice: { en: "Decode six references to Brockelmann and Sezgin; identify five texts from their opening words using at least two tools each and record where the tools disagree; evaluate one published catalogue entry against the images of the manuscript." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Reading Brockelmann and Sezgin", ar: "قراءة بروكلمان وسزكين" }, objectives: ["Explain the structure of Brockelmann's two volumes and three supplements", "Decode a reference to volume and page in the original and the supplement", "State the period covered by Sezgin and the fields of his volumes"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Biographical dictionaries and catalogues", ar: "كتب التراجم والفهارس" }, objectives: ["Use al-Zirikli and Kahhala to find an author's dates and works", "Find the catalogues of a collection through the World Survey", "Distinguish a handlist from a descriptive catalogue"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Identifying five texts", ar: "التعريف بخمسة نصوص" }, objectives: ["Identify a text from its opening words with two independent tools", "Record where the tools disagree and which you follow", "Record an unidentified text as unidentified with what was searched"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "A catalogue entry is a claim", ar: "بطاقة الفهرسة دعوى تحتاج إلى تحقق" }, objectives: ["Compare a published entry with the images of the manuscript", "List its errors, omissions and unsupported statements", "Explain how authority files link the forms of an author's name"] }
+  - n: 12
+    title: { en: "Writing the record", ar: "كتابة بطاقة الفهرسة" }
+    summary: { en: "A catalogue record puts everything in a fixed order so that records can be compared and searched. You learn the elements of a record, the conventions for names and double dates, the manuscript description module of the Text Encoding Initiative as the standard structure behind several union catalogues, and how to mark doubt inside a record. The module ends with the planning of your full description and a review." }
+    outcomes: [MSP510.O7, MSP510.O6]
+    practice_minutes: 80
+    practice: { en: "Write a full record for a short manuscript in the course template; map each element of the record to the matching element of the manuscript description standard; revise the record after an interval and complete a cumulative retrieval set." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The elements of a record", ar: "عناصر البطاقة" }, objectives: ["List the elements of a record: identifier, contents, physical description, history and bibliography", "Write an author's name in a standard form with dates in both calendars", "State the standard followed and the date of the description"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "The manuscript description standard", ar: "معيار وصف المخطوطات" }, objectives: ["Name the main parts of the manuscript description element of the Text Encoding Initiative", "Map the elements of a prose record to those parts", "Explain the benefit of structured records for union catalogues"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Marking doubt inside a record", ar: "تمييز الشك داخل البطاقة" }, objectives: ["Mark an uncertain date, attribution or reading in the record itself", "Cite the source of every statement not taken from the manuscript", "State what was not examined"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Planning the description, and review", ar: "تخطيط الوصف والمراجعة" }, objectives: ["Choose a manuscript with a clear rights statement", "Plan the sections of the full description", "Recall the terms, tools and rules of all twelve modules"] }
+readings:
+  - { id: r1, kind: primary, access: library, cite: "Ibn al-Nadim (d. 380/990), al-Fihrist. English: The Fihrist of al-Nadim, trans. Bayard Dodge, 2 vols (Columbia University Press, 1970).", note: { en: "The oldest surviving general bibliography in Arabic. Read as a source in module 10." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Hajji Khalifa, also known as Katib Celebi (d. 1067/1657), Kashf al-zunun 'an asami al-kutub wa-l-funun. Arabic with Latin translation: Lexicon bibliographicum et encyclopaedicum, ed. Gustav Flugel, 7 vols (Leipzig and London, 1835 to 1858).", note: { en: "The great bibliographical dictionary. Used as a working tool in modules 10 and 11." } }
+  - { id: r3, kind: primary, access: library, cite: "Ibn Badis (d. 454/1062), attributed, 'Umdat al-kuttab wa-'uddat dhawi al-albab. English in Martin Levey, 'Mediaeval Arabic Bookmaking and Its Relation to Early Chemistry and Pharmacology', Transactions of the American Philosophical Society 52, part 4 (1962).", note: { en: "Recipes for inks, colours and binding. Read in module 6." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Bakr al-Ishbili (d. 628/1231), Kitab al-taysir fi sina'at al-tasfir.", note: { en: "A binder's manual from the Almohad West. Summarised in module 7." } }
+  - { id: r5, kind: primary, access: onsite, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim.", note: { en: "Its chapter on the handling, copying and correcting of books is background for modules 5 and 9." } }
+  - { id: r6, kind: reference, access: public-domain, cite: "C. M. Briquet, Les filigranes: dictionnaire historique des marques du papier des leur apparition vers 1282 jusqu'en 1600, 4 vols (Geneva, 1907).", note: { en: "The standard repertory of early watermarks. Used in the lab of module 3." } }
+  - { id: r7, kind: reference, access: library, cite: "Carl Brockelmann, Geschichte der arabischen Litteratur, 2nd edn, 2 vols (Leiden: Brill, 1943 to 1949), with three supplement volumes (Leiden: Brill, 1937 to 1942).", note: { en: "The basic repertory of Arabic authors, works and manuscripts. Module 11 teaches how to read its references." } }
+  - { id: r8, kind: reference, access: library, cite: "Fuat Sezgin, Geschichte des arabischen Schrifttums (Leiden: Brill, from 1967).", note: { en: "Replaces Brockelmann for the period to about 430 AH, arranged by field." } }
+  - { id: r9, kind: reference, access: library, cite: "Khayr al-Din al-Zirikli (d. 1396/1976), al-A'lam: qamus tarajim.", note: { en: "The standard Arabic biographical dictionary, with facsimiles of many authors' hands." } }
+  - { id: r10, kind: reference, access: library, cite: "Geoffrey Roper (ed.), World Survey of Islamic Manuscripts, 4 vols (London: Al-Furqan Islamic Heritage Foundation, 1992 to 1994).", note: { en: "A country-by-country guide to collections and their catalogues. Used in module 11." } }
+  - { id: r11, kind: reference, access: library, cite: "Adam Gacek, Arabic Manuscripts: A Vademecum for Readers (Brill, 2009).", note: { en: "The desk companion carried over from MSP410, used here for codicological terms." } }
+  - { id: r12, kind: secondary, access: library, cite: "Francois Deroche and others, Islamic Codicology: An Introduction to the Study of Manuscripts in Arabic Script, English edition (London: Al-Furqan Islamic Heritage Foundation).", note: { en: "The standard handbook. Its chapters follow the order of modules 2 to 8." } }
+  - { id: r13, kind: secondary, access: library, cite: "Jonathan M. Bloom, Paper before Print: The History and Impact of Paper in the Islamic World (Yale University Press, 2001).", note: { en: "The history of paper and its effects on learning. Used in module 3." } }
+  - { id: r14, kind: secondary, access: library, cite: "Genevieve Humbert, 'Papiers non filigranes utilises au Proche-Orient jusqu'en 1450: essai de typologie', Journal Asiatique 286 (1998).", note: { en: "The typology of papers without watermarks applied in the lab of module 3." } }
+  - { id: r15, kind: secondary, access: library, cite: "Helen Loveday, Islamic Paper: A Study of the Ancient Craft (London: Don Baker Memorial Fund, 2001).", note: { en: "A conservator's account of how the paper was made and how to record it." } }
+  - { id: r16, kind: secondary, access: library, cite: "Karin Scheper, The Technique of Islamic Bookbinding: Methods, Materials and Regional Varieties (Brill, 2015).", note: { en: "A study of binding structures from the Leiden collection. The basis of module 7." } }
+  - { id: r17, kind: secondary, access: library, cite: "Gulnar Bosch, John Carswell and Guy Petherbridge, Islamic Bindings and Bookmaking (Oriental Institute, University of Chicago, 1981).", note: { en: "An exhibition catalogue with a long technical introduction. Read beside Scheper, who revises it." } }
+  - { id: r18, kind: secondary, access: library, cite: "Johannes Pedersen, The Arabic Book, trans. Geoffrey French (Princeton University Press, 1984).", note: { en: "A classic account of authors, scribes, booksellers and libraries. Background for module 9." } }
+  - { id: r19, kind: secondary, access: library, cite: "Konrad Hirschler, Medieval Damascus: Plurality and Diversity in an Arabic Library: The Ashrafiya Library Catalogue (Edinburgh University Press, 2016).", note: { en: "An edition and study of a seventh/thirteenth-century library catalogue. Read in module 9." } }
+  - { id: r20, kind: secondary, access: library, cite: "Behnam Sadeghi and Uwe Bergmann, 'The Codex of a Companion of the Prophet and the Qur'an of the Prophet', Arabica 57 (2010).", note: { en: "A study of the Sanaa palimpsest. Used in module 2 as a case of method, with its conclusions attributed to its authors." } }
+  - { id: r21, kind: secondary, access: open, cite: "Alessandro Bausi and others (eds), Comparative Oriental Manuscript Studies: An Introduction (Hamburg: COMSt, 2015).", note: { en: "An open-access handbook with chapters on codicology and cataloguing across traditions." } }
+  - { id: r22, kind: reference, access: open, cite: "TEI Consortium, TEI P5: Guidelines for Electronic Text Encoding and Interchange, chapter on Manuscript Description.", note: { en: "The standard structure for catalogue records, introduced in module 12 and used in MSP511." } }
+terms:
+  - { term: "'ilm al-makhtutat", ar: "علم المخطوطات", gloss: { en: "Codicology: the study of the manuscript book as a made object." } }
+  - { term: "makhtut", ar: "المخطوط", gloss: { en: "A manuscript: a book or document written by hand." } }
+  - { term: "bardi", ar: "البردي", gloss: { en: "Papyrus, the writing support made from the papyrus reed." } }
+  - { term: "raqq", ar: "الرَّق", gloss: { en: "Parchment, a writing support made from prepared animal skin." } }
+  - { term: "tirs", ar: "الطِّرس", gloss: { en: "A palimpsest: a leaf whose first text was erased and written over." } }
+  - { term: "kaghad", ar: "الكاغد", gloss: { en: "Paper, in the usual older Arabic term." } }
+  - { term: "laid lines", gloss: { en: "The fine close lines left in paper by the screen of the mould." } }
+  - { term: "chain lines", gloss: { en: "The wider-spaced lines left in paper by the threads that bind the screen." } }
+  - { term: "watermark", ar: "العلامة المائية", gloss: { en: "A design in European paper made by a wire shape on the mould." } }
+  - { term: "kurrasa", ar: "الكرّاسة", gloss: { en: "A quire: a gathering of folded sheets." } }
+  - { term: "bifolium", gloss: { en: "One sheet folded once to make two leaves." } }
+  - { term: "quinion", gloss: { en: "A quire of five bifolia, that is ten leaves." } }
+  - { term: "ta'qiba", ar: "التعقيبة", gloss: { en: "A catchword linking one page or quire to the next." } }
+  - { term: "tarqim", ar: "الترقيم", gloss: { en: "The numbering of leaves or pages." } }
+  - { term: "collation statement", gloss: { en: "A one-line formula recording the quires of a book and their leaves." } }
+  - { term: "mistara", ar: "المسطرة", gloss: { en: "A ruling board of cords that impresses guide lines on a leaf." } }
+  - { term: "midad", ar: "المداد", gloss: { en: "Carbon ink made from soot and a binder." } }
+  - { term: "hibr", ar: "الحبر", gloss: { en: "Ink, in particular ink made from gall nuts and vitriol." } }
+  - { term: "tajlid", ar: "التجليد", gloss: { en: "Bookbinding; in the West the craft is called tasfir." } }
+  - { term: "lisan", ar: "اللسان", gloss: { en: "The pointed envelope flap of a binding." } }
+  - { term: "endband", gloss: { en: "The sewn band at the head and tail of the spine." } }
+  - { term: "doublure", gloss: { en: "The lining on the inner face of a cover." } }
+  - { term: "tadhhib", ar: "التذهيب", gloss: { en: "Illumination, the decoration of a book with gold and colours." } }
+  - { term: "'unwan", ar: "العنوان", gloss: { en: "The title; also the decorated headpiece at the start of a text." } }
+  - { term: "shamsa", ar: "الشمسة", gloss: { en: "A decorated medallion, often naming the library of a patron." } }
+  - { term: "waqf note", ar: "قيد الوقف", gloss: { en: "A note recording that the book was endowed, and on what conditions." } }
+  - { term: "khatm", ar: "الختم", gloss: { en: "A seal and its impression on a leaf." } }
+  - { term: "provenance", gloss: { en: "The documented history of ownership and location of a copy." } }
+  - { term: "incipit", ar: "أول النص", gloss: { en: "The opening words of a text, used to identify it." } }
+  - { term: "explicit", ar: "آخر النص", gloss: { en: "The closing words of a text before the colophon." } }
+  - { term: "fihris", ar: "الفهرس", gloss: { en: "A list or catalogue of books." } }
+  - { term: "fahrasa", ar: "الفهرسة", gloss: { en: "A scholar's list of the books he studied, with his chains for them; today also cataloguing." } }
+  - { term: "nisba", ar: "النسبة", gloss: { en: "Attribution: of a work to an author, or of a person to a place or group." } }
+  - { term: "authority file", gloss: { en: "A controlled list that links the variant forms of a name." } }
+  - { term: "shelfmark", gloss: { en: "The reference by which a library identifies one manuscript." } }
+  - { term: "union catalogue", gloss: { en: "A catalogue that combines the records of several collections." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with a task on images or on a reference tool, checked against a model answer that states its own doubts. Every module ends with a mixed set that returns to earlier material. Nothing is timed and everything can be repeated; later attempts use different manuscripts." }
+  authentic:
+    title: { en: "A full catalogue description of one openly published manuscript" }
+    minutes: 300
+    brief: { en: "Choose one complete digitised manuscript of moderate length from a library that publishes its images openly, and copy the rights statement of that item. Write a full description of 1,200 to 1,600 words in the course template: identifier; contents with incipit and explicit; identification of the work and author with references to at least two bibliographical tools, and the degree of certainty; support, layout, lines and measurements where the images allow; foliation, catchwords and what can be said of the quires; hand, with reference to the method of MSP410; ink, decoration and binding; colophon and all notes, seals and certificates, arranged into a dated history of the copy with its gaps. Sort your statements into seen, inferred and requiring the object, and add a statement of limits. Compare your description with the library's own record and list every difference, saying which you can support. Mark every doubtful point and correct nothing silently." }
+    rubric:
+      - { criterion: "Identification of the text", levels: ["No identification or an unsupported one", "An identification from a single tool, not checked", "An identification supported by incipit and two tools", "As before, with the degree of certainty stated and disagreements between tools resolved or recorded"] }
+      - { criterion: "Physical description", levels: ["Impressions without terms", "Terms are used but sections are missing", "A complete description in standard terms", "As before, with measurements, their error and a collation of the evidence for structure"] }
+      - { criterion: "History of the copy", levels: ["Notes are ignored", "Notes are listed but not ordered", "Notes are read and arranged into a dated history", "As before, with gaps and doubtful links marked and no transfer assumed"] }
+      - { criterion: "Marking of doubt and limits", levels: ["Guesses are stated as facts", "Some doubts are marked", "Every doubtful point is marked and a statement of limits is given", "As before, with statements sorted into seen, inferred and requiring the object"] }
+      - { criterion: "Evaluation of the existing record", levels: ["The library record is copied", "Differences are noticed but not explained", "Differences are listed and supported from the images", "As before, with a fair account of what the cataloguer could see that the images do not show"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of terms, materials and reference tools; practical tasks on unseen images (a collation statement, a paper record, a binding description, an identification from an incipit and a chain of custody); and one extended answer evaluating a published catalogue entry. It is not timed and can be retaken after review with different material." }
+    blueprint:
+      - { outcome: MSP510.O1, weight: 10, demand: understand }
+      - { outcome: MSP510.O2, weight: 15, demand: apply }
+      - { outcome: MSP510.O3, weight: 15, demand: analyze }
+      - { outcome: MSP510.O4, weight: 15, demand: apply }
+      - { outcome: MSP510.O5, weight: 15, demand: analyze }
+      - { outcome: MSP510.O6, weight: 10, demand: evaluate }
+      - { outcome: MSP510.O7, weight: 10, demand: create }
+      - { outcome: MSP510.O8, weight: 10, demand: understand }
+labs: [manuscript-workspace, artifact-inspection, evidence-inspector]
+scope_notes:
+  en: >-
+    This course marks every doubtful point and corrects nothing silently, in a catalogue record as in a
+    transcription. It works from published images and says plainly what images cannot show; it does not replace
+    training with real objects under a conservator or curator, and it teaches no conservation treatment. It does
+    not teach the editing of texts (MSP511) or the law and ethics of ownership (MSP512), though it gathers the
+    evidence both need. It does not qualify anyone to authenticate or value manuscripts for sale. Laboratory
+    methods are described as modern science, and no result is claimed that was not published by those who made
+    the analysis.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

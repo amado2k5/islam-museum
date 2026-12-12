@@ -1,0 +1,272 @@
+id: RES501
+kind: core
+title:
+  en: Research ethics, open scholarship and reproducibility
+  ar: أخلاقيات البحث والعلم المفتوح وإعادة إنتاج النتائج
+short:
+  en: How to make a piece of research honest, lawful to share and possible for someone else to check.
+  ar: كيف تجعل بحثك أمينًا، جائز النشر، قابلًا لأن يتحقق منه غيرك.
+domain: research
+domains: [research, manuscripts]
+year: 5
+semester: 9
+hours: 80
+requires: [RES402, HER401]
+concurrent: []
+description:
+  en: >-
+    You have learned to design a historical study (RES401), to build and analyse a dataset (RES402) and to describe
+    a manuscript (HER401). This course teaches what must be true of that work before it leaves your desk. You begin
+    with two inheritances: the modern codes of research ethics, read in the Belmont Report, and the classical trust
+    of knowledge, read in the hadith scholars' rules on attribution and accuracy. You then work through honest
+    authorship, fabrication and honest error, research with human participants and the firm rule this programme
+    keeps about it, privacy and personal data, and the ethics of manuscripts, objects and community heritage. The
+    second half is practical: copyright and the public domain as they apply to classical texts, editions,
+    translations and images; open licences and how to audit them; open access and its limits; provenance and data
+    documentation; and packaging a study so that another person can rerun it. You finish by writing the ethics,
+    data and provenance plan for your own capstone and by auditing someone else's output.
+why:
+  en: >-
+    Capstone II names this course as a prerequisite because a capstone cannot be released without an ethics
+    screening, a rights table and a reproducibility statement. The plan you write here becomes part of your
+    capstone file. HER501 and the manuscripts and computational specializations build on the licence audit and
+    the data documentation taught here.
+outcomes:
+  - { id: RES501.O1, level: create, text: { en: "Prepare an ethics, data and provenance plan that makes a research output ethical, correctly licensed and reproducible by another person." } }
+  - { id: RES501.O2, level: understand, text: { en: "Explain the principles of modern research ethics and the classical trust of knowledge (amana, attribution, accuracy), naming the document or text each comes from." } }
+  - { id: RES501.O3, level: analyze, text: { en: "Screen a study design for human participants, personal data and risk of harm, and determine when ethics approval and trained oversight are required before any work begins." } }
+  - { id: RES501.O4, level: apply, text: { en: "Determine the likely copyright status of a text, edition, translation or image, and choose and apply a suitable open licence with a correct attribution." } }
+  - { id: RES501.O5, level: apply, text: { en: "Record the provenance of every source and datum and write data documentation (README, data dictionary, metadata) that follows the FAIR principles." } }
+  - { id: RES501.O6, level: apply, text: { en: "Package a small study so that another person can rerun it, and write an honest reproducibility statement for it." } }
+  - { id: RES501.O7, level: evaluate, text: { en: "Judge a documented case of fabrication, falsification, plagiarism or selective reporting, and distinguish misconduct from honest error and from disagreement." } }
+  - { id: RES501.O8, level: evaluate, text: { en: "Audit a research output for ethics, licences and reproducibility, and report what could be verified, what could not and why." } }
+modules:
+  - n: 1
+    title: { en: "Two inheritances: codes of ethics and the trust of knowledge", ar: "ميراثان: مواثيق الأخلاق وأمانة العلم" }
+    summary: { en: "Research ethics did not begin with committees. You meet three documented failures and what each cost, read the Belmont Report as the founding modern statement, and then read how the hadith scholars bound a transmitter to accuracy and to naming the person he took from. The module ends with integrity as a daily habit, set out in the Singapore Statement, and with a checklist of your own." }
+    outcomes: [RES501.O2, RES501.O7]
+    practice_minutes: 80
+    practice: { en: "Match twelve short scenarios to the principle each one breaks; outline Part B of the Belmont Report from memory; set one classical rule of transmission beside one modern rule of integrity and explain the likeness and the difference in a paragraph." }
+    primary_source: { en: "The Belmont Report (1979), Parts A and B, read in full and outlined; then a passage from al-Suyuti's al-Fariq bayna al-musannif wa-l-sariq, read in Arabic with support, in which the learner identifies the standard of attribution the author appeals to." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What goes wrong: three cases and what each cost", ar: "ما الذي يفسد البحث: ثلاث حالات وعواقبها" }, objectives: ["Describe from the documented record a study that harmed its participants, a case of invented data and a forged manuscript accepted by scholars", "Name the harm each case did and to whom", "State the rule or habit that would have prevented each"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Reading the Belmont Report", ar: "قراءة تقرير بلمونت" }, objectives: ["State the three principles of the report and the application that follows from each", "Distinguish practice from research as the report defines them", "Outline Part B in your own words"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "The trust of knowledge: attribution and accuracy in the classical tradition", ar: "أمانة العلم: العزو والضبط في التراث" }, objectives: ["Explain amana, 'azw and dabt as the hadith scholars use them", "Summarise al-Suyuti's complaint in al-Fariq and the standard he appeals to", "Compare one classical rule of transmission with one modern rule of integrity"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Integrity as daily practice: the Singapore Statement", ar: "النزاهة ممارسةً يومية: بيان سنغافورة" }, objectives: ["List the four principles of the Singapore Statement", "Match six of its responsibilities to stages of your own work", "Write a personal integrity checklist of ten items"] }
+  - n: 2
+    title: { en: "Honest authorship", ar: "الأمانة في التأليف" }
+    summary: { en: "Most breaches of integrity in the humanities are breaches of attribution. You learn to quote, paraphrase and summarise without taking what is not yours, to cite classical works with their editors and translators, to decide who is an author and who is thanked, and to disclose help received, including help from software and AI tools. The workshop audits a paragraph claim by claim." }
+    outcomes: [RES501.O2, RES501.O7]
+    practice_minutes: 80
+    practice: { en: "Classify ten sample passages as honest use or one of five forms of plagiarism; rewrite three patchwritten paragraphs; write full references for six classical works from their title pages; draft a disclosure statement for a sample project." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Quotation, paraphrase and summary without theft", ar: "الاقتباس وإعادة الصياغة والتلخيص بلا انتحال" }, objectives: ["Distinguish quotation, paraphrase, summary and common knowledge", "Rewrite a patchwritten paragraph as an honest paraphrase with a reference", "Identify five forms of plagiarism in sample passages"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Citing classical works, editions and translations", ar: "توثيق كتب التراث وطبعاتها وترجماتها" }, objectives: ["Cite a classical work by author, death date, title, editor and edition", "Credit a translator and mark a translation as your own", "Explain why citing a source you did not consult misleads the reader"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Authorship, acknowledgement and the disclosed use of AI", ar: "حق التأليف والشكر والإفصاح عن استعمال الذكاء الاصطناعي" }, objectives: ["State who qualifies as an author and who is acknowledged", "Write a disclosure statement for assistance received, including software and AI tools", "Explain why an AI system cannot be an author or a source of record"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Auditing a paragraph for attribution", ar: "ورشة: تدقيق فقرة من جهة العزو" }, objectives: ["Trace every claim in a paragraph to its stated source", "Mark claims whose source is missing, second-hand or misquoted", "Correct the paragraph and log each change"] }
+  - n: 3
+    title: { en: "Fabrication, falsification and honest error", ar: "الاختلاق والتحريف والخطأ غير المقصود" }
+    summary: { en: "The three named offences of research, the grey zone of questionable practices around them, and the difference between all of these and an honest mistake. Two case seminars work from published accounts: invented data in the experimental sciences, and a forged papyrus whose unexamined provenance was the weak point. You end with how errors are corrected in public, now and in the manuscript tradition." }
+    outcomes: [RES501.O7, RES501.O8]
+    practice_minutes: 80
+    practice: { en: "Sort fifteen fictional situations into misconduct, questionable practice, honest error and legitimate disagreement with a reason for each; write a correction note for a planted error; list the provenance questions you would put to the owner of an unpublished manuscript." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The three named offences and the grey zone", ar: "المخالفات الثلاث والمنطقة الرمادية" }, objectives: ["Define fabrication, falsification and plagiarism", "Give four examples of questionable research practices, including selective reporting", "Distinguish misconduct from honest error and from disagreement"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "Case seminar: invented data in the sciences", ar: "حلقة حالات: بيانات مختلقة في العلوم" }, objectives: ["Reconstruct from published accounts how two fabrications of data were detected", "Identify the checks that failed in each case", "State what co-authors and reviewers owed the reader"] }
+      - { n: 3, kind: seminar, minutes: 70, title: { en: "Case seminar: forgery and provenance in manuscript studies", ar: "حلقة حالات: التزوير ومصدر المقتنيات في دراسات المخطوطات" }, objectives: ["Summarise how the papyrus fragment known as the Gospel of Jesus' Wife was shown to be a modern forgery", "Explain why an unexamined provenance was the weak point", "List the provenance questions to ask before working on any object"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Correction, retraction and owning a mistake", ar: "التصويب وسحب البحث والاعتراف بالخطأ" }, objectives: ["Explain what an erratum, a correction and a retraction each do", "Write a correction note for an error in your own earlier work", "Describe how copyists and authors marked corrections in the manuscript tradition"] }
+  - n: 4
+    title: { en: "Research with human participants", ar: "البحث الذي يشارك فيه الناس" }
+    summary: { en: "Interviews, surveys, observation and classroom trials are research with human participants. This module teaches you to recognise it, what informed consent and risk mean, and what an ethics review board examines. It states the rule this programme keeps without exception: no research with human participants without ethics approval and trained oversight. A lone learner without access to both redesigns the study to use published sources." }
+    outcomes: [RES501.O3, RES501.O2]
+    practice_minutes: 80
+    practice: { en: "Classify sixteen study sketches as involving human participants or not; mark the missing elements in three flawed consent forms; redesign four fictional studies so that they need no participants and say what each redesign can no longer find out." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What counts as research with human participants", ar: "متى يكون الناس مشاركين في البحث" }, objectives: ["Define human participant, interaction, intervention and identifiable private information", "Classify ten study sketches as involving participants or not", "Explain why interviews, surveys and classroom trials all count"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Consent, risk and vulnerability", ar: "الموافقة المستنيرة والمخاطر والفئات الهشة" }, objectives: ["List the elements of informed consent", "Identify risks of harm in three study designs, including social and reputational harm", "Explain the added protections owed to children and other vulnerable people"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Ethics review: what a board does and how to reach one", ar: "المراجعة الأخلاقية: عمل اللجنة وكيف تصل إليها" }, objectives: ["Describe what an ethics review board examines in a protocol", "State the rule of this programme on human participants, approval and trained oversight", "List the routes open to a lone learner: a partner institution's board, a supervised project, or a redesign using published sources"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Screening studio: does this design need approval?", ar: "مختبر الفرز: هل يحتاج هذا التصميم إلى موافقة؟" }, objectives: ["Apply a screening checklist to eight fictional designs", "Redesign two of them to use only published or public-domain sources", "Record the reason for each decision"] }
+  - n: 5
+    title: { en: "Privacy, personal data and research online", ar: "الخصوصية والبيانات الشخصية والبحث على الشبكة" }
+    summary: { en: "What personal data is, why religious belief is treated as a sensitive category, and the principles that govern collecting and keeping such data. You learn to remove identifiers, why removal is often not enough, and why a public post is not automatically material for research. The seminar asks how studies of Muslim communities can expose or stigmatise the people studied, and how to avoid it." }
+    outcomes: [RES501.O3, RES501.O8]
+    practice_minutes: 80
+    practice: { en: "Strip direct and indirect identifiers from a fictional table of forty rows and test whether any row can still be singled out; decide for eight fictional online cases whether quoting would risk harm; rewrite a research summary that generalises unfairly about a community." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Personal data and the principles that govern it", ar: "البيانات الشخصية والمبادئ الحاكمة لها" }, objectives: ["Define personal data and special categories of data, including religious belief", "State the principles of lawful purpose, minimisation, accuracy and limited storage", "Explain why the law that applies depends on where you and your subjects are"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Anonymising, pseudonymising and the risk of re-identification", ar: "إخفاء الهوية والترميز وخطر كشفها من جديد" }, objectives: ["Distinguish anonymisation from pseudonymisation", "Explain from a documented case how a released dataset was re-identified", "Remove direct and indirect identifiers from a fictional table"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "A public post is not automatically fair game", ar: "المنشور العلني ليس مباحًا للبحث بإطلاق" }, objectives: ["Summarise the questions the AoIR guidelines put to internet research", "Distinguish studying published texts from studying people through their posts", "Decide for five fictional cases whether quoting a post could harm its author"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "Studying communities without harming them", ar: "دراسة المجتمعات دون الإضرار بها" }, objectives: ["Identify how research on Muslim communities can stigmatise or expose the people studied", "Apply the Belmont principle of justice to the choice of who is studied", "Rewrite a fictional research summary to remove an unfair generalisation"] }
+  - n: 6
+    title: { en: "The ethics of sources, objects and heritage", ar: "أخلاقيات المصادر والمقتنيات والتراث" }
+    summary: { en: "HER401 taught you to describe a manuscript; here you ask whether you should work on it at all, and on whose terms. Provenance becomes an ethical question, read through the 1970 UNESCO Convention. The CARE principles add what communities are owed. You consider the care Muslim readers expect for the Qur'an and for living traditions, and you check your own data for fair labels." }
+    outcomes: [RES501.O2, RES501.O5, RES501.O8]
+    practice_minutes: 80
+    practice: { en: "Assess the provenance statements of six fictional objects and say which you would decline to publish; apply the four CARE questions to a fictional family archive; correct a table of mislabelled schools and traditions and document each change with its source." }
+    primary_source: { en: "The UNESCO Convention of 1970 on illicit import, export and transfer of ownership of cultural property, Articles 1 to 7, read and summarised, then applied to a fictional acquisition history." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Provenance as an ethical question", ar: "مصدر المقتنى مسألةً أخلاقية" }, objectives: ["Explain what the 1970 UNESCO Convention asks of states and, through them, of those who handle cultural property", "Describe from a documented case how unprovenanced material entered a collection", "State when a scholar should decline to study or publish an object"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Communities and their heritage: the CARE principles", ar: "المجتمعات وتراثها: مبادئ حوكمة بيانات الجماعات" }, objectives: ["State the four CARE principles and what each adds to FAIR", "Explain why open is not always the ethical default", "Identify who should be consulted before a family or community archive is published"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Sacred texts and living traditions", ar: "النصوص المقدسة والتقاليد الحية" }, objectives: ["Describe the care Muslim readers expect in handling and displaying the Qur'an", "Explain how this programme shows the Qur'anic text unaltered from a fixed copy", "Write a note on respectful treatment for a dataset that contains scripture"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Fair labels for scholars and schools in your data", ar: "ورشة: الإنصاف في تسمية العلماء والمذاهب في بياناتك" }, objectives: ["Check a dataset's labels for schools and traditions against the names their holders use", "Record a contested attribution as contested instead of resolving it silently", "Document a labelling decision and its source"] }
+  - n: 7
+    title: { en: "Copyright and the public domain", ar: "حق المؤلف والملك العام" }
+    summary: { en: "A text by an author who died centuries ago is in the public domain; the edition on your shelf, its notes and its translation may not be. This module teaches what copyright protects, how long it lasts, how to reason about classical texts, modern editions, translations and images of manuscripts, and how to ask permission. It explains the law in outline and gives no legal advice." }
+    outcomes: [RES501.O4]
+    practice_minutes: 80
+    practice: { en: "Determine the likely status of twelve items (texts, editions, translations, photographs, scans) from the dates and facts given, recording the basis of each answer; read four collection rights statements and say what each allows; draft one permission request." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What copyright protects and for how long", ar: "ما يحميه حق المؤلف ومدة الحماية" }, objectives: ["Distinguish an idea from its expression and a fact from a creative work", "State the minimum term of the Berne Convention and explain that national terms differ", "Explain why the answer depends on the country and why this course gives no legal advice"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Classical texts, modern editions and translations", ar: "نصوص التراث وطبعاتها المحققة وترجماتها" }, objectives: ["Explain why a classical text is in the public domain while a modern edition, its notes or a translation may not be", "Determine the likely status of five items from the author, editor and publication dates", "Record the basis of each determination"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Images of manuscripts and objects", ar: "صور المخطوطات والمقتنيات" }, objectives: ["Distinguish rights in an object, rights in its photograph and a collection's terms of use", "Read a collection's rights statement and say what it allows", "Recognise the standard labels of RightsStatements.org"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Exceptions, quotation and asking permission", ar: "ورشة: الاستثناءات والاقتباس وطلب الإذن" }, objectives: ["Describe in outline what quotation exceptions, fair use and fair dealing permit, and that they differ by country", "Write a permission request that states the use, the audience and the licence intended", "Log permissions granted, refused and unanswered"] }
+  - n: 8
+    title: { en: "Open licences", ar: "الرخص المفتوحة" }
+    summary: { en: "A licence is how you tell strangers what they may do with your work. You read a Creative Commons licence in its short and its legal form, learn the four licence elements and the public domain dedication, choose licences for text, data and code, and write attributions that meet the terms. The lab audits a lesson page built from many sources and finds the combinations that cannot lawfully be mixed." }
+    outcomes: [RES501.O4, RES501.O8]
+    practice_minutes: 80
+    practice: { en: "Name the licence that fits each of ten stated intentions; correct eight faulty attributions; decide for six pairs of licensed works whether they may be combined and under what licence the result may be released." }
+    primary_source: { en: "The Creative Commons Attribution 4.0 International licence, read in its summary deed and in sections 1 to 4 of the legal code, with each condition restated in the learner's own words." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The Creative Commons licences", ar: "رخص المشاع الإبداعي" }, objectives: ["Explain the four licence elements: attribution, share-alike, non-commercial and no derivatives", "Read the deed and the legal code of CC BY 4.0 and state its conditions", "Explain what the CC0 dedication is and when it is used"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Choosing a licence for text, data and code", ar: "اختيار الرخصة للنص والبيانات والبرمجيات" }, objectives: ["Choose a licence for a text, a dataset and a script and justify each choice", "Explain why software has its own licences and name two", "State what cannot be undone once a licence is granted"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Attribution done properly", ar: "العزو على وجهه الصحيح" }, objectives: ["Write an attribution with title, author, source and licence", "Mark the modifications made to a licensed work", "Correct five faulty attributions"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Licence audit of a mixed work", ar: "مختبر: تدقيق رخص عمل مركَّب" }, objectives: ["List every third-party component of a sample lesson page with its licence", "Identify two incompatible combinations and resolve them", "Produce a rights table for the whole work"] }
+  - n: 9
+    title: { en: "Open scholarship and its limits", ar: "العلم المفتوح وحدوده" }
+    summary: { en: "Open access, open data and open methods, taken from the declarations that defined them and then tested against hard cases. You learn what repositories, persistent identifiers and preprints are for, what preregistration guards against, and when a responsible scholar keeps material restricted. The seminar asks who is shut out by publication charges and by language, and applies the rule: as open as possible, as closed as necessary." }
+    outcomes: [RES501.O2, RES501.O4, RES501.O5]
+    practice_minutes: 80
+    practice: { en: "Plan the deposit of a sample paper and its data, naming version, repository, identifier and licence; classify ten outputs as preprint, accepted manuscript or version of record; decide for six datasets whether they should be open, restricted or closed, with reasons." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 70, title: { en: "The open access declarations", ar: "إعلانات الوصول الحر" }, objectives: ["State the definition of open access in the Budapest declaration of 2002", "Distinguish self-archiving from publishing in an open access journal", "Explain what the Berlin Declaration of 2003 added for the humanities and for cultural heritage"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Repositories, identifiers and preprints", ar: "المستودعات والمعرّفات الدائمة والمسودات الأولية" }, objectives: ["Explain what a repository, a DOI and an ORCID identifier are for", "Distinguish a preprint, an accepted manuscript and a version of record", "Plan the deposit of a paper together with its data"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Open data, open methods, open review", ar: "البيانات المفتوحة والمناهج المفتوحة والتحكيم المفتوح" }, objectives: ["Describe the parts of open science named in the UNESCO Recommendation of 2021", "Explain what preregistration is and what it guards against", "Give one benefit and one risk of open peer review"] }
+      - { n: 4, kind: seminar, minutes: 70, title: { en: "When not to open, and who is left out", ar: "متى لا يُفتح العمل ومن يُستبعد" }, objectives: ["Give three cases in which data should be restricted or closed", "Describe how publication charges and language can exclude scholars", "Apply the rule of as open as possible and as closed as necessary to a case"] }
+  - n: 10
+    title: { en: "Provenance and data documentation", ar: "توثيق مصادر البيانات ووصفها" }
+    summary: { en: "A datum nobody can trace is an assertion. You learn the FAIR principles, then build a provenance trail that records for each value where it came from, in which edition, on which page or folio, and who entered it. You set the classical record of audition and collation beside a modern provenance field, write a README and a data dictionary, and plan how the data will stay readable." }
+    outcomes: [RES501.O5, RES501.O6]
+    practice_minutes: 80
+    practice: { en: "Add provenance fields to a RES402 table of sixty rows and fill them for twenty; write a data dictionary for it; assess two sample datasets against four FAIR questions and list what each lacks." }
+    primary_source: { en: "Ibn al-Salah's chapters on writing, vowelling and collating a text in his Ma'rifat anwa' 'ilm al-hadith, read in Arabic with support; the learner lists the checks he requires and maps each to a field of a modern provenance record." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The FAIR principles", ar: "مبادئ البيانات: الإيجاد والإتاحة والتوافق وإعادة الاستعمال" }, objectives: ["State what findable, accessible, interoperable and reusable each require", "Explain why FAIR data need not be open data", "Assess a sample dataset against four FAIR questions"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "A provenance trail for every datum", ar: "سلسلة مصدر لكل معلومة" }, objectives: ["Record for each datum its source, edition, page or folio, date of access and who entered it", "Compare the classical record of audition and collation with a modern provenance field", "Mark derived and inferred values apart from transcribed ones"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "README, data dictionary and metadata", ar: "ورشة: ملف التعريف وقاموس البيانات والبيانات الوصفية" }, objectives: ["Write a README that lets a stranger understand a dataset", "Write a data dictionary with a definition, a type and the allowed values for each column", "Describe the dataset with a standard metadata schema"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Formats, storage and keeping data alive", ar: "الصيغ والتخزين وحفظ البيانات على المدى الطويل" }, objectives: ["Choose open, plain file formats for text and tables", "Apply the rule of three copies on two kinds of storage with one kept elsewhere", "Write a retention and deposit statement"] }
+  - n: 11
+    title: { en: "Reproducibility", ar: "إعادة إنتاج النتائج" }
+    summary: { en: "A result is reproducible when someone else, given your materials, reaches it again. For a computational study that means data, code and environment; for a historical or textual study it means a reader can find again every piece of evidence you used. You organise a project so it can be rerun, record versions and fixed inputs, rerun one of your own RES402 notebooks from a clean start, and write the statement that says honestly what can and cannot be repeated." }
+    outcomes: [RES501.O6, RES501.O8]
+    practice_minutes: 80
+    practice: { en: "Reorganise a deliberately untidy sample project into a rerunnable layout; follow a sample study's instructions exactly and log every point at which they fail; revise a vague reproducibility statement into a precise one." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Reproducible, replicable, verifiable", ar: "إعادة الإنتاج والتكرار والتحقق: ثلاثة معانٍ" }, objectives: ["Distinguish reproducing a result from the same data from replicating it with new data", "Explain what reproducibility means for a historical or textual study", "Give two documented reasons why results fail to reproduce"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Organising a project so that it can be rerun", ar: "ورشة: تنظيم المشروع ليُعاد تشغيله" }, objectives: ["Lay out a project with raw data, processed data, code, outputs and documents kept apart", "Keep raw data unchanged and record every transformation in a script", "Use version control to record what changed and why"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Environments, versions and fixed inputs", ar: "ورشة: بيئة التشغيل والإصدارات والمدخلات الثابتة" }, objectives: ["Record the versions of the software and packages a study used", "Fix random seeds and input files so that a rerun gives the same output", "Rerun one of your RES402 notebooks from a clean start and log every failure"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The reproducibility statement", ar: "بيان إعادة الإنتاج" }, objectives: ["Write a statement that says what is provided, where, under which licence and how to rerun it", "State honestly what cannot be reproduced and why", "Review a sample statement against a checklist"] }
+  - n: 12
+    title: { en: "The plan and the audit", ar: "الخطة والتدقيق" }
+    summary: { en: "The course comes together in two pieces of work. You draft the ethics section and the data and provenance section of the plan for your own capstone project, screening it honestly for participants, personal data, sensitive heritage and rights. Then you audit a sample research package prepared by someone else and report what you could verify, what you could not and what should be fixed first." }
+    outcomes: [RES501.O1, RES501.O3, RES501.O8]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules; a guided first draft of each section of the plan against a checklist; a short audit of a second sample package with three prioritised recommendations." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 70, title: { en: "Drafting the ethics section of your plan", ar: "ورشة: صياغة القسم الأخلاقي من خطتك" }, objectives: ["Screen your own project for participants, personal data and sensitive heritage", "State the approvals needed, or the reasons none is needed", "List each risk with the measure taken against it"] }
+      - { n: 2, kind: workshop, minutes: 70, title: { en: "Drafting the data and provenance section", ar: "ورشة: صياغة قسم البيانات وتوثيق المصادر" }, objectives: ["Inventory the sources and data of your project with their rights and provenance", "Choose a licence for each output and justify it", "Plan storage, documentation and deposit"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Auditing someone else's output", ar: "مختبر: تدقيق عمل غيرك" }, objectives: ["Audit a sample research package for ethics, licences and reproducibility", "Report what you could verify, what you could not and why", "Write three prioritised recommendations"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Review of the course", ar: "مراجعة المقرر" }, objectives: ["Recall the principles, definitions and licence terms of every module without notes", "Apply them to an unseen mixed case", "Explain how the plan feeds Capstone II"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (Washington, 1979).", note: { en: "The founding modern statement of research ethics. Read in full in module 1 and applied in modules 4 and 5." } }
+  - { id: r2, kind: primary, access: onsite, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Jami' li-akhlaq al-rawi wa-adab al-sami'.", note: { en: "Selected passages on accuracy, honesty and naming one's source in transmission, read in module 1." } }
+  - { id: r3, kind: primary, access: onsite, cite: "al-Suyuti (d. 911/1505), al-Fariq bayna al-musannif wa-l-sariq.", note: { en: "A short treatise against taking from an author without naming him. Read in Arabic with support in module 1." } }
+  - { id: r4, kind: primary, access: onsite, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith (known as the Muqaddima), the chapters on writing and collating hadith and on the manner of transmission.", note: { en: "The classical checks on a written text, set beside modern provenance fields in module 10." } }
+  - { id: r5, kind: primary, access: open, cite: "Budapest Open Access Initiative, declaration of 14 February 2002.", note: { en: "The statement that defined open access. Read in module 9." } }
+  - { id: r6, kind: primary, access: onsite, cite: "Singapore Statement on Research Integrity (Second World Conference on Research Integrity, 2010).", note: { en: "Four principles and fourteen responsibilities, used in module 1 to build a personal checklist." } }
+  - { id: r7, kind: primary, access: open, cite: "Mark D. Wilkinson and others, 'The FAIR Guiding Principles for scientific data management and stewardship', Scientific Data 3 (2016), article 160018.", note: { en: "The original statement of the FAIR principles. Read in module 10." } }
+  - { id: r8, kind: primary, access: open, cite: "Stephanie Russo Carroll and others, 'The CARE Principles for Indigenous Data Governance', Data Science Journal 19 (2020), article 43.", note: { en: "What communities are owed when their data and heritage are used. Read in module 6." } }
+  - { id: r9, kind: primary, access: open, cite: "Creative Commons, Attribution 4.0 International Public License (CC BY 4.0), deed and legal code (2013).", note: { en: "The licence read closely in module 8 as the model of an open licence." } }
+  - { id: r10, kind: primary, access: onsite, cite: "UNESCO, Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property (Paris, 1970).", note: { en: "The reference point for provenance questions. Articles 1 to 7 are read in module 6." } }
+  - { id: r11, kind: primary, access: open, cite: "UNESCO, Recommendation on Open Science (Paris, 2021).", note: { en: "An agreed international definition of open science and its parts. Used in module 9." } }
+  - { id: r12, kind: reference, access: open, cite: "aline shakti franzke, Anja Bechmann, Michael Zimmer, Charles Ess and the Association of Internet Researchers, Internet Research: Ethical Guidelines 3.0 (2020).", note: { en: "The questions to ask of research that uses online material. Consulted in module 5." } }
+  - { id: r13, kind: reference, access: open, cite: "Committee on Publication Ethics (COPE), Core Practices (2017).", note: { en: "What journals and publishers are expected to do about misconduct, correction and retraction. Consulted in module 3." } }
+  - { id: r14, kind: secondary, access: open, cite: "The Turing Way Community, The Turing Way: A Handbook for Reproducible, Ethical and Collaborative Research (first released 2019).", note: { en: "An open handbook; the chapters on reproducible research and project design support modules 10 and 11." } }
+  - { id: r15, kind: secondary, access: open, cite: "Geir Kjetil Sandve, Anton Nekrutenko, James Taylor and Eivind Hovig, 'Ten Simple Rules for Reproducible Computational Research', PLOS Computational Biology 9, no. 10 (2013), e1003285.", note: { en: "Ten short rules that module 11 turns into a checklist." } }
+  - { id: r16, kind: secondary, access: open, cite: "Greg Wilson, Jennifer Bryan, Karen Cranston, Justin Kitzes, Lex Nederbragt and Tracy K. Teal, 'Good enough practices in scientific computing', PLOS Computational Biology 13, no. 6 (2017), e1005510.", note: { en: "Practical habits for organising data, code and projects. Further reading for module 11." } }
+  - { id: r17, kind: secondary, access: open, cite: "Peter Suber, Open Access (MIT Press, 2012).", note: { en: "A short, careful account of what open access is and is not. Further reading for module 9." } }
+  - { id: r18, kind: secondary, access: library, cite: "Mark Israel and Iain Hay, Research Ethics for Social Scientists: Between Ethical Conduct and Regulatory Compliance (SAGE, 2006).", note: { en: "Consent, confidentiality and harm in social research, with cases. Further reading for modules 4 and 5." } }
+  - { id: r19, kind: secondary, access: library, cite: "Christine L. Borgman, Big Data, Little Data, No Data: Scholarship in the Networked World (MIT Press, 2015).", note: { en: "What data means in the sciences and the humanities, and why sharing it is hard. Further reading for modules 9 and 10." } }
+  - { id: r20, kind: secondary, access: library, cite: "Michael Zimmer, 'But the data is already public: on the ethics of research in Facebook', Ethics and Information Technology 12 (2010), 313 to 325.", note: { en: "A documented case of a released dataset whose subjects were identified. Discussed in module 5." } }
+terms:
+  - { term: amana 'ilmiyya, ar: الأمانة العلمية, gloss: { en: "Scholarly trust: honesty in what one reports, attributes and claims as one's own." } }
+  - { term: "'azw", ar: العزو, gloss: { en: "Attribution: ascribing a statement to the person and the work it came from." } }
+  - { term: dabt, ar: الضبط, gloss: { en: "Accuracy of a transmitter in memory or in writing." } }
+  - { term: muqabala, ar: المقابلة, gloss: { en: "Collation: checking a copy against its exemplar, line by line." } }
+  - { term: intihal, ar: الانتحال, gloss: { en: "Plagiarism: presenting another's words or ideas as one's own." } }
+  - { term: research integrity, ar: النزاهة البحثية, gloss: { en: "Honesty, accountability, professional courtesy and good stewardship in research." } }
+  - { term: fabrication, ar: الاختلاق, gloss: { en: "Making up data, sources or results that do not exist." } }
+  - { term: falsification, ar: التحريف, gloss: { en: "Changing or omitting data or sources so that the record misleads." } }
+  - { term: questionable research practice, gloss: { en: "Conduct short of misconduct that weakens trust, such as selective reporting." } }
+  - { term: retraction, ar: سحب البحث, gloss: { en: "A public notice that a published work should no longer be relied on." } }
+  - { term: human participant, ar: المشارك في البحث, gloss: { en: "A living person from whom a researcher obtains data by interaction, intervention or identifiable private information." } }
+  - { term: informed consent, ar: الموافقة المستنيرة, gloss: { en: "Voluntary agreement to take part, given with understanding of what the study involves." } }
+  - { term: ethics review board, ar: لجنة أخلاقيات البحث, gloss: { en: "An independent body that examines a study protocol before research with participants begins." } }
+  - { term: respect for persons, gloss: { en: "The Belmont principle that people are treated as autonomous and that those with less autonomy are protected." } }
+  - { term: beneficence, gloss: { en: "The Belmont principle of doing no harm and maximising benefit against risk." } }
+  - { term: justice, ar: العدل, gloss: { en: "The Belmont principle that the burdens and benefits of research are fairly shared." } }
+  - { term: personal data, ar: البيانات الشخصية, gloss: { en: "Any information relating to an identified or identifiable living person." } }
+  - { term: anonymisation, ar: إخفاء الهوية, gloss: { en: "Removing identifiers so that a person can no longer be singled out." } }
+  - { term: pseudonymisation, gloss: { en: "Replacing identifiers with codes while a key that reverses it still exists." } }
+  - { term: provenance, ar: مصدر المقتنى وتاريخ تملكه, gloss: { en: "The documented history of an object's ownership, or of a datum's origin and handling." } }
+  - { term: copyright, ar: حق المؤلف, gloss: { en: "The legal right of an author over the copying and adaptation of a creative work, for a limited time." } }
+  - { term: public domain, ar: الملك العام, gloss: { en: "Works no longer or never protected by copyright, free for anyone to use." } }
+  - { term: licence, ar: الرخصة, gloss: { en: "A statement by a rights holder of what others may do with a work." } }
+  - { term: Creative Commons, ar: المشاع الإبداعي, gloss: { en: "A family of standard public licences built from four elements." } }
+  - { term: CC0, gloss: { en: "A dedication that waives all copyright in a work, as far as the law allows." } }
+  - { term: open access, ar: الوصول الحر, gloss: { en: "Free online availability of scholarship with permission to read, copy and reuse." } }
+  - { term: repository, ar: المستودع الرقمي, gloss: { en: "A managed online store that keeps research outputs and gives them stable addresses." } }
+  - { term: persistent identifier, ar: المعرّف الدائم, gloss: { en: "A lasting reference to a digital object or a person, such as a DOI or an ORCID identifier." } }
+  - { term: FAIR, gloss: { en: "Findable, accessible, interoperable, reusable: four qualities of well-managed data." } }
+  - { term: CARE, gloss: { en: "Collective benefit, authority to control, responsibility, ethics: principles for data about communities." } }
+  - { term: metadata, ar: البيانات الوصفية, gloss: { en: "Structured information that describes a dataset, a file or an object." } }
+  - { term: data dictionary, ar: قاموس البيانات, gloss: { en: "A table that defines every column of a dataset, its type and its allowed values." } }
+  - { term: reproducibility, ar: إعادة إنتاج النتائج, gloss: { en: "Reaching the same result again from the same data and method." } }
+  - { term: replicability, ar: التكرار, gloss: { en: "Reaching a consistent result with new data gathered for the purpose." } }
+  - { term: version control, ar: إدارة الإصدارات, gloss: { en: "A system that records every change to a set of files and who made it." } }
+  - { term: preregistration, ar: التسجيل المسبق, gloss: { en: "Recording a study's question and plan of analysis publicly before the data are seen." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check and closes with practice that gives feedback on each answer. The case seminars and labs have model answers to compare with your own. Each module ends with a mixed practice set. Nothing is timed and everything can be repeated with different cases." }
+  authentic:
+    title: { en: "A data, provenance and ethics plan for a real project" }
+    minutes: 300
+    brief: { en: "Write the plan for your own capstone project; if you have none yet, use the fictional project supplied on the site. In 1,500 to 2,000 words, with tables where they help, give: an ethics screening that says whether the project involves human participants, personal data or sensitive heritage, and what follows from each answer; a rights table listing every source, edition, translation, image and dataset with its copyright status, the basis of your determination and any permission needed; a provenance scheme showing the fields you will record for each datum; a README and a data dictionary for one real or sample table; the licence you choose for each output and why; a reproducibility statement; and a list of what a reader will not be able to verify. If the project would involve human participants and you have no ethics approval and no trained oversight, the plan must say so and set out a redesign that uses published sources. The plan is assessed on honesty and precision, not on length." }
+    rubric:
+      - { criterion: "Ethics screening", levels: ["Participants, personal data or sensitive heritage are not considered", "Considered, but the consequences drawn are vague or wrong", "Each question is answered correctly with the action that follows", "Answered correctly, with residual risks named and a redesign where one is needed"] }
+      - { criterion: "Rights and licences", levels: ["Sources are listed without any rights status", "Status is given for most items but the basis is missing or mistaken", "Every item has a status, a basis and a suitable licence or permission step", "As before, with incompatibilities found and resolved and doubtful cases marked as doubtful"] }
+      - { criterion: "Provenance and documentation", levels: ["Data cannot be traced to sources", "Sources are named but not to edition and page, and the documentation is thin", "Every datum can be traced; the README and data dictionary let a stranger use the table", "Traceable throughout, with derived values marked and the documentation tested on a reader"] }
+      - { criterion: "Reproducibility and honesty about limits", levels: ["No statement, or a claim that cannot be checked", "A statement that omits versions, locations or steps", "A statement a reader could follow, with what is provided and where", "A statement tested by a clean rerun, with what cannot be reproduced stated plainly"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: definitions and principles with their sources; screening, rights and licence decisions on unseen fictional cases; and an audit of a short sample package with a written report. It is not timed. It can be retaken after review, with different cases." }
+    blueprint:
+      - { outcome: RES501.O1, weight: 10, demand: create }
+      - { outcome: RES501.O2, weight: 10, demand: understand }
+      - { outcome: RES501.O3, weight: 15, demand: analyze }
+      - { outcome: RES501.O4, weight: 15, demand: apply }
+      - { outcome: RES501.O5, weight: 15, demand: apply }
+      - { outcome: RES501.O6, weight: 10, demand: apply }
+      - { outcome: RES501.O7, weight: 10, demand: evaluate }
+      - { outcome: RES501.O8, weight: 15, demand: evaluate }
+labs: [ethical-case-studio, research-graph, manuscript-workspace, review-studio]
+scope_notes:
+  en: >-
+    This course explains copyright and data protection in outline and gives no legal advice; the law differs by
+    country. It does not grant ethics approval and does not train or certify anyone to give it. No research with
+    human participants may be done in this programme without ethics approval and trained oversight. The course
+    issues no religious ruling. Completing it is a record of study, not a degree, a credit, an ijaza or a
+    professional licence.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

@@ -1,0 +1,15 @@
+---
+id: event/battle-of-velestino-1897
+lang: ar
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-62, source: "the record's own cited source" }
+---
+
+## التعريف
+
+معركة فيليستينو سنة 1897م، فوز العثمانيين على اليونانيين في حرب ثيساليا. {cite:dawlat-uthmaniyya-salabi}
+
+## ملاحظة
+
+لم تُراجع مصادره على الصفحة بعد.

@@ -1,0 +1,280 @@
+id: FSP410
+kind: elective
+track: fiqh-usul
+elective_index: 1
+title:
+  en: "School-specific classical reading"
+  ar: "قراءة المتون الفقهية المذهبية"
+short:
+  en: "Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic."
+  ar: "اختر مذهبًا من المذاهب الأربعة واقرأ متنه المتوسط مع شرحه المعتمد بابًا بابًا بالعربية."
+domain: fiqh
+domains: [fiqh, arabic]
+year: 4
+semester: 8
+hours: 80
+requires: [FIQ301, USL302]
+concurrent: []
+description:
+  en: >-
+    The core fiqh courses met a first primer from each school. This course goes deep into one. You choose one of
+    four reading routes, Hanafi, Maliki, Shafi'i or Hanbali, and for the whole course you read the intermediate
+    text of that school with its classical commentary in Arabic: al-Mawsili's al-Mukhtar with his own al-Ikhtiyar;
+    al-Dardir's Aqrab al-masalik with his al-Sharh al-saghir; al-Nawawi's Minhaj al-talibin with al-Shirbini's
+    Mughni al-muhtaj; or al-Hajjawi's Zad al-mustaqni' with al-Buhuti's al-Rawd al-murbi'. The four routes run in
+    parallel through the same twelve modules. Each module teaches one reading skill in lessons common to all
+    routes and then applies it to the same chapter in each route's own text, so that every learner studies the
+    preface, wiping over footgear, the prayer, fasting, options in sale, oaths, and judgeship in the words of their
+    own school. You learn how the text marks the standing of an opinion, how the commentary defines, restricts and
+    argues, what a gloss adds, and how to follow an issue upward into the school's larger works. No route mixes the
+    schools into one ruling, and none is ranked above another. The course teaches reading and gives no ruling for
+    anyone's case.
+why:
+  en: >-
+    FIQ202 described the four schools from outside and the primers of FIQ101 and FIQ201 gave a first taste of
+    each. The later electives of this track compare legal methods, study maxims and analyse published modern
+    documents, and all three assume a reader who can follow one school's reasoning in its own books, with its own
+    terms, at the level a student of that school would.
+outcomes:
+  - { id: FSP410.O1, level: apply, text: { en: "Read a section of your school's intermediate text with its commentary in Arabic and explain each sentence, its restrictions and what each restriction excludes." } }
+  - { id: FSP410.O2, level: remember, text: { en: "Recall the principal texts, commentaries and glosses of your school with authors and death dates, and name the corresponding works of the other three schools." } }
+  - { id: FSP410.O3, level: understand, text: { en: "Explain the terms by which your school's text signals the standing of an opinion and what the author's preface commits him to." } }
+  - { id: FSP410.O4, level: analyze, text: { en: "Analyse how a commentary works on its base text by definition, restriction, evidence, reasoning and report of internal disagreement." } }
+  - { id: FSP410.O5, level: analyze, text: { en: "Trace one issue from the base text through commentary and gloss to the larger works of the school and identify the relied-upon position as the school's own authorities state it." } }
+  - { id: FSP410.O6, level: apply, text: { en: "Use the legal lexicons and the guides to your school's conventions to resolve an unfamiliar technical term or abbreviation." } }
+  - { id: FSP410.O7, level: evaluate, text: { en: "Assess whether a summary or translation of a passage is faithful to the school text and its commentary." } }
+  - { id: FSP410.O8, level: create, text: { en: "Produce an annotated reading of an unseen section of your school's text that reports the school's positions and gives no ruling." } }
+modules:
+  - n: 1
+    title: { en: "Text, commentary and gloss; choosing a route", ar: "المتن والشرح والحاشية واختيار المسار" }
+    summary: { en: "Why the schools taught law through short dense texts wrapped in layers of commentary, and how to read one. You learn the three layers and the kinds of short text, survey the four routes with their texts and authors, and choose yours. A common lesson teaches the basic moves of reading a legal sentence: finding the subject, the ruling, each restriction and what it excludes. You then read the opening lines of the book of purification in your own text as a first exercise." }
+    outcomes: [FSP410.O1, FSP410.O2, FSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Name for each route the text, the commentary and their authors with death dates; mark subject, ruling and restrictions in ten sentences from your text; look up eight technical terms in the legal lexicon of your school and record the entries." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Why law was taught through short texts", ar: "لماذا دُرِّس الفقه بالمتون المختصرة" }, objectives: ["Define the base text, the commentary and the gloss", "Explain the purposes of the short text as the tradition states them", "Summarise Fadel's account of the rise of the short text"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The four routes and their books", ar: "المسارات الأربعة وكتبها" }, objectives: ["Name the text and commentary of each route with authors and death dates", "State the earlier work from which each text was abridged or drawn", "Choose your route and record your reason"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "How to read a legal sentence", ar: "كيف تُقرأ العبارة الفقهية" }, objectives: ["Identify the subject, the ruling and each restriction in a sentence", "State what each restriction excludes", "Resolve the reference of pronouns across a long sentence"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "First reading: the opening of the book of purification", ar: "قراءة أولى: أول كتاب الطهارة" }, objectives: ["Read the opening lines of the book of purification in your text in Arabic", "Explain each sentence with the help of the commentary", "List the terms you had to look up and where you found them"] }
+  - n: 2
+    title: { en: "The preface and its announced terms", ar: "خطبة الكتاب ومصطلحاته" }
+    summary: { en: "An author's preface is a contract with the reader. al-Nawawi explains the words by which he will mark a stronger or weaker opinion of al-Shafi'i and of his followers. al-Dardir says he has kept to the preferred opinions of the text he abridges. al-Hajjawi promises a single opinion, the preferred one in the school of Ahmad. al-Mawsili explains his choice of opinion and the letters that mark where others differ. You read your own text's preface closely with its commentary and build a key that you will use all course." }
+    outcomes: [FSP410.O2, FSP410.O3]
+    practice_minutes: 60
+    practice: { en: "Write a key to every term and abbreviation your author announces in his preface, with the commentary's explanation; find five places in the body of the text where each announced term is used; summarise in a paragraph what the author says he will and will not do." }
+    primary_source: { en: "The preface of your route's text with its commentary, namely al-Mukhtar, Aqrab al-masalik, Minhaj al-talibin or Zad al-mustaqni': read in Arabic, extracting the source of the work, its stated method and every term it announces." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "What a preface does", ar: "وظيفة خطبة الكتاب" }, objectives: ["List the usual parts of a preface", "Explain why the source text and the method are stated", "Recognise the allusions to the subject that authors place in the opening praise"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The preface of your text", ar: "خطبة متنك" }, objectives: ["Read the preface of your text in Arabic", "State the earlier work it draws on and what the author changed", "List every term or sign the author announces"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The commentator on the preface", ar: "الشارح على الخطبة" }, objectives: ["Read the commentary on the preface in Arabic", "Record how the commentator explains each announced term", "Note where the commentator says the author departed from his own stated method"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Building the key to your text", ar: "صنع مفتاح مصطلحات كتابك" }, objectives: ["Write a key to the terms and signs of your text", "Test the key on a page from the middle of the book", "Describe in two lines each the conventions of the other three routes"] }
+  - n: 3
+    title: { en: "The school's vocabulary of authority", ar: "ألفاظ الترجيح والاعتماد في المذهب" }
+    summary: { en: "Each school holds more than one opinion and has its own words for sorting them. The Hanafi route learns the manifest transmission and the words that mark the opinion for fatwa; the Maliki route, the well-known and the preferred and what practice has followed; the Shafi'i route, the old and new doctrine, the opinions, the views of the followers and the paths; the Hanbali route, the transmissions from Ahmad, the views and what later authorities fixed as the school. You read your school's own guide to these conventions." }
+    outcomes: [FSP410.O3, FSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Define each term of standing used in your school with a reference to the guide that explains it; decode the standing of every opinion on two pages of your commentary; state who, according to your school's later authorities, fixes the relied-upon position." }
+    primary_source: { en: "Your school's guide to its conventions, namely Ibn 'Abidin's Sharh 'Uqud rasm al-mufti, Ibn Farhun's Kashf al-niqab al-hajib, al-Kurdi's al-Fawa'id al-madaniyya or the preface of al-Mardawi's al-Insaf: a selection read in Arabic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Why a school holds more than one opinion", ar: "لماذا تتعدد الأقوال في المذهب الواحد" }, objectives: ["List the sources of plurality: the founder's several statements, his students and later derivation", "Distinguish the founder's statement from a later jurist's derivation in your school's terms", "Explain why sorting the opinions became a task of its own"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Your school's guide to its conventions", ar: "كتاب مذهبك في رسم الفتوى ومصطلحه" }, objectives: ["Read the selected passage of your school's guide in Arabic", "Define each term of standing it explains", "Record the order of preference it lays down"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Who fixes the relied-upon position", ar: "من يحرّر المعتمد في المذهب" }, objectives: ["Name the later authorities and books to which your school refers the relied-upon position", "State the rule your school gives for a case where those authorities differ", "Explain why the relied-upon position is reported and not chosen by the reader"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Decoding standing on the page", ar: "استخراج مراتب الأقوال من الصفحة" }, objectives: ["Mark every term of standing on two pages of your commentary", "State for each opinion what the term says about it", "List the terms you could not resolve and where you will look"] }
+  - n: 4
+    title: { en: "A known chapter read closely: wiping over footgear", ar: "قراءة باب معروف: المسح على الخفين" }
+    summary: { en: "You know the outline of this chapter from FIQ101, which frees attention for how the text says it. A common lesson shows how a chapter is built: definition, ruling, conditions, duration, what ends the concession. You then read the chapter in your text line by line, then again with the commentary, recording for each condition what it excludes and how the commentary knows. The workshop turns the chapter into a table that shows the structure of the school's reasoning." }
+    outcomes: [FSP410.O1, FSP410.O4]
+    practice_minutes: 60
+    practice: { en: "Tabulate every condition in the chapter with the case it excludes and the commentary's reason; vowel and explain ten lines of the text without the commentary, then correct them against it; write the chapter's outline from memory." }
+    primary_source: { en: "The chapter on wiping over footgear in your route's text with its commentary: read in Arabic in full, line by line, first the text alone and then with the commentary." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "How a chapter is built", ar: "كيف يُبنى الباب الفقهي" }, objectives: ["List the usual parts of a chapter in order", "Explain how a definition is constructed from genus and restrictions", "Predict from the title what questions the chapter must answer"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The text alone", ar: "المتن وحده" }, objectives: ["Read the chapter in your text in Arabic without the commentary", "Vowel each sentence and state its ruling", "Mark the words whose purpose you cannot yet explain"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The text with its commentary", ar: "المتن مع شرحه" }, objectives: ["Read the commentary on the chapter in Arabic", "Record what each marked word is there to exclude", "Note the evidence or reasoning the commentary gives for three conditions"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Conditions and exclusions in a table", ar: "جدول القيود والمحترزات" }, objectives: ["Set out each condition with the case it excludes", "Separate what the text says from what the commentary adds", "State one point on which the commentary reports disagreement within the school"] }
+  - n: 5
+    title: { en: "The prayer and your school's way of classifying its acts", ar: "صفة الصلاة وتقسيم أفعالها في كل مذهب" }
+    summary: { en: "Each school sorts the acts of the prayer into its own classes, and the classes decide what follows when an act is left out. One school speaks of obligations, required acts, recommended acts and proprieties; another of obligations, emphasised and lesser recommendations; another of pillars, conditions and two grades of recommended act; another of pillars, required acts and recommended acts. You read the description of the prayer in your text, learn your school's scheme from the inside, and then view the four schemes side by side as descriptions, without merging or ranking them." }
+    outcomes: [FSP410.O1, FSP410.O3, FSP410.O4]
+    practice_minutes: 60
+    practice: { en: "Assign every act in your text's description of the prayer to its class in your school's scheme with the commentary's wording; state the consequence your school attaches to omitting an act of each class; label the four schemes on a blank chart." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "The description of the prayer in your text", ar: "صفة الصلاة في متنك" }, objectives: ["Read the section in your text in Arabic", "List the acts in the order the text gives them", "Identify the words by which the text signals the class of each act"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The commentary on the description of the prayer", ar: "شرح صفة الصلاة" }, objectives: ["Read the commentary on the section in Arabic", "Record the evidence it cites for five acts", "Note where it reports another view within the school"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Your school's scheme from the inside", ar: "تقسيم مذهبك من داخله" }, objectives: ["Define each class of act in your school's own terms", "State what your school says follows from omitting an act of each class", "Explain the reasoning your commentary gives for having these classes"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Comparison studio: four schemes side by side", ar: "مختبر المقارنة: أربعة تقسيمات جنبًا إلى جنب" }, objectives: ["Set out the four schools' schemes in parallel columns with their own terms", "Explain why a term shared by two schools may not mean the same in both", "Describe the schemes without merging them or preferring one"] }
+  - n: 6
+    title: { en: "Evidence and reasoning in the commentary: fasting", ar: "الدليل والتعليل في الشرح: كتاب الصيام" }
+    summary: { en: "A commentary does more than explain words. It cites verses and reports, reasons by analogy, gives the rationale of a rule, reports the founder's words, and answers objections in a fixed form. The four commentaries of this course differ in how much of this they do, and that difference is itself worth seeing. You read the section on what breaks the fast and what it entails in your text and commentary, tag each kind of support, and outline the argument on two issues." }
+    outcomes: [FSP410.O1, FSP410.O4]
+    practice_minutes: 60
+    practice: { en: "Tag every piece of support in the commentary on the section by kind; outline the argument on two issues as claim, support, objection and reply; list the usul terms the commentary uses and define each from USL301 and USL302." }
+    primary_source: { en: "The section on what breaks the fast and what it entails in your route's text with its commentary: read in Arabic, tagging each verse, report, analogy, rationale and reply to an objection." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "How commentaries argue", ar: "كيف تستدل الشروح" }, objectives: ["List the kinds of support a commentary gives", "Recognise the formulas for an objection and its reply", "Distinguish a rationale for a rule from a proof of it"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "What breaks the fast: the text", ar: "مفسدات الصوم: المتن" }, objectives: ["Read the section in your text in Arabic", "Separate what requires making up the day from what also requires expiation in your school", "State each restriction and what it excludes"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "What breaks the fast: the commentary", ar: "مفسدات الصوم: الشرح" }, objectives: ["Read the commentary on the section in Arabic", "Tag each piece of support by kind", "Record the general rule, if any, by which the commentary gathers the cases"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Outlining an argument", ar: "تلخيص الاستدلال" }, objectives: ["Outline the commentary's argument on two issues", "Identify the usul principle each argument relies on", "State where the commentary reports a rule without giving support"] }
+  - n: 7
+    title: { en: "Internal disagreement and the relied-upon position: options in sale", ar: "الخلاف داخل المذهب والقول المعتمد: الخيار في البيع" }
+    summary: { en: "The chapters on transactions are where the commentaries report most internal disagreement. You read the section on options in sale in your text and commentary and map every opinion mentioned: whose it is, what term marks its standing, and which the commentary presents as the school's position. A common lesson shows how the relied-upon position is identified in each school, and you apply your school's rule to one issue from the chapter, reporting the result in the words of your school's authorities." }
+    outcomes: [FSP410.O3, FSP410.O4, FSP410.O5]
+    practice_minutes: 60
+    practice: { en: "Map every opinion in the section with its holder and its term of standing; for one issue, state the relied-upon position as your commentary gives it and the term that marks it; rewrite three sentences that say 'the correct view is' so that they say who holds it to be so." }
+    primary_source: { en: "The section on options in sale in your route's text with its commentary: read in Arabic, recording every opinion mentioned, its holder and the term that marks its standing." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 75, title: { en: "Options in sale: the text", ar: "الخيار في البيع: المتن" }, objectives: ["Read the section in your text in Arabic", "List the kinds of option your school recognises as the text names them", "State the conditions and duration the text gives for each"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Options in sale: the commentary and its reports of disagreement", ar: "الخيار في البيع: الشرح وحكاية الخلاف" }, objectives: ["Read the commentary on the section in Arabic", "Mark each place where it reports a second opinion", "Record the holder and the term of standing for each"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Identifying the relied-upon position", ar: "تعيين القول المعتمد" }, objectives: ["Apply your school's order of preference to one issue from the chapter", "State the relied-upon position in the words of the authority who fixes it", "Explain why a reader reports that position and does not select it"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "A map of opinions", ar: "خريطة الأقوال في الباب" }, objectives: ["Draw a map of the opinions in the section with holders and standing", "Mark which opinion the base text follows", "Note any place where the base text departs from the position later fixed as the school's"] }
+  - n: 8
+    title: { en: "A new chapter: oaths and vows", ar: "باب جديد: الأيمان والنذور" }
+    summary: { en: "Now the skills meet a chapter the core courses did not teach. Oaths turn on what words mean, so each school lays down an order of considerations for interpreting what a person swore: intention, occasion, custom and the plain sense of the language, in the order that school gives. You learn the vocabulary with the lexicons, read the section on oaths and their expiation and the section on vows in your text and commentary, and work through the commentary's examples, all of them textbook cases." }
+    outcomes: [FSP410.O1, FSP410.O4, FSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Define fifteen terms from the chapter using your school's lexicon and commentary; state the order of considerations your school gives for interpreting the wording of an oath, with the reference; explain the ruling the commentary gives in six of its own textbook examples." }
+    primary_source: { en: "The sections on oaths, their expiation and vows in your route's text with its commentary: read in Arabic, recording the definitions, the kinds of oath and the order of considerations for interpreting wording." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The vocabulary and plan of the chapter", ar: "ألفاظ الباب وخطته" }, objectives: ["Define oath, breach, expiation and vow from your school's lexicon", "Outline the plan of the chapter in your text", "Explain why the interpretation of wording takes up so much of it"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Oaths and their expiation", ar: "الأيمان وكفارتها" }, objectives: ["Read the section in your text and commentary in Arabic", "List the kinds of oath your school distinguishes and the consequence of each", "State the expiation and its order as your text gives it"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Interpreting what was sworn", ar: "ما تُحمل عليه ألفاظ الحالف" }, objectives: ["Read the commentary's statement of the order of considerations in Arabic", "Apply it to three of the commentary's own examples", "Explain how a change of custom is said to affect such examples"] }
+      - { n: 4, kind: reading, minutes: 75, title: { en: "Vows", ar: "النذور" }, objectives: ["Read the section on vows in your text and commentary in Arabic", "List the kinds of vow your school distinguishes", "State what the text says of a vow that cannot be fulfilled"] }
+  - n: 9
+    title: { en: "A new chapter: judgeship and testimony", ar: "باب جديد: القضاء والشهادات" }
+    summary: { en: "The chapters on the judge and on witnesses show the law describing its own institutions. You read the qualifications and conduct of the judge and the kinds and numbers of witnesses in your text and commentary, as texts. A common lesson places these chapters in their historical setting of courts and appointments. The seminar asks what a reader may and may not do with such a chapter, and tests a supplied summary of your passage for faithfulness to the text." }
+    outcomes: [FSP410.O1, FSP410.O4, FSP410.O7]
+    practice_minutes: 60
+    practice: { en: "List the qualifications of the judge in your text with the commentary's account of which are disputed within the school; tabulate the kinds of case and the testimony the text requires for each; mark the errors in a supplied summary of the section." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Reading the chapters on institutions", ar: "قراءة أبواب الولايات والقضاء" }, objectives: ["Describe the setting of courts and appointments these chapters assume", "Explain why the chapter on the judge's conduct is placed where it is", "State why studying the chapter confers no authority to judge"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The judge: qualifications and conduct", ar: "القاضي: شروطه وآدابه" }, objectives: ["Read the section in your text and commentary in Arabic", "List the qualifications and mark those on which the commentary reports disagreement", "Summarise five rules of conduct with the reason the commentary gives"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Testimony: who, how many and for what", ar: "الشهادات: أهلها ونصابها ومواضعها" }, objectives: ["Read the section in your text and commentary in Arabic", "Tabulate the kinds of case with the testimony required for each in your school", "Record the evidence the commentary cites"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Faithful and unfaithful summaries", ar: "التلخيص الأمين وغير الأمين" }, objectives: ["Compare a supplied summary with your passage sentence by sentence", "Classify its faults as omission of a restriction, change of standing or added claim", "Rewrite two faulty sentences so that they match the text"] }
+  - n: 10
+    title: { en: "The gloss and what it adds", ar: "الحاشية وما تضيفه" }
+    summary: { en: "A gloss comments on a commentary phrase by phrase. It corrects, adds missing restrictions, reports the relied-upon position where the commentary left it open, and points to parallel places. The Maliki route reads al-Sawi and the Hanbali route Ibn Qasim, each on the commentary already studied. The Shafi'i route reads the glosses of Qalyubi and 'Umayra on al-Mahalli's commentary on the same Minhaj. The Hanafi route reads the same issues in Ibn 'Abidin's gloss, which stands on a different base text, and so meets that text's layers as well." }
+    outcomes: [FSP410.O2, FSP410.O4, FSP410.O5]
+    practice_minutes: 60
+    practice: { en: "For two issues already studied, record what the gloss adds, corrects or settles, quoting its words; set out the three layers on one line of the base text in three columns; list the abbreviations the gloss uses for earlier authorities and resolve each." }
+    primary_source: { en: "The gloss of your route on two issues studied in modules 7 and 8, namely Ibn 'Abidin, al-Sawi, Qalyubi and 'Umayra, or Ibn Qasim: read in Arabic, recording each addition, correction and statement of the relied-upon position." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "What a gloss does", ar: "وظائف الحاشية" }, objectives: ["List five things a gloss does to a commentary", "Recognise the formula by which a gloss quotes the phrase it comments on", "Explain why the latest layer often carries the relied-upon position"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "The gloss on an issue from the chapter of sale", ar: "الحاشية على مسألة من البيع" }, objectives: ["Read the gloss on one issue from module 7 in Arabic", "Record what it adds to or corrects in the commentary", "State whether it changes your map of opinions"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "The gloss on an issue from the chapter of oaths", ar: "الحاشية على مسألة من الأيمان" }, objectives: ["Read the gloss on one issue from module 8 in Arabic", "Resolve the authorities it cites by abbreviation", "Record its statement of the relied-upon position, if it gives one"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Three layers on one line", ar: "ثلاث طبقات على سطر واحد" }, objectives: ["Set out base text, commentary and gloss on one line in three columns", "Mark what each layer contributes", "State what a reader of the base text alone would have missed"] }
+  - n: 11
+    title: { en: "Tracing an issue upward through the school's library", ar: "تتبّع المسألة في مطوّلات المذهب" }
+    summary: { en: "Behind the teaching texts stand the large works in which the school argues at length: for the Hanafi route al-Kasani's Bada'i' and the Hidaya with its commentaries; for the Maliki, al-Qarafi's Dhakhira and al-Hattab on Khalil; for the Shafi'i, al-Nawawi's Rawda and Majmu' and the two great commentaries on the Minhaj; for the Hanbali, Ibn Qudama's Mughni, al-Mardawi's Insaf and al-Buhuti's Kashshaf. You learn how these libraries are layered, find one issue in two larger works, and write the trace." }
+    outcomes: [FSP410.O2, FSP410.O5, FSP410.O6]
+    practice_minutes: 60
+    practice: { en: "Find one issue from the course in two larger works of your school and give volume and page; summarise what each adds to the teaching text; write a trace of 300 words from base text to larger work that reports the relied-upon position in the words of the authority who states it." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The school's library in layers", ar: "مكتبة المذهب طبقةً طبقة" }, objectives: ["Name the principal large works of your school with authors and death dates", "State what each is used for: argument, record of opinions or the relied-upon position", "Name the corresponding works of the other three schools"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Finding the issue in a large work", ar: "الوصول إلى المسألة في المطوّلات" }, objectives: ["Locate one issue in two larger works using chapter order and indexes", "Record edition, volume and page", "Note how the larger work words the issue differently"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Reading the fuller argument", ar: "قراءة الاستدلال المبسوط" }, objectives: ["Read the passage in one larger work in Arabic", "List the evidence and opinions it gives that the teaching text omits", "Record how it reports the positions of other schools, as its own report"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Writing the trace", ar: "كتابة مسار المسألة" }, objectives: ["Write the path of one issue from base text to larger work", "Report the relied-upon position with the authority who states it", "State what remains open in the sources you consulted"] }
+  - n: 12
+    title: { en: "Sustained unseen reading and review", ar: "قراءة متصلة لنص غير مدروس ومراجعة" }
+    summary: { en: "The course ends with independent reading. You read an unseen section of your text with its commentary at length, using only the lexicons and your key, then judge a published translation or a supplied summary of a passage against the Arabic. You draft the annotated reading you will submit and review the whole course: the layers, the terms of standing, the moves of a commentary and the library of your school, with the matching works of the other three." }
+    outcomes: [FSP410.O1, FSP410.O7, FSP410.O8]
+    practice_minutes: 60
+    practice: { en: "Read two unseen pages of your text with commentary and write the explanation of each sentence; mark and classify the departures from the Arabic in a translation or summary of one passage; retrieve from memory the books and terms of your school." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "Unseen reading at length", ar: "قراءة نص غير مدروس" }, objectives: ["Read an unseen section of your text with its commentary in Arabic", "Explain each sentence, its restrictions and exclusions", "Record every use of a lexicon or of your key"] }
+      - { n: 2, kind: seminar, minutes: 75, title: { en: "Judging a translation against the text", ar: "وزن الترجمة بالنص" }, objectives: ["Compare a published translation or supplied summary of a passage with the Arabic", "Classify each departure from the text", "State whether a reader of the translation alone would be misled, and where"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "Drafting the annotated reading", ar: "صياغة القراءة المشروحة" }, objectives: ["Set out your chosen section with its explanation in the fixed form", "Attribute every opinion and statement of standing", "Write the note on what you could not resolve"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and the next three electives", ar: "المراجعة والمقررات الثلاثة التالية" }, objectives: ["Recall the books and terms of standing of your school without notes", "Name the matching works of the other three schools", "State how this reading prepares for comparing legal methods in FSP510"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Hanafi route: 'Abd Allah b. Mahmud al-Mawsili (d. 683/1284), al-Mukhtar li-l-fatwa, with his own commentary al-Ikhtiyar li-ta'lil al-Mukhtar.", note: { en: "The text and commentary read throughout by learners on the Hanafi route." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "Maliki route: Ahmad al-Dardir (d. 1201/1786), Aqrab al-masalik li-madhhab al-Imam Malik, with his al-Sharh al-saghir and the gloss of Ahmad al-Sawi (d. 1241/1825), Bulghat al-salik.", note: { en: "The text, commentary and gloss read throughout by learners on the Maliki route." } }
+  - { id: r3, kind: primary, access: public-domain, cite: "Shafi'i route: al-Nawawi (d. 676/1277), Minhaj al-talibin, with al-Khatib al-Shirbini (d. 977/1570), Mughni al-muhtaj ila ma'rifat ma'ani alfaz al-Minhaj.", note: { en: "The text and commentary read throughout by learners on the Shafi'i route." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "Hanbali route: Musa al-Hajjawi (d. 968/1560), Zad al-mustaqni' fi ikhtisar al-Muqni', with Mansur al-Buhuti (d. 1051/1641), al-Rawd al-murbi'.", note: { en: "The text and commentary read throughout by learners on the Hanbali route." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "Hanafi route: Ibn 'Abidin (d. 1252/1836), Radd al-muhtar 'ala al-Durr al-mukhtar, and his Sharh 'Uqud rasm al-mufti.", note: { en: "The gloss read in module 10 and the guide to Hanafi conventions read in module 3." } }
+  - { id: r6, kind: primary, access: library, cite: "Maliki route: Ibn Farhun (d. 799/1397), Kashf al-niqab al-hajib min mustalah Ibn al-Hajib; Khalil b. Ishaq (d. 776/1374), al-Mukhtasar, the preface.", note: { en: "A guide to Maliki conventions and the preface whose terms al-Dardir inherits. Read in modules 2 and 3." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Shafi'i route: the glosses of Shihab al-Din al-Qalyubi (d. 1069/1659) and 'Umayra (d. 957/1550) on Jalal al-Din al-Mahalli (d. 864/1459), Kanz al-raghibin sharh Minhaj al-talibin.", note: { en: "The glosses read in module 10 by learners on the Shafi'i route." } }
+  - { id: r8, kind: primary, access: library, cite: "Shafi'i route: Muhammad b. Sulayman al-Kurdi (d. 1194/1780), al-Fawa'id al-madaniyya fi man yufta bi-qawlihi min a'immat al-Shafi'iyya.", note: { en: "The guide to later Shafi'i authorities read in module 3." } }
+  - { id: r9, kind: primary, access: library, cite: "Hanbali route: 'Abd al-Rahman b. Qasim (d. 1392/1972), Hashiyat al-Rawd al-murbi'; Ibn Badran (d. 1346/1927), al-Madkhal ila madhhab al-Imam Ahmad b. Hanbal.", note: { en: "The gloss read in module 10 and an introduction to Hanbali books and conventions." } }
+  - { id: r10, kind: reference, access: public-domain, cite: "Hanafi larger works: al-Kasani (d. 587/1191), Bada'i' al-sana'i'; al-Marghinani (d. 593/1197), al-Hidaya, with Ibn al-Humam (d. 861/1457), Fath al-qadir.", note: { en: "Used for tracing an issue upward in module 11 on the Hanafi route." } }
+  - { id: r11, kind: reference, access: library, cite: "Maliki larger works: al-Qarafi (d. 684/1285), al-Dhakhira; al-Hattab (d. 954/1547), Mawahib al-jalil li-sharh Mukhtasar Khalil.", note: { en: "Used for tracing an issue upward in module 11 on the Maliki route." } }
+  - { id: r12, kind: reference, access: public-domain, cite: "Shafi'i larger works: al-Nawawi (d. 676/1277), Rawdat al-talibin and al-Majmu' sharh al-Muhadhdhab; Ibn Hajar al-Haytami (d. 974/1567), Tuhfat al-muhtaj; Shams al-Din al-Ramli (d. 1004/1596), Nihayat al-muhtaj.", note: { en: "Used for tracing an issue upward in module 11 on the Shafi'i route." } }
+  - { id: r13, kind: reference, access: public-domain, cite: "Hanbali larger works: Ibn Qudama (d. 620/1223), al-Mughni; al-Mardawi (d. 885/1480), al-Insaf fi ma'rifat al-rajih min al-khilaf; al-Buhuti (d. 1051/1641), Kashshaf al-qina' 'an matn al-Iqna'.", note: { en: "Used in modules 3 and 11 on the Hanbali route." } }
+  - { id: r14, kind: reference, access: public-domain, cite: "Legal lexicons: Najm al-Din al-Nasafi (d. 537/1142), Tilbat al-talaba (Hanafi); al-Rassa' (d. 894/1489), Sharh Hudud Ibn 'Arafa (Maliki); al-Fayyumi (d. c. 770/1368), al-Misbah al-munir (Shafi'i); al-Ba'li (d. 709/1309), al-Muttali' (Hanbali).", note: { en: "One lexicon of legal terms for each route, used from module 1 onward." } }
+  - { id: r15, kind: reference, access: open, cite: "al-Mawsu'a al-fiqhiyya (Kuwait: Wizarat al-Awqaf wa-l-Shu'un al-Islamiyya, 45 vols).", note: { en: "A modern encyclopaedia arranged by term, used only to locate an issue in the classical books." } }
+  - { id: r16, kind: reference, access: public-domain, cite: "E. C. Howard (trans.), Minhaj et Talibin: A Manual of Muhammadan Law according to the School of Shafii, from the French edition of L. W. C. van den Berg (London: W. Thacker, 1914).", note: { en: "An old English version of the Shafi'i text, tested against the Arabic in module 12." } }
+  - { id: r17, kind: secondary, access: library, cite: "Mohammad Fadel, 'The Social Logic of Taqlid and the Rise of the Mukhtasar', Islamic Law and Society 3 (1996).", note: { en: "On why the short school text arose and what it was for. Read for module 1." } }
+  - { id: r18, kind: secondary, access: library, cite: "Wael B. Hallaq, Authority, Continuity and Change in Islamic Law (Cambridge University Press, 2001).", note: { en: "On ranks of jurists, preference among opinions and the work of commentary." } }
+  - { id: r19, kind: secondary, access: library, cite: "Norman Calder, Islamic Jurisprudence in the Classical Era, ed. Colin Imber (Cambridge University Press, 2010).", note: { en: "Close readings of school texts and commentaries by a modern scholar." } }
+  - { id: r20, kind: secondary, access: library, cite: "Talal Al-Azem, Rule-Formulation and Binding Precedent in the Madhhab-Law Tradition: Ibn Qutlubugha's Commentary on the Compendium of Quduri (Brill, 2017).", note: { en: "A study of how a school fixes its relied-upon position. Background for modules 3 and 7." } }
+terms:
+  - { term: matn, ar: المتن, gloss: { en: "The short base text that a commentary explains." } }
+  - { term: mukhtasar, ar: المختصر, gloss: { en: "An abridged text of a school's law, made for teaching and memorising." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary on a base text." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss on a commentary, phrase by phrase." } }
+  - { term: khutbat al-kitab, ar: خطبة الكتاب, gloss: { en: "The author's preface, where he states his source and method." } }
+  - { term: mustalah, ar: المصطلح, gloss: { en: "The conventions and technical terms of an author or a school." } }
+  - { term: qayd, ar: القيد, gloss: { en: "A restriction in a sentence that narrows its ruling." } }
+  - { term: muhtaraz, ar: المحترَز, gloss: { en: "The case that a restriction is there to exclude." } }
+  - { term: hadd, ar: الحدّ, gloss: { en: "A definition that includes all of its members and excludes all else." } }
+  - { term: ta'lil, ar: التعليل, gloss: { en: "Giving the rationale of a rule." } }
+  - { term: dalil, ar: الدليل, gloss: { en: "The evidence cited for a rule." } }
+  - { term: far', ar: الفرع, gloss: { en: "A particular case treated under a general rule." } }
+  - { term: mu'tamad, ar: المعتمد, gloss: { en: "The relied-upon position of a school as its later authorities fix it." } }
+  - { term: rajih, ar: الراجح, gloss: { en: "The preferred opinion, in Maliki usage the one stronger in evidence." } }
+  - { term: mashhur, ar: المشهور, gloss: { en: "The well-known opinion; a term of standing in Maliki and Shafi'i texts with different senses." } }
+  - { term: zahir al-riwaya, ar: ظاهر الرواية, gloss: { en: "In the Hanafi school, the doctrine of the six widely transmitted books of Muhammad al-Shaybani." } }
+  - { term: "'alayhi al-fatwa", ar: عليه الفتوى, gloss: { en: "A Hanafi phrase marking the opinion on which fatwa is given." } }
+  - { term: ma jara bihi al-'amal, ar: ما جرى به العمل, gloss: { en: "In the Maliki school, the opinion that judicial practice has followed." } }
+  - { term: qawl, ar: القول, gloss: { en: "An opinion; in Shafi'i usage, a statement of al-Shafi'i himself." } }
+  - { term: wajh, ar: الوجه, gloss: { en: "In Shafi'i and Hanbali usage, a view derived by the school's later jurists." } }
+  - { term: tariq, ar: الطريق, gloss: { en: "In Shafi'i usage, a way of reporting what the school's doctrine is." } }
+  - { term: al-qadim wa-l-jadid, ar: القديم والجديد, gloss: { en: "The old and new doctrine of al-Shafi'i, before and after his move to Egypt." } }
+  - { term: al-azhar, ar: الأظهر, gloss: { en: "In the Minhaj, the stronger of two statements of al-Shafi'i when the other is also strong." } }
+  - { term: al-asahh, ar: الأصحّ, gloss: { en: "In the Minhaj, the stronger of two views of the followers when the other is also strong." } }
+  - { term: riwaya, ar: الرواية, gloss: { en: "In Hanbali and Maliki usage, an opinion transmitted from the founder." } }
+  - { term: takhrij, ar: التخريج, gloss: { en: "Deriving the school's answer to a case from the founder's ruling on a like case." } }
+  - { term: tashih, ar: التصحيح, gloss: { en: "A later jurist's declaration of which opinion is the sound one in the school." } }
+  - { term: tarjih, ar: الترجيح, gloss: { en: "Giving preference to one opinion over another on stated grounds." } }
+  - { term: ashab, ar: الأصحاب, gloss: { en: "The jurists of a school after its founder." } }
+  - { term: rukn, ar: الركن, gloss: { en: "A pillar: an integral part without which an act is not valid." } }
+  - { term: shart, ar: الشرط, gloss: { en: "A condition that must be met outside the act itself." } }
+  - { term: wajib, ar: الواجب, gloss: { en: "A required act, which Hanafi and Hanbali texts distinguish from a pillar in prayer." } }
+  - { term: khiyar, ar: الخيار, gloss: { en: "An option to confirm or cancel a contract." } }
+  - { term: yamin, ar: اليمين, gloss: { en: "An oath; plural ayman." } }
+  - { term: nadhr, ar: النذر, gloss: { en: "A vow by which a person binds himself to an act of devotion." } }
+  - { term: mutawwalat, ar: المطوّلات, gloss: { en: "The large works in which a school argues its law at length." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on books and terms and closes with practice on lines from the learner's own route text, with model explanations for self-correction. Every module ends with a practice set. Reading exercises exist in four parallel versions, one for each route. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "An annotated reading of one section of your school's text" }
+    minutes: 300
+    brief: { en: "Choose from the list for your route a section of fifteen to twenty-five lines of the base text in a chapter not studied in the course. Present the text fully vowelled. Explain each sentence in English: its subject, ruling, restrictions and what each restriction excludes, following the commentary. Gloss every technical term with a reference to a legal lexicon. Record the evidence and reasoning the commentary gives. Map each opinion the commentary reports, with its holder and its term of standing, and state the relied-upon position in the words of the authority who fixes it. Follow one issue into the gloss and one larger work of the school, with volume and page. Write 250 words on what you could not resolve. Stay within your school's books. Do not compare the schools in order to choose, and do not apply the passage to any person's case." }
+    rubric:
+      - { criterion: "Accuracy of reading", levels: ["Vowelling and sense are often wrong", "The main sense is right; restrictions are missed or misread", "Each sentence is read correctly with its restrictions and exclusions", "The reading is exact throughout, including difficult pronoun references and elliptical phrases"] }
+      - { criterion: "Use of commentary, gloss and lexicon", levels: ["Explains from general knowledge without the commentary", "Uses the commentary loosely and without references", "Follows the commentary closely, cites the lexicon, and uses the gloss and one larger work", "Shows what each layer contributes and notes where the layers differ"] }
+      - { criterion: "Standing of opinions", levels: ["Opinions are not distinguished", "Opinions are listed without holders or terms of standing", "Each opinion has its holder and term, and the relied-upon position is reported from a named authority", "The school's conventions are applied precisely, including any place where the base text departs from the later relied-upon position"] }
+      - { criterion: "Restraint and attribution", levels: ["Gives a ruling for a case or ranks the schools", "Mostly descriptive, with some unattributed judgments", "Every statement is attributed and nothing is applied to a person's case", "Attribution is complete, the limits of the reading are stated, and unresolved points are left open honestly"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in four parallel versions, one for each route, in three parts: recall of the books, authors and terms of standing of your school and the matching works of the others; explanation of an unseen passage of your text with its commentary; and judgment of a short summary of a passage against the Arabic. It is not timed and can be retaken after review, with different passages." }
+    blueprint:
+      - { outcome: FSP410.O1, weight: 25, demand: apply }
+      - { outcome: FSP410.O2, weight: 10, demand: remember }
+      - { outcome: FSP410.O3, weight: 15, demand: understand }
+      - { outcome: FSP410.O4, weight: 15, demand: analyze }
+      - { outcome: FSP410.O5, weight: 10, demand: analyze }
+      - { outcome: FSP410.O6, weight: 10, demand: apply }
+      - { outcome: FSP410.O7, weight: 10, demand: evaluate }
+      - { outcome: FSP410.O8, weight: 5, demand: create }
+labs: [fiqh-comparison]
+scope_notes:
+  en: >-
+    This course studies how jurists reasoned in the books of one school; it gives no ruling for any person's case
+    and ranks no school. The four routes are equal and parallel. No route blends the schools into a single ruling,
+    and the one lesson that sets the schools side by side describes their schemes without choosing among them. The
+    relied-upon position is reported in the words of the school's own authorities, never selected by the learner.
+    Chapters on judgeship and testimony are read as texts; reading them confers no authority to judge or to issue
+    fatwa. Examples are the textbook cases of the commentaries.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

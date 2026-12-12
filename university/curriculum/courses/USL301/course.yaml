@@ -1,0 +1,276 @@
+id: USL301
+kind: core
+title:
+  en: "Usul al-fiqh I: sources and interpretive principles"
+  ar: "أصول الفقه ١: الأدلة وقواعد الاستنباط"
+short:
+  en: How jurists justify a ruling. The legal value, the agreed and disputed sources, and the rules for reading a text, from al-Juwayni's Waraqat.
+  ar: كيف يستدل الفقهاء على الحكم. الحكم الشرعي والأدلة المتفق عليها والمختلف فيها وقواعد فهم النص، من ورقات الجويني.
+domain: usul
+domains: [usul, fiqh]
+year: 3
+semester: 5
+hours: 80
+requires: [FIQ202, LOG201]
+concurrent: []
+description:
+  en: >-
+    You already know rulings and the four schools. This course asks how a ruling is justified. It opens with
+    disagreements you met in the fiqh courses and shows that behind each lies a difference of method. You then
+    read al-Juwayni's Waraqat in Arabic, section by section, with al-Mahalli's commentary beside it, and widen
+    each section with the Hanafi, Maliki and Hanbali manuals so that every school speaks in its own terms. The
+    order is: the legal value and its kinds; the Qur'an and the Sunna as sources, and what kind of knowledge a
+    report yields; the rules of language (clear and unclear, command and prohibition, general and specific,
+    unqualified and qualified); abrogation and the handling of conflicting evidence; consensus; analogy and the
+    search for the effective cause; and the sources the schools dispute, such as juristic preference, unattested
+    benefit, custom and the practice of Madina. The course ends by following published arguments step by step and
+    locating the exact step at which two schools part. You explain methods and attribute them. You derive no
+    ruling.
+why:
+  en: >-
+    USL302 continues directly with the legal maxims, the purposes of the law, the causes of disagreement, ijtihad
+    and fatwa. FIQ302 requires this course, and through USL302 so do ETH401 and SEM501. QUR401 reads the legal
+    verses with these tools, and the fiqh and usul track (FSP510) compares the methods of the schools in depth.
+outcomes:
+  - { id: USL301.O1, level: understand, text: { en: "Explain the methods of evidence and interpretation of Sunni legal theory, attributing each position to the school or scholar that holds it and citing a text." } }
+  - { id: USL301.O2, level: remember, text: { en: "Define the terms of al-Juwayni's Waraqat (the legal values, command, prohibition, general, specific, abrogation, consensus, analogy and the rest) and give an example of each." } }
+  - { id: USL301.O3, level: apply, text: { en: "Classify a given ruling by its defining value and its declaratory value as the majority and as the Hanafis classify it." } }
+  - { id: USL301.O4, level: analyze, text: { en: "Identify in a legal text the linguistic feature at issue (command, prohibition, general, specific, unqualified, qualified, clear or unclear) and state the rule each school applies to it." } }
+  - { id: USL301.O5, level: understand, text: { en: "Explain the authority, conditions and kinds of the Qur'an, the Sunna, consensus and analogy as sources, and the positions of the schools on the solitary report and on the disputed sources." } }
+  - { id: USL301.O6, level: analyze, text: { en: "Break an analogy into its four pillars, name the method by which its effective cause was identified, and state a recognised objection to it." } }
+  - { id: USL301.O7, level: analyze, text: { en: "Set out a published juristic argument as numbered steps and locate the step at which two schools diverge." } }
+  - { id: USL301.O8, level: evaluate, text: { en: "Assess whether a summary of a school's reasoning is accurate and fairly worded, and correct it from the school's own texts." } }
+modules:
+  - n: 1
+    title: { en: "From rulings to reasons: what legal theory asks", ar: "من الفروع إلى الأصول: موضوع علم أصول الفقه" }
+    summary: { en: "The course starts from what you know. Three disagreements from the fiqh courses are restated, and behind each a question of method appears: how a particle is read, whether a word is literal, which report is acted on. From there you define the discipline, learn its short history from al-Shafi'i's Risala to the school manuals, and read the opening of the Waraqat in Arabic." }
+    outcomes: [USL301.O1, USL301.O2]
+    practice_minutes: 60
+    practice: { en: "Sort fifteen questions into fiqh and usul al-fiqh; match ten works of legal theory to author, school and century; write three sentences that state a disagreement and name the question of method behind it." }
+    primary_source: { en: "The opening of al-Juwayni's Waraqat with al-Mahalli's commentary, in Arabic with a glossary: you mark each definition and restate it in your own words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Three disagreements and the question behind each", ar: "ثلاث مسائل خلافية والسؤال الذي وراء كل منها" }, objectives: ["Restate three disagreements from FIQ101 and FIQ202 with each school's ruling", "Name the question of method that lies behind each one", "Distinguish a question of fiqh from a question of usul al-fiqh"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Definition, subject and benefit of the discipline", ar: "حدّ علم الأصول وموضوعه وفائدته" }, objectives: ["Define usul al-fiqh as a compound phrase and as the name of a discipline, following the Waraqat", "State its subject matter, the general proofs, and how it differs from fiqh and from the legal maxims", "Explain what the discipline is for and what it does not license a student to do"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "A short history: from the Risala to the manuals", ar: "تاريخ موجز: من الرسالة إلى المتون" }, objectives: ["Describe the place of al-Shafi'i's Risala in the history of the discipline", "Distinguish the way of the theologians from the way of the Hanafi jurists and name two books of each", "Place ten authors of legal theory on a timeline by school"] }
+      - { n: 4, kind: reading, minutes: 80, title: { en: "Reading the opening of the Waraqat", ar: "قراءة فاتحة الورقات" }, objectives: ["Read the opening section of the Waraqat in Arabic with al-Mahalli's commentary", "Explain its definitions of fiqh, knowledge, ignorance, supposition and doubt", "Outline the whole text from its own list of chapters"] }
+  - n: 2
+    title: { en: "The legal value", ar: "الحكم الشرعي" }
+    summary: { en: "Before asking how a ruling is proved, you must know what a ruling is. This module sets out the defining values (five for the majority, seven for the Hanafis), the declaratory values (cause, condition, impediment, valid and void, strict rule and concession), and the person addressed by the law. Each scheme is given in the words of its own school." }
+    outcomes: [USL301.O2, USL301.O3]
+    practice_minutes: 70
+    practice: { en: "Classify twenty acts from the worship and transaction chapters under the majority and the Hanafi schemes, citing a primer; identify cause, condition and impediment in eight rulings; decide capacity in six short fictional cases as a named manual would." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The five values and the Hanafi seven", ar: "الأحكام التكليفية: خمسة عند الجمهور وسبعة عند الحنفية" }, objectives: ["Define wajib, mandub, mubah, makruh and haram as the Waraqat does", "Explain the Hanafi distinction between fard and wajib and between the two kinds of makruh", "Classify ten acts under both schemes, citing a primer"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Kinds of obligation", ar: "أقسام الواجب" }, objectives: ["Distinguish individual from communal obligation", "Distinguish an obligation with a fixed time from one without, and a specified act from a choice among acts", "Explain the principle that what an obligation cannot be completed without is itself obligatory, and its limits"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Cause, condition, impediment; valid and void", ar: "الحكم الوضعي: السبب والشرط والمانع والصحة والبطلان" }, objectives: ["Define sabab, shart and mani' and identify each in a worked example", "Distinguish sahih, batil and the Hanafi fasid", "Define 'azima and rukhsa and give two examples of each"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Who is addressed: capacity and what impairs it", ar: "المحكوم عليه: الأهلية وعوارضها" }, objectives: ["Distinguish capacity for obligation from capacity for performance", "List the impairments of capacity the manuals discuss, such as minority, insanity, forgetfulness and coercion", "Explain the Waraqat's statement on who falls under the address of the law"] }
+  - n: 3
+    title: { en: "The Qur'an as a source of law", ar: "القرآن الكريم دليلًا شرعيًا" }
+    summary: { en: "QUR201 and QUR202 studied the Qur'an's collection and readings as sciences of the text. This module takes the jurist's side: why the transmission is treated as definitive, why most verses are nonetheless open to more than one reading, how rulings are signalled, and whether a non-canonical reading can serve as evidence. Verses are cited by number throughout." }
+    outcomes: [USL301.O1, USL301.O5]
+    practice_minutes: 70
+    practice: { en: "Classify fifteen legal verses, cited by number, as definitive or probable in indication with a reason; identify how the ruling is signalled in ten; chart the positions of the four schools on non-canonical readings with a source for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Authority and transmission", ar: "الحجية والثبوت" }, objectives: ["State how the legal theorists define the Qur'an for their purposes", "Explain why its transmission is treated as definitive", "Distinguish definitive transmission from definitive indication"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Definitive and probable in meaning", ar: "قطعي الدلالة وظنيّها" }, objectives: ["Classify ten legal verses, cited by number, as definitive or probable in indication and give the reason", "Explain why most juristic disagreement arises in the probable", "Relate the distinction to the grades of clarity studied in module 5"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The legal verses and how rulings are signalled", ar: "آيات الأحكام وأساليب بيان الحكم" }, objectives: ["Describe the ways a ruling is signalled: command, report, praise, blame, promise and threat", "Explain why the classical estimates of the number of legal verses differ", "Name the works on the legal verses by al-Jassas, Ibn al-'Arabi and al-Qurtubi with their schools"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Non-canonical readings as evidence", ar: "الاحتجاج بالقراءة الشاذة" }, objectives: ["Define a shadhdh reading as the legal theorists use the term", "Report the Hanafi and Hanbali use of such readings as evidence and the Maliki and Shafi'i objections", "Trace the effect on one ruling: consecutive fasting in the expiation of an oath, Qur'an 5:89"] }
+  - n: 4
+    title: { en: "The Sunna as a source of law", ar: "السنة النبوية دليلًا شرعيًا" }
+    summary: { en: "HAD201 taught the terminology of reports from the hadith scholar's side. Here the question is the jurist's: what does a report oblige? You read al-Shafi'i's argument for the authority of the Sunna, classify words, acts and approvals, and set out the conditions each school places on acting upon a solitary report. This is where much of the difference between the schools begins." }
+    outcomes: [USL301.O1, USL301.O5]
+    practice_minutes: 70
+    practice: { en: "Classify twelve reported acts by kind as the Waraqat does; for six solitary reports state which school's stated condition is at issue; write an attributed paragraph on the mursal report in the four schools." }
+    primary_source: { en: "A passage of al-Shafi'i's Risala on the authority of the Sunna and the kinds of bayan, in Arabic with a facing translation: you list his premises and his conclusion in order." }
+    lessons:
+      - { n: 1, kind: reading, minutes: 80, title: { en: "Authority of the Sunna and its relation to the Qur'an", ar: "حجية السنة ومنزلتها من القرآن" }, objectives: ["Summarise al-Shafi'i's argument in the Risala for the authority of the Sunna", "Describe the Sunna as confirming, explaining and adding to the Qur'an", "Explain bayan as al-Shafi'i classifies it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Words, acts and approvals", ar: "الأقوال والأفعال والتقريرات" }, objectives: ["Classify the acts of the Prophet as the Waraqat does: acts of devotion, acts of nature and custom, and acts special to him", "State the positions on what an act of devotion implies when nothing indicates its value", "Explain tacit approval and its conditions"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Mass-transmitted and solitary reports", ar: "المتواتر والآحاد وما يفيده كل منهما" }, objectives: ["Define mutawatir and ahad as the legal theorists do and compare with HAD201", "State what kind of knowledge each is said to yield and who differed", "Explain the Hanafi middle category, the mashhur report"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Conditions for acting on a solitary report", ar: "شروط العمل بخبر الواحد عند المذاهب" }, objectives: ["State the Hanafi tests of general necessity, the narrator's own practice and conflict with analogy", "State the Maliki weighing of a report against the practice of Madina", "State the Shafi'i and Hanbali position and the four schools' views of the mursal report"] }
+  - n: 5
+    title: { en: "Language I: how a text yields meaning", ar: "دلالات الألفاظ ١: كيف يدل النص على معناه" }
+    summary: { en: "Most of legal theory is a theory of reading. This module gives the two classical maps of clarity, the majority's and the Hanafis', and the two accounts of what a text implies beyond what it says. A workshop then follows two famous words, one shared between two meanings and one read literally or figuratively, through the schools." }
+    outcomes: [USL301.O2, USL301.O4]
+    practice_minutes: 70
+    practice: { en: "Grade fifteen expressions for clarity under both schemes; label twelve inferences as the stated meaning, the concordant implication or the counter-implication; say for each whether the Hanafis would accept it and why." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Grades of clarity in the majority scheme", ar: "مراتب الوضوح عند الجمهور" }, objectives: ["Define nass, zahir, mu'awwal, mujmal and mubayyan as the Waraqat does", "Classify ten expressions by grade", "State the conditions the manuals give for a valid ta'wil"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Grades of clarity and obscurity in the Hanafi scheme", ar: "مراتب الوضوح والخفاء عند الحنفية" }, objectives: ["List the four grades of clarity (zahir, nass, mufassar, muhkam) and the four of obscurity (khafi, mushkil, mujmal, mutashabih)", "Explain which grade prevails when two conflict", "Map the Hanafi terms onto the majority's and note where they do not match"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What is said and what is understood", ar: "المنطوق والمفهوم ودلالات الحنفية الأربع" }, objectives: ["Distinguish mantuq from mafhum, and the concordant implication from the counter-implication", "List the Hanafi four: the expression, the indication, the implication and the requirement of the text", "Report the Hanafi rejection of the counter-implication and the majority's conditions for it"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: literal, figurative and shared words", ar: "ورشة: الحقيقة والمجاز والمشترك في النصوص الشرعية" }, objectives: ["Explain the rule that speech is taken literally unless an indicator prevents it", "Trace how the shared word qur' in Qur'an 2:228 divides the schools", "Chart the readings of the verb of touching in Qur'an 4:43 as literal or figurative by school"] }
+  - n: 6
+    title: { en: "Language II: command and prohibition", ar: "دلالات الألفاظ ٢: الأمر والنهي" }
+    summary: { en: "ARB301 studies the rhetorical uses of the imperative. Legal theory asks a different question: when the law commands with no further sign, what follows? Obligation or recommendation, once or repeatedly, at once or at leisure? And does a prohibition make the forbidden act void? You learn the positions, who holds them and one ruling that turns on each." }
+    outcomes: [USL301.O2, USL301.O4]
+    practice_minutes: 70
+    practice: { en: "For fifteen commands and prohibitions in legal texts, state the default force and any indicator that moves it; for five rulings name the rule about commands on which the schools differ; classify eight prohibited acts by the ground of the prohibition." }
+    primary_source: { en: "The chapters on command and prohibition in the Waraqat with al-Mahalli's commentary, in Arabic: you turn each sentence into a rule and attach the example the commentator gives." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The command: form and default force", ar: "الأمر: صيغته ودلالته عند الإطلاق" }, objectives: ["Define amr as the Waraqat does and identify its forms", "State the majority position that an unqualified command indicates obligation, and the other positions reported", "List the meanings a command form can carry when an indicator is present"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Once or repeatedly, now or later", ar: "دلالة الأمر على المرة والتكرار والفور والتراخي" }, objectives: ["Report the positions on whether a command requires repetition", "Report the positions on whether a command requires immediate performance", "Trace the effect on the timing of the pilgrimage for one who is able, as each school states it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Command after prohibition, and who is included", ar: "الأمر بعد الحظر ومن يدخل في الخطاب" }, objectives: ["State the positions on a command that follows a prohibition, with the example of Qur'an 5:2", "Explain the Waraqat's statement on who enters the address of a command", "Report the discussion of whether a command to do a thing is a prohibition of its opposite"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Prohibition and what it does to an act", ar: "النهي وأثره في المنهي عنه" }, objectives: ["Define nahy and state its default force", "Distinguish prohibition for the act itself from prohibition for something attached to it", "Compare the majority and Hanafi positions on whether prohibition entails invalidity, with a prohibited sale as the example"] }
+  - n: 7
+    title: { en: "Language III: general and specific, unqualified and qualified", ar: "دلالات الألفاظ ٣: العام والخاص والمطلق والمقيد" }
+    summary: { en: "A text may cover every member of a class or only some. You learn the forms of generality, the instruments that specify a general text, and the deep difference between the Hanafis, who treat the unspecified general text as definitive, and the majority, who treat it as probable. The module ends with the unqualified and the qualified and when one is read in the light of the other." }
+    outcomes: [USL301.O4, USL301.O7]
+    practice_minutes: 70
+    practice: { en: "Identify the form of generality in fifteen texts; name the specifier and its kind in ten; decide for eight pairs of texts whether the unqualified is read by the qualified, under the Shafi'i and the Hanafi rules." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The general and its forms", ar: "العام وصيغه" }, objectives: ["Define the general expression and list the forms of generality the Waraqat gives", "Identify the form of generality in ten texts", "State the rule that regard is to the generality of the wording and not the particular occasion, and who qualified it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Specification and its instruments", ar: "التخصيص وأدواته" }, objectives: ["Distinguish connected specifiers (exception, condition, qualifying attribute) from separate ones", "State the conditions of a valid exception", "Report the positions on specifying the Qur'an by a solitary report and by analogy"] }
+      - { n: 3, kind: lesson, minutes: 80, title: { en: "Is the general definitive? Two positions", ar: "دلالة العام بين القطع والظن" }, objectives: ["State the Hanafi position that an unspecified general text is definitive and the majority position that it is probable", "Explain the Hanafi view of a later specifier as partial abrogation", "Trace the effect on one disagreement documented in Bidayat al-mujtahid"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Unqualified and qualified", ar: "المطلق والمقيد" }, objectives: ["Define mutlaq and muqayyad", "State the cases in which ruling and cause are the same or different", "Compare the Shafi'i and Hanafi positions on the believing slave in the expiations of Qur'an 4:92 and 58:3"] }
+  - n: 8
+    title: { en: "Abrogation and conflicting evidence", ar: "النسخ والتعارض والترجيح" }
+    summary: { en: "QUR201 treated abrogation as one of the sciences of the Qur'an. This module takes the theory: how the legal theorists define it, its conditions, what can abrogate what, and al-Shafi'i's distinctive position. It then sets out what a jurist does when two proofs seem to conflict, and why the majority and the Hanafis order the steps differently." }
+    outcomes: [USL301.O1, USL301.O4, USL301.O7]
+    practice_minutes: 70
+    practice: { en: "Decide for ten pairs of texts whether the relation is specification, abrogation or neither, with the condition that decides it; order the steps a majority jurist and a Hanafi jurist would take on four apparent conflicts; name the ground of preference in eight published arguments." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Abrogation as the legal theorists define it", ar: "النسخ عند الأصوليين" }, objectives: ["Define naskh as the Waraqat does and distinguish it from specification", "State its conditions and how abrogation is known", "Distinguish the early broad use of the word from the later technical one"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "What abrogates what", ar: "ما ينسخ وما يُنسخ" }, objectives: ["List the cases the Waraqat allows and those it excludes", "Report al-Shafi'i's position on Qur'an and Sunna abrogating each other and the majority's reply", "Explain why consensus and analogy are not said to abrogate"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Apparent conflict: reconcile, abrogate, prefer", ar: "التعارض: الجمع والنسخ والترجيح" }, objectives: ["State the Waraqat's cases of conflict between two general texts, two specific texts, and one of each", "Compare the majority order of steps with the Hanafi order", "Follow the steps on one pair of reports as a named commentator applies them"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: grounds of preference", ar: "ورشة: وجوه الترجيح" }, objectives: ["List grounds of preference in the chain, in the text and from outside", "Identify the ground used in six published arguments", "Explain why a ground accepted by one school may be rejected by another"] }
+  - n: 9
+    title: { en: "Consensus", ar: "الإجماع" }
+    summary: { en: "The third source. You learn how consensus is defined, the texts cited for its authority, whose agreement counts and when it is complete, and the forms that are disputed: tacit consensus, consensus restricted to the Companions, and the practice of the people of Madina as the Malikis argue for it. A workshop teaches you to check a claim of consensus before repeating it." }
+    outcomes: [USL301.O2, USL301.O5, USL301.O8]
+    practice_minutes: 70
+    practice: { en: "Sort twelve statements into explicit consensus, tacit consensus, majority view and school doctrine; check five claims of consensus against a second source; rewrite three loose claims as exact attributed sentences." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Definition and authority", ar: "تعريف الإجماع وحجيته" }, objectives: ["Define ijma' as the Waraqat does", "State the evidences cited for its authority, including Qur'an 4:115, and al-Shafi'i's discussion", "Report the objections raised and by whom"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Whose agreement, and when", ar: "أهل الإجماع وشروط انعقاده" }, objectives: ["State who counts as a party to consensus", "Report the positions on whether the passing of the generation is a condition", "Report the positions on consensus reached after an earlier disagreement"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Tacit consensus, the Companions and Madina", ar: "الإجماع السكوتي وإجماع الصحابة وعمل أهل المدينة" }, objectives: ["Distinguish explicit from tacit consensus and report the positions on the latter", "State the Zahiri position, and the narration from Ahmad, that restrict binding consensus to the Companions", "Explain the Maliki argument from the practice of Madina in its own terms"] }
+      - { n: 4, kind: workshop, minutes: 80, title: { en: "Workshop: checking a claim of consensus", ar: "ورشة: التحقق من دعوى الإجماع" }, objectives: ["Find a reported consensus in Ibn al-Mundhir's al-Ijma'", "Compare it with the report of agreement or disagreement in Bidayat al-mujtahid", "Write an attributed sentence that states exactly what is claimed and by whom"] }
+  - n: 10
+    title: { en: "Analogy", ar: "القياس" }
+    summary: { en: "The fourth source and the one closest to the logic of LOG201. An analogy has four pillars, and everything depends on the effective cause: what makes a cause sound, how it is found, and how an opponent attacks it. You learn the kinds of analogy the Waraqat lists, and the case against analogy as its opponents, Zahiri and Twelver Shi'i, state it." }
+    outcomes: [USL301.O2, USL301.O6]
+    practice_minutes: 70
+    practice: { en: "Break ten published analogies into their four pillars; name the method by which the cause was identified in six; state one recognised objection to each of four analogies; restate two as syllogisms and test their form." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The four pillars", ar: "أركان القياس" }, objectives: ["Define qiyas as the Waraqat does", "Identify the original case, the new case, the ruling and the effective cause in three analogies", "Restate an analogy in the syllogistic form learned in LOG201"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The effective cause and its conditions", ar: "العلة وشروطها" }, objectives: ["Distinguish the effective cause from the underlying wisdom and from the occasioning cause", "State the conditions of a sound cause: apparent, stable, suitable and extendable", "State the cause of riba in the six commodities as each of the four schools gives it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How the cause is found", ar: "مسالك العلة" }, objectives: ["List the methods: text, consensus, suitability, elimination, and co-presence with co-absence", "Distinguish refining, extracting and verifying the cause", "Name the method used in four published analogies"] }
+      - { n: 4, kind: lesson, minutes: 80, title: { en: "Kinds of analogy, objections, and those who reject it", ar: "أقسام القياس والاعتراضات عليه ومنكروه" }, objectives: ["Distinguish the analogy of cause, of indication and of resemblance as the Waraqat does", "State three recognised objections to an analogy", "Report the rejection of analogy by Ibn Hazm and by Twelver Shi'i jurists, and the majority's reply, each in its own terms"] }
+  - n: 11
+    title: { en: "The disputed sources", ar: "الأدلة المختلف فيها" }
+    summary: { en: "Beyond the four agreed sources lie the proofs on which the schools differ: presumption of continuity, juristic preference, unattested benefit, custom, blocking the means, the opinion of a Companion and the laws of earlier communities. Each is defined by the school that relies on it, and each criticism is stated by the school that makes it. The purposes of the law in depth are left to USL302." }
+    outcomes: [USL301.O1, USL301.O5, USL301.O8]
+    practice_minutes: 70
+    practice: { en: "Identify the disputed source at work in twelve rulings; complete a table of seven disputed sources by four schools from the schools' own manuals; correct five inaccurate summaries of a school's position." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Presumption of continuity and the original state", ar: "الاستصحاب والأصل في الأشياء" }, objectives: ["Define istishab and its kinds", "State the Waraqat's discussion of prohibition and permission as the original rule", "Identify presumption of continuity in two rulings"] }
+      - { n: 2, kind: lesson, minutes: 80, title: { en: "Juristic preference and unattested benefit", ar: "الاستحسان والمصلحة المرسلة" }, objectives: ["Define istihsan as the Hanafis and the Malikis define it and report al-Shafi'i's criticism", "Define maslaha mursala and state the three conditions al-Ghazali sets in the Mustasfa", "Explain why later writers say much of this disagreement is over words"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Custom and blocking the means", ar: "العرف وسدّ الذرائع" }, objectives: ["Define 'urf and its conditions", "Define sadd al-dhara'i' in the Maliki and Hanbali accounts and state the Shafi'i reservation", "Trace the effect on the 'ina sale, which FIQ301 describes"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "The Companion's opinion and earlier revealed laws", ar: "قول الصحابي وشرع من قبلنا" }, objectives: ["Report the positions on the opinion of a Companion as evidence", "Report the positions on the laws of earlier communities", "Draw a table of the disputed sources by school using each school's own manual"] }
+  - n: 12
+    title: { en: "Following an argument step by step", ar: "تتبّع الاستدلال خطوة خطوة" }
+    summary: { en: "The parts now come together. You learn the order in which proofs are consulted, read a complete issue in Ibn Rushd's Bidayat al-mujtahid in Arabic, number the steps of each school's reasoning, and find the step at which they separate. The Waraqat's closing lines on the mufti and on ijtihad are read in outline only: USL302 treats them fully. The module closes with cumulative review." }
+    outcomes: [USL301.O1, USL301.O7, USL301.O8]
+    practice_minutes: 70
+    practice: { en: "Cumulative retrieval of the definitions of the Waraqat; two further issues from Bidayat al-mujtahid to set out in numbered steps with the point of divergence marked; a set of eight summaries to check for accuracy and fair wording." }
+    primary_source: { en: "One complete issue from Ibn Rushd's Bidayat al-mujtahid, in Arabic with a glossary: you number the steps of each school's reasoning and name the principle used at each step." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The order of the proofs", ar: "ترتيب الأدلة" }, objectives: ["State the order of proofs given at the end of the Waraqat", "Summarise in outline what the Waraqat says of the mufti, the questioner and ijtihad, and note that USL302 treats them in full", "Describe the parts of a complete juristic argument"] }
+      - { n: 2, kind: reading, minutes: 80, title: { en: "Reading an argument in Bidayat al-mujtahid", ar: "قراءة استدلال في بداية المجتهد" }, objectives: ["Read one issue in Bidayat al-mujtahid in Arabic with a glossary", "Number the steps of each school's reasoning as Ibn Rushd reports them", "Name the principle of legal theory used at each step"] }
+      - { n: 3, kind: workshop, minutes: 80, title: { en: "Workshop: locating the point of divergence", ar: "ورشة: تحديد موضع الافتراق" }, objectives: ["Set two schools' reasoning on one issue side by side in numbered steps", "Locate the first step at which they diverge and classify it", "Check a summary of each school against the school's own manual and correct it"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Recall the definitions of the Waraqat without notes", "Classify twenty short texts by the linguistic rule at issue", "Explain which questions this course leaves to USL302"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Juwayni, Imam al-Haramayn (d. 478/1085), al-Waraqat fi usul al-fiqh.", note: { en: "The backbone of the course, read in full in Arabic across the twelve modules with vowelling and a glossary." } }
+  - { id: r2, kind: primary, access: public-domain, cite: "al-Mahalli, Jalal al-Din (d. 864/1459), Sharh al-Waraqat.", note: { en: "The standard short commentary. Read beside the base text wherever the Waraqat is too brief." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Shafi'i (d. 204/820), al-Risala, ed. Ahmad Muhammad Shakir (Cairo: Mustafa al-Babi al-Halabi, 1940). English: Majid Khadduri, Islamic Jurisprudence: Shafi'i's Risala (Johns Hopkins Press, 1961); Joseph E. Lowry, The Epistle on Legal Theory (New York University Press, 2013).", note: { en: "The earliest surviving work of the discipline. Passages on the authority of the Sunna, bayan and consensus are read in modules 4 and 9." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "al-Ghazali (d. 505/1111), al-Mustasfa min 'ilm al-usul.", note: { en: "The mature Shafi'i and Ash'ari statement of the theologians' way. Consulted on the legal value, analogy and unattested benefit." } }
+  - { id: r5, kind: primary, access: public-domain, cite: "al-Nasafi, Abu al-Barakat (d. 710/1310), Manar al-anwar fi usul al-fiqh.", note: { en: "A Hanafi teaching text. The source for the Hanafi schemes in modules 2, 5 and 7, so that the school speaks in its own words." } }
+  - { id: r6, kind: primary, access: public-domain, cite: "al-Qarafi, Shihab al-Din (d. 684/1285), Sharh Tanqih al-fusul.", note: { en: "A Maliki manual with the author's own commentary. The source for Maliki positions, especially on the practice of Madina and on benefit." } }
+  - { id: r7, kind: primary, access: public-domain, cite: "Ibn Qudama, Muwaffaq al-Din (d. 620/1223), Rawdat al-nazir wa-jannat al-munazir.", note: { en: "The standard Hanbali manual, modelled on al-Ghazali's Mustasfa. The source for Hanbali positions." } }
+  - { id: r8, kind: primary, access: library, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, 2 vols (Reading: Garnet, 1994 to 1996).", note: { en: "Known from FIQ202. Here it supplies the worked issues whose reasoning you set out step by step." } }
+  - { id: r9, kind: primary, access: public-domain, cite: "Ibn Hazm (d. 456/1064), al-Ihkam fi usul al-ahkam.", note: { en: "The Zahiri case against analogy and for a restricted consensus, in its author's words. Excerpts in modules 9 and 10." } }
+  - { id: r10, kind: primary, access: public-domain, cite: "Ibn al-Mundhir (d. c. 318/930), al-Ijma'.", note: { en: "An early list of questions on which the author reports agreement. Used in the workshop of module 9." } }
+  - { id: r11, kind: reference, access: library, cite: "al-Zarkashi, Badr al-Din (d. 794/1392), al-Bahr al-muhit fi usul al-fiqh.", note: { en: "A large survey that records the positions of many authors on each question. Use it to verify who held a view." } }
+  - { id: r12, kind: secondary, access: purchase, cite: "Mohammad Hashim Kamali, Principles of Islamic Jurisprudence, 3rd ed. (Cambridge: Islamic Texts Society, 2003).", note: { en: "The fullest English textbook, arranged close to the classical order. Further reading for every module." } }
+  - { id: r13, kind: secondary, access: library, cite: "Wael B. Hallaq, A History of Islamic Legal Theories: An Introduction to Sunni Usul al-Fiqh (Cambridge University Press, 1997).", note: { en: "A historical account of how the discipline developed. Further reading for module 1." } }
+  - { id: r14, kind: secondary, access: library, cite: "Bernard G. Weiss, The Search for God's Law: Islamic Jurisprudence in the Writings of Sayf al-Din al-Amidi (University of Utah Press, 1992).", note: { en: "A detailed English exposition of one major classical manual. Further reading for the language modules." } }
+  - { id: r15, kind: secondary, access: library, cite: "'Abd al-Wahhab Khallaf (d. 1956), 'Ilm usul al-fiqh.", note: { en: "A clear modern Arabic textbook. Good practice in reading the technical vocabulary in simple prose." } }
+  - { id: r16, kind: secondary, access: library, cite: "Muhammad Abu Zahra (d. 1974), Usul al-fiqh.", note: { en: "A modern Arabic textbook that sets the schools side by side. A second explanation for modules 5 to 11." } }
+  - { id: r17, kind: secondary, access: library, cite: "David R. Vishanoff, The Formation of Islamic Hermeneutics: How Sunni Legal Theorists Imagined a Revealed Law (American Oriental Society, 2011).", note: { en: "A study of the early theories of language in the discipline. Further reading for modules 5 to 7." } }
+  - { id: r18, kind: secondary, access: library, cite: "Joseph E. Lowry, Early Islamic Legal Theory: The Risala of Muhammad ibn Idris al-Shafi'i (Brill, 2007).", note: { en: "A close study of the Risala's argument. Further reading for modules 1 and 4." } }
+terms:
+  - { term: usul al-fiqh, ar: أصول الفقه, gloss: { en: "The discipline of the general proofs of law and of how rulings are derived from them." } }
+  - { term: "hukm shar'i", ar: الحكم الشرعي, gloss: { en: "The legal value: the address of the Lawgiver concerning the acts of those addressed." } }
+  - { term: hukm taklifi, ar: الحكم التكليفي, gloss: { en: "The defining value: obligation, recommendation, permission, dislike or prohibition." } }
+  - { term: "hukm wad'i", ar: الحكم الوضعي, gloss: { en: "The declaratory value: making one thing a cause, condition or impediment of another." } }
+  - { term: wajib, ar: الواجب, gloss: { en: "Obligatory. For the Hanafis, an obligation established by probable evidence, below fard." } }
+  - { term: mandub, ar: المندوب, gloss: { en: "Recommended: rewarded if done, not blamed if left." } }
+  - { term: mubah, ar: المباح, gloss: { en: "Permitted: neither doing nor leaving is preferred." } }
+  - { term: makruh, ar: المكروه, gloss: { en: "Disliked. The Hanafis divide it into what is close to the prohibited and what is merely unbecoming." } }
+  - { term: sabab, ar: السبب, gloss: { en: "The occasioning cause: what the law ties a ruling's presence to." } }
+  - { term: shart, ar: الشرط, gloss: { en: "A condition: its absence entails the absence of the ruling." } }
+  - { term: "mani'", ar: المانع, gloss: { en: "An impediment: its presence entails the absence of the ruling." } }
+  - { term: rukhsa, ar: الرخصة, gloss: { en: "A concession from the strict rule on account of an excuse." } }
+  - { term: dalil, ar: الدليل, gloss: { en: "A proof: that through which sound reasoning reaches a ruling." } }
+  - { term: "qat'i", ar: القطعي, gloss: { en: "Definitive, in transmission or in indication; admitting no other possibility." } }
+  - { term: zanni, ar: الظني, gloss: { en: "Probable, in transmission or in indication; open to another possibility." } }
+  - { term: mutawatir, ar: المتواتر, gloss: { en: "A report transmitted by so many that agreement on a falsehood is ruled out." } }
+  - { term: khabar al-wahid, ar: خبر الواحد, gloss: { en: "The solitary report: any report short of mass transmission." } }
+  - { term: nass, ar: النص, gloss: { en: "In the majority scheme, an expression that bears only one meaning." } }
+  - { term: zahir, ar: الظاهر, gloss: { en: "The apparent meaning: the likelier of two meanings an expression can bear." } }
+  - { term: mujmal, ar: المجمل, gloss: { en: "An expression whose meaning cannot be known without clarification." } }
+  - { term: "ta'wil", ar: التأويل, gloss: { en: "Turning an expression from its apparent meaning to another on the strength of a proof." } }
+  - { term: mantuq, ar: المنطوق, gloss: { en: "What the wording itself states." } }
+  - { term: mafhum al-mukhalafa, ar: مفهوم المخالفة, gloss: { en: "The counter-implication: denying the ruling where the stated qualification is absent." } }
+  - { term: amr, ar: الأمر, gloss: { en: "Command: a demand to act, by speech, from one of lower rank." } }
+  - { term: nahy, ar: النهي, gloss: { en: "Prohibition: a demand to refrain, by speech, from one of lower rank." } }
+  - { term: "'amm", ar: العام, gloss: { en: "The general: an expression that covers two or more things without limit." } }
+  - { term: khass, ar: الخاص, gloss: { en: "The specific: an expression that covers a limited number." } }
+  - { term: takhsis, ar: التخصيص, gloss: { en: "Specification: setting apart some of what a general expression covers." } }
+  - { term: mutlaq, ar: المطلق, gloss: { en: "The unqualified: an expression for a thing with no added restriction." } }
+  - { term: muqayyad, ar: المقيد, gloss: { en: "The qualified: an expression for a thing with an added restriction." } }
+  - { term: naskh, ar: النسخ, gloss: { en: "Abrogation: the lifting of an earlier ruling by a later proof." } }
+  - { term: tarjih, ar: الترجيح, gloss: { en: "Preference: giving one of two conflicting proofs more weight on a stated ground." } }
+  - { term: "ijma'", ar: الإجماع, gloss: { en: "Consensus of the qualified scholars of a generation on a ruling." } }
+  - { term: qiyas, ar: القياس, gloss: { en: "Analogy: returning a new case to an original case because they share an effective cause." } }
+  - { term: "'illa", ar: العلة, gloss: { en: "The effective cause: the apparent, stable attribute to which the ruling is tied." } }
+  - { term: istihsan, ar: الاستحسان, gloss: { en: "Juristic preference: leaving an obvious analogy for a stronger proof, in the Hanafi and Maliki accounts." } }
+  - { term: maslaha mursala, ar: المصلحة المرسلة, gloss: { en: "A benefit that no specific text affirms or cancels, relied on chiefly by the Malikis." } }
+  - { term: istishab, ar: الاستصحاب, gloss: { en: "Presumption of continuity: a state is presumed to remain until a proof changes it." } }
+  - { term: "'urf", ar: العرف, gloss: { en: "Custom: what people commonly do or say, given weight where no text decides." } }
+  - { term: "sadd al-dhara'i'", ar: سدّ الذرائع, gloss: { en: "Blocking the means: forbidding a lawful act that commonly leads to an unlawful one." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on earlier definitions and closes with practice that gives feedback on each answer. Every module ends with a mixed practice set on fresh texts. None of it is timed and all of it can be repeated; later attempts draw different items." }
+  authentic:
+    title: { en: "A comparison of published reasoning steps on one issue" }
+    minutes: 300
+    brief: { en: "Choose one of four set issues documented in Ibn Rushd's Bidayat al-mujtahid: how much of the head is wiped in ablution; whether touching annuls ablution; the meaning of qur' in the waiting period; or consecutive fasting in the expiation of an oath. For two schools of your choice, set out each school's published reasoning as numbered steps: the text relied on, how it is read and the linguistic rule applied, the rule about sources invoked, any analogy with its four pillars, and the conclusion. Every step must cite where it is published: Ibn Rushd, and at least one manual of the school itself. Then mark the first step at which the two diverge and classify it by the chapter of legal theory it belongs to. Write 900 to 1,100 words with a two-column table. Do not say which school is right, and do not state a ruling for anyone: this is a study of published reasoning, not a legal opinion." }
+    rubric:
+      - { criterion: "Accuracy of each school's reasoning", levels: ["Steps are invented or attributed to the wrong school", "The conclusions are right but steps are missing or out of order", "Each school's steps are complete, ordered and accurate", "Accurate and complete, including variant opinions within a school where the sources report them"] }
+      - { criterion: "Identification of principles", levels: ["Principles of legal theory are not named or are misnamed", "Some steps carry a correct principle", "Every step names the correct principle with its technical term", "Every principle is named, defined and tied to the school's own manual"] }
+      - { criterion: "Point of divergence", levels: ["No point of divergence is identified", "A difference is noted but not the first one, or it is not classified", "The first divergent step is located and correctly classified", "Located, classified, and its downstream effect on later steps is shown"] }
+      - { criterion: "Attribution and sources", levels: ["Steps are unsourced", "Ibn Rushd alone is cited", "Every step cites Ibn Rushd or a school manual with a reference", "Every step is sourced, and differences between Ibn Rushd's report and the school's manual are noted"] }
+      - { criterion: "Fairness and restraint", levels: ["A school is ranked or a ruling is issued", "Neutral in intent, with some loaded wording", "Each school is stated in words its holders would accept; no ruling is given", "Fair, exact, and explicit about what a comparison of this kind cannot decide"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: definitions of the Waraqat with examples; classification of unseen legal texts by value and by linguistic rule, with the rule each school applies; and one unseen published argument to set out in steps and one summary to check for accuracy. It is not timed and can be retaken with different texts." }
+    blueprint:
+      - { outcome: USL301.O1, weight: 20, demand: understand }
+      - { outcome: USL301.O2, weight: 10, demand: remember }
+      - { outcome: USL301.O3, weight: 10, demand: apply }
+      - { outcome: USL301.O4, weight: 20, demand: analyze }
+      - { outcome: USL301.O5, weight: 15, demand: understand }
+      - { outcome: USL301.O6, weight: 10, demand: analyze }
+      - { outcome: USL301.O7, weight: 10, demand: analyze }
+      - { outcome: USL301.O8, weight: 5, demand: evaluate }
+labs: [fiqh-comparison, argument-map, logic-lab]
+scope_notes:
+  en: >-
+    This course explains how jurists reasoned and attributes every method to those who hold it. It derives no
+    ruling, issues no fatwa and does not rank the schools; completing it qualifies no one for ijtihad. The four
+    Sunni schools are each stated from their own manuals; Zahiri and Twelver Shi'i positions are reported
+    accurately where they bear on consensus and analogy, in outline only. The legal maxims, the purposes of the
+    law, the causes of disagreement, ijtihad, taqlid and fatwa belong to USL302. The sciences of the Qur'an and
+    hadith terminology are assumed from QUR201, QUR202 and HAD201 and are not retaught.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

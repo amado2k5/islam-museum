@@ -1,0 +1,15 @@
+---
+id: event/battle-of-mokra-1445
+lang: ar
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: deepseek-flash, run: deepseek-work-77, source: "the record's own cited source" }
+---
+
+## التعريف
+
+معركة موكرا سنة 1445م، فوز إسكندر بك على العثمانيين في مقدونيا. {cite:dawlat-uthmaniyya-salabi}
+
+## ملاحظة
+
+لم تُراجع مصادره على الصفحة بعد.

@@ -1,0 +1,62 @@
+name: Open Islamic Education checks
+
+# Checks and builds the open-learning programme in university/. It never deploys: releasing the site is the
+# founder's step, taken by hand. It runs only when university/ changes, so the museum's own builds are not slowed.
+on:
+  pull_request:
+    paths:
+      - "university/**"
+      - ".github/workflows/university-ci.yml"
+  push:
+    branches: [main]
+    paths:
+      - "university/**"
+      - ".github/workflows/university-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: university-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check, test and build the preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: university
+    steps:
+      # The lesson checker reads the frozen Qur'an text and the museum's passage records, and nothing else
+      # from the museum, so only those folders are checked out beside university/.
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            university
+            data/work/quran-source
+            data/passage
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: university/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - name: Curriculum is consistent (places, prerequisites, specifications, lessons)
+        run: npm run check
+      - name: Types
+        run: npm run typecheck
+      - name: Unit tests
+        run: npm test
+      - name: Build the preview (drafts labelled, not indexed)
+        run: npm run build
+      - name: Coverage report
+        run: node tools/coverage.mjs --no-write
+      - uses: actions/upload-artifact@v7
+        with:
+          name: open-islamic-education-preview
+          path: university/dist
+          retention-days: 7
+          if-no-files-found: error

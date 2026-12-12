@@ -1,0 +1,279 @@
+id: SKL101
+kind: core
+title:
+  en: "Learning, research literacy, adab and digital skills"
+  ar: "مهارات التعلم والبحث وآداب الطلب والمهارات الرقمية"
+short:
+  en: How to study alone for five years, how to weigh and cite what you read, and how to use an AI assistant without being misled by it.
+  ar: كيف تدرس وحدك خمس سنين، وكيف تزن ما تقرأ وتوثقه، وكيف تستعمل الذكاء الاصطناعي دون أن يضللك.
+domain: research
+domains: [research, education]
+year: 1
+semester: 1
+hours: 80
+requires: []
+concurrent: []
+description:
+  en: >-
+    This course teaches the working habits that every other course takes for granted. It begins with a plan:
+    how the programme works, how many hours you have, and how to keep a schedule that survives a bad week. It
+    then reads what classical Muslim authors wrote about the conduct of the student, and sets their advice
+    beside what the study of memory has since shown about retrieval, spacing and the false comfort of
+    rereading. With these in hand you learn to read a hard text actively and to take notes that keep quotation,
+    paraphrase and your own comment apart. The second half is research literacy. You learn to find a book or an
+    article and to say which edition you hold, to weigh a claim by tracing it to its source, to notice the
+    common ways reasoning goes wrong, to cite the Qur'an, hadith and classical and modern works in one
+    consistent style, and to write a clear attributed paragraph. A module on digital skills covers files,
+    searching, and what a language model is, why it invents, and the rules for using one in this programme. You
+    finish with an annotated bibliography and a portfolio of your own study.
+why:
+  en: >-
+    Every course in the programme assumes that you can plan, read, note, check and cite. Logic (LOG201) requires
+    this course and turns its informal treatment of claims and reasons into a formal one. Research methods
+    (RES401) and the capstone build on the bibliography and source work begun here, and the education course
+    (EDU401) returns to the literature on the conduct of teacher and student.
+outcomes:
+  - { id: SKL101.O1, level: apply, text: { en: "Plan and keep a realistic schedule of study, evaluate a claim by checking its source, cite sources correctly, and use an AI assistant with verification and disclosure." } }
+  - { id: SKL101.O2, level: understand, text: { en: "Explain retrieval practice, spacing and interleaving and the evidence for them, and relate each to a practice of memorising and reviewing described in the classical manuals." } }
+  - { id: SKL101.O3, level: understand, text: { en: "Summarise, with attribution, what al-Zarnuji and Ibn Jama'a teach about the conduct of the learner, and state what the tradition holds cannot be learned without a teacher." } }
+  - { id: SKL101.O4, level: apply, text: { en: "Read a demanding text actively and produce notes that separate quotation, paraphrase, summary and your own comment." } }
+  - { id: SKL101.O5, level: apply, text: { en: "Find a named book or article through catalogues, reference works and open libraries, and identify the edition or translation in hand." } }
+  - { id: SKL101.O6, level: evaluate, text: { en: "Evaluate a claim found online or produced by an AI assistant: trace it to its origin, judge the reliability of the source, and state the confidence it deserves." } }
+  - { id: SKL101.O7, level: apply, text: { en: "Cite the Qur'an, hadith, classical works and modern scholarship in one consistent style, with correct transliteration of names and double dates." } }
+  - { id: SKL101.O8, level: analyze, text: { en: "Distinguish claim, reason, evidence and assumption in a short argument, separate description from prescription, and name a bias that may be at work." } }
+  - { id: SKL101.O9, level: create, text: { en: "Compile an annotated bibliography on a chosen topic and assemble a portfolio that documents your own study practice." } }
+modules:
+  - n: 1
+    title: { en: "Studying alone, and making a plan", ar: "الدراسة الذاتية ووضع الخطة" }
+    summary: { en: "No teacher will set your timetable, so the first skill is to set your own. You learn how the programme is built and what its hours mean, measure the time you really have, and write a weekly plan with room for the weeks that go wrong. You set goals you can check and start the study log that will become part of your portfolio." }
+    outcomes: [SKL101.O1]
+    practice_minutes: 80
+    practice: { en: "A one-week time audit; a weekly plan for the semester with fixed sessions and a reserve; three goals rewritten so that each can be checked; the first seven entries of the study log." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "How this programme works and what it asks of you", ar: "كيف يعمل هذا البرنامج وما الذي يطلبه منك" }, objectives: ["Explain what the 80 hours of a course consist of: lessons, practice, an assignment and a final assessment", "Read a course page and identify its prerequisites, outcomes and assignment", "State what the programme does not grant and why its drafts are labelled as unreviewed"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Time: a weekly plan that survives a bad week", ar: "الوقت: خطة أسبوعية تصمد أمام أسبوع عسير" }, objectives: ["Record how you spend one ordinary week and find the hours open to study", "Write a weekly plan with fixed sessions, a reserve session and a day of rest", "Explain why people underestimate how long tasks take and how a reserve corrects for it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Goals, tracking and the study log", ar: "الأهداف والمتابعة وسجل الدراسة" }, objectives: ["Rewrite a vague aim as a goal that states what will be done and by when", "Keep a study log that records time, task and one sentence on what was learned", "Use the log at the end of a week to adjust the plan"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Your plan for this semester", ar: "خطتك لهذا الفصل" }, objectives: ["Set out the modules of your current courses against the weeks available", "Choose a regular time for review that is separate from new study", "Name the two most likely obstacles and write what you will do when each occurs"] }
+  - n: 2
+    title: { en: "The adab of learning", ar: "آداب طلب العلم" }
+    summary: { en: "Muslim scholars wrote whole books on how a student should behave: toward the knowledge, the teacher, the book and himself. You meet the genre and its main authors, read chapters of al-Zarnuji on intention and effort and of Ibn Jama'a on the student's conduct, and consider honestly what the tradition says about study without a teacher. ISL101 read one passage of al-Zarnuji; here the literature is studied as a whole. It is studied as literature. Nobody's conduct is graded." }
+    outcomes: [SKL101.O3, SKL101.O4]
+    practice_minutes: 80
+    practice: { en: "A table of five manuals of student conduct with author, death date and plan; a summary in your own words of one chapter of al-Zarnuji and one of Ibn Jama'a; a list of what this programme cannot teach without a teacher, with the reason for each." }
+    primary_source: { en: "Chapters of al-Zarnuji's Ta'lim al-muta'allim on intention, effort and the order of study, and the chapter of Ibn Jama'a's Tadhkirat al-sami' on the student's conduct with his books, in translation with key terms in Arabic: you outline each and note what evidence the author gives." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Adab before knowledge: a genre and its authors", ar: "الأدب قبل العلم: فن وأعلامه" }, objectives: ["Name five works on the conduct of teacher and student with their authors and death dates", "Describe the usual plan of such a work", "Explain why the manuals place conduct before the acquisition of knowledge"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "Al-Zarnuji on intention, effort and the order of study", ar: "الزرنوجي في النية والجد وترتيب التحصيل" }, objectives: ["Summarise al-Zarnuji's chapter on intention in learning", "List his advice on the amount, the order and the repetition of lessons", "Identify the kinds of evidence he uses: verses, reports, sayings of scholars and verse"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Ibn Jama'a on the student with himself, his teacher and his books", ar: "ابن جماعة في أدب الطالب مع نفسه وشيخه وكتبه" }, objectives: ["Outline the three parts of Ibn Jama'a's treatment of the student's conduct", "Summarise his advice on handling, copying and correcting books", "Compare one piece of his advice with al-Zarnuji's on the same matter"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Learning without a teacher: the warning and the remedy", ar: "التعلم بلا شيخ: التحذير والتدارك" }, objectives: ["Report what the manuals say about taking knowledge from books alone", "List what this programme states it cannot teach: recitation, the giving of rulings and personal guidance", "Describe three ways a learner alone can reduce error: checking against a second source, seeking a qualified teacher where one is needed, and marking what remains uncertain"] }
+  - n: 3
+    title: { en: "How memory works", ar: "كيف تعمل الذاكرة" }
+    summary: { en: "You forget most of what you read unless you do something about it, and the thing that feels most productive, reading it again, does least. You learn what experiments have shown about forgetting, about recalling as a way of learning, and about spreading and mixing practice. You then look again at the classical routines of repetition and rehearsal with a companion, and build a review schedule for your own courses." }
+    outcomes: [SKL101.O2, SKL101.O1]
+    practice_minutes: 80
+    practice: { en: "A self-test on the terms of the first two modules from a blank page; a review deck of thirty cards sorted into boxes by a spacing rule; a two-week review calendar; a short explanation of one study in your own words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Forgetting, and the illusion of knowing", ar: "النسيان ووهم المعرفة" }, objectives: ["Describe the curve of forgetting that Ebbinghaus measured", "Explain why a text that feels familiar on rereading may not be recallable", "Test yourself on a page you have just read and compare the result with your expectation"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Retrieval practice", ar: "التعلم بالاسترجاع" }, objectives: ["Define retrieval practice and summarise one experiment that supports it", "Turn a page of notes into ten questions that require recall", "Explain how the recall checks of this site apply the principle"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Spacing and interleaving", ar: "المباعدة بين المراجعات والتنويع بين الموضوعات" }, objectives: ["Define spacing and interleaving and say what each is contrasted with", "Set up a card system with boxes reviewed at widening intervals", "Report how one published review rates common study techniques and state its limits"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Memorising a text: the inherited routine and what we now know", ar: "حفظ المتون: الطريقة الموروثة وما نعرفه اليوم" }, objectives: ["Describe the routine of repetition, review and rehearsal with a companion that the manuals recommend", "Match each step of the routine to a principle of memory studied in this module", "Write a review calendar for one short text or list from your current courses"] }
+  - n: 4
+    title: { en: "Reading a hard text", ar: "قراءة النص العسير" }
+    summary: { en: "Most of the programme is reading, and much of it is difficult. You learn to survey a text before reading it, to read with questions, and to mark its argument. You learn the layout of a classical work in translation, where a base text, a commentary and a gloss lie on one page, and the parts of a modern scholarly article. A workshop takes one passage of Ibn Khaldun on the right way to teach from first look to written summary." }
+    outcomes: [SKL101.O4]
+    practice_minutes: 80
+    practice: { en: "A survey sheet completed for two chapters before reading; a page of classical text labelled as base text, commentary and gloss; the thesis and three supporting points extracted from one article; a 150-word summary of a passage." }
+    primary_source: { en: "The section of Ibn Khaldun's Muqaddima, chapter 6, on the right method of teaching the sciences, in translation: you survey it, state its thesis, list its supporting points and summarise it in 150 words." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Survey, question, read: active reading", ar: "التصفح والسؤال والقراءة: القراءة الفاعلة" }, objectives: ["Survey a chapter in ten minutes and state its subject, structure and main claim", "Write three questions to carry into a reading", "Distinguish reading to find a fact from reading to follow an argument"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "A classical text in translation: base text, commentary, gloss", ar: "النص التراثي مترجمًا: المتن والشرح والحاشية" }, objectives: ["Identify on a page the base text, the commentary and the gloss", "Explain why short texts were written to be memorised and then explained", "Follow one sentence of a base text through its commentary"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Reading a scholarly article or chapter", ar: "قراءة بحث أو فصل علمي" }, objectives: ["Locate the thesis of an article and the evidence offered for it", "Use the notes and the bibliography to see what the author relies on", "Distinguish what the author claims from what the author reports others to claim"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "A close reading from start to finish", ar: "قراءة متأنية من البداية إلى النهاية" }, objectives: ["Survey, question and read a passage of Ibn Khaldun on teaching", "State his thesis and list the points he gives in support", "Write a summary of 150 words that a reader who has not seen the passage could follow"] }
+  - n: 5
+    title: { en: "Notes that you can use later", ar: "ملاحظات تنفعك فيما بعد" }
+    summary: { en: "A note is useful only if, a year on, you can tell whose words it holds. You learn to keep four things apart on the page: the author's words, your restatement of them, your summary, and your own comment. You try several layouts for notes, look at how scholars kept notebooks of useful points, and set up the portfolio in which this course's work will be collected." }
+    outcomes: [SKL101.O4, SKL101.O9]
+    practice_minutes: 80
+    practice: { en: "One passage noted four ways: quoted, paraphrased, summarised and commented; the same lesson noted in two layouts and compared; a set of ten linked cards on one topic; the portfolio folders created and labelled." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Quotation, paraphrase, summary, comment: four things kept apart", ar: "الاقتباس وإعادة الصياغة والتلخيص والتعليق: أربعة أمور لا تختلط" }, objectives: ["Define quotation, paraphrase, summary and comment", "Mark each kind in a page of your own notes", "Record with every note the source and the page it came from"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Layouts: outline, divided page, concept map, card file", ar: "طرائق التدوين: المخطط والصفحة المقسمة وخريطة المفاهيم والبطاقات" }, objectives: ["Take notes on one lesson as an outline and as a divided page with cues and a summary", "Draw a concept map of ten terms with labelled links", "Choose a layout for a given task and say why"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "The scholar's notebook, then and now", ar: "كناشة العالم قديمًا وحديثًا" }, objectives: ["Describe the classical practice of writing down knowledge and collecting useful points, naming one work on it", "Link a new note to two earlier notes and state the connection", "Explain how linked notes help when you come to write"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Setting up your portfolio", ar: "إعداد ملف الدراسة" }, objectives: ["Create the sections of the portfolio: plan, log, notes, review records, checks and writing", "Name files so that their date and content can be seen without opening them", "File the work of modules 1 to 5 in the right sections"] }
+  - n: 6
+    title: { en: "Finding sources", ar: "العثور على المصادر" }
+    summary: { en: "ISL101 teaches what kind of text a source is. This module teaches how to get your hands on one. You learn which to look for first, the reference works of the field and what each is for, how to search a library catalogue and the open digital libraries, and how to tell which edition or translation of a work you are holding, because the same title can hide very different books." }
+    outcomes: [SKL101.O5, SKL101.O6]
+    practice_minutes: 80
+    practice: { en: "Ten search tasks: find a named book, article, classical text and translation and record where each can be read; five title pages from which to extract author, editor, publisher and year; three reference works consulted on one topic." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Primary, secondary, reference: which to look for first", ar: "المصدر الأصلي والدراسة الثانوية وكتب المراجع: بأيها تبدأ" }, objectives: ["Explain why a reference work is the usual place to begin and a primary source the place to end", "Plan a search on a topic in three steps", "Use the bibliography of one good source to find the next"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The reference works of Islamic studies", ar: "كتب المراجع في الدراسات الإسلامية" }, objectives: ["Name six reference works and say what each is for: encyclopaedias, a biographical dictionary, a bibliography of the Arabic literature and an index of articles", "Look up one scholar in two reference works and compare the entries", "Explain why an old reference work is still used and how to check it"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Catalogues, open libraries and digital text collections", ar: "الفهارس والمكتبات المفتوحة والمجموعات الرقمية" }, objectives: ["Find a book in a union catalogue and record its full details", "Find a public-domain book in an open digital library and identify the scanned edition", "Distinguish a scan of a printed page from a retyped text and say why the difference matters"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Editions: which book am I holding?", ar: "الطبعات: أي كتاب بين يدي" }, objectives: ["Extract from a title page the author, title, editor or translator, publisher, place and year", "Distinguish a critical edition from a commercial reprint and an abridgement", "Explain why page numbers differ between editions and how to cite so that a reader can still find the place"] }
+  - n: 7
+    title: { en: "Weighing a claim", ar: "وزن الدعوى" }
+    summary: { en: "Before a claim is weighed it must be traced. You learn to ask who says it and how they know, a habit that Muslim scholars built into every report by naming their sources. You learn to read laterally: to leave a page and see what others say of it. You practise on the cases a student of Islam meets daily: a quotation, a hadith cited without a reference, a date, a picture." }
+    outcomes: [SKL101.O6, SKL101.O1]
+    practice_minutes: 80
+    practice: { en: "Eight claims to trace to an origin, each written up in four lines: what is claimed, who says so, what the origin is, and how far it can be relied on; three quotations and two hadith citations to verify." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Who says so, and how do they know?", ar: "من القائل وكيف علم" }, objectives: ["Identify the origin of a claim and each hand it has passed through", "Explain the saying reported from Ibn al-Mubarak on naming one's sources, with its place in the introduction to the Sahih of Muslim", "Cite Qur'an 49:6 by reference and explain the duty of verification that scholars draw from it"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Lateral reading", ar: "القراءة الجانبية" }, objectives: ["Check an unfamiliar site by leaving it and reading what independent sources say about it", "Apply four moves: stop, investigate the source, find better coverage, trace to the original", "Explain why professional fact-checkers outperform careful readers who stay on the page"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Checking a quotation, a hadith citation and a date", ar: "التحقق من اقتباس ومن عزو حديث ومن تاريخ" }, objectives: ["Verify a quotation ascribed to a scholar by finding it in a named work", "Complete a hadith citation found online with collection and number, and report a grading with the scholar named, without grading it yourself", "Check a date against a reference work and convert it between calendars"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Evidence inspector: five claims", ar: "مختبر فحص الأدلة: خمس دعاوى" }, objectives: ["Trace each of five claims to its origin", "State for each the confidence it deserves and what would change your view", "Write one claim up in a paragraph that shows the trail"] }
+  - n: 8
+    title: { en: "Reasoning with care", ar: "الاستدلال بتأنٍّ" }
+    summary: { en: "A claim rests on reasons, and reasons on evidence and on assumptions that often go unsaid. You learn to take a short argument apart, to keep statements of what is from statements of what ought to be, and to state a view you reject in words its holder would accept. You study the commonest ways in which minds deceive themselves and how numbers mislead. Formal logic is left to LOG201." }
+    outcomes: [SKL101.O8, SKL101.O6]
+    practice_minutes: 80
+    practice: { en: "Ten short arguments to divide into claim, reason, evidence and assumption; twelve sentences to sort into description and prescription; six cases in which to name the bias; four claims that use numbers to question." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Claim, reason, evidence, assumption", ar: "الدعوى والتعليل والدليل والمسلَّمة" }, objectives: ["Identify the claim, the reasons and the evidence in a short argument", "State an assumption the argument needs but does not mention", "Restate an argument you disagree with so that its author would accept the wording"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "What is and what ought to be", ar: "ما هو كائن وما ينبغي أن يكون" }, objectives: ["Sort sentences into descriptions and prescriptions", "Explain why a description of what Muslims have done is not a ruling on what should be done", "Rewrite a paragraph that slides from one to the other"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "How minds go wrong: common biases", ar: "كيف يخطئ الذهن: انحيازات شائعة" }, objectives: ["Define confirmation bias, availability, anchoring and motivated reasoning", "Identify which bias may be at work in a described case", "Name one habit that guards against each"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Reading numbers in a claim", ar: "قراءة الأرقام في الدعاوى" }, objectives: ["Ask of any figure: counted how, out of how many, compared with what", "Distinguish two things that occur together from one causing the other", "Rewrite a misleading sentence that uses a percentage without its base"] }
+  - n: 9
+    title: { en: "Citing sources", ar: "توثيق المصادر" }
+    summary: { en: "A citation lets a reader find exactly what you read and gives its author due credit. You learn why citation is a matter of honesty, what counts as passing off another's work, and one notes-and-bibliography style used throughout the programme. You then learn the special cases of this field: the Qur'an, hadith collections, classical works known by many titles and editions, Arabic names, transliteration and double dates." }
+    outcomes: [SKL101.O7, SKL101.O1]
+    practice_minutes: 80
+    practice: { en: "Twenty items to cite as a note and as a bibliography entry: books, chapters, articles, web pages, verses, hadith and classical works; ten Arabic names to break into parts and alphabetise; six passages to judge as honest use or plagiarism." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Why cite, and what counts as plagiarism", ar: "لماذا نوثق وما الانتحال" }, objectives: ["Give three reasons for citing a source", "Define plagiarism and identify it in close paraphrase without credit", "Explain the notion of scholarly trust in the Arabic tradition of authorship"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "A notes-and-bibliography style", ar: "أسلوب الحواشي وقائمة المراجع" }, objectives: ["Write a first note, a shortened note and a bibliography entry for a book, a chapter and an article", "Cite a web page with its author, title, site and date of access", "Order a bibliography alphabetically and consistently"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Citing the Qur'an, hadith and classical works", ar: "توثيق القرآن والحديث وكتب التراث" }, objectives: ["Cite a verse by sura and verse and name the translation quoted", "Cite a hadith by collection, book and number and state the numbering followed", "Cite a classical work with its author's death date, its editor and the edition used"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Names, transliteration and dates", ar: "الأسماء والنقل الحرفي والتواريخ" }, objectives: ["Identify the given name, the kunya, the lineage, the nisba and the honorific title in an Arabic name", "Transliterate ten names in the programme's system and recognise them in two library systems", "Write dates in the double form and set up a reference manager to store your citations"] }
+  - n: 10
+    title: { en: "Writing clearly", ar: "الكتابة الواضحة" }
+    summary: { en: "Writing is where reading, notes and citation meet. You learn to build a paragraph around one point, to write a sentence that says who holds a view and where, and to summarise a source in the short evaluative note called an annotation. You plan a short essay from a question, and you learn to revise: to cut, to check every reference, and to read your own text as a stranger would." }
+    outcomes: [SKL101.O9, SKL101.O7, SKL101.O8]
+    practice_minutes: 80
+    practice: { en: "Five paragraphs to rebuild around one point each; ten unattributed sentences to attribute; three annotations of 100 words on sources from your courses; an outline for a 600-word essay; one page revised with the changes shown." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "The paragraph and the attributed sentence", ar: "الفقرة والجملة المنسوبة إلى قائلها" }, objectives: ["Write a paragraph with one point, support and a link to the next", "Write a sentence that reports a view with its holder and work named", "Use verbs of reporting that neither endorse nor dismiss"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Summarising a source in an annotation", ar: "تلخيص المصدر في تعليق ببليوغرافي" }, objectives: ["List the parts of an annotation: citation, kind of source, summary, assessment and use", "Write an annotation of 100 words on a source you have read", "Distinguish an annotation from an abstract"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "A short essay: question, structure, evidence", ar: "المقالة القصيرة: السؤال والبناء والدليل" }, objectives: ["Turn a topic into a question that can be answered in 600 words", "Outline an essay as a sequence of points each tied to a source", "Write an opening that states the question and the answer"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Revising", ar: "المراجعة والتنقيح" }, objectives: ["Cut a draft by a fifth without losing a point", "Check every quotation and reference in a draft against the source", "Apply a revision checklist and record what changed"] }
+  - n: 11
+    title: { en: "Digital skills and AI, used critically", ar: "المهارات الرقمية والذكاء الاصطناعي بعين ناقدة" }
+    summary: { en: "Your study depends on files, searches and, increasingly, on machines that write. You learn to keep your work safe and private and to search with precision, including across the many spellings of an Arabic name. You then learn what a language model is, why it produces fluent statements and references that are false, and the rules of this programme: an AI assistant may help you study, its every claim must be verified, its help must be disclosed, and it is never a source and never a mufti." }
+    outcomes: [SKL101.O1, SKL101.O6, SKL101.O5]
+    practice_minutes: 80
+    practice: { en: "A backup made and restored; six searches refined with operators and spelling variants; one AI answer on a topic from your courses checked claim by claim against sources, with every error and invented reference recorded; a disclosure note written." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Files, backups and privacy", ar: "الملفات والنسخ الاحتياطي والخصوصية" }, objectives: ["Organise study files in a structure that another person could follow", "Keep two backups in different places and test that one restores", "List what personal information a study tool collects and choose settings accordingly"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Searching well", ar: "إتقان البحث" }, objectives: ["Use exact phrases, exclusions and site limits in a search", "Search for an Arabic name under its variant spellings in Latin letters and in Arabic script", "Judge from a results page which results deserve to be opened"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "What a language model is and why it invents", ar: "ما النموذج اللغوي ولماذا يختلق" }, objectives: ["Explain in plain words that a language model produces likely text and does not look facts up unless given a tool to do so", "Explain why such a model can produce references, quotations and hadith texts that do not exist", "Give two reasons why its output may reflect the biases of the text it was trained on"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Rules for using AI in this programme", ar: "قواعد استعمال الذكاء الاصطناعي في هذا البرنامج" }, objectives: ["State the permitted uses, such as explanation to be verified and self-testing, and the forbidden ones, such as submitting generated text as your own", "Verify an AI answer claim by claim against sources and record what was false", "Write a disclosure note, and explain why no ruling, grading of a report or text of scripture is to be taken from an AI assistant"] }
+  - n: 12
+    title: { en: "Bibliography, portfolio and review", ar: "قائمة المراجع وملف الدراسة والمراجعة" }
+    summary: { en: "The course ends in two pieces of work that use everything in it. You compile an annotated bibliography on a topic from your other courses, finding, identifying, citing and assessing each source. You assemble the portfolio of your own study: plan, log, notes, review records, a claim check and a record of AI use. You judge both against the rubric, review the course, and plan the next semester." }
+    outcomes: [SKL101.O9, SKL101.O1, SKL101.O2, SKL101.O3, SKL101.O7]
+    practice_minutes: 80
+    practice: { en: "Cumulative retrieval across all twelve modules: principles of memory, the manuals of conduct, kinds of source, the moves of checking a claim and the citation forms; a rubric check of the draft bibliography and portfolio." }
+    lessons:
+      - { n: 1, kind: project, minutes: 70, title: { en: "Compiling the annotated bibliography", ar: "إعداد قائمة المراجع المشروحة" }, objectives: ["Choose a topic and find ten sources of the required kinds", "Cite each source in the course style and identify its edition", "Draft an annotation for each that assesses its reliability and use"] }
+      - { n: 2, kind: project, minutes: 70, title: { en: "Assembling the study portfolio", ar: "جمع ملف الدراسة" }, objectives: ["Select the required pieces from your plan, log, notes and review records", "Write up one claim check and one record of AI use in the set form", "Write a reflection that relates one piece of classical advice to your own practice"] }
+      - { n: 3, kind: workshop, minutes: 70, title: { en: "Judging your own work against the rubric", ar: "تقويم عملك في ضوء معايير التقدير" }, objectives: ["Score your draft on each criterion of the rubric with a reason", "Identify the two weakest points and revise them", "Check every citation in the bibliography against the source"] }
+      - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review and the plan for next semester", ar: "المراجعة الشاملة وخطة الفصل القادم" }, objectives: ["Recall the key principles and terms of the course without notes", "Compare your log with your plan and state what you will change", "Write a study plan for the next semester"] }
+readings:
+  - { id: r1, kind: primary, access: onsite, cite: "al-Zarnuji (d. c. 620/1223), Ta'lim al-muta'allim tariq al-ta'allum. English: Instruction of the Student: The Method of Learning, trans. G. E. von Grunebaum and Theodora M. Abel (New York: King's Crown Press, 1947).", note: { en: "The best-known short manual of student conduct. Chapters on intention, effort and the order of study are read in module 2 in a translation of our own." } }
+  - { id: r2, kind: primary, access: onsite, cite: "Ibn Jama'a (d. 733/1333), Tadhkirat al-sami' wa-l-mutakallim fi adab al-'alim wa-l-muta'allim.", note: { en: "A fuller manual by a chief judge of Cairo and Damascus. The chapters on the student and on books are read in module 2." } }
+  - { id: r3, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Jami' li-akhlaq al-rawi wa-adab al-sami', and his Taqyid al-'ilm.", note: { en: "The first is the classic on the conduct of the hadith student; the second gathers reports on writing knowledge down. Summarised in modules 2 and 5." } }
+  - { id: r4, kind: primary, access: library, cite: "Ibn 'Abd al-Barr (d. 463/1071), Jami' bayan al-'ilm wa-fadlih.", note: { en: "A large Andalusian collection on the merit of knowledge and the conduct of its seekers. Named in module 2 as part of the genre." } }
+  - { id: r5, kind: primary, access: library, cite: "Ibn Khaldun (d. 808/1406), al-Muqaddima, chapter 6, the sections on instruction. English: The Muqaddimah, trans. Franz Rosenthal (Princeton University Press, 1958).", note: { en: "His remarks on gradual teaching and on the harm of overloading students are the text of the close reading in module 4." } }
+  - { id: r6, kind: primary, access: library, cite: "al-Ghazali (d. 505/1111), Ihya' 'ulum al-din, Book 1: Kitab al-'ilm. English: The Book of Knowledge, trans. Kenneth Honerkamp (Louisville: Fons Vitae, 2015).", note: { en: "On the duties of the student and the teacher. Further reading for module 2." } }
+  - { id: r7, kind: secondary, access: library, cite: "Franz Rosenthal, The Technique and Approach of Muslim Scholarship (Rome: Pontificium Institutum Biblicum, 1947).", note: { en: "A short study of how Muslim scholars copied, collated, quoted and cited. Background for modules 5 and 9." } }
+  - { id: r8, kind: secondary, access: library, cite: "Jonathan Berkey, The Transmission of Knowledge in Medieval Cairo: A Social History of Islamic Education (Princeton University Press, 1992).", note: { en: "Shows how the manuals of conduct relate to what teachers and students did. Further reading for module 2." } }
+  - { id: r9, kind: secondary, access: purchase, cite: "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, Make It Stick: The Science of Successful Learning (Cambridge, MA: Belknap Press of Harvard University Press, 2014).", note: { en: "A readable account of the research on retrieval, spacing and interleaving. The companion book to module 3." } }
+  - { id: r10, kind: secondary, access: library, cite: "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan and Daniel T. Willingham, 'Improving Students' Learning With Effective Learning Techniques', Psychological Science in the Public Interest 14, no. 1 (2013): 4-58.", note: { en: "The review of ten study techniques that module 3 reports. Read the summary table and the sections on practice testing and distributed practice." } }
+  - { id: r11, kind: secondary, access: library, cite: "Henry L. Roediger III and Jeffrey D. Karpicke, 'Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention', Psychological Science 17, no. 3 (2006): 249-255.", note: { en: "The experiment summarised in the lesson on retrieval practice." } }
+  - { id: r12, kind: secondary, access: public-domain, cite: "Hermann Ebbinghaus, Memory: A Contribution to Experimental Psychology, trans. Henry A. Ruger and Clara E. Bussenius (New York: Teachers College, Columbia University, 1913); German original 1885.", note: { en: "The first measurement of forgetting over time, described in module 3." } }
+  - { id: r13, kind: secondary, access: purchase, cite: "Mortimer J. Adler and Charles Van Doren, How to Read a Book, revised ed. (New York: Simon and Schuster, 1972).", note: { en: "The source of the levels of reading used in module 4." } }
+  - { id: r14, kind: secondary, access: purchase, cite: "Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, Joseph Bizup and William T. FitzGerald, The Craft of Research, 4th ed. (University of Chicago Press, 2016).", note: { en: "On questions, sources, claims and evidence. Supports modules 6, 8 and 10 and is used again in RES401." } }
+  - { id: r15, kind: reference, access: library, cite: "The Chicago Manual of Style, 17th ed. (University of Chicago Press, 2017).", note: { en: "The authority for the notes-and-bibliography style taught in module 9. Consult it for cases the lessons do not cover." } }
+  - { id: r16, kind: secondary, access: open, cite: "Mike Caulfield, Web Literacy for Student Fact-Checkers (2017), an openly licensed textbook.", note: { en: "The source of the four moves taught in module 7, with many worked examples." } }
+  - { id: r17, kind: secondary, access: library, cite: "Sam Wineburg and Sarah McGrew, 'Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information', Teachers College Record 121 (2019).", note: { en: "The study that compared fact-checkers, historians and students, reported in module 7." } }
+  - { id: r18, kind: secondary, access: purchase, cite: "Daniel Kahneman, Thinking, Fast and Slow (New York: Farrar, Straus and Giroux, 2011).", note: { en: "A survey of research on judgment and bias by one of its founders. Further reading for module 8; some of its cited studies have since been questioned, which is itself instructive." } }
+  - { id: r19, kind: secondary, access: library, cite: "Emily M. Bender, Timnit Gebru, Angelina McMillan-Major and Shmargaret Shmitchell, 'On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?', Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (2021).", note: { en: "A critical account of what language models do and of their risks. Background for module 11; the field moves quickly and the lessons say what has changed." } }
+  - { id: r20, kind: secondary, access: public-domain, cite: "William Strunk Jr., The Elements of Style (1918).", note: { en: "A very short guide to plain English prose, in the public domain. Optional reading for module 10." } }
+  - { id: r21, kind: reference, access: open, cite: "International Journal of Middle East Studies, IJMES Transliteration System for Arabic, Persian, and Turkish.", note: { en: "One of the two scholarly transliteration systems compared with the programme's simplified system in module 9." } }
+terms:
+  - { term: adab, ar: الأدب, gloss: { en: "Right conduct; here, the conduct proper to seeking knowledge." } }
+  - { term: "'ilm", ar: العلم, gloss: { en: "Knowledge; also a discipline of learning." } }
+  - { term: talab al-'ilm, ar: طلب العلم, gloss: { en: "The seeking of knowledge as a lifelong pursuit." } }
+  - { term: niyya, ar: النية, gloss: { en: "Intention; the purpose for which one studies." } }
+  - { term: hifz, ar: الحفظ, gloss: { en: "Memorisation; keeping a text by heart." } }
+  - { term: mudhakara, ar: المذاكرة, gloss: { en: "Rehearsing what was learned, alone or with a companion." } }
+  - { term: matn, ar: المتن, gloss: { en: "A short base text written to be memorised and explained." } }
+  - { term: sharh, ar: الشرح, gloss: { en: "A commentary on a base text." } }
+  - { term: hashiya, ar: الحاشية, gloss: { en: "A gloss on a commentary; also a marginal note." } }
+  - { term: taqyid, ar: التقييد, gloss: { en: "Writing knowledge down so that it is not lost." } }
+  - { term: amana 'ilmiyya, ar: الأمانة العلمية, gloss: { en: "Scholarly trust: honesty in reporting and crediting sources." } }
+  - { term: tathabbut, ar: التثبت, gloss: { en: "Verification before accepting or repeating a report." } }
+  - { term: kunya, ar: الكنية, gloss: { en: "The part of a name formed with Abu or Umm." } }
+  - { term: nisba, ar: النسبة, gloss: { en: "The part of a name that marks a place, tribe or school." } }
+  - { term: retrieval practice, gloss: { en: "Learning by recalling from memory instead of rereading." } }
+  - { term: spacing, gloss: { en: "Spreading review over widening intervals of time." } }
+  - { term: interleaving, gloss: { en: "Mixing different kinds of problem in one session of practice." } }
+  - { term: illusion of fluency, gloss: { en: "Mistaking the ease of rereading for the ability to recall." } }
+  - { term: metacognition, gloss: { en: "Knowing and monitoring the state of your own knowledge." } }
+  - { term: primary source, gloss: { en: "A text or object from the time or tradition under study." } }
+  - { term: secondary source, gloss: { en: "A later study that analyses primary sources." } }
+  - { term: reference work, gloss: { en: "A work consulted for facts and pointers, such as an encyclopaedia." } }
+  - { term: edition, gloss: { en: "One published form of a work, with its own editor, text and page numbers." } }
+  - { term: critical edition, gloss: { en: "An edition established by comparing manuscripts and recording their differences." } }
+  - { term: citation, gloss: { en: "A reference that lets a reader find the exact source." } }
+  - { term: bibliography, gloss: { en: "An ordered list of the sources used or recommended." } }
+  - { term: annotation, gloss: { en: "A short note that summarises and assesses a source." } }
+  - { term: paraphrase, gloss: { en: "Restating another's point in your own words, with credit." } }
+  - { term: plagiarism, gloss: { en: "Presenting another's words or ideas as your own." } }
+  - { term: transliteration, gloss: { en: "Writing the words of one script in the letters of another." } }
+  - { term: provenance, gloss: { en: "The origin of a claim or object and the hands it passed through." } }
+  - { term: lateral reading, gloss: { en: "Judging a source by leaving it to see what others say." } }
+  - { term: claim, gloss: { en: "A statement put forward as true and open to challenge." } }
+  - { term: evidence, gloss: { en: "What is offered to show that a reason holds." } }
+  - { term: assumption, gloss: { en: "Something an argument needs but does not state." } }
+  - { term: confirmation bias, gloss: { en: "Favouring what agrees with a view already held." } }
+  - { term: language model, gloss: { en: "A program that produces likely text from patterns in its training data." } }
+  - { term: fabrication, gloss: { en: "A fluent but false statement or reference produced by a language model." } }
+  - { term: open access, gloss: { en: "Published so that anyone may read it without payment." } }
+  - { term: backup, gloss: { en: "A second copy of your files kept in another place." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on what came before and closes with a practical task that gives feedback: a search, a citation, a claim to trace or a paragraph to repair. Every module ends with a mixed practice set. Nothing is timed and everything can be repeated; later attempts draw different items." }
+  authentic:
+    title: { en: "An annotated bibliography and a study portfolio" }
+    minutes: 360
+    brief: { en: "Part one is an annotated bibliography of ten sources on a topic taken from another of your year 1 courses. Include at least three primary sources, at least five secondary sources and one reference work; at least one must have been found through a library catalogue and one in an open digital library. Cite each in the course style, identify its edition or translation, and write an annotation of 80 to 120 words that says what kind of source it is, what it argues or contains, how reliable it is and why, and how you would use it. Part two is a portfolio of your own study: your plan and six weeks of your log with a review of them; one set of reading notes that keeps quotation, paraphrase and comment apart; your review calendar with evidence of spaced recall; one written claim check; one record of AI use, checked claim by claim, with a disclosure note; and 400 words relating one piece of advice from the classical manuals to your own practice. Your conduct and your piety are not assessed; the documents are." }
+    rubric:
+      - { criterion: "Finding and range of sources", levels: ["Fewer than ten sources, or all of one kind", "Ten sources, with a required kind missing or editions unidentified", "Ten sources of the required kinds, each with its edition identified", "As before, with sources well chosen for the topic and found by more than one route"] }
+      - { criterion: "Citation", levels: ["Citations are incomplete or inconsistent", "Most elements are present; style, names or dates are inconsistent", "Every citation is complete and consistent, with correct transliteration and double dates", "Complete and consistent, including verses, reports and classical works cited in their special forms"] }
+      - { criterion: "Annotations", levels: ["Annotations only describe, or are copied from a blurb", "Annotations summarise accurately but do not assess", "Each annotation summarises, assesses reliability with a reason, and states a use", "As before, and the annotations relate the sources to one another"] }
+      - { criterion: "Evidence of study practice", levels: ["Plan and log are missing or reconstructed afterwards", "Plan and log exist; notes mix quotation and comment; no evidence of spaced recall", "Plan, log, separated notes and review records are present and reviewed", "As before, and the review shows a change of practice made in response to the log"] }
+      - { criterion: "Checking claims and use of AI", levels: ["A claim or an AI answer is accepted without tracing", "Some claims are traced; false statements in the AI answer are missed", "The claim is traced to its origin and the AI answer is verified claim by claim, with a disclosure", "As before, with the confidence deserved stated and the limits of the check acknowledged"] }
+  final:
+    minutes: 120
+    description: { en: "A cumulative assessment in three parts: recall of the principles and terms of the course; practical tasks on unseen material, namely six items to cite, two claims to trace and one short argument to analyse; and a short written plan that applies the principles of memory to a given course. It is not timed. It can be retaken after review, with different material." }
+    blueprint:
+      - { outcome: SKL101.O1, weight: 15, demand: apply }
+      - { outcome: SKL101.O2, weight: 10, demand: understand }
+      - { outcome: SKL101.O3, weight: 10, demand: understand }
+      - { outcome: SKL101.O4, weight: 10, demand: apply }
+      - { outcome: SKL101.O5, weight: 10, demand: apply }
+      - { outcome: SKL101.O6, weight: 15, demand: evaluate }
+      - { outcome: SKL101.O7, weight: 15, demand: apply }
+      - { outcome: SKL101.O8, weight: 10, demand: analyze }
+      - { outcome: SKL101.O9, weight: 5, demand: create }
+labs: [evidence-inspector, source-comparison]
+scope_notes:
+  en: >-
+    This course studies the literature on the conduct of the learner as literature. It does not grade anyone's
+    conduct, sincerity or piety, and its portfolio assesses documents, not character. Its advice on memory and
+    planning is general and is not a diagnosis or treatment of any learning difficulty. It teaches how to find,
+    check and cite a report, never how to grade one, and it states that no ruling, no grading and no text of
+    scripture is to be taken from an AI assistant. Formal logic is left to LOG201 and research design to RES401.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

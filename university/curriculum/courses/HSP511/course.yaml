@@ -1,0 +1,276 @@
+id: HSP511
+kind: elective
+track: hadith-transmission
+elective_index: 3
+title:
+  en: "Variant transmission analysis"
+  ar: "تحليل اختلاف الروايات"
+short:
+  en: "Gather every route of a report, find where the transmitters part in chain and wording, and read what the critics made of it."
+  ar: "اجمع طرق الحديث كلها، وحدّد مواضع افتراق الرواة في السند والمتن، واقرأ ما قاله النقاد في ذلك."
+domain: hadith
+domains: [hadith, research]
+year: 5
+semester: 9
+hours: 80
+requires: [HAD401, HSP410]
+concurrent: []
+description:
+  en: >-
+    In HAD301 you traced a report through its sources and drew its chains as a tree. This course teaches what to do
+    with the tree. A report that reaches us by twenty routes reaches us in twenty slightly different forms: one
+    student of a teacher gives a connected chain where another leaves a gap; one raises a statement to the Prophet
+    where another stops at a Companion; one adds a phrase, one shortens, one moves a word. The hadith critics made
+    the comparison of such routes their central method, and the books of hidden defects record their results in a
+    compressed language that this course teaches you to read. You learn to gather the routes and collate them, to
+    find the pivot on which a report turns and the disagreement among a teacher's students, and to name each kind
+    of variation with the definitions of the scholars who defined it. You read entries of Ibn Abi Hatim and
+    al-Daraqutni, the criticism of reports in the two Sahihs with Ibn Hajar's replies, and the variants between
+    recensions of one book. You then meet the modern methods that work on the same data and compare them fairly
+    with the classical ones. Throughout, the verdicts are the critics', quoted and attributed.
+why:
+  en: >-
+    The comparison of documented scholarly assessments that ends the track in HSP512 needs a reader who can see
+    why two scholars judged the same report differently, and the reason is very often a variant. The same skill
+    serves SYN501 and any capstone project that builds a dataset of chains and wordings.
+outcomes:
+  - { id: HSP511.O1, level: analyze, text: { en: "Collate all the routes of a report in a table and a chain tree and identify the pivot and every point at which the transmitters diverge in chain or wording." } }
+  - { id: HSP511.O2, level: remember, text: { en: "Define the terms for the kinds of variation between routes as named scholars define them, noting where their definitions differ." } }
+  - { id: HSP511.O3, level: understand, text: { en: "Explain how hadith critics and legal theorists weighed a connected version against a broken one, a raised against a halted one, and an addition by a reliable narrator." } }
+  - { id: HSP511.O4, level: apply, text: { en: "Read entries in the books of hidden defects in Arabic and diagram the disagreement that each records." } }
+  - { id: HSP511.O5, level: analyze, text: { en: "Compare the variant wordings of a text unit by unit and classify each difference as paraphrase, abridgement, addition, insertion or change of order." } }
+  - { id: HSP511.O6, level: understand, text: { en: "Describe the common-link and isnad-cum-matn methods of modern scholarship, what each claims, and how they resemble and differ from classical analysis of the pivot." } }
+  - { id: HSP511.O7, level: evaluate, text: { en: "Assess whether a published analysis of a report's variants is supported by a collation of its routes, and say what the collation cannot show." } }
+  - { id: HSP511.O8, level: create, text: { en: "Produce a reproducible variant analysis of one report that quotes the critics' assessments and issues none of its own." } }
+modules:
+  - n: 1
+    title: { en: "What a variant is", ar: "ما الاختلاف بين الروايات" }
+    summary: { en: "A typology and a vocabulary. You sort the ways in which two routes of one report can differ, in the chain and in the text, and learn the words the scholars use for routes and their relations: the route, the version, the pivot, the supporting route that is complete or partial, the witness from another Companion, and the search for these called consideration. You read Ibn al-Salah's chapter on that search and redesign the chain tree of HAD301 as a collation table." }
+    outcomes: [HSP511.O1, HSP511.O2]
+    practice_minutes: 60
+    practice: { en: "Classify fifteen pairs of routes by the kind of difference between them; label the supporting routes and witnesses in Ibn al-Salah's example; convert a chain tree of eight routes into a collation table with one row for each route." }
+    primary_source: { en: "Ibn al-Salah, Ma'rifat anwa' 'ilm al-hadith, the chapter on consideration, supporting routes and witnesses: read in Arabic, working through his example chain link by link." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Variation in the chain and in the text", ar: "الاختلاف في السند والاختلاف في المتن" }, objectives: ["List six ways two chains of one report can differ", "List five ways two wordings of one report can differ", "Explain why a difference in the chain and a difference in the text are analysed together"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "The vocabulary of routes", ar: "ألفاظ الطرق والمتابعات والشواهد" }, objectives: ["Define route, version and pivot", "Distinguish a complete from a partial supporting route and both from a witness", "State the difference between Ibn al-Salah's and Ibn Hajar's use of these terms"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Ibn al-Salah on consideration", ar: "ابن الصلاح في الاعتبار والمتابعات والشواهد" }, objectives: ["Read the chapter in Arabic", "Work through his example and name what would count as support at each link", "Explain what he says about using weaker narrators as support"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "From the chain tree to the collation table", ar: "من شجرة الإسناد إلى جدول المقابلة" }, objectives: ["Design a table with source, full chain, form of transmission and wording for each route", "Enter eight routes from a tree built in HAD301", "Mark the cells where routes differ"] }
+  - n: 2
+    title: { en: "Gathering all the routes", ar: "جمع الطرق" }
+    summary: { en: "The critics insisted that a report is not understood until its routes are gathered, and that its error does not show until they are set side by side. You study the sayings to that effect reported from Ibn al-Madini, Ibn Ma'in and Ahmad, then learn the working tools: al-Mizzi's index for the Six and Ibn Hajar's for ten further books. You build a full collation for one report and draw its tree in the chain explorer." }
+    outcomes: [HSP511.O1, HSP511.O2]
+    practice_minutes: 60
+    practice: { en: "Gather every route of an assigned report from at least eight collections using the two indexes, and enter each in the collation table with edition and number; list the routes the indexes point to that you could not locate." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Why the critics gathered routes", ar: "لماذا جمع النقاد الطرق" }, objectives: ["Report the sayings on gathering routes attributed to Ibn al-Madini, Ibn Ma'in and Ahmad, with their sources", "Explain what an error is taken to mean in this context", "State what a single route cannot reveal"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "The indexes: Tuhfat al-ashraf and Ithaf al-mahara", ar: "كتب الأطراف: تحفة الأشراف وإتحاف المهرة" }, objectives: ["Find a report in al-Mizzi's index and list its routes in the Six", "Find the same report in Ibn Hajar's index and list the further routes", "Record which collections each index covers"] }
+      - { n: 3, kind: workshop, minutes: 75, title: { en: "Building the collation", ar: "بناء جدول المقابلة" }, objectives: ["Copy each chain in full with the form of transmission at each link", "Divide the text into numbered units and enter each route's wording by unit", "Give edition, volume and number for every row"] }
+      - { n: 4, kind: lab, minutes: 75, title: { en: "Chain explorer: drawing the tree and finding the pivot", ar: "مستكشف الأسانيد: رسم الشجرة وتحديد المدار" }, objectives: ["Enter the collated routes in the chain explorer", "Identify the narrator at whom the routes converge", "List the students who transmit from him and the count of routes through each"] }
+  - n: 3
+    title: { en: "The pivot and disagreement among a teacher's students", ar: "مدار الحديث والاختلاف على الراوي" }
+    summary: { en: "Most analysis begins at the pivot: the narrator through whom all routes pass, and the students who transmit from him differently. You study how the critics reasoned about a report that only one narrator transmits, reading the passage of Muslim's introduction on the matter, and how they ranked the students of the great teachers, reading Ibn Rajab on the students of al-Zuhri. You then tabulate a documented case of disagreement among students and report the critics' judgment of it." }
+    outcomes: [HSP511.O1, HSP511.O3, HSP511.O4]
+    practice_minutes: 60
+    practice: { en: "For two reports, name the pivot and tabulate what each of his students transmits; place eight students of al-Zuhri in the ranks Ibn Rajab reports; summarise a critic's judgment of one disagreement with its stated reasons." }
+    primary_source: { en: "Ibn Rajab, Sharh 'Ilal al-Tirmidhi, the section on the ranks of the students of al-Zuhri: read in Arabic, listing the ranks, the students in each and the criteria he reports." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The pivot and solitary transmission", ar: "المدار والتفرّد" }, objectives: ["Define the pivot and solitary transmission", "Restate the passage of Muslim's introduction on a narrator who alone transmits from a teacher with many students", "Explain why the critics treat solitary transmission differently according to the narrator and the period"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn Rajab on the students of the great teachers", ar: "ابن رجب وطبقات أصحاب الأئمة" }, objectives: ["Read the section on the students of al-Zuhri in Arabic", "List the ranks and two students in each", "State the criteria by which the students are ranked"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "How students are weighed against each other", ar: "كيف يُوازَن بين الأصحاب" }, objectives: ["List the indications the critics use: number, accuracy, length of study, family tie and region", "Explain why a narrator may be strong from one teacher and weak from another", "Find in an entry a statement of this kind about a named narrator"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "A documented case of disagreement among students", ar: "حالة موثّقة من الاختلاف على شيخ" }, objectives: ["Tabulate what each student transmits in a case discussed by the critics", "Report the critic's judgment and the indication he names", "Note where a second critic judges differently"] }
+  - n: 4
+    title: { en: "Connected or broken, raised or halted", ar: "تعارض الوصل والإرسال والرفع والوقف" }
+    summary: { en: "The commonest disagreement: some students give a full chain and others leave out the Companion, or some attribute the words to the Prophet and others to a Companion. You read al-Khatib and Ibn al-Salah on the positions scholars took, study the difference between a fixed rule and the critics' weighing of each case by its indications, and work through the classical example that Ibn al-Salah uses, in which al-Bukhari's judgment is reported by al-Tirmidhi." }
+    outcomes: [HSP511.O2, HSP511.O3, HSP511.O4]
+    practice_minutes: 60
+    practice: { en: "State the positions on a conflict between connected and broken versions as al-Khatib lists them; for three documented cases, tabulate which students give which version and quote the judgment of a named critic; summarise Brown's contrast between the critics and the legal theorists." }
+    primary_source: { en: "al-Khatib al-Baghdadi, al-Kifaya fi 'ilm al-riwaya, the chapter on a report that some transmit connected and others broken: read in Arabic, listing the positions and his own." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The positions as the handbooks list them", ar: "المذاهب كما تعرضها كتب المصطلح" }, objectives: ["List the positions on connected against broken as al-Khatib and Ibn al-Salah report them", "State which position each of them prefers", "Extend the same positions to raised against halted"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Khatib and Ibn al-Salah on the conflict", ar: "الخطيب وابن الصلاح في تعارض الوصل والإرسال" }, objectives: ["Read the chapter of al-Kifaya in Arabic", "Read Ibn al-Salah's treatment and his example", "Record what each says the majority held"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "A rule, or indications case by case?", ar: "قاعدة مطّردة أم قرائن في كل حديث؟" }, objectives: ["Report Ibn Hajar's and Ibn Rajab's account of how the early critics decided such cases", "Contrast it with the general rule stated by many jurists and legal theorists", "Summarise Brown's study of the difference without taking a side"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "The classical example worked through", ar: "المثال المشهور مفصّلًا" }, objectives: ["Tabulate the students who connect and those who do not in Ibn al-Salah's example", "Quote al-Bukhari's judgment as al-Tirmidhi reports it", "State the indication scholars cite for that judgment"] }
+  - n: 5
+    title: { en: "Additions and the isolated report", ar: "زيادة الثقة والشاذ والمنكر" }
+    summary: { en: "When a reliable narrator adds a word that others omit, is it accepted? When he differs from those more reliable, what is his version called? The definitions of the isolated report given by al-Shafi'i, al-Hakim and al-Khalili are not the same, and Ibn al-Salah and Ibn Hajar each drew them together differently. You read the chapters, study the three kinds of addition with the classical examples, and set out the two approaches to additions fairly in a seminar." }
+    outcomes: [HSP511.O2, HSP511.O3, HSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Write the definitions of the isolated report by al-Shafi'i, al-Hakim, al-Khalili and Ibn Hajar side by side and mark the differences; classify six additions by Ibn al-Salah's three kinds; for two of them quote the judgments of two scholars who differ." }
+    primary_source: { en: "Ibn al-Salah, Ma'rifat anwa' 'ilm al-hadith, the chapters on the isolated report, the disapproved report and the additions of reliable narrators: read in Arabic, extracting each definition and example." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The isolated and the disapproved: four definitions", ar: "الشاذ والمنكر: أربعة تعريفات" }, objectives: ["State the definition of the isolated report attributed to al-Shafi'i", "State those of al-Hakim and al-Khalili and how they differ", "State Ibn Hajar's pairing of isolated with preserved and disapproved with recognised"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Ibn al-Salah's three chapters", ar: "ثلاثة أبواب عند ابن الصلاح" }, objectives: ["Read the three chapters in Arabic", "Summarise his synthesis of the earlier definitions", "List his examples and what each illustrates"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Three kinds of addition", ar: "أقسام زيادة الثقة" }, objectives: ["State Ibn al-Salah's three kinds of addition", "Explain his two classical examples of an added phrase", "Identify which kind each belongs to and why scholars differed over the third"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "Two approaches to additions", ar: "مسلكان في قبول الزيادة" }, objectives: ["State the general acceptance of additions as al-Khatib reports it from the majority", "State Ibn Hajar's objection that the early critics weighed each case", "Present both in their holders' words without deciding"] }
+  - n: 6
+    title: { en: "Insertion, transposition, misreading and inconsistency", ar: "المدرج والمقلوب والمصحَّف والمضطرب" }
+    summary: { en: "Four more named kinds. A narrator's own words slip into the text, or two chains are spliced; names or phrases change places; a word is misread; a report is transmitted in ways that conflict and cannot be reconciled or weighed. You read a case from al-Khatib's book on insertions, study how each kind is detected by comparing routes, and see why scholars disagree over whether a particular report is truly inconsistent." }
+    outcomes: [HSP511.O2, HSP511.O4, HSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Identify the kind of variation in ten collated extracts; mark the inserted words in three texts using the routes that separate them; state the two conditions for calling a report inconsistent and apply them to one disputed example." }
+    primary_source: { en: "al-Khatib al-Baghdadi, al-Fasl li-l-wasl al-mudraj fi al-naql, one case: read in Arabic, showing which routes run the words together and which keep them apart." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Insertion in the text and in the chain", ar: "الإدراج في المتن وفي الإسناد" }, objectives: ["Define insertion in the text and name where in a text it occurs", "Define the kinds of insertion in the chain", "List the ways an insertion is detected"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "A case from al-Khatib's book on insertions", ar: "حالة من كتاب الخطيب في المدرج" }, objectives: ["Read the case in Arabic", "Set out the routes that join the words and those that separate them", "State whose words the insertion is said to be"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Transposition and misreading", ar: "القلب والتصحيف" }, objectives: ["Define transposition in chain and in text with an example of each", "Report the account of the testing of al-Bukhari at Baghdad as the sources transmit it", "Define misreading in the chain and in the text"] }
+      - { n: 4, kind: lesson, minutes: 75, title: { en: "Inconsistency and its conditions", ar: "الاضطراب وشرطه" }, objectives: ["State the two conditions for calling a report inconsistent", "Explain Ibn al-Salah's example and Ibn Hajar's reservation about it", "Distinguish inconsistency from a disagreement that the critics resolve"] }
+  - n: 7
+    title: { en: "Transmission by sense and abridgement", ar: "الرواية بالمعنى واختصار الحديث" }
+    summary: { en: "Not every difference of wording is an error. Many transmitters were permitted, on conditions, to give the sense in their own words, and compilers shortened reports to the part they needed. You read al-Khatib on the positions and conditions, study how abridgement works and what it can hide, and learn the practical method for comparing texts: divide them into units, align the units, and classify every difference." }
+    outcomes: [HSP511.O3, HSP511.O5]
+    practice_minutes: 60
+    practice: { en: "Align the texts of ten routes of one report unit by unit; classify each difference as paraphrase, abridgement, addition, insertion or change of order; mark differences that change the sense and note which transmitter they go back to." }
+    primary_source: { en: "al-Khatib al-Baghdadi, al-Kifaya fi 'ilm al-riwaya, the chapters on transmitting by sense: read in Arabic, listing the positions, the conditions and the reports he cites for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Positions on transmitting by sense", ar: "المذاهب في الرواية بالمعنى" }, objectives: ["State the position that forbids it and the position that allows it on conditions", "List the conditions required of the transmitter", "Explain why the question closed once reports were fixed in books"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "al-Khatib's chapters", ar: "أبواب الخطيب في الرواية بالمعنى" }, objectives: ["Read the chapters in Arabic", "Record the early authorities he cites on each side", "State his own conclusion"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Abridgement and cutting", ar: "اختصار الحديث وتقطيعه" }, objectives: ["State the conditions scholars set for abridging a report", "Recall how al-Bukhari cuts reports, from HSP410", "Identify what an abridged version may conceal from a reader of one route"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Aligning texts and classifying differences", ar: "مقابلة المتون وتصنيف الفروق" }, objectives: ["Divide a text into numbered units of sense", "Align the units of each route in a matrix", "Classify each difference and trace it to the link where it first appears"] }
+  - n: 8
+    title: { en: "Reading the books of hidden defects", ar: "قراءة كتب العلل" }
+    summary: { en: "The critics' findings survive in a terse literature. You survey it from Ibn al-Madini and Ahmad to al-Daraqutni, with al-Hakim's ten kinds of defect as a map, and learn to read its two commonest forms: Ibn Abi Hatim's questions to his father and Abu Zur'a, and al-Daraqutni's dictated answers that begin by naming who transmits a report and how the transmitters disagree. For each entry you draw the disagreement, then test it against your own collation." }
+    outcomes: [HSP511.O2, HSP511.O4, HSP511.O7]
+    practice_minutes: 60
+    practice: { en: "Diagram six entries from Ibn Abi Hatim and al-Daraqutni, showing each version and who transmits it; for two entries, look for every route named in the collections and record which you found; list al-Hakim's ten kinds with one line each." }
+    primary_source: { en: "Ibn Abi Hatim, 'Ilal al-hadith, and al-Daraqutni, al-'Ilal, three entries from each: read in Arabic and redrawn as diagrams of who transmits what from whom." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The literature and al-Hakim's ten kinds", ar: "كتب العلل وأجناسها العشرة عند الحاكم" }, objectives: ["Order the main works on hidden defects by date", "Define the hidden defect as Ibn al-Salah defines it", "List al-Hakim's ten kinds as a guide to what the critics looked for"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "Entries of Ibn Abi Hatim", ar: "مسائل من علل ابن أبي حاتم" }, objectives: ["Read three entries in Arabic", "Identify the version asked about and the version the critic calls correct", "Record the critic's stated reason, or note that he gives none"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "Entries of al-Daraqutni", ar: "مسائل من علل الدارقطني" }, objectives: ["Read three entries in Arabic", "List each version with the students who transmit it", "State which version he judges to be the preserved one and his wording"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Testing an entry against a collation", ar: "اختبار مسألة من العلل بجدول المقابلة" }, objectives: ["Search the collections for each route an entry names", "Record routes named by the critic that you could not find, and routes you found that he does not name", "Explain what the comparison does and does not show"] }
+  - n: 9
+    title: { en: "Variants in and around the two Sahihs", ar: "الاختلاف في الصحيحين وما انتُقد عليهما" }
+    summary: { en: "The compilers of the two Sahihs chose among variant routes, and their books show the choices. You learn how al-Bukhari and Muslim signal a supporting or differing route, read a case from Muslim's own book on transmitters' errors, and then study al-Daraqutni's criticisms of particular reports beside Ibn Hajar's replies in Hady al-sari, where he sorts the criticisms into kinds. The seminar asks what the exchange shows about how the critics worked." }
+    outcomes: [HSP511.O3, HSP511.O4, HSP511.O7]
+    practice_minutes: 60
+    practice: { en: "List the phrases by which al-Bukhari and Muslim signal variant routes and say what each means; for two of al-Daraqutni's criticisms, tabulate the routes, his point and Ibn Hajar's reply; assign each to one of Ibn Hajar's kinds." }
+    primary_source: { en: "al-Daraqutni, al-Tatabbu', two criticisms, with the replies in the eighth chapter of Ibn Hajar's Hady al-sari: read in Arabic, stating the variant at issue, the criticism and the reply." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "How the two Sahihs signal variants", ar: "كيف يشير الشيخان إلى اختلاف الطرق" }, objectives: ["List al-Bukhari's phrases for a supporting route and for a differing one", "Explain Muslim's phrases for a like wording, a similar wording and an omitted phrase", "Find each device in a sample chapter"] }
+      - { n: 2, kind: reading, minutes: 75, title: { en: "A case from Muslim's Kitab al-Tamyiz", ar: "مثال من كتاب التمييز لمسلم" }, objectives: ["Read one case in Arabic", "State the error Muslim identifies and in whose transmission", "List the routes he sets against it"] }
+      - { n: 3, kind: reading, minutes: 75, title: { en: "al-Daraqutni's criticisms and Ibn Hajar's replies", ar: "تتبّع الدارقطني وأجوبة ابن حجر" }, objectives: ["Read two criticisms and their replies in Arabic", "State the kinds into which Ibn Hajar sorts the criticisms", "Record where Ibn Hajar concedes the point"] }
+      - { n: 4, kind: seminar, minutes: 75, title: { en: "What the exchange shows", ar: "ما الذي يدلّ عليه هذا الحوار" }, objectives: ["Explain what kind of fault most of the criticisms allege", "State how al-Nawawi and Ibn Hajar describe the scale and weight of the criticisms", "Assess a general claim about the two books against this evidence"] }
+  - n: 10
+    title: { en: "Variants between recensions and copies of one book", ar: "اختلاف روايات الكتاب الواحد ونسخه" }
+    summary: { en: "Not all variation lies between narrators of the first three centuries. A collection was itself transmitted, and its recensions and copies differ. You return to al-Yunini's copy of al-Bukhari and learn to read the variants in its margins, compare reports present in one recension of the Muwatta' or of Abu Dawud and absent from another, and practise telling a narrator's variant from a copyist's, which belong to different stages of the history and are reported differently." }
+    outcomes: [HSP511.O1, HSP511.O5, HSP511.O7]
+    practice_minutes: 60
+    practice: { en: "Record all the marginal variants on two pages of the edition based on al-Yunini's copy with the recension each belongs to; classify ten variants as going back to a narrator, to a transmitter of the book or to a copyist, with a reason for each." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Variation at the level of the recension", ar: "الاختلاف في مستوى رواية الكتاب" }, objectives: ["Recall the transmitters of al-Bukhari's Sahih from HSP410", "Describe the kinds of difference among their copies", "Explain how commentators such as al-Qastallani record them"] }
+      - { n: 2, kind: workshop, minutes: 75, title: { en: "Reading the margins of al-Yunini's text", ar: "قراءة هوامش النسخة اليونينية" }, objectives: ["Decode the sigla on a page of the printed edition", "Record each variant with its recension", "Say which variants affect a chain and which the wording"] }
+      - { n: 3, kind: lesson, minutes: 75, title: { en: "Reports present in one recension and absent in another", ar: "أحاديث ثبتت في رواية وسقطت من أخرى" }, objectives: ["Give an example from the Muwatta' and one from Abu Dawud's Sunan", "Explain how al-Mizzi's index marks such reports", "State how a citation should record the recension"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "A narrator's variant or a copyist's?", ar: "اختلاف راوٍ أم اختلاف ناسخ؟" }, objectives: ["State three tests for telling the two apart", "Apply them to five variants", "Write the note that reports each in an apparatus"] }
+  - n: 11
+    title: { en: "Modern analytical methods on the same data", ar: "المناهج التحليلية الحديثة على المادة نفسها" }
+    summary: { en: "Western scholarship since Schacht has also built on the point where chains converge, which it calls the common link, and has drawn different conclusions from it. You study Schacht's and Juynboll's terms and claims, then the method that analyses chains and texts together, developed by Motzki, Schoeler and Görke. The seminar compares these with the classical analysis of the pivot: what all observe alike, where the inferences part, and the criticisms each side has made of the other, reported fairly." }
+    outcomes: [HSP511.O6, HSP511.O7]
+    practice_minutes: 60
+    practice: { en: "Label a chain diagram with Juynboll's terms; list the steps of the combined analysis of chains and texts and apply the first three to your collation; write a balanced page on what a point of convergence is taken to show by three named scholars." }
+    lessons:
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "The common link in Schacht and Juynboll", ar: "الحلقة المشتركة عند شاخت وينبول" }, objectives: ["State Schacht's inference from the common link", "Define Juynboll's terms for the patterns in a chain diagram", "Report al-A'zami's and Motzki's criticisms of these inferences"] }
+      - { n: 2, kind: lesson, minutes: 75, title: { en: "Analysing chains and texts together", ar: "تحليل الأسانيد والمتون معًا" }, objectives: ["List the steps of the combined method as Motzki sets them out", "Explain the premise that variants of text should correlate with branches of the chain", "State what the method claims to date and what it does not"] }
+      - { n: 3, kind: seminar, minutes: 75, title: { en: "Classical and modern analysis compared", ar: "موازنة بين التحليل عند المحدثين والتحليل الحديث" }, objectives: ["Name two observations that classical and modern analysts share", "Name two points at which their inferences differ and why", "State each approach's aim in terms its practitioners would accept"] }
+      - { n: 4, kind: workshop, minutes: 75, title: { en: "Applying the steps to your collation", ar: "تطبيق الخطوات على جدولك" }, objectives: ["Group the texts of your collation by branch of the chain", "Test whether the wording varies with the branch", "State what the result can and cannot show"] }
+  - n: 12
+    title: { en: "The variant analysis report", ar: "تقرير تحليل الروايات" }
+    summary: { en: "The course ends by fixing the form of a report that another reader can check. It has a source list with editions, a collation table, a tree, an account of each divergence in chain and text, the statements of the critics quoted in full with references, and a note of what could not be found or decided. You work a complete case, draft your own, and review the course." }
+    outcomes: [HSP511.O1, HSP511.O7, HSP511.O8]
+    practice_minutes: 60
+    practice: { en: "Cumulative retrieval of terms and definitions; complete a model report on a short report with ten routes; check five of its citations against the editions and correct them." }
+    lessons:
+      - { n: 1, kind: workshop, minutes: 75, title: { en: "The form of a reproducible report", ar: "صورة التقرير القابل للمراجعة" }, objectives: ["List the seven parts of the report", "State what each part must let another reader verify", "Write the statement of scope that says the report grades nothing"] }
+      - { n: 2, kind: lab, minutes: 75, title: { en: "Source comparison studio: a complete case", ar: "مختبر مقارنة المصادر: حالة كاملة" }, objectives: ["Collate the routes of one report in the lab", "Mark every divergence in chain and text", "Attach the critics' statements to the divergences they concern"] }
+      - { n: 3, kind: project, minutes: 75, title: { en: "Drafting your report", ar: "صياغة تقريرك" }, objectives: ["Write the account of the divergences from your collation", "Quote each assessment with work, volume and page", "Write the note on what could not be found or decided"] }
+      - { n: 4, kind: review, minutes: 75, title: { en: "Review, and from variants to assessments", ar: "المراجعة ومن الروايات إلى الأحكام" }, objectives: ["Recall the terms and their definers without notes", "Explain how a variant can lie behind two scholars' different assessments", "List the collations you will carry into HSP512"] }
+readings:
+  - { id: r1, kind: primary, access: public-domain, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, known as the Muqaddima.", note: { en: "The chapters on consideration, the isolated report, additions, insertion and inconsistency are read in modules 1, 4, 5 and 6." } }
+  - { id: r2, kind: primary, access: library, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), al-Nukat 'ala Kitab Ibn al-Salah.", note: { en: "Ibn Hajar's notes on Ibn al-Salah, the chief source for the critics' weighing of cases by indications." } }
+  - { id: r3, kind: primary, access: onsite, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Nuzhat al-nazar fi tawdih Nukhbat al-fikar.", note: { en: "For his definitions of the isolated, the preserved, the disapproved and the recognised." } }
+  - { id: r4, kind: primary, access: public-domain, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Kifaya fi 'ilm al-riwaya.", note: { en: "The chapters on connected against broken versions and on transmitting by sense are read in modules 4 and 7." } }
+  - { id: r5, kind: primary, access: library, cite: "al-Khatib al-Baghdadi (d. 463/1071), al-Fasl li-l-wasl al-mudraj fi al-naql.", note: { en: "The classical work on insertions. One case is read in module 6." } }
+  - { id: r6, kind: primary, access: library, cite: "Ibn Abi Hatim al-Razi (d. 327/938), 'Ilal al-hadith.", note: { en: "Questions put to Abu Hatim and Abu Zur'a on defective reports. Entries are read in module 8." } }
+  - { id: r7, kind: primary, access: library, cite: "al-Daraqutni (d. 385/995), al-'Ilal al-warida fi al-ahadith al-nabawiyya.", note: { en: "The largest classical work on disagreement among transmitters. Entries are read in module 8." } }
+  - { id: r8, kind: primary, access: library, cite: "al-Daraqutni (d. 385/995), al-Ilzamat wa-l-tatabbu'.", note: { en: "His criticisms of particular reports in the two Sahihs. Read in module 9." } }
+  - { id: r9, kind: primary, access: library, cite: "Muslim b. al-Hajjaj (d. 261/875), Kitab al-Tamyiz.", note: { en: "Muslim's own book on the errors of transmitters, surviving in part. One case is read in module 9." } }
+  - { id: r10, kind: primary, access: library, cite: "al-Tirmidhi (d. 279/892), al-'Ilal al-kabir, in the arrangement of Abu Talib al-Qadi.", note: { en: "Records al-Bukhari's answers to al-Tirmidhi's questions about particular reports. Used in module 4." } }
+  - { id: r11, kind: primary, access: library, cite: "Ibn Rajab al-Hanbali (d. 795/1393), Sharh 'Ilal al-Tirmidhi.", note: { en: "For the ranks of the students of the great teachers. Read in module 3." } }
+  - { id: r12, kind: primary, access: public-domain, cite: "al-Hakim al-Naysaburi (d. 405/1014), Ma'rifat 'ulum al-hadith.", note: { en: "For his definition of the isolated report and his ten kinds of hidden defect." } }
+  - { id: r13, kind: primary, access: public-domain, cite: "Ibn Hajar al-'Asqalani (d. 852/1449), Hady al-sari, the eighth chapter.", note: { en: "His replies to the criticisms of reports in al-Bukhari's Sahih. Read in module 9." } }
+  - { id: r14, kind: reference, access: library, cite: "al-Mizzi (d. 742/1341), Tuhfat al-ashraf bi-ma'rifat al-atraf, and Ibn Hajar al-'Asqalani, Ithaf al-mahara.", note: { en: "The two indexes used to gather routes in module 2 and in the assignment." } }
+  - { id: r15, kind: secondary, access: library, cite: "Harald Motzki, with Nicolet Boekhoff-van der Voort and Sean W. Anthony, Analysing Muslim Traditions: Studies in Legal, Exegetical and Maghazi Hadith (Brill, 2010).", note: { en: "Worked examples of the combined analysis of chains and texts. Used in module 11." } }
+  - { id: r16, kind: secondary, access: library, cite: "Harald Motzki, 'Dating Muslim Traditions: A Survey', Arabica 52 (2005).", note: { en: "A survey of the modern methods and their assumptions. Read for module 11." } }
+  - { id: r17, kind: secondary, access: library, cite: "G. H. A. Juynboll, Muslim Tradition: Studies in Chronology, Provenance and Authorship of Early Hadith (Cambridge University Press, 1983).", note: { en: "The source of the terms for chain patterns studied in module 11." } }
+  - { id: r18, kind: secondary, access: library, cite: "Joseph Schacht, The Origins of Muhammadan Jurisprudence (Oxford: Clarendon Press, 1950).", note: { en: "Where the common link was first described. Read in module 11 with its critics." } }
+  - { id: r19, kind: secondary, access: library, cite: "M. Mustafa al-Azami, On Schacht's Origins of Muhammadan Jurisprudence (Riyadh: King Saud University; New York: Wiley, 1985).", note: { en: "A detailed reply to Schacht, read beside him in module 11." } }
+  - { id: r20, kind: secondary, access: library, cite: "Jonathan A. C. Brown, 'Critical Rigor vs. Juridical Pragmatism: How Legal Theorists and Hadith Scholars Approached the Backgrowth of Isnads in the Genre of 'Ilal al-Hadith', Islamic Law and Society 14 (2007).", note: { en: "On the two approaches to connected and broken versions. Read for module 4." } }
+  - { id: r21, kind: secondary, access: library, cite: "Jonathan A. C. Brown, 'Criticism of the Proto-Hadith Canon: Al-Daraqutni's Adjustment of the Sahihayn', Journal of Islamic Studies 15 (2004).", note: { en: "A study of al-Daraqutni's criticisms. Read for module 9." } }
+  - { id: r22, kind: secondary, access: library, cite: "Jonathan A. C. Brown, 'How We Know Early Hadith Critics Did Matn Criticism and Why It's So Hard to Find', Islamic Law and Society 15 (2008).", note: { en: "On the place of the text in the critics' work. Further reading for modules 6 and 8." } }
+terms:
+  - { term: riwaya, ar: الرواية, gloss: { en: "A transmission of a report; one version of it as a narrator gives it." } }
+  - { term: tariq, ar: الطريق, gloss: { en: "A route: one chain by which a report reaches a compiler." } }
+  - { term: wajh, ar: الوجه, gloss: { en: "A version: one of the forms in which a report is transmitted from a teacher." } }
+  - { term: madar, ar: المدار, gloss: { en: "The pivot: the narrator through whom all the routes of a report pass." } }
+  - { term: tafarrud, ar: التفرّد, gloss: { en: "Solitary transmission by one narrator." } }
+  - { term: jam' al-turuq, ar: جمع الطرق, gloss: { en: "Gathering all the routes of a report in order to compare them." } }
+  - { term: i'tibar, ar: الاعتبار, gloss: { en: "Consideration: searching the routes for support for a narrator's report." } }
+  - { term: mutaba'a, ar: المتابعة, gloss: { en: "A supporting route from the same source, complete or partial." } }
+  - { term: shahid, ar: الشاهد, gloss: { en: "A witness: a report to the same effect from another Companion." } }
+  - { term: ikhtilaf 'ala al-rawi, ar: الاختلاف على الراوي, gloss: { en: "Disagreement among the students of one narrator about what he transmitted." } }
+  - { term: ashab al-shaykh, ar: أصحاب الشيخ, gloss: { en: "The students of a teacher, ranked by the critics according to their accuracy from him." } }
+  - { term: qarina, ar: القرينة, gloss: { en: "An indication by which a critic prefers one version in a particular case." } }
+  - { term: wasl, ar: الوصل, gloss: { en: "Giving a report with a connected chain." } }
+  - { term: irsal, ar: الإرسال, gloss: { en: "Giving a report with the link after the Successor left out." } }
+  - { term: raf', ar: الرفع, gloss: { en: "Raising a statement to the Prophet." } }
+  - { term: waqf, ar: الوقف, gloss: { en: "Halting a statement at a Companion." } }
+  - { term: ziyadat al-thiqa, ar: زيادة الثقة, gloss: { en: "An addition in chain or text made by a reliable narrator and absent from others." } }
+  - { term: shadhdh, ar: الشاذ, gloss: { en: "Isolated: defined differently by al-Shafi'i, al-Hakim, al-Khalili and Ibn Hajar." } }
+  - { term: mahfuz, ar: المحفوظ, gloss: { en: "The preserved version, set against the isolated one." } }
+  - { term: munkar, ar: المنكر, gloss: { en: "Disapproved: in Ibn Hajar, a weak narrator's version that conflicts with the reliable." } }
+  - { term: ma'ruf, ar: المعروف, gloss: { en: "The recognised version, set against the disapproved one." } }
+  - { term: mudraj, ar: المدرج, gloss: { en: "Containing an insertion in the text or a splice in the chain." } }
+  - { term: maqlub, ar: المقلوب, gloss: { en: "Transposed: with names or phrases exchanged." } }
+  - { term: musahhaf, ar: المصحَّف, gloss: { en: "Misread in a word of the chain or the text." } }
+  - { term: mudtarib, ar: المضطرب, gloss: { en: "Inconsistent: transmitted in conflicting ways that cannot be reconciled or weighed." } }
+  - { term: mu'allal, ar: المعلَّل, gloss: { en: "A report with a hidden defect; also called ma'lul." } }
+  - { term: "'illa", ar: العلة, gloss: { en: "A hidden defect that impairs a report whose surface is sound." } }
+  - { term: riwaya bi-l-ma'na, ar: الرواية بالمعنى, gloss: { en: "Transmitting the sense of a report in other words." } }
+  - { term: ikhtisar al-hadith, ar: اختصار الحديث, gloss: { en: "Abridging a report to part of its text." } }
+  - { term: lafz, ar: اللفظ, gloss: { en: "The exact wording of a report as a named narrator gives it." } }
+  - { term: common link, gloss: { en: "In modern scholarship, the transmitter at whom the chains of a report converge." } }
+  - { term: isnad-cum-matn analysis, gloss: { en: "A modern method that compares variants of text with branches of the chain together." } }
+assessment:
+  formative: { en: "Every lesson opens with a short recall check on terms and definitions and closes with practice on collated routes, with feedback on each answer. Every module ends with a practice set, and the collation begun in module 2 is extended and checked through the course. Nothing is timed and everything can be repeated." }
+  authentic:
+    title: { en: "A reproducible variant analysis of one report" }
+    minutes: 300
+    brief: { en: "Choose a report from the course list that is transmitted by at least twelve routes in at least six collections and is discussed in a book of hidden defects. Gather its routes with the two indexes and collate them in a table with edition, volume and number for each. Draw the tree and name the pivot. Describe each divergence in the chain, with the students on each side. Align the texts unit by unit and classify each difference of wording. Quote in full, with references, what at least three critics or later scholars say about the report or its versions, and show which divergences their statements concern. Note the routes they mention that you could not find and anything you could not decide. Write 1,500 to 2,000 words beside the tables. Do not grade the report or prefer a version on your own authority." }
+    rubric:
+      - { criterion: "Completeness of the collation", levels: ["Fewer than twelve routes or references missing", "Twelve routes with gaps in chains or wording", "All routes found are collated in full with references", "A full collation, with routes named by the critics and not found listed, and recensions noted"] }
+      - { criterion: "Analysis of divergence in chain and text", levels: ["Divergences are not identified", "The main divergence is found; others are missed", "Every divergence in chain and text is described and classified", "Every divergence is classified and traced to the link where it first appears"] }
+      - { criterion: "Use of the critics", levels: ["No critic is quoted", "Critics are quoted at second hand or loosely", "Three critics are quoted in full with references and tied to the divergences", "The critics are read closely, their differences are shown, and their statements are tested against the collation"] }
+      - { criterion: "Restraint and reproducibility", levels: ["Grades the report or cannot be checked", "Mostly attributed; some own verdicts or missing references", "No own verdict; every step can be checked from its reference", "No own verdict, a clear statement of scope and limits, and an error check of the citations"] }
+  final:
+    minutes: 180
+    description: { en: "A cumulative assessment in three parts: recall of terms with the scholars who define them; diagramming of two unseen entries from the books of hidden defects; and analysis of a supplied collation of ten routes for its pivot, divergences and textual differences, with a note on what it cannot show. It is not timed and can be retaken after review, with different material." }
+    blueprint:
+      - { outcome: HSP511.O1, weight: 20, demand: analyze }
+      - { outcome: HSP511.O2, weight: 10, demand: remember }
+      - { outcome: HSP511.O3, weight: 10, demand: understand }
+      - { outcome: HSP511.O4, weight: 20, demand: apply }
+      - { outcome: HSP511.O5, weight: 15, demand: analyze }
+      - { outcome: HSP511.O6, weight: 10, demand: understand }
+      - { outcome: HSP511.O7, weight: 10, demand: evaluate }
+      - { outcome: HSP511.O8, weight: 5, demand: create }
+labs: [hadith-chain-explorer, source-comparison]
+scope_notes:
+  en: >-
+    This course collates routes and reports what the critics said about them. It does not grade any report and does
+    not prefer one version over another on its own authority: every such judgment is quoted from a named scholar
+    with its source, and where scholars differ the difference is left standing. Modern academic methods are
+    described fairly beside the classical ones, with the criticisms each has received. No legal ruling is drawn from
+    any report analysed here.
+review:
+  status: draft
+  authored_by: "AI draft (Claude), 2026-12-09"
+  needs: [subject, pedagogy]

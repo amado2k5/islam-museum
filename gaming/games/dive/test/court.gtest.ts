@@ -2,12 +2,16 @@
 // counts taken from the Metropolitan Museum of Art's instrument, its plate is a true stereographic projection for
 // the latitude it is cut for, and its pointers stand at the stars' places for the year it was made; every place a
 // record is met has its line in the page's strings; and the capital, the arch, and the muqarnas keep the
-// proportions of the documents they are built from.
+// proportions of the documents they are built from. And the court's age: rock stands against the outside of its walls
+// and nowhere else, sand is banked at the walls' feet, a colony on a broken wall sits on the wall, and the dado's
+// pieces fall whole.
 import { describe, expect, it } from "vitest";
 import en from "../i18n/en.json";
 import { ALTITUDES, BACK, BEARINGS, ECLIPTIC, FACE, LATITUDE, OBLIQUITY, PLATE, RETE, STARS, THICK, YEAR, alidadeShape, almucantar, azimuth, hourPoints, onEcliptic, onRete, pointed, poleDistance, precess, reteShape, rootOf, throneShape } from "../src/view/court/astrolabe";
 import { CAPITAL, WIDE, capitalProfile, capitalSquare } from "../src/view/court/capital";
-import { ARCADE, ARCH, CAPITAL_TOP, COLUMNS, Court, archRise, stiltedArch } from "../src/view/court/court";
+import { Level } from "../src/room";
+import { AGAINST, ARCADE, ARCH, CAPITAL_TOP, COLUMNS, Court, LOSS, PLAN, SHED, archRise, bankHeight, stiltedArch, topOf } from "../src/view/court/court";
+import { REPEAT_CODE, pieceFinder, repeatCode } from "../src/view/court/patterns";
 import { PERIOD, ROW_DEPTHS, area, cut, rowPlan, under } from "../src/view/court/muqarnas";
 
 const DEG = Math.PI / 180;
@@ -375,5 +379,158 @@ describe("the capital and the arcade, set out by Jones's drawings of the Court o
     const slope = (line[k]![1] - line[k - 2]![1]) / (line[k]![0] - line[k - 2]![0]);
     expect(Math.atan(slope) / DEG).toBeGreaterThan(2);
     expect(Math.atan(slope) / DEG).toBeLessThan(12);
+  });
+});
+
+describe("the court joined to the reef and aged (review of 8 December 2026, D08)", () => {
+  const at = { x: 7.9, z: 377.9 };
+  const ground = new Level(-10.2);
+  const floor = Court.floorOver(ground, at);
+  const rocks = Court.against(ground, at, 20261208);
+  // (the court's own frame: it is turned half round in the world)
+  const own = rocks.map((r) => ({ lx: at.x - r.x, lz: at.z - r.z, wide: r.wide, over: r.top - floor }));
+  const behind = own.filter((r) => Math.abs(r.lx) - r.wide / 2 < PLAN.halfWide);
+  /** where the platform ends behind the far wall, and where the far wall's back is */
+  const edge = PLAN.halfDeep + 0.5;
+  const wallBack = PLAN.farAt + PLAN.far;
+
+  it("stands the floor a step over the highest ground under it", () => {
+    expect(floor).toBeCloseTo(-10.2 + 0.35, 9);
+  });
+
+  it("sets rock against both flanks and behind the far wall, the same every time", () => {
+    expect(own.filter((r) => r.lx > PLAN.halfWide && r.lz < PLAN.halfDeep).length).toBeGreaterThan(3);
+    expect(own.filter((r) => r.lx < -PLAN.halfWide && r.lz < PLAN.halfDeep).length).toBeGreaterThan(3);
+    expect(behind.length).toBeGreaterThan(3);
+    expect(Court.against(ground, at, 20261208)).toEqual(rocks);
+    expect(Court.against(ground, at, 7)).not.toEqual(rocks);
+  });
+
+  it("sets none before the court, where the steps, the way in and the hoard are, and none inside it", () => {
+    // whatever comes within the court's breadth stands behind its far wall
+    for (const r of behind) expect(r.lz - r.wide / 2).toBeGreaterThan(PLAN.farAt);
+    // and what stands beside it reaches no further forward than the platform does
+    for (const r of own) if (Math.abs(r.lx) - r.wide / 2 < PLAN.halfWide + 0.5) expect(r.lz).toBeGreaterThan(-PLAN.halfDeep);
+    for (const r of own) expect(Math.abs(r.lx) < PLAN.halfWide - 0.01 && Math.abs(r.lz) < PLAN.halfDeep - 0.01).toBe(false);
+  });
+
+  it("lets a rock bite into a wall by less than the wall is thick, so that none comes through", () => {
+    expect(AGAINST.bite).toBeLessThan(PLAN.side);
+    // behind the far wall the platform leaves a ledge: what comes in over it enters the wall by a third of its thickness at most
+    expect(AGAINST.ledge - (edge - wallBack)).toBeGreaterThan(0);
+    expect(AGAINST.ledge - (edge - wallBack)).toBeLessThan(PLAN.far / 2);
+    for (const r of own) {
+      const flank = Math.abs(r.lx) - r.wide / 2;
+      const back = r.lz - r.wide / 2;
+      // its near edge is outside the side walls' inner faces, or behind the far wall's
+      expect(flank - PLAN.halfWide > PLAN.side - AGAINST.bite - 1e-9 || back - PLAN.farAt > edge - AGAINST.ledge - PLAN.farAt - 1e-9).toBe(true);
+    }
+  });
+
+  it("leaves the doorway in the far wall open to the water behind", () => {
+    // (the heads that stand against the wall; the lower ones of the outer line lie further out, and may lie across)
+    for (const r of behind.filter((q) => q.lz - q.wide / 2 < edge)) expect(Math.abs(r.lx) - r.wide / 2).toBeGreaterThan(AGAINST.door - 1e-9);
+    for (const r of behind.filter((q) => q.lz - q.wide / 2 >= edge)) expect(r.over).toBeLessThan(0.45);
+  });
+
+  it("keeps the rock along a flank under the top of the low wall it stands against", () => {
+    for (const r of own.filter((q) => Math.abs(q.lx) > PLAN.halfWide && q.lz < PLAN.halfDeep)) expect(r.over).toBeLessThan(r.lx < 0 ? 1.75 : 2.3);
+  });
+
+  it("banks sand against a wall along its whole foot, and deepest in the corners", () => {
+    let corner = 0;
+    let middle = 0;
+    for (let seed = 1; seed <= 40; seed++) {
+      for (let s = 0; s <= 12; s += 0.25) {
+        const h = bankHeight(s, 12, 1, seed);
+        expect(h).toBeGreaterThanOrEqual(0.02);
+        expect(h).toBeLessThan(0.7);
+      }
+      corner += bankHeight(0.1, 12, 1, seed) / 40;
+      middle += bankHeight(6, 12, 1, seed) / 40;
+    }
+    expect(corner - middle).toBeGreaterThan(0.15);
+  });
+
+  it("reads the top a broken wall has at each place, and nothing where the wall does not reach", () => {
+    // a wall from 0 to 4 with a gap between 1 and 2
+    const outline: [number, number][] = [[0, 0], [4, 0], [4, 2], [2, 2], [2, 1.2], [1, 1.2], [1, 2], [0, 2]];
+    expect(topOf(outline, 0.5)).toBe(2);
+    expect(topOf(outline, 1.5)).toBe(1.2);
+    expect(topOf(outline, 3)).toBe(2);
+    expect(topOf(outline, 5)).toBeUndefined();
+  });
+
+  it("loses the dado's pieces by a stated rule: few on the open wall, more at the foot and under the crest", () => {
+    expect(LOSS.from).toBeLessThan(LOSS.to);
+    expect(LOSS.anywhere).toBeGreaterThan(0);
+    expect(LOSS.anywhere).toBeLessThan(0.1);
+    expect(LOSS.foot).toBeGreaterThan(0);
+    expect(LOSS.crest).toBeGreaterThan(0);
+    expect(SHED.small).toBeLessThan(SHED.large);
+    expect(SHED.large).toBeLessThan(0.5);
+  });
+});
+
+describe("the pieces of the cut-tile wall, each known by itself", () => {
+  const L = 64;
+  const periods = 4;
+  const size = L * periods;
+  const of = pieceFinder(L, periods, 67.5 * DEG);
+
+  it("gives a whole star one number and one middle", () => {
+    const [piece, cx, cy] = of(2 * L, L);
+    expect(piece).toBeGreaterThanOrEqual(1);
+    expect(piece).toBeLessThanOrEqual(255);
+    for (let k = 0; k < 16; k++) {
+      const a = (k / 16) * Math.PI * 2;
+      const [p, x, y] = of(2 * L + Math.cos(a) * L * 0.2, L + Math.sin(a) * L * 0.2);
+      expect(p).toBe(piece);
+      expect([x, y]).toEqual([cx, cy]);
+    }
+    expect([cx, cy]).toEqual([2 * L, L]);
+  });
+
+  it("repeats with the picture", () => {
+    for (const [x, y] of [[10, 20], [70.5, 31.25], [100, 200], [33, 33], [129, 190]] as const) {
+      expect(of(x + size, y)[0]).toBe(of(x, y)[0]);
+      expect(of(x, y + size)[0]).toBe(of(x, y)[0]);
+    }
+  });
+
+  it("counts a star that lies across the picture's edge as one piece, in one repeat", () => {
+    // the star about the picture's corner, asked from just inside the left edge and from just inside the right
+    const left = of(0.5, L);
+    const right = of(size - 0.5, L);
+    expect(right[0]).toBe(left[0]);
+    // the one is known by a middle in this repeat, the other by a middle in the next: the same star
+    expect(Math.floor(left[1] / size)).toBe(0);
+    expect(Math.floor(right[1] / size)).toBe(1);
+  });
+
+  it("gives what lies between the stars to the corner of the tiling it lies about", () => {
+    // half-way along the side two octagons share, a little off it: outside both stars and the small ones
+    const octR = L / 2 / Math.cos(Math.PI / 8);
+    const corner: [number, number] = [L + Math.cos(Math.PI / 8) * octR, L + Math.sin(Math.PI / 8) * octR];
+    const [piece, x, y] = of(corner[0] - 0.5, corner[1] - 0.2);
+    expect(x).toBeCloseTo(corner[0], 6);
+    expect(y).toBeCloseTo(corner[1], 6);
+    expect(of(corner[0] + 0.5, corner[1] + 0.2)[0]).toBe(piece);
+  });
+
+  it("tells most pieces of one repeat apart", () => {
+    const seen = new Set<number>();
+    for (let y = 1; y < size; y += 3) for (let x = 1; x < size; x += 3) seen.add(of(x, y)[0]);
+    // (six pieces to a square of the pattern, sixteen squares; a number is one of 255, and some will meet)
+    expect(seen.size).toBeGreaterThan(70);
+  });
+
+  it("packs which repeat a piece is counted in into one byte, each of the nine apart", () => {
+    const codes = new Set<number>();
+    for (const du of [-1, 0, 1]) for (const dv of [-1, 0, 1]) codes.add(repeatCode(du, dv));
+    expect(codes.size).toBe(9);
+    expect(Math.max(...codes)).toBeLessThanOrEqual(255);
+    expect(repeatCode(-1, -1)).toBe(0);
+    expect(repeatCode(0, 0)).toBe(4 * REPEAT_CODE);
   });
 });
