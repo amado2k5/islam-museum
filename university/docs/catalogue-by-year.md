@@ -507,7 +507,7 @@ HAD202 told you how each of the great collections came to be. This course asks a
 
 #### MSP410: Palaeography: reading Arabic-script hands
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires ARB302, ARB401, RES401
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 4 written · requires ARB302, ARB401, RES401
 
 *Learn to read, describe and cautiously date the hands of Arabic manuscripts, from early inscriptions and papyri to scholars' naskh, Maghribi, nasta'liq and chancery scripts, marking every doubtful reading.*
 
