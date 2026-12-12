@@ -251,7 +251,7 @@ QUR102 let you read a commentary; this course teaches you to see how one is made
 
 #### THE201: Theology II: Sunni traditions and historical debates
 
-core · 80 hours · 48 lessons, 36 written · requires THE101, LOG201
+core · 80 hours · 48 lessons, 48 written · requires THE101, LOG201
 
 *The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.*
 
@@ -523,7 +523,7 @@ QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 m
 
 #### SSP410: Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 16 written · requires SCI301, HIS301
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 44 written · requires SCI301, HIS301
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
@@ -751,7 +751,7 @@ This course is the second half of the capstone: eighty hours to carry out the pr
 
 #### HER501: Public heritage, museum scholarship and open education
 
-core · 80 hours · 48 lessons, 36 written · requires HER401, EDU401
+core · 80 hours · 48 lessons, 48 written · requires HER401, EDU401
 
 *Turn scholarship into something the public can use: an object record, a label, a lesson, with every right cleared.*
 
@@ -759,7 +759,7 @@ HER401 taught you to describe a manuscript and EDU401 to design a lesson. This c
 
 #### LIF501: Cumulative mastery and lifelong study plan
 
-core · 80 hours · 48 lessons, 0 written
+core · 80 hours · 48 lessons, 20 written
 
 *Bring five years back to mind, show what has stayed, and plan the study that comes next.*
 
