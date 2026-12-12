@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- SSP510 module 12, The crescent, historical and modern astronomy, and your report: four lessons on crescent visibility as computation (with no calendar decision), sorting model, observation and modern account, planning the reconstruction report, and a review of the course; SSP510 is now complete at 48 lessons. Written in full; review by AI is pending.
 - SSP510 module 11, The critics of Ptolemy and the Copernicus question: four lessons on Ibn al-Haytham's doubts about the equant, a lab computing the Tusi couple, al-'Urdi's lemma and Ibn al-Shatir's lunar distances, and a seminar weighing the arguments for and against transmission to Copernicus with each author named. Written in full; review by AI is pending.
 - Four event pages from the records' own sides and dates: Sokoto (1903, the British Empire and the Sokoto Caliphate), Somnath (1026, the Chulukya dynasty and the Ghaznavids), Stavuchany (1739, the Russian and Ottoman armies) and Syracuse (859, the Aghlabids and Byzantium).
 - University, SKL501 (Scholarly criticism) module 12, four lessons completing the course's 48: the peer-review simulation, reviewing the supplied paper, being reviewed and responding, revising and recasting for three audiences, run alone or with a partner, with nothing claimed about the programme arranging readers or publishing learners' work. Written in full; review by AI is pending.
