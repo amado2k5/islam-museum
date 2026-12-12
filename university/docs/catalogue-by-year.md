@@ -251,7 +251,7 @@ QUR102 let you read a commentary; this course teaches you to see how one is made
 
 #### THE201: Theology II: Sunni traditions and historical debates
 
-core · 80 hours · 48 lessons, 40 written · requires THE101, LOG201
+core · 80 hours · 48 lessons, 44 written · requires THE101, LOG201
 
 *The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.*
 
@@ -759,7 +759,7 @@ HER401 taught you to describe a manuscript and EDU401 to design a lesson. This c
 
 #### LIF501: Cumulative mastery and lifelong study plan
 
-core · 80 hours · 48 lessons, 4 written
+core · 80 hours · 48 lessons, 8 written
 
 *Bring five years back to mind, show what has stayed, and plan the study that comes next.*
 
