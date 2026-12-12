@@ -310,6 +310,31 @@ export function cleanTranslated(s) {
   return s;
 }
 
+/**
+ * cleanTranslated over a lesson body, leaving alone what is never translated and must stay as the English has it
+ * (12 December 2026): code in a fence that is not a lesson block (it collapsed the spacing of Python and turned
+ * f.read() into f.read), and the `ar:` lines of a block (an Arabic word list or passage lost the space before «،»).
+ */
+export function cleanBody(body) {
+  const out = [], buf = [];
+  const flush = () => { if (buf.length) { out.push(cleanTranslated(buf.join("\n"))); buf.length = 0; } };
+  const lines = body.split("\n");
+  let inBlock = false; // inside a lesson block (```exercise and the like): its translated strings are cleaned
+  for (let i = 0; i < lines.length; i++) {
+    const open = /^```([A-Za-z0-9_-]*)\s*$/.exec(lines[i]);
+    if (open && inBlock) { inBlock = false; buf.push(lines[i]); continue; }   // the block's closing fence
+    if (open && BLOCKS.includes(open[1])) { inBlock = true; buf.push(lines[i]); continue; }
+    if (open) {
+      flush(); let j = i + 1; while (j < lines.length && !/^```\s*$/.test(lines[j])) j++;
+      out.push(...lines.slice(i, Math.min(j + 1, lines.length))); i = j; continue;
+    }
+    if (/^\s*(?:- )?ar: /.test(lines[i])) { flush(); out.push(lines[i]); continue; }
+    buf.push(lines[i]);
+  }
+  flush();
+  return out.join("\n");
+}
+
 // ---------- frontmatter of a translation ----------
 /** Adds the translation block to the English frontmatter (everything else in it is kept byte for byte). */
 export function translatedFrontmatter(md, info) {

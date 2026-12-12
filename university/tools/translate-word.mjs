@@ -39,7 +39,7 @@ import { parse, stringify } from "yaml";
 import { UNI, REPO, parseLesson, forbidden, typedQuran, checkExercise } from "./lib/lesson.mjs";
 import { loadCurriculum } from "./lib/curriculum.mjs";
 import { writeDocx, readDocx } from "./lib/docx.mjs";
-import { TARGETS, segmentsOf, transform, plain, sha256, cleanTranslated, translatedFrontmatter, checkTranslation, trimRuns } from "./lib/translation.mjs";
+import { TARGETS, segmentsOf, transform, plain, sha256, cleanTranslated, cleanBody, translatedFrontmatter, checkTranslation, trimRuns } from "./lib/translation.mjs";
 
 export const TR_LANGS = TARGETS;
 const WORK = process.env.OIE_WORD_DIR || path.join(os.homedir(), "Documents", "oie-word");
@@ -251,7 +251,7 @@ function importFile(args) {
         for (const x of built.notes.filter((x) => x.startsWith("~"))) notes.push(`${rec.key}: ${x.slice(1)}`);
         if (keptEn) notes.push(`${rec.key}: ${keptEn} stretch(es) kept in English (a run of Qur'anic words or a forbidden term)`);
         const fmEnd = /^---\n[\s\S]*?\n---\n/.exec(built.md)[0].length;
-        let md = built.md.slice(0, fmEnd) + cleanTranslated(built.md.slice(fmEnd));
+        let md = built.md.slice(0, fmEnd) + cleanBody(built.md.slice(fmEnd));
         md = translatedFrontmatter(md, { lang, source: rec.file, sha: rec.sha256, engine, run, date: TODAY });
         if (!md.endsWith("\n")) md += "\n";
         const res = checkTranslation(raw, md, lang, { forbidden, typedQuran, checkExercise });
