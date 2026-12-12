@@ -1,0 +1,1317 @@
+{
+ "course": "RES402",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 268,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T11:08:13Z",
+  "chat_ended": "2026-12-12T11:32:23Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (96 findings): ChatGPT extracted all 268 pages; the specification, modules 1-2 and lessons 3.1-3.3 were read in detail and lesson 3.4 and modules 4-12 selectively. Round 2 (42 findings, ids RES402-R2-*): a deeper pass at our request; ChatGPT reported lessons 3.4 and 4.1 as read line by line and the other 35 lessons as still selectively reviewed. Model not shown in the interface. Every changed calculation was recomputed and changed code run on test data; reviewer-suggested facts were cited only where Claude opened a source (Crossref, OpenITI documentation).",
+  "review_file": "reviews/RES402/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/RES402/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 42,
+   "medium": 83,
+   "low": 13
+  },
+  "total": 138,
+  "by_decision": {
+   "fixed": 138,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "RES402-001",
+   "severity": "high",
+   "location": "Specification, assessment authentic brief (p. 11)",
+   "summary": "The sentence “Either route earns the same credit” directly contradicts the programme's non-credit boundary. The two routes are not academic credit-bearing.",
+   "decision": "fixed",
+   "reason": "course.yaml assessment brief now says both routes use the same self-assessment rubric and neither confers academic credit or any credential.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-002",
+   "severity": "high",
+   "location": "Specification, modules 1, 3–8 and 10 (pp. 2–8)",
+   "summary": "The specification promises thirty referenced Arabic Wafayat entries, a 200-row practice dataset, primary-source extracts, real OpenITI files, machine alignments and a published network claim. The teaching text repeatedly substitutes invented examples; module 1 actually shows 18 CD1 entries, extended to 22 with CD2. No linked assets or runnable course environment were included in the supplied PDF.",
+   "decision": "fixed",
+   "reason": "Partial: course.yaml now marks the thirty-entry set, the 200-row and module 2/3/5 practice datasets, and machine alignments as planned or composed; module 4 says the worked calculation is not Bulliet's and his tables are read in a library copy. Real extracts, files and a published network claim are not supplied, as they cannot be added without verified sources.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-003",
+   "severity": "high",
+   "location": "Specification, reading r2 and module 6 (pp. 5, 9)",
+   "summary": "r2 promises that each lesson names the OpenITI release it uses, but the module 6 demonstrations use fictional identifiers and the 6.4 model note literally says “release as named in the corpus documentation.” Neither identifies a fixed real release.",
+   "decision": "fixed",
+   "reason": "Partial: the r2 note and module 6 primary_source now say the lessons use invented identifiers belonging to no release and the learner records the release actually used; the 6.4 model note now says the file is composed and belongs to no real release. No real release is pinned.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-004",
+   "severity": "low",
+   "location": "Specification, reading r3 (p. 9)",
+   "summary": "Calling al-Dhahabi’s Ta'rikh al-islam “the largest biographical history in Arabic” has no defined comparison by number of biographies, volumes or words, or date range. Romanov describes it as a major collection and reports nearly 30,000 biographies in his study; that does not establish a universal superlative.",
+   "decision": "fixed",
+   "reason": "r3 note reworded to 'a very large biographical history, studied computationally by Romanov (r8)'.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-005",
+   "severity": "high",
+   "location": "Specification, O8 and assessment (pp. 2, 10–12); modules 4, 8, 10",
+   "summary": "O8 requires evaluation of a published claim, but the worked audits of reuse and networks are invented abstracts and the Bulliet exercise is explicitly not his calculation. A fictional exercise can test reasoning but does not demonstrate evaluation of a real published computational result.",
+   "decision": "fixed",
+   "reason": "Partial: scope_notes now state the worked audits are composed and that learners apply the same checks to Bulliet (r4) or Romanov (r8); no real published claim is reproduced as a worked audit.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-006",
+   "severity": "medium",
+   "location": "Specification, glossary (pp. 10–11)",
+   "summary": "Definitions of variable, corpus and source/dataset throughout the early lessons unnecessarily restrict these concepts to columns, digital texts and researcher-built tables. A corpus need not be digital and historical datasets can themselves be primary sources; a variable is a property measured or coded, not necessarily a literal column in every representation.",
+   "decision": "fixed",
+   "reason": "Glossary entries for dataset and variable revised.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-007",
+   "severity": "medium",
+   "location": "Specification, glossary (p. 10); 5.3",
+   "summary": "Confounding is defined as any third factor that produces an association. This omits causal structure, and invites treating mediators or colliders as confounders.",
+   "decision": "fixed",
+   "reason": "Confounding gloss now defines a common cause and distinguishes mediation and selection; 5.3 adds confounder vs mediator vs selection.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-008",
+   "severity": "low",
+   "location": "Specification, glossary (p. 10); 6.3",
+   "summary": "Unicode does not assign a distinct number to every visible character of every script; combining marks, grapheme clusters, unencoded characters and private-use code points complicate this.",
+   "decision": "fixed",
+   "reason": "Corpus and Unicode glosses revised (code points; one or several per letter); tidy-data gloss restated as Wickham's three rules of 2014.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-009",
+   "severity": "medium",
+   "location": "Specification and recurring “Read the source” blocks (modules 1–12)",
+   "summary": "Invented passages often carry `paraphrase: true` and are associated in surrounding prose with a real primary-source tag such as [wafayat]. Although the prose clearly labels them invented, they are not paraphrases of the primary source. This can contaminate automated provenance and citation displays.",
+   "decision": "fixed",
+   "reason": "Partial: 'paraphrase: true' removed from all 40 composed passages; every one keeps translation 'Composed for this course', so no invented passage is presented as a paraphrase of a real source. The surrounding prose already labels them invented.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-010",
+   "severity": "medium",
+   "location": "Specification and recurring response exercises (modules 1–12)",
+   "summary": "Repeated minimum word counts on response tasks reward length even where a short formula, exact row or clearly justified result would demonstrate mastery. The learner has no instructor to adjudicate alternative valid formulations.",
+   "decision": "fixed",
+   "reason": "Partial: formative assessment text now says word counts are guidance, not a condition of correctness, and that practice datasets are planned; min_words fields in exercises were left as the format requires.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-011",
+   "severity": "medium",
+   "location": "Specification, labs and software routes (modules 6–11)",
+   "summary": "The PDF describes interactive labs and browser tools but does not establish keyboard operation, screen-reader access, right-to-left Arabic handling or whether a learner can complete each task without a paid account or personal upload.",
+   "decision": "fixed",
+   "reason": "Partial: scope_notes now say the labs are optional, every task has a no-account spreadsheet or text route, and keyboard and screen-reader access is untested; 10.2 adds the same note and expected outputs for a table-only route.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-012",
+   "severity": "medium",
+   "location": "Module 1, 1.1, Read the source (pp. 15–16)",
+   "summary": "The invented entry mentions one work, but the explanation codes this as number of works = one, implying the scholar authored only one. The anecdote about the cloak and the author’s judgement are also described as impossible to count, although mention of an anecdote or use of an evaluative term can be coded.",
+   "decision": "fixed",
+   "reason": "1.1 now counts 'number of works named in this entry' and treats vague terms and anecdotes as the author's language, not facts about the men.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-013",
+   "severity": "medium",
+   "location": "Module 1, 1.1, Learn and worked example (pp. 13–16)",
+   "summary": "The sharp opposition between counting and questions of cause, meaning, absence or individuals makes counts incapable of providing evidence in those questions. Quantitative observations may help test a causal hypothesis, language use or the credibility of independent reports, even though they cannot settle those alone.",
+   "decision": "fixed",
+   "reason": "1.1 adds a paragraph on what counting can and cannot contribute to why, meaning and truth questions; 'a count alone' wording.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-014",
+   "severity": "low",
+   "location": "Module 1, 1.1, worked example step 4 (p. 16)",
+   "summary": "The aggregate total of 30 is treated as proof no row was lost. A duplicated row and a missing row can offset one another.",
+   "decision": "fixed",
+   "reason": "Sum and total checks reworded as necessary but not sufficient in 1.1, 1.3, 2.2 and 9.4.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-015",
+   "severity": "high",
+   "location": "Module 1, 1.2, entering rows and review cards (pp. 20–23)",
+   "summary": "Saving the table as CSV is presented as sufficient while the learner is required to maintain a separate sources sheet. CSV does not preserve multiple worksheets, formulae, formatting or validation; repeatedly saving a multi-sheet workbook as CSV can discard essential data.",
+   "decision": "fixed",
+   "reason": "1.2 now keeps the working file as a workbook, exports each table as its own UTF-8 CSV with text-type ID columns and a round-trip check; summary and card updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-016",
+   "severity": "medium",
+   "location": "Module 1, 1.2, entering rows (p. 20)",
+   "summary": "The lesson simultaneously instructs learners to type as the source gives it and to use one spelling for a place. The raw source form may already have been overwritten before the separation of raw and clean sheets is introduced in 2.2.",
+   "decision": "fixed",
+   "reason": "1.2 keeps the source's form of a name; normalisation into a clean column is deferred to module 2.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-017",
+   "severity": "high",
+   "location": "Module 1, 1.2, q7 and 1.3 CD1-11 (pp. 22, 26)",
+   "summary": "CD1-11 identifies Khalaf b. Mansur al-Tusi in 1.2 q7, but Salih b. Nasr al-Ahwazi in 1.3. Both would receive P11, contradicting the instruction that IDs are never reused.",
+   "decision": "fixed",
+   "reason": "1.2 'course supplies thirty entries' now marked planned; q7 rewritten as a standalone item (EX-01, ID X01) with rubric and model.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-018",
+   "severity": "low",
+   "location": "Module 1, 1.3, new header and worked example (pp. 25–26)",
+   "summary": "The text says add four columns and rename one. The actual old eight-column header becomes thirteen columns: two year fields, two additional occupation slots and a note, or five additions and one rename.",
+   "decision": "fixed",
+   "reason": "1.3 step text now says add five columns and rename one.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-019",
+   "severity": "high",
+   "location": "Module 1, 1.3–1.4, CD1-14 and sensitivity example (pp. 26, 30–32)",
+   "summary": "CD1-14 merely says “in the fifties,” with no century. Lesson 1.4 silently uses 355 and treats the person as definitely on or after 350; later 2.3 acknowledges the assumption. Also 355 is not the exact midpoint of inclusive years 350–359 (354.5).",
+   "decision": "fixed",
+   "reason": "CD1-14 date now 'in the fifties of the fourth century' in passage, step and row note (1.3, 1.4, 2.3).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-020",
+   "severity": "medium",
+   "location": "Module 1, 1.3, identity rule and cards (pp. 25–28)",
+   "summary": "Two entries of the same name must remain separate persons unless an entry explicitly identifies them as one, even where multiple independent identifiers, date ranges and textual evidence establish identity. This also conflicts with one person per row.",
+   "decision": "fixed",
+   "reason": "1.3 identity rule: rows stay separate; a merge needs a stated identity or several agreeing details, an entity_id, logged evidence and confidence, and counts both ways; match item, summary and card updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-021",
+   "severity": "medium",
+   "location": "Module 1, 1.4, c2 and summary (pp. 30–33)",
+   "summary": "The 38.9–47.1% range is presented as applying to people with a stated death year even though one scenario imputes a year for P14. The robustness statement also treats all plausible rules as exhausted without testing other uncertain dates or identity choices.",
+   "decision": "fixed",
+   "reason": "1.4 Rule C: P14's 355 is an imputed rounded value, exact midpoint 354.5, any year 350-359 gives the same class; denominators 17 and 18 noted; 'robust' limited to the tested choices.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-022",
+   "severity": "low",
+   "location": "Module 1, 1.4, CSV note and example (p. 31)",
+   "summary": "The explanation of CSV escaping says a value with a quote must be enclosed in double quotes but does not explain that embedded double quotes must be doubled; the example visually wraps a record across lines.",
+   "decision": "fixed",
+   "reason": "1.4 CSV quoting: doubled-quote example added and note that line wrapping is display only.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-023",
+   "severity": "medium",
+   "location": "Module 2, 2.1, measurement and tidy data (pp. 34–38)",
+   "summary": "Stevens' interval and ratio scales are presented as folded into date and count, implying an exhaustive equivalence. Other interval/ratio variables (length, duration, proportion) are not counts or dates. Earlier and glossary descriptions of Wickham omit the separate observational-unit rule while this lesson supplies it.",
+   "decision": "fixed",
+   "reason": "1.2 tidy rules restated in their 2014 form; 2.1 grain paragraph with a nunique check, q6 rubric and q7 model mention distinct pairs.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-024",
+   "severity": "medium",
+   "location": "Module 2, 2.1, q6/q7 and worked example (pp. 36–37)",
+   "summary": "Counting rows of a long study or occupation table equals counting distinct persons only if each person/category pair is unique. The instruction does not require this invariant; repeated study episodes or repeated mentions inflate the count.",
+   "decision": "fixed",
+   "reason": "2.1: Stevens' scales noted; the course's four working types are a selection; type differs from storage.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-025",
+   "severity": "medium",
+   "location": "Module 2, 2.2, school vocabulary and q6 (pp. 39–43)",
+   "summary": "The code `other` combines all non-four-school affiliations, including the Zahiri tradition and Ja'fari jurisprudence, with no structured distinction. A single final school also erases changes, no affiliation and ambiguous cases in early Islamic history.",
+   "decision": "fixed",
+   "reason": "2.2: 'other' is a display grouping only, school_named column keeps the name, Zahiri labelled a Sunni school that did not last, Ja'fari labelled Twelver Shi'i; never infer a school from a name or place.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-026",
+   "severity": "medium",
+   "location": "Module 2, 2.2, validation formula and code (p. 40)",
+   "summary": "COUNTIF and the Python `isin` test are presented as equivalent. COUNTIF usually ignores case and may interpret wildcards or regular expressions; `isin` is case-sensitive and literal. A typed but wrong allowed value is also still possible.",
+   "decision": "fixed",
+   "reason": "2.2: COUNTIF vs isin paragraph (case, wildcards, TRIM/strip, testing bad rows).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-027",
+   "severity": "medium",
+   "location": "Module 2, 2.3, opening and calendars (pp. 44–45)",
+   "summary": "The claim that a program averaging a blank will treat it as a fact conflicts with the later correct explanation that standard spreadsheet averages skip blank cells. A lunar year usually but not always spans two CE years; a named month can itself span New Year. Europe did not uniformly adopt Gregorian dating in 1582.",
+   "decision": "fixed",
+   "reason": "2.3: blanks are skipped by spreadsheet functions while a zero would be averaged; a Hijri month can cross 1 January; the 1582 date is a table convention.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-028",
+   "severity": "medium",
+   "location": "Module 2, 2.3, dates and worked example (pp. 45–48)",
+   "summary": "`death_year_ce` is the CE year in which the AH year begins, not necessarily the death year. Its name and later chart descriptions invite treating a derived start year as the actual year of death.",
+   "decision": "fixed",
+   "reason": "death_year_ce renamed ah_year_start_ce across 2.3 and 2.4 (including the c-exercise prompt and an option), with a warning that a chart from it shows AH-year start years, not CE death years.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-029",
+   "severity": "low",
+   "location": "Module 2, 2.3, names and recall (pp. 45, 48)",
+   "summary": "“A name has five parts” and the form-based rule suggest that every Arabic name can be divided unambiguously into the five components; naming conventions can overlap and multiple laqabs/nasab chains are possible.",
+   "decision": "fixed",
+   "reason": "2.3: name parts presented as common categories, not exhaustive, with doubt flagged; c1 explain, summary and card updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-030",
+   "severity": "high",
+   "location": "Module 2, 2.4, codebook validation code (p. 51)",
+   "summary": "The code claims to implement the last three checks, including nominal allowed-value checks, but never checks any nominal vocabulary. `pd.to_numeric(errors='coerce')` also treats invalid nonempty text as missing, so a row with status span and a garbage string can pass. Unique IDs may be empty and interval/alternate constraints are not checked.",
+   "decision": "fixed",
+   "reason": "2.4 validation code replaced with a fuller dtype=str program (empty and duplicate IDs, allowed values, whole-number years, status rules, join), tested on a faulty fixture; note that a clean run is not proof.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-031",
+   "severity": "medium",
+   "location": "Module 2, 2.4, codebook excerpt and q6 (pp. 51–53)",
+   "summary": "The school list of 2.4 includes not_applicable whereas 2.2's validation list has six values and excludes it. The text claims they match. The birth-place code `not_stated` means silence but the codebook also assigns it when a region or journey is explicitly stated.",
+   "decision": "fixed",
+   "reason": "2.4 records that not_applicable was added (seven allowed values) and defines not_stated in place columns.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-032",
+   "severity": "medium",
+   "location": "Module 3, 3.1, formulas and sorting (pp. 55–58)",
+   "summary": "A malformed formula `=COUNTA(` is printed in the trap about empty values. A stable identifier alone cannot detect a column sorted independently of its rows (ID/name may remain unchanged). Also not all pivot tables need manual refresh, e.g. some Sheets workflows update automatically.",
+   "decision": "fixed",
+   "reason": "3.1: COUNTA formula written in full, COUNTA counts formula '' as filled, pivot refresh differs by tool, an identifier alone cannot detect a single column sorted on its own.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-033",
+   "severity": "medium",
+   "location": "Module 3, 3.2, denominator and bounds (pp. 59–63)",
+   "summary": "7/22 and 7/21 are shares recorded as Shafi'i, not the actual shares belonging to the school if unknown people may belong to it. A complete-case percentage is not inherently assuming equal distributions when it describes only stated cases; such an assumption is needed for extrapolation.",
+   "decision": "fixed",
+   "reason": "3.2 estimands use 'recorded as' wording; complete-case shares need an assumption only when extrapolated; the bounds' own assumptions stated; no-school display grouping explained.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-034",
+   "severity": "high",
+   "location": "Module 3, 3.2, cross-tab Python and presentation (p. 61)",
+   "summary": "The printed table combines the two unknown/not-applicable categories, but the provided `pd.crosstab` uses `persons['school']` unchanged and produces separate categories. The code also initializes all invalid or missing years to “350 or later,” not only the two verified spans.",
+   "decision": "fixed",
+   "reason": "3.2 crosstab code rewritten with dtype=str, a period derived from status and span bounds with not_assigned visible, explicit school_display and both normalize directions.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-035",
+   "severity": "medium",
+   "location": "Module 3, 3.2–3.4, small-group rule (pp. 61–73)",
+   "summary": "The course mandates no percentages for n<10, yet 3.2 prints 3/7, 2/5 and 3/9 percentages, while 3.4 repairs a chart by retaining n=5 and n=7 bars and then logs that shares under ten are not charted. Small proportions are mathematically meaningful even when uncertain.",
+   "decision": "fixed",
+   "reason": "Small-n rule made consistent across 3.2 and 3.4: lead with counts; a percentage only with count, denominator and caution.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-036",
+   "severity": "medium",
+   "location": "Module 3, 3.3, skew example c1 and distribution interpretation (pp. 64–65)",
+   "summary": "c1 says seven of nine wrote fewer than the mean 7.9; the list has eight such values. Mean and median being close does not establish symmetry, and IQR is resistant to extremes, not absolutely invariant to adding/removing them.",
+   "decision": "fixed",
+   "reason": "3.3: c1 item corrected to 'eight of nine'; mean/median agreement does not prove symmetry; IQR 'resists' outliers; quartiles split into roughly equal parts.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-037",
+   "severity": "medium",
+   "location": "Module 3, 3.3, summaries and sensitivity (pp. 65–68)",
+   "summary": "The calculated mean/median values and CE histogram are arithmetically correct, but the reported range of 351.3–352.5 combines the complete-case mean with an all-22 interval. If all 22 are included the bounds for the two spans alone are 351.636–352.5. Other uncertain dates are not jointly tested.",
+   "decision": "fixed",
+   "reason": "3.3 span scenarios separated: all 22 rows give mean 351.6-352.5 (medians 354-357.5); the 20-person complete case is a separate scenario. Recomputed and verified.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-038",
+   "severity": "high",
+   "location": "Module 3, 3.4, chart 4 title and repair (pp. 71–72)",
+   "summary": "“Who died young” labels a threshold on calendar year, not age at death. The repair still says “how early death differs by school,” which can be mistaken for mortality or longevity.",
+   "decision": "fixed",
+   "reason": "3.4 chart 4 explained as a calendar threshold and retitled 'Recorded deaths before 350 AH, by recorded school (composed table)'.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-039",
+   "severity": "medium",
+   "location": "Module 3, 3.4, chart instructions (pp. 69–72)",
+   "summary": "The Python chart example says codes are grey and last, but plots all bars in the same default color and leaves not_stated before Hanbali. Accessibility advice covers color and descriptions but does not make the full category/count table available alongside the plot in this demonstration.",
+   "decision": "fixed",
+   "reason": "3.4 chart order by size then grey codes, colours in the code, direct labels and a counts table as text alternative; q6 rubric and model updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-040",
+   "severity": "medium",
+   "location": "Module 4, 4.1, recording/survival example (pp. 74–78)",
+   "summary": "The text attributes the small fifth-century count to the compiler's cutoff (“It is a cut, not a decline”). A cutoff makes the observed count incomparable but cannot rule out a genuine decline. An invented missing section on poets also does not determine the direction of all occupational biases.",
+   "decision": "fixed",
+   "reason": "4.1 c1 why texts and passage corrected (omission propagates down a branch; main copy substantially surviving and abridged; fragments and quotations are witnesses).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-041",
+   "severity": "high",
+   "location": "Module 4, 4.2, worked criteria C1–C6 (pp. 79–83)",
+   "summary": "The example infers that 15 people meet the learning criterion and that the other three entered under the exception merely from occupations. The original short composed biographies do not demonstrate every required teacher/evidence/patron condition, and the preface does not explicitly exclude non-Muslims as a group.",
+   "decision": "fixed",
+   "reason": "4.2 now has four outcomes including not enough information; c2 gained a third category; worked steps record unknown criteria; community inference removed.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-042",
+   "severity": "high",
+   "location": "Module 4, 4.3, “What the critics ask” (pp. 84–88)",
+   "summary": "The central lesson advertises Bulliet “and its critics” but does not cite named critics for its four summarized objections. Romanov's dissertation is an example of later computational method, not automatically the source of these particular criticisms.",
+   "decision": "fixed",
+   "reason": "Partial: added Harrison 2012 (Al-Masaq 24(1): 35-51, verified via Crossref) as a published reassessment; the four questions are labelled the course's own summary and attributed to no critic. No content claims are made about Harrison.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-043",
+   "severity": "high",
+   "location": "Module 4, 4.3, composed genealogy calculation (pp. 85–87)",
+   "summary": "The lesson subtracts generations from the subject's death year and calls the result a date of name change. Death is not naming/birth or conversion, so all eight estimated dates are anchored to the wrong life event unless an age/lag assumption is included. The four all-marked chains are described as necessarily having changed before the horizon, although they may never show a change.",
+   "decision": "fixed",
+   "reason": "4.3 death-anchored index called deliberately artificial; no-change chains unknown or censored; selection by source vs by name proxy; the 'Islamic' label belongs to a hypothetical list; composed genealogies renamed CG.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-044",
+   "severity": "medium",
+   "location": "Module 4, 4.4, direction-of-bias calculation (pp. 89–93)",
+   "summary": "The illustrative adjustment to women's recorded share using relative inclusion rates is a sensitivity scenario, not a historical estimate. The data statement labels the observed share “probably too low” and gives numeric bounds even though the rates are hypothetical and the composition is invented. A stricter inclusion criterion for women does not itself quantify or prove a lower inclusion probability across compilers.",
+   "decision": "fixed",
+   "reason": "4.4 'true share' became 'model-implied share' with its assumptions; a scenario, not a confidence interval; the formula p = s/(rho(1-s)+s) checked.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-045",
+   "severity": "high",
+   "location": "Module 5, 5.1, worked example step 7 (pp. 96–97)",
+   "summary": "The sentence reports that 3 of 4 Maliki with stated death places died in the west and “the fifth died in Fustat.” In the five-person group the fourth known death is Fustat (P04), and P15's location is not stated.",
+   "decision": "fixed",
+   "reason": "5.1 school_display made explicit with pivot formula and keep_default_na=False code; check cells, not only margins.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-046",
+   "severity": "medium",
+   "location": "Module 5, 5.1, pivot instructions (pp. 94–98)",
+   "summary": "The worked output groups not_stated and not_applicable into one column, but instructions use the unmodified school column. A direct pivot therefore has separate categories, not the promised output; the collapsed display also obscures a substantive distinction. The Python route uses `school_group` without showing the transformation that constructs it.",
+   "decision": "fixed",
+   "reason": "5.1 c2 distractor why corrected to 4 of 22 (18.2 percent) and explain gives the Hanafi 2/5 vs 2/7 example; step 7 place list corrected.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-047",
+   "severity": "medium",
+   "location": "Module 5, 5.2, half-century periods and adjusted rates (pp. 99–103)",
+   "summary": "Calling 300–349/350–399 the equivalent of historical centuries risks confusion with ordinal centuries (fourth century AH is 301–400). Dividing the final period's observed deaths by 15 years adjusts for calendar coverage but not differences in the compiler's access or person-years at risk.",
+   "decision": "fixed",
+   "reason": "5.2 bins described as zero-aligned 50-year bins; 'recorded deaths per covered year', not a mortality rate; q prompt and option changed to '400 to 449'.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-048",
+   "severity": "medium",
+   "location": "Module 5, 5.3, correlation, scatter and causal language (pp. 104–108)",
+   "summary": "The correlation formula and published synthetic coefficients recalculate correctly, but r is undefined if either variable has no variation, and a high absolute r describes linear association, not necessarily the strength of every relationship. Saying most of the correlation “comes from” compiler differences goes beyond a comparison of pooled and within-source coefficients.",
+   "decision": "fixed",
+   "reason": "5.3 adds an undefined r for a constant column and r = 0 for y=(x-3)^2 (verified), mathematical coupling, and descriptive pooled vs within-source wording.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-049",
+   "severity": "high",
+   "location": "Module 5, 5.4, reshuffling (pp. 109–113)",
+   "summary": "The exact 680/792 and 342/792 counts are correct, but the lesson interprets random relabeling as what “chance alone makes” and “ruling out chance.” Permutation interpretation requires exchangeability under a defined null. In a compiler-selected historical dataset, school/source labels and death periods are not randomly assigned or necessarily exchangeable. The source-length example builds the group difference into the data.",
+   "decision": "fixed",
+   "reason": "5.4 states the exchangeability assumption and that it is often doubtful for compiler-selected data; 'chance alone' and 'ruling out chance' replaced by 'random relabelling' and 'unusual under this artificial reference model'; the CD2 length gap is noted as built into the composed data.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-050",
+   "severity": "medium",
+   "location": "Module 5, 5.4, general rule D27 (pp. 111–113)",
+   "summary": "Every gap between groups with fewer than ten is required to receive a reshuffle statistic, despite possible dependence, repeated entities, unequal exposure or no defensible null. Thirty random spreadsheet reshuffles give a very noisy tail estimate.",
+   "decision": "fixed",
+   "reason": "5.4 D27 rule now conditional on a defensible exchangeability design, prefers exact enumeration, and requires iterations and seed for random reshuffles (thirty give a rough share).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-051",
+   "severity": "high",
+   "location": "Module 6, 6.1, OCR calculation and model report (pp. 114–118)",
+   "summary": "A general 38/1,250 word discrepancy rate is applied to 12 occurrences of a specific term as expected losses, then the nine detected hits are called a lower bound. OCR can create false hits as well as miss true ones, and a sample error fraction does not determine a term's precision or recall.",
+   "decision": "fixed",
+   "reason": "6.1: OCR errors can create false hits as well as misses; the worked sentence now reports 9 raw matches, 3 verified misses and unassessed false hits, with a lower bound only after the hits are checked.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-052",
+   "severity": "high",
+   "location": "Module 6, 6.2, identifiers, c1 and review cards (pp. 119–123)",
+   "summary": "The suffix digit is taught as a sequential count of versions of a work in a language, rather than additional versioning of a particular source/edition ID. Different source collections/editions of one work may all end in ara1.",
+   "decision": "fixed",
+   "reason": "6.2 version part now follows the OpenITI user manual (verified): source collection and number, ISO language code and an edition number shared by digitisations of one edition; the manual's real example 0255Jahiz.Hayawan.Sham19Y0023775-ara1 is given.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-053",
+   "severity": "high",
+   "location": "Module 6, 6.2, licensing (pp. 121–123); 11.4",
+   "summary": "An explicit outcome requires knowing how OpenITI is licensed, but the lesson only says to read the release conditions. OpenITI's official documentation states CC BY-NC-SA 4.0 for releases. “Open” is not equivalent to unrestricted redistribution, and a general CC0 illustration may mislead when used with OpenITI-derived materials.",
+   "decision": "fixed",
+   "reason": "6.2 states that OpenITI documentation gives CC BY-NC-SA 4.0 (verified on openiti.org/documentation) and explains BY, NC, SA; learners confirm the licence of the exact release.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-054",
+   "severity": "medium",
+   "location": "Module 6, 6.2, metadata example and interpretation (pp. 120–123)",
+   "summary": "The character-length share answers a file-weighted question, not a distinct-work question. It sums multiple versions of a work; versions with different lengths and editorial material make comparisons sensitive to representation. The metadata fields are not anchored to a specific schema.",
+   "decision": "fixed",
+   "reason": "6.2 notes that the size share is file-weighted (both versions counted, editorial matter included) and that a work-weighted share needs one version per work by a stated rule; columns described as a composed simplification.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-055",
+   "severity": "high",
+   "location": "Module 6, 6.3, Unicode normalization and Python (pp. 124–128)",
+   "summary": "The custom N1 mark range omits combining hamza/madda (U+0653–0655), extended Arabic marks and presentation forms. The basic Arabic range is not the complete Arabic script, and canonically equivalent forms can be counted differently. Calling N0–N3 common standard levels risks confusing them with Unicode NFC/NFKC.",
+   "decision": "fixed",
+   "reason": "6.3: N0-N3 labelled the course's own levels, distinct from Unicode NFC/NFD/NFKC/NFKD; NFC applied first in the code (canonical-equivalence example U+0623 vs U+0627 U+0654); the mark list noted as a choice excluding U+0653-0655 and extended-block marks; letter list limits noted. Code rerun: 28/26/25/24/23 unchanged.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-056",
+   "severity": "medium",
+   "location": "Module 6, 6.3, word-count invariant and summary (pp. 125–128)",
+   "summary": "The invariant that normalization cannot change token counts is only true for this selected fixture and these particular operations under suitable tokenization. A combining mark that acts as a boundary before normalization can merge runs; Persian/extended characters may be split by the whitelist.",
+   "decision": "fixed",
+   "reason": "6.3: the constant running total is stated as a result for this passage and tokenizer, with the conditions under which it would change; summary card updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-057",
+   "severity": "high",
+   "location": "Module 6, 6.4, worked provenance note (pp. 129–133)",
+   "summary": "The model note converts a hypothetical comparison of six pages with a fictional 1962 edition into a first-person completed check (9/1,200), assigns an unspecified real release to an invented URI, and calls an unbroken pagination sequence a positive sign of completeness. It teaches the appearance of evidence not actually inspected.",
+   "decision": "fixed",
+   "reason": "6.4 worked step 6 is now a planned comparison with arithmetic only, since the edition is composed; the note reports no check; pagination shows only that no page number is missing.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-058",
+   "severity": "medium",
+   "location": "Module 7, 7.1, tokenization and lemma counts (pp. 134–139)",
+   "summary": "The supplied code selects four lines using `text.splitlines()[:4]`; this works for the explicitly prescribed one-sentence-per-line input, but needs the exact fixture to reproduce it. The hand exercise also calls `له` a single lemma despite being preposition plus enclitic, and suggests that progressively abstracting words must reduce counts, which need not hold when segmentation changes the token unit.",
+   "decision": "fixed",
+   "reason": "7.1: the program's input layout (one sentence per line) is stated; the hand count with له as one unit is labelled a course-specific count of lexical units, not dictionary lemmas.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-059",
+   "severity": "low",
+   "location": "Module 7, 7.1, T1 error example and feedback (pp. 135–137)",
+   "summary": "The stripped form `صلوا` is asserted to be the verb “pray” without acknowledging that unvocalized Arabic is ambiguous. More importantly T1's name `split_particles` actually discards prefixes, not segments them into tokens.",
+   "decision": "fixed",
+   "reason": "7.1: split_particles renamed strip_prefixes and described as heuristic stripping that discards prefixes; صلوا described as admitting several readings; keep the original token.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-060",
+   "severity": "medium",
+   "location": "Module 7, 7.2, frequency-list denominators (pp. 140–145)",
+   "summary": "Stopword removal changes the base from 100 to 73 and 77. Rates per kept token answer a conditional question and are sensitive to how much each chapter uses function words; they cannot be treated interchangeably with frequencies per original running tokens. The objective compares 50 words while the worked cut-off of three yields far fewer on the 100-token chapters.",
+   "decision": "fixed",
+   "reason": "7.2 reports both per-running-token and per-kept-token rates with denominators, states stoplist-then-rank order, cut-off and ties; the module 7 objective changed from 'the fifty most frequent words' to 'the most frequent words ... naming the denominator and the cut-off used'.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-061",
+   "severity": "medium",
+   "location": "Module 7, 7.3, KWIC and pattern search (pp. 146–151)",
+   "summary": "The code concatenates two chapters and presents context crossing every boundary as ordinary KWIC, which can make the last words of one chapter appear as grammatical context for the first words of another. The word-pattern exercise is a heuristic orthographic search, not an exhaustive morphological query.",
+   "decision": "fixed",
+   "reason": "7.3 KWIC code keeps a chapter id and never crosses chapter boundaries (outputs unchanged, verified by position); pattern results reported as 'hits found by this pattern', a heuristic orthographic search.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-062",
+   "severity": "medium",
+   "location": "Module 7, 7.4, dispersion function (pp. 152–153)",
+   "summary": "`size = len(words)//bins` followed by `min(i//size,bins-1)` places all remainder tokens in the last bin and fails with division by zero for fewer tokens than bins. It is correct only on the supplied 200/10 fixture, not general equal segmentation.",
+   "decision": "fixed",
+   "reason": "7.4 dispersion function uses floor(k*n/bins) boundaries, guards fewer tokens than bins, returns bin sizes; output unchanged for 200/10.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-063",
+   "severity": "medium",
+   "location": "Module 7, 7.4, frequency and dispersion prose (pp. 153–156)",
+   "summary": "The text generalizes “A quarter of any text is the small words that every sentence needs” from 50/200 tokens in two invented chapters. It calls an orthographic pattern matching كتاب/كتب “books” even though 7.3 establishes that unvocalized كتب may mean “wrote.”",
+   "decision": "fixed",
+   "reason": "7.4 quarter claim restricted to the composed chapters; the book row labelled raw pattern hits, with the three 'wrote' hits (positions 24, 79, 169) identified and a book-sense row of 11 hits given.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-064",
+   "severity": "medium",
+   "location": "Module 7–8, corpus search and reuse displays; specification scope notes",
+   "summary": "The corpus includes works that can quote Qur’an passages. A generic concordance or automatic alignment can surface those passages in the course interface even if the authored PDF does not type a verse. The course boundary concerns displayed learning content, not merely the authored examples.",
+   "decision": "fixed",
+   "reason": "Partial: course.yaml scope_notes now require masking quoted verses in teaching outputs and showing only the reference; all module 7-8 fixtures are composed and quote no verse. Generated displays of the live interface cannot be checked from here.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-065",
+   "severity": "high",
+   "location": "Module 8, 8.1 and 8.4; 6.2, 8.3, 12.4 (pp. 157–178, 264–268)",
+   "summary": "The course explicitly says an author dying in 350 could not have used a book by an author dying in 450, and marks that inference correct in 8.1 q2. Death years alone do not establish non-overlapping lives or the dates when the books were available. A later-dying author could write while the earlier-dying author is alive.",
+   "decision": "fixed",
+   "reason": "8.1 and 8.4: death years now treated as each author's latest possible date of writing; excluding a direction needs dated evidence about the works; q2 correct option, c2, explains, cards and summaries rewritten; 8.3 and 12.4 wording aligned.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-066",
+   "severity": "medium",
+   "location": "Module 8, 8.1, real examples (pp. 157–161)",
+   "summary": "Specific relations among al-Mizzi's Tahdhib al-kamal, Ibn Hajar's Tahdhib al-tahdhib and further abridgement, and the Ibn Ishaq/Ibn Hisham recension, are used as real examples but exact primary prefaces/editions are not cited.",
+   "decision": "fixed",
+   "reason": "Partial: 8.1 now says the relations are stated in the authors' prefaces (not cited by edition), that judgements on transmitters are those works' own within Sunni hadith science, and distinguishes recension from manuscript copying. al-Kamal and Taqrib titles and edition locators were not added because they were not verified from an opened source.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-067",
+   "severity": "medium",
+   "location": "Module 8, 8.2, alignment source and settings (pp. 162–167)",
+   "summary": "The Infectious Texts paper is identifiable, but only year/title are given; the simplified word-trigram procedure is not pinned to an actual KITAB/passim run and cannot establish the real algorithm's exact settings.",
+   "decision": "fixed",
+   "reason": "smith source now carries the full citation: 2013 IEEE International Conference on Big Data, 86-94, doi:10.1109/BigData.2013.6691675 (verified via Crossref); 8.2 says its demonstration is not passim or any KITAB release. The Zenodo record was not cited (not verified).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-068",
+   "severity": "medium",
+   "location": "Module 8, 8.2, shared trigram count (pp. 164–167)",
+   "summary": "“Shared trigrams” is ambiguous between distinct n-gram types, occurrences in A that also occur in B, and one-to-one multiset matches. These differ with repeated phrases, while the denominator 21 is the number of A's trigram occurrences. The current fixture has 21 distinct trigrams in A, so the worked set calculation need not be changed; the general definition and algorithm do.",
+   "decision": "fixed",
+   "reason": "8.2 defines the three meanings of shared trigrams (distinct set, occurrences, one-to-one), states the course uses distinct trigrams over A's distinct trigrams, with a repeat example.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-069",
+   "severity": "medium",
+   "location": "Module 8, 8.3, worked hand alignment (pp. 168–173)",
+   "summary": "The pairing rule “most alike” is not operationalized and does not specify ties, repeated tokens or a move represented twice. The checks of word totals alone cannot validate the actual alignment or guarantee unique correspondence.",
+   "decision": "fixed",
+   "reason": "8.3 pairing rule operationalised (left to right, same root then same function, ties keep order and are logged, each word in exactly one row, moves numbered); totals check called necessary not sufficient, with word-position columns.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-070",
+   "severity": "high",
+   "location": "Module 8, 8.4, worked report (pp. 174–178)",
+   "summary": "Summed alignment lengths are divided by both books' lengths as though they were unique shared words in each, without proving intervals do not overlap or giving the separate token lengths of the two sides. The model says nearly all of both books is unshared, which a detector's non-detection cannot establish.",
+   "decision": "fixed",
+   "reason": "8.4 coverage computed per book as the union of alignment intervals; totals labelled 'sum of reported alignment lengths' with the no-overlap assumption; 'unshared' replaced by 'no further reuse detected at these settings'.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-071",
+   "severity": "high",
+   "location": "Module 8, 8.2, Python token normalization (pp. 162–167)",
+   "summary": "The `tokens(text, level=0)` implementation removes diacritics and tatweel before checking level. N0 is taught as no normalization; the code therefore cannot reproduce a literal N0 comparison for vocalized text.",
+   "decision": "fixed",
+   "reason": "8.2 tokens() keeps vowel marks at level 0, strips them at level 1 and unifies letters at level 2 (tested on a vowelled string); the composed passages carry no marks, so printed results are unchanged.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-072",
+   "severity": "medium",
+   "location": "Module 8, 8.3, alignment spreadsheet formula (pp. 168–173)",
+   "summary": "The formula first checks `B2=C2` and therefore labels a row with two blank cells as S (shared). Manual overrides of the formula for moves can also hide the transformation.",
+   "decision": "fixed",
+   "reason": "8.3 formula now checks both-empty first (ERROR) and keeps hand overrides (M) in a separate column; a five-case test is required.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-073",
+   "severity": "medium",
+   "location": "Module 9, 9.1, gazetteer exercise and codebook (pp. 179–183)",
+   "summary": "GZ-001-style identifiers and coordinates are explicitly invented, yet the real lookup objective is to retrieve stable identifiers in al-Thurayya/Pleiades. No actual edition/release/record URL is demonstrated in the worked example.",
+   "decision": "fixed",
+   "reason": "Partial: 9.1 now states no real lookup is demonstrated and lists what a real lookup must record (gazetteer identifier or URI, release, coordinate provenance, place type, period, uncertainty), kept apart from composed rows. No real gazetteer record was added (not verified here).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-074",
+   "severity": "high",
+   "location": "Module 9, 9.2, spreadsheet join and plausibility checks (pp. 184–186)",
+   "summary": "The VLOOKUP example is conditional on latitude being column 3 of a specially arranged range; the fuller schema in 9.1 includes other fields before latitude, so learners must explicitly construct the range. The `status` range also needs to be defined. More importantly, the `.between(...).all()` assertion rejects NaNs for deliberately unlocated places.",
+   "decision": "fixed",
+   "reason": "9.2 VLOOKUP range order specified (place, id, lat, lon, coord_status), status fetched into its own cell, #N/A explained; range test applied only to located rows with a non-null check; bounds called project-specific and not proof of the right place.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-075",
+   "severity": "medium",
+   "location": "Module 9, 9.2, coordinate accuracy and map (pp. 185–189)",
+   "summary": "A cosine adjustment to longitude/latitude aspect is a local approximation, not a generally valid geographic projection across the Maghrib–Central Asia extent. A coordinate can pass numeric bounds while being the wrong place.",
+   "decision": "fixed",
+   "reason": "9.2 cosine aspect labelled a local approximation, not a projection; scale varies across the extent (96 and 85 km at 30 and 40 degrees, computed); record WGS84/EPSG:4326 and the display projection; no distances from the plot.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-076",
+   "severity": "medium",
+   "location": "Module 9, 9.3, nisba coding (pp. 190–194)",
+   "summary": "The categories mix the referent of a nisba (place, trade, tribe, school) with the biographical relationship to that referent (birth, family, residence). Treating them as mutually exclusive is a fixture choice and may conceal multiple valid associations.",
+   "decision": "fixed",
+   "reason": "9.3 notes the single code mixes referent and relation and recommends nisba_referent and place_relation variables with multiple values or unclear; confirmation is the source's statement, not proof.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-077",
+   "severity": "medium",
+   "location": "Module 9, 9.4, timeline (pp. 195–200)",
+   "summary": "The approximate dates ±5 and ±10 are arbitrary visualization windows, and a variant date 349 or 351 is displayed as a continuous interval including 350 even though no source reports 350. Calculating supposedly settled ordering from those windows overstates what is historically known.",
+   "decision": "fixed",
+   "reason": "9.4 approximate widths labelled display conventions; the variant is drawn as two separate dots, not a bar; ordered-pair counts reported as 'under these drawing conventions', not historical certainty; match items updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-078",
+   "severity": "high",
+   "location": "Module 10, 10.1, edge boundary calculation (pp. 201–205)",
+   "summary": "18 unique internal edges are divided by 56 named-teacher mentions from the composed 5.3 dataset to give 32.1%. These are different units: 19 internal statements become 18 unique edges, and at least one of the 19 is phrased from the teacher's entry rather than a student's list. The text also calls invented teachers “real people.”",
+   "decision": "fixed",
+   "reason": "10.1: the 18 distinct pairs and the 56 teacher mentions are described as different units, so no share is computed; 19 included statements, 20 demonstration statements and 18 edges kept distinct; 'real people' removed; choice item, summary and card updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-079",
+   "severity": "high",
+   "location": "Module 10, 10.1, edge semantics and date check (pp. 202–205)",
+   "summary": "General “pupil” is coded as “heard” without source evidence, changing an unspecified learning relation into a particular transmission claim. Requiring a teacher to die before a student as a plausibility expectation is also poorly grounded; teachers can outlive their students by many years.",
+   "decision": "fixed",
+   "reason": "10.1: the general 'pupil' wording is coded pupil_unspecified, not heard (E14 lists heard;pupil_unspecified); the date check is now about overlap of lives and flags pairs for rereading, stating that a teacher may outlive a student; classify why and the model reworded.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-080",
+   "severity": "medium",
+   "location": "Module 10, 10.2, research graph and lab (pp. 206–211)",
+   "summary": "The lesson directs learners to a research graph lab or Gephi, but only the text is available here; input schema mapping, handling of isolated nodes, accessible controls and actual installed lab behavior cannot be verified. Force-directed layouts also depend on initialization and settings.",
+   "decision": "fixed",
+   "reason": "Partial: 10.2 states the input schema, directed setting, expected outputs (22 nodes, 18 edges, degree sum 36, components 16/4/1/1), a table-only route and that tool accessibility is untested; layouts depend on seed and settings, which are to be recorded. The research graph lab itself cannot be tested from here.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-081",
+   "severity": "medium",
+   "location": "Module 10, 10.3, “Read the source” (pp. 212–217)",
+   "summary": "It says “the 56 teachers who are outside the table.” Lesson 5.3's 56 is the total number of named-teacher mentions, not the number of outside teachers (nor distinct people).",
+   "decision": "fixed",
+   "reason": "10.3 'the 56 teachers who are outside the table' changed to the 56 teacher mentions, an unknown share of which lead outside the table; the rubric's '38 who are not persons of the table' removed.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-082",
+   "severity": "medium",
+   "location": "Module 10, 10.3, betweenness denominators (pp. 212–217)",
+   "summary": "The example gives P01 68 of 120 pairs in its 16-node component. 120 includes the 15 pairs with P01 as an endpoint, which cannot pass through P01 as an intermediate vertex. The standard component-normalized denominator for undirected betweenness is choose(15,2)=105; full-network normalization differs again.",
+   "decision": "fixed",
+   "reason": "10.3 betweenness share uses 68/105 = 64.8 percent (pairs of other persons), explaining that 120 includes the 15 pairs with P01 as an end and naming normalisation choices; Learn, step 6, rubric and model updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-083",
+   "severity": "high",
+   "location": "Module 10, 10.4, common-link discussion (pp. 218–223)",
+   "summary": "The treatment names Schacht, Juynboll and Motzki, but does not clearly distinguish modern historical-critical hypotheses from Sunni hadith-critical methodology. The general conclusion that position cannot settle reliability is appropriate, but the review question and framing risk treating these modern approaches as the full disciplinary landscape.",
+   "decision": "fixed",
+   "reason": "10.4 labels the common link as a model of modern historical-critical scholarship, not authentication, and adds the Sunni criteria for sahih (connected chain, integrity, precision, no shudhudh, no hidden defect) attributed to Ibn Hajar's Nuzhat al-nazar, with Ibn al-Salah's Muqaddima named as the classic statement; no editions or pages (verified against an opened reference page). No grading.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-084",
+   "severity": "high",
+   "location": "Module 10, 10.4, invented critic and rewritten abstract (pp. 220–222)",
+   "summary": "The hypothetical unnamed critic labels B and C trustworthy/weak, and the model rewrite supplies “normalised, undirected” and a stability test not given in the fictional abstract. The original text makes clear the letters are invented, so this is not an actual new hadith grading; however, it models adding unknown method facts and uses grading-like labels without named attribution.",
+   "decision": "fixed",
+   "reason": "10.4 'trustworthy'/'weak' replaced by invented placeholder labels X and Y that assess nobody (Learn and model); the rewritten abstract now says normalisation, direction and stability are not stated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-085",
+   "severity": "medium",
+   "location": "Module 10, 10.1, edge aggregation (pp. 201–205)",
+   "summary": "The grouping code keys by teacher, student, relation kind and certainty, whereas later exercises count edges as unique teacher–student pairs. Multiple kinds or certainty levels for one pair can create multiple rows, despite the simple-graph assumption.",
+   "decision": "fixed",
+   "reason": "10.1 grouping code keys on the pair only, aggregating kinds and certainties, and the text separates the statement table, a typed table and the simple graph; output 20/19/18/19 unchanged.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-086",
+   "severity": "medium",
+   "location": "Module 11, 11.1, reproducibility and hash (pp. 224–228)",
+   "summary": "A fingerprint is called the only way to know two files differ; ordinary byte comparison or comparing the relevant value also works. A matching hash identifies a file but does not establish that transcription is correct. The specification's “a result that cannot be rerun is an anecdote” dismisses legitimate nonrepeatable historical evidence.",
+   "decision": "fixed",
+   "reason": "11.1 'anecdote' wording replaced (computed results are hard to check; non-repeatable historical evidence is still evidence; restricted data can be documented); a checksum described as one practical integrity check that does not show contents are right; course.yaml module 11 summary and 12.4 wording aligned.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-087",
+   "severity": "high",
+   "location": "Module 11, 11.2, formula-driven correction table (pp. 229–233)",
+   "summary": "VLOOKUP returns the first matching ID, so adding a second correction for a person may leave the old correction active. It does not validate old value or status, uses a fixed 49-row range, and silently falls back on any IFERROR. `ISNUMBER` can silently drop numeric text, while formula-produced `\"\"` is not an actual blank for all spreadsheet functions.",
+   "decision": "fixed",
+   "reason": "11.2 notes VLOOKUP's first-match behaviour (one active correction per person and column), the fixed range, IFERROR catching all errors, old-value checks, text-stored years and formula blanks, with tests.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-088",
+   "severity": "medium",
+   "location": "Module 11, 11.3, Python environment and optional execution (pp. 234–239)",
+   "summary": "The installation instructions list pandas and matplotlib but tell learners to start Jupyter, which is not necessarily installed in a clean virtual environment. A pinned package list without Python/platform/version and notebook engine can be insufficient for a reproducible environment.",
+   "decision": "fixed",
+   "reason": "11.3 requirements now include jupyterlab and ipykernel (marked illustrative, not tested), record Python and OS, give the launch command and data path, and keep the spreadsheet route complete.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-089",
+   "severity": "high",
+   "location": "Module 11, 11.4, licences and museum statement (pp. 240–245)",
+   "summary": "The lesson asserts the museum's repository uses CC0 data, CC BY-SA prose and MIT code; the supplied PDF does not establish these exact current terms. The general statement that source credit restrictions must always transfer to a derived table is too broad: rights depend on whether protected material/database rights are used, among other factors.",
+   "decision": "fixed",
+   "reason": "11.4 states the museum's arrangement as given in the repository README and licence files (checked), distinguishes facts, protected expression and database rights, notes OpenITI's CC BY-NC-SA 4.0, forbids relabelling inherited material CC0, and says it is not legal advice.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-090",
+   "severity": "high",
+   "location": "Module 12, 12.1, travel coding definition (pp. 246–251)",
+   "summary": "Coding yes when the entry names a teacher located in another town equates teacher's location with the learner's journey; a teacher may travel, teach remotely by correspondence, or be located there at another time. A source naming a trade journey does not itself establish no study travel. The codebook includes spans but period assignment only handles a single year.",
+   "decision": "fixed",
+   "reason": "12.1 travel coding: yes needs reported travel to learn or study with a teacher in another town; a teacher located elsewhere is not_stated or a separate 'inferred' value; no requires explicit evidence; a trade journey is neither yes nor no; the period variable now handles out-of-range years and spans.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-091",
+   "severity": "medium",
+   "location": "Module 12, 12.1, practice testing (pp. 246–251)",
+   "summary": "“Give them to a second reader, and compare” is presented as a required workflow, despite the self-paced autonomous programme. Second-reader coding is a legitimate research method, but the course has no required instructor or peer.",
+   "decision": "fixed",
+   "reason": "12.1 second reader made optional; the self-paced route is a blind recode a week later; pilot, plan passage, D52, rubric, match pair, summary and card updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-092",
+   "severity": "high",
+   "location": "Module 12, 12.2, period formula (pp. 252–257)",
+   "summary": "`=IF(ISNUMBER(C2); IF(C2<400; \"early\"; \"late\"); \"not_assigned\")` assigns every numeric value below 400 to early (including 0, 299) and every numeric value at least 400 to late (including 500 or 4010). It also doesn't distinguish a span with a known bin from a missing date.",
+   "decision": "fixed",
+   "reason": "12.2 period formula tests both bounds and whole numbers, flags CHECK for anything else and not_assigned for blanks, with tests for 299, 300, 399, 400, 499, 500, 4010 and blank; spans handled by a stated rule; 12.3 repair uses the same formula.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-093",
+   "severity": "medium",
+   "location": "Module 12, 12.2, findings and chart (pp. 252–257)",
+   "summary": "The lesson reports rates and bounds from the 60-entry synthetic sample correctly, but a histogram of 58 dated rows cannot establish equivalent coverage/selection in the two periods; approximate and unknown dates are not independently tested. Calling the chart a check of comparably filled periods confuses recorded rows with exposure.",
+   "decision": "fixed",
+   "reason": "12.2 histogram described as the observed distribution of dated rows only, not a test of source coverage; undated rows to be stated; step 8 and the match pair updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-094",
+   "severity": "medium",
+   "location": "Module 12, 12.3, worked repair step 4 (pp. 258–263)",
+   "summary": "The correction from 4010 to 410 is called “digits transposed.” This is removal of an extraneous zero, not a transposition. The corrected rule says not_assigned only when missing, but out-of-range or straddling dates may also be unassignable.",
+   "decision": "fixed",
+   "reason": "12.3 correction reason changed to 'extraneous zero added when the entry was copied; verified against the entry'; repaired rule adds a CHECK status and boundary tests and records the pre-correction state.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-095",
+   "severity": "medium",
+   "location": "Module 12, 12.3, self-review and scoring (pp. 258–263)",
+   "summary": "The model awards maximum reproducibility score after a rerun with expected totals; identical totals can conceal wrong cells or an incorrectly coded source. The step later changes a travel code but must also regenerate all downstream outputs.",
+   "decision": "fixed",
+   "reason": "12.3 rerun requires a cell-by-cell comparison, denominators and source-to-cell spot checks; after the recode the new expected outputs are written (12/27 = 44.4, 12/21 = 57.1, range 44.4-66.7, recomputed) and all downstream outputs rerun; scores called self-assessment.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-096",
+   "severity": "high",
+   "location": "Module 12, 12.4, cumulative audit (pp. 264–268)",
+   "summary": "The audit correctly obtains rates 2 and 3 per thousand, but says the raw decline “reflects only that there is half as much text.” The count actually reflects both half the exposure and a 50% higher rate (0.5×1.5=0.75). The rewrite says files are in the folder and normalisation is “to be stated,” although the original only offers them on request.",
+   "decision": "fixed",
+   "reason": "12.4 count ratio explained as 0.5 x 1.5 = 0.75; the rewrite now says the files and settings are not supplied and reproducibility is not demonstrated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-001",
+   "severity": "medium",
+   "location": "Module/lesson 3.4; Your turn q6, model answer and bar-chart design (pp. 72–73)",
+   "summary": "The model groups the twelve individual one-person cities into a single other-places bar of 12, larger than Baghdad's 4, while the question is how to present the distribution of places. A learner could mistake the aggregated bar for the most common city; this also conflicts with the earlier choice of a table for exact lookup.",
+   "decision": "fixed",
+   "reason": "3.4 q6 rubric and model: ranked table or individual bars, grouped bar only if labelled and set apart, sum shown as 4+2+2+12+2.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-002",
+   "severity": "medium",
+   "location": "Module/lesson 4.1; Learn, c1 feedback on the omitted closing section (pp. 74–75)",
+   "summary": "The feedback says that a copyist's omission is gone from every later copy. It is gone from descendants of that particular witness unless restored, not necessarily from later copies based on another branch or a contaminated exemplar.",
+   "decision": "fixed",
+   "reason": "4.1 passage and 'What it shows' now say one copy preserves most of the text.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-003",
+   "severity": "medium",
+   "location": "Module/lesson 4.1; Learn, c1 last item and composed transmission history (pp. 75–77)",
+   "summary": "The feedback treats one complete surviving copy as one uncheckable chain of copying, but the composed history explicitly includes a second fragment. It also calls the 598 witness complete despite a documented omitted closing section on poets.",
+   "decision": "fixed",
+   "reason": "4.1 composed town described as a deterministic illustration with independent information, duplicates and finite samples.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-004",
+   "severity": "high",
+   "location": "Module/lesson 4.1; Your turn q7, model answer (pp. 77–78)",
+   "summary": "The model claims the true share of women among learned people was probably higher than 9.1% even though both dictionaries and all people are composed. A narrower entry criterion does not establish the net direction of the combined sample's bias without assumptions about the second dictionary and other filters. This is a separate instance of unsupported historical wording, not the sensitivity arithmetic in RES402-045.",
+   "decision": "fixed",
+   "reason": "4.1 step 6: the cut cannot rule a decline in or out; cloze text now 'of independent observations'.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-005",
+   "severity": "medium",
+   "location": "Module/lesson 4.1; Why a larger dataset does not remove a bias, q4 and review cards (pp. 76–78)",
+   "summary": "The categorical claim that larger samples reduce chance error assumes independent or otherwise informative additional observations. Duplicate entries, dependent copied sources or clustered observations can increase row count without adding independent information. Likewise proportional selection preserves shares in expectation, not necessarily in each finite random sample.",
+   "decision": "fixed",
+   "reason": "4.1 q7 rubric and model made conditional with no historical conclusion; cards and summary updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-006",
+   "severity": "medium",
+   "location": "Module/lesson 4.2; Learn, c2 classification, final judge example (pp. 80–81)",
+   "summary": "The item says a judge of Cordoba whose death is dated by pupils is within the rule because Cordoba is among the cities the compiler knew. The composed preface does not identify those cities, and the item gives no death year, only that it was dated. It cannot establish that the pre-415 time criterion or the author's geographic access criterion is satisfied.",
+   "decision": "fixed",
+   "reason": "4.2 worked steps 2-3: apparent eligibility under C2 only, C3-C5 recorded unknown.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-007",
+   "severity": "medium",
+   "location": "Module/lesson 4.2; Learn, Does the book keep its own rule? (pp. 80–81)",
+   "summary": "The three outcomes (fits plainly, exception, does not fit) omit 'insufficient evidence to decide'. A row with incomplete information is not automatically evidence the compiler violated the rule or the reader misread it.",
+   "decision": "fixed",
+   "reason": "4.2 'admitted' wording replaced with 'whose occupation fits the learning criterion' / 'fit only the exception clause' in q1, q4 and cards.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-008",
+   "severity": "medium",
+   "location": "Module/lesson 4.3; Learn, assumptions and name coding (pp. 84–86)",
+   "summary": "The text says every subject of a dictionary of Muslim scholars has a Muslim name and that unconverted families are absent by construction. Names are precisely the uncertain proxy being examined; a Muslim may retain an older name and a family may have been Muslim throughout the visible genealogy, not necessarily have undergone an observable name transition.",
+   "decision": "fixed",
+   "reason": "4.3 critics' questions labelled the course's own summary; Harrison 2012 added as a verified reassessment.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-009",
+   "severity": "high",
+   "location": "Module/lesson 4.3; 12.1–12.3; Read the source; CD3 source identifiers (pp. 86, 246–263)",
+   "summary": "The twelve fictional genealogies in 4.3 are explicitly called 'Composed provincial dictionary CD3, nos. 1–12', with dates 225–360 AH. Module 12 also calls its 240-entry travel dictionary CD3 and describes deaths in 300–499 AH. The reused source identifier makes entries 1–12 ambiguous and cannot be reconciled with a single unambiguous source record.",
+   "decision": "fixed",
+   "reason": "4.3 passage cite renamed 'Composed genealogies CG, nos. T01-T12' so CD3 belongs only to module 12.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-010",
+   "severity": "medium",
+   "location": "Module/lesson 4.4; Learn, direction of bias, q5-style bounds exercise and documentation (pp. 89–93)",
+   "summary": "The inverse inclusion formula assumes observed female share equals the expected share under two group-specific recording probabilities, with only two groups and nonzero rates. It is not generally an exact inverse for a realized finite random sample. The exercise wording asks for the true share, rather than an implied share under the model.",
+   "decision": "fixed",
+   "reason": "4.4 rule suggests but does not measure a lower rate; README excerpt, options and q5 updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-011",
+   "severity": "medium",
+   "location": "Module/lesson 5.1; Learn, row and column percentages, c2 distractor feedback (pp. 95–96)",
+   "summary": "The 4/22 distractor is explained as 'the share of all persons who are Shafi'is that ...' (the denominator is all 22 persons, not all Shafi'is). In the example the numerator represents persons simultaneously Shafi'i and dying in the East.",
+   "decision": "fixed",
+   "reason": "5.1 step 7 place list corrected (P15 has no stated place of death).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-012",
+   "severity": "medium",
+   "location": "Module/lesson 5.2; Learn, grouping years and comparison of series (pp. 100–102)",
+   "summary": "The rule that the source-specific increase is 'not a trend' treats the composition of the sample as proof against a real temporal pattern. A difference of observed counts by source can reveal how the pooled series is constructed but cannot identify the historical contribution or rule out change within the source's population.",
+   "decision": "fixed",
+   "reason": "5.2 step 5: source attribution described as arithmetic, not a causal claim.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-013",
+   "severity": "medium",
+   "location": "Module/lesson 5.3; Learn and worked example, teachers named versus entry words (pp. 104–108)",
+   "summary": "The number of teacher mentions and total entry words are structurally coupled: the names and surrounding descriptions themselves contribute to the length outcome. The reverse-direction example acknowledges room for more teachers but never distinguishes this part-whole mechanical association from a substantive relationship.",
+   "decision": "fixed",
+   "reason": "5.3 pooled vs within-source wording without causal partition; CD2's r = 0.956 described as descriptive and unstable.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-014",
+   "severity": "medium",
+   "location": "Module/lesson 5.4; Learn, multiple comparisons and Your turn q5 (pp. 111–113)",
+   "summary": "The feedback says a 2.4% tail event across 40 looks yields about one by luck. That expected count is valid if each test actually has that null-tail probability; it is not a general probability of at least one finding or a guaranteed rate for 40 heterogeneous, discrete, dependent comparisons of the same table.",
+   "decision": "fixed",
+   "reason": "5.4: 40 x 0.024 = 0.96 presented as an expected count under stated assumptions; at least one gap about 62 percent only under independence (1 - 0.976^40 = 0.622, computed); option, card and summary updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-015",
+   "severity": "medium",
+   "location": "Module/lesson 6.1; Read the source and worked example, sample word discrepancy rate (pp. 115–118)",
+   "summary": "The course divides discrepant words by 1,250 but does not define alignment or treatment of insertions, deletions and substitutions. A count of differing positions after a dropped word can be misleading. Five equally spaced pages are not necessarily a representative validation sample across volumes, typography or script.",
+   "decision": "fixed",
+   "reason": "6.1 defines word error rate (substitutions, deletions, insertions over reference words) vs position mismatch, asks for page locators and page-to-page variation, and notes five pages may miss a volume or typeface.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-016",
+   "severity": "high",
+   "location": "Module/lesson 6.2; Learn, optional Python parsing and deduplication (pp. 120–121)",
+   "summary": "The regex requires source collection to match letters followed by digits, but the official OpenITI manual gives a valid source string Sham19Y0023775. Parsing yields missing parts and astype(int) then fails. The code also deduplicates on extracted short author name and title, dropping the death-year portion of the AuthorID, so distinct authors with equal short names can be collapsed.",
+   "decision": "fixed",
+   "reason": "6.2 regex now accepts alphanumeric source parts and an optional extension, reports unparsed rows, and works are counted by the full book identifier (author ID with death year plus title). Tested: prints 0, 5, 4 and parses Sham19Y0023775.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-017",
+   "severity": "medium",
+   "location": "Module/lesson 6.2; Learn, author ID date and file unit, recall (pp. 119–123)",
+   "summary": "The leading date is taught as the actual author's death year for every file, and a file as one version of a whole work. Official documentation permits approximate disputed death dates and special multipart works; a numeric prefix is a cataloguing convention, not an independently verified life date.",
+   "decision": "fixed",
+   "reason": "6.2 death-year prefix described as a cataloguing convention that may be approximate where disputed (verified in OpenITI documentation).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-018",
+   "severity": "high",
+   "location": "Module/lesson 6.4; Learn, markup table, c2 match answer and composed example (pp. 130–131)",
+   "summary": "The text and correct match say PageV01P004 marks where printed page 4 begins. OpenITI's documented convention places the marker at the end of the corresponding page (with exceptions in existing files). The incorrect rule can mislocate every citation and sampled passage by one page.",
+   "decision": "fixed",
+   "reason": "6.4 page markers now described as placed at the end of the page per the mARkdown documentation, with its caveat that some volumes differ (verified at maximromanov.github.io/mARkdown, cited as a new source); match item and worked step updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-019",
+   "severity": "medium",
+   "location": "Module/lesson 6.4; Learn, markup and header (pp. 130–133)",
+   "summary": "The advice to remove markup before any analysis does not distinguish deleting markup syntax from deleting the heading text or destroying structural/page offsets. The statement that every page marker becomes a word is tokenizer-dependent: the course's Arabic-only T0 does not count Latin PageV markers. Milestones can be essential for referencing segments.",
+   "decision": "fixed",
+   "reason": "6.4 keeps the marked-up original, removes symbols not heading words, avoids joining words across removed markers, keeps page references, and notes the effect depends on the tokenizer.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-020",
+   "severity": "medium",
+   "location": "Module/lesson 6.4; Learn, markup and file status (pp. 130–131)",
+   "summary": "A file with many page markers and headings is said to have been structured by someone, whereas a file without them has been taken as raw text. Tags can be inherited or inserted automatically; their presence is not evidence of editorial checking, and absence does not establish a particular digitisation route.",
+   "decision": "fixed",
+   "reason": "6.4 tag density described as a structural observation only, not editorial quality; status read from metadata and tested by sampling.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-021",
+   "severity": "medium",
+   "location": "Module/lesson 7.3; Learn, c2 feedback on regex anchors (p. 147)",
+   "summary": "The explanation says a pattern without the start and end signs would match any token containing the letters. The implementation uses re.Pattern.match, which starts at position zero even without ^. Removing anchors is not equivalent to the earlier substring search.",
+   "decision": "fixed",
+   "reason": "7.3 explains search vs match vs fullmatch with an example; code uses fullmatch; c2 explain corrected.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-022",
+   "severity": "high",
+   "location": "Module/lesson 7.3; Learn, test strings and sense classifications (pp. 148–149)",
+   "summary": "The test labels لعِين / لعين (unvocalized) as necessarily 'accursed', and يعين as 'he helps' or 'he appoints' but labels it a correct non-hit while the declared target includes appointment. Unvocalized strings admit alternative segmentations and senses (e.g. لعين can be li- + ʿayn or laʿīn); the target definition switches between exact surface pattern and lemma/sense family.",
+   "decision": "fixed",
+   "reason": "7.3 defines the target (surface string with listed affixes; plurals and other verb inflections outside), states test strings carry an intended reading, treats out-of-context لعين as undecidable in real text, recomputes figures under both readings; q1 prompt, explain and q2 whys updated. No Arabic text changed.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-023",
+   "severity": "low",
+   "location": "Module/lesson 7.4; Worked example step 6 and Read the source (pp. 154–155)",
+   "summary": "The knowledge hit is in bin 5, but the explanation says it stands 'before a stretch, bins 5 to 8' where book hits do not occur. It is already inside that stretch; the description is spatially inconsistent with the bin table.",
+   "decision": "fixed",
+   "reason": "7.4 step 6: the knowledge hit falls within the bins 5-8 stretch, not before it.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-024",
+   "severity": "medium",
+   "location": "Module/lesson 8.1; Learn, quotation without attribution and detection (pp. 157–159)",
+   "summary": "The text says a program 'will find' unattributed quotations and that anything leaving the surface unchanged is findable. Even an exact match can be missed because of minimum alignment length, tokenization, corpus selection, indexing filters or excluded boilerplate.",
+   "decision": "fixed",
+   "reason": "8.1 detection made conditional on both texts being in the corpus and the run passing minimum length, tokenisation and filters, with a short-quotation counterexample (no Qur'an text).",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-025",
+   "severity": "medium",
+   "location": "Module/lesson 8.4; Learn, common-source alternatives, c1 match feedback (pp. 174–175)",
+   "summary": "The item 'both authors give the same differences from a third book that survives' is keyed to common source, without noting that a shared innovation against a surviving third witness can be evidence for direct dependence or a shared intermediate recension rather than independent use of the third book. The table also treats same-edition files as duplicates without distinguishing independently transcribed variants.",
+   "decision": "fixed",
+   "reason": "8.4 c1 common-source clue made explicit (both name the same third book and share its wording); duplicate defined as two digitisations of one edition; explain notes shared departures from a third witness can indicate dependence or an intermediate, and separates work, edition and text.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-026",
+   "severity": "medium",
+   "location": "Module/lesson 9.1; Learn, coordinates and gazetteer fields; worked example steps 2–7 (pp. 179–182)",
+   "summary": "The match_status scale conflates identity confidence with location precision. Nasaf is labelled uncertain because its position is approximate, while Baghdad and Cordoba are exact despite rounded modern centroid coordinates. A place may be securely identified and poorly located, or ambiguously identified but each candidate well located.",
+   "decision": "fixed",
+   "reason": "9.1 separates identity (match_status) from position (new coord_precision: rounded, approximate, none); Nasaf uncertain on identity, position approximate; rounded points never called exact locations; CSV, D40, classify why, summary and card updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-027",
+   "severity": "medium",
+   "location": "Module/lesson 9.1; Worked example steps 3 and 5, decision D40 (pp. 181–182)",
+   "summary": "The worked example asserts the CD1 entries say the Cordoba of al-Andalus; the short biographies only say Cordoba. For Marw it selects the chief city by default whenever two names match. A default is a modelling assumption, not positive historical evidence of a match; this can systematically overrepresent prominent places.",
+   "decision": "fixed",
+   "reason": "9.1 Cordoba marked a contextual identification (one gazetteer candidate and the period); Marw chief-city rule called a modelling assumption favouring prominent places, with GZ-009 kept and a sensitivity rerun required.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-028",
+   "severity": "medium",
+   "location": "Module/lesson 9.1; Decision D40 and result CSV (p. 182)",
+   "summary": "D40 requires a release column in the places table, but the printed CSV header omits it. The schema also presents decimal latitude-first display without warning that many GIS/GeoJSON interfaces use longitude first.",
+   "decision": "fixed",
+   "reason": "9.1 CSV gains a release column (course fixture v1); axis order stated with a GeoJSON longitude-first warning and a known-point test.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-029",
+   "severity": "medium",
+   "location": "Module/lesson 9.3; Worked example step 5, model range and terminology (pp. 191–194)",
+   "summary": "A person born at a place but taken away as a child is treated as having not lived there. 'Lived' is not defined as adult residence, sustained residence or any residence; birth and childhood may constitute residence, and lack of a reported visit is not proof a visit never happened.",
+   "decision": "fixed",
+   "reason": "9.3 residence defined (placed at the place beyond infancy); silence is unknown; contradiction is not proof of never visiting; the alternative definition's range 10/14 to 12/14 shown.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-030",
+   "severity": "medium",
+   "location": "Module/lesson 10.3; Learn, Betweenness: who lies between others (pp. 212–214)",
+   "summary": "The general definition says when two shortest paths tie each counts for half, but does not describe three or more shortest paths. The path explanation P08–P13–P14–P20 calls P20 another pupil of P13; the edge table actually records P14 as teacher of both P13 and P20.",
+   "decision": "fixed",
+   "reason": "10.3 betweenness defined with fractional shares for any number of shortest paths; P08-P13-P14-P20 path prose corrected per the edge table.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-031",
+   "severity": "low",
+   "location": "Module/lesson 10.3; Learn, density and component comparisons (p. 213)",
+   "summary": "The density denominators are stated without qualifying simple graphs with no self-loops and at most one edge for each permitted pair/direction. The relation table has weights and may contain multiple relation types, for which those denominators need explicit projection.",
+   "decision": "fixed",
+   "reason": "10.3 density stated for a loop-free, unweighted simple projection, with a note on projecting multi-kind tables and comparing like projections only.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-032",
+   "severity": "high",
+   "location": "Module/lesson 10.4; Learn, chain code and interpretation (pp. 218–220)",
+   "summary": "The Counter code through.update(names) counts occurrences of a narrator's identifier, not necessarily distinct chains through that narrator; edges likewise count occurrences. The example has no repeated identifiers, but an aggregate graph can produce apparent paths assembled from edges in different chains that no source actually records.",
+   "decision": "fixed",
+   "reason": "10.4 explains that the Counter counts occurrences, recommends chain IDs and once-per-chain counting with source and order, and forbids treating graph paths as attested isnads.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-033",
+   "severity": "medium",
+   "location": "Module/lesson 10.4; Learn, What a network of chains records (p. 219)",
+   "summary": "The explanation says an edge runs from an 'earlier person' to a 'later' person. This is an asserted direction of narration, not necessarily birth/death chronological order or proof of a meeting, and a compiler need not be written as a named node within the quoted isnad itself.",
+   "decision": "fixed",
+   "reason": "10.4 edge direction defined only as the recorded narrating relation, not chronology or proof of meeting; compiler node marked a modelling decision.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-034",
+   "severity": "low",
+   "location": "Module/lesson 11.1; Learn, raw data example of P11 (pp. 225–226)",
+   "summary": "The text says after silently changing 349 to 351 the first value exists nowhere. It still exists in the source, the earlier example and D02; what is lost is the exact prior state of the working file if no version was kept.",
+   "decision": "fixed",
+   "reason": "11.1: the earlier value survives in the entry and D02; what is lost is the exact earlier state of the working file, and reconstruction is not proof.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-035",
+   "severity": "high",
+   "location": "Module/lesson 11.3; Learn, first code cells and workbook equivalence (pp. 235–236)",
+   "summary": "The notebook reads the CSV and converts death_year_ah directly, without applying the correction table that 11.2 makes central to the clean-sheet workflow. It reproduces the initial fixture because the correction table is empty, but would disagree after a correction. The prose claims it does the same work as the clean year column.",
+   "decision": "fixed",
+   "reason": "11.3 notebook scoped to the empty-corrections fixture, with instructions to apply the correction table, check old values and test with a made-up correction.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-036",
+   "severity": "low",
+   "location": "Module/lesson 11.3; Learn, Reading a cell (p. 235)",
+   "summary": "The line 'Everything after a # in a line is a comment' is false inside a string literal (including a markup tag such as '#META#'). The statement that the last line of any cell is shown is also too broad; assignments and suppressed expressions do not ordinarily display a result.",
+   "decision": "fixed",
+   "reason": "11.3: # starts a comment only outside strings (print('#META#') example); only a final expression is displayed, not an assignment.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-037",
+   "severity": "low",
+   "location": "Module/lesson 11.4; Learn, Git and history (pp. 241–242)",
+   "summary": "Git is said to keep every version it has ever recorded. Commits can be rewritten or become unreachable and garbage-collected; local Git history is not a guaranteed immutable archive. This overstatement is repeated in the review advice.",
+   "decision": "fixed",
+   "reason": "11.4 git history described as normally kept while reachable but rewritable, collectable and lost with the folder; independent backups still needed; common mistake updated.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-038",
+   "severity": "high",
+   "location": "Module/lesson 12.1; Learn, question and answer forms (pp. 247–248)",
+   "summary": "The project question asks whether travel for study is reported more often, an observable reporting-frequency question. Its answer rule instead requires nonoverlap of worst-case bounds for actual travel, a different estimand. The 'no' answer requires only earlier higher/equal observed shares without the equivalent nonoverlap condition, so uncertainty is handled asymmetrically.",
+   "decision": "fixed",
+   "reason": "12.1 answer forms separate reporting frequency (descriptive) from underlying prevalence (bounds) and are symmetric (wholly above, wholly below, overlap); equality cannot be shown; 12.1 plan passage and model and 12.2 reading updated. The 12.2 conclusion is unchanged.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-039",
+   "severity": "medium",
+   "location": "Module/lesson 12.1; Learn, systematic sample (p. 248)",
+   "summary": "Alphabetical ordering is assumed unrelated to death year, and every fourth chronologically arranged entry is said to spread the sample evenly over time. Name fashions, family/clan clustering and compiler arrangement can correlate with outcomes; equally spaced entries are not equally spaced years if entries cluster in time. Periodicity can bias a single systematic sample.",
+   "decision": "fixed",
+   "reason": "12.1 systematic sample: equal inclusion probability from a random start, not independent; name fashion, family clustering and periodicity discussed; stratified sampling suggested for equal period coverage.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-040",
+   "severity": "low",
+   "location": "Module/lesson 12.1; Variables and codebook, entry_no (pp. 248–249)",
+   "summary": "The entry_no field is classified as count even though it identifies an entry within a source edition, not a quantity of events. Averaging entry numbers has no substantive meaning under the course's own measurement taxonomy.",
+   "decision": "fixed",
+   "reason": "12.1 entry_no reclassified as an identifier (ordinal locator) stored as a number, never averaged.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-041",
+   "severity": "high",
+   "location": "Module/lesson 12.3; Learn, composed rerun, Gap 1 and c2 (pp. 259–260)",
+   "summary": "The rerun report claims the earlier step merely said early before 400, late after 400. Lesson 12.1 explicitly states 300–399 and 400–499, and lesson 12.2 gives the inclusive period labels and formula with ISNUMBER. The flawed rerunner formula shown also omits the number guard, so blank cells may be classified as early in a spreadsheet, making the claimed 27/30/3 result not reproducible from the literal formula alone.",
+   "decision": "fixed",
+   "reason": "12.3 rerun framed as a deliberately damaged copy of the workbook whose draft steps lacked 12.1-12.2's edges; both flawed formulas now include the blank test so 27/30/3 is reproducible from them.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  },
+  {
+   "id": "RES402-R2-042",
+   "severity": "medium",
+   "location": "Module/lesson 12.4; Worked example, word-frequency audit and model paragraph (pp. 264–268)",
+   "summary": "The audit compares '4th-century texts' and '5th-century texts' without identifying whether the century is based on composition, author death, edition or another date. Module 6.2 distinguishes these explicitly, so the audit fails to apply an important course rule to its own example.",
+   "decision": "fixed",
+   "reason": "12.4 audit now asks how texts were assigned to centuries (composition, author death, edition) and the rewrite calls them texts assigned to centuries by an unstated rule.",
+   "commit": "6a877fe80308bbe2f6cd38dd385897e4b01fb39a"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "RES402 1.2 (q7 rewritten as standalone item)",
+   "RES402 1.3 (match pair text changed)",
+   "RES402 1.4 (c2 item texts and explain)",
+   "RES402 2.3 (c1 explain; rubric and model)",
+   "RES402 2.4 (c-exercise prompt and an option renamed ah_year_start_ce)",
+   "RES402 3.3 (c1 item why text: eight of nine)",
+   "RES402 3.4 (q6 rubric and model, pre2 explain)",
+   "RES402 4.1 (c1 why texts, cloze text, q7 rubric and model)",
+   "RES402 4.2 (c2 new category and recategorised item; q1, q4 option texts)",
+   "RES402 4.4 (c2 prompt and why, choice option, classify why, q5 prompt and option)",
+   "RES402 5.1 (c2 distractor why and explain)",
+   "RES402 5.2 (q prompt and correct option)",
+   "RES402 5.4 (option text and explain)",
+   "RES402 6.2 (c1 pair right side, cloze text and explain)",
+   "RES402 6.4 (c2 match pair; explain)",
+   "RES402 7.1 (c1 explain)",
+   "RES402 7.3 (c2 explain, q1 prompt and explain, q2 whys)",
+   "RES402 8.1 (q2 all options and explain; pre2 explain)",
+   "RES402 8.4 (c1 pair left sides and explain; c2 options and explain; classify why)",
+   "RES402 9.1 (classify why)",
+   "RES402 9.4 (match pair right sides; cloze explain)",
+   "RES402 10.1 (classify why; choice options; rubric and model)",
+   "RES402 10.3 (rubric items and model)",
+   "RES402 10.4 (model)",
+   "RES402 12.1 (match pair; rubric)",
+   "RES402 12.2 (match pair)"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

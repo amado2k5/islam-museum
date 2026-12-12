@@ -275,6 +275,11 @@ scope_notes:
     grades no hadith and no narrator. Word counts of the Qur'an are not used to draw interpretive conclusions, and
     the Qur'an is never typed; a learner who builds a corpus display from real texts should mask any quoted verse and show only its sura and verse reference. The worked examples, audits and abstracts of the lessons are composed for the course; learners apply the same checks to a real published study, such as Bulliet's tables (r4) or Romanov's dissertation (r8), where they can reach it. The browser labs are optional: every task can be done in a spreadsheet or a plain-text editor, with no account and no upload, and keyboard and screen-reader access to the labs has not yet been tested. Licences and research ethics are treated in full in RES501.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/RES402/review-log.json"
