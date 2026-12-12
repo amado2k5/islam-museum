@@ -707,7 +707,7 @@ ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. Thi
 
 #### SSP510: Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 8 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 12 written · requires SCI301, SSP410
 
 *Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.*
 
