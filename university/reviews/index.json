@@ -1008,6 +1008,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "ESP410",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/ESP410/review-log.json",
+   "review_file": "reviews/ESP410/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 43,
+     "medium": 80,
+     "low": 6
+    },
+    "total": 129,
+    "by_decision": {
+     "fixed": 129,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
