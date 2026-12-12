@@ -11,7 +11,7 @@ bridge · 30 hours · 32 lessons, 32 written
 
 *Meet the twenty-eight Arabic letters one small family at a time, until you can say, read and write each of them.*
 
-This optional unit is for anyone who has never read Arabic, or who tried once and gave up. It assumes nothing and hurries no one. You begin with how Arabic writing works: it runs from right to left, its letters join, it has no capitals, and dots tell apart letters that share a shape. Then you meet the twenty-eight letters in small families, a few at a time. For each letter you hear its sound, say it, see its shape alone and at the start, middle and end of a word, trace it and write it. The sounds that English does not have are given extra time, with plain directions for where in the mouth or throat each is made. The three short vowel marks are used from the first week, so that you read real syllables from the start, and the sign for no vowel completes the set. By the end you can name any letter, pronounce it, write it joined, and read short words marked with vowels, which is where ARB101 begins.
+This optional unit is for anyone who has never read Arabic, or who tried once and gave up. It assumes nothing and hurries no one. You begin with how Arabic writing works: it runs from right to left, its letters join, it has no capitals, and dots tell apart letters that share a shape. Then you meet the twenty-eight letters in small families, a few at a time. For each letter you read how its sound is made, try saying it, see its shape alone and at the start, middle and end of a word, trace it and write it. The sounds that may be new to an English speaker are given extra time, with plain directions for where in the mouth or throat each is made. The three short vowel marks are used from the first week, so that you read real syllables from the start, and the sign for no vowel completes the set. By the end you can name any letter, describe its sound, write it joined, and read short words marked with vowels, which is where ARB101 begins. The unit has no recordings and cannot hear you: what it checks is done in writing, and pronunciation is your own optional practice.
 
 #### BRG002: Reading and note-taking
 
@@ -19,7 +19,7 @@ bridge · 15 hours · 16 lessons, 16 written
 
 *Learn to read a study text so that it stays with you, and to keep notes you can trust later.*
 
-This optional unit is for anyone who has not studied for a long time, or who was never shown how. Reading to learn is a different activity from reading a story, and it can be taught. In four short modules you learn to look a text over before reading it, to ask questions of it, to find the main idea of a paragraph, and to keep going when a passage is hard. You learn to summarise in your own words, and to make notes that are brief, organised and always marked with where they came from, so that months later you can tell what the author said from what you thought. Finally you learn two habits that the evidence supports better than any other, recalling from a blank page and spacing your review, and you plan a weekly routine that fits your real life. Every exercise uses short passages of the kind you will meet in Year 1.
+This optional unit is for anyone who has not studied for a long time, or who was never shown how. Reading to learn is a different activity from reading a story, and it can be taught. In four short modules you learn to look a text over before reading it, to ask questions of it, to find the main idea of a paragraph, and to keep going when a passage is hard. You learn to summarise in your own words, and to make notes that are brief, organised and always marked with where they came from, so that months later you can tell what the author said from what you thought. Finally you learn two habits that a major research review rated most useful among the ten study techniques it examined, especially for long-term retention: recalling from a blank page and spacing your review. You then plan a weekly routine that fits your real life. Most exercises use short passages written for the unit, of the kind you will meet in Year 1; some practice tasks ask you to bring a text of your own, and any book or free lesson of the programme will do.
 
 #### BRG003: Digital literacy and weighing sources
 
@@ -27,7 +27,7 @@ bridge · 15 hours · 16 lessons, 16 written
 
 *Keep your study files safe, search well, and learn to ask of anything you find online who says so and how they know.*
 
-This optional unit is for anyone who is unsure with a computer or a phone as a tool for study, or who uses one every day and has never been shown how to judge what it brings. It starts with the plain mechanics: where to keep your files, how to name and find them, how to keep a second copy, and how to protect your accounts. It goes on to searching: how to ask a better question, how to read a web address and a result before opening it, and where to look beyond a search engine. The third module teaches the central habit: before trusting a page, leave it and find out who is behind it, what evidence it gives and what others say. Early Muslim scholars asked the same question of every report, and you read two of their sayings. The last module applies the habit to Islamic content online, to volunteer-written encyclopedias and to AI assistants, and shows you how to keep a record of where everything came from.
+This optional unit is for anyone who is unsure with a computer or a phone as a tool for study, or who uses one every day and has never been shown how to judge what it brings. It starts with the plain mechanics: where to keep your files, how to name and find them, how to keep a second copy, and how to protect your accounts. It goes on to searching: how to ask a better question, how to read a web address and a result before opening it, and where to look beyond a search engine. The third module teaches the central habit: before trusting a page, leave it and find out who is behind it, what evidence it gives and what others say. Early Muslim scholars of hadith made asking who passed a report on one part of a wider method of checking reports, and you read two of their sayings, as a comparison rather than as the same procedure. The last module applies the habit to Islamic content online, to volunteer-written encyclopedias and to AI assistants, and shows you how to keep a record of where everything came from.
 
 #### BRG004: Orientation to Islamic terms
 
@@ -43,7 +43,7 @@ bridge · 25 hours · 24 lessons, 24 written
 
 *From a clear sentence to a short essay with honest references, one small step at a time.*
 
-This optional unit is for anyone who has never written an essay, has not written one for many years, or writes easily in everyday life but freezes before a formal task. Academic writing is not long words. It is saying something clearly, giving your reasons, and showing where your information came from. The unit builds this in six steps. You write clear sentences, then paragraphs that each make one point. You learn the three honest ways of using what others have written, which are summary, paraphrase and quotation, and what plagiarism is and how to avoid it without anxiety. You learn to tell a claim from its reasons and its evidence. You plan a short essay from the question to an outline, learn how to give references and how the programme writes names, dates and Arabic terms, and then draft, revise and proofread. By the end you have written one complete essay of about 600 words, with references, and you keep a checklist for every essay that follows.
+This optional unit is for anyone who has never written an essay, has not written one for many years, or writes easily in everyday life but freezes before a formal task. Academic writing is not long words. It is saying something clearly, giving your reasons, and showing where your information came from. The unit builds this in six steps. You write clear sentences, then paragraphs that each make one point. You learn the three honest ways of using what others have written, which are summary, paraphrase and quotation, and what plagiarism is and how to avoid it without anxiety. You learn to tell a claim from its reasons and its evidence. You plan a short essay from the question to an outline, learn how to give references and how the programme writes names, dates and Arabic terms, and then draft, revise and proofread. By the end you have written one complete essay of about 600 words, with references, and you keep a checklist for every essay that follows. No earlier bridge unit is required: where a lesson recalls BRG002, BRG003 or BRG004, it restates in a line or two what you need, and a 'Before you start' question you cannot answer is a signal of what to read closely, not a mark against you.
 
 #### BRG006: Mathematical literacy for the labs
 
@@ -251,7 +251,7 @@ QUR102 let you read a commentary; this course teaches you to see how one is made
 
 #### THE201: Theology II: Sunni traditions and historical debates
 
-core · 80 hours · 48 lessons, 44 written · requires THE101, LOG201
+core · 80 hours · 48 lessons, 48 written · requires THE101, LOG201
 
 *The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.*
 
@@ -523,7 +523,7 @@ QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 m
 
 #### SSP410: Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 36 written · requires SCI301, HIS301
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 48 written · requires SCI301, HIS301
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
@@ -707,7 +707,7 @@ ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. Thi
 
 #### SSP510: Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 36 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 48 written · requires SCI301, SSP410
 
 *Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.*
 
@@ -715,7 +715,7 @@ This course teaches mathematical astronomy as it was practised from the third/ni
 
 #### SSP511: Optics and engineering: light, sight, balances and machines
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 0 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 44 written · requires SCI301, SSP410
 
 *Repeat the experiments of Ibn al-Haytham and Kamal al-Din al-Farisi and work through the machines of the Banu Musa, al-Khazini and al-Jazari, with every result measured or computed and every modern explanation labelled.*
 
@@ -747,7 +747,7 @@ capstone · 80 hours · 48 lessons, 48 written · requires CAP501, RES501
 
 *Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.*
 
-This course is the second half of the capstone: eighty hours to carry out the project that Capstone I planned and piloted. Its twelve modules are the stages of the work. Each opens with the instruction a researcher working alone needs at that stage and then gives most of its time to the project itself. You turn the proposal into a working routine, gather your sources or data by the method you stated, and work closely on your primary sources in the original language. You move from material to findings, then test those findings against counter-evidence and grade them by how firmly they stand. You plan the final work, draft it, frame it with the statements every capstone must carry (contribution, limitations, uncertainty, reproducibility), and revise it at the levels of structure and sentence in the light of review. You run the final audits, assemble the capstone file, and prepare and give a defence, oral or written. All seven formats are provided for. No research with human participants is done without ethics approval and trained oversight.
+This course is the second half of the capstone: eighty hours to carry out the project that Capstone I planned and piloted. Its twelve modules are the stages of the work. Each opens with the instruction a researcher working alone needs at that stage and then gives most of its time to the project itself. You turn the proposal into a working routine, gather your sources or data by the method you stated, and work closely on your primary sources in the original language. You move from material to findings, then test those findings against counter-evidence and grade them by how firmly they stand. You plan the final work, draft it, frame it with the statements every capstone must carry (contribution, limitations, uncertainty, reproducibility), and revise it at the levels of structure and sentence in the light of review. You run the final audits, assemble the capstone file, and give a defence, written or oral; the written form needs no recording. Every review and check has a self-run route, and outside readers are optional. All seven formats are provided for as document-, data- or object-based projects. No research with human participants is done without ethics approval and trained oversight; the programme provides neither, so such a design is redesigned to use published sources. The eighty hours include the project sessions.
 
 #### HER501: Public heritage, museum scholarship and open education
 
@@ -759,7 +759,7 @@ HER401 taught you to describe a manuscript and EDU401 to design a lesson. This c
 
 #### LIF501: Cumulative mastery and lifelong study plan
 
-core · 80 hours · 48 lessons, 8 written
+core · 80 hours · 48 lessons, 48 written
 
 *Bring five years back to mind, show what has stayed, and plan the study that comes next.*
 
@@ -767,7 +767,7 @@ This course adds no new subject. It asks what remains of the courses you have ta
 
 #### SKL501: Advanced communication and scholarly criticism
 
-core · 80 hours · 48 lessons, 0 written · requires RES401, SEM501
+core · 80 hours · 48 lessons, 48 written · requires RES401, SEM501
 
 *Review a piece of research fairly, revise your own under review, and say the same thing well to three different audiences.*
 
@@ -775,7 +775,7 @@ Scholarship advances by criticism: someone reads your work closely, says where i
 
 #### SYN501: Integrative classical text seminar
 
-core · 80 hours · 48 lessons, 0 written · requires ARB401, QUR401, HAD401
+core · 80 hours · 48 lessons, 24 written · requires ARB401, QUR401, HAD401
 
 *One classical passage read slowly with every instrument at once: language, interpretation and the criticism of sources.*
 

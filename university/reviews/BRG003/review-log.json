@@ -1,0 +1,1257 @@
+{
+ "course": "BRG003",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 107,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T13:52:39Z",
+  "chat_ended": "2026-12-12T14:08:52Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (95 findings): ChatGPT extracted the complete 107-page PDF and reviewed the specification and all 16 lessons. Round 2 (37 findings, ids BRG003-R2-*): a deeper pass at our request; every lesson read in full text, with external verification of cited books and services still selective. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (NIST, RFC 2606, IANA, PubMed, WCAG 2.2, the Public Suffix List, Caulfield's SIFT post, a numbered fatwa page for two scholars' judgments); unverified locators were left out.",
+  "review_file": "reviews/BRG003/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/BRG003/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 30,
+   "medium": 90,
+   "low": 12
+  },
+  "total": 132,
+  "by_decision": {
+   "fixed": 131,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "BRG003-001",
+   "severity": "medium",
+   "location": "Specification, pp. 2–9",
+   "summary": "The advertised 15 hours did not match the stated estimates once module practice was counted.",
+   "decision": "fixed",
+   "reason": "Formative section now gives the 16x40 + 4x40 + 60 + 40 = 15 h breakdown, and module practice is described as practice minutes in addition to lesson times.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-002",
+   "severity": "medium",
+   "location": "Specification, pp. 2–9; 2.2, 3.2, 3.3, 4.4 pre2",
+   "summary": "Pre-tests and guidance assumed BRG002 lessons although the bridge has no prerequisites.",
+   "decision": "fixed",
+   "reason": "Every BRG002 reference (1.2, 2.2 pre2, 3.2 pre2, 3.3 pre2 and text, 4.4 pre2) is now optional, with the answer explaining the idea for learners who did not take BRG002.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-003",
+   "severity": "medium",
+   "location": "Specification, pp. 3, 5–6; 1.3, 4.1, 4.4",
+   "summary": "Module practice totals and instructions disagreed with the lesson exercises.",
+   "decision": "fixed",
+   "reason": "Module practice texts aligned with lessons: 1.3 q1 now has eight sample messages, 4.1 offers four samples plus one, and the source log is entries on at least three days across a week (objective revised).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-004",
+   "severity": "high",
+   "location": "Specification, pp. 3–9, all lessons",
+   "summary": "Tasks assumed personal accounts, devices, storage and access to books with no equivalent route.",
+   "decision": "fixed",
+   "reason": "partial: sample alternatives and no-account fallbacks added in each lesson and the formative section; no separate downloadable practice packs exist, so none are promised.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-005",
+   "severity": "medium",
+   "location": "Specification, pp. 8–9, authentic and final",
+   "summary": "The authentic task ranked an AI answer as one of four evidence sources, contradicting 4.3.",
+   "decision": "fixed",
+   "reason": "Authentic brief now asks for four sources, allows an AI answer only as an optional fifth lead, and ranks by support and independence.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-006",
+   "severity": "medium",
+   "location": "Specification, pp. 8–9; 3.4 and 4.4",
+   "summary": "The final assessment blueprint and description did not match and no items exist.",
+   "decision": "fixed",
+   "reason": "partial: the final is described as planned and not yet written, so it is not offered; no item bank or key could be created honestly.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-007",
+   "severity": "high",
+   "location": "Specification, pp. 6–7; all lesson source lists",
+   "summary": "Many references lacked links, dates read or locators.",
+   "decision": "fixed",
+   "reason": "partial: URLs and read dates added for every free online source that was opened and verified (NIST, NCSC, CISA, WCAG, Google, PSL, RFC 2606, HathiTrust, BnF, SIFT, Wikipedia policies, Walters and Wilder DOI); printed books keep chapter-level cites because pages could not be checked.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-008",
+   "severity": "medium",
+   "location": "Specification, pp. 3, 5, 6; 3.3",
+   "summary": "The specification implied early isnad criticism was identical to online source checking.",
+   "decision": "fixed",
+   "reason": "Course description and 3.3 now present the comparison as a limited teaching analogy, with chains as one part of a wider method.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-009",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 10–15, Learn, q2, cards",
+   "summary": "Dates at the end of file names do not make files sort chronologically.",
+   "decision": "fixed",
+   "reason": "1.1 now says date sorting works only for files with matching prefixes, or put the date first; q2, cards and summary corrected.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-010",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 11–15, Learn, worked example, q4, summary",
+   "summary": "File search and file managers were assumed to work the same on every device.",
+   "decision": "fixed",
+   "reason": "1.1 adds device, cloud and app storage differences, Share/Export routes and the limits of search scope.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-011",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 12–14, c2, worked example, q6",
+   "summary": "Renaming examples dropped file extensions and omitted reserved Windows names.",
+   "decision": "fixed",
+   "reason": "Extensions kept in all examples; reserved Windows names, trailing dots or spaces and case issues added.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-012",
+   "severity": "medium",
+   "location": "Module 1, 1.1, p. 12, c2",
+   "summary": "The renaming match expected details that cannot be inferred from names like IMG_2041.",
+   "decision": "fixed",
+   "reason": "c2 left-hand items now include the file contents in brackets, so the target name can be inferred.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-013",
+   "severity": "low",
+   "location": "Module 1, 1.1, pp. 11–14, c1, q5",
+   "summary": "Sorting categories overlapped and moving to Old was called reversible without caveat.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: c1 reduced to two non-overlapping categories with new items.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-014",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 10–15, sources and Learn",
+   "summary": "Pauk and Caulfield were cited for claims their works do not establish.",
+   "decision": "fixed",
+   "reason": "Pauk attributed only for paper note organisation; the Caulfield claim on file search removed.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-015",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 11, 14; 1.3 p. 25",
+   "summary": "Enrolment confirmations and programme emails or logins were assumed to exist.",
+   "decision": "fixed",
+   "reason": "References to enrolment and programme login or email removed from 1.1 and 1.3.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-016",
+   "severity": "high",
+   "location": "Module 1, 1.2, pp. 17–21, Learn, c1, summary",
+   "summary": "Automatic cloud syncing was treated as a real backup.",
+   "decision": "fixed",
+   "reason": "New 'Syncing is not the same as backing up' section in 1.2 citing NCSC; c1 now classes a synced folder as not a real backup and a versioned backup as real.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-017",
+   "severity": "high",
+   "location": "Module 1, 1.2, pp. 18–21, practice, q6, cards",
+   "summary": "The restore drill invited deleting files, which could propagate through sync.",
+   "decision": "fixed",
+   "reason": "Restore test now uses a practice file restored into a separate 'Restore test' folder, and originals are never deleted.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-018",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 17–20, worked example and q4",
+   "summary": "Copying steps omitted explicit copy/paste, free-space checks and safe removal.",
+   "decision": "fixed",
+   "reason": "Worked example uses Copy/Paste, checks free space, a dated folder, Eject or Safely remove, and mentions encryption.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-019",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 16–21, Why/Learn",
+   "summary": "Unsourced claims about how often backups fail and why.",
+   "decision": "fixed",
+   "reason": "Unsourced frequency claims removed; device versus site disaster explained and 3-2-1 offered as an optional rule.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-020",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 16, 21",
+   "summary": "CISA was cited for backup guidance without a specific resource.",
+   "decision": "fixed",
+   "reason": "CISA #StopRansomware Guide (offline encrypted backups, test them) cited with URL, verified.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-021",
+   "severity": "high",
+   "location": "Module 1, 1.3, pp. 23–27, Learn, c1, q3, summary",
+   "summary": "Password reuse was discouraged only for important accounts.",
+   "decision": "fixed",
+   "reason": "1.3 now says a different password for every account and explains why; password-manager guidance cites NCSC.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-022",
+   "severity": "medium",
+   "location": "Module 1, 1.3, p. 22–23, [nist]",
+   "summary": "The NIST reference pointed to the 2017 SP 800-63B rather than revision 4.",
+   "decision": "fixed",
+   "reason": "Cite updated to SP 800-63B-4 (2025) section 3.1.1.2 with URL; 15 characters, no composition rules and no forced change verified on the NIST page.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-023",
+   "severity": "high",
+   "location": "Module 1, 1.3, pp. 24–27, two-step sign-in, q3, summary",
+   "summary": "Two-step sign-in was equated with MFA and said to stop anyone with the password.",
+   "decision": "fixed",
+   "reason": "Two-step sign-in section rewritten with factor ranking, phishable codes, never share codes, and recovery check first.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-024",
+   "severity": "high",
+   "location": "Module 1, 1.3, pp. 23–26, password managers and q6",
+   "summary": "Mandatory real password and MFA changes had no recovery preparation or fallback.",
+   "decision": "fixed",
+   "reason": "Recovery check comes first, simulated practice is accepted, and q6 prompt, rubric and model rewritten.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-025",
+   "severity": "high",
+   "location": "Module 1, 1.3, pp. 24–26, phishing table and worked example",
+   "summary": "The phishing table treated absence of warning signs as evidence a message is genuine.",
+   "decision": "fixed",
+   "reason": "Categories now 'No warning signs' and 'Suspicious'; text says absence of signs is not proof; polished bank email, code request and QR letter items added.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-026",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 22, 27",
+   "summary": "Unsourced claim about how most accounts are compromised; narrow phishing gloss.",
+   "decision": "fixed",
+   "reason": "Claim reduced to 'common ways', and phishing broadened in text and glossary (QR codes, codes, calls).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-027",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 24–27",
+   "summary": "No guidance for learners who already clicked or typed credentials, nor on updates.",
+   "decision": "fixed",
+   "reason": "New 'If you already clicked or typed something' section, including software updates.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-028",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 29–33, [wcag]",
+   "summary": "WCAG was described inaccurately as a general usability requirement.",
+   "decision": "fixed",
+   "reason": "WCAG 2.2 cited with SC 1.4.3, 1.4.4, 1.4.10, 2.1.1 and 2.4.7 and the 12 Dec 2024 version; description corrected.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-029",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 29–33, Learn, c2, worked example",
+   "summary": "Reader mode was assumed available and complete.",
+   "decision": "fixed",
+   "reason": "1.4 says reading mode may omit notes, tables and links; compare with the full page before citing.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-030",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 30–33, offline practice",
+   "summary": "Offline practice ignored mobile data, cache and PDF limits.",
+   "decision": "fixed",
+   "reason": "Offline section adds flight mode, PDF limits, keeping the address and opening from the folder not history.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-031",
+   "severity": "medium",
+   "location": "Module 1, 1.4, p. 32, q6 model",
+   "summary": "The model used another person's memory stick and notification advice ignored essential alerts.",
+   "decision": "fixed",
+   "reason": "Model uses the learner's own memory stick; notification advice keeps essential and accessibility alerts.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-032",
+   "severity": "low",
+   "location": "Module 1, 1.4, pp. 28–33",
+   "summary": "Eye-strain claims lacked a health source.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: eye breaks framed as a comfort habit, explicitly not medical advice.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-033",
+   "severity": "high",
+   "location": "Module 2, 2.1, pp. 34–39, Learn, c1/c2, q2, cards",
+   "summary": "The course said ranking has no idea of truth, although engines use reliability signals.",
+   "decision": "fixed",
+   "reason": "2.1 now explains reliability and quality systems citing Google's ranking systems guide, while saying a search engine cannot vouch for a claim.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-034",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 35–39",
+   "summary": "Crawling, indexing and query response were conflated and matching described as word-only.",
+   "decision": "fixed",
+   "reason": "Three jobs rewritten: crawling and indexing before the query, meaning matching, ranking; cites Google's How Search Works.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-035",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 36–39, sponsored results",
+   "summary": "Sponsored placement was described as simply bought.",
+   "decision": "fixed",
+   "reason": "Ads described as paid placement plus relevance and quality thresholds, citing Google's About Ad Rank (verified).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-036",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 36–39, answer box",
+   "summary": "Only snippets and a single-source answer box were covered.",
+   "decision": "fixed",
+   "reason": "New 'Results pages look different' section covering AI summaries and panels.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-037",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 35, 39, [wineburg]",
+   "summary": "A specific study finding was assigned to a whole book without locator.",
+   "decision": "fixed",
+   "reason": "partial: claim softened to a described risk; no page locator added because the passage was not checked.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-038",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 40–45, Learn, q1/q4",
+   "summary": "Unsupported claims that full questions dilute searches and spellings miss half of results.",
+   "decision": "fixed",
+   "reason": "Magnitudes removed; learners compare key words with full questions.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-039",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 41–45, exact phrases/operators",
+   "summary": "Quotes, minus and site: were taught as exact guarantees.",
+   "decision": "fixed",
+   "reason": "Quotes described as a strong request; site: limited to indexed pages; example.org used; Google Refine searches page cited.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-040",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 40–45, table, c3, q6 model",
+   "summary": "An-Nawawi was misexplained and Ghazali alone does not identify Abu Hamid.",
+   "decision": "fixed",
+   "reason": "Sun-letter assimilation explained; Abu Hamid al-Ghazali (d. 505/1111) distinguished from his brother Ahmad (d. 520/1126), verified in museum person records.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-041",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 43–45, worked example and q6",
+   "summary": "Learners may not read Arabic and copying from an unspecified page is circular.",
+   "decision": "fixed",
+   "reason": "Copyable Arabic names added with transliterations, and a 'Which language am I reading?' section on machine translation.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-042",
+   "severity": "high",
+   "location": "Module 2, 2.3, pp. 47–52, URL rule, q1/q2, summary/cards",
+   "summary": "The 'part before the first slash' rule for reading a domain is wrong and dangerous.",
+   "decision": "fixed",
+   "reason": "2.3 teaches host and registrable domain parsing (@, ports, right-to-left reading, two-part endings, Public Suffix List, verified); q1 and q2 rebuilt.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-043",
+   "severity": "high",
+   "location": "Module 2, 2.3, pp. 47–52; 3.1, 3.4 examples",
+   "summary": "Invented domains in examples were not reserved documentation names.",
+   "decision": "fixed",
+   "reason": "Every made-up domain in 2.3, 3.1 and 3.4 changed to the reserved .example name (RFC 2606, verified).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-044",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 47–52, domain table, c2, cards",
+   "summary": "Domain endings were said to tell whose site it is.",
+   "decision": "fixed",
+   "reason": "Endings table corrected: .edu restricted to eligible institutions, .ac.uk managed by Jisc (verified via Cambridge page); c2 item now 'False'.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-045",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 46–52, snippets and worked example",
+   "summary": "Snippets and URL path dates were treated as reliable metadata.",
+   "decision": "fixed",
+   "reason": "Snippets described as generated and possibly stale; a path date is a hint; 'Cannot tell yet' category added to q3.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-046",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 47–51, phishing link recognition",
+   "summary": "Look-alike examples omitted confusables, redirects and shortened links.",
+   "decision": "fixed",
+   "reason": "Added @ tricks, confusable characters, shortened and redirect links and a rule not to open suspicious links.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-047",
+   "severity": "low",
+   "location": "Module 2, 2.3, p. 49, Read the source",
+   "summary": "The fictional Rihla snippet gave an unclear translation date range.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: date range removed; names the Hakluyt Society translation by Gibb and Beckingham.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-048",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 54–58, catalogue guidance",
+   "summary": "Catalogue records were described as exact and complete.",
+   "decision": "fixed",
+   "reason": "2.4 says records are imperfect, distinguishes holdings from availability and adds field choice.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-049",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 54–58, open collections",
+   "summary": "HathiTrust, Internet Archive and Gutenberg were lumped together.",
+   "decision": "fixed",
+   "reason": "Collections differentiated: scans versus Gutenberg transcriptions; HathiTrust whole-volume download mostly for members (verified).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-050",
+   "severity": "high",
+   "location": "Module 2, 2.4, pp. 55–58, copyright/q2/q4/cards",
+   "summary": "Copyright was simplified to age and death date.",
+   "decision": "fixed",
+   "reason": "partial: copyright section rewritten (country rules, public domain per country, open licences, rights statements, citation is not permission); Berne article 10 not cited, wording kept general.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-051",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 55–57, worked example/q6",
+   "summary": "The worked example did not name the old book or its author.",
+   "decision": "fixed",
+   "reason": "Worked example names Sprenger's translation (vol. I, London, Oriental Translation Fund, 1841; Sprenger 1813-1893), verified in the BnF catalogue.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-052",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 55–56, fictional catalogue record",
+   "summary": "The fictional catalogue record invented a page count.",
+   "decision": "fixed",
+   "reason": "Made-up page count removed and the passage labelled simplified.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-053",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 54–58, scope",
+   "summary": "No named Arabic collection or OCR warning was given.",
+   "decision": "fixed",
+   "reason": "partial: OCR warning and printed-versus-scan page guidance added; no Arabic collection named because none was verified.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-054",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 59–64, lateral study",
+   "summary": "The lateral reading study was generalized beyond its tasks.",
+   "decision": "fixed",
+   "reason": "partial: study limited to a small group on a few set tasks in 3.1; no DOI or sample numbers added.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-055",
+   "severity": "high",
+   "location": "Module 3, 3.1, pp. 60–64, c1, q4, review cards",
+   "summary": "A single outside reference was classed as proof of identity.",
+   "decision": "fixed",
+   "reason": "q4 categories now 'Evidence to weigh' and 'Proves nothing on its own'; outside sources are evidence, not proof.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-056",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 60–64, worked example and q6",
+   "summary": "A book by S. Rahman was assumed to identify the same person as Dr S. Rahman.",
+   "decision": "fixed",
+   "reason": "Worked example uses the full name and explicit matching steps, with two independent sources.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-057",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 61–64, kinds of sources",
+   "summary": "The taxonomy of source kinds mixed categories.",
+   "decision": "fixed",
+   "reason": "A paragraph explains that kinds overlap and status is not a stand-in for reliability.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-058",
+   "severity": "high",
+   "location": "Module 3, 3.2, pp. 66–70, evidence table, c1, cards",
+   "summary": "A traceable citation was called strong simply because it can be checked.",
+   "decision": "fixed",
+   "reason": "Table column is now 'Can you check it?'; checkable is separated from strong with four questions.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-059",
+   "severity": "high",
+   "location": "Module 3, 3.2, pp. 66, 68; 4.4 p. 104",
+   "summary": "Bloom p. 48 was presented as checked support without verification, including in the 4.4 model log.",
+   "decision": "fixed",
+   "reason": "3.2 and the 4.4 log now use a made-up citation ('Haddad, A History of Paper'), labelled as made up; no unverified page of a real book remains.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-060",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 66–70, tracing method",
+   "summary": "Earliest found version was conflated with the original.",
+   "decision": "fixed",
+   "reason": "Tracing steps say 'earliest you can locate', search-index dates are not origin evidence, and 'cited, not seen' is recorded.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-061",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 67–68, Read the source and q5",
+   "summary": "The House of Wisdom passage relied on unnamed sources.",
+   "decision": "fixed",
+   "reason": "Passage labelled composed and its claims softened.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-062",
+   "severity": "high",
+   "location": "Module 3, 3.2, p. 68, worked example",
+   "summary": "The Ibn Sina work-count correction had no named source.",
+   "decision": "fixed",
+   "reason": "Example labelled composed; counts depend on definitions and neither figure is presented as checked.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-063",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 67–70, q1/q6",
+   "summary": "Report versus opinion exercises omitted inference and factual claims.",
+   "decision": "fixed",
+   "reason": "Exercises now use report, interpretation and opinion; the q6 model splits the Khwarizmi claims.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-064",
+   "severity": "high",
+   "location": "Module 3, 3.3, pp. 71–76, historical explanation",
+   "summary": "3.3 described transmission as word of mouth and scholars as examining every chain.",
+   "decision": "fixed",
+   "reason": "Text now mentions memory and written notes, chains as one part of a wider method that also weighed texts and versions, citing Brown generally.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-065",
+   "severity": "medium",
+   "location": "Module 3, 3.3, pp. 72–76, primary reading",
+   "summary": "The two sayings lacked precise locators and their status was not explained.",
+   "decision": "fixed",
+   "reason": "partial: cite notes that numbering differs by edition and the text explains the introduction is not the main collection, with no grades; sunnah.com numbers not added because the site could not be opened to verify them.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-066",
+   "severity": "medium",
+   "location": "Module 3, 3.3, pp. 73–76, c2, q4, q6 model",
+   "summary": "'No chain, no trust' and similar lines overstated the sayings into a rule.",
+   "decision": "fixed",
+   "reason": "Analogy table, q4 why, q6 model and summary softened; isnad distinguished from the wider discipline.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-067",
+   "severity": "low",
+   "location": "Module 3, 3.3, pp. 73, 76, source translation",
+   "summary": "Ibn Sirin's translation was awkward; the Arabic extraction showed bidi artifacts.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: English rendering is now 'consider carefully from whom you take your religion'; the Arabic layout in the PDF is an export artifact, not a lesson defect, and ar: lines were not touched.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-068",
+   "severity": "high",
+   "location": "Module 3, 3.4, pp. 78–82, lab, q4",
+   "summary": "The lab treated claims as established by fictional pages with unnamed specialists.",
+   "decision": "fixed",
+   "reason": "Lab labelled made up; q4 now asks what is best supported within the lab; a section on the real history cites the museum's al-Azhar record (EI2 vol. 1 pp. 862-863).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-069",
+   "severity": "medium",
+   "location": "Module 3, 3.4, pp. 79–82, q2 and ranking",
+   "summary": "A hypothetical explanation of 988 was made the correct answer.",
+   "decision": "fixed",
+   "reason": "Explanation is now 'one plausible explanation, not proven' in text, q2, card and model.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-070",
+   "severity": "medium",
+   "location": "Module 3, 3.4, pp. 78–82, historical case",
+   "summary": "Al-Azhar's Fatimid Ismaili origin was not explained.",
+   "decision": "fixed",
+   "reason": "New 'The real history behind the lab' section: Ismaili Fatimid founding and teaching, ended under the Ayyubids, later a leading Sunni centre, from the museum record.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-071",
+   "severity": "medium",
+   "location": "Module 3, 3.4, pp. 77, 81–82, lab tool",
+   "summary": "The comparison tool had no accessible alternative.",
+   "decision": "fixed",
+   "reason": "An empty comparison table is given for working on paper or in a document; the tool is optional.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-072",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 84–88, references/c1/cards",
+   "summary": "Hadith numbers were treated as unambiguous and broad book names as proper references.",
+   "decision": "fixed",
+   "reason": "4.1 says to give collection, book, number and the numbering system; c1 item and card updated.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-073",
+   "severity": "high",
+   "location": "Module 4, 4.1, p. 85, China report",
+   "summary": "The China report attribution named Ibn al-Jawzi without work or locator.",
+   "decision": "fixed",
+   "reason": "partial: al-Bayhaqi's remark cited to Shu'ab al-iman vol. 2 p. 254 (Zaghlul ed.) via the museum passage record; Ibn al-Jawzi and al-Albani attributed to IslamWeb fatwa 92268, which was opened, since their own works were not checked.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-074",
+   "severity": "high",
+   "location": "Module 4, 4.1, pp. 86–87, ink of scholar worked example",
+   "summary": "The ink-of-the-scholar example claimed an assessment with a literal [reference work] placeholder.",
+   "decision": "fixed",
+   "reason": "Example rewritten as a composed search that finds no checkable assessment; it records reference and assessment separately with 'none checked' and no grade.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-075",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 85–88, Rumi and Ghazali examples",
+   "summary": "Rumi and Ghazali examples lacked specifics and Lewis was cited too broadly.",
+   "decision": "fixed",
+   "reason": "partial: Lewis cited for loose English versions only; the Ghazali model now records 'not checked in the letter'; passage labelled composed with the translations searched noted.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-076",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 85–88, personal answers",
+   "summary": "All online answers were said to be written for someone else, and consultation was repeatedly prescribed.",
+   "decision": "fixed",
+   "reason": "Text distinguishes general from particular answers, the course treats them as sources only and gives no rulings, and no consultation is required; objective revised.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-077",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 84–88, attribution method and q4",
+   "summary": "Only three check statuses were offered.",
+   "decision": "fixed",
+   "reason": "Statuses now include found as quoted, variant, different place, not available, not found where named, no source, with assessment recorded separately.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-078",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 83, 85, [brown]",
+   "summary": "Brown chapter numbers were described inaccurately.",
+   "decision": "fixed",
+   "reason": "Chapter numbers replaced by descriptions of the relevant chapters in 3.3 and 4.1.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-079",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 89–94, Wikipedia policy",
+   "summary": "'Wikipedia is not a reliable source' was cited as a separate policy page without URL.",
+   "decision": "fixed",
+   "reason": "Cite now names the Verifiability section reached by WP:NOTRS with URLs (verified); text separates Wikipedia's editorial rule from the programme's convention and allows citing Wikipedia when it is the subject.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-080",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 90–94, history and NPOV",
+   "summary": "Every edit was said to be public and NPOV omitted due weight.",
+   "decision": "fixed",
+   "reason": "Text says most changes are visible, some hidden, some articles protected; due weight added, verified on the NPOV policy page.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-081",
+   "severity": "high",
+   "location": "Module 4, 4.2, pp. 90–94, stronger/weaker table and c2",
+   "summary": "Length, quiet talk pages and absent warnings were taught as strength indicators.",
+   "decision": "fixed",
+   "reason": "Table replaced by inspection prompts with counterexamples; c2 recategorised as leads versus reasons for care.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-082",
+   "severity": "high",
+   "location": "Module 4, 4.2, pp. 91–94, Alhambra and Ibn Khaldun models",
+   "summary": "Model references had no revision, titles or pages, and catalogue discovery was conflated with reading.",
+   "decision": "fixed",
+   "reason": "Worked example and q6 model record edition, permanent link and pages, separate catalogue discovery from reading, and say 'cited, not seen' when inaccessible; labelled composed.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-083",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 91–92, al-Idrisi example; 4.3 pp. 99–100",
+   "summary": "The al-Idrisi silver map details were attributed to an unnamed cartography history.",
+   "decision": "fixed",
+   "reason": "partial: passage labelled composed, distinguishes the lost silver original from manuscript maps, and tells learners to check the details in a real history; no chapter or page added because the History of Cartography chapter was not opened.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-084",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 95–101, model description and [bender]",
+   "summary": "Assistants were described as next-word generators only, and hallucination by tone.",
+   "decision": "fixed",
+   "reason": "4.3 distinguishes generated text, retrieved material and tool results, and defines hallucination by lack of support, not tone.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-085",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 96, 100, Walters and Wilder",
+   "summary": "The Walters and Wilder study was generalized without versions or numbers.",
+   "decision": "fixed",
+   "reason": "Study described with GPT-3.5 and GPT-4, 84 reviews, 42 topics, 636 references, 55%/18% fabricated and 43%/24% errors, with DOI, verified on PubMed; no extrapolation.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-086",
+   "severity": "high",
+   "location": "Module 4, 4.3, pp. 98–100, al-Biruni example and q1",
+   "summary": "The al-Biruni death date and other claims were handled without named sources.",
+   "decision": "fixed",
+   "reason": "partial: claim grid cites EI2 vol. 1 p. 1300 via the museum record (usual 440/1048, argued after 442/1050); origin and place of writing marked not confirmed; Iranica not opened, so not cited.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-087",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 98–99, sample and answer key",
+   "summary": "Planted problems were miscounted and the answer key was incomplete.",
+   "decision": "fixed",
+   "reason": "Full claim-by-claim status grid added; q1 has three categories and six items; invented book versus real failed search distinguished.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-088",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 97–101, q4/q6 and cards",
+   "summary": "AI answers were said to have no fixed text; disclosure claimed all details checked.",
+   "decision": "fixed",
+   "reason": "Transcripts described as evidence of what the tool said, not of facts; disclosure lines name tool, date, purpose and what was checked.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-089",
+   "severity": "high",
+   "location": "Module 4, 4.3, pp. 95–101, safety and religious content",
+   "summary": "The live assistant task had no privacy guardrails.",
+   "decision": "fixed",
+   "reason": "New safety section: sample answer as default, no secrets, identifying details, private questions or copyrighted text, no suggested links; Qur'an kept reference-only and gradings attributed.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-090",
+   "severity": "high",
+   "location": "Module 4, 4.4, pp. 103–107, source log fields, q2, summary",
+   "summary": "An access date alone does not pin a version; logs lacked locators and claims.",
+   "decision": "fixed",
+   "reason": "Log fields now include locator, claim or note and status, with permanent links or headings; limits for deleted pages stated.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-091",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 103–107, log to citation",
+   "summary": "The whole log was said to become the reference list.",
+   "decision": "fixed",
+   "reason": "Log described as a research trail; only sources used and read go into references, with 'cited in' for secondary citations; status field covers who, support, independence and access.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-092",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 104–106, examples/q6",
+   "summary": "The Kennedy model cited chapter 1 for the founding of Baghdad without verification.",
+   "decision": "fixed",
+   "reason": "partial: model now cites 'the chapter on al-Mansur, pages noted in my log' and is labelled shortened; the Smithsonian catalogue was not opened, so no chapter number is asserted.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-093",
+   "severity": "high",
+   "location": "Module 4, 4.4, pp. 104–107, privacy",
+   "summary": "Privacy advice ignored shared devices, permissions, private browsing limits and sharing links.",
+   "decision": "fixed",
+   "reason": "Privacy steps expanded: shared-device sign-out, no saved passwords, app permissions, private browsing limits, sharing links, friends-only is not confidentiality.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-094",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 104–107, practice and model",
+   "summary": "Learners had to change real accounts and annual review was presented as enough.",
+   "decision": "fixed",
+   "reason": "A no-account checklist alternative added, no screenshots or account details, essential and accessibility permissions kept, and review after major changes.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-095",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 103–107, source log and privacy",
+   "summary": "Full URLs may carry tokens and logs were suggested for sharing.",
+   "decision": "fixed",
+   "reason": "Clean public addresses required, private links recorded by title, and the log kept private by default.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-001",
+   "severity": "high",
+   "location": "Specification, pp. 8–9; all 16 lessons, choice blocks",
+   "summary": "All single-choice blocks put the correct option first.",
+   "decision": "rejected",
+   "reason": "The site renderer shuffles options (src/client/exercises.ts shuffle, also for match and order), so author order is not shown to learners.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-002",
+   "severity": "medium",
+   "location": "Specification, p. 8, authentic assessment, Honesty about tools rubric; 4.3 q6",
+   "summary": "The tools-honesty rubric required finding tool errors and did not cover no tool use.",
+   "decision": "fixed",
+   "reason": "Rubric now accepts tools used or none and a truthful outcome, including no discrepancy found.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-003",
+   "severity": "low",
+   "location": "Specification, pp. 7–8, glossary: misattribution",
+   "summary": "Misattribution was defined too narrowly.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: glossary gloss widened to wrong speaker, work or context.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-004",
+   "severity": "low",
+   "location": "Module 1, 1.1, pp. 11–15, folder depth and filename guidance",
+   "summary": "Folder-depth and 'final' advice treated preferences as rules.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: three levels presented as a starting convention; v01/v02 and draft/submitted suggested.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-005",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 13–14, Worked example and q6 rubric/model",
+   "summary": "The worked example referred to two unspecified files.",
+   "decision": "fixed",
+   "reason": "Worked example names the files explicitly and the q6 rubric and model match.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-006",
+   "severity": "high",
+   "location": "Module 1, 1.2, pp. 17–20, Two copies in two places, c1 and q4",
+   "summary": "An external drive at home was labelled a real backup despite the same-accident rule.",
+   "decision": "fixed",
+   "reason": "1.2 separates device failure from site disaster, and c1 items were replaced.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-007",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 17–18, 20–21; 1.3 pre1",
+   "summary": "'Online store' could mean a shop.",
+   "decision": "fixed",
+   "reason": "Replaced by 'online file storage (cloud storage)' with a definition throughout, including the objective (title unchanged).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-008",
+   "severity": "medium",
+   "location": "Module 1, 1.2, p. 19, worked example step 5 and q1",
+   "summary": "Ordered practice omitted safely ejecting the drive.",
+   "decision": "fixed",
+   "reason": "q1 order adds 'Eject the drive safely and unplug it' and the text explains safe removal.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-009",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 23–24, Password managers; c2 and cards",
+   "summary": "All password managers were said to use one memorable passphrase.",
+   "decision": "fixed",
+   "reason": "Vault described as unlocked by a master password or device lock.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-010",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 22–27, email priority, q2 and review cards",
+   "summary": "Email was treated as universally the most important account.",
+   "decision": "fixed",
+   "reason": "Email described as often first, plus whatever account controls your email.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-011",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 28–33, Making the screen suit your eyes, workshop checklist",
+   "summary": "Accessibility guidance covered sight only.",
+   "decision": "fixed",
+   "reason": "New 'Other ways to move around a page' section: keyboard navigation and accessibility settings.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-012",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 29–31, three things to set up and offline worked example",
+   "summary": "The saved-pages list was called backed up though created after the backup.",
+   "decision": "fixed",
+   "reason": "Text, worked example and q1 now say to update the backup so the new file is included.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-013",
+   "severity": "high",
+   "location": "Module 2, 2.1, pp. 34–39, ads, worked example and practice",
+   "summary": "Ads advice did not cover fake ads leading to sign-in pages, support numbers or downloads.",
+   "decision": "fixed",
+   "reason": "New 'Sign-in pages, support numbers and downloads' section in 2.1.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-014",
+   "severity": "low",
+   "location": "Module 2, 2.1, pp. 36–38, Read the source and q5",
+   "summary": "q5 distractor said Maryam checked the answer box source when she only noted it.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: distractor why now says she noted it to inspect later.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-015",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 40–45, keywords, c1, q1 and date-based searches",
+   "summary": "The keyword exercise inserted the answer into the query.",
+   "decision": "fixed",
+   "reason": "q1 correct option is now neutral key words; a paragraph on neutral, hypothesis and alternative searches added.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-016",
+   "severity": "low",
+   "location": "Module 2, 2.2, pp. 40–45, pre2, spellings table and cards",
+   "summary": "Transliteration was misexplained in pre2 feedback.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: pre2 now explains transliteration as writing one script in another.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-017",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 42–45, Arabic-script searching and q5",
+   "summary": "Interface, result and page languages were not distinguished.",
+   "decision": "fixed",
+   "reason": "New 'Which language am I reading?' section including machine translation.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-018",
+   "severity": "low",
+   "location": "Module 2, 2.3, p. 46, pre2 explanation about title colour",
+   "summary": "Title colour feedback overstated what colour shows.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: pre2 colour why softened.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-019",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 47–49, domain-ending table",
+   "summary": "The domain table called .ac.uk and .edu.eg simply university endings.",
+   "decision": "fixed",
+   "reason": ".ac.uk described as managed by Jisc for eligible research and education bodies (verified via the Cambridge DNS page); .edu.eg removed.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-020",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 54–57, catalogue and open-collection searches",
+   "summary": "No guidance on choosing catalogue fields or recovering from no match.",
+   "decision": "fixed",
+   "reason": "partial: field choice and no-match recovery added as text; no mock catalogue exercise was built.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-021",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 55–57, q3, q4, review cards",
+   "summary": "The copyright cloze tested recall of fifty years.",
+   "decision": "fixed",
+   "reason": "q3 replaced by a match of rights labels (public domain in the US, CC BY, members-only download, rights unknown).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-022",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 60–64, How to read laterally, c2, q1 and cards",
+   "summary": "SIFT was reduced to a rigid sequence.",
+   "decision": "fixed",
+   "reason": "3.1 describes SIFT as flexible (skip to better coverage, stop when confused), citing Caulfield's 2019 post (verified).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-023",
+   "severity": "medium",
+   "location": "Module 3, 3.1–3.2, pp. 60–70, source evaluation; 4.1, pp. 85–88, widely shared quotations",
+   "summary": "No habit for noticing one's own emotional reaction to a claim.",
+   "decision": "fixed",
+   "reason": "'Notice your own reaction' added in 3.1 (Caulfield habit, verified via a library guide) and a reminder in 4.1.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-024",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 67–69, tracing claims and q6 rubric",
+   "summary": "The q6 rubric required naming how a claim changed.",
+   "decision": "fixed",
+   "reason": "Rubric accepts changed, stayed the same or could not be determined.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-025",
+   "severity": "low",
+   "location": "Module 3, 3.3, pp. 74–76, q3 and date review card",
+   "summary": "The only cloze and a card tested death dates.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: cloze replaced by a source-type distinction (scholar's saying, introduction, isnad); dates stay as reference.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-026",
+   "severity": "medium",
+   "location": "Module 3, 3.3, pp. 72–75, why the chain mattered and analogy",
+   "summary": "Trustworthiness and accuracy of transmitters were not distinguished.",
+   "decision": "fixed",
+   "reason": "3.3 distinguishes integrity ('adala) and precision (dabt), judged separately because honest people can err.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-027",
+   "severity": "medium",
+   "location": "Module 3, 3.4, pp. 79–81, Step five, Worked example and q4",
+   "summary": "Page C was called an 'unqualified enthusiast' though only no qualifications were given.",
+   "decision": "fixed",
+   "reason": "Now 'qualifications not stated' in text, table, worked example and model.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-028",
+   "severity": "low",
+   "location": "Module 3, 3.4, pp. 79–82, Step five and Read the source",
+   "summary": "The remaining question asked about first prayer though Page A gave it.",
+   "decision": "fixed",
+   "reason": "Low, fixed cheaply: question now notes Page A's 361/972 Friday prayer is confirmed by no other page.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-029",
+   "severity": "high",
+   "location": "Module 4, 4.1, pp. 84–88, checking a hadith reference, q4 and review cards",
+   "summary": "Finding a hadith at a named place was equated with confirmation without wording or numbering.",
+   "decision": "fixed",
+   "reason": "q4 match now requires same wording in the stated numbering and says it is not an assessment; variant row added.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-030",
+   "severity": "medium",
+   "location": "Module 4, 4.1, p. 84, proper reference for Qur’an and for poetry",
+   "summary": "Qur'an and poetry references did not mention translations or editions.",
+   "decision": "fixed",
+   "reason": "4.1 adds naming the translation when wording matters (verse references only, no text) and poem, line, translator and edition.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-031",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 90–94, Wikipedia practice, q6 and cards",
+   "summary": "Separate Wikipedia language editions were not addressed.",
+   "decision": "fixed",
+   "reason": "4.2 explains language editions are separate projects, adds a comparison practice, a q4 item and a mistake.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-032",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 95–101, checking rule and q6 model",
+   "summary": "The checking rule omitted relational and interpretive claims.",
+   "decision": "fixed",
+   "reason": "Relationships, causes, interpretations and consensus added to the rule, c2, q3 and objective.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-033",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 99–100, q6 al-Idrisi model",
+   "summary": "The al-Idrisi model's inventory and statuses were inconsistent.",
+   "decision": "fixed",
+   "reason": "partial: model lists the Palermo claim and birth year in the inventory with explicit statuses; labelled composed; the History of Cartography chapter was not opened, so it is not cited.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-034",
+   "severity": "medium",
+   "location": "Module 4, 4.3, p. 95, Why this matters; specification p. 9 draft status",
+   "summary": "The lesson implied the programme's AI drafts are checked against sources.",
+   "decision": "fixed",
+   "reason": "4.3 now says lessons are written by AI from listed sources, reviewed and revised by AI, with no human review, and invites learners to check citations (per docs/authoring/ai-review.md).",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-035",
+   "severity": "medium",
+   "location": "Module 4, 4.4, p. 102, pre1 feedback",
+   "summary": "Browser history was said not to be backed up.",
+   "decision": "fixed",
+   "reason": "pre1 why says history may be local or synced, can be cleared and is not a dependable record; the Chrome help page was not opened, so no URL is cited.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-036",
+   "severity": "low",
+   "location": "Module 4, 4.4, pp. 103–105, keeping the log going, q1",
+   "summary": "The log was said to be useful only if contemporaneous, and q1 tested field order.",
+   "decision": "fixed",
+   "reason": "Low, fixed: late entries allowed if marked 'added later'; q1 replaced by a missing-field (locator) question.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  },
+  {
+   "id": "BRG003-R2-037",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 104–107, privacy and q6",
+   "summary": "Privacy advice ignored what search queries reveal.",
+   "decision": "fixed",
+   "reason": "New step on turning private questions into general key words and not typing personal details into searches or assistants.",
+   "commit": "9c84b57811d6ae4311a3bf31af018abe7908fd9f"
+  }
+ ],
+ "data_side_issues": [
+  "Possible duplicate museum person records for Abu Hamid al-Ghazali: data/person/al-ghazali.yaml and data/person/al-ghazali-abu-hamid.yaml (not edited; data side).",
+  "data/work/al-mawduat-ibn-al-jawzi.yaml has machine-translated tr/id labels ('Konu Başlıkları', 'Topik') and an odd ur label; not used by the lesson, data side."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

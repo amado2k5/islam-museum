@@ -1,0 +1,1137 @@
+{
+ "course": "BRG006",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 131,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T14:41:37Z",
+  "chat_ended": "2026-12-12T14:54:55Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (98 findings): ChatGPT extracted the 131-page PDF and reviewed the specification and all 20 lessons. Round 2 (21 findings, ids BRG006-R2-*): a deeper pass at our request over every lesson. Model not shown in the interface. Claude recomputed every changed worked example and answer key. Facts suggested by the reviewer were cited only where Claude opened a source (OpenStax section numbers, Euclid Book I Definitions 15 to 17 in David Joyce's edition following Heath's numbering, the inheritance lab's source code); unverified page ranges were left out.",
+  "review_file": "reviews/BRG006/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/BRG006/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 22,
+   "medium": 73,
+   "low": 24
+  },
+  "total": 119,
+  "by_decision": {
+   "fixed": 119,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "BRG006-001",
+   "severity": "high",
+   "location": "Specification, p. 2, O2",
+   "summary": "The outcome requires multiplying fractions using a common denominator, although multiplication needs no common denominator",
+   "decision": "fixed",
+   "reason": "O2 rewritten: add and subtract with a common denominator; multiply numerators and denominators; verify shares add to one whole.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-002",
+   "severity": "medium",
+   "location": "Specification, pp. 2–11; all modules",
+   "summary": "The advertised 20 hours are not fully allocated: 20 × 40 min = 800 min; 5 × 40 min practice = 200 min; 120 + 80 min assessment = 200 min; total 1,200 min only if practice is separate",
+   "decision": "fixed",
+   "reason": "partial: course.yaml now says each module practice is a separate planned 40-minute block, not yet supplied, and that the Your turn tasks serve meanwhile; the separate sets themselves are not written.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-003",
+   "severity": "high",
+   "location": "Specification, pp. 3–7; lessons 1.2–5.4 practice sections",
+   "summary": "Many promised exercise counts are not supplied as standalone sets in the PDF: e.g., fifteen simplifications, twelve fraction addition/subtraction pairs, ten proportions, twelve measured angles, three bar charts plus thre",
+   "decision": "fixed",
+   "reason": "partial: every module practice line in course.yaml is marked planned and not yet supplied, so the counts are no longer presented as provided; the standalone numbered sets are not written. Several lessons gained new independent items (1.4 q7-q8, 3.3 q7, 5.1 q7, 5.3 q7).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-004",
+   "severity": "high",
+   "location": "Specification, pp. 10–11, formative/final assessment",
+   "summary": "The specification promises three self-marked questions per lesson, repeatable sets with new numbers, and a twelve-question final with unseen table/graph",
+   "decision": "fixed",
+   "reason": "partial: formative text aligned with the actual blocks (two prechecks, checks, Your turn, cards), states repeats use the same numbers and variants are planned; final described as planned, not yet supplied. No final item bank or generator written.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-005",
+   "severity": "medium",
+   "location": "Specification, p. 10, authentic task 1",
+   "summary": "The integrated ratio/remainder task requires a denominator expansion not explicitly demonstrated in a full combined worked problem",
+   "decision": "fixed",
+   "reason": "Brief now points to lessons 2.2-2.4 and 3.1 for the steps, explains the denominator expansion, and gives a self-check (96 parts of 250: 3,000, 4,000, 8,500, 4,250, 4,250), recomputed; larger equivalent part counts accepted.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-006",
+   "severity": "high",
+   "location": "Specification, pp. 10–11, authentic tasks 2/5 and final",
+   "summary": "Task 2 refers to three given amounts and task 5 to a provided table and graph, but the actual inputs are absent from the supplied specification",
+   "decision": "fixed",
+   "reason": "partial: task 2 now has concrete amounts (4,000, 18,600, 750) and task 5 names Table 1 of 5.1 and Figure 2 of 5.2 as inputs; final described as planned with worked answers and outcome weights; no final items written.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-007",
+   "severity": "medium",
+   "location": "Specification, p. 10, authentic brief/rubric",
+   "summary": "“Hand in” and photographing/scanning a construction imply a submission pathway not explained for a self-paced, ungraded programme; “accurate and neat” risks judging motor ability rather than mathematical understanding.",
+   "decision": "fixed",
+   "reason": "Brief says keep the work and self-check, nothing is handed in; photo optional; app or reasoned-steps route; rubric uses lesson 4.3 tolerances instead of neatness.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-008",
+   "severity": "medium",
+   "location": "Specification, pp. 8–9, glossary",
+   "summary": "Definitions omit necessary domains: factors must be positive nonzero divisors here; LCM is the least positive common multiple (otherwise zero is common); regular polygon means a closed simple polygon with equal sides and",
+   "decision": "fixed",
+   "reason": "Glossary qualified: factor positive, LCM least positive, ratio one quantity with another, regular polygon closed with non-crossing sides, circle modern plane definition, similar triangles corresponding parts; lessons already synchronised.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-009",
+   "severity": "medium",
+   "location": "Specification, p. 10, authentic task 4; lesson 4.4",
+   "summary": "The shadow task duplicates the exact 1 m, 1.5 m, 30 m example taught in 4.4 (answer 20 m), so it assesses recall rather than transfer.",
+   "decision": "fixed",
+   "reason": "Task 4 now 1.2 m stick, 1.8 m shadow, 27 m tower shadow (answer 18 m, recomputed), with level ground and upright objects and a request to state assumptions.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-010",
+   "severity": "medium",
+   "location": "Specification, pp. 4, 7, primary source r2; lesson 2.4",
+   "summary": "The promised specific Rosen problem with Arabic alongside English is not present: 2.4 supplies a generic prose summary and sends learners to choose an unspecified problem.",
+   "decision": "fixed",
+   "reason": "partial: 2.4 passage and module 2 primary_source now describe the legacies part accurately (bequests, algebra unknowns, juristic positions), distinguish bequest from share, and point to Rosen (public domain); no pinpointed problem quoted because page and problem could not be verified.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-011",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 12–17, definition and cards",
+   "summary": "The whole-number factor rule does not exclude zero; zero cannot be a divisor",
+   "decision": "fixed",
+   "reason": "Factor defined for positive whole numbers; division by zero excluded.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-012",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 13–17, calculator and checks",
+   "summary": "Calculator instructions cover only C and =",
+   "decision": "fixed",
+   "reason": "Device-neutral calculator paragraph (decimal key, clear, correction) and multiply-back factor test added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-013",
+   "severity": "low",
+   "location": "Module 1, 1.1, pp. 13, 15–16, estimate and q4",
+   "summary": "A tenfold wrong result proves a discrepancy, not that a key was pressed twice or even that the input was wrong rather than the selected operation",
+   "decision": "fixed",
+   "reason": "Estimate described as catching large slips, not proving the cause; wording softened to many slips.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-014",
+   "severity": "medium",
+   "location": "Module 1, 1.1, p. 15, historical source commentary",
+   "summary": "Calling modern calculator steps an algorithm “in exactly his sense” collapses the historical meaning of algorism (Indian reckoning) into the modern generalized term",
+   "decision": "fixed",
+   "reason": "partial: algorithm passage rewritten to separate the historical sense of algorism from modern use and to note the Latin witness versus lost Arabic original; no new source added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-015",
+   "severity": "low",
+   "location": "Module 1, 1.1, p. 14, historical paragraph",
+   "summary": "Decimal place value is useful, but it is not what makes every sum or calculator possible; other numeral systems and binary electronic calculators exist.",
+   "decision": "fixed",
+   "reason": "Place-value sentence softened: useful, not what makes every calculation possible.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-016",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 12–16; 1.2–5.4 recurring",
+   "summary": "The response blocks impose 50–70 word minimums even where a handful of equations and labels fully demonstrate numeracy",
+   "decision": "fixed",
+   "reason": "partial: every respond min_words lowered to 30 (from 50-70); formative text says equations and labelled steps count; a word minimum remains because the lesson format requires one.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-017",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 18–23, definitions, comparisons and cards",
+   "summary": "The fraction definition is restricted to pieces of one whole, and universal comparison rules omit positive denominators, same-sized reference wholes for physical quantities, and the zero-numerator exception",
+   "decision": "fixed",
+   "reason": "Positive nonzero denominator, zero numerator, improper fractions, same-size wholes and nonzero numerator condition added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-018",
+   "severity": "high",
+   "location": "Module 1, 1.2, pp. 19–22, Seeing fractions and q6",
+   "summary": "The lesson says fractions are shown drawn but the PDF provides prose and a table rather than actual shaded strips/circles",
+   "decision": "fixed",
+   "reason": "partial: lesson says the strips are described, and asks the learner to draw them; q6 asks for drawn strips with rubric; no images added (text-only format).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-019",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 20, 22–23; 1.3 pp. 25–29",
+   "summary": "Calculator comparison of “any two fractions” and checking equality by matching decimals ignore finite precision",
+   "decision": "fixed",
+   "reason": "Calculator decimals described as a check, not a proof, with the 1/3 vs 333/1000 example; 1.3 likewise.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-020",
+   "severity": "low",
+   "location": "Module 1, 1.2, p. 22, q4 feedback",
+   "summary": "The instruction “compare each with the half of its own denominator” is unclear for odd denominators and does not explain that the numerator is compared with half the denominator.",
+   "decision": "fixed",
+   "reason": "q4 feedback rewritten with doubled-numerator rule that works for odd denominators.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-021",
+   "severity": "low",
+   "location": "Module 1, 1.2, p. 20, Fractions in history",
+   "summary": "The statement that many medieval writers preferred sums of unit fractions and the claimed motivations are broad and not pinpointed",
+   "decision": "fixed",
+   "reason": "partial: history softened to a hedged statement attributed to the cited source; motivations removed.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-022",
+   "severity": "high",
+   "location": "Module 1, 1.3, pp. 25–29, equivalent fractions rule",
+   "summary": "Multiplying or dividing both terms by “the same number” omits the nonzero condition; multiplying by zero gives undefined 0/0",
+   "decision": "fixed",
+   "reason": "Nonzero factor condition stated (0/0 example) and a warning not to add the same number to top and bottom.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-023",
+   "severity": "high",
+   "location": "Module 1, 1.3, p. 26, chosen denominator",
+   "summary": "The statement that rewriting works only if the new denominator is a multiple of the old is false for unreduced fractions: 2/4 = 3/6 even though 6 is not a multiple of 4.",
+   "decision": "fixed",
+   "reason": "Simplify first; example 2/4 = 1/2 = 3/6 shows the rule applies to simplest form.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-024",
+   "severity": "low",
+   "location": "Module 1, 1.3, pp. 24–29, OpenStax citation",
+   "summary": "The primary locator for equivalent fractions and simplification is OpenStax §4.1, not just §4.2 as cited.",
+   "decision": "fixed",
+   "reason": "OpenStax citation now 4.1 (equivalent fractions) and 4.2 (simplifying), verified against the OpenStax table of contents.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-025",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 32, 34–35, rounding money",
+   "summary": "“Division does not come out exactly” confuses non-integer with inexact; 1/3 is exact as a fraction",
+   "decision": "fixed",
+   "reason": "Exact versus rounded separated (100/3 exact, 33.33 rounded, 6.25 exact); currencies not always two decimals; arithmetic only.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-026",
+   "severity": "medium",
+   "location": "Module 1, 1.4, p. 34, q5 feedback",
+   "summary": "The feedback “Half is 4/8: 337.5” and “Half is 3/6: 750” can read as if half of 900 equals those numbers",
+   "decision": "fixed",
+   "reason": "q5 feedback gives half of 900 = 450 separately from the share.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-027",
+   "severity": "medium",
+   "location": "Module 1, 1.4, p. 33, worked example; 2.4 estimates; 5.4 review",
+   "summary": "The worked examples frequently label exact results as estimates or omit distinct estimates for some subparts",
+   "decision": "fixed",
+   "reason": "Worked examples in 1.4, 2.4 and 3.x give separate rounded estimates before exact results.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-028",
+   "severity": "high",
+   "location": "Modules 1–3, 1.4 pp. 32–35; 2.4 pp. 54–59; 3.1–3.4; 5.4",
+   "summary": "An allocation adding back to the total is necessary but not sufficient to prove correctness",
+   "decision": "fixed",
+   "reason": "Add-back called necessary but not sufficient (counterexample); independent per-share checks added in 1.4, 2.4, 3.1, 5.4.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-029",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 36–41, definition of LCM",
+   "summary": "“Smallest number” and “multiples” are stated without positive/nonzero scope, so zero is technically a common multiple",
+   "decision": "fixed",
+   "reason": "LCM defined as least positive common multiple; zero excluded; explain lists multiples.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-030",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 36, 40–41, comparison rule",
+   "summary": "Saying fractions can only be compared after common denominators contradicts 1.2 (same numerator, decimal comparison)",
+   "decision": "fixed",
+   "reason": "Common denominator presented as one exact method among others.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-031",
+   "severity": "low",
+   "location": "Module 2, 2.1, p. 39, worked example step 6",
+   "summary": "1 ÷ 24 = 0.0417 is not exact; the difference from rounded 0.8333 is approximate.",
+   "decision": "fixed",
+   "reason": "Step 6 uses approximately-equal and gives the exact 1/24.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-032",
+   "severity": "high",
+   "location": "Module 2, 2.2, p. 43, c1 wrong-option feedback",
+   "summary": "The explanation for 2/7 claims it is smaller than both 1/3 and 1/4",
+   "decision": "fixed",
+   "reason": "2/7 feedback corrected: between 1/4 and 1/3.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-033",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 43, 45–46, examples and explanations",
+   "summary": "Rounded nonterminating decimals are repeatedly written as exact equalities: 1 ÷ 6 = 0.1667, 5 ÷ 12 = 0.4167, 7 ÷ 36 = 0.194, 5 ÷ 24 = 0.208",
+   "decision": "fixed",
+   "reason": "Rounded repeating decimals marked approximately equal, with explanation.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-034",
+   "severity": "medium",
+   "location": "Module 2, 2.2, p. 45, worked example step 6",
+   "summary": "The final check only verifies the original remainder 21/36, not the requested third of it 7/36.",
+   "decision": "fixed",
+   "reason": "Worked example checks the third (7/36) and the full partition.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-035",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 48–53, part-count rule",
+   "summary": "The minimum-LCM rule is valid for the six reduced fractions, but presented generally for any given shares",
+   "decision": "fixed",
+   "reason": "Minimum-parts rule stated for fractions in simplest form, with the 2/4 and 1/2 example.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-036",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 50–52; 3.1 p. 62",
+   "summary": "The method “multiply by the smallest number that makes it divide” is not operationalized for cases where that number is less than the number of recipients.",
+   "decision": "fixed",
+   "reason": "Remainder multiplier worked example added (6 parts among four, times 2).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-037",
+   "severity": "medium",
+   "location": "Module 2, 2.3, p. 52, q3 distractor feedback",
+   "summary": "The option “24 parts; 5 remain” is rejected only because 24 is not least",
+   "decision": "fixed",
+   "reason": "24-parts distractor now also explains the wrong remainder (2 remain, not 5).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-038",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 48–53, sources and six fractions",
+   "summary": "The six fractions and Qur’an references are correct in classical Sunni fara’id, but the legal characterization is attributed broadly to “Muslim scholars,” with no Sunni legal text cited and only an English translation pl",
+   "decision": "fixed",
+   "reason": "Six fractions attributed to Sunni fara'id writing (al-Rahbiyya, cited from FIQ302 sources); fractions do not determine heirs; reference to 4:176 added as a passage reference only.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-039",
+   "severity": "high",
+   "location": "Module 2, 2.2 p. 44; 2.3 p. 50; 5.4 p. 127, excess shares",
+   "summary": "The course is usually careful to separate law, but the review calls 7/6 a slip “unless the law says otherwise.” Nominal fixed shares can exceed unity without arithmetic error; classical Sunni awl adjusts the allocation, ",
+   "decision": "fixed",
+   "reason": "7/6 treated as a correct sum exceeding one whole; the Sunni jurists' adjustment ('awl) named and left to FIQ302 in 2.2, 2.3 and 5.4.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-040",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 54–59, estates and lab tool",
+   "summary": "“Estate” could mean gross assets, while these examples assume a distributable fictional amount with already-assigned shares",
+   "decision": "fixed",
+   "reason": "Estate defined as a fictional distributable amount; lab paragraph replaced after checking the inheritance-calculator source (eight fixed cases, fractions only).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-041",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 56–57, Rosen paraphrase",
+   "summary": "The prose makes the legacy section sound like only fixed-share arithmetic",
+   "decision": "fixed",
+   "reason": "Rosen description rewritten: bequests, algebraic unknowns, juristic positions.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-042",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 55–56, estates 1–3; p. 58 q6 rubric",
+   "summary": "The objective asks for fraction, parts and currency for each share, but the teaching examples often omit the remainder as a fraction and the q6 rubric does not require fractions",
+   "decision": "fixed",
+   "reason": "Estates 1-3 now give each share as fraction, parts and amount, with a table for estate 1.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-043",
+   "severity": "high",
+   "location": "Module 3, 3.1, pp. 60–65, ratio vs fraction",
+   "summary": "“2/1, the whole” is mathematically false: 2/1 = 2",
+   "decision": "fixed",
+   "reason": "Ratio redefined as one quantity compared with another; 2:1 = 2 corrected; parts sum to the whole only when they exhaust it.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-044",
+   "severity": "low",
+   "location": "Module 3, 3.1, p. 63, worked example step 1",
+   "summary": "The first two recipients are described as roughly equal; their ratio weights are identical, so they are exactly equal.",
+   "decision": "fixed",
+   "reason": "Worked estimate says the two shares are equal.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-045",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 61–64, ratio checks",
+   "summary": "Some worked and model checks only confirm the total, despite the lesson requiring the ratio too",
+   "decision": "fixed",
+   "reason": "Ratio checks added beside total checks in worked example and model.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-046",
+   "severity": "low",
+   "location": "Module 3, 3.1, pp. 62–63, caravan source commentary",
+   "summary": "The fictional profit-sharing ratio is valid by stipulation, but the claim that merchants shared profits in proportion to their investments risks suggesting a general partnership rule.",
+   "decision": "fixed",
+   "reason": "Caravan ratio stated as the story's agreement; Sunni jurists' partnership rules noted as not all proportional.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-047",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 66–70, proportionality examples",
+   "summary": "Price and book-mass questions silently assume fixed unit prices and identical/representative books",
+   "decision": "fixed",
+   "reason": "Fixed unit price and identical books stated; delivery-fee nonexample added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-048",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 67–70, scale terminology",
+   "summary": "“Reduced by a factor of 2” means divide by 2, but the conventional scale factor is 1/2; c2 labels this a scale factor and can confuse learners later.",
+   "decision": "fixed",
+   "reason": "Scale factor 1/2 terminology used; c2 pairs relabelled.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-049",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 68–70, maps",
+   "summary": "A map scale is treated as exact everywhere and the answer as real distance without distinguishing straight-line map distance from route length or projection distortion.",
+   "decision": "fixed",
+   "reason": "Map cautions: straight-line distance, constant scale.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-050",
+   "severity": "low",
+   "location": "Module 3, 3.2, pp. 68–69, worked example",
+   "summary": "No explicit estimate is given before either calculation even though the specification and lesson require it.",
+   "decision": "fixed",
+   "reason": "Estimates added before each calculation in the worked example.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-051",
+   "severity": "high",
+   "location": "Module 3, 3.3, pp. 73–75, percentage notation",
+   "summary": "Several conversion equations are literally false: 0.25 × 100 = 25%, 40% ÷ 100 = 0.4, 0.025 × 100 = 2.5%, 0.375 × 100 = 37.5%",
+   "decision": "fixed",
+   "reason": "Conversion equations rewritten as true statements (0.25 x 100 = 25, so 0.25 = 25%).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-052",
+   "severity": "medium",
+   "location": "Module 3, 3.3, pp. 72–77; specification O3",
+   "summary": "The objective promises movement between fractions, decimals and percentages, but reverse conversion from decimal/percentage to a simplified fraction is not explicitly taught or independently practised",
+   "decision": "fixed",
+   "reason": "Back-to-fraction section (0.375 = 3/8, 2.5% = 1/40), place value, terminating vs repeating, rounding rule; new q7.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-053",
+   "severity": "medium",
+   "location": "Module 3, 3.3, p. 73, decimal history",
+   "summary": "The wording links al-Uqlidisi and al-Kashi to writing with a modern point",
+   "decision": "fixed",
+   "reason": "partial: history no longer links writers to a modern point; says they marked units their own way; no further detail added (al-Samaw'al suggestion not verified, not added).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-054",
+   "severity": "low",
+   "location": "Module 3, 3.3, pp. 72, 74, 76, zakat framing",
+   "summary": "The rate 1/40 is correct as arithmetic and the lesson explicitly avoids deciding liability",
+   "decision": "fixed",
+   "reason": "Fortieth attributed to Sunni juristic writing for certain kinds of wealth; no liability decided.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-055",
+   "severity": "medium",
+   "location": "Module 3, 3.4, p. 79, unit table and speed",
+   "summary": "Grams/kilograms/tonnes measure mass, not weight in scientific usage",
+   "decision": "fixed",
+   "reason": "Mass (weight in everyday speech) and km/h as a unit of speed corrected.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-056",
+   "severity": "medium",
+   "location": "Module 3, 3.4, pp. 79–82, units and keywords",
+   "summary": "“Write the unit beside every number” ignores dimensionless multipliers and counts, and worked examples omit currency units and intermediate area units",
+   "decision": "fixed",
+   "reason": "Units on quantities and rates, not pure multipliers; tool chosen by relationship with contrasting example; currency units in worked example.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-057",
+   "severity": "low",
+   "location": "Module 3, 3.4, p. 80, historical measures",
+   "summary": "Mudd and saʿ are measures of capacity, not restricted to grain",
+   "decision": "fixed",
+   "reason": "partial: mudd and sa' called capacity measures; Hinz entry per unit and time/place caution added; no specific equivalents given.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-058",
+   "severity": "medium",
+   "location": "Module 3, 3.4, p. 80, gold leaf example",
+   "summary": "Using 360 g of gold leaf to gild one manuscript and holding 2.4 kg of leaf is an implausibly large practical example",
+   "decision": "fixed",
+   "reason": "Gold leaf example replaced by paper for copyists.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-059",
+   "severity": "high",
+   "location": "Module 3, 3.4, pp. 80–83, area and speed sequencing",
+   "summary": "Area (m²), unit price per area, and average speed appear before geometry and without a complete introductory worked speed example before q4",
+   "decision": "fixed",
+   "reason": "New Area and speed section with worked mini examples (20 m2, 600 units; 90 km in 1.5 h = 60 km/h) before use.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-060",
+   "severity": "medium",
+   "location": "Module 4, 4.1 pp. 84–89; 4.4 pp. 102–107, OpenStax citation",
+   "summary": "The cited §9.4 title in 4.1 is actually §9.3; similar triangles in 4.4 are in §9.3",
+   "decision": "fixed",
+   "reason": "OpenStax locator corrected to 9.3 in 4.1, 4.2 and 4.4, verified against the OpenStax table of contents.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-061",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 84–89, angle definitions",
+   "summary": "Acute is defined only as less than 90°, including zero if read literally; “wider is obtuse” omits straight/reflex angles",
+   "decision": "fixed",
+   "reason": "Angle table with 0 < acute < 90, obtuse, straight, reflex; rays and vertex defined.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-062",
+   "severity": "low",
+   "location": "Module 4, 4.1, pp. 85–86, 360° history and protractor",
+   "summary": "The Babylonian origin and explanation for persistence are plausible but broad; the Berggren “chapter on geometry and astronomy” is not a precise locator.",
+   "decision": "fixed",
+   "reason": "partial: 360 history separated from convenience and hedged; Berggren locator narrowed to the chapter on sexagesimal numbers, no page.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-063",
+   "severity": "medium",
+   "location": "Module 4, 4.1, p. 86, protractor c3",
+   "summary": "An acute angle read as 130° suggests the opposite scale (50°), but misalignment or reading errors are also possible",
+   "decision": "fixed",
+   "reason": "Protractor steps (estimate first, two scales, re-measure); c3 feedback lists other error causes.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-064",
+   "severity": "high",
+   "location": "Module 4, 4.1, p. 87, q4 distractor feedback",
+   "summary": "The feedback says 80 + 100 + 95 = 265; the actual sum is 275 and the correct missing angle is 85",
+   "decision": "fixed",
+   "reason": "Distractor sums corrected (275 and 95); recomputed.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-065",
+   "severity": "medium",
+   "location": "Module 4, 4.1, p. 88, q5",
+   "summary": "A ruler’s edge alone is not an angle; a straight angle needs two opposite rays with a common vertex",
+   "decision": "fixed",
+   "reason": "q5 items reworded so a straight angle is two opposite rays with a vertex.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-066",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 90–95, Euclidean assumptions",
+   "summary": "“Every triangle, whatever its shape” has angle sum 180° only in Euclidean plane geometry, important in a programme with astronomy and geographic direction contexts",
+   "decision": "fixed",
+   "reason": "Flat-surface assumption and simple polygon definition stated.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-067",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 91–92, triangle classification",
+   "summary": "The isosceles definition “two equal” does not say at least two or exactly two, and the exercise forces exclusive classes despite acknowledging right-isosceles triangles.",
+   "decision": "fixed",
+   "reason": "Isosceles defined as at least two equal sides; dual naming allowed.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-068",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 92–95, tiling",
+   "summary": "The question and cards say octagons need squares",
+   "decision": "fixed",
+   "reason": "Squares described as one standard filler; local test necessary not sufficient; c3 reworded.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-069",
+   "severity": "medium",
+   "location": "Module 4, 4.2, p. 93, Euclid source note",
+   "summary": "The citation to Euclid I.32 cannot support the later history of Arabic translations and European reception",
+   "decision": "fixed",
+   "reason": "partial: Euclid passage commentary separated; translation history attributed to Berggren (new source entry); no page given.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-070",
+   "severity": "high",
+   "location": "Module 4, 4.3, pp. 96–101, construction instructions",
+   "summary": "The six-step construction does not distinguish the two possible intersections each time: after the first step one intersection is the previous mark",
+   "decision": "fixed",
+   "reason": "Six-fold construction numbered 1-6, either intersection, triangles 1-3-5 and 2-4-6.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-071",
+   "severity": "high",
+   "location": "Module 4, 4.3, p. 98, twelve divisions",
+   "summary": "The twelve-division objective says find halfway points but does not teach how to construct a midpoint with compass and straightedge or distinguish a chord midpoint from an arc midpoint.",
+   "decision": "fixed",
+   "reason": "Twelve-division compass method with the reason added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-072",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 97–101, tools and checking",
+   "summary": "The lesson requires compass/straightedge only, then uses a ruler to set 4 cm and protractor/ruler to check",
+   "decision": "fixed",
+   "reason": "Ruler only to set a given length and to check; error causes and tolerances given.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-073",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 96, 98, primary sources",
+   "summary": "The Buzjani work is labelled primary but is actually accessed through Berggren, with no edition or passage",
+   "decision": "fixed",
+   "reason": "partial: Buzjani labelled as known through Berggren; designers claim softened; no edition or passage added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-074",
+   "severity": "high",
+   "location": "Module 4, 4.4, p. 102, pre2",
+   "summary": "The question asks when a six-pointed star comes back to where it started, keyed as six 60° steps",
+   "decision": "fixed",
+   "reason": "pre2 rewritten with a marked dot and six steps.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-075",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 103–107, symmetry",
+   "summary": "An arbitrary six- or eight-pointed star need not have six/eight mirror lines or rotational symmetry",
+   "decision": "fixed",
+   "reason": "Symmetry stated for regular stars only, with counting of turns.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-076",
+   "severity": "low",
+   "location": "Module 4, 4.4, pp. 103–106, similar triangle wording",
+   "summary": "“Each pair of triangles similar to a triangle” is confusing because each item lists one triangle",
+   "decision": "fixed",
+   "reason": "Wording corrected to corresponding sides and one-triangle items.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-077",
+   "severity": "high",
+   "location": "Module 4, 4.4, pp. 104–107; 5.4 p. 128, shadow problems",
+   "summary": "The main formula requires upright objects on suitable level ground, parallel sun rays and a common solar elevation, with shadows measured from the vertical projection of the top to its shadow tip",
+   "decision": "fixed",
+   "reason": "Shadow assumptions listed (upright, level, same time), dome caveat; q6 uses an upright pole; 5.4 example states assumptions.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-078",
+   "severity": "low",
+   "location": "Module 4, 4.4, p. 105, history of shadows",
+   "summary": "Calling medieval Islamic shadow tables “a forerunner of trigonometry” obscures earlier chord and sine traditions and their coexistence with developed trigonometry.",
+   "decision": "fixed",
+   "reason": "Shadow functions placed within trigonometry beside chords and sines.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-079",
+   "severity": "high",
+   "location": "Module 4, 4.1–4.4, all lessons",
+   "summary": "No actual angle, polygon, compass-stage, mirror-line or similar-triangle diagrams are supplied in the PDF (apart from text tables)",
+   "decision": "fixed",
+   "reason": "partial: lessons ask learners to draw as they read, with a printable protractor or app; no diagrams added (text-only format).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-080",
+   "severity": "medium",
+   "location": "Module 5, 5.1, pp. 109–112, manuscript table interpretation",
+   "summary": "A single inventory grouped by manuscript century does not establish that the library’s holdings changed over time",
+   "decision": "fixed",
+   "reason": "Statements reworded to one count of holdings grouped by century made, no change over time claimed.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-081",
+   "severity": "high",
+   "location": "Module 5, 5.1, p. 110, c2 and q5 p. 112",
+   "summary": "33% + 33% + 33% = 99%, yet c2 marks it “Adds up.” Rounding is a plausible explanation only if the values are known to be rounded and the categories exhaust the total",
+   "decision": "fixed",
+   "reason": "c2 now has a stated-rounding category with explanation; q5 states the rounding and non-overlap conditions.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-082",
+   "severity": "medium",
+   "location": "Module 5, 5.1, pp. 109–113, totals/missing values",
+   "summary": "The rule that rows and columns should sum applies only to additive, disjoint quantities in compatible units",
+   "decision": "fixed",
+   "reason": "Totals limited to separate counts; missing, zero, not applicable, withheld distinguished; c. = about; over-100% growth example.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-083",
+   "severity": "low",
+   "location": "Module 5, 5.1, pp. 111–112, percentages and model",
+   "summary": "The examples mix exact and rounded results and switch from 16.7% to about 83% for the complementary share",
+   "decision": "fixed",
+   "reason": "Precision stated (16.7% and 83.3%); intermediate values not rounded; exact 1/6 check.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-084",
+   "severity": "medium",
+   "location": "Module 5, 5.1, p. 111, Table 2",
+   "summary": "The second “table” is a prose list in a source block, not a row-column display, and no targeted practice asks learners to read its missing/zero values.",
+   "decision": "fixed",
+   "reason": "Table 2 rendered as a real table with notes; new q7 on reading its marks.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-085",
+   "severity": "high",
+   "location": "Module 5, 5.2, pp. 114–119; 5.3 pp. 121–125; 5.4 p. 128",
+   "summary": "Figures 1 and 2 and misleading graphs are only described in words, not plotted in the supplied PDF",
+   "decision": "fixed",
+   "reason": "partial: figure data now also given as tables, and the lesson invites learners to draw them; no plotted images added (text-only format).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-086",
+   "severity": "low",
+   "location": "Module 5, 5.2, p. 114, pre2",
+   "summary": "The question says axes were covered in lesson 4.1; that lesson is angles and does not teach graph axes.",
+   "decision": "fixed",
+   "reason": "pre2 no longer cites lesson 4.1; framed as a what-you-know question.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-087",
+   "severity": "medium",
+   "location": "Module 5, 5.2, pp. 115–119, axes and chart types",
+   "summary": "The text implies both axes always require a unit and bars always encode height",
+   "decision": "fixed",
+   "reason": "Category axes need labels but no unit; bars may be horizontal; length not height.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-088",
+   "severity": "high",
+   "location": "Module 5, 5.2, pp. 115–118, Figure 2 and model prose",
+   "summary": "The source says water “stayed” at 4 m and “sank steadily” to 9 m, but only monthly points are known",
+   "decision": "fixed",
+   "reason": "Passage and model describe only measured points; uneven monthly changes noted.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-089",
+   "severity": "medium",
+   "location": "Module 5, 5.2, p. 116, c3 and interpolation",
+   "summary": "The lesson calls all lines between points a guess rather than explaining optional interpolation with assumptions",
+   "decision": "fixed",
+   "reason": "Interpolation explained as a labelled estimate under a stated assumption (about 5.9 m, recomputed); c3 feedback updated.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-090",
+   "severity": "medium",
+   "location": "Module 5, 5.3, pp. 120–125, mean/median/range",
+   "summary": "The median is defined as the middle value without covering even-sized lists; the range is described as the interval 1 to 44, while the standard numerical range is 44 − 1 = 43",
+   "decision": "fixed",
+   "reason": "Median for even counts and range as a single number (43) added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-091",
+   "severity": "medium",
+   "location": "Module 5, 5.3, pp. 121–124, graph integrity",
+   "summary": "Equal visual spacing is not sufficient or necessary on every axis: logarithmic scales have intentionally unequal additive steps, and evenly spaced ticks can have unequal numeric increments",
+   "decision": "fixed",
+   "reason": "Equal distance for equal value on ordinary axes; log scales and axis breaks mentioned.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-092",
+   "severity": "medium",
+   "location": "Module 5, 5.3, pp. 121, 123, baseline percentages",
+   "summary": "The first example gives 400 as 4% of 10,000, while the later comparison calculates increase relative to the smaller value",
+   "decision": "fixed",
+   "reason": "Percentage difference reference made explicit (4% of 10,000 vs about 4.17% of 9,600).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-093",
+   "severity": "low",
+   "location": "Module 5, 5.3, pp. 122–125, evidence limits",
+   "summary": "The blanket statement a graph never shows causes, outside cases or the future is too broad for model predictions and appropriately designed causal studies",
+   "decision": "fixed",
+   "reason": "Limited to descriptive graphs; other evidence and stated methods can support causal or forecast claims.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-094",
+   "severity": "medium",
+   "location": "Module 5, 5.4, pp. 127–131, mixed review",
+   "summary": "The review says one worked problem per module with estimates/checks, but Module 2 and 3 omit initial estimates, Module 4 omits independent checking, and Module 5 provides neither an explicit estimate nor independent chec",
+   "decision": "fixed",
+   "reason": "Each review problem now has an estimate and a fitting check; angle and table problems added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-095",
+   "severity": "low",
+   "location": "Module 5, 5.4, pp. 127, 129, Polya attribution",
+   "summary": "The four-step checklist is the course’s adaptation; Polya’s classic stages are understand, devise a plan, carry out the plan, look back",
+   "decision": "fixed",
+   "reason": "Checklist labelled the course's adaptation of Polya's four phases, named correctly.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-096",
+   "severity": "medium",
+   "location": "Module 5, 5.4, pp. 129–131, q6 and cards",
+   "summary": "The final model checks only the sum, not the sequential percentages and ratio; its generalized advice to always add back is not suitable for geometry, scale or averages.",
+   "decision": "fixed",
+   "reason": "q6 model checks each step (1,600 x 6, 200 x 40, 5,200 = 2 x 2,600) and the total; advice reworded.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-097",
+   "severity": "medium",
+   "location": "All modules, pp. 12–131, sources and practice",
+   "summary": "Many historical assertions cite an entire chapter or unspecified section of Berggren; graph/table sources use generic OpenStax locators",
+   "decision": "fixed",
+   "reason": "partial: OpenStax locators made specific where verified (4.1, 4.2, 5.5, 6.1, 7.5, 9.3, 11.1) and the absence of table and bar-chart sections stated; Tufte, Polya and Hinz added to readings; Berggren page locators not added (not verifiable here); course-text passage metadata left as the lesson format requires.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-098",
+   "severity": "medium",
+   "location": "All modules, especially 1.2–5.3, adult accessibility",
+   "summary": "Notation is largely slash fractions, ellipses and ×/÷, with decimal point and comma thousands separators not explicitly explained",
+   "decision": "fixed",
+   "reason": "Signs used in this unit table added in 1.1 (comma, point, slash, ellipsis, approximately equal, colon, degree, square metre, locale note).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-001",
+   "severity": "low",
+   "location": "Module 1, lesson 1.1, pp. 12, 17; pre1, summary and first review card",
+   "summary": "The cited OpenStax convention distinguishes counting numbers (1, 2, 3, …) from whole numbers (0 together with the counting numbers)",
+   "decision": "fixed",
+   "reason": "Whole numbers defined as zero and the counting numbers.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-002",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1, pp. 12–13; pre1 distractor feedback",
+   "summary": "The feedback for 2.5 identifies a part after the decimal point as the reason it is not a whole number",
+   "decision": "fixed",
+   "reason": "pre1 feedback explains the nonzero fractional part, with 12.0 as contrast.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-003",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1, pp. 13, 17; four operations, summary",
+   "summary": "The statement that each operation can be undone by another and provides a check for any answer overlooks multiplication by zero: 6 × 0 = 0 cannot be reversed by dividing 0 by 0",
+   "decision": "fixed",
+   "reason": "Inverse operations qualified: no division by zero; results may not be whole (3-5, 5/2).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-004",
+   "severity": "low",
+   "location": "Module 1, lesson 1.1, p. 16, Your turn q5",
+   "summary": "The order exercise demands comparison with the estimate before the reverse-operation check, although both occur after calculation and either order is mathematically valid",
+   "decision": "fixed",
+   "reason": "q5 order items merged so the two checks are not forced into one order.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-005",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4, pp. 32–35; non-whole results and Your turn",
+   "summary": "The only dedicated treatment of non-integer answers is the demonstration of 100/3; the independent answer-production problems all use conveniently divisible amounts (96, 75, 40 and 7,200)",
+   "decision": "fixed",
+   "reason": "New independent items 1.4 q7 (numeric, 6.25 m) and q8 (exact vs rounded).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-006",
+   "severity": "low",
+   "location": "Module 2, lesson 2.1, p. 40, Common mistakes",
+   "summary": "The correction says the product of denominators “works but gives larger numbers.” It may give exactly the LCM: 3 × 4 = 12 = LCM(3,4), an example the lesson itself provides",
+   "decision": "fixed",
+   "reason": "Common mistake now says the product can equal the LCM.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-007",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1, pp. 38, 40; c2 and q4",
+   "summary": "c2 asks the learner to rewrite each fraction in twenty-fourths but supplies every conversion in the item text",
+   "decision": "fixed",
+   "reason": "c2 and q4 items no longer show the conversions; the whys give them.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-008",
+   "severity": "medium",
+   "location": "Module 2, lessons 2.3–2.4, pp. 49–58; examples, q5/q6 and worked models",
+   "summary": "The lesson repeatedly writes a fraction equal to a bare part count (e.g., p",
+   "decision": "fixed",
+   "reason": "Notation changed to 1/2 = 3/6, that is, 3 parts.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-009",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3, p. 50 c2, p. 52 q3/q5; lesson 2.4, p. 54 pre1",
+   "summary": "Several prompts ask how many parts the whole must/should be cut into without expressly asking for the smallest valid number",
+   "decision": "fixed",
+   "reason": "Prompts in 2.3 and 2.4 ask for the least number of parts.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-010",
+   "severity": "low",
+   "location": "Module 3, lesson 3.1, p. 64, Your turn q4",
+   "summary": "The question asks what 600:400 simplifies to, but both 6:4 and 3:2 are valid simplifications; only the latter is simplest",
+   "decision": "fixed",
+   "reason": "q4 asks for simplest whole-number form; 6:4 feedback explains.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-011",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2, p. 69, q5 boiling-pots item",
+   "summary": "The boiling-pots scenario is classified as not fitting a proportion because the rate changes with the number of pots",
+   "decision": "fixed",
+   "reason": "Pots item replaced by a taxi fare with a fixed charge.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-012",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4, pp. 79–82; conversion table and practice",
+   "summary": "The lesson introduces the metric prefixes through a table of equalities but never shows how to select and use a conversion factor when the desired pair is not adjacent in the table",
+   "decision": "fixed",
+   "reason": "Conversion factors with units shown (2.4 km = 240,000 cm and back).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-013",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, p. 86, Read the source: What it does not show; lesson 4.3, pp. 96–101",
+   "summary": "The text promises that drawing the eight-pointed pattern without a protractor comes in 4.3",
+   "decision": "fixed",
+   "reason": "Promise corrected: 4.3 shows six-fold; eight-fold referred to Broug and the ART lab.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-014",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2, pp. 92–93; regular-polygon formula and worked example",
+   "summary": "The general formula for an interior angle is introduced immediately after a special equilateral-triangle argument for the hexagon",
+   "decision": "fixed",
+   "reason": "Centre-triangle base angles explained; pentagon example (540, 108) added; tiling as application.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-015",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3, p. 97, The parts of a circle",
+   "summary": "The modern definition of a circle as the locus of points a fixed distance from a centre is correct, but the inline [euclid] attribution implies that Euclid uses that definition",
+   "decision": "fixed",
+   "reason": "Euclid Book I Definitions 15-17 source added and modern definition labelled modern (reviewer's link not opened; consistent with Heath's Book I already cited as r3).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-016",
+   "severity": "low",
+   "location": "Module 4, lesson 4.3, p. 97, construction 1, step 3",
+   "summary": "The instruction to choose the “upper” intersection assumes AB is horizontal",
+   "decision": "fixed",
+   "reason": "Either intersection allowed; no orientation assumed.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-017",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4, pp. 104–107, shadow examples and review cards",
+   "summary": "The lesson recognizes fuzzy shadow tips and other real measurement errors, yet all independent shadow questions use exact-looking values with tidy results",
+   "decision": "fixed",
+   "reason": "Real-measurement section: 17 / 1.3 = about 13.08, report about 13 m; 10 cm shadow error moves the answer about 1 m (recomputed).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-018",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1, pp. 109–113; Table 1 and percentage work",
+   "summary": "The table has unequal row totals (100, 150 and 200), but no example distinguishes the overall percentage from the unweighted mean of the row percentages",
+   "decision": "fixed",
+   "reason": "5.3 section compares overall 75/450 = about 16.7% with the unweighted mean of group percentages, about 20.6% (recomputed).",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-019",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2, p. 117, Your turn q3",
+   "summary": "The matching block uses two equivalent target types for two category datasets (“bar chart” and “bar chart for subjects”) and two equivalent targets for time series (“line graph” and “line graph over days”)",
+   "decision": "fixed",
+   "reason": "q3 changed to a two-category classify.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-020",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3, pp. 120–125; the mean, c1, q1/q3/q6",
+   "summary": "All displayed mean calculations and independently keyed mean tasks yield whole-number averages",
+   "decision": "fixed",
+   "reason": "Fractional mean example (1, 2, 2, 4: 2.25) and new numeric q7 (3.25) added.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  },
+  {
+   "id": "BRG006-R2-021",
+   "severity": "low",
+   "location": "Module 5, lesson 5.4, pp. 126, 131; sources and Going further",
+   "summary": "The OpenStax review reference is limited to chapters 1–6 even though this cumulative lesson and unit also cover measurement (chapter 7) and planar geometry (chapter 9)",
+   "decision": "fixed",
+   "reason": "OpenStax 7.5 and 9.3 added to 5.4 source and Going further.",
+   "commit": "ba1073ed32277b47d35329e821b6e653a787718f"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-04",
+   "02-01",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
