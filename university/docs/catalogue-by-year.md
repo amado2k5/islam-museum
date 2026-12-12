@@ -251,7 +251,7 @@ QUR102 let you read a commentary; this course teaches you to see how one is made
 
 #### THE201: Theology II: Sunni traditions and historical debates
 
-core · 80 hours · 48 lessons, 16 written · requires THE101, LOG201
+core · 80 hours · 48 lessons, 48 written · requires THE101, LOG201
 
 *The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.*
 
@@ -507,7 +507,7 @@ HAD202 told you how each of the great collections came to be. This course asks a
 
 #### MSP410: Palaeography: reading Arabic-script hands
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 16 written · requires ARB302, ARB401, RES401
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 48 written · requires ARB302, ARB401, RES401
 
 *Learn to read, describe and cautiously date the hands of Arabic manuscripts, from early inscriptions and papyri to scholars' naskh, Maghribi, nasta'liq and chancery scripts, marking every doubtful reading.*
 
@@ -523,7 +523,7 @@ QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 m
 
 #### SSP410: Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 0 written · requires SCI301, HIS301
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 48 written · requires SCI301, HIS301
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
@@ -557,7 +557,7 @@ core · 80 hours · 48 lessons, 48 written · requires HIS301, SOC301
 
 *The early modern empires, Africa, Asia, Europe and the Americas, colonial rule and after, compared from sources.*
 
-The earlier history courses ended in the fifteenth century. This one carries the story to the present and widens it to every continent where Muslims have lived. You start with method: what it means to write global and comparative history, and what the familiar frames (decline, gunpowder empires, Islamicate civilisation) explain and hide. You then study the Ottoman, Safavid and Mughal empires one by one and compare them with a stated frame. Five regional modules follow: West Africa and the Sahara; East Africa, the Indian Ocean and Southeast Asia; China, Central Asia and Russia; Europe from the Moriscos to modern migration; and the Americas from enslaved African Muslims to the twentieth century. Each is read through a primary source: a traveller, a memoir, a chronicle, a teaching poem, an autobiography written in Arabic in North Carolina. The last modules treat colonial rule and the range of Muslim responses to it, the end of the empires and the idea of a single Muslim world. You finish by writing a comparative essay across at least two continents.
+The earlier history courses ended in the fifteenth century. This one carries the story into the twentieth century and widens it, through selected cases, to Africa, Asia, Europe and the Americas. You start with method: what it means to write global and comparative history, and what the familiar frames (decline, gunpowder empires, Islamicate civilisation) explain and hide. You then study the Ottoman, Safavid and Mughal empires one by one and compare them with a stated frame. Five regional modules follow: West Africa and the Sahara; East Africa, the Indian Ocean and Southeast Asia; China, Central Asia and Russia; Europe from the Moriscos to modern migration; and the Americas from enslaved African Muslims to the twentieth century. Each is read through a primary source: a traveller, a memoir, a chronicle, a teaching poem, an autobiography written in Arabic in North Carolina. The last modules treat colonial rule and the range of Muslim responses to it, the end of the empires and the idea of a single Muslim world. You finish by writing a comparative essay across at least two continents.
 
 #### RES501: Research ethics, open scholarship and reproducibility
 
@@ -707,7 +707,7 @@ ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. Thi
 
 #### SSP510: Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 0 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 36 written · requires SCI301, SSP410
 
 *Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.*
 
@@ -743,15 +743,15 @@ Core courses:
 
 #### CAP502: Capstone II: research, writing and defence
 
-capstone · 80 hours · 48 lessons, 44 written · requires CAP501, RES501
+capstone · 80 hours · 48 lessons, 48 written · requires CAP501, RES501
 
 *Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.*
 
-This course is the second half of the capstone: eighty hours to carry out the project that Capstone I planned and piloted. Its twelve modules are the stages of the work. Each opens with the instruction a researcher working alone needs at that stage and then gives most of its time to the project itself. You turn the proposal into a working routine, gather your sources or data by the method you stated, and work closely on your primary sources in the original language. You move from material to findings, then test those findings against counter-evidence and grade them by how firmly they stand. You plan the final work, draft it, frame it with the statements every capstone must carry (contribution, limitations, uncertainty, reproducibility), and revise it at the levels of structure and sentence in the light of review. You run the final audits, assemble the capstone file, and prepare and give a defence, oral or written. All seven formats are provided for. No research with human participants is done without ethics approval and trained oversight.
+This course is the second half of the capstone: eighty hours to carry out the project that Capstone I planned and piloted. Its twelve modules are the stages of the work. Each opens with the instruction a researcher working alone needs at that stage and then gives most of its time to the project itself. You turn the proposal into a working routine, gather your sources or data by the method you stated, and work closely on your primary sources in the original language. You move from material to findings, then test those findings against counter-evidence and grade them by how firmly they stand. You plan the final work, draft it, frame it with the statements every capstone must carry (contribution, limitations, uncertainty, reproducibility), and revise it at the levels of structure and sentence in the light of review. You run the final audits, assemble the capstone file, and give a defence, written or oral; the written form needs no recording. Every review and check has a self-run route, and outside readers are optional. All seven formats are provided for as document-, data- or object-based projects. No research with human participants is done without ethics approval and trained oversight; the programme provides neither, so such a design is redesigned to use published sources. The eighty hours include the project sessions.
 
 #### HER501: Public heritage, museum scholarship and open education
 
-core · 80 hours · 48 lessons, 0 written · requires HER401, EDU401
+core · 80 hours · 48 lessons, 48 written · requires HER401, EDU401
 
 *Turn scholarship into something the public can use: an object record, a label, a lesson, with every right cleared.*
 
@@ -759,7 +759,7 @@ HER401 taught you to describe a manuscript and EDU401 to design a lesson. This c
 
 #### LIF501: Cumulative mastery and lifelong study plan
 
-core · 80 hours · 48 lessons, 0 written
+core · 80 hours · 48 lessons, 28 written
 
 *Bring five years back to mind, show what has stayed, and plan the study that comes next.*
 
@@ -857,7 +857,7 @@ This is the last course of the Science and architecture track and it carries the
 
 #### TSP512: Modern intellectual history
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 28 written · requires HIS301, THE401, TSP410, TSP510, TSP511
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 48 written · requires HIS301, THE401, TSP410, TSP510, TSP511
 
 *Theological thought from the eighteenth century to the present, read from its texts and their editions, with every current stated in its own terms.*
 

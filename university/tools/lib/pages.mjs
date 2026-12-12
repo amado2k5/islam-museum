@@ -44,10 +44,11 @@ export function shell(site, lang, { page, title, desc, body, rest = "", altRest 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc || T("site.desc"))}">
-${site.target === "release" ? "" : '<meta name="robots" content="noindex, nofollow">'}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="${HOST}/${lang}/${rest}">
 ${alts}
-<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc || T("site.desc"))}"><meta property="og:type" content="website">
+<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc || T("site.desc"))}"><meta property="og:type" content="website"><meta property="og:url" content="${HOST}/${lang}/${rest}"><meta property="og:image" content="${HOST}/assets/icon.svg"><meta property="og:site_name" content="Open Islamic Education"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="${esc(full)}"><meta name="twitter:description" content="${esc(desc || T("site.desc"))}">
+<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebSite",name:"Open Islamic Education",url:HOST,description:T("site.desc"),publisher:{"@type":"Organization",name:"islam.museum",url:"https://islam.museum"},inLanguage:lang})}</script>
 <meta name="theme-color" content="#0f4c41">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
