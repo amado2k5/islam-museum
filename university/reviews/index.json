@@ -737,6 +737,27 @@
    }
   },
   {
+   "course": "CMP401",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/CMP401/review-log.json",
+   "review_file": "reviews/CMP401/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 18,
+     "medium": 116,
+     "low": 9
+    },
+    "total": 143,
+    "by_decision": {
+     "fixed": 142,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
    "course": "HAD401",
    "released": "2026-12-10",
    "release_status": "released",
