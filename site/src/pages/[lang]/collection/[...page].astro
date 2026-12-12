@@ -2,6 +2,7 @@
 // The collection browser (scripts/shelves.ts, docs/site/browsers.md): a class-driven shelf of the
 // graph's own records — membership and sections are computed at build time by the spec, curated
 // records join through the collection-browser tag, and the page is the shared ShelfPage.
+import GalleryEntry from "../../../components/objects/GalleryEntry.astro";
 import ShelfPage from "../../../components/sig/ShelfPage.astro";
 import { pagedStaticPaths } from "../../../lib/paged";
 import { shelfItems, SHELVES } from "../../../lib/shelves";
@@ -15,4 +16,4 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.props as { lang: Lang };
 ---
-<ShelfPage lang={lang} slug={slug} pagedProps={Astro.props} />
+<ShelfPage lang={lang} slug={slug} pagedProps={Astro.props} viz={GalleryEntry} />
