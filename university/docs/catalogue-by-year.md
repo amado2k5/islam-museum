@@ -377,7 +377,7 @@ core · 80 hours · 48 lessons, 48 written · requires THE201
 
 *Other religious traditions described as their own adherents would recognise them, and the classical Muslim writers on religions read as historical sources.*
 
-This course has two tasks and keeps them apart. The first is literacy: to describe Judaism, Christianity, Zoroastrianism, the Hindu traditions, Buddhism and others accurately, from their own scriptures and in terms their adherents would recognise. The second is historical: to read what Muslim scholars wrote about other religions, above all al-Biruni, al-Shahrastani and Ibn Hazm, as sources that show what was known, how it was learned and what purposes the writing served. You begin with al-Biruni's statement of method in his book on India, which sets the standard for the whole course. You then study each tradition through a primary text and a reliable modern introduction, with attention to its internal diversity and to the communities that lived in Muslim societies. The later modules read the Muslim comparative literature closely, distinguish description from refutation within it, and test its accounts against what the traditions say of themselves. The course ends with the modern study of religion, documents of interfaith encounter, and a comparative essay built on texts. It teaches you to describe and to compare. It does not adjudicate between religions, and it is not a course in debate.
+This course has two tasks and keeps them apart. The first is literacy: to describe Judaism, Christianity, Zoroastrianism, the Hindu traditions, Buddhism and others accurately, from their own scriptures and in terms their adherents would recognise. The second is historical: to read what Muslim scholars wrote about other religions, above all al-Biruni, al-Shahrastani and Ibn Hazm, as sources that show what was known, how it was learned and what purposes the writing served. You begin with al-Biruni's statement of method in his book on India, which sets the standard for the whole course. You then study each tradition through a primary text and a reliable modern introduction, with attention to its internal diversity and to the communities that lived in Muslim societies. The later modules read the Muslim comparative literature closely, distinguish description from refutation within it, and test its accounts against what the traditions say of themselves. The course ends with the modern study of religion, documents of interfaith encounter, and a comparative essay built on texts. It teaches you to describe and to compare. It does not adjudicate between religions, and it is not a course in debate. Where a lesson cannot give a source's original wording, it labels its text as a course summary or illustration; a check that needs an unavailable library book is recorded as not verified.
 
 #### HAD401: Advanced hadith research seminar
 
@@ -825,7 +825,7 @@ This course closes the fiqh track. Its material is published documents only: the
 
 #### HSP512: Historical hadith research
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 20 written · requires HAD401, HSP410, HSP510, HSP511
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 24 written · requires HAD401, HSP410, HSP510, HSP511
 
 *The history of hadith transmission and criticism as a research field, ending in a reproducible comparison of what named scholars have judged.*
 
