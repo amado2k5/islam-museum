@@ -243,7 +243,7 @@ HIS201 ended about 390/1000 with one caliphate become several states. In the fiv
 
 #### QUR202: Qur'anic sciences II: methods of tafsir and an overview of the readings
 
-core · 80 hours · 48 lessons, 36 written · requires QUR201
+core · 80 hours · 48 lessons, 40 written · requires QUR201
 
 *How commentators work and why they differ, from two classical treatises on principles, and what the canonical readings are, described with care.*
 
@@ -731,7 +731,7 @@ TSP410 taught what each tradition professes. This course studies how the theolog
 
 #### TSP511: Philosophy and epistemology
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 8 written · requires THE401, LOG201, TSP410
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 12 written · requires THE401, LOG201, TSP410
 
 *What knowledge is and how it is reached, as the logicians, philosophers, theologians and their critics argued it in Arabic.*
 
