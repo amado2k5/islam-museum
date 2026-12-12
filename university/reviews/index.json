@@ -798,6 +798,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "ECO401",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/ECO401/review-log.json",
+   "review_file": "reviews/ECO401/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 39,
+     "medium": 106,
+     "low": 3
+    },
+    "total": 148,
+    "by_decision": {
+     "fixed": 148,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }

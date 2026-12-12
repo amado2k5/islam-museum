@@ -1,0 +1,1403 @@
+{
+ "course": "ECO401",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 454,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T04:54:59Z",
+  "chat_ended": "2026-12-11T05:11:55Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT reported extracting the whole 454-page PDF; the specification and lessons 1.1-3.3 were read closely and lessons 3.4-12.4 selectively, with targeted external checks of a limited number of claims. Round 2 (63 findings, ids ECO401-R2-*): a deeper pass over lessons 3.4-12.4 at our request; ChatGPT recorded remaining coverage limits at the top of its report. Model not shown in the interface. Dates, standards and articles suggested by the reviewer were cited only where Claude opened a source; the AAOIFI 2008 sukuk points rest on secondary reproductions and the lesson says so.",
+  "review_file": "reviews/ECO401/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ECO401/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 39,
+   "medium": 106,
+   "low": 3
+  },
+  "total": 148,
+  "by_decision": {
+   "fixed": 148,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ECO401-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–24; all modules",
+   "summary": "The advertised 80 hours conflicts with the published activity allocations: 46 × 70 + 2 × 80 = 3,380 minutes of lessons; module practice 60 + 11 × 80 = 940; authentic task 300; final 180.",
+   "decision": "fixed",
+   "reason": "Hours checked: 46x70 + 2x80 = 3,380 min, practice 60 + 11x80 = 940, authentic 300, final 180 = 4,800 min = 80 h with four distinct parts. The formative text now gives this breakdown, calls practice and assessment times estimates, says a repeat shows the same items and marks the module practice sets as planned (lesson exercises carry the practice for now). The final is described as planned to be retakable, with no item bank yet and not offered as a test.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-002",
+   "severity": "high",
+   "location": "Specification pp. 4–16, 20–23; 1.2–1.4, 2.2–2.4, 3.2, 4.2, 5.4, 6.2, 6.4, 8.2, 12.4",
+   "summary": "The source-reading outcomes promise actual translated deeds, letters, papyri, coin images, Arabic passages and dated historical series.",
+   "decision": "fixed",
+   "reason": "Partial. Real extracts cannot be supplied (Singer's, Goitein's, Ben Shemesh's, Allouche's, Buckley's and Rosenthal's translations are copyright and not available to check). The module 1-8 and 10 primary_source lines, the module 1, 2, 4, 5, 6, 8 and 9 practice lines and outcome O4 now say what the lessons actually do: summaries in the course's words and documents composed for the course, labelled as such, with the real source applied in the institution analysis; claims of 'read in Arabic with support' removed where no Arabic is shown.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-003",
+   "severity": "high",
+   "location": "Specification readings pp. 17–20; all modules",
+   "summary": "Bibliographies often identify a whole monograph or successive editions, while individual claims are attached to a short author tag.",
+   "decision": "fixed",
+   "reason": "Partial. No edition or page locators were added, because none could be verified here and inventing them is barred. scope_notes now says plainly that readings cite whole works, that a claim without a chapter or page rests on the general account of the work, that unchecked claims are marked as reported or to be checked, and that composed documents are practice, not evidence. Reading notes r1 and r9 no longer promise Arabic or extracts on the site.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-004",
+   "severity": "medium",
+   "location": "Specification pp. 20–22; 8.1–8.3",
+   "summary": "Glossary defines waqf as necessarily perpetual and family waqf as necessarily having a final charitable purpose, masking recognized school differences, including Maliki temporary endowments and differing treatments of ultimate beneficiaries.",
+   "decision": "fixed",
+   "reason": "waqf gloss now says perpetual on the view of most jurists and that the Maliki school also admits an endowment for a term; waqf ahli gloss says 'usually' with a final charitable purpose and that schools and jurists differ on whether one must be stated.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-005",
+   "severity": "medium",
+   "location": "Specification pp. 20–22; 4.3",
+   "summary": "Hawala is reduced to a transfer from one debtor to another.",
+   "decision": "fixed",
+   "reason": "hawala gloss scoped to the classical legal category, notes that schools describe what is transferred, conditions and recourse differently, and distinguishes the modern remittance sense.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-006",
+   "severity": "medium",
+   "location": "Specification pp. 21–22; 5.1 and 11.2",
+   "summary": "Glossary identifies dinar and dirham simply as gold and silver coins, while the later course uses dirhams of account.",
+   "decision": "fixed",
+   "reason": "dinar and dirham glosses note the unit-of-account use; murabaha gloss says the classical sale may be cash or credit and that modern bank financing commonly uses deferred payment.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-007",
+   "severity": "medium",
+   "location": "Specification pp. 22–23; 12.1–12.4",
+   "summary": "Final blueprint gives 5% to O8 (creation of a historical analysis), but its described three parts do not specify a creation task; a separate authentic essay already assesses O8.",
+   "decision": "fixed",
+   "reason": "The final's description now maps O8's 5 per cent to the short source-based paragraph of part three and states that the full O8 analysis is the separate institution analysis.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-008",
+   "severity": "low",
+   "location": "Module 1, 1.1 pp. 26–32",
+   "summary": "Jerusalem “has been ruled from Istanbul since then until the end of the First World War” is tense-confused and imprecise: British forces took Jerusalem in December 1917, before the war ended.",
+   "decision": "fixed",
+   "reason": "Rewritten in the past tense: Jerusalem was ruled from Istanbul from 1516-17 until British forces took the city in December 1917, during the First World War (December 1917 checked on the Wikipedia article on the Battle of Jerusalem, 1917).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-009",
+   "severity": "medium",
+   "location": "Module 1, 1.1 pp. 26–32",
+   "summary": "Founding is taught only as the 1550s despite the stated aim to date it.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now reports that published descriptions date the founding deed to 1552 and catalogue a later charter of 964/1556-57, states that these were not checked against Singer, keeps deed, additions and opening apart, and still teaches the decade. Dates checked on the Wikipedia article Haseki Sultan Imaret (which cites Stephan 1944 for 24 May 1552 and the Discover Islamic Art record of the 964 charter); no Singer page given because none could be verified.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-010",
+   "severity": "medium",
+   "location": "Module 1, 1.1 pp. 27–32; 1.2, 1.4",
+   "summary": "The course generalizes from Ottoman miri tenure to the exact Haseki assets and says the endowment owned a claim to produce and not the villages.",
+   "decision": "fixed",
+   "reason": "The claim is now scoped: where a village on state land was assigned, the endowment held a tax claim; imperial endowments could also rest on land granted as private property and on rent-bearing buildings; the asset-by-asset list is in Singer and not given. The village-to-bowl chain is labelled a reconstruction of the usual pattern, not a record of each step; worked example, model answer, correction and summary aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-011",
+   "severity": "medium",
+   "location": "Module 1, 1.1 pp. 28–29",
+   "summary": "Claim that Ottoman endowments “of every kind claimed descent” from the Khaybar report exceeds the evidence and conflicts with the following admission that the report does not establish what the founders thought.",
+   "decision": "fixed",
+   "reason": "'Ottoman endowments of every kind claimed descent' replaced by: the jurists commonly cited the Khaybar report as the precedent; no intention is imputed to founders.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-012",
+   "severity": "high",
+   "location": "Module 1, 1.2 pp. 33–40",
+   "summary": "The actual Haseki beneficiary classes, sequence, portions and staff are not supplied.",
+   "decision": "fixed",
+   "reason": "Partial. The real deed's categories and order cannot be given (Singer's translation not available to check, and none may be invented). The lesson now says the course supplies no extracts and does not state the Haseki categories or order, labels Wadi al-Tin as a practice text, and the 1.2 objectives are revised to practising on a composed deed.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-013",
+   "severity": "medium",
+   "location": "Module 1, 1.2 pp. 34–36, 39–40; 8.2",
+   "summary": "Maintenance priority and powers to adapt founder conditions are stated generally for “the jurists,” with Ibn Abidin as the only named authority in the immediate discussion; his nineteenth-century Hanafi synthesis does not alone show sixteenth-century Ottoman practice.",
+   "decision": "fixed",
+   "reason": "Partial. Maintenance priority and the founder's-stipulation maxim are now attributed to the Hanafi books as Ibn 'Abidin summarises them in the nineteenth century; the lesson says this does not show sixteenth-century Ottoman practice and that the judge's power to adapt had debated limits. No period court evidence was added (none verifiable here).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-014",
+   "severity": "high",
+   "location": "Module 1, 1.3 pp. 43–47",
+   "summary": "Exercise c2 treats the steward’s allegation of missing grain as established disruption.",
+   "decision": "fixed",
+   "reason": "c2 now keys the steward's allegation (with an added distractor treating the disruption as established); What it shows separates reported, proposed, interested-assertion and court-recorded items; What it does not show, worked example, q7 model and summary no longer treat the cuts, the repair or the settlement as established, and treat the order as issued, not implemented.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-015",
+   "severity": "medium",
+   "location": "Module 1, 1.4 pp. 50–56; 12.1–12.4",
+   "summary": "The P/R/I taxonomy treats all deed contents as prescription, even the founder’s identity, and all contemporary records as practice, even orders and allegations.",
+   "decision": "fixed",
+   "reason": "Marks are now applied to claims, not whole documents: attestation in a deed (the founder's identity) is R, a recorded complaint is R only for the fact of complaint, an order's issue is R and its content P. The founder row no longer says 'P and background'; the c2 item on the imperial order explains the split.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-016",
+   "severity": "medium",
+   "location": "Module 1, 1.4 pp. 51–55",
+   "summary": "Eight headings become nine with Meaning added but exercises and summary still teach eight.",
+   "decision": "fixed",
+   "reason": "Partial. 'Meaning' is now a separate optional field, not a ninth heading, so the eight headings stay consistent across exercises and summary. The Beneficiaries row says it is not filled because the course does not reproduce Singer's list; the Flows row gives no R mark because no particular record is cited. A real, source-located R entry could not be added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-017",
+   "severity": "high",
+   "location": "Module 2, 2.1 pp. 58–60",
+   "summary": "Arabic Qur’an text is printed inline for 9:60, 8:41, 59:7 and 9:29, including repeated instances.",
+   "decision": "fixed",
+   "reason": "The lesson text gives these verses only as [[quran:]] references; the Arabic in the PDF is the exporter rendering those markers from the frozen Tanzil files, not typed lesson text. The English near-renderings were removed: the eight heads are now given as the jurists' list derived from 9:60 (attributed to Abu 'Ubayd and al-Mawardi), and the 'pay tribute readily' gloss of 9:29 is replaced by a reference-only line noting that its expressions were discussed by exegetes and jurists. The summary table now says the heads are those the jurists derive from the verse.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-018",
+   "severity": "high",
+   "location": "Module 2, 2.1 pp. 58–65",
+   "summary": "The vegetable-plot worked example automatically charges half-tithe.",
+   "decision": "fixed",
+   "reason": "The worked example now uses a well-irrigated wheat field, 'if the crop is liable'; the lesson states that the irrigation rule sets the rate only after liability is established, that Abu Hanifa is reported to have taken the tithe on almost all produce including vegetables while most other jurists, his two pupils among them, limited it to staples with a minimum harvest, and that the example is a historical description, not a zakat or tax calculation.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-019",
+   "severity": "medium",
+   "location": "Module 2, 2.1 pp. 59–65",
+   "summary": "Jizya is explained as the counterpart of protection, military exemption and zakat exemption as though this were a uniform rationale.",
+   "decision": "fixed",
+   "reason": "The single rationale for jizya is replaced by attributed, varied explanations (protection, exemption from military service, contrast with zakat), with differing exemptions and treaty arrangements by place and period, and normative explanations kept apart from recorded settlements.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-020",
+   "severity": "medium",
+   "location": "Module 2, 2.1 pp. 58–65",
+   "summary": "The zakat categories and separate treasury envelopes are presented as uniform, with the Hanafi position on reconciliation of hearts compressed into “lapsed”; the status of this category and inter-account transfers need precise school attribution.",
+   "decision": "fixed",
+   "reason": "The 'lapsed' compression is replaced: the Hanafi books report that 'Umar stopped paying the head and treat it as no longer paid, whether this was suspension or a lasting end was discussed, and other schools kept it available. Account segregation was already qualified in the lesson (transfers differ from author to author) and is left as is.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-021",
+   "severity": "medium",
+   "location": "Module 2, 2.1 p. 61",
+   "summary": "Bukhari 1483 translation says “rain-fed channels,” a doubtful rendering of the naturally watered category (athari); it omits the distinct natural/root-water sense.",
+   "decision": "fixed",
+   "reason": "'Rain-fed channels' replaced by 'naturally watered (athari)', with a note that commentators explain athari as land that drinks without labour, by roots or natural channels, as against drawn water.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-022",
+   "severity": "low",
+   "location": "Module 2, 2.1 pp. 62–63",
+   "summary": "q3 asks for prescription, practice or neither, but only two categories are present.",
+   "decision": "fixed",
+   "reason": "q3 prompt no longer offers 'or neither'; the worked example now describes four payers and one allocation question, and says it is a historical description, not a calculation.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-023",
+   "severity": "medium",
+   "location": "Module 2, 2.2 pp. 68–74",
+   "summary": "The text attributes modern incentive arguments (effort, risk-sharing, administration cost and long-term revenue) to Abu Yusuf as if all were his own explicit reasons.",
+   "decision": "fixed",
+   "reason": "The reasons for the share are now split into the kind of reason the book gives (fairness in a bad year, less harshness) and the lesson's economic reconstruction (fairness to the treasury, encouragement of cultivation), labelled as such. The fixed charge is qualified: books and records also know remission or reduction after disaster. No exact passages added (Ben Shemesh not available to check); partial on that point.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-024",
+   "severity": "medium",
+   "location": "Module 2, 2.2 pp. 69–74",
+   "summary": "Tax farming is said to need no clerks and its only possible increase in profit to be illegal overcollection; savings in collection costs or higher lawful collections can also raise profit.",
+   "decision": "fixed",
+   "reason": "Absolute claims made conditional: tax farming needs fewer of the treasury's own clerks rather than none; the tax farmer could also gain by efficient collection, but the book fears overcollection; a short term weakens his stake though hope of renewal may restrain him. Objections are framed as the incentives the contract creates; model answer and summary aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-025",
+   "severity": "high",
+   "location": "Module 2, 2.3 pp. 78–82",
+   "summary": "Bukhari 2334 translation says Umar would divide the conquered village “among its people,” liable to be understood as the local inhabitants.",
+   "decision": "fixed",
+   "reason": "The Bukhari 2334 course translation now reads 'among those entitled to it', with a note that the Arabic says literally 'its people' (ahliha) and in context means the fighters entitled to a share, and that the question is division of land, not of the population.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-026",
+   "severity": "high",
+   "location": "Module 2, 2.3 p. 79",
+   "summary": "Full Arabic verse passages for 59:6 and 59:10 appear in the discussion, including repeated 59:10 and English paraphrase of its wording.",
+   "decision": "fixed",
+   "reason": "The verses stay as references 59:6 to 59:10 (the Arabic in the PDF is the exporter rendering [[quran:]] markers from Tanzil); the descriptive gloss of the sura and the 'in substance' paraphrase of 59:10 were removed, and 'Umar's argument is now reported as the revenue books attribute it to him. No Abu 'Ubayd locator added (none verifiable); partial on that point.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-027",
+   "severity": "medium",
+   "location": "Module 2, 2.3 pp. 76–82",
+   "summary": "Worked example equates Bukhari’s death year with date of the collection.",
+   "decision": "fixed",
+   "reason": "The worked example now says 256/870 is al-Bukhari's death date, kept apart from compilation and report; Qudama is introduced as a later author written about a century later for comparison; the Abu 'Ubayd plan is labelled the lesson's schematic outline of subjects, not the table of contents, and edition order may differ.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-028",
+   "severity": "medium",
+   "location": "Module 2, 2.3 pp. 76–82",
+   "summary": "The claim that Kitab al-Amwal was composed with the support of Abd Allah b.",
+   "decision": "fixed",
+   "reason": "The unlocated patronage detail is removed: the lesson says some accounts link his career to the Tahirid governors but no biographical source for a link with this book has been located, so not to rely on it. 'Each report has a chain' and 'every section ends with a verdict' are qualified to most reports and many sections (cloze, summary, method paragraph aligned). No representative real section added (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-029",
+   "severity": "medium",
+   "location": "Module 2, 2.4 pp. 83–85",
+   "summary": "Abbott’s 1938 edition is described as the letters in Greek and Arabic; the publisher identifies the volume as five Arabic papyri, not an edition of the whole Greek correspondence. https://isac.uchicago.edu/publications/kurrah-papyri-aphrodito-oriental-institute .",
+   "decision": "fixed",
+   "reason": "Verified on the ISAC (Oriental Institute) publications page: Abbott's 1938 volume presents five Arabic papyri from the Oriental Institute collection. The source note and lesson now say so and distinguish it from the wider Greek, Arabic and Coptic archive published elsewhere; no Greek document identifiers added (not verifiable here), so statements on the Greek letters are marked as the general account. Partial.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-030",
+   "severity": "medium",
+   "location": "Module 2, 2.4 pp. 85–91",
+   "summary": "Mixed payments in grain and coin do not establish whether a fixed assessment or crop share was used, despite being repeatedly described as confirmation of those two forms.",
+   "decision": "fixed",
+   "reason": "Payment medium is now separated from assessment base throughout: mixed payments are 'compatible' with the books, not confirmation of either form; text, worked example, c2 item, comparison table, model answer, summary and card aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-031",
+   "severity": "medium",
+   "location": "Module 2, 2.4 pp. 86–91",
+   "summary": "Dennett’s position on conversion and tax is compressed into a general claim about Umayyad finances.",
+   "decision": "fixed",
+   "reason": "Partial. The compressed empire-wide claim is replaced: Dennett is described as examining the reports region by region, the lesson states that the question turns on keeping the personal poll tax apart from the land tax that stayed with the land, gives no page and does not summarise his regional conclusions (not verifiable here), names no later critic (none checked), and warns against a single empire-wide account. Card aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-032",
+   "severity": "high",
+   "location": "Module 3, 3.1 pp. 92–100",
+   "summary": "The surviving Kitab al-Kasb is treated almost throughout as al-Shaybani’s own text, despite its complex transmission and the commentary traditionally associated with al-Sarakhsi.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the surviving text is commonly described as coming down with a commentary associated with al-Sarakhsi, that a sentence in an edition may be transmitted text, addition or commentary, that the course has not separated the layers, and that 'al-Shaybani argues' means 'the book transmitted under his name argues'. The 3.1 thesis objective is revised accordingly. No edition-level attribution of each argument (not verifiable here).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-033",
+   "severity": "high",
+   "location": "Module 3, 3.1 pp. 94, 97",
+   "summary": "Inline Arabic verses 62:10, 73:20 and 21:80 (the last repeated in the worked example) and English descriptions closely rendering their content appear.",
+   "decision": "fixed",
+   "reason": "The Arabic of 62:10, 73:20 and 21:80 in the PDF comes from the exporter rendering [[quran:]] markers from the frozen Tanzil files, not from typed lesson text. The English near-renderings in the Learn section and the worked example were removed; the verses are now cited by reference as verses that writers on earning cite on seeking God's bounty and on David's craft.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-034",
+   "severity": "medium",
+   "location": "Module 3, 3.1 pp. 94–100",
+   "summary": "The objective promises the ranking of the four ways of earning, but the lesson leaves the ranking unresolved and asks learners to obtain it elsewhere.",
+   "decision": "fixed",
+   "reason": "The 3.1 objective now asks for the criteria by which the book compares the ways of earning and why summaries of its ranking differ, matching what the lesson teaches (the ranking itself is not verifiable here). The ascetics' view and their 'usual reply' are now labelled as the opponent as the transmitted text portrays him, with no ascetic author's own statement cited.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-035",
+   "severity": "medium",
+   "location": "Module 3, 3.1 p. 96",
+   "summary": "Muslim’s collection is called among the tradition’s soundest on the authority of unnamed “scholars of hadith.” This is a collection-level assessment, not an explicit course grading of the individual report, but does not meet the named-attribution standard if used as an authentication claim.",
+   "decision": "fixed",
+   "reason": "The collection-level soundness statement attributed to unnamed scholars is removed; the lesson now only identifies the report by collection and museum record and says it does not grade it.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-036",
+   "severity": "high",
+   "location": "Module 3, 3.2 pp. 103–109",
+   "summary": "Arabic text of 83:1 and 83:3 is printed inline and the English sentence closely paraphrases the passage.",
+   "decision": "fixed",
+   "reason": "The Arabic in the PDF is the exporter rendering [[quran:83:1]] to [[quran:83:3]] from Tanzil, not typed text. The English paraphrase is removed: the verses are cited by reference as the opening verses of sura 83 on short measure, with al-Ghazali's use attributed to the summarised passage. Same paraphrase removed in 6.2.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-037",
+   "severity": "high",
+   "location": "Module 3, 3.2 pp. 104, 106–109",
+   "summary": "q3 and the model answer classify not pressing a debtor in difficulty as merely discretionary excellence.",
+   "decision": "fixed",
+   "reason": "The lesson now states that in Sunni law respite for a genuinely insolvent debtor is a duty the jurists draw from Qur'an 2:280 (reference only), and that the counsel lies beyond it (lenience without proven insolvency, more time than owed, remission), with disputed debts and solvent delay noted as different questions. q3's key is now remission; a distractor on respite for the insolvent explains why it is a duty; model answer and summary aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-038",
+   "severity": "high",
+   "location": "Module 3, 3.2 pp. 104–109",
+   "summary": "The teaching rule “what a judge can order is law; what he cannot is counsel” falsely equates non-enforceability with non-obligation.",
+   "decision": "fixed",
+   "reason": "The enforcement rule is now a signal, not a test: the lesson distinguishes validity in court, judicial enforceability, being binding before God and recommended excellence, and the explain line and summary no longer equate non-enforceable with counsel.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-039",
+   "severity": "medium",
+   "location": "Module 3, 3.2 pp. 103–108",
+   "summary": "The wet-grain case fits both concealing a defect and false praise/measure; forced single classification c1 is ambiguous. q7 model lists market manuals as evidence of actual conduct, although the course later calls them prescription.",
+   "decision": "fixed",
+   "reason": "The wet-grain item in c1 is replaced by a plain false-praise case, and its why note (and the Learn text) says the wet-grain case may fall under two headings with a reason; the q7 model now treats inspector manuals as evidence of expected practice and feared frauds, not incidence, and names inspection records for practice.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-040",
+   "severity": "medium",
+   "location": "Module 3, 3.3 pp. 111–117",
+   "summary": "The exact Arabic labels of al-Dimashqi’s three merchants, dating and source of the classification are presented without a named edition or page.",
+   "decision": "fixed",
+   "reason": "Partial. The unverified Arabic labels of the three merchants are removed, with a note that the edition's terms are to be taken from an edition; the lesson says the book displays commercial knowledge without asserting the author's occupation; the time/distance/trust scheme is labelled the course's teaching synthesis. No Ritter page added (not verifiable).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-041",
+   "severity": "high",
+   "location": "Module 3, 3.4 pp. 118–127",
+   "summary": "Price-setting and hoarding surveys omit the Maliki school from the main school comparison (table lists Hanafi, Shafi’i and Hanbali only).",
+   "decision": "fixed",
+   "reason": "Partial. The Maliki school is added: a paragraph on its starting texts and its separate treatment of market regulation, sellers' pricing and hoarding (no outline of its price-fixing position, since none could be checked), and a Maliki row in the hoarding table (any goods people commonly need, not food alone), cited as reported from Ibn Rushd al-Jadd's al-Bayan wa-l-tahsil vol. 7 p. 360 by the Jordanian General Iftaa' Department fatwa no. 3856, opened and checked; added as a source used only as a report of the school position.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-042",
+   "severity": "medium",
+   "location": "Module 3, 3.4 pp. 120–123; 6.3",
+   "summary": "The price-intervention conditions are described as a single last-resort rule justified only by wrongdoing, then the lesson acknowledges that Ibn Taymiyya discusses compelled supply when people need it.",
+   "decision": "fixed",
+   "reason": "The 'single last-resort rule justified only by wrongdoing' is replaced: the Hanafi ground and Ibn Taymiyya's distinct grounds (collusion, refusal, monopoly, need) are attributed separately. The Muwatta' report is described as a balagh with no chain between Malik and 'Umar, recording what Malik transmitted as 'Umar's rule, not a verified act of government, with no grade assigned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-043",
+   "severity": "high",
+   "location": "Module 4, 4.1 p. 131",
+   "summary": "Inline Arabic Qur’an passage appears in the commenda discussion despite reference-only policy.",
+   "decision": "fixed",
+   "reason": "The Arabic in the PDF at 4.1 is the exporter rendering [[quran:73:20]] from Tanzil, not typed text. The lesson's English gloss of the verse ('those who travel for the bounty of God') is removed; it now says the jurists link the term to a verse they cite on travelling in the land, by reference only.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-044",
+   "severity": "medium",
+   "location": "Module 4, 4.1 pp. 128–136; 10.3, 11.2",
+   "summary": "The rule that a fixed sum is void in all four schools needs precision: invalid profit allocation is not necessarily identical in its legal consequence across schools, and liability for misconduct, negligence or breach must be distinguished from ordinary business loss.",
+   "decision": "fixed",
+   "reason": "'Void in all four schools' replaced by: the books cited treat a fixed sum or a capital guarantee as invalid, and the schools differ on the consequences for the rest of the contract and for what the worker is owed (not set out here); liability for misconduct, negligence or breach is distinguished from ordinary business loss. Rule list, worked example and summary aligned. No school-by-school locators added (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-045",
+   "severity": "high",
+   "location": "Module 4, 4.2 pp. 137–146",
+   "summary": "No real Geniza letter or account is analyzed despite the specification’s promise of three translated letters and one account.",
+   "decision": "fixed",
+   "reason": "Partial. No real Geniza letter can be analysed with a verified shelfmark here. The lesson now states that its letters are training exercises, not historical evidence, that no real letter is analysed, and points to Goitein's Letters of Medieval Jewish Traders and the Princeton Geniza Project database (checked online) for real documents, citing no shelfmark. The citation of the second composed paper is corrected to a note from an agent to the owner of goods.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-046",
+   "severity": "medium",
+   "location": "Module 4, 4.3 pp. 147–155",
+   "summary": "Hawala is said to release the original debtor without qualification, although recourse and release have school-specific exceptions.",
+   "decision": "fixed",
+   "reason": "Partial. Hawala release is now 'on the main view', with schools' conditions and exceptions noted (Hanafi recourse in certain cases where the debt cannot be recovered). The Ibn Hawqal passage is marked as not located in an edition, with no page. The bill-of-exchange comparison now separates suftaja, sakk, hawala and bill, and says a written payment order is not thereby a negotiable instrument.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-047",
+   "severity": "medium",
+   "location": "Module 4, 4.4 pp. 156–164",
+   "summary": "Udovitch’s argument that legal forms developed in close contact with trade is taught via resemblance, largely through secondary summaries.",
+   "decision": "fixed",
+   "reason": "Partial. A caution 'Compatibility is not direction' is added with competing explanations (jurists adapting to custom, merchants adopting legal forms, a shared older custom), and the lesson says plainly that it supplies no matched pair of a legal passage and a real dated document, pointing to Udovitch's own examples.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-048",
+   "severity": "high",
+   "location": "Module 5, 5.1 p. 166",
+   "summary": "Arabic Qur’an passage appears inline in a coin legend discussion.",
+   "decision": "fixed",
+   "reason": "The Arabic in the PDF at 5.1 is the exporter rendering [[quran:9:33]] from Tanzil, not typed text; the lesson types no verse wording. The coin description now cites the reference, notes that catalogues cite 9:33 with close parallels at 61:9 and 48:28 and that inscriptions vary, and anchors the layout on a documented 77 AH dinar in the Khalili Collections (catalogue entry on Google Arts and Culture, opened and checked), added as a source. No coin image is shown (not available to the course).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-049",
+   "severity": "medium",
+   "location": "Module 5, 5.1 pp. 165–173",
+   "summary": "The nominal dinar/dirham weight standards are taught as metrological facts without adequately differentiating legal ratio, measured weight, fineness, regional variation and coin of account.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the 4.25 g and 2.97 g figures are standard gross weights around which actual coins vary, that fine metal depends on fineness and both vary by mint and period, distinguishes coins from dinars and dirhams of account, and states that the course does not yet show catalogued coins with accession numbers, weights and mints. The spec's module 5 practice line no longer promises coin images.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-050",
+   "severity": "medium",
+   "location": "Module 5, 5.2 pp. 174–181",
+   "summary": "Al-Maqrizi’s proposed monetary remedy and three causes are taught from a summary of Allouche rather than the relevant passages.",
+   "decision": "fixed",
+   "reason": "Partial. The remedy paragraph now states that the summary follows Allouche and the course's paraphrase with no page, separates diagnosis, proposed units of account and practical arrangements (gold, scarce silver, limited copper), labels 'gold and silver as the measure' as a short label rather than al-Maqrizi's formula, and says the remedy is his proposal, not the course's conclusion. No passage locators added (not verifiable).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-051",
+   "severity": "medium",
+   "location": "Module 5, 5.3 pp. 182–189",
+   "summary": "The six-element price datum does not include quality/grade, wholesale versus retail quantity, seasonal timing or whether a quoted value is a price paid, asking price or assessed value; source kind partly addresses this but cannot substitute for the transaction fields.",
+   "decision": "fixed",
+   "reason": "Partial. The checklist now adds comparability questions (quality or grade, wholesale or retail quantity, whether the figure is a price paid, asking price, official rate or valuation, and season), distinguishing a comparable datum. No real record with a locator is shown; the lesson says so.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-052",
+   "severity": "high",
+   "location": "Module 5, 5.4 pp. 191–196",
+   "summary": "The nominal-to-silver calculation multiplies dirhams of account by assumed silver per physical coin, although a unit of account need not equal a particular coin.",
+   "decision": "fixed",
+   "reason": "The conversion now uses an explicit assumed fine-silver equivalent of one dirham of account (unit of account kept apart from coin); the additive '100 of 190 percentage points' decomposition is replaced by multiplicative factors (90/31 = 2.90, 180/89.9 = 2.00, 2.9/2.0 = 1.45, product 2.90, all checked), with a note that any allocation must state its method (e.g. log shares); the result is called a silver price, not a real price.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-053",
+   "severity": "medium",
+   "location": "Module 5, 5.4 pp. 191–196",
+   "summary": "The table has three displayed columns but refers to a sixth source-kind column.",
+   "decision": "fixed",
+   "reason": "The 'sixth column' reference is corrected to the third column; year 5 is described as the dataset describes it (said to be the famine height), with selection for extremeness a hypothesis, also in What it does not show; the zero-baseline rule is replaced by a requirement to make the scale and its start plain (zero often clearest, not required), keep gaps and give the table as an accessible alternative; summary aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-054",
+   "severity": "high",
+   "location": "Module 6, 6.1 pp. 199, 201; 6.2 p. 210; 6.3 p. 217",
+   "summary": "Arabic Qur’an verse text appears in the discussions of hisba, market fraud and public duties.",
+   "decision": "fixed",
+   "reason": "The Arabic in the PDF at 6.1, 6.2 and 6.3 is the exporter rendering [[quran:]] markers (3:104, 49:12, 24:27-28, 83:1-3, 3:110) from Tanzil, not typed lesson text. The English renderings were removed: 6.1's gloss of 3:104, 6.2's paraphrase of 83:1-3, 6.3's description of 3:104 and 3:110 and the 3:104 passage note and What it shows line; each verse is now cited by reference as a verse the jurists cite, with juristic readings kept distinct.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-055",
+   "severity": "medium",
+   "location": "Module 6, 6.1 pp. 198–206",
+   "summary": "Al-Mawardi’s limits on disputed matters are summarized as an unqualified prohibition against condemning any issue jurists differ on.",
+   "decision": "fixed",
+   "reason": "The unqualified 'may not object to a matter on which the jurists differ' is replaced: al-Mawardi's discussion turns on the kind of question, the inspector's qualification for independent judgement and his administrative authority, with no blanket rule; the common core is labelled a short summary, not a modern enforcement rule; summary and card aligned. No subsection locator added (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-056",
+   "severity": "medium",
+   "location": "Module 6, 6.2 pp. 207–215",
+   "summary": "The statement that the manual’s chapters follow the order of a market inspector’s walk is a narrative inference, not established by a table of contents.",
+   "decision": "fixed",
+   "reason": "The walk is now labelled the lesson's analogy, not a documented route or table of contents (text, explain, summary, card); the author's death date and Syrian connection are marked probable. No identified Buckley chapter added (partial); the spec's module 6 primary_source no longer promises an Arabic chapter.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-057",
+   "severity": "medium",
+   "location": "Module 6, 6.3 pp. 216–224",
+   "summary": "Claim that most market wrongs are wrongs of knowledge is an unattributed quantitative/general characterization of Ibn Taymiyya’s list.",
+   "decision": "fixed",
+   "reason": "'Most market wrongs are wrongs of knowledge' is now the course's lens, not a count or Ibn Taymiyya's claim, with usury and collusion noted as other kinds; the wage of the like under compulsion is distinguished from an observed market rate (the standard of ordinary conditions sets the compensation owed), attributed as his view; summary aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-058",
+   "severity": "high",
+   "location": "Module 6, 6.4 pp. 225–233",
+   "summary": "The objective promises two cases from Stilt, including named inspectors and chronicle evidence, yet the summary and exercises teach a generic chronicle-reading method.",
+   "decision": "fixed",
+   "reason": "Partial. No real Stilt cases can be supplied (none verifiable here and none may be invented). The lesson now says it presents no real case from her book and uses a composed entry, and tells a learner with access what to record for two cases; the 6.4 objective is revised to her general argument and two cases if her book is available.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-059",
+   "severity": "medium",
+   "location": "Module 7, 7.1 pp. 234–242",
+   "summary": "The dynasty tax theory is sometimes taught as a universal causal sequence.",
+   "decision": "fixed",
+   "reason": "The lesson now separates Ibn Khaldun's own conditioned historical argument, the course's schematic chain and modern causal testing, and says no chain proves how revenue responds to rates in any economy. No Muqaddima subsection locator added (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-060",
+   "severity": "medium",
+   "location": "Module 7, 7.2 pp. 243–251",
+   "summary": "The summary conflates kasb (gain/acquisition) and modern profit, and describes surplus as capital without distinguishing Arabic terms, Rosenthal’s rendering and modern economic meanings.",
+   "decision": "fixed",
+   "reason": "Partial. 'Profit' is now marked as Rosenthal's English for kasb, meaning gain or acquisition by effort, not modern accounting profit; 'capital' is glossed as wealth kept beyond need, not a modern theory of capital, with a note that the Arabic word at each point was not checked. No Rosenthal page added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-061",
+   "severity": "medium",
+   "location": "Module 7, 7.3 pp. 252–260",
+   "summary": "Schumpeter is represented as excluding the whole Arabic-writing world, and Ghazanfar’s edited collection as making one unified transmission claim.",
+   "decision": "fixed",
+   "reason": "Partial. Ghazanfar's volume is now described as essays by different contributors without one unified argument, with existence and transmission weighed differently by each, to be read essay by essay; Schumpeter's treatment of Arabic writers is now 'as his critics present it' (mainly as transmitters of Greek learning), not exclusion of the whole Arabic-writing world. No Schumpeter page or named contributors added (not verifiable).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-062",
+   "severity": "medium",
+   "location": "Module 7, 7.4 pp. 261–269",
+   "summary": "Forced labels “supported, stretched, anachronistic” obscure the difference between a limited modern analogy, an unsupported priority claim and false identity of theories.",
+   "decision": "fixed",
+   "reason": "The method now treats supported/stretched/anachronistic as guides, names the three faults (overextended analogy, unsupported priority, false identity of theories), asks for claim, passage, comparison and confidence, and credits defended alternatives; the labour-value verdict is limited to the claim as worded, noting that a qualified claim of a parallel would not be anachronistic.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-063",
+   "severity": "medium",
+   "location": "Module 8, 8.1 pp. 270–278",
+   "summary": "The founder is described as present only through her words, but founders could serve as administrators, retain stipulated powers and act during life.",
+   "decision": "fixed",
+   "reason": "The founder's presence is now qualified: in her lifetime she may administer or keep stipulated powers, which the schools treat differently, and only after her death is she present through her words; 'Umar's Khaybar waqf is now classified as mixed 'by later analytical categories', with the note that the report does not use those words (text and summary).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-064",
+   "severity": "medium",
+   "location": "Module 8, 8.2 pp. 279–287",
+   "summary": "The founder’s stipulation maxim and rules on judicial discretion are taught in broad terms; the lesson attributes an interpretation to Ibn Taymiyya without locating the text and uses al-Khassaf as a generalized Hanafi authority.",
+   "decision": "fixed",
+   "reason": "Partial. Ibn Taymiyya's reading of the maxim is now 'reported as' and marked as not located in the Fatawa; the lesson separates interpretation of a condition from whether it binds, and notes school differences on removal and exchange. No exact passages added (not verifiable here).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-065",
+   "severity": "medium",
+   "location": "Module 8, 8.3 pp. 288–296",
+   "summary": "Common one-year house/three-year land limits and double-rent/hikr devices are generalized beyond their school and local historical settings; judge’s approval alone is not a complete rule for all forms of substitution or borrowing.",
+   "decision": "fixed",
+   "reason": "The one-year/three-year limits are now attributed to the later Hanafi books (Ibn 'Abidin) as one school's reported norm, with other schools, periods and courts differing; hikr and double rent are described as historical devices with conditions varying by place and court, with no instruction about their use today. Judges' approval rule left as the Hanafi books' condition (partial: no jurisdiction-by-jurisdiction detail).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-066",
+   "severity": "high",
+   "location": "Module 8, 8.4 pp. 297–305",
+   "summary": "The Ottoman cash-waqf dispute is reduced to Ebussuud and Birgivi, leaving out the major earlier opponent Çivizade and the role of Sofyalı Bali Efendi; distinct disputes over validity of cash as corpus and financing practices are compressed.",
+   "decision": "fixed",
+   "reason": "A chronology section adds Civizade (opponent in the 1540s, his treatise, dismissal as chief jurist in 1541 and Mandaville's doubt that cash waqf caused it, his criticism of Ebussuud's authorities), Bali Efendi (contemporary account of how the dispute began) and Birgivi's al-Sayf al-sarim of 1572; separates the corpus question from the financing question; corrects Ebussuud's ground on Zufar (he disclaimed reliance on Zufar though many cited sources rest on him) in text, c2 item, worked example, model, rubric, summary and card; notes that his fatwas do not address general validity. All checked against Mandaville's notes on the Cambridge Core page (opened); no page numbers within the article cited beyond the article range (partial). Bali Efendi's own position is not stated, as it could not be verified.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-067",
+   "severity": "medium",
+   "location": "Module 9, 9.1 pp. 306–315",
+   "summary": "Examples of services are listed as documented but often lack actual deed IDs or pages; the broad assertion that women and men are treated identically regarding capacity to endow omits school-specific restrictions (e.g. legal capacity and married women’s dispositions in some Maliki treatments).",
+   "decision": "fixed",
+   "reason": "Partial. Capacity to endow is now scoped to the Hanafi manuals, with a note that other schools (reviewers point to Maliki rules on a married woman's gifts, not verified by the course) may differ; patron, dedicator and funder are distinguished; the services are now 'examples reported in the studies' with no deed numbers or pages claimed (summary and card aligned). No documented deed IDs added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-068",
+   "severity": "high",
+   "location": "Module 9, 9.2 pp. 316–324",
+   "summary": "The specification requires tracing two frequently quoted estimates of endowed land to original sources, yet the summary describes a generic method without an actual traced figure.",
+   "decision": "fixed",
+   "reason": "Partial. No real estimate could be traced and none is supplied from memory. The lesson now says it traces no real published estimate, that its chains are composed, and that a trace failing to reach an original count is to be reported as a failed trace; the 9.2 objective is revised accordingly.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-069",
+   "severity": "medium",
+   "location": "Module 9, 9.3 pp. 325–333",
+   "summary": "Çizakça’s 2000 book is cast as the reply to Kuran’s 2011 book without chronological qualification.",
+   "decision": "fixed",
+   "reason": "The lesson now notes that Cizakca's book (2000) predates Kuran's (2011) and is used as prior counter-evidence, not a direct reply; the no-pooling and no-legal-person points are attributed as Kuran's contested thesis; the corporation claim is narrowed (no legal person for business, not no durable organisations); model and rubric aligned. No dated direct critique added (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-070",
+   "severity": "medium",
+   "location": "Module 9, 9.4 pp. 334–342",
+   "summary": "The modern reform timeline supplies years but not operative law identifiers, provisions or exceptions.",
+   "decision": "fixed",
+   "reason": "Partial. 'Abolished' is now qualified (forward effect, transitional rights, charitable shares within mixed endowments); Egypt's Decree-Law No. 180 of 14 September 1952 and amending No. 342 of 1952 named (verified via the Manshurat database entry and a library record); sections 3 and 4 of the 1913 Act and section 2 of the 1930 Act described (verified against an online bare-act text and the 1930 Act text quoted from Indian Kanoon and the Bangladesh government copy). The Syrian Legislative Decree 76 of 1949 could not be verified and is not named; the Abul Fata case is not named.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-071",
+   "severity": "medium",
+   "location": "Module 10, 10.1 pp. 343–351",
+   "summary": "The modern movement’s origin is presented broadly and the 1976 conference as an institutional beginning; earlier institutions, publications and different genealogies need clearer dates.",
+   "decision": "fixed",
+   "reason": "A dated genealogy is added (writing from the 1930s and 1940s, al-Sadr 1961, Siddiqi Urdu 1969 and English 1973), the timeline separates these from the conference, foundation and bank dates, and the interest position is attributed to a named body: the OIC International Islamic Fiqh Academy Resolution No. 10 (10/2), second session, Jeddah, 22-28 December 1985 (verified on the IIFA's own page), with the other councils referred to FIQ301 and dissent noted without a ruling.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-072",
+   "severity": "medium",
+   "location": "Module 10, 10.2 pp. 352–360",
+   "summary": "Al-Sadr’s Twelver affiliation is clearly labelled, but the account of his zone of discretion and reception among Sunni readers is broad, with no named Sunni reception example in the summary.",
+   "decision": "fixed",
+   "reason": "Partial. The doctrine/science binary is now marked a teaching simplification, separating a science of behaviour under the doctrine from whether the texts contain a science; Sunni reception is now 'reported', with a note that no named Sunni reader with a located passage is given and that such a claim needs the writer's own text. No edition locator for al-Sadr added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-073",
+   "severity": "medium",
+   "location": "Module 10, 10.3 pp. 361–369",
+   "summary": "The 1983 Siddiqi edition is a legitimate cited edition, not the first English edition.",
+   "decision": "fixed",
+   "reason": "Siddiqi's original Urdu (1969) and first English version (Lahore, 1973) are added in 10.1 (text and timeline) and 10.3 (text and summary), with 1983 kept as the revised translation used; the summary distinguishes the proposal from actual banks' legal forms and current accounts. Verified on the Open Library record supplied by the reviewer (opened).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-074",
+   "severity": "medium",
+   "location": "Module 10, 10.4 pp. 370–378",
+   "summary": "An “available reply” to Kuran (doctrine does not need a new science) is a possible course reconstruction, not an identified published reply.",
+   "decision": "fixed",
+   "reason": "Partial. The reply from the doctrine/science distinction is labelled a course reconstruction not attributed to any respondent (text and summary); Siddiqi's later critique is marked as reported without located passages. No named respondents or pages added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-075",
+   "severity": "medium",
+   "location": "Module 11, 11.1 pp. 379–387",
+   "summary": "“First commercial bank to operate under the name” is a conventional claim about Dubai Islamic Bank but its criterion is ambiguous, given earlier savings experiments and institutions.",
+   "decision": "fixed",
+   "reason": "The Dubai Islamic Bank claim now states its criterion (first privately owned commercial bank with shareholders taking public deposits under the name), notes the earlier experiments it does not deny and that DIB's own page claims no general priority; dates are labelled by kind: DIB decree 12 March and opening 15 September 1975 (DIB history page), IsDB formal opening 20 October 1975, AAOIFI agreement 26 February 1990 and registration 27 March 1991, IFSB formed 3 November 2002 and operating 10 March 2003 (Wikipedia, consulted), Faisal Egypt Law 48 of 1977 and opening 5 July 1979 (bank's own page); sources and summary aligned. Kuwaiti and Sudanese dates not verified and left as usual accounts (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-076",
+   "severity": "high",
+   "location": "Module 11, 11.2 pp. 388–396",
+   "summary": "Balance sheet is described simply as liabilities where money came from and assets where it went; equity is also a funding source.",
+   "decision": "fixed",
+   "reason": "The balance sheet is now explained by assets = liabilities + equity, with equity as a funding source; profit-sharing investment accounts are said to be presented differently by standard and jurisdiction (liabilities, account holders' equity or a separate category); accounting classification is distinguished from legal form; the composed notes are labelled as two illustrative breakdowns, not a full balance sheet, with their fictional contractual assumptions identified. No named standard paragraph cited (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-077",
+   "severity": "medium",
+   "location": "Module 11, 11.2 pp. 388–396",
+   "summary": "Sale- and lease-based predominance is asserted without a dated dataset, jurisdiction or denominator.",
+   "decision": "fixed",
+   "reason": "Partial. The sale/lease predominance is now marked as a reported pattern with no dated dataset, jurisdiction or denominator; the sukuk structure is labelled one ijara structure among several, and legal title, beneficial ownership, recourse and asset-backed versus asset-based forms are distinguished. No industry report or locators added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-078",
+   "severity": "high",
+   "location": "Module 11, 11.3 pp. 397–405",
+   "summary": "The 2008 AAOIFI sukuk statement is reduced to repurchase at face value.",
+   "decision": "fixed",
+   "reason": "The 2008 statement is now described in its several points (real ownership and recorded transfer, no representation of debts, no manager loans for shortfalls, no nominal-value purchase undertaking by a partner, worker or agent but net asset, market, fair or agreed value, the ijara lessee exception, and boards reviewing documents and implementation), all attributed to the board; q4 item and q7 model aligned; the 11.3 objective no longer presents it as the industry correcting itself. Checked against secondary reproductions of the resolutions (blog of September 2009, practitioner summaries), not AAOIFI's own text, as the source entry says; no paragraph numbers given (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-079",
+   "severity": "medium",
+   "location": "Module 11, 11.3 pp. 397–405",
+   "summary": "“A standard binds no one unless adopted” is too broad unless adoption includes incorporation by contract, supervisor or law.",
+   "decision": "fixed",
+   "reason": "'Binds no one unless adopted' is replaced throughout 11.3 by force through regulator or law, contractual incorporation, or voluntary use; IFSB-10 is named with its date (December 2009, verified on the IFSB site via search results) and IFSB-31 noted as later; AAOIFI Shari'ah Standard 17 kept as named in the source list with a check note; the self-reference 'Fiqh Academy of lesson 11.3' corrected to the OIC Academy met in FIQ301 lesson 11.3 (also in 11.1's source note). Governance standard numbers not given (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-080",
+   "severity": "high",
+   "location": "Module 11, 11.4 pp. 409–415",
+   "summary": "Beck et al. is paraphrased as a larger share of assets in lending and a size-specific stability result, with no sample period or model/table.",
+   "decision": "fixed",
+   "reason": "The Beck et al. summary is rewritten from the published abstract (RePEc/EconPapers record, opened): few differences in business orientation with country-time controls, lower cost-effectiveness, higher intermediation ratio, better asset quality and capitalisation, wide variation by country and size, and in crises better capital and less disintermediation; the intermediation ratio is distinguished from loans/assets; group averages are not safety claims about any bank; full citation 37(2) 433-447 with DOI. No tables, period or estimates given (not checked in the paper; partial). Exercise item, model, rubric, worked example and summary aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-081",
+   "severity": "medium",
+   "location": "Module 11, 11.4 pp. 408–415",
+   "summary": "The defender’s assertion that law never judges contracts by the parties’ purposes is sweeping; the lesson itself recognizes disputes over devices.",
+   "decision": "fixed",
+   "reason": "Partial. The 'law never judges by purposes' reply is now one approach (the Shafi'i outward-form position reported in FIQ301 6.4) against Maliki and Hanbali attention to purpose; intent, legal validity and substance are distinguished; the replies are marked as lines of argument without named published defenders. No named defenders or locators added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-082",
+   "severity": "medium",
+   "location": "Module 12, 12.1 pp. 416–424",
+   "summary": "The research project depends on access to one primary and two scholarly sources, but the model log uses an invented hospital archive.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the model register is fictional and that the course supplies no complete open source pack with real document numbers, and points to open material it has cited (Princeton Geniza Project, the Khalili 77 AH dinar on Google Arts and Culture, Abbott's papyri edition from ISAC), each opened earlier in this review, telling learners to log each document's own identifier. No full packs with real document IDs or worked real source log added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-083",
+   "severity": "medium",
+   "location": "Module 12, 12.2 pp. 425–434",
+   "summary": "The model paragraph treats a petition about arrears as complicating a payment rule rather than clearly identifying an allegation of nonperformance.",
+   "decision": "fixed",
+   "reason": "The model paragraph now treats the petition as an alleged non-performance, distinguishes a petition from a finding and a factual contradiction from the deed's norm, and the weighing guidance now permits, and asks for, a qualified evidential conclusion on historical claims while keeping the no-ruling, no-advice boundary.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-084",
+   "severity": "medium",
+   "location": "Module 12, 12.3 pp. 435–444",
+   "summary": "The review studio checks source, advice and anachronism but lacks explicit checks for course-own hadith grading, typed scripture, school attribution and new authoritative interpretation, despite the advanced-course boundaries.",
+   "decision": "fixed",
+   "reason": "A boundary check is added after the three passes: no hadith grading in the essay's voice, no typed Qur'anic text in any language, school positions attributed, no new authoritative interpretation, scholars and works named, with a worked example; the faulty draft sentences are labelled exercises, not course or museum claims.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-085",
+   "severity": "medium",
+   "location": "Module 12, 12.4 pp. 445–454",
+   "summary": "The cumulative unseen deed is fictional and the course summary states modules 4–6 paired prescription with a record; the supplied examples often used invented records instead.",
+   "decision": "fixed",
+   "reason": "Partial. The summary now says the modules 4 to 6 records were often composed; the unseen deed is labelled an alternative fictional scenario, the review is said to use only composed evidence and to be separate from the final assessment. No real unseen document with a locator added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-001",
+   "severity": "high",
+   "location": "Module 3, lesson 3.4, PDF pp. 123–125",
+   "summary": "Worked example, steps 1 and 3: the record only reports that merchants bought at the old price and have not offered flour; it does not establish their intentions, the extent of the supply withheld, or the causal contribution to the doubling.",
+   "decision": "fixed",
+   "reason": "The 3.4 worked example now separates the facts reported from any inferred intent, says the Shafi'i purchase-time condition is not shown to be met on the stated facts, and rewrites steps 1, 3 and 4 accordingly; no ruling given.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-002",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4, PDF pp. 120–121",
+   "summary": "The lesson says al-Tirmidhi reports Sa‘id's storing oil and wheat as evidence that early authorities did not all read the report the same way.",
+   "decision": "fixed",
+   "reason": "Sa'id's reported practice is now described without imputing a rationale, the reconciliations are attributed to later scholars, and the unsupported 'camel fodder' detail is removed.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-003",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, PDF pp. 130–135",
+   "summary": "The incentive explanation claims a worker who receives a profit share has nothing to gain by falsely reporting a failed voyage, and says a flat-wage worker has no reason to work hard.",
+   "decision": "fixed",
+   "reason": "The incentive argument is now conditional: a profit share aligns interests on the declared result but cannot stop concealment, diversion or hidden effort, which is why the duty to account, liability for breach and trust networks mattered; a wage earner has weaker but not no reason to work hard. q6 model aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-004",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, PDF pp. 129–130",
+   "summary": "The c1 assessment asks whether isolated clauses are valid or void “on the view of all four schools”; it marks the presence of coined capital and a profit fraction as establishing validity.",
+   "decision": "fixed",
+   "reason": "c1 now asks whether each clause is consistent with or contrary to the rules as the cited books state them, notes that one clause does not make a whole contract valid, and drops the 'view of all four schools' framing; why notes and explain aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-005",
+   "severity": "low",
+   "location": "Module 4, lesson 4.2, PDF pp. 139–140",
+   "summary": "The first fictional letter says the goods went by the boat of Abu Ali.",
+   "decision": "fixed",
+   "reason": "Abu Ali is now described as associated with the boat, with his capacity (owner, captain or carrier) unspecified, in What it shows, the worked example and the c1 item.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-006",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2, PDF pp. 139–140",
+   "summary": "The explanation describes the route from Fustat “down to Alexandria” and treats the possible onward shipment as the route.",
+   "decision": "fixed",
+   "reason": "The route is now a shipment dispatched from Fustat to Alexandria (arrival not shown) and a contemplated onward shipment to al-Mahdiyya as a conditional instruction, in What it shows, the worked example and the match item.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-007",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3, PDF pp. 149–150",
+   "summary": "Ibn Hawqal's report of a written obligation is taken to show that debts could be “honoured across the desert.” The existence of a debt document does not demonstrate settlement, acceptance by an intermediary or actual remittance.",
+   "decision": "fixed",
+   "reason": "The Ibn Hawqal paragraph now reports only the observed written obligation and states that settlement, acceptance or remittance would need a receipt, cancellation, payment entry or another narrative.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-008",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3, PDF pp. 153–154",
+   "summary": "The q7 model says both “the Islamic instruments” and the Italian bill move value over distance by a written order.",
+   "decision": "fixed",
+   "reason": "The q7 model and the comparison text now compare the instruments individually: suftaja as repayment at a distance, sakk as written order, hawala as transfer of a debt that need not be written or long-distance, and the bill of exchange as a specific instrument.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-009",
+   "severity": "high",
+   "location": "Module 4, lesson 4.4, PDF pp. 160",
+   "summary": "Read the source: “both state a proportion of profit” and both return capital before profit.",
+   "decision": "fixed",
+   "reason": "What it shows now lists only the shared features (authority to trade and travel; mixing of money) and says the profit fraction, return of capital, places and letters appear in the clause alone.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-010",
+   "severity": "high",
+   "location": "Module 4, lesson 4.4, PDF pp. 159–160",
+   "summary": "The explanation says the composed pair reaches step 2 of the evidence ladder and possibly step 4.",
+   "decision": "fixed",
+   "reason": "The composed pair is now placed at step 1, formal resemblance, with the reasons (no legal term, no reason for the restriction) and a contrasting hypothetical clause using the term mudaraba.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-011",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4, PDF pp. 159, 162–163",
+   "summary": "The ladder treats a pattern across many documents as a higher rung than a judge applying a rule.",
+   "decision": "fixed",
+   "reason": "The ladder's sixth rung is replaced by a separate dimension of breadth: directness of evidence of awareness/application and breadth of independent observations are distinguished, with the point that many resemblances do not outweigh one direct record. q7 model, review card and summary revised (the order exercise c3 already had five rungs and is unchanged).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-012",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4, PDF pp. 161",
+   "summary": "Worked example step 5 says the strongest steps are missing even though it has just placed the evidence at step 6 (a pattern across many letters), the top of the stated ladder.",
+   "decision": "fixed",
+   "reason": "Worked example step 5 now applies the two-dimension framework: broad but low on the ladder, with no cited court record of application.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-013",
+   "severity": "high",
+   "location": "Module 5, lesson 5.1, PDF pp. 169",
+   "summary": "The fictional description of the reformed gold dinar puts the date formula around the face whose field contains the profession of God's unity, and the messenger/Qur'an 9:33 formula around the opposite field.",
+   "decision": "fixed",
+   "reason": "Verified against the Khalili Collections 77 AH dinar entry on Google Arts and Culture: obverse field shahada with margin of the messenger formula and part of 9:33; reverse field 112:1-3 with margin bism Allah, denomination and date. The composed layout, the Learn paragraph and What it shows now pair fields and margins this way, references only. (The museumwnf British Museum link was not opened.)",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-014",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1, PDF pp. 169–170",
+   "summary": "The worked example proposes an impure alloy as a direct explanation for a coin weighing 2.41 rather than 2.97 g.",
+   "decision": "fixed",
+   "reason": "The worked example no longer offers impure alloy as an explanation of low weight: it separates wear, clipping, light striking and counterfeit from fineness, says a debased coin can be struck to full weight, and that assay settles fineness while dimensions, dies and comparison with other coins help distinguish mint from post-mint causes.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-015",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1, PDF pp. 169",
+   "summary": "The source block says the reverse field is a short surah, referenced simply as 112; the documented 77 AH epigraphic type contains an adapted/partial inscription rather than the full surah.",
+   "decision": "fixed",
+   "reason": "The composed source now says the reverse field carries the opening verses 112:1 to 112:3, not the whole surah, by reference only, as the Khalili entry records.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-016",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2, PDF pp. 174–181",
+   "summary": "q7 model labels al-Maqrizi's testimony as strong because he was an inspector and close to the events.",
+   "decision": "fixed",
+   "reason": "The 'position adds' paragraph and the q7 model now say that office and nearness make him well placed but do not show that he personally observed a given claim; each passage must be classed as seen, reported, calculation or inference. Worked example and summary no longer call the book 'strong testimony' without that qualification.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-017",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3, PDF pp. 187–189",
+   "summary": "In q7 the prompt supplies only a chronicle figure and an account figure, but the model says the chronicle figure was written because it was extreme and the account records an ordinary price.",
+   "decision": "fixed",
+   "reason": "The q7 rubric and model no longer assert that the chronicle figure was extreme or the account figure ordinary: they say the two may differ in selection, timing and transaction type, must be checked before being called extreme or typical, and give the ratio conditional on comparable units; the word 'peak' is gone from the restatement.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-018",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4, PDF pp. 193–197",
+   "summary": "The alternative exchange rate of 30 fulus per dirham is calculated as 48 dirhams for year 6 but the lesson does not propagate that change to the year-5/year-6 comparison or the silver result, despite requiring sensitivity testing.",
+   "decision": "fixed",
+   "reason": "The 30-fulus alternative is now carried through: at 2.0 g per dirham of account, year 6 is 120 g or 96 g of silver, and the fall from year 5 is 33.3 or 46.7 per cent (arithmetic checked), labelled as alternative simulated conversions.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-019",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4, PDF pp. 194–196",
+   "summary": "The worked example finds the “price of wheat doubled” between years 4 and 5.",
+   "decision": "fixed",
+   "reason": "The worked example and its result now say the two recorded chronicle figures are 45 and 90, a ratio of 2, conditional on comparable units and transaction type, with year 5 described as a famine height, not that representative market prices doubled; the q3 item is reworded to 'the recorded year 5 figure'.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-020",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4, PDF pp. 194",
+   "summary": "The model tests only two possible silver equivalents and describes the finding as sturdier, but the range of plausible equivalents is not established.",
+   "decision": "fixed",
+   "reason": "The robustness claim is limited to the tested values and the threshold is shown: above about 2.664 g (89.9 x 4/3 / 45, checked) the year 3 to 4 silver rise would exceed a third; added in Learn and in the worked example.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-021",
+   "severity": "high",
+   "location": "Module 6, lesson 6.1, PDF pp. 204–205",
+   "summary": "q7 model states that a report of hidden short weights cannot authorize any search or action on suspicion.",
+   "decision": "fixed",
+   "reason": "The q7 model and the 'may not spy' paragraph now keep the private house apart from public stall weights (routine inspection is not spying) and report al-Mawardi's narrow exception for credible indications of an imminent, irremediable grave violation, marked as not checked against the chapter's wording; framed as source analysis, not a ruling.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-022",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1, PDF pp. 204",
+   "summary": "q6 model says “Practice has to be sought in manuals and in records.” The course's next lesson classifies manuals as prescriptive; they can supply evidence of expected work and concerns but are not straightforward evidence of actual performance.",
+   "decision": "fixed",
+   "reason": "The q6 model now says practice is sought in dated records of actual acts, and manuals show expected methods, not what inspectors did.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-023",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2, PDF pp. 210–214",
+   "summary": "The report of the wet food heap says rain affected the food and that the seller should have made the wet portion visible.",
+   "decision": "fixed",
+   "reason": "What it shows and the q7 model now say the report records the damp part not being visible, the seller's explanation and the direction to put it on top, and that deliberate concealment is an inference beyond its wording. No grading added.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-024",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4, PDF pp. 229–231",
+   "summary": "What it does not show suggests that short-weight loaves might arise “through a poor harvest of flour.” Scarcity of flour may explain higher prices or a response to fixed prices, but does not physically establish why loaves were under the stated standard.",
+   "decision": "fixed",
+   "reason": "'A poor harvest of flour' replaced by the list of possible explanations (shortage of grain or flour, changed standard, inaccurate scales, baking variation, intentional short-weighting), with the note that the entry alone cannot distinguish them.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-025",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1, PDF pp. 237–242",
+   "summary": "The source explanation reduces Ibn Khaldun's revenue argument to a product of the rates and base, while the model treats assessments per individual, new kinds of levy and tax rates as interchangeable.",
+   "decision": "fixed",
+   "reason": "The lesson now distinguishes rate, amount assessed per unit, number of liable units, new levies, collection and total receipts, notes that receipts can rise from a new levy at an unchanged rate, and says the 'rate times base' shorthand is the course's, not Ibn Khaldun's formulation; What it shows aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-026",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2, PDF pp. 248–251",
+   "summary": "q7 model attributes cheap necessities in large towns chiefly to more workers producing basic food and dear necessities in small towns to thin supply.",
+   "decision": "fixed",
+   "reason": "The price explanation and q7 model now give his mechanisms from chapter 4, section on prices in towns: household surpluses of staples in large cities, demand for luxuries and for crafts and services, precautionary holding in small towns, duties at markets and gates, and the city-countryside contrast. Checked against the pantrypoints online text of Rosenthal's translation supplied by the reviewer (opened); the lesson notes it was not checked against the printed edition.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-027",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3, PDF pp. 256–258",
+   "summary": "The What it does not show paragraph says the paraphrase's claim is that “no one wrote analysis,” while the paraphrase says “little that can be called analysis.” These are materially different propositions; the exercise tests the stronger assertion it has invented.",
+   "decision": "fixed",
+   "reason": "What it does not show now measures the paraphrase at its own level ('little that can be called analysis'), says that is weaker than 'no analysis', and asks answers to meet the weaker claim.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-028",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4, PDF pp. 266–268",
+   "summary": "q6 model invokes Greek writers as earlier describers of the division of work without naming a writer, text or passage.",
+   "decision": "fixed",
+   "reason": "The unnamed Greek writers are replaced by Plato's Republic, in the passage founding a city from need by dividing work among farmer, builder, weaver and others (checked on the Wikipedia article Division of labour, which quotes the passage), with a note that this shows the idea's age, not transmission; used in the q6 model and in the Claim B discussion. The reviewer's Stephanus locator 369b-370c was not verified and is not given (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-029",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1, PDF pp. 273–274",
+   "summary": "The report of ‘Umar's waqf is used to establish the legal basis of the administrator's wage.",
+   "decision": "fixed",
+   "reason": "What it shows now separates the report's explicit allowance (to eat reasonably or feed a friend without enriching himself) from later jurists' treatment of remuneration, attributed to the Hanafi tradition summarised by Ibn 'Abidin, and says the report stipulates no wage or rate.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-030",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2, PDF pp. 281",
+   "summary": "c1 forces four hypothetical stipulations into mutually exclusive legal verdicts, including an unqualified “Binds as written” for the grandchildren clause.",
+   "decision": "fixed",
+   "reason": "c1 is reframed as issue-spotting on the stated facts ('No limit raised on these facts', 'Issue: defeat of purpose', 'Issue: unlawful purpose', 'Issue: judge's discretion'), with the explain and why lines noting that a clause may raise more than one issue and that the answer depends on the rest of the deed and the school.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-031",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2, PDF pp. 281–286",
+   "summary": "The “nearer before more distant” example and q7 model teach that every surviving nearer-degree descendant excludes every more distant descendant and that the proposed replacement necessarily gives each branch a share.",
+   "decision": "fixed",
+   "reason": "'The nearer before the more distant' is now a stated assumption of the lesson's examples, with a note that wording and conventions vary; per-capita and per-branch division are contrasted with a small worked family; the q1 answer and q7 model are marked as the stipulated reading and as a teaching illustration, not a drafted legal clause.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-032",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3, PDF pp. 292–295",
+   "summary": "The q6 model treats the recorded act of leasing as established by a request, valuers, judicial permission and payment, but those events do not always prove execution of the lease or delivery of possession.",
+   "decision": "fixed",
+   "reason": "The q6 model now lists what the composed entry expressly records and distinguishes authorisation from lease execution and taking possession, noting a further record may be needed.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-033",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4, PDF pp. 299–300",
+   "summary": "The description says that a view of the Hanafis which judges by form makes the yield lawful if the form is allowed.",
+   "decision": "fixed",
+   "reason": "The 'Hanafi view that judges by form' blanket rule is replaced by an attributed, disputed analysis turning on the actual transaction; the return is said to belong to the endowment's purposes, not the administrator personally, whose pay is separate; Ebussuud's bullet and c2 aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-034",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1, PDF pp. 313–315",
+   "summary": "q6 model says endowed property let to tenants also supplied work and shelter as a public benefit.",
+   "decision": "fixed",
+   "reason": "The q6 model now says that letting earned income for the purposes and that any added work or housing depends on what was let and would need leases, occupancy or employment records.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-035",
+   "severity": "high",
+   "location": "Module 9, lesson 9.2, PDF pp. 320–321",
+   "summary": "The composed survey describes a denominator of 1,200 field/garden plots but subtracts 60 “villages” as though they were equivalent plot units.",
+   "decision": "fixed",
+   "reason": "The composed survey is rewritten in one unit (plots) with mutually exclusive counts: 90 second entries leave 310 distinct plots (25.8 per cent of 1,200); 60 revenue plots and 40 undeeded plots, separate, leave 210 (17.5 per cent); What it shows gives each calculation and asks the reader to state the exclusion rule.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-036",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2, PDF pp. 320–321",
+   "summary": "The source is introduced as modeled on nineteenth-century reports but the exercise dates the same supposed report 1934.",
+   "decision": "fixed",
+   "reason": "The source is now identified throughout as a fictional report dated 1934, in the manner of late Ottoman and mandate-period survey reports, consistent with the worked example.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-037",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2, PDF pp. 321",
+   "summary": "The corrected claim “In 1934 an endowments office claimed…” is marked I (modern scholarly interpretation).",
+   "decision": "fixed",
+   "reason": "Step 7 now marks the corrected claim R, as a documentary record of the office's claim with the actual share unestablished, reserving I for a historian's inference.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-038",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3, PDF pp. 331–333",
+   "summary": "The q7 model proposes comparing the frequency of waqf repairs/exchanges and firm size to decide Kuran's larger causal argument.",
+   "decision": "fixed",
+   "reason": "The q7 model now separates the existence of flexibility from its aggregate effect, and asks for testable predictions, comparable places and periods, alternative explanations, and caution about selection in court records and the endogeneity of device use.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-039",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4, PDF pp. 339–342",
+   "summary": "q6 model treats the 1913 Act as validating “such endowments” without stating the Act's requirements, particularly ultimate benefit expressly or implicitly reserved for the poor or another permanent religious, pious or charitable purpose recognized by Muslim law.",
+   "decision": "fixed",
+   "reason": "The lesson and q6 model now describe sections 3 and 4 of the 1913 Act: family maintenance with the condition that the ultimate benefit be reserved, expressly or impliedly, for the poor or another permanent religious, pious or charitable purpose, and no invalidity from postponement; the 1930 Act's retrospective extension is added. Verified against an online bare-act text (lawyersnjurists) and quoted 1930 text, not the official gazette.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-040",
+   "severity": "high",
+   "location": "Module 10, lesson 10.1, PDF pp. 347",
+   "summary": "The Read the source block gives reference 2:275 only, but the immediately following prose renders its central contrast in English (the statement of sale being like riba and the answer that God permits sale and forbids riba).",
+   "decision": "fixed",
+   "reason": "The English rendering of 2:275 (the saying that sale is like riba and the answer) is removed from the passage note, the intro and What it shows; the verse is given by reference and its use described as the jurists' and commentators' reading. The Arabic in the PDF is the exporter rendering the [[quran:2:275]] marker from Tanzil, not typed lesson text.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-041",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1, PDF pp. 347",
+   "summary": "The cross-reference “as lesson 5.4 showed” in the discussion of modern bank interest directs readers to ECO401's historical price lab.",
+   "decision": "fixed",
+   "reason": "Both cross-references now read 'FIQ301 lesson 5.4' (the Interest paragraph and What it does not show); FIQ301 5.4 is the bank-interest lesson named in the source list.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-042",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1, PDF pp. 348",
+   "summary": "q1 feedback treats the 1961 publication date of Iqtisaduna as proof that the actual phrase “Islamic economics” was used before 1976.",
+   "decision": "fixed",
+   "reason": "The q1 feedback now says the 1961 and 1969 works show the field's earlier existence and that the course has not dated the first use of the exact phrase.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-043",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2, PDF pp. 356–359",
+   "summary": "The course's summary uses the economic doctrine/science distinction as a binary between what ought to be and what is, and the model supplies a constructed dead-land example as if it clarifies al-Sadr's own position without specifying his distinct account of ownership/use rights.",
+   "decision": "fixed",
+   "reason": "The dead-land example (Learn and q6 model) is now labelled a generic illustration, not al-Sadr's own account of land and use rights, with a pointer to his book; the doctrine/science binary is marked a simplification.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-044",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3, PDF pp. 363–368",
+   "summary": "The worked numerical exercise calls 3.6 units what the bank “earns” or its income.",
+   "decision": "fixed",
+   "reason": "The example now shows the waterfall (20, 8, 12, 8.4, 3.6) and calls 3.6 the bank's gross share of this venture's distributed profit, not net profit, in the text, the c1 prompt and explain.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-045",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3, PDF pp. 363–368",
+   "summary": "The loss example says depositors bear all of a 10-unit loss and the entrepreneur and bank lose their work.",
+   "decision": "fixed",
+   "reason": "The loss example and q7 model now state the assumptions (no bank capital in the venture, ordinary loss without misconduct or breach, only these two contracts), distinguish the two contractual relationships and warn against extending the result to all accounts or regulatory protections.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-046",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4, PDF pp. 372–378",
+   "summary": "The Kuran discussion foregrounds failure of the proposed institutions but omits the important positive empirical distinction in the cited 1995 article: Kuran argues that Islamic subeconomies can expand through trust and other social motivations even where the institutions did not transform economic lives.",
+   "decision": "fixed",
+   "reason": "An attributed account of Kuran's subeconomy argument is added (banks and redistribution did not transform most Muslims' economic lives, but with other enterprises formed growing subeconomies through trust and relief of guilt), with a summary line and the full citation JEP 9(4) 155-173, doi 10.1257/jep.9.4.155, verified on the AEA abstract page; reported without verdict.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-047",
+   "severity": "high",
+   "location": "Module 11, lesson 11.1, PDF pp. 381–382",
+   "summary": "c2 forces the Islamic Development Bank beginning work before Dubai Islamic Bank's founding.",
+   "decision": "fixed",
+   "reason": "c2 now orders 'Dubai Islamic Bank opens (15 September 1975)' before 'The Islamic Development Bank is formally opened at Jeddah (20 October 1975)', each labelled by kind of date; verified on DIB's history page (decree 12 March, opening 15 September 1975) and, for the IsDB, the Jordanian Ministry of Planning page and other listings (20 October 1975); the IsDB pension page supplied by the reviewer did not respond.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-048",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1, PDF pp. 381",
+   "summary": "The Malaysia pilgrims' savings example is unnamed and dated only “late 1960s.” The predecessor savings corporation began in 1963; the later merger in 1969 created the combined pilgrimage fund/management institution.",
+   "decision": "fixed",
+   "reason": "The Malaysian example now names the pilgrims' savings corporation founded on 30 September 1963 and its merger on 8 August 1969 into Lembaga Urusan dan Tabung Haji, distinguishing founding from reorganisation; dates from Wikipedia's Tabung Haji article (Tabung Haji's own page refused access), marked to be checked in the institution's history.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-049",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1, PDF pp. 381–382",
+   "summary": "The collective 1977 marker for Faisal banks does not distinguish establishment from opening, despite the lesson explicitly teaching this distinction.",
+   "decision": "fixed",
+   "reason": "The 1977 marker is split: Faisal Islamic Bank of Egypt established by Special Law No. 48 of 1977 and operating from 5 July 1979, verified on the bank's English history page (reviewer's link); separate c2 items; Sudan and Kuwait left unverified and so stated (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-050",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2, PDF pp. 390",
+   "summary": "c1 uses “the result is shared by agreed proportions” for mudaraba, wording that can mean sharing both profit and capital losses in the same proportions.",
+   "decision": "fixed",
+   "reason": "c1's mudaraba description (and the investment account description in Learn) now says profit, if any, is shared by agreed proportions, while in the stated model an ordinary capital loss falls on the capital provider and the worker's labour goes unrewarded.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-051",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2, PDF pp. 392–393",
+   "summary": "The invented bank's assets and deposits both sum to 100; the text calls this a simplification.",
+   "decision": "fixed",
+   "reason": "What it shows now labels the notes as two separate illustrative breakdowns of financing and deposits, not a complete balance sheet, and says a real bank would show equity, cash and other items.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-052",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2, PDF pp. 390–392",
+   "summary": "“Manufacture to order and forward sale” is introduced with the single description that the bank pays for something to be made or delivered later, and the notes treat advances as proof of istisna‘.",
+   "decision": "fixed",
+   "reason": "Salam (price paid in full at the outset) and istisna' (made to specification, payment in advance, by instalments or on delivery in the Hanafi treatment) are distinguished, with the note that an advance alone does not identify the contract; the composed note now states specification, the duty to manufacture and instalment payment.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-053",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3, PDF pp. 397–400",
+   "summary": "IFSB governance principles are cited as issued “around 2009.” IFSB-10 was issued December 2009, and later IFSB-31 concerns effective supervision of Shariah governance.",
+   "decision": "fixed",
+   "reason": "IFSB-10, Guiding Principles on Shari'ah Governance Systems for Institutions Offering Islamic Financial Services, December 2009, is named in text and source, with IFSB-31 (2025) noted as later complementary guidance and a warning not to read IFSB-10 as the whole current framework; verified via the IFSB site's PDF cover and press release in search results.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-054",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4, PDF pp. 410–411",
+   "summary": "What it does not show calls the fictional defender's assertion that the banks are young and their first products resemble earlier ones a “prediction and not an observation.” The assertion is a historical/empirical claim about present age and past products; a prediction would describe future changes.",
+   "decision": "fixed",
+   "reason": "What it does not show now treats the banks' youth and the resemblance of first products as unverified descriptive claims needing founding dates and product histories, and any expected later divergence as a separate prediction.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-055",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4, PDF pp. 410–414",
+   "summary": "q6 model says pricing and cash flows would test the critics' claim, but those data alone cannot test the defender's claim about real title and risk or the legal/formal basis of the contract.",
+   "decision": "fixed",
+   "reason": "The q6 model now says pricing and cash flows test the critic's claim but the defender's needs title and possession records, actual risk allocation, recourse and default provisions and the transaction sequence in dated documents.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-056",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1, PDF pp. 420–423",
+   "summary": "The fictional article pair in the source register concerns two different dependent variables: level of physicians' pay versus lateness.",
+   "decision": "fixed",
+   "reason": "The register's note and What it shows now call the two articles complementary findings on different questions (level of pay and its timeliness), and explain that the essay's disagreement needs studies answering the same question; 12.2's model aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-057",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2, PDF pp. 429–433",
+   "summary": "q6 model calls a register entry asking for accounts missing for two years a complication of the annual reporting rule.",
+   "decision": "fixed",
+   "reason": "The q6 model now separates the act of requesting accounts from the truth of its reason, calls established non-production reported non-performance of the yearly stipulation, treats a mere request as evidence of the allegation only, and keeps 'complicates' for discretion or qualified rules.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-058",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3, PDF pp. 437–441",
+   "summary": "c1 and q2 mark “according to most accounts” as supported by a single account that gives 1975.",
+   "decision": "fixed",
+   "reason": "Sentence 7 of the draft, the c1 item and the q2 item now read 'formally opened at Jeddah on 20 October 1975', attributed to published accounts of the Bank via lesson 11.1, with no 'most accounts' quantifier; the pass-one guidance now says such a hedge is supported only by several accounts. Date verified via the Jordanian Ministry of Planning page and a directory listing; the IsDB page supplied did not respond.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-059",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3, PDF pp. 437",
+   "summary": "The four evidence marks define “misattributed” as a scholar's claim stated without attribution, but omit false attribution (wrong scholar/work/quotation), a central review category.",
+   "decision": "fixed",
+   "reason": "The marks now include 'Unattributed interpretation' (a scholar's view stated as the essay's own) and 'Misattributed' (wrong scholar, work or quotation), with multiple marks allowed per sentence; c1 categories, summary and card aligned.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-060",
+   "severity": "high",
+   "location": "Module 12, lesson 12.3, PDF pp. 440",
+   "summary": "The worked correction to sentence 10 asserts that the unspecified bank's board reviews products before offering and reports to shareholders who appointed it.",
+   "decision": "fixed",
+   "reason": "The worked repair of sentence 10 no longer adds facts about the bank's board: it says the draft does not identify the bank or its report, removes the claim pending evidence, and if a report is to hand describes only what it states it reviewed.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-061",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3, PDF pp. 442",
+   "summary": "q6 model attributes a statement about Kuran and the opposing Çizakça argument using [kuran] alone; the lesson source list does not include Çizakça.",
+   "decision": "fixed",
+   "reason": "A separate cizakca source entry is added to 12.3 and the q6 model now tags [kuran] [cizakca], calling Cizakca's work counter-evidence that predates Kuran's book rather than a direct reply. No passage locator (partial).",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-062",
+   "severity": "high",
+   "location": "Module 12, lesson 12.4, PDF pp. 450–451",
+   "summary": "The unseen fictional Bab al-Nahr deed says repair takes priority and then physicians' pay; the earlier source example for the same named hospital in 12.2 says physicians' pay is to be paid before any other expense.",
+   "decision": "fixed",
+   "reason": "The unseen Bab al-Nahr deed in 12.4 is now labelled an alternative fictional scenario that differs from the 12.2 clause (pay first there, repair first here), not an amendment.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  },
+  {
+   "id": "ECO401-R2-063",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4, PDF pp. 452–454",
+   "summary": "The q6 model identifies a papyrus receipt that records a mixed payment as actual practice, without identifying whether it means the composed 2.4 receipt or a particular genuine document.",
+   "decision": "fixed",
+   "reason": "The q6 model now names the composed receipt of lesson 2.4 as fictional and says it illustrates how a real receipt would record a mixed payment.",
+   "commit": "91bd192189e9d41320ef23132f478b063f5dad50"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "ECO401-01-03",
+   "ECO401-01-04",
+   "ECO401-02-01",
+   "ECO401-02-03",
+   "ECO401-02-04",
+   "ECO401-03-02",
+   "ECO401-03-03",
+   "ECO401-04-01",
+   "ECO401-04-02",
+   "ECO401-05-03",
+   "ECO401-05-04",
+   "ECO401-07-03",
+   "ECO401-08-02",
+   "ECO401-08-04",
+   "ECO401-09-03",
+   "ECO401-10-01",
+   "ECO401-10-03",
+   "ECO401-11-01",
+   "ECO401-11-02",
+   "ECO401-11-03",
+   "ECO401-11-04",
+   "ECO401-12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
