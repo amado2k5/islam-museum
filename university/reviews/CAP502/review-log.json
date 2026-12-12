@@ -1,0 +1,1143 @@
+{
+ "course": "CAP502",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 535,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T14:55:52Z",
+  "chat_ended": "2026-12-12T15:13:45Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT extracted the complete 535-page PDF; the specification and lessons 1.1-3.1 were inspected substantially, 3.2 in detail and 3.3-12.4 selectively. Round 2 (32 findings, ids CAP502-R2-*): a deeper pass at our request; ChatGPT stated that no further whole lesson could be certified as read line by line, revisiting 3.2 and reviewing the later lessons selectively. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (turath.io, an OpenITI copy, the publisher record, the Creative Commons legal code); unverified pages and editions were left out.",
+  "review_file": "reviews/CAP502/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/CAP502/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 30,
+   "medium": 81,
+   "low": 6
+  },
+  "total": 117,
+  "by_decision": {
+   "fixed": 117,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "CAP502-001",
+   "severity": "high",
+   "location": "Specification pp. 3–19",
+   "summary": "The 80-hour budget is incompatible with the sample’s 64-hour working budget if the latter is additional to teaching.",
+   "decision": "fixed",
+   "reason": "partial: course.yaml description now says the 80 hours include the project sessions; lesson 1.2 labels the sample 60 session hours (56 planned + 4 slack) as illustrative and separates the weekly reviews; a full hour-by-hour ledger mapping every activity to the 80 hours was not added.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-002",
+   "severity": "medium",
+   "location": "Specification p. 15, r4; recurring [booth] citations",
+   "summary": "The 2016 fourth edition of The Craft of Research omits Joseph Bizup and William T.",
+   "decision": "fixed",
+   "reason": "Booth citation corrected in course.yaml r4 and in all 38 lesson source entries to the CAP501 form naming the 4th edition revisers Joseph Bizup and William T. FitzGerald (2016); verified on the publisher's Bibliovault record (ISBN 9780226239736). Edition-specific page locators not added; r4 note says the lessons cite by topic and the learner finds the passage in the edition held.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-003",
+   "severity": "medium",
+   "location": "Specification pp. 14–16; all modules",
+   "summary": "Most sources have broad topical locators rather than pages or chapter numbers;",
+   "decision": "fixed",
+   "reason": "partial: the Ibn Jama'a reading now has a book, chapter and item locator and a named digital text (lesson 9.1 sources and course.yaml r2 note); 5.1 already names a digital text of the Muqaddima; Booth note explains topic-level citation. Page locators for every secondary work were not added (no invented pages).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-004",
+   "severity": "high",
+   "location": "Specification pp. 4–14, 18–19; 3.4, 5.4, 9.2, 11.1",
+   "summary": "The stated independent course has objectives to obtain expert comment or ask a reader;",
+   "decision": "fixed",
+   "reason": "No outside reader is required anywhere: objectives 5.4 and 9.2, module 9 summary, final description and scope notes rewritten so a delayed self-review is the default and sufficient route; lesson 9.2 gains a fully worked self-review; 9.1 C-R and 5.4 / 11.x wording made optional; matches CAP501's scope note.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-005",
+   "severity": "high",
+   "location": "Specification pp. 13, 19; 11.1–11.4",
+   "summary": "Recorded oral presentation and answers are promoted as a course pathway, including recording and playback objectives, although the programme is text-based.",
+   "decision": "fixed",
+   "reason": "Written defence stated as a complete pathway needing no recording (description, module 11 summary, objective 11.3, final description, lessons 11.1, 11.3, 11.4); 'examiner' removed from module 11 practice; self-assessment against written criteria stated in 11.1 and scope notes.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-006",
+   "severity": "high",
+   "location": "Specification pp. 3, 18–19; 8.2, 12.3",
+   "summary": "The specification offers a project involving participants with approval and oversight from outside the programme.",
+   "decision": "fixed",
+   "reason": "Description and authentic brief now say the programme provides no ethics approval or oversight, so participant designs are redesigned to use published sources and a capstone here involves none; the course provides no approval or supervision.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-007",
+   "severity": "medium",
+   "location": "Specification p. 18, rubric; 3.1",
+   "summary": "The evidence rubric requires every claim to be tied to primary sources in the original language, even where the discipline legitimately uses secondary scholarship or a disclosed translation, and where the product is a lesson/exhibit.",
+   "decision": "fixed",
+   "reason": "Rubric level 3 now requires accurate provenance: primary sources in the original language where the evidence is textual, cited secondary scholarship for context, disclosed translations and stated design standards for products, each with limits.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-008",
+   "severity": "medium",
+   "location": "Specification pp. 9–11; 8.4",
+   "summary": "An Arabic abstract is compulsory, including for non-Arabic project formats, without a clearly measurable text-only fallback for learners whose written Arabic is insufficient.",
+   "decision": "fixed",
+   "reason": "Authentic brief allows a shorter Arabic summary built from the bilingual glossary, labelled as limited and checked claim by claim against the English abstract.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-009",
+   "severity": "medium",
+   "location": "1.1 pp. 22–29, pre2, q6",
+   "summary": "Two arrangement preferences (glossary versus translation order;",
+   "decision": "fixed",
+   "reason": "pre2 items reworded so scope disagreement and preference are distinguishable; q6 now gives page counts (30 pages; chapters 1 to 4 = 11 pages) and 64 working hours, asks for a few sentences, and the model computes about 114 h and about 42 h and marks the change as planned, not done.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-010",
+   "severity": "low",
+   "location": "1.1 pp. 25–26, marked proposal",
+   "summary": "The example marks the question K (keep) while subsequently changing 30 terms to 18 and calls it question v5 within proposal v3;",
+   "decision": "fixed",
+   "reason": "Marked proposal explains question v5 within proposal version 3, the K code wording, and the pilot count (6).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-011",
+   "severity": "medium",
+   "location": "1.1 pp. 25–28; 1.3",
+   "summary": "The model turns a request to judge translations into document review, but the distinction is not determined merely by saying no information about the reviewer is kept.",
+   "decision": "fixed",
+   "reason": "C2, worked example step 6 and q5 now check against published sources; an optional editorial reader's comments are never used as evidence.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-012",
+   "severity": "high",
+   "location": "1.2 pp. 32, 36, working budget",
+   "summary": "56 planned + 8 slack = 64. Four 90-minute sessions over ten weeks = 60, so only 4 hours remain outside the schedule, not 8. The worked example also adds 30 minutes weekly outside the sessions, making 65 hours before other overhead.",
+   "decision": "fixed",
+   "reason": "Lesson 1.2 reconciles the 60 session hours (56 planned + 4 slack, other 4 h slack outside the grid, weekly reviews counted separately in 1.3); sample figures labelled illustrative.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-013",
+   "severity": "medium",
+   "location": "1.2 pp. 35–38; 1.3 pp. 45–46",
+   "summary": "Week 1 is 3.3 h/page, week 2 3.8; the rule nevertheless says week 2 is 'also above 3.5'. Later the threshold changes to above 3.8 in weeks 2 and 3 without explaining the change.",
+   "decision": "fixed",
+   "reason": "One watch threshold (3.5 for two weeks running); week 1 (3.3) under it; step 8 states the trigger.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-014",
+   "severity": "medium",
+   "location": "1.2 pp. 31–34, 37; 1.4",
+   "summary": "Claims that solo learners 'usually fail' because of scheduling, that shorter than 60-minute blocks are inadequate, and that two weeks establish a rate are overly categorical and not substantiated by the listed sources.",
+   "decision": "fixed",
+   "reason": "'Usually fail' softened; 60 to 120 minutes labelled a course heuristic with shorter blocks allowed; 'two weeks' called a possible pattern in text, explain and summary.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-015",
+   "severity": "high",
+   "location": "1.3 pp. 41, 45–46, hidden hours",
+   "summary": "Ten weekly reviews at 30 minutes already take 5 hours;",
+   "decision": "fixed",
+   "reason": "Single time ledger: reviews 5 h plus about 1 h set-up and backups = 6 h; session closes inside the sessions.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-016",
+   "severity": "high",
+   "location": "1.3 pp. 41, 45–47, work plan and q1",
+   "summary": "Teaching says use upper end of pilot range;",
+   "decision": "fixed",
+   "reason": "Plan from the upper half of the range and test at the top: at 3.8 the total is 66.3, 2.3 over budget, so a written decision rule (narrow chapter 4 to pp. 9 and 10, glossary to chapters 1 to 3) is added in passage, steps 2 and 6 and q1.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-017",
+   "severity": "medium",
+   "location": "1.3 pp. 45–48, q7",
+   "summary": "Q7 provides no original cost for reader revision, yet the model invents a 3-hour saving and a new 59-hour total.",
+   "decision": "fixed",
+   "reason": "q7 prompt now gives the 6 h revision and the 3 h saving needed for the answer.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-018",
+   "severity": "medium",
+   "location": "1.3 pp. 44–46, backup and register",
+   "summary": "Finding a permission line in the original folder is called a backup test;",
+   "decision": "fixed",
+   "reason": "Risk rows R2, R6, R7 completed with effect and earliest sign; step 9 adds a restore test.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-019",
+   "severity": "medium",
+   "location": "1.3 pp. 43–44, Belmont screening",
+   "summary": "The Belmont research/practice distinction is reduced to whether knowledge can be shared.",
+   "decision": "fixed",
+   "reason": "Belmont paragraph added: the course screen is conservative and is not a legal test.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-020",
+   "severity": "medium",
+   "location": "1.4 pp. 55–58, debrief and q7",
+   "summary": "38/42 compares seven completed lines to eight estimated;",
+   "decision": "fixed",
+   "reason": "Debrief reports completion, elapsed time and rate separately (5.4 vs 5.25, about 3% slower); q7 model and rubric line corrected.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-021",
+   "severity": "medium",
+   "location": "1.4 pp. 53–56, timing",
+   "summary": "Preparation is stated to occur before the clock and outside the session, but model 60 minutes includes 12 setup + 38 work + 10 close, with backup at 19:02.",
+   "decision": "fixed",
+   "reason": "Session clock and task timer defined; heading renamed; timings marked approximate; backup moved to 18:58.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-022",
+   "severity": "low",
+   "location": "2.1 pp. 62, 89, references to module 11",
+   "summary": "The final audit and assembly are said to occur in module 11 in 2.1 and 2.4;",
+   "decision": "fixed",
+   "reason": "Cross-references corrected: module 11 to module 10; 'which lesson 10.4 will assemble'.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-023",
+   "severity": "medium",
+   "location": "2.1 pp. 64–67, collection record",
+   "summary": "E2 cites C-001 (p. 9 lines 1–12) for a boundary on p. 11. Model C-004 lacks date-independent required rights/status fields; yet the worked example says there are no blanks. The p. 11 boundary also gives half a page saving although chapter 5 begins at line 10 on a roughly 40-line page.",
+   "decision": "fixed",
+   "reason": "C-004 gains rights and status fields; E2 refers to a new item for p. 11 (about three-quarters of a page, about 2.7 h); step 8 updated.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-024",
+   "severity": "medium",
+   "location": "2.1 p. 66, q2",
+   "summary": "The last nine lines of chapter 4 on a page with chapter 3 are marked an exception although both chapters are in scope;",
+   "decision": "fixed",
+   "reason": "q2 second item rewritten so it is classifiable ('Three lines at the top of chapter 5...').",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-025",
+   "severity": "high",
+   "location": "2.1 pp. 63, 65–68",
+   "summary": "Three exceptions allegedly prove the rule is wrong;",
+   "decision": "fixed",
+   "reason": "Recurring exceptions called a sign, not proof; a dated amendment keeps the original rule; propagated to q2, q4 explain, summary, common mistakes and card.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-026",
+   "severity": "low",
+   "location": "2.1 pp. 62–63, citation details",
+   "summary": "Edition, volume and page are said to be always required by Turabian;",
+   "decision": "fixed",
+   "reason": "Turabian fields 'wherever the source has them'; stable version or identifier required.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-027",
+   "severity": "high",
+   "location": "2.2 pp. 73–74, worked example 2; 3.1 p. 98",
+   "summary": "Untraceable phrase is moved to M 'as her own phrase';",
+   "decision": "fixed",
+   "reason": "Untraceable notes quarantined and never become the learner's own words (2.2); UNSOURCED mark means the item leaves the draft (3.1).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-028",
+   "severity": "low",
+   "location": "2.2 pp. 72, 76; 2.4 p. 90",
+   "summary": "A checksum is said to change for every possible modification.",
+   "decision": "fixed",
+   "reason": "Checksum named as SHA-256 with a collision caveat; byte identity only.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-029",
+   "severity": "medium",
+   "location": "2.2 pp. 73–75, q6/q7",
+   "summary": "Q6 invents S1 and lines 1–3 from a prompt that gives only page 7.",
+   "decision": "fixed",
+   "reason": "q7 uses fixed row ids R-01 to R-52 in prompt and model; q6 model uses '? witness / ? lines'.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-030",
+   "severity": "medium",
+   "location": "2.2 p. 75, q5",
+   "summary": "Converting a Hijri date into a Common Era year is called the same date expressed another way;",
+   "decision": "fixed",
+   "reason": "q5 Hijri item's explanation gives a range (733 AH = 1332 to 1333 CE) instead of a single year; standard conversion, no new source claim.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-031",
+   "severity": "medium",
+   "location": "2.3 pp. 80–81, collection rights and order",
+   "summary": "When in doubt about website terms, learner is told to take a few items by hand.",
+   "decision": "fixed",
+   "reason": "Rights settled before copying; a few items by hand are not automatically allowed (2.3); q3 order puts rights before taking (2.1).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-032",
+   "severity": "low",
+   "location": "2.3 pp. 82–83, debrief",
+   "summary": "Actual blocks total 9+23+29+12+9+8 = 90; at the end of S3 the elapsed time is 73 minutes, correct, but backup occurs at 19:31 outside the logged 90. Lesson introduction promises 25 minutes teaching + 60 work + 5 closing, while sample itself takes 90.",
+   "decision": "fixed",
+   "reason": "Model labelled as a full 90-minute session; backup at 19:29 inside the close.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-033",
+   "severity": "medium",
+   "location": "2.4 pp. 90–92, worked example",
+   "summary": "Six S1 pages at measured 5.8 min/page are 34.8, not 30;",
+   "decision": "fixed",
+   "reason": "Inventory renumbered and recomputed (S1 items, S2 pp. 4 to 10 and 12 as C-023 to C-025; remaining pp. 11, 13, 14 about 22 min; step 1 = 103 min; estimate 90).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-034",
+   "severity": "medium",
+   "location": "2.4 pp. 90–91, G1 decision",
+   "summary": "The example says S3 does not cover folio 1a, although it is held but unreadable.",
+   "decision": "fixed",
+   "reason": "G1 now says folio 1a is held but unreadable and S3's reading/agreement is unknown (2.3 and 2.4).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-035",
+   "severity": "medium",
+   "location": "3.1 pp. 98–105, reading aloud",
+   "summary": "A word one cannot say is declared unread;",
+   "decision": "fixed",
+   "reason": "Reading aloud made optional (second pass, bullet, worked example step 1).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-036",
+   "severity": "high",
+   "location": "3.1 pp. 99–105; 2.2 p. 71; 7.2",
+   "summary": "The course gives the reference-only rule but also permits verses to be shown from a verified copy in the finished file and permits paraphrasing verse content in notes.",
+   "decision": "fixed",
+   "reason": "Qur'an rule tightened: reference only in every output, no English renderings or paraphrase of verse wording; the site displays verses from frozen files; example and exercise prompt now describe what the author does with 6:97 without rendering it (3.1, 2.2).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-037",
+   "severity": "medium",
+   "location": "3.1 pp. 101–104, QC-08",
+   "summary": "The 40-word allowance appears as if it were a rights threshold, without jurisdiction or legal basis;",
+   "decision": "fixed",
+   "reason": "QC-08 40-word limit labelled an internal ceiling, not a copyright rule.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-038",
+   "severity": "medium",
+   "location": "3.2 pp. 108–112, D4, evidence",
+   "summary": "The model uses 'the larger Arabic dictionary' and 'English works ...",
+   "decision": "fixed",
+   "reason": "D4 evidence uses invented ids R1, E1, E2, labelled invented.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-039",
+   "severity": "medium",
+   "location": "3.2 pp. 109–112, transcription D6",
+   "summary": "An alternative interpretation of a damaged sign in the same witness is labelled a variant of S3, as if independently attested;",
+   "decision": "fixed",
+   "reason": "Transcription table uses ⟨word⟩ and '[about 3 words]/[? words]'; the step 3 conjecture is no longer called a variant.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-040",
+   "severity": "medium",
+   "location": "3.2 p. 109, measurement",
+   "summary": "Range and standard error are presented as alternative formatting conventions.",
+   "decision": "fixed",
+   "reason": "Measurement paragraph on repeatability, resolution, calibration and uncertainty, with ± explained.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-041",
+   "severity": "medium",
+   "location": "3.3 pp. 116–125, worked source/collation",
+   "summary": "Project lesson gives a worked collation and decisions on invented wording but no actual passage/facsimile to independently check;",
+   "decision": "fixed",
+   "reason": "partial: 'What it does not show' adds that the model shows a process, not evidence, and suggests practising on a public-domain text; no real worked source was added.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-042",
+   "severity": "medium",
+   "location": "3.4 pp. 126–135, second reading",
+   "summary": "Sample combines delayed rereading with another reader;",
+   "decision": "fixed",
+   "reason": "Interval always available and reader optional; repeatability vs independent check distinguished; confidence does not rise with rereads.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-043",
+   "severity": "medium",
+   "location": "4.1 pp. 136–146, tally and coding sheet",
+   "summary": "H is defined as a property of a term but assigned to five notes including evidence notes TN-22–24.",
+   "decision": "fixed",
+   "reason": "Codebook H made term-level with backing notes; tally split into term units (5) and note units (30); PB descriptive only; worked example steps updated.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-044",
+   "severity": "high",
+   "location": "4.2 pp. 147–156, reconstruction card",
+   "summary": "A circle is declared in agreement based on mean diameter difference and three draws, without checking location, shape or measurement uncertainty;",
+   "decision": "fixed",
+   "reason": "Card 1 measures centre, diameter and roundness per drawing with tolerances and ruler resolution; F-1 reports per-drawing values.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-045",
+   "severity": "high",
+   "location": "4.3 pp. 157–166, criteria for lost/kept/mixed",
+   "summary": "Classification of English renderings as 'lost' conflates absence of a lexical image with a reader's comprehension.",
+   "decision": "fixed",
+   "reason": "Criteria made lexical ('literal image absent') with an untested-reader caveat in 4.3; propagated: 'restores' replaced by 'supplies a literal word or gloss' in 6.1, 8.1, 8.4, 9.3, 11.1, 11.2, 11.3; 10.1 E2 uses 'lose their literal image'.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-046",
+   "severity": "medium",
+   "location": "4.4 pp. 167–177, finding F-2 and thin rule",
+   "summary": "A scoped search is acceptable, but wording 'neither S1 nor S2 gives a measure' sounds like a whole-work negative, while only selected pages/index were searched.",
+   "decision": "fixed",
+   "reason": "Thin rule's 'three' called a convention (fit, quality, coverage, dependency); F-2 gets a course note that its wording is wider than its scope, caught in 5.3.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-047",
+   "severity": "high",
+   "location": "5.1 pp. 178–187, Ibn Khaldun reading",
+   "summary": "Primary source is labelled onsite but only headings and paraphrase are presented, with no Arabic edition, volume/page or complete passage.",
+   "decision": "fixed",
+   "reason": "partial: undated/unpaged claim softened; read-the-source paragraph says no edition is given and names the turath.io book 12320 digital text, checked 12 December 2026; course.yaml module 5 primary_source and r1 note aligned. No edition/page invented.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-048",
+   "severity": "medium",
+   "location": "5.1 pp. 179–181, causes and exposure table",
+   "summary": "Calling Ibn Khaldun's list 'the best' is an unsupported ranking.",
+   "decision": "fixed",
+   "reason": "'Best' changed to 'useful'; exposure table defines K (codebook v2); row 5 marked as analogy; worked example, summary and card aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-049",
+   "severity": "high",
+   "location": "5.2 pp. 188–198, certainty rubric",
+   "summary": "Established is mechanically linked to three independent sources or a complete search, probable to thinness, disputed to live alternatives, while disagreement and evidential confidence are not mutually exclusive.",
+   "decision": "fixed",
+   "reason": "5.2 adds that grade requirements are floors and ceilings judged per claim (quality, directness, scope, dependency, unanswered objections), that 'disputed' (state of evidence) is recorded separately from confidence, and a boundary box: the grades are research-confidence labels, never hadith gradings or authoritative religious interpretation; any hadith grading is reported only as a named scholar's judgement.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-050",
+   "severity": "medium",
+   "location": "5.3 pp. 199–209, hostile reading",
+   "summary": "Testing only objections imagined by the same learner risks confirmation bias, and the strongest three may not include plausible alternative research designs or evidence contrary to the claim.",
+   "decision": "fixed",
+   "reason": "5.3 adds that self-imagined objections share the author's blind spots, requires the fixed checklist on every finding, a rival design per main finding, use of the 5.2 counter-evidence record, and recording failed checks and unresolved objections.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-051",
+   "severity": "high",
+   "location": "5.4 pp. 210–220, check A",
+   "summary": "The sample is every third note of TN-01–30 plus TN-26 (11 notes).",
+   "decision": "fixed",
+   "reason": "Check A split into a prespecified systematic sample (10 of 10) and a targeted borderline test (0 of 1), reported separately and not merged, with the caveat that the coder worked from the learner's descriptions and that it does not estimate agreement over all 46 notes; propagated to 5.4 text, worked example, q7 model, 6.4 draft, 7.1, 8.2, 8.3, 9.3, 11.4.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-052",
+   "severity": "high",
+   "location": "5.4 pp. 210–220; 6.4 p. 257",
+   "summary": "TN-26 'back' meets the revised comparison code, but is not tabulated because English works lack a note.",
+   "decision": "fixed",
+   "reason": "partial: F-1 now states at least six qualifying terms under codebook v3 and defines the term table as a predeclared subset of five with English evidence, the sixth reported separately (5.4, 6.4 draft, 7.1); not every downstream 'five terms' mention was rewritten, the subset definition covers them.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-053",
+   "severity": "medium",
+   "location": "6.1 pp. 221–230, thesis statement",
+   "summary": "The model condenses mixed and disputed observations into the claim that translation restores images, which may imply an effect on readers not tested by the project.",
+   "decision": "fixed",
+   "reason": "Thesis models now say what the translation contains ('supplies a literal word or a gloss') and mark the reader clause as an untested assumption, not an effect on readers (6.1 sentence 2, q7 model; propagated).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-054",
+   "severity": "medium",
+   "location": "6.2 pp. 231–240, format outlines",
+   "summary": "The outline requires a contribution, but product and written report equivalence is not operationalized beyond word counts.",
+   "decision": "fixed",
+   "reason": "6.2 adds a minimum complete-deliverable checklist per format, calibrated against pilot hours, says word counts are a size guide and no novelty beyond a defensible contribution is required; exhibit/module review made a self-review with optional reader.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-055",
+   "severity": "medium",
+   "location": "6.3 pp. 241–251, outline v2",
+   "summary": "The model says 3.3 cut (150 words) and 3.2 raised by 100;",
+   "decision": "fixed",
+   "reason": "Outline v2 allocation made consistent: of 3.3's 150 words, 100 go to 3.2 (450 to 550) and 50 to the margin; total 3,650 to 3,600.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-056",
+   "severity": "medium",
+   "location": "6.4 pp. 252–262, draft reference pass",
+   "summary": "Draft says S2 and S3 agree on all five terms although later check admits S3 first term unreadable and S2 exact pages not recorded.",
+   "decision": "fixed",
+   "reason": "6.4 draft marks the S2/S3 agreement sentence UNVERIFIED in the draft itself; reference pass records folio 1a unreadable (S3 reading unknown) and S2 pages unrecorded, narrows the sentence and bars its use elsewhere until cited; step 7 and ON-2 aligned. Draft word count kept at 298.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-057",
+   "severity": "medium",
+   "location": "7.1 pp. 263–273, paragraph teaching",
+   "summary": "One-claim/one-paragraph and explicit forward links are taught too rigidly for all report formats, including short labels and data documentation.",
+   "decision": "fixed",
+   "reason": "7.1 presents the four parts as a diagnostic for argumentative prose and shows a contrasting exhibit label and methods sentence that need no topic sentence or link.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-058",
+   "severity": "medium",
+   "location": "7.2 pp. 274–284, quote style sheet",
+   "summary": "Forty words is treated as the sole maximum for quotations with inline marks;",
+   "decision": "fixed",
+   "reason": "7.2 labels 40 words an internal house-style ceiling, distinct from copyright (no safe word count; each quotation needs a recorded basis) and from citation-style block-quote conventions; style sheet QUOTE line aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-059",
+   "severity": "medium",
+   "location": "7.2 pp. 274–284, transliteration scheme",
+   "summary": "Using one apostrophe for both hamza and ayn loses a meaningful distinction and simplified vowels obscure lexical forms.",
+   "decision": "fixed",
+   "reason": "7.2 states the cost of the simplified scheme (merged hamza/'ayn, vowel length), requires listing departures from ALA-LC and giving exact Arabic script with a full ALA-LC form in the glossary and wherever a term is evidence; style sheet and summary aligned. No Arabic text changed.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-060",
+   "severity": "medium",
+   "location": "7.3 pp. 285–295, drafting sessions",
+   "summary": "Model plans extra sessions based on word-per-minute throughput while the course budget is not reconciled and complex quotation/analysis time is uneven.",
+   "decision": "fixed",
+   "reason": "7.3 adds that rates are illustrative and vary by section, to plan from a range, include verification, accessibility and revision time, check against remaining budget hours, and allows shorter sessions; model ledger gives a range (5.4 to 7.5), holds a slack session and records the budget check.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-061",
+   "severity": "medium",
+   "location": "7.4 pp. 296–307, grading paragraph",
+   "summary": "The draft reproduces the simplified three-source grading rule as though fixed and sufficient, despite source-dependence and scope problems identified in modules 4–5.",
+   "decision": "fixed",
+   "reason": "7.4 draft keeps the shortened rules sentence as a rough draft but the weak-passage register (WP-5) now flags that it drops the counter-evidence requirement and claim-by-claim dependency and must be checked against the rules file; corrected in 10.1 E1.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-062",
+   "severity": "medium",
+   "location": "8.1 pp. 308–319, framing",
+   "summary": "Introduction/conclusion are written after the body, yet project framing and methodology must already be documented before collecting.",
+   "decision": "fixed",
+   "reason": "8.1 distinguishes the dated research record (question, protocol, codebook, criteria written before evidence, with departure notes) from the final narrative framing written last.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-063",
+   "severity": "high",
+   "location": "8.2 pp. 320–331, required statements",
+   "summary": "The non-authority statement lists fatwa and hadith grading prohibitions but does not operationalize how to identify/reject a novel authoritative tafsir, legal inference or unlabelled non-Sunni position in a capstone.",
+   "decision": "fixed",
+   "reason": "8.2 adds a six-point text self-audit (named source and locator, position labelled with Sunni frame first, attributed wording, scope, no verdict, tafsir reported as named interpretation with verse by reference only, hadith with collection/edition/number and named grader only).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-064",
+   "severity": "medium",
+   "location": "8.3 pp. 332–343, assistance and counts",
+   "summary": "The assistance example says no language model but does not give a sufficiently concrete method to disclose and verify AI-generated draft text, citations, translations or code if used, nor address uploading restricted material.",
+   "decision": "fixed",
+   "reason": "8.2 adds a text-only AI-use disclosure record (tool and version, dates, task, affected outputs, verification per output), bars unverified citations and uploading restricted or personal material, and separates learner use from how the course was written.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-065",
+   "severity": "medium",
+   "location": "8.4 pp. 344–355, abstract claim table",
+   "summary": "The claim 'translation restores each of the five images' overstates what a document comparison demonstrates;",
+   "decision": "fixed",
+   "reason": "8.4 English abstract and claim table: 'restores' became 'supplies a literal word or a gloss for each of the five selected images' and retracing became 'meant to allow retracing, though not yet tested'; word count kept at the original count. The Arabic abstract (ar field) was not edited; the agreement table now records the remaining Arabic differences for correction.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-066",
+   "severity": "high",
+   "location": "9.1 pp. 356–365, classical source",
+   "summary": "The reading assignment relies on the course description of Ibn Jama'a's counsel rather than the text, says 'any edition', and lacks chapter subdivision/paragraph or page.",
+   "decision": "fixed",
+   "reason": "9.1 now cites the passage by book 2, chapter 1, item 12 of the Tadhkira, in a named digital text (Shamela repository book 34810 via OpenITI, pp. 16 to 17, checked 12 December 2026) whose printed edition is not named; the passage was opened and read; the paraphrase separates his points from the learner's tests.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-067",
+   "severity": "medium",
+   "location": "9.1 p. 357, adab literature",
+   "summary": "The categorical statement 'adab literature gives counsel and does not give rulings' mischaracterizes a genre that can include obligations, prohibitions and juristic discussions.",
+   "decision": "fixed",
+   "reason": "9.1 no longer says adab gives no rulings: it says adab may contain obligations and prohibitions in its author's terms and the lesson reports Ibn Jama'a descriptively, attributed, not applied in the course's voice; summary and card aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-068",
+   "severity": "medium",
+   "location": "9.2 pp. 366–377, review exercise",
+   "summary": "The lesson provides self-review if no reader is available, but the worked workflow and review ledger largely depend on external feedback, including Arabic and subject expertise.",
+   "decision": "fixed",
+   "reason": "partial: 9.2 says no reader is required and adds a fully worked self-review (delay, reverse outline, preselected source comparison, reviewer-style criteria written in advance, ledger with the limit that subject expertise is unverified); the main worked passage still models external readers as an option.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-069",
+   "severity": "medium",
+   "location": "9.3 pp. 378–388, reverse outline",
+   "summary": "The frame is measured as 46% of report; treating a target proportion as evidence of structural fault without format/context can incentivize cutting required methods or rights information.",
+   "decision": "fixed",
+   "reason": "9.3 makes ratios diagnostics only, functional adequacy and evidence density first, and forbids cutting required method, limitations or rights information to reach a share.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-070",
+   "severity": "medium",
+   "location": "9.4 pp. 389–399, structural edits",
+   "summary": "The model changes section order, references and grades;",
+   "decision": "fixed",
+   "reason": "9.4 adds a claim, qualifier and citation cross-check across body, Table 3, both abstracts, conclusion and notes after moves, with the pre-move version kept.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-071",
+   "severity": "high",
+   "location": "10.1 pp. 400–411, E1",
+   "summary": "The edited grading sentence makes three independent sources or a complete search establish a finding, dropping the full original rule's counter-evidence requirement or making it ambiguous.",
+   "decision": "fixed",
+   "reason": "10.1 E1 rewritten so the split sentence states every condition of the rules file joined by 'and' (enough independent evidence or complete search, counter-evidence searched and answered, no live alternative; caps for thin, one reader, unread parts), still 36 words; teaching text says to check meaning against the rules file, not only the old sentence; CL-19 check aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-072",
+   "severity": "high",
+   "location": "10.2 pp. 412–423, rights audit",
+   "summary": "Short copyrighted quotations (longest nine words) are allowed on length and citation grounds without documenting applicable exception/permission for each.",
+   "decision": "fixed",
+   "reason": "10.2 adds a step requiring a recorded basis (licence, permission or applicable exception with limits) for each third-party use, says the 40-word ceiling is not a permission, and marks unresolved items restricted for the shareable copy; rights audit rows 4 and 8 record the basis; prior-knowledge item's explanation aligned. No legal advice given.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-073",
+   "severity": "medium",
+   "location": "10.2 pp. 412–423, clean retrace",
+   "summary": "A clean rerun/retrace using only the deposit files cannot verify original sources that are withheld;",
+   "decision": "fixed",
+   "reason": "10.2 distinguishes reproducible computations, traceable locators and inaccessible evidence, reports failed and unverifiable steps separately; model RESULT classifies the eight steps and notes the retrace was by the author.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-074",
+   "severity": "medium",
+   "location": "10.3 pp. 424–435, audit",
+   "summary": "One 90-minute session is asked to revise a 3,700+ word work and audit all citations;",
+   "decision": "fixed",
+   "reason": "10.3 says to plan from one's own pilot rate, book as many blocks as needed, audit consequential claims first, keep verified/unverified counts and never call an incomplete audit complete.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-075",
+   "severity": "high",
+   "location": "10.4 pp. 436–447, assembly and README",
+   "summary": "The package includes logs, notes, consent/reader material in the workflow.",
+   "decision": "fixed",
+   "reason": "10.4 adds a privacy and security pass to check 4 (identifiers, correspondence, credentials, private paths, hidden sheets, tracked changes, metadata) and separates the private working archive from the shareable copy; model check 4 records the pass.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-076",
+   "severity": "high",
+   "location": "11.1 pp. 448–458, two forms and final questions",
+   "summary": "The course says the fixed question bank is not reproduced, while final assessment requires eight drawn from it.",
+   "decision": "fixed",
+   "reason": "11.1 now states that no programme bank is supplied, so the twelve questions of 11.2 are the course's fixed bank, with a recorded lot procedure and the two register objections added if the draw omits them; 'published criteria' replaced by self-assessment against the written criteria of module 11, outside reader optional; 11.2, 11.4 and course.yaml final description aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-077",
+   "severity": "medium",
+   "location": "11.2 pp. 459–469, question 3/11",
+   "summary": "The prepared answer repeats the five-term and lost/kept classifications after admitting the coding edge case and reader dependence.",
+   "decision": "fixed",
+   "reason": "11.2 model answers now carry grades and limits: Q2 names what each check tests, Q3 states the selected subset and the disputed reader clause, Q5 and Q4 reflect the untraced dictionary, Q10/Q11 distinguish documentary content from audience outcome; O2 ledger no longer calls the glosses a restoration.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-078",
+   "severity": "medium",
+   "location": "11.3 pp. 470–479, presentation budget",
+   "summary": "Time allocations 1:00+1:45+3:30+1:15+0:45+1:45+0:15 = 10:15, correct, but exact target at 125 wpm is 1281.25;",
+   "decision": "fixed",
+   "reason": "11.3 labels times and word figures approximate with room for pauses, says nothing is judged on speaking speed, and says the written form has no presentation or recording and uses the main-idea sentence and five-part order instead.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-079",
+   "severity": "medium",
+   "location": "11.4 pp. 480–489, rehearsal time",
+   "summary": "Eight answers at no more than 2 minutes each total at most 16 minutes of answer delivery, yet model allocates 28 and logs 30 for answering alone, with transcription/listening separately budgeted.",
+   "decision": "fixed",
+   "reason": "11.4 model separates delivery (14 min 26 s by the logged times; at most 16 min planned) from reading, thinking and recorder set-up.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-080",
+   "severity": "medium",
+   "location": "12.1 pp. 490–500, written replies",
+   "summary": "The 200-word objection limit is useful, but the eight-answer written defence overall is 1,500–2,000 words.",
+   "decision": "fixed",
+   "reason": "12.1 states that objection replies count inside the 1,500 to 2,000 words and gives a sample written-defence structure and budget (about 1,600 to 1,900 words), with padding ruled out.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-081",
+   "severity": "medium",
+   "location": "12.2 pp. 501–512, file correction and final defence",
+   "summary": "Changes after rehearsal are made to the sealed version, but the learner must ensure that the final defence actually uses v1.1, not the prior v1.0 rehearsal;",
+   "decision": "fixed",
+   "reason": "12.2 adds the revised written answer to question 8 dated 2027-06-19 citing 6.2 (CL-45), 4.1 and Table 3, an answer-to-claim check row, and states the defence names capstone file v1.1.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-082",
+   "severity": "high",
+   "location": "12.3 pp. 513–524, Other people's words",
+   "summary": "The prose says README should state 'CC0 for my text' while the report and translation are CC BY 4.0 and data CC0.",
+   "decision": "fixed",
+   "reason": "12.3 corrected: the README states CC BY 4.0 for the author's prose and CC0 1.0 for the author's data, third-party words excluded; parts table names note classes; 10.4 README aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-083",
+   "severity": "medium",
+   "location": "12.3 pp. 513–524, CC BY paraphrase",
+   "summary": "Licence is described as 'without ending' and not revocable for those with it;",
+   "decision": "fixed",
+   "reason": "12.3 licence paraphrase now says the grant is irrevocable while the user complies, cites term and termination in sections 6(a) to 6(c) with automatic termination on breach and reinstatement if cured within 30 days or by express reinstatement; verified on the CC BY 4.0 legal code (creativecommons.org) on 12 December 2026; sources, passage, card, explain and summary aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-084",
+   "severity": "medium",
+   "location": "12.3 pp. 513–524; 12.4 pp. 525–535, deposit and record",
+   "summary": "Deposit is explicitly optional in 12.3, but 12.4 opening assumes deposit has been made and speaks of a programme record and handing in.",
+   "decision": "fixed",
+   "reason": "12.4 opening now treats deposit as optional, describes a private completion route, and says nothing is handed in and there is no submission or examination; course.yaml module 12 summary says a copy may be deposited if the learner chooses.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-085",
+   "severity": "medium",
+   "location": "12.4 pp. 525–535, stage map",
+   "summary": "Final reflection assumes the learner can carry outcomes into LIF501, which the specification says is taken beside CAP502 but concurrent list is empty;",
+   "decision": "fixed",
+   "reason": "12.4 and course.yaml 'why' say LIF501 is recommended beside or after CAP502, not required concurrently, and give a standalone dated study plan to carry into LIF501 later.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-001",
+   "severity": "medium",
+   "location": "3.2 (pp. 107, 112, 114), decision-note test and q2",
+   "summary": "The nine-field template requires an ID/date and an effect on the draft.",
+   "decision": "fixed",
+   "reason": "q2 now has 8 items including ID and date and Effect; card and summary list the nine fields.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-002",
+   "severity": "medium",
+   "location": "3.2 (pp. 110–111), policy P3 and departure X1",
+   "summary": "P3 requires brackets for words supplied to make an English rendering clear.",
+   "decision": "fixed",
+   "reason": "X1 is now a real unbracketed addition.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-003",
+   "severity": "medium",
+   "location": "3.2 (pp. 107, 112–114), three-question test and q1",
+   "summary": "The third trigger for a decision note is substantial time spent on a choice, but q1, the summary and the common-mistakes correction reduce the test to a disputed choice that affects the answer.",
+   "decision": "fixed",
+   "reason": "Three-question test combines (disputable and material) or seriously uncertain; time spent is a warning only; q1, explain, common mistakes, summary and card aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-004",
+   "severity": "medium",
+   "location": "3.3 (pp. 117, 123), portion estimate and q6 model",
+   "summary": "At 3.5 hours per page a half-page takes 105 minutes, not 90 minutes or less.",
+   "decision": "fixed",
+   "reason": "Portion size reconciled (whole-cycle 0.43 page; this session excludes drafting at about 3.5 min a line, 20 lines about 70 min) in text, step 1 and q6 model.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-005",
+   "severity": "high",
+   "location": "3.3 (pp. 119–120), policy P5 and D7",
+   "summary": "P5 permits replacement of the base reading when two witnesses agree and the resulting sense seems better.",
+   "decision": "fixed",
+   "reason": "P5 rewritten around witness dependence; agreement is descriptive and choices are argued in a note; D7 and step 8 aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-006",
+   "severity": "medium",
+   "location": "3.3 (p. 123–124), q7 model V6",
+   "summary": "The model dismisses “steps” as a description of a stair, although steps can also be increments or divisions of a scale.",
+   "decision": "fixed",
+   "reason": "q7 V6 model treats 'steps' as a plausible scale sense and calls for a decision note.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-007",
+   "severity": "medium",
+   "location": "3.4 (pp. 130–131), SR4 and DR3 versus 3.3 V5",
+   "summary": "SR4 introduces a smudge recorded in the first reading, but V5 in 3.3 records only the hamza spelling difference and no smudge.",
+   "decision": "fixed",
+   "reason": "SR4 says the mark was newly noticed (V5 had only the spelling difference); Found line and DR3 effect aligned.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-008",
+   "severity": "medium",
+   "location": "4.1 (pp. 140–141), codebook X and TN-30",
+   "summary": "X means that the author comments on why a part is named, or on its names.",
+   "decision": "fixed",
+   "reason": "TN-30 recoded P; tallies X 3, P 4.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-009",
+   "severity": "high",
+   "location": "4.4 (q6 model, pp. 174–176); 5.2 CE-3 (pp. 193–194)",
+   "summary": "A rendering of a different treatise (work B) is counted as contrary evidence to a scoped claim about renderings of this treatise.",
+   "decision": "fixed",
+   "reason": "Work B moved to a separate comparator column relevant only to a broader claim, not counted as contrary to F-3 (5.2 CE-3 and worked example step 4; 4.4 q6 rubric and model, F-3 line).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-010",
+   "severity": "medium",
+   "location": "5.1 (pp. 179–181), cause 5 and exposure table",
+   "summary": "The course renders cause 5 as ignorance of how circumstances fit facts, illustrated by impossible movements and later by Latin semantics.",
+   "decision": "fixed",
+   "reason": "Cause 5 rewritten as deception and contrivance mistaken for the event; modern examples labelled the course's analogies; verified by opening turath.io book 12320 page 44 (Arabic text of cause 5).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-011",
+   "severity": "medium",
+   "location": "5.1 (pp. 179–180), cause 2 and its use in CAP502",
+   "summary": "The rendering “over-confidence in the transmitters” omits Ibn Khaldun’s explicit statement that examining this issue refers to the scholarly practice of evaluating transmitters.",
+   "decision": "fixed",
+   "reason": "Cause 2 row names al-ta'dil wa-l-tajrih as Ibn Khaldun's reference, with a context paragraph saying the capstone uses only a documentary analogy and grades no hadith; verified on turath.io book 12320 page 44.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-012",
+   "severity": "high",
+   "location": "5.2 (pp. 193–194), CE-3, AE-1 and F-3 line of change",
+   "summary": "The lesson proposes that F-3 can become established if the prefaces of A and C show no link.",
+   "decision": "fixed",
+   "reason": "5.2 distinguishes positive evidence of independence from silence: F-3 moves to established only on positive provenance evidence, silence leaves independence unknown, and the S2 editor's dependency is a separate unknown (AE-1, lines of change, step 8).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-013",
+   "severity": "high",
+   "location": "5.2 (pp. 193–194), AE-1 and worked example F-3; 5.3, 12.1 (p. 495)",
+   "summary": "The claim that named works print the same word is directly observable even if the works copy one another.",
+   "decision": "fixed",
+   "reason": "5.2 separates the directly checked occurrence of 'rete' at the cited pages from the inference about independent choice or wider convention; AE-1 is a rival only to the inference (AE-1, first grades, steps 6 to 8).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-014",
+   "severity": "high",
+   "location": "5.3–5.4 (pp. 204–205, 215–216), F-3 and F-4; 12.1 p. 495 O1",
+   "summary": "The S2 editor’s use of a dictionary and failure to cite A do not establish that the dictionary is independent of A.",
+   "decision": "fixed",
+   "reason": "F-3 now reported as one confirmed source group (A with C) plus the S2 editor whose dictionary is untraced, at most two independent sources, work B an outside comparator (5.3 findings v2 and q7 model, 5.4 Table of final grades, 11.1, 11.2 ledger, 12.1 O1 reply with word count and q5 total updated to 178 and 463).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-015",
+   "severity": "medium",
+   "location": "6.1–12.4, extended respond exercises (specific IDs listed below)",
+   "summary": "Numerous model answers are materially shorter than their own minimum word counts, so the model does not satisfy the exercise that it is supposed to illustrate.",
+   "decision": "fixed",
+   "reason": "All 27 respond models below their min_words (all 26 listed plus 12-04 q6) now begin '(Shortened model: a full answer is longer.)', as in CAP501; counted with the site's whitespace word count (src/client/exercises.ts). Models were not lengthened.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-016",
+   "severity": "medium",
+   "location": "7.4 (p. 302), final findings correction F-2; 8.3 and 12.1",
+   "summary": "The corrected F-2 in the body says that specified pages and an index give no measure, but omits the six-form search restriction used in the grade rationale.",
+   "decision": "fixed",
+   "reason": "7.4 corrected F-2 now includes the six word forms, the search record path and that a bounded search is not proof of absence (CHANGED entry).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-017",
+   "severity": "medium",
+   "location": "8.3 (p. 338), methods section 2.3 and downstream abstract",
+   "summary": "The model says it took 46 notes “on the English renderings” (TN-01–46).",
+   "decision": "fixed",
+   "reason": "8.3 section 2.3 describes 46 source and evidence notes by kind (S1 wording and witness readings, S2 editor's statements, English works) and says the term table uses the rendering subset; partial: counts per category not given.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-018",
+   "severity": "medium",
+   "location": "8.3 (p. 338), methods section 2.3 and 8.4 abstract pp. 350–351",
+   "summary": "The three checks are collectively described as checking the coding.",
+   "decision": "fixed",
+   "reason": "8.3 names each check's purpose (A coding agreement on a sample, B search coverage, C tabulation, which cannot validate the original coding); English abstract and claim table aligned. The Arabic abstract was not edited (ar field).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-019",
+   "severity": "medium",
+   "location": "8.4 (pp. 350–351), abstract grade claim and agreement table",
+   "summary": "The table uses five of nine live items to justify “most findings are probable.” The ten graded items include three translation/transcription decisions (D1, D7, D8) as well as seven findings, one withdrawn.",
+   "decision": "fixed",
+   "reason": "8.4 English abstract now says 'Five of nine graded conclusions are probable', and the claim table gives the denominator (three of six findings, two of three decision notes) and notes 'most findings' would be false; 9.4 aligned. Arabic difference recorded for correction, not edited.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-020",
+   "severity": "medium",
+   "location": "8.4 (p. 351), Arabic abstract, clause comparing the witnesses",
+   "summary": "The Arabic says it compares between the second edition and one manuscript image (ويقابل بين الطبعة الثانية وصورة مخطوط واحد), omitting the base edition as the reference witness.",
+   "decision": "fixed",
+   "reason": "partial: the English abstract and claim/agreement tables now state that the base text is compared with the second edition and the manuscript image, and the agreement table records the Arabic clause as a DIFFERENCE to be corrected; the Arabic text itself (ar field) was not edited, per the English-only rule.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-021",
+   "severity": "high",
+   "location": "9.1 (pp. 359–361), qualified-condition test and sample release status",
+   "summary": "The condition “Qualified” is tested partly by asking whether someone who knows the field has not found an unsupported claim.",
+   "decision": "fixed",
+   "reason": "9.1 C1 replaced by a text-based, scope-specific competence test (located sources, attributed views, stated limits, no independent religious verdict), with subject competence marked not established and silence never treated as evidence; status requires C1 to still hold; meeting the test and completing the course are stated not to be scholarly qualification.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-022",
+   "severity": "medium",
+   "location": "9.1 (pp. 358–361), model of Ibn Jamaʿa’s counsel",
+   "summary": "The first three points are valid paraphrases but the model omits a consequential part of the actual passage: Ibn Jamaʿa also calls for ordering the work before release and warns that unqualified authors mislead readers.",
+   "decision": "fixed",
+   "reason": "9.1 Part 1 and teaching text now include ordering (tartib), usefulness and clarity, and Ibn Jama'a's view that objection to unqualified authors is justified because the work fixes ignorance in readers, attributed to him; C4/C5 tests added as the learner's own application. Verified by opening the Arabic text (OpenITI copy of Shamela book 34810, item 12, pp. 16 to 17); islamarchive.cc returned 403.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-023",
+   "severity": "low",
+   "location": "9.1 (pp. 359, 361), fair-copy location and cross-reference",
+   "summary": "The model says the file is assembled in module 11, whereas module 10 lesson 10.4 is the assembly lesson.",
+   "decision": "fixed",
+   "reason": "9.1 now places assembly in lesson 10.4, the defence in module 11 and corrections and optional deposit in module 12 (ikhraj row and STATUS line).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-024",
+   "severity": "medium",
+   "location": "10.1 (p. 406), E2; 12.1 p. 495 O2",
+   "summary": "The model states that five parts “cannot carry a proportion.” A descriptive proportion is mathematically meaningful: 2/5 = 40% of these five items.",
+   "decision": "fixed",
+   "reason": "10.1 E2 and 12.1 O2 reply no longer deny that a proportion is valid: the count describes the defined five and supports no wider rate, the limit being the small selected set and classification uncertainty (6.1 pre1 aligned; O2 word count unchanged).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-025",
+   "severity": "medium",
+   "location": "10.4 (pp. 441–442), README licence and final check 4",
+   "summary": "The final check says every folder has a licence line.",
+   "decision": "fixed",
+   "reason": "10.4 README licence covers folders 04 and 08, the README and checksums.txt, and names third-party exceptions; final check 4 now matches every file against the rights audit.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-026",
+   "severity": "medium",
+   "location": "11.1 (q7 model, pp. 455–457), ownership and written defence",
+   "summary": "The model says the learner must give the rejected alternative “from memory” and the weakest finding “without the table before me.” A written source-based defence should permit consultation of the documented record;",
+   "decision": "fixed",
+   "reason": "11.1 ownership and calibration no longer require unaided memory: the written defence may consult the record and is judged on explanation, citations and limits; recall without the record is an optional exercise (text and q7 model).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-027",
+   "severity": "high",
+   "location": "11.3 (p. 478), q6 model museum label example",
+   "summary": "The model opens with the factual assertion that a label naming the main idea first “is read by more visitors” than one starting with a date.",
+   "decision": "fixed",
+   "reason": "11.3 q6 model replaced the unsupported visitor-reading claim with a design statement that the mock labels put the main idea first and that whether visitors read them more is unknown and not tested.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-028",
+   "severity": "medium",
+   "location": "11.4 (p. 485), revised Q12 model and 5.4 p. 215",
+   "summary": "The revised answer says “A second coder checked ten of eleven sampled notes with me.” The second coder actually coded eleven notes and agreed on ten.",
+   "decision": "fixed",
+   "reason": "11.4 revised Q12 now says the coder coded blind from the learner's descriptions without seeing the codes, agreed on all ten of the systematic sample and differed on the one borderline note, a consistency check, not of the passages.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-029",
+   "severity": "medium",
+   "location": "12.2 (pp. 505–507), correction of script and final version check",
+   "summary": "The new script length/time is predicted after the correction, but the checks list focuses on file counts and does not document an actual verified final written answer incorporating the newly stated selection limit.",
+   "decision": "fixed",
+   "reason": "12.2 adds the revised question 8 answer with the 6.2 locator and an answer-to-claim verification row; the defence names v1.1.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-030",
+   "severity": "medium",
+   "location": "12.3 (p. 522), q6 model licence lines",
+   "summary": "The model assigns “notes” to the CC BY prose list and again to the CC0 term-table/codebook list, without differentiating printed notes, decision notes and raw term-file notes.",
+   "decision": "fixed",
+   "reason": "12.3 q6 model and parts table name the note classes: printed and decision notes in folder 03 under CC BY 4.0, research notes TN-01 to TN-46 in 06 under CC0 1.0, quoted third-party words excluded.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-031",
+   "severity": "medium",
+   "location": "12.4 (p. 526), recall guidance",
+   "summary": "The course states that opening the log first means the learner will recognize everything and “learn nothing” about what was retained.",
+   "decision": "fixed",
+   "reason": "12.4 no longer says rereading teaches nothing: it states the benefit of recall, makes unaided recall optional and allows cued or open-record versions, with the checked stage map and reflection as the evidence (text and step 1).",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  },
+  {
+   "id": "CAP502-R2-032",
+   "severity": "medium",
+   "location": "12.4 (pp. 530–531), retrospective stage 2 and gap decision",
+   "summary": "The final checked recollection says the stage-2 gap decision “kept the study to seven pages of S1.” The stage-2 G1 decision in 2.4 is about unreadable S3 folio 1a and explicitly makes no change to the question or scope;",
+   "decision": "fixed",
+   "reason": "12.4 stage map and CHECK now say the stage 2 G1 decision recorded the unreadable S3 folio 1a with no change to scope, and attribute the seven-page limit to the later coding and search decisions.",
+   "commit": "8dbcc78fc312ba640050054fe74f1ca30171b570"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "CAP502 01-01",
+   "CAP502 01-02",
+   "CAP502 01-03",
+   "CAP502 01-04",
+   "CAP502 02-01",
+   "CAP502 02-02",
+   "CAP502 03-01",
+   "CAP502 03-02",
+   "CAP502 03-03",
+   "CAP502 04-04",
+   "CAP502 05-02",
+   "CAP502 05-03",
+   "CAP502 05-04",
+   "CAP502 06-01",
+   "CAP502 06-02",
+   "CAP502 06-03",
+   "CAP502 06-04",
+   "CAP502 07-01",
+   "CAP502 07-02",
+   "CAP502 07-03",
+   "CAP502 07-04",
+   "CAP502 08-01",
+   "CAP502 08-02",
+   "CAP502 08-03",
+   "CAP502 08-04",
+   "CAP502 09-01",
+   "CAP502 09-02",
+   "CAP502 09-03",
+   "CAP502 09-04",
+   "CAP502 10-01",
+   "CAP502 10-02",
+   "CAP502 10-03",
+   "CAP502 10-04",
+   "CAP502 11-01",
+   "CAP502 11-02",
+   "CAP502 11-03",
+   "CAP502 11-04",
+   "CAP502 12-01",
+   "CAP502 12-02",
+   "CAP502 12-03",
+   "CAP502 12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
