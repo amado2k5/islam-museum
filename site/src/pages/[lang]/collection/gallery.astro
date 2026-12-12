@@ -1,0 +1,178 @@
+---
+import { LANGS, ARABIC_SCRIPT, ui, type Lang } from "../../../lib/i18n";
+import { byId, href, labelOf, summaryOf, stripNeedsSource } from "../../../lib/graph";
+import { shelfItems } from "../../../lib/shelves";
+import labels from "../../../components/objects/labels.json";
+import studies from "../../../components/objects/inspection.json";
+import seal from "../../../components/objects/seal.svg?url";
+import "@fontsource/inter/latin-400.css";
+import "@fontsource/inter/latin-500.css";
+import "@fontsource/inter/latin-600.css";
+import "@fontsource/source-serif-4/latin-400.css";
+import "@fontsource/source-serif-4/latin-600.css";
+import "@fontsource/noto-naskh-arabic/arabic-400.css";
+import "../../../components/objects/gallery.css";
+
+export function getStaticPaths() {
+  return LANGS.map(lang => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const direction = ARABIC_SCRIPT.includes(lang) ? "rtl" : "ltr";
+const t = labels[lang];
+const collection = ui(lang).collection;
+const selected = new Set(studies.objects.map(o => "object/" + o.slug));
+const index = shelfItems("collection").map(({ node, section }) => ({
+  slug: node.slug, href: href(lang, node.id), section,
+  name: stripNeedsSource(labelOf(node, lang)), arabic: node.label.ar,
+  review: node.data.status?.review, accession: node.data.accession_number,
+  institution: node.data.holding_institution,
+  summary: selected.has(node.id) ? summaryOf(node, lang) : undefined,
+}));
+
+// Hotspot coordinates belong to one exact camera frame. The lamp, dish and the back
+// of the astrolabe use alternate Met views of the same accession.
+const photos: Record<string, { original: string; preview: string }> = {};
+for (const study of studies.objects) {
+  const media = byId.get("media/photo-" + study.slug)?.data;
+  const id = "object/" + study.slug;
+  if (media?.license !== "CC0" || !media.depicts?.includes(id) ||
+      !index.some(row => row.href === href(lang, id)) ||
+      byId.get(id)?.data.external_ids?.official !== "https://www.metmuseum.org/art/collection/search/" + study.ref) {
+    throw new Error("Check collection record and rights for " + id);
+  }
+  for (const [key, , photo] of study.photography) {
+    const original = `https://images.metmuseum.org/CRDImages/is/original/${photo}.jpg`;
+    if (media.url !== original && !["lamp", "dish", "reverse"].includes(key)) {
+      throw new Error("Check gallery framing for " + id);
+    }
+    photos[key] = { original, preview: original.replace("/original/", "/web-large/") };
+  }
+}
+const catalogue = { index, labels: collection.sections, photos, t, lang, title: collection.title };
+const cataloguePath = `/${lang}/collection/`;
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="referrer" content="no-referrer" />
+<meta name="theme-color" content="#0a2533" />
+<meta name="description" content={t.desc} />
+<title>{collection.title} · islam.museum</title>
+<link rel="icon" href={seal} />
+<link rel="preload" as="image" href={photos.astrolabe.preview} />
+<script is:inline type="application/json" id="catalogue-data" set:html={JSON.stringify(catalogue).replace(/</g,"\\u003c")}></script>
+<script>
+  import "../../../components/objects/viewer.js";
+</script>
+</head>
+
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" width="0" height="0" aria-hidden="true"><defs id="mats"></defs></svg>
+<a class="skip" href="#about">{t.objectRecord}</a>
+<a class="skip" href="#rail">{t.gallery}</a>
+<header>
+ <a class="brand" lang="en" href={`/${lang}/`}><img src={seal} alt="" width="46" height="46"><span>islam<b>.</b>museum</span></a>
+ <span class="brand-divider"></span>
+ <nav class="modes" dir={direction} aria-label={collection.title}>
+  <button id="galleryMode" aria-current="page">{t.gallery} <span></span></button>
+  <button id="catalogueMode">{t.catalog} <span></span></button>
+ </nav>
+ <div class="utility">
+  <button id="help" aria-label={t.guide}><i data-icon="book"></i><span>{t.guide}</span></button>
+  <span class="divider"></span>
+  <button id="saved" aria-label={t.saved}><i data-icon="save"></i><span>{t.saved}</span><b id="save-count" hidden></b></button>
+ </div>
+</header>
+<main id="gallery">
+ <section id="stage" aria-label={t.gallery}>
+  <div class="light"></div>
+  <div id="surface" tabindex="0" role="group" aria-label={t.inspect} aria-describedby="commands">
+   <span class="sr" id="commands">{t.guideText}</span>
+   <div id="visual"><div id="shadow"></div><img lang="en" id="photo" draggable="false" alt=""></div>
+  </div>
+  <div class="tool-row">
+   <button id="spots" aria-pressed="true" class="glass"><span class="toggle"></span>{t.pins}</button>
+   <button id="expand" aria-label={t.expand} title={t.expand+" (F)"} class="glass circle"><i data-icon="expand"></i></button>
+  </div>
+  <div id="markers" lang="en"></div>
+  <div id="view-tools">
+   <button id="flip" class="glass" title={t.back} hidden><i data-icon="flip"></i><span>{t.back}</span></button>
+   <div class="glass zoom" role="group" aria-label={t.zoom}>
+    <button id="less" title={t.minus+" (−)"} aria-label={t.minus}><i data-icon="minus"></i></button>
+    <button id="amount" title={t.zoom} aria-expanded="false" aria-controls="zoom-options" aria-label={t.zoom+", 100%"}>100%</button>
+    <div id="zoom-options" class="glass" hidden>
+     <button data-scale="1">{t.fit}</button>
+     <button data-scale="2">200%</button>
+     <button data-scale="4">400%</button>
+     <button data-scale="8">800%</button>
+     <button id="actual">{t.actual}</button>
+     <button id="map-switch" aria-pressed="true">{t.map}</button>
+    </div>
+    <button id="more" title={t.plus+" (+)"} aria-label={t.plus}><i data-icon="plus"></i></button>
+    <span class="divider"></span>
+    <button id="reset" title={t.reset+" (0)"} aria-label={t.reset}><i data-icon="reset"></i></button>
+   </div>
+  </div>
+  <button id="map" class="glass" aria-label={t.map} title={t.map} hidden>
+    <img alt="" draggable="false"><span></span>
+  </button>
+  <div id="fallback" role="status" hidden></div>
+  <aside id="largeNote" hidden aria-label={t.detail}></aside>
+ </section>
+ <article id="about" aria-label={t.objectRecord} tabindex="-1">
+  <div id="info" dir={direction}>
+   <div class="classification"><span class="eyebrow" id="category" dir="auto"></span><button class="circle" id="bookmark" aria-label={t.save} title={t.save}><i data-icon="save"></i></button></div>
+   <h1 id="title" dir="auto"></h1>
+   <div lang="ar" dir="rtl" id="arabic"></div>
+   <p id="description" dir="auto"></p>
+   <dl id="facts"></dl>
+   <div class="actions">
+    <button id="explore" class="primary"><i data-icon="aim"></i>{t.explore}</button>
+    <button id="record">{t.objectRecord}<i data-icon="document"></i></button>
+   </div>
+  </div>
+  <div id="note" hidden></div>
+ </article>
+ <nav id="rail" aria-label={t.gallery} tabindex="-1">
+  <button id="prev" class="circle" aria-label={t.prev} title={t.prev}><i data-icon="prev"></i></button>
+  <div id="collection"></div>
+  <button id="next" class="circle" aria-label={t.next} title={t.next}><i data-icon="next"></i></button>
+ </nav>
+</main>
+<main id="library" dir={direction} hidden>
+ <section class="catalogue-top">
+   <div data-pagefind-body><h1 id="library-title" tabindex="-1">{collection.title}</h1>
+   <p id="library-copy">{t.desc}</p></div>
+   <div class="filters">
+    <label class="search"><span class="sr">{t.search}</span><i data-icon="search"></i><input type="search" id="query" placeholder={t.search} autocomplete="off"></label>
+    <label><span class="sr">{t.family}</span><select id="family"></select></label>
+    <label class="only"><input type="checkbox" id="only">{t.only}</label>
+   </div>
+   <div class="result-line"><span id="result-count" role="status"></span><button id="clear">{t.clear}</button></div>
+ </section>
+ <ul role="list" id="entries"></ul>
+ <div class="pages"><button id="older" class="circle" aria-label={t.older}><i data-icon="prev"></i></button><span id="page-label"></span><button class="circle" id="newer" aria-label={t.newer}><i data-icon="next"></i></button></div>
+ <a class="original-index" href={cataloguePath}>{t.full}</a>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-header">
+ <button class="circle" id="dismiss" aria-label={t.close} autofocus><i data-icon="close"></i></button>
+ <div id="dialog-body"></div>
+</dialog>
+<div aria-live="polite" class="sr" id="announcement" role="status"></div>
+
+<noscript>
+  <style is:inline>main,header .utility,header .modes{display:none}</style>
+  <section class="static" dir={direction}>
+    <h1>{collection.title}</h1>
+    <p><a href={cataloguePath}>{t.full}</a></p>
+    <h2>{t.photo} · The Metropolitan Museum of Art, New York · CC0</h2>
+    <ul>{studies.objects.map(o => <li>
+      <a href={photos[o.id].original}>{index.find(r => r.slug === o.slug)?.name}</a>
+      {o.id === "astrolabe" && <a href={photos.reverse.original}> · {t.back}</a>}
+    </li>)}</ul>
+  </section>
+</noscript>
+</body>
+</html>
