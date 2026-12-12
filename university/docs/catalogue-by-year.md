@@ -27,7 +27,7 @@ bridge · 15 hours · 16 lessons, 16 written
 
 *Keep your study files safe, search well, and learn to ask of anything you find online who says so and how they know.*
 
-This optional unit is for anyone who is unsure with a computer or a phone as a tool for study, or who uses one every day and has never been shown how to judge what it brings. It starts with the plain mechanics: where to keep your files, how to name and find them, how to keep a second copy, and how to protect your accounts. It goes on to searching: how to ask a better question, how to read a web address and a result before opening it, and where to look beyond a search engine. The third module teaches the central habit: before trusting a page, leave it and find out who is behind it, what evidence it gives and what others say. Early Muslim scholars asked the same question of every report, and you read two of their sayings. The last module applies the habit to Islamic content online, to volunteer-written encyclopedias and to AI assistants, and shows you how to keep a record of where everything came from.
+This optional unit is for anyone who is unsure with a computer or a phone as a tool for study, or who uses one every day and has never been shown how to judge what it brings. It starts with the plain mechanics: where to keep your files, how to name and find them, how to keep a second copy, and how to protect your accounts. It goes on to searching: how to ask a better question, how to read a web address and a result before opening it, and where to look beyond a search engine. The third module teaches the central habit: before trusting a page, leave it and find out who is behind it, what evidence it gives and what others say. Early Muslim scholars of hadith made asking who passed a report on one part of a wider method of checking reports, and you read two of their sayings, as a comparison rather than as the same procedure. The last module applies the habit to Islamic content online, to volunteer-written encyclopedias and to AI assistants, and shows you how to keep a record of where everything came from.
 
 #### BRG004: Orientation to Islamic terms
 
@@ -767,7 +767,7 @@ This course adds no new subject. It asks what remains of the courses you have ta
 
 #### SKL501: Advanced communication and scholarly criticism
 
-core · 80 hours · 48 lessons, 4 written · requires RES401, SEM501
+core · 80 hours · 48 lessons, 8 written · requires RES401, SEM501
 
 *Review a piece of research fairly, revise your own under review, and say the same thing well to three different audiences.*
 
