@@ -611,7 +611,7 @@ This course studies the institutions through which Muslim societies organised pr
 
 #### DSP510: Corpus and graph methods: counting texts and mapping transmission
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 24 written · requires RES401, RES402
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 28 written · requires RES401, RES402
 
 *Learn to prepare Arabic texts as data, to count, compare and trace them, to model scholars and chains of transmission as graphs, and to validate every result against close reading, publishing your data and method.*
 
