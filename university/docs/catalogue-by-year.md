@@ -467,7 +467,7 @@ ARB401 kept the Alfiyya and Ibn 'Aqil at hand as a reference while reading prima
 
 #### CSP410: Regional historiography: how the regions of the Muslim world wrote their past
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 12 written · requires HIS301, RES401
+elective, specialization: History and civilization · 80 hours · 48 lessons, 16 written · requires HIS301, RES401
 
 *The historians of Iraq, Syria and Egypt, the Maghrib, Iran, the Ottoman lands, India, Africa and Southeast Asia, read as authors with methods, patrons and interests.*
 
