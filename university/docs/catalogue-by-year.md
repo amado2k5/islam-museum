@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 24 written · requires HAD201
+core · 80 hours · 48 lessons, 28 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -659,7 +659,7 @@ USL302 introduced the five great maxims and a first outline of al-Shatibi. This 
 
 #### HSP510: Narrator disambiguation
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 28 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 32 written · requires HAD401, HSP410
 
 *Who exactly is the person named in this chain? The classical sciences of names, and a method for answering with evidence.*
 
