@@ -767,7 +767,7 @@ This course adds no new subject. It asks what remains of the courses you have ta
 
 #### SKL501: Advanced communication and scholarly criticism
 
-core · 80 hours · 48 lessons, 0 written · requires RES401, SEM501
+core · 80 hours · 48 lessons, 4 written · requires RES401, SEM501
 
 *Review a piece of research fairly, revise your own under review, and say the same thing well to three different audiences.*
 
