@@ -402,3 +402,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **12 Dec 2026, packet `deepseek-work-137` (4 event pages).** The Palestine coast, Mughal India, Khurasan and Ifriqiya.
 - **12 Dec 2026, packet `deepseek-work-138` (4 event pages).** The Volga, Azerbaijan, Kilimanjaro and Thrace.
 - **12 Dec 2026, packet `deepseek-work-139` (4 event pages).** The Aegean, Epirus, Anatolia and the Khyber frontier.
+- **12 Dec 2026, packet `deepseek-work-140` (4 event pages).** One more anachronistic source list corrected to Wikidata.
