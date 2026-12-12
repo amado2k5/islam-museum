@@ -775,7 +775,7 @@ Scholarship advances by criticism: someone reads your work closely, says where i
 
 #### SYN501: Integrative classical text seminar
 
-core · 80 hours · 48 lessons, 12 written · requires ARB401, QUR401, HAD401
+core · 80 hours · 48 lessons, 16 written · requires ARB401, QUR401, HAD401
 
 *One classical passage read slowly with every instrument at once: language, interpretation and the criticism of sources.*
 
