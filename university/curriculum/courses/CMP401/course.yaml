@@ -283,6 +283,11 @@ scope_notes:
     traditions of China, Japan, Africa and the Americas, and new religious movements, are outside its scope. The
     Qur'an is cited by number and never typed.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/CMP401/review-log.json"
