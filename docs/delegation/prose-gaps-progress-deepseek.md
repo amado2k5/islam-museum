@@ -403,3 +403,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **12 Dec 2026, packet `deepseek-work-138` (4 event pages).** The Volga, Azerbaijan, Kilimanjaro and Thrace.
 - **12 Dec 2026, packet `deepseek-work-139` (4 event pages).** The Aegean, Epirus, Anatolia and the Khyber frontier.
 - **12 Dec 2026, packet `deepseek-work-140` (4 event pages).** One more anachronistic source list corrected to Wikidata.
+- **12 Dec 2026, packet `deepseek-work-141` (4 event pages).** Central Greece, the Ethiopian-Sudanese border, eastern Anatolia and Cilicia.
