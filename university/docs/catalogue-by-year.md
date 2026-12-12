@@ -651,7 +651,7 @@ FIQ202 showed that the schools differ and USL302 listed the causes. This course 
 
 #### FSP511: Maxims and maqasid: legal maxims and the purposes of the Law
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 16 written · requires USL302, FSP410
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 20 written · requires USL302, FSP410
 
 *The books of legal maxims in each school and the theory of the Law's purposes from al-Juwayni to Ibn 'Ashur, read in Arabic and used with care.*
 
