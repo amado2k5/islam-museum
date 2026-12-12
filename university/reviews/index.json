@@ -819,6 +819,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "EDU401",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/EDU401/review-log.json",
+   "review_file": "reviews/EDU401/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 17,
+     "medium": 103,
+     "low": 4
+    },
+    "total": 124,
+    "by_decision": {
+     "fixed": 123,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
