@@ -1,0 +1,1213 @@
+{
+ "course": "BRG002",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 106,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T13:34:28Z",
+  "chat_ended": "2026-12-12T13:52:32Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (100 findings): ChatGPT extracted the complete 106-page PDF and reviewed all 16 lessons. Round 2 (28 findings, ids BRG002-R2-*): a deeper pass at our request; ChatGPT stated that every lesson was read in full text, with visual inspection and source checks still selective. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (PubMed, the Arabic texts of Taqyid al-'ilm and al-Zarnuji, the Cornell handout, publisher pages); unverified chapters and page numbers were left out.",
+  "review_file": "reviews/BRG002/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/BRG002/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 20,
+   "medium": 87,
+   "low": 21
+  },
+  "total": 128,
+  "by_decision": {
+   "fixed": 125,
+   "rejected": 2,
+   "deferred-low": 1
+  }
+ },
+ "issues": [
+  {
+   "id": "BRG002-001",
+   "severity": "medium",
+   "location": "Specification, pp. 2–9; 4.2, 4.4",
+   "summary": "Spec ranks recall and spacing above all habits; Dunlosky reviewed ten techniques.",
+   "decision": "fixed",
+   "reason": "Description now says a major review rated them most useful among the ten techniques it examined, especially for long-term retention; O4 says 'tend to hold knowledge better than rereading alone'; module 4 summary softened. Checked against the Dunlosky abstract on PubMed.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-002",
+   "severity": "medium",
+   "location": "Specification, pp. 3–6, 8–9",
+   "summary": "15 hours may double count practice and ignores elapsed calendar time.",
+   "decision": "fixed",
+   "reason": "Formative text now gives the breakdown (16x40 + 4x40 + 60 + 40 = 900 min), says the practice sets are partly done inside lessons so the total is generous, and that next-day and later returns spread the work over more calendar days.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-003",
+   "severity": "high",
+   "location": "Specification, pp. 8–9; 4.4 p. 103",
+   "summary": "Authentic and final passages are not supplied; 'hand in' implies submission.",
+   "decision": "fixed",
+   "reason": "Partial: authentic brief and final description now say the passages are planned and not yet supplied, name the lesson 1.4 and 3.4 passages as stand-ins, and replace 'hand in' with 'complete and keep for your own check'; 4.4 says the same. The passages themselves cannot be written here.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-004",
+   "severity": "medium",
+   "location": "Specification, p. 8; 2.4, 3.4, 4.1, 4.4",
+   "summary": "Corrections in a different colour are a barrier; physical-notebook assumptions.",
+   "decision": "fixed",
+   "reason": "Every colour instruction (spec brief, 2.4, 3.4, 4.1, 4.4, cards, cloze, order items) now offers a colour or a label such as [CORRECTION]; typed tables and labelled fields offered in 3.2 and 3.4.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-005",
+   "severity": "medium",
+   "location": "Specification, pp. 4–7; 3.1, 4.2",
+   "summary": "Spec promises two or three sayings and al-Zarnuji with Arabic; lessons give one saying and a paraphrase.",
+   "decision": "fixed",
+   "reason": "Module 3 primary_source and r2 note now describe one saying reported from 'Umar and Anas, read in Arabic with English; module 4 primary_source and r1 note describe an English paraphrase made for the course with his counts (see 086).",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-006",
+   "severity": "medium",
+   "location": "Specification, pp. 3–9; all lessons",
+   "summary": "Practice counts rely on external texts; 'every exercise uses Year 1-style passages' is not literal.",
+   "decision": "fixed",
+   "reason": "Partial: description now says most exercises use passages written for the unit and some ask the learner to bring a text (any book or free programme lesson); 2.1 practice made honest about which paragraphs are supplied. No new built-in passage bank was written.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-007",
+   "severity": "medium",
+   "location": "Specification, pp. 7–8; 3.3, 3.4",
+   "summary": "O3 and rubric require a page although web lessons are unpaginated.",
+   "decision": "fixed",
+   "reason": "O3, rubric level, glossary 'page reference', lesson 3.3 objective and teaching now use 'page or other precise locator (section, heading, paragraph)'; 3.4 uses numbered sentences s1 to s8.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-008",
+   "severity": "low",
+   "location": "Specification, p. 6; 1.1, 2.3, 4.2, 4.3",
+   "summary": "al-Zarnuji's death date given without uncertainty.",
+   "decision": "fixed",
+   "reason": "Cite now reads 'd. c. 620/1223, a date that is not certain' in r1 and every lesson source; no new date added.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-009",
+   "severity": "low",
+   "location": "Specification, p. 7; 1.3, 2.4, 3.1, 4.1–4.2",
+   "summary": "Dunlosky cited with shortened title.",
+   "decision": "fixed",
+   "reason": "Full title with subtitle, volume, pages and doi 10.1177/1529100612453266 in r7 and all lesson sources; verified on PubMed (PMID 26173288).",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-010",
+   "severity": "medium",
+   "location": "Specification, p. 6; 3.1–3.4",
+   "summary": "Pauk edition consulted not identified.",
+   "decision": "fixed",
+   "reason": "Partial: every Pauk cite now says 'first ed. 1962, and later editions; no pages of a particular edition are cited'; 3.2 adds the Cornell Learning Strategies Center handout adapted from the 7th edition (2001), which I opened and read; r5 note mentions it.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-011",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 10–15",
+   "summary": "Claims that single-speed reading is the main reason adults struggle and saves months are unsupported.",
+   "decision": "fixed",
+   "reason": "1.1 now calls it one reason among others (language, background, time, access) and removes the hours and months saving promise.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-012",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 11, 15; 1.2 p. 17; 1.3 p. 23",
+   "summary": "Empirical findings ascribed to Robinson without evidence.",
+   "decision": "fixed",
+   "reason": "1.1, 1.2, 1.3 now present SQ3R steps as Robinson's recommendations, not findings; 1.1 card rewritten; testing-yourself evidence attributed to Dunlosky instead.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-013",
+   "severity": "low",
+   "location": "Module 1, 1.1, pp. 11–12; 1.4 pp. 30, 33",
+   "summary": "Timings presented as typical norms.",
+   "decision": "fixed",
+   "reason": "1.1 table relabelled 'rough planning estimate', with a sentence on variation; dense-page time softened; 1.4 timing given as an illustration for 400 words; 'never as fast as a story' replaced with 'usually slower'; 1.1 objective revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-014",
+   "severity": "medium",
+   "location": "Module 1, 1.1, p. 11; 2.2 pp. 40–45",
+   "summary": "1.1 says stop at every new term, contradicting later deferral advice.",
+   "decision": "fixed",
+   "reason": "1.1 now says stop for central terms, mark others for later (lesson 2.2), and not every unfamiliar word needs investigating.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-015",
+   "severity": "medium",
+   "location": "Module 1, 1.1, pp. 12, 14",
+   "summary": "Looking up taught as reading only the answer sentence; risk of quote mining.",
+   "decision": "fixed",
+   "reason": "1.1 looking-up section now says read enough around the answer to check qualifications, especially for disputed dates and religious texts; q2 explain adds reading prerequisite sections.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-016",
+   "severity": "medium",
+   "location": "Module 1, 1.1 pp. 12–13; 4.1 pp. 85–86; 4.3 p. 97; 4.4 p. 104",
+   "summary": "Invented first-person accounts presented as evidence of causal effects.",
+   "decision": "fixed",
+   "reason": "Passages in 1.1, 4.1, 4.3 and 4.4 now labelled fictional, composed to illustrate a method, not research evidence; 1.1 and 4.1 commentary removes causal and time-saving inferences.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-017",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 16–21",
+   "summary": "Previewing called the single most influential habit with automatic memory effects.",
+   "decision": "fixed",
+   "reason": "1.2 superlative removed; preview gives a first outline revised during reading; 'they stick' and the memory card softened.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-018",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 17, 19–21",
+   "summary": "Five-minute preview assessed as required; assumes visual typography and a clock.",
+   "decision": "fixed",
+   "reason": "1.2 makes five minutes an estimate, offers table of contents, heading outline or descriptions for screen-reader users; q6 timing optional; objective now 'about five minutes'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-019",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 18–19",
+   "summary": "Qur'an compilation preview has historical assertions with only course text as source.",
+   "decision": "fixed",
+   "reason": "Partial: added source 'Sahih al-Bukhari, Book of the Virtues of the Qur'an, reports on the collection' and pointed to QUR101 lesson 1.2, which carries the report numbers; outline labelled as composed. I did not add the reviewer's report numbers myself because I could not open sunnah.com; they are only reached via QUR101. No verse text added.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-020",
+   "severity": "medium",
+   "location": "Module 1, 1.2, pp. 18–19; 3.2 pp. 67–68",
+   "summary": "House of Wisdom examples imply the institution was the whole translation movement.",
+   "decision": "fixed",
+   "reason": "1.2 c2 explain notes the debate; 3.2 adds Gutas (Greek Thought, Arabic Culture, Routledge 1998) for the library view and says translation went on in wider networks, not all at the House of Wisdom. Gutas details checked on Wikipedia's House of Wisdom reference list; no page numbers cited.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-021",
+   "severity": "medium",
+   "location": "Module 1, 1.2 p. 20 q6; 1.3 p. 26 q6; 2.1 p. 38 q6",
+   "summary": "Models cite unidentifiable sources ('a general history').",
+   "decision": "fixed",
+   "reason": "Models in 1.2, 1.3, 2.1, 2.3 and 3.1 now open with '(An illustrative model: in your own answer give the real author, title and page.)'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-022",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 23–27",
+   "summary": "Elaborative interrogation conflated with any why/how question; utility is moderate.",
+   "decision": "fixed",
+   "reason": "1.3 separates the SQ3R question step from elaborative interrogation, gives its moderate rating, prior-knowledge condition and limited evidence (per Dunlosky abstract); cloze, summary and card revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-023",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 23–27",
+   "summary": "Lesson categorically discourages yes/no and post-reading questions.",
+   "decision": "fixed",
+   "reason": "1.3 now prefers open questions but gives focused yes/no a role (scope or evidence, citing the worked example) and welcomes new questions during and after reading.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-024",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 24–27; 2.3 pp. 49–52",
+   "summary": "Learners directed to a teacher or study partner not available in the programme.",
+   "decision": "fixed",
+   "reason": "1.3 and 2.3 now point to another source, the glossary, a later lesson and a written list of open questions; 1.3 q3 option and cards revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-025",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 24–25",
+   "summary": "Hadith travel passage lacks sourcing and implies oral reports intrinsically preferable to writing.",
+   "decision": "fixed",
+   "reason": "1.3 passage now says travel spread in the early centuries, widely by the second; audition was highly valued alongside authorised written material; added Schoeler, The Oral and the Written in Early Islam (Routledge 2006), chapters 1 to 3 (contents verified on the publisher's page); commentary separates traceability from authenticity.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-026",
+   "severity": "low",
+   "location": "Module 1, 1.3, pp. 24–25",
+   "summary": "Khurasan called a city.",
+   "decision": "fixed",
+   "reason": "Worked question now 'cities and regions', answers say 'cities of the region of Khurasan'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-027",
+   "severity": "low",
+   "location": "Module 1, 1.3, p. 26 q6 model",
+   "summary": "Partly-answered explanation asks who paid though the question asked why.",
+   "decision": "fixed",
+   "reason": "Model question two now asks why and who paid; the check marks why answered and funding missing.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-028",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 28–33; specification p. 3",
+   "summary": "Workshop promises ~600 words but passage is ~380 in one paragraph.",
+   "decision": "fixed",
+   "reason": "Text, review card and objective now say about 400 words (spec objective changed); passage divided into numbered parts (1) to (6), and the preview refers to numbered parts and the last part.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-029",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 30–33; 3.3 pp. 72–73",
+   "summary": "Paper history bundled under a three-chapter cite; 'wherever rags and water' oversimplifies.",
+   "decision": "fixed",
+   "reason": "Partial: 'mills' wording replaced by spread of paper-making; manufacture said to need fibres, water, tools and skilled workers; passage labelled a simplified synthesis without claim-level pages. No Bloom pages could be verified, so none added.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-030",
+   "severity": "medium",
+   "location": "Module 1, 1.4, p. 31 q1 and p. 33 review card",
+   "summary": "Feedback says papyrus only made in Egypt; card compares paper with papyrus on cost.",
+   "decision": "fixed",
+   "reason": "q1 feedback now 'came mainly from Egypt'; passage says the reed grew mainly in Egypt; card asks why paper depended less on one region.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-031",
+   "severity": "low",
+   "location": "Module 1, 1.4, pp. 28–33",
+   "summary": "Workshop promises the learner will feel a difference without a baseline.",
+   "decision": "fixed",
+   "reason": "1.4 now frames it as practising and observing, with an optional later comparison that is an observation, not proof.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-032",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 34–39; specification glossary",
+   "summary": "Every paragraph described as having exactly one main idea.",
+   "decision": "fixed",
+   "reason": "2.1 now calls it a common pattern, adds transitional, two-claim and qualified paragraphs, makes the removal test a clue; summary, card and course glossary ('central point') revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-033",
+   "severity": "low",
+   "location": "Module 2, 2.1, p. 34 pre2, p. 36 c2",
+   "summary": "Point-versus-detail questions lack the paragraph needed.",
+   "decision": "fixed",
+   "reason": "2.1 pre2 now names the paragraph's purpose and the explanation says the role depends on the author's purpose.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-034",
+   "severity": "medium",
+   "location": "Module 2, 2.1, p. 35 c1 and pp. 37–38 practice",
+   "summary": "Middle position not tested; five practice paragraphs not supplied.",
+   "decision": "fixed",
+   "reason": "Partial: c1 adds a 'Middle' category and item; practice text now says three paragraphs are supplied and five more come from the learner's own reading. Five new distinct paragraphs were not written.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-035",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 34, 36, 39",
+   "summary": "Kennedy chapter 1 locator likely wrong.",
+   "decision": "fixed",
+   "reason": "Partial: chapter number removed; now 'the chapter on al-Mansur and the founding of Baghdad', no page given. I could not open the contents page (Smithsonian 403), so I did not adopt the reviewer's chapter 2.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-036",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 37–38; 3.1 p. 62",
+   "summary": "Damascus bimaristan facilities unsourced; 'medical school' is a modern analogy.",
+   "decision": "fixed",
+   "reason": "Partial: 2.1 and 3.1 label the paragraph composed and simplified practice, change 'medical school' to 'a setting for medical teaching', and warn against generalising; the hospital was not named because I did not verify Nur al-Din's foundation in a source.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-037",
+   "severity": "low",
+   "location": "Module 2, 2.1, p. 38 q4",
+   "summary": "Ibn Battuta reaching China presented as uncontested.",
+   "decision": "fixed",
+   "reason": "2.1 q4 paragraph now says 'by the account in his Rihla, reached China'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-038",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 41–45; 2.3 p. 47",
+   "summary": "'Most unknown words can be guessed'; smooth paper treated as proof of quality.",
+   "decision": "fixed",
+   "reason": "2.2 now says context sometimes gives a tentative meaning and can mislead; contrast example now a marked target word (burnished) with a 'one feature, not full judgment' note; summary revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-039",
+   "severity": "medium",
+   "location": "Module 2, 2.2, p. 41 sample glossary",
+   "summary": "Sample glossary waqf entry cites lesson 1.4, which lacks the word; ISL101 entry unverifiable.",
+   "decision": "fixed",
+   "reason": "Waqf entry now cites Read the source, lesson 2.2; isnad entry marked as an example to be filled with a real lesson code, number and heading.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-040",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 41–45; 3.1–3.4",
+   "summary": "Waqf reduced to charitable endowment; madrasa glossed as college of law.",
+   "decision": "fixed",
+   "reason": "2.2 glossary, table and q1 match now use 'income set aside for a designated purpose' (charitable or family); madrasa now 'school of higher learning, often centred on law'; 3.4 passage covers charitable, family and mixed.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-041",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 42–45 c3, q3, cards",
+   "summary": "Kunya and nasab treated as proof of family links; nisba only origin.",
+   "decision": "fixed",
+   "reason": "2.2 names nasab, kunya and nisba, says a kunya may be honorific and does not prove children, ibn may point to a distant ancestor, nisba can show affiliation; c3 categories and feedback, passage commentary and card revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-042",
+   "severity": "low",
+   "location": "Module 2, 2.2, pp. 42–45",
+   "summary": "Dual-date rule taught as universal; spelling variants always same word.",
+   "decision": "fixed",
+   "reason": "2.2 now says 'in this programme and many books', notes some publications reverse the order and that a Hijri year overlaps two CE years; spelling caution added (see R2-014).",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-043",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 43–45",
+   "summary": "Nizamiyya passage unsourced; matching gives meanings directly.",
+   "decision": "fixed",
+   "reason": "Partial: passage labelled a simplified synthesis without a specialist history; the unverified 'Mosul' removed (now 'such as Nishapur'); q1 relabelled a warm-up and q6 now collects six checked entries with where they were checked. No specialist page cited.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-044",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 41–45",
+   "summary": "'Checked' field lacks entry/edition; dictionaries called reliable.",
+   "decision": "fixed",
+   "reason": "Column now 'Checked in' with glossary or dictionary entry (edition or address if not the programme glossary); prefer the programme glossary for technical terms and note competing definitions; c2 feedback softened; model gives sources.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-045",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 48–52",
+   "summary": "Repair order is rigid and starts with reading aloud.",
+   "decision": "fixed",
+   "reason": "2.3 repairs now chosen to fit the difficulty, reading aloud optional (silent or typed alternatives); q2 order exercise replaced by a match of difficulty to repair; objective, summary and card revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-046",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 47–52",
+   "summary": "Confusion said almost always to start at one sentence.",
+   "decision": "fixed",
+   "reason": "2.3 now 'often', with a route for spread-out confusion, missing background or a genuinely inconsistent text, and a question naming the missing prerequisite.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-047",
+   "severity": "high",
+   "location": "Module 2, 2.3, pp. 49–52; 4.1 pp. 84–88",
+   "summary": "Desirable difficulty reduced to any effortful struggle.",
+   "decision": "fixed",
+   "reason": "2.3 now defines desirable difficulties as certain kinds of effort (recall, spacing) found helpful under suitable conditions; says unproductive confusion does not help; adds hints, shorter pieces and checking; q5 option, explain, summary and card revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-048",
+   "severity": "high",
+   "location": "Module 2, 2.3, pp. 49–50; worked example and source",
+   "summary": "Model turns 'treated differently' into 'treated as strong'; possible meeting not sufficient.",
+   "decision": "fixed",
+   "reason": "2.3 commentary and worked example now say only 'treated very differently', state that further conditions (precision, absence of hidden defects) applied, refer to Ibn al-Salah's introduction and the programme's hadith courses without a locator. No hadith graded.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-049",
+   "severity": "low",
+   "location": "Module 2, 2.3, p. 51 q6 model",
+   "summary": "Fictional Islamic Spain page untraceable; parias glossed as protection.",
+   "decision": "fixed",
+   "reason": "Model labelled illustrative; parias now 'tribute payments made to a stronger ruler', motive removed.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-050",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 53–58",
+   "summary": "Summary called the best single comprehension test; Dunlosky rated summarisation low.",
+   "decision": "fixed",
+   "reason": "2.4 now calls it a useful test, gives Dunlosky's low overall rating with its conditions, separates closed-text draft (recall) from open-text checking and revision; summary and card revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-051",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 53–58; specification pp. 4, 8",
+   "summary": "Word targets inconsistent (500/80, 400/60, actual 251 and 380).",
+   "decision": "fixed",
+   "reason": "Objective (spec) and module practice now 'about 250 to 400 words in about 60'; 2.4 practice names both passages; learner asked to write their own Sufism summary before the worked example.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-052",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 54–58",
+   "summary": "Notes-and-memory vs memory-only inconsistency; balance rule may drop brief qualifications.",
+   "decision": "fixed",
+   "reason": "c1 item and card now 'from your notes and memory'; balance rule says essential qualifications stay even when briefly stated.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-053",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 55–58; 3.3 pp. 72–76",
+   "summary": "Three-or-four-word copying rule conflicts with every-phrase rule.",
+   "decision": "fixed",
+   "reason": "2.4 and 3.3 now say any distinctive borrowed phrase, however short, is quoted with source; names, terms and ordinary words need no marks; paraphrased ideas still need attribution.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-054",
+   "severity": "high",
+   "location": "Module 2, 2.4, pp. 55–58; 3.1 p. 60; 3.2 p. 69; 3.3 pp. 73–74",
+   "summary": "Linear Sufism narrative; Rabi'a saying presented as general doctrine.",
+   "decision": "fixed",
+   "reason": "Partial: 2.4 passage now describes overlapping trends with fear, hope and love side by side and a caution against neat stages; the saying is a later biographical report, not a rule of Sunni teaching or the museum's view; summary, worked draft, q5 and derivatives in 3.1, 3.2, 3.3 revised. Named historians not added because I could not verify a specific scholar's wording.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-055",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 55–56; 3.2 p. 69; 3.3 p. 74",
+   "summary": "Rabi'a's death date unqualified.",
+   "decision": "fixed",
+   "reason": "2.4 passage says 185/801 'by one common report (others give earlier years)'; commentary cites the museum's own record (Kahhala: 135, 180, 185 AH); 3.2 and 3.3 notes say 'by one report'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-056",
+   "severity": "medium",
+   "location": "Module 2, 2.4, p. 56 worked example",
+   "summary": "Suggested correction makes 'usually connected' certain.",
+   "decision": "fixed",
+   "reason": "Worked example now says write 'commonly linked to wool', explicitly explaining why 'named after the wool' would strengthen the claim.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-057",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 57–58 q6 model",
+   "summary": "Model claims a green insertion not shown; 'could be made anywhere'.",
+   "decision": "fixed",
+   "reason": "q6 model now shows the final summary with the inserted government-records point marked [CORRECTION], says 'makeable in many regions', and reports both corrections.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-058",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 60–64",
+   "summary": "Pauk and Dunlosky used as evidence for note-taking effects; numerical saving.",
+   "decision": "fixed",
+   "reason": "3.1 now presents Pauk as study advice, states note-taking was not among Dunlosky's ten techniques, gives the low rating of highlighting and rereading accurately, removes five-minutes-versus-afternoon; cloze, card and summary revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-059",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 60–64",
+   "summary": "Omit-known and no-exact-sentences rules can drop key definitions and qualifications.",
+   "decision": "fixed",
+   "reason": "3.1 now makes selection task-dependent and keeps exact definitions and key classical sentences in quotation marks with the page.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-060",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 61–62; specification pp. 4, 6",
+   "summary": "Taqyid saying lacks page or chain for 'Umar and Anas.",
+   "decision": "fixed",
+   "reason": "Opened the searchable al-'Ush (Eche) text on ablibrary.net: 'Umar's report p. 88, Anas's p. 97 (Dar Ihya' al-Sunna al-Nabawiyya reprint; year not shown, so not stated). Added to the source and passage cite; added al-Khatib's own remark that some traced the Anas report to the Prophet and that he judges it Anas's saying (attributed to him, no new grading).",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-061",
+   "severity": "low",
+   "location": "Module 3, 3.1, p. 61",
+   "summary": "Arabic extract may render disordered in the PDF.",
+   "decision": "rejected",
+   "reason": "The source string in 3.1 is correct Unicode, قَيِّدُوا الْعِلْمَ بِالْكِتَابِ, matching the edition's wording; the reviewer itself frames this as a PDF text-layer rendering check, not a defect in the lesson.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-062",
+   "severity": "medium",
+   "location": "Module 3, 3.1, p. 62 worked example; pp. 63–64 q6",
+   "summary": "Nizamiyya sequence and missing source header in the worked example.",
+   "decision": "fixed",
+   "reason": "Paragraph labelled composed synthesis; now 'including the one opened in Baghdad in 459/1067' with no first-Nizamiyya claim; step 6 shows a completed source header; Cordoba model labelled illustrative.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-063",
+   "severity": "low",
+   "location": "Module 3, 3.1, p. 64 review card",
+   "summary": "Card asks when Taqyid was compiled but answers with death date.",
+   "decision": "fixed",
+   "reason": "Card now asks who compiled it and in which century; answer eleventh century CE (d. 463/1071).",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-064",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 65–70",
+   "summary": "Cornell presented as requiring questions; cue words allowed in Cornell handout; reflect step.",
+   "decision": "fixed",
+   "reason": "Verified the Cornell LSC handout (opened): cue words allowed, steps record, questions, recite, reflect, review. 3.2 now calls the layout a simplified reading version, says cue words are legitimate though this unit practises questions, adds an optional reflection line; c2, q3 feedback and common mistake revised; Cornell handout added as a source.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-065",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 66–70",
+   "summary": "Diagram splits the summary row; layout called the only way to self-test.",
+   "decision": "fixed",
+   "reason": "Table replaced by a stacked, screen-reader-friendly list with full-width summary strip; labelled fields offered; 'impossible to test' and 'the great advantage' softened.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-066",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 67–68; 3.4 p. 79",
+   "summary": "House of Wisdom passage uncited; Hunayn date; limitation misstates works named.",
+   "decision": "fixed",
+   "reason": "Passage labelled synthesis with Gutas for the debate; Hunayn's date marked 'some sources give a slightly different year'; limitation now 'does not identify individual work titles'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-067",
+   "severity": "high",
+   "location": "Module 3, 3.2, pp. 68–69 q6 model",
+   "summary": "Model cites Hillenbrand pages 2 to 3 of the chapter for course text.",
+   "decision": "fixed",
+   "reason": "q6 model now cites BRG002 lesson 2.4, Read the source, sentences 1 to 5, with the year in the date; notes updated to the revised Sufism passage.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-068",
+   "severity": "medium",
+   "location": "Module 3, 3.2, pp. 67–70; 3.4 p. 78",
+   "summary": "Covering only notes leaves the summary visible; on-screen hiding unexplained.",
+   "decision": "fixed",
+   "reason": "3.2, 3.4 and 4.1 now cover notes and summary; on screen, a cues-only file or hidden column; check against notes and, if doubtful, the source.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-069",
+   "severity": "high",
+   "location": "Module 3, 3.3, pp. 72–76",
+   "summary": "Bloom page references and p. 12 examples taught as correct without verification.",
+   "decision": "fixed",
+   "reason": "3.3 now states the Bloom page numbers are invented to show the format (prompts of c1, c2 and q4 explain say so); bracket examples now use real locators in the numbered paper passage of 1.4.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-070",
+   "severity": "high",
+   "location": "Module 3, 3.3, pp. 72–76",
+   "summary": "Author, title, page insufficient; no guidance on AI paraphrase vs primary text.",
+   "decision": "fixed",
+   "reason": "3.3 adds edition or year, translator, section/paragraph for unpaginated texts, full web address and page title, and 'record the source you actually read' (cite the summary and separately the book it draws on; never cite an unconsulted book); objective, summary and card revised; 3.3 and 3.4 worked examples model it.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-071",
+   "severity": "medium",
+   "location": "Module 3, 3.3, p. 73; 3.4 pp. 78–82",
+   "summary": "Square brackets confusable with editorial insertions; reported views lose a layer.",
+   "decision": "fixed",
+   "reason": "3.3 adds that brackets stay outside quotations, offers MY QUESTION / MY COMMENT labels, and models 'Author A reports that scholar B held'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-072",
+   "severity": "medium",
+   "location": "Module 3, 3.3, pp. 73–76",
+   "summary": "'Every report' in al-Khatib carries a chain is overstated; chain is not authenticity.",
+   "decision": "fixed",
+   "reason": "3.3 now says many reports are introduced by chains alongside his discussion, and that traceability and authenticity are different; card and Going further revised. No grading.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-073",
+   "severity": "medium",
+   "location": "Module 3, 3.3, p. 74 worked example",
+   "summary": "Repair drops wool and orders notes and replaces opinions unmarked.",
+   "decision": "fixed",
+   "reason": "3.3 worked example now repairs every line (wool kept as 'usually connected', orders kept), keeps the learner's original opinions verbatim under 'My view', marks the new question separately, and lists the full repaired page.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-074",
+   "severity": "medium",
+   "location": "Module 3, 3.4, pp. 77–82; 4.1 p. 86",
+   "summary": "Unsupported thresholds (tenth use, one or two errors, exactly what has not settled).",
+   "decision": "fixed",
+   "reason": "3.4 now uses conditional language: familiarity usually grows, first pages often have a fault or two, circled cues show what you could not recall this time.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-075",
+   "severity": "high",
+   "location": "Module 3, 3.4, pp. 79–82",
+   "summary": "Waqf creation described in universal legal terms; family waqf defined one way.",
+   "decision": "fixed",
+   "reason": "3.4 passage now: many waqfs recorded by deed, founders generally intended preservation, duration and exchange differed across schools and practice (deferred to fiqh courses), charitable/family/mixed beneficiaries; q1, q2, notes, cues and later recall in 4.1 revised. No ruling stated.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-076",
+   "severity": "medium",
+   "location": "Module 3, 3.4, pp. 79–82",
+   "summary": "Singer chapters 3 and 4 described as on endowments; no pages.",
+   "decision": "fixed",
+   "reason": "Partial: cite now 'its discussion of waqf; the course gives no chapter or page references'; passage labelled a synthesis, not Singer's wording. Reviewer's chapter titles not adopted because I could not open the contents.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-077",
+   "severity": "high",
+   "location": "Module 3, 3.4, pp. 79–82 worked example and q6",
+   "summary": "Line references in an unnumbered paragraph; correction not shown; cues missing.",
+   "decision": "fixed",
+   "reason": "Passage sentences numbered s1 to s8; worked example is now a full cue/note table with one cue per note (including the property point) and a shown, labelled correction; model uses the same locators.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-078",
+   "severity": "medium",
+   "location": "Module 3, 3.4, p. 81 q6 rubric",
+   "summary": "Rubric demands a correction; no next-day log.",
+   "decision": "fixed",
+   "reason": "q6 rubric accepts a documented clean check and requires a next-day log (correct/partial/missed, checked, review date); prompt and model revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-079",
+   "severity": "high",
+   "location": "Module 4, 4.1, pp. 83–88; 4.4 p. 105",
+   "summary": "Rereading said to support only recognition; only recall builds recall.",
+   "decision": "fixed",
+   "reason": "4.1 now says rereading can aid understanding and memory (especially spaced) but practice testing usually gives more lasting memory for the same time; c1 category renamed, cloze, q3, summary, cards and objective revised; spec O4 and module 4 summary softened.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-080",
+   "severity": "high",
+   "location": "Module 4, 4.1, pp. 84–88; 3.4 p. 79; 4.2 pp. 89–94",
+   "summary": "Recall effort presented as guarantee; mandatory five-minute struggle; one failure equals no knowledge.",
+   "decision": "fixed",
+   "reason": "4.1 removes the five-minute minimum, adds cue-then-check-then-retry, says one failed recall is a sample of current access, and stresses feedback; 3.4 and 4.2 wording aligned; order item and card revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-081",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 85–87",
+   "summary": "Amina and Yusuf story asserts more time without durations.",
+   "decision": "fixed",
+   "reason": "Commentary and q1 feedback now say the story gives no hours; difference is retrieval with corrective checking; labelled an illustration, not an experiment.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-082",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 84–88; 3.4 pp. 77–82",
+   "summary": "Checking only against own notes; incomplete recall treated as all knowledge.",
+   "decision": "fixed",
+   "reason": "4.1 and 3.4 now check against the source where a note may be wrong, mark partial answers, retry after checking, sometimes include correct items, and add explanation and application prompts.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-083",
+   "severity": "high",
+   "location": "Module 4, 4.2, pp. 89–94; 3.4 pp. 79, 81",
+   "summary": "Timing explanation presents a universal ideal forgetting point.",
+   "decision": "fixed",
+   "reason": "4.2 now explains spacing as a robust average effect, with the best gap depending on material, learner and retention goal, immediate recall with checking also helping; pre1 rewritten (structural); summary and card revised; 3.4 aligned.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-084",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 90–94",
+   "summary": "Fixed 1/3/7/month schedule cited to Make It Stick; glossary says necessarily widening.",
+   "decision": "fixed",
+   "reason": "4.2 labels the dates the course's practical example, not from a study or book, with equal or widening gaps; course glossary now 'often widening'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-085",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 90–94 c1, q3, cards",
+   "summary": "Interleaving defined as mixing old and new; massed conflated with one week.",
+   "decision": "fixed",
+   "reason": "4.2 distinguishes a mixed review queue from interleaving (alternating related topics or problem types to discriminate), gives its moderate rating and task dependence; c1 item now 'one night'; cloze and card revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-086",
+   "severity": "high",
+   "location": "Module 4, 4.2, pp. 91–94; specification p. 6",
+   "summary": "al-Zarnuji paraphrase omits the five-to-one counts; claims he does not say how to repeat.",
+   "decision": "fixed",
+   "reason": "Counts verified in the Arabic text on khzanah.com (yesterday's lesson five times, the day before four, then down to once). 4.2 paraphrase, teaching, cards and q4 now give 5-4-3-2-1; q6 model shows day 6 with E x5 to A x1 and A dropping out; the claim about how to repeat replaced by a note that the paraphrase omits his further advice. Partial: no page of the 1947 translation is cited (not verified).",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-087",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 91–94",
+   "summary": "Historical scheme said to be the same principle research confirmed.",
+   "decision": "fixed",
+   "reason": "4.2 now compares only the shared return over several days, lists differences, and says his five-to-one pattern has not been tested by the cited studies; q4 item, summary and cards revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-088",
+   "severity": "high",
+   "location": "Module 4, 4.2, pp. 90–94; 4.3 pp. 96–100",
+   "summary": "Review load of four returns per lesson not budgeted.",
+   "decision": "fixed",
+   "reason": "4.2 adds 'How much review time?' (three lessons a week, about twelve returns, two to three hours) with batching, prioritising and slowing new lessons; 4.3 counts review in the weekly total and its worked example and Fatima's commentary now reflect the load.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-089",
+   "severity": "high",
+   "location": "Module 4, 4.3, p. 97 source and p. 98 commentary",
+   "summary": "Fatima's total is 3 h 45 min, not 4 h 30 min.",
+   "decision": "fixed",
+   "reason": "Passage and commentary corrected to about three and three-quarter hours plus the catch-up slot.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-090",
+   "severity": "high",
+   "location": "Module 4, 4.3, p. 96; specification p. 2",
+   "summary": "4,800 hours not reconciled with five years at 5 to 10 h/week.",
+   "decision": "fixed",
+   "reason": "4.3 and the spec 'why' now say five years is a nominal structure (about 18 to 19 h/week), and 5 to 10 h/week would take roughly 9 to 18 years, with no deadline.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-091",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 95–100",
+   "summary": "Unsupported prevalence claims about abandonment, dropouts and timelines.",
+   "decision": "fixed",
+   "reason": "4.3 removes 'by the third week', 'most adults', 'most people who stop' and the two-to-three-week promise; pre2 feedback softened.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-092",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 96–100",
+   "summary": "Fixed clock times and minimum study even when ill; restart uses only the last lesson.",
+   "decision": "fixed",
+   "reason": "4.3 adds event-based anchors and flexible windows for shift work and caring, allows a zero-study week in crisis, and the restart rule now checks the cues of prerequisite lessons with no backlog.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-093",
+   "severity": "high",
+   "location": "Module 4, 4.4, pp. 102–106",
+   "summary": "Ten-item checklist treats eight yeses as good even with integrity failures; cutoffs unvalidated.",
+   "decision": "fixed",
+   "reason": "4.4 now makes missing sources, unmarked copying and notes that drop cautions or contradict the source priority flags fixed first, and labels the count an informal reflection; worked example, cards and summary revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-094",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 102–106",
+   "summary": "Worked example chooses two habits; initial recall gives headings as cues.",
+   "decision": "fixed",
+   "reason": "Recall now starts from the title alone, then module headings as a second prompted check; the worked example separates the integrity correction from the one habit change.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-095",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 103–106",
+   "summary": "Final review assumes a week of notes; 'before Year 1' sounds like a gate.",
+   "decision": "fixed",
+   "reason": "4.4 allows a few representative pages with an optional repeat after a week; says the bridge and checklist are optional and not a condition for Year 1.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-096",
+   "severity": "low",
+   "location": "Module 4, 4.4, pp. 102, 105–106",
+   "summary": "Comparative claim about Robinson's emphasis; review step equated with spaced calendar.",
+   "decision": "fixed",
+   "reason": "4.4 now says the course adapts SQ3R by adding source-recording, summaries and a spaced calendar; table, c1 match and card revised.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-097",
+   "severity": "medium",
+   "location": "All modules, lesson source blocks and review cards",
+   "summary": "Factual passages labelled only 'course text' with translation metadata for original English.",
+   "decision": "fixed",
+   "reason": "Every English-original passage now says 'Original English composed for this course; not a translation'; passages are labelled as fictional, composed or simplified syntheses, with sources added where verified (Bukhari via QUR101, Schoeler, Gutas, Taqyid pages). Partial: some syntheses still lack claim-level pages.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-098",
+   "severity": "medium",
+   "location": "All modules, response exercises q6 and assessment",
+   "summary": "Minimum word counts reward verbosity.",
+   "decision": "fixed",
+   "reason": "Partial: formative text now says minimum word counts are a guide and bullet notes or a table covering the self-check are as good; min_words values left unchanged.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-099",
+   "severity": "medium",
+   "location": "All modules, interactive pre/c/q items; especially 1.2, 2.1, 3.2, 4.4",
+   "summary": "Auto-checks test labels; models shown before tasks.",
+   "decision": "fixed",
+   "reason": "Partial: formative text now calls quizzes low-stakes orientation and asks learners to try each task before the model; 2.4 asks for an independent summary before the worked example; 2.2 q6 now requires checked entries. No new unseen practice texts were written.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-100",
+   "severity": "low",
+   "location": "All modules, source lists / Going further",
+   "summary": "Paid or library-only readings referred to for details; links not demonstrated.",
+   "decision": "deferred-low",
+   "reason": "Low. Essential content is in the lessons and the readings are marked optional; two open resources were added (Cornell handout, Yang et al. review). Adding verified links for every reading is not cheap to do safely here.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-001",
+   "severity": "medium",
+   "location": "Course specification, pp. 2, 8–9; BRG002.O5 and final blueprint",
+   "summary": "O5 weekly routine not sampled by the final's small review schedule.",
+   "decision": "fixed",
+   "reason": "Final description now asks for a short weekly plan with times for new study, notes and review, return dates and a bad-week plan.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-002",
+   "severity": "medium",
+   "location": "Course specification, p. 8, authentic task and rubric",
+   "summary": "'No single right answer to any part' may excuse inaccurate summaries.",
+   "decision": "fixed",
+   "reason": "Authentic brief now separates open choices (layout, phrasing, schedule) from source-checkable criteria (faithful summary, exact quotations, complete sources, correct cue answers).",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-003",
+   "severity": "medium",
+   "location": "Course specification, pp. 2, 9; entry assumptions",
+   "summary": "No stated English reading assumption.",
+   "decision": "fixed",
+   "reason": "Scope notes now state the assumed plain-English reading level and suggest shorter pieces or another language edition, without making it a requirement.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-004",
+   "severity": "high",
+   "location": "All modules, choice exercise source blocks (pp. 10–105)",
+   "summary": "Correct answer is always the first option in the source.",
+   "decision": "rejected",
+   "reason": "The site shuffles multiple-choice options at display time (src/client/exercises.ts), so authored order is not a learner-facing cue; the reviewer itself conditioned the finding on the renderer.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-005",
+   "severity": "low",
+   "location": "Module 1, 1.1, pp. 11–15; q4 and review cards",
+   "summary": "Headings and index classified as exclusive to skimming and looking up.",
+   "decision": "fixed",
+   "reason": "1.1 q4 prompt now asks what each tool is most often used for, and the explanation notes the overlap.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-006",
+   "severity": "low",
+   "location": "Module 1, 1.1 p. 11; 1.2 p. 17; 1.3 p. 23; 2.3 p. 48; related cards",
+   "summary": "Advice ascribed to Adler alone though the cited edition is co-authored.",
+   "decision": "fixed",
+   "reason": "1.1, 1.2, 1.3 and 2.3 (text and cards) now say Adler and Van Doren.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-007",
+   "severity": "medium",
+   "location": "Module 1, 1.2, p. 19, Worked example",
+   "summary": "Worked example uses an opening and a map not supplied.",
+   "decision": "fixed",
+   "reason": "1.2 task now supplies the opening paragraph and the map, and labels the chapter invented.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-008",
+   "severity": "low",
+   "location": "Module 1, 1.2, p. 20, q6",
+   "summary": "Rubric requires preview time the prompt does not ask for.",
+   "decision": "fixed",
+   "reason": "Prompt invites optional timing; rubric now 'if timed, notes it as a planning observation only'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-009",
+   "severity": "medium",
+   "location": "Module 1, 1.3, pp. 22–27, question and answer routine; 1.4 p. 29",
+   "summary": "No step for false premises or contrary evidence.",
+   "decision": "fixed",
+   "reason": "1.3 adds a 'question revised' note for wrong assumptions and requires checking the author's evidence, not a matching phrase.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-010",
+   "severity": "high",
+   "location": "Module 1, 1.4 p. 30, paper practice passage; pp. 31–33; derivatives in 2.4, 3.2, 3.3",
+   "summary": "Paper said to become known in Central Asia only in the eighth century.",
+   "decision": "fixed",
+   "reason": "Verified via Wikipedia's History of paper quoting Bloom (paper known and used in Samarkand decades before 751; innovations may be pre-Islamic). 1.4 passage now says paper was known and used in Central Asia before the mid-eighth century, possibly pre-Islamic; derivatives in 1.4, 2.4, 3.2, 3.3 updated.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-011",
+   "severity": "medium",
+   "location": "Module 1, 1.4, pp. 29, 31–33, q6 workshop record",
+   "summary": "Workshop record does not show recall before checking.",
+   "decision": "fixed",
+   "reason": "1.4 q6 prompt and rubric now ask for a from-memory answer and its check for at least one question; model shows a correction.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-012",
+   "severity": "medium",
+   "location": "Module 2, 2.1, pp. 35–39, main-idea procedure and worked examples",
+   "summary": "No way to record a point signalled at both start and end.",
+   "decision": "fixed",
+   "reason": "2.1 commentary now says an idea can be announced and then summed up, and to record both.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-013",
+   "severity": "medium",
+   "location": "Module 2, 2.2, p. 41, context-clue table and c1",
+   "summary": "Context-clue exercise does not identify the target word.",
+   "decision": "fixed",
+   "reason": "2.2 table and c1 items now name the target word, and the explanation asks for a tentative meaning.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-014",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 42, 44–45, transliteration guidance, q4, Common mistakes",
+   "summary": "Same plain spelling can hide distinct Arabic words.",
+   "decision": "fixed",
+   "reason": "2.2 adds a common mistake with sura ⁦(سورة)⁩ and sura ⁦(صورة)⁩ (Arabic words only, no Qur'an text, isolates added) and advises comparing the Arabic script, subject and fuller transliteration; q4 explain points to it.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-015",
+   "severity": "medium",
+   "location": "Module 2, 2.2, pp. 43–45, module practice, q1 and q6",
+   "summary": "Module practice wants six checked terms; q6 asks four unchecked.",
+   "decision": "fixed",
+   "reason": "2.2 q6 now collects six entries with guess, checked meaning and where checked, provisional otherwise; practice text explains the warm-up.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-016",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 47, 49, 52, al-Zarnuji source and review card",
+   "summary": "No 'asking questions' chapter; no-shame advice unlocated.",
+   "decision": "fixed",
+   "reason": "Partial: zarnuji cite now 'the chapter on perseverance, with the book's wider encouragement of questions and discussion'; the no-shame line is labelled the course's own phrasing; card revised. The reviewer's chapter numbers were not adopted (not verified).",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-017",
+   "severity": "medium",
+   "location": "Module 2, 2.3, pp. 49–50, long hadith sentence and Worked example step 3",
+   "summary": "Simplified first sentence drops the wording dimension.",
+   "decision": "fixed",
+   "reason": "2.3 worked example and commentary now keep wording and narrators, 'could have met', and say simplification must keep qualifications.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-018",
+   "severity": "medium",
+   "location": "Module 2, 2.4, pp. 55–57, worked Sufism summary and self-check",
+   "summary": "Model drops al-Junayd's link to law and a teacher's guidance.",
+   "decision": "fixed",
+   "reason": "2.4 audit now identifies this omission and the revised model restores it, dropping the wool detail instead.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-019",
+   "severity": "medium",
+   "location": "Module 3, 3.1, pp. 60–61, What to note and What to leave out; c1",
+   "summary": "Note selection lacks evidence, contrary cases and certainty.",
+   "decision": "fixed",
+   "reason": "3.1 adds the author's main evidence and any contrary case or caution to what to note, and keeps differing examples.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-020",
+   "severity": "low",
+   "location": "Module 3, 3.2, p. 68, worked example, first cue",
+   "summary": "Cue implies Baghdad was the unique translation centre.",
+   "decision": "fixed",
+   "reason": "3.2 cue now asks which city the passage presents as a centre, and the note says 'a centre'.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-021",
+   "severity": "low",
+   "location": "Module 3, 3.3, pp. 73–74, faulty page commentary",
+   "summary": "Rabi'a sentence described as wholly verbatim though its opening was altered.",
+   "decision": "fixed",
+   "reason": "3.3 commentary now says the clause is copied while the opening was changed, and models two separate repairs.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-022",
+   "severity": "high",
+   "location": "Module 3, 3.4, p. 78, Cornell-page checklist; module 4, 4.4 pp. 102–103",
+   "summary": "Checklists lack a direct accuracy comparison with the source.",
+   "decision": "fixed",
+   "reason": "3.4 checklist adds comparing names, dates, numbers, meanings and qualifiers and checking cue answers against the source, with a neatly sourced but wrong example; 4.4 checklist adds the same item as a priority flag.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-023",
+   "severity": "low",
+   "location": "Module 3, 3.4, pp. 80–82, worked and q6 models",
+   "summary": "Models omit the scale of endowments.",
+   "decision": "fixed",
+   "reason": "3.4 notes and cues now include 'a large share in some cities; no figures given' with a scope cue.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-024",
+   "severity": "medium",
+   "location": "Module 4, 4.1, pp. 83–88, contrast of free recall and recognition; also the unit’s choice exercises",
+   "summary": "Lesson omits that multiple-choice tests can give retrieval benefits.",
+   "decision": "fixed",
+   "reason": "4.1 adds that well-made multiple-choice questions can be retrieval attempts, citing Yang, Razo and Persky (2019, doi 10.5688/ajpe7324), verified on PubMed; advises answering before reading options.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-025",
+   "severity": "low",
+   "location": "Module 4, 4.1, pp. 83–84, 88, source list and Going further",
+   "summary": "Illusion of knowing referred only to chapters 1 and 2 of Make It Stick.",
+   "decision": "fixed",
+   "reason": "4.1 source and Going further now add chapter 5, 'Avoid Illusions of Knowing' (chapter list verified on retrievalpractice.org); no page added.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-026",
+   "severity": "medium",
+   "location": "Module 4, 4.2, pp. 90–93, return-date table and worked example",
+   "summary": "Third return mixes blank-page and cued recall.",
+   "decision": "fixed",
+   "reason": "4.2 table and worked example now separate a title-only blank page from a targeted check of circled cues, and require checking after every return.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-027",
+   "severity": "medium",
+   "location": "Module 4, 4.3, pp. 95–100, al-Zarnuji and time-of-learning advice",
+   "summary": "al-Zarnuji's times-of-learning advice reduced to modern strong/light hours.",
+   "decision": "fixed",
+   "reason": "Partial: 4.3 now says his advice on times belongs to his devotional and scholarly setting, is historical and not a rule, and that strong and light hours are the course's adaptation. His specific times (dawn, after sunset) were not added because I could not open the translation.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  },
+  {
+   "id": "BRG002-R2-028",
+   "severity": "medium",
+   "location": "Module 4, 4.4, pp. 103–106, choosing your next step and q6",
+   "summary": "Most helpful habit chosen on subjective impressions.",
+   "decision": "fixed",
+   "reason": "4.4 now asks for observable evidence or a provisional label; worked example and q6 model give evidence, rubric revised, passage commentary notes the feeling-based choice.",
+   "commit": "ed852f4c7a839a7b48e5b13f85fbe7b3de00330e"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03 (q3 option wording)",
+   "01-04 (q4 order item, q6 prompt and rubric)",
+   "02-01 (c1 new category and item; q1 paragraph and q2 item text)",
+   "02-02 (c1 items, c3 categories and feedback, q1 pairs, q6 prompt and rubric)",
+   "02-03 (q2 changed from order to match; q5 option)",
+   "02-04 (c1 order items; q5 option)",
+   "03-01 (c1 item; q1 prompt and option; q3 cloze text)",
+   "03-02 (q2 option)",
+   "03-04 (c1 order item; q1 pair; q2 options; q4 cloze text; q5 option; q6 prompt and rubric)",
+   "04-01 (c1 categories; c2 order items; q2 cloze text; q3 pairs)",
+   "04-02 (pre1 rewritten; c1 item; q3 cloze text; q4 item; q6 rubric)",
+   "04-04 (c1 pair; q6 rubric)"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
