@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 40 written · requires HAD201
+core · 80 hours · 48 lessons, 44 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -449,7 +449,7 @@ Almost everything you have read in this programme reached print from handwritten
 
 #### RES402: Research methods II: quantitative and computational humanities
 
-core · 80 hours · 48 lessons, 4 written · requires RES401
+core · 80 hours · 48 lessons, 8 written · requires RES401
 
 *Building a dataset from historical sources, counting honestly, documenting bias, and leaving a notebook that someone else can rerun.*
 
@@ -611,7 +611,7 @@ This course studies the institutions through which Muslim societies organised pr
 
 #### DSP510: Corpus and graph methods: counting texts and mapping transmission
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 40 written · requires RES401, RES402
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 44 written · requires RES401, RES402
 
 *Learn to prepare Arabic texts as data, to count, compare and trace them, to model scholars and chains of transmission as graphs, and to validate every result against close reading, publishing your data and method.*
 
@@ -825,7 +825,7 @@ This course closes the fiqh track. Its material is published documents only: the
 
 #### HSP512: Historical hadith research
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 0 written · requires HAD401, HSP410, HSP510, HSP511
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 8 written · requires HAD401, HSP410, HSP510, HSP511
 
 *The history of hadith transmission and criticism as a research field, ending in a reproducible comparison of what named scholars have judged.*
 
