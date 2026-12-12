@@ -857,7 +857,7 @@ This is the last course of the Science and architecture track and it carries the
 
 #### TSP512: Modern intellectual history
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 44 written · requires HIS301, THE401, TSP410, TSP510, TSP511
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 48 written · requires HIS301, THE401, TSP410, TSP510, TSP511
 
 *Theological thought from the eighteenth century to the present, read from its texts and their editions, with every current stated in its own terms.*
 
