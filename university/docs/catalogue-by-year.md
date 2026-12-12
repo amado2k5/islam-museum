@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 44 written · requires HIS201
+core · 80 hours · 48 lessons, 48 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -459,7 +459,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP410: Advanced grammar
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 44 written · requires ARB401
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB401
 
 *The hard chapters of the Alfiyya with its commentaries, and Ibn Hisham's Mughni al-labib, for a reader who must justify every parsing.*
 
