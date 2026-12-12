@@ -449,7 +449,7 @@ Almost everything you have read in this programme reached print from handwritten
 
 #### RES402: Research methods II: quantitative and computational humanities
 
-core · 80 hours · 48 lessons, 32 written · requires RES401
+core · 80 hours · 48 lessons, 36 written · requires RES401
 
 *Building a dataset from historical sources, counting honestly, documenting bias, and leaving a notebook that someone else can rerun.*
 
@@ -491,7 +491,7 @@ SOC301 introduced Ibn Khaldun, the founders of modern sociology and the reading 
 
 #### FSP410: School-specific classical reading
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 20 written · requires FIQ301, USL302
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 24 written · requires FIQ301, USL302
 
 *Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic.*
 
