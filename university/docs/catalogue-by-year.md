@@ -441,7 +441,7 @@ People bring their hardest questions to anyone who has studied: about a parent o
 
 #### HER401: Manuscripts, codicology and digital preservation
 
-core · 80 hours · 48 lessons, 20 written · requires ARB302, RES401
+core · 80 hours · 48 lessons, 24 written · requires ARB302, RES401
 
 *Reading a digitised Arabic manuscript as an object and as a text: describing it, transcribing it with every doubt marked, and checking what its images and metadata may be used for.*
 
