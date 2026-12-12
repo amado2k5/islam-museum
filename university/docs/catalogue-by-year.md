@@ -667,7 +667,7 @@ A chain says only "Sufyan" or "Hammad" or "a man", and two famous scholars bore 
 
 #### HSP511: Variant transmission analysis
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 4 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 8 written · requires HAD401, HSP410
 
 *Gather every route of a report, find where the transmitters part in chain and wording, and read what the critics made of it.*
 
