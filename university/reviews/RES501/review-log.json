@@ -1,0 +1,1245 @@
+{
+ "course": "RES501",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 480,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T12:10:24Z",
+  "chat_ended": "2026-12-12T12:26:00Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (89 findings): ChatGPT extracted the complete 480-page PDF; the specification and lessons 1.1-3.3 were inspected closely and lessons 3.4-12.4 selectively. Round 2 (40 findings, ids RES501-R2-*): a deeper pass at our request; lesson 3.4 read line by line, lessons 4.1-12.4 still selectively. Model not shown in the interface. Regulations, licences and codes suggested by the reviewer were cited only where Claude opened the issuing text (45 CFR 46, GDPR, Berne, CC legal code, ICMJE, ORI, Singapore Statement and others); unverified details were softened.",
+  "review_file": "reviews/RES501/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/RES501/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 36,
+   "medium": 92,
+   "low": 1
+  },
+  "total": 129,
+  "by_decision": {
+   "fixed": 129,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "RES501-001",
+   "severity": "medium",
+   "location": "Specification (pp. 3–21)",
+   "summary": "The 80 hours are not broken down and assessment durations read as time limits.",
+   "decision": "fixed",
+   "reason": "Formative assessment text now gives the 72+5+3 hour breakdown and labels all durations, including the 180-minute final, as suggested study time, not limits.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-002",
+   "severity": "high",
+   "location": "Specification, glossary; 1.1; 3.1; 11.1; 12.3",
+   "summary": "Misconduct is reduced to deliberate acts and prompt correction implies innocence.",
+   "decision": "fixed",
+   "reason": "Partial: US federal elements (significant departure; intentional, knowing or reckless; preponderance) verified at ori.hhs.gov and added in 1.1 text, q5, summary and cards, 3.1 and the glossary; correction no longer implies innocence. Not every later mention in 11.1 and 12.3 was rewritten to the full standard.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-003",
+   "severity": "high",
+   "location": "Specification, authentic assessment brief, p. 19; 12.4",
+   "summary": "Authentic brief triggers redesign only if both approval and oversight are absent.",
+   "decision": "fixed",
+   "reason": "Brief now reads 'either ethics approval or trained oversight is absent'; no new approval step added.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-004",
+   "severity": "medium",
+   "location": "Specification, glossary, p. 18; 6.2; 10.1",
+   "summary": "CARE is glossed as generic community principles, hiding its Indigenous data governance origin.",
+   "decision": "fixed",
+   "reason": "Glossary now names the CARE Principles for Indigenous Data Governance (Carroll and others, 2020) and labels other uses as analogy; 6.2 table and 6.2 objective also say analogy.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-005",
+   "severity": "medium",
+   "location": "Specification, glossary, p. 19; 9.3",
+   "summary": "Preregistration glossed as necessarily public before data are seen.",
+   "decision": "fixed",
+   "reason": "Glossary and 9.3 now describe a time-stamped registration before relevant data or results are examined, possibly embargoed (on some registries), with disclosure of prior knowledge for existing data.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-006",
+   "severity": "medium",
+   "location": "Specification, glossary, p. 19; 11.2",
+   "summary": "Version control glossed as recording every change and who made it.",
+   "decision": "fixed",
+   "reason": "Glossary now says committed snapshots with declared identities, uncommitted work not recorded, and a decision log serves a separate purpose.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-007",
+   "severity": "medium",
+   "location": "Specification, O1/O3/O4 and rubric",
+   "summary": "Outcomes and rubric promise a plan can make research ethical, licensed and reproducible and determine approval.",
+   "decision": "fixed",
+   "reason": "O1 now 'documents and assesses ... conditions and unresolved uncertainties', O3 'identify where ... would be needed', O4 'assess on stated assumptions'; the brief says it is assessed on accurate reasoning, not a guarantee of compliance or approval.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-008",
+   "severity": "high",
+   "location": "Specification, readings r2–r4; 1.3, 2.1, 2.4, 3.4, 10.2",
+   "summary": "Classical readings lack editions and locators and the al-Suyuti reading is not supplied.",
+   "decision": "fixed",
+   "reason": "Partial: no edition, page or passage could be verified, so none was added; module 1 primary_source, readings r2 to r4 and lessons 1.3, 2.1 and 10.2 now say plainly that the passages are planned or course summaries not checked against an edition.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-009",
+   "severity": "medium",
+   "location": "1.1, Tuskegee case, pp. 23–24; 1.2 history",
+   "summary": "Tuskegee investigators are called the only judges of continuation.",
+   "decision": "fixed",
+   "reason": "1.1 now says objections were raised inside the service, the decision stayed with the PHS and no independent body reviewed it; the 1969 review and Jones pages were not added because they were not opened (partial).",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-010",
+   "severity": "medium",
+   "location": "1.1, pp. 24–26, q6 and cards",
+   "summary": "Stapel case over-generalises who failed to ask for data and claims access would have prevented fraud.",
+   "decision": "fixed",
+   "reason": "Culture finding attributed to the committees, not to every colleague; q6 model rewritten without the prevention claim.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-011",
+   "severity": "medium",
+   "location": "1.1, pp. 25–26; 3.2, pp. 104–107",
+   "summary": "Safeguards are described as certain prevention and an unbroken provenance chain as attainable.",
+   "decision": "fixed",
+   "reason": "1.1 and 3.2 now say 'could have reduced risk or allowed earlier detection', and that an unbroken chain is often unattainable; key idea, summary, card and objective revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-012",
+   "severity": "medium",
+   "location": "1.2, Part B, pp. 33–34",
+   "summary": "Belmont vulnerability conflates capacity with situational vulnerability and treats high payment as undue.",
+   "decision": "fixed",
+   "reason": "1.2 separates decision-making capacity from situational vulnerability and judges payment in context; classify item revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-013",
+   "severity": "high",
+   "location": "1.3, pp. 40–46; 3.1; 2.2",
+   "summary": "Tadlis is narrowed to hiding a weak link.",
+   "decision": "fixed",
+   "reason": "Partial: 1.3 and 3.1 now say tadlis has more than one form and the obscured person need not be weak; Ibn al-Salah's two named types were not added because no edition was opened.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-014",
+   "severity": "medium",
+   "location": "1.3, pp. 40–46",
+   "summary": "The breast/book distinction in dabt is attributed to Ibn al-Salah without a located text.",
+   "decision": "fixed",
+   "reason": "Partial: now attributed to later handbooks with no located passage; no new citation added.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-015",
+   "severity": "high",
+   "location": "1.3, pp. 40–43; 2.1, 2.4",
+   "summary": "Al-Suyuti's argument is taught and assessed though no passage is supplied.",
+   "decision": "fixed",
+   "reason": "Partial: 1.3 labels the account an unverified course summary not checked against an edition, notes the primary reading is not supplied, and q7, summary, cards and match were revised; 2.1 pre-check and card likewise.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-016",
+   "severity": "medium",
+   "location": "1.3, pp. 40–42",
+   "summary": "Ibn Sirin's report is reduced to reputation of the speaker.",
+   "decision": "fixed",
+   "reason": "1.3 interpretation softened to the scrutiny of transmitters as one part of a wider method.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-017",
+   "severity": "high",
+   "location": "1.3, p. 40; 5.1, p. 172; 6.3, pp. 232–234",
+   "summary": "Prose renders the content of Qur'an 4:58, 33:72, 24:27, 49:12 and 56:77-79.",
+   "decision": "fixed",
+   "reason": "All content renderings removed in 1.3, 5.1 and 6.3; verses now cited by reference only, and the 6.3 commentary no longer paraphrases the touching clause.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-018",
+   "severity": "medium",
+   "location": "1.4, pp. 50–53",
+   "summary": "Singapore Statement R12 summary omits prompt action and correction.",
+   "decision": "fixed",
+   "reason": "R12 and R5 restated in full scope after checking wcrif.org/statement; privacy limits marked as course synthesis.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-019",
+   "severity": "medium",
+   "location": "2.1, pp. 57–65; 2.2 pre1; 3.1",
+   "summary": "Five-form 'plagiarism' taxonomy labels fabrication and self-reuse as plagiarism.",
+   "decision": "fixed",
+   "reason": "Renamed 'five attribution failures', with the WPA distinction; q5 category, match and classify prompts, summary, card, 2.2 pre-check and course objective/practice updated.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-020",
+   "severity": "medium",
+   "location": "2.1, p. 59 c1",
+   "summary": "c1 calls a reworded Smith sentence an exact quotation.",
+   "decision": "fixed",
+   "reason": "c1 now uses the exact constructed 'Imaginary Author' wording for source and quotation.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-021",
+   "severity": "low",
+   "location": "2.1, p. 63 q6 model",
+   "summary": "q6 model's description of its own order does not match its sentence.",
+   "decision": "fixed",
+   "reason": "Model reorganised so its first sentence carries the warning as described.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-022",
+   "severity": "medium",
+   "location": "2.1, pp. 58–65",
+   "summary": "Heavy quotation is said to show lack of understanding in every genre.",
+   "decision": "fixed",
+   "reason": "2.1 now treats quotation as genre-dependent (textual criticism, editions, close reading) and adds numbers and common knowledge.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-023",
+   "severity": "medium",
+   "location": "2.2, pp. 67–74",
+   "summary": "Divisions are said to be shared by all editions and paginations always to differ.",
+   "decision": "fixed",
+   "reason": "2.1 and 2.2 qualify both claims for reprints, recensions and inconsistent numbering.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-024",
+   "severity": "medium",
+   "location": "2.2, pp. 69–72; 2.3, pp. 78–81",
+   "summary": "'My translation' is used even when machine drafts supplied the wording.",
+   "decision": "fixed",
+   "reason": "2.2 gives three cases including disclosure of a revised machine draft; 2.3 model uses fictional tool names and dates.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-025",
+   "severity": "high",
+   "location": "2.3, pp. 76–82; 3.2, pp. 105–110",
+   "summary": "ICMJE accountability treated as decisive; opportunity and joint criteria omitted.",
+   "decision": "fixed",
+   "reason": "Four criteria jointly necessary, opportunity to review and approve, and accountability for own part plus identifying co-authors' parts, verified at icmje.org; 2.3 q1, card and summary and 3.2 items revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-026",
+   "severity": "medium",
+   "location": "2.3, pp. 77–82",
+   "summary": "CRediT said to settle authorship; disclosure model uses placeholder tool names.",
+   "decision": "fixed",
+   "reason": "CRediT now complements, not decides; disclosure model and q6 model use labelled fictional tool names, versions and dates.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-027",
+   "severity": "medium",
+   "location": "2.3, pp. 78–82",
+   "summary": "AI is declared never a source of record.",
+   "decision": "fixed",
+   "reason": "2.3 now allows a captured model response as primary evidence when model behaviour is the object of study, with a confidentiality caution.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-028",
+   "severity": "high",
+   "location": "2.4, pp. 86–91",
+   "summary": "Corrected paragraph keeps bracket placeholders and an unsupported claim.",
+   "decision": "fixed",
+   "reason": "Corrected paragraph keeps only verified content, no brackets; claim 5 dropped; log, q7 model, step 4, summary and card rewritten.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-029",
+   "severity": "medium",
+   "location": "2.4, pp. 86–91",
+   "summary": "Audit codes lack an unable-to-verify category; OK treated as truth.",
+   "decision": "fixed",
+   "reason": "Added U code (seven codes); OK now means source support, not proof.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-030",
+   "severity": "medium",
+   "location": "3.1, pp. 95–96",
+   "summary": "Fanelli figures are mischaracterised.",
+   "decision": "fixed",
+   "reason": "1.97% (fabricate, falsify or modify; N=7, CI 0.86-4.45) and 14.12% about colleagues (N=12) verified on the PLOS abstract and restated.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-031",
+   "severity": "high",
+   "location": "3.1, pp. 96–101, worked example B, q4/q5/q7, cards",
+   "summary": "Knowingly misstated selective reporting is called grey-zone and disclosure said to cure it.",
+   "decision": "fixed",
+   "reason": "3.1 says a knowing misstatement may be falsification and later disclosure does not undo it; worked example B, q5 option, q7 model, card and summary revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-032",
+   "severity": "medium",
+   "location": "3.1, pp. 97–100",
+   "summary": "Sorting funnel starts from truth of evidence, missing plagiarism and credit.",
+   "decision": "fixed",
+   "reason": "Four questions now separate tests, including credit; formal process makes findings; c2 items and q6 model revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-033",
+   "severity": "medium",
+   "location": "3.2, pp. 103–110",
+   "summary": "Non-repeating noise and 'too good' results taught as general tests.",
+   "decision": "fixed",
+   "reason": "3.2 calls repeated noise a strong anomaly needing explanation, not proof, and 'too good' a warning sign; q1 explain revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-034",
+   "severity": "medium",
+   "location": "3.2, pp. 103–110",
+   "summary": "Schon and Hwang motives and legal outcomes are not pinned to reports.",
+   "decision": "fixed",
+   "reason": "Partial: unsupported legal and motive claims removed or softened, Hwang 2004 vs 2005 stated, table labelled interpretive with 'not documented' cells; no new report pages added.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-035",
+   "severity": "medium",
+   "location": "3.3, pp. 112–119",
+   "summary": "Sinai Palimpsest/Gospel of Jesus's Wife chronology and radiocarbon detail are confused.",
+   "decision": "fixed",
+   "reason": "Partial: objections dated to within days of the 2012 announcement, 2012/2014/2016 stages kept apart; radiocarbon ranges and fragment analyses deferred to the sources rather than restated.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-036",
+   "severity": "medium",
+   "location": "3.3, p. 116 q2; pp. 114–118",
+   "summary": "A library stamp is said to prove when a volume arrived.",
+   "decision": "fixed",
+   "reason": "q2 match rows and explanation now say a stamp dates a marking, records can be forged, and a dead owner is checked in archives.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-037",
+   "severity": "high",
+   "location": "3.4, pp. 121–123",
+   "summary": "Retraction guidance says the original always stays visible.",
+   "decision": "fixed",
+   "reason": "3.4 keeps visibility as the norm but allows exceptional removal or redaction with a notice.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-038",
+   "severity": "medium",
+   "location": "3.4, p. 123, correction-note examples",
+   "summary": "Correction examples contradict each other (41 to 38 vs no change).",
+   "decision": "fixed",
+   "reason": "Separate fictional scenarios for the 41 to 38 change and for c2; date placeholders replaced by fictional dates.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-039",
+   "severity": "high",
+   "location": "4.1, pp. 130–138; 4.4; specification glossary",
+   "summary": "Common Rule human-subject definition omits biospecimens and the use/study qualification.",
+   "decision": "fixed",
+   "reason": "Full 45 CFR 46.102(e)(1) definition verified on LII and used in 4.1, its table, c3, cloze, summary, card and the glossary; course screen labelled a conservative educational policy.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-040",
+   "severity": "high",
+   "location": "4.2, pp. 140–148",
+   "summary": "Belmont incomplete disclosure conditions are paraphrased loosely.",
+   "decision": "fixed",
+   "reason": "Exact three conditions and invalidate-vs-inconvenience distinction verified via the Belmont text on Wikisource; consent letter model labelled an invented scenario without programme approval.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-041",
+   "severity": "medium",
+   "location": "4.3, pp. 150–158",
+   "summary": "IRB independence overstated as 'no member has a stake'.",
+   "decision": "fixed",
+   "reason": "Conflicted members do not take part in review per 46.107(d) (verified on LII; the reviewer cited 46.107(e)); deciding body for exemptions varies.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-042",
+   "severity": "medium",
+   "location": "4.3, pp. 149–158; 12.1",
+   "summary": "External routes may imply the programme provides institutional access.",
+   "decision": "fixed",
+   "reason": "4.3 Routes 1-2 labelled external arrangements not provided by the programme; 12.1 'qualified person decides' wording replaced so no programme decider is implied.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-043",
+   "severity": "high",
+   "location": "4.4, pp. 160–168; 12.1",
+   "summary": "Code A from S2/S3/S4 ignores vulnerability, online ambiguity and third parties.",
+   "decision": "fixed",
+   "reason": "4.4 Code A means participant status only, not cleared; C treated as B and redesigned; S6 rights overlap noted; q1, cards, summary and 12.1 aligned.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-044",
+   "severity": "high",
+   "location": "5.1, pp. 171–178",
+   "summary": "GDPR Article 5 principles are merged and Article 6/9 stacking omitted.",
+   "decision": "fixed",
+   "reason": "Six Article 5(1) principles plus 5(2) accountability verified on gdpr-info.eu; Article 6 plus Article 9 stacking; heading, key idea, summary, card and lesson objective revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-045",
+   "severity": "high",
+   "location": "5.1, pp. 172–174",
+   "summary": "A mosque name list is said to be belief data whatever the intention.",
+   "decision": "fixed",
+   "reason": "5.1 now says such a list may reveal or support inferences, distinguishing disclosed, inferred and unknown.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-046",
+   "severity": "medium",
+   "location": "5.1, p. 174",
+   "summary": "GDPR territorial scope is framed only by location.",
+   "decision": "fixed",
+   "reason": "Article 3 establishment, targeting and monitoring added (3(1), 3(2) verified), framed as non-advisory outline; objective revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-047",
+   "severity": "high",
+   "location": "5.2, pp. 181–188",
+   "summary": "Aggregation and k-anonymity are presented as safe.",
+   "decision": "fixed",
+   "reason": "5.2 adds differencing, overlapping releases and outside knowledge, calls k-anonymity a limited diagnostic, revises step 7, classify item and card.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-048",
+   "severity": "medium",
+   "location": "5.2, pp. 180–188",
+   "summary": "Census uniqueness and Netflix linkage lack qualifiers.",
+   "decision": "fixed",
+   "reason": "Sweeney's figure labelled a population- and method-specific estimate; Netflix linkage described as matching a public profile, not always a verified legal identity.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-049",
+   "severity": "high",
+   "location": "5.3, pp. 189–198",
+   "summary": "Paraphrase and composites are taught as protective without evidence distortion and identifiability caveats.",
+   "decision": "fixed",
+   "reason": "5.3 adds that paraphrase must not pose as the writer's words, can distort and can leave people identifiable; composites can still identify; reporting data kept apart from labelled fictional illustration; learners use synthetic examples only.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-050",
+   "severity": "medium",
+   "location": "5.4, pp. 199–208",
+   "summary": "Community consultation may imply one spokesperson represents a varied community.",
+   "decision": "fixed",
+   "reason": "5.4 adds that no single spokesperson represents a community, input does not replace individual consent or give a veto, and give-back is framed for authorised studies.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-051",
+   "severity": "medium",
+   "location": "6.1, pp. 211–219",
+   "summary": "1970-1973 journal policy boundaries uncited and treaty date treated as a universal cut-off.",
+   "decision": "fixed",
+   "reason": "Partial: no specific policy cited (none opened); text now says some bodies are reported to use a benchmark around 1970 and separates treaty entry into force per state, ethical benchmarks and domestic law.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-052",
+   "severity": "medium",
+   "location": "6.2, pp. 220–229",
+   "summary": "CARE analogy risks giving a family representative assumed authority.",
+   "decision": "fixed",
+   "reason": "6.2 now separates legal authority, legitimate interests, individual rights and plurality, and marks the Authority row as an Indigenous right used only by analogy.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-053",
+   "severity": "high",
+   "location": "6.3, pp. 231–235",
+   "summary": "Touching-mushaf views attributed vaguely and the course adjudicates the reading.",
+   "decision": "fixed",
+   "reason": "Partial: minority view attributed to al-Nawawi's report associating it with the Zahiri school; unnamed 'later scholars' removed; course no longer judges between readings; no further named holders added without an edition.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-054",
+   "severity": "medium",
+   "location": "6.3, p. 231",
+   "summary": "Sana'a cache presented as documented respectful storage of worn leaves.",
+   "decision": "fixed",
+   "reason": "6.3 and its classify item now call the deposit explanation a scholarly interpretation, not a recorded fact.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-055",
+   "severity": "high",
+   "location": "6.3, pp. 233–236",
+   "summary": "Pickthall public-domain status stated without territory and Tanzil '1.0.2' unsubstantiated.",
+   "decision": "fixed",
+   "reason": "Partial: status now said to depend on each jurisdiction and to be stated for a named one (specific terms not added, not verified from a source); '1.0.2' removed and the model says real version, date and checksum come from the downloaded file.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-056",
+   "severity": "high",
+   "location": "6.3, pp. 233–236",
+   "summary": "Tanzil conditions are reduced and the derived search column may be distributed.",
+   "decision": "fixed",
+   "reason": "Tanzil terms verified at tanzil.net/docs/text_license (verbatim only, source, link, copyright notice); search form moved inside the search tool and never distributed; classify, match and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-057",
+   "severity": "medium",
+   "location": "6.3, p. 235, worked example step 6",
+   "summary": "Dataset note gives prescriptive religious handling guidance.",
+   "decision": "fixed",
+   "reason": "Step 6 recast as the dataset's editorial policy, with readers' practices reported in their variety and no personal instruction.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-058",
+   "severity": "medium",
+   "location": "6.4, pp. 240–248",
+   "summary": "One value per axis and the self-name test do not fit evolving or contested affiliations; 'Salafi' needs chronology.",
+   "decision": "fixed",
+   "reason": "6.4 now allows several time-scoped attributed assertions per axis, 'unknown'/'not recorded' statuses and marks 'Salafi' as a later description when applied to early figures.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-059",
+   "severity": "high",
+   "location": "7.1, pp. 250–257; 7.2, p. 259",
+   "summary": "Classical works are said to be free 'in every country'.",
+   "decision": "fixed",
+   "reason": "7.1, 7.2 and 12.2 now say the ordinary economic copyright in the underlying text has expired, with editions, special or perpetual rights, first-publication rights and contracts recorded separately.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-060",
+   "severity": "medium",
+   "location": "7.1, pp. 251–255",
+   "summary": "Berne passage labelled a paraphrase though near-verbatim; end date 'same for all works of one author'.",
+   "decision": "fixed",
+   "reason": "Passage rewritten as a genuine paraphrase with article numbers (checked against the WIPO text); end-date claim limited to ordinary life-based works.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-061",
+   "severity": "medium",
+   "location": "7.1, pp. 250–257; 7.2, pp. 258–266",
+   "summary": "Life-plus arithmetic omits transitional and publication-based rules.",
+   "decision": "fixed",
+   "reason": "Partial: worked example labelled a hypothetical arithmetic exercise and the table adds publication-based terms and non-revival of expired rights in general terms; Canada and US specifics not added as they were not verified from a source.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-062",
+   "severity": "high",
+   "location": "7.2, pp. 259–266",
+   "summary": "Translation of a protected text said always to need the author's permission.",
+   "decision": "fixed",
+   "reason": "7.2 now states the Berne Article 8 translation right (verified on WIPO) held by the author or an assignee, subject to licences and exceptions; cloze and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-063",
+   "severity": "medium",
+   "location": "7.3, pp. 269–275",
+   "summary": "Berne 25-year photographic minimum taught without WCT Article 9.",
+   "decision": "fixed",
+   "reason": "WCT Article 9 verified on WIPO Lex and added in 7.3 text, summary and card.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-064",
+   "severity": "medium",
+   "location": "7.3, pp. 269–275",
+   "summary": "Faithful scan said to involve no creative choice; PDM grouped with grants.",
+   "decision": "fixed",
+   "reason": "7.3 now leaves originality to each jurisdiction with possible related rights, and distinguishes the Public Domain Mark (label), CC0 (waiver) and CC BY (licence).",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-065",
+   "severity": "medium",
+   "location": "7.4, pp. 276–284",
+   "summary": "Fair dealing countries lumped together and Berne 10(3) omitted.",
+   "decision": "fixed",
+   "reason": "Partial: Berne 9(2), 10(1) and 10(3) verified and separated, fair dealing row says lists differ by country; no national statutory sections added; lesson framed as issue spotting.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-066",
+   "severity": "medium",
+   "location": "8.1, pp. 285–294; 8.3; 8.4",
+   "summary": "ND described as 'share unchanged' and NC tied to user identity.",
+   "decision": "fixed",
+   "reason": "8.1 uses the 4.0 legal code: adapted material may be made but not shared, section 2(a)(4) format changes allowed (verified); NC judged by purpose; table, classify items, explain and cloze revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-067",
+   "severity": "high",
+   "location": "8.2, pp. 295–303",
+   "summary": "CC0 for data presented as waiving rights the creator lacks and as permission to publish.",
+   "decision": "fixed",
+   "reason": "8.2 says CC0 waives only rights held, not third-party rights, privacy or consent; model, classify item and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-068",
+   "severity": "medium",
+   "location": "8.3, pp. 304–312",
+   "summary": "TASL taught as legal conditions including title and mandatory link.",
+   "decision": "fixed",
+   "reason": "8.3 labels TASL best practice and gives CC BY 4.0 section 3(a)(1)-(2) conditions (verified), including retaining supplied notices and earlier change notes; no title required.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-069",
+   "severity": "high",
+   "location": "8.4, pp. 313–321",
+   "summary": "Adaptation matrix treats all juxtapositions as adaptations and omits exceptions and NC-SA/NC-ND.",
+   "decision": "fixed",
+   "reason": "8.4 makes adaptation vs collection a fact- and jurisdiction-dependent judgement, adds BY-NC-SA and BY-NC-ND rows and exception routes; choice item revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-070",
+   "severity": "medium",
+   "location": "9.1, pp. 322–331",
+   "summary": "Berlin conditions equated with a CC BY badge.",
+   "decision": "fixed",
+   "reason": "Both Berlin conditions verified at openaccess.mpg.de and restated, including deposit of complete version and supplemental materials; CC BY said to meet at most part of the first.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-071",
+   "severity": "medium",
+   "location": "9.2, pp. 332–340",
+   "summary": "Version of record deposit and citation rules too absolute; DOI implies preservation.",
+   "decision": "fixed",
+   "reason": "9.2 table now lists the lawful bases for depositing a version of record; cite the version actually used; DOI is a name, not preservation or openness.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-072",
+   "severity": "medium",
+   "location": "9.3, pp. 341–349",
+   "summary": "UNESCO open science reduced to outputs; preregistration confused with validation.",
+   "decision": "fixed",
+   "reason": "9.3 explains the three non-output pillars and that preregistration neither validates nor forbids change, with an existing-data case.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-073",
+   "severity": "medium",
+   "location": "9.4, pp. 350–359",
+   "summary": "Closed data given a fixed release date; metadata risk ignored.",
+   "decision": "fixed",
+   "reason": "9.4 uses review dates, not automatic opening, notes rising re-identification risk and sensitive metadata; classify why and summary revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-074",
+   "severity": "medium",
+   "location": "10.1, pp. 360–369; 10.3; 10.4",
+   "summary": "FAIR accessibility summarised as stable address and persistent metadata only.",
+   "decision": "fixed",
+   "reason": "Partial: 10.1 already lists A1, A1.1, A1.2 and A2; added care for sensitive metadata. A full restricted-but-FAIR worked example was not added.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-075",
+   "severity": "medium",
+   "location": "10.2, pp. 370–379",
+   "summary": "Audition/collation analogy treats provenance as one chain and a certificate as proof of accuracy.",
+   "decision": "fixed",
+   "reason": "Partial: 10.2 now separates attestation, source identity and validation and allows several sources per field; procedures not located in an edition of Ibn al-Salah, so the paraphrase is flagged as unlocated.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-076",
+   "severity": "medium",
+   "location": "10.3, pp. 383–385",
+   "summary": "Dublin Core coverage conflated with GeoLocation; uncatalogued source as RelatedIdentifier; no schema version.",
+   "decision": "fixed",
+   "reason": "Partial: mapping split into spatial and temporal rows, related item or citation used without an identifier, schema version to be stated from the repository; no validated sample added.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-077",
+   "severity": "medium",
+   "location": "10.3, pp. 384–389; specification rubric",
+   "summary": "Cold-reader test said to be the only test and required.",
+   "decision": "fixed",
+   "reason": "10.3 and 12.2 make it a simulated clean-session self-test; a real independent reader is stronger, optional evidence; step 7, checkpoints and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-078",
+   "severity": "medium",
+   "location": "10.4, pp. 392–399",
+   "summary": "Checksum uniqueness overstated, manifest beside data called proof, DOI called best protection.",
+   "decision": "fixed",
+   "reason": "10.4 explains practical collision resistance, a separately protected manifest copy, and that preservation comes from repository policy, not the DOI.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-079",
+   "severity": "medium",
+   "location": "11.1, pp. 401–409",
+   "summary": "Reproducibility defined as the same result; interpretation said wholly irreproducible.",
+   "decision": "fixed",
+   "reason": "Partial: 11.1 and glossary now speak of a consistent result by a stated comparison and separate coded steps from interpretive argument; NASEM wording could not be opened (403), so it is not quoted.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-080",
+   "severity": "high",
+   "location": "11.2, pp. 410–419",
+   "summary": "Immutable raw data and histories may override deletion duties.",
+   "decision": "fixed",
+   "reason": "11.2 adds governed deletion reaching backups and histories with a tombstone, fictional or non-sensitive data only, and no secrets in histories.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-081",
+   "severity": "medium",
+   "location": "11.3, pp. 422–429",
+   "summary": "Unseeded generators said to use the clock; seed alone said to fix a sample.",
+   "decision": "fixed",
+   "reason": "11.3 now names OS randomness or the clock, records generator, library version, input order or drawn IDs, and separates repeatable from unbiased.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-082",
+   "severity": "medium",
+   "location": "11.3, pp. 423–429",
+   "summary": "Every fifth row offered without periodicity caveat; relative paths said to work everywhere.",
+   "decision": "fixed",
+   "reason": "11.3 adds random start, ordering checks and reproducible-vs-representative, and resolves paths against the project root with OS and locale documented.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-083",
+   "severity": "high",
+   "location": "11.3, pp. 424–429; 11.4",
+   "summary": "Clean reruns encouraged without execution-safety guidance.",
+   "decision": "fixed",
+   "reason": "11.3 adds a 'run it safely' paragraph (inspect, isolate, no credentials, network only by decision, read-only walkthrough) and 12.3 step 5 does likewise.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-084",
+   "severity": "medium",
+   "location": "11.4, pp. 430–439",
+   "summary": "Colleague rerun claim used as a model though unverifiable; DOI shown as 'on title page'.",
+   "decision": "fixed",
+   "reason": "11.4 marks the colleague as fictional, separates self-rerun from optional independent rerun, asks for a run log, and gives an invented 10.5555 DOI; table row and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-085",
+   "severity": "high",
+   "location": "12.1, pp. 440–449",
+   "summary": "E3 model says no living names while naming library staff.",
+   "decision": "fixed",
+   "reason": "12.1 text and passage now name credited library staff as low-risk personal data and keep participant screening apart from data protection.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-086",
+   "severity": "medium",
+   "location": "12.2, pp. 450–460",
+   "summary": "'Unknown means not usable' read as a legal rule; licences treated as resolving rights.",
+   "decision": "fixed",
+   "reason": "12.2 labels it conservative programme practice, allows documented lawful bases, records rights per layer and limits CC0 to rights held.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-087",
+   "severity": "high",
+   "location": "12.3, pp. 462–470",
+   "summary": "212 vs 198 judged definitively wrong; U said never a package failure.",
+   "decision": "fixed",
+   "reason": "12.3 records a verified discrepancy without concluding which figure is wrong, states the unit and duplicate checks, and lets missing documentation be marked F alongside U.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-088",
+   "severity": "high",
+   "location": "12.3, pp. 463–470",
+   "summary": "Five fixed-interval rows audited without coverage limits or safe-execution protocol.",
+   "decision": "fixed",
+   "reason": "12.3 records sampled IDs, forbids extrapolation, suggests random or risk-based samples, adds safe-execution steps and ranks by severity first.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-089",
+   "severity": "medium",
+   "location": "12.4, pp. 471–480",
+   "summary": "Mixed case turns an assumed term into a worldwide status and assumes family permission covers all rights.",
+   "decision": "fixed",
+   "reason": "12.4 now states per-territory status, separates ownership of notebooks from authorship rights and permission scope, and keeps edition and translation as layers.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-001",
+   "severity": "medium",
+   "location": "3.4, pp. 121, 126, 128; notice table, q2 and cards",
+   "summary": "Expression of concern described too narrowly.",
+   "decision": "fixed",
+   "reason": "Partial: 3.4 says it signals serious unresolved concerns, not a finding or correction; COPE guidance could not be opened (403).",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-002",
+   "severity": "medium",
+   "location": "3.4, pp. 121, 125–128; notice table, q1 and cards",
+   "summary": "Retraction grounds too narrow.",
+   "decision": "fixed",
+   "reason": "Partial: plagiarism added and COPE said to list further grounds without enumerating them, as the COPE text could not be opened.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-003",
+   "severity": "medium",
+   "location": "3.4, pp. 123–124; manuscript devices, c3 and source commentary",
+   "summary": "Manuscript devices described too confidently.",
+   "decision": "fixed",
+   "reason": "3.4 now says scraping destroys the reading, bare marks are unnamed and Gacek should be checked; c3 explain, card and summary revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-004",
+   "severity": "medium",
+   "location": "3.4, pp. 122, 126–128; silent edit, q4/q6 and cards",
+   "summary": "Silent-edit rules too absolute.",
+   "decision": "fixed",
+   "reason": "Proportional change policy and no inference of dishonesty from a missing notice; step 6, q4, q6, common mistake, summary and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-005",
+   "severity": "medium",
+   "location": "4.1, p. 129 source list and p. 134; 4.3, p. 149 source list",
+   "summary": "2018 Requirements dates and transition not cited.",
+   "decision": "fixed",
+   "reason": "General compliance 21 January 2019, cooperative research 20 January 2020 and transition under 46.101(l) verified on LII and added.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-006",
+   "severity": "high",
+   "location": "4.1, p. 133, boundary cases: practice and quality improvement",
+   "summary": "Practice and QI boundary implies publication is decisive.",
+   "decision": "fixed",
+   "reason": "4.1 says intent to publish is not determinative.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-007",
+   "severity": "medium",
+   "location": "4.1, pp. 131–135; method table and worked sketch 2; q6 model",
+   "summary": "Observation and sketch 2 understate privacy risk.",
+   "decision": "fixed",
+   "reason": "Observation row, sketch 2 and q6 model/rubric now treat privacy as a potential risk.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-008",
+   "severity": "high",
+   "location": "4.2, pp. 143–148; vulnerability table, q5, summary and assent card",
+   "summary": "Children/assent row oversimplified.",
+   "decision": "fixed",
+   "reason": "Children row qualified per 45 CFR 46.402(b) and 46.408 (verified on LII); summary and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-009",
+   "severity": "medium",
+   "location": "4.3, pp. 149–158; review card on board membership and decisions; 4.4, review card",
+   "summary": "Board membership and exemption decisions overstated.",
+   "decision": "fixed",
+   "reason": "Exemptions under 46.104 decided by a board, designated official or process that varies; card, table and summary revised in 4.3 and 4.4.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-010",
+   "severity": "medium",
+   "location": "4.4, pp. 159–168; redesign guidance and review card on three dishonest redesigns",
+   "summary": "Redesign guidance ignores ethics statements of existing studies.",
+   "decision": "fixed",
+   "reason": "4.4 asks learners to record the ethics statement of any existing study they reuse.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-011",
+   "severity": "high",
+   "location": "5.1, pp. 177–178; review card listing Article 9 special categories",
+   "summary": "Article 9 card lists special categories incompletely.",
+   "decision": "fixed",
+   "reason": "Card now lists all Article 9(1) categories, including sexual orientation and the biometric qualifier.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-012",
+   "severity": "medium",
+   "location": "5.2, pp. 179–188; anonymisation and pseudonymisation definitions and cards",
+   "summary": "Anonymisation defined by irreversibility and pseudonymisation without controls.",
+   "decision": "fixed",
+   "reason": "5.2 text, table caveat, cards and glossary use Recital 26 reasonable identifiability and Article 4(5) separation and technical/organisational measures, with a fictional no-key identifiable example.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-013",
+   "severity": "medium",
+   "location": "5.3, pp. 191–192 and 197–198; published text versus post table and cards",
+   "summary": "Published text vs post table hardened into definitions.",
+   "decision": "fixed",
+   "reason": "Partial: table now called indicators with factors weighed separately (AoIR framing) and card revised; a mixed fictional case was not added.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-014",
+   "severity": "medium",
+   "location": "5.4, pp. 200–201; five ways a study can stigmatise",
+   "summary": "Claim about the distribution of scholarship on Muslims lacks evidence.",
+   "decision": "fixed",
+   "reason": "5.4 reframes it as a concern to be tested, notes no bibliometric source is cited.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-015",
+   "severity": "high",
+   "location": "5.4, p. 201, exposure of a small identifiable group",
+   "summary": "Large survey said to hide each person.",
+   "decision": "fixed",
+   "reason": "5.4 now says aggregation may reduce exposure depending on granularity and outside knowledge; size alone does not anonymise.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-016",
+   "severity": "medium",
+   "location": "6.1, pp. 211, 215–219; Article 7 table/source paraphrase and review card",
+   "summary": "UNESCO Article 7 summary omits national-law qualifier, timing, diplomatic request and costs.",
+   "decision": "fixed",
+   "reason": "Article 7(a), (b)(i), (b)(ii) verified on the UNESCO page and taught as separate provisions in the table, passage and card.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-017",
+   "severity": "high",
+   "location": "6.2, pp. 220–229; final card on consultation record",
+   "summary": "Consultation record can itself expose sensitive information.",
+   "decision": "fixed",
+   "reason": "6.2 keeps the full record restricted with access and retention rules, publishes only a minimised summary, and exercises use fictional records; worked example and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-018",
+   "severity": "medium",
+   "location": "6.4, pp. 242–243, self-name and time tests; Ibn Taymiyya example",
+   "summary": "Time test treats all retrospective analytical labels as anachronism.",
+   "decision": "fixed",
+   "reason": "6.4 distinguishes attested self-description, contemporary external description and later analytical classification, keeps the Ibn Taymiyya warning and records influence as a separate relationship.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-019",
+   "severity": "medium",
+   "location": "6.4, pp. 242–243; self-name examples and card on Ibadis",
+   "summary": "Ibadi and Wahhabi naming positions attributed without named authors.",
+   "decision": "fixed",
+   "reason": "Partial: attributions now go through the EI2 entries as reported, say named authors and dated sources are needed, and the card no longer attributes to 'older Sunni writers'; no named authors or passages added.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-020",
+   "severity": "medium",
+   "location": "7.1, pp. 250–257; review cards on copyright notice",
+   "summary": "No-notice card read as applying to all old works.",
+   "decision": "fixed",
+   "reason": "Card and text label it the Berne general rule and record historic formalities separately.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-021",
+   "severity": "medium",
+   "location": "7.4, pp. 277–284; exception teaching and review card on three-step test",
+   "summary": "Three-step test recast as a universal test.",
+   "decision": "fixed",
+   "reason": "Named the Berne Article 9(2) reproduction test, with Article 10 quotation conditions stated separately (verified on WIPO); card and summary revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-022",
+   "severity": "medium",
+   "location": "7.4, pp. 277–284; paragraph following the country table",
+   "summary": "Rights officer treated as able to decide the law.",
+   "decision": "fixed",
+   "reason": "7.4 separates a researcher's risk assessment, an institution's policy decision and a court's determination.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-023",
+   "severity": "high",
+   "location": "8.2, pp. 298–299; software licence comparison, Apache 2.0",
+   "summary": "Apache 2.0 patent termination misdescribed.",
+   "decision": "fixed",
+   "reason": "Section 3 restated (necessarily infringed claims; termination of patent licences for that work on litigation including cross-claims, direct or contributory) after checking apache.org.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-024",
+   "severity": "medium",
+   "location": "8.2, pp. 298–303; software licence comparison, GPLv3",
+   "summary": "GPLv3 said always to require an offer of source.",
+   "decision": "fixed",
+   "reason": "Sections 5 and 6 (ways of providing source, aggregates) checked on gnu.org and summarised; match and card revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-025",
+   "severity": "medium",
+   "location": "8.2, pp. 299–303; irrevocability and termination",
+   "summary": "CC 4.0 reinstatement summary incomplete.",
+   "decision": "fixed",
+   "reason": "Section 6(b) automatic cure, express reinstatement and preserved remedies verified on the legal code and added, limited to CC 4.0.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-026",
+   "severity": "high",
+   "location": "8.4, pp. 319–320; q6/q7 model answers on redrawing charts",
+   "summary": "Models say redrawing from facts needs no one's reply.",
+   "decision": "fixed",
+   "reason": "q6 and q7 models and the worked example now state the hypothetical conditions (facts independently available, no protected selection or substantial database extraction, independent design) and record uncertainty otherwise; rubric line revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-027",
+   "severity": "medium",
+   "location": "9.1, pp. 328–331; q6 model on free-to-read article",
+   "summary": "Model says an all-rights-reserved article can never lawfully go on a course site.",
+   "decision": "fixed",
+   "reason": "9.1 q6 model now says free reading gives no general redistribution permission and full republication needs its own legal basis.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-028",
+   "severity": "medium",
+   "location": "9.2, pp. 332–340; q6 model and repository definition",
+   "summary": "Repositories presented as unconditionally open to deposit.",
+   "decision": "fixed",
+   "reason": "9.2 text and q6 model distinguish right to deposit, repository eligibility and screening, and peer review; worked example notes eligibility was checked.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-029",
+   "severity": "medium",
+   "location": "9.3, pp. 341–349; q7 model on open peer review",
+   "summary": "Referee confidentiality stated as absolute.",
+   "decision": "fixed",
+   "reason": "9.3 text and q7 model distinguish confidential material from public preprints and authorised open-review disclosure, keeping the ban on misappropriation.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-030",
+   "severity": "medium",
+   "location": "10.1, pp. 368–369; q7 FAIR model",
+   "summary": "FAIR model marks interoperability no for lack of gazetteer IDs.",
+   "decision": "fixed",
+   "reason": "10.1 text, table and q7 model accept controlled vocabularies and mark interoperability partly or unknown.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-031",
+   "severity": "medium",
+   "location": "10.1, pp. 368–369; q7 FAIR model, reuse",
+   "summary": "FAIR model treats all-rights-reserved as failing reuse.",
+   "decision": "fixed",
+   "reason": "q7 model separates clarity of terms from openness and scores documentation and provenance as the real deficit.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-032",
+   "severity": "medium",
+   "location": "10.4, pp. 392–393; 3-2-1 explanation and c1",
+   "summary": "3-2-1 logic says two copies must fail.",
+   "decision": "fixed",
+   "reason": "10.4 text, c1 and q7 model now say all independent copies must be lost, qualify independence and add versioned or offline copies and restore tests.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-033",
+   "severity": "medium",
+   "location": "11.2, pp. 412–413 and 418–419; raw-data rule, exception and q7 model",
+   "summary": "Raw-file exception conflicts with never-edit rule.",
+   "decision": "fixed",
+   "reason": "11.2 keeps the captured file and uses a new dated version or scripted correction with old and new checksums; common mistake and card aligned.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-034",
+   "severity": "medium",
+   "location": "11.2, pp. 413 and 418–419; deterministic/idempotent step definition and card",
+   "summary": "Idempotence conflated with determinism and safe rerun.",
+   "decision": "fixed",
+   "reason": "11.2 text and card distinguish deterministic, safe-to-rerun and strict idempotence, with examples.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-035",
+   "severity": "medium",
+   "location": "11.3, pp. 422–429; version note and Pimentel study",
+   "summary": "Pimentel study described without population or denominators.",
+   "decision": "fixed",
+   "reason": "Partial: text now says the rates are study-specific outcomes for public notebooks under the study's conditions; the reviewer's figures were not added because the source could not be opened.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-036",
+   "severity": "medium",
+   "location": "11.3, pp. 422, 427–429; environment and q6 model",
+   "summary": "Requirements file presented as an environment lock.",
+   "decision": "fixed",
+   "reason": "11.3 labels it an installed-state snapshot and lists platform, versions, sources, lockfile or archived environment.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-037",
+   "severity": "medium",
+   "location": "12.1, pp. 447–448; q6 and q7 models on step 3",
+   "summary": "q6 marks step 3 as C but q7 as definite participants.",
+   "decision": "fixed",
+   "reason": "q7 model now keeps step 3 as C treated as B under programme policy and notes removal does not settle classification.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-038",
+   "severity": "medium",
+   "location": "12.2, pp. 458–459; q7 data dictionary model",
+   "summary": "Data dictionary mixes status codes into typed columns.",
+   "decision": "fixed",
+   "reason": "12.2 dictionary and q7 model use empty typed values with separate missing-reason columns and a latest-year column for ranges; related why texts revised.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-039",
+   "severity": "medium",
+   "location": "12.3, pp. 468–470; q6 model, verified count claim",
+   "summary": "Audit model claims a rerun without date, version or comparator.",
+   "decision": "fixed",
+   "reason": "q6 model labelled simulated evidence with a fictional date, package version, checksum, comparison and run log.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  },
+  {
+   "id": "RES501-R2-040",
+   "severity": "medium",
+   "location": "12.4, pp. 477–480; mixed case q6 model",
+   "summary": "Mixed case marks credit and data 'fine' on promised repairs.",
+   "decision": "fixed",
+   "reason": "12.4 worked example, q6 model, rubric and checkpoints separate present status from post-repair status.",
+   "commit": "a64b3665afbf2a67e4a967c3c3bad79eecc724c2"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "RES501 01-01",
+   "RES501 01-02",
+   "RES501 01-03",
+   "RES501 02-01",
+   "RES501 02-02",
+   "RES501 02-03",
+   "RES501 02-04",
+   "RES501 03-01",
+   "RES501 03-02",
+   "RES501 03-03",
+   "RES501 03-04",
+   "RES501 04-01",
+   "RES501 04-02",
+   "RES501 04-03",
+   "RES501 04-04",
+   "RES501 05-01",
+   "RES501 05-02",
+   "RES501 06-03",
+   "RES501 07-02",
+   "RES501 08-01",
+   "RES501 08-02",
+   "RES501 08-04",
+   "RES501 09-01",
+   "RES501 09-02",
+   "RES501 09-03",
+   "RES501 09-04",
+   "RES501 10-01",
+   "RES501 10-04",
+   "RES501 11-01",
+   "RES501 11-03",
+   "RES501 11-04",
+   "RES501 12-01",
+   "RES501 12-02",
+   "RES501 12-03",
+   "RES501 12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
