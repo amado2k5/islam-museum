@@ -243,7 +243,7 @@ HIS201 ended about 390/1000 with one caliphate become several states. In the fiv
 
 #### QUR202: Qur'anic sciences II: methods of tafsir and an overview of the readings
 
-core · 80 hours · 48 lessons, 24 written · requires QUR201
+core · 80 hours · 48 lessons, 28 written · requires QUR201
 
 *How commentators work and why they differ, from two classical treatises on principles, and what the canonical readings are, described with care.*
 
@@ -475,7 +475,7 @@ The history courses so far have told you what happened. This course asks who tol
 
 #### DSP410: Instructional design: building lessons on evidence
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 8 written · requires SKL101, RES401
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 24 written · requires SKL101, RES401
 
 *Learn to design self-study instruction in Islamic subjects from clear outcomes, the science of memory and practice, the classical Muslim writers on teaching, and honest evaluation, claiming no benefit that has not been measured.*
 
@@ -723,7 +723,7 @@ This course has two halves joined by one method: read the description, rebuild t
 
 #### TSP510: Kalam arguments
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 12 written · requires THE401, TSP410
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 28 written · requires THE401, TSP410
 
 *The great arguments of the theologians, reconstructed from their Arabic texts with the objections and replies of every tradition.*
 
