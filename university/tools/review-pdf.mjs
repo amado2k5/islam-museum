@@ -52,7 +52,7 @@ for (const f of files) {
   const id = `m${m.module}-l${m.lesson}`;
   toc += `<li><a href="#${id}">Module ${m.module}, Lesson ${m.module}.${m.lesson}: ${esc(m.title)}</a></li>`;
   const sources = (m.sources || []).map((s) => `<li><b>[${esc(s.id)}]</b> (${esc(s.kind)}) ${esc(s.cite)}</li>`).join("");
-  const text = raw.replace(/^---\n[\s\S]*?\n---\n/, "");
+  const text = raw.replace(/^---\n[\s\S]*?\n---\n/, "").replace(/\[\[quran:(\d+:\d+(?:-\d+)?)(?:#(\d+)(?:-(\d+))?)?\]\]/g, (all, ref) => `Qur'an ${ref}`);
   body += `<section class="lesson" id="${id}"><h1>Module ${m.module} (${esc(t.module || "")}), Lesson ${m.module}.${m.lesson}: ${esc(m.title)}</h1>
 <p class="meta">${esc(code)} | ${esc(t.kind || "")} | ${m.minutes} minutes | file ${esc(path.basename(f))}</p>
 <h2>Sources listed for this lesson</h2><ul class="src">${sources}</ul>${md(text)}</section>`;
