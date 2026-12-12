@@ -251,7 +251,7 @@ QUR102 let you read a commentary; this course teaches you to see how one is made
 
 #### THE201: Theology II: Sunni traditions and historical debates
 
-core · 80 hours · 48 lessons, 28 written · requires THE101, LOG201
+core · 80 hours · 48 lessons, 32 written · requires THE101, LOG201
 
 *The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.*
 
@@ -523,7 +523,7 @@ QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 m
 
 #### SSP410: Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 4 written · requires SCI301, HIS301
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 12 written · requires SCI301, HIS301
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
@@ -557,7 +557,7 @@ core · 80 hours · 48 lessons, 48 written · requires HIS301, SOC301
 
 *The early modern empires, Africa, Asia, Europe and the Americas, colonial rule and after, compared from sources.*
 
-The earlier history courses ended in the fifteenth century. This one carries the story to the present and widens it to every continent where Muslims have lived. You start with method: what it means to write global and comparative history, and what the familiar frames (decline, gunpowder empires, Islamicate civilisation) explain and hide. You then study the Ottoman, Safavid and Mughal empires one by one and compare them with a stated frame. Five regional modules follow: West Africa and the Sahara; East Africa, the Indian Ocean and Southeast Asia; China, Central Asia and Russia; Europe from the Moriscos to modern migration; and the Americas from enslaved African Muslims to the twentieth century. Each is read through a primary source: a traveller, a memoir, a chronicle, a teaching poem, an autobiography written in Arabic in North Carolina. The last modules treat colonial rule and the range of Muslim responses to it, the end of the empires and the idea of a single Muslim world. You finish by writing a comparative essay across at least two continents.
+The earlier history courses ended in the fifteenth century. This one carries the story into the twentieth century and widens it, through selected cases, to Africa, Asia, Europe and the Americas. You start with method: what it means to write global and comparative history, and what the familiar frames (decline, gunpowder empires, Islamicate civilisation) explain and hide. You then study the Ottoman, Safavid and Mughal empires one by one and compare them with a stated frame. Five regional modules follow: West Africa and the Sahara; East Africa, the Indian Ocean and Southeast Asia; China, Central Asia and Russia; Europe from the Moriscos to modern migration; and the Americas from enslaved African Muslims to the twentieth century. Each is read through a primary source: a traveller, a memoir, a chronicle, a teaching poem, an autobiography written in Arabic in North Carolina. The last modules treat colonial rule and the range of Muslim responses to it, the end of the empires and the idea of a single Muslim world. You finish by writing a comparative essay across at least two continents.
 
 #### RES501: Research ethics, open scholarship and reproducibility
 
@@ -707,7 +707,7 @@ ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. Thi
 
 #### SSP510: Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 32 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 36 written · requires SCI301, SSP410
 
 *Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.*
 
@@ -751,7 +751,7 @@ This course is the second half of the capstone: eighty hours to carry out the pr
 
 #### HER501: Public heritage, museum scholarship and open education
 
-core · 80 hours · 48 lessons, 24 written · requires HER401, EDU401
+core · 80 hours · 48 lessons, 36 written · requires HER401, EDU401
 
 *Turn scholarship into something the public can use: an object record, a label, a lesson, with every right cleared.*
 
