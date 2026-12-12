@@ -2,7 +2,7 @@
  "course": "HER401",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 466,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T11:51:03Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (92 findings): ChatGPT extracted the complete 466-page PDF; the specification and lessons 1.1-3.3 were inspected closely and lessons 3.4-12.4 selectively. Round 2 (36 findings, ids HER401-R2-*): a deeper pass over lessons 3.4-12.4 at our request; ChatGPT certified no lesson as read line by line. Model not shown in the interface. Shelfmarks, standards and licence terms suggested by the reviewer were cited only where Claude opened the source (iiif.io, RFC 8493, CC legal code, RightsStatements.org, ndsa.org, the holding library's page); unverified shelfmarks and folio locators were left out.",
-  "review_file": "reviews/HER401/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/HER401/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/HER401/chatgpt-review-2026-12-10-round2.md"
+   "reviews/HER401/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1219,7 +1219,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",
