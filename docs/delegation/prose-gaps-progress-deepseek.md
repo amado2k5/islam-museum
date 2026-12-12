@@ -411,3 +411,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **12 Dec 2026, packet `deepseek-work-146` (4 event pages).** Upper Mesopotamia, the Nile confluence, eastern Anatolia and Podolia.
 - **12 Dec 2026, packet `deepseek-work-147` (4 event pages).** Afghanistan, Anatolia, the Tagus and the Cilician gates.
 - **12 Dec 2026, packet `deepseek-work-148` (4 event pages).** Sicily, the Ebro, Epirus and the Black Sea coast.
+- **12 Dec 2026, packet `deepseek-work-149` (4 event pages).** Palestine, Sinai, the Strait of Gibraltar and northern Iran.
