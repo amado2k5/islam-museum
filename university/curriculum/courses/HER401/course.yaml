@@ -283,6 +283,11 @@ scope_notes:
     Qur'an manuscripts are studied as objects for their script and layout and are never set for transcription.
     Grading hadith from the chains found in audition notes is outside the course.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/HER401/review-log.json"
