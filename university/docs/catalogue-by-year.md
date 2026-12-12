@@ -793,7 +793,7 @@ The track ends with the reader becoming a translator. ARB302 introduced translat
 
 #### CSP512: Comparative global history: comparing and connecting Muslim societies
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 4 written · requires HIS301, RES401, CSP410, CSP510, CSP511
+elective, specialization: History and civilization · 80 hours · 48 lessons, 8 written · requires HIS301, RES401, CSP410, CSP510, CSP511
 
 *The methods and the pitfalls of comparing regions and tracing connections between them, ending in a multi-source historical study of your own.*
 
