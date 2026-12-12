@@ -924,6 +924,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "HIS501",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/HIS501/review-log.json",
+   "review_file": "reviews/HIS501/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 31,
+     "medium": 111,
+     "low": 4
+    },
+    "total": 146,
+    "by_decision": {
+     "fixed": 146,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
