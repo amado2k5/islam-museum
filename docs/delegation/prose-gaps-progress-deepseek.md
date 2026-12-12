@@ -396,3 +396,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **11 Dec 2026, packet `deepseek-work-131` (4 event pages).** The Caucasus, Sicily, Armenia and the Balkan frontier.
 - **11 Dec 2026, packet `deepseek-work-132` (4 event pages).** Aquitaine, Palestine, the Caspian and the Adriatic.
 - **11 Dec 2026, packet `deepseek-work-133` (4 event pages).** Palestine, Ethiopia, Andalusia and Ifriqiya.
+- **11 Dec 2026, packet `deepseek-work-134` (4 event pages).** Eastern Anatolia, the Punjab, Murcia and Nubia.
