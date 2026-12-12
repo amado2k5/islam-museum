@@ -491,7 +491,7 @@ SOC301 introduced Ibn Khaldun, the founders of modern sociology and the reading 
 
 #### FSP410: School-specific classical reading
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 4 written · requires FIQ301, USL302
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 8 written · requires FIQ301, USL302
 
 *Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic.*
 
