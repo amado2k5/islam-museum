@@ -483,7 +483,7 @@ Instructional design is the craft of arranging what a learner meets, in what ord
 
 #### ESP410: Sociology of Muslim societies: theories, debates and evidence
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 16 written · requires SOC301, RES401
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 20 written · requires SOC301, RES401
 
 *Read Ibn Khaldun closely, test the great sociological theories of religion against Muslim societies and their critics, and learn to weigh rival explanations with published studies and public data.*
 
