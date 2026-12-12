@@ -683,7 +683,7 @@ HER401 showed you the parts of a codex and a basic catalogue entry, and MSP410 t
 
 #### MSP511: Digital editions and OCR: from the witnesses to a published text
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 28 written · requires HER401, RES402, MSP410
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 32 written · requires HER401, RES402, MSP410
 
 *Learn how a text is established from its witnesses, in the classical tradition and in modern textual criticism, then encode a transcription and apparatus in TEI, link it to images, and measure what automatic transcription really delivers.*
 
