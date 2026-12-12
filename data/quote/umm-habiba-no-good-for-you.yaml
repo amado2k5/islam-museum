@@ -1,0 +1,74 @@
+id: quote/umm-habiba-no-good-for-you
+class: quote
+label:
+  ar: "والله ما خير لك"
+  en: "By God, that is not good for you."
+  ur: "اللہ کی قسم، یہ تمہارے لیے بھلائی نہیں۔"
+  fr: "Par Dieu, cela n’est pas un bien pour toi."
+  es: "Por Dios, eso no es un bien para ti."
+  tr: "Vallahi bu senin için hayır değildir."
+  id: "Demi Allah, itu tidak baik bagimu."
+summary:
+  ar: "جواب أم حبيبة الحازم حين أخبرها زوجها أنه رجع إلى النصرانية."
+  en: "Umm Habiba’s sharp answer when her husband told her he had returned to Christianity."
+  ur: "جواب ام حبیبہ جب شوہر نے بتایا کہ وہ دوبارہ نصرانیت میں آ گیا ہے۔"
+  fr: "Réponse ferme d’Umm Habiba lorsque son mari lui annonça qu’il était redevenu chrétien."
+  es: "Respuesta firme de Umm Habiba cuando su esposo le dijo que había vuelto al cristianismo."
+  tr: "Kocasının Hristiyanlığa döndüğünü söylemesi üzerine Ümmü Habibe’nin keskin cevabı."
+  id: "Jawaban tegas Ummu Habibah ketika suaminya mengabarkan bahwa ia telah kembali kepada agama Nasrani."
+text:
+  original:
+    lang: ar
+    text: "والله ما خير لك"
+  translations:
+    en:
+      text: "By God, that is not good for you."
+      license: AI-GENERATED
+    ur:
+      text: "اللہ کی قسم، یہ تمہارے لیے بھلائی نہیں۔"
+      license: AI-GENERATED
+    fr:
+      text: "Par Dieu, cela n’est pas un bien pour toi."
+      license: AI-GENERATED
+    es:
+      text: "Por Dios, eso no es un bien para ti."
+      license: AI-GENERATED
+    tr:
+      text: "Vallahi bu senin için hayır değildir."
+      license: AI-GENERATED
+    id:
+      text: "Demi Allah, itu tidak baik bagimu."
+      license: AI-GENERATED
+attributions:
+- entity: person/umm-habiba-bint-abi-sufyan
+  standing: traditional
+  confidence: medium
+  rank: 2
+  sources:
+  - source/tabaqat-ibn-sad-khanji-2001
+delivery:
+  mode: spoken
+  occasion:
+    ar: "تحكي أم حبيبة ما جرى لها في أرض الحبشة قبل هجرتها إلى المدينة، في خبر طويل نقله ابن سعد عن إسماعيل بن عمرو بن سعيد بن العاص."
+    en: "Umm Habiba recounts what happened to her in Abyssinia before her migration to Medina, in the long report Ibn Sa’d transmitted from Isma’il ibn Amr ibn Sa’id ibn al-As."
+    ur: "ام حبیبہ حبشہ میں اپنی واقعاتی زندگی بیان کرتی ہیں، مدینہ آنے سے پہلے؛ یہ طویل خبر ابن سعد نے اسماعیل بن عمرو بن سعید بن العاص سے نقل کی۔"
+    fr: "Umm Habiba raconte ce qui lui arriva en Abyssinie avant sa migration à Médine, dans le long récit transmis par Ibn Sa’d d’Isma’il ibn Amr ibn Sa’id ibn al-As."
+    es: "Umm Habiba relata lo que le ocurrió en Abisinia antes de emigrar a Medina, en el largo informe que Ibn Sa’d transmitió de Isma’il ibn Amr ibn Sa’id ibn al-As."
+    tr: "Ümmü Habibe, Medine’ye hicretinden önce Habeşistan’da başından geçenleri anlatır; bu uzun rivayeti İbn Sa’d, İsmail b. Amr b. Said b. el-As’tan nakleder."
+    id: "Ummu Habibah menceritakan pengalamannya di Habasyah sebelum hijrah ke Madinah, dalam riwayat panjang yang dinukil Ibnu Sa’d dari Isma’il bin Amr bin Sa’id bin al-Ash."
+attestations:
+- source: source/tabaqat-ibn-sad-khanji-2001
+  work: work/al-tabaqat-al-kubra-ibn-sad
+  locator: "al-Tabaqat al-Kubra, vol. 10 printed p. 94, report 12292"
+  form: verbatim
+  excerpt: "فقلت والله ما خير لك وأخبرته بالرؤيا التي رأيت له"
+sources:
+- source/tabaqat-ibn-sad-khanji-2001
+provenance:
+  layer: own-research
+  source: "source/tabaqat-ibn-sad-khanji-2001 — al-Tabaqat al-Kubra, vol. 10 printed p. 94, report 12292; local harvest text verified"
+  generated_by: Devin
+  model: SWE-2 Flash Medium
+  run: quotes-top500-umm-habiba-2026-12-08
+status:
+  review: draft
