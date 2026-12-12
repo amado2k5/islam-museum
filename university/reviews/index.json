@@ -1092,6 +1092,27 @@
      "deferred-low": 1
     }
    }
+  },
+  {
+   "course": "BRG005",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/BRG005/review-log.json",
+   "review_file": "reviews/BRG005/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 2,
+     "high": 30,
+     "medium": 104,
+     "low": 18
+    },
+    "total": 154,
+    "by_decision": {
+     "fixed": 153,
+     "rejected": 0,
+     "deferred-low": 1
+    }
+   }
   }
  ]
 }
