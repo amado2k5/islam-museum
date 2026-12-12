@@ -19,7 +19,7 @@ bridge · 15 hours · 16 lessons, 16 written
 
 *Learn to read a study text so that it stays with you, and to keep notes you can trust later.*
 
-This optional unit is for anyone who has not studied for a long time, or who was never shown how. Reading to learn is a different activity from reading a story, and it can be taught. In four short modules you learn to look a text over before reading it, to ask questions of it, to find the main idea of a paragraph, and to keep going when a passage is hard. You learn to summarise in your own words, and to make notes that are brief, organised and always marked with where they came from, so that months later you can tell what the author said from what you thought. Finally you learn two habits that the evidence supports better than any other, recalling from a blank page and spacing your review, and you plan a weekly routine that fits your real life. Every exercise uses short passages of the kind you will meet in Year 1.
+This optional unit is for anyone who has not studied for a long time, or who was never shown how. Reading to learn is a different activity from reading a story, and it can be taught. In four short modules you learn to look a text over before reading it, to ask questions of it, to find the main idea of a paragraph, and to keep going when a passage is hard. You learn to summarise in your own words, and to make notes that are brief, organised and always marked with where they came from, so that months later you can tell what the author said from what you thought. Finally you learn two habits that a major research review rated most useful among the ten study techniques it examined, especially for long-term retention: recalling from a blank page and spacing your review. You then plan a weekly routine that fits your real life. Most exercises use short passages written for the unit, of the kind you will meet in Year 1; some practice tasks ask you to bring a text of your own, and any book or free lesson of the programme will do.
 
 #### BRG003: Digital literacy and weighing sources
 
@@ -759,7 +759,7 @@ HER401 taught you to describe a manuscript and EDU401 to design a lesson. This c
 
 #### LIF501: Cumulative mastery and lifelong study plan
 
-core · 80 hours · 48 lessons, 36 written
+core · 80 hours · 48 lessons, 40 written
 
 *Bring five years back to mind, show what has stayed, and plan the study that comes next.*
 
