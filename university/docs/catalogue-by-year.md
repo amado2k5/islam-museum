@@ -723,7 +723,7 @@ This course has two halves joined by one method: read the description, rebuild t
 
 #### TSP510: Kalam arguments
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 0 written · requires THE401, TSP410
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 4 written · requires THE401, TSP410
 
 *The great arguments of the theologians, reconstructed from their Arabic texts with the objections and replies of every tradition.*
 
