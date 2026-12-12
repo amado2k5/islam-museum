@@ -399,3 +399,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **11 Dec 2026, packet `deepseek-work-134` (4 event pages).** Eastern Anatolia, the Punjab, Murcia and Nubia.
 - **11 Dec 2026, packet `deepseek-work-135` (4 event pages).** Syria, Palestine, and the Ethiopian highlands twice.
 - **12 Dec 2026, packet `deepseek-work-136` (4 event pages).** The Jordan, the Palestine coast, Jerusalem and the Niger bend.
+- **12 Dec 2026, packet `deepseek-work-137` (4 event pages).** The Palestine coast, Mughal India, Khurasan and Ifriqiya.
