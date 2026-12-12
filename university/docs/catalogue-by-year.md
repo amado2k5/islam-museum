@@ -251,7 +251,7 @@ QUR102 let you read a commentary; this course teaches you to see how one is made
 
 #### THE201: Theology II: Sunni traditions and historical debates
 
-core · 80 hours · 48 lessons, 8 written · requires THE101, LOG201
+core · 80 hours · 48 lessons, 28 written · requires THE101, LOG201
 
 *The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.*
 
@@ -483,7 +483,7 @@ Instructional design is the craft of arranging what a learner meets, in what ord
 
 #### ESP410: Sociology of Muslim societies: theories, debates and evidence
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 40 written · requires SOC301, RES401
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 48 written · requires SOC301, RES401
 
 *Read Ibn Khaldun closely, test the great sociological theories of religion against Muslim societies and their critics, and learn to weigh rival explanations with published studies and public data.*
 
@@ -507,7 +507,7 @@ HAD202 told you how each of the great collections came to be. This course asks a
 
 #### MSP410: Palaeography: reading Arabic-script hands
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires ARB302, ARB401, RES401
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 48 written · requires ARB302, ARB401, RES401
 
 *Learn to read, describe and cautiously date the hands of Arabic manuscripts, from early inscriptions and papyri to scholars' naskh, Maghribi, nasta'liq and chancery scripts, marking every doubtful reading.*
 
@@ -523,7 +523,7 @@ QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 m
 
 #### SSP410: Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 0 written · requires SCI301, HIS301
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 4 written · requires SCI301, HIS301
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
@@ -707,7 +707,7 @@ ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. Thi
 
 #### SSP510: Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 0 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 36 written · requires SCI301, SSP410
 
 *Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.*
 
@@ -743,7 +743,7 @@ Core courses:
 
 #### CAP502: Capstone II: research, writing and defence
 
-capstone · 80 hours · 48 lessons, 32 written · requires CAP501, RES501
+capstone · 80 hours · 48 lessons, 48 written · requires CAP501, RES501
 
 *Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.*
 
@@ -751,7 +751,7 @@ This course is the second half of the capstone: eighty hours to carry out the pr
 
 #### HER501: Public heritage, museum scholarship and open education
 
-core · 80 hours · 48 lessons, 0 written · requires HER401, EDU401
+core · 80 hours · 48 lessons, 24 written · requires HER401, EDU401
 
 *Turn scholarship into something the public can use: an object record, a label, a lesson, with every right cleared.*
 
@@ -857,7 +857,7 @@ This is the last course of the Science and architecture track and it carries the
 
 #### TSP512: Modern intellectual history
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 16 written · requires HIS301, THE401, TSP410, TSP510, TSP511
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 48 written · requires HIS301, THE401, TSP410, TSP510, TSP511
 
 *Theological thought from the eighteenth century to the present, read from its texts and their editions, with every current stated in its own terms.*
 
