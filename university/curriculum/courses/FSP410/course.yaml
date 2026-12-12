@@ -277,6 +277,11 @@ scope_notes:
     qualification to teach a manual. Examples are the textbook cases of the commentaries. The Qur'an is cited by
     reference only: no verse is quoted, translated or paraphrased in the course.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/FSP410/review-log.json"
