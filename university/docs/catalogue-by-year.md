@@ -611,7 +611,7 @@ This course studies the institutions through which Muslim societies organised pr
 
 #### DSP510: Corpus and graph methods: counting texts and mapping transmission
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 8 written · requires RES401, RES402
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 12 written · requires RES401, RES402
 
 *Learn to prepare Arabic texts as data, to count, compare and trace them, to model scholars and chains of transmission as graphs, and to validate every result against close reading, publishing your data and method.*
 
@@ -659,7 +659,7 @@ USL302 introduced the five great maxims and a first outline of al-Shatibi. This 
 
 #### HSP510: Narrator disambiguation
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 12 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 16 written · requires HAD401, HSP410
 
 *Who exactly is the person named in this chain? The classical sciences of names, and a method for answering with evidence.*
 

@@ -217,7 +217,7 @@ function updateRail() {
       .map((o, i) => tile(o, i + start))
       .join("");
     if (moved) rail.querySelector('[data-id="' + index + '"]').focus({ preventScroll: true });
-    motion(rail, { opacity: 0.25 }, { opacity: 1 });
+    motion(rail, { transform: "translateY(4px)" }, { transform: "translateY(0)" });
   }
   $$("#collection .tile").forEach((b) => b.setAttribute("aria-current", String(+b.dataset.id === index)));
 }
@@ -249,6 +249,7 @@ $("#bookmark").onclick = () => {
 };
 function renderInfo() {
   $("#category").textContent = work.category;
+  $("#inspection-heading").textContent = work.title;
   $("#title").textContent = work.title;
   $("#title").classList.toggle("long", work.title.length > 23 && !work.title.includes("\n"));
   $("#arabic").textContent = work.arabic;
@@ -497,6 +498,7 @@ function renderNote() {
   const open = active >= 0;
   $("main").classList.toggle("inspecting", open);
   stage.classList.toggle("has-note", open);
+  $("#inspection-heading").hidden = !open && !expanded;
   $("#info").hidden = open;
   $("#note").hidden = !open || expanded;
   $("#largeNote").hidden = !open || !expanded;
