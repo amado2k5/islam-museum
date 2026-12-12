@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 32 written · requires HIS201
+core · 80 hours · 48 lessons, 36 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -651,7 +651,7 @@ FIQ202 showed that the schools differ and USL302 listed the causes. This course 
 
 #### FSP511: Maxims and maqasid: legal maxims and the purposes of the Law
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 4 written · requires USL302, FSP410
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 8 written · requires USL302, FSP410
 
 *The books of legal maxims in each school and the theory of the Law's purposes from al-Juwayni to Ibn 'Ashur, read in Arabic and used with care.*
 
