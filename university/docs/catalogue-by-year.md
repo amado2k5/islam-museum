@@ -475,7 +475,7 @@ The history courses so far have told you what happened. This course asks who tol
 
 #### DSP410: Instructional design: building lessons on evidence
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 44 written · requires SKL101, RES401
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 48 written · requires SKL101, RES401
 
 *Learn to design self-study instruction in Islamic subjects from clear outcomes, the science of memory and practice, the classical Muslim writers on teaching, and honest evaluation, claiming no benefit that has not been measured.*
 
@@ -731,7 +731,7 @@ TSP410 taught what each tradition professes. This course studies how the theolog
 
 #### TSP511: Philosophy and epistemology
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 16 written · requires THE401, LOG201, TSP410
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 24 written · requires THE401, LOG201, TSP410
 
 *What knowledge is and how it is reached, as the logicians, philosophers, theologians and their critics argued it in Arabic.*
 
@@ -743,7 +743,7 @@ Core courses:
 
 #### CAP502: Capstone II: research, writing and defence
 
-capstone · 80 hours · 48 lessons, 8 written · requires CAP501, RES501
+capstone · 80 hours · 48 lessons, 12 written · requires CAP501, RES501
 
 *Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.*
 
