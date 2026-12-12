@@ -675,7 +675,7 @@ In HAD301 you traced a report through its sources and drew its chains as a tree.
 
 #### MSP510: Codicology and bibliography: the book as an object and the text as a work
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires HER401, RES401, MSP410
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 4 written · requires HER401, RES401, MSP410
 
 *Describe a manuscript as a made object (paper, quires, ruling, ink, binding), trace its life through its notes, identify its text with the classical and modern bibliographical tools, and write a catalogue record that marks every doubt.*
 
