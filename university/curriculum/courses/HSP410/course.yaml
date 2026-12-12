@@ -280,6 +280,11 @@ scope_notes:
     purchase items in the reading list are optional. A learner who cannot reach one does the task from the classical
     text and the lesson's account, and says in the answer which work was not consulted.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/HSP410/review-log.json"
