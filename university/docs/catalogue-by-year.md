@@ -675,7 +675,7 @@ In HAD301 you traced a report through its sources and drew its chains as a tree.
 
 #### MSP510: Codicology and bibliography: the book as an object and the text as a work
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires HER401, RES401, MSP410
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 4 written · requires HER401, RES401, MSP410
 
 *Describe a manuscript as a made object (paper, quires, ruling, ink, binding), trace its life through its notes, identify its text with the classical and modern bibliographical tools, and write a catalogue record that marks every doubt.*
 
@@ -785,7 +785,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP512: Translation seminar
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 4 written · requires ARB302, ASP410, ASP510, ASP511
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 8 written · requires ARB302, ASP410, ASP510, ASP511
 
 *Translating classical Arabic across its genres, with lexica, a terms policy and notes, ending in an annotated bilingual portfolio.*
 
