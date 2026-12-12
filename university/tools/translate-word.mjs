@@ -134,7 +134,8 @@ function glossary(code, lang) {
 // "school" becomes «مذهب» only in the courses where a school is a madhhab (not in history, where a madrasa is a school);
 // "course" becomes «مقرر» except where «الدورة» is a cycle (menstrual, of the moon, of blood).
 const SCHOOL_AR = [[/المدارس الأربع(?!ة)/g, "المذاهب الأربعة"], [/المدارس/g, "المذاهب"], [/المدرسة/g, "المذهب"], [/مدرسته/g, "مذهبه"], [/مدرستين/g, "مذهبين"], [/مدارس/g, "مذاهب"], [/مدرسة/g, "مذهب"]];
-const COURSE_AR = [[/هذه الدورة/g, "هذا المقرر"], [/هذه الدورات/g, "هذه المقررات"], [/الدورات(?! (?:الشهرية|القمرية|الدموية))/g, "المقررات"], [/الدورة(?! (?:الشهرية|القمرية|الدموية|الكاملة للقمر))/g, "المقرر"]];
+// Word writes «وضس» (and «الوضس», «وضسا») for ablution, «وضوء»: a fixed slip of the service (12 December 2026).
+const COURSE_AR = [[/وضس/g, "وضوء"], [/هذه الدورة/g, "هذا المقرر"], [/هذه الدورات/g, "هذه المقررات"], [/الدورات(?! (?:\u2066\()?(?:الشهرية|القمرية|الدموية))/g, "المقررات"], [/الدورة(?! (?:\u2066\()?(?:الشهرية|القمرية|الدموية|الكاملة للقمر))/g, "المقرر"]];
 const postAr = (code) => [...(/^(FIQ|USL|THE|HAD|QUR|ISL|AQD)/.test(code || "") ? SCHOOL_AR : []), ...COURSE_AR];
 const post = (s, lang, code) => { if (lang !== "ar") return s; let t = s; for (const [re, v] of postAr(code)) t = t.replace(re, v); return t; };
 
@@ -351,7 +352,13 @@ function polish(lang) {
     const files = [path.join(COURSES, code, "i18n", "ar.yaml"), ...(fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".ar.md")).map((f) => path.join(dir, f)) : [])];
     for (const f of files) {
       if (!fs.existsSync(f)) continue;
-      const s = fs.readFileSync(f, "utf8"), t = post(s, "ar", code);
+      // A lesson is corrected run by run, as the import does, so the parts that are never translated (the Arabic of
+      // a source passage, the frontmatter, ids) stay as the English has them (12 December 2026: a whole-file replace
+      // turned «المدرسة» into «المذهب» inside a quoted waqf deed).
+      const s = fs.readFileSync(f, "utf8");
+      // The walk also evens out spacing (an empty table cell), so a lesson is rewritten only when a correction applied.
+      const walk = (fx) => transform(s, (runs) => runs.map((r) => ({ ...r, t: fx(r.t) })), { lang: "ar" }).md;
+      const t = !f.endsWith(".md") ? post(s, "ar", code) : ((w) => (w === walk((x) => x) ? s : w))(walk((x) => post(x, "ar", code)));
       if (t !== s) { fs.writeFileSync(f, t); n++; }
     }
   }

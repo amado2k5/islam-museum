@@ -6,10 +6,11 @@
 #   sh tools/word-auto.sh <ar|ur|fr|es|tr|id> [first n]          run from university/
 # Options for every build go in BUILD_FLAGS, e.g. to redo the out-of-date translations of the released courses only:
 #   BUILD_FLAGS="--stale --released" sh tools/word-auto.sh ar
-# Before the first run of a language, choose From: English and To: <the language> once by hand in Word's Translator
-# panel; it keeps them. Word must stay in front while it runs: leave the Mac alone. Stop: touch ~/Documents/oie-word/STOP
+# Before the first run, choose From: English once by hand in Word's Translator panel; the script picks To: itself. Word must stay in front while it runs: leave the Mac alone. Stop: touch ~/Documents/oie-word/STOP
 # Nothing here commits: the translated files are shipped by the authoring session with its own pull requests.
 L="$1"; N="${2:-1}"; W="${OIE_WORD_DIR:-$HOME/Documents/oie-word}"; LOG="$W/word-$L.log"; mkdir -p "$W/done"
+case "$L" in ar) TONAME=Arabic;; ur) TONAME=Urdu;; fr) TONAME=French;; es) TONAME=Spanish;; tr) TONAME=Turkish;; id) TONAME=Indonesian;;
+  *) echo "unknown language $L"; exit 1;; esac
 CLICK="$(cd "$(dirname "$0")/../.." && pwd)/scripts/local-mt/word_click.py"
 say() { echo "$(date '+%Y-%m-%dT%H:%M:%S') $*" | tee -a "$LOG"; }
 translate() {  # $1: stem of the English file
@@ -22,6 +23,10 @@ translate() {  # $1: stem of the English file
   end tell') || return 1
   set -- $pos
   [ "$(osascript -e 'tell application "System Events" to return name of first process whose frontmost is true')" = "Microsoft Word" ] || return 1
+  # Choose To: <language> every time: Word does not always keep it (12 December 2026, To: had gone back to English and
+  # Word made an English "translation"). The list is a web view pop-up: click it, type the name, Return.
+  python3 "$CLICK" click $(( $1 + $3 - 133 )) $(( $2 + 324 )); sleep 1.5
+  python3 "$CLICK" type "$TONAME"; sleep 2
   python3 "$CLICK" click $(( $1 + $3 - 60 )) $(( $2 + 362 ))
   i=0; while [ $i -lt 40 ]; do
     sleep 3; i=$((i + 1))
@@ -56,6 +61,8 @@ while :; do
   # A file that imported nothing would come back unchanged on the next build (the failed lessons stay pending), so
   # the loop would send the same text to Word again and again and spend its translation allowance (10 December 2026,
   # 87 identical retries). Stop instead; the failures are in failed-<lang>.txt for a person to look at.
-  echo "$OUT" | grep -q "ok 0," && { say "$NAME: nothing imported; stopping so the same file is not sent again"; exit 1; }
+  # Stop on anything that wrote nothing, an error included, not only on "ok 0" (12 December 2026: the blocked-organisation
+  # scan could not start, every import threw before its "ok" line, and 34 files carried the same eight lessons to Word).
+  echo "$OUT" | grep -q ": ok [1-9]" || { say "$NAME: nothing imported; stopping so the same file is not sent again"; exit 1; }
   N=$((N + 1)); sleep 10
 done
