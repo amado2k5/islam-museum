@@ -440,6 +440,8 @@ body {
   max-block-size: min(72vh, 40rem);
   overflow: auto;
   padding: 1rem 1.15rem 0.9rem;
+  /* the close control is in the physical top-right corner in every language */
+  padding-right: 3.35rem;
   color: var(--ink);
   background: var(--card);
   border: 1px solid var(--line);
@@ -449,6 +451,27 @@ body {
 }
 .plaque[hidden] {
   display: none;
+}
+.plaque-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 1;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  padding: 0;
+  font: inherit;
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.plaque-close:hover {
+  color: var(--gold);
+  border-color: var(--gold);
 }
 .plaque-kicker {
   margin: 0 0 0.2rem;

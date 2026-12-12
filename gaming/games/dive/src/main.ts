@@ -263,7 +263,7 @@ async function start(): Promise<void> {
   hud.hidden = !withHud;
   const store = new Store(DATA, world, index);
   await store.setLang(lang);
-  const plaques = court && withHud ? new Plaques(store, hud, live, t, court.plaques()) : undefined;
+  const plaques = court && withHud ? new Plaques(store, hud, live, t, court.plaques(), canvas) : undefined;
   const sound = new Sound();
   const bar = document.createElement("div");
   bar.className = "hud-bar";
