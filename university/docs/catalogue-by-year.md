@@ -429,7 +429,7 @@ core · 80 hours · 48 lessons, 48 written · requires SKL101, ETH101
 
 *How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources.*
 
-For four years you have been taught. This course turns you round to face the other way. It has a historical half and a practical half, and each tests the other. In the first you study how Muslims have taught: the manuals on the conduct of teachers from Ibn Sahnun to Ibn Jama'a, read this time from the teacher's side; the children's school, the study circle, the college and the licence to transmit; curricula from Lucknow to Mauritania; Ibn Khaldun's sharp criticism of the teaching of his day; and the changes brought by print, the modern state and the screen. In the second you learn the craft: what research shows about how people learn, how to write an outcome that can be tested, how to choose and attribute sources, how to explain a hard idea plainly, how to write a fair assessment, and how to make a lesson usable by people with different abilities, languages and connections. You also study public speaking and the answering of questions. The course ends when you teach a lesson of your own to a real listener or a recording, measure what was learned, and revise. It teaches about religion; it does not train preachers or license teachers.
+If you have come through this programme, you have so far been taught. This course turns you round to face the other way. It has a historical half and a practical half, and each tests the other. In the first you study how Muslims have taught: the manuals on the conduct of teachers from Ibn Sahnun to Ibn Jama'a, read this time from the teacher's side; the children's school, the study circle, the college and the licence to transmit; curricula from Lucknow to Mauritania; Ibn Khaldun's sharp criticism of the teaching of his day; and the changes brought by print, the modern state and the screen. In the second you learn the craft: what research shows about how people learn, how to write an outcome that can be tested, how to choose and attribute sources, how to explain a hard idea plainly, how to write a fair assessment, and how to make a lesson usable by people with different abilities, languages and connections. You also study public speaking and the answering of questions. The course ends when you teach a lesson of your own, to a willing adult listener, to a recording or, on the written route, on the page, gather what evidence you can, and revise. Every spoken task has a written route. It teaches about religion; it does not train preachers or license teachers, and awards no credit.
 
 #### ETH401: Contemporary ethical questions and professional boundaries
 
@@ -627,7 +627,7 @@ DSP410 ended with a design that was stated to be untested. This course teaches h
 
 #### ESP510: Ethics and pastoral studies: care and the classical literature on the soul
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 12 written · requires ETH101, ETH401, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 16 written · requires ETH101, ETH401, ESP410
 
 *Study the classical literature on the soul, its afflictions and their remedies, the forms that care has taken in Muslim societies, and the modern fields of chaplaincy and Islamic psychology, as a scholar and not as a practitioner.*
 
