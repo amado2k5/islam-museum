@@ -2,7 +2,7 @@
  "course": "CSP410",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 463,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T15:57:38Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (77 findings): ChatGPT extracted the whole 463-page PDF and read lessons 1.1 to 2.4 closely, the rest selectively. Round 2 (43 findings, ids CSP410-R2-*): a deeper pass at our request over modules 3 to 12, which ChatGPT states still left lessons 4.1 to 12.4 selective. Model not shown in the interface. Reviewer-suggested editions, pages and named critics were cited only where Claude opened a source (Shamela, publisher and DOI pages, library records); unverified locators were left out and the text says no locator is given.",
-  "review_file": "reviews/CSP410/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/CSP410/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/CSP410/chatgpt-review-2026-12-10-round2.md"
+   "reviews/CSP410/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1141,7 +1141,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",
