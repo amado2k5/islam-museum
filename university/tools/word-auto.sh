@@ -4,6 +4,8 @@
 # build the Word file (tools/translate-word.mjs build), open it, Tools > Translate > Translate Document, click
 # Translate, save Word's translated copy, import it (tools/translate-word.mjs import), and go on to the next file.
 #   sh tools/word-auto.sh <ar|ur|fr|es|tr|id> [first n]          run from university/
+# Options for every build go in BUILD_FLAGS, e.g. to redo the out-of-date translations of the released courses only:
+#   BUILD_FLAGS="--stale --released" sh tools/word-auto.sh ar
 # Before the first run of a language, choose From: English and To: <the language> once by hand in Word's Translator
 # panel; it keeps them. Word must stay in front while it runs: leave the Mac alone. Stop: touch ~/Documents/oie-word/STOP
 # Nothing here commits: the translated files are shipped by the authoring session with its own pull requests.
@@ -32,7 +34,7 @@ while :; do
   [ -f "$W/STOP" ] && { say "STOP file present; exit"; exit 0; }
   NAME="oie-$L-$(printf '%03d' "$N")"; STEM="$NAME-en"
   if [ ! -f "$W/$NAME.json" ]; then
-    OUT=$(node tools/translate-word.mjs build --lang "$L" --n "$N" ${RETRY:+--retry} 2>&1); say "$OUT"
+    OUT=$(node tools/translate-word.mjs build --lang "$L" --n "$N" ${RETRY:+--retry} $BUILD_FLAGS 2>&1); say "$OUT"
     echo "$OUT" | grep -q "nothing left" && { say "nothing left for $L"; exit 0; }
     [ -f "$W/$NAME.json" ] || { say "$NAME: build failed"; exit 1; }
   fi
