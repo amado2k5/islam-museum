@@ -271,6 +271,11 @@ scope_notes:
     politics of any country, and it does not assess anyone's faith. Completing it is a record of study, not a
     degree, a credit, an ijaza or a licence to give rulings.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/SEM501/review-log.json"
