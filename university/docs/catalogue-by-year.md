@@ -643,7 +643,7 @@ ECO401 introduced Muslim economic thought, market supervision, the endowment and
 
 #### FSP510: Comparative legal methods
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 12 written · requires USL302, FSP410
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 16 written · requires USL302, FSP410
 
 *How each school reasons from the sources, read in its own books of legal theory, and how differences of method produce differences of law.*
 
