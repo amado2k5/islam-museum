@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 4 written · requires HIS201
+core · 80 hours · 48 lessons, 8 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -619,7 +619,7 @@ RES402 introduced tables, counting, text corpora, graphs and reproducible notebo
 
 #### DSP511: Assessment research: measuring learning honestly
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 12 written · requires EDU401, RES402, DSP410
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 16 written · requires EDU401, RES402, DSP410
 
 *Learn what it takes to claim that someone has learned something, from validity and reliability to item analysis, feedback research and the design of studies, and build a short test with its evidence and a plan to evaluate a unit.*
 
@@ -825,7 +825,7 @@ This course closes the fiqh track. Its material is published documents only: the
 
 #### HSP512: Historical hadith research
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 40 written · requires HAD401, HSP410, HSP510, HSP511
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 48 written · requires HAD401, HSP410, HSP510, HSP511
 
 *The history of hadith transmission and criticism as a research field, ending in a reproducible comparison of what named scholars have judged.*
 
