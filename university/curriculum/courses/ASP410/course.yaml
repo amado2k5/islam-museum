@@ -290,6 +290,11 @@ scope_notes:
     renders na'ib al-fa'il; nominative, accusative and genitive are cases of nouns, and indicative, subjunctive and
     jussive are moods of verbs (where an earlier lesson calls a present verb 'nominative', read 'indicative').
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/ASP410/review-log.json"

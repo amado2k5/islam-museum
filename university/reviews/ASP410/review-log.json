@@ -1,0 +1,1629 @@
+{
+ "course": "ASP410",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 429,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T15:13:57Z",
+  "chat_ended": "2026-12-12T15:38:03Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (123 findings): ChatGPT extracted the whole 429-page PDF and read the specification and lessons 1.1 to 3.3 substantially, the rest selectively. Round 2 (50 findings, ids ASP410-R2-*): a deeper pass at our request over lesson 3.4 and modules 4 to 12, which ChatGPT states it could still only review selectively. Model not shown in the interface. Grammatical rules suggested by the reviewer were cited only where Claude opened the text (the free online Sharh Ibn 'Aqil, the table of contents of an online Mughni al-Labib, the frozen Tanzil text in the repository); unverified Mughni page locators and named analysts of verses were left out and the text softened.",
+  "review_file": "reviews/ASP410/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ASP410/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 61,
+   "medium": 105,
+   "low": 7
+  },
+  "total": 173,
+  "by_decision": {
+   "fixed": 173,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ASP410-001",
+   "severity": "medium",
+   "location": "Spec pp. 3–20",
+   "summary": "The specified 80 hours reconcile only if the final 180 minutes and authentic task 300 minutes are included: 48×75 + 12×60 + 300 + 180 = 4,800 minutes.",
+   "decision": "fixed",
+   "reason": "The English scope_notes of course.yaml now publish the 80-hour breakdown as estimated, untimed study time: 48 lessons of 75 minutes (60 h), 12 practice sets of 60 minutes (12 h), the authentic task (5 h) and the final assessment (3 h).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-002",
+   "severity": "high",
+   "location": "Spec pp. 3–20; all modules",
+   "summary": "The primary reading objectives repeatedly require an edition in the learner's possession, but several readings are tagged library access, and the lessons often supply only a paraphrase.",
+   "decision": "fixed",
+   "reason": "Partial. The scope_notes now name a free route when a library-access reading cannot be reached (the public-domain readings and the free online text of Ibn 'Aqil at alnahwalkafi.com, which this review used to verify rules) and state that lessons giving only a paraphrase say so. No public-domain Arabic excerpts were embedded and no access tags were changed (not English fields).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-003",
+   "severity": "high",
+   "location": "Spec pp. 3–20; all modules",
+   "summary": "Most source tags identify a whole work or broad chapter, not the passage that supports individual claims.",
+   "decision": "fixed",
+   "reason": "Partial. Where this review verified a rule (chiefly in Ibn 'Aqil's commentary) the lessons now name the holder and chapter, and where a claim could not be verified at a page the lesson now says so explicitly; the scope_notes state that sources are cited by work and chapter, not page. Edition, volume and printed page locators were not added, since none was verified against a printed edition.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-004",
+   "severity": "high",
+   "location": "Spec pp. 19–20; 12.3",
+   "summary": "Authentic assessment requires an unseen 120-word passage and six morphological analyses; the supplied project is a shorter composed passage with an immediately visible key.",
+   "decision": "fixed",
+   "reason": "Partial. The authentic brief no longer refers to a non-existent 'course bank of unseen texts': the learner chooses an unstudied, citable passage of about 120 words (prose and verse), is told the bank does not yet exist, that the 80-word passage of 12.3 is practice only, and to self-mark against the rubric. 12.3 now has an unvowelled practice version and a token table. No bank or hidden keys were created.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-005",
+   "severity": "medium",
+   "location": "Spec p. 18; modules 3–12",
+   "summary": "English 'subject' is used both for mubtada' and occasionally for verbal fa'il; 'agent' suggests a semantic actor even when it is not.",
+   "decision": "fixed",
+   "reason": "Partial. The scope_notes now fix the terminology: subject = mubtada', agent = fa'il as a grammatical role, deputy of the agent = na'ib al-fa'il, cases for nouns and moods (indicative, subjunctive, jussive) for verbs, with a note to read an earlier lesson's 'nominative' present verb as indicative. New lesson text in this pass uses 'indicative'; older lessons were not rewritten throughout.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-006",
+   "severity": "low",
+   "location": "Spec p. 18; 8.2",
+   "summary": "The glossary romanizes النسب as nasab; the grammatical process is conventionally nisba/nisab (النِّسْبَة / النِّسْب), while nasab means lineage.",
+   "decision": "fixed",
+   "reason": "The gloss of the term nasab now reads 'The relative adjective (nisba)...' and explains that al-nasab is the grammar books' chapter name, distinct from nasab 'lineage'. The term key was kept because the grammar books' chapter name is al-nasab and i18n files use the key term.nasab.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-007",
+   "severity": "medium",
+   "location": "1.1 p. 24, 29",
+   "summary": "Al-Ushmuni and al-Sabban are placed 'between' al-Suyuti and al-Baghdadi, and al-Ushmuni is later called a glossator.",
+   "decision": "fixed",
+   "reason": "1.1 now gives al-Ushmuni (d. c. 900/1495) as a commentator and near contemporary of al-Suyuti and al-Sabban (d. 1206/1792) as the glossator after al-Baghdadi, with the order of death stated; the summary line no longer calls al-Ushmuni a glossator.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-008",
+   "severity": "low",
+   "location": "1.1 pp. 25–29",
+   "summary": "The lesson calls كلامنا لفظ مفيد كاستقم the first line of the poem; it is the opening hemistich of the chapter on speech, after the introductory verses.",
+   "decision": "fixed",
+   "reason": "1.1 now calls kalamuna lafzun mufidun ka-istaqim the first hemistich of the chapter on speech, after the introductory verses (teaching text and Going further); 2.1 says 'first line of the chapter on speech' in its two places.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-009",
+   "severity": "medium",
+   "location": "1.1 pp. 23–29",
+   "summary": "The periodization asserts each writer belongs to exactly one of three movements and that the Kitab 'explains nothing'.",
+   "decision": "fixed",
+   "reason": "The three movements are now labelled a course heuristic with overlap stated (commentators also argue and can be original); the Kitab is described as not a commentary on a surviving base text instead of 'explains nothing' (teaching text and common mistakes).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-010",
+   "severity": "high",
+   "location": "1.2 pp. 31–37",
+   "summary": "The treatment of 20:63 says the most widely transmitted reading has inna followed by a nominative dual; the familiar Hafs reading uses light in, and the dual with alif may have multiple analyses, not simply nominative case.",
+   "decision": "fixed",
+   "reason": "Partial. 1.2 no longer speaks of 'the most widely transmitted reading': it says the canonical readings differ on in/inna and hadhani/hadhayni, that Hafs from 'Asim (checked against the frozen Tanzil record data/passage/quran-20-63.yaml) has the lightened in with hadhani, and that form is not case. The incoherent third explanation was replaced by the three analyses in substance (dialectal dual alif with accusative in place; inna in another sense with hadhani as mubtada'; omitted pronoun of the matter), stated as preserving the reading, never judging it. Named holders with locators were not added because none was verified; the lesson now says so. No verse text or rendering is typed.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-011",
+   "severity": "medium",
+   "location": "1.2 pp. 31–32",
+   "summary": "The rule that a reading transmitted 'by a few' is weaker conflates grammatical evidence, canonical readings and noncanonical reports, with no named authority.",
+   "decision": "fixed",
+   "reason": "1.2 now separates canonical readings (all accepted as Qur'an; a grammarian's difficulty is a problem of his rule) from reports of shadhdh readings, on which grammarians differed, and says the course does not judge between readings. The 'many versus few' rule was removed, here and in the c-exercise feedback. No new locator for al-Suyuti's criteria was added (not verified): partial.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-012",
+   "severity": "medium",
+   "location": "1.2 pp. 31–37",
+   "summary": "The lesson attributes a uniform three-way order for transmitted evidence and simple consensus to al-Suyuti.",
+   "decision": "fixed",
+   "reason": "Partial. The ladder is labelled a course mnemonic, not al-Suyuti's ranking; the 'in this order' claim for the three sources was removed (the lesson now lists Qur'an, Prophet's sayings, Arabs' speech as al-Suyuti's sources and says it takes them in its own order, telling the learner to check the Iqtirah); consensus is described as the agreement of the grammarians of Basra and Kufa with qualifications, and the summary sentence is marked as a summary. No page locator added.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-013",
+   "severity": "medium",
+   "location": "1.2 pp. 32–37",
+   "summary": "Later poets are categorically rejected as evidence in every context.",
+   "decision": "fixed",
+   "reason": "Partial. 1.2 now presents the muwallad boundary as the conventional evidentiary distinction, says it was not held absolutely by every grammarian, that later verse is quoted as example and is evidence of later Arabic; the classify feedback, summary and card were updated. Named exceptions (e.g. Ibn Malik's use of later usage) were not added because they were not verified.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-014",
+   "severity": "medium",
+   "location": "1.3 pp. 40–44",
+   "summary": "The actual diminutive sumayy is given without Arabic, and the plural asma' is said to restore a weak letter literally.",
+   "decision": "fixed",
+   "reason": "1.3 now gives sumayy and asma' in vowelled Arabic (direction-isolated) and shows the Basran reconstruction: diminutive underlying sumayw with waw to ya and merger, plural underlying asmaw with final waw after added alif to hamza; the text now says the radical is reconstructed, not seen as written.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-015",
+   "severity": "high",
+   "location": "1.3 pp. 39–45",
+   "summary": "The stated task is reading one Insaf question in Arabic with evidence on each side, but the reading block is an English paraphrase and does not give the actual arguments or replies.",
+   "decision": "fixed",
+   "reason": "Partial. The Arabic of Insaf question 1 and its full arguments and replies are not reproduced (no verified edition text at hand). The Read the source section now says the box is a course summary, that the Insaf is public domain and its first question is in the free online Arabic libraries, and tells a learner without a library to read it there and mark each element (question, positions, arguments, replies, verdict).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-016",
+   "severity": "high",
+   "location": "1.4 pp. 47–53",
+   "summary": "The Farazdaq evidence verse is taught only as a genitive after exclamatory kam.",
+   "decision": "fixed",
+   "reason": "1.4 now says the genitive is the narration the practice uses and that the tradition records three endings on 'ammatin and khalatin: genitive (exclamatory kam with genitive specification), accusative (interrogative kam used in mockery) and nominative (kam in another role, noun as subject described by laka); it adds the second hemistich فدعاء قد حلبت عليّ عشاري, verified in an online text of Sharh Ibn 'Aqil (chapter on the subject and predicate, where the line is printed with the nominative), and points to the editor's variant note. Model key for the quoted half added (see 019). The three-way variant apparatus itself was not opened at a page: partial.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-017",
+   "severity": "medium",
+   "location": "1.4 pp. 47–53",
+   "summary": "The Tarafa line is presented only with subjunctive أحضرَ and its attribution as settled.",
+   "decision": "fixed",
+   "reason": "1.4 now gives the narrations ahdura (subjunctive) and ahduru (indicative) and the variant al-zajiri for al-la'imi, with the omitted-an-governs position reported as Kufan and the non-governing omitted an as Basran, and notes the Insaf question on it. Full line and evidence-verse number not added (not verified); partial.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-018",
+   "severity": "high",
+   "location": "1.4 pp. 48–50",
+   "summary": "The parallel at Qur'an 12:85 is explained by unnamed 'grammarians' and 'commentators', with a negative-sense paraphrase.",
+   "decision": "fixed",
+   "reason": "Verified in an online text of Ibn 'Aqil's chapter on kana (alnahwalkafi.com): he says the negation of these verbs may be omitted only after an oath and cites 12:85. The 1.4 paragraph now attributes the analysis to Ibn 'Aqil in that chapter, keeps the reference marker, describes only the construction (oath, imperfect of the kana class, omitted la) and drops the negative-sense paraphrase and the unnamed 'commentators'. No page number given.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-019",
+   "severity": "high",
+   "location": "1.4 pp. 49–53",
+   "summary": "The objective says parse five verses fully; only Labid's first hemistich is fully attempted, with no model for the other four.",
+   "decision": "fixed",
+   "reason": "Added model keys, word by word, for the quoted halves of the four other verses (Imru' al-Qays yaminu Allahi, Tarafa with both narrations, qifa nabki, Farazdaq kam), and reduced the objective in course.yaml and the module 1 practice line from 'parse each verse fully' to 'parse the quoted half of each fully' (English objective changed). Full second hemistichs were not typed.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-020",
+   "severity": "medium",
+   "location": "2.1 pp. 55–62; 12.4",
+   "summary": "The claim that every chapter uses only previously defined terms is an absolute unsupported assertion; a compressed traditional poem frequently anticipates constructions and requires commentary.",
+   "decision": "fixed",
+   "reason": "2.1 key idea, q1 feedback, summary, and 12.4 (teaching, model answer, summary) no longer claim strict prerequisite ordering; the six movements are called a course grouping and the gaps the commentaries fill are named.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-021",
+   "severity": "medium",
+   "location": "2.1 pp. 55–62",
+   "summary": "The six-movement outline is attributed to the commentaries as if it were their formal scheme.",
+   "decision": "fixed",
+   "reason": "2.1 says the six movements are a course grouping, not the commentaries' scheme, and the movement lists were corrected to the poem's actual chapter order: the patterns of verbal nouns and participles sit with the governing nominals, wonder/praise/elative come before the followers, and movement 6 lists feminine ending, maqsur/mamdud, broken plural, diminutive, nisba, pause, inclination, tasrif, substitution and assimilation. Exercise items unchanged.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-022",
+   "severity": "low",
+   "location": "2.1 pp. 56–62",
+   "summary": "Urjuza is defined as necessarily changing rhyme at every line; this specifically describes paired-rhyme rajaz (muzdawaj), not every urjuza.",
+   "decision": "fixed",
+   "reason": "2.1 now says rajaz is a light and flexible meter (superlative removed), that any rajaz poem is an urjuza, and that the Alfiyya is the paired-rhyme (muzdawaj) kind; card and summary adjusted.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-023",
+   "severity": "high",
+   "location": "2.2 pp. 64–70; 2.3–2.4",
+   "summary": "The stock example عند زيد نمرة is translated as 'Zayd has a leopardess'.",
+   "decision": "fixed",
+   "reason": "Verified: the annotated Ibn 'Aqil (Taysir wa-takmil, printed p. 196, opened at the reviewer's link) glosses al-namira as a kind of striped cloak worn by the Bedouin. 'Leopardess' replaced by 'striped mantle' in the 2.2 table and in the passage translations of 2.2 and 2.4; a lexical note added; transliteration corrected from nimra to namira (rhyming with nakira) throughout 2.2-2.4.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-024",
+   "severity": "medium",
+   "location": "2.2 pp. 64–70",
+   "summary": "The fronted-predicate rule is stated without the qualification that the phrase itself must be sufficiently specific; arbitrary fronting does not establish benefit.",
+   "decision": "fixed",
+   "reason": "2.2 now states the commentaries' condition that the fronted phrase must itself be specific (contrast 'inda Zaydin namiratun / fi al-dari rajulun with 'inda rajulin namiratun) and that fronting alone does not create benefit. Stated in substance without a page locator.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-025",
+   "severity": "medium",
+   "location": "2.2 p. 68 q2",
+   "summary": "The exercise says Ibn Hisham's layer comes after Ibn 'Aqil and 'each layer is written later than the one before it'.",
+   "decision": "fixed",
+   "reason": "The 2.2 q2 prompt now calls the order a teaching comparison, not a chronology, and the feedback says the three commentaries comment independently on the poem and that Ibn Hisham (d. 761) died before Ibn 'Aqil (d. 769); the claim that each layer is written later was removed. Items unchanged.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-026",
+   "severity": "high",
+   "location": "2.2 pp. 66–70",
+   "summary": "The advertised three-commentary close reading contains only the first line and paraphrases the remaining two, then makes generic claims about what each commentator adds.",
+   "decision": "fixed",
+   "reason": "Partial. The two Alfiyya lines after 'wa-la yajuzu al-ibtida bi-al-nakira' were checked against an online text of Sharh Ibn 'Aqil (alnahwalkafi.com) and are now given in Arabic with a course translation, replacing the paraphrase, so the passage of all three lines is read in the original. Short attributable excerpts from the three commentaries were not added (none verified against a printed page); the lesson's outline table already says it is an outline to check in the edition.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-027",
+   "severity": "medium",
+   "location": "2.3 pp. 74–79",
+   "summary": "The composed gloss claims that treating من الكرام as predicate necessarily causes the indefinite to lack benefit.",
+   "decision": "fixed",
+   "reason": "2.3 now says the reply establishes the intended analysis of the poet's example, not that no other parsing is ever possible, and gives the attachment of both phrases (min al-kiram to an omitted 'being' describing rajulun; 'indana to an omitted 'present' as predicate).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-028",
+   "severity": "high",
+   "location": "2.3 pp. 74–79",
+   "summary": "The lesson purports to follow an objection in al-Sabban but substitutes a composed gloss and never gives an actual objection/reply from the named work.",
+   "decision": "fixed",
+   "reason": "Partial. The [sabban] tag after the composed gloss was removed and replaced by a statement that the passage is the course's composition with no wording of al-Sabban; the lesson now says plainly that it gives no quotation from al-Sabban because none was checked against a printed page, and tells the learner where to find the public-domain gloss and what to compare. No authenticated al-Sabban excerpt was added.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-029",
+   "severity": "low",
+   "location": "2.3 p. 78 q7",
+   "summary": "The model says al-Sabban doubts 'the statement that follows' when وفيه نظر normally refers back to the statement under discussion.",
+   "decision": "fixed",
+   "reason": "The q7 model now says al-Sabban doubts the statement just quoted or discussed, to which fihi refers, instead of 'the statement that follows'.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-030",
+   "severity": "high",
+   "location": "2.4 pp. 81–88",
+   "summary": "تفدْ is jussive with final sukun, but the analysis omits the deletion of the medial ya of تفيد (hollow verb).",
+   "decision": "fixed",
+   "reason": "The 2.4 table row and the q6 model now give the derivation tufidu > lam tufid (Arabic added with isolates) and distinguish the jussive sukun on the dal from the shortening of the hollow verb's medial ya to avoid two quiescent letters.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-031",
+   "severity": "medium",
+   "location": "2.4 pp. 81–88",
+   "summary": "The kaf of example is said to attach to an omitted 'and that is'; this is not a valid explicit governing estimate.",
+   "decision": "fixed",
+   "reason": "2.4 now gives a full estimate of the kind in the annotated editions, wa-dhalika ka'inun ka-qawlika, says the kaf governs an omitted 'your saying' and the quoted sentence is the object of that saying, not the kaf's genitive complement; the omissions list, worked example step 5, q6 rubric and model were updated. The estimate is given as 'of the kind the annotated editions give', without a page locator.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-032",
+   "severity": "medium",
+   "location": "2.4 pp. 82–88",
+   "summary": "The treatment of إذ لا ضررا presents idh as either a causal particle or adverb but then categorically gives the clause a genitive place of annexation.",
+   "decision": "fixed",
+   "reason": "2.4 now states the two consequences separately: on the adverb analysis of idh, la darara is in the genitive place by annexation; on the particle analysis there is no annexation and the clause has no place.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-033",
+   "severity": "medium",
+   "location": "2.4 pp. 84–85",
+   "summary": "The transliteration says a noun ending in long ya after kasra shows case by an estimated vowel generally.",
+   "decision": "fixed",
+   "reason": "Worked example step 4 now says the defective noun has estimated nominative and genitive (heaviness) and a visible accusative fatha (ra'aytu al-ayadiya), and that here the damma of al-ayadi is estimated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-034",
+   "severity": "high",
+   "location": "3.1 pp. 91–98; 3.4",
+   "summary": "The neglected-object procedure is attributed to Basrans versus Kufans as mutually exclusive rules.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on tanazu' (alnahwalkafi.com text of Sharh Ibn 'Aqil, verses 1-8 of the chapter): the second is 'awla' for the Basrans; the neglected governor's raf' needs a pronoun; a non-raf' pronoun is not brought with a neglected FIRST governor but deleted unless it is a khabar (then delayed, zannani wa-zanantu Zaydan qa'iman iyyahu); a neglected SECOND governor always takes a pronoun; al-Kisa'i allows deleting the first governor's agent (yuhsinu wa-yusi'u ibnaka) and al-Farra' has both govern. 3.1 rewritten accordingly: the schools differ only in preference (both allowed), the pronoun/deletion rules are taught by position, the Kufan exceptions are named, and the compare table, q1, q2, q5, q6, common mistakes, summary and cards were rewritten.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-035",
+   "severity": "medium",
+   "location": "3.1 p. 91",
+   "summary": "The example qama wa-qa'ada akhawaka is presented before saying the first verb takes the dual alif; the actual second-governor form must be قَامَا وَقَعَدَ أَخَوَاكَ.",
+   "decision": "fixed",
+   "reason": "3.1 now gives both complete forms side by side, قَامَا وَقَعَدَ أَخَوَاكَ and قَامَ وَقَعَدَا أَخَوَاكَ, instead of the ungrammatical intermediate string.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-036",
+   "severity": "medium",
+   "location": "3.1 pp. 92–96",
+   "summary": "q5 matches already-vowelled Basran forms to incompatible Kufan parses by silently altering their case and verb pronouns.",
+   "decision": "fixed",
+   "reason": "q5 now gives each sentence in its second-governor form and asks for the transformed sentence when the first governor works, with the resulting Arabic (changed ending or pronoun) in each answer and feedback saying these are transformed sentences, not a second parse of the same letters.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-037",
+   "severity": "high",
+   "location": "3.1 pp. 93–94; 3.4 p. 119",
+   "summary": "The 18:96 analysis is attributed generically to the Basrans and the Insaf, without an exact named grammatical analysis or the rival explanation.",
+   "decision": "fixed",
+   "reason": "Partial. Ibn 'Aqil's chapter text consulted does not cite 18:96, so no named attribution was added. 3.1 no longer credits the verse to 'the Basrans' and 'the Insaf' or gives the lexical/narrative paraphrase (giving, pouring, molten metal); it says the verse is often cited in the chapter, describes only the structure, and states that no named analysis at a page was verified. The passage note and card were changed to match; 3.4 updated too (see 044).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-038",
+   "severity": "high",
+   "location": "3.2 pp. 100–107",
+   "summary": "The omitted verb for زيدا مررت به is given in English as 'I passed', though مررت does not itself govern Zayd directly.",
+   "decision": "fixed",
+   "reason": "3.2 now gives the transitive Arabic estimate jawaztu Zaydan marartu bihi (جَاوَزْتُ زَيْدًا مَرَرْتُ بِهِ), explains correspondence in meaning not wording, and replaces 'I passed' in the teaching text, the explanation of the omitted verb and worked example 3.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-039",
+   "severity": "high",
+   "location": "3.2 p. 104 worked example 2",
+   "summary": "The reconstruction 'in daraba Zaydan darabtahu' switches the omitted verb to third person although the expressed verb is second person.",
+   "decision": "fixed",
+   "reason": "Worked example 2 now reconstructs إِنْ ضَرَبْتَ زَيْدًا ضَرَبْتَهُ ضَرَبَكَ with the first darabta understood, and explains that the omitted verb agrees in person with its explainer.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-040",
+   "severity": "medium",
+   "location": "3.2 pp. 101–107",
+   "summary": "The nominative-required condition confuses a particle before the preceding noun (surprise idha) with a barrier between that noun and the explanatory verb (e.g., interrogative).",
+   "decision": "fixed",
+   "reason": "3.2 now separates the two positions: idha of surprise before the noun, and an uncrossable word (interrogative) between noun and verb (زَيْدٌ هَلْ ضَرَبْتَهُ؟), contrasted with hamza before the noun favouring the accusative; the request condition now says the explaining verb after the noun is a request (Zaydan idribhu). Table, decision procedure and summary updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-041",
+   "severity": "high",
+   "location": "3.2 p. 103",
+   "summary": "The variants of 36:39 are explained as nominative/accusative without naming the readers and the grammarian who gives each analysis.",
+   "decision": "fixed",
+   "reason": "Partial. The content paraphrase of 36:39 (moon, sun, night) was removed; the lesson describes only the construction and says Hafs from 'Asim (checked against the frozen Tanzil record quran-36-39) has the accusative and other canonical readers are reported with the nominative. Other readers' names and a named grammarian with locator were not verified and are not given; the lesson says so.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-042",
+   "severity": "medium",
+   "location": "3.3 pp. 109–115",
+   "summary": "The ban on initial cancellation is presented as unanimous.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on zanna (alnahwalkafi.com text): cancelling a fronted verb is forbidden by the Basrans and allowed by the Kufans, followed by Abu Bakr al-Zubaydi and others. 3.3 now attributes the prohibition to the Basran account the poem follows and names the opposing holders; the decision table, q7 rubric and model, summary and card updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-043",
+   "severity": "medium",
+   "location": "3.3 pp. 110–116",
+   "summary": "The lesson says the suspended clause always occupies both object positions, but interrogative suspension may leave one object expressed and suspend the other.",
+   "decision": "fixed",
+   "reason": "3.3 now says the clause fills both object places only in the ordinary case and that a suspended clause can fill the second object's place when the first object is stated before it (described, with the learner told to check the commentary's examples; no example sentence added because none was verified), and restricts cancellation and suspension to the conjugated verbs of the heart, excluding verbs of transformation such as sayyara (verified in Ibn 'Aqil). Partial on the example.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-044",
+   "severity": "high",
+   "location": "3.4 pp. 119–125",
+   "summary": "The studio's first evidence card does not give the full Imru' al-Qays line, although learners must analyse the evidence and compare the two schools.",
+   "decision": "fixed",
+   "reason": "Partial. 3.4 now prints the Imru' al-Qays line fully vowelled (with the wa-law/fa-law variant noted), explains why qalilun can only be the agent of kafani, and gives the usual reply in full: under law the negated lam atlub amounts to 'I do seek', so if it sought qalilun the line would contradict itself, and its object is understood from the next line, so the line is not true conflict. The table row, the worked card (steps 4-6), the pre-check feedback and two cards were rewritten; the 18:96 row now describes structure only. The reply is attributed to the commentaries in general: no named holder at a page was verified, and the lesson says so.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-045",
+   "severity": "high",
+   "location": "4.1 pp. 127–134",
+   "summary": "The complete-kana exception list includes mā bariḥa as always incomplete.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on kana (ablibrary.net and alnahwalkafi.com texts): all the sisters may be complete except fati'a, zala with imperfect yazalu, and laysa; zala/yazulu is complete. 4.1 now gives these three, explains the zala distinction and says bariha can be complete; the card was corrected.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-046",
+   "severity": "high",
+   "location": "4.1 pp. 129–134",
+   "summary": "The heading 'Deletion with its noun and predicate' is contradicted by the example amma anta muntaliqan: the noun reappears as a separate pronoun and the predicate remains.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil (kana is deleted after infinitival an with ma as compensation, its noun and predicate remain, the attached ta becomes independent anta). The heading now reads 'Deletion of kana alone, with ma in return'; the paragraph explains the conversion of the attached pronoun to anta, gives Ibn 'Aqil's example amma anta barran fa-qtarib beside the course example, and separates it from deletion with the noun. Summary and card updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-047",
+   "severity": "high",
+   "location": "4.1 pp. 127–134",
+   "summary": "2:280 is given an English clause rendering and alternative interpretations attributed only to 'commentators'.",
+   "decision": "fixed",
+   "reason": "The English rendering of 2:280 ('if there is a person in difficulty') and the unnamed 'commentators' alternatives were removed; verified that Ibn 'Aqil cites 2:280 as an example of complete kana, so the lesson now attributes it to him and gives only the reference and the construction. The 'What it shows' sentence that described the verse's content (a person in difficulty, the remedy for a debt) was also cut back to the construction. No page number given.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-048",
+   "severity": "high",
+   "location": "4.1 pp. 130–134, rule on dropping nun and review cards",
+   "summary": "The lesson assigns the minority permission to deletion before an attached pronoun.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: the nun is not dropped before an attached pronoun by agreement (example in yakunhu fa-lan tusallata 'alayhi); Sibawayh does not drop it before a sakin and Yunus allowed it. 4.1 rewrote the conditions, q4 prompt and feedback, common mistakes, summary, card and Going further so the Yunus dispute concerns a following sakin, not the attached pronoun.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-049",
+   "severity": "medium",
+   "location": "4.2 pp. 136–142",
+   "summary": "The conditions for Hijazi ma imply a fronted adverbial predicate is always exempt from the no-fronting rule.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on ma, la, lata and in (alnahwalkafi.com): the predicate must not precede the noun unless it is a zarf or jar, and in that case people differed whether ma governs, the non-governing view being the apparent sense of Ibn Malik; a fronted dependent of the predicate breaks government except a zarf/jar (ma 'indaka Zaydun muqiman). 4.2 now separates the fronted predicate (disputed) from the fronted dependent (allowed if adverbial); c1 item replaced with مَا عِنْدَكَ زَيْدٌ مُقِيمًا, worked example 3 now reports both views, q3 step, summary and card updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-050",
+   "severity": "medium",
+   "location": "4.2 pp. 136–142",
+   "summary": "The Tamimi analysis is summarized as both parts nominative without distinguishing the redundant ba case, where predicate is genitive in form, nominative in place on the non-governing analysis.",
+   "decision": "fixed",
+   "reason": "4.2 now parses ma Zaydun bi-qa'imin on both usages: Hijazi, genitive in form and accusative in place; Tamimi, genitive in form and nominative in place as predicate of the subject; verified that Ibn 'Aqil reports the ba' after Tamimi ma (from Sibawayh and al-Farra'). Summary and card updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-051",
+   "severity": "high",
+   "location": "4.2 pp. 136–142",
+   "summary": "Qur'an 12:31, 58:2, 38:3 and 2:20 are used for grammatical claims with generic commentary tags; 12:31 describes 'the word after ma' as accusative although the key accusative is its predicate.",
+   "decision": "fixed",
+   "reason": "Verified that Ibn 'Aqil cites 12:31 and 58:2 for Hijazi ma and 38:3 for lata (accusative common, nominative read irregularly). 4.2 attributes each to him, corrects 12:31 to the accusative predicate (not the word after ma), removes the content description ('the women who saw a young man') and the English rendering of 38:3. 2:20, not found in Ibn 'Aqil's chapter, was replaced by 2:71, which he cites for kada with a present predicate (see R2-008 for 2:216).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-052",
+   "severity": "high",
+   "location": "4.3 pp. 145–151",
+   "summary": "The rule that both vowels are possible after surprise idha says the open form is a verbal noun in subject position but omits its predicate; the fa-answer open form likewise leaves an isolated verbal noun as an answer.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on inna (alnahwalkafi.com): after surprise idha the open form is estimated fa-idha qiyamu Zaydin (idha as predicate) or with an omitted predicate mawjud; after the fa of the answer, fa-ikramuhu mawjudun or fa-jaza'uhu al-ikramu. 4.3 now gives these complete estimates for both examples. For 9:63 the lesson now gives only the construction and the Hafs reading (fatha, checked against the frozen Tanzil record), drops the unverified claim about other readers, and cites instead 6:54, which Ibn 'Aqil cites as read both ways.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-053",
+   "severity": "medium",
+   "location": "4.3 pp. 144–151",
+   "summary": "The rule 'in a relative clause' and 'in quoted speech' is too broad unless inna opens the relative/quoted clause; a subordinate anna construction within those clauses is possible.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: the broken place is inna at the head (sadr) of the relative clause, and with a verb of saying used in the sense of zanna the hamza is opened (a-taqulu anna Zaydan qa'imun). 4.3 now states initial position in the relative clause, distinguishes quotation from qala meaning 'think', and updates the table and summary.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-054",
+   "severity": "high",
+   "location": "4.4 pp. 153–160",
+   "summary": "The lightened in table says its noun is a nominative subject even in the non-governing form.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on inna (alnahwalkafi.com): neglect of lightened in is the common use, governing (in Zaydan qa'imun) rare, transmitted by Sibawayh and al-Akhfash; the lam of difference is required when it is neglected and may be dropped when the meaning is clear. 4.4 now says the noun after a neglected in is a mubtada', not a noun of inna, separates the governing use with an accusative noun, explains when the lam is dispensable, and corrects the table and summary.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-055",
+   "severity": "medium",
+   "location": "4.4 pp. 154–160",
+   "summary": "The verbal predicate of lightened anna is said to require a separator absolutely.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: no separator for a non-conjugated verb or an invocation; for a conjugated verb a separator (qad, sa-/sawfa, negation, law) is preferred; ka'an takes a nominal sentence or a verb with lam or qad. 4.4 teaching text, table, cloze, q6 rubric and model, summary and card no longer say a separator is always required; ka'an's two separators given with Ibn 'Aqil's 10:24 and his ka'an qad verse (not quoted).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-056",
+   "severity": "high",
+   "location": "4.4 pp. 156–160",
+   "summary": "The Qur'an cases 2:143, 7:102, 73:20, 10:10, 10:24 are attributed to unnamed commentators or broad tags.",
+   "decision": "fixed",
+   "reason": "Partial. Verified that Ibn 'Aqil cites 2:143, 7:102 (and 68:51) for lightened in, 73:20, 5:113, 20:89, 72:16, 53:39, 7:185 and 24:9 for lightened an, and 10:24 for ka'an; each is now attributed to him by reference with only the grammatical construction, and 24:9 is flagged as the reading of Nafi' and Ya'qub, not Hafs, as his page notes. 10:10 was not found in his chapter: its content description ('closing words of the prayer of the people of the Garden') and the attribution to unnamed commentators were removed, and it is kept by reference only with a note that no named analysis was verified. No page numbers given.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-057",
+   "severity": "medium",
+   "location": "4.4 pp. 157–160",
+   "summary": "The five forms of la hawla give an incomplete explanation of the nominative second term and the third form: when the second la is non-governing/extra, its relation to the first la and its noun must be explicit.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on la of generic negation: the five forms with his explanations, including three explanations of fath-then-raf' (coordination with the place of la and its noun with the second la redundant; second la as laysa; independent subject), fath-then-nasb as coordination with the place of the noun of la with the second la redundant, and his statement that nasb of the second is not allowed after a nominative first. All five are now given fully vowelled in Arabic with these explanations and the distinction between mahall ism la and mahall la with its noun. The unverified weakest-form ranking was removed (Ibn 'Aqil does not rank them); worked example 4, mistakes, summary, cards and Going further updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-058",
+   "severity": "medium",
+   "location": "5.1 pp. 162–170",
+   "summary": "The worked example asks for the final noun in قعدت جلوسا طويلا and labels it an absolute object.",
+   "decision": "fixed",
+   "reason": "The worked-example task now asks for the object noun, not the final word; julusan is parsed as the absolute object standing in for the verbal noun and tawilan separately as its accusative adjective; the q4 prompt, which also said 'final noun', now says 'accusative noun'.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-059",
+   "severity": "medium",
+   "location": "5.1 pp. 164–170",
+   "summary": "The object of reason rule says if any condition fails 'the lam is used'.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the object of reason (alnahwalkafi.com): when a condition fails the noun must be put in the genitive by a particle of causation, the lam, min, fi or the ba', with his three examples. 5.1 now says so, adds that a noun failing the conditions may still be accusative in another role, attributes the tendency by form (bare, with article, annexed) to Ibn 'Aqil, and updates the paraphrase, summary, mistakes, card and q5 prompt.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-060",
+   "severity": "high",
+   "location": "5.1 pp. 164–170",
+   "summary": "References 5:115, 2:19 and 17:31 have grammatical readings attributed to unnamed commentators.",
+   "decision": "fixed",
+   "reason": "Partial. Verified that Ibn 'Aqil cites 5:115 (pronoun standing for the verbal noun) and 2:19 (object of reason); both are now attributed to him with the construction only, and the content descriptions ('people who put their fingers in their ears', 'forbidding the killing of children') were removed. 17:31 is not cited on his page: it is kept by reference only with a note that no named analysis was verified, and the passage block now shows 2:19 with an Ibn 'Aqil note instead of 17:31.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-061",
+   "severity": "medium",
+   "location": "5.2 pp. 172–179",
+   "summary": "The rule for a preceding excepted noun in a negative sentence is presented as absolute accusative requirement.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's exception chapter (alnahwalkafi.com, and rafed text of the Sharh): a fronted excepted noun is accusative obligatorily in affirmative speech and by choice (al-mukhtar) in negative speech, with a rare nominative reported by Sibawayh from Yunus (ma li illa akhuka nasirun). 5.2 now states this with attribution, the table, summary and card no longer call the accusative absolutely required.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-062",
+   "severity": "medium",
+   "location": "5.2 pp. 173–179",
+   "summary": "Incomplete exception is described as if absence of the excepted-from alone were sufficient.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: the mufarragh exception does not occur in affirmative speech; its setting is negation or what resembles it (prohibition, question). 5.2's definition now gives both conditions, adds composed examples with prohibition and question, the q5 feedback adds the non-affirmative check, and the verb-of-refusal case is presented as a qualified case, not a licence.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-063",
+   "severity": "medium",
+   "location": "5.3 pp. 181–188",
+   "summary": "A state is repeatedly called dispensable, as if it can always be deleted without changing acceptability. فضلة identifies a syntactically non-core constituent, not a semantically dispensable one.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the state: fadla is explained by contrast with a description that is a pillar ('umda), as in Zaydun qa'imun. 5.3 now defines 'dispensable' as a structural term (not a pillar of the sentence), adds a composed example where the intended meaning depends on the state (la tadkhuli al-bayta musri'an), and adjusts the q7 model and summary. The term 'dispensable' is kept in the cloze with this definition, so the exercise is unchanged.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-064",
+   "severity": "medium",
+   "location": "5.3 pp. 184–188",
+   "summary": "Worked example 2 labels only the verb yabtasimu the state.",
+   "decision": "fixed",
+   "reason": "Worked example 2 now says the verbal sentence yabtasimu with its hidden agent stands in the place of an accusative as a state, parses the verb separately (imperfect, nominative) and names the hidden pronoun as the link to the teacher (verified: Ibn 'Aqil, affirmative present verb linked by the pronoun only).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-065",
+   "severity": "high",
+   "location": "5.3 pp. 184–188",
+   "summary": "15:4 is offered as evidence for a circumstantial clause after an indefinite with unnamed commentators.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the state (alnahwalkafi.com): he cites 15:4 for a sentence-state from an indefinite after negation and rejects the adjective reading because the waw does not separate an adjective from its noun and illa blocks it. 5.3 now attributes the analysis to him, gives the alternative and its rejection, and drops the English gloss 'town'.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-066",
+   "severity": "medium",
+   "location": "5.4 pp. 190–197",
+   "summary": "The reason given for تسعة كتب is that the plural kutub is masculine.",
+   "decision": "fixed",
+   "reason": "Worked example 5 and the q-model no longer say the plural kutub is masculine; 5.4 now says the polarity of three to ten follows the gender of the thing counted, judged by its singular kitab (Ibn 'Aqil states the rule by the gender of the counted noun, verified at alnahwalkafi.com), and separates it from the feminine singular agreement of a non-human broken plural.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-067",
+   "severity": "medium",
+   "location": "5.4 pp. 190–197; 7.4",
+   "summary": "The count rule 'a hundred and above' is too broad: compound higher numbers can end in units or tens, and the counted noun follows the final component, not the numerical threshold.",
+   "decision": "fixed",
+   "reason": "5.4 and 7.4 no longer say 'a hundred and above': the singular genitive rule is given for an exact hundred or thousand, their duals (verified in Ibn 'Aqil: mi'ata dirhamin, alfa dirhamin) and multiples, and compound numbers now follow their last component with vowelled contrasts for 105 and 120 books; table header, model, summary and cards in 5.4 and the 7.4 recall option, summary and card corrected.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-068",
+   "severity": "medium",
+   "location": "6.1 pp. 199–206",
+   "summary": "The agent of the verbal noun in ضرب زيد عمرا is called a 'genitive agent'.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the governing verbal noun: the agent to which the verbal noun is annexed is genitive in form and nominative in place. Worked example 1 now says Zayd is genitive by annexation and nominative in place, the agent in meaning, and contrasts it with the overt nominative agent of daraba Zaydun; the Learn section already used the same wording.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-069",
+   "severity": "high",
+   "location": "6.1 pp. 199–206",
+   "summary": "90:14–15 and 18:18 are used to justify governing nominals without naming a specific analyst and source passage; 18:18 also reports the Basran time analysis collectively.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: he cites 90:14-15 for the nunated verbal noun governing an accusative, and reports al-Kisa'i's use of 18:18 with others (unnamed by him) parsing it as narration of a past state. 6.1 now attributes both to him, removes the verse content ('giving food', 'an orphan', 'God', 'the people'), and no longer ascribes the time analysis to 'the Basrans'. 2:251, not on his page, is kept by reference only with a note (partial). The ranking of the three shapes and the ism masdar dispute (al-Saymari) were also corrected to Ibn 'Aqil's text, replacing an unverified claim about Basran caution.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-070",
+   "severity": "medium",
+   "location": "6.2 pp. 208–214",
+   "summary": "The claim that an assimilated adjective necessarily denotes a lasting quality is too strong.",
+   "decision": "fixed",
+   "reason": "6.2 no longer says the assimilated adjective names a 'lasting quality': it now contrasts a stable, non-eventive presentation with the participle's eventive one, cites Ibn 'Aqil's statement (verified) that it is only for the present and not used with ghadan or amsi, and contrasts Zaydun ghadbanu (passing state as property) with Zaydun ghadibun al-an; the exercise feedback, q7 rubric and model, worked example, summary and card wording was adjusted to match without changing keys.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-071",
+   "severity": "high",
+   "location": "6.3 pp. 216–222",
+   "summary": "The worked example حَبَّذَا is transliterated 'Hubba' although its first verb is حَبَّ (habba).",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on ni'ma and bi'sa: with dha following, the ha' of habba must take a fatha. 6.3 now reads habba in the teaching text, the c-match right-hand option and worked example 7, parses it as a fixed past verb with dha as its demonstrative agent on Ibn Malik's view, and reports the one-noun view with the holders Ibn 'Aqil names.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-072",
+   "severity": "medium",
+   "location": "6.3 pp. 216–222",
+   "summary": "The formula أحسن بزيد is given only as a command-shaped verb with a redundant ba and nominative-in-place subject.",
+   "decision": "fixed",
+   "reason": "Partial. Verified that Ibn 'Aqil parses af'il bihi as a verb of command form whose meaning is wonder, not command, with the noun after the redundant ba' as its agent. 6.3 now gives this with attribution and explains form versus conventional meaning; the unattributed 'real command with a hidden agent' view was removed rather than named, because no holder was verified at a page.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-073",
+   "severity": "high",
+   "location": "6.3 pp. 216–222",
+   "summary": "Qur'an 2:175, 18:26, 38:30, 18:50 and 2:271 are used as grammatical examples with generic labels rather than named verse-specific analyses.",
+   "decision": "fixed",
+   "reason": "Partial. Verified in Ibn 'Aqil: 19:38 (af'il bihi with the second noun omitted), 38:44 (ni'ma with the praised noun omitted), 18:50 (bi'sa with hidden agent and specification) and 2:271 (ni'ma + ma, with two views: specification, from 'some', or agent, Ibn Kharuf attributing it to Sibawayh). 6.3 now attributes these with construction only, removes the content descriptions of 2:175 and 18:26 (kept by reference only, no named analysis verified), and notes 38:30 carries the same phrase as 38:44. The Basran/Kufan statement on ni'ma was corrected to Ibn 'Aqil's majority view versus a group of Kufans including al-Farra'.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-074",
+   "severity": "medium",
+   "location": "6.4 pp. 224–230",
+   "summary": "The annexation of an elative to a definite noun is stated as always allowing agreement or fixed masculine singular.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the elative: annexed to a definite with comparison intended, both forms are allowed (agreement more eloquent on that view), citing 2:96 (fixed) and 6:123 (agreeing); without comparison agreement is required (al-Naqis wa-l-Ashajj a'dala Bani Marwan). 6.4 now states the distinction with both examples, and the table, worked example 5, q5 feedback, q7 rubric and model, summary and card were corrected; the content gloss of 2:96 ('most eager', 'the people') was removed.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-075",
+   "severity": "medium",
+   "location": "6.4 pp. 224–230",
+   "summary": "The rejected kohl example زيد أحسن في عينه الكحل is said to have another parsing but the lesson never supplies it.",
+   "decision": "fixed",
+   "reason": "Worked example 7 no longer claims that commentators supply another parsing: it marks zaydun ahsanu fi 'aynihi al-kuhlu as failing the kohl construction and compares Ibn 'Aqil's rejected marartu bi-rajulin afdalu minhu abuhu, which he says occurs only in a weak dialect reported by Sibawayh (verified). In checking the conditions, Ibn 'Aqil was found to call the raised noun ajnabi, not sababi; the lesson's third condition, order item, rubric, model, mistakes, summary and card were corrected accordingly.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-076",
+   "severity": "high",
+   "location": "7.1 pp. 232–239",
+   "summary": "The analyses of 1:7 and the Ibn Amir reading of 6:137 are presented with vague commentary attribution.",
+   "decision": "fixed",
+   "reason": "Partial. Verified in Ibn 'Aqil's chapter on annexation (alnahwalkafi.com): he cites 6:137 in the reading of Ibn 'Amir for separation by an object, which Ibn Malik allows in ordinary speech; the lesson now attributes the reading and the allowance to him, notes that Hafs has no separation, and drops the unverified claim that named 'others' refused the reading. 1:7 is not discussed on his page: the claim that 'they cite' it was removed and the verse is kept by reference only with the construction and no position taken.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-077",
+   "severity": "medium",
+   "location": "7.1 pp. 232–239",
+   "summary": "The effect of verbal annexation is repeatedly said to be only lightening, while the important condition of the article on the first term and compatible form of the second is not operationalized by the model set.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: the article may stand on the first term of a verbal annexation when the second has it (al-ja'du al-sha'ri, al-daribu al-rajuli), when the second is annexed to a noun with it (al-daribu ra'si al-jani), or when the first is a dual or sound masculine plural (al-dariba Zaydin, al-daribu Zaydin); hadha al-daribu rajulin is not said. 7.1 now lists these three conditions with valid and invalid examples and a self-check order.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-078",
+   "severity": "medium",
+   "location": "7.2 pp. 241–248",
+   "summary": "Worked example 6 says Zayd is joined to the independent ana.",
+   "decision": "fixed",
+   "reason": "Worked example 6 now parses ana as a separate pronoun of emphasis for the attached -tu and Zaydun as joined to the attached pronoun, explaining that the intervening pronoun is what permits the coordination; the Learn section says the same, with Ibn 'Aqil's example idrib anta wa-Zaydun (verified; his page does not itself label ana as emphasis, so that label is the course's statement of the standard analysis).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-079",
+   "severity": "medium",
+   "location": "7.2 pp. 241–248",
+   "summary": "Worked example 7 says the noun is joined to the pronoun with the preposition repeated.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: the majority require repetition of the preposition, the Kufans allowed the short form and Ibn Malik preferred their view; Hamza reads 4:1 in the genitive and Hafs in the accusative. 7.2 now distinguishes phrase-to-phrase coordination (bi-ka wa-bi-Zaydin) from direct coordination (bi-ka wa-Zaydin), gives Ibn 'Aqil's attribution in text, worked example 7, q5 prompt and options, mistakes, summary and card, and drops the unverified claim that the Basrans reinterpreted the reading.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-080",
+   "severity": "high",
+   "location": "7.2 pp. 241–248",
+   "summary": "2:35 is used for the coordination rule with a generic source, without a named commentator's verse analysis.",
+   "decision": "fixed",
+   "reason": "Verified that Ibn 'Aqil cites 2:35 for coordination with the hidden pronoun of an imperative separated by a separate pronoun, and 6:148 (negative la) and 13:23 (object pronoun) for other separators, and calls the unseparated form rare in prose, common in verse and weak. 7.2 now attributes these to him by reference with the construction only; the unverified claim that the Kufans allowed the unseparated form more freely was removed.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-081",
+   "severity": "medium",
+   "location": "7.3 pp. 250–256",
+   "summary": "The example of warning إياك والكذب is treated as both nouns governed by one hidden verb of guarding, without accounting for the alternative estimates or the waw.",
+   "decision": "fixed",
+   "reason": "Partial. Verified in Ibn 'Aqil's chapter on warning: iyyaka is accusative by a verb that must be hidden, estimate iyyaka uhadhdhiru; with iyyaka the verb is always hidden, without it only with coordination or repetition. 7.3 now gives his estimate, presents the government of the second noun as a matter of estimate (same verb via wa, or a second estimated verb) without claiming a single undisputed governor or attributing the second estimate to a named grammarian, corrects the hiding rule (previously limited to coordination), and updates worked example 8, the q7 rubric and model.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-082",
+   "severity": "high",
+   "location": "7.3 pp. 250–256",
+   "summary": "11:44 is used to illustrate the vocative without a named verse-specific grammatical source.",
+   "decision": "fixed",
+   "reason": "Partial. 11:44 is not cited on Ibn 'Aqil's vocative page; the 'commentators use the pair' attribution was removed, and the lesson now describes only the construction (two single called nouns without article, built on the damma), ties the rule to Ibn 'Aqil's statement for single definite and intended indefinite called nouns, and says no named analysis of the verse was verified.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-083",
+   "severity": "medium",
+   "location": "7.4 pp. 258–265",
+   "summary": "The phrase 'barred from the genitive nunation' (repeated in 12.2) conflates two properties.",
+   "decision": "fixed",
+   "reason": "7.4 now separates the two properties of the diptote (no nunation in any case; genitive marked with the fatha unless it has the article or is annexed), shown in nominative, accusative and genitive sentences with the article and annexation exceptions; the card was rewritten. The phrase 'barred from the genitive nunation' in 12.2 worked example 5 was corrected to the same two properties.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-084",
+   "severity": "medium",
+   "location": "8.1 pp. 267–273",
+   "summary": "The derivation test says a letter absent from the family is an added letter, which is unreliable with weak roots and deletion.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on tasrif (alnahwalkafi.com): a letter that stays in all derivatives is a radical, one that drops in some is added; with only two radicals the alif of qala/ba'a is a radical or its substitute; a letter that repeats a radical is weighed with the radical's symbol (ighdawdana, if'aw'ala). 8.1 now adds the weak-root caution with qala/yaqulu/qawl, says repetition of a radical can be augmentation outside the ten-letter mnemonic (qaddama, ighdawdana), and corrects the q-model and summary.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-085",
+   "severity": "high",
+   "location": "8.2 pp. 275–281",
+   "summary": "Qurashi is explained as a productive loss of the diminutive ya in any noun on fu'ayl, without distinguishing the traditional restricted or irregular nisba cases.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's nisba chapter: fa'ila and fu'ayla lose the ya (Hanifa/Hanafi, Juhayna/Juhani); without ta, fa'il/fu'ayl lose it only with a weak last radical ('Adiyy/'Adawi, Qusayy/Qusawi), otherwise nothing is dropped ('Uqayl/'Uqayli). 8.2 no longer teaches blanket deletion: Qurashi is presented as a transmitted form not predicted by the rule, contrasted with 'Uqayli, and Namir/Namari is separated as a different change; worked example 11 and the summary were corrected. Ibn 'Aqil's page does not itself mention Quraysh, so 'transmitted' is the course's classification (partial).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-086",
+   "severity": "medium",
+   "location": "8.2 pp. 275–281",
+   "summary": "Many nisba and diminutive answers are only romanized (Makki, Hanafi, Razi, etc.) without final doubled ya, vowelled Arabic or a distinction between pausal and inflected forms.",
+   "decision": "fixed",
+   "reason": "8.2's worked example now gives each diminutive and nisba with fully vowelled Arabic and its status (regular, transmitted, irregular): رُجَيْلٌ، دُرَيْهِمٌ، بُوَيْبٌ، شُمَيْسَةٌ، زُيَيْنِبُ، حُمَيْرَاءُ، مَكِّيٌّ، عَلَوِيٌّ، فَتَوِيٌّ، حَنَفِيٌّ، قُرَشِيٌّ، رَازِيٌّ، أَنْصَارِيٌّ; the Learn section adds Arabic for ju'ayfir, Juhani, 'Uqayli, Namari and the chart forms. The irregular list now gives Ibn 'Aqil's own examples (bisri, duhri, Marwazi) with his statement that they are memorised, not analogised; Razi, San'ani and Madani are no longer said to be listed by the commentaries. Answer-normalisation in the exercise engine was not changed (outside the lesson files).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-087",
+   "severity": "high",
+   "location": "8.3 pp. 283–290",
+   "summary": "The statement that thawb was 'weakened' in the singular is misleading: the waw is present and quiescent, not converted.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on substitution: a middle waw after kasra and before alif turns to ya in a plural whose singular has it quiet or changed (thiyab from thawb, diyar from dar) and in the verbal noun of a hollow verb (qiyam, siyam), but not where the verb keeps it sound (liwadh, jiwar). 8.3 now distinguishes the quiet waw of thawb from the changed waw of dar and the verbal noun qiwam/qiyam, adds the sound-verb exception, and corrects the q-option, feedback, worked example 4 and summary. rih is no longer used as the example.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-088",
+   "severity": "medium",
+   "location": "8.3 pp. 283–290",
+   "summary": "The hamza rule in active participles is framed as applying to any hollow verb, despite the important condition that the weak middle radical underwent i'lal in the verb itself.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: the weak middle radical becomes hamza in the active participle only if it was changed in the verb; otherwise it stays ('awira/'awir, 'ayina/'ayin). 8.3 makes the condition part of the rule, rubric, model, summary and card, with Ibn 'Aqil's contrasting examples.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-089",
+   "severity": "medium",
+   "location": "8.3 pp. 285–290",
+   "summary": "The imperative trace Uqwul → uquwl → uqul → qul obscures the sukuns and vowel transfer in romanization and describes hamzat al-wasl as having nothing left 'to support'.",
+   "decision": "fixed",
+   "reason": "8.3 now writes the imperative chain in vowelled Arabic (أُقْوُلْ، أُقُوْلْ، أُقُلْ، قُلْ), shows the transfer of the damma and the deletion of the quiet waw before the quiet lam, and explains that the connecting hamza drops because the qaf now carries a vowel; worked example 8 corrected.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-090",
+   "severity": "high",
+   "location": "8.4 pp. 292–298",
+   "summary": "The jussive assimilated form lam yamudd is printed without the vowel needed on the geminate in connected speech; a learner could mistake it for a final sukun in pronunciation.",
+   "decision": "fixed",
+   "reason": "Partial. 8.4 now prints لَمْ يَمُدَّ (lam yamudda) and لَمْ يَمْدُدْ, explains that the assimilated form takes a vowel on the doubled letter in connected speech because two quiet letters would otherwise meet, and that lam yamudd is the pausal pronunciation; worked example 3, model, summary and card updated. The Hijazi/Tamimi attribution was verified in Ibn 'Aqil (lam yahlil / lam yahilla); the list of vowels (fatha, kasra) was not verified at a page and is stated as such.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-091",
+   "severity": "medium",
+   "location": "8.4 pp. 292–298",
+   "summary": "Pause on indefinite defective قاضٍ is presented as invariably قاضْ, though the classical rules also permit restoring the ya in nominative/genitive pause, with deletion preferred in the ordinary account.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on pause: for indefinite qadin in the nominative/genitive, dropping the ya is preferred and restoring it allowed; in the accusative the tanwin becomes alif; with the definite, keeping the ya is better; with murin the ya must be restored. 8.4 now states all of these with qad/qadi distinguished, and worked example 12 and the classify feedback mention the allowed alternative.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-092",
+   "severity": "medium",
+   "location": "8.4 pp. 292–298",
+   "summary": "The worked example describes ṭāʾ in اصْطَبَرَ as 'ta prime' (ta') and does not distinguish ت from ط in the transliteration; this is central to the substitution rule.",
+   "decision": "fixed",
+   "reason": "Worked example 8 now gives the underlying اِصْتَبَرَ with ت (ta) and the surface اِصْطَبَرَ with ط (ṭa), explicitly naming the change ت to ط after emphatic ص, with vowel marks.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-093",
+   "severity": "medium",
+   "location": "9.1 pp. 300–306",
+   "summary": "The course repeatedly cites the 1964 Mughni edition without a printed page or edition number, and instructs learners to copy the original eight headings themselves.",
+   "decision": "fixed",
+   "reason": "Partial. 9.1's plan table now marks parts 4 and 6 as named only, with no lesson of their own, matching lesson 12.4, and the summary separates taught (part 7) from named-only parts. The edition citation (Mazin al-Mubarak and Muhammad 'Ali Hamd Allah, Dar al-Fikr, 1964) was not re-verified against an imprint and no page numbers were added; instead the lesson now says plainly that the Arabic headings were not checked against a page of that edition, so it does not print them, and asks the learner to record edition and page when copying them.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-094",
+   "severity": "medium",
+   "location": "9.2 pp. 308–314",
+   "summary": "The worked examples identify interrogative purposes such as affirmation or denial primarily from surface wording.",
+   "decision": "fixed",
+   "reason": "9.2 now states that a hamza with a negative is not automatically affirmation and that the speaker's knowledge and the context decide; worked examples 3 to 5 each give a minimal context and say how the same words could be a literal question in another setting.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-095",
+   "severity": "high",
+   "location": "9.2 pp. 309–314",
+   "summary": "The table of interrogative meanings cites Qur'anic references including 37:95 and 94:1.",
+   "decision": "fixed",
+   "reason": "Partial. No named analyst for each verse in the table of meanings was verified, so the lesson now says so explicitly: the column is retitled 'Verse to check (classification not verified)' and the text states that the course has not verified which grammarian classifies each verse or whether the Mughni entry cites it. No verse is rendered or newly interpreted.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-096",
+   "severity": "medium",
+   "location": "9.3 pp. 316–322",
+   "summary": "The diagnostic for negative in is 'illa' as though necessary; negative in can occur without illa, and the exclusive pattern is only a useful clue.",
+   "decision": "fixed",
+   "reason": "Partial. 9.3 now treats illa as a strong clue, not a necessary condition, gives a composed negative in without illa (إِنْ عِنْدِي خَبَرٌ بِهَذَا) and reminds the reader of the conditional in followed by a noun with kana understood (in khayran fa-khayrun, lesson 4.1); the table, mistakes, summary and card were adjusted. No attested (textual) instance of negative in without illa was verified, so the example is composed.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-097",
+   "severity": "medium",
+   "location": "9.3 pp. 317–322",
+   "summary": "The example 'alimtu an qad nasara al-haqqu has a semantic ambiguity: nasara normally means helped/gave victory, with الحق as agent, not 'truth prevailed'.",
+   "decision": "fixed",
+   "reason": "Worked example 6 now uses عَلِمْتُ أَنْ قَدْ ظَهَرَ الْحَقُّ, with a translation, and parses the separator qad, the hidden pronoun of the matter and the verbal sentence with al-haqqu as agent.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-098",
+   "severity": "medium",
+   "location": "9.4 pp. 324–331",
+   "summary": "The first worked example ما أحسن ما صنعت assigns the second ma solely to relative ma; the masdariyya analysis is also possible, giving 'how good your doing is'.",
+   "decision": "fixed",
+   "reason": "9.4's opening and worked example 1 now give both analyses of the second ma in ma ahsana ma sana'ta: relative (object, with an understood returning pronoun) or masdariyya (ma sana'ta = sun'aka, no pronoun), both yielding the object of ahsana, with context choosing.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-099",
+   "severity": "medium",
+   "location": "9.4 pp. 324–331",
+   "summary": "The example لا يكتب زيد is labelled negative based on transliteration without full Arabic mood marking; in another context the same unvowelled string can be a third-person prohibition.",
+   "decision": "fixed",
+   "reason": "Worked example 8 now shows لَا يَكْتُبُ زَيْدٌ (indicative, report) against لَا يَكْتُبْ زَيْدٌ (jussive, prohibition) with context for each, and says the unvowelled form is not a unique diagnostic.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-100",
+   "severity": "medium",
+   "location": "10.1 pp. 333–339",
+   "summary": "The opening categorizes the purpose and denial lams as a third governing case group while also saying hidden an governs the subjunctive on the Basran view.",
+   "decision": "fixed",
+   "reason": "Partial. Verified in Ibn 'Aqil's chapter on the subjunctive: after the lam (which he calls the lam of the genitive) an is optionally shown, obligatorily shown before la (li-alla), and obligatorily hidden after negated kana (ma kana Zaydun li-yaf'ala). 10.1 now separates surface trigger from governor in the table and text, describes the Basran genitive lam with the an-clause as a verbal noun, separates optional an after the purpose lam from obligatory concealment after the denial lam, and updates the c-feedback and summary. The competing analysis (lam itself governs) is mentioned without holders, since none was verified.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-101",
+   "severity": "high",
+   "location": "10.2 pp. 341–347",
+   "summary": "The worked example on 12:100 supplies English verse-clause renderings and adds a semantic nuance of gentleness under an unnamed Basran view.",
+   "decision": "fixed",
+   "reason": "The worked example on 12:100 was replaced with the composed sentence qad ahsana bi-abihi; the English clause renderings of the verse, its narrative setting and the invitation to judge whether the 'gentleness' nuance fits it were removed. 12:100 is now cited by reference only for the pairing ahsana + ba'. The Kufan/Basran labels remain as the reporting books' labels, as the lesson already cautions.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-102",
+   "severity": "high",
+   "location": "10.2 pp. 341–347",
+   "summary": "76:6 is cited as evidence for the preposition substitution/implication dispute without identifying the individual authority for each analysis.",
+   "decision": "fixed",
+   "reason": "Partial. The description of 76:6 ('a spring from which God's servants drink', 'drinking to the full') was removed; the verse stays by reference for the construction (verb of drinking + ba') and the lesson now says plainly that it has not verified which named commentator gives each analysis or at what page, sending the reader to the Mughni's ba' entry. The common-mistakes line was adjusted to match.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-103",
+   "severity": "high",
+   "location": "10.3 pp. 349–354",
+   "summary": "The hornet sentence is given as fa-idha huwa iyyaha and translated 'and lo, it is that', which misses the intended equality in sting severity.",
+   "decision": "fixed",
+   "reason": "Partial. The translation was corrected: huwa refers to the hornet and the disputed pronoun to the scorpion, so the clause states equality of sting ('and lo, it is as she is'), and the nominative parsing now glosses both pronouns. The accusative explanations are now given as the commonly reported kinds (an understood governing verb such as 'I found', or idha given a verb's force; or the accusative shape borrowed for the nominative's place), explicitly marked as the course's illustrations, with a statement that Ibn Hisham's own analysis and preference were not verified at a page, so the objective of reproducing it is only partly met. The anecdote stays marked as a report.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-104",
+   "severity": "medium",
+   "location": "10.4 pp. 356–361",
+   "summary": "Only four kinds of law are taught, then the review suggests this is Ibn Hisham's inventory.",
+   "decision": "fixed",
+   "reason": "Partial. 10.4 now presents its four kinds of law as a selection, not Ibn Hisham's inventory (text, card, summary), and adds the conditional law with future meaning, close to in, verified in Ibn 'Aqil's law chapter with his verse 4:9. The Mughni's exact divisions were not checked at a page, which the lesson states.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-105",
+   "severity": "high",
+   "location": "10.4 pp. 356–361",
+   "summary": "26:102 and 86:4 are cited for wish-law and exceptional lamma, with no named reader/analyst for the latter and generic entry-wide attribution.",
+   "decision": "fixed",
+   "reason": "Partial. 26:102 is now cited by reference for the construction law anna in a wish, with the paraphrase ('a wish for another turn') removed. For 86:4 the lesson now states, verified from the frozen Tanzil Hafs text in the repository, that Hafs has lamma with a doubled mim after negative in, the lamma explained as illa, and that readings with light lama analyse it otherwise; the 'guardian every soul has' paraphrase was removed. No named grammarian or named readers were verified at a page, and the lesson says so.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-106",
+   "severity": "high",
+   "location": "10.4 pp. 356–361, c1",
+   "summary": "The conditional example Law dhakarta li-ka'tubu is malformed for the stated past counterfactual translation; li-ka'tubu is not the required response.",
+   "decision": "fixed",
+   "reason": "The c1 conditional item is now Law dhakarta dhalika la-katabtu, a past counterfactual whose feedback parses la-katabtu as the response with the lam. Structural (item text changed).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-107",
+   "severity": "high",
+   "location": "10.4 pp. 356–361, c1",
+   "summary": "A purportedly composed wish example (law anna lana karratan) reproduces a recognizable clause of 26:102 in romanization and supplies its English rendering.",
+   "decision": "fixed",
+   "reason": "The wish example law anna lana karratan, which reproduced a clause of 26:102, was replaced in the teaching text and in c1 with the composed لَوْ أَنَّ لَنَا وَقْتًا أَطْوَلَ (law anna lana waqtan atwala); 26:102 stays by reference only. Structural (item text changed).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-108",
+   "severity": "medium",
+   "location": "11.1 pp. 363–369",
+   "summary": "The worked example states only the whole complex sentence is speech because every embedded sentence lacks complete benefit.",
+   "decision": "fixed",
+   "reason": "Worked example step 6 of 11.1 now separates structural embedding from completeness: the minor predicate sentences are not speech, but the quoted sentence, though embedded as the object of qala, is complete speech in its quoted context.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-109",
+   "severity": "medium",
+   "location": "11.2 pp. 371–378",
+   "summary": "A parenthetical clause is said to 'qualify nothing'.",
+   "decision": "fixed",
+   "reason": "11.2 no longer says the parenthetical 'qualifies nothing': it now says it takes no place in the parsing and is not a circumstantial modifier, while it may add emphasis, a prayer or clarification (comparison table, tests, worked example, classify feedback, model, mistakes, summary, card).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-110",
+   "severity": "medium",
+   "location": "11.2 pp. 371–378",
+   "summary": "The reading objective is reading Ibn Hisham's seven clauses in Arabic, yet the source block is a paraphrase and examples are composed.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says plainly that the Arabic headings were not checked against a page of the cited edition and no free stable online copy was verified, so the reading-in-Arabic objective is met by the learner's own reading of the edition (recording edition and page), and that the order given is the course's teaching order, not verified against the edition. No Arabic headings or link were added because none were verified.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-111",
+   "severity": "medium",
+   "location": "11.3 pp. 380–386",
+   "summary": "The rule that a clause after a pure indefinite is an adjective and after a pure definite a state is presented in examples as automatically decisive.",
+   "decision": "fixed",
+   "reason": "11.3's procedure now checks the syntactic role and link before definiteness, states that the saying applies only to a sentence that depends on the noun as adjective or state, and gives the counterexample زَيْدٌ يَكْتُبُ (predicate after a definite, not a state); the counterexample is also item (4) of a new cumulative exercise q8. Structural (exercise added).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-112",
+   "severity": "medium",
+   "location": "11.3 pp. 380–386",
+   "summary": "The worked passage conclusion says 'three different cases' although the state and quoted object are both accusative in place; only two case values are demonstrated.",
+   "decision": "fixed",
+   "reason": "The conclusion of the worked example now says three roles (adjective, state, thing said) and two cases (nominative, accusative), and worked steps 6 to 8 add a jussive-place response and genitive- and nominative-place coordinated clauses to cover the remaining slots.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-113",
+   "severity": "high",
+   "location": "11.4 pp. 388–395; 12.3–12.4",
+   "summary": "The rule that a phrase after surprise idha must attach to an omitted noun because a verb does not follow idha is asserted universally.",
+   "decision": "fixed",
+   "reason": "Partial. 11.4 no longer asserts universally that a noun must be estimated after the surprise idha: it presents the noun-only estimate as the view of some grammarians, explains that the overt sentence stays nominal on either estimate because a verb estimate would stand inside the fronted predicate, and gives the verb estimate as the alternative on the general rule. Holders were not verified at a page and the lesson says so. The worked example, mistakes, summary and card of 11.4, the review question and model of 12.3, and the capstone key in 12.4 were updated. Structural for 12.3 (option text changed).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-114",
+   "severity": "medium",
+   "location": "11.4 pp. 388–395",
+   "summary": "The rule about unattached redundant min is reduced to following a negative.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the prepositions: most Basrans require an indefinite noun and a preceding negative, prohibition or hal-question for redundant min; the Kufans allow it in affirmative speech with an indefinite, and al-Akhfash more widely. 11.4 now gives these conditions with examples, contrasts ma ji'tu min al-bayti (min of starting point after a negative, attached to ji'tu), and explains genitive in form versus the slot (agent, object); worked example and card updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-115",
+   "severity": "high",
+   "location": "12.1 pp. 397–403",
+   "summary": "The specification requires reading Ibn Hisham's first direction in Arabic and explaining three of his examples; the lesson uses three composed illustrations instead of his actual examples and only paraphrases the rule.",
+   "decision": "fixed",
+   "reason": "Partial. 12.1 now gives the Arabic heading of part 5 and of the first direction, verified in the table of contents of an online text of the Mughni (lib.rafed.net, book 1843, edition not stated, the first direction listed at its p. 527), which also confirms ten directions; vowels are marked as the course's. Ibn Hisham's own examples could not be opened (the body pages did not load), so the three examples stay composed, and the lesson now states that the objective of explaining three of his examples is met by the learner's reading of the edition.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-116",
+   "severity": "medium",
+   "location": "12.1 pp. 397–403",
+   "summary": "The three-way ma ahsana example says all forms have the same letters, yet Zaydan in normal orthography has an added accusative alif (زيدًا), unlike nominative/genitive زيد.",
+   "decision": "fixed",
+   "reason": "12.1 now acknowledges that the accusative Zaydan is written with an added alif (زَيْدًا) while nominative and genitive share زيد, so only two of the three forms differ by vowels alone; the unvowelled-text note is adjusted accordingly.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-117",
+   "severity": "medium",
+   "location": "12.2 pp. 405–411",
+   "summary": "The example of proximity جحر ضب خرب is presented as established case attraction and not extended, without named alternative analyses.",
+   "decision": "fixed",
+   "reason": "Partial. 12.2 now presents attraction in juhru dabbin kharibin as the standard explanation in the books, calls it a classic disputed example, reports the alternative that denies attraction and makes kharibin a true adjective of dabbin with something understood, and keeps it non-productive; worked example 2 updated. No named holders were verified at a page, and the lesson says so.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-118",
+   "severity": "medium",
+   "location": "12.2 pp. 405–411",
+   "summary": "The dual al-qamarayn is explained by masculine predominance over feminine as if that were the entire explanation; this is a lexical convention with multiple reported grounds, and other paired terms have distinct reasons.",
+   "decision": "fixed",
+   "reason": "Partial. 12.2 now presents al-qamarayn, al-abawan and al-'Umarayn as attested lexical conventions with differing reported grounds (masculine predominance most often given for the first two, lightness of the name for al-'Umarayn), states that the grounds were not verified at a page, and forbids coining new paired duals; worked example 3 updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-119",
+   "severity": "medium",
+   "location": "12.3 pp. 413–420",
+   "summary": "The project key repeatedly uses the heuristic that a clause following a definite is a state to justify the analysis without checking function and linkage, contradicting the need for a full parse.",
+   "decision": "fixed",
+   "reason": "12.3's key now checks function and link first: worked step 1 shows the circumstantial meaning of yahmilu kitaban and its link (the hidden pronoun returning to al-talibu), rules out predicate and new speech, and only then uses definiteness as confirmation, with a link back to 11.3; step 9, the classify feedback and the card follow the same order.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-120",
+   "severity": "high",
+   "location": "12.3 pp. 413–420",
+   "summary": "The project passage is fully vowelled in the reading block and its key is immediately present, although the objective includes independently parsing an unseen passage.",
+   "decision": "fixed",
+   "reason": "Partial. 12.3 now gives an unvowelled practice version of the passage to parse first, with the vowelled text and key kept for checking, and a token-by-token table (case or mood, sign, function, governor, clause place or attachment) for the first sentence as a model, asking the learner to produce the same columns for every word. A revealable full table is not possible in the lesson format and was not built for all twelve sentences.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-121",
+   "severity": "low",
+   "location": "12.3 pp. 416–420, worked example 11",
+   "summary": "The key states the meaning “what he heard” needs the relative ma and not masdariyya.",
+   "decision": "fixed",
+   "reason": "Worked example 11 now gives the relative reading with its understood object pronoun (sami'ahu) as the intended one, sets out the masdariyya reading (sama'ahu, 'his hearing'), shows both make an object of kataba, and says what context would favour each.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-122",
+   "severity": "medium",
+   "location": "12.3 pp. 416–420, worked example 10",
+   "summary": "The capstone invokes lesson 11.4 for the attachment of hatta but the subjunctive rule itself has not received a dedicated treatment commensurate with the final disputed construction.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the subjunctive: an is obligatorily hidden after hatta when the verb is future relative to what precedes; a present (or present-construed) verb must be indicative (sirtu hatta adkhulu al-balada, said while entering). 12.3 now has a rule box before the task with this rule, the indicative contrast, the Basran preposition analysis and the Kufan view (attributed to the books of disputes, as Ibn 'Aqil does not name it there), and worked example 10 applies it.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-123",
+   "severity": "medium",
+   "location": "12.4 pp. 422–429",
+   "summary": "The review samples ten rulings chiefly from modules 3–7 and recall of plans, but the final objective also includes morphology, textual commentary and evidence verses.",
+   "decision": "fixed",
+   "reason": "Partial. 12.4 now adds a mixed retrieval round of ten cues (evidence and poetry attribution, morphology, pause, the Mughni's entries and part 5, the function check, the hatta dispute and the surprise-idha estimate), each routed to its lesson, and the worked retrieval example now has six mixed questions; the summary was updated. No actual commentary excerpt was added, since none was verified at a page.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-001",
+   "severity": "medium",
+   "location": "Lesson 3.4 (PDF pp. 117–125); ten-sentence studio, sentence 9 alternative",
+   "summary": "The alternative to final cancellation moves the verb to the beginning (zanantu Zaydan qa'iman), so it does not demonstrate that final-position government is possible.",
+   "decision": "fixed",
+   "reason": "Sentence 9's alternative now gives زَيْدًا قَائِمًا ظَنَنْتُ, the working construction with unchanged word order, and says the difference is government, not the verb's position.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-002",
+   "severity": "medium",
+   "location": "Lesson 3.4 (PDF pp. 117–125); ten-sentence cards, sentence 10 and review",
+   "summary": "The method expressly allows the outcome “none”, but the classification activity does not offer a “none” category.",
+   "decision": "fixed",
+   "reason": "Added two practice cards after the table, زَيْدٌ ضَرَبْتُهُ (occupation, nominative preferred, the fifth ruling) and قَامَ زَيْدٌ وَقَعَدَ عَمْرٌو (none), and added a 'None of the three' category with both items to the c1 classification.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-003",
+   "severity": "medium",
+   "location": "Lesson 4.1 (PDF pp. 126–134); Complete kana; c1; q6; review cards",
+   "summary": "The feast-in-winter example is assigned a complete verb merely because 'the feast occurred' is intelligible.",
+   "decision": "fixed",
+   "reason": "4.1 now says kana al-'idu fi al-shita' also admits incomplete kana with the phrase as predicate, that context decides and that deleting the phrase is not decisive; c1 now fixes the occurrence reading in its prompt with corrected feedback; the q2 and c2 items and the compare table now use unambiguous complete examples (كَانَ الِاجْتِمَاعُ, كَانَ السَّفَرُ); worked example 2 and the q6 model state both readings.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-004",
+   "severity": "medium",
+   "location": "Lesson 4.1 (PDF pp. 126–134); Deleting kana, after an; worked teaching example",
+   "summary": "The example of compensation with mā is generalized as an ordinary deletion rule without saying that Ibn ʿAqīl distinguishes the attested second-person form from analogically proposed first-person and overt-noun forms.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil (alnahwalkafi.com, verses on kana): the compensatory ma construction was heard only with a second-person noun; first person and an overt noun are not heard though analogy allows them; kana and ma are not combined, al-Mubarrad allowing it. Added to 4.1 with attribution.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-005",
+   "severity": "medium",
+   "location": "Lesson 4.1 (PDF pp. 126–134); Nun of the jussive, examples at 98:1, 16:120 and 19:20",
+   "summary": "These three verse-specific examples are introduced through collective references or instructions to consult a commentary, without a named grammatical analyst at each reference; they were not individually logged in Round 1.",
+   "decision": "fixed",
+   "reason": "98:1 is now tied to Ibn 'Aqil's verified report (Yunus allowed dropping the nun before a sakin, citing an irregular reading in that phrase; the canonical reading keeps the nun). For 16:120 and 19:20 the lesson keeps references only, describes the construction and says no named analysis at a page was verified (partial for those two).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-006",
+   "severity": "high",
+   "location": "Lesson 4.2 (PDF pp. 135–142); Verbs of approximation, hope and beginning; classification table and cards",
+   "summary": "The table groups عسى, حرى and اخلولق as taking an 'usually'.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil (alnahwalkafi.com, verbs of approximation): hara obligatorily with an, ikhlawlaqa likewise, 'asa mostly with an and rarely without, kada and karaba mostly without, awshaka mostly with, verbs of beginning never with. Table, teaching text, c2 match, Read the source paraphrase, common mistakes, summary and card corrected ('haraa' respelled hara).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-007",
+   "severity": "medium",
+   "location": "Lesson 4.2 (PDF pp. 135–142); Verbs of approximation, opening definition and review card",
+   "summary": "The categorical statement that the predicate must be an imperfect verb ignores the rare nominal predicates of عسى and كاد discussed by Ibn ʿAqīl.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: the predicate is ordinarily a present verb, a nominal predicate after 'asa and kada is rare; 'asa, awshaka and ikhlawlaqa are complete when followed by an and the verb (example 'asa an yaquma). 4.2 now qualifies the rule and adds the complete-verb example 'asa an yaquma Zaydun with the infinitival expression as agent; the remark on conjugation was corrected to his report (only kada and awshaka have present forms; a rare present of 'asa reported from the Insaf). Summary and cards updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-008",
+   "severity": "medium",
+   "location": "Lesson 4.2 (PDF pp. 135–142); approximation examples, 2:216",
+   "summary": "A further Qurʾanic example, 2:216, is used for the predicate of ʿasā with only broad attribution; Round 1's verse-specific list for this lesson did not include it.",
+   "decision": "fixed",
+   "reason": "2:216, not found among the verses Ibn 'Aqil cites in the chapter, was replaced by 17:8, which he cites for 'asa with its noun and an plus verb; reference only, attributed to him.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-009",
+   "severity": "high",
+   "location": "Lesson 4.3 (PDF pp. 143–151); Where the hamza is opened, points 3 and 7",
+   "summary": "The lesson says the clause after law and lawla stands as the subject of a verb or omitted verb, without distinguishing the nominal subject analysis of lawla from the disputed analysis after law.",
+   "decision": "fixed",
+   "reason": "4.3 now separates lawla + anna (subject with omitted predicate) from law + anna, for which it gives the two analyses Ibn 'Aqil reports (agent of an omitted verb, holder not named by him; subject with omitted predicate, which he calls Sibawayh's view, verified at alnahwalkafi.com 'fasl law'), with complete composed sentences and responses; table and summary updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-010",
+   "severity": "high",
+   "location": "Lesson 4.3 (PDF pp. 143–151); Where the hamza is broken, point 6; both-vowels discussion, 9:63",
+   "summary": "The references 63:1 and 9:63 are used for the suspension and response-fāʾ constructions respectively, with only generic references or an instruction to consult books of readings.",
+   "decision": "fixed",
+   "reason": "Partial. 63:1 is now given by reference with the construction only and an honest note that no named analysis at a page was verified; 9:63 handled as in 052 (Hafs reading verified, no other-reader claim) with 6:54 cited from Ibn 'Aqil for the fa-answer place.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-011",
+   "severity": "medium",
+   "location": "Lesson 4.4 (PDF pp. 152–160); Generic negation; explanation of annexed noun",
+   "summary": "The explanation says annexed nouns after lā take an accusative fatḥa, and its paraphrase says the single noun is built on fatḥa.",
+   "decision": "fixed",
+   "reason": "4.4 now says the annexed and like-annexed nouns are declined in the accusative with the sign of their type (Ibn 'Aqil: accusative in form) and the single noun is built on the sign that would mark its accusative; a composed annexed dual (لَا غُلَامَيْ رَجُلٍ حَاضِرَانِ) is contrasted with the built dual la rajulayni; c2 category label, feedback, paraphrase, summary and card corrected; the kasra/fatha of the feminine plural attributed to Ibn 'Aqil.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-012",
+   "severity": "medium",
+   "location": "Lesson 5.2 (PDF pp. 171–179); Disconnected exception, definition and explanation",
+   "summary": "The explanation says a substitute must be a part of what it replaces.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: in the disconnected exception after a negative, nasb is the usage of most Arabs (jumhur al-'Arab) and the Banu Tamim allow following. 5.2 no longer says a substitute must be part of what it replaces; it limits the reason to this construction, notes that other kinds of badal are taught in module 11, and replaces the unverified Hijazi label with Ibn 'Aqil's 'most of the Arabs' in text, q7 rubric and model, summary and card.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-013",
+   "severity": "high",
+   "location": "Lesson 5.2 (PDF pp. 171–179); Complete negative, incomplete exception and descriptive illa; 4:66, 9:32 and 21:22",
+   "summary": "Three additional Qurʾanic examples are assigned grammatical analyses or reading variants under generic attribution.",
+   "decision": "fixed",
+   "reason": "Partial. Ibn 'Aqil's exception chapter does not cite 4:66, 9:32 or 21:22, and no named analysis was verified: the three are now references only with the construction, the reading claim attributed to Ibn 'Amir was removed (only the Hafs case is described), the content description of the verb of refusal at 9:32 was removed, and descriptive illa is now shown with a composed example (لَوْ حَضَرَ طُلَّابٌ إِلَّا خَالِدٌ لَبَدَأْنَا).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-014",
+   "severity": "high",
+   "location": "Lesson 5.4 (PDF pp. 189–197); Counted noun, point 3",
+   "summary": "The lesson says both parts of all eleven-to-nineteen numerals are built on fatḥa, omitting the twelve exception.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on number: compounds 11 to 19 are built on fatha in both parts except ithna 'ashara / ithnata 'ashrata, whose first part is declined with alif in the nominative and ya' in the accusative and genitive. 5.4 now states the exception with vowelled forms and examples, and the summary was updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-015",
+   "severity": "high",
+   "location": "Lesson 5.4 (PDF pp. 189–197); Specification of a relation, verse examples 19:4 and 54:12; measure at 3:91",
+   "summary": "These additional verse passages are described through English clause-level renderings or semantic descriptions and assigned grammatical analyses collectively to commentators.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on tamyiz: he places 19:4 beside taba Zaydun nafsan (transferred from the agent) and 54:12 beside gharastu al-arda shajaran (transferred from the object), and cites 3:91 for a measure annexed to something other than the specification, whose specification must be accusative. 5.4 now attributes each to him, uses his composed examples, removes the content descriptions of the verses, and states that the verse analyses are drawn from his placement (partial: he does not spell out the underlying forms of the verses).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-016",
+   "severity": "medium",
+   "location": "Lesson 5.4 (PDF pp. 189–197); Counted noun exception, 18:25",
+   "summary": "The exceptional plural after a hundred is left as an unspecified reading difference.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on number: Hamza and al-Kisa'i read 18:25 with the hundred annexed to the plural; the Hafs reading has tanwin. 5.4 now names the readers, gives the two constructions by reference only, and says the analysis of the plural in the tanwin reading was not verified in a named source (partial).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-017",
+   "severity": "medium",
+   "location": "Lesson 6.1 (PDF pp. 198–206); Active participle conditions and worked example 6",
+   "summary": "The model labels ḍāribun Zaydan jāʾa non-governing because the participle is initial.",
+   "decision": "fixed",
+   "reason": "Worked example 6 now says the sentence is not justified by the standard analysis (no support, accusative left ungoverned) rather than presenting a completed parse, adds the contrast أَضَارِبٌ زَيْدٌ عَمْرًا؟ (Ibn 'Aqil's example), and notes his allowance of an omitted but known described noun (ka-natihin sakhratan), verified at alnahwalkafi.com.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-018",
+   "severity": "medium",
+   "location": "Lesson 6.2 (PDF pp. 207–214); Five differences, governed noun position",
+   "summary": "The comparison says the noun governed by an active participle may precede it, without distinguishing a bare participle from one with the article and without specifying other barriers to fronting.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the assimilated adjective: fronting is allowed for the participle (Zaydun 'Amran daribun) and not for the adjective (Zaydun al-wajha hasanun). 6.2 now limits the permission to the bare participle, contrasts the article construction as a relative clause (stated as the course's application of the general relative-clause rule, not verified at a page; partial), and keeps the adjective's prohibition separate; the card was updated.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-019",
+   "severity": "medium",
+   "location": "Lesson 6.3 (PDF pp. 215–222); Conditions for direct wonder, points 4, 5, 7",
+   "summary": "The conditions say verbs used 'only' in negative or passive forms are excluded.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's seven conditions: not negated, not built for the object (with his reason), adjective not on af'al; exceptions ma akhsarahu, ma ahmaqahu, ma a'sahu, rare and not for analogy. 6.3 now states the conditions in these terms, says the colour condition concerns the adjective, gives composed auxiliary constructions for negated and passive verbs (ma akthara alla yakdhiba, ma akthara ma duriba), and corrects q-option, model, rubric, summary and card; hamrata corrected to humrata.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-020",
+   "severity": "low",
+   "location": "Lesson 6.4 (PDF pp. 223–230); Question of kohl, parsing of Ahsana",
+   "summary": "The key says the adjective is accusative with fatḥa 'since it is diptote'.",
+   "decision": "fixed",
+   "reason": "The kohl parse now says ahsana is an adjective following rajulan in the accusative with a visible fatha, and notes separately that it is diptote, which explains the lack of tanwin.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-021",
+   "severity": "high",
+   "location": "Lesson 7.1 (PDF pp. 231–239); The test: definiteness and hidden preposition; 5:95 and 34:33",
+   "summary": "The two additional Qurʾanic examples are rendered in English by clause content and their analyses attributed collectively to commentators.",
+   "decision": "fixed",
+   "reason": "Verified that Ibn 'Aqil cites 5:95 (verbal annexation describing an indefinite) and 34:33 with 2:226 (annexation in the sense of fi). 7.1 now attributes both to him with the construction only and removes the content renderings ('an offering ... reaches the Ka'ba', 'a scheming joined to the night and the day').",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-022",
+   "severity": "medium",
+   "location": "Lesson 7.1 (PDF pp. 231–239); Annexation and its two kinds; hidden preposition",
+   "summary": "The opening acknowledges an account in which a hidden preposition governs the genitive, but the later explanation states that the commentators do not say it governs, contradicting the opening.",
+   "decision": "fixed",
+   "reason": "Verified that Ibn 'Aqil reports a dispute over the governor of the genitive (hidden preposition versus the first term) and that the threefold min/fi/lam division is Ibn Malik's choice against those who said lam always. 7.1's opening, the hidden-preposition paragraph and the common-mistakes item now state the dispute consistently, say which view the course parses by, and no longer deny the rival account.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-023",
+   "severity": "medium",
+   "location": "Lesson 7.2 (PDF pp. 240–248); Causal adjective, rule and plural example",
+   "summary": "The prose says the causal adjective follows the following noun in gender and number, then the example with plural fathers uses a singular adjective.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the adjective: an adjective raising an overt noun takes the gender of that noun and stays singular in the dual and plural, like the verb (bi-imra'atayni hasanin abawahuma, bi-rijalin hasanin aba'uhum). 7.2 now states gender from the raised noun and singular number explicitly in the text, cloze, model, mistakes, summary and card; the broken-plural option is no longer attributed to [aqil] and is described as an unverified report not taught as a rule.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-024",
+   "severity": "high",
+   "location": "Lesson 7.3 (PDF pp. 249–256); Vocative and warning, references 2:21, 12:29, 36:30, 21:14, 91:13",
+   "summary": "These five additional verses are assigned specific vocative or warning analyses under generic references, including an unnamed exegetical estimate at 91:13.",
+   "decision": "fixed",
+   "reason": "Partial. None of 2:21, 12:29, 36:30, 21:14 or 91:13 is cited on Ibn 'Aqil's vocative or warning pages (he cites 2:85 for dropping ya' before a demonstrative, now added with attribution). The five are now references only with the construction, the content glosses ('a word for people', 'a call to a regret as if a person', 'a word of woe annexed to the speakers') and the unnamed exegetical estimate at 91:13 were removed, and the course says no named analyses were verified.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-025",
+   "severity": "low",
+   "location": "Lesson 7.3 (PDF pp. 249–256); Specific and nonspecific indefinite vocative, worked example 4",
+   "summary": "The contrast is framed as a caller who can see a man versus a blind caller.",
+   "decision": "fixed",
+   "reason": "7.3 now says the caller's intention decides: ya rajulu addressed to a particular man is built, ya rajulan addressed to any man is accusative; Ibn 'Aqil's blind-man example (ya rajulan khudh bi-yadi, verified) is kept but explained as meaning no particular man, with a note that a caller who cannot see may still intend a particular person. Worked example 4, the c-item text and the q8 prompt and model were reworded accordingly.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-026",
+   "severity": "medium",
+   "location": "Lesson 7.4 (PDF pp. 257–265); Compound numbers and hundreds; 7:160 and 29:14",
+   "summary": "The numerical examples at these references identify case and gender patterns without specifying a named analyst.",
+   "decision": "fixed",
+   "reason": "Partial. 7:160 and 29:14 are now references only with the construction (checked against the Hafs text in the frozen Tanzil records): 7:160 notes that the overt plural after feminine twelve is not explained by the ordinary singular-specification rule and is not a model, without attributing an estimate; 29:14 now correctly names the second number as fifty (a tens number, not 'a ten') and separates the thousand-plus-singular-genitive construction from the tens-plus-singular-accusative one. No named analysis was verified at a page.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-027",
+   "severity": "high",
+   "location": "Lesson 8.1 (PDF pp. 266–273); Evidence for added letters, position in a known pattern",
+   "summary": "The rule 'a quiet alif after three or more letters' is exemplified by kitāb and mustakhrij.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil: an alif accompanying more than two radicals is added (darib), ya'/waw likewise (sayraf, 'ajuz), hamza/mim before three radicals (ahmad, mukram) but not before two (ibil, mahd). 8.1 now states the alif rule correctly (kitab fits as an alif with three radicals), adds the other position rules, and moves mustakhrij to the derivation/prefix analysis with a note that it has no alif.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-028",
+   "severity": "high",
+   "location": "Lesson 8.2 (PDF pp. 274–281); Diminutive patterns; example of ʿusfur",
+   "summary": "The four-letter pattern lists ʿuṣfūr as ʿusayfir, losing the long vowel of the standard diminutive عُصَيْفِير.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil (alnahwalkafi.com, tasghir): 'usfur gives 'usayfir on fu'ay'iil. 8.2 moves it to the long-vowel pattern with عُصَيْفِيرٌ ('usayfiir) and attributes the example to him.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-029",
+   "severity": "high",
+   "location": "Lesson 8.2 (PDF pp. 274–281); Diminutive patterns; miftah and c1 matching",
+   "summary": "The Arabic diminutive مُفَيْتِيح has a long ī, but the transliteration and matching answer say mufaytih, failing to distinguish the four-letter and long-vowel patterns.",
+   "decision": "fixed",
+   "reason": "8.2 now writes mufaytiih with the long i (consistent with the doubled-vowel convention of lesson 8.1), states that the long vowel before the last radical becomes a long i in this pattern, and corrects the c1 matching answer to 'mufaytiih (مُفَيْتِيحٌ)'; the summary adds the pattern.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-030",
+   "severity": "medium",
+   "location": "Lesson 8.2 (PDF pp. 274–281); Nisba, final alif and feminine lengthened ending",
+   "summary": "The final-alif rule covers triliterals and five-or-more-letter words but omits the four-letter cases, precisely where options depend on the preceding consonant and the status of the alif.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's nisba chapter: four-letter radical alif waw preferred (malhawi, malhi heard), four-letter feminine alif with quiet second letter dropping preferred (hubli) or waw, five or more dropped (mustafi); mamdud hamza kept if radical (qurra'i), either if replacing a weak radical (kisa'i/kisawi), waw if feminine (hamrawi). 8.2 now gives two compact charts for maqsur and mamdud with the alternatives, attributed to him.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-031",
+   "severity": "medium",
+   "location": "Lesson 8.3 (PDF pp. 282–290); Weakening, worked example 6 (qāʾil)",
+   "summary": "The course writes the underlying active participle as Qawil, which fails to show the pattern fāʿil's long alif.",
+   "decision": "fixed",
+   "reason": "8.3 now writes the underlying participle as قَاوِلٌ (qaawil) with the long alif of faa'il, shows the hamza replacing the waw in the same position (verified: Ibn 'Aqil gives qawil and bayi' as the originals of qa'il and ba'i'), and corrects the classify feedback, match answer, rubric, model and card.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-032",
+   "severity": "medium",
+   "location": "Lesson 8.4 (PDF pp. 291–298); Inclination, Qurʾan 11:41 and reading claims",
+   "summary": "The lesson gives a precise assertion about Ḥafṣ's sole imāla and about Ḥamza and al-Kisāʾī but refers only to unspecified reading books.",
+   "decision": "fixed",
+   "reason": "Partial. The claims about Hafs's single inclination at 11:41 and the wide inclination of Hamza and al-Kisa'i are now marked as commonly reported but not verified in a named book of readings or for a named Hafs route; the verse stays by reference only, the kind of inclination is stated as full inclination as reported, and the lesson draws no judgement about any canonical reading.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-033",
+   "severity": "medium",
+   "location": "Lesson 9.1 (PDF pp. 299–306); Author and books; Ibn Khaldun anecdote",
+   "summary": "The famous remark is characterized as a tribute to a late handbook, although the course's own paraphrase concerns Ibn Hishām the grammarian; the Muqaddima reports what Ibn Khaldūn heard while in the Maghrib.",
+   "decision": "fixed",
+   "reason": "Partial. 9.1 now presents Ibn Khaldun's remark as his report, heard in the Maghrib, of an Egyptian grammarian's reputation, not as praise of the Mughni as a handbook, and states that the course cites it through the secondary literature (Versteegh) without having verified a page of a named Muqaddima edition; the 'tribute to a late handbook' wording was removed.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-034",
+   "severity": "medium",
+   "location": "Lesson 9.2 (PDF pp. 307–314); Special features of hamza, Qurʾan 12:109",
+   "summary": "The lesson identifies an interrogative/conjunction example at 12:109 and describes the content of the question without giving a precise named grammatical analysis.",
+   "decision": "fixed",
+   "reason": "Partial. The content description of 12:109 ('a question about whether people have travelled the earth and seen') was removed; the verse is kept by reference with the construction (hamza before a conjunction) and a note that no named analysis of the verse was verified. The general two-view account of the construction, already attributed in the lesson, was left as it was.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-035",
+   "severity": "medium",
+   "location": "Lesson 9.3 (PDF pp. 315–322); Light an; verse references 2:184 and 12:96",
+   "summary": "These verse-specific examples of maṣdariyya an and redundant an are given with broad source attribution only.",
+   "decision": "fixed",
+   "reason": "Partial. Ibn 'Aqil's chapter on the subjunctive does not cite 2:184 or 12:96, and no named analysis was verified: both are now references only with the construction (an + verb as subject; an after lamma before a past verb), and the content descriptions ('a clause about fasting', 'the story of the arrival of the bearer of good news') were removed; the lesson's composed sentences carry the rules.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-036",
+   "severity": "high",
+   "location": "Lesson 9.4 (PDF pp. 323–331); Restraining ma, teaching paragraph",
+   "summary": "The lesson says adding mā to inna and its sisters stops their government without exception.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's inna chapter: ma cancels the government of inna and its sisters except layta, where government and cancellation are both allowed (laytama Zaydun qa'imun / laytama Zaydan qa'imun); al-Zajjaji and Ibn al-Sarraj allowed occasional government with the others, and al-Akhfash and al-Kisa'i transmitted innama Zaydan qa'imun, which he calls irregular. 9.4 now states the normal rule, shows both layta forms with their analyses and reports the other views with his verdict.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-037",
+   "severity": "medium",
+   "location": "Lesson 9.4 (PDF pp. 323–331); Conditional ma, nominal kinds table and test",
+   "summary": "The description says the conditional noun is an object 'or an adverb of the thing'.",
+   "decision": "fixed",
+   "reason": "9.4 no longer calls conditional ma 'an adverb of the thing': it now teaches its slot from its own verb, contrasting مَا تَقْرَأْ أَقْرَأْ (object of transitive taqra') with مَا يَحْدُثْ أَعْرِفْهُ (subject on the ordinary account, with the resumptive pronoun in a'rifhu). Temporal ma is left to the masdariyya zarfiyya kind already in the lesson.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-038",
+   "severity": "medium",
+   "location": "Lesson 9.4 (PDF pp. 323–331); Redundant ma, Qurʾan 3:159",
+   "summary": "The passage explicitly says the commentators who read mā as redundant are cited, but it gives only [mughni], not the name and precise position of an analyst; this example was not specifically recorded in Round 1.",
+   "decision": "fixed",
+   "reason": "Partial. 3:159 is now a reference only with the construction (ma between a preposition and its noun); the claim that named commentators are cited with it and the content gloss ('a clause on mercy') were removed, no named analysis is claimed, and the lesson distinguishes the redundant ma's lack of government (the preposition still governs) from any emphatic function attributed to it.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-039",
+   "severity": "medium",
+   "location": "Lesson 10.2 (PDF pp. 340–347); Five prepositions; introductory universal attachment rule",
+   "summary": "The opening says every preposition-and-noun phrase attaches to a verb or equivalent, but this very lesson includes the redundant bāʾ and min, which 11.4 treats as exceptions.",
+   "decision": "fixed",
+   "reason": "10.2 now states the attachment rule for non-redundant prepositions only and flags the redundant ba' and min as attaching to nothing, with the noun after them keeping its own place (agent, predicate, object), forward-referenced to 11.4; the existing examples (laysa Zaydun bi-qa'imin, ma ja'ani min ahadin) already show the retained place.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-040",
+   "severity": "high",
+   "location": "Lesson 10.4 (PDF pp. 355–361); Six conjunctions, connected am and worked teaching paragraph",
+   "summary": "The teaching paragraph says connected am follows the hamza of equalisation and asks which of two.",
+   "decision": "fixed",
+   "reason": "10.4 now teaches connected am in two settings: after the hamza of equalisation (سَوَاءٌ عَلَيَّ أَحَضَرْتَ أَمْ غِبْتَ, no question or answer, the clauses standing for verbal nouns) and after the interrogative hamza of specification (أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟, answered by naming one). The reviewer's Mughni volume and page locator was not verified and is not cited.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-041",
+   "severity": "medium",
+   "location": "Lesson 10.4 (PDF pp. 355–361); Lawla with a pronoun, description of the disagreement",
+   "summary": "The lesson contrasts Sibawayh's genitive 'in form' with others' nominative 'in place' as if these were exclusive descriptions.",
+   "decision": "fixed",
+   "reason": "Verified in Ibn 'Aqil's chapter on the prepositions: for lawlaka, Sibawayh makes lawla a preposition governing only pronouns (pronoun genitive); al-Akhfash puts the pronoun in the nominative place as subject; al-Mubarrad says the construction is unattested (lawla anta), which Ibn 'Aqil rejects with poetry. 10.4 now gives the three views with holders and a full composed example, distinguishing governor, place and form; the aqil source description now names that chapter.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-042",
+   "severity": "medium",
+   "location": "Lesson 11.2 (PDF pp. 370–378); What it means to have a place, example Zaydun qama abuhu",
+   "summary": "The single-word replacement qa'imun changes the subject of standing from Zayd's father to Zayd.",
+   "decision": "fixed",
+   "reason": "The replacement test in 11.2 now uses Zaydun yaqumu / Zaydun qa'imun, and tests Zaydun qama abuhu by زَيْدٌ قَائِمٌ أَبُوهُ, with the participle taking abuhu as agent; it adds that the test checks syntactic function, not identity of tense or aspect.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-043",
+   "severity": "medium",
+   "location": "Lesson 11.2 (PDF pp. 370–378); Explanatory sentences, ishtighal example",
+   "summary": "The text presents the no-place analysis as uniform, whereas Ibn Hishām expressly records al-Shalawbīn's disagreement that explanatory clauses take the status of what they explain.",
+   "decision": "fixed",
+   "reason": "Partial. 11.2 now labels the no-place parse of the explanatory clause in ishtighal as the standard analysis and reports that al-Shalawbin is said to have held that an explanatory sentence takes the status of what it explains. The reviewer's locator (Mughni, second part, al-jumla al-mufassira) was not verified at a page; the report is given as unverified, with the reader sent to that discussion.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-044",
+   "severity": "medium",
+   "location": "Lesson 11.2 (PDF pp. 370–378); Parenthetical evidence at 56:76",
+   "summary": "The lesson invokes the verse twice as an example of parenthesis but gives a collective attribution, not a named commentator's parsing.",
+   "decision": "fixed",
+   "reason": "Partial. Both mentions of 56:76 now give the reference and the syntactic label only (a law clause analysed as parenthetical within an oath construction); the English rendering 'if you knew' and the collective attribution to 'the commentators and grammarians' were removed, and the lesson states that no named grammarian's parsing was verified at a page.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-045",
+   "severity": "high",
+   "location": "Lesson 11.3 (PDF pp. 379–386); The definite that is not pure, Qurʾan 36:37",
+   "summary": "The verse is assigned an adjective analysis as the commentators' reading, even though the lesson's own general rule allows either state or adjective for semantically indefinite definites.",
+   "decision": "fixed",
+   "reason": "Partial. 36:37 is now a reference only: the lesson gives the two analyses the general rule allows (adjective, because the article marks the kind, or state), says the adjective analysis is the one the verse is usually cited for, states that no named analyst was verified at a page, implies no consensus, and distinguishes possible analyses from transmitted readings. The commentators' attribution was removed.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-046",
+   "severity": "medium",
+   "location": "Lesson 11.3 (PDF pp. 379–386); Worked example, Q7 model and genitive-place rule",
+   "summary": "The lesson's practice mainly identifies the adjective, state and object; the two kinds of dependent sentences and the linked jussive response are introduced but not practised in the same full parsing format.",
+   "decision": "fixed",
+   "reason": "11.3 now adds worked items for the linked jussive response (إِنْ تَدْرُسْ فَأَنْتَ نَاجِحٌ), a clause joined to a single word and a clause joined to a clause, and a new unseen exercise q8 with reasoned rubric for each slot, including the Zaydun yaktubu check. Structural (exercise added).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-047",
+   "severity": "medium",
+   "location": "Lesson 12.1 (PDF pp. 396–403); Case-study examples, explanatory an",
+   "summary": "The example kataba ilayhi an uktub ilayya is described in the review card as coming after 'a verb of saying'.",
+   "decision": "fixed",
+   "reason": "12.1 now describes the explanatory an as following a clause with the sense of saying but not its letters, contrasts kataba ilayhi an uktub ilayya with qultu lahu: uktub ilayya (direct quotation), and updates the q option and the review card. Structural (option text changed).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-048",
+   "severity": "medium",
+   "location": "Lesson 12.2 (PDF pp. 404–411); Worked example 1, ma likened to laysa",
+   "summary": "The explanation says the ordinary rule makes 'a particle govern nothing', which contradicts the entire treatment of prepositions, inna and other governing particles.",
+   "decision": "fixed",
+   "reason": "Worked example 1 of 12.2 now limits the non-governing statement to this negative ma on the Tamimi analysis of lesson 4.2, with the Hijazi analysis licensing government by resemblance to laysa, and notes that many particles govern.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-049",
+   "severity": "medium",
+   "location": "Lesson 12.3 (PDF pp. 412–420); Worked example 3, kitabun akharu",
+   "summary": "The key gives the pattern afʿal alone as the reason for عدم الصرف of آخر.",
+   "decision": "fixed",
+   "reason": "Worked example 3, the q5 model and its rubric now give the two causes of akharu's diptote status (adjectivehood and the verbal pattern af'al), state the visible damma and the absence of nunation separately, and distinguish ukhar (adjective and deviation of form). Structural (rubric changed).",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  },
+  {
+   "id": "ASP410-R2-050",
+   "severity": "medium",
+   "location": "Lesson 12.3 (PDF pp. 412–420); Worked example 5, question mā hādhā al-kitāb",
+   "summary": "The key says hādhā is 'in the place of the nominative' and notes both possible parses, but never states the syntactic slot of interrogative mā on the alternative reading.",
+   "decision": "fixed",
+   "reason": "Worked example 5 now gives the slots on both analyses: ma interrogative, built on the sukun, in the place of the nominative as fronted predicate, and hadha demonstrative, built, in the place of the nominative as delayed subject; and the reverse on the alternative, presented as an alternative to test with no named holder verified.",
+   "commit": "6ffc4a78e1fce0075f2860545d52d549536ec40d"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02 (c2: classify item text changed)",
+   "02-04 (pre2: prompt and item changed; q5: option changed; q6: rubric changed)",
+   "03-01 (c1: item changed; q1: cloze text changed; q2: option changed; q5: prompt and option changed; q6: rubric changed)",
+   "03-03 (q7: rubric changed)",
+   "03-04 (pre1: option changed; c1: categories and items changed)",
+   "04-01 (c1: prompt and items changed; c2: item changed; q2: option changed)",
+   "04-02 (c1, c2: items changed; q3: order steps changed)",
+   "04-04 (c2: categories and items changed; q1: cloze text changed; q6: rubric changed)",
+   "05-02 (q7: rubric changed)",
+   "06-02 (c2: item changed; q6: rubric changed)",
+   "06-03 (c2: match pair changed; q2: option changed; q7: rubric changed)",
+   "06-04 (c2: order item changed; q6, q7: rubrics changed)",
+   "07-02 (q1: cloze text changed; q5: prompt and options changed)",
+   "07-03 (c1: item changed; q6: rubric changed)",
+   "07-04 (pre1: option changed)",
+   "08-02 (c1: match answer changed)",
+   "08-03 (c2: classify item changed; q2: option changed; q5: match answer changed; q6: rubric changed)",
+   "08-04 (q3: classify item feedback changed)",
+   "10-04 (c1: two classify items replaced)",
+   "11-02 (c2: classify feedback changed)",
+   "11-03 (q8: new respond exercise added after q7)",
+   "12-01 (c2: correct option text changed)",
+   "12-03 (pre2: option changed; q2: option changed; q6: rubric changed)"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
