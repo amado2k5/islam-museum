@@ -707,7 +707,7 @@ ARB301 taught you the three sciences of rhetoric from al-Qazwini's handbook. Thi
 
 #### SSP510: Astronomy and instruments: tables, timekeeping, the qibla and the astrolabe
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 36 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 40 written · requires SCI301, SSP410
 
 *Compute as the astronomers of Baghdad, Cairo, Maragha and Samarqand computed, build an astrolabe plate for your own latitude, and say at each step what is historical model and what is modern astronomy.*
 
@@ -767,7 +767,7 @@ This course adds no new subject. It asks what remains of the courses you have ta
 
 #### SKL501: Advanced communication and scholarly criticism
 
-core · 80 hours · 48 lessons, 44 written · requires RES401, SEM501
+core · 80 hours · 48 lessons, 48 written · requires RES401, SEM501
 
 *Review a piece of research fairly, revise your own under review, and say the same thing well to three different audiences.*
 
