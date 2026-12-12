@@ -715,7 +715,7 @@ This course teaches mathematical astronomy as it was practised from the third/ni
 
 #### SSP511: Optics and engineering: light, sight, balances and machines
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 44 written · requires SCI301, SSP410
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 48 written · requires SCI301, SSP410
 
 *Repeat the experiments of Ibn al-Haytham and Kamal al-Din al-Farisi and work through the machines of the Banu Musa, al-Khazini and al-Jazari, with every result measured or computed and every modern explanation labelled.*
 
