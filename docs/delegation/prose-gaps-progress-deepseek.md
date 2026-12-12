@@ -394,3 +394,4 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **10 Dec 2026, packet `deepseek-work-129` (4 event pages).** Anatolia, Nubia, the Somali interior and eastern Anatolia.
 - **11 Dec 2026, packet `deepseek-work-130` (4 event pages).** Egypt twice, Sinai and the Aegean.
 - **11 Dec 2026, packet `deepseek-work-131` (4 event pages).** The Caucasus, Sicily, Armenia and the Balkan frontier.
+- **11 Dec 2026, packet `deepseek-work-132` (4 event pages).** Aquitaine, Palestine, the Caspian and the Adriatic.

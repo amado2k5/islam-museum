@@ -19,6 +19,7 @@ open a new block on top with the new version and today's date.
 - The traffic page's ranking milestone now renders the latest verified Tranco reading from the traffic data (rank 332,377, list of 10 December 2026) instead of the hard-coded 7 December figure, in all seven languages; future daily ranking updates will surface on the page at the next deploy without a code change. The 7 December analytics snapshot itself is unchanged.
 
 ### Added
+- Four event pages from the records' own sides and dates: Bordeaux (732, al-Ghafiqi's Andalusian army and Eudo's Aquitainians), Gaza (1516, the Ottomans and the Mamluks), Gorgan (1223, the Mongols and the Khwarazmian state) and Gradac (1666, the Ottomans and Venice).
 - Four event pages from the records' own sides and dates: Enguri (1855, the Ottomans and Russia), Enna (835, the Aghlabids and Byzantium), Ercis (1395, the Qara Qoyunlu and the Timurids) and Dranginai (1040, Byzantium and the Zirids).
 - University: ARB401 (Arabic VII: advanced primary-source reading) is released in the repository after the two-round ChatGPT review and AI revision of its English text: 155 findings are logged and fixed, including 11 explicitly partial verification-limited fixes; no scholar or other person reviewed it, no translations were updated, and nothing is deployed.
 - Four event pages from the records' own sides and dates: El Lahun and El Salheya (1798, the First French Republic and the Ottomans), El Tor (1541, the Ottomans and Portugal) and Elli (1912, the Greek and Ottoman navies).
