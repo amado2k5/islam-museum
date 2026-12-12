@@ -243,7 +243,7 @@ HIS201 ended about 390/1000 with one caliphate become several states. In the fiv
 
 #### QUR202: Qur'anic sciences II: methods of tafsir and an overview of the readings
 
-core · 80 hours · 48 lessons, 0 written · requires QUR201
+core · 80 hours · 48 lessons, 4 written · requires QUR201
 
 *How commentators work and why they differ, from two classical treatises on principles, and what the canonical readings are, described with care.*
 
@@ -817,7 +817,7 @@ This is the last course of the Society, ethics and community track and it carrie
 
 #### FSP512: Contemporary published case analysis
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 20 written · requires USL302, FSP410, FSP510, FSP511
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 24 written · requires USL302, FSP410, FSP510, FSP511
 
 *Published resolutions and fatwas read as texts: how they are built, how they reason, and where two of them part. No ruling is given.*
 
