@@ -243,7 +243,7 @@ HIS201 ended about 390/1000 with one caliphate become several states. In the fiv
 
 #### QUR202: Qur'anic sciences II: methods of tafsir and an overview of the readings
 
-core · 80 hours · 48 lessons, 44 written · requires QUR201
+core · 80 hours · 48 lessons, 48 written · requires QUR201
 
 *How commentators work and why they differ, from two classical treatises on principles, and what the canonical readings are, described with care.*
 
@@ -483,7 +483,7 @@ Instructional design is the craft of arranging what a learner meets, in what ord
 
 #### ESP410: Sociology of Muslim societies: theories, debates and evidence
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 8 written · requires SOC301, RES401
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 12 written · requires SOC301, RES401
 
 *Read Ibn Khaldun closely, test the great sociological theories of religion against Muslim societies and their critics, and learn to weigh rival explanations with published studies and public data.*
 
