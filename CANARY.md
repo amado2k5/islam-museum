@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- Elective SSP510 (astronomy and instruments), module 6, the qibla as a problem of the sphere: four 70-minute lessons on the three inputs and longitude from a lunar eclipse after al-Biruni's Tahdid; the approximate construction King associates with al-Battani and where it fails; al-Biruni's exact method at Ghazna restated as a modern formula; and al-Khalili's universal table, the sacred-geography schemes and King's explanation of varied mosque orientations. Historical and modern coordinates are labelled; the course sets no mosque's qibla. Written in full; review by AI is pending.
 - Open Islamic Education podcast feed: a new public podcast feed (`/podcast/university-feed.xml`) with cover art carries the free course discussion episodes for Apple Podcasts and Spotify, each episode linking to its exact course page at university.islam.museum with the AI-generation disclosure.
 
 ### Fixed
