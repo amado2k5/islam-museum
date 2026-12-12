@@ -243,7 +243,7 @@ HIS201 ended about 390/1000 with one caliphate become several states. In the fiv
 
 #### QUR202: Qur'anic sciences II: methods of tafsir and an overview of the readings
 
-core · 80 hours · 48 lessons, 4 written · requires QUR201
+core · 80 hours · 48 lessons, 8 written · requires QUR201
 
 *How commentators work and why they differ, from two classical treatises on principles, and what the canonical readings are, described with care.*
 
@@ -635,7 +635,7 @@ This is a course of study, not of training. It teaches you to read the classical
 
 #### ESP511: Economics and institutions: rules, contracts and endowments in Muslim societies
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 8 written · requires ECO401, SOC301, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 12 written · requires ECO401, SOC301, ESP410
 
 *Study how taxes, partnerships, endowments, guilds and money actually worked, from documents and data, weigh the debate on long-run economic change, and examine modern Islamic finance and zakat as institutions.*
 
