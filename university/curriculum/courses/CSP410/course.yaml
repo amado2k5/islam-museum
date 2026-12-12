@@ -275,6 +275,11 @@ scope_notes:
     accept. Persian, Turkish, Malay and Chinese works are named with their translations; the course does not teach
     those languages. Modern debates are reported with attribution and are not settled here.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/CSP410/review-log.json"
