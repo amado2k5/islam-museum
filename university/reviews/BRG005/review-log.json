@@ -1,0 +1,1462 @@
+{
+ "course": "BRG005",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 155,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T14:24:48Z",
+  "chat_ended": "2026-12-12T14:41:26Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (107 findings): ChatGPT extracted all 155 pages and considered the specification and all 24 lessons in a detailed first pass. Round 2 (47 findings, ids BRG005-R2-*): a deeper pass at our request; modules 4 to 6 re-read in full text, modules 1 to 3 revisited selectively. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (publisher and catalogue pages for The Craft of Research, Weston and Turabian, the Met collection API, Crossref, Open Library, an Islamweb transcription of al-Qurtubi); unverified dates and locators were left out.",
+  "review_file": "reviews/BRG005/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/BRG005/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 2,
+   "high": 30,
+   "medium": 104,
+   "low": 18
+  },
+  "total": 154,
+  "by_decision": {
+   "fixed": 153,
+   "rejected": 0,
+   "deferred-low": 1
+  }
+ },
+ "issues": [
+  {
+   "id": "BRG005-001",
+   "severity": "high",
+   "location": "Spec pp. 2–11; all modules",
+   "summary": "Optional entry unit has no prerequisites but pre-tests repeatedly assume BRG002, BRG003 and BRG004 (1.1, 1.3, 2.1, 3.2, 3.3, 5.3).",
+   "decision": "fixed",
+   "reason": "Course description now says no earlier bridge unit is required, that lessons restate what is needed from BRG002-BRG004, and that a pre-test question one cannot answer is a signal, not a penalty; the lesson pre-tests already carry a one-line recap in their explanations (1.3 pre2 explanation also corrected).",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-002",
+   "severity": "high",
+   "location": "Spec pp. 2–11; 4.4",
+   "summary": "Authentic task promises two or three supplied short sources for each question, but lesson 4.4 provides reading titles or broad chapters, several purchase/library-only, not the texts.",
+   "decision": "fixed",
+   "reason": "Partial. The authentic brief no longer promises supplied short sources: it says the readings are named in lesson 4.4 with details and suggested chapters, that the texts themselves are not yet supplied, and that 4.4 explains how to proceed with a library, a free copy or neither (4.4 revised to match). A licensed source packet cannot be created here.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-003",
+   "severity": "medium",
+   "location": "Spec pp. 3–8; all modules",
+   "summary": "Practice counts are specified but the PDF does not supply the full promised sets; workshops tell learners to confirm completion without giving missing items.",
+   "decision": "fixed",
+   "reason": "Partial. The formative text now states that module practice descriptions give the full planned sets, that lessons supply part of each set now and the rest is planned; lesson 'This module's practice' sections that asked learners to confirm completion of unsupplied items were reworded. The missing items themselves are not written.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-004",
+   "severity": "medium",
+   "location": "Spec pp. 2–11; 4.2, 6.1",
+   "summary": "25-hour total is exactly 24×40 + 6×50 + 180 + 60 minutes; however authentic work is developed within workshops and 6.1 alone recommends two hours for a draft in a 40-minute workshop.",
+   "decision": "fixed",
+   "reason": "Formative assessment now gives the breakdown (24 x 40 min lessons = 16 h, 6 x 50 min practice = 5 h, essay and trail 180 min including drafting and revising, final check 60 min = 25 h), calls them estimates, and says short sessions and extra time are fine; 6.1 now says drafting time is a suggestion, in any number of sittings, and is study time outside the lesson's forty minutes.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-005",
+   "severity": "medium",
+   "location": "Spec pp. 5, 10–11; 4.2, 4.4",
+   "summary": "Nothing is timed, but outlining tasks say in ten minutes; beginners may read that as a speed requirement.",
+   "decision": "fixed",
+   "reason": "Module 4 practice line and lessons 4.2/4.4 now give 'about ten minutes, if you like' as a suggestion, not a time limit; formative text says any time mentioned is a suggestion.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-006",
+   "severity": "high",
+   "location": "Spec pp. 10–11; 6.1–6.4",
+   "summary": "The assessment blueprint describes a final check and alternate retake material, but no actual final questions, source passage, five reference corrections, answer set or retake variant appears in the supplied PDF.",
+   "decision": "fixed",
+   "reason": "Partial. Final-check description now says its questions and retake material are planned and not yet published, that lesson 6.4 and the portfolio serve as the self-check until then, and that O4 is assessed mainly through the essay task, the paragraph testing it only in part. No item bank written.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-007",
+   "severity": "high",
+   "location": "Spec pp. 10–11; 6.1–6.4",
+   "summary": "Authentic rubric and workshop response models chiefly evaluate a learner's report of drafting and editing rather than the draft or actual changes; an account of writing can pass without demonstrating writing.",
+   "decision": "fixed",
+   "reason": "Partial. Authentic brief item four now requires each of the three changes to be shown by copying the before and after passage from the learner's own draft; 6.2 and 6.4 response tasks and rubrics ask for quoted before/after excerpts rather than a report. No full annotated exemplar essay added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-008",
+   "severity": "medium",
+   "location": "Spec pp. 10–11; 4.4, 6.4",
+   "summary": "Repeated 'hand in' language suggests a submission mechanism or recipient not explained in this autonomous course.",
+   "decision": "fixed",
+   "reason": "'Hand in' replaced throughout the brief and lessons with keeping the items in one's own study portfolio (a folder on a device or on paper), with an explicit statement that no one collects or marks them; rubric level 'handed in as final' reworded.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-009",
+   "severity": "medium",
+   "location": "Spec p. 8; 2.4–6.4 [booth]",
+   "summary": "The 2016 fourth edition of The Craft of Research repeatedly credits only Booth, Colomb and Williams, omitting Joseph Bizup and William T.",
+   "decision": "fixed",
+   "reason": "Verified on the BiblioVault record and a library catalogue (Urbe University Koha) that the 2016 fourth edition is by Booth, Colomb, Williams, Joseph Bizup and William T. FitzGerald. All lesson source entries and Going further labels for the 4th ed. and course reading r5 now name all five; the 1995 first edition stays with three authors.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-010",
+   "severity": "medium",
+   "location": "Spec p. 8; 3.1–3.4 [weston]",
+   "summary": "The fifth edition of A Rulebook for Arguments is listed as 2017; publisher dates it February 2018.",
+   "decision": "fixed",
+   "reason": "Verified on the Hackett publisher page: 5th ed. February 2018. Course reading r6 and every lesson source entry changed from 2017 to 2018.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-011",
+   "severity": "low",
+   "location": "Spec pp. 8–10; 1.1, 2.3, 2.4",
+   "summary": "Calling Williams the 'best' book and identifying summary as 'most useful' or quotation as 'easiest' presents subjective judgments as facts.",
+   "decision": "fixed",
+   "reason": "Reading r7 note and 1.1 Going further no longer call Williams 'the best' book; 2.3 and 2.4 superlatives about summary and quotation softened to purpose-dependent wording.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-012",
+   "severity": "medium",
+   "location": "Spec pp. 8–10; 2.3, 5.2",
+   "summary": "Glossary defines quotation as words inside quotation marks, excluding the block form later taught; list of sources defined as everything drawn on whereas 5.2 prescribes cited works only.",
+   "decision": "fixed",
+   "reason": "Glossary: quotation now covers inline marks or an indented block; list of sources now states the unit's convention (every cited work and only those), matching 5.2.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-013",
+   "severity": "medium",
+   "location": "1.1 pp. 12–17; pre1, q3, worked example",
+   "summary": "Bloom is named in the correct pre-test answer without a lesson source entry or page.",
+   "decision": "fixed",
+   "reason": "Partial. Bloom, Paper Before Print (metadata checked on Open Library) added to 1.1 sources and Going further, and pre1's explanation identifies him; no page given since none was checked. The House of Wisdom worked-example sentence is now labelled invented, with the lesson making no claim that scholars hold the view.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-014",
+   "severity": "medium",
+   "location": "1.1 pp. 14–15; plain sentence",
+   "summary": "Rewrite claims to keep every idea, but turns 'were able to be produced' (possibility) into 'were produced' (actual occurrence).",
+   "decision": "fixed",
+   "reason": "Plain sentence now keeps the modal ('many books could be produced'), the bullet list matches, and both sentences are labelled invented style examples, not checked facts about Baghdad.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-015",
+   "severity": "low",
+   "location": "1.1 pp. 15–16; q3",
+   "summary": "Plain 'Paper spread west from Central Asia' and padded counterpart omit Central Asia in the latter, so not equivalent in information.",
+   "decision": "fixed",
+   "reason": "Padded version of q3 now includes 'from Central Asia', so the pair carries the same proposition.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-016",
+   "severity": "medium",
+   "location": "1.2 pp. 18–23; pre2",
+   "summary": "Ibn Battuta's visit to China is treated as an established fact despite debate about the account's extent and authenticity.",
+   "decision": "fixed",
+   "reason": "Pre-test now uses Ibn Battuta's journey to Egypt instead of China, avoiding the debated China account.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-017",
+   "severity": "medium",
+   "location": "1.2 pp. 19–22; overloaded sentence, hospital model",
+   "summary": "Rewrites strengthen claims: 'under the patronage of a vizier' becomes 'a vizier founded', and 'important for training' becomes 'trained doctors'.",
+   "decision": "fixed",
+   "reason": "Worked example now keeps 'under a vizier's patronage' (passive, actor not named) and 'mattered for' instead of 'trained doctors', with steps explaining why; the al-Biruni overloaded example is labelled a sentence-shape exercise whose details would need a source in an essay (partial: itinerary not verified).",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-018",
+   "severity": "high",
+   "location": "1.2 pp. 19–23; c3, exact word, review cards",
+   "summary": "Matching vague words to 'over two hundred letters', 'earliest surviving', 'forty' or an exact century encourages invention of precision.",
+   "decision": "fixed",
+   "reason": "Added a rule that an exact word is used only when the source supports it ('many' is honest when no number is known); c3 explanation and the Draft 3 note say each added century, city or cause must be checked, otherwise keep the plainer Draft 2.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-019",
+   "severity": "medium",
+   "location": "1.2 pp. 19–23; c2, q3, cards; 1.4, 6.2, 6.4",
+   "summary": "Breath-based sentence length and required reading aloud are not reliable or universally accessible tests; speech, respiratory, reading and language differences confound the result.",
+   "decision": "fixed",
+   "reason": "Reading aloud made optional throughout 1.2, 1.4 (and 6.2, 6.4): a silent test (underline subject-verb pairs, read slowly in silence) is offered as equally valid; cloze items, order steps, summaries and cards that required breath or aloud reading were reworded.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-020",
+   "severity": "medium",
+   "location": "1.2 pp. 18–23; 6.2, 6.4",
+   "summary": "Actor-as-subject and verb-over-noun guidance becomes categorical in summaries/cards.",
+   "decision": "fixed",
+   "reason": "1.2 now presents subject-as-actor and verb-over-noun as defaults, with a valid passive (unknown actor) and a useful nominalisation, and a warning not to name an actor the source does not name; summary reworded.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-021",
+   "severity": "low",
+   "location": "1.3 pp. 24–25; pre2; 2.1 pre2",
+   "summary": "Feedback says author names belong in references, not in opening sentences.",
+   "decision": "fixed",
+   "reason": "1.3 pre2 feedback now says a paragraph may open with an author's name when that author's view is its point.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-022",
+   "severity": "medium",
+   "location": "1.3 pp. 25–29; 1.4, 6.4",
+   "summary": "100–150 words is presented as a typical academic paragraph and fixed four-part ordering is repeatedly tested; later review insists link is a mandatory final part although 1.3 allows optional closing sentences.",
+   "decision": "fixed",
+   "reason": "1.3 labels 100-150 words and the four-part order as this unit's practice scaffold, not a genre rule; q4 explanation says reason and example may swap and the closing sentence is optional; summary and card reworded.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-023",
+   "severity": "medium",
+   "location": "1.3 pp. 26–28; c2, source paragraph, q6",
+   "summary": "Paper affordability, booksellers' markets and intergenerational student access are asserted with no actual historical evidence; a market's existence alone cannot prove cheaper prices.",
+   "decision": "fixed",
+   "reason": "1.3 Read the source note now says the paper/market/student claims are simplified illustrations, not checked findings, and that a market alone does not prove falling prices (c2 feedback too); the hajj model is labelled a practice paragraph with each general statement marked [reference needed].",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-024",
+   "severity": "medium",
+   "location": "1.3 pp. 27–28; worked waqf example",
+   "summary": "Waqf is described as necessarily permanent with income continuing after death, generalizing a legal/institutional form whose treatment varies; temporary endowments are recognized in some juristic treatments, and historical income can lapse.",
+   "decision": "fixed",
+   "reason": "Worked waqf example now describes 'many waqfs' as lasting endowments whose income 'could' continue, notes that the schools of law treat permanence differently and that income could lapse, and says legal details would be attributed to a named school and source; no ruling given.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-025",
+   "severity": "low",
+   "location": "1.3 p. 27; q2",
+   "summary": "Market opening after dawn and closing at sunset is presented as an established general feature of 'a Muslim city' without city, period or evidence.",
+   "decision": "fixed",
+   "reason": "q2 now concerns an explicitly invented town, with feedback noting that real market hours varied by place and period.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-026",
+   "severity": "high",
+   "location": "1.4 pp. 31–35; worked example, q3, q6",
+   "summary": "'Papyrus grew only in Egypt' is false as a botanical statement and appears in multiple answers.",
+   "decision": "fixed",
+   "reason": "Verified via Wikipedia (Cyperus papyrus, native throughout Africa; the Kew page itself refused automated access) that the plant is not confined to Egypt. Worked example, q3, q4 and q6 model no longer say papyrus grew only in Egypt; they speak of a wetland reed, most famously from the Nile valley, and the worked example warns that 'only in Egypt' would be false.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-027",
+   "severity": "high",
+   "location": "1.4 pp. 31–35; source and worked example; 3.4–6.1",
+   "summary": "Bloom's account of Talas is sensibly qualified, but 'late eighth century' Baghdad manufacture/mills, relative prices, raw-material cost, and student ownership are repeatedly given as his documented findings without exact passages.",
+   "decision": "fixed",
+   "reason": "Partial. 1.4 now says the three points are the course's simplified summary of Bloom's story, not matched to pages, and tells learners to find each page and narrow unsupported points; the model paragraph's note says each [Bloom, page] mark is an unchecked page. Bloom's edition was not opened, so no page or price detail was added; the q6 model's ownership claims softened and marked [reference needed].",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-028",
+   "severity": "medium",
+   "location": "1.4 pp. 32–34; workshop and q6",
+   "summary": "Workshop expects all three 80–130-word paragraphs but final response only asks for second and third; the supplied model has roughly 145 words across both, below the suggested 80 each and possibly the 150-word minimum depending on counting.",
+   "decision": "fixed",
+   "reason": "q6 prompt now asks learners to write their own first paragraph too; the model labels Paragraph 2 and Paragraph 3 and carries the shortened-model label, since it is below the 150-word minimum.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-029",
+   "severity": "medium",
+   "location": "2.1 pp. 36–41; summary steps/cards",
+   "summary": "'Quarter or less' and writing from memory are treated as defining rules, and the source passage labelled about 300 words is only about 235–240 words.",
+   "decision": "fixed",
+   "reason": "2.1 now ties length to purpose (quarter or less is this unit's practice guide), offers writing from notes or working side by side as accessible alternatives to writing from memory, and relabels the passage as about 250 words (counted: 242); the 2.1 English objective changed to 'about 250 words in about 50'.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-030",
+   "severity": "high",
+   "location": "2.1 pp. 38–40; source, worked example, q6",
+   "summary": "AI-authored Kennedy-derived passage is correctly marked non-verbatim, but learner is told to add a reference to Kennedy's book even if only the course passage was read; this contradicts 5.4's indirect-source rule.",
+   "decision": "fixed",
+   "reason": "Worked example step 6 now cites the course text as the consulted source and attributes Kennedy's view indirectly ('as summarised in the course text', the 5.4 form), citing his book only after checking it; no chapter/page added because none was checked.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-031",
+   "severity": "medium",
+   "location": "2.1 pp. 38–40; Baghdad passage and c3",
+   "summary": "Specific claims about site health, trade-driven growth, population and Baghdad's size are attributed broadly to Kennedy chapter 1 without passage locators or distinguishing reported founding narratives from historical conclusions.",
+   "decision": "fixed",
+   "reason": "Partial. Kennedy source entry no longer claims chapter 1; the passage now hedges population ('some historians estimate') and size ('probably among the largest cities of its time'), and the note says site motives are reported reasons from founding accounts, population figures are debated estimates, and details are not matched to Kennedy's pages. No locators added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-032",
+   "severity": "high",
+   "location": "2.2 pp. 43–47; steps and cards",
+   "summary": "Rule to rewrite any run of three or four identical words is not a recognized plagiarism threshold and creates false positives on common phrases; also encourages superficial evasion.",
+   "decision": "fixed",
+   "reason": "The three-or-four-word rule is removed from steps, order item, match item and card; 2.2 now says there is no fixed matching-word threshold, that ordinary shared expressions may stay, and that distinctive wording or sentence pattern must be rewritten or quoted with the source.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-033",
+   "severity": "medium",
+   "location": "2.2 pp. 43–47; definition and quizzes",
+   "summary": "Paraphrase is reduced to one idea at about the same length.",
+   "decision": "fixed",
+   "reason": "Paraphrase now defined by keeping the detail of an idea or short passage, often similar in length but not fixed; table, cloze (bank 'length' replaced by 'detail'), summary and cards revised.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-034",
+   "severity": "low",
+   "location": "2.2 p. 46; q6 model",
+   "summary": "Model says it changed cause/effect structure of calendar example, but both original and paraphrase run cause (lunar) to effect (seasonal movement).",
+   "decision": "fixed",
+   "reason": "q6 model now describes the actual change: the cause moved from a main clause into an initial because-clause, cause-effect order unchanged but sentence pattern new.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-035",
+   "severity": "medium",
+   "location": "2.2 pp. 43–46; model examples",
+   "summary": "Paper example C converts 'ordinary scholars' to 'scholars of modest means', a stronger socioeconomic claim, and adds making/using books.",
+   "decision": "fixed",
+   "reason": "Example C keeps 'ordinary scholar' and 'could' (no 'modest means', no added making/using); q1 correct option keeps 'often' as 'frequently'; hospital paraphrase keeps 'often' as 'commonly' and 'allowed them to' as 'were able to', with the note explaining.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-036",
+   "severity": "critical",
+   "location": "2.3 pp. 50, 52–53; scripture conventions and summary",
+   "summary": "Explicitly permits quoting an English Qur'an translation (example mentions Pickthall and 2:255).",
+   "decision": "fixed",
+   "reason": "2.3 scripture bullet rewritten: the Qur'an is never typed in Arabic or English, no English translation quoted (not even a phrase) or closely paraphrased; refer by sura and verse and describe; a translator or commentator may be named as a source without reproducing the verse. The Pickthall/2:255 quoting example removed; summary line aligned. No verse text appeared in the lesson.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-037",
+   "severity": "medium",
+   "location": "2.3 pp. 49–53; quotation rules",
+   "summary": "Block quotation threshold 'more than about four lines' and fixed punctuation/omission rules are presented without distinguishing style variation; quotation reference always 'with page' excludes unpaginated sources.",
+   "decision": "fixed",
+   "reason": "Block quotation threshold now stated as this unit's rule (about five or more lines) with the note that manuals differ; reference may use another exact locator when unpaginated; dots not needed at the edges of a short phrase. The specific Turabian section number was not asserted because it was not opened.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-038",
+   "severity": "medium",
+   "location": "2.3 pp. 50–53; q4, cards",
+   "summary": "Ten-percent quotation maximum is tested as universal, and quotation-heavy work is equated with failure to think.",
+   "decision": "fixed",
+   "reason": "One-tenth figure relabelled as a local guide for this unit's short essays, not a rule of honesty or copyright, noting close readings may quote more; q4 prompt and explanation, card, summary and common mistakes aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-039",
+   "severity": "high",
+   "location": "2.3 pp. 50–52; source, worked example, q6",
+   "summary": "Invented quotations are ascribed to unnamed 'historian', 'same writer' and an endowment deed; disclaimers acknowledge fabrication but models teach pseudo-attribution.",
+   "decision": "fixed",
+   "reason": "Read the source now uses an explicitly invented practice author ('Historian A') with a note that her words are invented and must not be repeated as real; worked example uses 'Author B' and quotes the phrase intact, explaining that cutting 'a school for law, but it' would lose the contrast; q6 refers to the practice source.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-040",
+   "severity": "low",
+   "location": "2.3 p. 51; worked example step 6",
+   "summary": "Claims one quotation in an 80-word paragraph is within one tenth of an essay without counting words or specifying essay length; count is not the number of quotations.",
+   "decision": "fixed",
+   "reason": "Step 6 now counts quoted words (10) against one tenth of a 600-word essay (about 60 words) and says to count words, not quotations.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-041",
+   "severity": "medium",
+   "location": "2.3 pp. 49–53; quotation instruction",
+   "summary": "One or two sentences of a copyrighted work is presented as safe programme practice without explaining that copyright permission depends on context, amount, licence and applicable law.",
+   "decision": "fixed",
+   "reason": "The short-quotation rule is labelled a cautious course writing rule, not a legal guarantee, noting that lawfulness depends on amount, purpose, licence and law, and that citation is not permission.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-042",
+   "severity": "high",
+   "location": "2.4 pp. 54–59; c1/q4/cards",
+   "summary": "AI-produced text is uniformly classified as plagiarism, and disclosure is treated as sufficient for spelling/AI help.",
+   "decision": "fixed",
+   "reason": "2.4 now states this programme's local tool policy (learner writes the text; explanation/spelling help disclosed; tool output checked), says disclosure does not make ghostwriting acceptable, notes other institutions' differing classifications, and adds q4 items for disclosed AI ghostwriting and a translation-tool paraphrase; card revised.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-043",
+   "severity": "medium",
+   "location": "2.4 pp. 55–59; one habit, q5, worked example",
+   "summary": "Unverified claims 'most plagiarism begins in notes' and a learner's probable cause infer motive without evidence.",
+   "decision": "fixed",
+   "reason": "'Most plagiarism begins in notes' recast as a common route; q5 prompt and explanation softened; worked example no longer infers a probable cause but notes the text cannot show intent; the habit is presented as working alongside marking, paraphrase, checking and disclosure.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-044",
+   "severity": "medium",
+   "location": "2.4 pp. 56–57; 6.4 pp. 152–153",
+   "summary": "Al-Qurtubi's Arabic excerpt and translation match the introduction (V5), but no edition/volume/page is specified; his immediately following reason concerns identifying hadith sources and distinguishing reliability, not simply generic credit.",
+   "decision": "fixed",
+   "reason": "Partial. Opened the Islamweb transcription: the Arabic excerpt matches, the passage falls at part 1, p. 25, and the following sentences concern unattributed hadith in books of law and commentary leaving non-specialists unable to tell sound from weak. The source entries in 2.4 and 6.4 now give that locator (printed edition not named there); both commentaries identify him as a Maliki commentator (museum record person/al-qurtubi, citing al-Maqqari), keep the maxim as 'it is said', not a hadith, summarise the following context, and distinguish his rule (reported sayings and hadith) from modern rules for every borrowed word and idea. No printed edition, volume or page could be confirmed.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-045",
+   "severity": "medium",
+   "location": "2.4 pp. 56–57; commentary on al-Qurtubi",
+   "summary": "'Writing in Andalusia and Egypt' conflates origin/travel with the composition location of the tafsir; no biographical source supports both places of composition.",
+   "decision": "fixed",
+   "reason": "Now says he was born in al-Andalus and settled in Upper Egypt, where he wrote, citing the museum's record of him (person/al-qurtubi, drawing on al-Maqqari's Nafh al-tib).",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-046",
+   "severity": "high",
+   "location": "2.4 p. 58; q6",
+   "summary": "Al-Idrisi example labels a paraphrase honest solely from '[Bloom, page]' and a claim the wording differs; no actual source sentence or locator is supplied, and Bloom is a paper historian, not established here as the source of that map claim.",
+   "decision": "fixed",
+   "reason": "Sample 2 now uses an invented practice source (Author C) whose sentence is shown, and the model judges honesty by comparing wording, structure and support, saying a reference mark alone does not settle it; Bloom removed from the sample.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-047",
+   "severity": "medium",
+   "location": "2.4 p. 58; q6 sample 3",
+   "summary": "An exact quote in quotation marks without a reference is called plagiarism as if universally settled, though words are explicitly marked as not the learner's.",
+   "decision": "fixed",
+   "reason": "Sample 3 model now calls it incomplete attribution that many institutions treat as an integrity failure and that must be repaired, distinguishing it from unmarked copying.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-048",
+   "severity": "high",
+   "location": "3.1 pp. 60–65; 3.2 pre1/why; 4.1",
+   "summary": "Fact versus claim presented as mutually exclusive: a fact is 'settled by a source', a claim can be doubted, and a claim alone is opinion.",
+   "decision": "fixed",
+   "reason": "3.1 now explains that topic/fact/claim are working planning categories: factual statements are claims sources can usually check, facts can be disputed and sources support rather than prove; descriptive essays may have a controlling idea, and 'claim' in this unit covers arguing or organising statements. Table, card, summary and the 3.1 objective wording adjusted.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-049",
+   "severity": "high",
+   "location": "3.1 p. 61; narrowing example",
+   "summary": "Al-Battani is used as an example of astronomers working in Baghdad in the third/ninth century.",
+   "decision": "fixed",
+   "reason": "Verified on Wikipedia (al-Battani: observatory at Raqqa, observations 877-918/19, corrected some of Ptolemy's values). The narrowing example now places al-Battani's observations at Raqqa, in northern Syria, and says he corrected some of Ptolemy's values.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-050",
+   "severity": "medium",
+   "location": "3.1 pp. 62–64; worked example and q6",
+   "summary": "Ibn Jubayr book acquisition, al-Muqaddasi's Siraf links to East Africa and China, and al-Khatib's 'mainly to shorten' motive are presented as source-supported without exact passages.",
+   "decision": "fixed",
+   "reason": "Partial. The q6 model's three narrowed claims no longer assert unverified content (Siraf links to East Africa and China; hadith travel 'mainly to shorten chains'); they now claim what each source shows about its author's view, and the model says each is a claim to test, not a finding. The worked example's Ibn Jubayr claim now carries a step requiring the account to be checked before committing to it. No passages or locators added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-051",
+   "severity": "medium",
+   "location": "3.1 pp. 61–64; c2 and q6",
+   "summary": "Examples choose sweeping claims about free madrasa teaching, art making spaces feel larger and science comparisons before presenting source evidence.",
+   "decision": "fixed",
+   "reason": "c2's final step no longer claims waqfs made madrasa teaching free; it says some madrasa deeds set aside waqf income for salaries, and the explanation notes narrowing makes support possible but does not supply it; the Alhambra claim in q6 no longer asserts an effect.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-052",
+   "severity": "high",
+   "location": "3.2 pp. 67–71; c2, worked example, q6",
+   "summary": "Unnamed historian 'records falling prices' is counted checkable; worked hospital example says 'a named study and page' although both are placeholders.",
+   "decision": "fixed",
+   "reason": "3.2 c2 replaces the unnamed 'historian records falling prices' with a 'Not relevant' category item and a named-source item; the worked example now says '[secondary source, page]' is a placeholder, a plan for evidence, and distinguishes a deed's terms from practice; the hajj q6 model now lists 'evidence to look for', notes meeting scholars would not show books travelled, and calls it a search plan, not verified evidence.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-053",
+   "severity": "medium",
+   "location": "3.2 pp. 67–71; kinds of evidence and review",
+   "summary": "Primary sources are defined as closest to events and secondary sources as expert interpretation; categories mix source type, content and use.",
+   "decision": "fixed",
+   "reason": "3.2 now teaches primary/secondary as relative to the research question, with an example of one deed being both primary source and example, and says either kind must be judged on its merits.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-054",
+   "severity": "high",
+   "location": "3.2 pp. 68–71; Mali model, q5; 3.3, 4.4",
+   "summary": "Ibn Battuta's criticism alongside praise is treated as proof praise is not flattery and source is reliable; mixed evaluations alone do not establish factual reliability.",
+   "decision": "fixed",
+   "reason": "3.2 passage, note, q5 and card now say the court criticism suggests the praise is not mere flattery but does not show the reports accurate; reliability needs checks (seen or heard, when written, corroboration), and 'no fear of robbers' is his report, not an independent record. 3.3 worked example step 5 aligned; 4.4 model aligned. No specific Mali page added (Gibb and Beckingham not opened).",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-055",
+   "severity": "high",
+   "location": "3.3 pp. 73–77; source example",
+   "summary": "Example claims narrowing from 'depended on endowments' to 'endowments were necessary' although the latter is at least as strong and not established by cases of mismanagement.",
+   "decision": "fixed",
+   "reason": "3.3 passage now narrows to 'endowments helped sustain the madrasas studied here, but were not enough by themselves'; the note explains why it avoids 'necessary' and a general causal claim without comparative evidence.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-056",
+   "severity": "medium",
+   "location": "3.3 pp. 73–77; table, c3, q3",
+   "summary": "Replaces 'all' with 'most' and 'always' with 'often' mechanically.",
+   "decision": "fixed",
+   "reason": "3.3 now says not to swap quantifiers mechanically and to choose by the group and how much of it the evidence covered ('the three madrasas it describes', 'some'); table header softened; c3 'many travellers' item replaced with 'the three travellers whose accounts were examined'.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-057",
+   "severity": "medium",
+   "location": "3.3 pp. 73–77; responses to objections",
+   "summary": "Only two honest options are taught: answer or narrow.",
+   "decision": "fixed",
+   "reason": "3.3 adds withdrawing/replacing the claim and leaving the question open as honest moves, and says descriptive essays need not invent a debate; card and summary revised (3.4 pre2 reworded to 'two most common').",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-058",
+   "severity": "medium",
+   "location": "3.3 pp. 75–76; q6",
+   "summary": "Model invokes evidence from best-endowed Cairo and Damascus hospitals but only names Qalawun; no example of Damascus or other founders is supplied.",
+   "decision": "fixed",
+   "reason": "q6 model now narrows to 'at least some large foundations, such as Qalawun's, were set up by their founders' terms to treat patients without charge', drops the unsupported Damascus comparison, and separates terms from practice.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-059",
+   "severity": "medium",
+   "location": "3.4 pp. 78–83; map instructions and q6",
+   "summary": "Tool capability and layout are described as available, but PDF gives no access link or actual worked map; a textual alternative appears only in q6.",
+   "decision": "fixed",
+   "reason": "Partial. 3.4 now offers an indented text outline (keyboard and screen-reader friendly) as an equal alternative to the argument-map lab 'where it is available', with a worked outline in Learn; no claims about tool features beyond the lab registry's description. The live tool was not tested.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-060",
+   "severity": "high",
+   "location": "3.4 pp. 79–83; evidence gaps, worked example",
+   "summary": "A '[source,page]' marker is treated as an evidence box, despite explicitly not containing evidence.",
+   "decision": "fixed",
+   "reason": "3.4 now says a citation mark is a pointer, not evidence; evidence entries record what the evidence says, its locator and its checked status; the worked example marks the placeholders 'not yet checked' and flags the reply's unsupported 'usually'; q1 feedback and the q6 model aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-061",
+   "severity": "medium",
+   "location": "3.4 pp. 79–83; map rules",
+   "summary": "All reasons appear separately supporting the claim; no distinction between jointly necessary premises, independent reasons and missing warrants.",
+   "decision": "fixed",
+   "reason": "3.4 adds linked reasons, the unstated bridge (warrant) question, concession replies, and stops mechanical 'and' splitting ('food and lodging' is one statement); q4 feedback and common mistake aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-062",
+   "severity": "medium",
+   "location": "4.1 pp. 84–89; instruction table and cards",
+   "summary": "'To what extent' is defined as neither fully yes nor no, excluding justified complete acceptance/rejection; questions can have implicit or multiple instruction verbs.",
+   "decision": "fixed",
+   "reason": "4.1 table and card now say 'to what extent' allows a full, partial or minimal answer justified by evidence; Learn adds two-instruction and implicit-instruction questions; worked example step 5 aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-063",
+   "severity": "medium",
+   "location": "4.1 pp. 85–89; restatement c3 and q6",
+   "summary": "Comparison question gains 'and why' and description question gains 'what is each for'; assessment question gains comparison with other routes, which may be useful but are not necessarily asked.",
+   "decision": "fixed",
+   "reason": "4.1 now distinguishes faithful restatement from optional sub-questions; c3 correct option no longer adds 'and why' (explanation says why), and the q6 model marks the added sub-questions as optional additions.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-064",
+   "severity": "medium",
+   "location": "4.2 pp. 91–95; choose three groups",
+   "summary": "Select only groups that best support claim risks cherry-picking; contradictory notes and evidentiary limitations may be excluded before objection stage.",
+   "decision": "fixed",
+   "reason": "4.2 step 1 now sorts notes as supporting, contrary or uncertain, keeps contrary notes in view for the objection, and names cherry-picking; c1 order items, summary and a new common mistake aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-065",
+   "severity": "medium",
+   "location": "4.2 pp. 92–94; courtyard mosque worked example",
+   "summary": "Hillenbrand is invoked but absent from lesson source list; courtyard/fountain entry order is generalized and claim that each part serves a stage of prayer is inaccurate for minaret and diverse plans.",
+   "decision": "fixed",
+   "reason": "Hillenbrand (not in the source list) replaced by 'a survey of Islamic architecture'; the worked example now says plans vary and a real essay would describe one named mosque, and the guiding idea is restated descriptively (gathering and washing, the call to prayer, prayer facing the qibla) instead of 'each part serves a stage of the prayer'.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-066",
+   "severity": "medium",
+   "location": "4.2 pp. 92–94; outlines/model",
+   "summary": "Paper outline says teaching practices help but body never develops them.",
+   "decision": "fixed",
+   "reason": "Paper outline claim and conclusion now name only factors the body develops (paper, with patronage in the objection), with a note that a claim should not mention a factor the body never develops; the Baghdad q6 model drops 'defend' and the omen objection, replacing it with a fair objection about tidy later reports and a conditional reply.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-067",
+   "severity": "medium",
+   "location": "4.3 pp. 97–101; intro guidance",
+   "summary": "'Background, definitions and evidence belong in the body' conflicts with examples beginning with historical facts and contextual claims.",
+   "decision": "fixed",
+   "reason": "4.3 now allows brief sourced context or definitions in an introduction, reserving detailed evidence for the body; examples show reference marks in introductions.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-068",
+   "severity": "medium",
+   "location": "4.3 pp. 97–100; opening examples, model",
+   "summary": "Claims 'many accounts praise Ibn Battuta's honesty', 'historians have given credit to caliphs', and omen stories reflect later admiration are unlocated or speculative.",
+   "decision": "fixed",
+   "reason": "Partial. 4.3 replaces 'many accounts praise Ibn Battuta's honesty' with a referenced statement that historians rely on his account; the passage marks the Fihrist fact and the common view about caliphs '[reference]', drops 'books had been far rarer' and the 377/987 date, and its note says the course has not supplied the sources; the omen interpretation is removed from the q6 model. No named historians added since none was checked.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-069",
+   "severity": "low",
+   "location": "4.3 pp. 99–100; q6 model",
+   "summary": "Intro and conclusion are provided but task asks learner to check each against three jobs; model does not show that explicit check.",
+   "decision": "fixed",
+   "reason": "q6 model now ends with an explicit check against the three jobs and every conclusion point matches the outline; the omen point removed.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-070",
+   "severity": "high",
+   "location": "4.4 pp. 103–107; readings list",
+   "summary": "Kennedy, al-Nadim, Ross Dunn and Amy Singer are named in questions but not listed in lesson metadata; no edition/precise section for some, and no actual reading excerpts or URLs.",
+   "decision": "fixed",
+   "reason": "Partial. Kennedy, the Fihrist translation (Columbia University Press, 1970), Dunn (with full subtitle) and Singer (Cambridge University Press, 2008) added to 4.4's source list with metadata checked on Open Library, and cited in the question list; the lesson says the course gives no page ranges or texts and how to find chapters. No excerpts, URLs or translators' page ranges added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-071",
+   "severity": "medium",
+   "location": "4.4 pp. 104–107; Q3 outline, q1",
+   "summary": "'Endowments made learning possible' implies no learning without them; later acknowledges personal teaching outside endowed institutions.",
+   "decision": "fixed",
+   "reason": "Claim changed to 'Endowments supported institutional learning in Mamluk Cairo...' in the passage, restated question, narrowed reply, q1 correct option and q3 item.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-072",
+   "severity": "high",
+   "location": "4.4 pp. 104–107; q6 model, checking",
+   "summary": "Mali model claims reliability on what he saw, less so hearsay; 'bias affects judgments more than eyewitness facts' is unsupported.",
+   "decision": "fixed",
+   "reason": "q6 Mali model rewritten: eyewitness passages 'may be firmer ground' but need checking; the straw-man objection replaced by a fair one about memory, selection and the editor's hand; the unsupported 'bias affects judgments more than eyewitness facts' removed; the check now says no page is filled in, so the evidence check is not passed.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-073",
+   "severity": "high",
+   "location": "5.1 pp. 109–113; notes table and cards",
+   "summary": "Recording template omits edition, volume, editor/translator, online journal DOI/stable link and access format; these are essential for many classical and digital sources later required.",
+   "decision": "fixed",
+   "reason": "5.1 note template now records subtitle, translator or editor, edition and volume, DOI or stable link, revision date and other exact locators, with a worked note header for a translated primary text (Gibb and Beckingham's Ibn Battuta); summary aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-074",
+   "severity": "medium",
+   "location": "5.1 pp. 109–113; common knowledge",
+   "summary": "'When in doubt cite' is sound, but 'never harms' and simple audience/uncontested tests can obscure false citation, specific borrowed wording, or a writer's own observations.",
+   "decision": "fixed",
+   "reason": "5.1 now says to cite only a consulted source that supports the point, that borrowed wording still needs quotation marks even for a common fact, that one's own observations need no reference, and states the unit's local common-knowledge convention with borderline cases; the passage's dated 'second/eighth century' claim removed from the common-knowledge sentence.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-075",
+   "severity": "medium",
+   "location": "5.1 pp. 111–113; source paragraph and examples",
+   "summary": "More than 100 booksellers' shops is assigned to an unnamed tenth-century writer and marked example without real footnote; Kennedy's and Berkey's specific arguments also lack locators.",
+   "decision": "fixed",
+   "reason": "Partial. The unverified 'more than a hundred shops' figure and its tenth-century writer are removed; the passage now attributes the booksellers' market only to 'an early geographer's description' and the note says the course has not checked the writer or the count, nor matched the Bloom and paper claims to pages. No real source supplied, since none was verified.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-076",
+   "severity": "high",
+   "location": "5.2 pp. 115–119; web notes, q3/cards",
+   "summary": "Always requiring access date is attributed to Chicago/Turabian, but Turabian's official notes-bibliography guide requires it for undated content; dated or updated content usually uses publication/revision date.",
+   "decision": "fixed",
+   "reason": "5.2 now follows Turabian's guide (checked on the publisher's quick guide): the access date is given when a page shows no publication or revision date, otherwise the page's date; the URL goes last; recording the access date for every page is stated as a course house rule; q3 item, c2 explanation, summary and card corrected.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-077",
+   "severity": "high",
+   "location": "5.2 p. 116; web example",
+   "summary": "Real Met item is cited without actual URL, object number or full exact title, and no short note or bibliography counterpart is shown.",
+   "decision": "fixed",
+   "reason": "5.2's web example now uses the Met's exact title 'Folio from the \"Blue Qur'an\"', object number 2004.88 and its collection-page address (checked through the Met collection API), with full note, short note and list entry; the access date is labelled an example. Because lessons may not contain links, the body shows the address shortened and the full URL is in the lesson's source list.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-078",
+   "severity": "medium",
+   "location": "5.2 pp. 115–119; books and examples",
+   "summary": "Full notes/bibliography repeatedly omit known subtitles (Bloom, Kennedy, Dunn, Berkey in 5.4).",
+   "decision": "fixed",
+   "reason": "Full notes and list entries in 5.2 (passage, q1, q6) now give full subtitles for Bloom, Kennedy and Dunn (subtitles checked on Open Library); 4.4 source list gives Dunn's and Kennedy's subtitles; short notes keep short titles.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-079",
+   "severity": "medium",
+   "location": "5.2 pp. 118–119; q6",
+   "summary": "Bloom Muqarnas article author is Jonathan M.",
+   "decision": "fixed",
+   "reason": "Partial. q6 now gives Jonathan M. Bloom, the DOI 10.2307/1523287 (checked on Crossref, as is the first page 17) and an en-dash range 17–23 in the model; the model notes that real essays use double quotation marks (single marks only because the model is itself quoted). The end page 23 was not confirmed in Crossref and is kept from the task details; page 18 stays a practice locator.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-080",
+   "severity": "medium",
+   "location": "5.2 pp. 115–119; note style templates and q3",
+   "summary": "Journal item described only as volume/issue/year/page is graded complete though missing author, article title and journal title.",
+   "decision": "fixed",
+   "reason": "5.2 adds an article short note, a translation pattern and a two-author pattern; q3 now has a fully specified short article note (correct) and an article note missing author and title (faulty) instead of the incomplete item graded correct.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-081",
+   "severity": "medium",
+   "location": "5.2 pp. 115–119; placement and bibliography",
+   "summary": "Footnote placement described as always after full stop despite clauses possibly ending with other punctuation.",
+   "decision": "fixed",
+   "reason": "Partial. 5.2 now states note placement as the course's rule (after the punctuation of the sentence or clause) rather than a universal one, and labels 'every cited source and only those' as this unit's convention, pointing to 5.3 for scripture; a numbered-endnote fallback under a Notes heading is shown. The dash exception was not added because it was not checked in a manual.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-082",
+   "severity": "high",
+   "location": "5.2 pp. 115–119; practice",
+   "summary": "No authentic web citation writing task despite objectives and promised two web pages; q6 only book and article.",
+   "decision": "fixed",
+   "reason": "Partial. 5.2 adds a fully worked web-page citation (full, short, list), q6 adds a web page (C) to write, and the endnote fallback is explained; the complete set of ten faulty references with answers is stated as part of the planned practice set, not supplied.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-083",
+   "severity": "critical",
+   "location": "5.3 pp. 122–125; Qur'an paragraph, source note, common mistakes, summary/cards",
+   "summary": "Explicit instruction says copy verse text from trusted printed/digital copy when needed, and common mistakes say copy needed scripture.",
+   "decision": "fixed",
+   "reason": "5.3 no longer permits copying verse text from any copy: the Qur'an paragraph, passage note, What it does not show, common mistakes, summary and cards now say verses are referred to by sura and verse number only, with no Arabic, transliteration, translation or close paraphrase, and interpretations attributed to a named translation or commentary. No Qur'an verse text was found typed in any BRG005 English lesson; the 96:1-5 passage is a quran: marker the site fills from its own edition, so any Arabic verse text in a PDF export comes from that marker and is not a lesson defect.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-084",
+   "severity": "high",
+   "location": "5.3 pp. 122–125; hadith section and cards",
+   "summary": "Lesson teaches citing hadith collection/number but never states that authenticity gradings must be attributed to named scholars.",
+   "decision": "fixed",
+   "reason": "5.3 adds a 'Gradings' paragraph: citing or quoting a hadith is not grading it or deriving a ruling; learners do not grade; any grading is attributed to a named scholar and work with locator, and disagreement is labelled; a common mistake and a card added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-085",
+   "severity": "medium",
+   "location": "5.3 pp. 121–125; Arabic terms and sources",
+   "summary": "IJMES guide is cited for plain technical terms and English plurals, yet IJMES requires full diacritics/italics for non-anglicized technical terms and generally avoids anglicized plurals there.",
+   "decision": "fixed",
+   "reason": "Partial. 5.3 now presents the plain spellings, English plurals and italics choices as the programme's house adaptation of IJMES, says IJMES's own rules are fuller and that journals following it often use diacritics and italics, and shows how the programme marks 'ayn. No URL (lessons may not contain links) and no version date added; the hamza distinction is not demonstrated because the house style does not mark it.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-086",
+   "severity": "medium",
+   "location": "5.3 pp. 121–125; dates and c2",
+   "summary": "Hijri century and CE century treated as interchangeable ('ninth century' → 'third/ninth'); lunar centuries drift.",
+   "decision": "fixed",
+   "reason": "5.3 now says double centuries are approximate labels (the third Hijri century runs from the 810s to the 910s CE), keeps ranges and 'c.' for uncertain dates, says exact conversion needs month and day and that a year alone gives a range, and asks for a note when a date is converted; c2 explanation aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-087",
+   "severity": "medium",
+   "location": "5.3 pp. 121–125; Qur'an numbering",
+   "summary": "Claims same verse numbering in any Qur'an edition/translation.",
+   "decision": "fixed",
+   "reason": "Partial. 5.3 no longer claims identical numbering in every copy: it says the programme uses the numbering of most modern printed copies, which the museum pages follow, and that older and some regional copies divide a few verses differently; the passage commentary is narrowed accordingly. The numbering system is not named (Kufan) because that was not checked against a source here.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-088",
+   "severity": "medium",
+   "location": "5.3 p. 123; 96:1–5 note",
+   "summary": "First revelation claim attributed vaguely to 'many historians and commentators' instead of a named Sunni transmission; absolute reading could flatten other reported accounts of first revelation in different senses.",
+   "decision": "fixed",
+   "reason": "The 96:1-5 note now attributes the 'first revealed' description to Aisha's report in the first book of al-Bukhari's Sahih (checked against the museum's passage/bukhari-api-3 record, hadith 3 in its edition), adds that source to the lesson, and notes that other reports about what came first in other senses are not discussed; no verse text added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-089",
+   "severity": "medium",
+   "location": "5.3 pp. 121–125; name/term examples",
+   "summary": "No handling of unknown death date, disputed date, alternative names in catalogue searches, particles such as Ibn/al-, or preservation of source spelling in direct quotations and bibliographic titles.",
+   "decision": "fixed",
+   "reason": "5.3 now teaches qualified or disputed death dates (with Ibn Battuta's 770 or 779 as the example), noting other name forms used in catalogues, keeping printed spelling in quotations and titles, and a house rule for filing Arabic names in the list of sources.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-090",
+   "severity": "low",
+   "location": "5.3 p. 124; q6",
+   "summary": "'Muhammad ibn Battuta' is not the fuller genealogical name (Muhammad ibn Abd Allah ibn Battuta), and jumu'a gloss 'Friday congregational' is incomplete as a noun phrase.",
+   "decision": "fixed",
+   "reason": "q6 model uses Muhammad ibn Abd Allah ibn Battuta (checked against the museum record person/ibn-battuta-muhammad) and shows the death date as disputed (770 or 779, per that record); jumu'a glossed as 'the Friday congregational prayer'; mansa labelled a West African title in prompt, rubric and model; reference marks added for the Rihla details, with no page invented.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-091",
+   "severity": "medium",
+   "location": "5.4 pp. 127–131; first step",
+   "summary": "Test 'Did I know this before ... and is it common knowledge?' can require citing one's own original claims/analysis or previously known nonborrowed material; example correctly exempts roadmap but rule is muddled.",
+   "decision": "fixed",
+   "reason": "5.4 step 1 now asks two separate questions: whether anything is borrowed (specific fact, distinctive wording, summary, another's idea) and needs a reference, and whether anything is the writer's own inference, which needs no reference but must be marked as theirs and supported.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-092",
+   "severity": "high",
+   "location": "5.4 pp. 128–131; checking record and q6",
+   "summary": "Model presents ticks for right page and corrected page despite no actual pages or passages.",
+   "decision": "fixed",
+   "reason": "The 5.4 checking record is now labelled a sample with hypothetical results and 'page to be filled in'; the fix narrows to 'students at some endowed institutions' (no added 'many'); ticks are given only after rereading the page; the q6 model is likewise marked as a sample whose real record names the pages opened.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-093",
+   "severity": "medium",
+   "location": "5.4 pp. 128–131; q3 and indirect citation",
+   "summary": "Indirect citation taught only as phrase 'as cited in', without actual note/bibliography example or difference between indirect quotation and summary.",
+   "decision": "fixed",
+   "reason": "5.4 now models a full indirect note (al-Ya'qubi as cited in Kennedy, with the page read), says to read the original where reachable, to list the consulted work in this unit's list of sources, and distinguishes paraphrasing the secondary account from quoting its exact words; card revised.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-094",
+   "severity": "medium",
+   "location": "5.4 pp. 129–130; q4",
+   "summary": "A quotation matching word for word is graded 'tick now' even if source identity, page, context and support are unknown; conflicts with three-check rule.",
+   "decision": "fixed",
+   "reason": "q4 now grades an exact quotation whose page and context are unchecked as 'Fix first', requires every check before a tick, and adds a case where page and quotation are right but the evidence is too narrow.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-095",
+   "severity": "medium",
+   "location": "6.1 pp. 132–137; why, steps and cards",
+   "summary": "'Experienced writers almost all work this way', no rereading, at least a day pause and one/two sittings are presented as near-universal facts; Elbow describes a strategy, not an empirical universal.",
+   "decision": "fixed",
+   "reason": "6.1 recast drafting-through as a suggested strategy attributed to Elbow ('a strategy, not a law'), drops 'experienced writers almost all work this way', allows brief rereads, sittings of any length and a shorter pause ('ideally a day; even a few hours helps'); c3, q2, summary, cards and the 6.1 English objectives revised.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-096",
+   "severity": "medium",
+   "location": "6.1 pp. 134–136; source and worked example",
+   "summary": "Inference that multiple paid posts shows salaries 'worth having' is not necessarily warranted, and 'teacher could ... not earn a living' and local manufacture guaranteeing supply are unverified.",
+   "decision": "fixed",
+   "reason": "The 6.1 draft paragraph now hedges its inferences ('may have been freed', 'may suggest'), adds CHECK marks for the unverified claims, and the commentary labels the historical claims simulated and unchecked; the worked example distinguishes local production from steady supply and marks the pre-paper writing-material claim to check instead of asserting it.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-097",
+   "severity": "medium",
+   "location": "6.2 pp. 138–143; revision levels and worked example",
+   "summary": "References fourth edition chapter 'Revising Your Organization and Argument', not its listed chapter title; 2016 TOC has 'Organizing Your Argument' and 'Revising Style: Telling Your Story Clearly' (V11).",
+   "decision": "fixed",
+   "reason": "Craft of Research 4th-ed. chapter titles corrected to 'Organizing Your Argument' and 'Revising Style: Telling Your Story Clearly' (checked against a library catalogue's table of contents) in 6.2 and elsewhere; no page locators added, since pages were not checked.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-098",
+   "severity": "medium",
+   "location": "6.2 pp. 140–142; sample revision",
+   "summary": "Before/after adds new claim about shops/lands paying teachers/students with note [1] absent; removing irrelevant words is not licence to add facts.",
+   "decision": "fixed",
+   "reason": "The 6.2 before/after revision no longer adds new facts: the 'after' keeps only the original point with its note, and the commentary says adding how endowments worked would be a new claim needing its own checked source; the worked example now checks both claim and conclusion against the body's evidence before revising.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-099",
+   "severity": "high",
+   "location": "6.2 pp. 140–142; q4 and model",
+   "summary": "Promised sample essay isn't supplied, only isolated fault labels and descriptions of an unseen 650-word draft.",
+   "decision": "fixed",
+   "reason": "Partial. 6.2 now says the complete sample essay belongs to the planned practice set and q4 works with faults listed from such an essay; q6 now asks learners to set one of their own earlier paragraphs beside its revised version and explain the changes, and the model does so. No full flawed sample essay with annotated revision was written.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-100",
+   "severity": "high",
+   "location": "6.3 pp. 145–149; exercise/model",
+   "summary": "Four planted errors are already revealed before q1, and twenty-error page/five source quotation pairs are missing from PDF.",
+   "decision": "fixed",
+   "reason": "Partial. The 6.3 commentary no longer lists the four planted errors before q1 (learners are asked to find them first and q1 serves as the key); the lesson says the twenty-error page and five quotation pairs with answer key belong to the planned practice set; the worked example now gives actual before/after sentences for the punctuation step. The twenty-error page and quotation pairs are not written.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-101",
+   "severity": "medium",
+   "location": "6.3 pp. 146–147; planted errors and q1",
+   "summary": "The error inventory misses first mention lacking full-enough name/death date and untraceable note [1], unless expressly excluded; passage is presented as full proofreading while only four target errors are acknowledged.",
+   "decision": "fixed",
+   "reason": "6.3 now states the passage targets four errors and names the two further convention gaps a full proofread would catch (first mention without fuller name and death date; note [1] with no text); q1's explanation adds them.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-102",
+   "severity": "low",
+   "location": "6.3 pp. 145–149; spell-checker",
+   "summary": "Claims spell-checker catches at most one and cannot catch form/from; modern contextual checkers sometimes can.",
+   "decision": "fixed",
+   "reason": "Spell-checker guidance now says tools vary and may miss a real word used wrongly, flag a correct Arabic name, or suggest a wrong correction, so learners check results themselves; c1 why, q2 cloze and card revised; 'would catch at most one' removed.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-103",
+   "severity": "high",
+   "location": "6.3 pp. 145–149; scripture checklist",
+   "summary": "Proofreading only checks 'nothing typed from memory', leaving copied Qur'an verse text/English renderings allowed under wrong 5.3 guidance.",
+   "decision": "fixed",
+   "reason": "The 6.3 scripture row now requires Qur'an references by sura and verse only with no wording, hadith quoted only from a named edition, any grading attributed to a named scholar, and no ruling or authoritative interpretation in the writer's own voice; 6.4 checklist item 16 repeats this.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-104",
+   "severity": "medium",
+   "location": "6.3 pp. 146–149; presentation, c3; 6.4",
+   "summary": "Order exercise omits notes despite allowing endnotes, requires real name/date and one font/size, and does not label word-count exclusion as local.",
+   "decision": "fixed",
+   "reason": "6.3 presentation: name optional (pseudonym or none, as the essay stays in the portfolio), endnotes placed before the list of sources and added to c3's order, any consistent readable font, spacing and headings allowed, and the word-count rule labelled this unit's rule (quotations in the body counted; title, notes and list excluded); q4, q6, summary and cards aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-105",
+   "severity": "high",
+   "location": "6.4 pp. 151–155; final checklist",
+   "summary": "Checklist omits explicit Qur'an reference-only, hadith grading attribution, no fatwa/own authoritative interpretation, Arabic term definition, AI-use disclosure, notes-bibliography matching, and checking that summary/paraphrase/quotation each appear, even though these matter to authentic task.",
+   "decision": "fixed",
+   "reason": "6.4 checklist expanded from 15 to 18 items with a 'Sources and conventions' section: summary, paraphrase and quotation each present with notes; notes and list matched; names, dates and terms with first-use explanations; Qur'an reference-only, hadith gradings attributed, no rulings in the writer's voice; no draft marks left; tool-use line. Items need evidence from the essay; counts updated in text, c2, q6, summary and cards.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-106",
+   "severity": "medium",
+   "location": "6.4 pp. 153–154; worked example, q6",
+   "summary": "Model gives incomplete pass/fail account (several of 15 items not mentioned) despite rubric requiring all sections; claims completion without the essay.",
+   "decision": "fixed",
+   "reason": "Partial. The 6.4 worked example and q6 model now cover every checklist section with evidence, the model quotes one passage before and after a fix, and the rubric requires evidence and a before/after excerpt. No full annotated model essay with source excerpts was written.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-107",
+   "severity": "low",
+   "location": "6.4 pp. 151–155; q3 and cards",
+   "summary": "Links are said to end a body paragraph, conflicting with 1.4's start-of-next-paragraph link.",
+   "decision": "fixed",
+   "reason": "6.4 now says a link may close a paragraph or open the next (lesson 1.4) and may be implicit; q3's link item explanation revised; 'every essay in every subject will use all of these' replaced by calling the format this bridge unit's scaffold, adapted in later tasks.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-001",
+   "severity": "medium",
+   "location": "Specification pp. 9–11; assessment rubric, Use of sources",
+   "summary": "The bottom rubric level says 'Copied wording, or no use of the sources'.",
+   "decision": "fixed",
+   "reason": "Rubric 'Use of sources' bottom level now reads 'Unmarked or unattributed copying, or no meaningful use of the sources', so marked and cited quotation is not penalised.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-002",
+   "severity": "medium",
+   "location": "Specification pp. 10–11; authentic task and rubric",
+   "summary": "The task requires 550–650 words, an actual quotation, summary and paraphrase, and a tool-use declaration.",
+   "decision": "fixed",
+   "reason": "A 'Length and declaration' rubric criterion (four levels) was added to the authentic task for the 550 to 650 word range and the one-line tool-use statement; 6.4 checklist items 13 and 18 align with it.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-003",
+   "severity": "low",
+   "location": "Specification pp. 8–10; glossary, 'reference', 'evidence', 'word count'",
+   "summary": "The reference definition says it is a note, evidence is limited to facts/texts/examples, and word count is defined as the number of words 'set by the task'.",
+   "decision": "fixed",
+   "reason": "Glossary glosses revised (English only): reference no longer equated with a note, evidence includes observations and objects, word count is the actual number of words, distinct from the limit set by the task.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-004",
+   "severity": "medium",
+   "location": "1.1 pp. 13–14; What academic writing is, plain-writing rule [williams]; 1.2 pp. 18,23",
+   "summary": "The cited 1990 Williams book has chapters 1 Causes, 2 Clarity, 3 Cohesion, 7 Concision and 8 Length.",
+   "decision": "fixed",
+   "reason": "Partial. The 1990 Williams table of contents could not be opened (BiblioVault shows no TOC), so the unverified 'lessons 1 and 2' and 'lessons 2 and 3' locators were removed from 1.1 and 1.2 sources and Going further; the citations now describe the topic and say no chapter locator is given because the table of contents was not checked. No new chapter numbers added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-005",
+   "severity": "medium",
+   "location": "1.1 pp. 15–16; Your turn q6 item 3",
+   "summary": "The model retains a definite construction date 785 and a causal claim about city growth for an unidentified mosque.",
+   "decision": "fixed",
+   "reason": "q6 prompt now states that sentence 3's mosque, date and reason are invented for practice and are not historical claims.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-006",
+   "severity": "medium",
+   "location": "1.2 pp. 18–23; exact word, c3 and q6",
+   "summary": "The exercise tests selection of subjects and verbs but never supplies a simple definition of grammatical subject or finite verb, or a worked example in which subject and actor differ.",
+   "decision": "fixed",
+   "reason": "1.2 now defines subject (a word or group of words the sentence is about) and verb, with a passive example where subject and actor differ; pre2 asks 'which words' and its feedback notes the two-word name.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-007",
+   "severity": "medium",
+   "location": "1.3 pp. 27–28; worked example, waqf paragraph",
+   "summary": "The worked task requests about 100 words, but the four proposed sentences together form only roughly 60–65 words and are never assembled as a readable paragraph.",
+   "decision": "fixed",
+   "reason": "Worked example step 5 now assembles the full waqf paragraph (about 100 words) and checks each sentence against the point.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-008",
+   "severity": "medium",
+   "location": "1.3 p. 27; q2",
+   "summary": "The practice question assumes the learner already knows adhan; it is not glossed in the question or the associated explanation.",
+   "decision": "fixed",
+   "reason": "q2 now glosses adhan as the call to prayer and says it 'helped mark the daily prayer times', in an invented town; no ruling on prayer.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-009",
+   "severity": "low",
+   "location": "1.3 p. 28; q3 cloze",
+   "summary": "The bank includes both 'point' and 'idea' for 'A paragraph makes one ___'.",
+   "decision": "fixed",
+   "reason": "Distractor 'idea' replaced with 'chapter' in the q3 bank so only 'point' fits.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-010",
+   "severity": "medium",
+   "location": "1.4 pp. 31–35; c1, c3, q4; 4.2 q1",
+   "summary": "Several feedback lines assume that because the sequence 'arrival, advantage, result' reads smoothly, each link is a cause.",
+   "decision": "fixed",
+   "reason": "1.3 linking section and 1.4 now teach choosing 'later' when evidence shows only sequence and 'as a result' only when a source supports the cause; 1.4 c1 and c3 feedback say the causal link needs support.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-011",
+   "severity": "medium",
+   "location": "2.1 pp. 39–40; q1 correct answer",
+   "summary": "The source says Kennedy suggests that trade position was the main driver of growth.",
+   "decision": "fixed",
+   "reason": "q1 correct option now keeps the attribution and hedge ('The passage, drawing on Kennedy, suggests ... drove much of its growth'); explanation says why.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-012",
+   "severity": "medium",
+   "location": "2.1 pp. 37–41; steps, review cards",
+   "summary": "The rule that a summary always begins with the author's name is too restrictive and is not followed by the worked model, which begins 'The passage describes'.",
+   "decision": "fixed",
+   "reason": "2.1 now teaches making the source clear, usually by naming the author near the start, and covers several authors, institutions, anonymous works and continuing summaries with a new citation when the source changes; steps, summary and cards revised (worked model already began 'The passage describes').",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-013",
+   "severity": "medium",
+   "location": "2.2 p. 46; q6 model, example 3",
+   "summary": "The source says early hadith scholars actually travelled great distances to hear a single report.",
+   "decision": "fixed",
+   "reason": "q6 model sentence (3) now preserves the reported action ('made very long journeys in order to hear one report from the person who narrated it'), without 'were willing' or 'directly'.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-014",
+   "severity": "medium",
+   "location": "2.3 pp. 49–53; rules of quoting, q6 model",
+   "summary": "The lesson says every spelling and punctuation mark must be copied and every change shown; q6 silently lowercases initial 'Paper' and 'The' in the quoted strings.",
+   "decision": "fixed",
+   "reason": "Partial. 2.3 now distinguishes changes of substance (marked) from small adjustments, stating that Chicago style allows the first letter of a quotation to change case to fit the sentence (checked via a Chicago Q&A and CMOS Shop Talk search results, not the manual itself; no section number asserted); the q6 model explains its lowercase initials.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-015",
+   "severity": "medium",
+   "location": "2.3 pp. 49–53; quotation rules and model",
+   "summary": "There is no example of quoting a source containing a spelling mistake, archaic wording or unusual punctuation, or of deciding not to alter a quotation that looks incorrect.",
+   "decision": "fixed",
+   "reason": "2.3 adds an invented, non-scriptural example of keeping an original slip with [sic], and a common-mistakes line: correct only your own sentences, never inside a quotation.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-016",
+   "severity": "medium",
+   "location": "2.4 pp. 55–59; Four forms, q4; 5.3 translated sources",
+   "summary": "The integrity instruction does not explain that translating a source's words or ideas into another language does not remove the need for attribution.",
+   "decision": "fixed",
+   "reason": "Partial. 2.4 now says translating a source does not make it yours (mark as quotation with 'my translation' and reference, or paraphrase genuinely and cite), points to the al-Qurtubi passage as an attributed translation, and adds a translation-tool item to q4. No new paired Arabic/English practice set written.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-017",
+   "severity": "medium",
+   "location": "2.4 pp. 55–56; Four forms and c1",
+   "summary": "The four-form presentation does not explicitly distinguish plagiarizing material from fabricating a quotation, source or page number.",
+   "decision": "fixed",
+   "reason": "Partial. New 2.4 subsection distinguishes fabrication (invented quotation, source or page) from plagiarism, says formatting cannot establish honesty and that AI tools can produce non-existent references; c1 feedback on the quotation item now says 'provided the words and page really come from the source'. No source-excerpt exercise added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-018",
+   "severity": "medium",
+   "location": "3.1 pp. 61–64; c1, Qalawun example",
+   "summary": "The hospital's founding is marked a settled dated fact in 683/1284 without distinguishing commissioning, construction, dedication and completion.",
+   "decision": "fixed",
+   "reason": "Partial. c1 fact item now reads 'Sultan Qalawun's hospital complex in Cairo was built in the 1280s', and its feedback says sources date commissioning, building and completion differently, so an essay names the stage. Northrup's article could not be opened (link returned 404); the museum's record event/mansuri-maristan-683 gives completion 683/1284 citing EI2 and building/qalawun-complex gives 1284-5, so no single stage date was asserted.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-019",
+   "severity": "medium",
+   "location": "3.2 pp. 67–71; Evidence, not repetition, review cards",
+   "summary": "The test says a repetition cannot be checked and a source can, and the review card defines evidence by checkability alone.",
+   "decision": "fixed",
+   "reason": "3.2 now teaches two tests (checkable; relevant and adding support beyond the claim) and c2 gains a 'Not relevant' category with a true but irrelevant fact (Baghdad founded 145/762); card and summary aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-020",
+   "severity": "medium",
+   "location": "3.2 p. 67; al-Nadim example; 4.3 p. 97",
+   "summary": "The Fihrist is characterized as a catalogue of books and authors 'known in the city'.",
+   "decision": "fixed",
+   "reason": "The Fihrist example now calls it a survey compiled in Baghdad in the late fourth/tenth century listing works in Arabic across many fields, and says it shows a bibliographer's knowledge, not that copies were in the city (consistent with the museum record work/al-fihrist). The specific year 377/987 was dropped as not checked here.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-021",
+   "severity": "medium",
+   "location": "3.3 pp. 73–77; c1 and review cards",
+   "summary": "The answer key calls 'Only ignorant people doubt the House of Wisdom' a straw man because it insults, and 'Critics just want to deny everything' a distortion.",
+   "decision": "fixed",
+   "reason": "3.3 now distinguishes straw man from personal attack (ad hominem); c1 gains a 'Personal attack' category for the insult and motive items and a genuine straw-man item about denying any scholarly activity; the straw-man example in Learn no longer relies on an insult.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-022",
+   "severity": "medium",
+   "location": "3.4 pp. 78–83; pre2, workshop, q6",
+   "summary": "Learners are asked to map the claim of their future essay before the three essay questions and their readings are introduced in lesson 4.4.",
+   "decision": "fixed",
+   "reason": "3.4 q6 and Why this matters now call the map provisional, note that the essay questions appear in 4.4, and tell learners to revisit the map after choosing a question there.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-023",
+   "severity": "medium",
+   "location": "4.1 pp. 86–89; worked example step 6",
+   "summary": "For an essay on paper in the 'Abbasid period', the worked example excludes the Mongol conquest categorically as outside the limits.",
+   "decision": "fixed",
+   "reason": "4.1 worked example now defines the period (Baghdad-based Abbasid caliphate, 132/750 to 656/1258, noting later Abbasid caliphs in Cairo), treats the 656/1258 sack as a boundary event that may earn a sentence, and excludes by relation to the question, not by label.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-024",
+   "severity": "medium",
+   "location": "4.1 pp. 85–89; restating question and q5",
+   "summary": "The remedy 'Ask, or reread the course material' and correct answer 'reread ... or ask' do not identify an autonomous way to resolve ambiguity.",
+   "decision": "fixed",
+   "reason": "4.1 replaces 'ask, or reread' with a self-guided procedure (look up key terms in the glossary or lesson, list possible readings, choose the one the limits support, state it at the top of the plan); q5 correct option changed accordingly.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-025",
+   "severity": "low",
+   "location": "4.2 pp. 91–95; ordering points and mosque worked example",
+   "summary": "The order table, quiz and cards present four ordering schemes; the worked example introduces a fifth (spatial order) without naming it in the teaching table.",
+   "decision": "fixed",
+   "reason": "4.2 order table adds 'space' with a building example and says the list is not complete; common mistakes, summary and card now name five orders.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-026",
+   "severity": "medium",
+   "location": "4.2 pp. 92–94; q6 rubric/model; 4.4 pp. 104–106",
+   "summary": "The response rubric requires one full-sentence line per paragraph.",
+   "decision": "fixed",
+   "reason": "4.2 now says full sentences are required for body lines while introduction and conclusion may be short content notes at outline stage; 4.2 and 4.4 q6 prompts and rubrics aligned, and the 4.4 outlines give short content notes for introduction and conclusion.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-027",
+   "severity": "low",
+   "location": "4.3 pp. 97–101; introduction length, worked example and model",
+   "summary": "The introduction model in the worked example is described as about 80 words but contains only about 65 words if the five drafted sentences are combined.",
+   "decision": "fixed",
+   "reason": "4.3 now gives a flexible guide (often about 60 to 120 words depending on the task), says the examples are deliberately concise and length is not a quality measure; the worked example's check states about 65 words instead of 80; summary and card aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-028",
+   "severity": "medium",
+   "location": "4.3 pp. 98–101; conclusion c3, common mistakes and cards; 6.4 q2",
+   "summary": "The teaching allows a sentence on significance or a remaining question, but tests and summaries say the conclusion adds 'nothing new', which can forbid legitimate synthesis or implications that emerge from the argument.",
+   "decision": "fixed",
+   "reason": "4.3 now says a conclusion adds no new evidence or separate argument but may offer synthesis or implications growing out of the body; c3 explanation, summary, card and the 4.3 English objective revised (objective: 'adds no new evidence or separate argument').",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-029",
+   "severity": "medium",
+   "location": "4.4 pp. 103–107; workshop steps, c3, model",
+   "summary": "The source selection for the Ibn Battuta question contrasts one primary narrative with a modern introduction to it.",
+   "decision": "fixed",
+   "reason": "4.4 question 2 now notes that a modern study of the Rihla rests largely on the same account, helps judge it but does not independently confirm it, and that without independent sources of the period the essay should narrow to the account's scope and limits; the q6 model's reply follows this.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-030",
+   "severity": "medium",
+   "location": "5.1 pp. 110–113; worked example step 3",
+   "summary": "The instruction says a claim beginning 'Some historians argue' should reference 'at least one of them'.",
+   "decision": "fixed",
+   "reason": "5.1 worked example step 3 now says 'some historians' needs at least two cited historians, otherwise write 'One historian, X, argues', and that authors repeating one another are not independent support.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-031",
+   "severity": "medium",
+   "location": "5.1 pp. 109–113; What needs a reference, images/maps/data",
+   "summary": "The list correctly requires referencing reproduced images, maps and data, but no distinction is made between bibliographic credit, a figure caption, the creator/collection's rights statement and permission to reuse.",
+   "decision": "fixed",
+   "reason": "5.1 now explains captions for reproduced images or maps (creator, title, date, collection, address, licence or rights statement) and that a credit line is not permission to reuse; notes the essay needs no images; summary aligned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-032",
+   "severity": "medium",
+   "location": "5.1 pp. 108–113; [booth], [turabian]; 5.4 pp. 126–131",
+   "summary": "The exact fourth-edition Craft of Research chapter titled 'using sources' is not in the TOC; the relevant chapters are 6 Engaging Sources and 14 Incorporating Sources (especially §§14.4–14.6).",
+   "decision": "fixed",
+   "reason": "Craft of Research locators changed across the unit to the fourth-edition chapters 'Engaging Sources' and 'Incorporating Sources' (checked against a library catalogue's table of contents); Turabian locators distinguish part 2 chapters 15 to 17 on citation from section 7.9 on inadvertent plagiarism (checked against the 9th-edition table of contents).",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-033",
+   "severity": "medium",
+   "location": "5.2 pp. 115–119; book and article templates, rubric",
+   "summary": "Every sample uses a single author and the formula 'Firstname Surname'.",
+   "decision": "fixed",
+   "reason": "5.2 adds a two-author full note, short note and list entry (Graff and Birkenstein) following Turabian's quick guide pattern, which was checked: only the first author is inverted in the bibliography; a card added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-034",
+   "severity": "medium",
+   "location": "5.2 pp. 115–119; full-note and short-note examples; 6.2–6.3",
+   "summary": "The lesson says the later use gets a short note but does not explicitly say that each separate note occurrence receives a new sequential marker; the Bloom example jumps from 1 to 4 and the worked example shows notes without an actual numbering sequence.",
+   "decision": "fixed",
+   "reason": "5.2 now explains sequential note numbering (a repeated source gets a new number), renumbering after moving a paragraph, and a manual endnote fallback; example notes renumbered 1, 2, 3...; the passage note shows what happens if a sentence moves; a common mistake and summary line added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-035",
+   "severity": "low",
+   "location": "5.3 p. 121; Names of classical authors, modern scholars",
+   "summary": "The rule says to give a modern scholar's name exactly as it appears on the book, then models 'Jonathan Brown'; the source list of this same lesson identifies the author of Hadith as Jonathan A.",
+   "decision": "fixed",
+   "reason": "5.3 now models 'Jonathan A. C. Brown' at first mention, matching the source list, then 'Brown'.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-036",
+   "severity": "medium",
+   "location": "5.3 p. 121; Dates in two calendars",
+   "summary": "The assertion 'A Hijri year overlaps two Common Era years' is not always true.",
+   "decision": "fixed",
+   "reason": "5.3 now says a Hijri year often overlaps two CE years and occasionally falls within one, and gives the range when only the Hijri year is known.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-037",
+   "severity": "low",
+   "location": "5.3 pp. 121–122; dates source and Going further",
+   "summary": "The Freeman-Grenville citation omits the subtitle of the 1995 revised edition, 'A Complete Guide for Converting Christian and Islamic Dates and Dates of Festivals', and the edition identifier.",
+   "decision": "deferred-low",
+   "reason": "The full subtitle and edition statement of Freeman-Grenville's 1995 revised edition could not be confirmed from a catalogue record opened during this review (Open Library returned no match), so the title was not changed; the cite now points to the conversion tables as well as the introduction.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-038",
+   "severity": "medium",
+   "location": "5.3 p. 122; Arabic terms, example 1",
+   "summary": "Waqf is defined simply as 'a charitable endowment' for a school or hospital.",
+   "decision": "fixed",
+   "reason": "Waqf now glossed as 'an endowment; in this example, one whose income supported a school or a hospital', so it no longer implies only charitable public endowments; no classification added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-039",
+   "severity": "medium",
+   "location": "5.3 p. 122; c3 best first use of isnad",
+   "summary": "The model 'Each report came with its isnad' reads as a universal statement that every report had a chain.",
+   "decision": "fixed",
+   "reason": "c3 carrier sentence changed to 'In this collection, the report is given with its isnad (...)' in all three options, so it no longer claims every report had a chain; no grading assigned.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-040",
+   "severity": "medium",
+   "location": "5.4 pp. 127–131; source checking steps and q3",
+   "summary": "The check focuses on whether the cited passage says what the learner attributes to it; it does not separately require checking whether the source provides adequate grounds for the claim.",
+   "decision": "fixed",
+   "reason": "5.4 adds a fourth check (is the passage relevant and its evidence strong enough for the claim), with a case of accurate page and quotation but an unwarranted generalisation, a new row in the fix table, a q4 item, q6 prompt and rubric, summary and card.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-041",
+   "severity": "low",
+   "location": "6.1 pp. 133–137; Drafting and q2 cloze",
+   "summary": "The cloze bank includes both 'aside' and 'away' for putting the draft somewhere for a day; both are natural, and the teaching text elsewhere uses 'put it away'.",
+   "decision": "fixed",
+   "reason": "The 6.1 q2 distractor 'away' (a valid synonym of 'aside') replaced with 'back'.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-042",
+   "severity": "medium",
+   "location": "6.2 pp. 139–143; q4, q5, revision rubric",
+   "summary": "The feedback says 'Argument and order faults outweigh sentence faults' as a general hierarchy.",
+   "decision": "fixed",
+   "reason": "6.2 now says largest-to-smallest is an efficient order of work, not a scale of seriousness, and that a sentence-level slip that changes meaning (a missing 'not', a wrong date) is serious; q4 now classes faults by effect on argument, order or meaning, adds a missing-'not' item graded Major, and its explanation and the summary are revised.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-043",
+   "severity": "medium",
+   "location": "6.2 pp. 139–143; q6 model and rubric",
+   "summary": "The model and rubric require at least one change at every level.",
+   "decision": "fixed",
+   "reason": "6.2 q6 prompt and rubric now accept a checked decision at each level, a change or a reasoned decision to keep; the worked example says a paragraph whose wording works is checked and kept; a common mistake about changing things only to show a change was added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-044",
+   "severity": "medium",
+   "location": "6.3 pp. 145–149; presentation and checklist",
+   "summary": "Proofreading does not explicitly include resolving the [CHECK], [WORD], [LINK], [UNCLEAR] and [reference needed] markers introduced earlier, even though these are specific drafting tools.",
+   "decision": "fixed",
+   "reason": "6.3 adds a 'gap marks' row (search for '[' in a file, scan a handwritten page for brackets; resolve, qualify or remove each), a worked-example step, a q6 requirement and a common mistake; 6.4 checklist item 17 requires that no draft mark remains.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-045",
+   "severity": "low",
+   "location": "6.3 pp. 146–149; worked example step 3",
+   "summary": "The example instructs the learner to add a missing comma after an introductory phrase without providing the sentence.",
+   "decision": "fixed",
+   "reason": "The 6.3 worked example now supplies the sentences: a comma needed to prevent misreading ('Inside, the students studied law') and one that is optional ('In the morning the students attended lessons'), so a stylistic choice is not treated as an error.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-046",
+   "severity": "medium",
+   "location": "6.4 pp. 150–155; q3 and preamble",
+   "summary": "The stated objective is recall of paragraph and essay parts 'without looking', but q3 provides the parts as recognition choices; the introductory explanation immediately lists the answers.",
+   "decision": "fixed",
+   "reason": "6.4 adds a 'Recall first' step asking learners to write the parts of a paragraph and an essay from memory before reading the recap and compare afterwards; q3 is relabelled as a recognition check after the recall.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  },
+  {
+   "id": "BRG005-R2-047",
+   "severity": "medium",
+   "location": "6.4 pp. 153–154; worked example",
+   "summary": "Item 10 is marked passed at 612 words before the model splits/trims paragraph 3, cuts padding and fixes other text.",
+   "decision": "fixed",
+   "reason": "The 6.4 worked example now rechecks note numbering after splitting a paragraph and recounts words after the last change (631 words), and the checklist is described as iterative (recheck affected items after any change); a common mistake and the summary were added.",
+   "commit": "28cf802e64dffa363ae17cc9ff9a46a99debee42"
+  }
+ ],
+ "data_side_issues": [
+  "passage/bukhari-api-3: the record's label in every language reads 'Sahih al-Bukhari 3: the individual obligation (fard 'ayn)', but its summary (and the hadith) is Aisha's report on how revelation began; the label looks wrong. Found while checking finding BRG005-088; not edited (data/ is out of scope).",
+  "event/mansuri-maristan-683: the record gives completion in 683/1284 (citing EI2); round-1 review material cites Northrup for completion in 684/1285. The reviewer's source could not be opened, so this is reported for checking only, not as a confirmed error.",
+  "person/ibn-battuta-muhammad: no problem found; it was used to verify the full name Muhammad ibn Abd Allah and the disputed death date (770 or 779) now shown in BRG005 5.3."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "BRG005 01-02",
+   "BRG005 01-03",
+   "BRG005 01-04",
+   "BRG005 02-01",
+   "BRG005 02-02",
+   "BRG005 02-03",
+   "BRG005 02-04",
+   "BRG005 03-01",
+   "BRG005 03-02",
+   "BRG005 03-03",
+   "BRG005 03-04",
+   "BRG005 04-01",
+   "BRG005 04-02",
+   "BRG005 04-03",
+   "BRG005 04-04",
+   "BRG005 05-02",
+   "BRG005 05-03",
+   "BRG005 05-04",
+   "BRG005 06-01",
+   "BRG005 06-02",
+   "BRG005 06-03",
+   "BRG005 06-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
