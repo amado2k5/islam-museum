@@ -279,7 +279,4 @@ scope_notes:
     translation movement belongs to HIS301, the creedal positions to THE201, and the full detail of the kalam
     proofs and of later philosophy to TSP510 and TSP511. Modern philosophy of religion and modern science are
     outside its scope.
-review:
-  status: draft
-  authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+review: { status: released, authored_by: "AI draft (Claude), 2026-12-09", ai_review: { by: ChatGPT, date: "2026-12-10" }, revised_by: "Devin (AI)", released: "2026-12-12", human_review: none, scope: en, log: "reviews/THE401/review-log.json" }
