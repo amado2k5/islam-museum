@@ -22,7 +22,9 @@ description:
     evidence. You plan a short essay from the question to an outline, learn how to give references and how the
     programme writes names, dates and Arabic terms, and then draft, revise and proofread. By the end you have
     written one complete essay of about 600 words, with references, and you keep a checklist for every essay
-    that follows.
+    that follows. No earlier bridge unit is required: where a lesson recalls BRG002, BRG003 or BRG004, it restates
+    in a line or two what you need, and a 'Before you start' question you cannot answer is a signal of what to
+    read closely, not a mark against you.
 why:
   en: >-
     From the first semester the programme asks for written explanations with sources, and by the fifth year
@@ -56,7 +58,7 @@ modules:
     practice: { en: "Summarise two passages of 300 words in 50 words each; paraphrase six sentences and compare each with a model; introduce and comment on three quotations; decide for eight short samples whether each is honest use or plagiarism, and why." }
     primary_source: { en: "al-Qurtubi's statement in the introduction to his commentary that he will attribute every saying to the one who said it, read in English with the Arabic beside it: the learner restates his condition and the reason he gives for it." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 40, title: { en: "Summary: the main points in your own words", ar: "التلخيص: الأفكار الرئيسة بعبارتك" }, objectives: ["Summarise a passage of 300 words in 50 words of your own", "Name the author at the start of the summary", "Keep your own opinion out of a summary"] }
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "Summary: the main points in your own words", ar: "التلخيص: الأفكار الرئيسة بعبارتك" }, objectives: ["Summarise a passage of about 250 words in about 50 words of your own", "Make clear whose text is being summarised, usually by naming the author near the start", "Keep your own opinion out of a summary"] }
       - { n: 2, kind: lesson, minutes: 40, title: { en: "Paraphrase: the same idea, differently said", ar: "إعادة الصياغة: المعنى نفسه بعبارة أخرى" }, objectives: ["Restate a sentence in different words and a different structure", "Explain why changing a few words is not a paraphrase", "Give the source of a paraphrase just as for a quotation"] }
       - { n: 3, kind: lesson, minutes: 40, title: { en: "Quotation: exact words, marked and introduced", ar: "الاقتباس: النص بلفظه معلَّمًا ومقدَّمًا له" }, objectives: ["Copy quoted words exactly and put them inside quotation marks", "Introduce a quotation and say afterwards why it matters", "Decide when to quote and when to paraphrase"] }
       - { n: 4, kind: lesson, minutes: 40, title: { en: "Plagiarism: what it is and how to avoid it", ar: "الانتحال: ما هو وكيف تتجنبه" }, objectives: ["Define plagiarism as presenting another's words or ideas as your own", "Recognise four forms: copying, patchwork, unacknowledged paraphrase, and work written by another person or by a machine", "Avoid it by one habit: record the source at the moment you take anything from it"] }
@@ -67,7 +69,7 @@ modules:
     practice_minutes: 50
     practice: { en: "Sort fifteen sentences into topics, facts and claims; narrow five claims that are too wide; mark claim, reasons and evidence in four short paragraphs; write a fair objection and a reply for two claims." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 40, title: { en: "What a claim is", ar: "ما الدعوى" }, objectives: ["Tell a claim from a topic and from a fact nobody disputes", "Write a claim that a reasonable reader could doubt", "Narrow a claim that is too wide to support in a short essay"] }
+      - { n: 1, kind: lesson, minutes: 40, title: { en: "What a claim is", ar: "ما الدعوى" }, objectives: ["Tell a claim from a topic and from a factual statement that is not in dispute", "Write a claim that a reasonable reader could doubt", "Narrow a claim that is too wide to support in a short essay"] }
       - { n: 2, kind: lesson, minutes: 40, title: { en: "Reasons and evidence", ar: "التعليل والدليل" }, objectives: ["Give a reason for a claim and evidence for the reason", "Tell evidence from a mere repetition of the claim", "Say where each piece of evidence comes from"] }
       - { n: 3, kind: lesson, minutes: 40, title: { en: "The other side: a fair objection", ar: "الرأي الآخر: اعتراض منصف" }, objectives: ["State an objection to your own claim in words its holder would accept", "Answer the objection, or narrow the claim", "Use careful words such as most, often and probably where the evidence requires them"] }
       - { n: 4, kind: lab, minutes: 40, title: { en: "Mapping a short argument", ar: "مختبر: رسم خريطة حجة قصيرة" }, objectives: ["Map the claim, the reasons and the evidence of a supplied paragraph", "Find the reason that has no evidence under it", "Map the argument of the essay you plan to write"] }
@@ -76,11 +78,11 @@ modules:
     summary: { en: "Most trouble with essays begins before a word is written: the question was not understood, or there was no plan. You learn to read an essay question for what it asks you to do, to move from notes to three points in an order a reader can follow, and to write an introduction and a conclusion. You end with a full outline of your own 600-word essay." }
     outcomes: [BRG005.O4, BRG005.O3]
     practice_minutes: 50
-    practice: { en: "Say what each of eight essay questions asks you to do; put the shuffled paragraphs of a sample essay in order; write introductions for two outlines and conclusions for two others; outline answers to two questions in ten minutes each." }
+    practice: { en: "Say what each of eight essay questions asks you to do; put the shuffled paragraphs of a sample essay in order; write introductions for two outlines and conclusions for two others; outline answers to two questions, taking about ten minutes each if you like (a suggestion, not a time limit)." }
     lessons:
       - { n: 1, kind: lesson, minutes: 40, title: { en: "Understanding the question", ar: "فهم السؤال" }, objectives: ["Find the instruction word and the topic in an essay question", "Tell the instructions describe, compare and discuss apart", "Restate the question in your own words"] }
       - { n: 2, kind: lesson, minutes: 40, title: { en: "From notes to an outline", ar: "من الملاحظات إلى المخطط" }, objectives: ["Gather your notes and choose the three points you will make", "Put the points in an order a reader can follow", "Write one line for each paragraph of the essay"] }
-      - { n: 3, kind: lesson, minutes: 40, title: { en: "Introductions and conclusions", ar: "المقدمة والخاتمة" }, objectives: ["Write an introduction that gives the question, your claim and the order of the essay", "Write a conclusion that answers the question and adds nothing new", "Avoid an opening that begins with the whole of history"] }
+      - { n: 3, kind: lesson, minutes: 40, title: { en: "Introductions and conclusions", ar: "المقدمة والخاتمة" }, objectives: ["Write an introduction that gives the question, your claim and the order of the essay", "Write a conclusion that answers the question and adds no new evidence or separate argument", "Avoid an opening that begins with the whole of history"] }
       - { n: 4, kind: workshop, minutes: 40, title: { en: "Outlining your 600-word essay", ar: "ورشة: مخطط مقالك في 600 كلمة" }, objectives: ["Choose one of the questions supplied and read its sources", "Write a full outline with a claim, three points and the evidence for each", "Check the outline against the question"] }
   - n: 5
     title: { en: "Sources and references", ar: "المصادر والإحالات" }
@@ -95,13 +97,13 @@ modules:
       - { n: 4, kind: workshop, minutes: 40, title: { en: "Referencing your outline", ar: "ورشة: توثيق مخططك" }, objectives: ["Add a reference to every borrowed point in your outline", "Write the list of sources for your essay", "Check each reference against the source itself"] }
   - n: 6
     title: { en: "Drafting, revising, proofreading", ar: "الكتابة الأولى والتنقيح والتدقيق" }
-    summary: { en: "Nobody writes a good essay in one pass. You write a first draft straight through from your outline, without polishing, and put it away for a day. Then you revise in a fixed order: first the argument, then the order of paragraphs, and only then the sentences. Last comes proofreading and checking every reference. You leave with a finished essay and a checklist to keep." }
+    summary: { en: "Nobody writes a good essay in one pass. You write a first draft through from your outline, without polishing, and put it away for a while, ideally a day. Then you revise in a suggested order: first the argument, then the order of paragraphs, and then the sentences. Last comes proofreading and checking every reference. You leave with a finished essay and a checklist to keep." }
     outcomes: [BRG005.O6, BRG005.O4, BRG005.O1]
     practice_minutes: 50
     practice: { en: "Apply the revision checklist to a sample essay and list its faults in order of importance; proofread a page with twenty planted errors; check five quotations in a sample against their sources; revise one of your own earlier paragraphs and say what changed." }
     lessons:
-      - { n: 1, kind: workshop, minutes: 40, title: { en: "The first draft: write it through", ar: "ورشة: المسودة الأولى: اكتبها إلى آخرها" }, objectives: ["Write a first draft from the outline in one or two sittings without polishing", "Mark a gap and move on instead of stopping", "Put the draft aside for a day before revising"] }
-      - { n: 2, kind: lesson, minutes: 40, title: { en: "Revising: argument, then order, then sentences", ar: "التنقيح: الحجة ثم الترتيب ثم الجمل" }, objectives: ["Check that the essay answers the question and that each paragraph makes its point", "Move or cut paragraphs before polishing sentences", "Read the draft aloud and mark where you stumble"] }
+      - { n: 1, kind: workshop, minutes: 40, title: { en: "The first draft: write it through", ar: "ورشة: المسودة الأولى: اكتبها إلى آخرها" }, objectives: ["Write a first draft from the outline, in as many sittings as suit you, without polishing", "Mark a gap and move on instead of stopping", "Put the draft aside for a while, ideally a day, before revising"] }
+      - { n: 2, kind: lesson, minutes: 40, title: { en: "Revising: argument, then order, then sentences", ar: "التنقيح: الحجة ثم الترتيب ثم الجمل" }, objectives: ["Check that the essay answers the question and that each paragraph makes its point", "Move or cut paragraphs before polishing sentences", "Read the draft aloud, or slowly in silence, and mark where you stumble"] }
       - { n: 3, kind: lesson, minutes: 40, title: { en: "Proofreading and presentation", ar: "التدقيق والإخراج" }, objectives: ["Proofread for spelling, punctuation and consistency of names and dates", "Check every quotation and reference against its source", "Set the essay out with a title, references and a word count"] }
       - { n: 4, kind: review, minutes: 40, title: { en: "Review, and a checklist for every essay to come", ar: "مراجعة وقائمة تحقق لكل مقال قادم" }, objectives: ["Recall the parts of a paragraph and of an essay without looking", "Apply the checklist to your own finished essay", "State the two habits you most need to keep"] }
 readings:
@@ -109,9 +111,9 @@ readings:
   - { id: r2, kind: secondary, access: public-domain, cite: "William Strunk Jr., The Elements of Style (Ithaca, N.Y.: privately printed, 1918).", note: { en: "A very short book of rules for plain writing. Free to read; some of its rules are matters of taste." } }
   - { id: r3, kind: secondary, access: purchase, cite: "Gerald Graff and Cathy Birkenstein, They Say / I Say: The Moves That Matter in Academic Writing (W. W. Norton, 2006).", note: { en: "Sentence patterns for summarising others and adding your own view. Further reading for modules 2 and 3." } }
   - { id: r4, kind: secondary, access: purchase, cite: "Stephen Bailey, Academic Writing: A Handbook for International Students, 5th ed. (Routledge, 2018).", note: { en: "A workbook with exercises on every stage of an essay. Useful if English is not your first language." } }
-  - { id: r5, kind: secondary, access: purchase, cite: "Wayne C. Booth, Gregory G. Colomb and Joseph M. Williams, The Craft of Research (University of Chicago Press, 1995; 4th ed. 2016).", note: { en: "On claims, reasons and evidence. Chapters on argument are further reading for module 3; the rest belongs to later years." } }
-  - { id: r6, kind: secondary, access: purchase, cite: "Anthony Weston, A Rulebook for Arguments (Hackett, 1987; 5th ed. 2017).", note: { en: "A short handbook on giving reasons well. Further reading for module 3." } }
-  - { id: r7, kind: secondary, access: purchase, cite: "Joseph M. Williams, Style: Toward Clarity and Grace (University of Chicago Press, 1990).", note: { en: "The best book on the clear sentence. For later, once you are writing regularly." } }
+  - { id: r5, kind: secondary, access: purchase, cite: "Wayne C. Booth, Gregory G. Colomb and Joseph M. Williams, The Craft of Research (University of Chicago Press, 1995); 4th ed. by Booth, Colomb, Williams, Joseph Bizup and William T. FitzGerald (2016).", note: { en: "On claims, reasons and evidence. Chapters on argument are further reading for module 3; the rest belongs to later years." } }
+  - { id: r6, kind: secondary, access: purchase, cite: "Anthony Weston, A Rulebook for Arguments (Hackett, 1987; 5th ed. 2018).", note: { en: "A short handbook on giving reasons well. Further reading for module 3." } }
+  - { id: r7, kind: secondary, access: purchase, cite: "Joseph M. Williams, Style: Toward Clarity and Grace (University of Chicago Press, 1990).", note: { en: "A useful further book on the clear sentence. For later, once you are writing regularly." } }
   - { id: r8, kind: secondary, access: library, cite: "George Orwell, 'Politics and the English Language', Horizon 13 (April 1946).", note: { en: "A short essay against stale and inflated prose. Optional reading for module 1." } }
   - { id: r9, kind: reference, access: purchase, cite: "Kate L. Turabian, A Manual for Writers of Research Papers, Theses, and Dissertations, 9th ed. (University of Chicago Press, 2018).", note: { en: "The reference for the form of footnotes and lists of sources used in the examples of module 5." } }
 terms:
@@ -121,13 +123,13 @@ terms:
   - { term: linking word, ar: أداة الربط, gloss: { en: "A word such as however or therefore that shows how ideas connect." } }
   - { term: summary, ar: التلخيص, gloss: { en: "A short account of a text's main points in one's own words." } }
   - { term: paraphrase, ar: إعادة الصياغة, gloss: { en: "A restatement of a passage in different words and structure." } }
-  - { term: quotation, ar: الاقتباس, gloss: { en: "Another person's exact words, placed inside quotation marks." } }
+  - { term: quotation, ar: الاقتباس, gloss: { en: "Another person's exact words, marked as theirs: inside quotation marks, or set off as an indented block when long." } }
   - { term: plagiarism, ar: الانتحال, gloss: { en: "Presenting another's words or ideas as one's own." } }
   - { term: "'azw", ar: العزو, gloss: { en: "Attribution: saying who said or wrote something." } }
   - { term: academic honesty, ar: الأمانة العلمية, gloss: { en: "Reporting sources and one's own work truthfully." } }
   - { term: claim, ar: الدعوى, gloss: { en: "The statement an essay asks its reader to accept." } }
   - { term: reason, ar: التعليل, gloss: { en: "A statement that says why a claim should be accepted." } }
-  - { term: evidence, ar: الدليل, gloss: { en: "The facts, texts or examples on which a reason rests." } }
+  - { term: evidence, ar: الدليل, gloss: { en: "The facts, texts, examples, observations or objects on which a reason rests." } }
   - { term: objection, ar: الاعتراض, gloss: { en: "A reason someone might give against a claim." } }
   - { term: careful wording, gloss: { en: "Words such as most, often and probably that keep a claim within its evidence." } }
   - { term: essay, ar: المقال, gloss: { en: "A short piece of writing that answers a question with an argument." } }
@@ -138,26 +140,27 @@ terms:
   - { term: draft, ar: المسودة, gloss: { en: "A version of a piece of writing that is still to be improved." } }
   - { term: revision, ar: التنقيح, gloss: { en: "Improving a draft's argument, order and sentences." } }
   - { term: proofreading, ar: التدقيق, gloss: { en: "The last check for slips of spelling, punctuation and consistency." } }
-  - { term: reference, ar: الإحالة, gloss: { en: "A note that tells the reader exactly where something came from." } }
+  - { term: reference, ar: الإحالة, gloss: { en: "The details that tell the reader exactly where something came from; in this unit, usually given in a footnote." } }
   - { term: footnote, ar: الحاشية السفلية, gloss: { en: "A numbered note at the foot of the page, often holding a reference." } }
-  - { term: list of sources, ar: قائمة المصادر, gloss: { en: "The list at the end of an essay of everything it drew on." } }
+  - { term: list of sources, ar: قائمة المصادر, gloss: { en: "The list at the end of an essay of the sources it cites; this unit lists every cited work and only those." } }
   - { term: common knowledge, gloss: { en: "Facts so widely known that they need no reference." } }
-  - { term: word count, gloss: { en: "The number of words in a piece of writing, set by the task." } }
+  - { term: word count, gloss: { en: "The actual number of words in a piece of writing, as distinct from the word limit or target a task sets." } }
 assessment:
-  formative: { en: "Each lesson ends with a short writing task and a model to compare with your own, with a checklist of what to look for. Every stage of the final essay (outline, references, draft, revision) is checked against a list when it is made. Nothing is timed, and any task can be done again." }
+  formative: { en: "Each lesson ends with a short writing task and a model to compare with your own, with a checklist of what to look for. Every stage of the final essay (outline, references, draft, revision) is checked against a list when it is made. Nothing is timed: any time a task mentions is a suggestion, and any task can be done again. The 25 hours are estimates: 24 lessons of about 40 minutes (16 hours), six module practice sets of about 50 minutes (5 hours), the essay and its trail about 180 minutes (3 hours, which includes drafting and revising, not extra to it) and the final check about 60 minutes (1 hour). Short sessions and extra time are fine. The module practice descriptions give the full planned sets; the lessons supply part of each set now, and the rest is planned." }
   authentic:
     title: { en: "A 600-word essay with references, and the trail behind it" }
     minutes: 180
-    brief: { en: "Write one essay of 550 to 650 words on one of the three questions provided, using the two or three short sources supplied with it. Hand in four things together. One: your outline, with the claim, three points and the evidence for each. Two: your first draft, unpolished. Three: the finished essay, with an introduction, an ordered body and a conclusion; it must contain at least one summary, one paraphrase and one quotation, each with a footnote, and a list of sources at the end. Write names, dates and Arabic terms in the programme's conventions. Four: the revision checklist, filled in, with three changes you made between draft and final version and the reason for each. Say in one line whether you used a spelling checker, a translation tool or an AI assistant, and for what. The essay must be your own work in your own words." }
+    brief: { en: "Write one essay of 550 to 650 words on one of the three questions provided in lesson 4.4, using the two or three readings named with it. The course gives their details and suggested chapters but does not yet supply the texts themselves; lesson 4.4 says how to proceed with a library, a free online copy or neither. Keep four things together in your own study portfolio, a folder on your device or on paper; no one collects or marks them. One: your outline, with the claim, three points and the evidence for each. Two: your first draft, unpolished. Three: the finished essay, with an introduction, an ordered body and a conclusion; it must contain at least one summary, one paraphrase and one quotation, each with a footnote, and a list of sources at the end. Write names, dates and Arabic terms in the programme's conventions. Four: the revision checklist, filled in, with three changes you made between draft and final version, each shown by copying the passage before and after from your own draft, with the reason for it. Say in one line whether you used a spelling checker, a translation tool or an AI assistant, and for what. The essay must be your own work in your own words." }
     rubric:
       - { criterion: "Answering the question", levels: ["Writes about the topic without answering the question", "Answers in part; the claim is unclear", "A clear claim that answers the question, with reasons", "A clear, suitably narrow claim, well supported, with an objection fairly met"] }
       - { criterion: "Paragraphs and structure", levels: ["No visible order", "Paragraphs exist but mix several points", "Each paragraph makes one point, in a sensible order, with introduction and conclusion", "As before, with each paragraph leading to the next and nothing unnecessary"] }
-      - { criterion: "Use of sources", levels: ["Copied wording, or no use of the sources", "Sources are used, but summary, paraphrase and quotation are confused or unmarked", "Summary, paraphrase and quotation are each used honestly and marked", "Used honestly and well chosen, each introduced and commented on"] }
+      - { criterion: "Use of sources", levels: ["Unmarked or unattributed copying, or no meaningful use of the sources", "Sources are used, but summary, paraphrase and quotation are confused or unmarked", "Summary, paraphrase and quotation are each used honestly and marked", "Used honestly and well chosen, each introduced and commented on"] }
       - { criterion: "References and conventions", levels: ["No references", "References are incomplete or inconsistent", "Every borrowed point has a reference in one style; names and dates follow the conventions", "Complete, consistent and checked against the sources, with a correct list of sources"] }
-      - { criterion: "Revision and clarity", levels: ["The first draft is handed in as final", "Surface corrections only", "The draft is visibly improved in argument or order as well as wording", "Clear, correct prose, with the changes explained on the checklist"] }
+      - { criterion: "Length and declaration", levels: ["Far outside 550 to 650 words, or no line on tools used", "Close to the range, or the line on tools is vague", "Within 550 to 650 words, with a one-line statement of any spelling checker, translation tool or AI assistant used", "As before, with the word count stated and the statement specific about what each tool did"] }
+      - { criterion: "Revision and clarity", levels: ["The first draft is kept as the final version", "Surface corrections only", "The draft is visibly improved in argument or order as well as wording", "Clear, correct prose, with the changes explained on the checklist"] }
   final:
     minutes: 60
-    description: { en: "A short check in five parts: write one paragraph of about 120 words on a supplied point, using and referencing one supplied source; summarise a paragraph and paraphrase a sentence; mark the claim, reasons and evidence in a short text; correct five faulty references; and revise a faulty paragraph, saying what you changed. It is not timed and can be retaken with different material." }
+    description: { en: "A short check in five parts: write one paragraph of about 120 words on a supplied point, using and referencing one supplied source; summarise a paragraph and paraphrase a sentence; mark the claim, reasons and evidence in a short text; correct five faulty references; and revise a faulty paragraph, saying what you changed. It is not timed. Its questions and the different material for a retake are planned and not yet published; until they are, lesson 6.4 and your essay portfolio serve as the self-check. Outcome O4, writing an essay, is assessed mainly through the essay task; the paragraph in this check tests it only in part." }
     blueprint:
       - { outcome: BRG005.O1, weight: 20, demand: apply }
       - { outcome: BRG005.O2, weight: 20, demand: apply }
