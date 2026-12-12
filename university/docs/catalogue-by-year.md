@@ -243,7 +243,7 @@ HIS201 ended about 390/1000 with one caliphate become several states. In the fiv
 
 #### QUR202: Qur'anic sciences II: methods of tafsir and an overview of the readings
 
-core · 80 hours · 48 lessons, 8 written · requires QUR201
+core · 80 hours · 48 lessons, 12 written · requires QUR201
 
 *How commentators work and why they differ, from two classical treatises on principles, and what the canonical readings are, described with care.*
 
@@ -531,7 +531,7 @@ SCI301 let you reproduce a few famous results. This course makes you a careful w
 
 #### TSP410: Classical creed texts
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 0 written · requires THE201, THE401
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 4 written · requires THE201, THE401
 
 *The short texts in which each tradition stated its creed, read in Arabic with their commentaries and compared clause by clause without ranking.*
 
