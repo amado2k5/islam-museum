@@ -635,7 +635,7 @@ This is a course of study, not of training. It teaches you to read the classical
 
 #### ESP511: Economics and institutions: rules, contracts and endowments in Muslim societies
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 28 written · requires ECO401, SOC301, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 32 written · requires ECO401, SOC301, ESP410
 
 *Study how taxes, partnerships, endowments, guilds and money actually worked, from documents and data, weigh the debate on long-run economic change, and examine modern Islamic finance and zakat as institutions.*
 
