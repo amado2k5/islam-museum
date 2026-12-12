@@ -475,7 +475,7 @@ The history courses so far have told you what happened. This course asks who tol
 
 #### DSP410: Instructional design: building lessons on evidence
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 28 written · requires SKL101, RES401
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 32 written · requires SKL101, RES401
 
 *Learn to design self-study instruction in Islamic subjects from clear outcomes, the science of memory and practice, the classical Muslim writers on teaching, and honest evaluation, claiming no benefit that has not been measured.*
 
