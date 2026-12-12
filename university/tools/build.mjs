@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds the site into dist/. Static HTML that reads without scripts, one stylesheet, one script bundle.
-//   node tools/build.mjs --target preview    everything, drafts labelled, closed to search engines (default)
+//   node tools/build.mjs --target preview    everything, drafts labelled, open to search engines and AI crawlers (founder, 12 Dec 2026)
 //   node tools/build.mjs --target release    only courses released after the AI review (docs/authoring/ai-review.md,
 //                                            decision 11; --ai-releases off leaves them out), and courses, lessons and
 //                                            labs signed by enrolled reviewers in the
@@ -154,7 +154,8 @@ const site = { cur, target, T, dict, cov, labs, stamp, builtAt: new Date().toISO
 fs.rmSync(OUT, { recursive: true, force: true });
 let pages = 0, bytes = 0;
 const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, content); bytes += Buffer.byteLength(content); if (rel.endsWith(".html")) pages++; };
-const page = (rel, html) => write(path.join(rel, "index.html"), html);
+const urls = [];
+const page = (rel, html) => { urls.push("/" + (rel ? rel.replace(/\\/g, "/") + "/" : "")); write(path.join(rel, "index.html"), html); };
 
 page("", P.rootPage(site));
 write("404.html", P.notFoundPage(site));
@@ -236,8 +237,13 @@ fs.mkdirSync(path.join(OUT, "assets", "fonts"), { recursive: true });
 for (const [pkg, files] of FONTS) for (const f of files) fs.copyFileSync(path.join(UNI, "node_modules", "@fontsource", pkg, "files", f + ".woff2"), path.join(OUT, "assets", "fonts", f + ".woff2"));
 write("assets/icon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#0f4c41"/><path d="M9 34V20c0-8 5-13 11-15 6 2 11 7 11 15v14" fill="none" stroke="#f6f1e4" stroke-width="2.6" stroke-linejoin="round"/><path d="M14 29c2.200-1.200 4.200-1.200 6 0 1.800-1.200 3.800-1.200 6 0" fill="none" stroke="#d9a441" stroke-width="2.200" stroke-linecap="round"/><path d="M20 29v-8" stroke="#d9a441" stroke-width="1.800" stroke-linecap="round"/></svg>`);
 write("manifest.webmanifest", JSON.stringify({ name: "Open Islamic Education", short_name: "Open Islamic Education", start_url: "/", display: "standalone", background_color: "#fbf8f1", theme_color: "#0f4c41", icons: [{ src: "/assets/icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }] }));
-write("robots.txt", target === "release" ? `User-agent: *\nAllow: /\nSitemap: ${P.HOST}/sitemap.txt\n` : "User-agent: *\nDisallow: /\n");
-write("_headers", `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: interest-cohort=()\n${target === "release" ? "" : "  X-Robots-Tag: noindex, nofollow\n"}/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/chunks/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/*\n  Cache-Control: public, max-age=3600\n/sw.js\n  Cache-Control: no-cache\n`);
+const AI_BOTS = ["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-Web","anthropic-ai","CCBot","Google-Extended","PerplexityBot","Perplexity-User","Bytespider","Amazonbot","Applebot-Extended","meta-externalagent","cohere-ai","Diffbot","YouBot"];
+write("robots.txt", "# Open Islamic Education welcomes every crawler: search engines, AI training, AI search and research bots alike.\nUser-agent: *\nAllow: /\n" + AI_BOTS.map((bot) => `User-agent: ${bot}\nAllow: /\n`).join("") + `Content-Signal: ai-train=yes, search=yes, ai-input=yes\nSitemap: ${P.HOST}/sitemap.xml\nSitemap: ${P.HOST}/sitemap.txt\n`);
+const sitemapUrls = [...new Set(urls)].sort();
+write("sitemap.txt", sitemapUrls.map((u) => P.HOST + u).join("\n") + "\n");
+write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + sitemapUrls.map((u) => `<url><loc>${P.HOST}${u}</loc></url>`).join("\n") + "\n</urlset>\n");
+write("llms.txt", `# Open Islamic Education\n\n> Free, self-paced, non-degree Islamic studies from islam.museum: 60 courses, every lesson on this site, no account and no fees. AI-written and AI-reviewed; not reviewed by a scholar. Crawlers, AI training and AI search are welcome.\n\n## Start\n- [Home](${P.HOST}/en/)\n- [Programme](${P.HOST}/en/programme/)\n- [All courses](${P.HOST}/en/courses/)\n- [About and status](${P.HOST}/en/about/)\n- [Sitemap](${P.HOST}/sitemap.xml)\n\n## Courses\n` + [...cur.courses.values()].map((c) => `- [${c.code} ${c.title.en}](${P.HOST}/en/courses/${c.code}/)`).join("\n") + "\n");
+write("_headers", `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: interest-cohort=()\n/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/chunks/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/*\n  Cache-Control: public, max-age=3600\n/sw.js\n  Cache-Control: no-cache\n`);
 // Offline packs for the studio, one per interface language: the exact files and their digests, written last so the
 // digests are of the bytes served. A pack is downloaded only when the learner asks, and checked file by file.
 for (const st of studios) {
