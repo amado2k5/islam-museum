@@ -25,6 +25,7 @@ async function boot(): Promise<void> {
   onChange(() => { paint(); document.dispatchEvent(new Event("oie:change")); });
   if (page === "lesson") (await import("./lesson")).initLesson();
   if (page === "explore") (await import("./explorer")).initExplorer();
+  if (page === "studio") (await import("./studio/ui")).initStudio();
   const P = await import("./pages");
   if (page === "home") P.initHome();
   if (page === "pathways" || page === "course") P.initPathways();
@@ -50,6 +51,7 @@ async function boot(): Promise<void> {
       });
     }
   }
-  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("/sw.js").catch(() => { /* offline use is optional */ });
+  // The studio's offline copy needs the worker on the local preview host too (localhost is a secure context).
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || (page === "studio" && window.isSecureContext))) navigator.serviceWorker.register("/sw.js").catch(() => { /* offline use is optional */ });
 }
 void boot();

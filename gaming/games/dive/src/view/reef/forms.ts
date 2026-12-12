@@ -8,43 +8,11 @@
 // normal and uv; what the uv means is said at each, because the materials read it.
 import * as THREE from "three/webgpu";
 import { mergeGeometries, mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
+import { fade, fbm3, noise3 } from "./noise";
 import { seeded } from "./rocks";
 
-// ---- a small noise of its own (the shapes are made once, on the processor)
-const hash = (x: number, y: number, z: number, s: number): number => {
-  let h = (Math.imul(x | 0, 374761393) ^ Math.imul(y | 0, 668265263) ^ Math.imul(z | 0, 2147483647) ^ Math.imul(s | 0, 1274126177)) | 0;
-  h = Math.imul(h ^ (h >>> 13), 1274126177);
-  return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
-};
-const fade = (t: number) => t * t * (3 - 2 * t);
-export function noise3(x: number, y: number, z: number, s = 0): number {
-  const xi = Math.floor(x);
-  const yi = Math.floor(y);
-  const zi = Math.floor(z);
-  const u = fade(x - xi);
-  const v = fade(y - yi);
-  const w = fade(z - zi);
-  const l = (a: number, b: number, t: number) => a + (b - a) * t;
-  return l(
-    l(l(hash(xi, yi, zi, s), hash(xi + 1, yi, zi, s), u), l(hash(xi, yi + 1, zi, s), hash(xi + 1, yi + 1, zi, s), u), v),
-    l(l(hash(xi, yi, zi + 1, s), hash(xi + 1, yi, zi + 1, s), u), l(hash(xi, yi + 1, zi + 1, s), hash(xi + 1, yi + 1, zi + 1, s), u), v),
-    w,
-  );
-}
-export function fbm3(x: number, y: number, z: number, s: number, octaves: number): number {
-  let sum = 0;
-  let amp = 0.5;
-  let total = 0;
-  for (let o = 0; o < octaves; o++) {
-    sum += amp * noise3(x, y, z, s + o * 31);
-    total += amp;
-    amp *= 0.5;
-    x *= 2.03;
-    y *= 2.03;
-    z *= 2.03;
-  }
-  return sum / total;
-}
+// (the noise the shapes are made with is in noise.ts: the crust's worker reads it too, and cannot load this file)
+export { fbm3, noise3 } from "./noise";
 
 /** A surface given as a grid of points: rows of `nu + 1`, `nv + 1` rows. */
 function grid(nu: number, nv: number, at: (u: number, v: number) => [number, number, number], uvOf: (u: number, v: number) => [number, number], wrapU = false): THREE.BufferGeometry {

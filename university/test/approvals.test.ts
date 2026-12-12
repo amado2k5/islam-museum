@@ -8,7 +8,7 @@ import path from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
 import { stringify } from "yaml";
 // @ts-expect-error: a plain module of the build tools, without types
-import { approvalProblems, bytesHash, envelope, fileHash, lessonSources, loadApprovals, loadTrust, signatureDigest, sourcesHash } from "../tools/lib/approvals.mjs";
+import { approvalProblems, bytesHash, envelope, fileHash, lessonSources, loadApprovals, loadTrust, parseTrust, signatureDigest, sourceProblems, sourcesHash } from "../tools/lib/approvals.mjs";
 // @ts-expect-error: a plain module of the build tools, without types
 import { parseLesson } from "../tools/lib/lesson.mjs";
 
@@ -17,20 +17,24 @@ const COURSE = path.join(UNI, "curriculum", "courses", "ISL101", "course.yaml");
 const LESSON = path.join(UNI, "curriculum", "courses", "ISL101", "lessons", "01-01.en.md");
 const TODAY = "2026-12-09";
 const temps: string[] = [];
-const tmp = (p: string) => { const d = fs.mkdtempSync(path.join(os.tmpdir(), p)); temps.push(d); return d; };
+// The real path of the temporary folder: on some systems it is itself reached through a link (macOS /var), and the
+// gate refuses a registry or source reached through one.
+const TMP = fs.realpathSync.native(os.tmpdir());
+const tmp = (p: string) => { const d = fs.mkdtempSync(path.join(TMP, p)); temps.push(d); return d; };
 afterAll(() => { for (const d of temps) fs.rmSync(d, { recursive: true, force: true }); });
 
 type Key = { id: string; priv: crypto.KeyObject; pub: string };
 const key = (id: string): Key => { const k = crypto.generateKeyPairSync("ed25519"); return { id, priv: k.privateKey, pub: k.publicKey.export({ type: "spki", format: "der" }).toString("base64") }; };
 const A = key("rev-a"), B = key("rev-b"), C = key("rev-c"), D = key("rev-d"), X = key("not-enrolled");
 
-/** A trust root file enrolling A (subject), B (pedagogy), C (rights) and D (subject), for 2026. */
+/** One enrolment in a trust root: a throwaway key, a synthetic person reference, enrolled for 2026. */
+const enrol = (k: Key, roles: string[], person = `p-${k.id}`) => ({ id: k.id, person, name: `Test ${k.id}`, roles, courses: ["*"], public_key: k.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" });
+/** A trust root (schema 3) with every required field, given its reviewers. */
+const trustDoc = (reviewers: unknown[], extra: Record<string, unknown> = {}) => ({ schema: 3, epoch: 1, policy: 1, reviewers, revoked: [], two_subject_reviews: [], ...extra });
+const writeTrust = (doc: unknown) => { const f = path.join(tmp("oie-trust-"), "trust.yaml"); fs.writeFileSync(f, stringify(doc)); return f; };
+/** A trust root file enrolling A (subject), B (pedagogy), C (rights) and D (subject), four people, for 2026. */
 function trustFile(extra: Record<string, unknown> = {}) {
-  const d = tmp("oie-trust-");
-  const f = path.join(d, "trust.yaml");
-  const r = (k: Key, roles: string[]) => ({ id: k.id, name: `Test ${k.id}`, roles, courses: ["*"], public_key: k.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" });
-  fs.writeFileSync(f, stringify({ policy: 1, reviewers: [r(A, ["subject"]), r(B, ["pedagogy"]), r(C, ["rights"]), r(D, ["subject"])], ...extra }));
-  return f;
+  return writeTrust(trustDoc([enrol(A, ["subject"]), enrol(B, ["pedagogy"]), enrol(C, ["rights"]), enrol(D, ["subject"])], extra));
 }
 const trustOf = (f: string) => loadTrust(f).trust;
 const sign = (rec: Record<string, unknown>, k: Key, role: string, date = "2026-06-01") => {
@@ -46,7 +50,7 @@ function record(unit: string, kind: string, contentFile: string, sourceFiles: st
 }
 /** A copy of a real lesson, so a test can change it. */
 function lessonCopy() { const f = path.join(tmp("oie-lesson-"), "01-01.en.md"); fs.copyFileSync(LESSON, f); return f; }
-const lessonFiles = (f: string) => ({ contentFile: f, sourceFiles: lessonSources(COURSE, parseLesson(fs.readFileSync(f, "utf8"))), kind: "lesson", today: TODAY });
+const lessonFiles = (f: string) => ({ unit: "ISL101/01-01", contentFile: f, sourceFiles: lessonSources(COURSE, parseLesson(fs.readFileSync(f, "utf8"))), kind: "lesson", today: TODAY });
 
 describe("approval records", () => {
   it("accepts a record signed by three enrolled reviewers in their roles", () => {
@@ -72,7 +76,7 @@ describe("approval records", () => {
     // Enrol A for subject and pedagogy, then have A sign both.
     const t = trustOf(both); t.reviewers.get("rev-a").roles = ["subject", "pedagogy"];
     const rec = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles, [[A, "subject"], [A, "pedagogy"], [C, "rights"]]);
-    expect(approvalProblems(rec, { ...lessonFiles(f), trust: t })).toContain("one reviewer signed more than once; each role needs a different person");
+    expect(approvalProblems(rec, { ...lessonFiles(f), trust: t })).toContain("one person signed more than once; each role needs a different person");
     const rec2 = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles, [[A, "subject"], [C, "pedagogy"], [C, "rights"]]);
     expect(approvalProblems(rec2, { ...lessonFiles(f), trust: trustOf(trustFile()) })).toContain("signature 2: rev-c is not enrolled for the role pedagogy");
   });
@@ -112,7 +116,7 @@ describe("approval records", () => {
     fs.writeFileSync(content, "text\n"); fs.writeFileSync(src, "a: 1\n");
     const t = trustOf(trustFile());
     const rec = record("ISL101/01-01", "lesson", content, [src]);
-    const o = { contentFile: content, sourceFiles: [src], kind: "lesson", today: TODAY, trust: t };
+    const o = { unit: "ISL101/01-01", contentFile: content, sourceFiles: [src], kind: "lesson", today: TODAY, trust: t };
     expect(approvalProblems(rec, o)).toEqual([]);
     fs.writeFileSync(src, "a: 2\n");
     expect(approvalProblems(rec, o)).toContain("a source it rests on has changed since it was approved");
@@ -183,12 +187,68 @@ describe("release build (R2-02, R2-03, R2-04, AUTH-10 to AUTH-13)", () => {
     expect(fs.existsSync(out)).toBe(false);
   }, 240_000);
 
-  it("R3-15: a second release build into the same output is refused while the first holds the lock", () => {
+  it("R3-15: a second release build into the same output is refused while the first holds the lock, and deletes nothing", () => {
     const out = path.join(tmp("oie-out-"), "release"); fs.writeFileSync(out + ".lock", "12345");
+    fs.mkdirSync(out); fs.writeFileSync(path.join(out, "marker.txt"), "SYNTHETIC MARKER");
     const r = build(registry("some"), out);
     expect(r.status).toBe(7);
-    expect(r.stderr).toContain("another release build holds");
+    expect(r.stderr).toContain("another build holds");
+    expect(fs.readFileSync(path.join(out, "marker.txt"), "utf8")).toBe("SYNTHETIC MARKER");
+    expect(fs.readFileSync(out + ".lock", "utf8")).toBe("12345");
   }, 120_000);
+
+  // R4-09: fault injection. Each case runs a full release build of a synthetic approved registry and stops it at one
+  // point, then looks at what is left: the output, the staging folder and the lock.
+  const left = (out: string) => ({ final: fs.existsSync(out), lock: fs.existsSync(out + ".lock"), staging: fs.readdirSync(path.dirname(out)).filter((n) => n.includes(".staging-")).length });
+  it("R4-09: a failure before promotion, or between the rename and the promoted mark, leaves no release, no staging and no lock", () => {
+    const dir = registry("all");
+    for (const point of ["after-lock", "before-promote", "after-rename"]) {
+      const out = path.join(tmp("oie-fault-"), "release");
+      fs.mkdirSync(out); fs.writeFileSync(path.join(out, "old.html"), "stale");
+      const r = build(dir, out, { OIE_BUILD_FAULT: point });
+      expect(r.status, point + r.stderr).toBe(1);
+      expect(r.stderr).toContain(`injected fault at ${point}`);
+      expect(left(out), point).toEqual({ final: false, lock: false, staging: 0 });
+    }
+  }, 600_000);
+
+  it("R4-09: a failure after promotion keeps the promoted release whole and releases the lock", () => {
+    const dir = registry("all");
+    const good = path.join(tmp("oie-fault-"), "release");
+    expect(build(dir, good).status).toBe(0);
+    const wantFiles = Object.keys(JSON.parse(fs.readFileSync(path.join(good, "release-manifest.json"), "utf8")).files).sort();
+    for (const point of ["after-promote", "after-unlock"]) {
+      const out = path.join(tmp("oie-fault-"), "release");
+      const r = build(dir, out, { OIE_BUILD_FAULT: point });
+      expect(r.status, point + r.stderr).toBe(1);
+      expect(left(out), point).toEqual({ final: true, lock: false, staging: 0 });
+      const m = JSON.parse(fs.readFileSync(path.join(out, "release-manifest.json"), "utf8"));
+      expect(Object.keys(m.files).sort(), point).toEqual(wantFiles);
+      // Every file the manifest lists is there, whole.
+      for (const [f, h] of Object.entries(m.files)) expect(bytesHash(path.join(out, f)), `${point} ${f}`).toBe(h);
+      expect(m.trust_epoch).toBe(1);
+    }
+  }, 600_000);
+
+  it("R4-09: a hard kill before promotion leaves a staging folder and a lock, which block the next build and are never a release", () => {
+    const out = path.join(tmp("oie-fault-"), "release");
+    const r = build(registry("all"), out, { OIE_BUILD_FAULT: "before-promote", OIE_BUILD_FAULT_KILL: "1" });
+    expect(r.status === null || r.status !== 0).toBe(true);
+    expect(left(out)).toEqual({ final: false, lock: true, staging: 1 });
+    // The stale staging folder has no deploy manifest and no signed intent: the release verifier refuses it.
+    const staging = path.join(path.dirname(out), fs.readdirSync(path.dirname(out)).find((n) => n.includes(".staging-"))!);
+    expect(fs.existsSync(path.join(staging, "release-manifest.json"))).toBe(true);
+    const again = build(registry("all"), out);
+    expect(again.status).toBe(7);
+  }, 600_000);
+
+  it("R4-03: a trust root older than the epoch floor approves nothing", () => {
+    const out = path.join(tmp("oie-out-"), "release");
+    const r = build(registry("all"), out, { OIE_TRUST_EPOCH_FLOOR: "2" });
+    expect(r.status).toBe(6);
+    expect(r.stderr).toContain("older than the newest accepted (2)");
+    expect(fs.existsSync(out)).toBe(false);
+  }, 240_000);
 
   it("refuses to write the site over the repository or a folder containing it", () => {
     const r = spawnSync(process.execPath, ["tools/build.mjs", "--target", "release", "--out", ".."], { cwd: UNI, encoding: "utf8" });
@@ -250,7 +310,7 @@ describe("release build (R2-02, R2-03, R2-04, AUTH-10 to AUTH-13)", () => {
 describe("third review: identity, revocation, dates, schema and paths", () => {
   it("R3-02: one key enrolled under several ids is refused", () => {
     const d = tmp("oie-trust-dup-"), f = path.join(d, "trust.yaml");
-    fs.writeFileSync(f, stringify({ policy: 1, reviewers: ["x-subject", "x-pedagogy", "x-rights"].map((id, i) => ({ id, roles: [["subject"], ["pedagogy"], ["rights"]][i], courses: ["*"], public_key: A.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" })) }));
+    fs.writeFileSync(f, stringify(trustDoc(["x-subject", "x-pedagogy", "x-rights"].map((id, i) => ({ ...enrol(A, [["subject"], ["pedagogy"], ["rights"]][i]), id })))));
     const { trust, errors } = loadTrust(f);
     expect(errors.join(" ")).toContain("uses the same key as x-subject");
     expect(trust.reviewers.size).toBe(1);
@@ -270,7 +330,7 @@ describe("third review: identity, revocation, dates, schema and paths", () => {
 
   it("R3-04: an impossible date is refused, in a signature and in an enrolment", () => {
     const d = tmp("oie-trust-date-"), f = path.join(d, "trust.yaml");
-    fs.writeFileSync(f, stringify({ policy: 1, reviewers: [{ id: "a", roles: ["subject"], courses: ["*"], public_key: A.pub, valid_from: "2026-01-01", valid_until: "2026-02-30" }, { id: "b", roles: ["pedagogy"], courses: ["*"], public_key: B.pub, valid_from: "2026-12-31", valid_until: "2026-01-01" }] }));
+    fs.writeFileSync(f, stringify(trustDoc([{ ...enrol(A, ["subject"]), id: "a", valid_until: "2026-02-30" }, { ...enrol(B, ["pedagogy"]), id: "b", valid_from: "2026-12-31", valid_until: "2026-01-01" }])));
     expect(loadTrust(f).errors.filter((e: string) => e.includes("real days, in order"))).toHaveLength(2);
   });
 
@@ -289,18 +349,18 @@ describe("third review: identity, revocation, dates, schema and paths", () => {
 
   it("R3-09: the trust root has a closed schema; missing policy or scope approves nothing", () => {
     const d = tmp("oie-trust-schema-"), f = path.join(d, "trust.yaml");
-    fs.writeFileSync(f, stringify({ reviewers: [{ id: "a", roles: ["subject"], public_key: A.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" }, { id: "b", roles: ["pedagogy"], courses: "ISL101", public_key: B.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" }, { id: "c", roles: ["rights", "owner"], courses: ["*"], public_key: C.pub, valid_from: "2026-01-01", valid_until: "2026-12-31", extra: 1 }], epoch: 3 }));
+    fs.writeFileSync(f, stringify({ schema: 3, epoch: 1, revoked: [], two_subject_reviews: [], reviewers: [{ id: "a", person: "p-a", name: "A", roles: ["subject"], public_key: A.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" }, { id: "b", person: "p-b", name: "B", roles: ["pedagogy"], courses: "ISL101", public_key: B.pub, valid_from: "2026-01-01", valid_until: "2026-12-31" }, { id: "c", person: "p-c", name: "C", roles: ["rights", "owner"], courses: ["*"], public_key: C.pub, valid_from: "2026-01-01", valid_until: "2026-12-31", extra: 1 }], ttl: 3 }));
     const e = loadTrust(f).errors.join("\n");
-    for (const m of ["policy must be a whole number", "reviewer a: courses must be a non-empty list", "reviewer b: courses must be a non-empty list", "reviewer c: unknown field extra", "reviewer c: roles must be a list", "trust root: unknown field epoch"]) expect(e).toContain(m);
+    for (const m of ["policy must be a whole number", "reviewer a: courses must be a non-empty list", "reviewer b: courses must be a non-empty list", "reviewer c: unknown field extra", "reviewer c: roles must be a list", "trust root: unknown field ttl"]) expect(e).toContain(m);
   });
 
   it("R3-10: a lab named sensitive by its full id needs two subject reviewers", () => {
     const d = tmp("oie-lab-"), content = path.join(d, "lab.ts"); fs.writeFileSync(content, "export {};\n");
     const t = trustOf(trustFile({ two_subject_reviews: ["lab/inheritance-calculator"] }));
     const one = record("lab/inheritance-calculator", "lab", content, []);
-    expect(approvalProblems(one, { contentFile: content, sourceFiles: [], kind: "lab", today: TODAY, trust: t })).toContain("this unit is sensitive: it needs 2 independent subject reviewers");
+    expect(approvalProblems(one, { unit: "lab/inheritance-calculator", contentFile: content, sourceFiles: [], kind: "lab", today: TODAY, trust: t })).toContain("this unit is sensitive: it needs 2 independent subject reviewers");
     const two = record("lab/inheritance-calculator", "lab", content, [], [[A, "subject"], [D, "subject"], [B, "pedagogy"], [C, "rights"]]);
-    expect(approvalProblems(two, { contentFile: content, sourceFiles: [], kind: "lab", today: TODAY, trust: t })).toEqual([]);
+    expect(approvalProblems(two, { unit: "lab/inheritance-calculator", contentFile: content, sourceFiles: [], kind: "lab", today: TODAY, trust: t })).toEqual([]);
   });
 
   it.skipIf(process.platform === "win32")("R3-08: a backslash in a file name is not a folder separator", () => {
@@ -330,6 +390,234 @@ describe("third review: identity, revocation, dates, schema and paths", () => {
     fs.writeFileSync(path.join(dir, "ISL101", "course.yaml"), stringify(rec));
     const r = spawnSync(process.execPath, ["tools/approvals.mjs", "check", "--approvals", dir], { cwd: UNI, encoding: "utf8", env: { ...process.env, OIE_TRUST_ROOT: "" } });
     expect(r.stdout).toContain("no   ISL101");
+    expect(r.stdout).toContain("INVALID");
     expect(r.status).toBe(1);
   }, 60_000);
+});
+
+// The failures the fourth independent review reproduced or derived from code (R4-01 to R4-09, R3-06), each as a test
+// that failed before the fix. Every key is a throwaway test key; the degenerate keys and signatures are synthetic
+// byte strings, never anyone's key.
+const node = (args: string[]) => spawnSync(process.execPath, args, { cwd: UNI, encoding: "utf8", env: { ...process.env, OIE_TRUST_ROOT: "", OIE_TRUST_SHA256: "" } });
+const spki = (raw: Buffer) => Buffer.concat([Buffer.from("302a300506032b6570032100", "hex"), raw]).toString("base64");
+const without = (o: Record<string, unknown>, k: string) => { const c = { ...o }; delete c[k]; return c; };
+const ED_L = 2n ** 252n + 27742317777372353535851937790883648493n;
+
+describe("fourth review: keys, persons, schema, single read, paths and outputs", () => {
+  it("R4-02: a public key that is the identity, of small order or not canonically encoded is refused at enrolment", () => {
+    const identity = Buffer.alloc(32); identity[0] = 1;
+    const identitySigned = Buffer.from(identity); identitySigned[31] = 0x80;
+    const order2 = Buffer.from("ecffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f", "hex");
+    const order4 = Buffer.alloc(32);
+    const order8 = Buffer.from("c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac037a", "hex");
+    const yIsPPlus1 = Buffer.from("eeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f", "hex"); // the identity again, y not reduced
+    for (const raw of [identity, identitySigned, order2, order4, order8, yIsPPlus1]) {
+      const { trust, errors } = loadTrust(writeTrust(trustDoc([{ ...enrol(A, ["subject"]), public_key: spki(raw) }])));
+      expect(errors.join(" "), raw.toString("hex")).toMatch(/reviewer rev-a: public_key (is a point of small order|is a non-canonical encoding|must be a canonical base64 Ed25519 SPKI key)/);
+      expect(trust.reviewers.size).toBe(0);
+    }
+    expect(loadTrust(writeTrust(trustDoc([{ ...enrol(A, ["subject"]), public_key: spki(identity) }]))).errors.join(" ")).toContain("public_key is a point of small order (such as the identity)");
+    const ok = loadTrust(trustFile());
+    expect(ok.errors).toEqual([]); expect(ok.trust.reviewers.size).toBe(4);
+  });
+
+  it("R4-02: a signature whose S is not below L, or whose R is the identity, is refused", () => {
+    const f = lessonCopy(), t = trustOf(trustFile());
+    const rec = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles);
+    const sigs = rec.signatures as Record<string, string>[];
+    const b = Buffer.from(sigs[0].signature, "base64");
+    let s = 0n; for (let i = 63; i >= 32; i--) s = (s << 8n) | BigInt(b[i]);
+    s += ED_L; const plusL = Buffer.from(b); for (let i = 32; i < 64; i++) { plusL[i] = Number(s & 0xffn); s >>= 8n; }
+    const alt = { ...rec, signatures: [{ ...sigs[0], signature: plusL.toString("base64") }, sigs[1], sigs[2]] };
+    expect(approvalProblems(alt, { ...lessonFiles(f), trust: t })).toContain("signature 1: the signature is not strictly encoded: its S is not below the group order L");
+    const degenerate = Buffer.alloc(64); degenerate[0] = 1; // identity R, zero S
+    const deg = { ...rec, signatures: [{ ...sigs[0], signature: degenerate.toString("base64") }, sigs[1], sigs[2]] };
+    expect(approvalProblems(deg, { ...lessonFiles(f), trust: t })).toContain("signature 1: the signature is not strictly encoded: its R is a point of small order (such as the identity)");
+  });
+
+  it("R4-01: one person under three keys and three ids cannot fill subject, pedagogy and rights", () => {
+    const f = lessonCopy();
+    const t = trustOf(writeTrust(trustDoc([enrol(A, ["subject"], "p-same"), enrol(B, ["pedagogy"], "p-same"), enrol(C, ["rights"], "p-same")])));
+    expect(t.reviewers.size).toBe(3);
+    expect(approvalProblems(record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles), { ...lessonFiles(f), trust: t })).toContain("one person signed more than once; each role needs a different person");
+  });
+
+  it("R4-01: two subject keys of one person do not make the two subject reviews of a sensitive unit", () => {
+    const f = lessonCopy();
+    const t = trustOf(writeTrust(trustDoc([enrol(A, ["subject"], "p-same"), enrol(B, ["pedagogy"]), enrol(C, ["rights"]), enrol(D, ["subject"], "p-same")], { two_subject_reviews: ["ISL101"] })));
+    const p = approvalProblems(record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles, [[A, "subject"], [D, "subject"], [B, "pedagogy"], [C, "rights"]]), { ...lessonFiles(f), trust: t });
+    expect(p).toContain("this unit is sensitive: it needs 2 independent subject reviewers");
+  });
+
+  it("R4-04: schema, person, name, revoked and two_subject_reviews are required, and a revocation needs a reason", () => {
+    const r = enrol(A, ["subject"]), base = trustDoc([r]);
+    const cases: [unknown, string][] = [
+      [without(base, "schema"), "trust root: schema must be 3"],
+      [{ ...base, schema: 1 }, "trust root: schema must be 3"],
+      [{ ...base, schema: 2 }, "trust root: schema must be 3 (schema 2 had no epoch)"],
+      [without(base, "epoch"), "trust root: epoch is required"],
+      [{ ...base, epoch: 0 }, "trust root: epoch is required"],
+      [{ ...base, epoch: "2" }, "trust root: epoch is required"],
+      [{ ...base, epoch: 1.5 }, "trust root: epoch is required"],
+      [without(base, "revoked"), "trust root: revoked is required"],
+      [without(base, "two_subject_reviews"), "trust root: two_subject_reviews is required"],
+      [{ ...base, revoked: [{ signature_sha256: "a".repeat(64) }] }, "each revocation is { signature_sha256: <64 hex>, reason: <non-empty text> }"],
+      [{ ...base, revoked: [{ signature_sha256: "a".repeat(64), reason: "  " }] }, "each revocation is"],
+      [trustDoc([without(r, "name")]), "reviewer rev-a: name must be non-empty text"],
+      [trustDoc([{ ...r, name: "" }]), "reviewer rev-a: name must be non-empty text"],
+      [trustDoc([{ ...r, name: null }]), "reviewer rev-a: name must be non-empty text"],
+      [trustDoc([{ ...r, name: ["x"] }]), "reviewer rev-a: name must be non-empty text"],
+      [trustDoc([without(r, "person")]), "reviewer rev-a: needs a person reference"],
+      [trustDoc([{ ...r, person: "Same Person" }]), "reviewer rev-a: needs a person reference"],
+    ];
+    for (const [doc, msg] of cases) expect(loadTrust(writeTrust(doc)).errors.join("\n"), msg).toContain(msg);
+    expect(loadTrust(writeTrust(base)).errors).toEqual([]);
+  });
+
+  it("R4-07: the trust root's digest is the SHA-256 of exactly the bytes that were parsed", () => {
+    const f = trustFile(), bytes = fs.readFileSync(f);
+    const h = (b: Buffer) => crypto.createHash("sha256").update(b).digest("hex");
+    const a = parseTrust(bytes);
+    expect(a.errors).toEqual([]); expect(a.trust.digest).toBe(h(bytes)); expect(a.trust.policy).toBe(1);
+    const other = Buffer.from(bytes.toString("utf8").replace("policy: 1", "policy: 7"));
+    const b = parseTrust(other);
+    expect(b.trust.policy).toBe(7); expect(b.trust.digest).toBe(h(other)); expect(b.trust.digest).not.toBe(a.trust.digest);
+    expect(loadTrust(f).trust.digest).toBe(bytesHash(f));
+  });
+
+  it("R4-06: a registry root or source reached through a linked or junctioned ancestor folder is refused", () => {
+    const real = tmp("oie-anc-real-"), parent = tmp("oie-anc-link-"), alias = path.join(parent, "alias");
+    fs.mkdirSync(path.join(real, "registry", "ISL101"), { recursive: true });
+    const rec = path.join(real, "registry", "ISL101", "course.yaml"); fs.writeFileSync(rec, "unit: ISL101\n");
+    try { fs.symlinkSync(real, alias, "junction"); } catch { return; } // no permission to make links here
+    expect(loadApprovals(path.join(real, "registry")).errors).toEqual([]);
+    const via = loadApprovals(path.join(alias, "registry"));
+    expect(via.errors.join(" ")).toContain("the registry folder is reached through a link or junction");
+    expect(via.records.size).toBe(0);
+    expect(sourceProblems([rec])).toEqual([]);
+    expect(sourceProblems([path.join(alias, "registry", "ISL101", "course.yaml")]).join(" ")).toContain("a source is reached through a link or junction");
+  });
+
+  it("R4-06: a hard-linked source or registry record is refused", () => {
+    const d = tmp("oie-hl-"), src = path.join(d, "source.yaml"), content = path.join(d, "unit.md");
+    fs.writeFileSync(src, "a: 1\n"); fs.writeFileSync(content, "text\n");
+    const t = trustOf(trustFile());
+    const rec = record("ISL101/01-01", "lesson", content, [src]);
+    const o = { unit: "ISL101/01-01", contentFile: content, sourceFiles: [src], kind: "lesson", today: TODAY, trust: t };
+    expect(approvalProblems(rec, o)).toEqual([]);
+    fs.linkSync(src, path.join(d, "second-name.yaml"));
+    expect(sourceProblems([src]).join(" ")).toContain("a source has more than one name (a hard link)");
+    expect(approvalProblems(rec, o).join(" ")).toContain("a hard link");
+    const reg = tmp("oie-hl-reg-"); fs.mkdirSync(path.join(reg, "ISL101"));
+    const rf = path.join(reg, "ISL101", "course.yaml"); fs.writeFileSync(rf, "unit: ISL101\n");
+    expect(loadApprovals(reg).errors).toEqual([]);
+    fs.linkSync(rf, path.join(d, "outside.yaml"));
+    expect(loadApprovals(reg).errors.join(" ")).toContain("a record may not have more than one name (a hard link)");
+  });
+
+  it("R3-06: approvalProblems refuses to judge a record without being told the unit", () => {
+    const f = lessonCopy(), t = trustOf(trustFile());
+    const rec = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles);
+    const { unit, ...rest } = lessonFiles(f);
+    expect(unit).toBe("ISL101/01-01");
+    expect(approvalProblems(rec, { ...rest, trust: t })).toEqual(["no unit given: the caller must say which unit the record is to approve"]);
+  });
+
+  it("R4-05: the approvals check ends with EMPTY, READY or INVALID", () => {
+    const empty = node(["tools/approvals.mjs", "check", "--approvals", tmp("oie-reg-none-")]);
+    expect(empty.stdout).toContain("EMPTY: nothing is approved"); expect(empty.status).toBe(0);
+    const dir = tmp("oie-reg-ready-"); fs.copyFileSync(trustFile(), path.join(dir, "trust.yaml")); fs.mkdirSync(path.join(dir, "ISL101"));
+    const rec = record("ISL101", "course", COURSE, []);
+    fs.writeFileSync(path.join(dir, "ISL101", "course.yaml"), stringify(rec));
+    const ready = node(["tools/approvals.mjs", "check", "--approvals", dir]);
+    expect(ready.stdout, ready.stdout).toContain("READY: all 1 records approve their units"); expect(ready.status).toBe(0);
+    rec.revision = 2; fs.writeFileSync(path.join(dir, "ISL101", "course.yaml"), stringify(rec));
+    const invalid = node(["tools/approvals.mjs", "check", "--approvals", dir]);
+    expect(invalid.stdout).toContain("INVALID"); expect(invalid.status).toBe(1);
+  }, 60_000);
+
+  it("R4-08: an output inside the source tree, or over the registry, is refused before anything is deleted", () => {
+    const reg = tmp("oie-reg-out-");
+    for (const [target, out] of [["release", "curriculum"], ["release", "approvals"], ["release", "src"], ["release", "tools"], ["release", "dist/../curriculum"], ["release", "../data"], ["preview", "curriculum"], ["preview", "src"]]) {
+      const r = node(["tools/build.mjs", "--target", target, "--out", out]);
+      expect(r.status, `${target} ${out}`).toBe(1); expect(r.stderr).toContain("refusing to write the site");
+    }
+    const r = node(["tools/build.mjs", "--target", "release", "--approvals", reg, "--out", reg]);
+    expect(r.status).toBe(1); expect(r.stderr).toContain("overlaps the approval registry");
+    expect(fs.existsSync(path.join(UNI, "curriculum", "courses", "ISL101", "course.yaml"))).toBe(true);
+    expect(fs.existsSync(path.join(UNI, "src", "client", "main.ts"))).toBe(true);
+    expect(fs.existsSync(path.join(UNI, "curriculum.lock"))).toBe(false);
+  }, 120_000);
+
+  it("R4-08: a preview build into an output another build holds is refused and deletes nothing", () => {
+    const out = path.join(tmp("oie-out-"), "site"); fs.mkdirSync(out); fs.writeFileSync(path.join(out, "keep.html"), "x"); fs.writeFileSync(out + ".lock", "12345");
+    const r = node(["tools/build.mjs", "--target", "preview", "--out", out]);
+    expect(r.status).toBe(7); expect(r.stderr).toContain("another build holds");
+    expect(fs.existsSync(path.join(out, "keep.html"))).toBe(true);
+  }, 60_000);
+
+  it("R4-06: a trust root in a repository folder whose name starts with two dots is inside the repository", () => {
+    const REPO = path.resolve(UNI, "..");
+    const out = path.join(tmp("oie-out-"), "release");
+    const reg = tmp("oie-reg-dots-"); fs.copyFileSync(trustFile(), path.join(reg, "trust.yaml")); fs.mkdirSync(path.join(reg, "ISL101"));
+    fs.writeFileSync(path.join(reg, "ISL101", "course.yaml"), stringify(record("ISL101", "course", COURSE, [])));
+    for (const id of fs.readdirSync(path.dirname(LESSON)).filter((n) => n.endsWith(".en.md")).map((n) => n.slice(0, 5))) {
+      const f = path.join(path.dirname(LESSON), `${id}.en.md`);
+      fs.writeFileSync(path.join(reg, "ISL101", `${id}.yaml`), stringify(record(`ISL101/${id}`, "lesson", f, lessonSources(COURSE, parseLesson(fs.readFileSync(f, "utf8"))))));
+    }
+    const dots = path.join(REPO, `..cache-oie-test-${process.pid}`), inRepo = path.join(dots, "trust.yaml");
+    fs.mkdirSync(dots, { recursive: true }); fs.copyFileSync(path.join(reg, "trust.yaml"), inRepo);
+    try {
+      const r = spawnSync(process.execPath, ["tools/build.mjs", "--target", "release", "--approvals", reg, "--out", out], { cwd: UNI, encoding: "utf8", env: { ...process.env, OIE_TRUST_ROOT: inRepo, OIE_TRUST_SHA256: bytesHash(inRepo) } });
+      expect(r.status, r.stderr).toBe(6); expect(r.stderr).toContain("is inside the repository");
+    } finally { fs.rmSync(dots, { recursive: true, force: true }); }
+    expect(fs.existsSync(out)).toBe(false);
+  }, 180_000);
+});
+
+describe("fifth review: typed revocations and points on the curve", () => {
+  it("R5-01: a revocation digest given as a list (or any non-string) is refused, never silently ignored", () => {
+    const f = lessonCopy();
+    const rec = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles);
+    const d = signatureDigest((rec.signatures as Record<string, string>[])[0]);
+    const base = trustDoc([enrol(A, ["subject"]), enrol(B, ["pedagogy"]), enrol(C, ["rights"])]);
+    for (const bad of [[d], { d }, 7, null, true]) {
+      const { trust, errors } = loadTrust(writeTrust({ ...base, revoked: [{ signature_sha256: bad, reason: "fixture" }] }));
+      expect(errors.join("\n"), JSON.stringify(bad)).toContain("each revocation is { signature_sha256: <64 hex>, reason: <non-empty text> }");
+      expect(trust.revoked.size).toBe(0);
+    }
+    expect(loadTrust(writeTrust({ ...base, revoked: [{ signature_sha256: d, reason: "a" }, { signature_sha256: d, reason: "b" }] })).errors).toContain("trust root: a signature is revoked twice");
+    expect(loadTrust(writeTrust({ ...base, two_subject_reviews: ["ISL101", "ISL101"] })).errors).toContain("trust root: two_subject_reviews names a unit twice");
+    // The string form still works: the signature is refused.
+    const t = trustOf(writeTrust({ ...base, revoked: [{ signature_sha256: d, reason: "fixture" }] }));
+    expect(approvalProblems(rec, { ...lessonFiles(f), trust: t })).toContain("signature 1: this signature has been revoked");
+  });
+
+  it("R5-02: a key on the curve but outside the prime-order subgroup (mixed order) is refused at enrolment", async () => {
+    // @ts-expect-error: a plain module without types
+    const { add, decodePoint, encodePoint } = await import("../verifier/ed25519.mjs");
+    const raw = Buffer.from(crypto.createPublicKey(A.priv).export({ format: "jwk" }).x as string, "base64url");
+    const t8 = decodePoint(Buffer.from("c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac037a", "hex"));
+    const mixed = Buffer.concat([Buffer.from("302a300506032b6570032100", "hex"), encodePoint(add(decodePoint(raw), t8))]).toString("base64");
+    const e = loadTrust(writeTrust(trustDoc([{ ...enrol(A, ["subject"]), public_key: mixed }]))).errors.join(" | ");
+    expect(e).toContain("mixed order");
+  });
+
+  it("R5-02: a canonical encoding that names no point of the curve (y = 2) is refused at enrolment", () => {
+    const y2 = Buffer.alloc(32); y2[0] = 2;
+    const { trust, errors } = loadTrust(writeTrust(trustDoc([{ ...enrol(A, ["subject"]), public_key: spki(y2) }])));
+    expect(errors.join(" ")).toContain("reviewer rev-a: public_key is not a point of the curve (no x exists for its y)");
+    expect(trust.reviewers.size).toBe(0);
+    // A real key of each enrolled fixture still passes.
+    expect(loadTrust(trustFile()).errors).toEqual([]);
+  });
+
+  it("R5-02: a signature whose R names no point of the curve is refused before verification", () => {
+    const f = lessonCopy(), t = trustOf(trustFile());
+    const rec = record("ISL101/01-01", "lesson", f, lessonFiles(f).sourceFiles);
+    const sigs = rec.signatures as Record<string, string>[];
+    const b = Buffer.from(sigs[0].signature, "base64"); b.fill(0, 0, 32); b[0] = 2;
+    const alt = { ...rec, signatures: [{ ...sigs[0], signature: b.toString("base64") }, sigs[1], sigs[2]] };
+    expect(approvalProblems(alt, { ...lessonFiles(f), trust: t })).toContain("signature 1: the signature is not strictly encoded: its R is not a point of the curve (no x exists for its y)");
+  });
 });

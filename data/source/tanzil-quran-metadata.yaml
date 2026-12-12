@@ -1,0 +1,36 @@
+id: source/tanzil-quran-metadata
+class: source
+kind: reference_data
+type: dataset
+label:
+  ar: 'مشروع تنزيل: بيانات القرآن الوصفية ١٫٠'
+  en: 'Tanzil Project: Quran Metadata 1.0'
+  ur: 'تنزیل منصوبہ: قرآن میٹا ڈیٹا 1.0'
+  fr: 'Projet Tanzil : métadonnées du Coran 1.0'
+  es: 'Proyecto Tanzil: metadatos del Corán 1.0'
+  tr: 'Tanzil Projesi: Kur’an üstverisi 1.0'
+  id: 'Proyek Tanzil: metadata Al-Qur’an 1.0'
+summary:
+  ar: 'ملف بيانات تنزيل الوصفية ⁦quran-data.xml⁩ الإصدار ١٫٠: عدد آيات كل سورة ونوعها مكي أو مدني وترتيب نزولها وعدد ركوعاتها، مع مواضع الأجزاء والأحزاب والمنازل والصفحات والسجدات.'
+  en: 'The Tanzil metadata file quran-data.xml v1.0: each sura’s verse count, Meccan or Medinan type, revelation order and ruku count, with the positions of ajza, hizbs, manazils, pages and sajdas.'
+  ur: 'تنزیل کا میٹا ڈیٹا فائل quran-data.xml ورژن 1.0: ہر سورت کی آیات کی تعداد، مکی یا مدنی نوعیت، نزولی ترتیب اور رکوعات کی تعداد، ساتھ اجزا، احزاب، منازل، صفحات اور سجدوں کے مقامات۔'
+  fr: 'Le fichier de métadonnées Tanzil quran-data.xml v1.0 : nombre de versets de chaque sourate, type mecquois ou médinois, ordre de révélation et nombre de rukus, avec les positions des ajza, hizbs, manazils, pages et sajdas.'
+  es: 'El archivo de metadatos Tanzil quran-data.xml v1.0: número de versículos de cada sura, tipo mequí o medinense, orden de revelación y número de rukus, con las posiciones de ajza, hizbs, manazils, páginas y sajdas.'
+  tr: 'Tanzil üstveri dosyası quran-data.xml v1.0: her surenin ayet sayısı, Mekkî veya Medenî türü, nüzul sırası ve ruku sayısı; cüz, hizb, menzil, sayfa ve secde konumlarıyla.'
+  id: 'Fail metadata Tanzil quran-data.xml v1.0: bilangan ayat setiap surah, jenis Makkiyyah atau Madaniyyah, tertib pewahyuan dan bilangan ruku, dengan kedudukan juz, hizb, manzil, halaman dan sujud.'
+title: Quran Metadata (quran-data.xml), version 1.0
+publisher: Tanzil Project
+URL: https://tanzil.net/res/text/metadata/quran-data.xml
+language: en
+reliability_note: The Tanzil Project’s structural metadata file, version 1.0, CC-BY; downloaded and parsed directly on 9 December 2026. Revelation type follows Tanzil’s documented traditional classification; ruku totals are stated as the file’s own enumerated rows, not as a universal count.
+open_access: true
+provenance:
+  layer: by
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch14-2026-12-09
+  source: numbers lane batch 14; quran-data.xml v1.0 downloaded and parsed directly
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin (SWE-2.1 Medium)

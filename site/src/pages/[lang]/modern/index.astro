@@ -2,6 +2,9 @@
 // The Modern Islam Browser's home (docs/plan/26 section 4.2): the year ribbon, the nineteen section tiles with their
 // counts and newest records, the upcoming strip, the new-in-30-days strip, the countries and the languages. Every number
 // is read from the graph at build time and appears on this page only; the complete lists are HTML without JavaScript.
+// The styles of what repeats (a year of the ribbon, a section tile, a row, a chip list) are classes declared once at the
+// foot of this file, not inline: written inline they cost about 17 KB of the page's weight budget (scripts/check-weight.ts),
+// most of it on the ribbon, where every year carried some 300 bytes of the same style. Only a bar's height stays inline.
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { ui, LANGS, fmt, type Lang } from "../../../lib/i18n";
 import { href, labelOf } from "../../../lib/graph";
@@ -36,14 +39,14 @@ const base = `/${lang}/modern`;
     <section aria-labelledby="ribbon-title" style="margin-top:2rem" data-modern-ribbon>
       <h2 id="ribbon-title">{M.ribbon_title}</h2>
       <p class="muted" style="max-width:var(--measure)">{M.ribbon_note}</p>
-      <ol class="ui" role="list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:4px;align-items:end;list-style:none;padding:0;margin:0 0 .5rem;min-height:120px">
+      <ol class="ui myr" role="list">
         {years.map((y) => (
-          <li style="display:flex;flex-direction:column;align-items:center;gap:4px">
-            <a href={`${base}/year/${y}/`} title={`${y} · ${hijriOfYear(y)} AH · ${count(yearCounts[y])}`} style="display:block;width:100%;text-decoration:none">
+          <li>
+            <a href={`${base}/year/${y}/`} title={`${y} · ${hijriOfYear(y)} AH · ${count(yearCounts[y])}`}>
               <span class="sr-only">{y}: {count(yearCounts[y])}</span>
-              <span aria-hidden="true" style={`display:block;height:${Math.max(4, Math.round((yearCounts[y] / maxYear) * 90))}px;background:var(--gold);border-radius:3px 3px 0 0;opacity:${yearCounts[y] ? 1 : 0.25}`}></span>
+              <span aria-hidden="true" class={yearCounts[y] ? "myr-bar" : "myr-bar nil"} style={`height:${Math.max(4, Math.round((yearCounts[y] / maxYear) * 90))}px`}></span>
             </a>
-            <span aria-hidden="true" class="muted" style="font-size:.6rem;writing-mode:vertical-rl;transform:rotate(180deg)">{y}</span>
+            <span aria-hidden="true" class="muted">{y}</span>
           </li>
         ))}
       </ol>
@@ -60,10 +63,10 @@ const base = `/${lang}/modern`;
           <li data-modern-section={s}>
             <div class="card">
               <h3 class="card-title"><a href={`${base}/${s}/`}>{sectionLabel(s, lang)}</a></h3>
-              <p class="ui" style="margin:4px 0 8px">{fmt(M.count_records, { n: count(sectionCounts[s]) })}</p>
+              <p class="ui mtile-n">{fmt(M.count_records, { n: count(sectionCounts[s]) })}</p>
               {newest(s).length > 0 ? (
-                <ul class="ui" style="display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none">
-                  {newest(s).map((e) => <li><a class="chip" style="background:var(--bg)" href={href(lang, e.node.id)}>{labelOf(e.node, lang)}</a></li>)}
+                <ul class="ui mchips">
+                  {newest(s).map((e) => <li><a class="chip" href={href(lang, e.node.id)}>{labelOf(e.node, lang)}</a></li>)}
                 </ul>
               ) : <p class="ui muted" style="margin:0">{M.no_records}</p>}
             </div>
@@ -76,10 +79,10 @@ const base = `/${lang}/modern`;
       <section class="panel" aria-labelledby="upcoming-title">
         <h2 id="upcoming-title" style="margin-top:0">{M.upcoming_title}</h2>
         {upcomingEntries.length === 0 ? <p class="ui muted">{M.upcoming_none}</p> : (
-          <ul class="ui" role="list" style="padding:0;margin:0;list-style:none">
+          <ul class="ui mrows" role="list">
             {upcomingEntries.slice(0, 5).map((e) => (
-              <li style="padding:6px 0;border-bottom:1px solid var(--line)">
-                <a href={href(lang, e.node.id)} style="font-weight:600">{labelOf(e.node, lang)}</a>
+              <li>
+                <a href={href(lang, e.node.id)}>{labelOf(e.node, lang)}</a>
                 {e.node.data.horizon?.expected && <span class="muted"> · {M.expected}: {formatDate(e.node.data.horizon.expected, lang).text}</span>}
               </li>
             ))}
@@ -90,9 +93,9 @@ const base = `/${lang}/modern`;
       <section class="panel" aria-labelledby="new-title">
         <h2 id="new-title" style="margin-top:0">{M.new_title}</h2>
         {newEntries.length === 0 ? <p class="ui muted">{M.new_none}</p> : (
-          <ul class="ui" role="list" style="padding:0;margin:0;list-style:none">
+          <ul class="ui mrows" role="list">
             {newEntries.slice(0, 5).map((e) => (
-              <li style="padding:6px 0;border-bottom:1px solid var(--line)"><a href={href(lang, e.node.id)} style="font-weight:600">{labelOf(e.node, lang)}</a> <span class="muted">· {e.node.updated}</span></li>
+              <li><a href={href(lang, e.node.id)}>{labelOf(e.node, lang)}</a> <span class="muted">· {e.node.updated}</span></li>
             ))}
           </ul>
         )}
@@ -101,7 +104,7 @@ const base = `/${lang}/modern`;
       <section class="panel" aria-labelledby="top-title">
         <h2 id="top-title" style="margin-top:0">{M.top_title}</h2>
         <p class="ui muted">{M.top_note}</p>
-        <ul class="ui" style="display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none">
+        <ul class="ui mchips">
           {TOP_LISTS.map((l) => <li><a class="chip" href={`${base}/top/${l}/`}>{M.lists?.[l] ?? l}</a></li>)}
         </ul>
       </section>
@@ -111,7 +114,7 @@ const base = `/${lang}/modern`;
       <h2 id="countries-title">{M.countries_title}</h2>
       <p class="muted" style="max-width:var(--measure)">{M.countries_note}</p>
       {countryCounts.length === 0 ? <p class="panel ui">{M.no_records}</p> : (
-        <ul class="ui" style="display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none">
+        <ul class="ui mchips">
           {countryCounts.map(([cc, n]) => <li><a class="chip" href={`${base}/country/${cc}/`}>{countryName(cc, lang)} <span class="muted">{count(n)}</span></a></li>)}
         </ul>
       )}
@@ -120,10 +123,25 @@ const base = `/${lang}/modern`;
     <section aria-labelledby="languages-title" style="margin-top:2rem">
       <h2 id="languages-title">{M.languages_title}</h2>
       {languageCounts.length === 0 ? <p class="panel ui">{M.no_records}</p> : (
-        <ul class="ui" style="display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none">
+        <ul class="ui mchips">
           {languageCounts.map(([code, n]) => <li><a class="chip" href={`${base}/language/${code}/`}>{languageName(code, lang)} <span class="muted">{count(n)}</span></a></li>)}
         </ul>
       )}
     </section>
   </div>
 </BaseLayout>
+<style is:global>
+  /* Global with a prefix, as ModernList.astro does: a scoped block would add an attribute to every element of the page. */
+  .myr { display: grid; grid-template-columns: repeat(auto-fill, minmax(34px, 1fr)); gap: 4px; align-items: end; list-style: none; padding: 0; margin: 0 0 .5rem; min-height: 120px; }
+  .myr li { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .myr a { display: block; width: 100%; text-decoration: none; }
+  .myr-bar { display: block; background: var(--gold); border-radius: 3px 3px 0 0; }
+  .myr-bar.nil { opacity: .25; }
+  .myr li > .muted { font-size: .6rem; writing-mode: vertical-rl; transform: rotate(180deg); }
+  .mtile-n { margin: 4px 0 8px; }
+  .mchips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
+  [data-modern-section] .chip { background: var(--bg); }
+  .mrows { padding: 0; margin: 0; list-style: none; }
+  .mrows li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .mrows li > a { font-weight: 600; }
+</style>

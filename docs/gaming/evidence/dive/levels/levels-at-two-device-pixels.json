@@ -1,0 +1,1378 @@
+{
+ "taken": "2026-12-09T19:03:49.327Z",
+ "machine": {
+  "cpu": "Apple M4 Max",
+  "threads": 16,
+  "memoryGB": 128,
+  "loadBefore": [
+   8.7,
+   6.8,
+   8.4
+  ],
+  "loadAfter": [
+   5.8,
+   6.4,
+   7.8
+  ]
+ },
+ "window": {
+  "css": [
+   1440,
+   900
+  ],
+  "devicePixelsPerCssPixel": 2
+ },
+ "note": "Served by the development server (unbundled code): the bytes of 'the page and its code' are not a release's. The photographs and scans are the files a release serves.",
+ "levels": {
+  "extreme": {
+   "secondsToTheFirstPicture": 25.5,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 2,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 51621263,
+     "drawCalls": 410,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 45120480,
+     "drawCalls": 385,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 40606972,
+     "drawCalls": 320,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 45479063,
+     "drawCalls": 350,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 41730899,
+     "drawCalls": 329,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 8,
+    "framesPerSecond": 34.6,
+    "medianMs": 29.1,
+    "p95Ms": 37.4,
+    "p99Ms": 38.1,
+    "worstMs": 38.2,
+    "over33Ms": 57,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 278,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 278,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 278,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 278,
+      "totalMs": 0,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 278,
+      "totalMs": 1010,
+      "worstMs": 6.7
+     },
+     "draw": {
+      "count": 278,
+      "totalMs": 6959,
+      "worstMs": 32
+     },
+     "draw: seabed made": {
+      "count": 278,
+      "totalMs": 8,
+      "worstMs": 0.6
+     },
+     "draw: ripples and their light": {
+      "count": 278,
+      "totalMs": 41,
+      "worstMs": 0.3
+     },
+     "draw: the picture": {
+      "count": 278,
+      "totalMs": 6901,
+      "worstMs": 31.8
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 667936,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 460800,
+     "shadowed": 0,
+     "draws": 64
+    },
+    "motes": {
+     "triangles": 40000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 540466,
+     "shadowed": 540466,
+     "draws": 87
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 879986,
+     "shadowed": 879986,
+     "draws": 5
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 2751768,
+     "shadowed": 2751768,
+     "draws": 9
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 2000207,
+     "shadowed": 2000207,
+     "draws": 9
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 192323,
+     "shadowed": 192323,
+     "draws": 16
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 2129025,
+     "shadowed": 0,
+     "draws": 28
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 19258932,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 1": {
+     "triangles": 432,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 298608,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 1821,
+   "reef": {
+    "rocks": 3638,
+    "crust": {
+     "fine": 36,
+     "coarse": 126,
+     "fineShown": 19,
+     "coarseShown": 87,
+     "triangles": 643432,
+     "made": 267,
+     "slowestMs": 67,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 9207,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "ultra": {
+   "secondsToTheFirstPicture": 18.8,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 2,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 26248427,
+     "drawCalls": 357,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 23037463,
+     "drawCalls": 321,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 20456118,
+     "drawCalls": 260,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 22507678,
+     "drawCalls": 300,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 20840539,
+     "drawCalls": 273,
+     "pixelRatio": 2,
+     "size": [
+      1440,
+      900
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 8,
+    "framesPerSecond": 44.7,
+    "medianMs": 20.8,
+    "p95Ms": 29.6,
+    "p99Ms": 31.3,
+    "worstMs": 33,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 358,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 358,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 358,
+      "totalMs": 0,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 358,
+      "totalMs": 0,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 358,
+      "totalMs": 1064,
+      "worstMs": 3.5
+     },
+     "draw": {
+      "count": 358,
+      "totalMs": 6810,
+      "worstMs": 24.1
+     },
+     "draw: seabed made": {
+      "count": 358,
+      "totalMs": 4,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 358,
+      "totalMs": 52,
+      "worstMs": 0.3
+     },
+     "draw: the picture": {
+      "count": 358,
+      "totalMs": 6746,
+      "worstMs": 23.9
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 477636,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 420200,
+     "shadowed": 0,
+     "draws": 36
+    },
+    "motes": {
+     "triangles": 28000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 404040,
+     "shadowed": 404040,
+     "draws": 57
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1137453,
+     "shadowed": 1137453,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 490612,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 9511247,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 164688,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 920,
+   "reef": {
+    "rocks": 3053,
+    "crust": {
+     "fine": 32,
+     "coarse": 87,
+     "fineShown": 19,
+     "coarseShown": 57,
+     "triangles": 507006,
+     "made": 159,
+     "slowestMs": 67,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5577,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "high": {
+   "secondsToTheFirstPicture": 18.1,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1.5,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 25233625,
+     "drawCalls": 352,
+     "pixelRatio": 1.5,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 22028279,
+     "drawCalls": 312,
+     "pixelRatio": 1.5,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 19449722,
+     "drawCalls": 257,
+     "pixelRatio": 1.5,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 21484326,
+     "drawCalls": 295,
+     "pixelRatio": 1.5,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 19833335,
+     "drawCalls": 272,
+     "pixelRatio": 1.5,
+     "size": [
+      1440,
+      900
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 8,
+    "framesPerSecond": 59.6,
+    "medianMs": 16.7,
+    "p95Ms": 24.9,
+    "p99Ms": 25.6,
+    "worstMs": 30.3,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 478,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 478,
+      "totalMs": 3,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 478,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 478,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 478,
+      "totalMs": 1141,
+      "worstMs": 3
+     },
+     "draw": {
+      "count": 478,
+      "totalMs": 6724,
+      "worstMs": 19.9
+     },
+     "draw: seabed made": {
+      "count": 478,
+      "totalMs": 6,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 478,
+      "totalMs": 64,
+      "worstMs": 0.3
+     },
+     "draw: the picture": {
+      "count": 478,
+      "totalMs": 6642,
+      "worstMs": 19.8
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 325088,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 420200,
+     "shadowed": 0,
+     "draws": 36
+    },
+    "motes": {
+     "triangles": 18000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 404040,
+     "shadowed": 404040,
+     "draws": 57
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1137453,
+     "shadowed": 1137453,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 490612,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 9511247,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 164688,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 930,
+   "reef": {
+    "rocks": 3053,
+    "crust": {
+     "fine": 32,
+     "coarse": 87,
+     "fineShown": 19,
+     "coarseShown": 57,
+     "triangles": 507006,
+     "made": 159,
+     "slowestMs": 65,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5474,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "balanced": {
+   "secondsToTheFirstPicture": 13.5,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 67.8
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 67.8,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 54,
+      "MB": 13.7
+     },
+     "photographs at 1,024": {
+      "files": 30,
+      "MB": 9.6
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1.25,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 17913612,
+     "drawCalls": 341,
+     "pixelRatio": 1.25,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 15630095,
+     "drawCalls": 303,
+     "pixelRatio": 1.25,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 13867602,
+     "drawCalls": 250,
+     "pixelRatio": 1.25,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 15289719,
+     "drawCalls": 290,
+     "pixelRatio": 1.25,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 14272732,
+     "drawCalls": 263,
+     "pixelRatio": 1.25,
+     "size": [
+      1440,
+      900
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 8,
+    "framesPerSecond": 80.6,
+    "medianMs": 9.4,
+    "p95Ms": 17.3,
+    "p99Ms": 17.6,
+    "worstMs": 17.8,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 645,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 645,
+      "totalMs": 3,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 645,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 645,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 645,
+      "totalMs": 772,
+      "worstMs": 1.8
+     },
+     "draw": {
+      "count": 645,
+      "totalMs": 7119,
+      "worstMs": 12.2
+     },
+     "draw: seabed made": {
+      "count": 645,
+      "totalMs": 5,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 645,
+      "totalMs": 84,
+      "worstMs": 0.4
+     },
+     "draw: the picture": {
+      "count": 645,
+      "totalMs": 7015,
+      "worstMs": 12.1
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 169056,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 391200,
+     "shadowed": 0,
+     "draws": 16
+    },
+    "motes": {
+     "triangles": 10000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 382108,
+     "shadowed": 382108,
+     "draws": 55
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1132655,
+     "shadowed": 1132655,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 469796,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 4729775,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 47856,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 885,
+   "reef": {
+    "rocks": 2962,
+    "crust": {
+     "fine": 32,
+     "coarse": 77,
+     "fineShown": 19,
+     "coarseShown": 55,
+     "triangles": 485074,
+     "made": 143,
+     "slowestMs": 65,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 4854,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "low": {
+   "secondsToTheFirstPicture": 12,
+   "fetched": {
+    "the page and its code": {
+     "files": 92,
+     "MB": 15.4
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.2
+    },
+    "photographs and scans": {
+     "files": 159,
+     "MB": 27.8
+    }
+   },
+   "photographsAndScans": {
+    "files": 159,
+    "MB": 27.8,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 54,
+      "MB": 13.7
+     },
+     "photographs at 1,024": {
+      "files": 30,
+      "MB": 9.6
+     },
+     "shapes, finest (lod0)": {
+      "files": 0,
+      "MB": 0
+     },
+     "shapes, lod1": {
+      "files": 10,
+      "MB": 2.1
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    }
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 10761950,
+     "drawCalls": 158,
+     "pixelRatio": 1,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 10319456,
+     "drawCalls": 145,
+     "pixelRatio": 1,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 9284676,
+     "drawCalls": 124,
+     "pixelRatio": 1,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 10277310,
+     "drawCalls": 117,
+     "pixelRatio": 1,
+     "size": [
+      1440,
+      900
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 9588834,
+     "drawCalls": 132,
+     "pixelRatio": 1,
+     "size": [
+      1440,
+      900
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 8,
+    "framesPerSecond": 98,
+    "medianMs": 8.4,
+    "p95Ms": 16.8,
+    "p99Ms": 17.6,
+    "worstMs": 17.7,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 785,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 785,
+      "totalMs": 4,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 785,
+      "totalMs": 0,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 785,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 785,
+      "totalMs": 442,
+      "worstMs": 1
+     },
+     "draw": {
+      "count": 785,
+      "totalMs": 7451,
+      "worstMs": 10.3
+     },
+     "draw: seabed made": {
+      "count": 785,
+      "totalMs": 6,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 785,
+      "totalMs": 76,
+      "worstMs": 0.3
+     },
+     "draw: the picture": {
+      "count": 785,
+      "totalMs": 7359,
+      "worstMs": 9.9
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 70776,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 391200,
+     "shadowed": 0,
+     "draws": 16
+    },
+    "motes": {
+     "triangles": 4000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 382108,
+     "shadowed": 382108,
+     "draws": 55
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 1263892,
+     "shadowed": 1263892,
+     "draws": 6
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 955110,
+     "shadowed": 955110,
+     "draws": 9
+    },
+    "reef: coral, fineness 0": {
+     "triangles": 458716,
+     "shadowed": 0,
+     "draws": 20
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 4729775,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 16080,
+     "shadowed": 0,
+     "draws": 3
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 47856,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 0,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 625,
+   "reef": {
+    "rocks": 2309,
+    "crust": {
+     "fine": 32,
+     "coarse": 77,
+     "fineShown": 19,
+     "coarseShown": 55,
+     "triangles": 485074,
+     "made": 143,
+     "slowestMs": 67,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5023,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  }
+ },
+ "oneReefAtEveryLevel": {
+  "same": true,
+  "levels": {
+   "extreme": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "ultra": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "high": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "balanced": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "low": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   }
+  }
+ }
+}

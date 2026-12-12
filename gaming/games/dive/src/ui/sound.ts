@@ -55,6 +55,16 @@ export class Sound {
     return this.on;
   }
 
+  /** The tab is hidden, or the sea has stopped: the sound is suspended, not turned off. (A tab that plays sound is
+   * never discarded by Chrome to free memory, so a hidden one is kept silent.) */
+  quiet(): void {
+    if (this.ctx && this.ctx.state === "running") void this.ctx.suspend();
+  }
+  /** The tab is shown again: the sound comes back if the diver had it on. */
+  wake(): void {
+    if (this.ctx && this.on && this.ctx.state !== "running") void this.ctx.resume().catch(() => {});
+  }
+
   /** Where the nearest heads of the reef stand (x, top, z, width): the crackle comes from them. */
   setHeads(heads: readonly (readonly [number, number, number, number])[]): void {
     this.heads = heads;

@@ -8,7 +8,8 @@
 //   node tools/approvals.mjs sign <record> --reviewer <id> --role <role> --date <YYYY-MM-DD> --key <private-key-file>
 //                                                       a reviewer adds their signature to a record
 //   node tools/approvals.mjs check [--approvals <dir>] [--trust <file>]
-//                                                       every record, and whether it approves its unit as it stands
+//                                                       every record, and whether it approves its unit as it stands;
+//                                                       ends with EMPTY (exit 0), READY (exit 0) or INVALID (exit 1)
 //
 // <unit> is CODE (a course specification), CODE/NN-NN (a lesson) or lab/<id>.
 import fs from "node:fs";
@@ -67,7 +68,12 @@ if (cmd === "template" && arg1) {
   let invalid = 0;
   for (const [u, r] of records) { let p; try { const x = filesOf(u); p = approvalProblems(r, { ...x, unit: u, trust }); } catch (e) { p = [String(e.message)]; } if (p.length) invalid++; console.log(p.length ? `no   ${u}: ${p.join("; ")}` : `ok   ${u}`); }
   console.log(`${records.size} records, ${invalid} that do not approve their unit, ${errors.length + te.length} registry errors`);
-  process.exit(errors.length + te.length || invalid ? 1 : 0);
+  // One overall state. EMPTY and READY exit 0, INVALID exits 1. Neither EMPTY nor READY means a release may be made:
+  // a release also needs a trust root outside the repository and its pinned SHA-256 (docs/authoring/review.md).
+  if (errors.length + te.length || invalid) { console.log("INVALID: the registry or the trust root has problems, listed above"); process.exit(1); }
+  if (!records.size) { console.log("EMPTY: nothing is approved"); process.exit(0); }
+  console.log(`READY: all ${records.size} records approve their units as they stand (this is not by itself a release)`);
+  process.exit(0);
 } else {
   console.log("usage: node tools/approvals.mjs template <unit> | keygen <file> | sign <record> --reviewer --role --date --key | check");
   process.exit(1);

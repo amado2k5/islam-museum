@@ -1,0 +1,232 @@
+# The studio packet for ISL101-05-04, "The sciences of hadith: how to read a reference and what a chain shows".
+# Built to the shape of studio/isl101-01-01 and to B2 / A4.4 of the sixth independent review (9 December 2026).
+#
+# Status: a DRAFT for engineering and usability testing with synthetic fixtures only. No real learner data is
+# collected (F7 is not decided) and nothing here is reviewed by a qualified person.
+#
+# Content boundary: every chain, narrator, report, collection and register the learner works on is FICTIONAL and
+# labelled so. No real hadith text, no real chain, no grading of any real report, and no statement that any real
+# narrator is reliable or weak. Real reference works appear only as the drafted lesson describes them
+# (curriculum/courses/ISL101/lessons/05-04.en.md), cited and never quoted. No Qur'an text is typed anywhere here.
+#
+# Content is English (content locale en). The interface around it is in seven languages (src/i18n/*.yaml, studio.*).
+lesson_id: ISL101-05-04
+course: ISL101
+lesson: "05-04"
+lesson_version: 0.1.0
+content_locale: en
+title: "The sciences of hadith"
+subtitle: "How to read a reference, which book answers which question, and what a chain does not prove"
+availability: fixture_only
+availability_note: "Every chain, narrator, collection and register in the activities is fictional, made only for testing this screen; you grade no real report here. Nothing on this page is reviewed by a qualified person."
+minutes: 70
+outcomes:
+  - { id: O3, text: "Read a reference to a report: name the collection, the number and the chain it gives, and tell a reference apart from a grading." }
+  - { id: evidence, text: "Say which reference work answers which question about a chain: a book of terms, a dictionary of narrators, or a work that traces a report to its sources." }
+  - { id: O4, text: "Keep 'connected', 'corroborated' and 'sound' apart, and say what a source does not prove." }
+sources_from_lesson: [ibnalsalah, nuzha, taqrib, brown]
+next_step: { label: "Next in the pilot route: Arabic script clinic, ARB101 lesson 3.1 (studio)", href: "/en/studio/arb101-03-01/" }
+
+steps:
+  - id: S0
+    minutes: 5
+    title: "Goal and entry question"
+    entry:
+      prompt: "If a chain has no gaps, so that each narrator could have heard the report from the one before, is the report therefore sound?"
+      cards:
+        - { id: yes, title: "Yes", text: "If nothing is missing from the chain, the report is sound." }
+        - { id: no, title: "Not necessarily", text: "An unbroken chain is one thing; a sound report is a wider judgement, made by specialists." }
+      later: "There is no grade here. You will see an explanation at the end of the lesson, beside what you chose now."
+      explain: "Not necessarily. In Ibn al-Salah's definition a sound report needs five things: a connected chain, upright narrators, accurate narrators, no anomaly and no hidden defect. A chain with no gaps meets only the first, and even that is a judgement the specialists make from evidence, not something a list of names shows by itself."
+  - id: S1
+    minutes: 12
+    title: "Reference, chain and the three shelves"
+    kind: explore
+    body: |
+      A report reaches a reader through people, so there are two things to examine: the **report** (its chain,
+      where it is found, by how many routes) and the **narrators** (who they were, when they lived, whether the
+      critics found them honest and accurate). The sciences of hadith examine both.
+
+      A footnote under a report usually gives a **reference**: the collection, the number of the report in it, and
+      the chain. Reading it is the first skill. Knowing which book to open next is the second: questions about
+      terms go to a book of terms, such as Ibn al-Salah's *Muqaddima* [ibnalsalah]; questions about a narrator go
+      to a dictionary of narrators, such as Ibn Hajar's *Taqrib al-tahdhib* [taqrib]; and the question "where else
+      is this report found?" goes to a work of takhrij.
+
+      Every chain, collection and narrator in this studio is fictional. They are practice material, not reports.
+    terms:
+      - { term: "isnad (chain)", text: "The list of people through whom a report travelled, ending where the speaker is named." }
+      - { term: "matn (text)", text: "What is reported: the words the chain carries." }
+      - { term: "reference", text: "Where a report is found: a collection and a number in it, for example 'Lamp Street Report Collection (fictional), no. 12'. A reference locates a report; it is not a grading." }
+      - { term: "connected (muttasil)", text: "Every narrator received the report from the one before by an accepted mode of transmission [nuzha]. Living at the same time makes hearing possible; it is necessary evidence for connection, not proof of it." }
+      - { term: "broken (munqati')", text: "A link is missing somewhere in the chain, for example where one narrator died before the next was born." }
+      - { term: "corroborated (in this lesson)", text: "Supported by another route that does not pass through the same narrators. Where two routes meet at one narrator, above that point there is only one line, so more books do not always mean more independent witnesses." }
+      - { term: "uprightness and accuracy", text: "The two qualities the critics asked of a narrator: honesty ('adala) and exact transmission from memory or a careful book (dabt). An honest narrator with a poor memory fails the second." }
+      - { term: "sound (sahih)", text: "A specialist's judgement on the whole report. Ibn al-Salah defines it by five conditions: a connected chain, upright narrators, accurate narrators, no anomaly, no hidden defect [ibnalsalah]." }
+      - { term: "book of terms (mustalah)", text: "Defines the technical terms and the rules for classifying reports; the classic manual is the Muqaddima of Ibn al-Salah (d. 643/1245) [ibnalsalah]." }
+      - { term: "dictionary of narrators (rijal)", text: "Records who each narrator was, when he lived, his teachers and students, and what the critics said of him; Ibn Hajar's Taqrib gives one or two lines on each narrator of the six books [taqrib]." }
+      - { term: "takhrij (tracing)", text: "Traces a report to the collections that transmit it with their chains, sets out its routes, and gives what named critics have said of it." }
+    order:
+      prompt: "A fictional footnote reads: 'Lamp Street Report Collection (fictional), no. 12: the collector, Narrator E, from Narrator A, from Narrator B, from Narrator C, from Narrator D, who reports what he saw.' Put the links in order, from the collector back to the first narrator."
+      items:
+        - { id: nb, text: "Narrator B (fictional)" }
+        - { id: ne, text: "Narrator E, the collector (fictional)" }
+        - { id: nd, text: "Narrator D, the first narrator (fictional)" }
+        - { id: na, text: "Narrator A (fictional)" }
+        - { id: nc, text: "Narrator C (fictional)" }
+      answer: [ne, na, nb, nc, nd]
+      explain: "Read the chain as written, from the collector outwards: E received it from A, A from B, B from C, and C from D, who reports what he saw. The collector is the last link in time and the first in the chain as written. Putting the names in order shows what the chain claims; it does not show that each hearing took place."
+    advanced: "The words that join two narrators matter to the specialists. 'Told us' and 'informed us' name accepted ways of receiving a report; a plain 'from' between contemporaries is taken as hearing unless the narrator is known for concealing gaps, and Ibn Hajar's preferred view also asks that the two be shown to have met at least once. That examination is the specialists' work, not this lesson's."
+    sources: [ibnalsalah, nuzha, taqrib]
+  - id: S2
+    minutes: 12
+    title: "Explore the evidence"
+    body: |
+      A dictionary of narrators answers questions about people: dates, places, teachers, students. Open the
+      fictional register, read what it records about the narrators of Lamp Street no. 12, and decide how much it
+      supports.
+    claim: "In the Lamp Street Register of Narrators (fictional), draft 2, the entries for Narrator B and Narrator C give dates and places under which B could have heard from C."
+    broad_claim: "The register's dates prove that Lamp Street no. 12 is sound."
+    source: fixture-lsr
+    entries: [lsr-a, lsr-b, lsr-c, lsr-d]
+    correct_entry: [lsr-b, lsr-c]
+    explain_entry: "The claim is about B and C, so it needs both their entries: B was born in year 120 and lived in Riverside; C died in year 140 and visited Riverside in year 135. The entries for A and D are about other links of the chain."
+    explain_scope: "The register records dates, places and listed teachers. It makes a hearing between B and C possible. It does not show that this particular report passed from C to B, it says nothing about the other conditions of a sound report, and it grades nothing."
+    relations:
+      - { id: exact_excerpt, label: "Exact excerpt", hint: "The record's own words, copied exactly." }
+      - { id: paraphrase, label: "Paraphrase", hint: "The record's content, in other words." }
+      - { id: independent_evidence, label: "Independent evidence", hint: "A separate witness that does not depend on the first." }
+      - { id: inference, label: "Inference", hint: "A conclusion drawn from the record, not stated in it." }
+      - { id: disagrees, label: "Disagrees", hint: "The record says something different." }
+      - { id: insufficient, label: "Insufficient", hint: "The record cannot carry this claim." }
+    judge:
+      - { id: j1, claim: "The Lamp Street Register, draft 2, records that Narrator C died in year 140 and visited Riverside in year 135.", answer: paraphrase, why: "It restates what C's entry records, with the source and its version." }
+      - { id: j2, claim: "Narrators B and C could have met, so Lamp Street no. 12 is sound.", answer: insufficient, why: "A possible meeting is evidence towards one condition, connection. A sound report needs more, and saying so is a specialist's judgement on the whole report." }
+      - { id: j3, claim: "Because B's entry lists C among his teachers, B probably heard many reports from C.", answer: inference, why: "The register lists the teacher; 'probably many reports' is a conclusion drawn from it, which other evidence would have to test." }
+      - { id: j4, claim: "The Hill Town Notebook (fictional), compiled from separate records, also lists C among B's teachers.", answer: independent_evidence, why: "A second record that does not depend on the register is a separate witness to the same fact. It still concerns a teacher, not this report." }
+      - { id: j5, claim: "The register records that Narrator D died in year 90, before Narrator C was born.", answer: disagrees, why: "D's entry gives his death as year 130, and C's entry gives C's birth as year 85, so the register does not say this." }
+  - id: S3
+    minutes: 10
+    title: "Worked example"
+    claim: "A chain in which every narrator lived at the same time as the next is sound."
+    steps:
+      - { kind: evidence, title: "Evidence", text: "The fictional register gives overlapping lifetimes for each pair in Lamp Street no. 12. Ibn al-Salah's book of terms defines a sound report by five conditions: a connected chain, upright narrators, accurate narrators, no anomaly and no hidden defect [ibnalsalah]." }
+      - { kind: reasoning, title: "Reasoning", text: "Living at the same time makes hearing possible; it is necessary evidence for a connected chain, not proof of one [nuzha]. And a connected chain is only the first of the five conditions: the others concern the narrators' honesty and accuracy and the report as a whole." }
+      - { kind: conclusion, title: "Conclusion", text: "The claim fails twice. Overlapping lives do not establish connection, and connection does not establish soundness. Whether a report is sound is a specialist's judgement, which a student reports with its source and does not make." }
+    choose:
+      prompt: "Which piece of evidence matters most for testing the claim?"
+      options:
+        - { id: o1, text: "A longer list of narrators whose lifetimes overlapped.", why: "More overlapping lifetimes still show only that hearings were possible; they add none of the other conditions." }
+        - { id: o2, text: "The definition of a sound report in a book of terms, which lists connection as one condition among five.", correct: true, why: "The claim says overlapping lives are enough for 'sound'. The definition shows what 'sound' requires, and that connection is only part of it." }
+        - { id: o3, text: "The fact that the collection writes the chain out in full.", why: "A chain written out in full shows what the chain claims, not whether each hearing happened or whether the report meets the other conditions." }
+    revised: "Overlapping lifetimes make each hearing in a chain possible, which is necessary evidence for connection but not proof of it. A sound report, in Ibn al-Salah's definition, also needs upright and accurate narrators and no anomaly or hidden defect, and the judgement belongs to the specialists."
+    caution: "This tests a point of method on a fictional chain. It grades no real report and says nothing about any real narrator."
+  - id: S4
+    minutes: 15
+    title: "Practice"
+    activities: [P1, P2, P3, P4]
+  - id: S5
+    minutes: 10
+    title: "Check yourself"
+    form: C
+    note: "Four short questions and one written answer. No hints until you submit. You can review and change your answers before you commit them."
+  - id: S6
+    minutes: 6
+    title: "Keep a note"
+    body: "Write one note that you could defend about a fictional chain from this lesson: the reference (collection and number), the reference work you would open next and why, what that work could show, and what it would not prove about the report."
+
+# Practice activities (S4). Original fictional examples, different from every assessment item.
+practice:
+  - id: P1
+    kind: order
+    title: "The order of the work"
+    prompt: "Put these steps of examining a report in the order the lesson follows."
+    items:
+      - { id: s3, text: "Name the type of report with the technical terms of a book of terms." }
+      - { id: s1, text: "Trace the report to the collections that transmit it, and write out each chain." }
+      - { id: s5, text: "Leave questions of meaning to the commentaries." }
+      - { id: s2, text: "Look up each narrator in a dictionary of narrators and note what the critics said." }
+      - { id: s4, text: "Report the grading given by named scholars, with its source." }
+    answer: [s1, s2, s3, s4, s5]
+    explain: "Find the report and its routes, know its people, classify it with the terms, report the judgement of named scholars, and recognise where another discipline takes over. At no step does the student grade the report."
+  - id: P2
+    kind: choice
+    title: "Which shelf?"
+    prompt: "A fictional footnote cites Narrator M of Hill Town. You want to know when M died and whom M studied with. Which kind of reference work do you open?"
+    options:
+      - { id: o1, text: "A book of terms, which defines the technical vocabulary.", why: "A book of terms defines words such as 'connected' and 'broken'; it does not record a narrator's dates or teachers." }
+      - { id: o2, text: "A work of takhrij, which traces a report to the collections.", why: "Takhrij tells you where a report is found and by which routes; the narrator's life is in a dictionary of narrators." }
+      - { id: o3, text: "A dictionary of narrators, which records lives, teachers and the critics' assessments.", correct: true, why: "Dates and teachers are facts about a person, and a dictionary of narrators is where they are recorded." }
+      - { id: o4, text: "The collection's own table of contents.", why: "A table of contents locates reports in the book; it does not describe the narrators." }
+    explain: "Questions about people go to a dictionary of narrators; questions about terms go to a book of terms; 'where else is it found?' goes to takhrij."
+    remedy:
+      prompt: "Another example: you meet the word 'munqati'' in a footnote and want its definition. Which shelf?"
+      options:
+        - { id: o1, text: "A dictionary of narrators.", why: "It records people, not the meaning of a technical term." }
+        - { id: o2, text: "A book of terms.", correct: true }
+        - { id: o3, text: "A work of takhrij.", why: "Takhrij gathers routes and gradings; the term is defined in a book of terms." }
+      explain: "A book of terms, such as Ibn al-Salah's Muqaddima, defines 'munqati'' as a chain with a missing link."
+  - id: P3
+    kind: choice
+    title: "Two books, one line"
+    prompt: "A fictional report appears in the Orchard Collection (fictional), no. 3, as 'Narrator F, from Narrator H, from Narrator J', and in the Bridge Collection (fictional), no. 40, as 'Narrator G, from Narrator H, from Narrator J'. A student writes: 'Two collections carry it, so it is corroborated by two independent routes all the way up.' What is the best correction?"
+    options:
+      - { id: o1, text: "The routes meet at Narrator H; above H there is one line, so the second book adds a witness only below H.", correct: true, why: "Look at where the routes meet. From H upwards the report rests on one narrator in each generation." }
+      - { id: o2, text: "Nothing needs correcting: two books are two independent routes.", why: "Both routes pass through H and J, so they are not independent at those levels." }
+      - { id: o3, text: "The report must be broken, because it has two versions of the chain.", why: "Two routes that meet do not show a missing link; they show where the evidence stands." }
+      - { id: o4, text: "The report is sound, because it is in two collections.", why: "Being in two collections is a fact about where it is found, not a judgement that it meets the conditions of a sound report." }
+    explain: "A takhrij sets out where routes meet, because that is where the evidence actually stands. Counting books is not counting independent witnesses."
+  - id: P4
+    kind: rewrite
+    title: "Rewrite the claim"
+    prompt: "Rewrite this claim so that it says only what the evidence supports: 'The Lamp Street Register shows that Narrators B and C met, so Lamp Street no. 12 is a sound report.'"
+    rubric:
+      - "Names the source and its version (the Lamp Street Register, fictional, draft 2) and the entries used."
+      - "Says what the dates show: that a hearing between B and C was possible, not that it happened."
+      - "Keeps 'connected' and 'sound' apart: a sound report needs more than a possible meeting, and the judgement is a specialist's."
+    model: "The Lamp Street Register (fictional), draft 2, gives dates and places under which Narrator B could have heard from Narrator C. That makes a hearing possible; it does not show that this report passed from C to B, and a possible meeting alone does not make Lamp Street no. 12 sound, which would be a specialist's judgement on the whole report."
+    min_chars: 20
+
+# The source packet. Availability is per source, and separate from the learner's progress.
+sources:
+  - id: fixture-lsr
+    title: "Lamp Street Register of Narrators (FICTIONAL, made for testing this screen)"
+    type: biographical register
+    version: "draft 2 (fictional)"
+    availability: fixture_only
+    rights: "Invented by the builder for interface testing; no rights issue. Not a real dictionary of narrators: nothing about any real narrator or report may be drawn from it."
+    limitations: "Fictional data. The narrators, dates, places and teachers are invented so that the screen can be tested without a cleared source. The years are the register's own invented count."
+    author_note: "The lesson author's explanation is kept apart from the register's entry, which is the record itself."
+    entries:
+      - { id: lsr-a, label: "Narrator A (fictional)", locator: "entry 1, Narrator A", annotation: "Of Riverside. Born year 150, died year 215. Teachers listed: Narrator B. Students listed: Narrator E.", author: "A links the collector to B; his entry says nothing about B and C." }
+      - { id: lsr-b, label: "Narrator B (fictional)", locator: "entry 2, Narrator B", annotation: "Of Riverside. Born year 120, died year 190. Teachers listed: Narrator C. Students listed: Narrator A.", author: "B's dates are half of what the claim needs; C's entry gives the other half." }
+      - { id: lsr-c, label: "Narrator C (fictional)", locator: "entry 3, Narrator C", annotation: "Of Hill Town. Born year 85, died year 140. Visited Riverside in year 135. Teachers listed: Narrator D.", author: "In year 135 B would have been fifteen: a meeting in Riverside is possible on these dates, not shown." }
+      - { id: lsr-d, label: "Narrator D (fictional)", locator: "entry 4, Narrator D", annotation: "Of Hill Town. Born year 60, died year 130. Students listed: Narrator C.", author: "D's entry concerns the upper link of the chain, not B and C." }
+  - id: ibnalsalah
+    title: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, known as the Muqaddima, the first type (the sound report)"
+    type: manual of hadith terminology
+    version: "edition to be identified"
+    availability: draft
+    rights: "Cited, not reproduced. The wording in this lesson is the builder's own summary."
+    limitations: "Cited from the existing lesson draft; the edition and page have not been collated."
+  - id: nuzha
+    title: "Ibn Hajar al-'Asqalani (d. 852/1449), Nukhbat al-fikar with his commentary Nuzhat al-nazar"
+    type: manual of hadith terminology
+    version: "edition to be identified"
+    availability: draft
+    rights: "Cited, not reproduced. The wording in this lesson is the builder's own summary."
+    limitations: "Cited from the existing lesson draft; the edition and page have not been collated."
+  - id: taqrib
+    title: "Ibn Hajar al-'Asqalani (d. 852/1449), Taqrib al-tahdhib, introduction"
+    type: dictionary of narrators
+    version: "edition to be identified"
+    availability: draft
+    rights: "Cited as a reference work only. No entry from it is shown or quoted in this studio."
+    limitations: "Cited from the existing lesson draft for what kind of book it is; no assessment of any narrator is taken from it here."
+  - id: brown
+    title: "Jonathan A. C. Brown, Hadith: Muhammad's Legacy in the Medieval and Modern World (Oneworld, 2009; 2nd ed. 2017), ch. 3"
+    type: secondary study
+    version: "2nd edition, 2017; page not collated"
+    availability: draft
+    rights: "Cited, not reproduced."
+    limitations: "Cited from the existing lesson draft as further reading on how the critics worked; nothing here is quoted from it."

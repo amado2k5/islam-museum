@@ -12,21 +12,26 @@ import { Store } from "./data/store";
 import { Terrain } from "./data/terrain";
 import { ECOS, LANGS, type Chunk, type Lang, type WorldIndex, type WorldManifest } from "./data/types";
 import { Diver, touches, type Kick, type Solid, type Waters } from "./ui/diver";
+import { Graphics, deviceOf, store as kept } from "./ui/graphics";
 import { Help } from "./ui/help";
 import { does, kickOf } from "./ui/keys";
 import { Plaques, type Strings } from "./ui/plaques";
 import { Sound } from "./ui/sound";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
 import { Media } from "./view/media";
+import { Governor, Screen } from "./view/govern";
+import { Pace } from "./view/pace";
+import { RECOMMENDED, TIERS, learn, plan as planOf, recommend, tierOf, type Settings } from "./view/quality";
 import { Life } from "./view/life/life";
 import { Reef } from "./view/reef/reef";
-import { QUALITY, Stage, type Pose, type Tier } from "./view/stage";
+import { Stage, type Pose } from "./view/stage";
 import { furnish } from "./view/gardens";
 import { Court } from "./view/court/court";
 import { Hoard } from "./view/court/hoard";
 import { Landmarks } from "./view/landmarks";
 import { Things } from "./view/things";
 import { startRoom } from "./room";
+import { BootProgress } from "./ui/boot";
 import { ARCH, ARRIVAL } from "./arrival";
 
 interface Hook {
@@ -46,6 +51,17 @@ interface Hook {
   swim?(kick: Partial<Kick>, seconds: number): { x: number; y: number; z: number; speed: number; floor: number; entered: number };
   beside?(kind: string, distance: number, nth?: number): Promise<{ animal: number[]; pose: number[] } | null>;
   info(): unknown;
+  /** put the diver elsewhere without making the sea ready there first; and whether any of the reef or seabed is still being made */
+  jump?(p: Partial<Pose>): void;
+  making?(): boolean;
+  /** which level is drawn and why, the levers as they stand, and what the governor has done (view/quality.ts, view/govern.ts) */
+  graphics?(): unknown;
+  /** what is in the sea to be drawn, counted by what it is (Stage.census) */
+  census?(): unknown;
+  /** what stands in the reef within so many metres of the diver, as counts and a sum (Reef.planted) */
+  planted?(r: number): unknown;
+  /** the page's account of its frames since it was last asked to begin again (view/pace.ts); `reset` begins again */
+  pace?(reset?: boolean): unknown;
 }
 declare global {
   interface Window {
@@ -62,6 +78,14 @@ document.documentElement.lang = lang;
 document.documentElement.dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
 const boot = document.getElementById("boot")!;
 const bootText = document.getElementById("boot-text")!;
+// what is read under the diver's helmet while the visit is made ready (the helmet itself is drawn in index.html)
+bootText.textContent = t.loading;
+// and, beneath it, which step the start is on and how far along it is, with what a visitor should know while they
+// wait: that it takes time and the browser may seem to stop, to stay on the tab, and to close it when done (ui/boot.ts)
+const el = (id: string): HTMLElement => document.getElementById(id)!;
+for (const [id, key] of [["boot-note", "load_note"], ["boot-tabs", "load_tabs"], ["boot-close", "load_close"]] as const) el(id).textContent = t[key] ?? "";
+let mediaFiles: { asked: number; done: number } | undefined;
+const progress = new BootProgress({ text: bootText, bar: el("boot-bar"), meter: el("boot-meter"), step: el("boot-step") }, t as unknown as Record<string, string | undefined>, () => mediaFiles ?? { asked: 0, done: 0 });
 const canvas = document.getElementById("sea") as HTMLCanvasElement;
 /** Where the compiled ocean is served from: beside the page while developing, a snapshot folder in a release. */
 /** where the hoard lies, from the middle of the court (metres east, metres south): on the open sand before the portico */
@@ -69,15 +93,42 @@ const HOARD: readonly [number, number] = [2.5, 10.5];
 const DATA = (import.meta as unknown as { env?: Record<string, string | undefined> }).env?.VITE_DIVE_DATA ?? "./data/generated/";
 
 async function start(): Promise<void> {
-  bootText.textContent = "…";
+  // (the screen is listened to while the page starts and nothing is drawn: view/govern.ts, `Screen`)
+  const screen = new Screen();
+  const stopListening = screen.listen();
+  el("boot-meter").hidden = false;
+  el("boot-advice").hidden = false;
+  await progress.step("load_map");
   const world = (await (await fetch(`${DATA}world.json`)).json()) as WorldManifest;
   const terrain = new Terrain(world.seed, world.clusters);
-  const tier = (query.get("q") as Tier | null) ?? "high";
-  const quality = QUALITY[tier] ?? QUALITY.high;
+  // Which graphics level is drawn (view/quality.ts). A level named in the address (?q=, as every tool names one)
+  // stands exactly as its table says: nothing is governed, nothing is read from or kept on the device. Otherwise it
+  // is the visitor's own choice, kept on this device, and "Auto" unless they chose a level.
+  const address = tierOf(query.get("q"));
+  await progress.step("load_device");
+  const device = await deviceOf();
+  // (a browser without WebGPU is drawn through the older interface, WebGL 2, at the lightest level: view/quality.ts,
+  // `recommend`. ?backend=webgl2 draws through it on a browser that has WebGPU, to see what such a browser is given.)
+  let settings: Settings = address ? { ...RECOMMENDED } : kept.settings();
+  let remembered = address ? {} : kept.remembered();
+  let drawn = planOf(settings, device, remembered, address);
+  const quality = drawn.quality;
+  if (!address) {
+    // After starts that never reached a steady picture the page has begun at its lightest level. Where the level
+    // was left to the page, the level that never started is not tried again.
+    const failed = remembered.unfinishedAt;
+    if (drawn.why === "recovery" && settings.level === "auto" && failed && (!remembered.ceiling || TIERS.indexOf(failed) > TIERS.indexOf(remembered.ceiling))) remembered.ceiling = failed;
+    // (this start is counted as unfinished until the picture is steady: see the first frames, below)
+    kept.remember({ ...remembered, unfinished: drawn.why === "recovery" ? 1 : (remembered.unfinished ?? 0) + 1, unfinishedAt: drawn.tier });
+  }
   // the photographs and scans, when this host has them (?media=off draws the fallback on purpose)
-  const media = await Media.open(quality.tier === "ultra" || quality.tier === "high" ? "2k" : "1k", quality.tier === "mobile" ? 2 : 8, query.get("media") === "off" ? "about:blank/" : undefined);
-  if (quality.tier !== "mobile") await media.loadPairs(GROUND_PHOTOGRAPHS);
-  const stage = await Stage.create(canvas, terrain, { quality, seed: world.seed, comfort: query.has("comfort"), media, motes: query.get("motes") !== "off" });
+  await progress.step("load_seabed");
+  const media = await Media.open(quality.media, quality.anisotropy, query.get("media") === "off" ? "about:blank/" : undefined);
+  mediaFiles = media.files;
+  await media.loadPairs(GROUND_PHOTOGRAPHS);
+  await progress.step("load_sea");
+  const stage = await Stage.create(canvas, terrain, { quality, seed: world.seed, comfort: query.has("comfort"), media, motes: query.get("motes") !== "off", webgl: query.get("backend") === "webgl2" });
+  await progress.step("load_records");
   const index = (await (await fetch(`${DATA}index.json`)).json()) as WorldIndex;
   const sight = Math.min(190, stage.quality.reach * 0.45);
   const recordNo = new Map(index.ids.map((id, i) => [id, i]));
@@ -93,17 +144,27 @@ async function start(): Promise<void> {
   const props = new Things(furniture, stage.medium, sight);
   // the reef's own layers: rock, and what lives on it; a court is kept clear where the reef's landmark will stand
   const courtAt = query.get("court") !== "off" ? world.signatures.find((s) => s.key === "rosette-reef") : undefined;
+  await progress.step("load_reef");
   const reef = await Reef.create(terrain, world.seed, media, stage.medium, {
-    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, against: courtAt ? Court.against(terrain, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed) : undefined, arch: query.get("arch") !== "off" ? { x: ARCH.x, z: ARCH.z } : undefined, crust: query.get("crust") === "off" ? false : undefined,
-    rockReach: Math.min(130, stage.quality.reach * 0.4),
-    lifeReach: quality.tier === "ultra" || quality.tier === "high" ? 70 : 45,
+    bommies: courtAt ? Court.bommies({ x: courtAt.p[0], z: courtAt.p[2] }) : undefined, against: courtAt ? Court.against(terrain, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed) : undefined, arch: query.get("arch") !== "off" ? { x: ARCH.x, z: ARCH.z } : undefined,
+    // (the crust's squares are made off this thread: two workers, or one where the machine has few cores; ?workers=0 makes them here, as before)
+    workers: query.has("workers") ? Number(query.get("workers")) : Math.max(1, Math.min(3, (navigator.hardwareConcurrency ?? 4) - 2)),
+    rockReach: quality.rockReach,
+    lifeReach: quality.lifeReach,
+    shapes: { rock: quality.shapes[0], coral: quality.shapes[1] },
+    detail: quality.detail,
+    // (?crust=off leaves the rocky ground as the painted slope it was, for telling what the crust adds)
+    crust: query.get("crust") === "off" ? false : { fine: quality.crust[0], coarse: quality.crust[1], keep: 150 },
     clearings: world.signatures.filter((s) => s.e === "reef").map((s) => ({ x: s.p[0], z: s.p[2], r: 12.5 })),
     corals: query.get("corals") !== "off",
   });
   // where the reef's rock stands as a body of its own, the painted ground is sunk out of sight beneath it
-  if (reef.crust) stage.floor.setUnder(reef.crust.bounds);
+  if (reef.crust) stage.floor.setUnder(reef.crust.bounds, reef.crust.boundsData);
+  // (and its squares, like the crust's, are made off this thread while the diver swims)
+  if (!query.has("workers") || Number(query.get("workers")) > 0) stage.floor.work();
   // the reef's landmark: the Court of Patterns, where the clearing was kept
-  const court = courtAt ? await Court.create(terrain, media.flagship ? media : undefined, stage.medium, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed, quality.tier === "mobile" ? 1024 : 2048) : undefined;
+  if (courtAt) await progress.step("load_court");
+  const court = courtAt ? await Court.create(terrain, media.flagship ? media : undefined, stage.medium, { x: courtAt.p[0], z: courtAt.p[2] }, world.seed, quality.court, () => progress.pause()) : undefined;
   if (court) {
     stage.scene.add(court.group);
     reef.settle(court.footings(world.seed));
@@ -150,12 +211,21 @@ async function start(): Promise<void> {
   const help = new Help(t, lang, live, canvas);
   const greets = withHud && !query.has("t") && query.get("help") !== "off" && query.get("help") !== "open";
   if (query.get("help") === "open") help.show();
-  bar.append(chip, soundButton, help.button);
+  // The card of graphics settings (ui/graphics.ts): not where the address names the level, for then the level is
+  // not the visitor's to change and nothing is kept.
+  const rebuild = (s: Settings): void => {
+    kept.keep(s);
+    kept.leave(pose);
+    location.reload();
+  };
+  const graphics = withHud && !address ? new Graphics(t, live, canvas, settings, drawn, { live: (s) => relever(s), rebuild }) : undefined;
+  bar.append(chip, soundButton, ...(graphics ? [graphics.button] : []), help.button);
   const top = document.createElement("div");
   top.className = "hud-top";
-  top.append(bar, help.card);
+  top.append(bar, ...(graphics ? [graphics.notice] : []), help.card, ...(graphics ? [graphics.card] : []));
   hud.append(top);
   // the animals: they are told where the rock is, and which rocks are homes (?life=off leaves the sea empty of them)
+  await progress.step("load_life");
   const life = query.get("life") === "off" ? undefined : await Life.create({
     terrain,
     seed: world.seed,
@@ -163,7 +233,7 @@ async function start(): Promise<void> {
     quality: stage.quality,
     obstacles: (x, z, r) => reef.near(x, z, r).map((p) => ({ x: p.item.x, y: p.item.y, z: p.item.z, r: p.item.size * 0.5 })),
     homes: (x, z, r) => reef.near(x, z, r).filter((p) => p.cover >= 0.85 && p.wide >= 3).map((p) => ({ x: p.item.x, y: p.top, z: p.item.z, r: p.wide * 0.5, kind: p.kind })),
-  });
+   }, () => progress.pause());
   stage.scene.add(things.group, props.group, landmarks.group, reef.group);
   if (life) stage.scene.add(life.group);
   // the Stacks are shelved the first time the diver comes within sight of the great hall
@@ -175,10 +245,15 @@ async function start(): Promise<void> {
     stacks = Promise.all(keys.map(async (k) => (await (await fetch(`${DATA}chunks/${k}.json`)).json()) as Chunk)).then((chunks) => landmarks.shelve(chunks.flatMap((c) => c.spines ?? [])));
     return stacks;
   };
+  // the page's own account of its frames: the gap before each, and what of the page's work filled it (view/pace.ts)
+  const pace = new Pace();
+  reef.pace = pace;
   const place = (): void => {
+    const t0 = performance.now();
     things.update(pose.x, pose.y, pose.z);
     props.update(pose.x, pose.y, pose.z);
     landmarks.update(pose.x, pose.y, pose.z, sight);
+    pace.add("records", performance.now() - t0);
     reef.update(pose.x, pose.y, pose.z);
     void shelve(pose.x, pose.z);
   };
@@ -190,6 +265,10 @@ async function start(): Promise<void> {
   pose.z = num("z", pose.z);
   pose.yaw = (num("yaw", ARRIVAL.yaw) * Math.PI) / 180;
   pose.pitch = (num("pitch", ARRIVAL.pitch) * Math.PI) / 180;
+  // (the page reloaded itself to build the sea again at another level: the diver is where they were, whatever
+  // place the address names; the place is kept for that one reload only)
+  const resumed = address ? undefined : kept.resume();
+  if (resumed) Object.assign(pose, resumed);
   // for telling causes apart (never for a picture that is shown as the game): ?water=clear takes the water's
   // absorption and scattering away, ?water=noscatter only its own light, ?water=noloss only the loss of daylight
   const water = query.get("water");
@@ -248,29 +327,158 @@ async function start(): Promise<void> {
   };
   // (which key does what is one table, ui/keys.ts: the card of controls is written from the same one)
   const step = (dt: number) => move(kickOf(keys), dt);
+  // ---- the levers that move while the diver swims, and the governor that moves them when the level is left to
+  // the page (view/govern.ts). A lever the visitor set by hand stays where they set it.
+  let governor = drawn.governed ? new Governor(drawn.target, drawn.free) : undefined;
+  const levers = (): { scale: number; detail: number; density: number } => {
+    const g = governor?.levers;
+    return { scale: drawn.free.scale && g ? g.scale : drawn.scale, detail: drawn.free.detail && g ? g.detail : drawn.detail, density: drawn.free.density && g ? g.density : drawn.density };
+  };
+  const pull = (): void => {
+    const l = levers();
+    stage.setScale(l.scale);
+    reef.setLevers(l.detail, l.density);
+    const g = governor?.levers;
+    graphics?.levers(l, { scale: !!g && drawn.free.scale && g.scale < 1, detail: !!g && drawn.free.detail && g.detail < 1, density: !!g && drawn.free.density && g.density < 1 });
+  };
+  /** The visitor changed a setting that needs nothing built again: taken up at once (the level drawn stays the one the sea was built at). */
+  function relever(s: Settings): void {
+    settings = s;
+    const next = planOf(s, device, remembered);
+    drawn = { ...drawn, free: next.free, scale: next.scale, detail: next.detail, density: next.density, target: next.target };
+    governor = drawn.governed ? new Governor(drawn.target, drawn.free) : undefined;
+    pull();
+  }
+  pull();
+  const sat = performance.now();
+  /** What this sitting showed of the device is kept for the next (on the device alone): the level it held at full, or one that was too much. */
+  const keepWhatWasLearnt = (): void => {
+    if (!governor || address) return;
+    remembered = learn(remembered, drawn.tier, { governed: true, seconds: (performance.now() - sat) / 1000, settled: governor.settled, rungs: governor.rungs.length });
+    kept.remember(remembered);
+  };
+  // A hidden tab is left quiet and ready to be let go (docs/gaming/dive/browser-safety.md, section 4). Nothing is
+  // drawn while it is hidden, for the browser sends no frames; the sound is suspended, so that Chrome may discard
+  // the tab if the machine needs its memory; and where the diver is is kept in the tab's own storage, so that a
+  // discarded tab, when the visitor comes back to it, starts again at the same place. Shown again, the kept place
+  // is forgotten (the sea is still there) and the sound comes back if it was on.
+  const away = (): void => {
+    keepWhatWasLearnt();
+    kept.leave(pose);
+    sound.quiet();
+  };
+  addEventListener("pagehide", away);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) return away();
+    if (!lost) {
+      kept.resume();
+      sound.wake();
+    }
+  });
+  // The graphics device can be lost through no fault of the page: a driver that restarts, memory the graphics chip
+  // could not give, another page that reset it. three.js then only stops drawing, and says nothing (browser-safety.md,
+  // section 2). So the page stops, keeps where the diver was, notes a level that Auto chose as too much for this
+  // device, and tells the visitor in their language, with a button to start again. It never reloads by itself: Chrome
+  // refuses 3D to a page whose graphics fail twice in two minutes.
+  let lost = false;
+  const lose = stage.renderer.onDeviceLost.bind(stage.renderer);
+  stage.renderer.onDeviceLost = (info) => {
+    lose(info);
+    if (lost) return;
+    lost = true;
+    stage.renderer.setAnimationLoop(null);
+    sound.quiet();
+    kept.leave(pose);
+    if (drawn.governed && !address && (!remembered.ceiling || TIERS.indexOf(drawn.tier) > TIERS.indexOf(remembered.ceiling))) {
+      remembered = { ...remembered, ceiling: drawn.tier };
+      kept.remember(remembered);
+    }
+    if (window.__DV__) window.__DV__.error = `device lost: ${String((info as { message?: unknown } | undefined)?.message ?? "")}`;
+    boot.hidden = false;
+    boot.classList.remove("leaving");
+    boot.classList.add("failed");
+    bootText.textContent = t.device_lost ?? "";
+    const again = document.createElement("button");
+    again.type = "button";
+    again.className = "hud-button boot-again";
+    again.textContent = t.device_lost_restart ?? "";
+    again.addEventListener("click", () => location.reload());
+    boot.append(again);
+    again.focus();
+  };
+  let advised = false;
+  /** The governor has reached the end of what it can do at this level: the visitor is told, and may go to another level (a short reload). */
+  const advise = (kind: "lower" | "raise"): void => {
+    if (!governor) return;
+    remembered = learn(remembered, drawn.tier, { governed: true, seconds: 1e6, settled: kind === "lower" ? governor.rungs.length - 1 : 0, rungs: governor.rungs.length });
+    kept.remember(remembered);
+    const next = recommend(device, remembered).tier;
+    if (next === drawn.tier || !graphics) return;
+    graphics.say(t[kind === "lower" ? "gfx_advise_lower" : "gfx_advise_raise"]!, { label: t[kind === "lower" ? "gfx_go_lower" : "gfx_go_higher"]!.replace("{level}", graphics.name(next)), run: () => rebuild(settings) });
+  };
+  if (drawn.why === "recovery") graphics?.say(t.gfx_why_recovery!, { label: t.gfx_use_mine!, run: () => { delete remembered.unfinished; delete remembered.unfinishedAt; kept.remember(remembered); rebuild(settings); } });
+  let steady = 0;
   const frame = (now: number) => {
+    pace.frame(now);
+    if (governor && frozen === null && !filming) {
+      const moved = governor.frame(pace.gapMs, now / 1000, screen.refresh);
+      if (moved) {
+        pull();
+        pace.note(`the governor: ${moved.why}, rung ${moved.from} to ${moved.to} (a second's frames averaged ${moved.mean} ms against ${moved.target})`);
+      }
+      if (governor.advice && !advised) {
+        advised = true;
+        advise(governor.advice);
+      }
+    }
+    // (a hundred and twenty frames drawn: this start reached a steady picture, and is no longer counted as unfinished)
+    if (!address && ++steady === 120) {
+      delete remembered.unfinished;
+      delete remembered.unfinishedAt;
+      kept.remember(remembered);
+    }
     const dt = Math.min(0.1, (now - last) / 1000);
     last = now;
     if (frozen === null) stage.time += dt;
     else stage.time = frozen;
-    step(dt);
+    pace.time("swim", () => step(dt));
     stage.setPose(pose);
     place();
     const cp = Math.cos(pose.pitch);
-    court?.update(stage.time, pose);
-    plaques?.update(pose);
+    pace.time("court", () => { court?.update(stage.time, pose); plaques?.update(pose); });
     if (sound.on) {
       sound.update({ x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
       if (++heard % 90 === 0) sound.setHeads(reef.info().heads as [number, number, number, number][]);
     }
-    life?.update(frozen === null ? dt : 0, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp });
-    stage.render(dt);
+    pace.time("animals", () => life?.update(frozen === null ? dt : 0, stage.time, { x: pose.x, y: pose.y, z: pose.z, fx: Math.sin(pose.yaw) * cp, fy: Math.sin(pose.pitch), fz: -Math.cos(pose.yaw) * cp }));
+    // (the page's own part of drawing: laying out the frame and handing it to the graphics chip, not the chip's work)
+    pace.time("draw", () => stage.render(dt));
+    // (of which: the seabed newly made, the ripples and the light they gather, and the picture itself)
+    pace.add("draw: seabed made", stage.parts.floor);
+    pace.add("draw: ripples and their light", stage.parts.light);
+    pace.add("draw: the picture", stage.parts.picture);
+    stage.parts.floor = stage.parts.light = stage.parts.picture = 0;
+    // (a material made ready for the graphics chip for the first time: said, so that a long frame can name it)
+    const fresh = stage.takeFresh();
+    if (fresh.things.length) pace.note(`made ready to draw: ${fresh.things.slice(0, 8).join("; ")}${fresh.things.length > 8 ? ` and ${fresh.things.length - 8} more` : ""}`);
   };
   stage.setPose(pose);
   place();
-  reef.fill(pose.x, pose.z);
-  stage.fillFloor();
+  // the reef and the seabed around the diver, made before the first picture: in slices, with the loading screen
+  // brought up to date between them, so that the page's thread is never held for seconds at a time (ui/boot.ts)
+  await progress.step("load_place");
+  // (?slices=off makes them whole, as before 9 December 2026, to tell that the slices change nothing that is made)
+  if (query.get("slices") === "off") {
+    reef.fill(pose.x, pose.z);
+    stage.fillFloor();
+  } else {
+    await reef.fillGently(pose.x, pose.z, () => progress.pause());
+    await stage.fillFloorGently(() => progress.pause());
+  }
   stage.settle();
+  // (everything in the sea is made ready to draw now, behind the page's opening, not when the diver first turns to it)
+  await progress.step("load_picture");
+  await stage.warmGently();
   window.__DV__ = {
     ready: false,
     stage,
@@ -386,13 +594,63 @@ async function start(): Promise<void> {
       }
       return null;
     },
-    info: () => ({ ...stage.info(), lang, help: help.open, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
+    census: () => stage.census(),
+    planted: (r: number) => reef.planted(pose.x, pose.z, r),
+    graphics: () => ({ chosen: settings.level, level: drawn.tier, why: drawn.why, governed: drawn.governed, free: drawn.free, holdMs: drawn.target, screenMs: Math.round(screen.refresh * 10) / 10, levers: levers(), governor: governor?.state() ?? null, moves: governor?.moves ?? [], device, remembered }),
+    // (the diver put elsewhere with nothing made ready for it: the reef and the seabed arrive as they do for a
+    // visitor who swims, a little each frame. The hardest case there is for the making of the reef off the frame.)
+    jump: (p) => {
+      Object.assign(pose, p);
+      diver.rest();
+      stage.setPose(pose);
+      place();
+    },
+    making: () => reef.making || stage.floor.waiting,
+    pace: (reset = false) => {
+      if (reset) { pace.reset(); return null; }
+      return pace.report();
+    },
+    info: () => ({ ...stage.info(), lang, boot: progress.times, help: help.open, plaque: plaques && plaques.shown >= 0 ? court!.plaques()[plaques.shown]!.id : null, media: media.describe(), reef: reef.info(), court: court?.info() ?? null, hoard: hoard?.info() ?? null, life: life?.info() ?? { off: true }, pose, world: world.digest.slice(0, 16), records: world.counts.records, near: things.near.length, props: props.near.length, gardens: gardens.length, landmarkTriangles: landmarks.triangles }),
   };
+  // ?diag on this machine's own address: the page's account of itself, for whoever is building it (it is not for
+  // visitors, is not offered on the museum's host, and so is not written in the museum's languages)
+  const here = location.hostname;
+  const diag = query.has("diag") && (here === "localhost" || here === "127.0.0.1" || here === "[::1]" || here.endsWith(".localhost")) ? document.createElement("pre") : undefined;
+  if (diag) {
+    diag.className = "diag";
+    diag.dir = "ltr";
+    diag.setAttribute("aria-hidden", "true");
+    document.getElementById("app")!.append(diag);
+    setInterval(() => {
+      const l = levers();
+      const g = governor?.state() as { rung: number; of: number; targetMs: number; stalls: number; onTrial: boolean; waitBeforeTrialS: number; advice: string | null; lastMove: { t: number; from: number; to: number; why: string; mean: number; target: number } | null } | undefined;
+      const r = pace.recent(300, 33.4);
+      const info = stage.info() as { size: number[]; pixelRatio: number; triangles: number; drawCalls: number; seabed: { worker: boolean } };
+      const q = reef.info() as { queue: { rock: number; coral: number; growing: string | null }; late: { plans: number; coral: number; coralMetres: number; rock: number }; crust: { waiting?: number; workers?: number } | null };
+      const pct = (v: number): string => `${Math.round(v * 100)}%`;
+      diag.textContent = [
+        `level ${drawn.tier} (${settings.level === "auto" && !address ? "auto" : "set"}: ${drawn.why}) · ${governor ? `governed, rung ${g!.rung} of ${g!.of - 1}${g!.onTrial ? ", on trial" : ""}` : "not governed"}`,
+        `levers  pixels ${pct(l.scale)}${drawn.free.scale ? "" : " (set)"} · fineness ${pct(l.detail)}${drawn.free.detail ? "" : " (set)"} · reach ${pct(l.density)}${drawn.free.density ? "" : " (set)"}`,
+        `picture ${Math.round(info.size[0]! * info.pixelRatio)}×${Math.round(info.size[1]! * info.pixelRatio)} (${info.pixelRatio.toFixed(2)} a CSS pixel) · held to ${drawn.target ? `${drawn.target.toFixed(1)} ms` : "the screen"} · screen ${screen.refresh.toFixed(1)} ms`,
+        `frames  last ${r.frames}: mean ${r.meanMs.toFixed(1)} ms · over 33 ms ${(r.shareOver * 100).toFixed(1)}% · stalls ${g?.stalls ?? "-"}`,
+        `changed ${g?.lastMove ? `${g.lastMove.why}: rung ${g.lastMove.from} to ${g.lastMove.to} at ${g.lastMove.t} s (${g.lastMove.mean} ms against ${g.lastMove.target})` : "nothing yet"}${g?.advice ? ` · advice: ${g.advice}` : ""}`,
+        `making  rock ${q.queue.rock} · coral ${q.queue.coral}${q.queue.growing ? ` (growing ${q.queue.growing})` : ""} · crust ${q.crust?.waiting ?? 0} with ${q.crust?.workers ?? 0} workers · seabed ${stage.floor.waiting ? 1 : 0}${info.seabed.worker ? "" : " (no worker)"} · late ${q.late.coral + q.late.rock} of ${q.late.plans}`,
+        `drawn   ${(info.triangles / 1e6).toFixed(1)} M triangles · ${info.drawCalls} calls`,
+      ].join("\n");
+    }, 500);
+  }
+  let shownAt = -1e9;
+  stopListening();
   stage.renderer.setAnimationLoop((now: number) => {
     if (filming) return;
+    // (where fewer frames are asked for than the screen shows, ticks are passed over so that the frames come evenly)
+    screen.tick(now);
+    if (!screen.draws(drawn.target, now - shownAt)) return;
+    shownAt = now;
     frame(now);
     if (!window.__DV__!.ready) {
       window.__DV__!.ready = true;
+      progress.done();
       boot.classList.add("leaving");
       setTimeout(() => (boot.hidden = true), 950);
       if (greets) help.greet();
@@ -409,6 +667,15 @@ const begin = (): Promise<void> => {
 begin().catch((e: unknown) => {
   const message = e instanceof Error ? `${e.message}\n${e.stack ?? ""}` : String(e);
   window.__DV__ = { ready: false, error: message, setPose: () => {}, freeze: () => {}, frame: () => {}, info: () => ({ error: message }) };
-  bootText.textContent = message;
+  // A visitor is told in their own language that DIVE could not start and what it is made for; what the page
+  // reported is kept beneath in small type, for whoever is asked about it.
+  progress.stop();
+  boot.classList.add("failed");
+  bootText.textContent = t.start_failed ?? message;
+  const report = document.createElement("pre");
+  report.className = "boot-report";
+  report.dir = "ltr";
+  report.textContent = message;
+  boot.append(report);
   console.error(e);
 });

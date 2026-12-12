@@ -1,0 +1,53 @@
+id: figure/quran-rukus
+class: figure
+label:
+  ar: ركوعات بيانات تنزيل الوصفية
+  en: The ruku rows of the Tanzil metadata
+  ur: تنزیل میٹا ڈیٹا کے رکوع
+  fr: Les lignes de ruku des métadonnées Tanzil
+  es: Las filas de ruku de los metadatos Tanzil
+  tr: Tanzil üstverisindeki ruku satırları
+  id: Baris ruku metadata Tanzil
+summary:
+  ar: خمسمئة وستة وخمسون ركوعًا يحصيها ملف ⁦quran-data.xml⁩ الإصدار ١٫٠ في مواضع الركوعات — عدًّا مباشرًا على صفوف الملف نفسه؛ فهو رقم مدونة تنزيل لا دعوى إجماع على عدد الركوعات في كل مصنف.
+  en: Five hundred and fifty-six rukus are enumerated in quran-data.xml v1.0’s ruku positions — a direct count of the file’s own rows; it is Tanzil’s dataset number, not a claim of consensus on the ruku count in every work.
+  ur: پانچ سو چھپن رکوع quran-data.xml ورژن 1.0 کے رکوع مقامات میں شمار شدہ ہیں — خود فائل کی قطاروں کی براہِ راست گنتی؛ یہ تنزیل ڈیٹا سیٹ کا عدد ہے، ہر کتاب میں رکوعات کے عدد پر اجماع کا دعوی نہیں۔
+  fr: Cinq cent cinquante-six rukus sont énumérés dans les positions de ruku de quran-data.xml v1.0 — compte direct des lignes du fichier ; c’est le nombre du jeu de données Tanzil, non une affirmation de consensus sur le nombre de rukus dans chaque ouvrage.
+  es: Quinientos cincuenta y seis rukus se enumeran en las posiciones de ruku de quran-data.xml v1.0 — recuento directo de las filas del propio archivo; es el número del conjunto de datos Tanzil, no una afirmación de consenso sobre el número de rukus en cada obra.
+  tr: quran-data.xml v1.0’daki ruku konumlarında beş yüz elli altı ruku sayılır — dosyanın kendi satırlarının doğrudan sayımı; bu Tanzil veri kümesinin sayısıdır, her eserdeki ruku sayısı üzerinde icma iddiası değildir.
+  id: Lima ratus lima puluh enam ruku dienumerasikan dalam kedudukan ruku quran-data.xml v1.0 — bilangan langsung baris fail itu sendiri; ini angka set data Tanzil, bukan dakwaan ijma’ mengenai bilangan ruku dalam setiap kitab.
+unit:
+  ar: ركوع
+  en: rukus
+  ur: رکوع
+  fr: rukus
+  es: rukus
+  tr: ruku
+  id: ruku
+nature: enumeration
+counted:
+  label:
+    ar: صفوف الركوعات في ملف بيانات تنزيل
+    en: the ruku rows in the Tanzil metadata file
+    ur: تنزیل میٹا ڈیٹا فائل میں رکوعات کی قطاریں
+    fr: les lignes de ruku du fichier de métadonnées Tanzil
+    es: las filas de rukus del archivo de metadatos Tanzil
+    tr: Tanzil üstveri dosyasındaki ruku satırları
+    id: baris ruku dalam fail metadata Tanzil
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran-metadata
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch14-2026-12-09
+  source: numbers lane batch 14 (docs/plan/98-numbers-browser.md); exact-form counts reproduced programmatically against the frozen Tanzil text; structural metadata parsed from Tanzil quran-data.xml v1.0; demographic figures read from Pew 2017
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 556

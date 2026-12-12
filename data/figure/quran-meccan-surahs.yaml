@@ -1,0 +1,53 @@
+id: figure/quran-meccan-surahs
+class: figure
+label:
+  ar: السور المكية في تصنيف تنزيل
+  en: Meccan suras in the Tanzil classification
+  ur: تنزیل کی ترتیب میں مکی سورتیں
+  fr: Les sourates mecquoises dans la classification Tanzil
+  es: Las suras mequíes en la clasificación Tanzil
+  tr: Tanzil sınıflandırmasında Mekkî sureler
+  id: Surah Makkiyyah dalam klasifikasi Tanzil
+summary:
+  ar: ست وثمانون سورة يصنفها ملف بيانات تنزيل الوصفية مكية في الترتيب التقليدي الذي يعتمده الملف — عدًّا مباشرًا على صفوف السور في ⁦quran-data.xml⁩ الإصدار ١٫٠، لا حكمًا على كل خلاف مكي/مدني.
+  en: Eighty-six suras are classified as Meccan in the Tanzil metadata file’s traditional classification — a direct count of the sura rows in quran-data.xml v1.0, not a judgement on every Meccan/Medinan dispute.
+  ur: چھیاسی سورتیں تنزیل میٹا ڈیٹا فائل کی روایتی ترتیب میں مکی ہیں — quran-data.xml ورژن 1.0 کی سورتوں کی قطاروں کی براہِ راست شمار، مکی/مدنی کے ہر اختلاف پر فیصلہ نہیں۔
+  fr: Quatre-vingt-six sourates sont classées comme mecquoises dans la classification traditionnelle du fichier de métadonnées Tanzil — un compte direct des lignes de sourates de quran-data.xml v1.0, non un verdict sur chaque différend mecquois/médinois.
+  es: Ochenta y seis suras se clasifican como mequíes en la clasificación tradicional del archivo de metadatos Tanzil — un recuento directo de las filas de suras de quran-data.xml v1.0, no un veredicto sobre cada disputa mequí/medinense.
+  tr: Tanzil üstveri dosyasının geleneksel sınıflandırmasında seksen altı sure Mekkî olarak geçer — quran-data.xml v1.0’daki sure satırlarının doğrudan sayımı; her Mekkî/Medenî ihtilafına dair bir hüküm değildir.
+  id: Lapan puluh enam surah diklasifikasikan sebagai Makkiyyah dalam klasifikasi tradisional fail metadata Tanzil — bilangan langsung baris surah dalam quran-data.xml v1.0, bukan keputusan atas setiap perselisihan Makkiyyah/Madaniyyah.
+unit:
+  ar: سورة
+  en: suras
+  ur: سورتیں
+  fr: sourates
+  es: suras
+  tr: sure
+  id: surah
+nature: enumeration
+counted:
+  label:
+    ar: السور المصنفة مكية في ملف تنزيل
+    en: the suras classed Meccan in the Tanzil file
+    ur: تنزیل فائل میں مکی قرار پانے والی سورتیں
+    fr: les sourates classées mecquoises dans le fichier Tanzil
+    es: las suras clasificadas como mequíes en el archivo Tanzil
+    tr: Tanzil dosyasında Mekkî sayılan sureler
+    id: surah yang diklasifikasikan Makkiyyah dalam fail Tanzil
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran-metadata
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch14-2026-12-09
+  source: numbers lane batch 14 (docs/plan/98-numbers-browser.md); exact-form counts reproduced programmatically against the frozen Tanzil text; structural metadata parsed from Tanzil quran-data.xml v1.0; demographic figures read from Pew 2017
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 86

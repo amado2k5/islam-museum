@@ -1,0 +1,1546 @@
+{
+ "taken": "2026-12-09T20:13:36.045Z",
+ "machine": {
+  "cpu": "Apple M4 Max",
+  "threads": 16,
+  "memoryGB": 128,
+  "loadBefore": [
+   16.5,
+   17,
+   17
+  ],
+  "loadAfter": [
+   11.6,
+   15.4,
+   16.5
+  ]
+ },
+ "window": {
+  "css": [
+   1920,
+   1080
+  ],
+  "devicePixelsPerCssPixel": 1
+ },
+ "view": "court",
+ "seconds": 10,
+ "note": "A sampling profile of the page's thread, unbundled code from the development server. The profiler costs a little itself; these frames are not frame-time evidence.",
+ "levels": {
+  "high": {
+   "triangles": 19465102,
+   "drawCalls": 261,
+   "pixelRatio": 1,
+   "frames": {
+    "count": 626,
+    "framesPerSecond": 61.2,
+    "medianMs": 16.7,
+    "p95Ms": 17.6,
+    "work": {
+     "swim": {
+      "count": 627,
+      "totalMs": 3,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 627,
+      "totalMs": 4,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 627,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 627,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 627,
+      "totalMs": 1605,
+      "worstMs": 7.1
+     },
+     "draw": {
+      "count": 627,
+      "totalMs": 8285,
+      "worstMs": 17.2
+     },
+     "draw: seabed made": {
+      "count": 627,
+      "totalMs": 8,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 627,
+      "totalMs": 118,
+      "worstMs": 0.4
+     },
+     "draw: the picture": {
+      "count": 627,
+      "totalMs": 8138,
+      "worstMs": 16.9
+     }
+    }
+   },
+   "profiledMs": 10209,
+   "idleMs": 5,
+   "idleShare": "0%",
+   "busyMs": 10204,
+   "byFile": [
+    {
+     "what": "writeBuffer",
+     "ms": 5948,
+     "share": "58.3%"
+    },
+    {
+     "what": "dependency: three_webgpu.js",
+     "ms": 1689,
+     "share": "16.5%"
+    },
+    {
+     "what": "src/view/life/behave.ts",
+     "ms": 762,
+     "share": "7.5%"
+    },
+    {
+     "what": "(program)",
+     "ms": 332,
+     "share": "3.3%"
+    },
+    {
+     "what": "src/view/life/sim.ts",
+     "ms": 260,
+     "share": "2.5%"
+    },
+    {
+     "what": "/packages/kernel/src/prng.ts",
+     "ms": 253,
+     "share": "2.5%"
+    },
+    {
+     "what": "src/data/terrain.ts",
+     "ms": 249,
+     "share": "2.4%"
+    },
+    {
+     "what": "dependency: three_tsl.js",
+     "ms": 126,
+     "share": "1.2%"
+    },
+    {
+     "what": "dependency: three.core-DK67aa-2.js",
+     "ms": 105,
+     "share": "1%"
+    },
+    {
+     "what": "src/view/stage.ts",
+     "ms": 93,
+     "share": "0.9%"
+    },
+    {
+     "what": "submit",
+     "ms": 58,
+     "share": "0.6%"
+    },
+    {
+     "what": "setVertexBuffer",
+     "ms": 48,
+     "share": "0.5%"
+    },
+    {
+     "what": "src/view/life/life.ts",
+     "ms": 37,
+     "share": "0.4%"
+    },
+    {
+     "what": "now",
+     "ms": 34,
+     "share": "0.3%"
+    },
+    {
+     "what": "beginRenderPass",
+     "ms": 33,
+     "share": "0.3%"
+    },
+    {
+     "what": "setBindGroup",
+     "ms": 27,
+     "share": "0.3%"
+    },
+    {
+     "what": "(garbage collector)",
+     "ms": 26,
+     "share": "0.3%"
+    },
+    {
+     "what": "createCommandEncoder",
+     "ms": 16,
+     "share": "0.2%"
+    },
+    {
+     "what": "setIndexBuffer",
+     "ms": 13,
+     "share": "0.1%"
+    },
+    {
+     "what": "src/view/govern.ts",
+     "ms": 11,
+     "share": "0.1%"
+    },
+    {
+     "what": "finish",
+     "ms": 9,
+     "share": "0.1%"
+    },
+    {
+     "what": "getCurrentTexture",
+     "ms": 8,
+     "share": "0.1%"
+    },
+    {
+     "what": "src/main.ts",
+     "ms": 8,
+     "share": "0.1%"
+    },
+    {
+     "what": "src/view/floor.ts",
+     "ms": 6,
+     "share": "0.1%"
+    }
+   ],
+   "selfTime": [
+    {
+     "what": "writeBuffer",
+     "ms": 5948,
+     "share": "58.3%"
+    },
+    {
+     "what": "school  [src/view/life/behave.ts:322]",
+     "ms": 373,
+     "share": "3.7%"
+    },
+    {
+     "what": "_renderObjectDirect  [dependency: three_webgpu.js:17358]",
+     "ms": 350,
+     "share": "3.4%"
+    },
+    {
+     "what": "(program)",
+     "ms": 332,
+     "share": "3.3%"
+    },
+    {
+     "what": "move  [src/view/life/sim.ts:132]",
+     "ms": 259,
+     "share": "2.5%"
+    },
+    {
+     "what": "get  [dependency: three_webgpu.js:4350]",
+     "ms": 211,
+     "share": "2.1%"
+    },
+    {
+     "what": "behave  [src/view/life/behave.ts:149]",
+     "ms": 202,
+     "share": "2%"
+    },
+    {
+     "what": "cloud  [src/view/life/behave.ts:195]",
+     "ms": 154,
+     "share": "1.5%"
+    },
+    {
+     "what": "fbm  [/packages/kernel/src/prng.ts:142]",
+     "ms": 149,
+     "share": "1.5%"
+    },
+    {
+     "what": "_update  [dependency: three_webgpu.js:6010]",
+     "ms": 131,
+     "share": "1.3%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:17897]",
+     "ms": 117,
+     "share": "1.1%"
+    },
+    {
+     "what": "latticeHash  [/packages/kernel/src/prng.ts:120]",
+     "ms": 104,
+     "share": "1%"
+    },
+    {
+     "what": "get needsGeometryUpdate  [dependency: three_webgpu.js:4183]",
+     "ms": 92,
+     "share": "0.9%"
+    },
+    {
+     "what": "updateForRender  [dependency: three_webgpu.js:12483]",
+     "ms": 90,
+     "share": "0.9%"
+    },
+    {
+     "what": "Stage.backend.<computed>  [src/view/stage.ts:131]",
+     "ms": 83,
+     "share": "0.8%"
+    },
+    {
+     "what": "updateAttributes  [dependency: three_webgpu.js:4807]",
+     "ms": 61,
+     "share": "0.6%"
+    },
+    {
+     "what": "project  [dependency: three_webgpu.js:14723]",
+     "ms": 61,
+     "share": "0.6%"
+    },
+    {
+     "what": "spurAt  [src/data/terrain.ts:214]",
+     "ms": 59,
+     "share": "0.6%"
+    },
+    {
+     "what": "submit",
+     "ms": 58,
+     "share": "0.6%"
+    },
+    {
+     "what": "draw  [dependency: three_webgpu.js:33039]",
+     "ms": 52,
+     "share": "0.5%"
+    },
+    {
+     "what": "setVertexBuffer",
+     "ms": 48,
+     "share": "0.5%"
+    },
+    {
+     "what": "_draw  [dependency: three_webgpu.js:32942]",
+     "ms": 48,
+     "share": "0.5%"
+    },
+    {
+     "what": "height  [src/data/terrain.ts:409]",
+     "ms": 45,
+     "share": "0.4%"
+    },
+    {
+     "what": "updateMatrixWorld  [dependency: three.core-DK67aa-2.js:10050]",
+     "ms": 41,
+     "share": "0.4%"
+    },
+    {
+     "what": "getForRender  [dependency: three_webgpu.js:5554]",
+     "ms": 40,
+     "share": "0.4%"
+    },
+    {
+     "what": "baseHeight  [src/data/terrain.ts:346]",
+     "ms": 36,
+     "share": "0.4%"
+    },
+    {
+     "what": "needsRenderUpdate  [dependency: three_webgpu.js:33125]",
+     "ms": 34,
+     "share": "0.3%"
+    },
+    {
+     "what": "patchReefs  [src/data/terrain.ts:179]",
+     "ms": 34,
+     "share": "0.3%"
+    },
+    {
+     "what": "updateGroup  [dependency: three_webgpu.js:11893]",
+     "ms": 34,
+     "share": "0.3%"
+    },
+    {
+     "what": "now",
+     "ms": 34,
+     "share": "0.3%"
+    },
+    {
+     "what": "beginRenderPass",
+     "ms": 33,
+     "share": "0.3%"
+    },
+    {
+     "what": "renderObject  [dependency: three_webgpu.js:17276]",
+     "ms": 33,
+     "share": "0.3%"
+    },
+    {
+     "what": "sort  [dependency: three_webgpu.js:6363]",
+     "ms": 32,
+     "share": "0.3%"
+    },
+    {
+     "what": "draw  [src/view/life/life.ts:466]",
+     "ms": 28,
+     "share": "0.3%"
+    },
+    {
+     "what": "setBindGroup",
+     "ms": 27,
+     "share": "0.3%"
+    },
+    {
+     "what": "reefDensity  [src/data/terrain.ts:138]",
+     "ms": 26,
+     "share": "0.3%"
+    },
+    {
+     "what": "(garbage collector)",
+     "ms": 26,
+     "share": "0.3%"
+    },
+    {
+     "what": "multiplyMatrices  [dependency: three.core-DK67aa-2.js:8254]",
+     "ms": 23,
+     "share": "0.2%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:18357]",
+     "ms": 23,
+     "share": "0.2%"
+    },
+    {
+     "what": "updateVector3  [dependency: three_webgpu.js:17987]",
+     "ms": 23,
+     "share": "0.2%"
+    },
+    {
+     "what": "getDynamicCacheKey  [dependency: three_webgpu.js:4225]",
+     "ms": 22,
+     "share": "0.2%"
+    },
+    {
+     "what": "loose  [src/view/life/behave.ts:265]",
+     "ms": 22,
+     "share": "0.2%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:4587]",
+     "ms": 21,
+     "share": "0.2%"
+    },
+    {
+     "what": "update  [dependency: three_tsl.js:3056]",
+     "ms": 20,
+     "share": "0.2%"
+    },
+    {
+     "what": "grooveAt  [src/data/terrain.ts:258]",
+     "ms": 20,
+     "share": "0.2%"
+    }
+   ],
+   "withAllItCalled": [
+    {
+     "what": "update  [dependency: three_webgpu.js:3488]",
+     "ms": 9804,
+     "share": "96%"
+    },
+    {
+     "what": "(anonymous)  [src/main.ts:788]",
+     "ms": 9801,
+     "share": "96%"
+    },
+    {
+     "what": "frame  [src/main.ts:440]",
+     "ms": 9787,
+     "share": "95.9%"
+    },
+    {
+     "what": "time  [src/view/pace.ts:97]",
+     "ms": 9769,
+     "share": "95.7%"
+    },
+    {
+     "what": "(anonymous)  [src/main.ts:491]",
+     "ms": 8220,
+     "share": "80.5%"
+    },
+    {
+     "what": "render  [src/view/stage.ts:582]",
+     "ms": 8218,
+     "share": "80.5%"
+    },
+    {
+     "what": "render  [dependency: three_webgpu.js:16022]",
+     "ms": 8182,
+     "share": "80.1%"
+    },
+    {
+     "what": "_renderScene  [dependency: three_webgpu.js:16126]",
+     "ms": 8180,
+     "share": "80.1%"
+    },
+    {
+     "what": "renderObject  [dependency: three_webgpu.js:17276]",
+     "ms": 8095,
+     "share": "79.3%"
+    },
+    {
+     "what": "_renderObjects  [dependency: three_webgpu.js:17154]",
+     "ms": 8095,
+     "share": "79.3%"
+    },
+    {
+     "what": "_renderObjectDirect  [dependency: three_webgpu.js:17358]",
+     "ms": 8094,
+     "share": "79.3%"
+    },
+    {
+     "what": "render  [dependency: three_webgpu.js:34085]",
+     "ms": 8074,
+     "share": "79.1%"
+    },
+    {
+     "what": "render  [dependency: three_tsl.js:18762]",
+     "ms": 8073,
+     "share": "79.1%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_webgpu.js:12432]",
+     "ms": 8048,
+     "share": "78.8%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_tsl.js:21254]",
+     "ms": 7867,
+     "share": "77.1%"
+    },
+    {
+     "what": "updateAttributes  [dependency: three_webgpu.js:4807]",
+     "ms": 6060,
+     "share": "59.4%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:4587]",
+     "ms": 5999,
+     "share": "58.8%"
+    },
+    {
+     "what": "Stage.backend.<computed>  [src/view/stage.ts:131]",
+     "ms": 5977,
+     "share": "58.6%"
+    },
+    {
+     "what": "writeBuffer",
+     "ms": 5948,
+     "share": "58.3%"
+    },
+    {
+     "what": "updateAttribute  [dependency: three_webgpu.js:33525]",
+     "ms": 5864,
+     "share": "57.4%"
+    },
+    {
+     "what": "updateAttribute  [dependency: three_webgpu.js:30135]",
+     "ms": 5852,
+     "share": "57.3%"
+    },
+    {
+     "what": "(anonymous)  [src/main.ts:482]",
+     "ms": 1543,
+     "share": "15.1%"
+    },
+    {
+     "what": "update  [src/view/life/life.ts:428]",
+     "ms": 1542,
+     "share": "15.1%"
+    },
+    {
+     "what": "behave  [src/view/life/behave.ts:149]",
+     "ms": 1481,
+     "share": "14.5%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_tsl.js:24523]",
+     "ms": 815,
+     "share": "8%"
+    },
+    {
+     "what": "updateShadow  [dependency: three_tsl.js:24448]",
+     "ms": 814,
+     "share": "8%"
+    },
+    {
+     "what": "renderShadow  [dependency: three_tsl.js:24433]",
+     "ms": 813,
+     "share": "8%"
+    },
+    {
+     "what": "renderObjectFunction  [dependency: three_tsl.js:23831]",
+     "ms": 755,
+     "share": "7.4%"
+    },
+    {
+     "what": "_update  [dependency: three_webgpu.js:6010]",
+     "ms": 515,
+     "share": "5%"
+    },
+    {
+     "what": "height  [src/data/terrain.ts:409]",
+     "ms": 479,
+     "share": "4.7%"
+    },
+    {
+     "what": "baseHeight  [src/data/terrain.ts:346]",
+     "ms": 433,
+     "share": "4.2%"
+    },
+    {
+     "what": "school  [src/view/life/behave.ts:322]",
+     "ms": 373,
+     "share": "3.7%"
+    },
+    {
+     "what": "get  [dependency: three_webgpu.js:4350]",
+     "ms": 366,
+     "share": "3.6%"
+    },
+    {
+     "what": "reefRelief  [src/data/terrain.ts:302]",
+     "ms": 344,
+     "share": "3.4%"
+    },
+    {
+     "what": "(program)",
+     "ms": 332,
+     "share": "3.3%"
+    },
+    {
+     "what": "move  [src/view/life/sim.ts:132]",
+     "ms": 259,
+     "share": "2.5%"
+    },
+    {
+     "what": "fbm  [/packages/kernel/src/prng.ts:142]",
+     "ms": 218,
+     "share": "2.1%"
+    },
+    {
+     "what": "draw  [dependency: three_webgpu.js:33039]",
+     "ms": 204,
+     "share": "2%"
+    },
+    {
+     "what": "grooveAt  [src/data/terrain.ts:258]",
+     "ms": 183,
+     "share": "1.8%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:17897]",
+     "ms": 161,
+     "share": "1.6%"
+    },
+    {
+     "what": "cloud  [src/view/life/behave.ts:195]",
+     "ms": 154,
+     "share": "1.5%"
+    },
+    {
+     "what": "_draw  [dependency: three_webgpu.js:32942]",
+     "ms": 152,
+     "share": "1.5%"
+    },
+    {
+     "what": "updateForRender  [dependency: three_webgpu.js:12483]",
+     "ms": 151,
+     "share": "1.5%"
+    },
+    {
+     "what": "patchReefs  [src/data/terrain.ts:179]",
+     "ms": 127,
+     "share": "1.2%"
+    },
+    {
+     "what": "updateBinding  [dependency: three_webgpu.js:30463]",
+     "ms": 125,
+     "share": "1.2%"
+    },
+    {
+     "what": "updateBinding  [dependency: three_webgpu.js:33475]",
+     "ms": 125,
+     "share": "1.2%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_addons_tsl_display_BloomNode__js.js:298]",
+     "ms": 111,
+     "share": "1.1%"
+    },
+    {
+     "what": "latticeHash  [/packages/kernel/src/prng.ts:120]",
+     "ms": 104,
+     "share": "1%"
+    },
+    {
+     "what": "spurAt  [src/data/terrain.ts:214]",
+     "ms": 92,
+     "share": "0.9%"
+    },
+    {
+     "what": "get needsGeometryUpdate  [dependency: three_webgpu.js:4183]",
+     "ms": 92,
+     "share": "0.9%"
+    },
+    {
+     "what": "finishRender  [dependency: three_webgpu.js:32583]",
+     "ms": 89,
+     "share": "0.9%"
+    },
+    {
+     "what": "render  [src/view/sea.ts:116]",
+     "ms": 85,
+     "share": "0.8%"
+    },
+    {
+     "what": "project  [dependency: three_webgpu.js:14723]",
+     "ms": 78,
+     "share": "0.8%"
+    },
+    {
+     "what": "reefDensity  [src/data/terrain.ts:138]",
+     "ms": 74,
+     "share": "0.7%"
+    },
+    {
+     "what": "getForRender  [dependency: three_webgpu.js:5554]",
+     "ms": 74,
+     "share": "0.7%"
+    },
+    {
+     "what": "beginRender  [dependency: three_webgpu.js:32298]",
+     "ms": 72,
+     "share": "0.7%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_tsl.js:19144]",
+     "ms": 70,
+     "share": "0.7%"
+    },
+    {
+     "what": "getDynamicCacheKey  [dependency: three_webgpu.js:4225]",
+     "ms": 62,
+     "share": "0.6%"
+    },
+    {
+     "what": "updateMatrixWorld  [dependency: three.core-DK67aa-2.js:10050]",
+     "ms": 62,
+     "share": "0.6%"
+    },
+    {
+     "what": "submit  [dependency: three_webgpu.js:25514]",
+     "ms": 59,
+     "share": "0.6%"
+    },
+    {
+     "what": "submit",
+     "ms": 58,
+     "share": "0.6%"
+    },
+    {
+     "what": "setVertexBuffer",
+     "ms": 48,
+     "share": "0.5%"
+    },
+    {
+     "what": "sort  [dependency: three_webgpu.js:6363]",
+     "ms": 38,
+     "share": "0.4%"
+    },
+    {
+     "what": "_renderTransparents  [dependency: three_webgpu.js:17135]",
+     "ms": 37,
+     "share": "0.4%"
+    },
+    {
+     "what": "updateGroup  [dependency: three_webgpu.js:11893]",
+     "ms": 36,
+     "share": "0.4%"
+    },
+    {
+     "what": "needsRenderUpdate  [dependency: three_webgpu.js:33125]",
+     "ms": 34,
+     "share": "0.3%"
+    },
+    {
+     "what": "getCacheKey  [dependency: three_tsl.js:959]",
+     "ms": 34,
+     "share": "0.3%"
+    },
+    {
+     "what": "render  [src/view/sea.ts:193]",
+     "ms": 34,
+     "share": "0.3%"
+    },
+    {
+     "what": "now",
+     "ms": 34,
+     "share": "0.3%"
+    }
+   ]
+  },
+  "balanced": {
+   "triangles": 13883218,
+   "drawCalls": 252,
+   "pixelRatio": 1,
+   "frames": {
+    "count": 740,
+    "framesPerSecond": 72.3,
+    "medianMs": 16.2,
+    "p95Ms": 17.4,
+    "work": {
+     "swim": {
+      "count": 741,
+      "totalMs": 4,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 741,
+      "totalMs": 4,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 741,
+      "totalMs": 0,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 741,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 741,
+      "totalMs": 988,
+      "worstMs": 3.8
+     },
+     "draw": {
+      "count": 741,
+      "totalMs": 8862,
+      "worstMs": 13.5
+     },
+     "draw: seabed made": {
+      "count": 741,
+      "totalMs": 6,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 741,
+      "totalMs": 136,
+      "worstMs": 0.4
+     },
+     "draw: the picture": {
+      "count": 741,
+      "totalMs": 8697,
+      "worstMs": 13.2
+     }
+    }
+   },
+   "profiledMs": 10218,
+   "idleMs": 10,
+   "idleShare": "0.1%",
+   "busyMs": 10208,
+   "byFile": [
+    {
+     "what": "writeBuffer",
+     "ms": 6058,
+     "share": "59.3%"
+    },
+    {
+     "what": "dependency: three_webgpu.js",
+     "ms": 2012,
+     "share": "19.7%"
+    },
+    {
+     "what": "src/view/life/behave.ts",
+     "ms": 439,
+     "share": "4.3%"
+    },
+    {
+     "what": "(program)",
+     "ms": 376,
+     "share": "3.7%"
+    },
+    {
+     "what": "src/data/terrain.ts",
+     "ms": 171,
+     "share": "1.7%"
+    },
+    {
+     "what": "/packages/kernel/src/prng.ts",
+     "ms": 166,
+     "share": "1.6%"
+    },
+    {
+     "what": "src/view/life/sim.ts",
+     "ms": 157,
+     "share": "1.5%"
+    },
+    {
+     "what": "dependency: three_tsl.js",
+     "ms": 156,
+     "share": "1.5%"
+    },
+    {
+     "what": "dependency: three.core-DK67aa-2.js",
+     "ms": 129,
+     "share": "1.3%"
+    },
+    {
+     "what": "src/view/stage.ts",
+     "ms": 107,
+     "share": "1%"
+    },
+    {
+     "what": "setVertexBuffer",
+     "ms": 78,
+     "share": "0.8%"
+    },
+    {
+     "what": "submit",
+     "ms": 68,
+     "share": "0.7%"
+    },
+    {
+     "what": "now",
+     "ms": 35,
+     "share": "0.3%"
+    },
+    {
+     "what": "setBindGroup",
+     "ms": 31,
+     "share": "0.3%"
+    },
+    {
+     "what": "beginRenderPass",
+     "ms": 30,
+     "share": "0.3%"
+    },
+    {
+     "what": "src/view/life/life.ts",
+     "ms": 25,
+     "share": "0.2%"
+    },
+    {
+     "what": "createCommandEncoder",
+     "ms": 22,
+     "share": "0.2%"
+    },
+    {
+     "what": "(garbage collector)",
+     "ms": 17,
+     "share": "0.2%"
+    },
+    {
+     "what": "setIndexBuffer",
+     "ms": 16,
+     "share": "0.2%"
+    },
+    {
+     "what": "src/view/pace.ts",
+     "ms": 11,
+     "share": "0.1%"
+    },
+    {
+     "what": "finish",
+     "ms": 10,
+     "share": "0.1%"
+    },
+    {
+     "what": "(idle)",
+     "ms": 10,
+     "share": "0.1%"
+    },
+    {
+     "what": "src/view/govern.ts",
+     "ms": 10,
+     "share": "0.1%"
+    },
+    {
+     "what": "src/main.ts",
+     "ms": 9,
+     "share": "0.1%"
+    }
+   ],
+   "selfTime": [
+    {
+     "what": "writeBuffer",
+     "ms": 6058,
+     "share": "59.3%"
+    },
+    {
+     "what": "_renderObjectDirect  [dependency: three_webgpu.js:17358]",
+     "ms": 396,
+     "share": "3.9%"
+    },
+    {
+     "what": "(program)",
+     "ms": 376,
+     "share": "3.7%"
+    },
+    {
+     "what": "get  [dependency: three_webgpu.js:4350]",
+     "ms": 265,
+     "share": "2.6%"
+    },
+    {
+     "what": "school  [src/view/life/behave.ts:322]",
+     "ms": 213,
+     "share": "2.1%"
+    },
+    {
+     "what": "_update  [dependency: three_webgpu.js:6010]",
+     "ms": 167,
+     "share": "1.6%"
+    },
+    {
+     "what": "move  [src/view/life/sim.ts:132]",
+     "ms": 157,
+     "share": "1.5%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:17897]",
+     "ms": 134,
+     "share": "1.3%"
+    },
+    {
+     "what": "behave  [src/view/life/behave.ts:149]",
+     "ms": 120,
+     "share": "1.2%"
+    },
+    {
+     "what": "fbm  [/packages/kernel/src/prng.ts:142]",
+     "ms": 105,
+     "share": "1%"
+    },
+    {
+     "what": "updateForRender  [dependency: three_webgpu.js:12483]",
+     "ms": 104,
+     "share": "1%"
+    },
+    {
+     "what": "Stage.backend.<computed>  [src/view/stage.ts:131]",
+     "ms": 99,
+     "share": "1%"
+    },
+    {
+     "what": "get needsGeometryUpdate  [dependency: three_webgpu.js:4183]",
+     "ms": 96,
+     "share": "0.9%"
+    },
+    {
+     "what": "setVertexBuffer",
+     "ms": 78,
+     "share": "0.8%"
+    },
+    {
+     "what": "cloud  [src/view/life/behave.ts:195]",
+     "ms": 77,
+     "share": "0.8%"
+    },
+    {
+     "what": "updateAttributes  [dependency: three_webgpu.js:4807]",
+     "ms": 77,
+     "share": "0.8%"
+    },
+    {
+     "what": "project  [dependency: three_webgpu.js:14723]",
+     "ms": 72,
+     "share": "0.7%"
+    },
+    {
+     "what": "draw  [dependency: three_webgpu.js:33039]",
+     "ms": 69,
+     "share": "0.7%"
+    },
+    {
+     "what": "submit",
+     "ms": 68,
+     "share": "0.7%"
+    },
+    {
+     "what": "latticeHash  [/packages/kernel/src/prng.ts:120]",
+     "ms": 61,
+     "share": "0.6%"
+    },
+    {
+     "what": "_draw  [dependency: three_webgpu.js:32942]",
+     "ms": 54,
+     "share": "0.5%"
+    },
+    {
+     "what": "updateMatrixWorld  [dependency: three.core-DK67aa-2.js:10050]",
+     "ms": 54,
+     "share": "0.5%"
+    },
+    {
+     "what": "getForRender  [dependency: three_webgpu.js:5554]",
+     "ms": 51,
+     "share": "0.5%"
+    },
+    {
+     "what": "needsRenderUpdate  [dependency: three_webgpu.js:33125]",
+     "ms": 49,
+     "share": "0.5%"
+    },
+    {
+     "what": "spurAt  [src/data/terrain.ts:214]",
+     "ms": 41,
+     "share": "0.4%"
+    },
+    {
+     "what": "renderObject  [dependency: three_webgpu.js:17276]",
+     "ms": 38,
+     "share": "0.4%"
+    },
+    {
+     "what": "updateVector3  [dependency: three_webgpu.js:17987]",
+     "ms": 37,
+     "share": "0.4%"
+    },
+    {
+     "what": "sort  [dependency: three_webgpu.js:6363]",
+     "ms": 35,
+     "share": "0.3%"
+    },
+    {
+     "what": "now",
+     "ms": 35,
+     "share": "0.3%"
+    },
+    {
+     "what": "updateGroup  [dependency: three_webgpu.js:11893]",
+     "ms": 33,
+     "share": "0.3%"
+    },
+    {
+     "what": "setBindGroup",
+     "ms": 31,
+     "share": "0.3%"
+    },
+    {
+     "what": "patchReefs  [src/data/terrain.ts:179]",
+     "ms": 31,
+     "share": "0.3%"
+    },
+    {
+     "what": "beginRenderPass",
+     "ms": 30,
+     "share": "0.3%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:18357]",
+     "ms": 29,
+     "share": "0.3%"
+    },
+    {
+     "what": "height  [src/data/terrain.ts:409]",
+     "ms": 28,
+     "share": "0.3%"
+    },
+    {
+     "what": "getDynamicCacheKey  [dependency: three_webgpu.js:4225]",
+     "ms": 27,
+     "share": "0.3%"
+    },
+    {
+     "what": "multiplyMatrices  [dependency: three.core-DK67aa-2.js:8254]",
+     "ms": 27,
+     "share": "0.3%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:4587]",
+     "ms": 26,
+     "share": "0.3%"
+    },
+    {
+     "what": "baseHeight  [src/data/terrain.ts:346]",
+     "ms": 25,
+     "share": "0.2%"
+    },
+    {
+     "what": "update  [dependency: three_tsl.js:3056]",
+     "ms": 24,
+     "share": "0.2%"
+    },
+    {
+     "what": "createCommandEncoder",
+     "ms": 22,
+     "share": "0.2%"
+    },
+    {
+     "what": "updateAttribute  [dependency: three_webgpu.js:30135]",
+     "ms": 22,
+     "share": "0.2%"
+    },
+    {
+     "what": "loose  [src/view/life/behave.ts:265]",
+     "ms": 21,
+     "share": "0.2%"
+    },
+    {
+     "what": "getCacheKey  [dependency: three_tsl.js:959]",
+     "ms": 21,
+     "share": "0.2%"
+    },
+    {
+     "what": "updateBinding  [dependency: three_webgpu.js:30463]",
+     "ms": 19,
+     "share": "0.2%"
+    }
+   ],
+   "withAllItCalled": [
+    {
+     "what": "update  [dependency: three_webgpu.js:3488]",
+     "ms": 9771,
+     "share": "95.6%"
+    },
+    {
+     "what": "(anonymous)  [src/main.ts:788]",
+     "ms": 9767,
+     "share": "95.6%"
+    },
+    {
+     "what": "frame  [src/main.ts:440]",
+     "ms": 9756,
+     "share": "95.5%"
+    },
+    {
+     "what": "time  [src/view/pace.ts:97]",
+     "ms": 9734,
+     "share": "95.3%"
+    },
+    {
+     "what": "(anonymous)  [src/main.ts:491]",
+     "ms": 8774,
+     "share": "85.9%"
+    },
+    {
+     "what": "render  [src/view/stage.ts:582]",
+     "ms": 8772,
+     "share": "85.9%"
+    },
+    {
+     "what": "render  [dependency: three_webgpu.js:16022]",
+     "ms": 8733,
+     "share": "85.5%"
+    },
+    {
+     "what": "_renderScene  [dependency: three_webgpu.js:16126]",
+     "ms": 8732,
+     "share": "85.5%"
+    },
+    {
+     "what": "renderObject  [dependency: three_webgpu.js:17276]",
+     "ms": 8629,
+     "share": "84.5%"
+    },
+    {
+     "what": "_renderObjects  [dependency: three_webgpu.js:17154]",
+     "ms": 8628,
+     "share": "84.4%"
+    },
+    {
+     "what": "_renderObjectDirect  [dependency: three_webgpu.js:17358]",
+     "ms": 8627,
+     "share": "84.4%"
+    },
+    {
+     "what": "render  [dependency: three_webgpu.js:34085]",
+     "ms": 8608,
+     "share": "84.3%"
+    },
+    {
+     "what": "render  [dependency: three_tsl.js:18762]",
+     "ms": 8608,
+     "share": "84.2%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_webgpu.js:12432]",
+     "ms": 8580,
+     "share": "84%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_tsl.js:21254]",
+     "ms": 8375,
+     "share": "82%"
+    },
+    {
+     "what": "updateAttributes  [dependency: three_webgpu.js:4807]",
+     "ms": 6200,
+     "share": "60.7%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:4587]",
+     "ms": 6124,
+     "share": "59.9%"
+    },
+    {
+     "what": "Stage.backend.<computed>  [src/view/stage.ts:131]",
+     "ms": 6099,
+     "share": "59.7%"
+    },
+    {
+     "what": "writeBuffer",
+     "ms": 6058,
+     "share": "59.3%"
+    },
+    {
+     "what": "updateAttribute  [dependency: three_webgpu.js:33525]",
+     "ms": 5963,
+     "share": "58.4%"
+    },
+    {
+     "what": "updateAttribute  [dependency: three_webgpu.js:30135]",
+     "ms": 5957,
+     "share": "58.3%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_tsl.js:24523]",
+     "ms": 1018,
+     "share": "10%"
+    },
+    {
+     "what": "updateShadow  [dependency: three_tsl.js:24448]",
+     "ms": 1017,
+     "share": "10%"
+    },
+    {
+     "what": "renderShadow  [dependency: three_tsl.js:24433]",
+     "ms": 1017,
+     "share": "9.9%"
+    },
+    {
+     "what": "(anonymous)  [src/main.ts:482]",
+     "ms": 952,
+     "share": "9.3%"
+    },
+    {
+     "what": "update  [src/view/life/life.ts:428]",
+     "ms": 951,
+     "share": "9.3%"
+    },
+    {
+     "what": "renderObjectFunction  [dependency: three_tsl.js:23831]",
+     "ms": 945,
+     "share": "9.3%"
+    },
+    {
+     "what": "behave  [src/view/life/behave.ts:149]",
+     "ms": 902,
+     "share": "8.8%"
+    },
+    {
+     "what": "_update  [dependency: three_webgpu.js:6010]",
+     "ms": 614,
+     "share": "6%"
+    },
+    {
+     "what": "get  [dependency: three_webgpu.js:4350]",
+     "ms": 442,
+     "share": "4.3%"
+    },
+    {
+     "what": "(program)",
+     "ms": 376,
+     "share": "3.7%"
+    },
+    {
+     "what": "height  [src/data/terrain.ts:409]",
+     "ms": 323,
+     "share": "3.2%"
+    },
+    {
+     "what": "baseHeight  [src/data/terrain.ts:346]",
+     "ms": 294,
+     "share": "2.9%"
+    },
+    {
+     "what": "draw  [dependency: three_webgpu.js:33039]",
+     "ms": 271,
+     "share": "2.7%"
+    },
+    {
+     "what": "reefRelief  [src/data/terrain.ts:302]",
+     "ms": 234,
+     "share": "2.3%"
+    },
+    {
+     "what": "school  [src/view/life/behave.ts:322]",
+     "ms": 213,
+     "share": "2.1%"
+    },
+    {
+     "what": "_draw  [dependency: three_webgpu.js:32942]",
+     "ms": 202,
+     "share": "2%"
+    },
+    {
+     "what": "update  [dependency: three_webgpu.js:17897]",
+     "ms": 195,
+     "share": "1.9%"
+    },
+    {
+     "what": "updateForRender  [dependency: three_webgpu.js:12483]",
+     "ms": 173,
+     "share": "1.7%"
+    },
+    {
+     "what": "move  [src/view/life/sim.ts:132]",
+     "ms": 157,
+     "share": "1.5%"
+    },
+    {
+     "what": "updateBinding  [dependency: three_webgpu.js:30463]",
+     "ms": 146,
+     "share": "1.4%"
+    },
+    {
+     "what": "updateBinding  [dependency: three_webgpu.js:33475]",
+     "ms": 146,
+     "share": "1.4%"
+    },
+    {
+     "what": "fbm  [/packages/kernel/src/prng.ts:142]",
+     "ms": 146,
+     "share": "1.4%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_addons_tsl_display_BloomNode__js.js:298]",
+     "ms": 127,
+     "share": "1.2%"
+    },
+    {
+     "what": "grooveAt  [src/data/terrain.ts:258]",
+     "ms": 116,
+     "share": "1.1%"
+    },
+    {
+     "what": "finishRender  [dependency: three_webgpu.js:32583]",
+     "ms": 107,
+     "share": "1%"
+    },
+    {
+     "what": "render  [src/view/sea.ts:116]",
+     "ms": 99,
+     "share": "1%"
+    },
+    {
+     "what": "getForRender  [dependency: three_webgpu.js:5554]",
+     "ms": 98,
+     "share": "1%"
+    },
+    {
+     "what": "patchReefs  [src/data/terrain.ts:179]",
+     "ms": 97,
+     "share": "1%"
+    },
+    {
+     "what": "get needsGeometryUpdate  [dependency: three_webgpu.js:4183]",
+     "ms": 96,
+     "share": "0.9%"
+    },
+    {
+     "what": "project  [dependency: three_webgpu.js:14723]",
+     "ms": 93,
+     "share": "0.9%"
+    },
+    {
+     "what": "getDynamicCacheKey  [dependency: three_webgpu.js:4225]",
+     "ms": 82,
+     "share": "0.8%"
+    },
+    {
+     "what": "setVertexBuffer",
+     "ms": 78,
+     "share": "0.8%"
+    },
+    {
+     "what": "updateBefore  [dependency: three_tsl.js:19144]",
+     "ms": 78,
+     "share": "0.8%"
+    },
+    {
+     "what": "cloud  [src/view/life/behave.ts:195]",
+     "ms": 77,
+     "share": "0.8%"
+    },
+    {
+     "what": "updateMatrixWorld  [dependency: three.core-DK67aa-2.js:10050]",
+     "ms": 77,
+     "share": "0.8%"
+    },
+    {
+     "what": "beginRender  [dependency: three_webgpu.js:32298]",
+     "ms": 74,
+     "share": "0.7%"
+    },
+    {
+     "what": "submit  [dependency: three_webgpu.js:25514]",
+     "ms": 68,
+     "share": "0.7%"
+    },
+    {
+     "what": "submit",
+     "ms": 68,
+     "share": "0.7%"
+    },
+    {
+     "what": "spurAt  [src/data/terrain.ts:214]",
+     "ms": 65,
+     "share": "0.6%"
+    },
+    {
+     "what": "latticeHash  [/packages/kernel/src/prng.ts:120]",
+     "ms": 61,
+     "share": "0.6%"
+    },
+    {
+     "what": "reefDensity  [src/data/terrain.ts:138]",
+     "ms": 54,
+     "share": "0.5%"
+    },
+    {
+     "what": "_renderTransparents  [dependency: three_webgpu.js:17135]",
+     "ms": 49,
+     "share": "0.5%"
+    },
+    {
+     "what": "needsRenderUpdate  [dependency: three_webgpu.js:33125]",
+     "ms": 49,
+     "share": "0.5%"
+    },
+    {
+     "what": "getCacheKey  [dependency: three_tsl.js:959]",
+     "ms": 47,
+     "share": "0.5%"
+    },
+    {
+     "what": "sort  [dependency: three_webgpu.js:6363]",
+     "ms": 45,
+     "share": "0.4%"
+    },
+    {
+     "what": "updateVector3  [dependency: three_webgpu.js:17987]",
+     "ms": 37,
+     "share": "0.4%"
+    },
+    {
+     "what": "render  [src/view/sea.ts:193]",
+     "ms": 37,
+     "share": "0.4%"
+    },
+    {
+     "what": "generateMipmaps  [dependency: three_webgpu.js:27071]",
+     "ms": 36,
+     "share": "0.4%"
+    }
+   ]
+  }
+ }
+}

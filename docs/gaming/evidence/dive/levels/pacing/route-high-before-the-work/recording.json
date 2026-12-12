@@ -1,0 +1,2419 @@
+{
+ "taken": "2026-12-09T17:14:38.441Z",
+ "seconds": 300,
+ "tier": "high",
+ "window": [
+  1600,
+  1024
+ ],
+ "size": [
+  1600,
+  931
+ ],
+ "picture": {
+  "how": "not filmed (--no-film)",
+  "type": "",
+  "soundLines": 0,
+  "video": {},
+  "size": [
+   1600,
+   931
+  ],
+  "showsTheWholePage": true,
+  "beganSecondsBeforeTheRoute": 0.85
+ },
+ "soundOn": "false",
+ "bytes": 0,
+ "load": {
+  "before": [
+   8.9,
+   15.4,
+   21.7
+  ],
+  "after": [
+   8.4,
+   10.9,
+   17.7
+  ]
+ },
+ "machine": {
+  "webgpu": true,
+  "adapter": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "device": "",
+   "description": "",
+   "fallback": false
+  },
+  "devicePixelRatio": 1,
+  "canvas": [
+   1600,
+   931
+  ],
+  "css": [
+   1600,
+   931
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+ },
+ "page": {
+  "canvasAfterTheCapture": [
+   1600,
+   931
+  ],
+  "backend": "webgpu",
+  "tier": "high",
+  "pixelRatio": 1,
+  "triangles": 19441206,
+  "drawCalls": 242,
+  "heapMB": 782
+ },
+ "memory": [
+  {
+   "process": "browser",
+   "residentMB": 205
+  },
+  {
+   "process": "renderer",
+   "residentMB": 61
+  },
+  {
+   "process": "renderer",
+   "residentMB": 1649
+  },
+  {
+   "process": "renderer",
+   "residentMB": 113
+  },
+  {
+   "process": "GPU",
+   "residentMB": 1281
+  },
+  {
+   "process": "network.mojom.NetworkService",
+   "residentMB": 135
+  },
+  {
+   "process": "storage.mojom.StorageService",
+   "residentMB": 39
+  }
+ ],
+ "frameTimes": {
+  "whole": {
+   "frames": 20966,
+   "seconds": 300,
+   "framesPerSecond": 69.9,
+   "medianMs": 16.6,
+   "p95Ms": 17.4,
+   "p99Ms": 24.9,
+   "worstMs": 383.3,
+   "over33Ms": 81,
+   "over50Ms": 40
+  },
+  "gapsByMs": {
+   "7": 158,
+   "8": 5550,
+   "9": 996,
+   "16": 1830,
+   "17": 11507,
+   "18": 679,
+   "24": 23,
+   "25": 123,
+   "26": 7,
+   "33": 12,
+   "34": 7,
+   "42": 19,
+   "50": 16,
+   "58": 11,
+   "67": 6
+  },
+  "parts": [
+   {
+    "part": "at the surface",
+    "from": "0:00",
+    "to": "0:09",
+    "frames": 659,
+    "seconds": 9,
+    "framesPerSecond": 73.2,
+    "medianMs": 16.6,
+    "p95Ms": 16.9,
+    "p99Ms": 17.5,
+    "worstMs": 17.7,
+    "over33Ms": 0,
+    "over50Ms": 0
+   },
+   {
+    "part": "under the surface",
+    "from": "0:09",
+    "to": "0:20",
+    "frames": 798,
+    "seconds": 11.1,
+    "framesPerSecond": 72.2,
+    "medianMs": 16.6,
+    "p95Ms": 17.2,
+    "p99Ms": 17.6,
+    "worstMs": 25,
+    "over33Ms": 0,
+    "over50Ms": 0
+   },
+   {
+    "part": "the descent",
+    "from": "0:20",
+    "to": "0:39",
+    "frames": 1333,
+    "seconds": 19.6,
+    "framesPerSecond": 67.9,
+    "medianMs": 16.6,
+    "p95Ms": 17.5,
+    "p99Ms": 24,
+    "worstMs": 65.8,
+    "over33Ms": 9,
+    "over50Ms": 3
+   },
+   {
+    "part": "the reef, to the arch",
+    "from": "0:39",
+    "to": "0:59",
+    "frames": 1304,
+    "seconds": 19.5,
+    "framesPerSecond": 66.8,
+    "medianMs": 16.6,
+    "p95Ms": 17.5,
+    "p99Ms": 17.7,
+    "worstMs": 382.5,
+    "over33Ms": 6,
+    "over50Ms": 6
+   },
+   {
+    "part": "the passage",
+    "from": "0:59",
+    "to": "1:46",
+    "frames": 3172,
+    "seconds": 46.9,
+    "framesPerSecond": 67.6,
+    "medianMs": 16.6,
+    "p95Ms": 17.6,
+    "p99Ms": 24.9,
+    "worstMs": 383.3,
+    "over33Ms": 16,
+    "over50Ms": 7
+   },
+   {
+    "part": "the gap: the court first seen",
+    "from": "1:46",
+    "to": "2:08",
+    "frames": 1507,
+    "seconds": 22.5,
+    "framesPerSecond": 67.1,
+    "medianMs": 16.6,
+    "p95Ms": 17.6,
+    "p99Ms": 25,
+    "worstMs": 299.9,
+    "over33Ms": 7,
+    "over50Ms": 5
+   },
+   {
+    "part": "before the court",
+    "from": "2:08",
+    "to": "2:21",
+    "frames": 918,
+    "seconds": 13,
+    "framesPerSecond": 70.5,
+    "medianMs": 16.6,
+    "p95Ms": 16.8,
+    "p99Ms": 17.7,
+    "worstMs": 33.3,
+    "over33Ms": 0,
+    "over50Ms": 0
+   },
+   {
+    "part": "under the arcade",
+    "from": "2:21",
+    "to": "2:35",
+    "frames": 862,
+    "seconds": 13.8,
+    "framesPerSecond": 62.3,
+    "medianMs": 16.7,
+    "p95Ms": 17.3,
+    "p99Ms": 25,
+    "worstMs": 108.3,
+    "over33Ms": 2,
+    "over50Ms": 1
+   },
+   {
+    "part": "in the court",
+    "from": "2:35",
+    "to": "2:56",
+    "frames": 1424,
+    "seconds": 21.2,
+    "framesPerSecond": 67.1,
+    "medianMs": 16.6,
+    "p95Ms": 17.5,
+    "p99Ms": 25,
+    "worstMs": 125,
+    "over33Ms": 1,
+    "over50Ms": 1
+   },
+   {
+    "part": "the tiled wall at arm's length",
+    "from": "2:56",
+    "to": "3:10",
+    "frames": 982,
+    "seconds": 14.2,
+    "framesPerSecond": 69,
+    "medianMs": 16.6,
+    "p95Ms": 17.4,
+    "p99Ms": 17.6,
+    "worstMs": 25.1,
+    "over33Ms": 0,
+    "over50Ms": 0
+   },
+   {
+    "part": "the astrolabe",
+    "from": "3:10",
+    "to": "3:47",
+    "frames": 2723,
+    "seconds": 36.1,
+    "framesPerSecond": 75.4,
+    "medianMs": 16.5,
+    "p95Ms": 17.1,
+    "p99Ms": 17.6,
+    "worstMs": 50,
+    "over33Ms": 6,
+    "over50Ms": 0
+   },
+   {
+    "part": "free swimming",
+    "from": "3:47",
+    "to": "4:27",
+    "frames": 2898,
+    "seconds": 40.7,
+    "framesPerSecond": 71.1,
+    "medianMs": 16.6,
+    "p95Ms": 17.2,
+    "p99Ms": 25.3,
+    "worstMs": 141.7,
+    "over33Ms": 26,
+    "over50Ms": 12
+   },
+   {
+    "part": "the court from above",
+    "from": "4:27",
+    "to": "4:42",
+    "frames": 1038,
+    "seconds": 14.4,
+    "framesPerSecond": 72.1,
+    "medianMs": 16.6,
+    "p95Ms": 17.1,
+    "p99Ms": 25,
+    "worstMs": 208.3,
+    "over33Ms": 8,
+    "over50Ms": 5
+   },
+   {
+    "part": "up to the light",
+    "from": "4:42",
+    "to": "5:00",
+    "frames": 1347,
+    "seconds": 17.9,
+    "framesPerSecond": 75.5,
+    "medianMs": 16.6,
+    "p95Ms": 16.8,
+    "p99Ms": 17.5,
+    "worstMs": 25.1,
+    "over33Ms": 0,
+    "over50Ms": 0
+   }
+  ],
+  "tenthOfASecondOrMore": {
+   "frames": 12,
+   "withTheReefChanging": 11,
+   "timesTheReefChanged": 63,
+   "each": [
+    {
+     "at": "0:41",
+     "t": 41.94,
+     "ms": 382.5,
+     "part": "the reef, to the arch",
+     "place": [
+      10.33,
+      -9.61,
+      466.17
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "0:58",
+     "t": 58.21,
+     "ms": 358.4,
+     "part": "the reef, to the arch",
+     "place": [
+      2.54,
+      -8.6,
+      453.32
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "1:28",
+     "t": 88.76,
+     "ms": 250,
+     "part": "the passage",
+     "place": [
+      -1.68,
+      -9.21,
+      433.82
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "1:33",
+     "t": 93.17,
+     "ms": 149.9,
+     "part": "the passage",
+     "place": [
+      -2.1,
+      -9.13,
+      428.84
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "1:38",
+     "t": 98.19,
+     "ms": 374.9,
+     "part": "the passage",
+     "place": [
+      -2.42,
+      -8.92,
+      423.99
+     ],
+     "reefChangedThen": false
+    },
+    {
+     "at": "1:38",
+     "t": 98.57,
+     "ms": 383.3,
+     "part": "the passage",
+     "place": [
+      -2.39,
+      -8.93,
+      423.86
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "2:00",
+     "t": 120.94,
+     "ms": 299.9,
+     "part": "the gap: the court first seen",
+     "place": [
+      3.34,
+      -9.2,
+      404.69
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "2:22",
+     "t": 142.48,
+     "ms": 108.3,
+     "part": "under the arcade",
+     "place": [
+      7.86,
+      -7.65,
+      390.56
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "2:55",
+     "t": 175.42,
+     "ms": 125,
+     "part": "in the court",
+     "place": [
+      6.51,
+      -8.74,
+      376.19
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "3:59",
+     "t": 239.04,
+     "ms": 141.7,
+     "part": "free swimming",
+     "place": [
+      -5.47,
+      -5.62,
+      382.66
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "4:10",
+     "t": 250.24,
+     "ms": 100,
+     "part": "free swimming",
+     "place": [
+      -9.33,
+      -5.13,
+      395.51
+     ],
+     "reefChangedThen": true
+    },
+    {
+     "at": "4:31",
+     "t": 271.83,
+     "ms": 208.3,
+     "part": "the court from above",
+     "place": [
+      4.23,
+      -3.98,
+      405.26
+     ],
+     "reefChangedThen": true
+    }
+   ]
+  }
+ },
+ "pace": {
+  "frames": 20975,
+  "seconds": 300.1,
+  "framesPerSecond": 69.9,
+  "medianMs": 16.6,
+  "p95Ms": 17.4,
+  "p99Ms": 24.9,
+  "worstMs": 383.3,
+  "over33Ms": 88,
+  "over50Ms": 40,
+  "over100Ms": 12,
+  "causes": {
+   "reef: crust made": 35,
+   "reef: coral grown": 10,
+   "draw": 2
+  },
+  "work": {
+   "swim": {
+    "count": 20976,
+    "totalMs": 2118,
+    "worstMs": 7.8
+   },
+   "records": {
+    "count": 20976,
+    "totalMs": 109,
+    "worstMs": 0.3
+   },
+   "reef: crust looked over": {
+    "count": 20904,
+    "totalMs": 1346,
+    "worstMs": 18
+   },
+   "court": {
+    "count": 20976,
+    "totalMs": 53,
+    "worstMs": 0.8
+   },
+   "animals": {
+    "count": 20976,
+    "totalMs": 43648,
+    "worstMs": 8
+   },
+   "draw": {
+    "count": 20976,
+    "totalMs": 239779,
+    "worstMs": 373.2
+   },
+   "reef: detail dealt": {
+    "count": 197,
+    "totalMs": 959,
+    "worstMs": 11
+   },
+   "reef: crust made": {
+    "count": 72,
+    "totalMs": 2380,
+    "worstMs": 56.3
+   },
+   "reef: coral grown": {
+    "count": 13,
+    "totalMs": 1523,
+    "worstMs": 257.9
+   },
+   "reef: crust made for coral": {
+    "count": 9,
+    "totalMs": 394,
+    "worstMs": 103.2
+   },
+   "reef: rock placed": {
+    "count": 18,
+    "totalMs": 33,
+    "worstMs": 4.1
+   }
+  },
+  "longs": [
+   {
+    "t": 24.84,
+    "gap": 50,
+    "work": {
+     "reef: crust made": 36,
+     "animals": 2.2,
+     "draw": 11.7
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 24.89,
+    "gap": 50.1,
+    "work": {
+     "reef: detail dealt": 8.7,
+     "reef: crust made": 25.9,
+     "animals": 3.9,
+     "draw": 11.6
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 29.69,
+    "gap": 65.7,
+    "work": {
+     "reef: crust made": 47.7,
+     "animals": 4.1,
+     "draw": 11.8
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 29.8,
+    "gap": 65.8,
+    "work": {
+     "reef: crust made": 47,
+     "animals": 4,
+     "draw": 12.2
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 40.95,
+    "gap": 58.6,
+    "work": {
+     "reef: crust made": 44,
+     "animals": 2.6,
+     "draw": 12.2
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 41.01,
+    "gap": 58.2,
+    "work": {
+     "reef: crust made": 37.4,
+     "animals": 4.5,
+     "draw": 11.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 41.07,
+    "gap": 57.9,
+    "work": {
+     "reef: crust made": 42.2,
+     "animals": 4.5,
+     "draw": 13.3
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 41.14,
+    "gap": 74.7,
+    "work": {
+     "reef: crust made": 56.3,
+     "animals": 4.6,
+     "draw": 11.7
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 41.96,
+    "gap": 382.5,
+    "work": {
+     "reef: coral grown": 257.9,
+     "reef: crust made for coral": 103.2,
+     "reef: detail dealt": 8.1,
+     "animals": 2.2,
+     "draw": 13.3
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "coral -2,8 (12065)"
+    ]
+   },
+   {
+    "t": 58.22,
+    "gap": 358.4,
+    "work": {
+     "reef: rock placed": 2.9,
+     "reef: coral grown": 264.4,
+     "reef: crust made for coral": 71.3,
+     "reef: detail dealt": 7.6,
+     "animals": 2.2,
+     "draw": 11.4
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "rock -2,6",
+     "coral -1,7 (11543)",
+     "coral 0,7 (7945)"
+    ]
+   },
+   {
+    "t": 65.74,
+    "gap": 50,
+    "work": {
+     "reef: crust made": 32.5,
+     "animals": 4,
+     "draw": 11.3
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 65.84,
+    "gap": 58.5,
+    "work": {
+     "reef: crust made": 44.6,
+     "animals": 4.1,
+     "draw": 11.5
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 65.99,
+    "gap": 50,
+    "work": {
+     "reef: crust made": 38.8,
+     "animals": 4,
+     "draw": 11
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 66.05,
+    "gap": 57.5,
+    "work": {
+     "reef: crust made": 35.5,
+     "animals": 5.4,
+     "draw": 12
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 88.77,
+    "gap": 250,
+    "work": {
+     "reef: coral grown": 175.4,
+     "reef: crust made for coral": 53,
+     "reef: detail dealt": 7.5,
+     "animals": 2.4,
+     "draw": 12.3
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "coral -2,7 (10126)"
+    ]
+   },
+   {
+    "t": 93.19,
+    "gap": 149.9,
+    "work": {
+     "reef: coral grown": 95.6,
+     "reef: crust made for coral": 25.4,
+     "reef: detail dealt": 7.1,
+     "animals": 2.9,
+     "draw": 11.8
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "coral 1,7 (6895)"
+    ]
+   },
+   {
+    "t": 98.21,
+    "gap": 374.9,
+    "work": {
+     "animals": 2.3,
+     "draw": 371.7
+    },
+    "cause": "draw",
+    "notes": []
+   },
+   {
+    "t": 98.59,
+    "gap": 383.3,
+    "work": {
+     "animals": 6.8,
+     "draw": 373.2
+    },
+    "cause": "draw",
+    "notes": []
+   },
+   {
+    "t": 100.11,
+    "gap": 58.4,
+    "work": {
+     "reef: crust made": 36.7,
+     "animals": 4.7,
+     "draw": 11.7
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 120.27,
+    "gap": 59.2,
+    "work": {
+     "reef: crust made": 45.2,
+     "animals": 2.8,
+     "draw": 12.1
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 120.34,
+    "gap": 66.7,
+    "work": {
+     "reef: crust made": 50.7,
+     "animals": 4.6,
+     "draw": 11.6
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 120.4,
+    "gap": 58.4,
+    "work": {
+     "reef: crust made": 39.8,
+     "animals": 6.7,
+     "draw": 11.5
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 120.47,
+    "gap": 66.6,
+    "work": {
+     "reef: crust made": 44.7,
+     "animals": 4.5,
+     "draw": 11.8
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 120.96,
+    "gap": 299.9,
+    "work": {
+     "reef: coral grown": 201.4,
+     "reef: crust made for coral": 80.3,
+     "reef: detail dealt": 6.7,
+     "animals": 2.3,
+     "draw": 11.7
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "rock -2,5",
+     "coral -1,6 (14503)",
+     "coral 0,6 (4978)"
+    ]
+   },
+   {
+    "t": 121.1,
+    "gap": 50,
+    "work": {
+     "reef: crust made": 32.8,
+     "animals": 2.1,
+     "draw": 10.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 121.18,
+    "gap": 50,
+    "work": {
+     "reef: crust made": 33.4,
+     "animals": 4.1,
+     "draw": 11.1
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 142.5,
+    "gap": 108.3,
+    "work": {
+     "reef: coral grown": 62.4,
+     "reef: crust made for coral": 31.5,
+     "reef: detail dealt": 6.4,
+     "animals": 2.4,
+     "draw": 11.3
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "coral 1,6 (7823)"
+    ]
+   },
+   {
+    "t": 175.44,
+    "gap": 125,
+    "work": {
+     "reef: coral grown": 77.2,
+     "reef: crust made for coral": 29.7,
+     "reef: detail dealt": 6.4,
+     "animals": 2.3,
+     "draw": 11.1
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "coral -2,6 (7454)"
+    ]
+   },
+   {
+    "t": 197.76,
+    "gap": 50,
+    "work": {
+     "reef: crust made": 35.5,
+     "animals": 3.3,
+     "draw": 10.7
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 200.04,
+    "gap": 50,
+    "work": {
+     "reef: crust made": 31.7,
+     "animals": 1.8,
+     "draw": 11.1
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 233.56,
+    "gap": 58.4,
+    "work": {
+     "reef: crust made": 36,
+     "animals": 3.5,
+     "draw": 10.8
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 233.71,
+    "gap": 66,
+    "work": {
+     "reef: detail dealt": 6.5,
+     "reef: crust made": 42.2,
+     "animals": 3.3,
+     "draw": 10.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 235.91,
+    "gap": 50.1,
+    "work": {
+     "reef: crust made": 30.2,
+     "animals": 2,
+     "draw": 10.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 239.06,
+    "gap": 141.7,
+    "work": {
+     "reef: coral grown": 120.9,
+     "reef: detail dealt": 6.6,
+     "animals": 1.9,
+     "draw": 11.2
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "coral -2,9 (10692)"
+    ]
+   },
+   {
+    "t": 242.06,
+    "gap": 58.2,
+    "work": {
+     "reef: crust made": 46.2,
+     "animals": 2,
+     "draw": 10.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 242.12,
+    "gap": 66.7,
+    "work": {
+     "reef: crust made": 48.3,
+     "animals": 3.5,
+     "draw": 11
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 242.18,
+    "gap": 58.4,
+    "work": {
+     "reef: crust made": 41.6,
+     "animals": 5.1,
+     "draw": 10.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 242.25,
+    "gap": 66.7,
+    "work": {
+     "reef: detail dealt": 6.7,
+     "reef: crust made": 42.9,
+     "animals": 3.7,
+     "draw": 10.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 250.26,
+    "gap": 100,
+    "work": {
+     "reef: coral grown": 80.6,
+     "reef: detail dealt": 6.8,
+     "animals": 2.3,
+     "draw": 11
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "coral 1,9 (7628)"
+    ]
+   },
+   {
+    "t": 257.05,
+    "gap": 58.1,
+    "work": {
+     "reef: crust made": 42.1,
+     "animals": 3.8,
+     "draw": 10.8
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 257.1,
+    "gap": 50.2,
+    "work": {
+     "reef: detail dealt": 6.6,
+     "reef: crust made": 28.3,
+     "animals": 3.6,
+     "draw": 11
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 257.16,
+    "gap": 66.7,
+    "work": {
+     "reef: crust made": 44.2,
+     "animals": 3.8,
+     "draw": 10.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 269.71,
+    "gap": 58.3,
+    "work": {
+     "reef: crust made": 40.7,
+     "animals": 2,
+     "draw": 10.8
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 269.78,
+    "gap": 66.7,
+    "work": {
+     "reef: crust made": 49.2,
+     "animals": 3.6,
+     "draw": 10.9
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 269.83,
+    "gap": 50.1,
+    "work": {
+     "reef: crust made": 38.7,
+     "animals": 5.4,
+     "draw": 10.8
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 269.89,
+    "gap": 58.2,
+    "work": {
+     "reef: crust made": 42.4,
+     "animals": 3.8,
+     "draw": 10.8
+    },
+    "cause": "reef: crust made",
+    "notes": [
+     "crust square"
+    ]
+   },
+   {
+    "t": 271.85,
+    "gap": 208.3,
+    "work": {
+     "reef: coral grown": 186.7,
+     "reef: detail dealt": 6.5,
+     "animals": 1.9,
+     "draw": 10.9
+    },
+    "cause": "reef: coral grown",
+    "notes": [
+     "coral -1,6 (14503)",
+     "coral 0,6 (4978)"
+    ]
+   }
+  ]
+ },
+ "pilot": {
+  "askedThePageWhereItIs": 2738,
+  "eachAskMs": 1.148,
+  "wentToTheClosingFromLeg": null,
+  "roseOverSomething": 0,
+  "ended": {
+   "t": 300.01,
+   "leg": 35,
+   "part": "up to the light",
+   "at": [
+    7.88,
+    -1.27,
+    398.05
+   ]
+  }
+ },
+ "route": {
+  "start": {
+   "x": 12,
+   "y": 1.2,
+   "z": 476,
+   "yaw": 330,
+   "pitch": -4
+  },
+  "legs": [
+   {
+    "part": "at the surface",
+    "tap": "KeyH",
+    "hold": 3,
+    "look": {
+     "yaw": 330,
+     "pitch": -4
+    }
+   },
+   {
+    "hold": 6,
+    "look": {
+     "yaw": 25,
+     "pitch": -7
+    }
+   },
+   {
+    "part": "under the surface",
+    "tap": "KeyH",
+    "to": [
+     12,
+     -1.7,
+     475
+    ],
+    "speed": 0.7,
+    "look": {
+     "yaw": 350,
+     "pitch": 12
+    }
+   },
+   {
+    "hold": 7,
+    "look": {
+     "yaw": 200,
+     "pitch": 40
+    }
+   },
+   {
+    "part": "the descent",
+    "to": [
+     11.2,
+     -9.7,
+     467.5
+    ],
+    "speed": 1,
+    "look": [
+     0.4,
+     -8.5,
+     444
+    ]
+   },
+   {
+    "hold": 4,
+    "look": {
+     "yaw": 329,
+     "pitch": 2
+    }
+   },
+   {
+    "hold": 4,
+    "look": {
+     "yaw": 288,
+     "pitch": -12
+    }
+   },
+   {
+    "part": "the reef, to the arch",
+    "to": [
+     1.4,
+     -8.6,
+     451.5
+    ],
+    "speed": 1,
+    "look": "ahead"
+   },
+   {
+    "part": "the passage",
+    "to": [
+     -0.6,
+     -9,
+     443
+    ],
+    "speed": 0.9,
+    "look": "ahead"
+   },
+   {
+    "to": [
+     -1.5,
+     -9.2,
+     436
+    ],
+    "speed": 0.9,
+    "look": "ahead"
+   },
+   {
+    "hold": 5,
+    "look": {
+     "yaw": 270,
+     "pitch": 0
+    }
+   },
+   {
+    "hold": 3,
+    "look": {
+     "yaw": 62,
+     "pitch": 24
+    }
+   },
+   {
+    "to": [
+     -2.6,
+     -9.2,
+     424
+    ],
+    "speed": 1.2,
+    "look": "ahead"
+   },
+   {
+    "to": [
+     -1,
+     -9.2,
+     414
+    ],
+    "speed": 1.2,
+    "look": "ahead"
+   },
+   {
+    "part": "the gap: the court first seen",
+    "to": [
+     3,
+     -9.2,
+     405
+    ],
+    "speed": 1,
+    "look": [
+     7.9,
+     -7.5,
+     383
+    ],
+    "hold": 3
+   },
+   {
+    "to": [
+     5.6,
+     -9.3,
+     402.5
+    ],
+    "speed": 1,
+    "look": [
+     7.9,
+     -7.5,
+     383
+    ]
+   },
+   {
+    "to": [
+     7,
+     -9.3,
+     397
+    ],
+    "speed": 1,
+    "look": [
+     7.9,
+     -7.5,
+     383
+    ]
+   },
+   {
+    "part": "before the court",
+    "to": [
+     7.9,
+     -7.6,
+     391
+    ],
+    "speed": 0.9,
+    "look": [
+     7.9,
+     -6.9,
+     383.5
+    ],
+    "hold": 5
+   },
+   {
+    "part": "under the arcade",
+    "to": [
+     7.9,
+     -8.3,
+     385.4
+    ],
+    "speed": 0.7,
+    "look": {
+     "yaw": 320,
+     "pitch": 36
+    },
+    "hold": 6
+   },
+   {
+    "part": "in the court",
+    "to": [
+     7.9,
+     -8.3,
+     381.2
+    ],
+    "speed": 0.7,
+    "look": [
+     7.9,
+     -9.5,
+     377.9
+    ]
+   },
+   {
+    "to": [
+     9.5,
+     -8.4,
+     379.5
+    ],
+    "speed": 0.5,
+    "look": [
+     7.9,
+     -9.6,
+     377.9
+    ],
+    "hold": 4
+   },
+   {
+    "to": [
+     5.2,
+     -8.9,
+     374.6
+    ],
+    "speed": 0.8,
+    "look": {
+     "yaw": 0,
+     "pitch": -3
+    }
+   },
+   {
+    "part": "the tiled wall at arm's length",
+    "to": [
+     4.9,
+     -9.1,
+     373.5
+    ],
+    "speed": 0.3,
+    "look": {
+     "yaw": 0,
+     "pitch": 0
+    },
+    "hold": 5,
+    "within": 0.3
+   },
+   {
+    "to": [
+     3.6,
+     -9.1,
+     373.5
+    ],
+    "speed": 0.3,
+    "look": {
+     "yaw": 0,
+     "pitch": 0
+    },
+    "within": 0.3
+   },
+   {
+    "part": "the astrolabe",
+    "to": [
+     4.6,
+     -8.45,
+     378.6
+    ],
+    "speed": 0.7,
+    "look": [
+     2.9,
+     -8.55,
+     376.3
+    ],
+    "hold": 2
+   },
+   {
+    "to": [
+     3.55,
+     -8.45,
+     377.15
+    ],
+    "speed": 0.35,
+    "look": [
+     2.9,
+     -8.55,
+     376.3
+    ],
+    "hold": 9,
+    "within": 0.25
+   },
+   {
+    "to": [
+     1.3,
+     -8.4,
+     377.4
+    ],
+    "speed": 0.45,
+    "look": [
+     2.9,
+     -8.55,
+     376.3
+    ],
+    "within": 0.5
+   },
+   {
+    "to": [
+     1.94,
+     -8.5,
+     375.02
+    ],
+    "speed": 0.45,
+    "look": [
+     2.9,
+     -8.55,
+     376.3
+    ],
+    "hold": 5,
+    "within": 0.3
+   },
+   {
+    "part": "free swimming",
+    "to": [
+     0.5,
+     -6,
+     377
+    ],
+    "speed": 0.8,
+    "look": {
+     "yaw": 270,
+     "pitch": -15
+    }
+   },
+   {
+    "to": [
+     -4,
+     -5.6,
+     380
+    ],
+    "speed": 0.9,
+    "look": "ahead"
+   },
+   {
+    "to": [
+     -12,
+     -5.2,
+     392
+    ],
+    "speed": 1.5,
+    "look": "life"
+   },
+   {
+    "to": [
+     -6,
+     -5,
+     402
+    ],
+    "speed": 1.5,
+    "look": "life"
+   },
+   {
+    "to": [
+     2,
+     -4.5,
+     410
+    ],
+    "speed": 1.5,
+    "look": "life",
+    "hold": 3
+   },
+   {
+    "part": "the court from above",
+    "to": [
+     7.9,
+     -3,
+     398
+    ],
+    "speed": 1.5,
+    "look": [
+     7.9,
+     -9.85,
+     378
+    ],
+    "hold": 4
+   },
+   {
+    "part": "up to the light",
+    "closing": true,
+    "hold": 6,
+    "look": {
+     "yaw": 180,
+     "pitch": 32
+    }
+   },
+   {
+    "to": [
+     null,
+     -1.2,
+     null
+    ],
+    "speed": 0.5,
+    "look": {
+     "yaw": 180,
+     "pitch": 45
+    },
+    "hold": 600
+   }
+  ]
+ },
+ "log": [
+  {
+   "t": 0,
+   "leg": 0,
+   "part": "at the surface",
+   "phase": "hold",
+   "at": [
+    12,
+    1.2,
+    476
+   ]
+  },
+  {
+   "t": 0,
+   "leg": 0,
+   "tapped": "KeyH",
+   "cardOfControlsOpen": true
+  },
+  {
+   "t": 3.01,
+   "leg": 1,
+   "part": "at the surface",
+   "phase": "hold",
+   "at": [
+    12,
+    1.2,
+    476
+   ]
+  },
+  {
+   "t": 9.02,
+   "leg": 2,
+   "part": "under the surface",
+   "phase": "go",
+   "at": [
+    12,
+    1.2,
+    476
+   ]
+  },
+  {
+   "t": 9.02,
+   "leg": 2,
+   "tapped": "KeyH",
+   "cardOfControlsOpen": false
+  },
+  {
+   "t": 13.07,
+   "leg": 2,
+   "part": "under the surface",
+   "phase": "hold",
+   "at": [
+    11.99,
+    -1.28,
+    475.15
+   ]
+  },
+  {
+   "t": 13.07,
+   "leg": 3,
+   "part": "under the surface",
+   "phase": "hold",
+   "at": [
+    11.99,
+    -1.28,
+    475.15
+   ]
+  },
+  {
+   "t": 20.07,
+   "leg": 4,
+   "part": "the descent",
+   "phase": "go",
+   "at": [
+    12,
+    -1.66,
+    475.03
+   ]
+  },
+  {
+   "t": 31.69,
+   "leg": 4,
+   "part": "the descent",
+   "phase": "hold",
+   "at": [
+    11.23,
+    -9.37,
+    467.8
+   ]
+  },
+  {
+   "t": 31.69,
+   "leg": 5,
+   "part": "the descent",
+   "phase": "hold",
+   "at": [
+    11.23,
+    -9.37,
+    467.8
+   ]
+  },
+  {
+   "t": 35.69,
+   "leg": 6,
+   "part": "the descent",
+   "phase": "hold",
+   "at": [
+    11.2,
+    -9.65,
+    467.55
+   ]
+  },
+  {
+   "t": 39.71,
+   "leg": 7,
+   "part": "the reef, to the arch",
+   "phase": "go",
+   "at": [
+    11.21,
+    -9.66,
+    467.54
+   ]
+  },
+  {
+   "t": 59.23,
+   "leg": 7,
+   "part": "the reef, to the arch",
+   "phase": "hold",
+   "at": [
+    1.89,
+    -8.56,
+    452.36
+   ]
+  },
+  {
+   "t": 59.23,
+   "leg": 8,
+   "part": "the passage",
+   "phase": "go",
+   "at": [
+    1.89,
+    -8.56,
+    452.36
+   ]
+  },
+  {
+   "t": 69.26,
+   "leg": 8,
+   "part": "the passage",
+   "phase": "hold",
+   "at": [
+    -0.35,
+    -8.95,
+    443.96
+   ]
+  },
+  {
+   "t": 69.26,
+   "leg": 9,
+   "part": "the passage",
+   "phase": "go",
+   "at": [
+    -0.35,
+    -8.95,
+    443.96
+   ]
+  },
+  {
+   "t": 78.38,
+   "leg": 9,
+   "part": "the passage",
+   "phase": "hold",
+   "at": [
+    -1.44,
+    -9.18,
+    436.44
+   ]
+  },
+  {
+   "t": 78.38,
+   "leg": 10,
+   "part": "the passage",
+   "phase": "hold",
+   "at": [
+    -1.44,
+    -9.18,
+    436.44
+   ]
+  },
+  {
+   "t": 83.39,
+   "leg": 11,
+   "part": "the passage",
+   "phase": "hold",
+   "at": [
+    -1.49,
+    -9.2,
+    436.07
+   ]
+  },
+  {
+   "t": 86.4,
+   "leg": 12,
+   "part": "the passage",
+   "phase": "go",
+   "at": [
+    -1.49,
+    -9.2,
+    436.07
+   ]
+  },
+  {
+   "t": 96.97,
+   "leg": 12,
+   "part": "the passage",
+   "phase": "hold",
+   "at": [
+    -2.56,
+    -8.91,
+    424.94
+   ]
+  },
+  {
+   "t": 96.97,
+   "leg": 13,
+   "part": "the passage",
+   "phase": "go",
+   "at": [
+    -2.56,
+    -8.91,
+    424.94
+   ]
+  },
+  {
+   "t": 106.12,
+   "leg": 13,
+   "part": "the passage",
+   "phase": "hold",
+   "at": [
+    -1.15,
+    -9.17,
+    414.98
+   ]
+  },
+  {
+   "t": 106.12,
+   "leg": 14,
+   "part": "the gap: the court first seen",
+   "phase": "go",
+   "at": [
+    -1.15,
+    -9.17,
+    414.98
+   ]
+  },
+  {
+   "t": 117.02,
+   "leg": 14,
+   "part": "the gap: the court first seen",
+   "phase": "hold",
+   "at": [
+    2.82,
+    -9.19,
+    405.41
+   ]
+  },
+  {
+   "t": 120.03,
+   "leg": 15,
+   "part": "the gap: the court first seen",
+   "phase": "go",
+   "at": [
+    2.97,
+    -9.2,
+    405.06
+   ]
+  },
+  {
+   "t": 123,
+   "leg": 15,
+   "part": "the gap: the court first seen",
+   "phase": "hold",
+   "at": [
+    4.89,
+    -9.28,
+    403.2
+   ]
+  },
+  {
+   "t": 123,
+   "leg": 16,
+   "part": "the gap: the court first seen",
+   "phase": "go",
+   "at": [
+    4.89,
+    -9.28,
+    403.2
+   ]
+  },
+  {
+   "t": 128.58,
+   "leg": 16,
+   "part": "the gap: the court first seen",
+   "phase": "hold",
+   "at": [
+    6.67,
+    -9.3,
+    397.94
+   ]
+  },
+  {
+   "t": 128.58,
+   "leg": 17,
+   "part": "before the court",
+   "phase": "go",
+   "at": [
+    6.67,
+    -9.3,
+    397.94
+   ]
+  },
+  {
+   "t": 136.58,
+   "leg": 17,
+   "part": "before the court",
+   "phase": "hold",
+   "at": [
+    7.83,
+    -7.71,
+    391.43
+   ]
+  },
+  {
+   "t": 141.6,
+   "leg": 18,
+   "part": "under the arcade",
+   "phase": "go",
+   "at": [
+    7.88,
+    -7.6,
+    391.05
+   ]
+  },
+  {
+   "t": 149.44,
+   "leg": 18,
+   "part": "under the arcade",
+   "phase": "hold",
+   "at": [
+    7.89,
+    -8.25,
+    385.84
+   ]
+  },
+  {
+   "t": 155.44,
+   "leg": 19,
+   "part": "in the court",
+   "phase": "go",
+   "at": [
+    7.91,
+    -8.29,
+    385.47
+   ]
+  },
+  {
+   "t": 160.11,
+   "leg": 19,
+   "part": "in the court",
+   "phase": "hold",
+   "at": [
+    7.9,
+    -8.29,
+    382.19
+   ]
+  },
+  {
+   "t": 160.11,
+   "leg": 20,
+   "part": "in the court",
+   "phase": "go",
+   "at": [
+    7.9,
+    -8.29,
+    382.19
+   ]
+  },
+  {
+   "t": 165.41,
+   "leg": 20,
+   "part": "in the court",
+   "phase": "hold",
+   "at": [
+    9.27,
+    -8.39,
+    379.88
+   ]
+  },
+  {
+   "t": 169.41,
+   "leg": 21,
+   "part": "in the court",
+   "phase": "go",
+   "at": [
+    9.46,
+    -8.4,
+    379.56
+   ]
+  },
+  {
+   "t": 176.67,
+   "leg": 21,
+   "part": "in the court",
+   "phase": "hold",
+   "at": [
+    5.8,
+    -8.79,
+    375.39
+   ]
+  },
+  {
+   "t": 176.67,
+   "leg": 22,
+   "part": "the tiled wall at arm's length",
+   "phase": "go",
+   "at": [
+    5.8,
+    -8.79,
+    375.39
+   ]
+  },
+  {
+   "t": 182.6,
+   "leg": 22,
+   "part": "the tiled wall at arm's length",
+   "phase": "hold",
+   "at": [
+    5.02,
+    -9.06,
+    373.77
+   ]
+  },
+  {
+   "t": 187.61,
+   "leg": 23,
+   "part": "the tiled wall at arm's length",
+   "phase": "go",
+   "at": [
+    4.93,
+    -9.09,
+    373.56
+   ]
+  },
+  {
+   "t": 190.9,
+   "leg": 23,
+   "part": "the tiled wall at arm's length",
+   "phase": "hold",
+   "at": [
+    3.9,
+    -9.1,
+    373.52
+   ]
+  },
+  {
+   "t": 190.9,
+   "leg": 24,
+   "part": "the astrolabe",
+   "phase": "go",
+   "at": [
+    3.9,
+    -9.1,
+    373.52
+   ]
+  },
+  {
+   "t": 198.01,
+   "leg": 24,
+   "part": "the astrolabe",
+   "phase": "hold",
+   "at": [
+    4.52,
+    -8.52,
+    378.16
+   ]
+  },
+  {
+   "t": 200.02,
+   "leg": 25,
+   "part": "the astrolabe",
+   "phase": "go",
+   "at": [
+    4.57,
+    -8.48,
+    378.48
+   ]
+  },
+  {
+   "t": 204.31,
+   "leg": 25,
+   "part": "the astrolabe",
+   "phase": "hold",
+   "at": [
+    3.7,
+    -8.45,
+    377.35
+   ]
+  },
+  {
+   "t": 213.31,
+   "leg": 26,
+   "part": "the astrolabe",
+   "phase": "go",
+   "at": [
+    3.6,
+    -8.45,
+    377.21
+   ]
+  },
+  {
+   "t": 217.33,
+   "leg": 26,
+   "part": "the astrolabe",
+   "phase": "hold",
+   "at": [
+    1.79,
+    -8.41,
+    377.36
+   ]
+  },
+  {
+   "t": 217.33,
+   "leg": 27,
+   "part": "the astrolabe",
+   "phase": "go",
+   "at": [
+    1.79,
+    -8.41,
+    377.36
+   ]
+  },
+  {
+   "t": 222.03,
+   "leg": 27,
+   "part": "the astrolabe",
+   "phase": "hold",
+   "at": [
+    1.92,
+    -8.5,
+    375.32
+   ]
+  },
+  {
+   "t": 227.03,
+   "leg": 28,
+   "part": "free swimming",
+   "phase": "go",
+   "at": [
+    1.93,
+    -8.5,
+    375.09
+   ]
+  },
+  {
+   "t": 230.18,
+   "leg": 28,
+   "part": "free swimming",
+   "phase": "hold",
+   "at": [
+    0.91,
+    -6.72,
+    376.45
+   ]
+  },
+  {
+   "t": 230.18,
+   "leg": 29,
+   "part": "free swimming",
+   "phase": "go",
+   "at": [
+    0.91,
+    -6.72,
+    376.45
+   ]
+  },
+  {
+   "t": 236.07,
+   "leg": 29,
+   "part": "free swimming",
+   "phase": "hold",
+   "at": [
+    -3.23,
+    -5.76,
+    379.4
+   ]
+  },
+  {
+   "t": 236.07,
+   "leg": 30,
+   "part": "free swimming",
+   "phase": "go",
+   "at": [
+    -3.23,
+    -5.76,
+    379.4
+   ]
+  },
+  {
+   "t": 236.07,
+   "leg": 30,
+   "looksAt": "chromis",
+   "metres": 6.99
+  },
+  {
+   "t": 238.57,
+   "leg": 30,
+   "looksAt": "chromis",
+   "metres": 5.85
+  },
+  {
+   "t": 241.09,
+   "leg": 30,
+   "looksAt": "chromis",
+   "metres": 6.61
+  },
+  {
+   "t": 243.6,
+   "leg": 30,
+   "looksAt": "no animal within 26 m ahead"
+  },
+  {
+   "t": 246.11,
+   "leg": 30,
+   "looksAt": "no animal within 26 m ahead"
+  },
+  {
+   "t": 246.39,
+   "leg": 30,
+   "part": "free swimming",
+   "phase": "hold",
+   "at": [
+    -11.43,
+    -5.22,
+    391.19
+   ]
+  },
+  {
+   "t": 246.39,
+   "leg": 31,
+   "part": "free swimming",
+   "phase": "go",
+   "at": [
+    -11.43,
+    -5.22,
+    391.19
+   ]
+  },
+  {
+   "t": 248.61,
+   "leg": 31,
+   "looksAt": "no animal within 26 m ahead"
+  },
+  {
+   "t": 251.13,
+   "leg": 31,
+   "looksAt": "chromis",
+   "metres": 7.62
+  },
+  {
+   "t": 253.64,
+   "leg": 31,
+   "looksAt": "chromis",
+   "metres": 9.54
+  },
+  {
+   "t": 254.91,
+   "leg": 31,
+   "part": "free swimming",
+   "phase": "hold",
+   "at": [
+    -6.44,
+    -5.03,
+    401.12
+   ]
+  },
+  {
+   "t": 254.91,
+   "leg": 32,
+   "part": "free swimming",
+   "phase": "go",
+   "at": [
+    -6.44,
+    -5.03,
+    401.12
+   ]
+  },
+  {
+   "t": 256.14,
+   "leg": 32,
+   "looksAt": "chromis",
+   "metres": 12.06
+  },
+  {
+   "t": 258.66,
+   "leg": 32,
+   "looksAt": "chromis",
+   "metres": 9.67
+  },
+  {
+   "t": 261.17,
+   "leg": 32,
+   "looksAt": "chromis",
+   "metres": 10.64
+  },
+  {
+   "t": 263.68,
+   "leg": 32,
+   "looksAt": "chromis",
+   "metres": 12.27
+  },
+  {
+   "t": 264.76,
+   "leg": 32,
+   "part": "free swimming",
+   "phase": "hold",
+   "at": [
+    1.71,
+    -4.52,
+    409.66
+   ]
+  },
+  {
+   "t": 266.18,
+   "leg": 32,
+   "looksAt": "chromis",
+   "metres": 12.88
+  },
+  {
+   "t": 267.76,
+   "leg": 33,
+   "part": "the court from above",
+   "phase": "go",
+   "at": [
+    1.95,
+    -4.52,
+    409.94
+   ]
+  },
+  {
+   "t": 278.15,
+   "leg": 33,
+   "part": "the court from above",
+   "phase": "hold",
+   "at": [
+    7.69,
+    -3.05,
+    398.39
+   ]
+  },
+  {
+   "t": 282.16,
+   "leg": 34,
+   "part": "up to the light",
+   "phase": "hold",
+   "at": [
+    7.87,
+    -3.02,
+    398.06
+   ]
+  },
+  {
+   "t": 288.17,
+   "leg": 35,
+   "part": "up to the light",
+   "phase": "go",
+   "at": [
+    7.88,
+    -3.02,
+    398.05
+   ]
+  },
+  {
+   "t": 290.96,
+   "leg": 35,
+   "part": "up to the light",
+   "phase": "hold",
+   "at": [
+    7.88,
+    -1.65,
+    398.05
+   ]
+  }
+ ],
+ "errors": []
+}

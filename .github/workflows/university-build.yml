@@ -1,0 +1,128 @@
+name: Build Open Islamic Education
+
+# The open-learning programme's own build for deployment (university.islam.museum). It is separate from the website's
+# build and deploy, from the games' and from DIVE's: none of them builds, tests or deploys university/, and this one
+# touches nothing of theirs. "Open Islamic Education checks" (university-ci.yml) still checks every pull request.
+#
+# What it does: installs the workspace's pinned dependencies; runs the curriculum checks, the type check and the unit
+# tests; builds the site; packs it with a deploy manifest (every file's size and SHA-256, the commit, the kind of
+# build, the hashes of the pages' inline scripts); verifies the pack; runs the host's tests. On main it keeps the pack
+# as an artifact named university-release; the deploy workflows (university-deploy-uat.yml, university-deploy.yml)
+# publish that very artifact and never build anything themselves. It publishes nothing and needs no secret.
+#
+# Two kinds of build, chosen when started by hand:
+#   preview  (the default, and what a push to main builds) every lesson written so far, each page labelled as a draft
+#            that no qualified person has reviewed, and closed to search engines.
+#   release  only the lessons that carry a valid signed approval (university/docs/authoring/review.md). It needs the
+#            trust root in the repository secret OIE_TRUST_YAML and its SHA-256 in the variable OIE_TRUST_SHA256, and
+#            it fails while no lesson is approved (exit code 2), which is the state on 9 December 2026.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "university/**"
+      - "workers/university/**"
+      - ".github/workflows/university-build.yml"
+      - ".github/workflows/university-deploy*.yml"
+  pull_request:
+    paths:
+      - "workers/university/**"
+      - ".github/workflows/university-build.yml"
+      - ".github/workflows/university-deploy*.yml"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "preview: every lesson, labelled as unreviewed drafts. release: approved lessons only (fails while none is approved)."
+        required: true
+        type: choice
+        options: [preview, release]
+        default: preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: university-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Test, build and pack (${{ inputs.target || 'preview' }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TARGET: ${{ inputs.target || 'preview' }}
+    steps:
+      # The lesson checker reads the frozen Qur'an text and the museum's passage records, and nothing else from the
+      # museum; the host's code is in workers/university.
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            university
+            workers/university
+            data/work/quran-source
+            data/passage
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: university/package-lock.json
+      - name: Install the workspace's own dependencies
+        working-directory: university
+        run: npm ci --no-audit --no-fund
+      - name: Curriculum checks, types and unit tests
+        working-directory: university
+        run: |
+          set -euo pipefail
+          npm run check
+          npm run typecheck
+          npm test
+      - name: Tests of the host, the packer and the publisher
+        run: node --test workers/university/test/*.test.mjs
+      - name: Build (${{ env.TARGET }})
+        working-directory: university
+        env:
+          OIE_TRUST_YAML: ${{ secrets.OIE_TRUST_YAML }}
+          OIE_TRUST_SHA256: ${{ vars.OIE_TRUST_SHA256 }}
+        run: |
+          set -euo pipefail
+          if [ "$TARGET" = "release" ]; then
+            [ -n "$OIE_TRUST_YAML" ] || { echo "::error::A release build needs the trust root in the secret OIE_TRUST_YAML (university/docs/authoring/review.md)."; exit 1; }
+            [ -n "$OIE_TRUST_SHA256" ] || { echo "::error::A release build needs the trust root's SHA-256 in the variable OIE_TRUST_SHA256."; exit 1; }
+            # The trust root lives outside the repository, so the build reads it from the runner's own temporary folder.
+            trust="$RUNNER_TEMP/oie-trust.yaml"
+            printf '%s' "$OIE_TRUST_YAML" > "$trust"
+            npm run build -- --target release --trust "$trust"
+            echo "BUILT=release" >> "$GITHUB_ENV"
+          else
+            npm run build
+            echo "BUILT=dist" >> "$GITHUB_ENV"
+          fi
+      - name: Pack with its deploy manifest, and verify the pack
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          node workers/university/tools/pack.mjs "university/$BUILT" pack --target "$TARGET"
+          node workers/university/tools/check-release.mjs pack --expect-commit "$SHA" --expect-target "$TARGET"
+      - name: Say what was built
+        run: |
+          {
+            echo "## Open Islamic Education: $TARGET build"
+            echo
+            echo '```'
+            node workers/university/tools/check-release.mjs pack
+            echo '```'
+            if [ "$TARGET" = "preview" ]; then
+              echo
+              echo "A preview: every page is labelled as an unreviewed draft and closed to search engines."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the pack for the deploy workflows
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v7
+        with:
+          name: university-release
+          path: pack
+          if-no-files-found: error
+          retention-days: 90

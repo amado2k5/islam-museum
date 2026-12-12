@@ -71,6 +71,8 @@ bucket_name = "islam-museum-uat"
 # UAT games and loads their emblems and title fonts from the UAT games host.
 # The landing page's "Dive in" banner names DIVE's production host (dive.islam.museum) for its picture and its link;
 # in UAT both become uat-dive.islam.museum, in the page and in the Content-Security-Policy.
-HOST_REWRITES = "api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum,dive.islam.museum=uat-dive.islam.museum"
+# The "Learn as a university student" banner links to the programme's production host (university.islam.museum); in UAT
+# it becomes uat-university.islam.museum (workers/university, deployed by university-deploy-uat.yml).
+HOST_REWRITES = "api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum,dive.islam.museum=uat-dive.islam.museum,university.islam.museum=uat-university.islam.museum"
 # Never index UAT: /robots.txt answers "Disallow: /" and every response carries X-Robots-Tag: noindex.
 ROBOTS = "disallow"

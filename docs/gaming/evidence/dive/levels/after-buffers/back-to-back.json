@@ -1,0 +1,89 @@
+{
+ "note": "Standing before the court for fifteen seconds at High and at Balanced, three runs back to back on one machine under the same other work: the code with the change, the code without it (the two files as they were at commit d8ad1feda52), and the code with the change again.",
+ "runs": [
+  {
+   "code": "with the change",
+   "taken": "2026-12-09T20:50:59.345Z",
+   "loadBefore": [
+    13.2,
+    11,
+    11.8
+   ],
+   "loadAfter": [
+    12.2,
+    11.3,
+    11.9
+   ],
+   "high": {
+    "framesPerSecond": 63.8,
+    "medianMs": 16.7,
+    "p95Ms": 16.9,
+    "p99Ms": 25,
+    "worstMs": 25.3
+   },
+   "balanced": {
+    "framesPerSecond": 93.9,
+    "medianMs": 8.4,
+    "p95Ms": 16.7,
+    "p99Ms": 17.4,
+    "worstMs": 17.7
+   }
+  },
+  {
+   "code": "without the change",
+   "taken": "2026-12-09T20:52:36.319Z",
+   "loadBefore": [
+    12.2,
+    11.3,
+    11.9
+   ],
+   "loadAfter": [
+    15.4,
+    12.2,
+    12.1
+   ],
+   "high": {
+    "framesPerSecond": 71.1,
+    "medianMs": 16.6,
+    "p95Ms": 17.5,
+    "p99Ms": 22.3,
+    "worstMs": 25.1
+   },
+   "balanced": {
+    "framesPerSecond": 78.5,
+    "medianMs": 15.8,
+    "p95Ms": 17.4,
+    "p99Ms": 17.6,
+    "worstMs": 17.7
+   }
+  },
+  {
+   "code": "with the change, again",
+   "taken": "2026-12-09T20:54:16.947Z",
+   "loadBefore": [
+    15.4,
+    12.2,
+    12.1
+   ],
+   "loadAfter": [
+    14.3,
+    12.6,
+    12.3
+   ],
+   "high": {
+    "framesPerSecond": 65.8,
+    "medianMs": 16.6,
+    "p95Ms": 17.4,
+    "p99Ms": 25,
+    "worstMs": 25.5
+   },
+   "balanced": {
+    "framesPerSecond": 104.5,
+    "medianMs": 8.4,
+    "p95Ms": 16.7,
+    "p99Ms": 17.3,
+    "worstMs": 17.7
+   }
+  }
+ ]
+}

@@ -1,0 +1,5274 @@
+{
+ "taken": "2026-12-09T22:25:49.047Z",
+ "machine": {
+  "cpu": "Apple M4 Max",
+  "threads": 16,
+  "memoryGB": 128,
+  "loadBefore": [
+   6.6,
+   6.7,
+   8.1
+  ],
+  "loadAfter": [
+   8.5,
+   9.1,
+   8.8
+  ]
+ },
+ "window": {
+  "css": [
+   1920,
+   1080
+  ],
+  "devicePixelsPerCssPixel": 1
+ },
+ "note": "Served by the development server (unbundled code): the bytes of 'the page and its code' are not a release's. The photographs and scans are the files a release serves.",
+ "levels": {
+  "extreme": {
+   "secondsToTheFirstPicture": 25.6,
+   "fetched": {
+    "the page and its code": {
+     "files": 93,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    },
+    "list": [
+     "dive/models/_info.json 0.01 MB",
+     "dive/models/coral/acropora-cervicornis.lod0.glb 0.97 MB",
+     "dive/models/coral/acropora-cervicornis.lod1.glb 0.27 MB",
+     "dive/models/coral/acropora-cervicornis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-cervicornis.lod3.glb 0.02 MB",
+     "dive/models/coral/acropora-cervicornis_c.webp 0.18 MB",
+     "dive/models/coral/acropora-cervicornis_n.webp 0.35 MB",
+     "dive/models/coral/acropora-pagoensis.lod0.glb 0.90 MB",
+     "dive/models/coral/acropora-pagoensis.lod1.glb 0.24 MB",
+     "dive/models/coral/acropora-pagoensis.lod2.glb 0.06 MB",
+     "dive/models/coral/acropora-pagoensis.lod3.glb 0.01 MB",
+     "dive/models/coral/acropora-pagoensis_c.webp 0.17 MB",
+     "dive/models/coral/acropora-pagoensis_n.webp 0.28 MB",
+     "dive/models/coral/acropora-tutuilensis.lod0.glb 0.97 MB",
+     "dive/models/coral/acropora-tutuilensis.lod1.glb 0.27 MB",
+     "dive/models/coral/acropora-tutuilensis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-tutuilensis.lod3.glb 0.03 MB",
+     "dive/models/coral/acropora-tutuilensis_c.webp 0.19 MB",
+     "dive/models/coral/acropora-tutuilensis_n.webp 0.35 MB",
+     "dive/models/coral/agaricia-lamarcki.lod0.glb 0.71 MB",
+     "dive/models/coral/agaricia-lamarcki.lod1.glb 0.16 MB",
+     "dive/models/coral/agaricia-lamarcki.lod2.glb 0.03 MB",
+     "dive/models/coral/agaricia-lamarcki.lod3.glb 0.01 MB",
+     "dive/models/coral/agaricia-lamarcki_c.webp 0.14 MB",
+     "dive/models/coral/agaricia-lamarcki_n.webp 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod0.glb 0.80 MB",
+     "dive/models/coral/astreopora-tabulata.lod1.glb 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod2.glb 0.05 MB",
+     "dive/models/coral/astreopora-tabulata.lod3.glb 0.01 MB",
+     "dive/models/coral/astreopora-tabulata_c.webp 0.18 MB",
+     "dive/models/coral/astreopora-tabulata_n.webp 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod0.glb 0.91 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod1.glb 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod2.glb 0.06 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod3.glb 0.03 MB",
+     "dive/models/coral/diploria-labyrinthiformis_c.webp 0.22 MB",
+     "dive/models/coral/diploria-labyrinthiformis_n.webp 0.42 MB",
+     "dive/models/coral/echinopora-reflexa.lod0.glb 0.81 MB",
+     "dive/models/coral/echinopora-reflexa.lod1.glb 0.21 MB",
+     "dive/models/coral/echinopora-reflexa.lod2.glb 0.05 MB",
+     "dive/models/coral/echinopora-reflexa.lod3.glb 0.03 MB",
+     "dive/models/coral/echinopora-reflexa_c.webp 0.15 MB",
+     "dive/models/coral/echinopora-reflexa_n.webp 0.27 MB",
+     "dive/models/coral/favia-matthaii.lod0.glb 0.91 MB",
+     "dive/models/coral/favia-matthaii.lod1.glb 0.25 MB",
+     "dive/models/coral/favia-matthaii.lod2.glb 0.06 MB",
+     "dive/models/coral/favia-matthaii.lod3.glb 0.02 MB",
+     "dive/models/coral/favia-matthaii_c.webp 0.21 MB",
+     "dive/models/coral/favia-matthaii_n.webp 0.35 MB",
+     "dive/models/coral/fungia-crassa.lod0.glb 1.10 MB",
+     "dive/models/coral/fungia-crassa.lod1.glb 0.32 MB",
+     "dive/models/coral/fungia-crassa.lod2.glb 0.12 MB",
+     "dive/models/coral/fungia-crassa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-crassa_c.webp 0.25 MB",
+     "dive/models/coral/fungia-crassa_n.webp 0.48 MB",
+     "dive/models/coral/fungia-papillosa.lod0.glb 1.18 MB",
+     "dive/models/coral/fungia-papillosa.lod1.glb 0.36 MB",
+     "dive/models/coral/fungia-papillosa.lod2.glb 0.02 MB",
+     "dive/models/coral/fungia-papillosa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-papillosa_c.webp 0.26 MB",
+     "dive/models/coral/fungia-papillosa_n.webp 0.45 MB",
+     "dive/models/coral/goniastrea-favulus.lod0.glb 0.97 MB",
+     "dive/models/coral/goniastrea-favulus.lod1.glb 0.29 MB",
+     "dive/models/coral/goniastrea-favulus.lod2.glb 0.11 MB",
+     "dive/models/coral/goniastrea-favulus.lod3.glb 0.00 MB",
+     "dive/models/coral/goniastrea-favulus_c.webp 0.23 MB",
+     "dive/models/coral/goniastrea-favulus_n.webp 0.43 MB",
+     "dive/models/coral/goniopora-columna.lod0.glb 0.79 MB",
+     "dive/models/coral/goniopora-columna.lod1.glb 0.20 MB",
+     "dive/models/coral/goniopora-columna.lod2.glb 0.05 MB",
+     "dive/models/coral/goniopora-columna.lod3.glb 0.01 MB",
+     "dive/models/coral/goniopora-columna_c.webp 0.17 MB",
+     "dive/models/coral/goniopora-columna_n.webp 0.27 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod0.glb 0.82 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod1.glb 0.21 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod2.glb 0.05 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod3.glb 0.01 MB",
+     "dive/models/coral/lobophyllia-wellsi_c.webp 0.18 MB",
+     "dive/models/coral/lobophyllia-wellsi_n.webp 0.31 MB",
+     "dive/models/coral/madracis-auretenra.lod0.glb 0.80 MB",
+     "dive/models/coral/madracis-auretenra.lod1.glb 0.20 MB",
+     "dive/models/coral/madracis-auretenra.lod2.glb 0.05 MB",
+     "dive/models/coral/madracis-auretenra.lod3.glb 0.01 MB",
+     "dive/models/coral/madracis-auretenra_c.webp 0.18 MB",
+     "dive/models/coral/madracis-auretenra_n.webp 0.15 MB",
+     "dive/models/coral/meandrina-meandrites.lod0.glb 0.99 MB",
+     "dive/models/coral/meandrina-meandrites.lod1.glb 0.28 MB",
+     "dive/models/coral/meandrina-meandrites.lod2.glb 0.06 MB",
+     "dive/models/coral/meandrina-meandrites.lod3.glb 0.00 MB",
+     "dive/models/coral/meandrina-meandrites_c.webp 0.30 MB",
+     "dive/models/coral/meandrina-meandrites_n.webp 0.49 MB",
+     "dive/models/coral/merulina-rigida.lod0.glb 1.06 MB",
+     "dive/models/coral/merulina-rigida.lod1.glb 0.32 MB",
+     "dive/models/coral/merulina-rigida.lod2.glb 0.02 MB",
+     "dive/models/coral/merulina-rigida.lod3.glb 0.00 MB",
+     "dive/models/coral/merulina-rigida_c.webp 0.20 MB",
+     "dive/models/coral/merulina-rigida_n.webp 0.37 MB",
+     "dive/models/coral/millepora-alcicornis.lod0.glb 1.20 MB",
+     "dive/models/coral/millepora-alcicornis.lod1.glb 0.36 MB",
+     "dive/models/coral/millepora-alcicornis.lod2.glb 0.02 MB",
+     "dive/models/coral/millepora-alcicornis.lod3.glb 0.00 MB",
+     "dive/models/coral/millepora-alcicornis_c.webp 0.23 MB",
+     "dive/models/coral/millepora-alcicornis_n.webp 0.35 MB",
+     "dive/models/coral/montipora-danae.lod0.glb 0.81 MB",
+     "dive/models/coral/montipora-danae.lod1.glb 0.21 MB",
+     "dive/models/coral/montipora-danae.lod2.glb 0.05 MB",
+     "dive/models/coral/montipora-danae.lod3.glb 0.02 MB",
+     "dive/models/coral/montipora-danae_c.webp 0.15 MB",
+     "dive/models/coral/montipora-danae_n.webp 0.21 MB",
+     "dive/models/coral/mussa-costata.lod0.glb 0.92 MB",
+     "dive/models/coral/mussa-costata.lod1.glb 0.25 MB",
+     "dive/models/coral/mussa-costata.lod2.glb 0.06 MB",
+     "dive/models/coral/mussa-costata.lod3.glb 0.01 MB",
+     "dive/models/coral/mussa-costata_c.webp 0.17 MB",
+     "dive/models/coral/mussa-costata_n.webp 0.29 MB",
+     "dive/models/coral/pachyseris-torresiana.lod0.glb 0.76 MB",
+     "dive/models/coral/pachyseris-torresiana.lod1.glb 0.19 MB",
+     "dive/models/coral/pachyseris-torresiana.lod2.glb 0.05 MB",
+     "dive/models/coral/pachyseris-torresiana.lod3.glb 0.01 MB",
+     "dive/models/coral/pachyseris-torresiana_c.webp 0.16 MB",
+     "dive/models/coral/pachyseris-torresiana_n.webp 0.26 MB",
+     "dive/models/coral/pavona-cactus.lod0.glb 0.88 MB",
+     "dive/models/coral/pavona-cactus.lod1.glb 0.23 MB",
+     "dive/models/coral/pavona-cactus.lod2.glb 0.06 MB",
+     "dive/models/coral/pavona-cactus.lod3.glb 0.00 MB",
+     "dive/models/coral/pavona-cactus_c.webp 0.16 MB",
+     "dive/models/coral/pavona-cactus_n.webp 0.29 MB",
+     "dive/models/coral/pocillopora-danae.lod0.glb 0.94 MB",
+     "dive/models/coral/pocillopora-danae.lod1.glb 0.26 MB",
+     "dive/models/coral/pocillopora-danae.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-danae.lod3.glb 0.01 MB",
+     "dive/models/coral/pocillopora-danae_c.webp 0.17 MB",
+     "dive/models/coral/pocillopora-danae_n.webp 0.35 MB",
+     "dive/models/coral/pocillopora-nobilis.lod0.glb 0.90 MB",
+     "dive/models/coral/pocillopora-nobilis.lod1.glb 0.25 MB",
+     "dive/models/coral/pocillopora-nobilis.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-nobilis.lod3.glb 0.02 MB",
+     "dive/models/coral/pocillopora-nobilis_c.webp 0.20 MB",
+     "dive/models/coral/pocillopora-nobilis_n.webp 0.45 MB",
+     "dive/models/coral/porites-andrewsi.lod0.glb 0.77 MB",
+     "dive/models/coral/porites-andrewsi.lod1.glb 0.19 MB",
+     "dive/models/coral/porites-andrewsi.lod2.glb 0.05 MB",
+     "dive/models/coral/porites-andrewsi.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-andrewsi_c.webp 0.13 MB",
+     "dive/models/coral/porites-andrewsi_n.webp 0.22 MB",
+     "dive/models/coral/porites-evermanni.lod0.glb 0.71 MB",
+     "dive/models/coral/porites-evermanni.lod1.glb 0.16 MB",
+     "dive/models/coral/porites-evermanni.lod2.glb 0.04 MB",
+     "dive/models/coral/porites-evermanni.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-evermanni_c.webp 0.15 MB",
+     "dive/models/coral/porites-evermanni_n.webp 0.18 MB",
+     "dive/models/coral/seriatopora-hystrix.lod0.glb 0.92 MB",
+     "dive/models/coral/seriatopora-hystrix.lod1.glb 0.27 MB",
+     "dive/models/coral/seriatopora-hystrix.lod2.glb 0.12 MB",
+     "dive/models/coral/seriatopora-hystrix.lod3.glb 0.00 MB",
+     "dive/models/coral/seriatopora-hystrix_c.webp 0.17 MB",
+     "dive/models/coral/seriatopora-hystrix_n.webp 0.30 MB",
+     "dive/models/coral/tubipora-musica.lod0.glb 1.02 MB",
+     "dive/models/coral/tubipora-musica.lod1.glb 0.28 MB",
+     "dive/models/coral/tubipora-musica.lod2.glb 0.07 MB",
+     "dive/models/coral/tubipora-musica.lod3.glb 0.03 MB",
+     "dive/models/coral/tubipora-musica_c.webp 0.16 MB",
+     "dive/models/coral/tubipora-musica_n.webp 0.36 MB",
+     "dive/models/rock/boulder_01.lod0.glb 0.95 MB",
+     "dive/models/rock/boulder_01.lod1.glb 0.22 MB",
+     "dive/models/rock/boulder_01.lod2.glb 0.05 MB",
+     "dive/models/rock/boulder_01_c.1k.webp 0.26 MB",
+     "dive/models/rock/boulder_01_n.1k.webp 0.48 MB",
+     "dive/models/rock/coast_land_rocks_03.lod0.glb 0.94 MB",
+     "dive/models/rock/coast_land_rocks_03.lod1.glb 0.22 MB",
+     "dive/models/rock/coast_land_rocks_03.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_03_c.1k.webp 0.19 MB",
+     "dive/models/rock/coast_land_rocks_03_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_land_rocks_04.lod0.glb 0.90 MB",
+     "dive/models/rock/coast_land_rocks_04.lod1.glb 0.20 MB",
+     "dive/models/rock/coast_land_rocks_04.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_04_c.1k.webp 0.24 MB",
+     "dive/models/rock/coast_land_rocks_04_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_rocks_05.lod0.glb 0.97 MB",
+     "dive/models/rock/coast_rocks_05.lod1.glb 0.23 MB",
+     "dive/models/rock/coast_rocks_05.lod2.glb 0.05 MB",
+     "dive/models/rock/coast_rocks_05_c.1k.webp 0.23 MB",
+     "dive/models/rock/coast_rocks_05_n.1k.webp 0.57 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod0.glb 0.94 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod1.glb 0.21 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod2.glb 0.04 MB",
+     "dive/models/rock/namaqualand_boulder_02_c.1k.webp 0.25 MB",
+     "dive/models/rock/namaqualand_boulder_02_n.1k.webp 0.39 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod0.glb 0.98 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod1.glb 0.23 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod2.glb 0.05 MB",
+     "dive/models/rock/namaqualand_cliff_02_c.1k.webp 0.16 MB",
+     "dive/models/rock/namaqualand_cliff_02_n.1k.webp 0.41 MB",
+     "dive/models/rock/rock_09.lod0.glb 0.27 MB",
+     "dive/models/rock/rock_09.lod1.glb 0.18 MB",
+     "dive/models/rock/rock_09.lod2.glb 0.03 MB",
+     "dive/models/rock/rock_09_c.1k.webp 0.11 MB",
+     "dive/models/rock/rock_09_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_01.lod0.glb 0.91 MB",
+     "dive/models/rock/rock_moss_set_01.lod1.glb 0.20 MB",
+     "dive/models/rock/rock_moss_set_01.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_01_c.1k.webp 0.12 MB",
+     "dive/models/rock/rock_moss_set_01_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_02.lod0.glb 0.88 MB",
+     "dive/models/rock/rock_moss_set_02.lod1.glb 0.19 MB",
+     "dive/models/rock/rock_moss_set_02.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_02_c.1k.webp 0.15 MB",
+     "dive/models/rock/rock_moss_set_02_n.1k.webp 0.30 MB",
+     "dive/models/rock/sand_rocks_small_01.lod0.glb 0.99 MB",
+     "dive/models/rock/sand_rocks_small_01.lod1.glb 0.23 MB",
+     "dive/models/rock/sand_rocks_small_01.lod2.glb 0.05 MB",
+     "dive/models/rock/sand_rocks_small_01_c.1k.webp 0.16 MB",
+     "dive/models/rock/sand_rocks_small_01_n.1k.webp 0.40 MB",
+     "dive/tex/aerial_beach_01_c.webp 0.50 MB",
+     "dive/tex/aerial_beach_01_n.webp 0.82 MB",
+     "dive/tex/coral_mud_01_c.webp 1.39 MB",
+     "dive/tex/coral_mud_01_n.webp 1.42 MB",
+     "dive/tex/sandstone_blocks_05_c.webp 1.01 MB",
+     "dive/tex/sandstone_blocks_05_n.webp 1.80 MB",
+     "dive/tex/shell_floor_01_c.webp 1.32 MB",
+     "dive/tex/shell_floor_01_n.webp 2.19 MB",
+     "dive/tex/white_plaster_02_c.webp 1.33 MB",
+     "dive/tex/white_plaster_02_n.webp 1.58 MB"
+    ]
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 38143412,
+     "drawCalls": 437,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 32948184,
+     "drawCalls": 416,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 29217896,
+     "drawCalls": 353,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 32731623,
+     "drawCalls": 385,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 30011505,
+     "drawCalls": 356,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 58.8,
+    "medianMs": 16.7,
+    "p95Ms": 25,
+    "p99Ms": 25.8,
+    "worstMs": 30.7,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 883,
+      "totalMs": 5,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 883,
+      "totalMs": 6,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 883,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 883,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 883,
+      "totalMs": 2655,
+      "worstMs": 3.4
+     },
+     "draw": {
+      "count": 883,
+      "totalMs": 3121,
+      "worstMs": 4.1
+     },
+     "draw: seabed made": {
+      "count": 883,
+      "totalMs": 17,
+      "worstMs": 0.2
+     },
+     "draw: ripples and their light": {
+      "count": 883,
+      "totalMs": 169,
+      "worstMs": 0.3
+     },
+     "draw: the picture": {
+      "count": 883,
+      "totalMs": 2910,
+      "worstMs": 3.9
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 667936,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 460800,
+     "shadowed": 0,
+     "draws": 64
+    },
+    "motes": {
+     "triangles": 40000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 540466,
+     "shadowed": 540466,
+     "draws": 87
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 879986,
+     "shadowed": 879986,
+     "draws": 5
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 2751768,
+     "shadowed": 2751768,
+     "draws": 9
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 2000207,
+     "shadowed": 2000207,
+     "draws": 9
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 192323,
+     "shadowed": 192323,
+     "draws": 16
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 2129025,
+     "shadowed": 0,
+     "draws": 28
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 5627947,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: coral, fineness 4": {
+     "triangles": 2220533,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 1": {
+     "triangles": 432,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 298608,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 1835,
+   "reef": {
+    "rocks": 3638,
+    "crust": {
+     "fine": 36,
+     "coarse": 126,
+     "fineShown": 19,
+     "coarseShown": 87,
+     "triangles": 643432,
+     "made": 267,
+     "slowestMs": 67,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 9093,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "ultra": {
+   "secondsToTheFirstPicture": 18.1,
+   "fetched": {
+    "the page and its code": {
+     "files": 93,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    },
+    "list": [
+     "dive/models/_info.json 0.01 MB",
+     "dive/models/coral/acropora-cervicornis.lod0.glb 0.97 MB",
+     "dive/models/coral/acropora-cervicornis.lod1.glb 0.27 MB",
+     "dive/models/coral/acropora-cervicornis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-cervicornis.lod3.glb 0.02 MB",
+     "dive/models/coral/acropora-cervicornis_c.webp 0.18 MB",
+     "dive/models/coral/acropora-cervicornis_n.webp 0.35 MB",
+     "dive/models/coral/acropora-pagoensis.lod0.glb 0.90 MB",
+     "dive/models/coral/acropora-pagoensis.lod1.glb 0.24 MB",
+     "dive/models/coral/acropora-pagoensis.lod2.glb 0.06 MB",
+     "dive/models/coral/acropora-pagoensis.lod3.glb 0.01 MB",
+     "dive/models/coral/acropora-pagoensis_c.webp 0.17 MB",
+     "dive/models/coral/acropora-pagoensis_n.webp 0.28 MB",
+     "dive/models/coral/acropora-tutuilensis.lod0.glb 0.97 MB",
+     "dive/models/coral/acropora-tutuilensis.lod1.glb 0.27 MB",
+     "dive/models/coral/acropora-tutuilensis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-tutuilensis.lod3.glb 0.03 MB",
+     "dive/models/coral/acropora-tutuilensis_c.webp 0.19 MB",
+     "dive/models/coral/acropora-tutuilensis_n.webp 0.35 MB",
+     "dive/models/coral/agaricia-lamarcki.lod0.glb 0.71 MB",
+     "dive/models/coral/agaricia-lamarcki.lod1.glb 0.16 MB",
+     "dive/models/coral/agaricia-lamarcki.lod2.glb 0.03 MB",
+     "dive/models/coral/agaricia-lamarcki.lod3.glb 0.01 MB",
+     "dive/models/coral/agaricia-lamarcki_c.webp 0.14 MB",
+     "dive/models/coral/agaricia-lamarcki_n.webp 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod0.glb 0.80 MB",
+     "dive/models/coral/astreopora-tabulata.lod1.glb 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod2.glb 0.05 MB",
+     "dive/models/coral/astreopora-tabulata.lod3.glb 0.01 MB",
+     "dive/models/coral/astreopora-tabulata_c.webp 0.18 MB",
+     "dive/models/coral/astreopora-tabulata_n.webp 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod0.glb 0.91 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod1.glb 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod2.glb 0.06 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod3.glb 0.03 MB",
+     "dive/models/coral/diploria-labyrinthiformis_c.webp 0.22 MB",
+     "dive/models/coral/diploria-labyrinthiformis_n.webp 0.42 MB",
+     "dive/models/coral/echinopora-reflexa.lod0.glb 0.81 MB",
+     "dive/models/coral/echinopora-reflexa.lod1.glb 0.21 MB",
+     "dive/models/coral/echinopora-reflexa.lod2.glb 0.05 MB",
+     "dive/models/coral/echinopora-reflexa.lod3.glb 0.03 MB",
+     "dive/models/coral/echinopora-reflexa_c.webp 0.15 MB",
+     "dive/models/coral/echinopora-reflexa_n.webp 0.27 MB",
+     "dive/models/coral/favia-matthaii.lod0.glb 0.91 MB",
+     "dive/models/coral/favia-matthaii.lod1.glb 0.25 MB",
+     "dive/models/coral/favia-matthaii.lod2.glb 0.06 MB",
+     "dive/models/coral/favia-matthaii.lod3.glb 0.02 MB",
+     "dive/models/coral/favia-matthaii_c.webp 0.21 MB",
+     "dive/models/coral/favia-matthaii_n.webp 0.35 MB",
+     "dive/models/coral/fungia-crassa.lod0.glb 1.10 MB",
+     "dive/models/coral/fungia-crassa.lod1.glb 0.32 MB",
+     "dive/models/coral/fungia-crassa.lod2.glb 0.12 MB",
+     "dive/models/coral/fungia-crassa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-crassa_c.webp 0.25 MB",
+     "dive/models/coral/fungia-crassa_n.webp 0.48 MB",
+     "dive/models/coral/fungia-papillosa.lod0.glb 1.18 MB",
+     "dive/models/coral/fungia-papillosa.lod1.glb 0.36 MB",
+     "dive/models/coral/fungia-papillosa.lod2.glb 0.02 MB",
+     "dive/models/coral/fungia-papillosa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-papillosa_c.webp 0.26 MB",
+     "dive/models/coral/fungia-papillosa_n.webp 0.45 MB",
+     "dive/models/coral/goniastrea-favulus.lod0.glb 0.97 MB",
+     "dive/models/coral/goniastrea-favulus.lod1.glb 0.29 MB",
+     "dive/models/coral/goniastrea-favulus.lod2.glb 0.11 MB",
+     "dive/models/coral/goniastrea-favulus.lod3.glb 0.00 MB",
+     "dive/models/coral/goniastrea-favulus_c.webp 0.23 MB",
+     "dive/models/coral/goniastrea-favulus_n.webp 0.43 MB",
+     "dive/models/coral/goniopora-columna.lod0.glb 0.79 MB",
+     "dive/models/coral/goniopora-columna.lod1.glb 0.20 MB",
+     "dive/models/coral/goniopora-columna.lod2.glb 0.05 MB",
+     "dive/models/coral/goniopora-columna.lod3.glb 0.01 MB",
+     "dive/models/coral/goniopora-columna_c.webp 0.17 MB",
+     "dive/models/coral/goniopora-columna_n.webp 0.27 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod0.glb 0.82 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod1.glb 0.21 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod2.glb 0.05 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod3.glb 0.01 MB",
+     "dive/models/coral/lobophyllia-wellsi_c.webp 0.18 MB",
+     "dive/models/coral/lobophyllia-wellsi_n.webp 0.31 MB",
+     "dive/models/coral/madracis-auretenra.lod0.glb 0.80 MB",
+     "dive/models/coral/madracis-auretenra.lod1.glb 0.20 MB",
+     "dive/models/coral/madracis-auretenra.lod2.glb 0.05 MB",
+     "dive/models/coral/madracis-auretenra.lod3.glb 0.01 MB",
+     "dive/models/coral/madracis-auretenra_c.webp 0.18 MB",
+     "dive/models/coral/madracis-auretenra_n.webp 0.15 MB",
+     "dive/models/coral/meandrina-meandrites.lod0.glb 0.99 MB",
+     "dive/models/coral/meandrina-meandrites.lod1.glb 0.28 MB",
+     "dive/models/coral/meandrina-meandrites.lod2.glb 0.06 MB",
+     "dive/models/coral/meandrina-meandrites.lod3.glb 0.00 MB",
+     "dive/models/coral/meandrina-meandrites_c.webp 0.30 MB",
+     "dive/models/coral/meandrina-meandrites_n.webp 0.49 MB",
+     "dive/models/coral/merulina-rigida.lod0.glb 1.06 MB",
+     "dive/models/coral/merulina-rigida.lod1.glb 0.32 MB",
+     "dive/models/coral/merulina-rigida.lod2.glb 0.02 MB",
+     "dive/models/coral/merulina-rigida.lod3.glb 0.00 MB",
+     "dive/models/coral/merulina-rigida_c.webp 0.20 MB",
+     "dive/models/coral/merulina-rigida_n.webp 0.37 MB",
+     "dive/models/coral/millepora-alcicornis.lod0.glb 1.20 MB",
+     "dive/models/coral/millepora-alcicornis.lod1.glb 0.36 MB",
+     "dive/models/coral/millepora-alcicornis.lod2.glb 0.02 MB",
+     "dive/models/coral/millepora-alcicornis.lod3.glb 0.00 MB",
+     "dive/models/coral/millepora-alcicornis_c.webp 0.23 MB",
+     "dive/models/coral/millepora-alcicornis_n.webp 0.35 MB",
+     "dive/models/coral/montipora-danae.lod0.glb 0.81 MB",
+     "dive/models/coral/montipora-danae.lod1.glb 0.21 MB",
+     "dive/models/coral/montipora-danae.lod2.glb 0.05 MB",
+     "dive/models/coral/montipora-danae.lod3.glb 0.02 MB",
+     "dive/models/coral/montipora-danae_c.webp 0.15 MB",
+     "dive/models/coral/montipora-danae_n.webp 0.21 MB",
+     "dive/models/coral/mussa-costata.lod0.glb 0.92 MB",
+     "dive/models/coral/mussa-costata.lod1.glb 0.25 MB",
+     "dive/models/coral/mussa-costata.lod2.glb 0.06 MB",
+     "dive/models/coral/mussa-costata.lod3.glb 0.01 MB",
+     "dive/models/coral/mussa-costata_c.webp 0.17 MB",
+     "dive/models/coral/mussa-costata_n.webp 0.29 MB",
+     "dive/models/coral/pachyseris-torresiana.lod0.glb 0.76 MB",
+     "dive/models/coral/pachyseris-torresiana.lod1.glb 0.19 MB",
+     "dive/models/coral/pachyseris-torresiana.lod2.glb 0.05 MB",
+     "dive/models/coral/pachyseris-torresiana.lod3.glb 0.01 MB",
+     "dive/models/coral/pachyseris-torresiana_c.webp 0.16 MB",
+     "dive/models/coral/pachyseris-torresiana_n.webp 0.26 MB",
+     "dive/models/coral/pavona-cactus.lod0.glb 0.88 MB",
+     "dive/models/coral/pavona-cactus.lod1.glb 0.23 MB",
+     "dive/models/coral/pavona-cactus.lod2.glb 0.06 MB",
+     "dive/models/coral/pavona-cactus.lod3.glb 0.00 MB",
+     "dive/models/coral/pavona-cactus_c.webp 0.16 MB",
+     "dive/models/coral/pavona-cactus_n.webp 0.29 MB",
+     "dive/models/coral/pocillopora-danae.lod0.glb 0.94 MB",
+     "dive/models/coral/pocillopora-danae.lod1.glb 0.26 MB",
+     "dive/models/coral/pocillopora-danae.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-danae.lod3.glb 0.01 MB",
+     "dive/models/coral/pocillopora-danae_c.webp 0.17 MB",
+     "dive/models/coral/pocillopora-danae_n.webp 0.35 MB",
+     "dive/models/coral/pocillopora-nobilis.lod0.glb 0.90 MB",
+     "dive/models/coral/pocillopora-nobilis.lod1.glb 0.25 MB",
+     "dive/models/coral/pocillopora-nobilis.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-nobilis.lod3.glb 0.02 MB",
+     "dive/models/coral/pocillopora-nobilis_c.webp 0.20 MB",
+     "dive/models/coral/pocillopora-nobilis_n.webp 0.45 MB",
+     "dive/models/coral/porites-andrewsi.lod0.glb 0.77 MB",
+     "dive/models/coral/porites-andrewsi.lod1.glb 0.19 MB",
+     "dive/models/coral/porites-andrewsi.lod2.glb 0.05 MB",
+     "dive/models/coral/porites-andrewsi.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-andrewsi_c.webp 0.13 MB",
+     "dive/models/coral/porites-andrewsi_n.webp 0.22 MB",
+     "dive/models/coral/porites-evermanni.lod0.glb 0.71 MB",
+     "dive/models/coral/porites-evermanni.lod1.glb 0.16 MB",
+     "dive/models/coral/porites-evermanni.lod2.glb 0.04 MB",
+     "dive/models/coral/porites-evermanni.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-evermanni_c.webp 0.15 MB",
+     "dive/models/coral/porites-evermanni_n.webp 0.18 MB",
+     "dive/models/coral/seriatopora-hystrix.lod0.glb 0.92 MB",
+     "dive/models/coral/seriatopora-hystrix.lod1.glb 0.27 MB",
+     "dive/models/coral/seriatopora-hystrix.lod2.glb 0.12 MB",
+     "dive/models/coral/seriatopora-hystrix.lod3.glb 0.00 MB",
+     "dive/models/coral/seriatopora-hystrix_c.webp 0.17 MB",
+     "dive/models/coral/seriatopora-hystrix_n.webp 0.30 MB",
+     "dive/models/coral/tubipora-musica.lod0.glb 1.02 MB",
+     "dive/models/coral/tubipora-musica.lod1.glb 0.28 MB",
+     "dive/models/coral/tubipora-musica.lod2.glb 0.07 MB",
+     "dive/models/coral/tubipora-musica.lod3.glb 0.03 MB",
+     "dive/models/coral/tubipora-musica_c.webp 0.16 MB",
+     "dive/models/coral/tubipora-musica_n.webp 0.36 MB",
+     "dive/models/rock/boulder_01.lod0.glb 0.95 MB",
+     "dive/models/rock/boulder_01.lod1.glb 0.22 MB",
+     "dive/models/rock/boulder_01.lod2.glb 0.05 MB",
+     "dive/models/rock/boulder_01_c.1k.webp 0.26 MB",
+     "dive/models/rock/boulder_01_n.1k.webp 0.48 MB",
+     "dive/models/rock/coast_land_rocks_03.lod0.glb 0.94 MB",
+     "dive/models/rock/coast_land_rocks_03.lod1.glb 0.22 MB",
+     "dive/models/rock/coast_land_rocks_03.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_03_c.1k.webp 0.19 MB",
+     "dive/models/rock/coast_land_rocks_03_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_land_rocks_04.lod0.glb 0.90 MB",
+     "dive/models/rock/coast_land_rocks_04.lod1.glb 0.20 MB",
+     "dive/models/rock/coast_land_rocks_04.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_04_c.1k.webp 0.24 MB",
+     "dive/models/rock/coast_land_rocks_04_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_rocks_05.lod0.glb 0.97 MB",
+     "dive/models/rock/coast_rocks_05.lod1.glb 0.23 MB",
+     "dive/models/rock/coast_rocks_05.lod2.glb 0.05 MB",
+     "dive/models/rock/coast_rocks_05_c.1k.webp 0.23 MB",
+     "dive/models/rock/coast_rocks_05_n.1k.webp 0.57 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod0.glb 0.94 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod1.glb 0.21 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod2.glb 0.04 MB",
+     "dive/models/rock/namaqualand_boulder_02_c.1k.webp 0.25 MB",
+     "dive/models/rock/namaqualand_boulder_02_n.1k.webp 0.39 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod0.glb 0.98 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod1.glb 0.23 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod2.glb 0.05 MB",
+     "dive/models/rock/namaqualand_cliff_02_c.1k.webp 0.16 MB",
+     "dive/models/rock/namaqualand_cliff_02_n.1k.webp 0.41 MB",
+     "dive/models/rock/rock_09.lod0.glb 0.27 MB",
+     "dive/models/rock/rock_09.lod1.glb 0.18 MB",
+     "dive/models/rock/rock_09.lod2.glb 0.03 MB",
+     "dive/models/rock/rock_09_c.1k.webp 0.11 MB",
+     "dive/models/rock/rock_09_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_01.lod0.glb 0.91 MB",
+     "dive/models/rock/rock_moss_set_01.lod1.glb 0.20 MB",
+     "dive/models/rock/rock_moss_set_01.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_01_c.1k.webp 0.12 MB",
+     "dive/models/rock/rock_moss_set_01_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_02.lod0.glb 0.88 MB",
+     "dive/models/rock/rock_moss_set_02.lod1.glb 0.19 MB",
+     "dive/models/rock/rock_moss_set_02.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_02_c.1k.webp 0.15 MB",
+     "dive/models/rock/rock_moss_set_02_n.1k.webp 0.30 MB",
+     "dive/models/rock/sand_rocks_small_01.lod0.glb 0.99 MB",
+     "dive/models/rock/sand_rocks_small_01.lod1.glb 0.23 MB",
+     "dive/models/rock/sand_rocks_small_01.lod2.glb 0.05 MB",
+     "dive/models/rock/sand_rocks_small_01_c.1k.webp 0.16 MB",
+     "dive/models/rock/sand_rocks_small_01_n.1k.webp 0.40 MB",
+     "dive/tex/aerial_beach_01_c.webp 0.50 MB",
+     "dive/tex/aerial_beach_01_n.webp 0.82 MB",
+     "dive/tex/coral_mud_01_c.webp 1.39 MB",
+     "dive/tex/coral_mud_01_n.webp 1.42 MB",
+     "dive/tex/sandstone_blocks_05_c.webp 1.01 MB",
+     "dive/tex/sandstone_blocks_05_n.webp 1.80 MB",
+     "dive/tex/shell_floor_01_c.webp 1.32 MB",
+     "dive/tex/shell_floor_01_n.webp 2.19 MB",
+     "dive/tex/white_plaster_02_c.webp 1.33 MB",
+     "dive/tex/white_plaster_02_n.webp 1.58 MB"
+    ]
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 18823707,
+     "drawCalls": 384,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 16175095,
+     "drawCalls": 351,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 14400170,
+     "drawCalls": 290,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 15799514,
+     "drawCalls": 333,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 14675644,
+     "drawCalls": 299,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 80.7,
+    "medianMs": 9.3,
+    "p95Ms": 17.1,
+    "p99Ms": 17.6,
+    "worstMs": 21.7,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 1210,
+      "totalMs": 7,
+      "worstMs": 0.2
+     },
+     "records": {
+      "count": 1210,
+      "totalMs": 7,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 1210,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 1210,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 1210,
+      "totalMs": 3659,
+      "worstMs": 7.1
+     },
+     "draw": {
+      "count": 1210,
+      "totalMs": 3902,
+      "worstMs": 5.9
+     },
+     "draw: seabed made": {
+      "count": 1210,
+      "totalMs": 18,
+      "worstMs": 0.2
+     },
+     "draw: ripples and their light": {
+      "count": 1210,
+      "totalMs": 236,
+      "worstMs": 0.5
+     },
+     "draw: the picture": {
+      "count": 1210,
+      "totalMs": 3618,
+      "worstMs": 5.4
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 477636,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 420200,
+     "shadowed": 0,
+     "draws": 36
+    },
+    "motes": {
+     "triangles": 28000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 404040,
+     "shadowed": 404040,
+     "draws": 57
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1137453,
+     "shadowed": 1137453,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 490612,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 2231986,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: coral, fineness 4": {
+     "triangles": 1209613,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 164688,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 939,
+   "reef": {
+    "rocks": 3053,
+    "crust": {
+     "fine": 32,
+     "coarse": 87,
+     "fineShown": 19,
+     "coarseShown": 57,
+     "triangles": 507006,
+     "made": 159,
+     "slowestMs": 69,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5698,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "high": {
+   "secondsToTheFirstPicture": 18.7,
+   "fetched": {
+    "the page and its code": {
+     "files": 93,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 77.3
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 77.3,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 64,
+      "MB": 27.1
+     },
+     "photographs at 1,024": {
+      "files": 20,
+      "MB": 5.8
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    },
+    "list": [
+     "dive/models/_info.json 0.01 MB",
+     "dive/models/coral/acropora-cervicornis.lod0.glb 0.97 MB",
+     "dive/models/coral/acropora-cervicornis.lod1.glb 0.27 MB",
+     "dive/models/coral/acropora-cervicornis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-cervicornis.lod3.glb 0.02 MB",
+     "dive/models/coral/acropora-cervicornis_c.webp 0.18 MB",
+     "dive/models/coral/acropora-cervicornis_n.webp 0.35 MB",
+     "dive/models/coral/acropora-pagoensis.lod0.glb 0.90 MB",
+     "dive/models/coral/acropora-pagoensis.lod1.glb 0.24 MB",
+     "dive/models/coral/acropora-pagoensis.lod2.glb 0.06 MB",
+     "dive/models/coral/acropora-pagoensis.lod3.glb 0.01 MB",
+     "dive/models/coral/acropora-pagoensis_c.webp 0.17 MB",
+     "dive/models/coral/acropora-pagoensis_n.webp 0.28 MB",
+     "dive/models/coral/acropora-tutuilensis.lod0.glb 0.97 MB",
+     "dive/models/coral/acropora-tutuilensis.lod1.glb 0.27 MB",
+     "dive/models/coral/acropora-tutuilensis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-tutuilensis.lod3.glb 0.03 MB",
+     "dive/models/coral/acropora-tutuilensis_c.webp 0.19 MB",
+     "dive/models/coral/acropora-tutuilensis_n.webp 0.35 MB",
+     "dive/models/coral/agaricia-lamarcki.lod0.glb 0.71 MB",
+     "dive/models/coral/agaricia-lamarcki.lod1.glb 0.16 MB",
+     "dive/models/coral/agaricia-lamarcki.lod2.glb 0.03 MB",
+     "dive/models/coral/agaricia-lamarcki.lod3.glb 0.01 MB",
+     "dive/models/coral/agaricia-lamarcki_c.webp 0.14 MB",
+     "dive/models/coral/agaricia-lamarcki_n.webp 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod0.glb 0.80 MB",
+     "dive/models/coral/astreopora-tabulata.lod1.glb 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod2.glb 0.05 MB",
+     "dive/models/coral/astreopora-tabulata.lod3.glb 0.01 MB",
+     "dive/models/coral/astreopora-tabulata_c.webp 0.18 MB",
+     "dive/models/coral/astreopora-tabulata_n.webp 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod0.glb 0.91 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod1.glb 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod2.glb 0.06 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod3.glb 0.03 MB",
+     "dive/models/coral/diploria-labyrinthiformis_c.webp 0.22 MB",
+     "dive/models/coral/diploria-labyrinthiformis_n.webp 0.42 MB",
+     "dive/models/coral/echinopora-reflexa.lod0.glb 0.81 MB",
+     "dive/models/coral/echinopora-reflexa.lod1.glb 0.21 MB",
+     "dive/models/coral/echinopora-reflexa.lod2.glb 0.05 MB",
+     "dive/models/coral/echinopora-reflexa.lod3.glb 0.03 MB",
+     "dive/models/coral/echinopora-reflexa_c.webp 0.15 MB",
+     "dive/models/coral/echinopora-reflexa_n.webp 0.27 MB",
+     "dive/models/coral/favia-matthaii.lod0.glb 0.91 MB",
+     "dive/models/coral/favia-matthaii.lod1.glb 0.25 MB",
+     "dive/models/coral/favia-matthaii.lod2.glb 0.06 MB",
+     "dive/models/coral/favia-matthaii.lod3.glb 0.02 MB",
+     "dive/models/coral/favia-matthaii_c.webp 0.21 MB",
+     "dive/models/coral/favia-matthaii_n.webp 0.35 MB",
+     "dive/models/coral/fungia-crassa.lod0.glb 1.10 MB",
+     "dive/models/coral/fungia-crassa.lod1.glb 0.32 MB",
+     "dive/models/coral/fungia-crassa.lod2.glb 0.12 MB",
+     "dive/models/coral/fungia-crassa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-crassa_c.webp 0.25 MB",
+     "dive/models/coral/fungia-crassa_n.webp 0.48 MB",
+     "dive/models/coral/fungia-papillosa.lod0.glb 1.18 MB",
+     "dive/models/coral/fungia-papillosa.lod1.glb 0.36 MB",
+     "dive/models/coral/fungia-papillosa.lod2.glb 0.02 MB",
+     "dive/models/coral/fungia-papillosa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-papillosa_c.webp 0.26 MB",
+     "dive/models/coral/fungia-papillosa_n.webp 0.45 MB",
+     "dive/models/coral/goniastrea-favulus.lod0.glb 0.97 MB",
+     "dive/models/coral/goniastrea-favulus.lod1.glb 0.29 MB",
+     "dive/models/coral/goniastrea-favulus.lod2.glb 0.11 MB",
+     "dive/models/coral/goniastrea-favulus.lod3.glb 0.00 MB",
+     "dive/models/coral/goniastrea-favulus_c.webp 0.23 MB",
+     "dive/models/coral/goniastrea-favulus_n.webp 0.43 MB",
+     "dive/models/coral/goniopora-columna.lod0.glb 0.79 MB",
+     "dive/models/coral/goniopora-columna.lod1.glb 0.20 MB",
+     "dive/models/coral/goniopora-columna.lod2.glb 0.05 MB",
+     "dive/models/coral/goniopora-columna.lod3.glb 0.01 MB",
+     "dive/models/coral/goniopora-columna_c.webp 0.17 MB",
+     "dive/models/coral/goniopora-columna_n.webp 0.27 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod0.glb 0.82 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod1.glb 0.21 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod2.glb 0.05 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod3.glb 0.01 MB",
+     "dive/models/coral/lobophyllia-wellsi_c.webp 0.18 MB",
+     "dive/models/coral/lobophyllia-wellsi_n.webp 0.31 MB",
+     "dive/models/coral/madracis-auretenra.lod0.glb 0.80 MB",
+     "dive/models/coral/madracis-auretenra.lod1.glb 0.20 MB",
+     "dive/models/coral/madracis-auretenra.lod2.glb 0.05 MB",
+     "dive/models/coral/madracis-auretenra.lod3.glb 0.01 MB",
+     "dive/models/coral/madracis-auretenra_c.webp 0.18 MB",
+     "dive/models/coral/madracis-auretenra_n.webp 0.15 MB",
+     "dive/models/coral/meandrina-meandrites.lod0.glb 0.99 MB",
+     "dive/models/coral/meandrina-meandrites.lod1.glb 0.28 MB",
+     "dive/models/coral/meandrina-meandrites.lod2.glb 0.06 MB",
+     "dive/models/coral/meandrina-meandrites.lod3.glb 0.00 MB",
+     "dive/models/coral/meandrina-meandrites_c.webp 0.30 MB",
+     "dive/models/coral/meandrina-meandrites_n.webp 0.49 MB",
+     "dive/models/coral/merulina-rigida.lod0.glb 1.06 MB",
+     "dive/models/coral/merulina-rigida.lod1.glb 0.32 MB",
+     "dive/models/coral/merulina-rigida.lod2.glb 0.02 MB",
+     "dive/models/coral/merulina-rigida.lod3.glb 0.00 MB",
+     "dive/models/coral/merulina-rigida_c.webp 0.20 MB",
+     "dive/models/coral/merulina-rigida_n.webp 0.37 MB",
+     "dive/models/coral/millepora-alcicornis.lod0.glb 1.20 MB",
+     "dive/models/coral/millepora-alcicornis.lod1.glb 0.36 MB",
+     "dive/models/coral/millepora-alcicornis.lod2.glb 0.02 MB",
+     "dive/models/coral/millepora-alcicornis.lod3.glb 0.00 MB",
+     "dive/models/coral/millepora-alcicornis_c.webp 0.23 MB",
+     "dive/models/coral/millepora-alcicornis_n.webp 0.35 MB",
+     "dive/models/coral/montipora-danae.lod0.glb 0.81 MB",
+     "dive/models/coral/montipora-danae.lod1.glb 0.21 MB",
+     "dive/models/coral/montipora-danae.lod2.glb 0.05 MB",
+     "dive/models/coral/montipora-danae.lod3.glb 0.02 MB",
+     "dive/models/coral/montipora-danae_c.webp 0.15 MB",
+     "dive/models/coral/montipora-danae_n.webp 0.21 MB",
+     "dive/models/coral/mussa-costata.lod0.glb 0.92 MB",
+     "dive/models/coral/mussa-costata.lod1.glb 0.25 MB",
+     "dive/models/coral/mussa-costata.lod2.glb 0.06 MB",
+     "dive/models/coral/mussa-costata.lod3.glb 0.01 MB",
+     "dive/models/coral/mussa-costata_c.webp 0.17 MB",
+     "dive/models/coral/mussa-costata_n.webp 0.29 MB",
+     "dive/models/coral/pachyseris-torresiana.lod0.glb 0.76 MB",
+     "dive/models/coral/pachyseris-torresiana.lod1.glb 0.19 MB",
+     "dive/models/coral/pachyseris-torresiana.lod2.glb 0.05 MB",
+     "dive/models/coral/pachyseris-torresiana.lod3.glb 0.01 MB",
+     "dive/models/coral/pachyseris-torresiana_c.webp 0.16 MB",
+     "dive/models/coral/pachyseris-torresiana_n.webp 0.26 MB",
+     "dive/models/coral/pavona-cactus.lod0.glb 0.88 MB",
+     "dive/models/coral/pavona-cactus.lod1.glb 0.23 MB",
+     "dive/models/coral/pavona-cactus.lod2.glb 0.06 MB",
+     "dive/models/coral/pavona-cactus.lod3.glb 0.00 MB",
+     "dive/models/coral/pavona-cactus_c.webp 0.16 MB",
+     "dive/models/coral/pavona-cactus_n.webp 0.29 MB",
+     "dive/models/coral/pocillopora-danae.lod0.glb 0.94 MB",
+     "dive/models/coral/pocillopora-danae.lod1.glb 0.26 MB",
+     "dive/models/coral/pocillopora-danae.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-danae.lod3.glb 0.01 MB",
+     "dive/models/coral/pocillopora-danae_c.webp 0.17 MB",
+     "dive/models/coral/pocillopora-danae_n.webp 0.35 MB",
+     "dive/models/coral/pocillopora-nobilis.lod0.glb 0.90 MB",
+     "dive/models/coral/pocillopora-nobilis.lod1.glb 0.25 MB",
+     "dive/models/coral/pocillopora-nobilis.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-nobilis.lod3.glb 0.02 MB",
+     "dive/models/coral/pocillopora-nobilis_c.webp 0.20 MB",
+     "dive/models/coral/pocillopora-nobilis_n.webp 0.45 MB",
+     "dive/models/coral/porites-andrewsi.lod0.glb 0.77 MB",
+     "dive/models/coral/porites-andrewsi.lod1.glb 0.19 MB",
+     "dive/models/coral/porites-andrewsi.lod2.glb 0.05 MB",
+     "dive/models/coral/porites-andrewsi.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-andrewsi_c.webp 0.13 MB",
+     "dive/models/coral/porites-andrewsi_n.webp 0.22 MB",
+     "dive/models/coral/porites-evermanni.lod0.glb 0.71 MB",
+     "dive/models/coral/porites-evermanni.lod1.glb 0.16 MB",
+     "dive/models/coral/porites-evermanni.lod2.glb 0.04 MB",
+     "dive/models/coral/porites-evermanni.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-evermanni_c.webp 0.15 MB",
+     "dive/models/coral/porites-evermanni_n.webp 0.18 MB",
+     "dive/models/coral/seriatopora-hystrix.lod0.glb 0.92 MB",
+     "dive/models/coral/seriatopora-hystrix.lod1.glb 0.27 MB",
+     "dive/models/coral/seriatopora-hystrix.lod2.glb 0.12 MB",
+     "dive/models/coral/seriatopora-hystrix.lod3.glb 0.00 MB",
+     "dive/models/coral/seriatopora-hystrix_c.webp 0.17 MB",
+     "dive/models/coral/seriatopora-hystrix_n.webp 0.30 MB",
+     "dive/models/coral/tubipora-musica.lod0.glb 1.02 MB",
+     "dive/models/coral/tubipora-musica.lod1.glb 0.28 MB",
+     "dive/models/coral/tubipora-musica.lod2.glb 0.07 MB",
+     "dive/models/coral/tubipora-musica.lod3.glb 0.03 MB",
+     "dive/models/coral/tubipora-musica_c.webp 0.16 MB",
+     "dive/models/coral/tubipora-musica_n.webp 0.36 MB",
+     "dive/models/rock/boulder_01.lod0.glb 0.95 MB",
+     "dive/models/rock/boulder_01.lod1.glb 0.22 MB",
+     "dive/models/rock/boulder_01.lod2.glb 0.05 MB",
+     "dive/models/rock/boulder_01_c.1k.webp 0.26 MB",
+     "dive/models/rock/boulder_01_n.1k.webp 0.48 MB",
+     "dive/models/rock/coast_land_rocks_03.lod0.glb 0.94 MB",
+     "dive/models/rock/coast_land_rocks_03.lod1.glb 0.22 MB",
+     "dive/models/rock/coast_land_rocks_03.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_03_c.1k.webp 0.19 MB",
+     "dive/models/rock/coast_land_rocks_03_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_land_rocks_04.lod0.glb 0.90 MB",
+     "dive/models/rock/coast_land_rocks_04.lod1.glb 0.20 MB",
+     "dive/models/rock/coast_land_rocks_04.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_04_c.1k.webp 0.24 MB",
+     "dive/models/rock/coast_land_rocks_04_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_rocks_05.lod0.glb 0.97 MB",
+     "dive/models/rock/coast_rocks_05.lod1.glb 0.23 MB",
+     "dive/models/rock/coast_rocks_05.lod2.glb 0.05 MB",
+     "dive/models/rock/coast_rocks_05_c.1k.webp 0.23 MB",
+     "dive/models/rock/coast_rocks_05_n.1k.webp 0.57 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod0.glb 0.94 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod1.glb 0.21 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod2.glb 0.04 MB",
+     "dive/models/rock/namaqualand_boulder_02_c.1k.webp 0.25 MB",
+     "dive/models/rock/namaqualand_boulder_02_n.1k.webp 0.39 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod0.glb 0.98 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod1.glb 0.23 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod2.glb 0.05 MB",
+     "dive/models/rock/namaqualand_cliff_02_c.1k.webp 0.16 MB",
+     "dive/models/rock/namaqualand_cliff_02_n.1k.webp 0.41 MB",
+     "dive/models/rock/rock_09.lod0.glb 0.27 MB",
+     "dive/models/rock/rock_09.lod1.glb 0.18 MB",
+     "dive/models/rock/rock_09.lod2.glb 0.03 MB",
+     "dive/models/rock/rock_09_c.1k.webp 0.11 MB",
+     "dive/models/rock/rock_09_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_01.lod0.glb 0.91 MB",
+     "dive/models/rock/rock_moss_set_01.lod1.glb 0.20 MB",
+     "dive/models/rock/rock_moss_set_01.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_01_c.1k.webp 0.12 MB",
+     "dive/models/rock/rock_moss_set_01_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_02.lod0.glb 0.88 MB",
+     "dive/models/rock/rock_moss_set_02.lod1.glb 0.19 MB",
+     "dive/models/rock/rock_moss_set_02.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_02_c.1k.webp 0.15 MB",
+     "dive/models/rock/rock_moss_set_02_n.1k.webp 0.30 MB",
+     "dive/models/rock/sand_rocks_small_01.lod0.glb 0.99 MB",
+     "dive/models/rock/sand_rocks_small_01.lod1.glb 0.23 MB",
+     "dive/models/rock/sand_rocks_small_01.lod2.glb 0.05 MB",
+     "dive/models/rock/sand_rocks_small_01_c.1k.webp 0.16 MB",
+     "dive/models/rock/sand_rocks_small_01_n.1k.webp 0.40 MB",
+     "dive/tex/aerial_beach_01_c.webp 0.50 MB",
+     "dive/tex/aerial_beach_01_n.webp 0.82 MB",
+     "dive/tex/coral_mud_01_c.webp 1.39 MB",
+     "dive/tex/coral_mud_01_n.webp 1.42 MB",
+     "dive/tex/sandstone_blocks_05_c.webp 1.01 MB",
+     "dive/tex/sandstone_blocks_05_n.webp 1.80 MB",
+     "dive/tex/shell_floor_01_c.webp 1.32 MB",
+     "dive/tex/shell_floor_01_n.webp 2.19 MB",
+     "dive/tex/white_plaster_02_c.webp 1.33 MB",
+     "dive/tex/white_plaster_02_n.webp 1.58 MB"
+    ]
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 17808905,
+     "drawCalls": 379,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 15165911,
+     "drawCalls": 342,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 13393774,
+     "drawCalls": 287,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 14776162,
+     "drawCalls": 328,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 13668440,
+     "drawCalls": 298,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 85.9,
+    "medianMs": 8.4,
+    "p95Ms": 17,
+    "p99Ms": 17.4,
+    "worstMs": 25,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 1289,
+      "totalMs": 8,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 1289,
+      "totalMs": 7,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 1289,
+      "totalMs": 1,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 1289,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 1289,
+      "totalMs": 3095,
+      "worstMs": 2.9
+     },
+     "draw": {
+      "count": 1289,
+      "totalMs": 4218,
+      "worstMs": 4.3
+     },
+     "draw: seabed made": {
+      "count": 1289,
+      "totalMs": 17,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 1289,
+      "totalMs": 249,
+      "worstMs": 0.4
+     },
+     "draw: the picture": {
+      "count": 1289,
+      "totalMs": 3918,
+      "worstMs": 4
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 325088,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 420200,
+     "shadowed": 0,
+     "draws": 36
+    },
+    "motes": {
+     "triangles": 18000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 404040,
+     "shadowed": 404040,
+     "draws": 57
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1137453,
+     "shadowed": 1137453,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 490612,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 2231986,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: coral, fineness 4": {
+     "triangles": 1209613,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 164688,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 932,
+   "reef": {
+    "rocks": 3053,
+    "crust": {
+     "fine": 32,
+     "coarse": 87,
+     "fineShown": 19,
+     "coarseShown": 57,
+     "triangles": 507006,
+     "made": 159,
+     "slowestMs": 68,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5698,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "balanced": {
+   "secondsToTheFirstPicture": 13.5,
+   "fetched": {
+    "the page and its code": {
+     "files": 93,
+     "MB": 15.5
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.3
+    },
+    "photographs and scans": {
+     "files": 223,
+     "MB": 67.8
+    }
+   },
+   "photographsAndScans": {
+    "files": 223,
+    "MB": 67.8,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 54,
+      "MB": 13.7
+     },
+     "photographs at 1,024": {
+      "files": 30,
+      "MB": 9.6
+     },
+     "shapes, finest (lod0)": {
+      "files": 37,
+      "MB": 33.2
+     },
+     "shapes, lod1": {
+      "files": 37,
+      "MB": 8.8
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    },
+    "list": [
+     "dive/models/_info.json 0.01 MB",
+     "dive/models/coral/acropora-cervicornis.lod0.glb 0.97 MB",
+     "dive/models/coral/acropora-cervicornis.lod1.glb 0.27 MB",
+     "dive/models/coral/acropora-cervicornis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-cervicornis.lod3.glb 0.02 MB",
+     "dive/models/coral/acropora-cervicornis_c.webp 0.18 MB",
+     "dive/models/coral/acropora-cervicornis_n.webp 0.35 MB",
+     "dive/models/coral/acropora-pagoensis.lod0.glb 0.90 MB",
+     "dive/models/coral/acropora-pagoensis.lod1.glb 0.24 MB",
+     "dive/models/coral/acropora-pagoensis.lod2.glb 0.06 MB",
+     "dive/models/coral/acropora-pagoensis.lod3.glb 0.01 MB",
+     "dive/models/coral/acropora-pagoensis_c.webp 0.17 MB",
+     "dive/models/coral/acropora-pagoensis_n.webp 0.28 MB",
+     "dive/models/coral/acropora-tutuilensis.lod0.glb 0.97 MB",
+     "dive/models/coral/acropora-tutuilensis.lod1.glb 0.27 MB",
+     "dive/models/coral/acropora-tutuilensis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-tutuilensis.lod3.glb 0.03 MB",
+     "dive/models/coral/acropora-tutuilensis_c.webp 0.19 MB",
+     "dive/models/coral/acropora-tutuilensis_n.webp 0.35 MB",
+     "dive/models/coral/agaricia-lamarcki.lod0.glb 0.71 MB",
+     "dive/models/coral/agaricia-lamarcki.lod1.glb 0.16 MB",
+     "dive/models/coral/agaricia-lamarcki.lod2.glb 0.03 MB",
+     "dive/models/coral/agaricia-lamarcki.lod3.glb 0.01 MB",
+     "dive/models/coral/agaricia-lamarcki_c.webp 0.14 MB",
+     "dive/models/coral/agaricia-lamarcki_n.webp 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod0.glb 0.80 MB",
+     "dive/models/coral/astreopora-tabulata.lod1.glb 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod2.glb 0.05 MB",
+     "dive/models/coral/astreopora-tabulata.lod3.glb 0.01 MB",
+     "dive/models/coral/astreopora-tabulata_c.webp 0.18 MB",
+     "dive/models/coral/astreopora-tabulata_n.webp 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod0.glb 0.91 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod1.glb 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod2.glb 0.06 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod3.glb 0.03 MB",
+     "dive/models/coral/diploria-labyrinthiformis_c.webp 0.22 MB",
+     "dive/models/coral/diploria-labyrinthiformis_n.webp 0.42 MB",
+     "dive/models/coral/echinopora-reflexa.lod0.glb 0.81 MB",
+     "dive/models/coral/echinopora-reflexa.lod1.glb 0.21 MB",
+     "dive/models/coral/echinopora-reflexa.lod2.glb 0.05 MB",
+     "dive/models/coral/echinopora-reflexa.lod3.glb 0.03 MB",
+     "dive/models/coral/echinopora-reflexa_c.webp 0.15 MB",
+     "dive/models/coral/echinopora-reflexa_n.webp 0.27 MB",
+     "dive/models/coral/favia-matthaii.lod0.glb 0.91 MB",
+     "dive/models/coral/favia-matthaii.lod1.glb 0.25 MB",
+     "dive/models/coral/favia-matthaii.lod2.glb 0.06 MB",
+     "dive/models/coral/favia-matthaii.lod3.glb 0.02 MB",
+     "dive/models/coral/favia-matthaii_c.webp 0.21 MB",
+     "dive/models/coral/favia-matthaii_n.webp 0.35 MB",
+     "dive/models/coral/fungia-crassa.lod0.glb 1.10 MB",
+     "dive/models/coral/fungia-crassa.lod1.glb 0.32 MB",
+     "dive/models/coral/fungia-crassa.lod2.glb 0.12 MB",
+     "dive/models/coral/fungia-crassa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-crassa_c.webp 0.25 MB",
+     "dive/models/coral/fungia-crassa_n.webp 0.48 MB",
+     "dive/models/coral/fungia-papillosa.lod0.glb 1.18 MB",
+     "dive/models/coral/fungia-papillosa.lod1.glb 0.36 MB",
+     "dive/models/coral/fungia-papillosa.lod2.glb 0.02 MB",
+     "dive/models/coral/fungia-papillosa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-papillosa_c.webp 0.26 MB",
+     "dive/models/coral/fungia-papillosa_n.webp 0.45 MB",
+     "dive/models/coral/goniastrea-favulus.lod0.glb 0.97 MB",
+     "dive/models/coral/goniastrea-favulus.lod1.glb 0.29 MB",
+     "dive/models/coral/goniastrea-favulus.lod2.glb 0.11 MB",
+     "dive/models/coral/goniastrea-favulus.lod3.glb 0.00 MB",
+     "dive/models/coral/goniastrea-favulus_c.webp 0.23 MB",
+     "dive/models/coral/goniastrea-favulus_n.webp 0.43 MB",
+     "dive/models/coral/goniopora-columna.lod0.glb 0.79 MB",
+     "dive/models/coral/goniopora-columna.lod1.glb 0.20 MB",
+     "dive/models/coral/goniopora-columna.lod2.glb 0.05 MB",
+     "dive/models/coral/goniopora-columna.lod3.glb 0.01 MB",
+     "dive/models/coral/goniopora-columna_c.webp 0.17 MB",
+     "dive/models/coral/goniopora-columna_n.webp 0.27 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod0.glb 0.82 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod1.glb 0.21 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod2.glb 0.05 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod3.glb 0.01 MB",
+     "dive/models/coral/lobophyllia-wellsi_c.webp 0.18 MB",
+     "dive/models/coral/lobophyllia-wellsi_n.webp 0.31 MB",
+     "dive/models/coral/madracis-auretenra.lod0.glb 0.80 MB",
+     "dive/models/coral/madracis-auretenra.lod1.glb 0.20 MB",
+     "dive/models/coral/madracis-auretenra.lod2.glb 0.05 MB",
+     "dive/models/coral/madracis-auretenra.lod3.glb 0.01 MB",
+     "dive/models/coral/madracis-auretenra_c.webp 0.18 MB",
+     "dive/models/coral/madracis-auretenra_n.webp 0.15 MB",
+     "dive/models/coral/meandrina-meandrites.lod0.glb 0.99 MB",
+     "dive/models/coral/meandrina-meandrites.lod1.glb 0.28 MB",
+     "dive/models/coral/meandrina-meandrites.lod2.glb 0.06 MB",
+     "dive/models/coral/meandrina-meandrites.lod3.glb 0.00 MB",
+     "dive/models/coral/meandrina-meandrites_c.webp 0.30 MB",
+     "dive/models/coral/meandrina-meandrites_n.webp 0.49 MB",
+     "dive/models/coral/merulina-rigida.lod0.glb 1.06 MB",
+     "dive/models/coral/merulina-rigida.lod1.glb 0.32 MB",
+     "dive/models/coral/merulina-rigida.lod2.glb 0.02 MB",
+     "dive/models/coral/merulina-rigida.lod3.glb 0.00 MB",
+     "dive/models/coral/merulina-rigida_c.webp 0.20 MB",
+     "dive/models/coral/merulina-rigida_n.webp 0.37 MB",
+     "dive/models/coral/millepora-alcicornis.lod0.glb 1.20 MB",
+     "dive/models/coral/millepora-alcicornis.lod1.glb 0.36 MB",
+     "dive/models/coral/millepora-alcicornis.lod2.glb 0.02 MB",
+     "dive/models/coral/millepora-alcicornis.lod3.glb 0.00 MB",
+     "dive/models/coral/millepora-alcicornis_c.webp 0.23 MB",
+     "dive/models/coral/millepora-alcicornis_n.webp 0.35 MB",
+     "dive/models/coral/montipora-danae.lod0.glb 0.81 MB",
+     "dive/models/coral/montipora-danae.lod1.glb 0.21 MB",
+     "dive/models/coral/montipora-danae.lod2.glb 0.05 MB",
+     "dive/models/coral/montipora-danae.lod3.glb 0.02 MB",
+     "dive/models/coral/montipora-danae_c.webp 0.15 MB",
+     "dive/models/coral/montipora-danae_n.webp 0.21 MB",
+     "dive/models/coral/mussa-costata.lod0.glb 0.92 MB",
+     "dive/models/coral/mussa-costata.lod1.glb 0.25 MB",
+     "dive/models/coral/mussa-costata.lod2.glb 0.06 MB",
+     "dive/models/coral/mussa-costata.lod3.glb 0.01 MB",
+     "dive/models/coral/mussa-costata_c.webp 0.17 MB",
+     "dive/models/coral/mussa-costata_n.webp 0.29 MB",
+     "dive/models/coral/pachyseris-torresiana.lod0.glb 0.76 MB",
+     "dive/models/coral/pachyseris-torresiana.lod1.glb 0.19 MB",
+     "dive/models/coral/pachyseris-torresiana.lod2.glb 0.05 MB",
+     "dive/models/coral/pachyseris-torresiana.lod3.glb 0.01 MB",
+     "dive/models/coral/pachyseris-torresiana_c.webp 0.16 MB",
+     "dive/models/coral/pachyseris-torresiana_n.webp 0.26 MB",
+     "dive/models/coral/pavona-cactus.lod0.glb 0.88 MB",
+     "dive/models/coral/pavona-cactus.lod1.glb 0.23 MB",
+     "dive/models/coral/pavona-cactus.lod2.glb 0.06 MB",
+     "dive/models/coral/pavona-cactus.lod3.glb 0.00 MB",
+     "dive/models/coral/pavona-cactus_c.webp 0.16 MB",
+     "dive/models/coral/pavona-cactus_n.webp 0.29 MB",
+     "dive/models/coral/pocillopora-danae.lod0.glb 0.94 MB",
+     "dive/models/coral/pocillopora-danae.lod1.glb 0.26 MB",
+     "dive/models/coral/pocillopora-danae.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-danae.lod3.glb 0.01 MB",
+     "dive/models/coral/pocillopora-danae_c.webp 0.17 MB",
+     "dive/models/coral/pocillopora-danae_n.webp 0.35 MB",
+     "dive/models/coral/pocillopora-nobilis.lod0.glb 0.90 MB",
+     "dive/models/coral/pocillopora-nobilis.lod1.glb 0.25 MB",
+     "dive/models/coral/pocillopora-nobilis.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-nobilis.lod3.glb 0.02 MB",
+     "dive/models/coral/pocillopora-nobilis_c.webp 0.20 MB",
+     "dive/models/coral/pocillopora-nobilis_n.webp 0.45 MB",
+     "dive/models/coral/porites-andrewsi.lod0.glb 0.77 MB",
+     "dive/models/coral/porites-andrewsi.lod1.glb 0.19 MB",
+     "dive/models/coral/porites-andrewsi.lod2.glb 0.05 MB",
+     "dive/models/coral/porites-andrewsi.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-andrewsi_c.webp 0.13 MB",
+     "dive/models/coral/porites-andrewsi_n.webp 0.22 MB",
+     "dive/models/coral/porites-evermanni.lod0.glb 0.71 MB",
+     "dive/models/coral/porites-evermanni.lod1.glb 0.16 MB",
+     "dive/models/coral/porites-evermanni.lod2.glb 0.04 MB",
+     "dive/models/coral/porites-evermanni.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-evermanni_c.webp 0.15 MB",
+     "dive/models/coral/porites-evermanni_n.webp 0.18 MB",
+     "dive/models/coral/seriatopora-hystrix.lod0.glb 0.92 MB",
+     "dive/models/coral/seriatopora-hystrix.lod1.glb 0.27 MB",
+     "dive/models/coral/seriatopora-hystrix.lod2.glb 0.12 MB",
+     "dive/models/coral/seriatopora-hystrix.lod3.glb 0.00 MB",
+     "dive/models/coral/seriatopora-hystrix_c.webp 0.17 MB",
+     "dive/models/coral/seriatopora-hystrix_n.webp 0.30 MB",
+     "dive/models/coral/tubipora-musica.lod0.glb 1.02 MB",
+     "dive/models/coral/tubipora-musica.lod1.glb 0.28 MB",
+     "dive/models/coral/tubipora-musica.lod2.glb 0.07 MB",
+     "dive/models/coral/tubipora-musica.lod3.glb 0.03 MB",
+     "dive/models/coral/tubipora-musica_c.webp 0.16 MB",
+     "dive/models/coral/tubipora-musica_n.webp 0.36 MB",
+     "dive/models/rock/boulder_01.lod0.glb 0.95 MB",
+     "dive/models/rock/boulder_01.lod1.glb 0.22 MB",
+     "dive/models/rock/boulder_01.lod2.glb 0.05 MB",
+     "dive/models/rock/boulder_01_c.1k.webp 0.26 MB",
+     "dive/models/rock/boulder_01_n.1k.webp 0.48 MB",
+     "dive/models/rock/coast_land_rocks_03.lod0.glb 0.94 MB",
+     "dive/models/rock/coast_land_rocks_03.lod1.glb 0.22 MB",
+     "dive/models/rock/coast_land_rocks_03.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_03_c.1k.webp 0.19 MB",
+     "dive/models/rock/coast_land_rocks_03_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_land_rocks_04.lod0.glb 0.90 MB",
+     "dive/models/rock/coast_land_rocks_04.lod1.glb 0.20 MB",
+     "dive/models/rock/coast_land_rocks_04.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_04_c.1k.webp 0.24 MB",
+     "dive/models/rock/coast_land_rocks_04_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_rocks_05.lod0.glb 0.97 MB",
+     "dive/models/rock/coast_rocks_05.lod1.glb 0.23 MB",
+     "dive/models/rock/coast_rocks_05.lod2.glb 0.05 MB",
+     "dive/models/rock/coast_rocks_05_c.1k.webp 0.23 MB",
+     "dive/models/rock/coast_rocks_05_n.1k.webp 0.57 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod0.glb 0.94 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod1.glb 0.21 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod2.glb 0.04 MB",
+     "dive/models/rock/namaqualand_boulder_02_c.1k.webp 0.25 MB",
+     "dive/models/rock/namaqualand_boulder_02_n.1k.webp 0.39 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod0.glb 0.98 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod1.glb 0.23 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod2.glb 0.05 MB",
+     "dive/models/rock/namaqualand_cliff_02_c.1k.webp 0.16 MB",
+     "dive/models/rock/namaqualand_cliff_02_n.1k.webp 0.41 MB",
+     "dive/models/rock/rock_09.lod0.glb 0.27 MB",
+     "dive/models/rock/rock_09.lod1.glb 0.18 MB",
+     "dive/models/rock/rock_09.lod2.glb 0.03 MB",
+     "dive/models/rock/rock_09_c.1k.webp 0.11 MB",
+     "dive/models/rock/rock_09_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_01.lod0.glb 0.91 MB",
+     "dive/models/rock/rock_moss_set_01.lod1.glb 0.20 MB",
+     "dive/models/rock/rock_moss_set_01.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_01_c.1k.webp 0.12 MB",
+     "dive/models/rock/rock_moss_set_01_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_02.lod0.glb 0.88 MB",
+     "dive/models/rock/rock_moss_set_02.lod1.glb 0.19 MB",
+     "dive/models/rock/rock_moss_set_02.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_02_c.1k.webp 0.15 MB",
+     "dive/models/rock/rock_moss_set_02_n.1k.webp 0.30 MB",
+     "dive/models/rock/sand_rocks_small_01.lod0.glb 0.99 MB",
+     "dive/models/rock/sand_rocks_small_01.lod1.glb 0.23 MB",
+     "dive/models/rock/sand_rocks_small_01.lod2.glb 0.05 MB",
+     "dive/models/rock/sand_rocks_small_01_c.1k.webp 0.16 MB",
+     "dive/models/rock/sand_rocks_small_01_n.1k.webp 0.40 MB",
+     "dive/tex/aerial_beach_01_c.1k.webp 0.11 MB",
+     "dive/tex/aerial_beach_01_n.1k.webp 0.32 MB",
+     "dive/tex/coral_mud_01_c.1k.webp 0.39 MB",
+     "dive/tex/coral_mud_01_n.1k.webp 0.50 MB",
+     "dive/tex/sandstone_blocks_05_c.1k.webp 0.30 MB",
+     "dive/tex/sandstone_blocks_05_n.1k.webp 0.51 MB",
+     "dive/tex/shell_floor_01_c.1k.webp 0.41 MB",
+     "dive/tex/shell_floor_01_n.1k.webp 0.63 MB",
+     "dive/tex/white_plaster_02_c.1k.webp 0.31 MB",
+     "dive/tex/white_plaster_02_n.1k.webp 0.36 MB"
+    ]
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 15337041,
+     "drawCalls": 368,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 12937104,
+     "drawCalls": 333,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 11429174,
+     "drawCalls": 278,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 12595304,
+     "drawCalls": 323,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 11709405,
+     "drawCalls": 289,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 115.6,
+    "medianMs": 8.3,
+    "p95Ms": 9.4,
+    "p99Ms": 16.8,
+    "worstMs": 17.7,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 1735,
+      "totalMs": 9,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 1735,
+      "totalMs": 11,
+      "worstMs": 0.2
+     },
+     "reef: crust looked over": {
+      "count": 1735,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 1735,
+      "totalMs": 4,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 1735,
+      "totalMs": 2186,
+      "worstMs": 2.1
+     },
+     "draw": {
+      "count": 1735,
+      "totalMs": 5604,
+      "worstMs": 4.6
+     },
+     "draw: seabed made": {
+      "count": 1735,
+      "totalMs": 12,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 1735,
+      "totalMs": 330,
+      "worstMs": 0.5
+     },
+     "draw: the picture": {
+      "count": 1735,
+      "totalMs": 5223,
+      "worstMs": 4.3
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 169056,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 391200,
+     "shadowed": 0,
+     "draws": 16
+    },
+    "motes": {
+     "triangles": 10000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 382108,
+     "shadowed": 382108,
+     "draws": 55
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 1127904,
+     "shadowed": 1127904,
+     "draws": 6
+    },
+    "reef: rock, fineness 2": {
+     "triangles": 1132655,
+     "shadowed": 1132655,
+     "draws": 9
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 119998,
+     "shadowed": 119998,
+     "draws": 3
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 30000,
+     "shadowed": 30000,
+     "draws": 3
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 469796,
+     "shadowed": 0,
+     "draws": 23
+    },
+    "reef: coral, fineness 3": {
+     "triangles": 1801226,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: coral, fineness 4": {
+     "triangles": 479321,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 47856,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 59010,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 894,
+   "reef": {
+    "rocks": 2962,
+    "crust": {
+     "fine": 32,
+     "coarse": 77,
+     "fineShown": 19,
+     "coarseShown": 55,
+     "triangles": 485074,
+     "made": 143,
+     "slowestMs": 69,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5038,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  },
+  "low": {
+   "secondsToTheFirstPicture": 12.5,
+   "fetched": {
+    "the page and its code": {
+     "files": 93,
+     "MB": 15.4
+    },
+    "the compiled ocean": {
+     "files": 24,
+     "MB": 1.2
+    },
+    "photographs and scans": {
+     "files": 159,
+     "MB": 27.8
+    }
+   },
+   "photographsAndScans": {
+    "files": 159,
+    "MB": 27.8,
+    "copies": {
+     "photographs at 2,048": {
+      "files": 54,
+      "MB": 13.7
+     },
+     "photographs at 1,024": {
+      "files": 30,
+      "MB": 9.6
+     },
+     "shapes, finest (lod0)": {
+      "files": 0,
+      "MB": 0
+     },
+     "shapes, lod1": {
+      "files": 10,
+      "MB": 2.1
+     },
+     "shapes, lod2": {
+      "files": 37,
+      "MB": 2
+     },
+     "shapes, lod3": {
+      "files": 27,
+      "MB": 0.4
+     },
+     "other shapes and files": {
+      "files": 1,
+      "MB": 0
+     }
+    },
+    "list": [
+     "dive/models/_info.json 0.01 MB",
+     "dive/models/coral/acropora-cervicornis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-cervicornis.lod3.glb 0.02 MB",
+     "dive/models/coral/acropora-cervicornis_c.webp 0.18 MB",
+     "dive/models/coral/acropora-cervicornis_n.webp 0.35 MB",
+     "dive/models/coral/acropora-pagoensis.lod2.glb 0.06 MB",
+     "dive/models/coral/acropora-pagoensis.lod3.glb 0.01 MB",
+     "dive/models/coral/acropora-pagoensis_c.webp 0.17 MB",
+     "dive/models/coral/acropora-pagoensis_n.webp 0.28 MB",
+     "dive/models/coral/acropora-tutuilensis.lod2.glb 0.07 MB",
+     "dive/models/coral/acropora-tutuilensis.lod3.glb 0.03 MB",
+     "dive/models/coral/acropora-tutuilensis_c.webp 0.19 MB",
+     "dive/models/coral/acropora-tutuilensis_n.webp 0.35 MB",
+     "dive/models/coral/agaricia-lamarcki.lod2.glb 0.03 MB",
+     "dive/models/coral/agaricia-lamarcki.lod3.glb 0.01 MB",
+     "dive/models/coral/agaricia-lamarcki_c.webp 0.14 MB",
+     "dive/models/coral/agaricia-lamarcki_n.webp 0.20 MB",
+     "dive/models/coral/astreopora-tabulata.lod2.glb 0.05 MB",
+     "dive/models/coral/astreopora-tabulata.lod3.glb 0.01 MB",
+     "dive/models/coral/astreopora-tabulata_c.webp 0.18 MB",
+     "dive/models/coral/astreopora-tabulata_n.webp 0.25 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod2.glb 0.06 MB",
+     "dive/models/coral/diploria-labyrinthiformis.lod3.glb 0.03 MB",
+     "dive/models/coral/diploria-labyrinthiformis_c.webp 0.22 MB",
+     "dive/models/coral/diploria-labyrinthiformis_n.webp 0.42 MB",
+     "dive/models/coral/echinopora-reflexa.lod2.glb 0.05 MB",
+     "dive/models/coral/echinopora-reflexa.lod3.glb 0.03 MB",
+     "dive/models/coral/echinopora-reflexa_c.webp 0.15 MB",
+     "dive/models/coral/echinopora-reflexa_n.webp 0.27 MB",
+     "dive/models/coral/favia-matthaii.lod2.glb 0.06 MB",
+     "dive/models/coral/favia-matthaii.lod3.glb 0.02 MB",
+     "dive/models/coral/favia-matthaii_c.webp 0.21 MB",
+     "dive/models/coral/favia-matthaii_n.webp 0.35 MB",
+     "dive/models/coral/fungia-crassa.lod2.glb 0.12 MB",
+     "dive/models/coral/fungia-crassa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-crassa_c.webp 0.25 MB",
+     "dive/models/coral/fungia-crassa_n.webp 0.48 MB",
+     "dive/models/coral/fungia-papillosa.lod2.glb 0.02 MB",
+     "dive/models/coral/fungia-papillosa.lod3.glb 0.00 MB",
+     "dive/models/coral/fungia-papillosa_c.webp 0.26 MB",
+     "dive/models/coral/fungia-papillosa_n.webp 0.45 MB",
+     "dive/models/coral/goniastrea-favulus.lod2.glb 0.11 MB",
+     "dive/models/coral/goniastrea-favulus.lod3.glb 0.00 MB",
+     "dive/models/coral/goniastrea-favulus_c.webp 0.23 MB",
+     "dive/models/coral/goniastrea-favulus_n.webp 0.43 MB",
+     "dive/models/coral/goniopora-columna.lod2.glb 0.05 MB",
+     "dive/models/coral/goniopora-columna.lod3.glb 0.01 MB",
+     "dive/models/coral/goniopora-columna_c.webp 0.17 MB",
+     "dive/models/coral/goniopora-columna_n.webp 0.27 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod2.glb 0.05 MB",
+     "dive/models/coral/lobophyllia-wellsi.lod3.glb 0.01 MB",
+     "dive/models/coral/lobophyllia-wellsi_c.webp 0.18 MB",
+     "dive/models/coral/lobophyllia-wellsi_n.webp 0.31 MB",
+     "dive/models/coral/madracis-auretenra.lod2.glb 0.05 MB",
+     "dive/models/coral/madracis-auretenra.lod3.glb 0.01 MB",
+     "dive/models/coral/madracis-auretenra_c.webp 0.18 MB",
+     "dive/models/coral/madracis-auretenra_n.webp 0.15 MB",
+     "dive/models/coral/meandrina-meandrites.lod2.glb 0.06 MB",
+     "dive/models/coral/meandrina-meandrites.lod3.glb 0.00 MB",
+     "dive/models/coral/meandrina-meandrites_c.webp 0.30 MB",
+     "dive/models/coral/meandrina-meandrites_n.webp 0.49 MB",
+     "dive/models/coral/merulina-rigida.lod2.glb 0.02 MB",
+     "dive/models/coral/merulina-rigida.lod3.glb 0.00 MB",
+     "dive/models/coral/merulina-rigida_c.webp 0.20 MB",
+     "dive/models/coral/merulina-rigida_n.webp 0.37 MB",
+     "dive/models/coral/millepora-alcicornis.lod2.glb 0.02 MB",
+     "dive/models/coral/millepora-alcicornis.lod3.glb 0.00 MB",
+     "dive/models/coral/millepora-alcicornis_c.webp 0.23 MB",
+     "dive/models/coral/millepora-alcicornis_n.webp 0.35 MB",
+     "dive/models/coral/montipora-danae.lod2.glb 0.05 MB",
+     "dive/models/coral/montipora-danae.lod3.glb 0.02 MB",
+     "dive/models/coral/montipora-danae_c.webp 0.15 MB",
+     "dive/models/coral/montipora-danae_n.webp 0.21 MB",
+     "dive/models/coral/mussa-costata.lod2.glb 0.06 MB",
+     "dive/models/coral/mussa-costata.lod3.glb 0.01 MB",
+     "dive/models/coral/mussa-costata_c.webp 0.17 MB",
+     "dive/models/coral/mussa-costata_n.webp 0.29 MB",
+     "dive/models/coral/pachyseris-torresiana.lod2.glb 0.05 MB",
+     "dive/models/coral/pachyseris-torresiana.lod3.glb 0.01 MB",
+     "dive/models/coral/pachyseris-torresiana_c.webp 0.16 MB",
+     "dive/models/coral/pachyseris-torresiana_n.webp 0.26 MB",
+     "dive/models/coral/pavona-cactus.lod2.glb 0.06 MB",
+     "dive/models/coral/pavona-cactus.lod3.glb 0.00 MB",
+     "dive/models/coral/pavona-cactus_c.webp 0.16 MB",
+     "dive/models/coral/pavona-cactus_n.webp 0.29 MB",
+     "dive/models/coral/pocillopora-danae.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-danae.lod3.glb 0.01 MB",
+     "dive/models/coral/pocillopora-danae_c.webp 0.17 MB",
+     "dive/models/coral/pocillopora-danae_n.webp 0.35 MB",
+     "dive/models/coral/pocillopora-nobilis.lod2.glb 0.06 MB",
+     "dive/models/coral/pocillopora-nobilis.lod3.glb 0.02 MB",
+     "dive/models/coral/pocillopora-nobilis_c.webp 0.20 MB",
+     "dive/models/coral/pocillopora-nobilis_n.webp 0.45 MB",
+     "dive/models/coral/porites-andrewsi.lod2.glb 0.05 MB",
+     "dive/models/coral/porites-andrewsi.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-andrewsi_c.webp 0.13 MB",
+     "dive/models/coral/porites-andrewsi_n.webp 0.22 MB",
+     "dive/models/coral/porites-evermanni.lod2.glb 0.04 MB",
+     "dive/models/coral/porites-evermanni.lod3.glb 0.01 MB",
+     "dive/models/coral/porites-evermanni_c.webp 0.15 MB",
+     "dive/models/coral/porites-evermanni_n.webp 0.18 MB",
+     "dive/models/coral/seriatopora-hystrix.lod2.glb 0.12 MB",
+     "dive/models/coral/seriatopora-hystrix.lod3.glb 0.00 MB",
+     "dive/models/coral/seriatopora-hystrix_c.webp 0.17 MB",
+     "dive/models/coral/seriatopora-hystrix_n.webp 0.30 MB",
+     "dive/models/coral/tubipora-musica.lod2.glb 0.07 MB",
+     "dive/models/coral/tubipora-musica.lod3.glb 0.03 MB",
+     "dive/models/coral/tubipora-musica_c.webp 0.16 MB",
+     "dive/models/coral/tubipora-musica_n.webp 0.36 MB",
+     "dive/models/rock/boulder_01.lod1.glb 0.22 MB",
+     "dive/models/rock/boulder_01.lod2.glb 0.05 MB",
+     "dive/models/rock/boulder_01_c.1k.webp 0.26 MB",
+     "dive/models/rock/boulder_01_n.1k.webp 0.48 MB",
+     "dive/models/rock/coast_land_rocks_03.lod1.glb 0.22 MB",
+     "dive/models/rock/coast_land_rocks_03.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_03_c.1k.webp 0.19 MB",
+     "dive/models/rock/coast_land_rocks_03_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_land_rocks_04.lod1.glb 0.20 MB",
+     "dive/models/rock/coast_land_rocks_04.lod2.glb 0.04 MB",
+     "dive/models/rock/coast_land_rocks_04_c.1k.webp 0.24 MB",
+     "dive/models/rock/coast_land_rocks_04_n.1k.webp 0.43 MB",
+     "dive/models/rock/coast_rocks_05.lod1.glb 0.23 MB",
+     "dive/models/rock/coast_rocks_05.lod2.glb 0.05 MB",
+     "dive/models/rock/coast_rocks_05_c.1k.webp 0.23 MB",
+     "dive/models/rock/coast_rocks_05_n.1k.webp 0.57 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod1.glb 0.21 MB",
+     "dive/models/rock/namaqualand_boulder_02.lod2.glb 0.04 MB",
+     "dive/models/rock/namaqualand_boulder_02_c.1k.webp 0.25 MB",
+     "dive/models/rock/namaqualand_boulder_02_n.1k.webp 0.39 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod1.glb 0.23 MB",
+     "dive/models/rock/namaqualand_cliff_02.lod2.glb 0.05 MB",
+     "dive/models/rock/namaqualand_cliff_02_c.1k.webp 0.16 MB",
+     "dive/models/rock/namaqualand_cliff_02_n.1k.webp 0.41 MB",
+     "dive/models/rock/rock_09.lod1.glb 0.18 MB",
+     "dive/models/rock/rock_09.lod2.glb 0.03 MB",
+     "dive/models/rock/rock_09_c.1k.webp 0.11 MB",
+     "dive/models/rock/rock_09_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_01.lod1.glb 0.20 MB",
+     "dive/models/rock/rock_moss_set_01.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_01_c.1k.webp 0.12 MB",
+     "dive/models/rock/rock_moss_set_01_n.1k.webp 0.25 MB",
+     "dive/models/rock/rock_moss_set_02.lod1.glb 0.19 MB",
+     "dive/models/rock/rock_moss_set_02.lod2.glb 0.04 MB",
+     "dive/models/rock/rock_moss_set_02_c.1k.webp 0.15 MB",
+     "dive/models/rock/rock_moss_set_02_n.1k.webp 0.30 MB",
+     "dive/models/rock/sand_rocks_small_01.lod1.glb 0.23 MB",
+     "dive/models/rock/sand_rocks_small_01.lod2.glb 0.05 MB",
+     "dive/models/rock/sand_rocks_small_01_c.1k.webp 0.16 MB",
+     "dive/models/rock/sand_rocks_small_01_n.1k.webp 0.40 MB",
+     "dive/tex/aerial_beach_01_c.1k.webp 0.11 MB",
+     "dive/tex/aerial_beach_01_n.1k.webp 0.32 MB",
+     "dive/tex/coral_mud_01_c.1k.webp 0.39 MB",
+     "dive/tex/coral_mud_01_n.1k.webp 0.50 MB",
+     "dive/tex/sandstone_blocks_05_c.1k.webp 0.30 MB",
+     "dive/tex/sandstone_blocks_05_n.1k.webp 0.51 MB",
+     "dive/tex/shell_floor_01_c.1k.webp 0.41 MB",
+     "dive/tex/shell_floor_01_n.1k.webp 0.63 MB",
+     "dive/tex/white_plaster_02_c.1k.webp 0.31 MB",
+     "dive/tex/white_plaster_02_n.1k.webp 0.36 MB"
+    ]
+   },
+   "backend": "webgpu",
+   "pixelRatio": 1,
+   "views": {
+    "1-reef-from-the-descent": {
+     "trianglesDrawn": 8185359,
+     "drawCalls": 184,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "2-passage": {
+     "trianglesDrawn": 7626465,
+     "drawCalls": 175,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "3-court": {
+     "trianglesDrawn": 6846248,
+     "drawCalls": 152,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "4-coral-at-arms-length": {
+     "trianglesDrawn": 7582895,
+     "drawCalls": 150,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    },
+    "5-court-from-above": {
+     "trianglesDrawn": 7025507,
+     "drawCalls": 158,
+     "pixelRatio": 1,
+     "size": [
+      1920,
+      1080
+     ]
+    }
+   },
+   "standingBeforeTheCourt": {
+    "seconds": 15,
+    "framesPerSecond": 120,
+    "medianMs": 8.3,
+    "p95Ms": 9.1,
+    "p99Ms": 9.3,
+    "worstMs": 9.4,
+    "over33Ms": 0,
+    "over100Ms": 0,
+    "work": {
+     "swim": {
+      "count": 1800,
+      "totalMs": 7,
+      "worstMs": 0.1
+     },
+     "records": {
+      "count": 1800,
+      "totalMs": 10,
+      "worstMs": 0.1
+     },
+     "reef: crust looked over": {
+      "count": 1800,
+      "totalMs": 2,
+      "worstMs": 0.1
+     },
+     "court": {
+      "count": 1800,
+      "totalMs": 3,
+      "worstMs": 0.1
+     },
+     "animals": {
+      "count": 1800,
+      "totalMs": 1141,
+      "worstMs": 1
+     },
+     "draw": {
+      "count": 1800,
+      "totalMs": 3433,
+      "worstMs": 3.1
+     },
+     "draw: seabed made": {
+      "count": 1800,
+      "totalMs": 14,
+      "worstMs": 0.1
+     },
+     "draw: ripples and their light": {
+      "count": 1800,
+      "totalMs": 309,
+      "worstMs": 0.4
+     },
+     "draw: the picture": {
+      "count": 1800,
+      "totalMs": 3074,
+      "worstMs": 2.9
+     }
+    }
+   },
+   "inTheSeaBeforeTheCourt": {
+    "Mesh": {
+     "triangles": 70776,
+     "shadowed": 0,
+     "draws": 2
+    },
+    "seabed": {
+     "triangles": 391200,
+     "shadowed": 0,
+     "draws": 16
+    },
+    "motes": {
+     "triangles": 4000,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "court": {
+     "triangles": 1243411,
+     "shadowed": 1243411,
+     "draws": 24
+    },
+    "hoard": {
+     "triangles": 124920,
+     "shadowed": 124920,
+     "draws": 14
+    },
+    "reef": {
+     "triangles": 43904,
+     "shadowed": 43904,
+     "draws": 2
+    },
+    "reef: crust, coarse": {
+     "triangles": 382108,
+     "shadowed": 382108,
+     "draws": 55
+    },
+    "reef: crust, fine": {
+     "triangles": 102966,
+     "shadowed": 102966,
+     "draws": 19
+    },
+    "reef: rock, fineness 0": {
+     "triangles": 1263892,
+     "shadowed": 1263892,
+     "draws": 6
+    },
+    "reef: rock, fineness 1": {
+     "triangles": 955110,
+     "shadowed": 955110,
+     "draws": 9
+    },
+    "reef: coral, fineness 0": {
+     "triangles": 458716,
+     "shadowed": 0,
+     "draws": 20
+    },
+    "reef: coral, fineness 1": {
+     "triangles": 1801226,
+     "shadowed": 0,
+     "draws": 26
+    },
+    "reef: coral, fineness 2": {
+     "triangles": 495401,
+     "shadowed": 0,
+     "draws": 29
+    },
+    "reef: grass, fineness 2": {
+     "triangles": 47856,
+     "shadowed": 0,
+     "draws": 1
+    },
+    "life": {
+     "triangles": 92698,
+     "shadowed": 0,
+     "draws": 33
+    }
+   },
+   "plantedWithin40m": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "heapMB": 639,
+   "reef": {
+    "rocks": 2309,
+    "crust": {
+     "fine": 32,
+     "coarse": 77,
+     "fineShown": 19,
+     "coarseShown": 55,
+     "triangles": 485074,
+     "made": 143,
+     "slowestMs": 70,
+     "workers": 3,
+     "madeByWorkers": 0,
+     "workersMs": 0,
+     "waiting": 0,
+     "thisThreadMs": 5188,
+     "takingUpMs": 0
+    }
+   },
+   "errors": []
+  }
+ },
+ "auto": {
+  "auto-from-extreme": {
+   "says": "Auto on a device remembered as having held Ultra: started at Extreme, held to sixty frames a second",
+   "startedAt": "extreme",
+   "why": "held",
+   "moves": [],
+   "advice": "raise",
+   "atTheEnd": {
+    "levers": {
+     "scale": 1,
+     "detail": 1,
+     "density": 1
+    },
+    "pixelRatio": 1,
+    "triangles": 0
+   },
+   "noticeShown": false,
+   "noticeText": null,
+   "secondBySecond": [
+    {
+     "s": 1,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.8,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 2,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.6,
+     "heldToMs": 16.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 3,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.9,
+     "heldToMs": 16.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 4,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 5,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 6,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.8,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 7,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 8,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 9,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.7,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 10,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 11,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.5,
+     "heldToMs": 16.7,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 12,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.6,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 13,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 14,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.6,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 15,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.1,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 16,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 17,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 18,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 19,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.1,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 20,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 21,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.8,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 22,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.5,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 23,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 24,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 25,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 26,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 27,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.8,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 28,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 29,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 30,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 31,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 32,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 33,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.1,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 34,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 35,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 36,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.9,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 37,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.1,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 38,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.9,
+     "heldToMs": 16.7,
+     "screenMs": 6.9,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 39,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.4,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 40,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.7,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 41,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.3,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 42,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.9,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 43,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 44,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.8,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 45,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 46,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 19.1,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 47,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.1,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 48,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 19.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 49,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 50,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 19,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 51,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.5,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 52,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 53,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.1,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 54,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.5,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 55,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 56,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.3,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 57,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 58,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 59,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 60,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 16.8,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 61,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 62,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 63,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.5,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 64,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.9,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 65,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.7,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 66,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 67,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 68,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.9,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 69,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 70,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 71,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 72,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.5,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 73,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 74,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.5,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 75,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.1,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 76,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.7,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 77,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 78,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.5,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 79,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 19.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 80,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 81,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 82,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 83,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 84,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 18.3,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 85,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.8,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 86,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.4,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 87,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.2,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 88,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.8,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 89,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17.6,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    },
+    {
+     "s": 90,
+     "level": "extreme",
+     "rung": 0,
+     "meanMs": 17,
+     "heldToMs": 16.7,
+     "screenMs": 6.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": "raise"
+    }
+   ]
+  },
+  "auto-held-to-the-screen": {
+   "says": "Auto on a first visit (started at High), asked to hold as many frames as the screen shows",
+   "startedAt": "high",
+   "why": "capable",
+   "moves": [
+    {
+     "t": 15.9,
+     "from": 0,
+     "to": 1,
+     "why": "slow",
+     "mean": 13.6,
+     "target": 8.3
+    },
+    {
+     "t": 18.9,
+     "from": 1,
+     "to": 2,
+     "why": "slow",
+     "mean": 12,
+     "target": 8.2
+    },
+    {
+     "t": 22,
+     "from": 2,
+     "to": 3,
+     "why": "slow",
+     "mean": 10.9,
+     "target": 8.2
+    },
+    {
+     "t": 25,
+     "from": 3,
+     "to": 4,
+     "why": "slow",
+     "mean": 10.3,
+     "target": 7.8
+    },
+    {
+     "t": 28,
+     "from": 4,
+     "to": 5,
+     "why": "slow",
+     "mean": 10.2,
+     "target": 7.7
+    },
+    {
+     "t": 51.1,
+     "from": 5,
+     "to": 4,
+     "why": "trial",
+     "mean": 8.7,
+     "target": 7.7
+    },
+    {
+     "t": 53.1,
+     "from": 4,
+     "to": 5,
+     "why": "trial failed",
+     "mean": 10,
+     "target": 7.7
+    },
+    {
+     "t": 83.2,
+     "from": 5,
+     "to": 4,
+     "why": "trial",
+     "mean": 8.3,
+     "target": 7.5
+    },
+    {
+     "t": 85.2,
+     "from": 4,
+     "to": 5,
+     "why": "trial failed",
+     "mean": 9.3,
+     "target": 7.5
+    }
+   ],
+   "advice": null,
+   "atTheEnd": {
+    "levers": {
+     "scale": 0.7,
+     "detail": 0.7,
+     "density": 0.8
+    },
+    "pixelRatio": 0.7,
+    "triangles": 10482844
+   },
+   "noticeShown": false,
+   "noticeText": null,
+   "secondBySecond": [
+    {
+     "s": 1,
+     "level": "high",
+     "rung": 0,
+     "meanMs": 13.4,
+     "heldToMs": 8.3,
+     "screenMs": 8.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 1,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 2,
+     "level": "high",
+     "rung": 1,
+     "meanMs": 13.6,
+     "heldToMs": 8.3,
+     "screenMs": 8.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 3,
+     "level": "high",
+     "rung": 1,
+     "meanMs": 12.8,
+     "heldToMs": 8.3,
+     "screenMs": 8.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 4,
+     "level": "high",
+     "rung": 1,
+     "meanMs": 12.1,
+     "heldToMs": 8.3,
+     "screenMs": 8.3,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 1,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 5,
+     "level": "high",
+     "rung": 2,
+     "meanMs": 12,
+     "heldToMs": 8.2,
+     "screenMs": 8.2,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 6,
+     "level": "high",
+     "rung": 2,
+     "meanMs": 11.7,
+     "heldToMs": 8.2,
+     "screenMs": 8.2,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 7,
+     "level": "high",
+     "rung": 2,
+     "meanMs": 11.5,
+     "heldToMs": 8.2,
+     "screenMs": 8.2,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.9,
+      "detail": 0.85,
+      "density": 1
+     },
+     "advice": null
+    },
+    {
+     "s": 8,
+     "level": "high",
+     "rung": 3,
+     "meanMs": 10.9,
+     "heldToMs": 7.8,
+     "screenMs": 7.8,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.85,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 9,
+     "level": "high",
+     "rung": 3,
+     "meanMs": 10.6,
+     "heldToMs": 7.8,
+     "screenMs": 7.8,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.85,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 10,
+     "level": "high",
+     "rung": 3,
+     "meanMs": 10.5,
+     "heldToMs": 7.8,
+     "screenMs": 7.8,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.85,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 11,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 10.3,
+     "heldToMs": 7.8,
+     "screenMs": 7.8,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 12,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 10.2,
+     "heldToMs": 7.8,
+     "screenMs": 7.8,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 13,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 10.2,
+     "heldToMs": 7.8,
+     "screenMs": 7.8,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 14,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 10.2,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 15,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.8,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 16,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.8,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 17,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.6,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 18,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 9,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 19,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.8,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 20,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.6,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 21,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 22,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 9.2,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 23,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 24,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 25,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.6,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 26,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 27,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.8,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 28,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.8,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 29,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 30,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.7,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 31,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.7,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 32,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 33,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.6,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 34,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.6,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 35,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.4,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 36,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.8,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 37,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 8.7,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": true,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 38,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 9.6,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": true,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 39,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 10,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 40,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.4,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 41,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 42,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 43,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 44,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 45,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 46,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.7,
+     "screenMs": 7.7,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 47,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.6,
+     "screenMs": 7.6,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 48,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.6,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 49,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.4,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 50,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 51,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 52,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 53,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 54,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 55,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 56,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 57,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 58,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 59,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 60,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 61,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 62,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 63,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 64,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 65,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 66,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 67,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.4,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 68,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 69,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": true,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 70,
+     "level": "high",
+     "rung": 4,
+     "meanMs": 9.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": true,
+     "levers": {
+      "scale": 0.8,
+      "detail": 0.7,
+      "density": 0.9
+     },
+     "advice": null
+    },
+    {
+     "s": 71,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 9.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 72,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 73,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 74,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 75,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 76,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.7,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 77,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 78,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.4,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 79,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 80,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.4,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 81,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 82,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 83,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 84,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.7,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 85,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 86,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 87,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 88,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.6,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 89,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.3,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    },
+    {
+     "s": 90,
+     "level": "high",
+     "rung": 5,
+     "meanMs": 8.5,
+     "heldToMs": 7.5,
+     "screenMs": 7.5,
+     "onTrial": false,
+     "levers": {
+      "scale": 0.7,
+      "detail": 0.7,
+      "density": 0.8
+     },
+     "advice": null
+    }
+   ]
+  }
+ },
+ "oneReefAtEveryLevel": {
+  "same": true,
+  "levels": {
+   "extreme": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "ultra": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "high": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "balanced": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   },
+   "low": {
+    "rocks": 272,
+    "colonies": 20926,
+    "sum": "791b9a0f"
+   }
+  }
+ }
+}

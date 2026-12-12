@@ -1010,7 +1010,8 @@ export class Court {
     this.group.rotation.y = Math.PI;
   }
 
-  static async create(terrain: Terrain, media: Media | undefined, medium: Medium, at: { x: number; z: number }, seed: number, textureSize = 2048): Promise<Court> {
+  /** `pause`, at the start: the page's thread is given back between the court's parts (ui/boot.ts); nothing made changes. */
+  static async create(terrain: Terrain, media: Media | undefined, medium: Medium, at: { x: number; z: number }, seed: number, textureSize = 2048, pause?: () => Promise<void>): Promise<Court> {
     const court = new Court(at.x, at.z, Court.floorOver(terrain, at));
     const y0 = court.floor;
     const looks = await looksOf(media, seed, textureSize, medium);
@@ -1029,12 +1030,14 @@ export class Court {
     // the capitals' carving: drawn once, cut into the shape and read by the columns' marble
     const carving = capitalCarving();
 
+    await pause?.();
     // ---- the platform, its steps toward the north, and the paving
     const platform: THREE.BufferGeometry[] = [box(HALF_W * 2 + 1.0, 3.0, HALF_D * 2 + 1.0, 0, -3.06, 0)];
     for (let s = 0; s < 4; s++) platform.push(box(7 + s * 0.9, 0.2, 0.42, 0, -0.26 - s * 0.2, -HALF_D - 0.71 - s * 0.42));
     add(join(platform), blocks, "platform");
     add(box(HALF_W * 2 + 1.0, 0.06, HALF_D * 2 + 1.0, 0, -0.06, 0), pavingMaterial(looks, at.x, at.z), "paving");
 
+    await pause?.();
     // ---- the basin: a star of two crossed squares, a low kerb, a bowl on a stem in the middle
     const kerb = new THREE.Shape(starPlan(1.62));
     kerb.holes.push(new THREE.Path(starPlan(1.42).reverse()));
@@ -1050,6 +1053,7 @@ export class Court {
     const dish = turned(16, 144, (t) => 0.86 - 0.12 * Math.sin(t * Math.PI * 0.5), (t) => 0.62 * (1 - t) + 0.001, () => 0, (a, t) => -0.075 * gadroon(a) * (1 - ramp(t, 0, 0.4)), (t) => ramp(t, 0.12, 0.5));
     add(join([kerbG, bowl, dish]), marble, "basin");
 
+    await pause?.();
     // ---- the far wall: its doorway in the middle, its west end broken down
     const door = archLine(-0.9, 0.9, 2.05, 0.42, 9).reverse();
     const wall: [number, number][] = [[HALF_W, -0.1], [0.9, -0.1], ...door, [-0.9, -0.1], [-HALF_W, -0.1], ...ragged(-HALF_W, -6.4, 2.1, seed + 4), ...stair(-6.4, 2.1, -5.1, WALL_H, seed + 5), [HALF_W, WALL_H]];
@@ -1068,6 +1072,7 @@ export class Court {
     const over = cornice(HALF_W + 5.0, 0.14, 3);
     add(over.geometry.translate(-5.0, WALL_H - over.high, WALL_Z), painted, "far-cornice");
 
+    await pause?.();
     // ---- the low side walls, tile to the crest and broken above it
     for (const side of [-1, 1]) {
       const north = -HALF_D + 1.4;
@@ -1078,6 +1083,7 @@ export class Court {
       for (const [a, b2, low, top] of blocksOf(outline)) upright(side > 0 ? HALF_W : -HALF_W - 0.5, side > 0 ? HALF_W + 0.5 : -HALF_W, low, top, a, b2);
     }
 
+    await pause?.();
     // ---- the portico: columns, and over them the arcade under its pierced plaster. The east bay is down.
     const col = column(carving);
     const standing = COLUMNS.map((cx) => col.clone().translate(cx, 0, PORTICO_Z));
@@ -1101,6 +1107,7 @@ export class Court {
     hard.push({ x: 0, y: 0.3, z: 0, rx: 0.14, ry: 0.34, rz: 0.14 }, { x: 0, y: 0.72, z: 0, rx: 0.6, ry: 0.15, rz: 0.6 });
     add(portico.trim, painted, "arcade-cornice");
 
+    await pause?.();
     // ---- what fell: blocks of the east bay on the paving and over the platform's edge
     const rubble: THREE.BufferGeometry[] = [];
     for (let i = 0; i < 38; i++) {
@@ -1114,6 +1121,7 @@ export class Court {
       g.translate(x, outside ? terrain.height(at.x - x, at.z - z) - y0 + 0.08 : 0.08 + 0.2 * rnd() * (1 - far), z);
       rubble.push(g);
     }
+    await pause?.();
     // ---- what the walls have shed and what the sea has brought in (review of 8 December 2026, D08: "bare
     // floor"). Along the foot of each wall lie pieces of its plaster and masonry, in drifts; a few stones lie in
     // the sand of the basin; and sand is banked against the walls, deepest in the corners.
@@ -1184,6 +1192,7 @@ export class Court {
     banks.computeVertexNormals();
     add(banks, sandMaterial(), "sand-banks");
 
+    await pause?.();
     // ---- the way in: slabs of a paved walk, in runs with sand between, fewer the farther from the steps; a kerb
     // stone here and there, tumbled. Each lies on the ground where it is, a little sunk and none quite level.
     const walk: THREE.BufferGeometry[] = [];
@@ -1217,6 +1226,7 @@ export class Court {
     }
     add(join(walk), blocks, "walk");
 
+    await pause?.();
     // ---- the astrolabe on its stand, east of the basin: its face to the way in and to the sun
     const stand = new THREE.Group();
     stand.name = "astrolabe-stand";

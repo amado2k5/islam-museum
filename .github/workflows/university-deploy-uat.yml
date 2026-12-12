@@ -1,0 +1,52 @@
+name: Deploy Open Islamic Education to UAT
+
+# UAT for the open-learning programme: https://uat-university.islam.museum. Manual only, like every deploy here, and
+# started by the founder; no agent or session starts it. It publishes a pack already built and tested by "Build Open
+# Islamic Education" into the `uat` GitHub Environment: bucket islam-museum-uat (under university/), Worker
+# islam-museum-university-uat. Nothing it does reaches university.islam.museum, islam-museum-search, the games, DIVE or
+# anything of the website: the shared workflow refuses a UAT run that names a production resource.
+#
+# The first run creates the Worker and, because its Custom Domain is declared in
+# workers/university/wrangler.production.toml, the DNS record and certificate for uat-university.islam.museum.
+# Start with action "check": it writes nothing.
+#
+# Review flow, the same as DIVE's: start this workflow, look at https://uat-university.islam.museum, then start
+# "Deploy Open Islamic Education to production" with the same build_run_id (shown in this run's summary).
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "check: verify the pack and say what would happen, writing nothing. release: publish it and make it live. rollback: make the release before the live one live again."
+        required: true
+        type: choice
+        options: [check, release, rollback]
+        default: check
+      build_run_id:
+        description: "Run id of \"Build Open Islamic Education\" to deploy. Empty: the latest successful build of main. Ignored by rollback."
+        required: false
+        type: string
+      allow_preview:
+        description: "Publish a preview build: every page labelled as an unreviewed draft, closed to search engines."
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  deployments: write
+  # Read another run's artifact.
+  actions: read
+
+concurrency:
+  group: university-deploy-uat
+  cancel-in-progress: false
+
+jobs:
+  uat:
+    uses: ./.github/workflows/university-deploy-env.yml
+    with:
+      environment: uat
+      action: ${{ inputs.action }}
+      build_run_id: ${{ inputs.build_run_id }}
+      allow_preview: ${{ inputs.allow_preview }}
+    secrets: inherit

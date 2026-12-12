@@ -39,6 +39,17 @@ describe("the university banner on the landing page", () => {
     expect(landing).toMatch(/^ *<ViewpointArcade lang=\{lang\} \/>\n *\{UNIVERSITY_IS_LIVE && <UniversityFront lang=\{lang\} \/>\}$/m);
   });
 
+  it("in UAT it leads to the programme's UAT host, and the site Worker never serves the programme's folder", () => {
+    const wrangler = read("workers/site/wrangler.production.toml");
+    expect(wrangler).toMatch(/^HOST_REWRITES = "[^"]*\buniversity\.islam\.museum=uat-university\.islam\.museum\b[^"]*"$/m);
+    for (const list of wrangler.matchAll(/^run_worker_first = \[(.*)\]$/gm)) expect(list[1]).not.toMatch(/"\/university/);
+    expect(read("workers/site/src/route.js").match(/export const R2_DATA_DIRS = \[([^\]]*)\]/)![1]).not.toMatch(/"university"/);
+    expect(read("workers/r2-sync/batch/publish.mjs")).not.toMatch(/"university\//);
+    // The programme's own host and its publisher touch only university/ in the bucket.
+    expect(read("workers/university/src/route.js")).toContain('export const PREFIX = "university/";');
+    expect(read("workers/university/wrangler.production.toml")).toMatch(/^routes = \[\{ pattern = "university\.islam\.museum", custom_domain = true \}\]$/m);
+  });
+
   it("is one plain link to the programme's own host, in the visitor's language, and fetches nothing", () => {
     const banner = read("site/src/components/UniversityFront.astro");
     expect(banner).toContain('const HOST = "https://university.islam.museum"');
@@ -71,6 +82,15 @@ describe("the university banner on the landing page", () => {
     const en = (parse(read("i18n/en.yaml")) as Record<string, Record<string, string>>).university!;
     expect(en.title).toBe("Learn as a university student");
     expect(en.note).toMatch(/grants no degree/);
+    // While the courses are unreviewed drafts the banner says so, in every language (founder, 9 December 2026: the
+    // banner is switched on before any course is reviewed, so it must not read as a finished programme).
+    expect(en.note).toMatch(/AI-written drafts that no qualified reviewer has checked yet/);
+    // Fifth review (R5-13): no promise the programme cannot yet keep (retention, entry to an institution), and the
+    // lede says the programme is planned. The title and the switch stay the founder's.
+    expect(en.lede).toMatch(/^A planned five-year programme/);
+    expect(en.go).toBe("See the programme");
+    expect(`${en.lede} ${en.go}`).not.toMatch(/stays with you|Enter the university/);
+    for (const lang of LANGS) expect((parse(read(`i18n/${lang}.yaml`)) as any).university.note.split(/[.。۔]\s/).length, lang).toBeGreaterThanOrEqual(3);
   });
 
   it("is on the landing pages only: no file that every page carries names it", () => {

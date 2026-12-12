@@ -13,6 +13,8 @@
     "check:course": "node tools/check-course.mjs",
     "check:lesson": "node tools/check-lesson.mjs",
     "coverage": "node tools/coverage.mjs",
+    "registry": "node tools/registry.mjs check",
+    "registry:eligibility": "node tools/registry.mjs eligibility",
     "names": "node tools/names.mjs",
     "build": "node tools/build.mjs --target preview",
     "build:release": "node tools/build.mjs --target release",

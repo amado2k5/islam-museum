@@ -127,11 +127,11 @@ export class Things {
     index.forms.forEach((name, f) => {
       const capacity = Math.max(1, perForm[f]!);
       const geometry = form(name).clone();
+      // (not marked DynamicDrawUsage: the renderer sends such a buffer again on every render, and these change
+      // only when the diver has moved nine metres; `update` marks them then)
       const aux = new THREE.InstancedBufferAttribute(new Float32Array(capacity * 2), 2);
-      aux.setUsage(THREE.DynamicDrawUsage);
       geometry.setAttribute("aux", aux);
       const mesh = new THREE.InstancedMesh(geometry, this.material, capacity);
-      mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
       mesh.count = 0;
       mesh.frustumCulled = false;
       mesh.castShadow = true;
@@ -187,8 +187,11 @@ export class Things {
       });
       mesh.count = list.length;
       if (list.length) {
-        mesh.instanceMatrix.needsUpdate = true;
-        aux.needsUpdate = true;
+        for (const a of [mesh.instanceMatrix, aux]) {
+          a.clearUpdateRanges();
+          a.addUpdateRange(0, list.length * a.itemSize);
+          a.needsUpdate = true;
+        }
       }
     });
     return true;

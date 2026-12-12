@@ -1,0 +1,431 @@
+# Item bank for ISL101-05-04, "The sciences of hadith" (studio packet; shape of studio/isl101-01-01/bank.yaml).
+#
+# Status: DRAFT, written by the builder. Forms A and B are parallel drafts by outcome blueprint and are NOT
+# psychometrically validated. A subject specialist must confirm the terms, the distractors and the transfer
+# relevance, and the pedagogical equivalence of A and B, before any real learner sees them. No real learner data is
+# collected (F7 is not decided).
+#
+# Content boundary (sixth independent review, B2 / A4.4): every chain, narrator, collection, register and report in
+# these items is FICTIONAL and labelled so. No item quotes a real report, writes out a real chain, grades a real
+# report or says that a real narrator is reliable or weak. Real reference works are named only as kinds of book, as
+# the drafted lesson describes them.
+#
+# Blueprint shared by A and B (D and C sample it):
+#   1-3  O3       read a reference: collection and number, the links of a chain, what a reference does not say
+#   4-6  evidence which reference work answers which question (dictionary of narrators, book of terms, takhrij)
+#   7-8  evidence what dates show: possible hearing, impossible hearing
+#   9-10 O4       connected is not sound; uprightness and accuracy are separate
+#   11   research where routes meet: books are not independent witnesses
+#   12   O4       an assessment of a narrator is not a grading of a report
+#   W1   O4       written: bounded claim from a footnote and a register entry
+#   W2   research written: corroboration claim from two routes
+#
+# The build splits this file: the page gets prompts and options (each option with a stable, neutral id, shown in a
+# shuffled order); the answer key, the explanations and the model answers go to a separate file the page fetches
+# only after the learner commits. Answers are compared by option id, never by position.
+bank_version: isl101-05-04-bank-0.1.0
+lesson_id: ISL101-05-04
+validated: false
+review: { status: draft, language_specialist: pending, subject_specialist: pending }
+outcomes: [O3, O4, evidence, research]
+
+rubrics:
+  r8-source:
+    version: r8-source-0.1.0
+    max: 8
+    note: "Each dimension 0 to 2: 2 = complete and accurate; 1 = partly correct with no contradictory assertion; 0 = absent or incorrect. Not graded on English style. No credit is given for grading the fictional report; a response that grades it scores 0 on 'Valid inference'."
+    dims:
+      - { id: locator, label: "Precise source and locator", levels: ["No source or locator named.", "Source named but the number, entry or version is missing or loose.", "Collection and number, or register, version and entry, named exactly."] }
+      - { id: inference, label: "Valid inference", levels: ["The claim goes beyond the record (for example, calls the report sound) or contradicts it.", "Mostly within the record, with one loose word.", "Says only what the record supports: a possible hearing, a meeting point of routes, a listed teacher."] }
+      - { id: attribution, label: "Attribution", levels: ["The claim is stated as plain fact with no source.", "Partly attributed.", "Clearly says which record says what, and that any grading belongs to named specialists."] }
+      - { id: limitation, label: "Limitation and next evidence", levels: ["No limit and no next step.", "A limit or a next step, but vague.", "Names what the record does not establish (connection, soundness, independence) and a concrete next reference work or check."] }
+
+# Fictional cards used by the items. Every one is invented for practice.
+cards:
+  fn-wa:   { fictional: true, title: "Cedar Lane Report Collection", version: "practice edition 1", locator: "no. 7", text: "Collected by Narrator P, from Narrator Q, from Narrator R, from Narrator S, who reports what he saw." }
+  reg-wa:  { fictional: true, title: "Cedar Lane Register of Narrators", version: "draft 1", locator: "entries Q and R", text: "Q: of Riverside, born year 150, died year 210. R: of Riverside, born year 110, died year 170; Q is listed among R's students." }
+  route-wa1: { fictional: true, title: "Mill Gate Collection", version: "practice edition 1", locator: "no. 14", text: "Narrator K, from Narrator L, from Narrator M, who reports what he saw." }
+  route-wa2: { fictional: true, title: "River Road Collection", version: "practice edition 2", locator: "no. 63", text: "Narrator T, from Narrator L, from Narrator M, who reports what he saw." }
+  fn-wb:   { fictional: true, title: "Harbour Gate Report Collection", version: "practice edition 1", locator: "no. 19", text: "Collected by Narrator U, from Narrator V, from Narrator W, from Narrator X, who reports what he saw." }
+  reg-wb:  { fictional: true, title: "Harbour Gate Register of Narrators", version: "draft 1", locator: "entries V and W", text: "V: of Hill Town, born year 200, died year 260. W: of Hill Town, born year 160, died year 225; the entry names no students." }
+  route-wb1: { fictional: true, title: "Salt Market Collection", version: "practice edition 1", locator: "no. 5", text: "Narrator Y, from Narrator N, from Narrator Z, who reports what he saw." }
+  route-wb2: { fictional: true, title: "Lantern Square Collection", version: "practice edition 3", locator: "no. 88", text: "Narrator O, from Narrator N, from Narrator Z, who reports what he saw." }
+  fn-c:    { fictional: true, title: "Fig Court Report Collection", version: "practice edition 1", locator: "no. 26", text: "Collected by Narrator Ba, from Narrator Da, from Narrator Fa, who reports what he saw." }
+  reg-c:   { fictional: true, title: "Fig Court Register of Narrators", version: "draft 1", locator: "entries Da and Fa", text: "Da: of Seaport, born year 300, died year 365. Fa: of Seaport, born year 270, died year 330; Da is listed among Fa's students." }
+  fn-d:    { fictional: true, title: "Olive Row Report Collection", version: "practice edition 1", locator: "no. 51", text: "Collected by Narrator Ka, from Narrator La, from Narrator Ma, from Narrator Na, who reports what he saw." }
+  reg-d:   { fictional: true, title: "Olive Row Register of Narrators", version: "draft 1", locator: "entries La and Ma", text: "La: of Plain City, born year 410, died year 470. Ma: of Mountain Town, born year 380, died year 440; the entry records no journey and names no students." }
+
+forms:
+  A: { purpose: pre_post, minutes: 25, note: "Counterbalance A and B as pre and post. No feedback on whichever is taken first until the other is submitted.", items: [A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, WA1, WA2] }
+  B: { purpose: pre_post, minutes: 25, note: "Parallel to A by outcome blueprint, not psychometrically equivalent.", items: [B1, B2, B3, B4, B5, B6, B7, B8, B9, B10, B11, B12, WB1, WB2] }
+  C: { purpose: lesson_check, minutes: 10, note: "The S5 mini-form, kept apart from A and B so learners do not meet their pre/post items.", items: [C1, C2, C3, C4, CW1] }
+  D: { purpose: delayed, minutes: 15, note: "Delayed form, 7 to 14 days later. Report objective domains and the written score separately; do not compare raw totals with A or B.", items: [D1, D2, D3, D4, D5, D6, DW1] }
+
+items:
+  # ---------------- Form A
+  - id: A1
+    outcome: O3
+    cards: [fn-wa]
+    prompt: "A fictional footnote reads: 'Cedar Lane Report Collection (fictional), no. 7: collected by Narrator P, from Narrator Q, from Narrator R, from Narrator S.' Where is the report found?"
+    options:
+      - { id: o1, text: "In the Cedar Lane Report Collection, as report number 7.", correct: true }
+      - { id: o2, text: "In Narrator S's own book, page 7.", why: "S is the first narrator in the chain; the footnote names the collection and its number, not a book by S." }
+      - { id: o3, text: "In a register of narrators, entry 7.", why: "A register describes narrators; the footnote locates the report in a collection." }
+      - { id: o4, text: "Nowhere specific: a footnote only names the narrators.", why: "The collection and the number are exactly what tell a reader where to look." }
+    explain: "A reference gives the collection and the number of the report in it, then the chain."
+  - id: A2
+    outcome: O3
+    cards: [fn-wa]
+    prompt: "In the same fictional footnote (Cedar Lane no. 7: P, from Q, from R, from S), from whom did Narrator Q receive the report, according to the chain?"
+    options:
+      - { id: o1, text: "From Narrator P.", why: "P received it from Q; the chain runs from the collector outwards." }
+      - { id: o2, text: "From Narrator S.", why: "S is further up the chain; between Q and S stands R." }
+      - { id: o3, text: "From Narrator R.", correct: true }
+      - { id: o4, text: "From the collection's editor.", why: "The editor numbers the report; the chain names the people who carried it." }
+    explain: "Read each 'from' as 'received it from': P from Q, Q from R, R from S. This is what the chain claims; whether each hearing took place is a separate question."
+  - id: A3
+    outcome: O3
+    prompt: "A fictional footnote gives a collection and a report number, and nothing else. What does the reference establish by itself?"
+    options:
+      - { id: o1, text: "That the report is sound, since it was collected.", why: "Being in a collection is not a grading; collections differ, and the footnote reports no judgement." }
+      - { id: o2, text: "That every narrator in it was trustworthy.", why: "Nothing about the narrators is given; that is a question for a dictionary of narrators." }
+      - { id: o3, text: "Nothing at all.", why: "It does establish something: where a reader can find the report." }
+      - { id: o4, text: "Where a reader can find the report, and no judgement about it.", correct: true }
+    explain: "A reference locates a report. Any grading must come from a named scholar, with its own source."
+  - id: A4
+    outcome: evidence
+    prompt: "You want to know in which year fictional Narrator R of Riverside died and who his students were. Which kind of reference work answers that?"
+    options:
+      - { id: o1, text: "A book of terms.", why: "A book of terms defines technical vocabulary, not a narrator's life." }
+      - { id: o2, text: "A dictionary of narrators.", correct: true }
+      - { id: o3, text: "A work of takhrij.", why: "Takhrij traces a report to its collections; the narrator's dates are in a dictionary of narrators." }
+      - { id: o4, text: "A commentary on the meaning of the text.", why: "A commentary explains what the text means, not who carried it." }
+    explain: "Dates, students and teachers are facts about a person, recorded in a dictionary of narrators."
+  - id: A5
+    outcome: evidence
+    prompt: "A reader asks what the term 'mursal' means and whether such reports are accepted. Which kind of reference work is built to answer that?"
+    options:
+      - { id: o1, text: "A dictionary of narrators.", why: "It records people, not the definitions of terms or the rules attached to them." }
+      - { id: o2, text: "A work of takhrij.", why: "Takhrij gathers routes and gradings for particular reports." }
+      - { id: o3, text: "A book of terms.", correct: true }
+      - { id: o4, text: "The index of a collection.", why: "An index locates reports; it does not define technical terms." }
+    explain: "Terms and the rules that hang on them are the subject of a book of terms, such as Ibn al-Salah's Muqaddima. The drafted lesson notes that scholars differed on the mursal."
+  - id: A6
+    outcome: evidence
+    prompt: "A fictional law manual quotes a report with no chain. A reader wants to know which collections transmit it, by which chains, and what named critics said of it. Which kind of work does that?"
+    options:
+      - { id: o1, text: "A work of takhrij.", correct: true }
+      - { id: o2, text: "A book of terms.", why: "A book of terms defines the vocabulary but does not trace particular reports." }
+      - { id: o3, text: "A dictionary of narrators.", why: "It describes narrators; finding where a report is transmitted is takhrij." }
+      - { id: o4, text: "A dictionary of the Arabic language.", why: "A language dictionary explains words, not where a report is found." }
+    explain: "Takhrij traces a report to the collections that transmit it with their chains and gives what the critics said."
+  - id: A7
+    outcome: evidence
+    cards: [reg-wa]
+    prompt: "The Cedar Lane Register (fictional), draft 1, shows that Q and R both lived in Riverside and that their lifetimes overlapped by twenty years. What does this establish about Cedar Lane no. 7?"
+    options:
+      - { id: o1, text: "That Q heard this report from R.", why: "Overlap and a shared city make a hearing possible; they do not show that this report passed between them." }
+      - { id: o2, text: "That Q could have heard from R; that this report passed between them is not shown.", correct: true }
+      - { id: o3, text: "That the chain is broken between Q and R.", why: "Nothing in the dates rules a meeting out." }
+      - { id: o4, text: "That the report is sound.", why: "A possible hearing touches one condition at most; 'sound' is a wider judgement for specialists." }
+    explain: "Living at the same time is necessary evidence for a connected chain, not proof of one."
+  - id: A8
+    outcome: evidence
+    prompt: "In a fictional chain, a register shows that the teacher died eight years before his supposed student was born. In the terms of this lesson, what follows?"
+    options:
+      - { id: o1, text: "The report is fabricated.", why: "A missing link makes a chain broken; fabrication is a separate and graver judgement, and it is the critics' to make." }
+      - { id: o2, text: "Nothing, if both narrators were honest.", why: "Honesty cannot supply a meeting that could not happen; connection is its own condition." }
+      - { id: o3, text: "The chain is broken at that link.", correct: true }
+      - { id: o4, text: "The report is mursal in the hadith scholars' usage.", why: "In that usage mursal names a Successor reporting from the Prophet without naming who stood between; this gap is between two other narrators." }
+    explain: "Dates can expose a gap. This is why dictionaries of narrators record them."
+  - id: A9
+    outcome: O4
+    prompt: "A student says: 'Every link in this fictional chain is connected, so the report is sound.' What is wrong with the inference?"
+    options:
+      - { id: o1, text: "Nothing: a connected chain is the definition of a sound report.", why: "In Ibn al-Salah's definition connection is one of five conditions." }
+      - { id: o2, text: "Connection is only one condition; the narrators must also be upright and accurate, and the report free of anomaly and hidden defect.", correct: true }
+      - { id: o3, text: "A connected chain shows the report is weak.", why: "Connection is a condition of acceptance, not a sign of weakness." }
+      - { id: o4, text: "Only the number of collections matters.", why: "Where a report is found is a different question from whether it meets the conditions." }
+    explain: "Connected and sound are different words. The second is a specialist's judgement on the whole report."
+  - id: A10
+    outcome: O4
+    prompt: "A fictional register calls a narrator 'honest and devout, but he made many mistakes when reporting from memory'. Which quality is in doubt?"
+    options:
+      - { id: o1, text: "Accuracy: exact transmission of what he received.", correct: true }
+      - { id: o2, text: "Uprightness: his honesty.", why: "His honesty is affirmed; the problem is his memory." }
+      - { id: o3, text: "Neither: an honest narrator is always acceptable.", why: "The critics asked for both honesty and accuracy." }
+      - { id: o4, text: "Both, since any weakness cancels everything.", why: "The two qualities are kept apart and described with different words." }
+    explain: "Uprightness and accuracy are separate tests; an honest narrator with a poor memory fails the second."
+  - id: A11
+    outcome: research
+    cards: [route-wa1, route-wa2]
+    prompt: "Mill Gate no. 14 (fictional) gives 'K, from L, from M'; River Road no. 63 (fictional) gives 'T, from L, from M'. From Narrator L up to Narrator M, how many independent lines of transmission do the two collections give?"
+    options:
+      - { id: o1, text: "Two, one for each collection.", why: "Both routes pass through L, so from L upwards there is one line." }
+      - { id: o2, text: "Four, counting every name.", why: "Repeated names are the same witnesses, not new ones." }
+      - { id: o3, text: "None, because the chains differ.", why: "The chains differ only below L; from L upwards they agree." }
+      - { id: o4, text: "One: the routes meet at L, and above L there is only L from M.", correct: true }
+    explain: "Find where routes meet. More books do not mean more independent witnesses at the upper levels."
+  - id: A12
+    outcome: O4
+    prompt: "A fictional register calls Narrator Q 'trustworthy'. A student writes: 'So every report with Q in its chain is sound.' What is the register's word?"
+    options:
+      - { id: o1, text: "A grading of every report Q transmitted.", why: "It is a judgement on a person, not on any particular report." }
+      - { id: o2, text: "An assessment of one narrator, which bears on one link and grades no report.", correct: true }
+      - { id: o3, text: "Proof that Q's chains are always connected.", why: "Trustworthiness says nothing about whether Q met the narrator before him." }
+      - { id: o4, text: "Nothing a student may report.", why: "A student may report it, attributed to the register that gives it." }
+    explain: "A narrator's assessment is one piece of evidence. The other links, connection, anomaly and hidden defect still matter, and the grading is the specialists'."
+  - id: WA1
+    outcome: O4
+    kind: written
+    rubric: r8-source
+    cards: [fn-wa, reg-wa]
+    prompt: "Using both cards, write one attributed claim about the link between Q and R in Cedar Lane no. 7, say what it does not establish about the report, and name one next reference work or check."
+    model: "Cedar Lane no. 7 (fictional) gives the chain P, from Q, from R, from S. The Cedar Lane Register, draft 1, entries Q and R, places both in Riverside with overlapping lives and lists Q as R's student, so a hearing between them was possible. That does not show that this report passed from R to Q, and it does not make the report sound, which would also need the other links, the narrators' assessments and no anomaly or defect, judged by specialists. A next check is a separate register that does not depend on this one, or a work of takhrij that gathers other routes."
+  - id: WA2
+    outcome: research
+    kind: written
+    rubric: r8-source
+    cards: [route-wa1, route-wa2]
+    prompt: "A student writes that Mill Gate no. 14 and River Road no. 63 give two independent routes for the report. Correct the claim, say where the routes meet and what that means, and name what you would look for next."
+    model: "Mill Gate no. 14 gives K, from L, from M, and River Road no. 63 gives T, from L, from M (both fictional). The routes meet at L: below L there are two witnesses, K and T, but from L upwards there is one line, L from M. So the two books are not two independent routes at the upper levels. Next I would look, in a work of takhrij, for a route that does not pass through L or M, and report what named critics say rather than judging it myself."
+
+  # ---------------- Form B
+  - id: B1
+    outcome: O3
+    cards: [fn-wb]
+    prompt: "A fictional footnote reads: 'Harbour Gate Report Collection (fictional), no. 19: collected by Narrator U, from Narrator V, from Narrator W, from Narrator X.' Where is the report found?"
+    options:
+      - { id: o1, text: "In a register of narrators, entry 19.", why: "A register describes narrators; the footnote locates the report in a collection." }
+      - { id: o2, text: "In Narrator X's own notebook, folio 19.", why: "X is the first narrator; the footnote names a collection and a number." }
+      - { id: o3, text: "In the Harbour Gate Report Collection, as report number 19.", correct: true }
+      - { id: o4, text: "Nowhere specific: a footnote only names the narrators.", why: "The collection and number tell a reader exactly where to look." }
+    explain: "A reference gives the collection and the number of the report in it, then the chain."
+  - id: B2
+    outcome: O3
+    cards: [fn-wb]
+    prompt: "In the same fictional footnote (Harbour Gate no. 19: U, from V, from W, from X), who is the first narrator, at the far end of the chain?"
+    options:
+      - { id: o1, text: "Narrator X.", correct: true }
+      - { id: o2, text: "Narrator U.", why: "U is the collector, the first name as written and the last link in time." }
+      - { id: o3, text: "Narrator V.", why: "V is U's source, near the collector's end." }
+      - { id: o4, text: "Narrator W.", why: "W stands between V and X." }
+    explain: "The chain is written from the collector outwards; the first narrator is the last name written."
+  - id: B3
+    outcome: O3
+    prompt: "A fictional source note says only: 'Found in the Salt Market Collection, no. 5.' A student adds: 'so it is an accepted report'. What has the student done?"
+    options:
+      - { id: o1, text: "Restated the note exactly.", why: "The note says where the report is found, not that it is accepted." }
+      - { id: o2, text: "Reported a named scholar's grading.", why: "No scholar and no grading are named." }
+      - { id: o3, text: "Turned a location into a judgement the note does not make.", correct: true }
+      - { id: o4, text: "Corrected an error in the note.", why: "Nothing in the note was wrong; something was added." }
+    explain: "A reference locates a report. A grading needs a named scholar and its own source."
+  - id: B4
+    outcome: evidence
+    prompt: "You want to know whether fictional Narrator W of Hill Town ever travelled, and whom he studied with. Which kind of reference work answers that?"
+    options:
+      - { id: o1, text: "A work of takhrij.", why: "Takhrij traces reports to collections; a narrator's travels and teachers are in a dictionary of narrators." }
+      - { id: o2, text: "A book of terms.", why: "A book of terms defines vocabulary." }
+      - { id: o3, text: "A commentary on the meaning of the text.", why: "A commentary explains the text, not its narrators." }
+      - { id: o4, text: "A dictionary of narrators.", correct: true }
+    explain: "Travels, teachers and dates are facts about a person, recorded in a dictionary of narrators."
+  - id: B5
+    outcome: evidence
+    prompt: "A reader asks what 'marfu'' and 'mawquf' mean. Which kind of reference work is built to answer that?"
+    options:
+      - { id: o1, text: "A book of terms.", correct: true }
+      - { id: o2, text: "A dictionary of narrators.", why: "It records people, not the meaning of technical terms." }
+      - { id: o3, text: "A work of takhrij.", why: "Takhrij gathers routes and gradings for particular reports." }
+      - { id: o4, text: "The table of contents of a collection.", why: "A table of contents locates reports; it does not define terms." }
+    explain: "Terms such as marfu' (attributed to the Prophet) and mawquf (attributed to a Companion) are defined in a book of terms."
+  - id: B6
+    outcome: evidence
+    prompt: "A fictional sermon book quotes a report without a chain. You want to find every collection that transmits it, its chains, and what named critics said. Which kind of work do you need?"
+    options:
+      - { id: o1, text: "A dictionary of narrators.", why: "It describes narrators; it does not trace where a report is transmitted." }
+      - { id: o2, text: "A work of takhrij.", correct: true }
+      - { id: o3, text: "A book of terms.", why: "It defines vocabulary but does not trace particular reports." }
+      - { id: o4, text: "A dictionary of the Arabic language.", why: "It explains words, not where a report is found." }
+    explain: "Tracing a report to its collections, routes and reported gradings is takhrij."
+  - id: B7
+    outcome: evidence
+    cards: [reg-wb]
+    prompt: "The Harbour Gate Register (fictional), draft 1, shows that V and W both lived in Hill Town and that their lifetimes overlapped by twenty-five years. What does this establish about Harbour Gate no. 19?"
+    options:
+      - { id: o1, text: "That the chain is broken between V and W.", why: "Nothing in the dates rules a meeting out." }
+      - { id: o2, text: "That the report is sound.", why: "A possible hearing touches one condition at most; 'sound' is a specialist's judgement on the whole." }
+      - { id: o3, text: "That V heard this report from W.", why: "A shared town and overlapping lives make a hearing possible, not shown." }
+      - { id: o4, text: "That V could have heard from W; that this report passed between them is not shown.", correct: true }
+    explain: "Contemporaneity is necessary evidence for a connected chain, not proof of it."
+  - id: B8
+    outcome: evidence
+    prompt: "In a fictional chain, a register shows that the supposed student was born twelve years after his teacher died. In the terms of this lesson, what follows?"
+    options:
+      - { id: o1, text: "The chain is broken at that link.", correct: true }
+      - { id: o2, text: "The report is fabricated.", why: "A gap makes a chain broken; fabrication is a separate, graver judgement for the critics." }
+      - { id: o3, text: "Nothing, if the student was trustworthy.", why: "Trustworthiness cannot supply a meeting that could not happen." }
+      - { id: o4, text: "The report is mutawatir.", why: "Mutawatir concerns the number of routes in every generation, not a gap in one chain." }
+    explain: "Dates expose gaps; that is why dictionaries of narrators record them."
+  - id: B9
+    outcome: O4
+    prompt: "A student says: 'No link is missing in this fictional chain, so the report is certainly true.' What is wrong with the inference?"
+    options:
+      - { id: o1, text: "Nothing: an unbroken chain guarantees truth.", why: "Connection is one condition of a sound report, and even 'sound' does not mean known with certainty, as Ibn al-Salah notes." }
+      - { id: o2, text: "An unbroken chain shows the report is weak.", why: "Connection is a condition of acceptance, not a sign of weakness." }
+      - { id: o3, text: "Connection is one condition; uprightness, accuracy, no anomaly and no hidden defect are others, and the judgement is the specialists'.", correct: true }
+      - { id: o4, text: "Only the narrators' fame matters.", why: "Fame is not one of the conditions." }
+    explain: "Keep 'connected' and 'sound' apart, and 'sound' apart from 'certain'."
+  - id: B10
+    outcome: O4
+    prompt: "A fictional register says of a narrator: 'his memory and his written notes were exact, but he was known to invent stories'. Which quality is in doubt?"
+    options:
+      - { id: o1, text: "Accuracy: exact transmission.", why: "His exactness is affirmed; the doubt is about his honesty." }
+      - { id: o2, text: "Uprightness: his honesty.", correct: true }
+      - { id: o3, text: "Neither: an exact narrator is always acceptable.", why: "The critics asked for honesty as well as accuracy." }
+      - { id: o4, text: "Only the length of his chains.", why: "Chain length is not one of the narrator's qualities." }
+    explain: "Uprightness and accuracy are separate; a precise memory does not make up for doubts about honesty."
+  - id: B11
+    outcome: research
+    cards: [route-wb1, route-wb2]
+    prompt: "Salt Market no. 5 (fictional) gives 'Y, from N, from Z'; Lantern Square no. 88 (fictional) gives 'O, from N, from Z'. A student counts two independent routes all the way up. What is the best correction?"
+    options:
+      - { id: o1, text: "The routes meet at N; from N upwards there is one line.", correct: true }
+      - { id: o2, text: "There are three routes, counting N.", why: "N is the meeting point, not an extra route." }
+      - { id: o3, text: "The chains are broken because they differ.", why: "Different lower links do not show a missing link." }
+      - { id: o4, text: "No correction: two collections are two independent routes.", why: "Both pass through N and Z." }
+    explain: "Find where routes meet before counting witnesses."
+  - id: B12
+    outcome: O4
+    prompt: "A fictional register calls Narrator V 'weak'. A student writes: 'So the report is fabricated.' What is the register's word?"
+    options:
+      - { id: o1, text: "A grading of the report as fabricated.", why: "'Weak' is said of a person here, and weak is far from fabricated." }
+      - { id: o2, text: "Proof that the chain is broken.", why: "A narrator's weakness says nothing about whether he met his teacher." }
+      - { id: o3, text: "An assessment of one narrator, which bears on one link and grades no report.", correct: true }
+      - { id: o4, text: "Nothing a student may report.", why: "A student may report it, attributed to the register." }
+    explain: "A narrator's assessment is evidence about one link. Grading the report is the specialists' work, and 'weak' and 'fabricated' are far apart."
+  - id: WB1
+    outcome: O4
+    kind: written
+    rubric: r8-source
+    cards: [fn-wb, reg-wb]
+    prompt: "Using both cards, write one attributed claim about the link between V and W in Harbour Gate no. 19, say what it does not establish about the report, and name one next reference work or check."
+    model: "Harbour Gate no. 19 (fictional) gives the chain U, from V, from W, from X. The Harbour Gate Register, draft 1, entries V and W, places both in Hill Town with overlapping lives, so a hearing between them was possible; W's entry names no students, so it does not list V. That does not show that this report passed from W to V, and it does not make the report sound, which needs more conditions and a specialist's judgement. A next check is another dictionary of narrators that lists W's students, or a takhrij of the report."
+  - id: WB2
+    outcome: research
+    kind: written
+    rubric: r8-source
+    cards: [route-wb1, route-wb2]
+    prompt: "A student writes that Salt Market no. 5 and Lantern Square no. 88 give two independent routes for the report. Correct the claim, say where the routes meet and what that means, and name what you would look for next."
+    model: "Salt Market no. 5 gives Y, from N, from Z, and Lantern Square no. 88 gives O, from N, from Z (both fictional). The routes meet at N: below N there are two witnesses, Y and O, but from N upwards there is one line, N from Z. So the two books are not independent at the upper levels. Next I would look, in a work of takhrij, for a route that does not pass through N, and report what named critics say of it."
+
+  # ---------------- Form C (S5 of the lesson)
+  - id: C1
+    outcome: O3
+    cards: [fn-c]
+    prompt: "A fictional footnote reads: 'Fig Court Report Collection (fictional), no. 26: collected by Narrator Ba, from Narrator Da, from Narrator Fa.' Which statement reads it correctly?"
+    options:
+      - { id: o1, text: "Report 26 of the Fig Court Collection; Ba received it from Da, and Da from Fa.", correct: true }
+      - { id: o2, text: "Report 26 was written by Fa and copied by Ba.", why: "The chain names who received it from whom; it says nothing of writing or copying." }
+      - { id: o3, text: "Fa received it from Da, and Da from Ba.", why: "That reverses the chain; it runs from the collector outwards." }
+      - { id: o4, text: "The number 26 is the report's grade.", why: "The number locates the report in the collection; it is not a grading." }
+    explain: "A reference gives the collection and number, then the chain from the collector outwards."
+  - id: C2
+    outcome: evidence
+    cards: [reg-c]
+    prompt: "You want to check whether Da and Fa lived at the same time and in the same place. The Fig Court Register (fictional) is which kind of work, and what can it show?"
+    options:
+      - { id: o1, text: "A book of terms; it can show that the chain is connected.", why: "A register of narrators is not a book of terms, and dates alone cannot show connection." }
+      - { id: o2, text: "A dictionary of narrators; it can show that a hearing was possible.", correct: true }
+      - { id: o3, text: "A work of takhrij; it can show where else the report is found.", why: "A register describes narrators, not where a report is found." }
+      - { id: o4, text: "A dictionary of narrators; it can show that the report is sound.", why: "Right kind of book, but dates cannot show that a report is sound." }
+    explain: "A dictionary of narrators gives dates and places. They make a hearing possible; they prove neither the hearing nor the report's soundness."
+  - id: C3
+    outcome: O4
+    prompt: "Which statement keeps 'connected' and 'sound' apart correctly?"
+    options:
+      - { id: o1, text: "A connected chain and a sound report mean the same thing.", why: "Connection is one of five conditions in Ibn al-Salah's definition." }
+      - { id: o2, text: "A sound report does not need a connected chain.", why: "A connected chain is the first condition of a sound report." }
+      - { id: o3, text: "A chain is connected whenever its narrators lived at the same time.", why: "Living at the same time makes hearing possible; it does not prove it." }
+      - { id: o4, text: "A connected chain is necessary for a sound report but not enough by itself.", correct: true }
+    explain: "Connection is necessary; uprightness, accuracy, no anomaly and no hidden defect are also required, and the judgement is the specialists'."
+  - id: C4
+    outcome: research
+    prompt: "A fictional report is in three collections, and all three routes pass through Narrator Ga. How should a student describe the evidence above Ga?"
+    options:
+      - { id: o1, text: "Three independent witnesses.", why: "All three depend on Ga." }
+      - { id: o2, text: "One line, since every route passes through Ga.", correct: true }
+      - { id: o3, text: "No evidence at all.", why: "There is one line of evidence above Ga." }
+      - { id: o4, text: "Proof that the report is sound.", why: "Where routes meet is a fact about the evidence, not a grading." }
+    explain: "Three books are not three independent routes when they meet at one narrator."
+  - id: CW1
+    outcome: O4
+    kind: written
+    rubric: r8-source
+    cards: [fn-c, reg-c]
+    prompt: "Write one attributed claim about the link between Da and Fa in Fig Court no. 26, give one thing it does not establish, and name the next reference work you would open."
+    model: "Fig Court no. 26 (fictional) gives Ba, from Da, from Fa. The Fig Court Register, draft 1, entries Da and Fa, places both in Seaport with overlapping lives and lists Da as Fa's student, so a hearing was possible. It does not show that this report passed from Fa to Da, nor that the report is sound. Next I would open a work of takhrij for other routes, and report any grading from a named scholar."
+
+  # ---------------- Form D (delayed)
+  - id: D1
+    outcome: O3
+    cards: [fn-d]
+    prompt: "A fictional footnote reads: 'Olive Row Report Collection (fictional), no. 51: collected by Narrator Ka, from Narrator La, from Narrator Ma, from Narrator Na.' Whose source does the chain name as Ma?"
+    options:
+      - { id: o1, text: "Ka's.", why: "Ka's source is La." }
+      - { id: o2, text: "Na's.", why: "Na is Ma's source, not the other way round." }
+      - { id: o3, text: "La's.", correct: true }
+      - { id: o4, text: "The collection editor's.", why: "The chain names the narrators, not the editor." }
+    explain: "Ka received it from La, La from Ma, Ma from Na: Ma is La's source."
+  - id: D2
+    outcome: evidence
+    prompt: "Match the question to the work: 'What did the critics say about fictional Narrator Ma?' Which kind of reference work do you open?"
+    options:
+      - { id: o1, text: "A book of terms.", why: "It defines the vocabulary the critics used, not what they said of a particular narrator." }
+      - { id: o2, text: "A work of takhrij.", why: "Takhrij gathers routes and gradings of reports; the critics' words about a person are collected in a dictionary of narrators." }
+      - { id: o3, text: "A commentary on the meaning of the text.", why: "A commentary explains the text, not its narrators." }
+      - { id: o4, text: "A dictionary of narrators.", correct: true }
+    explain: "The critics' assessments of a person are recorded in a dictionary of narrators."
+  - id: D3
+    outcome: evidence
+    cards: [reg-d]
+    prompt: "The Olive Row Register (fictional), draft 1, gives La of Plain City and Ma of Mountain Town overlapping lifetimes, records no journey for Ma and names no students. What can a student say about the link La from Ma?"
+    options:
+      - { id: o1, text: "La certainly heard the report from Ma.", why: "Overlapping lives make a hearing possible at most; here even a meeting place is not recorded." }
+      - { id: o2, text: "The chain is certainly broken.", why: "The register is silent on a meeting; silence is not evidence that they never met." }
+      - { id: o3, text: "A hearing was possible by their dates, but the register records no meeting; more evidence is needed.", correct: true }
+      - { id: o4, text: "The report is sound.", why: "Nothing here bears on the other conditions, and grading is the specialists' work." }
+    explain: "Say what the record shows, possible by dates, and what it does not: no meeting recorded, no hearing shown."
+  - id: D4
+    outcome: O4
+    prompt: "Which pair of terms does the lesson keep furthest apart?"
+    options:
+      - { id: o1, text: "Weak and fabricated.", correct: true }
+      - { id: o2, text: "Connected and unbroken.", why: "These describe the same thing: no link is missing." }
+      - { id: o3, text: "Isnad and chain.", why: "Isnad is the Arabic term for the chain." }
+      - { id: o4, text: "Matn and text.", why: "Matn is the Arabic term for the text." }
+    explain: "A weak report fails a condition of acceptance, often for a small reason; a fabricated report is falsely attributed. The terms are far apart."
+  - id: D5
+    outcome: research
+    prompt: "Two fictional collections carry a report: one by 'Ra, from Sa, from Ta', the other by 'Wa, from Ya, from Ta'. Where do the routes meet, and what does that mean?"
+    options:
+      - { id: o1, text: "They never meet, so they are fully independent.", why: "Both end at Ta." }
+      - { id: o2, text: "At Ta: the routes are separate below Ta, and at Ta the report rests on one narrator.", correct: true }
+      - { id: o3, text: "At Sa and Ya, who are the same person.", why: "Nothing says Sa and Ya are one person." }
+      - { id: o4, text: "They meet, so the report is broken.", why: "Meeting routes show where the evidence stands, not a gap." }
+    explain: "Here the routes are separate up to Ta, so they are two witnesses to what Ta passed on; everything still rests on Ta alone."
+  - id: D6
+    outcome: O4
+    prompt: "A fictional register calls a narrator 'truthful, but less exact than the firmest narrators'. A student writes: 'so he is a liar'. What has the student done?"
+    options:
+      - { id: o1, text: "Reported the register accurately.", why: "The register affirms his truthfulness." }
+      - { id: o2, text: "Turned a mild reservation about accuracy into a charge against honesty.", correct: true }
+      - { id: o3, text: "Graded a report.", why: "No report is graded; the student misread an assessment of a person." }
+      - { id: o4, text: "Translated the register.", why: "Nothing was translated; the meaning was changed." }
+    explain: "Accuracy and uprightness are separate; a reservation about one is not a judgement on the other."
+  - id: DW1
+    outcome: O4
+    kind: written
+    rubric: r8-source
+    cards: [fn-d, reg-d]
+    prompt: "Using both cards, write one attributed claim about the link between La and Ma in Olive Row no. 51, explain what it does not establish, and name one next reference work or check."
+    model: "Olive Row no. 51 (fictional) gives Ka, from La, from Ma, from Na. The Olive Row Register, draft 1, entries La and Ma, gives overlapping lifetimes but different towns, no journey for Ma and no students listed, so a hearing is possible by dates but no meeting is recorded. It does not show that La heard this report from Ma, nor that the report is sound. Next I would look in another dictionary of narrators for La's teachers or a journey, and in a work of takhrij for other routes."

@@ -4,13 +4,14 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { ui, LANGS, type Lang } from "../../../lib/i18n";
 import { byId, href, labelOf, summaryOf } from "../../../lib/graph";
-import { num } from "../../../lib/nav";
-import { muqattaat, MUQATTAAT_INTERPRETATIONS } from "../../../lib/muqattaat";
+import { muqattaat, muqattaatInterpretationsFor } from "../../../lib/muqattaat";
 export function getStaticPaths() { return LANGS.flatMap((lang) => muqattaat.map((c) => ({ params: { lang, slug: c.slug }, props: { lang, combo: c } }))); }
 const { lang, combo: c } = Astro.props as { lang: Lang; combo: (typeof muqattaat)[number] };
 const T = ui(lang); const M = (T as any).muqattaat;
 const tx = (x: { ar: string; en: string }) => lang === 'ar' ? x.ar : x.en;
-const frames = [...new Set(MUQATTAAT_INTERPRETATIONS.map((i) => i.frame))];
+const entries = muqattaatInterpretationsFor(c.slug);
+const frameOrder = ["early", "classical", "sufi", "modern-muslim", "academic", "numerical"];
+const frames = frameOrder.filter((f) => entries.some((i) => i.frame === f));
 ---
 <BaseLayout lang={lang} title={`${c.letters} — ${M.title}`} description={summaryOf(c.node as any, lang)} path={`/${lang}/muqattaat/${c.slug}/`}>
   <div class="wrap" style="padding-block:2rem">
@@ -37,12 +38,13 @@ const frames = [...new Set(MUQATTAAT_INTERPRETATIONS.map((i) => i.frame))];
         <section style="margin-top:1.4rem">
           <h3>{M.frames[f] ?? f}</h3>
           <ol style="padding-inline-start:1.3rem">
-            {MUQATTAAT_INTERPRETATIONS.filter((i) => i.frame === f).map((i) => (
+            {entries.filter((i) => i.frame === f).map((i) => (
               <li style="margin-bottom:1rem">
                 <strong>{tx(i.who)}</strong>
                 <p style="margin:.25rem 0">{tx(i.position)}</p>
                 {i.note && <p class="muted" style="margin:.2rem 0">{tx(i.note)}</p>}
                 <p class="ui muted" style="font-size:.86rem;margin:.2rem 0">{M.sources_label} {i.sources.map((s,ix) => (<>{ix > 0 && ' · '}<a href={href(lang, s)}>{byId.get(s) ? labelOf(byId.get(s) as any, lang) : s}</a></>))}</p>
+                {i.reference && <p class="ui muted" style="font-size:.82rem;margin:.15rem 0"><bdi dir="ltr">{i.reference}</bdi></p>}
               </li>
             ))}
           </ol>

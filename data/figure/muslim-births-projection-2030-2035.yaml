@@ -1,0 +1,56 @@
+id: figure/muslim-births-projection-2030-2035
+class: figure
+label:
+  ar: توقع مواليد المسلمين ٢٠٣٠-٢٠٣٥
+  en: Projected Muslim births, 2030-2035
+  ur: مسلمانوں کے متوقع نوزائیدہ بچے، 2030-2035
+  fr: Naissances musulmanes projetées, 2030-2035
+  es: Nacimientos musulmanes proyectados, 2030-2035
+  tr: Öngörülen Müslüman doğumları, 2030-2035
+  id: Unjuran kelahiran Muslim, 2030-2035
+summary:
+  ar: مئتان وخمسة وعشرون مليون مولود لأمهات مسلمات في السنوات الخمس ٢٠٣٠-٢٠٣٥ توقعها تقرير بيو ٢٠١٧، مقابل ٢٢٤ مليونًا لأمهات مسيحيات — أول فترة يتقدم فيها العدد المسلم قليلًا في نموذج التقرير.
+  en: Two hundred and twenty-five million babies born to Muslim mothers in the five years 2030-2035 were projected by Pew’s 2017 report, against 224 million born to Christian mothers — the first period in which the Muslim number modestly leads in the report’s model.
+  ur: پیو کی 2017 رپورٹ کے مطابق 2030-2035 کی پانچ سالہ مدت میں مسلمان ماؤں کے ہاں ساڑھے بائیس کروڑ بچے پیدا ہوں گے، مسیحی ماؤں کے بائیس کروڑ چالیس لاکھ کے مقابلے میں — رپورٹ کے نمونے میں پہلی مدت جب مسلم عدد قلیلاً آگے ہے۔
+  fr: Deux cent vingt-cinq millions de naissances de mères musulmanes sont projetées pour les cinq années 2030-2035 par le rapport Pew 2017, contre 224 millions de mères chrétiennes — la première période où le nombre musulman devance légèrement dans son modèle.
+  es: Doscientos veinticinco millones de bebés nacidos de madres musulmanas fueron proyectados para los cinco años 2030-2035 por el informe Pew 2017, frente a 224 millones de madres cristianas — el primer periodo en que la cifra musulmana se adelanta ligeramente en su modelo.
+  tr: Pew’in 2017 raporu 2030-2035 beş yılında Müslüman annelerden iki yüz yirmi beş milyon bebek doğacağını öngörür; Hristiyan annelerde iki yüz yirmi dört milyon — modelinde Müslüman sayısının ilk kez az farkla öne geçtiği dönem.
+  id: Dua ratus dua puluh lima juta bayi yang lahir daripada ibu Muslim dalam tempoh lima tahun 2030-2035 diunjurkan oleh laporan Pew 2017, berbanding 224 juta daripada ibu Kristian — tempoh pertama bilangan Muslim sedikit mendahului dalam model laporan itu.
+unit:
+  ar: مولود
+  en: babies
+  ur: نوزائیدہ
+  fr: naissances
+  es: bebés
+  tr: bebek
+  id: bayi
+nature: estimate
+counted:
+  label:
+    ar: المواليد المتوقعون لأمهات مسلمات ٢٠٣٠-٢٠٣٥
+    en: the projected babies born to Muslim mothers, 2030-2035
+    ur: مسلمان ماؤں کے متوقع نوزائیدہ بچے، 2030-2035
+    fr: les naissances projetées de mères musulmanes, 2030-2035
+    es: los bebés proyectados de madres musulmanas, 2030-2035
+    tr: Müslüman annelerden doğması öngörülen bebekler, 2030-2035
+    id: bayi yang diunjurkan lahir daripada ibu Muslim, 2030-2035
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/pew-changing-religious-landscape-2017
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch14-2026-12-09
+  source: numbers lane batch 14 (docs/plan/98-numbers-browser.md); exact-form counts reproduced programmatically against the frozen Tanzil text; structural metadata parsed from Tanzil quran-data.xml v1.0; demographic figures read from Pew 2017
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: 2030/2035
+    calendar: gregorian
+    precision: year
+value: 225000000

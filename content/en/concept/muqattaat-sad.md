@@ -22,3 +22,7 @@ This page is about one of the disjoined-letter openings. The museum does not typ
 - **Rashid Rida's modern reading**: Rashid Rida preferred the view that the openings alert the listener to what follows and observed that most of these surahs are connected with proving the message and the Book. {cite:tafsir-manar-v08 p.261} {cite:tafsir-manar-v08 p.262}
 - **Modern academic theories**: Western researchers have proposed textual-historical explanations, including scribal marks or old abbreviations; James Bellamy proposed that some letters are corrupted abbreviations of the basmalah. These are contested research hypotheses, not transmitted tafsir. {cite:bellamy-mysterious-letters-jaos-1973} {cite:massey-mysterious-letters-eq}
 - **Modern numerical claims**: in the twentieth century the letters became central to Rashad Khalifa's number-19 claims, and later to numerical-miracle writing by authors such as Abd al-Daim Kaheel. Such claims are presented as their authors' positions; every count requires a defined corpus and method, and the museum does not adopt them. {cite:facebook-engkaheel-reels}
+
+## Reports specific to this opening
+
+A report from al-Hasan al-Basri reads sad here as an imperative — measure your deeds against the Qur'an — rather than a disjoined letter. In Sufi symbolism al-Qashani makes sad the complete Muhammadan form, while Bauer's academic hypothesis makes it an abbreviation of al-safinat in the surah: three different doors of explanation. {cite:koc-muqattaat-chronological-2021 p.38} {cite:nguyen-exegesis-muqattaat pp.5,12}

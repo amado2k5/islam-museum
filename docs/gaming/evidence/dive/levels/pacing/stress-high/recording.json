@@ -1,0 +1,940 @@
+{
+ "taken": "2026-12-09T18:58:23.744Z",
+ "seconds": 175,
+ "tier": "high",
+ "window": [
+  1600,
+  1024
+ ],
+ "size": [
+  1600,
+  931
+ ],
+ "picture": {
+  "how": "not filmed (--no-film)",
+  "type": "",
+  "soundLines": 0,
+  "video": {},
+  "size": [
+   1600,
+   931
+  ],
+  "showsTheWholePage": true,
+  "beganSecondsBeforeTheRoute": 0.81
+ },
+ "soundOn": "false",
+ "bytes": 0,
+ "load": {
+  "before": [
+   14.5,
+   9.8,
+   10.5
+  ],
+  "after": [
+   6.4,
+   7.8,
+   9.5
+  ]
+ },
+ "machine": {
+  "webgpu": true,
+  "adapter": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "device": "",
+   "description": "",
+   "fallback": false
+  },
+  "devicePixelRatio": 1,
+  "canvas": [
+   1600,
+   931
+  ],
+  "css": [
+   1600,
+   931
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+ },
+ "page": {
+  "canvasAfterTheCapture": [
+   1600,
+   931
+  ],
+  "backend": "webgpu",
+  "tier": "high",
+  "pixelRatio": 1,
+  "triangles": 14101037,
+  "drawCalls": 285,
+  "heapMB": 828
+ },
+ "memory": [
+  {
+   "process": "browser",
+   "residentMB": 204
+  },
+  {
+   "process": "renderer",
+   "residentMB": 61
+  },
+  {
+   "process": "renderer",
+   "residentMB": 2422
+  },
+  {
+   "process": "renderer",
+   "residentMB": 113
+  },
+  {
+   "process": "GPU",
+   "residentMB": 1079
+  },
+  {
+   "process": "network.mojom.NetworkService",
+   "residentMB": 138
+  },
+  {
+   "process": "storage.mojom.StorageService",
+   "residentMB": 39
+  }
+ ],
+ "frameTimes": {
+  "whole": {
+   "frames": 11235,
+   "seconds": 175,
+   "framesPerSecond": 64.2,
+   "medianMs": 16.6,
+   "p95Ms": 25,
+   "p99Ms": 25.1,
+   "worstMs": 34.3,
+   "over33Ms": 3,
+   "over50Ms": 0
+  },
+  "gapsByMs": {
+   "7": 61,
+   "8": 1891,
+   "9": 272,
+   "10": 20,
+   "11": 16,
+   "12": 21,
+   "13": 11,
+   "14": 23,
+   "15": 31,
+   "16": 850,
+   "17": 6826,
+   "18": 378,
+   "19": 26,
+   "20": 10,
+   "21": 11,
+   "22": 17,
+   "23": 8,
+   "24": 52,
+   "25": 644,
+   "26": 52,
+   "33": 11
+  },
+  "parts": [
+   {
+    "part": "at rest",
+    "from": "0:00",
+    "to": "0:03",
+    "frames": 215,
+    "seconds": 3,
+    "framesPerSecond": 71.3,
+    "medianMs": 16.6,
+    "p95Ms": 17.5,
+    "p99Ms": 17.6,
+    "worstMs": 18.8,
+    "over33Ms": 0,
+    "over50Ms": 0
+   },
+   {
+    "part": "towed along the reef",
+    "from": "0:03",
+    "to": "0:23",
+    "frames": 1293,
+    "seconds": 20.3,
+    "framesPerSecond": 63.7,
+    "medianMs": 16.6,
+    "p95Ms": 24.9,
+    "p99Ms": 25.4,
+    "worstMs": 33.4,
+    "over33Ms": 0,
+    "over50Ms": 0
+   },
+   {
+    "part": "towed back",
+    "from": "0:23",
+    "to": "1:02",
+    "frames": 2453,
+    "seconds": 39.4,
+    "framesPerSecond": 62.3,
+    "medianMs": 16.7,
+    "p95Ms": 25,
+    "p99Ms": 25.1,
+    "worstMs": 33.5,
+    "over33Ms": 1,
+    "over50Ms": 0
+   },
+   {
+    "part": "reversals",
+    "from": "1:02",
+    "to": "1:58",
+    "frames": 3719,
+    "seconds": 56.2,
+    "framesPerSecond": 66.2,
+    "medianMs": 16.6,
+    "p95Ms": 17.6,
+    "p99Ms": 25.1,
+    "worstMs": 33.3,
+    "over33Ms": 0,
+    "over50Ms": 0
+   },
+   {
+    "part": "towed across the reef",
+    "from": "1:58",
+    "to": "2:42",
+    "frames": 2835,
+    "seconds": 43.9,
+    "framesPerSecond": 64.6,
+    "medianMs": 16.6,
+    "p95Ms": 25,
+    "p99Ms": 25.4,
+    "worstMs": 34.3,
+    "over33Ms": 2,
+    "over50Ms": 0
+   },
+   {
+    "part": "jump one",
+    "from": "2:42",
+    "to": "2:50",
+    "frames": 474,
+    "seconds": 8,
+    "framesPerSecond": 59.1,
+    "medianMs": 16.7,
+    "p95Ms": 25,
+    "p99Ms": 25.9,
+    "worstMs": 33.3,
+    "over33Ms": 0,
+    "over50Ms": 0
+   },
+   {
+    "part": "jump two",
+    "from": "2:50",
+    "to": "2:55",
+    "frames": 245,
+    "seconds": 4.2,
+    "framesPerSecond": 57.6,
+    "medianMs": 16.7,
+    "p95Ms": 25,
+    "p99Ms": 25.1,
+    "worstMs": 25.2,
+    "over33Ms": 0,
+    "over50Ms": 0
+   }
+  ],
+  "tenthOfASecondOrMore": {
+   "frames": 0,
+   "withTheReefChanging": 0,
+   "timesTheReefChanged": 351,
+   "each": []
+  }
+ },
+ "pace": {
+  "frames": 11240,
+  "seconds": 175.1,
+  "framesPerSecond": 64.2,
+  "medianMs": 16.6,
+  "p95Ms": 25,
+  "p99Ms": 25.1,
+  "worstMs": 34.3,
+  "over33Ms": 5,
+  "over50Ms": 0,
+  "over100Ms": 0,
+  "causes": {},
+  "work": {
+   "swim": {
+    "count": 11241,
+    "totalMs": 1265,
+    "worstMs": 0.8
+   },
+   "records": {
+    "count": 11243,
+    "totalMs": 56,
+    "worstMs": 0.3
+   },
+   "reef: crust looked over": {
+    "count": 11243,
+    "totalMs": 154,
+    "worstMs": 0.8
+   },
+   "court": {
+    "count": 11241,
+    "totalMs": 21,
+    "worstMs": 0.2
+   },
+   "animals": {
+    "count": 11241,
+    "totalMs": 26123,
+    "worstMs": 21.9
+   },
+   "draw": {
+    "count": 11241,
+    "totalMs": 129388,
+    "worstMs": 25.2
+   },
+   "draw: seabed made": {
+    "count": 11241,
+    "totalMs": 116,
+    "worstMs": 0.6
+   },
+   "draw: ripples and their light": {
+    "count": 11241,
+    "totalMs": 1604,
+    "worstMs": 0.9
+   },
+   "draw: the picture": {
+    "count": 11241,
+    "totalMs": 127425,
+    "worstMs": 25
+   },
+   "reef: detail dealt": {
+    "count": 899,
+    "totalMs": 4513,
+    "worstMs": 11.6
+   },
+   "reef: rock placed": {
+    "count": 184,
+    "totalMs": 242,
+    "worstMs": 5.5
+   },
+   "reef: coral grown": {
+    "count": 2761,
+    "totalMs": 8562,
+    "worstMs": 5
+   }
+  },
+  "longs": []
+ },
+ "atEnd": {
+  "reef": {
+   "late": {
+    "plans": 146,
+    "coral": 4,
+    "coralMetres": 70,
+    "rock": 3,
+    "rockMetres": 130
+   },
+   "queue": {
+    "rock": 0,
+    "coral": 11,
+    "growing": "-3,8",
+    "squaresMade": 315,
+    "mostMsOfAFrame": 8,
+    "budgetMs": 3
+   },
+   "levers": {
+    "detail": 1,
+    "density": 1
+   },
+   "crust": {
+    "fine": 32,
+    "coarse": 87,
+    "fineShown": 30,
+    "coarseShown": 58,
+    "triangles": 618554,
+    "made": 735,
+    "slowestMs": 95,
+    "workers": 3,
+    "madeByWorkers": 768,
+    "workersMs": 24305,
+    "waiting": 0,
+    "thisThreadMs": 2693,
+    "takingUpMs": 44.4
+   }
+  },
+  "seabed": {
+   "squares": 30,
+   "triangles": 488900,
+   "made": 68,
+   "worker": true,
+   "madeByWorker": 38,
+   "workerMs": 805,
+   "thisThreadMs": 1273
+  },
+  "census": {
+   "Mesh": {
+    "triangles": 325088,
+    "shadowed": 0,
+    "draws": 2
+   },
+   "seabed": {
+    "triangles": 488900,
+    "shadowed": 0,
+    "draws": 30
+   },
+   "motes": {
+    "triangles": 18000,
+    "shadowed": 0,
+    "draws": 1
+   },
+   "court": {
+    "triangles": 1243411,
+    "shadowed": 1243411,
+    "draws": 24
+   },
+   "hoard": {
+    "triangles": 124920,
+    "shadowed": 124920,
+    "draws": 14
+   },
+   "Group": {
+    "triangles": 79612,
+    "shadowed": 79612,
+    "draws": 7
+   },
+   "reef": {
+    "triangles": 43904,
+    "shadowed": 43904,
+    "draws": 2
+   },
+   "reef: crust, fine": {
+    "triangles": 215504,
+    "shadowed": 215504,
+    "draws": 30
+   },
+   "reef: crust, coarse": {
+    "triangles": 403050,
+    "shadowed": 403050,
+    "draws": 58
+   },
+   "reef: rock, fineness 0": {
+    "triangles": 80000,
+    "shadowed": 80000,
+    "draws": 2
+   },
+   "reef: rock, fineness 1": {
+    "triangles": 831926,
+    "shadowed": 831926,
+    "draws": 6
+   },
+   "reef: rock, fineness 2": {
+    "triangles": 951522,
+    "shadowed": 951522,
+    "draws": 8
+   },
+   "reef: coral, fineness 1": {
+    "triangles": 32254,
+    "shadowed": 32254,
+    "draws": 4
+   },
+   "reef: coral, fineness 2": {
+    "triangles": 585068,
+    "shadowed": 0,
+    "draws": 26
+   },
+   "reef: coral, fineness 3": {
+    "triangles": 4375769,
+    "shadowed": 0,
+    "draws": 26
+   },
+   "reef: grass, fineness 2": {
+    "triangles": 13584,
+    "shadowed": 0,
+    "draws": 1
+   },
+   "life": {
+    "triangles": 92698,
+    "shadowed": 59010,
+    "draws": 33
+   }
+  },
+  "graphics": {
+   "chosen": "auto",
+   "level": "high",
+   "why": "address",
+   "governed": false,
+   "free": {
+    "scale": false,
+    "detail": false,
+    "density": false
+   },
+   "holdMs": 0,
+   "screenMs": 7.7,
+   "levers": {
+    "scale": 1,
+    "detail": 1,
+    "density": 1
+   },
+   "governor": null,
+   "moves": [],
+   "device": {
+    "webgpu": true,
+    "cores": 16,
+    "memory": 32,
+    "handheld": false
+   },
+   "remembered": {}
+  }
+ },
+ "pilot": {
+  "askedThePageWhereItIs": 1608,
+  "eachAskMs": 1.248,
+  "wentToTheClosingFromLeg": 11,
+  "roseOverSomething": 2,
+  "ended": {
+   "t": 175.01,
+   "leg": 13,
+   "part": "jump two",
+   "at": [
+    -170,
+    -7,
+    380
+   ]
+  }
+ },
+ "route": {
+  "start": {
+   "x": -1.5,
+   "y": -6,
+   "z": 436,
+   "yaw": 90,
+   "pitch": 0
+  },
+  "legs": [
+   {
+    "part": "at rest",
+    "hold": 3,
+    "look": {
+     "yaw": 90,
+     "pitch": 0
+    }
+   },
+   {
+    "part": "towed along the reef",
+    "to": [
+     110,
+     -6,
+     436
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "part": "towed back",
+    "to": [
+     -110,
+     -6,
+     440
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "part": "reversals",
+    "to": [
+     -80,
+     -6,
+     440
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "to": [
+     -110,
+     -6,
+     440
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "to": [
+     -80,
+     -6,
+     440
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "to": [
+     -110,
+     -6,
+     440
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "to": [
+     -60,
+     -6,
+     400
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "part": "towed across the reef",
+    "to": [
+     -1.5,
+     -5,
+     330
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "to": [
+     40,
+     -5,
+     470
+    ],
+    "speed": 6.5,
+    "look": "ahead"
+   },
+   {
+    "part": "jump one",
+    "jump": [
+     160,
+     -6,
+     420
+    ],
+    "hold": 8,
+    "look": {
+     "yaw": 300,
+     "pitch": -10
+    }
+   },
+   {
+    "part": "jump two",
+    "jump": [
+     -170,
+     -7,
+     380
+    ],
+    "hold": 8,
+    "look": {
+     "yaw": 60,
+     "pitch": -10
+    }
+   },
+   {
+    "part": "jump back to the court",
+    "jump": [
+     7.9,
+     -7.6,
+     391
+    ],
+    "hold": 8,
+    "look": [
+     7.9,
+     -6.9,
+     383.5
+    ]
+   },
+   {
+    "closing": true,
+    "hold": 600
+   }
+  ]
+ },
+ "log": [
+  {
+   "t": 0,
+   "leg": 0,
+   "part": "at rest",
+   "phase": "hold",
+   "at": [
+    -1.5,
+    -6,
+    436
+   ]
+  },
+  {
+   "t": 3.02,
+   "leg": 1,
+   "part": "towed along the reef",
+   "phase": "go",
+   "at": [
+    -1.5,
+    -6,
+    436
+   ]
+  },
+  {
+   "t": 23.33,
+   "leg": 1,
+   "part": "towed along the reef",
+   "phase": "hold",
+   "at": [
+    109.09,
+    -5.9,
+    435.97
+   ]
+  },
+  {
+   "t": 23.33,
+   "leg": 2,
+   "part": "towed back",
+   "phase": "go",
+   "at": [
+    109.09,
+    -5.9,
+    435.97
+   ]
+  },
+  {
+   "t": 62.7,
+   "leg": 2,
+   "part": "towed back",
+   "phase": "hold",
+   "at": [
+    -109.07,
+    -5.94,
+    439.99
+   ]
+  },
+  {
+   "t": 62.7,
+   "leg": 3,
+   "part": "reversals",
+   "phase": "go",
+   "at": [
+    -109.07,
+    -5.94,
+    439.99
+   ]
+  },
+  {
+   "t": 72.89,
+   "leg": 3,
+   "lifted": [
+    -80.93,
+    -4.99,
+    440.27
+   ]
+  },
+  {
+   "t": 78.36,
+   "leg": 3,
+   "gaveUp": 1.08
+  },
+  {
+   "t": 78.36,
+   "leg": 3,
+   "part": "reversals",
+   "phase": "hold",
+   "at": [
+    -79.52,
+    -5.09,
+    440.34
+   ]
+  },
+  {
+   "t": 78.36,
+   "leg": 4,
+   "part": "reversals",
+   "phase": "go",
+   "at": [
+    -79.52,
+    -5.09,
+    440.34
+   ]
+  },
+  {
+   "t": 84.3,
+   "leg": 4,
+   "part": "reversals",
+   "phase": "hold",
+   "at": [
+    -109.04,
+    -5.88,
+    439.97
+   ]
+  },
+  {
+   "t": 84.3,
+   "leg": 5,
+   "part": "reversals",
+   "phase": "go",
+   "at": [
+    -109.04,
+    -5.88,
+    439.97
+   ]
+  },
+  {
+   "t": 94.41,
+   "leg": 5,
+   "lifted": [
+    -80.89,
+    -4.94,
+    440.31
+   ]
+  },
+  {
+   "t": 99.94,
+   "leg": 5,
+   "gaveUp": 1.1
+  },
+  {
+   "t": 99.94,
+   "leg": 5,
+   "part": "reversals",
+   "phase": "hold",
+   "at": [
+    -79.52,
+    -5.07,
+    440.34
+   ]
+  },
+  {
+   "t": 99.94,
+   "leg": 6,
+   "part": "reversals",
+   "phase": "go",
+   "at": [
+    -79.52,
+    -5.07,
+    440.34
+   ]
+  },
+  {
+   "t": 105.89,
+   "leg": 6,
+   "part": "reversals",
+   "phase": "hold",
+   "at": [
+    -109.01,
+    -5.89,
+    440.01
+   ]
+  },
+  {
+   "t": 105.89,
+   "leg": 7,
+   "part": "reversals",
+   "phase": "go",
+   "at": [
+    -109.01,
+    -5.89,
+    440.01
+   ]
+  },
+  {
+   "t": 118.86,
+   "leg": 7,
+   "part": "reversals",
+   "phase": "hold",
+   "at": [
+    -60.75,
+    -5.86,
+    400.55
+   ]
+  },
+  {
+   "t": 118.86,
+   "leg": 8,
+   "part": "towed across the reef",
+   "phase": "go",
+   "at": [
+    -60.75,
+    -5.86,
+    400.55
+   ]
+  },
+  {
+   "t": 133.84,
+   "leg": 8,
+   "part": "towed across the reef",
+   "phase": "hold",
+   "at": [
+    -2.13,
+    -5.01,
+    330.75
+   ]
+  },
+  {
+   "t": 133.84,
+   "leg": 9,
+   "part": "towed across the reef",
+   "phase": "go",
+   "at": [
+    -2.13,
+    -5.01,
+    330.75
+   ]
+  },
+  {
+   "t": 162.73,
+   "leg": 9,
+   "part": "towed across the reef",
+   "phase": "hold",
+   "at": [
+    39.88,
+    -5,
+    469.57
+   ]
+  },
+  {
+   "t": 162.73,
+   "leg": 10,
+   "part": "jump one",
+   "phase": "hold",
+   "at": [
+    39.88,
+    -5,
+    469.57
+   ]
+  },
+  {
+   "t": 162.73,
+   "leg": 10,
+   "jumpedTo": [
+    160,
+    -6,
+    420
+   ]
+  },
+  {
+   "t": 169.21,
+   "leg": 10,
+   "seaWholeAfterSeconds": 6.48
+  },
+  {
+   "t": 170.74,
+   "leg": 11,
+   "part": "jump two",
+   "phase": "hold",
+   "at": [
+    160,
+    -6,
+    420
+   ]
+  },
+  {
+   "t": 170.74,
+   "leg": 11,
+   "jumpedTo": [
+    -170,
+    -7,
+    380
+   ]
+  },
+  {
+   "t": 174.01,
+   "leg": 13,
+   "part": "jump two",
+   "phase": "hold",
+   "at": [
+    -170,
+    -7,
+    380
+   ]
+  }
+ ],
+ "errors": []
+}

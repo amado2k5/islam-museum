@@ -1,0 +1,229 @@
+# The studio packet for ARB101-03-01, "Four positions, one letter": an interactive Arabic script clinic.
+#
+# Minutes: the catalogue (curriculum/courses/ARB101/course.yaml, module 3, lesson 1) lists this lesson at 60 minutes.
+# The pilot slice is 70: the extra ten minutes are the clinic's practice (S4), not new content.
+#
+# Status: a DRAFT for engineering and usability testing with synthetic fixtures only. No real learner data is
+# collected and nothing here is reviewed by a qualified Arabic teacher. The evidence activity (S2) runs on a
+# FICTIONAL handwriting survey made only for testing this screen. There is no audio. The Arabic in this file is
+# ordinary vocabulary and single letters; no Qur'an text and no religious formula is typed anywhere in it.
+#
+# Scope: the lesson draft (curriculum/courses/ARB101/lessons/03-01.en.md) teaches the four forms on the twelve
+# letters of the ba', jim, sin, sad and heavy ta' families. This clinic adds a first look at the six letters that
+# never join forward, ا, د, ذ, ر, ز and و, which lesson 3.2 teaches in full, so that short everyday words can be read.
+#
+# Content is English (content locale en). The interface around it is in seven languages (src/i18n/*.yaml, studio.*).
+lesson_id: ARB101-03-01
+course: ARB101
+lesson: "03-01"
+lesson_version: 0.1.0
+content_locale: en
+title: "Four positions, one letter"
+subtitle: "An Arabic script clinic: letter forms, joining and reading short words"
+availability: fixture_only
+availability_note: "The evidence activity uses a fictional handwriting survey made only for testing this screen. Nothing on this page is reviewed by a qualified Arabic teacher, and there is no audio: every shape is also described in words."
+minutes: 70
+outcomes:
+  - { id: ARB101.P1, text: "Name and recognise the isolated, initial, medial and final forms of the letters of the ba', jim, sin, sad and heavy ta' families, by their shape and by a description in words." }
+  - { id: ARB101.P2, text: "List the six letters that never join to the letter after them (alif, dal, dhal, ra', zay, waw) and say which form the next letter takes." }
+  - { id: ARB101.P3, text: "Find a given letter in any position in a short printed word, and read the word letter by letter from the right." }
+sources_from_lesson: [wright, haywood, alifbaa]
+next_step: { label: "Back to the pilot route", href: "/en/studio/" }
+
+steps:
+  - id: S0
+    minutes: 5
+    title: "Goal and entry question"
+    entry:
+      prompt: "Does every Arabic letter join the letters on both sides of it?"
+      cards:
+        - { id: yes, title: "Yes", text: "Arabic is joined writing, so every letter in a word connects to the letter before it and the letter after it." }
+        - { id: no, title: "Not every letter", text: "Most letters join on both sides, but some letters do not join to the letter that comes after them." }
+      later: "There is no grade here. You will see an explanation at the end of the lesson, beside what you chose now."
+      explain: "Not every letter. Most letters join on both sides, but six letters (alif, dal, dhal, ra', zay and waw) never join to the letter after them. In the everyday word dars, 'lesson', each of its three letters stands on its own."
+  - id: S1
+    minutes: 12
+    title: "Four forms, and the six that stop"
+    kind: explore
+    body: |
+      Arabic is written joined and runs from **right to left**. The shape of a letter depends on two questions: is it
+      joined to the letter **before** it, on its right, and is it joined to the letter **after** it, on its left? The
+      four answers give the four **forms**: isolated, initial, medial and final. The grammars set out all four forms
+      of every letter in a table [wright] [haywood].
+
+      Most letters keep their **head** and their **dots** in every form and drop their **tail** (a boat, a belly or a
+      bowl) when another letter follows. Ba' is a long boat with one dot below when it stands alone; at the start or
+      in the middle of a word it shrinks to a single tooth with the dot still below it; at the end the boat returns.
+
+      Six letters never join to the letter after them: alif, dal, dhal, ra', zay and waw. They have only two forms,
+      isolated and final, and the letter after them starts afresh as if a new word began [wright] [alifbaa].
+    terms:
+      - { term: "Isolated form", text: "Joined to nothing on either side. It is the shape on an alphabet card: ب is ba' alone, a long boat with one dot below." }
+      - { term: "Initial form", text: "Joined only to the letter after it, on its left. The tail is dropped: بـ is ba' at the start of a joined group, a single tooth with one dot below and a joining line to the left." }
+      - { term: "Medial form", text: "Joined on both sides. ـبـ is ba' in the middle: a single tooth with one dot below and joining lines on both sides." }
+      - { term: "Final form", text: "Joined only to the letter before it, on its right. The tail returns: ـب is ba' at the end, a joining line from the right running into the full boat." }
+      - { term: "Joining to the left", text: "Because Arabic runs from right to left, the letter after is on the left. A letter that joins forward has a joining line on its left side." }
+      - { term: "The six non-joining letters", text: "Alif ا, dal د, dhal ذ, ra' ر, zay ز and waw و never join to the letter after them. They have only an isolated and a final form, and the next letter takes its isolated or initial form." }
+      - { term: "Dots within a family", text: "Letters of one family share a skeleton and differ only by their dots. One tooth with one dot below is ba', with two dots above ta', with three dots above tha'. The dots never change in number or side when a letter joins." }
+      - { term: "Right-to-left direction", text: "A word is read from its rightmost letter. The first letter of a word is the one on the right." }
+      - { term: "Tatweel", text: "The short flat stroke ـ used in this lesson to show a form on its own, as in بـ or ـب. It stands for the joining line to a neighbour; it is not part of the letter." }
+    order:
+      prompt: "The word khubz, 'bread', is split into its three letters below, out of order. Put them in reading order, the first letter of the word first."
+      items:
+        - { id: zay, text: "zay in its final form, ـز: a short curve that drops below the line, with one dot above, joined on its right" }
+        - { id: kha, text: "kha' in its initial form, خـ: a small roof with one dot above, joined on its left" }
+        - { id: ba, text: "ba' in its medial form, ـبـ: a single tooth with one dot below, joined on both sides" }
+      answer: [kha, ba, zay]
+      explain: "Read from the right. The word خبز begins with kha', initial (joined only on its left); then ba', medial (joined on both sides); then zay, final (joined only on its right). Zay is one of the six, but as the last letter it has nothing after it to refuse."
+    advanced: "In handwriting and in some typefaces the letter before a member of the jim family is lifted and joins it from above, so that the two seem stacked. The parts are the same. Lesson 3.3 adds the letters whose shapes change most, such as 'ayn and ha'."
+    sources: [wright, haywood, alifbaa]
+  - id: S2
+    minutes: 12
+    title: "Explore the evidence"
+    body: |
+      A claim about how learners write is only as good as the record behind it. Open the source card, read what each
+      entry says, where it is, and in which round of the survey, and then decide how much the record supports.
+    claim: "In the Harbour School Handwriting Survey (fictional), round 2, 6 of 20 learners joined ra' to the letter after it in the word dars, and 9 of 20 kept the boat of a medial ba' in the word ṣubḥ."
+    broad_claim: "This survey proves that ra' is the hardest letter for every learner of Arabic."
+    source: fixture-hhs
+    entries: [hhs-ra, hhs-ba, hhs-sad]
+    correct_entry: [hhs-ra, hhs-ba]
+    explain_entry: "The claim names two counts: ra' joined forward in dars (sheet 4, 6 learners) and the boat of medial ba' kept in ṣubḥ (sheet 7, 9 learners). The entry on the tooth of sad in shakhṣ is a third finding the claim does not mention."
+    explain_scope: "The numbers count what twenty fictional learners wrote on two sheets in one round of one survey. They say nothing about other learners, other schools, or which letter is hardest in general."
+    relations:
+      - { id: exact_excerpt, label: "Exact excerpt", hint: "The record's own words, copied exactly." }
+      - { id: paraphrase, label: "Paraphrase", hint: "The record's content, in other words." }
+      - { id: independent_evidence, label: "Independent evidence", hint: "A separate witness that does not depend on the first." }
+      - { id: inference, label: "Inference", hint: "A conclusion drawn from the record, not stated in it." }
+      - { id: disagrees, label: "Disagrees", hint: "The record says something different." }
+      - { id: insufficient, label: "Insufficient", hint: "The record cannot carry this claim." }
+    judge:
+      - { id: j1, claim: "Round 2 of the Harbour survey records 9 of 20 learners keeping the boat of the medial ba' in ṣubḥ.", answer: paraphrase, why: "It restates the count on sheet 7 in other words, with the survey and the round." }
+      - { id: j2, claim: "Learners of Arabic in every school join ra' forward more often than they make any other mistake.", answer: insufficient, why: "Twenty fictional learners on one sheet say nothing about every school, and the survey does not rank mistakes." }
+      - { id: j3, claim: "The learners who joined ra' forward had probably learned joined English handwriting first.", answer: inference, why: "The survey records what was written, not why. The idea may be worth testing, but it needs other evidence." }
+      - { id: j4, claim: "Round 2 records that every learner wrote the small tooth after the loop of sad in shakhṣ.", answer: disagrees, why: "Sheet 9 records 4 of 20 learners leaving that tooth out." }
+  - id: S3
+    minutes: 10
+    title: "Worked example"
+    claim: "Every Arabic letter joins the letter after it."
+    steps:
+      - { kind: evidence, title: "Evidence", text: "The everyday word dars, 'lesson', is printed درس: three letters, dal, ra' and sin, each standing on its own with a gap after the dal and after the ra'. The alphabet tables in the grammars show dal and ra' with no initial or medial form [wright] [haywood]." }
+      - { kind: reasoning, title: "Reasoning", text: "If every letter joined the letter after it, dal would join ra' and ra' would join sin, and the word would be one joined piece. It is three pieces, so at least these letters do not join forward. The tables show the same for alif, dhal, zay and waw." }
+      - { kind: conclusion, title: "Conclusion", text: "The claim is too broad. One printed word and one cited table are enough to show that 'every' fails." }
+    choose:
+      prompt: "Which piece of evidence matters most for testing the claim?"
+      options:
+        - { id: gap-and-table, text: "A printed word in which a letter stands unjoined before the next letter, checked against a grammar's alphabet table.", correct: true, why: "This is a direct counter-example: the claim says 'every', and here is a letter that does not join forward, confirmed by a cited table." }
+        - { id: joined-word, text: "The word baḥth, 'search', in which all three letters are joined.", why: "A word where every letter joins agrees with the claim; it cannot test whether every letter does." }
+        - { id: looks-joined, text: "Arabic handwriting looks connected from a distance.", why: "An impression from a distance is what makes the claim tempting; it is not evidence about each letter." }
+    revised: "Most Arabic letters join the letter after them, but six (alif, dal, dhal, ra', zay and waw) never do, as the alphabet tables of the grammars cited here show; the letter after one of the six starts afresh."
+    caution: "This rests on two cited grammars and one printed word. It does not describe decorative scripts or every typeface, where letters can be shaped in other ways."
+  - id: S4
+    minutes: 15
+    title: "Practice"
+    activities: [P1, P2, P3, P4]
+  - id: S5
+    minutes: 10
+    title: "Check yourself"
+    form: C
+    note: "Four short questions and one written answer. No hints until you submit. You can review and change your answers before you commit them."
+  - id: S6
+    minutes: 6
+    title: "Keep a note"
+    body: "Write one note that you could defend: one letter of the ba', jim, sin, sad or heavy ta' families with its four forms described in words, one of the six non-joining letters with its two forms, and where you checked them (the table in a named grammar, or the lesson's own table)."
+
+# Practice activities (S4). Original examples, different from every assessment item.
+practice:
+  - id: P1
+    kind: match
+    title: "First letters"
+    prompt: "Match each everyday word to its first letter. Remember that the first letter is the one on the right."
+    pairs:
+      - { id: bahr, left: "baḥr (sea)", left_ar: "بحر", right: "ba'" }
+      - { id: jisr, left: "jisr (bridge)", left_ar: "جسر", right: "jim" }
+      - { id: sadr, left: "ṣadr (chest)", left_ar: "صدر", right: "sad" }
+      - { id: sadd, left: "sadd (dam)", left_ar: "سد", right: "sin" }
+      - { id: khabar, left: "khabar (news)", left_ar: "خبر", right: "kha'" }
+      - { id: thawr, left: "thawr (bull)", left_ar: "ثور", right: "tha'" }
+    roots: ["ba'", "jim", "sad", "sin", "kha'", "tha'"]
+    explain: "Each word opens on its right with an initial form: a tooth with one dot below for ba', a roof with a dot beneath for jim, a loop and small tooth for sad, three bare teeth for sin, a roof with a dot above for kha', a tooth with three dots above for tha'."
+    remedy:
+      prompt: "Another example: the word shajar, 'trees', written شجر. Which letter does it begin with?"
+      options:
+        - { id: o1, text: "shin: three teeth with three dots above", correct: true }
+        - { id: o2, text: "sin: three bare teeth", why: "These teeth carry three dots above, so the letter is shin." }
+        - { id: o3, text: "ra': the short curve below the line", why: "Ra' is on the left, so it is the last letter, not the first." }
+      explain: "Read from the right: shin (initial), jim (medial), ra' (final)."
+  - id: P2
+    kind: order
+    title: "Letter by letter"
+    prompt: "The word thawb, 'garment', is split into its three letters below, out of order. Put them in reading order, the first letter of the word first."
+    items:
+      - { id: waw, text: "waw in its final form, ـو: a small loop with a tail curving down below the line, joined on its right" }
+      - { id: ba, text: "ba' in its isolated form, ب: a full boat with one dot below, joined to nothing" }
+      - { id: tha, text: "tha' in its initial form, ثـ: a single tooth with three dots above, joined on its left" }
+    answer: [tha, waw, ba]
+    explain: "The word ثوب reads from the right: tha', initial; waw, final; ba', isolated. The last letter stands alone because waw is one of the six and never joins to the letter after it."
+  - id: P3
+    kind: choice
+    title: "Which form?"
+    prompt: "In the everyday word ṣadr, 'chest', written صدر, which form does the last letter, ra', take?"
+    options:
+      - { id: o1, text: "Final: joined to the dal before it.", why: "Dal is one of the six and never joins to the letter after it, so nothing joins the ra' on its right." }
+      - { id: o2, text: "Medial: joined on both sides.", why: "Ra' never joins forward, and here nothing follows it either." }
+      - { id: o3, text: "Isolated: joined to nothing on either side.", correct: true, why: "The dal before it does not join forward, and ra' is the last letter, so it stands alone." }
+      - { id: o4, text: "Initial: joined to the letter after it.", why: "Ra' has no initial form; it is one of the six." }
+    explain: "Read from the right: sad, initial (joined to the dal); dal, final (joined to the sad, but not to the ra'); ra', isolated."
+    remedy:
+      prompt: "Another example: badhr, 'seeds', written بذر. Which form does ra' take?"
+      options:
+        - { id: o1, text: "Final", why: "Dhal is one of the six and does not join the ra'." }
+        - { id: o2, text: "Isolated", correct: true }
+        - { id: o3, text: "Medial", why: "Ra' never joins forward." }
+      explain: "Ba' is initial, dhal is final, and ra', after a non-joiner, stands alone."
+  - id: P4
+    kind: rewrite
+    title: "Rewrite the claim"
+    prompt: "Rewrite this claim so that it says only what the record supports: 'The Harbour survey shows that ra' is the hardest letter for everyone.'"
+    rubric:
+      - "Names the source and where in it (the Harbour School Handwriting Survey, a fictional record, round 2, sheet 4)."
+      - "Keeps the count and its scope: 6 of 20 learners, in the word dars, in that round."
+      - "Says what the record does not show: other learners, other schools, or which letter is hardest."
+    model: "In round 2 of the Harbour School Handwriting Survey (a fictional record), sheet 4, 6 of 20 learners joined ra' to the letter after it in dars. That counts one mistake on one sheet; it does not show that ra' is the hardest letter, or anything about other learners."
+    min_chars: 20
+
+# The source packet. Availability is per source, and separate from the learner's progress.
+sources:
+  - id: fixture-hhs
+    title: "Harbour School Handwriting Survey (FICTIONAL, made for testing this screen)"
+    type: survey record
+    version: "round 2 (fictional)"
+    availability: fixture_only
+    rights: "Invented by the builder for interface testing; no rights issue. Not a real survey: no finding about learners of Arabic may be drawn from it."
+    limitations: "Fictional data. Twenty invented learners and invented counts, so that the screen can be tested without a real record."
+    author_note: "The lesson author's explanation is kept apart from the survey entry, which is the record itself."
+    entries:
+      - { id: hhs-ra, form: "dars", ar: "درس", label: "ra' joined forward", count: 6, locator: "round 2, sheet 4, word 3", annotation: "6 of 20 learners joined the ra' to the sin after it", author: "In print this word has three separate letters, because dal and ra' never join forward. These learners wrote the ra' and sin as one piece." }
+      - { id: hhs-ba, form: "ṣubḥ", ar: "صبح", label: "medial ba' with its boat", count: 9, locator: "round 2, sheet 7, word 1", annotation: "9 of 20 learners kept the full boat of the ba' in the middle of the word", author: "In the middle of a word ba' is a single tooth with one dot below; the boat belongs only to its isolated and final forms." }
+      - { id: hhs-sad, form: "shakhṣ", ar: "شخص", label: "tooth of final sad left out", count: 4, locator: "round 2, sheet 9, word 2", annotation: "4 of 20 learners left out the small tooth after the loop of the sad", author: "Without its tooth a sad is easily misread. The record does not say which letter the learners meant." }
+  - id: wright
+    title: "W. Wright, A Grammar of the Arabic Language, 3rd ed., vol. 1, part 1, the table of the alphabet"
+    type: grammar
+    version: "3rd ed., 2 vols (Cambridge: Cambridge University Press, 1896 to 1898); page not collated"
+    availability: draft
+    rights: "Public domain. Cited, not reproduced. The descriptions of letter forms in this lesson are the builder's own wording."
+    limitations: "Cited from the existing lesson draft (curriculum/courses/ARB101/lessons/03-01.en.md); the page has not been collated."
+  - id: haywood
+    title: "J. A. Haywood and H. M. Nahmad, A New Arabic Grammar of the Written Language, chapter 1, on the alphabet"
+    type: grammar
+    version: "London: Lund Humphries, 1962; page not collated"
+    availability: draft
+    rights: "Cited, not reproduced. The descriptions in this lesson are the builder's own wording."
+    limitations: "Cited from the existing lesson draft; the page has not been collated."
+  - id: alifbaa
+    title: "Kristen Brustad, Mahmoud Al-Batal and Abbas Al-Tonsi, Alif Baa: Introduction to Arabic Letters and Sounds"
+    type: workbook
+    version: "3rd ed. (Georgetown University Press, 2010); unit and page not collated"
+    availability: draft
+    rights: "In copyright. Cited, not reproduced."
+    limitations: "Cited from the existing lesson draft and the course reading list; the unit and page have not been collated."

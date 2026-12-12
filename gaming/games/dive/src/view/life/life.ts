@@ -24,11 +24,13 @@ import { Wanderers } from "./wanderers";
 const HUMPHEAD_READY: boolean = false;
 
 /** How many of each species may be alive at once, by tier. */
+// (Extreme draws the animals Ultra does: their number is the reef's, not the picture's)
 const CAPS: Record<string, Record<string, number>> = {
+  extreme: { anthias: 1300, chromis: 320, fusilier: 520, sergeant: 160, butterfly: 40, sohal: 24, parrot: 36, napoleon: 4 },
   ultra: { anthias: 1300, chromis: 320, fusilier: 520, sergeant: 160, butterfly: 40, sohal: 24, parrot: 36, napoleon: 4 },
   high: { anthias: 1000, chromis: 260, fusilier: 420, sergeant: 130, butterfly: 32, sohal: 20, parrot: 28, napoleon: 3 },
   balanced: { anthias: 420, chromis: 160, fusilier: 240, sergeant: 80, butterfly: 20, sohal: 12, parrot: 18, napoleon: 2 },
-  mobile: { anthias: 200, chromis: 80, fusilier: 120, sergeant: 40, butterfly: 12, sohal: 8, parrot: 10, napoleon: 1 },
+  low: { anthias: 200, chromis: 80, fusilier: 120, sergeant: 40, butterfly: 12, sohal: 8, parrot: 10, napoleon: 1 },
 };
 /** Instances per level of detail: finest, middle, far. */
 const LEVELS: Record<string, [number, number, number]> = {
@@ -108,8 +110,10 @@ export class Life implements LifeLayer {
     this.group.add(wanderers.group);
   }
 
-  static async create(ctx: LifeContext): Promise<Life> {
-    const wanderers = await Wanderers.create(ctx);
+  /** `pause`, at the start: the page's thread is given back after each species is made (ui/boot.ts); nothing made changes. */
+  static async create(ctx: LifeContext, pause?: () => Promise<void>): Promise<Life> {
+    const wanderers = await Wanderers.create(ctx, pause);
+    await pause?.();
     const life = new Life(ctx, wanderers);
     const caps = CAPS[ctx.quality.tier] ?? CAPS.high!;
     for (const sp of Object.values(FISH)) {
@@ -127,6 +131,7 @@ export class Life implements LifeLayer {
       life.herds.set(sp.key, herd);
       life.pools.set(sp.key, new Pool(sp, cap));
       life.group.add(herd.group);
+      await pause?.();
     }
     return life;
   }

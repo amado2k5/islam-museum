@@ -1,0 +1,53 @@
+id: figure/quran-medinan-surahs
+class: figure
+label:
+  ar: السور المدنية في تصنيف تنزيل
+  en: Medinan suras in the Tanzil classification
+  ur: تنزیل کی ترتیب میں مدنی سورتیں
+  fr: Les sourates médinoises dans la classification Tanzil
+  es: Las suras medinenses en la clasificación Tanzil
+  tr: Tanzil sınıflandırmasında Medenî sureler
+  id: Surah Madaniyyah dalam klasifikasi Tanzil
+summary:
+  ar: ثمان وعشرون سورة يصنفها ملف بيانات تنزيل الوصفية مدنية في الترتيب التقليدي الذي يعتمده الملف — عدًّا مباشرًا على صفوف السور في ⁦quran-data.xml⁩ الإصدار ١٫٠، لا حكمًا على كل خلاف مكي/مدني.
+  en: Twenty-eight suras are classified as Medinan in the Tanzil metadata file’s traditional classification — a direct count of the sura rows in quran-data.xml v1.0, not a judgement on every Meccan/Medinan dispute.
+  ur: اٹھائیس سورتیں تنزیل میٹا ڈیٹا فائل کی روایتی ترتیب میں مدنی ہیں — quran-data.xml ورژن 1.0 کی سورتوں کی قطاروں کی براہِ راست شمار، مکی/مدنی کے ہر اختلاف پر فیصلہ نہیں۔
+  fr: Vingt-huit sourates sont classées comme médinoises dans la classification traditionnelle du fichier de métadonnées Tanzil — un compte direct des lignes de sourates de quran-data.xml v1.0, non un verdict sur chaque différend mecquois/médinois.
+  es: Veintiocho suras se clasifican como medinenses en la clasificación tradicional del archivo de metadatos Tanzil — un recuento directo de las filas de suras de quran-data.xml v1.0, no un veredicto sobre cada disputa mequí/medinense.
+  tr: Tanzil üstveri dosyasının geleneksel sınıflandırmasında yirmi sekiz sure Medenî olarak geçer — quran-data.xml v1.0’daki sure satırlarının doğrudan sayımı; her Mekkî/Medenî ihtilafına dair bir hüküm değildir.
+  id: Dua puluh lapan surah diklasifikasikan sebagai Madaniyyah dalam klasifikasi tradisional fail metadata Tanzil — bilangan langsung baris surah dalam quran-data.xml v1.0, bukan keputusan atas setiap perselisihan Makkiyyah/Madaniyyah.
+unit:
+  ar: سورة
+  en: suras
+  ur: سورتیں
+  fr: sourates
+  es: suras
+  tr: sure
+  id: surah
+nature: enumeration
+counted:
+  label:
+    ar: السور المصنفة مدنية في ملف تنزيل
+    en: the suras classed Medinan in the Tanzil file
+    ur: تنزیل فائل میں مدنی قرار پانے والی سورتیں
+    fr: les sourates classées médinoises dans le fichier Tanzil
+    es: las suras clasificadas como medinenses en el archivo Tanzil
+    tr: Tanzil dosyasında Medenî sayılan sureler
+    id: surah yang diklasifikasikan Madaniyyah dalam fail Tanzil
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran-metadata
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch14-2026-12-09
+  source: numbers lane batch 14 (docs/plan/98-numbers-browser.md); exact-form counts reproduced programmatically against the frozen Tanzil text; structural metadata parsed from Tanzil quran-data.xml v1.0; demographic figures read from Pew 2017
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 28
