@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 8 written · requires HIS201
+core · 80 hours · 48 lessons, 12 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -449,7 +449,7 @@ Almost everything you have read in this programme reached print from handwritten
 
 #### RES402: Research methods II: quantitative and computational humanities
 
-core · 80 hours · 48 lessons, 28 written · requires RES401
+core · 80 hours · 48 lessons, 36 written · requires RES401
 
 *Building a dataset from historical sources, counting honestly, documenting bias, and leaving a notebook that someone else can rerun.*
 
@@ -491,7 +491,7 @@ SOC301 introduced Ibn Khaldun, the founders of modern sociology and the reading 
 
 #### FSP410: School-specific classical reading
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 12 written · requires FIQ301, USL302
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 28 written · requires FIQ301, USL302
 
 *Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic.*
 
@@ -619,7 +619,7 @@ RES402 introduced tables, counting, text corpora, graphs and reproducible notebo
 
 #### DSP511: Assessment research: measuring learning honestly
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 20 written · requires EDU401, RES402, DSP410
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 28 written · requires EDU401, RES402, DSP410
 
 *Learn what it takes to claim that someone has learned something, from validity and reliability to item analysis, feedback research and the design of studies, and build a short test with its evidence and a plan to evaluate a unit.*
 

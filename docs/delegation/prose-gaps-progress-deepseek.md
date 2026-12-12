@@ -405,3 +405,5 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **12 Dec 2026, packet `deepseek-work-140` (4 event pages).** One more anachronistic source list corrected to Wikidata.
 - **12 Dec 2026, packet `deepseek-work-141` (4 event pages).** Central Greece, the Ethiopian-Sudanese border, eastern Anatolia and Cilicia.
 - **12 Dec 2026, packet `deepseek-work-142` (4 event pages).** Jaén, the Asturian frontier, the Nafusa mountains and the Maghreb.
+- **12 Dec 2026, packet `deepseek-work-143` (4 event pages).** Cappadocia, Azerbaijan, the Hijaz and Anatolia.
+- **12 Dec 2026, packet `deepseek-work-144` (4 event pages).** The Red Sea coast, central Greece, Sicily and al-Andalus.
