@@ -397,3 +397,14 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **11 Dec 2026, packet `deepseek-work-132` (4 event pages).** Aquitaine, Palestine, the Caspian and the Adriatic.
 - **11 Dec 2026, packet `deepseek-work-133` (4 event pages).** Palestine, Ethiopia, Andalusia and Ifriqiya.
 - **11 Dec 2026, packet `deepseek-work-134` (4 event pages).** Eastern Anatolia, the Punjab, Murcia and Nubia.
+- **11 Dec 2026, packet `deepseek-work-135` (4 event pages).** Syria, Palestine, and the Ethiopian highlands twice.
+- **12 Dec 2026, packet `deepseek-work-136` (4 event pages).** The Jordan, the Palestine coast, Jerusalem and the Niger bend.
+- **12 Dec 2026, packet `deepseek-work-137` (4 event pages).** The Palestine coast, Mughal India, Khurasan and Ifriqiya.
+- **12 Dec 2026, packet `deepseek-work-138` (4 event pages).** The Volga, Azerbaijan, Kilimanjaro and Thrace.
+- **12 Dec 2026, packet `deepseek-work-139` (4 event pages).** The Aegean, Epirus, Anatolia and the Khyber frontier.
+- **12 Dec 2026, packet `deepseek-work-140` (4 event pages).** One more anachronistic source list corrected to Wikidata.
+- **12 Dec 2026, packet `deepseek-work-141` (4 event pages).** Central Greece, the Ethiopian-Sudanese border, eastern Anatolia and Cilicia.
+- **12 Dec 2026, packet `deepseek-work-142` (4 event pages).** Jaén, the Asturian frontier, the Nafusa mountains and the Maghreb.
+- **12 Dec 2026, packet `deepseek-work-143` (4 event pages).** Cappadocia, Azerbaijan, the Hijaz and Anatolia.
+- **12 Dec 2026, packet `deepseek-work-144` (4 event pages).** The Red Sea coast, central Greece, Sicily and al-Andalus.
+- **12 Dec 2026, packet `deepseek-work-145` (4 event pages).** The Morea, Galilee, Khurasan and the Byzantine frontier.

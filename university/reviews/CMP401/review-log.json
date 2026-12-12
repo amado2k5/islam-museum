@@ -1,0 +1,1371 @@
+{
+ "course": "CMP401",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 450,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T03:22:19Z",
+  "chat_ended": "2026-12-11T03:36:20Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT reported all 450 pages accessible; the specification was read in detail, modules 1-3 closely and modules 4-12 selectively. Round 2 (58 findings, ids CMP401-R2-*): a further selective pass over lessons 4.1-12.4 at our request; ChatGPT said none of those lessons could be certified as read line by line. Model not shown in the interface. Reviewer-suggested locators were cited only where Claude opened the source (Sefaria, SuttaCentral, Gutenberg, New Advent, vatican.va, quran.com); others were left out.",
+  "review_file": "reviews/CMP401/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/CMP401/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 18,
+   "medium": 116,
+   "low": 9
+  },
+  "total": 143,
+  "by_decision": {
+   "fixed": 142,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "CMP401-001",
+   "severity": "medium",
+   "location": "Course specification (PDF pp. 1–23).",
+   "summary": "Clarify the 80-hour workload breakdown",
+   "decision": "fixed",
+   "reason": "assessment.formative en now states the 80-hour breakdown: 48 lessons 3,380 min (readings included), 12 practice sets 940 min, essay 300, final 180 (recomputed from course.yaml = 4,800 min); library reading optional. Essay length conflict fixed in 12.1.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-002",
+   "severity": "high",
+   "location": "Course specification (PDF pp. 1–23).",
+   "summary": "Primary reading promised but not supplied",
+   "decision": "fixed",
+   "reason": "partial: course description now says lessons that cannot give original wording label their text as course summary or illustration; summaries in 1.1, 8.4, 9.2, 9.3, 10.2, 10.4 are now explicitly labelled as such and their conclusions marked provisional. No original-language transcriptions or page references were added, because none could be verified.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-003",
+   "severity": "high",
+   "location": "Course specification (PDF pp. 1–23).",
+   "summary": "Free access versus required readings",
+   "decision": "fixed",
+   "reason": "partial: description states that a check needing an unavailable library book is recorded as not verified and accepted; free online texts (SuttaCentral, Sefaria, quran.com, Vatican site) added as sources where used. Paywalled books themselves could not be replaced.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-004",
+   "severity": "medium",
+   "location": "Course specification (PDF pp. 1–23).",
+   "summary": "Rubric penalizes absence of a relevant Muslim source",
+   "decision": "fixed",
+   "reason": "Essay brief now allows a documented search where no classical Muslim source exists, and the rubric criterion and its four level descriptors include that route.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-005",
+   "severity": "medium",
+   "location": "Course specification (PDF pp. 1–23).",
+   "summary": "Final assessment blueprint mismatch",
+   "decision": "fixed",
+   "reason": "Final assessment description now has a fourth part, a short comparative paragraph on two given passages, sampling O8 at small scale; blueprint weights unchanged.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-006",
+   "severity": "medium",
+   "location": "Course specification (PDF pp. 1–23).",
+   "summary": "Qur'an references disappear in export",
+   "decision": "rejected",
+   "reason": "The lesson sources carry numeric references only ([[quran:S:A]] tokens; no Qur'an text is typed) and tools/review-pdf.mjs renders them as 'Qur'an S:A'. The Arabic display the reviewer saw comes from a rendering or export step outside the course folder, which the brief does not allow editing; flagged for the tooling owner.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-007",
+   "severity": "medium",
+   "location": "Course specification (PDF pp. 1–23).",
+   "summary": "Glossary oversimplifies sacraments",
+   "decision": "fixed",
+   "reason": "Glossary 'sacrament' now reads 'in traditions that understand them sacramentally', with ordinances (obedience, memorial) and traditions without outward sacraments.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-008",
+   "severity": "high",
+   "location": "Module 1, lesson 1.1 (PDF pp. 24–32).",
+   "summary": "Biruni's five barriers recast as his four",
+   "decision": "fixed",
+   "reason": "1.1 table, question, model, summary and cards now give Biruni's five chapter-I causes (language, religion, manners and usages, hostility sharpened by conquest, self-conceit) and the preface's warning on hearsay; the four-kind grouping is labelled the course's synthesis. Module 1 summary, lesson 1.1 objective and 12.4 review synchronised. Verified in Sachau's translation (Gutenberg).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-009",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1 (PDF pp. 24–32).",
+   "summary": "Idealized source method",
+   "decision": "fixed",
+   "reason": "1.1 hikaya key idea softened: separation of report and comment presented as Biruni's stated aim, which his practice does not always meet.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-010",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2 (PDF pp. 33–41).",
+   "summary": "Refutation as necessarily weak evidence",
+   "decision": "fixed",
+   "reason": "1.2 reframed as four risks to test (selection, restatement, weak form, audience); genre alone cannot rank evidence; course.yaml objective 1.2 revised; 10.4 audience passage also revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-011",
+   "severity": "low",
+   "location": "Module 1, lesson 1.2 (PDF pp. 33–41).",
+   "summary": "Incomplete Trinity formula",
+   "decision": "fixed",
+   "reason": "1.2 Trinity example now 'one God in three persons, sharing one divine essence', attributed to Nicene Christians.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-012",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3 (PDF pp. 42–50).",
+   "summary": "Nihla and milla overly rigid",
+   "decision": "fixed",
+   "reason": "1.3 milla given as religion, law or way and by extension community; nihal include systems of opinion without a revealed book (Shahrastani's ahl al-ahwa' wa-l-nihal); match pair, table and glossary entries for milla and nihla revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-013",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3 (PDF pp. 42–50).",
+   "summary": "Qur'anic interpretation without a commentary",
+   "decision": "fixed",
+   "reason": "1.3 now reports Ibn Kathir on 109:6 (verified on quran.com) separately from the course's lexical observation; source ibnkathir added.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-014",
+   "severity": "high",
+   "location": "Module 1, lesson 1.4 (PDF pp. 51–58).",
+   "summary": "Biruni's own generalization mistaken for documented insider testimony",
+   "decision": "fixed",
+   "reason": "1.4 learned/common distinction presented as Biruni's authorial generalisation (ch. XI), not informant testimony; passage intro and what-it-shows revised. Verified in Sachau ch. XI.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-015",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4 (PDF pp. 51–58).",
+   "summary": "Emic/etic conflated with membership",
+   "decision": "fixed",
+   "reason": "1.4 emic and etic described as modes of description, not identities of members and non-members; exercise feedback adjusted.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-016",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 (PDF pp. 59–67).",
+   "summary": "Christian biblical order overstated",
+   "decision": "fixed",
+   "reason": "2.1 Christian orders shown as not uniform: Protestant/Western with Malachi last, Septuagint/Orthodox order with the Twelve before Isaiah, older Catholic order with Maccabees after Malachi.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-017",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 (PDF pp. 59–67).",
+   "summary": "Old Testament label construed as replacing Judaism",
+   "decision": "fixed",
+   "reason": "2.1 'Old Testament' explained as a Christian canonical designation, distinguishing fulfilment, supersessionist and descriptive uses.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-018",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 (PDF pp. 59–67).",
+   "summary": "Liturgical generalization",
+   "decision": "fixed",
+   "reason": "2.1 annual and triennial Torah reading cycles distinguished; megillot read on a festival or fast; cloze revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-019",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 (PDF pp. 59–67).",
+   "summary": "Deuterocanon language",
+   "decision": "fixed",
+   "reason": "2.1 deuterocanon described as transmitted in Greek tradition, with Hebrew/Aramaic witnesses for Sirach and Tobit.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-020",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.2 (PDF pp. 68–76).",
+   "summary": "Conflicting Decalogue numbering conventions",
+   "decision": "fixed",
+   "reason": "2.2 now distinguishes Jewish, Catholic-Lutheran and Reformed-Orthodox numberings and notes the verse-numbering difference in Exodus 20 (Sefaria checked).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-021",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.2 (PDF pp. 68–76).",
+   "summary": "Three religious enumerations promised but only Jewish and Christian counts taught",
+   "decision": "fixed",
+   "reason": "2.2 now says there is no single Muslim enumeration of the commandments, instead of promising a third count.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-022",
+   "severity": "low",
+   "location": "Module 2, lesson 2.2 (PDF pp. 68–76).",
+   "summary": "Shema source commentary locators",
+   "decision": "fixed",
+   "reason": "2.2 Shema commentary locators added: Mishnah Berakhot 2:2 (R. Joshua ben Korha) and Berakhot 61b (Akiva), verified on Sefaria.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-023",
+   "severity": "low",
+   "location": "Module 2, lesson 2.2 (PDF pp. 68–76).",
+   "summary": "Order exercise incomplete",
+   "decision": "fixed",
+   "reason": "2.2 order question prompt narrowed to 'first six' to match its items.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-024",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3 (PDF pp. 77–85).",
+   "summary": "Noah covenant overstated",
+   "decision": "fixed",
+   "reason": "2.3 Noah covenant limited to 'never again by flood', made with every living creature (Gen 9:9 to 17).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-025",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3 (PDF pp. 77–85).",
+   "summary": "613 obligations implied to apply to everyone",
+   "decision": "fixed",
+   "reason": "2.3 limits on who and when the 613 commandments apply added; worked example and match pair revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-026",
+   "severity": "low",
+   "location": "Module 2, lesson 2.3 (PDF pp. 77–85).",
+   "summary": "Rabbinic summary citation incomplete",
+   "decision": "fixed",
+   "reason": "2.3 Makkot locator corrected to 23b to 24a and Sanhedrin 56a to 56b added for the Noahide laws (verified on Sefaria).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-027",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4 (PDF pp. 86–94).",
+   "summary": "Historical convergence dated too confidently",
+   "decision": "fixed",
+   "reason": "2.4 tenth-century monarchy marked conventional and debated; 597 capture from the Babylonian chronicle; destruction dated 587 or 586 BCE as reconstructed.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-028",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4 (PDF pp. 86–94).",
+   "summary": "Rabbinization as instant sequential transition",
+   "decision": "fixed",
+   "reason": "2.4 order exercise rewritten to three stages (pre-existing prayer and synagogue, destruction, gradual and uneven growth of rabbinic leadership); mistakes and summary revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-029",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1 (PDF pp. 95–104).",
+   "summary": "Unwritten oral Torah asserted as historians' consensus",
+   "decision": "fixed",
+   "reason": "3.1 oral transmission distinguished from absence of writing, the extent of writing marked as debated; Mishnah 'earliest major surviving' in lesson and in the glossary.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-030",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1 (PDF pp. 95–104).",
+   "summary": "Talmud folios confused with pages",
+   "decision": "fixed",
+   "reason": "3.1 folio, daf and amud explained (Berakhot 2a).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-031",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1 (PDF pp. 95–104).",
+   "summary": "Karaite self-description reductive",
+   "decision": "fixed",
+   "reason": "3.1 Karaite position described as rejecting binding rabbinic oral Torah, with own exegesis and customs, scripture, reasoning, community agreement and inherited practice.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-032",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2 (PDF pp. 105–113).",
+   "summary": "Isnad equated with authentication",
+   "decision": "fixed",
+   "reason": "3.2 isnad described as a purported route, with marfu', mawquf and maqtu', gaps and matn criticism; no grading given.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-033",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2 (PDF pp. 105–113).",
+   "summary": "Unattributed commentary on Avot",
+   "decision": "fixed",
+   "reason": "partial: 3.2 names Maimonides only where the reading is his and labels the rest as common traditional readings; the fence image is labelled the course's. Named commentators for each saying were not added because they could not be verified.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-034",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 (PDF pp. 114–122).",
+   "summary": "Yom Kippur date arithmetic",
+   "decision": "fixed",
+   "reason": "3.3 Rosh Hashanah 1 to 2 Tishri, Yom Kippur 10 Tishri, Ten Days of Repentance; cloze/order items corrected.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-035",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 (PDF pp. 114–122).",
+   "summary": "Kashrut generalizations",
+   "decision": "fixed",
+   "reason": "3.3 shechita for land animals and birds, fish exempt, liver broiled; waiting times between meat and milk vary by custom.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-036",
+   "severity": "low",
+   "location": "Module 3, lesson 3.3 (PDF pp. 114–122).",
+   "summary": "Sabbath source incomplete",
+   "decision": "fixed",
+   "reason": "3.3 Sabbath source widened to Exod 20:8 to 11 and Deut 5:12 to 15, with Shabbat 49b for the categories of work.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-037",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4 (PDF pp. 123–132).",
+   "summary": "Genizah dispersed collections presented as one Cambridge transfer",
+   "decision": "fixed",
+   "reason": "3.4 Genizah: papers left over centuries in the Ben Ezra synagogue; after 1896 Schechter took the greater part to Cambridge, other collections in Oxford, Manchester and New York (verified on Wikipedia; Schechter's exact year avoided).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-038",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4 (PDF pp. 123–132).",
+   "summary": "Maimonides' views on Islam conflate responsa",
+   "decision": "fixed",
+   "reason": "partial: 3.4 separates two Maimonidean responsa (Islam not idolatry; teaching commandments to Christians permitted, to Muslims not) and tells the learner to check them in a named edition; responsum numbers were not added because they could not be verified.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-039",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 (PDF pp. 133–141).",
+   "summary": "Course Bible edition changes",
+   "decision": "fixed",
+   "reason": "4.1 explains ASV as default and why KJV is quoted; course.yaml r9 note now names both versions and where they differ (Matthew 5:22).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-040",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 (PDF pp. 133–141).",
+   "summary": "New Testament canon described too universally",
+   "decision": "fixed",
+   "reason": "4.1 canon described as the mainstream 27-book canon with historical variation; Gospels anonymous, traditional attributions and settings as hypotheses.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-041",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2 (PDF pp. 142–151).",
+   "summary": "Creed provenance oversimplified",
+   "decision": "fixed",
+   "reason": "4.2 creed first securely recorded at Chalcedon (451), its relation to 381 debated.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-042",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3 (PDF pp. 152–160).",
+   "summary": "Qur'an addressees inaccurate",
+   "decision": "fixed",
+   "reason": "partial: 4.3 says 4:171 addresses the People of the Book and removes the quoted rendering for 5:73; a named tafsir was not added because none could be verified.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-043",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4 (PDF pp. 161–170).",
+   "summary": "Western Christian calendar universalized",
+   "decision": "fixed",
+   "reason": "4.4 calendar presented as the Western liturgical framework, with the Nativity Fast, Great Lent and Clean Monday, and the Armenian Patriarchate of Jerusalem's Julian 6 January.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-044",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4 (PDF pp. 161–170).",
+   "summary": "Baptism and chrismation overstated",
+   "decision": "fixed",
+   "reason": "4.4 baptism formula variants noted (Oneness Pentecostal; traditions without the rite); Latin post-baptismal chrism distinguished from confirmation; Eastern Catholic chrismation.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-045",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4 (PDF pp. 161–170).",
+   "summary": "Easter computus described as astronomical",
+   "decision": "fixed",
+   "reason": "4.4 computus: ecclesiastical full moon, 21 March, tables, not identical with Passover; most Orthodox use the Julian calendar.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-046",
+   "severity": "low",
+   "location": "Module 4, lesson 4.4 (PDF pp. 161–170).",
+   "summary": "Transubstantiation chronology",
+   "decision": "fixed",
+   "reason": "4.4 transubstantiation placed in medieval Latin theology, Lateran IV (1215) and Trent session XIII (1551), verified by web search.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-047",
+   "severity": "high",
+   "location": "Module 5, lesson 5.1 (PDF pp. 171–180).",
+   "summary": "Church of the East split mapped to 431 too simply",
+   "decision": "fixed",
+   "reason": "5.1 Church of the East: synod of 424 under Dadisho, Beth Lapat 484, Babai the Great; 431 as reference point (Wikipedia source added); 12.4 review synchronised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-048",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2 (PDF pp. 181–189).",
+   "summary": "Early Christians reduced to three groups",
+   "decision": "fixed",
+   "reason": "5.2 three-fold Muslim list said not to be a census (Armenians, Ethiopians, Nubians, Maronites, Latins named).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-049",
+   "severity": "high",
+   "location": "Module 5, lesson 5.3 (PDF pp. 190–198).",
+   "summary": "Timothy dialogue reading not sufficiently grounded",
+   "decision": "fixed",
+   "reason": "partial: 5.3 title and passage note distinguish the Syriac original, Arabic versions and later Arabic Christian literature and mark the passage as course paraphrase; Mingana page numbers were not added because they could not be verified.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-050",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4 (PDF pp. 199–207).",
+   "summary": "Justification comparison too broad",
+   "decision": "fixed",
+   "reason": "5.4 justification described with Protestant variety and JDDJ's original signatories plus later associations (WMC 2006, ACC 2016, WCRC 2017; Wikipedia).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-051",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4 (PDF pp. 199–207).",
+   "summary": "Population data presented as today's count",
+   "decision": "fixed",
+   "reason": "5.4 Pew figures labelled estimates for 2010 published 2011, in text, question, feedback and summary.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-052",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1 (PDF pp. 208–216).",
+   "summary": "Zoroastrian theology flattened across textual periods",
+   "decision": "fixed",
+   "reason": "6.1 Gathic opposition distinguished from the later Bundahishn account; Haug and Boyce presented as interpretations.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-053",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2 (PDF pp. 217–225).",
+   "summary": "Manichaean final separation too complete",
+   "decision": "fixed",
+   "reason": "6.2 end of the cosmos now notes that in several accounts some light stays bound in a final mass (bolos) and that versions differ; table, card and summary revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-054",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2 (PDF pp. 217–225).",
+   "summary": "Manichaean canon presented as fixed",
+   "decision": "fixed",
+   "reason": "6.2 seven-work canon presented as a list that varies by source and language, with the picture book and the separate standing of the Shabuhragan.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-055",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3 (PDF pp. 226–234).",
+   "summary": "Uncertain Sabian identifications need individual locators",
+   "decision": "fixed",
+   "reason": "6.3 al-Tabari's opinions noted as separate chained reports to be checked under 2:62 in any edition; locators by page not added as editions differ.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-056",
+   "severity": "high",
+   "location": "Module 6, lesson 6.4 (PDF pp. 235–244).",
+   "summary": "Muwatta report chain and historical conclusion",
+   "decision": "fixed",
+   "reason": "6.4 Muwatta report now 'depicts' the event; chain gap through Muhammad ibn 'Ali (al-Baqir) explained; the Bukhari Hajar report described as attesting the jizya, not every people-of-the-book rule. Report numbers left as already given in the museum's numbering (not independently verified: sunnah.com refused access).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-057",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4 (PDF pp. 235–244).",
+   "summary": "Historical legal status needs more precise attribution",
+   "decision": "fixed",
+   "reason": "6.4 jurists' separation of jizya and protection from marriage and slaughtered meat added, as a majority position described historically with no ruling.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-058",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4 (PDF pp. 235–244).",
+   "summary": "Jizya obligation overstated",
+   "decision": "fixed",
+   "reason": "6.4 jizya described as a personal tax on specified adult free able-bodied men with means, exemptions varying by school, distinct from collective tribute; glossary pair and card revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-059",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4 (PDF pp. 235–244).",
+   "summary": "Conversion model presented as population measurement",
+   "decision": "fixed",
+   "reason": "6.4 Bulliet's estimate now explained as a name-based proxy from biographical dictionaries of an urban learned elite, an extrapolation, not a census; table, card and summary revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-060",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1 (PDF pp. 245–252).",
+   "summary": "Vedic layers and authority oversimplified",
+   "decision": "fixed",
+   "reason": "7.1 Samhita, Brahmana, Aranyaka, Upanishad presented as broad, overlapping strata that vary by Vedic school; card and summary revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-061",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2 (PDF pp. 253–259).",
+   "summary": "Gita reading supplied as paraphrase",
+   "decision": "fixed",
+   "reason": "7.2 passage labelled verse by verse as course paraphrase (2.20, 2.22, 2.47), not Telang's wording; atman, karma, phala, sanga and adhikara explained. Telang's text could not be opened (site blocked), so no wording was quoted.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-062",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3 (PDF pp. 260–267).",
+   "summary": "Population estimate without year",
+   "decision": "fixed",
+   "reason": "7.3 Pew figures dated: just under 1.1 billion (2010) and nearly 1.2 billion (2020), Pew report of June 2025, verified on pewresearch.org via search.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-063",
+   "severity": "high",
+   "location": "Module 7, lesson 7.4 (PDF pp. 268–275).",
+   "summary": "Learned/common hierarchy endorsed as fact",
+   "decision": "fixed",
+   "reason": "7.4 learned/common distinction presented as Biruni's generalisation; Vaishnava (Ramanuja, archa) and Shaiva (linga) theologies of divine presence in the image added; table, worked example and summary revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-064",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1 (PDF pp. 276–284).",
+   "summary": "Nirvana and extinction ambiguity",
+   "decision": "fixed",
+   "reason": "8.1 nirvana described as the extinguishing of greed, hatred and delusion, denying annihilation of a self; nirvana in life distinguished from parinirvana; glossary 'nirvana' revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-065",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2 (PDF pp. 285–292).",
+   "summary": "Müller Dhammapada translation risks idealist claim",
+   "decision": "fixed",
+   "reason": "8.2 and 12.2 keep Muller's wording as a historical rendering, explain mano and dhamma, and compare SuttaCentral's modern translation of Dhp 1 (verified via SuttaCentral API).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-066",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3 (PDF pp. 293–301).",
+   "summary": "Sikh scripture edition and page term",
+   "decision": "fixed",
+   "reason": "8.3 ang explained; Adi Granth of 1604 distinguished from the later received recension; 1708 attributed to Sikh tradition.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-067",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4 (PDF pp. 302–310).",
+   "summary": "Buddhism in Shahrastani cannot be audited from synthetic paragraph",
+   "decision": "fixed",
+   "reason": "partial: 8.4 states that no Arabic or translation of Shahrastani's section is given and that all comparisons with the course summary are provisional hypotheses to be tested in Lawrence; the Arabic passage with page could not be supplied or verified.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-068",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1 (PDF pp. 311–319).",
+   "summary": "Hadith framing lacks source-status distinction",
+   "decision": "fixed",
+   "reason": "9.1 museum record described as checked bibliographically (wording and number), not graded; 4597 and Ibn Majah variants kept separate. Al-Albani's assessment not added (no grading).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-069",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2 (PDF pp. 320–328).",
+   "summary": "Shahrastani's theological identity overstated",
+   "decision": "fixed",
+   "reason": "9.2 Shafi'i/Ash'ari given as the usual account, with the attributed debate on Isma'ili sympathies (Wikipedia consulted); no identity decided.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-070",
+   "severity": "high",
+   "location": "Module 9, lesson 9.2 (PDF pp. 320–328).",
+   "summary": "Classification is synthetic, not a primary passage",
+   "decision": "fixed",
+   "reason": "partial: 9.2 tree and passage labelled as the course's reconstruction, not his headings, with classification and method separate in the book and the Sabian placement flagged; Arabic headings from a specified edition could not be supplied.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-071",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3 (PDF pp. 329–337).",
+   "summary": "Christian account assessed against course paraphrase",
+   "decision": "fixed",
+   "reason": "partial: 9.3 states that his sentences for each church are not given and that marks apply to the course summary or illustrative statements, to be tested in Gimaret and Monnot or Cureton; medieval versus modern church statements distinguished. Individual Arabic passages could not be supplied.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-072",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4 (PDF pp. 338–346).",
+   "summary": "Fihrist chapter order imprecise",
+   "decision": "fixed",
+   "reason": "9.4 now lists the ten maqalat I to X from Dodge's table of contents, with X alchemy and IX's two sections (verified against Wikipedia's summary of the Fihrist).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-073",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1 (PDF pp. 347–355).",
+   "summary": "Tahrif positions need named textual evidence",
+   "decision": "fixed",
+   "reason": "partial: 10.1 states that the exact scope of Ibn Hazm's claim and Ibn Taymiyya's position must be read in their own texts, and that the table's attributions are those of the modern studies; specific passages of al-Fisal and named tafsir were not added (unverified).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-074",
+   "severity": "high",
+   "location": "Module 10, lesson 10.2 (PDF pp. 356–363).",
+   "summary": "Core primary-source task replaced with invented claim",
+   "decision": "fixed",
+   "reason": "partial: 10.2 states up front and before the passage that no located passage of al-Fisal is given and the claim is a labelled practice illustration; course.yaml module 10 primary_source and r4 note corrected; 12.4 review corrected. The lesson title was kept because changing it would desynchronise the Arabic title, which may not be edited; a note on the title was added instead.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-075",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3 (PDF pp. 364–371).",
+   "summary": "Paul of Antioch letter and Cyprus adaptation conflated",
+   "decision": "fixed",
+   "reason": "10.3 distinguishes Paul of Antioch's Letter to a Muslim Friend (date debated, late 12th or early 13th c.) from the anonymous early 14th-century Letter from the People of Cyprus that Ibn Taymiyya answered (also answered by Ibn Abi Talib al-Dimashqi; Paul's original by al-Qarafi); order, classify, cloze, model and cards revised; 10.4 and course.yaml synchronised. Verified via Wikipedia and search results; no page numbers added.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-076",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4 (PDF pp. 372–379).",
+   "summary": "Neutral summary has no primary text to test",
+   "decision": "fixed",
+   "reason": "partial: 10.4 says no parallel extract of the letter and reply is supplied and that comparisons must be tested against Michel's selections; verified excerpts with paragraph references could not be supplied.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-077",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1 (PDF pp. 380–388).",
+   "summary": "Methodological categories and author claims need locators",
+   "decision": "fixed",
+   "reason": "11.1 phenomenology described as a broad characterisation from the histories of the field, not one definition; J. Z. Smith's view of comparison as a scholar's operation with a stated respect and purpose attributed to Drudgery Divine (no page added).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-078",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2 (PDF pp. 389–397).",
+   "summary": "Documents of encounter not equivalent authority",
+   "decision": "fixed",
+   "reason": "11.2 contrasts conciliar Catholic teaching with an open letter of signatories of standing, not a binding consensus.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-079",
+   "severity": "low",
+   "location": "Module 11, lesson 11.2 (PDF pp. 389–397).",
+   "summary": "Reception timeline misclassified",
+   "decision": "fixed",
+   "reason": "11.2 Secretariat (1964) relabelled as antecedent context in text, table, worked example and summary; reception given as later Catholic texts such as the Catechism 841.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-080",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3 (PDF pp. 398–406).",
+   "summary": "Al-Faruqi atlas authorship",
+   "decision": "fixed",
+   "reason": "11.3 al-Faruqi identified as editor and David E. Sopher as map editor of the Historical Atlas (Macmillan, 1974), distinct from Christian Ethics; verified in library catalogue records via search.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-081",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4 (PDF pp. 407–414).",
+   "summary": "Stendahl rules require direct attribution",
+   "decision": "fixed",
+   "reason": "11.4 Stendahl's rules marked a widely attributed paraphrase without a fixed text; holy envy described as his suggestion, not an obligation or course prescription.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-082",
+   "severity": "high",
+   "location": "Module 12, lesson 12.1 (PDF pp. 415–423).",
+   "summary": "Essay length contradicts specification",
+   "decision": "fixed",
+   "reason": "12.1 essay length changed to 2,000 to 2,500 words to match the assessment brief.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-083",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2 (PDF pp. 424–432).",
+   "summary": "Named commentary not pinpointed",
+   "decision": "fixed",
+   "reason": "12.2 locators added: Augustine, On the Sermon on the Mount, Book I ch. 9 (sections 21 to 25, anger) and ch. 12 sec. 34 (suggestion, delight, consent), verified on New Advent; AN 6.63 for intention as karma (SuttaCentral); Burlingame cited by the story of Cakkhupala (no volume or page added).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-084",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3 (PDF pp. 433–441).",
+   "summary": "Adherent test is hypothetical, not actual verification",
+   "decision": "fixed",
+   "reason": "12.3 adherent test recast as a text-based proxy: two identified in-tradition sources per clause, branch named, uncertainty marked, no claim of adherent approval; the 'only apparent' row allows a justified alternative classification.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-085",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4 (PDF pp. 442–450).",
+   "summary": "Cumulative review perpetuates earlier errors",
+   "decision": "fixed",
+   "reason": "partial: 12.4 synchronised with corrected 1.1 (five causes), 5.1 (424/431/484), 8.1 (chronologies), 7.4 (Kitab Patanjal) and 10.2 (practice illustration), including the order item and match pair; new unseen excerpts were not added.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-001",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 (`04-01.en.md`).",
+   "summary": "Gospel etymology",
+   "decision": "fixed",
+   "reason": "4.1 gospel explained as Old English godspel translating Greek euangelion; text, match pair and card.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-002",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 (`04-01.en.md`).",
+   "summary": "Tatian's original language presented as certain",
+   "decision": "fixed",
+   "reason": "4.1 Tatian's original language marked disputed.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-003",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 (`04-01.en.md`).",
+   "summary": "Authorship and community provenance",
+   "decision": "fixed",
+   "reason": "4.1 Gospels described as anonymous, with traditional attributions and community settings as hypotheses.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-004",
+   "severity": "high",
+   "location": "Module 4, lesson 4.2 (`04-02.en.md`).",
+   "summary": "Wrong verse position in Surat al-Ikhlas",
+   "decision": "fixed",
+   "reason": "4.2 Sura 112 positions corrected to the third and fourth verses by reference only.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-005",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2 (`04-02.en.md`).",
+   "summary": "Historical person in the creed",
+   "decision": "fixed",
+   "reason": "4.2 Pilate described as the named historical official in the creed.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-006",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2 (`04-02.en.md`).",
+   "summary": "Filioque generalization",
+   "decision": "fixed",
+   "reason": "4.2 filioque: Latin liturgy, many Eastern Catholics omit it, 1995 PCPCU clarification (verified by search), Protestant practice varies.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-007",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2 (`04-02.en.md`).",
+   "summary": "Quakers grouped with creed-affirming churches",
+   "decision": "fixed",
+   "reason": "4.2 Quakers separated from creed-using churches (Faith and Practice); Baptists and Pentecostals described separately.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-008",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3 (`04-03.en.md`).",
+   "summary": "Hypostatic union wrongly identified as Western terminology",
+   "decision": "fixed",
+   "reason": "4.3 hypostatic union described as Chalcedonian terminology of East and West.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-009",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3 (`04-03.en.md`).",
+   "summary": "Church of the East modern continuity too narrow",
+   "decision": "fixed",
+   "reason": "4.3 Church of the East successors: Assyrian Church of the East, Ancient Church of the East, Chaldean Catholic Church.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-010",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4 (`04-04.en.md`).",
+   "summary": "Quaker worship not uniformly silent",
+   "decision": "fixed",
+   "reason": "4.4 Quaker unprogrammed and programmed worship distinguished.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-011",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4 (`04-04.en.md`).",
+   "summary": "Eucharist categories conceal important Orthodox and Anglican nuances",
+   "decision": "fixed",
+   "reason": "4.4 Orthodox metousiosis (Synod of Jerusalem 1672, verified on Wikipedia), Calvin's spiritual reception and Anglican Article XXVIII added.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-012",
+   "severity": "low",
+   "location": "Module 4, lesson 4.4 (`04-04.en.md`).",
+   "summary": "Armenian Christmas exception",
+   "decision": "fixed",
+   "reason": "4.4 Armenian Patriarchate of Jerusalem keeps 6 January Julian, 19 January Gregorian (from knowledge, stated as calendar arithmetic).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-013",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1 (`05-01.en.md`).",
+   "summary": "Shared declaration does not resolve the historical disputes retrospectively",
+   "decision": "fixed",
+   "reason": "5.1 1994 Common Christological Declaration said to state common faith today without settling the historical disputes.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-014",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2 (`05-02.en.md`).",
+   "summary": "Melkite name and continuity",
+   "decision": "fixed",
+   "reason": "5.2 Melkite as historical label, the 1724 division and Rum (Wikipedia source added); match pair revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-015",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3 (`05-03.en.md`).",
+   "summary": "Paraclete equivalence conceals distinct textual witnesses",
+   "decision": "fixed",
+   "reason": "5.3 Ibn Ishaq/Ibn Hisham's rendering of John 15:23 to 16:1 with Munahhemana distinguished from 14:26, 15:26, 16:7 (Anthony, BSOAS 2016, added and verified via search).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-016",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4 (`05-04.en.md`).",
+   "summary": "Catholic sacramental sharing and ordained ministry",
+   "decision": "fixed",
+   "reason": "5.4 sacramental minister, validity and communion discipline distinguished (emergency baptism, spouses as ministers in Latin marriage, canon 844, Orthodox discipline).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-017",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4 (`05-04.en.md`).",
+   "summary": "Eastern Orthodox definition of authority",
+   "decision": "fixed",
+   "reason": "5.4 Orthodox authority described through autocephaly, synods, reception and ruptures of communion.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-018",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4 (`05-04.en.md`).",
+   "summary": "Coptic liturgies and calendar",
+   "decision": "fixed",
+   "reason": "5.4 Coptic liturgies of Basil, Gregory and Cyril; Christmas on 29 Kiahk = 7 January Gregorian (Wikipedia).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-019",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1 (`06-01.en.md`).",
+   "summary": "Fire classification attributed to all Zoroastrians",
+   "decision": "fixed",
+   "reason": "6.1 fire grades attributed to Parsi usage.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-020",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1 (`06-01.en.md`).",
+   "summary": "Gathic paraphrase merges distinct stanzas and disputed readings",
+   "decision": "fixed",
+   "reason": "partial: 6.1 Yasna 30.3 to 30.5 passage labelled a composite paraphrase and 'known in the mind' marked as one rendering; a stanza-by-stanza translation was not added.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-021",
+   "severity": "low",
+   "location": "Module 6, lesson 6.1 (`06-01.en.md`).",
+   "summary": "Initiation vocabulary is region-specific",
+   "decision": "fixed",
+   "reason": "6.1 navjote (Parsi) and sedreh-pushi (Iranian) both given.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-022",
+   "severity": "high",
+   "location": "Module 6, lesson 6.3 (`06-03.en.md`).",
+   "summary": "Unattributed interpretation of salvation verse",
+   "decision": "fixed",
+   "reason": "6.3 separates the literal content of 2:62 (reference only, no rendering) from interpretation, and reports Ibn Kathir's reading (followers of their prophets before Muhammad; Ibn 'Abbas relating 3:85), verified on quran.com; unattributed 'modern commentators' replaced by a prompt to identify who holds a wider reading.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-023",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4 (`06-04.en.md`).",
+   "summary": "Loss of scripture denied too categorically",
+   "decision": "fixed",
+   "reason": "6.4 notes that Zoroastrian tradition (e.g. the Denkard) itself tells of lost and dispersed Avestan texts, distinct from the Muslim lost-book story; Boyce cited.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-024",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4 (`06-04.en.md`).",
+   "summary": "Dhimma guarantee stated as blanket historical fact",
+   "decision": "fixed",
+   "reason": "6.4 dhimma presented as legal ideal with restrictions varying by school, separate from treaty, custom and widely varying enforcement.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-025",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1 (`07-01.en.md`).",
+   "summary": "Shruti/smriti classification too exhaustive",
+   "decision": "fixed",
+   "reason": "7.1 Agamas, Tantras and regional devotional scriptures added; shruti/smriti presented as the classical Brahmanical scheme.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-026",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1 (`07-01.en.md`).",
+   "summary": "Chandogya passage locator",
+   "decision": "fixed",
+   "reason": "7.1 Chandogya locator 6.13.1 to 6.13.3 added, tat tvam asi as refrain of chapter 6, with Advaita and Vishishtadvaita readings.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-027",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2 (`07-02.en.md`).",
+   "summary": "Sanjaya's role mischaracterized",
+   "decision": "fixed",
+   "reason": "7.2 Sanjaya described as Dhritarashtra's charioteer and counsellor with distant sight; match pair and card revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-028",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2 (`07-02.en.md`).",
+   "summary": "Vedanta's three foundations assigned to one school",
+   "decision": "fixed",
+   "reason": "7.2 prasthanatrayi named as a framework shared by several Vedanta schools (Shankara, Ramanuja, Madhva).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-029",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3 (`07-03.en.md`).",
+   "summary": "Hindu calendars described as lunar only",
+   "decision": "fixed",
+   "reason": "7.3 lunisolar calendars, tithi, solar festivals (Makara Sankranti) and regional calendars explained; mistakes, summary and card revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-030",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3 (`07-03.en.md`).",
+   "summary": "Universalizing theology of devotional streams",
+   "decision": "fixed",
+   "reason": "7.3 supremacy claims attributed to named schools (Ramanuja, Madhva, Shaiva Siddhanta, Shakta, Smarta-Advaita) with differing accounts of Brahman.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-031",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4 (`07-04.en.md`).",
+   "summary": "Overconfident source naming for Biruni's Patanjali",
+   "decision": "fixed",
+   "reason": "7.4 Kitab Patanjal described as Biruni's question-and-answer Arabic adaptation with commentary, distinct from the Sanskrit Yoga Sutras; match pair, summary, card and 12.4 revised. No edition or chapter locator added (not verified).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-032",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1 (`08-01.en.md`).",
+   "summary": "Traditional Buddha dates conflated with modern conventional chronology",
+   "decision": "fixed",
+   "reason": "8.1 563 to 483 BCE labelled a conventional modern chronology; traditional reckonings (Buddhist Era) and short chronology distinguished without new dates; option, summary, card and 12.4 revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-033",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1 (`08-01.en.md`).",
+   "summary": "First sermon passage needs stable canonical identifier",
+   "decision": "fixed",
+   "reason": "8.1 Dhammacakkappavattana Sutta, SN 56.11, with Vinaya Mahavagga parallel and SuttaCentral source added.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-034",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2 (`08-02.en.md`).",
+   "summary": "Khuddaka Nikaya count not universal",
+   "decision": "fixed",
+   "reason": "8.2 Khuddaka Nikaya count given as fifteen in Sri Lankan and Thai editions, with the Burmese edition counting further works (no number given).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-035",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2 (`08-02.en.md`).",
+   "summary": "Intention and karma confused",
+   "decision": "fixed",
+   "reason": "8.2 AN 6.63 (Nibbedhika Sutta) cited, verified on SuttaCentral; intention, intentional action and vipaka distinguished; not every experience is past karma.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-036",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2 (`08-02.en.md`).",
+   "summary": "Hinayana and Theravada not synonymous",
+   "decision": "fixed",
+   "reason": "8.2 Hinayana explained as a polemical historical term, not a synonym for Theravada; kept only in quotation; rubric revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-037",
+   "severity": "high",
+   "location": "Module 8, lesson 8.3 (`08-03.en.md`).",
+   "summary": "Wrong count of Sikh Gurus",
+   "decision": "fixed",
+   "reason": "8.3 now ten human Gurus in all, Nanak and nine successors, then the scripture as Guru; worked example revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-038",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3 (`08-03.en.md`).",
+   "summary": "Jain anekantavada misrepresented as all claims true",
+   "decision": "fixed",
+   "reason": "8.3 anekantavada distinguished from relativism, with naya and syadvada; question option and card revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-039",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3 (`08-03.en.md`).",
+   "summary": "Jain nonviolence explanation implies the eternal soul is physically damaged",
+   "decision": "fixed",
+   "reason": "8.3 harm described as violence to embodied life that binds the agent's soul through karma; Tattvartha Sutra chapter 7 named; model revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-040",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3 (`08-03.en.md`).",
+   "summary": "Sikh scripture opening lacks a stable textual source",
+   "decision": "fixed",
+   "reason": "partial: 8.3 Mool Mantar located at ang 1, from Ik Oankar to Gur Prasad, passage marked course paraphrase, and Sikh explanations of Ik Oankar and gur prasad attributed with advice to read a Sikh-published translation; no published Sikh translation is quoted.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-041",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.4 (`08-04.en.md`).",
+   "summary": "Ibn Babawayh affiliation not identified",
+   "decision": "fixed",
+   "reason": "8.4 Ibn Babawayh identified as al-Shaykh al-Saduq, a Twelver Shi'i scholar, and the work as Kamal al-din wa-tamam al-ni'ma, not Sunni transmitted material (verified via Wikipedia and search); no page given.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-042",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1 (`09-01.en.md`).",
+   "summary": "Chronological ordering of works versus dates of authors",
+   "decision": "fixed",
+   "reason": "9.1 table dates marked as death dates, not composition; Fihrist dated by its preface to 377/987 (verified); order rubric revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-043",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2 (`09-02.en.md`).",
+   "summary": "Availability of source books asserted without proof",
+   "decision": "fixed",
+   "reason": "9.2 existence of Jewish and Christian books distinguished from demonstrated direct access; unproven access marked indirect or unknown.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-044",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3 (`09-03.en.md`).",
+   "summary": "Vocabulary is not proof of direct contact",
+   "decision": "fixed",
+   "reason": "9.3 vocabulary presented as evidence of circulation of terminology, not of direct contact; choice option, rubric, model, summary and card revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-045",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4 (`09-04.en.md`).",
+   "summary": "Author proximity is treated as a single ranking",
+   "decision": "fixed",
+   "reason": "9.4 ranking tied to a precisely stated claim with multiple defensible orders; order question reframed as the worked example's order for one claim; rubric scores justification.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-046",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1 (`10-01.en.md`).",
+   "summary": "Definition of tahrif needs semantic range",
+   "decision": "fixed",
+   "reason": "10.1 lexical meaning, each verse's context (2:75, 4:46, 5:13, 5:41, described not rendered) and later technical use separated; named tafsir not summarised (unverified), learner told to read one.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-047",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2 (`10-02.en.md`).",
+   "summary": "Census discrepancy lacks precise distinction of counted categories",
+   "decision": "fixed",
+   "reason": "10.2 what each census verse counts set out (figures checked on Sefaria JPS), harmonisations labelled commentators' hypotheses, rubric no longer accepts a reconciliation as settled.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-048",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3 (`10-03.en.md`).",
+   "summary": "Ibn Kammuna treated as an undifferentiated “reply”",
+   "decision": "fixed",
+   "reason": "10.3 Tanqih described as an independent comparative examination, not a reply; the 1280 date was not added because it could not be verified.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-049",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4 (`10-04.en.md`).",
+   "summary": "Evidence of audience inferred too strongly",
+   "decision": "fixed",
+   "reason": "10.4 separates authorial intention, projected audience, readership and reception; community attitudes need corroboration; worked example, model, pair and card revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-050",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1 (`11-01.en.md`).",
+   "summary": "Comparative methods lack explicit primary exercise evidence",
+   "decision": "fixed",
+   "reason": "partial: 11.1 tells learners to read a chapter of Smart and compare his own placings with the course's sample, accepting overlaps; no Smart passage is quoted.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-051",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2 (`11-02.en.md`).",
+   "summary": "Silence about salvation overstated",
+   "decision": "fixed",
+   "reason": "11.2 distinguishes what section 3 does not explicitly state from sections 1 and 2 and Lumen Gentium 16 (promulgated 21 November 1964, verified on vatican.va); silence not read as postponement; option revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-052",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3 (`11-03.en.md`).",
+   "summary": "Agra debate topics and proceedings need distinction",
+   "decision": "fixed",
+   "reason": "11.3 Agra debate: two days in April 1854, broader agenda (abrogation, tahrif, Trinity, prophethood) versus the topics actually argued; passage and what-it-shows revised (search results citing Powell and theses); to be checked in Powell.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-053",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3 (`11-03.en.md`).",
+   "summary": "Perennial philosophy not explicitly labelled against Sunni frame",
+   "decision": "fixed",
+   "reason": "11.3 Nasr's perennialism attributed to Knowledge and the Sacred and distinguished from the mainstream Sunni creed (theology courses), no verdict.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-054",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4 (`11-04.en.md`).",
+   "summary": "Assuming the adherent can speak for an entire tradition",
+   "decision": "fixed",
+   "reason": "11.4 descriptions must name branch and source, separate personal practice from official or scholarly teaching, and allow uncertainty; rubric revised.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-055",
+   "severity": "high",
+   "location": "Module 12, lesson 12.1 (`12-01.en.md`).",
+   "summary": "Matthew 5:22 misrepresented as KJV paraphrase",
+   "decision": "fixed",
+   "reason": "12.1 passage restores KJV 'without a cause' and the council and hell-fire images, with a note that critical-text translations such as the ASV omit it (both verified via bible-api); ASV source added.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-056",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2 (`12-02.en.md`).",
+   "summary": "Cakkhupala example omits the intention contrast",
+   "decision": "fixed",
+   "reason": "12.2 Cakkhupala story now includes the unintentional killing of insects judged blameless, set beside the earlier-life deed, with a statement that it does not justify attributing disability to moral fault (story verified via search; detail of the past life marked as varying).",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-057",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3 (`12-03.en.md`).",
+   "summary": "Judgement and karmic result table assumes an oversimple binary",
+   "decision": "fixed",
+   "reason": "12.3 table separates the verse's three judicial images from Christian interpretation (Augustine) and Buddhist karmic fruition; alternative classification allowed.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  },
+  {
+   "id": "CMP401-R2-058",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4 (`12-04.en.md`).",
+   "summary": "Review compresses material beyond the requested scope of date distinction",
+   "decision": "fixed",
+   "reason": "12.4 review gives the conventional, traditional and historians' chronologies together, aligned with 8.1.",
+   "commit": "400815e64336f5d49b6db860bcee0e8c99a5213e"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01.en.md: c2, q2 (option text and feedback), q6 model changed",
+   "01-02.en.md: q1 prompt changed",
+   "01-03.en.md: c1 match pair, q1, q3 items, q6 model changed",
+   "01-04.en.md: c1 item changed",
+   "02-01.en.md: c2 classify item, q3 option, q4 cloze, q6 model changed",
+   "02-02.en.md: q3 prompt changed",
+   "02-03.en.md: c1 match pair changed",
+   "02-04.en.md: c1 item, q1 option, q3 item, q5 order items reduced to three and prompt changed",
+   "03-01.en.md: q1 feedback, q4 match pair, q7 rubric and model changed",
+   "03-02.en.md: q7 model changed",
+   "03-03.en.md: q5 items changed",
+   "04-01.en.md: pre2 feedback, q2 match pair, q7 model changed",
+   "04-02.en.md: q2 cloze text, q7 model changed",
+   "04-03.en.md: q7 model changed",
+   "04-04.en.md: c1 match pair, q4 option, q6 and q7 models changed",
+   "05-01.en.md: q6 model changed",
+   "05-02.en.md: c1 match pair changed",
+   "05-04.en.md: q3 prompt and feedback changed",
+   "06-04.en.md: c1 and q2 match pairs changed",
+   "07-02.en.md: q2 match pair changed",
+   "07-04.en.md: q5 match pair changed",
+   "08-01.en.md: c1 option, q7 model changed",
+   "08-02.en.md: q6 model, q7 rubric changed",
+   "08-03.en.md: c1 match pair, q2 option, q6 model changed",
+   "09-01.en.md: q7 rubric changed",
+   "09-03.en.md: c2 option, q7 rubric and model changed",
+   "09-04.en.md: q2 order prompt and feedback, q7 rubric changed",
+   "10-02.en.md: q6 rubric changed",
+   "10-03.en.md: c2 order items and feedback, q1 classify item, q3 cloze, q6 rubric and model changed",
+   "10-04.en.md: q1 match pairs, q6 model, q7 prompt, rubric and model changed",
+   "11-02.en.md: q2 option changed",
+   "11-03.en.md: q1 match pair changed",
+   "11-04.en.md: q7 rubric changed",
+   "12-04.en.md: q1 order item and feedback, q2 match pair changed",
+   "course.yaml: final assessment now four parts; essay rubric criterion and levels renamed; lesson 1.1, 1.2 and 10.3 objectives changed (English only; Arabic titles untouched)"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
