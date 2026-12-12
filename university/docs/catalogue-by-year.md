@@ -759,7 +759,7 @@ HER401 taught you to describe a manuscript and EDU401 to design a lesson. This c
 
 #### LIF501: Cumulative mastery and lifelong study plan
 
-core · 80 hours · 48 lessons, 12 written
+core · 80 hours · 48 lessons, 16 written
 
 *Bring five years back to mind, show what has stayed, and plan the study that comes next.*
 
