@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 28 written · requires HIS201
+core · 80 hours · 48 lessons, 32 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -627,7 +627,7 @@ DSP410 ended with a design that was stated to be untested. This course teaches h
 
 #### ESP510: Ethics and pastoral studies: care and the classical literature on the soul
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 8 written · requires ETH101, ETH401, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 12 written · requires ETH101, ETH401, ESP410
 
 *Study the classical literature on the soul, its afflictions and their remedies, the forms that care has taken in Muslim societies, and the modern fields of chaplaincy and Islamic psychology, as a scholar and not as a practitioner.*
 
