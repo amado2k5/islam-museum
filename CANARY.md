@@ -15,6 +15,9 @@ open a new block on top with the new version and today's date.
 
 ## v3.5.0 — 2026-12-10
 
+### Added
+- Open Islamic Education podcast feed: a new public podcast feed (`/podcast/university-feed.xml`) with cover art carries the free course discussion episodes for Apple Podcasts and Spotify, each episode linking to its exact course page at university.islam.museum with the AI-generation disclosure.
+
 ### Fixed
 - The traffic page's ranking milestone now renders the latest verified Tranco reading from the traffic data (rank 332,377, list of 10 December 2026) instead of the hard-coded 7 December figure, in all seven languages; future daily ranking updates will surface on the page at the next deploy without a code change. The 7 December analytics snapshot itself is unchanged.
 
