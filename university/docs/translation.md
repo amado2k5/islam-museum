@@ -39,7 +39,7 @@ A course's long texts (description, why, outcomes, module summaries, objectives,
 
 ## The round
 
-1. **Build.** `node tools/translate-word.mjs build --lang ur [--n 1] [--codes HAD101]` takes, in course order, every written lesson that has no translation in that language yet (and every course whose long texts lack it), leaving out lessons changed and not yet committed, and writes `oie-ur-001-en.docx` and its map `oie-ur-001.json` to `$OIE_WORD_DIR` (default `~/Documents/oie-word`), up to `--chars` (250,000) characters. `--only lessons|specs` narrows it; `--stale` also takes lessons whose English changed since their translation; `--known` takes those listed in the baseline; `--retry` takes records that failed before.
+1. **Build.** `node tools/translate-word.mjs build --lang ur [--n 1] [--codes HAD101]` takes, in course order, every written lesson that has no translation in that language yet (and every course whose long texts lack it), leaving out lessons changed and not yet committed, and writes `oie-ur-001-en.docx` and its map `oie-ur-001.json` to `$OIE_WORD_DIR` (default `~/Documents/oie-word`), up to `--chars` (250,000) characters. `--only lessons|specs` narrows it; `--stale` also takes lessons whose English changed since their translation; `--known` takes those listed in the baseline; `--retry` takes records that failed before; `--released` keeps only the courses released after the AI review (`review.status: released` in `course.yaml`; a course is released only whole), so lessons still in review, whose English will change, are not translated yet.
 
    Each stretch of text (a paragraph or list item, a table cell, a card face, an exercise prompt or option) is one Word paragraph, with bold and italic as Word formatting. A cloze is sent both whole, with its gaps underlined so Word sees the sentence, and cut at its gaps, with the answers and the bank. Each record opens with a marker paragraph `#### n ####` and the file ends with `#### 0 ####`. For Arabic, the course's glossary terms and the books the courses name are put in Arabic in the text sent (Word garbles transliterations into Arabic: *fard* came back «فارد»).
 2. **Translate in Word** (below), saving Word's copy as `oie-ur-001-ur.docx` beside it.
@@ -66,6 +66,14 @@ A translation whose English has changed since it was made (the hash no longer ma
 ## In Word on the Mac: unattended
 
 `sh tools/word-auto.sh <lang> [first n]`, run from `university/`, loops build, open in Word, Tools > Translate > Translate Document, save Word's copy, import, until nothing is left. Choose From: English and To: the language once by hand in Word's Translator panel first; it keeps them. Word must stay in front. To stop: `touch ~/Documents/oie-word/STOP`. Nothing is committed by the script.
+
+Options for `build` go in `BUILD_FLAGS` and apply to every file of the run, not only the first. To translate the released courses again where their English has changed since (the ChatGPT review rounds of 10 to 12 December revised the English of every lesson already translated), and to add the released lessons not yet translated:
+
+```
+BUILD_FLAGS="--stale --released" sh tools/word-auto.sh ar
+```
+
+Then `node tools/translate-word.mjs check --lang ar` lists what still fails. The course texts in `i18n/<lang>.yaml` are built only where a key is missing: an edit to a course's English texts does not send them through again.
 
 ## In Word on Windows: by computer use
 

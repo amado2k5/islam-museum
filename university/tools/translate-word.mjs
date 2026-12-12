@@ -5,8 +5,10 @@
 // together, with checks. Method, measurements and the Word steps: docs/translation.md.
 //
 //   node tools/translate-word.mjs build  --lang ar [--n 1] [--chars 250000] [--only lessons|specs] [--codes HAD101,FIQ201]
-//                                        [--retry] [--stale] [--known]
-//        --stale also takes lessons whose English changed since their translation; --known, those in translation-baseline.tsv
+//                                        [--retry] [--stale] [--known] [--released]
+//        --stale also takes lessons whose English changed since their translation; --known, those in translation-baseline.tsv;
+//        --released keeps only courses released after the AI review (course.yaml review.status released), so lessons
+//        still in review, whose English will change, are not translated yet
 //        writes <work>/oie-<lang>-<nnn>-en.docx and its map <work>/oie-<lang>-<nnn>.json
 //   node tools/translate-word.mjs import --lang ar --map <work>/oie-ar-001.json --docx <the translated .docx> [--engine "..."]
 //        writes lessons/<id>.<lang>.md and courses/<CODE>/i18n/<lang>.yaml for every record that passes its checks;
@@ -157,7 +159,7 @@ const translationOf = (enFile, lang) => enFile.replace(/\.en\.md$/, `.${lang}.md
 const staleOf = (enFile, lang) => { const t = translationOf(enFile, lang); if (!fs.existsSync(t)) return false; const m = /^ {2}source_sha256: (\w+)/m.exec(read(t)); return !m || m[1] !== sha256(read(enFile)); };
 
 // ------------------------------------------------------------------ build
-function pending(lang, { only, codes, stale, known }) {
+function pending(lang, { only, codes, stale, known, released }) {
   const listed = known ? knownUnits() : new Set();
   const cur = loadCurriculum({ withLessons: true });
   const recs = [];
@@ -165,6 +167,8 @@ function pending(lang, { only, codes, stale, known }) {
   const unsettled = new Set(execFileSync("git", ["ls-files", "-m", "-o", "--exclude-standard", "--full-name", "curriculum/courses"], { cwd: UNI }).toString().split("\n").filter((f) => f.endsWith(".en.md")).map((f) => f.replace(/^university\//, "")));
   for (const c of cur.courses.values()) {
     if (!c.spec || (codes && !codes.includes(c.code))) continue;
+    // A course is released only whole, with every English lesson (tools/lib/release.mjs), so its own review status decides.
+    if (released && c.spec.review?.status !== "released") continue;
     if (only !== "lessons") {
       const f = path.join(COURSES, c.code, "i18n", `${lang}.yaml`);
       const have = fs.existsSync(f) ? parse(read(f)) || {} : {};
@@ -188,7 +192,7 @@ function build(args) {
   const failedFile = path.join(WORK, `failed-${lang}.txt`);
   const failed = new Set((fs.existsSync(failedFile) ? read(failedFile) : "").split("\n").filter(Boolean).map((l) => l.split("\t")[0]));
   const taken = new Set(fs.readdirSync(WORK).filter((f) => new RegExp(`^oie-${lang}-\\d+\\.json$`).test(f)).flatMap((f) => JSON.parse(read(path.join(WORK, f))).records.map((r) => r.key)));
-  const recs = pending(lang, { only: args.only, codes: args.codes ? String(args.codes).split(",") : null, stale: !!args.stale, known: !!args.known });
+  const recs = pending(lang, { only: args.only, codes: args.codes ? String(args.codes).split(",") : null, stale: !!args.stale, known: !!args.known, released: !!args.released });
   const paras = [], map = { name, lang, engine: ENGINE, built: new Date().toISOString(), records: [] };
   let chars = 0;
   for (const rec of recs) {
