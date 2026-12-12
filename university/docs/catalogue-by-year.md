@@ -659,7 +659,7 @@ USL302 introduced the five great maxims and a first outline of al-Shatibi. This 
 
 #### HSP510: Narrator disambiguation
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 36 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 40 written · requires HAD401, HSP410
 
 *Who exactly is the person named in this chain? The classical sciences of names, and a method for answering with evidence.*
 
