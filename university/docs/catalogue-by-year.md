@@ -817,7 +817,7 @@ This is the last course of the Society, ethics and community track and it carrie
 
 #### FSP512: Contemporary published case analysis
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 24 written · requires USL302, FSP410, FSP510, FSP511
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 28 written · requires USL302, FSP410, FSP510, FSP511
 
 *Published resolutions and fatwas read as texts: how they are built, how they reason, and where two of them part. No ruling is given.*
 
