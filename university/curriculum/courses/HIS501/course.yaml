@@ -280,6 +280,11 @@ scope_notes:
     opinions are read as historical evidence, never as rulings for anyone today. It does not cover present-day
     politics. Completing it is a record of study, not a degree, a credit or an ijaza.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-10" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-10"
+  human_review: none
+  scope: en
+  log: "reviews/HIS501/review-log.json"
