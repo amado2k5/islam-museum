@@ -1,0 +1,1228 @@
+{
+ "course": "HER401",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 466,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T11:32:29Z",
+  "chat_ended": "2026-12-12T11:51:03Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (92 findings): ChatGPT extracted the complete 466-page PDF; the specification and lessons 1.1-3.3 were inspected closely and lessons 3.4-12.4 selectively. Round 2 (36 findings, ids HER401-R2-*): a deeper pass over lessons 3.4-12.4 at our request; ChatGPT certified no lesson as read line by line. Model not shown in the interface. Shelfmarks, standards and licence terms suggested by the reviewer were cited only where Claude opened the source (iiif.io, RFC 8493, CC legal code, RightsStatements.org, ndsa.org, the holding library's page); unverified shelfmarks and folio locators were left out.",
+  "review_file": "reviews/HER401/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HER401/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 20,
+   "medium": 91,
+   "low": 17
+  },
+  "total": 128,
+  "by_decision": {
+   "fixed": 128,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HER401-001",
+   "severity": "high",
+   "location": "Course specification",
+   "summary": "Real manuscript practice is promised, but the worked curriculum uses invented evidence.",
+   "decision": "fixed",
+   "reason": "partial: no real manuscript set could be supplied without unverified details; course.yaml module 1 primary_source, r1 note and formative text now say practice uses labelled composed Marj Qays simulations, that real images are chosen by the learner from r1, and give a text-only route.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-002",
+   "severity": "high",
+   "location": "Course specification",
+   "summary": "Required primary-source readings lack accessible passages.",
+   "decision": "fixed",
+   "reason": "partial: no lawful excerpts supplied; module 2, 4 and 7 primary_source texts and the r2 note now say the readings are in translation or Arabic through a library and that the lessons summarise in their own words; the false claim 'The Arabic is given on the site' was removed; lesson 4.3 and 2.3 aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-003",
+   "severity": "low",
+   "location": "Course specification",
+   "summary": "Workload accounting needs explicit distinction between sessions and assessments.",
+   "decision": "fixed",
+   "reason": "Workload arithmetic (3,380 + 940 + 300 + 180 = 4,800 minutes) and the fact that dossier and final are additional added to the formative assessment text in course.yaml.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-004",
+   "severity": "medium",
+   "location": "Course specification",
+   "summary": "Unqualified prerequisite reference to concurrent/later content.",
+   "decision": "fixed",
+   "reason": "ARB401 and HAD401 (semester 7, not declared prerequisites) references in module summaries reworded as optional prior knowledge, with the module recalling what it needs; MSP410 references are to later courses and stay.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-005",
+   "severity": "medium",
+   "location": "Course specification",
+   "summary": "Glossary conflates audition with its certificate.",
+   "decision": "fixed",
+   "reason": "Glossary sama' now separates the act of hearing, its written certificate and the ijaza; lesson 5.3 already separated act, record and ijaza.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-006",
+   "severity": "medium",
+   "location": "Course specification",
+   "summary": "Absolute checksum definition.",
+   "decision": "fixed",
+   "reason": "Glossary checksum reworded: a changed value shows different bytes; matching SHA-256 is strong practical evidence against a trusted earlier value; lesson 11.3 aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-007",
+   "severity": "medium",
+   "location": "Course specification",
+   "summary": "Unqualified priority claim for Harun's manual.",
+   "decision": "fixed",
+   "reason": "r6 note changed to 'An influential early modern Arabic manual of text editing'.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-008",
+   "severity": "medium",
+   "location": "Course specification",
+   "summary": "Image accessibility and autonomous self-check missing from specification.",
+   "decision": "fixed",
+   "reason": "partial: the specification now states that every task can be done from text descriptions by keyboard and that such a learner is assessed on interpreting described evidence; no accessible image set or keyboard tooling could be created in the course files.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-009",
+   "severity": "medium",
+   "location": "Lesson(s) 1.1",
+   "summary": "Contradictory page-turn direction.",
+   "decision": "fixed",
+   "reason": "Page-turn description in 1.1 corrected: spine on the right, leaves turned from left to right, f. 1r alone on the left of the first opening.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-010",
+   "severity": "high",
+   "location": "Lesson(s) 1.1",
+   "summary": "Offset anomaly has the wrong explanation.",
+   "decision": "fixed",
+   "reason": "Worked step on image 77 now labels the shift as set up for this exercise only and gives the correct causes (skipped number or a missing numbered leaf); an unnumbered leaf would give the other reading.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-011",
+   "severity": "medium",
+   "location": "Lesson(s) 1.1",
+   "summary": "Image-count inference assumes one image per side.",
+   "decision": "fixed",
+   "reason": "'What it shows', q7 rubric and model now conditional on one image per side.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-012",
+   "severity": "medium",
+   "location": "Lesson(s) 1.1",
+   "summary": "Folio and canvas citation guidance too absolute.",
+   "decision": "fixed",
+   "reason": "Viewer controls hedged ('most viewers'), keyboard and share fallback added; supplied foliation in brackets; canvas label, canvas identifier and image number distinguished; also fixed q6 model image 49 to 50 in passing.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-013",
+   "severity": "medium",
+   "location": "Lesson(s) 1.2",
+   "summary": "False discrepancy between extent and highest numeral.",
+   "decision": "fixed",
+   "reason": "1.2 now treats 103 folios against numeral 101 as compatible on condition of unfoliated leaves, in What it shows, worked step 3, q6 rubric and model.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-014",
+   "severity": "low",
+   "location": "Lesson(s) 1.2",
+   "summary": "What images cannot show stated absolutely.",
+   "decision": "fixed",
+   "reason": "Statements of what images cannot show qualified to ordinary flat images without scale, colour target or structural views.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-015",
+   "severity": "medium",
+   "location": "Lesson(s) 1.3",
+   "summary": "Contradictory witness genealogy.",
+   "decision": "fixed",
+   "reason": "Witness genealogy in 1.3 corrected: dependent copies remain witnesses of one line; stemma step clarified (Or. 0001 one remove, Or. 0000 two); q6 prompt, rubric and model aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-016",
+   "severity": "low",
+   "location": "Lesson(s) 1.3",
+   "summary": "Apograph and fair-copy generalisations.",
+   "decision": "fixed",
+   "reason": "Fair copy may stay private; apograph defined relationally, with dictation and multiple exemplars noted.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-017",
+   "severity": "medium",
+   "location": "Lesson(s) 1.4",
+   "summary": "Observation exercise uses incompatible image locator.",
+   "decision": "fixed",
+   "reason": "q6 image locator corrected from image 12 to image 11 (f. 4r), three places.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-018",
+   "severity": "medium",
+   "location": "Lesson(s) 1.4; 4.1",
+   "summary": "Strict Qur'an-text boundary requires explicit handling of basmala.",
+   "decision": "fixed",
+   "reason": "Typed basmala Arabic removed in 1.4 and 4.1; replaced by a description, reference by sura and verse, and a transcription convention [basmala].",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-019",
+   "severity": "medium",
+   "location": "Lesson(s) 2.1",
+   "summary": "Watermark evidence overstates terminus post quem.",
+   "decision": "fixed",
+   "reason": "Watermark evidence now gives a probable period, earliest dated example not first manufacture, twin moulds, strict terminus post quem only if the mould's period is established; q3, q6, summary, card aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-020",
+   "severity": "low",
+   "location": "Lesson(s) 2.1",
+   "summary": "Leiden paper codex claim needs precise scope and catalogue locator.",
+   "decision": "fixed",
+   "reason": "partial: claim scoped to the oldest dated Arabic paper codex, not fragments or documents, earlier fragments acknowledged; no catalogue locator or folio added because none was verified in the holding library's record.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-021",
+   "severity": "low",
+   "location": "Lesson(s) 2.1",
+   "summary": "Blanket contrast of Chinese and Islamic raw materials.",
+   "decision": "fixed",
+   "reason": "Blanket contrast of raw materials softened as a tendency.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-022",
+   "severity": "high",
+   "location": "Lesson(s) 2.2",
+   "summary": "Later foliation supposedly never cut.",
+   "decision": "fixed",
+   "reason": "Trimming row and step 3 corrected: later foliation can be cut by trimming; uncut foliation does not date anything.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-023",
+   "severity": "medium",
+   "location": "Lesson(s) 2.2",
+   "summary": "Incorrect explanation of gaps in modern foliation.",
+   "decision": "fixed",
+   "reason": "Causes of gaps in modern foliation corrected (skipped numerals, lost leaves, misnumbering) in text and classify why.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-024",
+   "severity": "medium",
+   "location": "Lesson(s) 2.2",
+   "summary": "Quire boundaries assumed beyond the evidence.",
+   "decision": "fixed",
+   "reason": "Quire boundaries now need whole-quire support; collation formula and 'predicted end' wording added; q7 rubric and model aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-025",
+   "severity": "medium",
+   "location": "Lesson(s) 2.3",
+   "summary": "Ink labels and chemical behaviour too categorical.",
+   "decision": "fixed",
+   "reason": "Ink terms and behaviour hedged: midad/hibr usage overlaps, mixed inks, appearance can change; table, match options, classify whys, summary and cards aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-026",
+   "severity": "medium",
+   "location": "Lesson(s) 2.3",
+   "summary": "Composed recipe is not the specified primary reading.",
+   "decision": "fixed",
+   "reason": "partial: composed recipe kept but labelled as preparation, with the real reading in Levey's translation through a library; lesson 2.3 objective and module 2 primary_source revised; no page numbers given because none were verified.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-027",
+   "severity": "low",
+   "location": "Lesson(s) 2.3",
+   "summary": "Ruling terminology and inference.",
+   "decision": "fixed",
+   "reason": "Ruling terms corrected: board ruling distinguished from dry-point with a stylus; line-count change does not identify a ruling method.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-028",
+   "severity": "high",
+   "location": "Lesson(s) 2.4",
+   "summary": "Pastedown date inference reversed.",
+   "decision": "fixed",
+   "reason": "Pastedown logic corrected: writing was on the pastedown when it was in place, and the sheet may be much older; match aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-029",
+   "severity": "medium",
+   "location": "Lesson(s) 2.4",
+   "summary": "Wear and modern annotation do not establish rebinding.",
+   "decision": "fixed",
+   "reason": "Wear, split and pencil mark no longer establish rebinding; sentence rewritten with alternatives.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-030",
+   "severity": "medium",
+   "location": "Lesson(s) 2.4",
+   "summary": "Envelope flap and Islamic binding generalised.",
+   "decision": "fixed",
+   "reason": "Flap described as common, not necessary or exclusive; boards often pasteboard; MCQ prompt, common mistake, summary and cards aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-031",
+   "severity": "low",
+   "location": "Lesson(s) 2.4",
+   "summary": "Binding date logic imprecise.",
+   "decision": "fixed",
+   "reason": "Binding date logic separates attachment date from manufacture of cover; q6 rubric and model aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-032",
+   "severity": "medium",
+   "location": "Lesson(s) 3.1",
+   "summary": "Fragment C line count reversed.",
+   "decision": "fixed",
+   "reason": "Fragment C line count corrected to 'more lines (eleven against five)' in two places.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-033",
+   "severity": "medium",
+   "location": "Lesson(s) 3.1",
+   "summary": "Early pointing and script history generalised.",
+   "decision": "fixed",
+   "reason": "partial: early pointing described as attested early, degree of pointing not a date, families overlap; no statistical figures added.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-034",
+   "severity": "low",
+   "location": "Lesson(s) 3.1",
+   "summary": "Radiocarbon explanation incomplete.",
+   "decision": "fixed",
+   "reason": "Radiocarbon now dates the death of the animal and gives a calibrated range.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-035",
+   "severity": "medium",
+   "location": "Lesson(s) 3.2",
+   "summary": "Chester Beatty example lacks shelfmark.",
+   "decision": "fixed",
+   "reason": "Ibn al-Bawwab Qur'an given as Chester Beatty CBL Is 1431, as the library gives it in its online exhibit records (verified by opening the Chester Beatty page on Google Arts and Culture), attribution credited to historians; reviewer's K.16 not used because not verified.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-036",
+   "severity": "medium",
+   "location": "Lesson(s) 3.2",
+   "summary": "Naskh pointing and riqa' description.",
+   "decision": "fixed",
+   "reason": "Naskh pointing described as variable; riqa' distinguished from later Ottoman ruq'a; 12.4 'evenly pointed' also corrected.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-037",
+   "severity": "low",
+   "location": "Lesson(s) 3.2",
+   "summary": "School and manner treated as equivalent.",
+   "decision": "fixed",
+   "reason": "Resemblance distinguished from lineage in q7 model and rubric.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-038",
+   "severity": "medium",
+   "location": "Lesson(s) 3.3",
+   "summary": "Nasta'liq baseline and language inference overstated.",
+   "decision": "fixed",
+   "reason": "Nasta'liq: hanging line within word groups that reset; Arabic, including religious texts, also written in Persianate hands; language read from the text.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-039",
+   "severity": "low",
+   "location": "Lesson(s) 3.3",
+   "summary": "Maghribi dot exceptions omitted.",
+   "decision": "fixed",
+   "reason": "Maghribi exception added: final or isolated fa' and qaf often unpointed.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-040",
+   "severity": "medium",
+   "location": "Lesson(s) 3.4",
+   "summary": "Letterform lab omits position-specific distinctions.",
+   "decision": "fixed",
+   "reason": "partial: grid made position-specific, N/A distinguished from not seen, touching distinguished from joining, fa'/qaf and final tooth groups split; no glyph specimens supplied.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-041",
+   "severity": "medium",
+   "location": "Lesson(s) 4.1",
+   "summary": "Incipit/explicit examples are paraphrases rather than identifying transcriptions.",
+   "decision": "fixed",
+   "reason": "4.1 incipit and explicit now given as composed exact Arabic lines, labelled composed; learner placeholder removed.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-042",
+   "severity": "medium",
+   "location": "Lesson(s) 4.2; 6.2; 6.3",
+   "summary": "Hadith abbreviation expansion needs attested context.",
+   "decision": "fixed",
+   "reason": "Abbreviation expansions in 4.2, 6.2 and 6.3 marked provisional, needing attested context.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-043",
+   "severity": "medium",
+   "location": "Lesson(s) 4.3",
+   "summary": "Ibn al-Salah's collation rules flatten qualified scholarly disagreement.",
+   "decision": "fixed",
+   "reason": "Collation rules presented with scholars' differences and conditions, attributed.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-044",
+   "severity": "medium",
+   "location": "Lesson(s) 4.4",
+   "summary": "Marginal-hand chronology overclaimed.",
+   "decision": "fixed",
+   "reason": "Hand and ink resemblance no longer dates a later reader; three separate statements made.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-045",
+   "severity": "medium",
+   "location": "Lesson(s) 5.1",
+   "summary": "Mixed precision in Hijri conversion.",
+   "decision": "fixed",
+   "reason": "Conversion named as civil tabular calendar, approximation with no fixed bound, observed date may differ.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-046",
+   "severity": "low",
+   "location": "Lesson(s) 5.1",
+   "summary": "Unclear description of colophon sequence.",
+   "decision": "fixed",
+   "reason": "Colophon sequence description in 5.1 aligned with 1.4.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-047",
+   "severity": "medium",
+   "location": "Lesson(s) 5.2",
+   "summary": "Waqf definition needs Sunni legal attribution and scope.",
+   "decision": "fixed",
+   "reason": "Waqf definition made historical and attributed, schools differ, no formulation adopted, condition distinguished from validity.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-048",
+   "severity": "medium",
+   "location": "Lesson(s) 5.2",
+   "summary": "Purchase and seal dating inference.",
+   "decision": "fixed",
+   "reason": "Purchase 'which the note describes as lawful'; event, inscription, presence and ownership separated; stamp gives sequence, not date or title.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-049",
+   "severity": "medium",
+   "location": "Lesson(s) 5.3",
+   "summary": "Audition/ijaza definitions omit oral permissions and category distinctions.",
+   "decision": "fixed",
+   "reason": "Act, record and ijaza separated; sama' vs qira'a/'ard attributed to Ibn al-Salah; ijaza may be oral; course grants none.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-050",
+   "severity": "medium",
+   "location": "Lesson(s) 5.4",
+   "summary": "Timeline ceiling depends on unnumbered note leaf's association.",
+   "decision": "fixed",
+   "reason": "Timeline ceiling made conditional on the unnumbered leaves 207 to 210 belonging to the volume.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-051",
+   "severity": "medium",
+   "location": "Lesson(s) 6.1",
+   "summary": "Diplomatic transcription versus editorial supplement not fully separated.",
+   "decision": "fixed",
+   "reason": "Annotated diplomatic transcription qualified: editorial supplement kept separate.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-052",
+   "severity": "high",
+   "location": "Lesson(s) 6.2",
+   "summary": "Scraping incorrectly classified as not deletion.",
+   "decision": "fixed",
+   "reason": "Scraping reclassified as deletion by erasure, with gap inside; TEI del plus gap; damage separate; 12.2 exercise and cloze aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-053",
+   "severity": "medium",
+   "location": "Lesson(s) 6.2",
+   "summary": "Course signs misread as standard equivalents.",
+   "decision": "fixed",
+   "reason": "Course signs described as a local legend, not standard equivalents; gap reason and deletion row added.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-054",
+   "severity": "low",
+   "location": "Lesson(s) 6.3",
+   "summary": "Spelling and pointing categories need explicit separation.",
+   "decision": "fixed",
+   "reason": "Spelling, hamza and pointing counted by token and kind; lexical and syntactic rules separated.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-055",
+   "severity": "high",
+   "location": "Lesson(s) 6.4",
+   "summary": "Normalization rules conceal ambiguous reading decisions.",
+   "decision": "fixed",
+   "reason": "6.4 now marks ٮٯول and ٮقطع as preferred readings with alternatives, and keys aligned; 12.2 grades both.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-056",
+   "severity": "medium",
+   "location": "Lesson(s) 6.4",
+   "summary": "Difference count and hamza taxonomy not reproducible.",
+   "decision": "fixed",
+   "reason": "Counting rule (one row per changed word, classed by main kind) stated, and the full 22-row list given in q5 explain so the count is reproducible.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-057",
+   "severity": "high",
+   "location": "Lesson(s) 7.1",
+   "summary": "Incorrect candidate count in worked example.",
+   "decision": "fixed",
+   "reason": "Candidate count corrected: two bare teeth plus a pointed final ta' give 25 strings, not 125; c1 recomputed by position (45).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-058",
+   "severity": "high",
+   "location": "Lesson(s) 7.1",
+   "summary": "Joined-group example drops a visible final letter.",
+   "decision": "fixed",
+   "reason": "Visible pointed final ta' kept in the group division; decomposition never removes a visible point.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-059",
+   "severity": "medium",
+   "location": "Lesson(s) 7.1",
+   "summary": "Lexical and grammar filtering claimed exhaustive.",
+   "decision": "fixed",
+   "reason": "Dictionary and grammar filters described as evidence, not exhaustive; Case 1 regraded preferred with residual alternatives.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-060",
+   "severity": "medium",
+   "location": "Lesson(s) 7.2",
+   "summary": "Letter-count rejection of the parallel witness is too strong.",
+   "decision": "fixed",
+   "reason": "Letter-count fit now requires measured widths before rejecting the parallel; choice option and explanation aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-061",
+   "severity": "medium",
+   "location": "Lesson(s) 7.2",
+   "summary": "Damage causes inferred from visual appearance.",
+   "decision": "fixed",
+   "reason": "Damage causes reported as geometry first, then 'consistent with'; insect damage not asserted from images alone.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-062",
+   "severity": "medium",
+   "location": "Lesson(s) 7.3",
+   "summary": "Tashif and tahrif treated as strict binary.",
+   "decision": "fixed",
+   "reason": "Tashif/tahrif attributed to Ibn Hajar and Harun as one classification among several; direction of change no longer inferred from one reading.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-063",
+   "severity": "high",
+   "location": "Lesson(s) 7.4",
+   "summary": "Damaged-letter exercise reveals the answer and overstates certainty.",
+   "decision": "fixed",
+   "reason": "Lost and doubtful letters masked in the 7.4 sheet; second-pass lam regraded preferred because the deciding stroke is hidden; q5 aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-064",
+   "severity": "medium",
+   "location": "Lesson(s) 8.1",
+   "summary": "Catalogue contradictions should be diagnosed more precisely.",
+   "decision": "fixed",
+   "reason": "8.1 contradiction diagnosed precisely: chronological interval (over 170 lunar years) and pupil's copy versus author's autograph.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-065",
+   "severity": "medium",
+   "location": "Lesson(s) 8.2",
+   "summary": "Composite-volume evidence overstates change of paper and identity.",
+   "decision": "fixed",
+   "reason": "Paper of Part C recorded as unknown; A/B and B/C breaks described separately; same hand not one production unit.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-066",
+   "severity": "medium",
+   "location": "Lesson(s) 8.2",
+   "summary": "Bibliographical exercise not a real lookup.",
+   "decision": "fixed",
+   "reason": "partial: lesson now says the dictionary entry is composed, how a real lookup is done and how to record a negative result; no real volume/page example added because none was verified.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-067",
+   "severity": "medium",
+   "location": "Lesson(s) 8.3",
+   "summary": "Authority-file practice lacks real authority identifiers.",
+   "decision": "fixed",
+   "reason": "partial: course table labelled course forms, not authorised external forms; Ibn Rushd grandfather/grandson and al-Tabari ambiguity taught; no VIAF/ISNI identifiers added because none were verified.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-068",
+   "severity": "medium",
+   "location": "Lesson(s) 8.4",
+   "summary": "Record audit conflates silence with contradiction.",
+   "decision": "fixed",
+   "reason": "New comparison word 'questioned' for compatible but incomplete evidence; 8.4 entries relabelled; summary and card aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-069",
+   "severity": "medium",
+   "location": "Lesson(s) 9.1",
+   "summary": "IIIF Image API limitations not fully taught.",
+   "decision": "fixed",
+   "reason": "default quality defined per Image API 3.0, availability by compliance level and info.json, region cropping at edge, maxWidth/maxHeight/maxArea (verified on iiif.io Image API 3.0).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-070",
+   "severity": "low",
+   "location": "Lesson(s) 9.1",
+   "summary": "IIIF image rights described as necessarily elsewhere.",
+   "decision": "fixed",
+   "reason": "info.json rights property taught as informative, to be cross-checked.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-071",
+   "severity": "high",
+   "location": "Lesson(s) 9.2; 10.3; 12.4",
+   "summary": "Noncanonical rights URI in Presentation 3 teaching JSON.",
+   "decision": "fixed",
+   "reason": "Teaching manifest and audit values changed to http://creativecommons.org/licenses/by/4.0/ in 9.2, 10.3 and 12.4, with the rule explained (verified on iiif.io Presentation API 3.0); human-readable credit lines in 10.2 keep https.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-072",
+   "severity": "medium",
+   "location": "Lesson(s) 9.2",
+   "summary": "RequiredStatement and rights scope overgeneralised.",
+   "decision": "fixed",
+   "reason": "requiredStatement may be initially hidden if revealing is obvious; rights may sit on several resources; provider not holder (verified on iiif.io).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-073",
+   "severity": "medium",
+   "location": "Lesson(s) 9.2",
+   "summary": "Sample manifest cannot support stated 214-canvas exercise.",
+   "decision": "fixed",
+   "reason": "partial: printed JSON labelled an excerpt and the 214-canvas count stated as given by the exercise; no full synthetic manifest file supplied.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-074",
+   "severity": "medium",
+   "location": "Lesson(s) 9.3",
+   "summary": "Region reproducibility requires more than viewer coordinates.",
+   "decision": "fixed",
+   "reason": "partial: lesson now states coordinate space, that viewers may ignore fragments, and the fallback (folio, image, region in words, saved manifest); addresses marked imaginary; no tested real canvas URI supplied.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-075",
+   "severity": "medium",
+   "location": "Lesson(s) 9.4; 10.3",
+   "summary": "Or. 0001 manifest status changes without explanation.",
+   "decision": "fixed",
+   "reason": "10.3 records the Or. 0001 manifest as a later snapshot than the one saved in 9.4, both kept with dates.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-076",
+   "severity": "high",
+   "location": "Lesson(s) 10.1",
+   "summary": "Copyright statement conflates custody, ownership and copyright.",
+   "decision": "fixed",
+   "reason": "Custody, legal title, access, work, modern additions and image rights separated; public-domain statement limited to ordinary copyright with special rights noted; not legal advice.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-077",
+   "severity": "medium",
+   "location": "Lesson(s) 10.2",
+   "summary": "ND treatment misses explicit technical modification rule.",
+   "decision": "fixed",
+   "reason": "ND taught per CC 4.0 sections 2(a)(1) and 2(a)(4): private adaptations allowed, technical modifications do not make adapted material, content crops depend on law (verified in the CC BY-ND 4.0 legal code).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-078",
+   "severity": "medium",
+   "location": "Lesson(s) 10.2",
+   "summary": "RightsStatements categories overstate lack of permission.",
+   "decision": "fixed",
+   "reason": "Rights statements may communicate permitted uses (InC-EDU, NoC-NC wording verified on rightsstatements.org); table and common mistake aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-079",
+   "severity": "high",
+   "location": "Lesson(s) 10.3",
+   "summary": "NoC-NC needs correct scope and basis.",
+   "decision": "fixed",
+   "reason": "NoC-NC described per its official text (public-private partnership, limit on third-party commercial use of the digital representation; verified on rightsstatements.org); partnership nature and term recorded as unknown; metadata and text not restricted.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-080",
+   "severity": "medium",
+   "location": "Lesson(s) 10.4",
+   "summary": "Learner's licence may not attach to a faithful transcription.",
+   "decision": "fixed",
+   "reason": "Licence limited to rights actually held; faithful transcription may carry no copyright; Or. 0000 CC0 not imported to other items; attribution of CC0 data as practice, not obligation.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-081",
+   "severity": "medium",
+   "location": "Lesson(s) 11.1",
+   "summary": "UTF-8 Arabic character size overgeneralised.",
+   "decision": "fixed",
+   "reason": "Two-byte rule limited to U+0600 to U+06FF and ASCII spaces and digits; other blocks, Arabic-Indic digits and combining marks noted; c2 prompt aligned (24 bytes rechecked by script).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-082",
+   "severity": "medium",
+   "location": "Lesson(s) 11.1",
+   "summary": "Open-format framing oversimplifies preservation.",
+   "decision": "fixed",
+   "reason": "DOCX described as a published standard holding evidentiary structure; conversion documented as a derivative with the original kept.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-083",
+   "severity": "high",
+   "location": "Lesson(s) 11.2",
+   "summary": "README omits actual persistent identifiers in worked artifact.",
+   "decision": "fixed",
+   "reason": "partial: README now gives full manifest, canvas and image-service identifiers, region, request, date, rights URI, NFC normalisation and version linkage, all marked as the imaginary library's; no real example added.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-084",
+   "severity": "medium",
+   "location": "Lesson(s) 11.3",
+   "summary": "Fixity example leaves a file outside baseline.",
+   "decision": "fixed",
+   "reason": "Manifest labelled a defined subset that leaves the crop image unchecked; check now counts files, compares paths and looks for unlisted files.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-085",
+   "severity": "medium",
+   "location": "Lesson(s) 11.3",
+   "summary": "SHA-256 collision and trust limits.",
+   "decision": "fixed",
+   "reason": "Collision possibility, trusted baseline kept apart, fixity versus authenticity added; c1, summary and card corrected.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-086",
+   "severity": "high",
+   "location": "Lesson(s) 11.4; 12.3",
+   "summary": "Packaging workflow invalidates its own checksum.",
+   "decision": "fixed",
+   "reason": "11.4 and 12.3 now write the in-bag packaging entry before hashing and keep post-verification events in an administrative log outside the bag, or make a new version.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-087",
+   "severity": "medium",
+   "location": "Lesson(s) 11.4",
+   "summary": "BagIt optional elements and validation.",
+   "decision": "fixed",
+   "reason": "partial: bagit.txt lines, payload manifest format, tag manifest rules, required vs optional, complete vs valid taught per RFC 8493 (verified on rfc-editor.org); no runnable sample bags supplied.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-088",
+   "severity": "medium",
+   "location": "Lesson(s) 12.1",
+   "summary": "Selection worksheet contradicts earlier foliation and hand evidence.",
+   "decision": "fixed",
+   "reason": "12.1 worksheet reconciled: image-77 shift noted as exercise-only, hand sample limits and the f. 88 heading stated, Or. 0002 hands as in 8.2.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-089",
+   "severity": "medium",
+   "location": "Lesson(s) 12.2",
+   "summary": "Capstone rule needs treatment of embedded Qur'an quotations.",
+   "decision": "fixed",
+   "reason": "12.1 and 12.2 now say quoted verses are recorded by place, extent and sura:aya only, never typed or translated, and are exempt from full-transcription demand.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-090",
+   "severity": "medium",
+   "location": "Lesson(s) 12.2",
+   "summary": "Grammar certainty in line 4 unsupported by bihi.",
+   "decision": "fixed",
+   "reason": "Line 4 reasoning corrected: bihi is not the subject; third person inferred from sense; graded preferred in half brackets, confidence medium.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-091",
+   "severity": "medium",
+   "location": "Lesson(s) 12.3",
+   "summary": "Metadata audit misclassifies compatible statements.",
+   "decision": "fixed",
+   "reason": "12.3 audit uses agrees/differs/silent/questioned; title, number of texts and ownership rows, c2 match, q2 and cards aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-092",
+   "severity": "medium",
+   "location": "Lesson(s) 12.4",
+   "summary": "Cumulative review not equivalent to unseen-image assessment.",
+   "decision": "fixed",
+   "reason": "partial: final assessment marked in course.yaml as needing an unseen image set that is planned and not yet published; 12.4 labels the review as preparation.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-001",
+   "severity": "high",
+   "location": "Lesson(s) 3.4, pp. 124–125, lab sheet and worked example; 6.2, pp. 214–215, case 1; 12.4 item A",
+   "summary": "The same doubtful letter is assigned incompatible readings.",
+   "decision": "fixed",
+   "reason": "Al-sabr case made one evolving case across 3.4, 6.2 and 12.3: candidates kept, undecided at 3.4, decided by sense at 6.2.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-002",
+   "severity": "medium",
+   "location": "Lesson(s) 3.4, pp. 124–125, worked steps 2–5",
+   "summary": "Line-end condition is not established before selecting ya’.",
+   "decision": "fixed",
+   "reason": "Line-end condition marked as not established before selecting ya'.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-003",
+   "severity": "medium",
+   "location": "Lesson(s) 4.2, pp. 142–143, What it shows / What it does not show",
+   "summary": "Blank line promoted from hypothesis to observation.",
+   "decision": "fixed",
+   "reason": "Blank line on f. 20v kept as hypothesis, separated from observation, in text, step 4, MCQ option and summary.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-004",
+   "severity": "medium",
+   "location": "Lesson(s) 4.3, pp. 150–152, notes of collation and worked step 4",
+   "summary": "Generic completion mark interpreted specifically as collation.",
+   "decision": "fixed",
+   "reason": "balagha ila huna treated as a generic completion mark unless worded balagha muqabalatan.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-005",
+   "severity": "low",
+   "location": "Lesson(s) 4.4, pp. 160–161, notes 1–6 and What it shows",
+   "summary": "Number of hands undercounted in the explanatory key.",
+   "decision": "fixed",
+   "reason": "Hand inventory key no longer gives a total count.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-006",
+   "severity": "high",
+   "location": "Lesson(s) 5.4, pp. 194–197, dating W6 and worked steps 3 and 5; q7 model",
+   "summary": "Matching ink and hand cannot establish which note came first.",
+   "decision": "fixed",
+   "reason": "Same hand and ink now show a common writer only; order undetermined; sign list, steps, classify why and q7 aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-007",
+   "severity": "medium",
+   "location": "Lesson(s) 5.4, pp. 194–195, copied colophon discussion",
+   "summary": "Copied-colophon rule assumes every date in the exemplar is genuine.",
+   "decision": "fixed",
+   "reason": "Copied-colophon inequality made conditional on a genuine and correct exemplar date.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-008",
+   "severity": "medium",
+   "location": "Lesson(s) 6.1, pp. 205–206, worked example, steps 1–4",
+   "summary": "Worked transcription does not actually exhibit the requested undotted Arabic.",
+   "decision": "fixed",
+   "reason": "Worked example now shows actual undotted Arabic (diplomatic with U+066E/U+066F) and its normalised form with the four changes listed.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-009",
+   "severity": "high",
+   "location": "Lesson(s) 6.2, pp. 214–215, case 1 and worked step 1; 12.4, item A",
+   "summary": "The alleged unique completion al-sabr is not unique.",
+   "decision": "fixed",
+   "reason": "Case 1 now gives al-sabr and al-sabi as candidates; the sense of the composed sentence favours al-sabr; uniqueness claim removed.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-010",
+   "severity": "medium",
+   "location": "Lesson(s) 6.3, pp. 223–224, worked step 4, normalization rules",
+   "summary": "Lexical hamza and madda decisions are wrongly attributed to grammar alone.",
+   "decision": "fixed",
+   "reason": "Lexical and syntactic hamza decisions separated in 6.3 rules and change list.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-011",
+   "severity": "high",
+   "location": "Lesson(s) 6.4, p. 232, worked steps 4–6; check recurrence in 12.2",
+   "summary": "Incorrect normalized spelling of the nominative noun.",
+   "decision": "fixed",
+   "reason": "Normalised خطاؤه corrected to خطؤه in 6.4 step 4 and 12.2, with the change row described.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-012",
+   "severity": "medium",
+   "location": "Lesson(s) 7.2, pp. 250–251, case 1, worked step 1",
+   "summary": "Unverifiable assertion of an exhaustive Lane dictionary check.",
+   "decision": "fixed",
+   "reason": "Lane check reworded as a dictionary check supporting, not proving, the restoration, with entry and candidates to be recorded.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-013",
+   "severity": "medium",
+   "location": "Lesson(s) 7.3, pp. 259–260, source and worked step 1",
+   "summary": "Regular-spelling comparison and spelling-variant exercise use contradictory layers.",
+   "decision": "fixed",
+   "reason": "Variants counted on the normalised layer; the shay' spelling difference classified from the diplomatic forms, stated in the sheet and steps.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-014",
+   "severity": "high",
+   "location": "Lesson(s) 7.4, p. 268, worked step 1, line 2",
+   "summary": "Normalized layer retains the missing initial hamza.",
+   "decision": "fixed",
+   "reason": "2N now begins إن, with an explicit change row; other changes listed.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-015",
+   "severity": "medium",
+   "location": "Lesson(s) 7.4, pp. 268–270, worked step 1 and q3",
+   "summary": "Unvocalized consonants do not establish active voice.",
+   "decision": "fixed",
+   "reason": "Consonant resolution separated from voice: nasakha preferred by context, vowels not written in the normalised layer.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-016",
+   "severity": "medium",
+   "location": "Lesson(s) 7.4, pp. 269–270, q6 rubric and model",
+   "summary": "Revision count is misused as a confidence measure.",
+   "decision": "fixed",
+   "reason": "Revision history treated as a prompt for review, not a confidence score; q6 rubric and model rewritten.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-017",
+   "severity": "medium",
+   "location": "Lesson(s) 8.1, worked step 7, pp. 278–279",
+   "summary": "Month-specific Hijri date given as an unnecessary two-year span.",
+   "decision": "fixed",
+   "reason": "Jumada I 771 given as December 1369 (Julian, tabular, derived), observed month may shift by a day or two (rechecked by own computation).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-018",
+   "severity": "medium",
+   "location": "Lesson(s) 8.1, worked step 4, pp. 278–279",
+   "summary": "Evidence tags can confuse the prior cataloguer’s observation with the learner’s.",
+   "decision": "fixed",
+   "reason": "[seen] reserved for the learner's own inspection; earlier cataloguer's observations tagged [rec] with method noted.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-019",
+   "severity": "medium",
+   "location": "Lesson(s) 8.2, pp. 286–288, worked steps 2 and 7",
+   "summary": "Three physical parts become three texts without textual proof.",
+   "decision": "fixed",
+   "reason": "Three described parts kept apart from the count of works: at least two texts, A/C relation unresolved.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-020",
+   "severity": "medium",
+   "location": "Lesson(s) 9.2, pp. 323–325, worked step 5; q5 and review cards",
+   "summary": "Paged plus reading direction does not establish the position of the first page.",
+   "decision": "fixed",
+   "reason": "Direction and pairing separated; under paged the first canvas is a single view, non-paged canvases noted (verified on iiif.io Presentation 3.0).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-021",
+   "severity": "medium",
+   "location": "Lesson(s) 9.3, pp. 312–313, conversion of canvas rectangle into image pixels; q4",
+   "summary": "Scaling assumes a full-canvas image with no offset.",
+   "decision": "fixed",
+   "reason": "Scaling conditions (single image painting whole canvas, no selector, crop or rotation) stated; fallback to canvas region only.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-022",
+   "severity": "medium",
+   "location": "Lesson(s) 9.4, pp. 343–344, observations of the openings; 1.4 p. 53; 4.1 p. 133",
+   "summary": "Colour of the same first page changes without identifying a different surrogate.",
+   "decision": "fixed",
+   "reason": "9.4 colour note now records the difference from 1.4 as possibly display or image version, noted not resolved.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-023",
+   "severity": "medium",
+   "location": "Lesson(s) 10.1, pp. 351–352, simulated terms clause 3",
+   "summary": "Later editions and translations described as automatically owned by their authors.",
+   "decision": "fixed",
+   "reason": "Terms clause reframed as the library's non-claim; protection and ownership of editions depend on law, originality, term and transfers.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-024",
+   "severity": "medium",
+   "location": "Lesson(s) 10.2, pp. 360–362, attribution paraphrase and explanation",
+   "summary": "Attribution-removal provision is omitted from a purported conditions summary.",
+   "decision": "fixed",
+   "reason": "CC BY 4.0 section 3(a)(3) removal on request added, with provenance records kept apart from displayed credit (verified in the legal code).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-025",
+   "severity": "medium",
+   "location": "Lesson(s) 10.4, pp. 379–380, choice of licence and summary",
+   "summary": "CC licence described as merely difficult to take back.",
+   "decision": "fixed",
+   "reason": "CC licence described as irrevocable, with termination on breach and 30-day reinstatement (section 6), text, summary and card.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-026",
+   "severity": "medium",
+   "location": "Lesson(s) 11.1, pp. 390–391, worked step 2",
+   "summary": "Unique edits do not identify the newest file.",
+   "decision": "fixed",
+   "reason": "Unique edits no longer identify the newest file; all distinct files kept and reconciled openly.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-027",
+   "severity": "medium",
+   "location": "Lesson(s) 11.1, p. 391, worked step 7",
+   "summary": "A new download cannot recover the original lost byte stream.",
+   "decision": "fixed",
+   "reason": "New download labelled a newly acquired reference copy with request, date, dimensions and checksum, not a recovery.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-028",
+   "severity": "medium",
+   "location": "Lesson(s) 11.1, p. 391, worked step 8",
+   "summary": "Question marks are diagnosed as irreversible replacement without checking the bytes.",
+   "decision": "fixed",
+   "reason": "Bytes inspected and likely encodings tested before diagnosing 0x3F replacement.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-029",
+   "severity": "medium",
+   "location": "Lesson(s) 11.2, pp. 398–400, repeated Dublin Core elements and CSV storage",
+   "summary": "Flat CSV cannot represent repeated fields without an agreed encoding.",
+   "decision": "fixed",
+   "reason": "CSV multivalue convention (pipe in quoted field, or long table) defined with a round-trip test.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-030",
+   "severity": "medium",
+   "location": "Lesson(s) 11.3, pp. 409–413, backup rule and worked repair; 12.4 Item E",
+   "summary": "Copying to cloud and external disk does not by itself protect against simultaneous deletion.",
+   "decision": "fixed",
+   "reason": "One copy disconnected or versioned and restore testing required, without paid services; 11.3 model and 12.4 step aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-031",
+   "severity": "low",
+   "location": "Lesson(s) 11.3, p. 409, NDSA framework reading",
+   "summary": "A newer preservation framework version is available.",
+   "decision": "fixed",
+   "reason": "Version 2.0 labelled and v2.1 (March 2026) mentioned (verified on ndsa.org).",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-032",
+   "severity": "medium",
+   "location": "Lesson(s) 12.2, pp. 438–439, printed-text comparison of running text",
+   "summary": "Capstone comparison omits the second already documented variant.",
+   "decision": "fixed",
+   "reason": "12.2 comparison now carries both differences, amr/shay' and the added 'ala of line 5 with source unknown.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-033",
+   "severity": "medium",
+   "location": "Lesson(s) 12.2, pp. 439–442, colophon line 15; 12.3 second-day sheet and worked step 5",
+   "summary": "Revised loss range has no demonstrable measurement basis.",
+   "decision": "fixed",
+   "reason": "Range basis stated: 24 widened by a stated margin, endpoints not measured, stronger method described, physical extent alternative; 12.3 aligned.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-034",
+   "severity": "low",
+   "location": "Lesson(s) 12.2, pp. 442–443, worked step 8",
+   "summary": "Absence of a printed colophon is asserted as fact.",
+   "decision": "fixed",
+   "reason": "Printed comparator 'not supplied or located in the sources checked'.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-035",
+   "severity": "medium",
+   "location": "Lesson(s) 12.3, pp. 450–453, first-pass files and second-day comparison",
+   "summary": "A new draft silently undoes the immediately preceding worked correction.",
+   "decision": "fixed",
+   "reason": "12.3 first-pass files labelled a separate deliberately faulty draft, not 12.2's output; v02 to match 12.2.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  },
+  {
+   "id": "HER401-R2-036",
+   "severity": "low",
+   "location": "Lesson(s) 12.4, pp. 462–463, Item E and What it shows / worked step 1",
+   "summary": "Package description contradicts its own file inventory.",
+   "decision": "fixed",
+   "reason": "DOCX described as possibly the only complete dossier, with the plain-text transcription to be inspected.",
+   "commit": "8f7eae25cd3b6eac027100a0b1fcca4c11b90cc8"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-02",
+   "03-03",
+   "04-02",
+   "04-03",
+   "05-04",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-04",
+   "08-01",
+   "08-02",
+   "09-02",
+   "10-03",
+   "11-01",
+   "11-03",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
