@@ -714,6 +714,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "THE401",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/THE401/review-log.json",
+   "review_file": "reviews/THE401/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 48,
+     "medium": 71,
+     "low": 1
+    },
+    "total": 120,
+    "by_decision": {
+     "fixed": 120,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
