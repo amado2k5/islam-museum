@@ -861,6 +861,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "HER401",
+   "released": "2026-12-10",
+   "release_status": "released",
+   "log": "reviews/HER401/review-log.json",
+   "review_file": "reviews/HER401/chatgpt-review-2026-12-10.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 20,
+     "medium": 91,
+     "low": 17
+    },
+    "total": 128,
+    "by_decision": {
+     "fixed": 128,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
