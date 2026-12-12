@@ -19,6 +19,7 @@ export function initExplorer(): void {
   const nodeOf = (code: string): HTMLElement | null => $(`.nd[data-code="${code}"], .nd[data-slot="${code}"]`, xp);
   const slotOf = (el: HTMLElement): string => el.dataset.slot || el.dataset.code!;
   let selected: string | null = null;
+  let panelOn = true;
 
   function select(slot: string | null): void {
     selected = slot;
@@ -26,6 +27,7 @@ export function initExplorer(): void {
     for (const e of $$(".edge", xp)) e.classList.remove("on");
     xp.classList.toggle("sel", !!slot);
     if (!slot) { panel.innerHTML = hint; return; }
+    if (!panelOn) side(true);
     const up = walk(slot, req), down = walk(slot, opens);
     const all = new Set([slot, ...up, ...down]);
     for (const n of $$(".nd", xp)) { const k = slotOf(n); if (all.has(k)) n.classList.add("on"); if (k === slot) n.classList.add("me"); if (up.has(k)) n.classList.add("up"); if (down.has(k)) n.classList.add("down"); }
@@ -91,6 +93,17 @@ ${tracks.length ? `<h3>${t("explore.towards")}</h3><p class="chips chips-col">${
     fitBtn.setAttribute("aria-pressed", String(on)); fitBtn.textContent = on ? fitBtn.dataset.on! : fitBtn.dataset.off!;
   }
   let fitted = state.prefs.fit ?? scroll.clientWidth >= W * 0.55;
+
+  // Hide the side panel to give the map the whole width; selecting a course brings it back.
+  const sideBtn = $<HTMLButtonElement>("[data-xp-side]", xp)!;
+  function side(on: boolean, remember = false): void {
+    panelOn = on;
+    xp.classList.toggle("nopanel", !on);
+    sideBtn.setAttribute("aria-expanded", String(on)); sideBtn.textContent = on ? sideBtn.dataset.on! : sideBtn.dataset.off!;
+    if (remember) { state.prefs.panel = on; save(true); }
+    fit(fitted);
+  }
+  sideBtn.addEventListener("click", () => side(!panelOn, true));
   fitBtn.addEventListener("click", () => { fitted = !fitted; state.prefs.fit = fitted; save(true); fit(fitted); });
   addEventListener("resize", () => fit(fitted));
   $<HTMLButtonElement>("[data-xp-full]", xp)?.addEventListener("click", async () => { try { if (document.fullscreenElement) await document.exitFullscreen(); else await xp.requestFullscreen(); } catch { /* optional */ } });
@@ -99,7 +112,7 @@ ${tracks.length ? `<h3>${t("explore.towards")}</h3><p class="chips chips-col">${
   const q = new URLSearchParams(location.search);
   if (q.get("track") && cat.tracks.some((x) => x.id === q.get("track"))) { state.prefs.track = q.get("track")!; sel.value = state.prefs.track; save(true); }
   showTrack(sel.value);
-  fit(fitted);
+  if (state.prefs.panel === false) side(false); else fit(fitted);
   const want = q.get("course");
   if (want) { const c = cat.courses[want]; const slot = c?.tr ? cat.slots.find((s) => s.ei === c.ei)?.c : want; if (slot && nodeOf(slot)) { select(slot); nodeOf(slot)!.scrollIntoView({ block: "center", inline: "center" }); } }
 }

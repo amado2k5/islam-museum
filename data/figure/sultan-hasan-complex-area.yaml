@@ -1,0 +1,62 @@
+id: "figure/sultan-hasan-complex-area"
+class: "figure"
+label:
+  ar: "مساحة مجموعة سلطان حسن"
+  en: "The area of the Sultan Hasan complex"
+  ur: "سلطان حسن کمپلیکس کا رقبہ"
+  fr: "La superficie du complexe de Sultan Hasan"
+  es: "La superficie del complejo del Sultán Hasán"
+  tr: "Sultan Hasan külliyesinin alanı"
+  id: "Luas kompleks Sultan Hasan"
+summary:
+  ar: "مساحة مخطط مدرسة ومسجد سلطان حسن في القاهرة 7,906 متر مربع في سجل متحف بلا حدود، أطول جوانبه 150 مترًا وأقصرها 68 مترًا، واكتمل الضريح سنة 764هـ/1362م."
+  en: "The polygonal plan of the Madrasa and Mosque of Sultan Hasan covers 7,906 square metres in the Museum With No Frontiers record; its longest side is 150 m and shortest 68 m, with the mausoleum completed in AH 764 / AD 1362."
+  ur: "قاہرہ کی مدرسہ و مسجد سلطان حسن کا کثیرالاضلاع نقشہ Museum With No Frontiers کے ریکارڈ میں 7,906 مربع میٹر ہے؛ سب سے لمبا پہلو 150 اور چھوٹا 68 میٹر ہے، مقبرہ 764ھ/1362ء میں مکمل ہوا۔"
+  fr: "Le plan polygonal de la madrasa et mosquée de Sultan Hasan couvre 7 906 m² dans la notice Museum With No Frontiers ; son plus long côté mesure 150 m et le plus court 68 m, le mausolée ayant été achevé en 764 H / 1362."
+  es: "La planta poligonal de la madraza y mezquita del Sultán Hasán ocupa 7.906 m² en la ficha de Museum With No Frontiers; su lado más largo mide 150 m y el más corto 68 m, y el mausoleo se completó en 764 H / 1362 d.C."
+  tr: "Sultan Hasan Medresesi ve Camii'nin çokgen planı Museum With No Frontiers kaydında 7.906 metrekaredir; en uzun kenarı 150, en kısası 68 metredir ve türbe H.764/M.1362'de tamamlandı."
+  id: "Denah poligon Madrasa dan Masjid Sultan Hasan mencakup 7.906 meter persegi dalam catatan Museum With No Frontiers; sisi terpanjangnya 150 m dan terpendek 68 m, dengan makam selesai pada 764 H/1362 M."
+unit:
+  ar: "متر مربع"
+  en: "square metres"
+  ur: "مربع میٹر"
+  fr: "mètres carrés"
+  es: "metros cuadrados"
+  tr: "metrekare"
+  id: "meter persegi"
+nature: "exact"
+counted:
+  label:
+    ar: "مساحة مخطط مجموعة سلطان حسن"
+    en: "the surface area of the Sultan Hasan complex plan"
+    ur: "سلطان حسن کمپلیکس کے نقشے کا رقبہ"
+    fr: "la superficie du plan du complexe de Sultan Hasan"
+    es: "la superficie de la planta del complejo del Sultán Hasán"
+    tr: "Sultan Hasan külliyesi planının alanı"
+    id: "luas denah kompleks Sultan Hasan"
+  about:
+    - "building/masjid-sultan-hasan"
+tags:
+  - "numbers-browser"
+  - "numbers-places"
+sources:
+  - "source/mwnf-discover-islamic-art"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; verified directly against MWNF monument record monument;ISL;eg;Mon01;16;en on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+scope:
+  date:
+    edtf: "1362"
+    hijri: "0764"
+    calendar: "julian"
+    precision: "year"
+    status: "historical"
+  places:
+    - "place/cairo"
+value: 7906

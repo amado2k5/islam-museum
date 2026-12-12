@@ -1,0 +1,1448 @@
+{
+ "course": "ARB301",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 353,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T21:20:10Z",
+  "chat_ended": "2026-12-10T21:40:18Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (97 findings): ChatGPT reported extracting all 353 pages, with the specification and modules 1-4 in more detail and a targeted review of modules 5-12. Round 2 (59 findings, ids ARB301-R2-*): a further pass over modules 5-12 at our request; ChatGPT said it could not certify an exhaustive line-by-line review. Model not shown in the interface.",
+  "review_file": "reviews/ARB301/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ARB301/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 56,
+   "medium": 99,
+   "low": 1
+  },
+  "total": 156,
+  "by_decision": {
+   "fixed": 156,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ARB301-001",
+   "severity": "high",
+   "location": "Course specification; outcomes O1, O5; glossary qarina",
+   "summary": "O5 demanded a blocking indicator for simile and kinaya; O1 demanded a named authority for every observation, against the rubric's 'my observation'.",
+   "decision": "fixed",
+   "reason": "O5 now names the evidence per figure (simile: terms, particle and point of likeness stated or understood; majaz mursal and metaphor: relation and blocking indicator; kinaya: intended meaning that follows, literal sense possible). O1 and the description now allow a named authority or an own observation marked with its textual evidence; the qarina gloss distinguishes majaz from kinaya.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-002",
+   "severity": "high",
+   "location": "Course specification; glossary tashbih, majaz 'aqli, isti'ara",
+   "summary": "Glossary required a particle for simile, narrowed majaz 'aqli to act/agent, and reduced metaphor to a deleted simile.",
+   "decision": "fixed",
+   "reason": "Glosses rewritten after al-Qazwini's Talkhis: tashbih as indicating shared quality excluding metaphor and tajrid, with particle and point of likeness omissible (mu'akkad, mujmal, baligh); majaz 'aqli as attribution of a verb or its equivalent to a connected non-owner by interpretation shown by an indicator; isti'ara as majaz on likeness, analysed as built on a simile but not a simile. The 7.3 objective now says 'figurative use on a relation of likeness, analysed as a simile with one term dropped'; lesson 7.3 itself (another group) still says 'a simile with one term dropped' in several places.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-003",
+   "severity": "medium",
+   "location": "Course specification; assessment, hours",
+   "summary": "80 hours holds only if lessons, practice, assignment and final are distinct; practice sets and final banks are promised but not supplied.",
+   "decision": "fixed",
+   "reason": "Arithmetic checked against check-course: 36x70 + 12x80 = 3480 min (58 h) + 12x70 practice (14 h) + 300 assignment (5 h) + 180 final (3 h) = 4800 min = 80 h, and the parts are distinct, so no figure changed; the formative note now states the breakdown. Formative and final now say the module practice sets and the retakable final are planned, with no bank of passages yet; the request to supply the banks is rejected as assessment material editing cannot supply.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-004",
+   "severity": "high",
+   "location": "Course specification; readings and lesson source lists",
+   "summary": "Primary extracts are cited by chapter without edition or page, and the reading list omits al-Amidi, al-Qadi al-Jurjani and Ibn Rajab.",
+   "decision": "fixed",
+   "reason": "Partial: r1 now says truthfully that the lessons give short unvowelled extracts with a course translation, cited by chapter not edition or page, and that unquoted reports are the course's paraphrase; r8 no longer claims the lessons reproduce the passages; module 1 primary_source no longer promises vowelling; new r22 cites al-Amidi's Muwazana and al-Qadi al-Jurjani's Wasata with the editions the lessons give, and its note points to the lessons' own source lists for Ibn Rajab (check-course caps readings at 22, so Ibn Rajab was not given a separate entry). Pinning page numbers and links for every excerpt is not done: no pages are invented, and lesson citations belong to the lesson groups.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-005",
+   "severity": "medium",
+   "location": "Course specification; authentic assignment brief and rubric",
+   "summary": "A mandatory twenty notes across all three sciences rewards invented figures; 'correct throughout' gives no concrete tolerance.",
+   "decision": "fixed",
+   "reason": "Brief now asks for about twenty notes, all three sciences where the passage gives material, a reasoned note of absence otherwise, and says evidence counts for more than number; it also now matches lessons 10.4 and 12.4 (a passage of the learner's choice, twelve to twenty lines, named edition) instead of three set passages and a non-existent task sheet, and names lessons 10.4, 11.4, 12.3 and 12.4 as the worked models. Rubric top levels made concrete ('no error that changes the sense or the parse'; reasoned note where a science finds nothing). A full annotated exemplar per set passage is rejected: there are no set passages and the choice is the learner's.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-006",
+   "severity": "medium",
+   "location": "All modules; respond exercises",
+   "summary": "Many model answers are shorter than their own min_words.",
+   "decision": "fixed",
+   "reason": "[g0: fixed] Course-wide: the four lesson groups recount and expand the short models in their own lessons without lowering min_words. In course.yaml the formative note now tells the learner to write an answer before opening a model and to check it point by point against the stated criteria rather than by length, a short answer meeting every criterion being complete. | [g1: fixed] Nine models in my files were short under whitespace count (1.3 q6, q7; 1.4 q6, q7; 2.3 q6; 2.4 q6; 3.1 q6; 3.2 q6, q7; 3.3 q6, q7; 3.4 q6); each was extended with substantive content or rewritten for other findings, and all 24 models in modules 1-3 now meet their min_words (no min_words lowered). | [g2: fixed] My part only. Ten models were short: 04-01 q6, 04-02 q7, 04-03 q6/q7, 04-04 q6, 05-01 q6, 05-02 q6, 05-03 q7, 05-04 q6 and 06-03 q7. Each was extended with substantive content, and all 24 models in modules 4 to 6 now meet their min_words on a whitespace count; min_words was never lowered. Rejected: the request to drop minima or change the platform tokenizer, which is a platform feature. | [g3: fixed] Counted every respond model in 07-01 to 09-04 by whitespace; 16 of 24 were short (e.g. 07-02 q6 117/140, 08-01 q7 99/120); extended each with substantive content (mostly the round's corrections) so all 24 now meet min_words, none lowered. Removing minima or changing the live tokenizer is a platform matter, rejected for this group. | [g4: fixed] For my files: whitespace counts found 10.2 q7 (95/100), 11.3 q6 (79/80), 11.4 q6 (73/80), 12.2 q6 (121/130), 12.3 q6 (94/100), 12.4 q6 (112/120) and q7 (109/120) short; each model was completed with substantive content and all 24 models now meet min_words; no min_words lowered.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-007",
+   "severity": "medium",
+   "location": "All modules; terms, vowelling, exercises, accessibility",
+   "summary": "Terms lack consistent Arabic equivalents and a transliteration key; examples are partly vowelled; source exercises are paraphrase recognition.",
+   "decision": "fixed",
+   "reason": "[g0: fixed] Partial: the spec glossary already pairs every term with its Arabic; r1 and module 1 now state truthfully that extracts are unvowelled with a course translation rather than promising vowelling. Lesson-side work (Arabic beside terms, vowelling of difficult examples, new analysis tasks) is recorded for the lesson groups. Rejected in part: a searchable bilingual index, togglable vowelling and right-to-left rendering tests are platform features editing cannot supply. | [g1: fixed] Partial: where I touched the text I added Arabic for key terms (al-hal, muqtada al-hal, al-mufrad, fa'il damir mustatir) and gave the newly quoted verses (al-Farazdaq, al-'Abbas b. al-Ahnaf, al-Khuraymi) fully vowelled. A searchable bilingual term index, a pronunciation key and toggleable vowelling are platform or course-level features outside lesson editing and were not done. | [g2: fixed] Partial fix, my files only. Added Arabic script (isolated parentheses) beside the core terms where they are defined: al-maqsur, al-maqsur 'alayh, qasr haqiqi/idafi, al-'uluw, al-isti'la', al-tasdiq, al-tasawwur, the two kinds of am, al-wasl, al-fasl, al-musawat and the four parts of the simile. Several feedback items now separate the observed form from the inferred effect (04-04 line 6, 05-03 worked example). Rejected: a searchable bilingual term index, togglable fully vowelled texts and separate RTL testing, which are platform features outside the lesson text. | [g3: fixed] Partial: added the Arabic-script form of the head term at its definition in 07-01 (مجاز, حقيقة), 07-02, 07-03, 07-04, 08-01, 08-02, 08-03, 09-01, 09-02 (التورية, حسن التعليل), 09-03 and 09-04, and new examples are fully vowelled. Rejected: a searchable bilingual index, togglable vowelling and RTL testing are platform features outside lesson editing. | [g4: fixed] Partial, for my files: added Arabic-script equivalents of the key terms in 10.1 (line, rhyme, metre and ode terms), 11.2 (significations, istitrad) and 12.2 (i'jaz terms), and printed the new al-Jahiz passage fully vowelled. Not done: a searchable bilingual index, togglable vowelling and an RTL test, which are platform or course-wide work.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-008",
+   "severity": "medium",
+   "location": "Lesson 1.1, grammatical and rhetorical questions; c2, q2, q7, summary",
+   "summary": "The context test for grammar versus rhetoric is overstated, and 'rhetorical question' clashes with the istifham term.",
+   "decision": "fixed",
+   "reason": "Renamed to 'question about grammar / question about rhetoric' with a note on the English term, recast the test as a rough guide with its limits (identifying a form vs interpreting it; grammar needing context for reference and ellipsis), and updated c2, q2, q7 (rubric and model) and the summary.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-009",
+   "severity": "low",
+   "location": "Lesson 1.1, Why this matters",
+   "summary": "'Three years of grammar' does not match the course's place after ARB202.",
+   "decision": "fixed",
+   "reason": "Changed to 'The preceding Arabic courses have taught you'.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-010",
+   "severity": "medium",
+   "location": "Lesson 1.2, knottiness examples",
+   "summary": "Al-Farazdaq and al-'Abbas b. al-Ahnaf lines discussed without their Arabic text.",
+   "decision": "fixed",
+   "reason": "Added both lines fully vowelled with attribution as the Talkhis and commentaries give it, the Talkhis's restored prose order and a gloss for al-Farazdaq, a translation and explanation for al-'Abbas, and a sentence marking these as the classical critics' judgements, not objective verdicts. No page locator was added because none is verifiable here.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-011",
+   "severity": "medium",
+   "location": "Lesson 1.2, worked example on ضرب غلامه زيدا",
+   "summary": "The disagreement over the pronoun-before-referent rule is reduced to a vague 'some grammarians'.",
+   "decision": "fixed",
+   "reason": "Step 5 now says the rule is the majority's, reports (as the Alfiyya commentaries do) that al-Akhfash and Ibn Jinni allowed the construction citing verse while the Alfiyya calls it rare, and states that the exercise applies the Talkhis's criterion.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-012",
+   "severity": "high",
+   "location": "Lesson 1.3, one statement three situations; c2; q6",
+   "summary": "رحل alone was said to omit the subject, though it has a covert pronoun as its agent.",
+   "decision": "fixed",
+   "reason": "The text now explains that رحل keeps a covert pronoun agent and that only the overt noun العدو is left out, unlike deletion of a whole constituent (hadhf); c2 item and the q6 model reworded to 'the enemy is not named'.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-013",
+   "severity": "medium",
+   "location": "Lesson 1.3, definition; q2; review card",
+   "summary": "Claim that a single word cannot fit a situation is too strong.",
+   "decision": "fixed",
+   "reason": "Reframed as al-Qazwini's terminological convention about the mufrad (a word in isolation conveys no judgement), distinguished from a one-word utterance in context; q2 options and explanation and the review card updated. The matching worked example in 1.4 was aligned.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-014",
+   "severity": "medium",
+   "location": "Lesson 1.4, five authors; c1, q3, q6, summary, card",
+   "summary": "Al-Jurjani's death date given only as 471, and the Talkhis treated as a mere abridgement.",
+   "decision": "fixed",
+   "reason": "Added the alternative date 474/1081 in the list, c1, q3, q6 rubric and model, summary and card (471 kept as the course's usual date); described the Talkhis as an abridgement that is also a critical reworking, with his preface's rearrangement and additions, in the list, q6 model and summary. 471 also appears in source cites of other lessons, left as the course's standard date.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-015",
+   "severity": "medium",
+   "location": "Lesson 1.4, the Talkhis in the schools; reading; also 1.1 'six centuries'",
+   "summary": "Broad unsourced claims on six centuries of teaching, the Azhar today, memorisation and a page a week.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph to what the reference works support (many commentaries and versifications, al-Suyuti's 'Uqud al-juman, the Mukhtasar as the usual commentary notably in Ottoman madrasas), removed the present-day Azhar claim, the memorisation-after-Alfiyya claim and 'a page a week', and softened 1.1's 'standard text for six centuries'. Labelled the commentary step as reported in summary; a verbatim Mukhtasar extract was not added because its wording cannot be verified here.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-016",
+   "severity": "high",
+   "location": "Lesson 2.1, three views; c1, q6, summary, card",
+   "summary": "Al-Jahiz's falsehood criterion misstated; no-belief cases missing; al-Nazzam and al-Jahiz not labelled Mu'tazili.",
+   "decision": "fixed",
+   "reason": "Restated al-Jahiz per the Talkhis (truth: match with reality plus belief that it matches; falsehood: mismatch plus belief that it does not; all else neither), added a six-row table including the no-belief cases, gave al-Nazzam's falsehood criterion, labelled both as Mu'tazili theologians of Basra whose views are reported as positions on language, and updated c1, the q6 model, summary and card.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-017",
+   "severity": "medium",
+   "location": "Lesson 2.1, insha' translation and definition",
+   "summary": "'Performative' and 'brings something about' misdescribe the classical category.",
+   "decision": "fixed",
+   "reason": "Introduced insha' as a non-assertive utterance, conventionally translated 'performative', replaced 'brings something about' with 'does not report a reality outside itself', and added a note on the speech-act term with the distinction of form, force and consequences.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-018",
+   "severity": "medium",
+   "location": "Lesson 2.2, primary purposes; q6; card",
+   "summary": "Lazim al-fa'ida presented as an unconditional entailment of the speaker's knowledge.",
+   "decision": "fixed",
+   "reason": "Now says the speaker presents himself as knowing the content under the ordinary assumption of a sincere report, not as proof, since speakers may be mistaken, lying, quoting or guessing; q6 model and the card updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-019",
+   "severity": "medium",
+   "location": "Lesson 2.2, worked example; 'Awf b. Muhallim evidence; q7",
+   "summary": "Invented grey-hair example presented without marking; ruler seeing old age does not show he knew of the deafness.",
+   "decision": "fixed",
+   "reason": "Marked the قد شاب رأسي scenario and its surrounding lines as stipulated for the exercise; rewrote the 'Awf evidence and q7 model to say the line may inform and show weakness together; named the addressee as the reports do ('Abd Allah b. Tahir). No page locator for the occasion was added.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-020",
+   "severity": "medium",
+   "location": "Lesson 2.3, devices; c2; pre2",
+   "summary": "Counting convention for the disputed nominal sentence unstated; qad's other functions; dual nun miscalled a case ending.",
+   "decision": "fixed",
+   "reason": "Added a stated counting convention (agreed explicit devices only; nominal sentence not counted as disputed) to the text and c2 prompt and keys, noted qad's senses beyond confirmation, and corrected pre2's explanation of the dual nun (stands where the singular has tanwin; in the five verb forms it marks the indicative).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-021",
+   "severity": "medium",
+   "location": "Lesson 2.3, emphasis in long texts",
+   "summary": "Oaths at the opening were said to show an audience expected to doubt, needing no guess.",
+   "decision": "fixed",
+   "reason": "Separated the observable clustering from the inferred cause, listed other functions of oaths (solemnity, convention, feeling, genre) and required independent contextual evidence before naming the cause.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-022",
+   "severity": "high",
+   "location": "Lesson 2.4, relations; q3; q6",
+   "summary": "Winter-is-cold keyed as figurative; جرى النهر and the ruler building forced without stated assumptions.",
+   "decision": "fixed",
+   "reason": "Replaced the winter item with ليله ساهر; stated that جرى النهر is figurative only when نهر is taken as the channel and real if it means the water; noted that 'the emir built' is conventional and figurative on the stipulated facts; q3 prompt now stipulates the valley and the caliph's role; q6 model updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-023",
+   "severity": "medium",
+   "location": "Lesson 2.4, figure or falsehood; q1, q2, q7, summary",
+   "summary": "Figure versus lie collapses falsity into deception.",
+   "decision": "fixed",
+   "reason": "Added three separate questions (figurative or literal; truth of the intended claim; intent to deceive) with examples, and adjusted q1 and q2 feedback, the q7 model, the 'without it' sentence and the summary accordingly.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-024",
+   "severity": "high",
+   "location": "Lesson 3.1, reasons for omitting the musnad ilayh; c1; q6; pre2; omission of the musnad",
+   "summary": "زيد answering من جاء used as subject omission though elsewhere treated as verb omission.",
+   "decision": "fixed",
+   "reason": "Replaced the reason-1 example with الهلال والله (هذا omitted), added a note that زيد for من جاء admits verbal or nominal reconstruction, qualified pre2 and the musnad-omission paragraph with both reconstructions, and replaced the item in c1 and the q6 model. The 'how are you? ill' line remains the unequivocal subject omission.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-025",
+   "severity": "medium",
+   "location": "Lesson 3.1, omission of the object; q2, c2, q6, summary, card, mistakes",
+   "summary": "Al-Jurjani's absolute use of the verb erased by classifying فلان يعطي ويمنع as omission.",
+   "decision": "fixed",
+   "reason": "Made absolute use (no object intended, nothing restored) a separate category from omission proper, added it as a third category in c2 (with رعت الماشية as an omission item), reworded q2, replaced the fourth reason in the q6 model with explanation after vagueness after لو شئت, and updated the summary, card and common mistake.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-026",
+   "severity": "medium",
+   "location": "Lesson 3.1, marked mention; q7; card",
+   "summary": "Blood-weeping line explained as unrestorable and quoted without its continuation.",
+   "decision": "fixed",
+   "reason": "Quoted the full line fully vowelled with its second hemistich, attributed it to al-Khuraymi as the commentaries do, and explained the point as the object's unexpectedness against the ordinary wish pattern, not grammatical unrecoverability; q7 model and card updated. Noted in the text that the wording follows the commentaries and was not collated against an edition.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-027",
+   "severity": "high",
+   "location": "Lesson 3.2, definiteness of the predicate",
+   "summary": "The three-way contrast described two hearer states the same way.",
+   "decision": "fixed",
+   "reason": "The claim of two identical forms is wrong (the text already had زيد منطلق, زيد المنطلق and المنطلق زيد; likely a right-to-left extraction misreading), but the second and third hearer states were indeed described alike, so the section was rewritten as a numbered contrast: Zayd known and the question whether he is the departer, versus the departer known by description and the question who he is; the 'same three words' slip was corrected to two words.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-028",
+   "severity": "medium",
+   "location": "Lesson 3.2, worked example on هذا الذي تعرف البطحاء وطأته",
+   "summary": "البطحاء omitted from the list of definite nouns; no note on indefinites; person and occasion not named.",
+   "decision": "fixed",
+   "reason": "Added البطحاء (definite by the article, name of the valley of Makka), stated that the half-line has no indefinite noun, and named 'Ali b. al-Husayn as the one praised with the reported Hisham b. 'Abd al-Malik occasion, marking the attribution to al-Farazdaq and the story as reported, not settled.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-029",
+   "severity": "medium",
+   "location": "Lesson 3.2, the article; q6; card; mistakes",
+   "summary": "Men-versus-women generic example unexplained; jins and istighraq underdeveloped.",
+   "decision": "fixed",
+   "reason": "Replaced the example with a neutral one (gold and silver) and set out three uses of the article ('ahd, jins, istighraq with the kull test and the Talkhis's customary جمع الأمير الصاغة), with non-Qur'anic examples; q6 model, c1, card and common mistake updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-030",
+   "severity": "medium",
+   "location": "Lesson 3.3, Why this matters",
+   "summary": "Al-Jurjani said to come six centuries after Sibawayh.",
+   "decision": "fixed",
+   "reason": "Changed to 'nearly three centuries later' (c. 180 to 471 AH).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-031",
+   "severity": "medium",
+   "location": "Lesson 3.3, what counts as fronting; killer example",
+   "summary": "Killer example is ordinary order; في الدار رجل listed as fronting yet called never rhetorical.",
+   "decision": "fixed",
+   "reason": "Explained that the Talkhis's السفاح example is placing the musnad ilayh first (its usual place) against the available alternative order في دار صديقك السفاح; removed في الدار رجل from the fronting list with a pointer; separated precedence, obligation and function; limited the required-order rule to a bare indefinite subject, noting that a qualified subject restores the choice.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-032",
+   "severity": "medium",
+   "location": "Lesson 3.3, worked example; c1; question analysis; q7",
+   "summary": "Verb-first question treated as proof the speaker does not know of the act.",
+   "decision": "fixed",
+   "reason": "Presented al-Jurjani's contrast as a default reading of the forms, added that a verb-first question can in context ask whether this addressee did a known act, stipulated the worked example's context, rewrote step 5, and updated c1 and the q7 model.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-033",
+   "severity": "high",
+   "location": "Lesson 3.4, lines 5-8; c2; q3; q6; worked example; summary",
+   "summary": "Model insisted ليل داج must omit something because its subject is indefinite.",
+   "decision": "fixed",
+   "reason": "Replaced the reasoning with a decision sequence (adjective or predicate; predicate reading needs no omission; adjectival reading leaves a phrase without predication, restorable as subject or predicate; choose and flag), noting the adjective itself licenses an indefinite subject; aligned the worked example for line 7, c2, q3, the q6 model, summary and common mistakes.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-034",
+   "severity": "medium",
+   "location": "Lesson 3.4, lines 9 and 11; c2; q3; q6; summary",
+   "summary": "Destination treated as omitted because 'no one knows where they go'; speculative reverence in the passive.",
+   "decision": "fixed",
+   "reason": "Line 9 now defaults to absolute use with nothing restored and asks for an indicator if a destination is restored; removed the claim about the orator's ignorance; line 11 now keeps the passive's purpose open without inferring beliefs; c2, q3, the q6 model, the closing paragraph and summary aligned.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-035",
+   "severity": "high",
+   "location": "Lesson 3.4, the twelve lines; read source; Why this matters",
+   "summary": "Twelve-line text presented as a single al-Jahiz version, mixing prose and verse, without collation or locators.",
+   "decision": "fixed",
+   "reason": "Partial: the text now says only lines 1-4 are quoted as al-Jahiz's report, lines 5-12 follow the commonly quoted reports and versions differ, the course has not collated the twelve units against the Harun edition, the twelve-line division is the course's own, and line 12 is the first line of the verse that follows the prose; summary updated. Collation against the edition and an exact Ibn Kathir chain and grade locator were not done, since no copy is available here and no page may be invented.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-036",
+   "severity": "high",
+   "location": "04-01 Learn (relative restriction), c2, q7",
+   "summary": "The ifrad item used travelling and staying, two qualities that cannot both hold, so it was not a valid ifrad case.",
+   "decision": "fixed",
+   "reason": "Added the Talkhis's condition: in ifrad the two qualities must be compatible, in qalb incompatible. Rewrote c2 around ma Zayd illa sha'ir / illa qa'im, naming the hearer's belief and what is excluded, and changed the q7 qalb example to standing/sitting so it meets the same condition.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-037",
+   "severity": "medium",
+   "location": "04-01 pre1, Learn method 2, c1, q3, card",
+   "summary": "Fronted examples were keyed as certain restriction with no context, and the 'last word' rule for innama was too mechanical.",
+   "decision": "fixed",
+   "reason": "pre1 now supplies a contrastive context (a hearer who thinks you struck 'Amr), and the q3 prompt states the excluding context. The innama rule now follows the Talkhis: the maqsur 'alayh is the delayed constituent of the restricted clause, not mechanically the last written word, and a following la can make the contrast explicit. c1 and the review card match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-038",
+   "severity": "high",
+   "location": "04-02 Learn forms 3 and 4, c1, q6 model, mistakes, summary, card",
+   "summary": "Ism fi'l al-amr was rendered 'verbal noun of command', which confuses it with the masdar (the fourth form).",
+   "decision": "fixed",
+   "reason": "Renamed it 'imperative verb-noun (ism fi'l amr)' in every place it appears and stated that it is not a verbal noun. Marked form 4 as a true masdar and added a common-mistake line contrasting sah and amin with sabran.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-039",
+   "severity": "medium",
+   "location": "04-02 Learn plain force, uses (permission), indicators, q2, q6/q7 models, card",
+   "summary": "The text implied that a lower or equal speaker necessarily lacks isti'la', and treated 'or' alone as proof of permission.",
+   "decision": "fixed",
+   "reason": "Separated actual rank ('uluw) from the adopted stance (isti'la'): a lower speaker who takes the stance still commands, but usually does not take it. Added the grammarians' distinction between ibaha, where both may be taken, and takhyir, where only one may ('marry Hind or her sister'), and updated the indicators, q2, the models and the card to match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-040",
+   "severity": "medium",
+   "location": "04-03 Learn tasdiq/tasawwur, q6 model, mistakes, summary, card",
+   "summary": "Tasawwur was restricted to choosing between named alternatives, although the lesson teaches open who/what/when questions.",
+   "decision": "fixed",
+   "reason": "Redefined tasawwur as seeking the conception of a single constituent, with the attribution known, and presented explicit alternatives as one subtype. Updated the q6 model, the summary, the card and the common mistakes.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-041",
+   "severity": "medium",
+   "location": "04-03 Learn (hal), q1, mistakes",
+   "summary": "The absolute ban on hal followed by am ignored disconnected am.",
+   "decision": "fixed",
+   "reason": "Distinguished connected am, which cannot follow hal, from disconnected am ('or rather'), which can, with an example. q1 now asks specifically about the which-of-two question, and its distractor, explanation and the common-mistake line were corrected.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-042",
+   "severity": "high",
+   "location": "04-04 model note line 4, c1",
+   "summary": "The lesson classed a-sakhratun ana as tasawwur only because a noun follows the hamza.",
+   "decision": "fixed",
+   "reason": "Line 4 is now classified by the answer sought: most naturally tasdiq ('am I a rock?', answer no), with the fronted predicate focusing the denial on 'rock'. The tasawwur reading is kept as defensible if argued, and the c1 item and its explanation were corrected.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-043",
+   "severity": "medium",
+   "location": "04-04 notes on lines 6 and 13, comparison with al-Wahidi",
+   "summary": "Line 6 was declared free of any performative force, the law diagnostic was too thin, and the al-Wahidi comparison had no excerpts.",
+   "decision": "fixed",
+   "reason": "Partial fix. Line 6 is now khabar in form with possible du'a' force through u'idhu. Line 13 has an explicit parse (fronted predicate baynana, subject ma'rifa, a parenthetical law clause whose answer is understood), and the wish test was restated: a missing answer alone does not make law a wish. I checked the poem and occasion of every line against the Diwan as I know it; all are correctly placed. Not done: excerpts of al-Wahidi. Quoting his text without the edition at hand would risk inventing wording, so the lesson now says that it does not print or summarise his comments and that the comparison is made with the edition open.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-044",
+   "severity": "high",
+   "location": "05-01 Definitions, Read the source notes, q6 model, summary, card",
+   "summary": "Wasl was defined as joining by any conjunction 'chiefly wa', while the chapter's rules concern wa only.",
+   "decision": "fixed",
+   "reason": "The Talkhis's general definition is kept as written and attributed. The text now states that in this chapter wasl means joining by wa (al-Taftazani's explanation) and that fa and thumma are coordination only in the grammatical sense. The quoted wording is the common text of the Talkhis; no edition was named, since none can be verified here.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-045",
+   "severity": "medium",
+   "location": "05-01 'When the second sentence is joined', summary",
+   "summary": "Agreement between sentences was reduced to surface type, hiding agreement in meaning.",
+   "decision": "fixed",
+   "reason": "Added the Talkhis's point that agreement may be in wording and meaning or in meaning only. A course example, labelled as the course's own, shows a past-tense khabar used as a prayer joined by wa to a command, followed by a note on agreement that is only apparent. The summary was updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-046",
+   "severity": "medium",
+   "location": "05-02 Learn (mawsuf omitted), worked example, c1, q3, q6 model, mistakes",
+   "summary": "Ana ibnu jala was treated as a certain omission, with no competing parse and no full verse.",
+   "decision": "fixed",
+   "reason": "The omission is now one analysis (the handbooks'), set beside the grammarians' hikaya reading in which jala is a quoted verb-name and nothing is omitted. Added the well-known second half of the line, attributed to Suhaym b. Wathil al-Riyahi as the sources attribute it, and added a worked-example step for the alternative parse. Not done: an edition or page number, because none can be verified.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-047",
+   "severity": "medium",
+   "location": "05-02 Jawami' al-kalim, Read the source",
+   "summary": "The report said the hadith number was missing and that 'nothing is omitted' confuses syntax with interpretation.",
+   "decision": "fixed",
+   "reason": "Partial fix. The text now separates syntactic completeness (no word to restore) from interpretive supplementation and cross-refers to lesson 11.1, which reads al-din al-nasiha as restriction. Rejected: the claim that the number is missing. The source line and the passage already cite al-Bukhari, Kitab al-ta'bir, no. 7013, and no further number was added.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-048",
+   "severity": "medium",
+   "location": "05-03 Equivalence, q2, q5, mistakes, summary, card",
+   "summary": "Musawat was given no stated baseline, and 'ordinary speakers' was presented as the settled criterion.",
+   "decision": "fixed",
+   "reason": "Set out the two definitions: al-Sakkaki measures against the customary speech of average speakers (muta'araf al-awsat), and al-Qazwini objects and measures against the substance of the meaning (the passage). Stated that the course adopts al-Qazwini's formulation and applies it by comparative paraphrase, not by counting words. Corrected the earlier attribution of the ordinary-speaker standard to al-Taftazani, and re-attributed Tarafa's line from 'the Talkhis's example' to 'the handbooks', since I could not confirm it is the Talkhis's own example.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-049",
+   "severity": "medium",
+   "location": "05-03 Worked example steps 4 and 5",
+   "summary": "'I saw him with my eyes' was treated as near takmil, and as inevitably hashw in casual speech.",
+   "decision": "fixed",
+   "reason": "Distinguished plain emphasis from completion (ihtiras), which removes a specific anticipated misconception (hearsay, in court). Added a casual context in which the same words are meaningful emphasis, and limited hashw to situations that call for neither emphasis nor precaution. Alternative classifications are allowed.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-050",
+   "severity": "high",
+   "location": "05-04 Ten sentence pairs, model answers, 'What the ten pairs teach', q6/q7 models, summary, mistakes; also 05-01 'Separation in long prose'",
+   "summary": "Only three of ten pairs had model answers, boundary items were not separated from in-scope ones, and the text said Quss's list is separated although it uses wa.",
+   "decision": "fixed",
+   "reason": "Wrote annotated answers for all ten pairs: six in scope (1, 2, 5, 6, 8, 10; pair 8 has two defensible readings) and four boundary tests (3 fa, 4 am, 7 a phrase rather than a sentence, 9 a parenthesis). Corrected the Quss claim: the list is joined by wa throughout and its pace comes from short rhymed units. Added a warning not to count line breaks as fasl, and made the same correction in 05-01. The q7 model for pair 7 and the summary now match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-051",
+   "severity": "high",
+   "location": "06-01 Definition, Read the source notes, summary, card",
+   "summary": "The quoted definition stopped before the Talkhis's exclusions of explicit metaphor, metaphor by allusion and tajrid.",
+   "decision": "fixed",
+   "reason": "The text now states, attributed to the Talkhis, that simile here means the indication not by way of al-isti'ara al-tahqiqiyya, al-isti'ara bi-l-kinaya or tajrid, and explains why these exclusions matter. 'What it does not show' now says the excerpt is only the opening sentence. Summary and card updated. The Arabic of the exclusion clause was paraphrased in English rather than quoted, to avoid misquoting the edition.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-052",
+   "severity": "medium",
+   "location": "06-01 The four parts, c1 explain, supplying the point, summary",
+   "summary": "The text implied that every simile has all four parts and that an omitted ground has one recoverable wording.",
+   "decision": "fixed",
+   "reason": "The two terms are now required (at least in meaning), while the particle may be explicit or implicit and the ground stated or left open. Added that an omitted ground is a range of meanings, so more than one justified ground can be right. The c1 explanation and the summary were updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-053",
+   "severity": "medium",
+   "location": "06-02 Baligh simile, q6 model",
+   "summary": "The text said omitting the ground lets the hearer attribute every quality of the lion to Zayd.",
+   "decision": "fixed",
+   "reason": "Restated as broadening and intensifying the resemblance beyond one named quality, with the context still limiting the ground (courage and boldness, not the lion's mane or diet). The q6 model was changed to match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-054",
+   "severity": "medium",
+   "location": "06-03 Implied simile (musk line), persuasion paragraph, q7 model",
+   "summary": "Musk coming from gazelle blood could read as a zoological fact.",
+   "decision": "fixed",
+   "reason": "Marked the premise as the literary and conventional belief of the poet's time (blood gathered in a navel pod of the musk 'gazelle'), set it against modern zoology (a glandular secretion of the male musk deer), and noted that the analysis rests on the hearers' acceptance of the belief. The persuasion paragraph and the q7 model were adjusted.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-055",
+   "severity": "medium",
+   "location": "06-04 Notes on similes 3 to 8, comparison with al-Zawzani",
+   "summary": "Only two of the eight similes had full model analyses, there were no commentary excerpts, and asari' zaby had no gloss.",
+   "decision": "fixed",
+   "reason": "Partial fix. Wrote a full key for similes 3 to 8 (terms, particle, point, kind, purpose, flags), labelled as the course's analysis and kept apart from the commentator. Glossed asari' (soft white sand-worms), Zaby (a place name, not 'gazelle') and ishil, telling learners to check the glosses in their commentary. Corrected simile 4, which had wrongly been said to have a 'reversed flavour', and removed two unverified attributions to al-Zawzani or 'the commentators'. Not done: excerpts of al-Zawzani. Supplying them would mean inventing his wording, so the lesson now says that it does not print them and that the comparison is made with the edition open.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-056",
+   "severity": "high",
+   "location": "07-01 Learn: scholars who denied or limited majaz",
+   "summary": "Zahiri claim unsourced; al-Shinqiti's position oversimplified; denial of the division not distinguished from denial of the phenomena.",
+   "decision": "fixed",
+   "reason": "Replaced the unsourced Zahiri line with al-Suyuti's report in al-Itqan (added as source itqan) naming the Zahiris, Ibn al-Qass and Ibn Khuwayzmindad, with a caution that a group report does not establish an individual author's (e.g. Ibn Hazm's) view; restated al-Shinqiti as denying majaz in the Qur'an even granting it in the language, with his main argument; added a paragraph that most deniers rejected the division or term, not the uses, and that the dispute was within Sunni scholarship with neither theory a condition of orthodoxy; updated c2, q7 model, review card. Exact page locators were not added (not invented).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-057",
+   "severity": "high",
+   "location": "07-02 Learn: whole (kulliyya); c1; q6",
+   "summary": "'I drank the water of the Nile' is partitive reference, not whole-for-part majaz.",
+   "decision": "fixed",
+   "reason": "Replaced it with a constructed non-Qur'anic example on the pattern of the handbooks' Qur'anic one, وضعت إصبعي في أذني (finger for fingertip), labelled as a course illustration, and added a note distinguishing partitive mass reference from majaz; updated the opening list, c1, the effects list and the q6 model.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-058",
+   "severity": "medium",
+   "location": "07-02 Learn: cause and place; indicator",
+   "summary": "قرر المجلس and yad for favour treated as fixed relations though majlis is conventionally 'council' and yad 'favour' is a lexicon sense.",
+   "decision": "fixed",
+   "reason": "Stated that the analysis takes majlis in its coined sense 'place of sitting' and that in the modern customary convention the sentence is literal (tied to lesson 7.1's convention point); added an unequivocal place example, استيقظ البيت كله على صوت الرعد; noted that the lexicons list 'favour' under yad while the rhetoricians still classify it as majaz mursal; qualified the indicator paragraph and q6 model.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-059",
+   "severity": "high",
+   "location": "07-03 Learn: implicit metaphor; worked example step 6",
+   "summary": "Implicit metaphor and takhyiliyya presented as one analysis; rival Sakkaki reading of نطقت الحال not separated by framework.",
+   "decision": "fixed",
+   "reason": "Added a section contrasting al-Qazwini (makniyya = simile concealed in the mind; takhyiliyya = affirming claws for death, the word kept literal) with al-Sakkaki (death used for a beast by claim; claws used for an imagined form), noting further accounts in the commentaries; rewrote worked step 6 as al-Sakkaki's proposal to reduce taba'iyya to makniyya, reported and rejected by the Talkhis; replaced the c2 item نطق الدهر (explicit-derivative on the Talkhis's framework) with عضنا الدهر بنابه; labelled frameworks in q6/q7 models and 'What it does not show'.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-060",
+   "severity": "medium",
+   "location": "07-04 worked example steps 4-5; notes on line 4",
+   "summary": "Full udders and milk labelled both takhyil and tarshih without separating the necessary indicator from added reinforcement.",
+   "decision": "fixed",
+   "reason": "Worked example now identifies حفلا as the takhyil (indicator) first and معسولة الحلب as the tarshih beyond it, with the alternative that if both are needed as indicator the metaphor is mutlaqa; the line 4 note and the review card follow the same rule; q6/q7 models mention the indicator.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-061",
+   "severity": "medium",
+   "location": "07-04 Model analysis: line 1, water of blame",
+   "summary": "Water-of-blame controversy presented without locator, variants or separation of the course's analysis from the critics'.",
+   "decision": "fixed",
+   "reason": "Stated that the two analyses are the course's own application of the Talkhis's categories, not quotations from al-Amidi or al-Tibrizi; said the Abu Tammam anecdote circulates in more than one version and the course has not fixed it to a verified passage, so it is a report of the controversy, not evidence. An exact critical passage and page were not supplied because none could be verified (not invented).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-062",
+   "severity": "medium",
+   "location": "08-01 Learn: kinaya of an attribute; worked example",
+   "summary": "'Near' label for نؤوم الضحى contradicts its multi-step chain; translation of لم تنتطق عن تفضل interpretive.",
+   "decision": "fixed",
+   "reason": "Defined near/distant as the Talkhis does, without or through intermediaries, with the caveat that the count depends on the hearer's background; worked example now counts two intermediaries (distant), notes a contemporary hearer might count it near, and gives the literal sense with the commentators' explanation of nitaq and tafaddul; updated q4, review cards. The exact wording of al-Zawzani's gloss is not quoted.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-063",
+   "severity": "high",
+   "location": "08-02 Learn: why bayan rests on implication",
+   "summary": "Bayan said to rest on implication alone; inclusion omitted; simile treated as if a form of iltizam; logical necessity conflated with probable inference.",
+   "decision": "fixed",
+   "reason": "Restated the Talkhis: correspondence (wad'iyya) admits no degrees, the rational significations (inclusion and implication) do; a word meaning a concomitant is majaz with a blocking indicator and kinaya without; majaz by part/whole may be a step of inclusion; simile's words keep their coined meanings and it is included because metaphor rests on it; rhetorical lazim is wider than logical necessity. Updated Summary, review card, Common mistakes and q6/q7 models. Full quotation of the Talkhis/Mukhtasar reasoning not added.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-064",
+   "severity": "medium",
+   "location": "08-03 Learn: polysemy definition; worked example",
+   "summary": "'Polysemy' conflates mushtarak with modern polysemy/homonymy; 'equally' misread; the spring example invents shade and water.",
+   "decision": "fixed",
+   "reason": "Added a terminology note: 'polysemy' is the course's label for classical mushtarak, which is defined by coinage and cuts across the modern polysemy/homonymy line; explained 'equally' as each sense being coined, not equal frequency; worked example now marks the water inference as general knowledge, chooses 'most likely a spring, not certain', and keeps open a notable person, his dwelling or a place named al-'Ayn; q6 model updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-065",
+   "severity": "high",
+   "location": "08-04 Learn: four dictionaries; entries; worked example",
+   "summary": "Lab gives generalized summaries not entry excerpts and treats the Asas's wa-min al-majaz as universal; Form V example in the Asas assumed.",
+   "decision": "fixed",
+   "reason": "Partial: the Asas's marker is now described as present in many entries, not all, with layouts differing by printing; the senses list is labelled a summary, not a per-dictionary record, and building the per-dictionary table (edition, page, order, marker, 'absent') is made the lab's task; worked step 5, the model note, c2 and q7 no longer assert what the Asas contains; added a Common mistake, Summary and card. Not done: parallel verbatim excerpts with editions and pages, which the course cannot supply without inventing locators.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-066",
+   "severity": "medium",
+   "location": "08-04 Read the source: the horse called a sea",
+   "summary": "Hadith quoted without context or version; gloss 'widely and tirelessly' exceeds the source.",
+   "decision": "fixed",
+   "reason": "Added the report's context as al-Bukhari's report gives it (an alarm in Medina, Abu Talha's horse borrowed and ridden), noted that the report recurs in the collection with small differences of wording and that the version is cited by its number, and replaced 'widely and tirelessly' with the lexicographers' gloss 'wide in its running' (wasi' al-jary). A named hadith commentator's gloss was not quoted; the lesson points to a commentary on al-Bukhari instead.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-067",
+   "severity": "medium",
+   "location": "09-01 Learn: muqabala; worked example",
+   "summary": "Muqabala presented loosely; ordering and compatibility conditions and distinction from mere contrast not enforced.",
+   "decision": "fixed",
+   "reason": "Definition now follows the Talkhis: two or more compatible meanings, then their opposites in the same order; stated that alternating opposites is repeated tibaq and that a loose modern use must be labelled; the worked example and q7 model now say Imru' al-Qays's مكر مفر مقبل مدبر is two tibaqs, not a strict muqabala; q6 model, Summary and card updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-068",
+   "severity": "medium",
+   "location": "09-02 Learn: husn al-ta'lil; c2",
+   "summary": "Husn al-ta'lil taught only as replacing a known real cause; the four classical kinds missing; sunset cause imprecise.",
+   "decision": "fixed",
+   "reason": "Taught the Talkhis's four kinds with its examples: al-Mutanabbi's clouds (established, no evident cause, where the Talkhis places it), al-Mutanabbi's wolves (evident other cause), Muslim ibn al-Walid's slanderer (not established, possible), and the Gemini line (impossible, given in translation only); revised the 'claim of truth' section that wrongly called rain's cause evident; labelled the sunset sentence a course illustration and gave the physical cause as scattering of shorter wavelengths over a longer air path; updated c2, q4, q7 model, Summary, card and objectives.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-069",
+   "severity": "high",
+   "location": "09-02 Learn: blame in the form of praise",
+   "summary": "The definition ('begins as if to praise') does not fit the example, which excepts a fault from a denial of virtue; second subtype missing.",
+   "decision": "fixed",
+   "reason": "Taught both forms as the Talkhis gives them: a fault excepted from a denial of virtue (the existing example, explained correctly) and a fault followed by an exception adding a further fault (constructed illustration فلان بخيل إلا أنه جبان, labelled); tightened the praise-in-blame definition to the exception's role; updated Summary and review card.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-070",
+   "severity": "medium",
+   "location": "09-02 Learn and worked example: tawriya on العين",
+   "summary": "Constructed 'I am in the 'ayn' example has two competing near meanings and an unnatural phrase.",
+   "decision": "fixed",
+   "reason": "Replaced it in Learn, the worked example, q3 and the q6 model with one constructed sentence, marked as constructed, قضيت ليلي ساهرا أنظر في العين: near meaning a lover's gaze into an eye, far meaning studying Kitab al-'Ayn (نظر في = to study); classified as murashshaha by ساهرا with the bare reading recorded as an alternative; pointed to Ibn Hijja for attested tawriyas. No attested example with commentary was added (none could be verified).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-071",
+   "severity": "medium",
+   "location": "09-03 Learn: complete and incomplete jinas; c1",
+   "summary": "يحيا/يحيى spelled differently; الهوى/الهوان not a clean one-letter difference in writing; hay'a includes sukun.",
+   "decision": "fixed",
+   "reason": "Stated that jinas is compared by pronounced letters, not spelling, and that hay'a covers vowels and sukun; explained يحيا/يحيى as pronounced alike despite alif vs alif maqsura; explained الهوى/الهوان phonologically (hawa/hawan, an added final nun); added the Talkhis's naqis subdivision by position and its Abu Tammam pair عواص/عواصم; updated c1 and q6 model.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-072",
+   "severity": "high",
+   "location": "09-03 Learn: saj' mutarraf; worked example",
+   "summary": "عمم/ديم a weak demonstration of different measure; وفى، كفى، عفا wrongly given as 'fa'a'.",
+   "decision": "fixed",
+   "reason": "Added a clearer constructed mutarraf, طاب الثمر وصفا النهر (fa'al vs fa'l, pausal rhyme in ra'), labelled as course illustration, and kept عمم/ديم as a subtler case with its patterns fa'al/fi'al spelled out; corrected the worked example to the measure fa'ala with weak final radical (w-f-y, k-f-y, '-f-w) and a rhyme in -fa by sound; updated q3.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-073",
+   "severity": "high",
+   "location": "09-04 Learn: passage and markings",
+   "summary": "Every short saj' unit called a clause; prepositional complement and hal phrases treated as sentences.",
+   "decision": "fixed",
+   "reason": "Added a 'Cola and clauses' paragraph giving the grammar of the opening (two clauses under lamma, the main clause with إلى صنعاء اليمن as prepositional complement, خاوي الوفاض/بادي الإنفاض as hal phrases, the two negated verbal clauses in hal position) separately from the saj' cola, and changed 'clauses' to 'cola' or 'circumstantial phrases' in the markings and the exercise instruction. Rejected part: the suggested islamarchive.cc edition links were not added, since they could not be verified here.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-074",
+   "severity": "high",
+   "location": "09-04 objectives; fifteen-line exercise",
+   "summary": "Objective promises a complete short maqama and 15-line annotation the lesson does not contain.",
+   "decision": "fixed",
+   "reason": "Objective now says the lesson prints only the opening, which the learner marks, and that the learner continues about fifteen printed lines in a citable edition of their own; removed the unverified claim that this reaches the end of Abu Zayd's first sermon; stated that the course prints no continuation or model annotation. Rejected part: including the rest of the maqama with a model annotation and a direct open-edition link, which would require text and a link the course cannot verify here.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-075",
+   "severity": "medium",
+   "location": "10.1 Read the source; worked example; parts of the ode",
+   "summary": "Dual qifa treated as literal address to two companions; tripartite scheme too rigid.",
+   "decision": "fixed",
+   "reason": "Attributed the two classical explanations of qifa (two companions, or the custom of addressing one in the dual) to the commentators incl. al-Zawzani in 'What it shows' and worked example steps 3 and 5; added that nasib/rahil/gharad are common tendencies and many odes have only one or two parts. Also aligned 12.3 q6 model ('his companion or companions').",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-076",
+   "severity": "high",
+   "location": "10.2 worked example, line 6 (mahma ... tu'lami)",
+   "summary": "Mahma left unparsed ('subject or object in sense'); passive jussive tu'lam and roles unclear.",
+   "decision": "fixed",
+   "reason": "Worked example now gives a chosen full analysis (takun as incomplete kana, mahma its noun in nominative position, 'inda imri'in its predicate; tu'lam passive jussive with rhyme kasra and hidden deputy subject), the alternatives (complete kana; mahma as fronted predicate with redundant min), the concessive clause with omitted answer, and a step separating syntactic subject from the man as semantic focus; line 6 note in Learn updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-077",
+   "severity": "medium",
+   "location": "10.2 line 2 rhetoric; q2; review card",
+   "summary": "'amin as metaphor implies a claim about the poet's eyesight.",
+   "decision": "fixed",
+   "reason": "Context now fixes the sense as ignorance with no claim about the poet's eyes; noted the lexicographers' use of 'amin chiefly for blindness of insight (vs a'ma), so the figure is conventional; q2 option, why, explain and review card revised.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-078",
+   "severity": "high",
+   "location": "10.3 jinas analysis; c1; worked example step 4; q3",
+   "summary": "hadd/al-hadd and shuhub/al-shuhub keyed as complete jinas without stating that article and pronoun are set aside; jidd/hadd difference understated.",
+   "decision": "fixed",
+   "reason": "Stated the comparison convention (words compared without article and attached pronoun), anchored in al-Qazwini's first example of complete jinas at Qur'an 30:55 (reference only); jidd/hadd now described as differing in first letter (jim/ha', a dot apart) and vowel; c1 explain, worked example and q3 why updated. No page quoted for a classical treatment of this line.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-079",
+   "severity": "high",
+   "location": "10.3 objectives; reading to line 10; Amorium occasion",
+   "summary": "Only 3 + 2 of the promised twenty lines printed; astrologers' prediction not distinguished from history.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now states plainly that it prints and analyses 3 lines of Abu Tammam and 2 of al-Mutanabbi, that lines to 10 are read in the named editions with checkpoints and no model, numbered by the edition used; the prediction is labelled the commentators' account of the occasion, not an established fact of the campaign. Not done: printing the remaining 15 lines, which cannot be verified against the editions here; the course.yaml objective ('ten lines each') is the spec group's.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-080",
+   "severity": "high",
+   "location": "10.4 'The twelve lines'; worked example",
+   "summary": "Twelve lines not supplied; 10.2's six lines may not be contiguous; only one model.",
+   "decision": "fixed",
+   "reason": "Partial: clarified the learner copies twelve consecutive lines from the named edition, that 10.2's six are a selection that may fall outside them (with the option of the six plus six others, identified by edition number), listed exactly what the course gives to check against (10.2's six, model line, worked example), allowed justified alternatives, and noted the worked line's number depends on the edition. Not done: printing all twelve lines with a full key.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-081",
+   "severity": "high",
+   "location": "11.1 hadith 1 analysis; q6 model",
+   "summary": "Second sentence wrongly described as same order (innama + subject + predicate).",
+   "decision": "fixed",
+   "reason": "Each sentence now parsed separately: first subject + prepositional predicate, second fronted prepositional predicate li-kulli imri'in + delayed subject ma nawa; restriction tied to the last element; the syntactically required muta'allaq in both distinguished from the semantic omission (valid/counted/rewarded) in the first; parallelism limited to opening and length; q6 model corrected. Ibn Rajab's exact page not pinned (no edition page available).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-082",
+   "severity": "high",
+   "location": "11.1 hadith 12 source and grading",
+   "summary": "Al-Tirmidhi's gharib judgement (2317) and preference for the mursal (2318) omitted.",
+   "decision": "fixed",
+   "reason": "Added an attributed grading note: al-Nawawi hasan; al-Tirmidhi calls the Abu Salama-Abu Hurayra route gharib after 2317 and judges the mursal of 'Ali ibn al-Husayn sounder after 2318; Ibn Rajab discusses both routes and reports early critics preferring the mursal. Source cites and review card updated. Later authenticating judgements not added.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-083",
+   "severity": "medium",
+   "location": "11.1 hadith 12 brevity",
+   "summary": "Hadith 12 said to be six words; it has eight.",
+   "decision": "fixed",
+   "reason": "Corrected to eight written words, noting ma and la are counted separately as the script writes them.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-084",
+   "severity": "medium",
+   "location": "11.1 hadith 7; worked example step 3; q3",
+   "summary": "Restriction from two definite terms asserted without a commentator; 'as if nothing else counted' overreaches.",
+   "decision": "fixed",
+   "reason": "Definiteness now makes restriction available rather than imposing it; added al-Nawawi's explanation in his Muslim commentary (counsel as religion's pillar, compared with 'the pilgrimage is 'Arafa') as a new cited source, and stated the emphasis does not deny other obligations; worked example and q3 why updated. Locator is the commentary on Muslim no. 55, no page.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-085",
+   "severity": "medium",
+   "location": "11.2 author; five significations",
+   "summary": "Mu'tazili label said to be missing; reading of al-nisba/al-nusba not specified.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson already called al-Jahiz a Mu'tazili (the finding is wrong there); added a neutral gloss of the Mu'tazila as a kalam school Sunni theologians opposed and that his literary authority carries no theological weight. For النصبة the text now gives both readings and tells the learner to follow the vowel of their copy of Harun's edition; the edition's own vocalisation was not asserted because it could not be checked.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-086",
+   "severity": "medium",
+   "location": "11.2 reading a passage; q7",
+   "summary": "Only a one-sentence definition is read; digression cannot be shown from it.",
+   "decision": "fixed",
+   "reason": "Printed the continuation of al-Jahiz's definition (the 'fahm wa-ifham' sentence) as a continuous paragraph with translation and marked pairs; stated that no short passage can show digression and that it must be read across Harun's chapter; q7 prompt and model adjusted accordingly.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-087",
+   "severity": "high",
+   "location": "11.3 Abu Bakr's address, transmission note",
+   "summary": "Ibn Kathir's chain judgement transferred to the whole address without collation.",
+   "decision": "fixed",
+   "reason": "Now names the chain (Ibn Ishaq from al-Zuhri from Anas) that Ibn Kathir judges sound, states that a chain judgement covers the wording that chain carries and not every clause of every version, and that the course has not collated Ibn Kathir's wording with Ibn Hisham's; common mistake updated. No volume/page given (not available).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-088",
+   "severity": "medium",
+   "location": "11.3 epistle and audience; table; q7 model; card",
+   "summary": "'Reading at leisure' is speculation; repeated -kum called saj' without distinction.",
+   "decision": "fixed",
+   "reason": "Audience now 'secretaries, addressed as a profession', with an explicit note that the reception situation is not stated; parallelism and the repeated pronoun suffix separated, the -kum echo called at most a minimal saj' unlike full lexical rhyme; table, genre paragraph, c2 why, q7 model and review card revised (also 11.4 pre2 and c1).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-089",
+   "severity": "high",
+   "location": "11.4 'The fifteen lines'",
+   "summary": "Fifteen-line extract and complete model not provided.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says the course does not print the fifteen lines, fixes the boundary (from amma ba'du to the end of the fifteenth printed line, with the last words recorded), lists what the course supplies to check against, and accepts justified alternative parses. Not done: printing the extract and a full key, which cannot be verified against the edition here.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-090",
+   "severity": "medium",
+   "location": "11.4 worked example overclaim 3; overclaim list",
+   "summary": "'Consistent with reading aloud' is non-discriminating.",
+   "decision": "fixed",
+   "reason": "Revision now states the observable parallelism and repeated suffix and puts the delivery mode among open historical questions; the overclaim list says rhyme and parallelism occur in prose for hearing and for reading alike; 'What it shows' and the opening-prayers note aligned.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-091",
+   "severity": "high",
+   "location": "12.1 what nazm is; worked example",
+   "summary": "Nazm risks reading as grammatical correctness; zayd ja'a not parsed as a nominal sentence.",
+   "decision": "fixed",
+   "reason": "Added al-Jurjani's phrase tawakhkhi ma'ani al-nahw fima bayna al-kalim with explanation of relational meaning and choice, and that correctness is not eloquence; worked example now parses ja'a Zaydun as verbal and Zaydun ja'a as nominal with a hidden pronoun subject and the verbal sentence as khabar; 'What it does not show' and step 6 revised.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-092",
+   "severity": "high",
+   "location": "12.2 al-Rummani; q6 model; summary; card",
+   "summary": "Al-Rummani's seven aspects reduced; sarfa called merely reported; death date variant missing.",
+   "decision": "fixed",
+   "reason": "Listed all seven aspects; stated he counts sarfa as one aspect among seven, distinct from the exclusive sarfa view associated with al-Nazzam; added 'some sources give 386/996'; labelled him Mu'tazili and moved his section after the Sunni accounts (al-Khattabi, al-Baqillani, al-Jurjani) per the Sunni-first rule; al-Jurjani's argument against sarfa attributed to al-Risala al-shafiya; q6 model, summary and card updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-093",
+   "severity": "high",
+   "location": "12.2 what commentators do; worked example",
+   "summary": "Says al-Zamakhshari cites verses by modern number; no actual remark reported.",
+   "decision": "fixed",
+   "reason": "Partial: corrected that al-Zamakhshari quotes the words verse by verse and the sura/verse numbers are the course's; reported one well-known remark of the Kashshaf on Qur'an 1:5 (fronting of the object for ikhtisas; iltifat), by reference only, with instructions to cite volume and page; labelled al-Zamakhshari Mu'tazili and Ibn 'Ashur a Maliki. Not done: an Ibn 'Ashur remark, which the learner now finds and cites; no page numbers supplied.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-094",
+   "severity": "high",
+   "location": "12.3 worked example (claim 12)",
+   "summary": "Ibn Kathir's chain judgement used without locating it or separating chain, wording and fact.",
+   "decision": "fixed",
+   "reason": "Worked example now names the work, year section and chain (Ibn Ishaq from al-Zuhri from Anas), asks the learner for volume and page, and separates the chain judgement from the authentication of each clause and from the historical fact; review card updated. No page supplied by the course.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-095",
+   "severity": "medium",
+   "location": "12.3 three kinds of claim; summary",
+   "summary": "Three categories treated as exhaustive and exclusive.",
+   "decision": "fixed",
+   "reason": "Added that the labels classify justification, not truth; a claim may be both shown and attributed; qualified inference and undetermined claims are separate statuses that are not overclaims; hedged answers with reasons are accepted; summary revised.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-096",
+   "severity": "high",
+   "location": "12.4 plan of the annotated passage",
+   "summary": "Plan does not match the controlling assessment specification.",
+   "decision": "fixed",
+   "reason": "The plan now matches the current course.yaml brief: 12 to 20 lines, examples (al-Mutanabbi with al-Wahidi, al-Jahiz, a maqama), no Qur'an passage, fully vowelled text, parsing of difficult clauses, at least ten lexical notes, about twenty rhetorical notes with reasoned absence, 300-word summary and 200-word limits; q7 model aligned. Rejected in part: the 'three set passages' ChatGPT describes are not in the current specification, which lets the learner choose.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-097",
+   "severity": "medium",
+   "location": "12.4 unseen passage; q6 model",
+   "summary": "'Unseen' passage analysed immediately; no edition page; no true transfer test.",
+   "decision": "fixed",
+   "reason": "Partial: added instructions to analyse the six lines before reading the analysis and relabelled it a practice passage with worked feedback, stating the hidden-feedback unseen test belongs to the final, whose passages are not yet supplied; said the course gives no page and the learner cites their copy's page; q6 model states no doctrine is drawn. Not done: a fresh hidden-feedback test (needs a platform feature) and a page number (not available).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-001",
+   "severity": "medium",
+   "location": "05-01 Learn, complete connection; c2",
+   "summary": "Badal in ارحل لا تقيمن عندنا explained as mere fuller paraphrase, no contrast with tawkid.",
+   "decision": "fixed",
+   "reason": "Added al-Taftazani's explanation (the intended full displeasure at his staying is conveyed outright and with the emphatic nun, not by implication; not tawkid, not part of leaving, so treated like badal al-ishtimal), a tawkid contrast (the Talkhis's example at 2:2, by reference) and a test separating emphasis, explanation and substitute; c2's why updated. The classify item keeps one key, since substitute is the Talkhis's own classification.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-002",
+   "severity": "high",
+   "location": "05-01 Learn, cases between; 05-04 worked example step 5",
+   "summary": "'Middle with an obstacle' presented as a canonical separation case not in the Talkhis's six-case table.",
+   "decision": "fixed",
+   "reason": "5.1 now gives the Talkhis's six cases (four separations; two joinings: kamal al-inqita' ma'a al-iham and al-tawassut bayn al-kamalayn), labels the obstacle case as a later-handbook category (al-Hashimi) and ties it to the Talkhis's earlier rule on a judgement of the first not meant for the second (2:14 to 2:15, by reference); the 'joined despite a difference' section is labelled as kamal al-inqita' ma'a al-iham; Summary updated. 5.4 step 5 no longer calls it an open question. No page number added.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-003",
+   "severity": "medium",
+   "location": "05-01 Learn, complete disconnection, أرسوا نزاولها",
+   "summary": "'Anchor' translation suggests a maritime scene; gloss and antecedent missing.",
+   "decision": "fixed",
+   "reason": "Translation now 'stand firm, we will grapple with it'; added that أرسوا is literally 'drop anchor', glossed by al-Taftazani as 'stay where you are', that the feminine object is the war, that the verb is indicative (not the jussive answer of the command).",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-004",
+   "severity": "high",
+   "location": "05-02 Learn, brevity by omission",
+   "summary": "Omitted answer of a condition classed as omission of 'a word' though a clause is restored.",
+   "decision": "fixed",
+   "reason": "Re-sized the division on the Talkhis's scheme (part of a sentence, a sentence, more than a sentence, plus the letter): the answer of a condition is now under 'part of a sentence' as a clause within the one conditional sentence, and one-word deletions (mudaf, mawsuf) stay as examples; objective, q3 (now with the condition item and a 'Part of a sentence' category), q6 prompt/rubric/model and Summary updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-005",
+   "severity": "medium",
+   "location": "05-02 Learn, sentence omission; q3; q6 model",
+   "summary": "Constructed narrative فأرسلوه فجاء بالخبر keyed as sentence omission; narrative skipping confused with ellipsis.",
+   "decision": "fixed",
+   "reason": "Replaced with the Talkhis's examples by reference (2:60 for a sentence, with the fa of consequence as indicator; 12:45 to 12:46 for more than a sentence), added a paragraph distinguishing narrative compression from hadhf of a grammatical unit with the old sentence kept as a labelled course illustration, and replaced the keyed q3 item and the q6 model example.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-006",
+   "severity": "medium",
+   "location": "05-02 Learn, brevity by compression, 2:179 comparison; c2",
+   "summary": "'Holds without exception' reads as empirical/legal claim; pre-Islamic dating unsupported.",
+   "decision": "fixed",
+   "reason": "Recast as the rhetoricians' contrast (the saying fails where an unjust killing provokes more; the verse concerns prescribed retaliation, so in their reading it is not open to that exception) and explicitly not an empirical or legal claim; the saying is now described as what the commentators present as the Arabs' most concise expression of the idea, with no dating; c2 'pre-Islamic' changed to 'Arab'.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-007",
+   "severity": "medium",
+   "location": "05-03 Learn, parenthesis (i'tirad)",
+   "summary": "I'tirad defined as any phrase without grammatical role, blurring it with ihtiras.",
+   "decision": "fixed",
+   "reason": "Definition now follows the Talkhis: a sentence or more with no i'rab place, inside a sentence or between two connected ones, for a benefit other than removing a misleading impression; وبلغتها identified as a complete prayer clause and contrasted with غير مفسدها, an accusative hal that removes a misleading inference; cloze, q7 model and Common mistakes updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-008",
+   "severity": "medium",
+   "location": "05-03 Learn, five kinds of itnab",
+   "summary": "Takmil not distinguished from tatmim; five kinds presented as if the full list.",
+   "decision": "fixed",
+   "reason": "Added a takmil/tatmim distinction with the Talkhis's tatmim example at 76:8 (by reference), stated that the five are the course's selection and named other Talkhis kinds (ighal, tadhyil, tatmim); Summary and Common mistakes updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-009",
+   "severity": "high",
+   "location": "05-04 Learn, opening and main division; worked example step 1",
+   "summary": "First وإلا paraphrased as 'if the first sentence has no grammatical place', ignoring the intermediate conditions.",
+   "decision": "fixed",
+   "reason": "Added a section setting out the Talkhis's sequence of 'otherwise' conditions (shared place; another conjunction's meaning; a judgement of the first not meant for the second, 2:14 to 2:15 by reference; then the main division), noting that cases reaching the main division include a first sentence with a place the second is not meant to share; step 1 parse and Summary rewritten accordingly. The matn is paraphrased, not quoted from a named edition.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-010",
+   "severity": "high",
+   "location": "06-01 Learn, point of likeness; q2; cards; 06-03 pre1",
+   "summary": "Point of likeness taught as always stronger in the mushabbah bihi, with reversal as the only exception.",
+   "decision": "fixed",
+   "reason": "Now 'usually', tied to purposes that attach the compared thing to a standard; added the Talkhis's point that where equality is meant it is better to state mutual resemblance (tashabuh); q2 prompt/key, rubric, review card and 6.3 pre1 reworded so no universal rule is keyed.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-011",
+   "severity": "medium",
+   "location": "06-02 Learn, baligh simile, grammatical forms",
+   "summary": "'Circumstantial phrase or verbal noun of manner' illustrated only by the masdar example.",
+   "decision": "fixed",
+   "reason": "Split into two parsed examples: a hal (أقبل زيد أسدًا, labelled as a course illustration) and the verbal noun of manner (كرّ كرّ الأسد, from al-Hashimi), each with the role of the accusative and the implicit comparison; Summary updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-012",
+   "severity": "medium",
+   "location": "06-02 Learn, single and composite; q3",
+   "summary": "Single/composite contrast framed as one thing versus a scene rather than by the ground.",
+   "decision": "fixed",
+   "reason": "Rewritten around wajh al-shabah: added the Talkhis's Pleiades/grape-cluster line (single nouns, composite ground) and the converse (several terms need not make tamthil); q3 whys now name the ground for each item, with a Pleiades item added; intro and Summary adjusted.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-013",
+   "severity": "high",
+   "location": "06-03 Learn, reversed simile; Summary; q7 model",
+   "summary": "Reversed simile said to make the quality strongest in 'the mushabbah', which in the verse is the morning.",
+   "decision": "fixed",
+   "reason": "Grammatical and customary roles now labelled explicitly: morning is the grammatical mushabbah, the face the grammatical mushabbah bihi and the customary mushabbah, presented as the standard; the purposes paragraph, Summary and q7 model use the same terms.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-014",
+   "severity": "medium",
+   "location": "06-03 Learn, purposes of simile",
+   "summary": "Bayan al-hal glossed vaguely, not distinguished from bayan miqdar al-hal; izhar al-matlub omitted.",
+   "decision": "fixed",
+   "reason": "Bayan al-hal now defined as showing what quality a thing has when the hearer knows the thing but not the quality (with the Talkhis's garment-in-blackness example), with a contrast to measuring degree; added the two purposes serving the mushabbah bihi, including bayan al-ihtimam / izhar al-matlub with the hungry man and the loaf, and noted istitraf so the list is not presented as complete.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-015",
+   "severity": "high",
+   "location": "06-04 Learn, simile 7; observations; Zawzani comparison; worked example steps 4, 6, 7",
+   "summary": "Eyes of wild beasts read as living animals near a long-stayed camp; commentary says hunted game, eyes after death.",
+   "decision": "fixed",
+   "reason": "Replaced the invented narrative with the commentators' reading (hunted gazelles and wild cattle about the camp, eyes compared after death, banded black-and-white stone, unpierced shape), cited to al-Dasuqi's gloss (verified online, vol. 2) and al-Taftazani. Also found that the line is not in the Mu'allaqa (it rhymes in -bi, the Mu'allaqa in -li): it is now labelled as from another ode, and the al-Zawzani comparison moved from similes 2 and 7 to 2 and 8.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-016",
+   "severity": "medium",
+   "location": "06-04 Learn, simile 4",
+   "summary": "Monk's-lamp simile described as having a reversed flavour.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already addresses it: simile 4's analysis now states the direction is the ordinary one (woman likened to the lamp, the standard of light) and that it is not a reversed simile; no further change needed.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-017",
+   "severity": "medium",
+   "location": "06-04 Learn, simile 6; q3; Summary",
+   "summary": "Negations on the woman's neck keyed as the stated ground, making the simile mufassal.",
+   "decision": "fixed",
+   "reason": "Simile 6 analysis now says the negations describe and limit her neck (mu'attal glossed as bare of ornament, which sets her apart from the gazelle) and leave the ground implied, so it is read as mujmal; the q3 item on simile 6 was replaced by simile 8 (mujmal) with an explain note on limiting words; Summary corrected.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-018",
+   "severity": "high",
+   "location": "Lesson 7.1, Learn: the indicator; c1, q3, q6",
+   "summary": "هذا أسد (both terms present) was given as a situational-indicator metaphor, though on the Talkhis's analysis it is a baligh simile.",
+   "decision": "fixed",
+   "reason": "Replaced the situational example with أقبل الأسد said as a brave soldier enters (labelled a course illustration) and added a note that هذا أسد mentions both terms and is a baligh simile; changed c1, q3 (جاء البحر for a learned man) and the q6 model to match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-019",
+   "severity": "medium",
+   "location": "Lesson 7.1, Learn: why majaz; strength and proof",
+   "summary": "Calling a man a lion was said to lend him everything known of lions, and the 'proof' effect read as factual evidence.",
+   "decision": "fixed",
+   "reason": "Strength now says the context selects the conventional trait (courage) and other features do not transfer; 'proof with the claim' is attributed to the rhetoricians as an expressive and persuasive effect, with the note that the same figure can be empty praise of a coward.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-020",
+   "severity": "medium",
+   "location": "Lesson 7.2, Learn: main relations, what it holds",
+   "summary": "أقام في نعمة was presented as haliyya although في for states gives an ordinary abstract reading.",
+   "decision": "fixed",
+   "reason": "Now names the handbooks' standard Qur'anic example by reference only (Qur'an 3:107, mercy taken as Paradise) and explains that أقام في نعمة is ordinarily 'in a state of ease' and counts as haliyya only with an indicator that requires a place.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-021",
+   "severity": "medium",
+   "location": "Lesson 7.2, Learn: what will be; q3; review card",
+   "summary": "طحنت الخبز does not exclude literally grinding bread and skips the flour and dough stages.",
+   "decision": "fixed",
+   "reason": "The main example is now عصرت خمرا of grapes, on the pattern of the handbooks' Qur'anic example (Qur'an 12:36, by reference only). طحنت الخبز is kept only as a flagged weak case that is literal unless the context names grain ground for baking. q3 and the review card now use عصرت خمرا.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-022",
+   "severity": "medium",
+   "location": "Lesson 7.3, Learn: primary/derivative; metaphor in a particle",
+   "summary": "Derivative metaphor was said always to go through a verbal noun, which does not fit the particle example.",
+   "decision": "fixed",
+   "reason": "The derivative-metaphor bullet now separates verbs and derived nouns (which follow the verbal noun) from particles (no morphological derivation; the metaphor follows the likening of the general relations, outcome to purpose, before the particle is used). The particle section says the same, and a Common mistakes entry was added.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-023",
+   "severity": "medium",
+   "location": "Lesson 7.4, Learn: composite metaphor; proverbs; q1, q7",
+   "summary": "Stated as a universal rule that all proverbs are used unchanged, and did not require a non-literal situation before calling a proverb a composite metaphor.",
+   "decision": "fixed",
+   "reason": "Attributed the fixed-form rule to the Talkhis ('proverbs are not altered') as a classical convention for citing transmitted amthal, noted that recorded variants and adaptation in context exist, and added that a proverb is a composite metaphor only when its literal sense is not meant (the quiver proverb said to archers is literal advice). q1, q7 and Common mistakes now match. No page was cited, since none could be verified.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-024",
+   "severity": "medium",
+   "location": "Lesson 7.4, Learn: murashshaha, mujarrada, mutlaqa",
+   "summary": "The three kinds were treated as exclusive, though the Talkhis says tarshih and tajrid can occur together.",
+   "decision": "fixed",
+   "reason": "Added the Talkhis's remark that the two may combine, with Zuhayr ibn Abi Sulma's armed lion with a mane and unpared claws, and a note keeping the indicator apart from the additions. Removed the unsourced 'or words suit both equally' from the mutlaqa definition. Partial: the relative strength of the combined case is not stated; the text sends the student to al-Taftazani, because the ranking could not be verified and the page ChatGPT cited was not checked.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-025",
+   "severity": "medium",
+   "location": "Lesson 7.4, Learn: Kuthayyir's verse غمر الرداء",
+   "summary": "Only the first hemistich was given, the cloak was glossed as generosity without the protective likeness, and the indicator was not separated from ghamr.",
+   "decision": "fixed",
+   "reason": "Gave the full verse with the second hemistich غلقت لضحكته رقاب المال and a gloss; the cloak is borrowed for al-ma'ruf, the favour, because it protects the giver's honour as a cloak protects what it covers; the indicator is the context of the smile at which his wealth is given away, as the commentators explain; ghamr is tajrid. Attributed to the Talkhis and al-Taftazani, with no page cited.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-026",
+   "severity": "high",
+   "location": "Lesson 8.1, Learn: kinaya and majaz, the test; q1, q6, summary, card",
+   "summary": "The test 'literal sense could be true' left out the condition that a concomitant is intended, so plain factual speech would pass as kinaya.",
+   "decision": "fixed",
+   "reason": "The test now has two stages: is a concomitant intended (if not, plain literal speech, with the ash-in-a-yard example), then is the literal sense blocked (majaz) or not (kinaya). The lesson aims, c1 explain, q1 key and explain, q6 model, Common mistakes, Summary and review card now match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-027",
+   "severity": "medium",
+   "location": "Lesson 8.1, Learn: kinaya of a relation; Ziyad al-A'jam's verse",
+   "summary": "Qubba was translated 'dome', suggesting a stone building, and the المروءة/المروّة variant was not noted.",
+   "decision": "fixed",
+   "reason": "Translated qubba as a pavilion, a domed tent of hide or cloth, everywhere (c2, q5, q7, summary, card). Added that the word is also transmitted as المروّة with the hamza softened, telling the student to follow the edition cited rather than normalise; no edition is named because none was verified. The explanation now says the tent's contents are his, so their location assigns the qualities to its occupant.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-028",
+   "severity": "high",
+   "location": "Lesson 8.2, Learn: three significations; c1, q3, q6",
+   "summary": "The house/roof example treated a physical part as tadammun and 'a roof implies walls' as iltizam.",
+   "decision": "fixed",
+   "reason": "Replaced it with the logicians' standard example: الإنسان for 'rational animal' (mutabaqa), 'animal' or 'rational' (tadammun, a part of the concept, not of the object), and the capacity to learn and write (iltizam). Added a note separating the logicians' strict implication from the rhetoricians' customary inference. c1, q3 (which used sun/light), the q6 model and Common mistakes are reworked to match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-029",
+   "severity": "medium",
+   "location": "Lesson 8.2, Worked example step 6, يده بيضاء",
+   "summary": "'His hand is white' was classed as majaz mursal or another figure without any blocking indicator.",
+   "decision": "fixed",
+   "reason": "The contrast now uses لفلان عندي يد بيضاء from lesson 7.2, where 'with me' blocks the bodily hand (majaz mursal), and says a bare يده بيضاء may be literal, conventional praise or kinaya depending on context.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-030",
+   "severity": "medium",
+   "location": "Lesson 8.3, Learn: why the phenomena matter for rhetoric",
+   "summary": "Said both tawriya and complete jinas depend on polysemy, which confuses one word with two senses and two distinct words that sound alike.",
+   "decision": "fixed",
+   "reason": "Now explains that tawriya depends on one word with two senses (عين), while jinas tamm needs only two words that sound alike, which may be distinct words, as Abu Tammam's يحيا and يحيى (lesson 9.3), so one lexical entry is not required.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-031",
+   "severity": "medium",
+   "location": "Lesson 8.4, Learn: four dictionaries, Asas al-balagha",
+   "summary": "The Asas's first-radical arrangement was called an innovation without naming earlier first-radical dictionaries.",
+   "decision": "fixed",
+   "reason": "Removed the priority claim. The text now notes Ibn Faris's Mujmal and Maqayis (first radical, with the following radicals counted from the letter after the first) and al-Raghib's Mufradat as earlier first-radical works, describes the Asas as plain alphabetical through all three radicals, and says the course makes no claim about who first used that order. Haywood is not cited for novelty.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-032",
+   "severity": "medium",
+   "location": "09-01, Learn: Extended antithesis, Abu Dulama line",
+   "summary": "Abu Dulama line headed 'two against two' though three pairs are named.",
+   "decision": "fixed",
+   "reason": "Relabelled 'three against three', the Talkhis's own classification of this line, noted that the Talkhis also counts two-against-two and four-against-four, and labelled the prose example (a course illustration) as two against two.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-033",
+   "severity": "medium",
+   "location": "09-01, Learn: What an antithesis adds, point 1",
+   "summary": "Giving in secret and withholding in public is said to show modesty, which the words do not establish.",
+   "decision": "fixed",
+   "reason": "Point 1 now says the words state the contrast, not the motive; modesty is offered as one possible inference beside fear or calculation, to be named only where context supports it.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-034",
+   "severity": "medium",
+   "location": "09-02, Learn: Tawriya kinds; Summary",
+   "summary": "Tawriya taxonomy stops at three kinds although al-Hashimi lists a fourth (muhayya'a).",
+   "decision": "fixed",
+   "reason": "The lesson now says the Talkhis names two kinds (mujarrada, murashshaha), later writers such as Ibn Hijja and al-Hashimi add more; mubayyana stays taught and muhayya'a is defined (attributed to al-Hashimi) and distinguished from murashshaha/mubayyana, without a new example. Summary updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-035",
+   "severity": "medium",
+   "location": "09-02, Learn: Praise in the form of blame, second form",
+   "summary": "Example فلان كريم غير أنه شجاع does not explain why an exception frame creates the effect.",
+   "decision": "fixed",
+   "reason": "Labelled the example a course illustration on the handbooks' pattern, gave it a context, and explained that 'except that' after praise normally introduces a real restriction, so the hearer expects a flaw and receives a merit: an apparent, not an actual, exception.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-036",
+   "severity": "medium",
+   "location": "09-03, Learn: Complete jinas; pre2; Summary",
+   "summary": "No mumathil/mustawfa distinction; يحيا/يحيى (verb vs name) presented as if one word with two senses.",
+   "decision": "fixed",
+   "reason": "Added the Talkhis's division of complete jinas into mumathil (same class) and mustawfa (different classes), identified Abu Tammam's pair as mustawfa, said complete jinas is not always one word in two senses; pre2 prompt and explanation and the Summary adjusted to match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-037",
+   "severity": "high",
+   "location": "09-03, Learn: Keeping a constraint not required; review card",
+   "summary": "Says a ra' poem requires only the ra', ignoring qafiya obligations (ridf, ta'sis, vowel of the rawiyy).",
+   "decision": "fixed",
+   "reason": "Distinguished rawiyy from qafiya, named ridf, ta'sis and the vowel of the rawiyy as possible obligations of a poem's pattern, restated luzum as only what exceeds the poem's own rhyme pattern, labelled the ra'/mim case a course illustration with that condition, and updated the review card. Not done: printing an actual line from al-Luzumiyyat, which could not be checked against an edition here; the lesson tells the learner to check any poem against the edition.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-038",
+   "severity": "medium",
+   "location": "09-04, Learn: Marking the figures, points 1-2; q6 model; card",
+   "summary": "المتربة / الأتراب called jinas simply on the root, without the annexed status of derivation.",
+   "decision": "fixed",
+   "reason": "Point 1 now explains that the Talkhis annexes jinas al-ishtiqaq to jinas rather than counting it as jinas proper; point 2 names the root t-r-b, the senses (matraba linked to turab, atrab plural of tirb) and the difference in surface form; glossary, q6 model and review card aligned.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-039",
+   "severity": "medium",
+   "location": "10-01, Learn: The single rhyme",
+   "summary": "Rawiyy treated as the whole rhyme and tasri' as any rhyme in both halves.",
+   "decision": "fixed",
+   "reason": "Added three cautions: rawiyy versus qafiya with al-Khalil's definition and ridf; tasri' in the strict sense of the 'arud made to match the darb; and the scope note that exact prosodic analysis belongs to the later course. Qafiya and ridf added to the Arabic-script term list.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-040",
+   "severity": "high",
+   "location": "10-02, Learn: Line 2, knowledge of tomorrow",
+   "summary": "Line printed as وأعلم ما في اليوم with a relative-ma parse, while lesson 5.3 uses وأعلم علم اليوم; variant not flagged.",
+   "decision": "fixed",
+   "reason": "The line now uses the wording the Talkhis cites and lesson 5.3 quotes (وأعلم علم اليوم), with a new parse of 'ilma (object, or absolute object) and of ma in the second half, an instruction to record any other wording in the learner's edition as a variant, and a cross-reference to 5.3's padding note on qablahu. The other wording was not kept as an attested variant because no source for it could be confirmed.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-041",
+   "severity": "medium",
+   "location": "10-02, Learn: Line 3, parse",
+   "summary": "Transliteration tumithu hides the jussive tumit-hu; rhyme kasra of yahrami not explained.",
+   "decision": "fixed",
+   "reason": "Printed مَنْ تُصِبْ تُمِتْهُ with man tusib tumit-hu, explained the shortening of the middle long vowel in the jussive of tumitu (meeting of two unvowelled letters), and said the final kasra of yahrami is added for the rhyme, not an indicative ending.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-042",
+   "severity": "high",
+   "location": "10-03, Learn: Amorium, word order; Common mistakes",
+   "summary": "بيض الصفائح wrongly called a fronted subject; the actual fronting is the predicate في متونهن.",
+   "decision": "fixed",
+   "reason": "Rewrote the word-order note: بيض الصفائح is the subject in its ordinary place, لا سود الصحائف the excluded rival (restriction by la), and inside its predicate sentence في متونهن is fronted before جلاء, with two readings of that fronting; the Common mistakes item corrected to match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-043",
+   "severity": "medium",
+   "location": "10-03, Learn: al-Mutanabbi, jinas of derivation; q6 model",
+   "summary": "'azim/'aza'im transliteration conflates العظائم (ع ظ م) with العزائم (ع ز م).",
+   "decision": "fixed",
+   "reason": "The jinas list now gives each pair in Arabic with its root and line, warns that العزائم (zay) and العظائم (za') are from different roots, the muqabala is listed in Arabic, and the q6 model states the distinction.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-044",
+   "severity": "high",
+   "location": "10-04, Learn: The rule for rhetorical notes, strong example",
+   "summary": "'amin called an implicit metaphor though the word for blindness is present.",
+   "decision": "fixed",
+   "reason": "The strong example is now an explicit derivative metaphor (isti'ara tasrihiyya taba'iyya): the word for blindness is borrowed for ignorance and 'amin derived from it, with the alternative from lesson 10.2 that the usage may be conventional.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-045",
+   "severity": "high",
+   "location": "10-04, Learn: model annotation, parsing; q3",
+   "summary": "Yanalnahu described as jussive rather than built on sukun with nun al-niswa in the place of a jussive.",
+   "decision": "fixed",
+   "reason": "Parsing now states: present verb built on sukun because of nun al-niswa, in the place of a jussive as the answer, the nun its subject (antecedent al-manaya on the reading followed, check the commentary), -hu its object; q3 item updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-046",
+   "severity": "medium",
+   "location": "10-04, Learn: model annotation, third rhetorical note",
+   "summary": "Impossible conditional ascent assigned to kinaya without applying the kinaya test.",
+   "decision": "fixed",
+   "reason": "The note is now hyperbole in a supposition (mubalagha, badi'), with the reason it is not kinaya by the definition of lesson 8.1 and an instruction to name a concomitant if a learner argues for kinaya.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-047",
+   "severity": "medium",
+   "location": "11.1 Learn: the ground rule; q4; Common mistakes; Summary",
+   "summary": "The lesson credited al-Nawawi with modern serial hadith numbers.",
+   "decision": "fixed",
+   "reason": "The ground rule now says al-Nawawi names the collections and gives no serial numbers. The course's numbers are the modern serial numbers of the standard printed editions ('Abd al-Baqi's for Muslim), which differ from the numbering of the Forty, and learners must say which numbering they use. q4, Common mistakes and the Summary now say the same.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-048",
+   "severity": "medium",
+   "location": "11.1 Learn: hadith 6; c2; q7 model",
+   "summary": "baynahuma was called fronted for focus without first being parsed.",
+   "decision": "fixed",
+   "reason": "Added the parse: adverbial predicate, delayed indefinite subject umur, adjective mushtabihat. Fronting is required for a bare indefinite (cross-reference to في الدار رجل in 3.3), but the adjective would allow the other order, so this order is the usual one. The effect is now a plain observation with no purpose read into it, and the c2 item and q7 model were revised. The legal question stays separate.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-049",
+   "severity": "medium",
+   "location": "11.2 Learn: the speaker and his defects",
+   "summary": "Wasil ibn 'Ata' was introduced without his Mu'tazili affiliation.",
+   "decision": "fixed",
+   "reason": "Added that Wasil is remembered as a founding figure of the Mu'tazila, a school Sunni theologians opposed. The anecdote stays as al-Jahiz tells it, and the text now says his skill with words carries no weight for his doctrines. The affiliation is well-established general knowledge and is not tied to a source key.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-050",
+   "severity": "high",
+   "location": "11.3 Learn: marking the oration; Read the source; worked example step 4; q3; q6; Summary; cards",
+   "summary": "The pair fa-a'inuni / fa-qawwimuni was called a perfect muqabala, but help and correct are not opposites.",
+   "decision": "fixed",
+   "reason": "The conditionals are now taught as a tibaq (ahsantu / asa'tu) with parallel answers that are not opposites, so they are not a strict muqabala by the Talkhis definition; any looser use of the term must be labelled. Strict muqabala is kept for the truth/lying and trust/betrayal maxims. q3 gained a category for this case, and the q6 rubric and model, worked example, Summary and cards were corrected. The Summary's 'rhymed prayers', left over from round 1, was also corrected to a repeated pronoun suffix.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-051",
+   "severity": "medium",
+   "location": "11.4 Learn: what to look for, ranking of people",
+   "summary": "The lesson told learners to find restriction, fronting or muqabala that the passage may not contain.",
+   "decision": "fixed",
+   "reason": "The bullet now says the course does not print the sentence and gives no key. Learners parse it first, then mark only what the parse shows (enumeration and ranking order), plus restriction, fronting or muqabala only if found; 'none here' is a fully correct note. The ranking is reported as 'Abd al-Hamid's praise of his profession, not as a ranking the course or Islamic scholarship endorses. The clause parse itself is not given because the course does not print that sentence.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-052",
+   "severity": "medium",
+   "location": "11.4 Learn: the source mark; model clause; q6 model; Common mistakes; Summary",
+   "summary": "A single [A]/[O] end tag hid how far each citation reaches.",
+   "decision": "fixed",
+   "reason": "Marking is now per clause: [A] for the cited sense or definition, [O] for an observed form, [O: inference] for a reasoned effect. One end mark is allowed only when a note makes a single claim. The model clause's ma'ani notes now show mixed tagging, the q6 model marks its generalisation as an inference, and a Common mistakes entry was added.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-053",
+   "severity": "medium",
+   "location": "12.1 Why this matters; Learn: how the theory joined grammar and rhetoric; q7 model and rubric",
+   "summary": "The lesson said grammar judged only correctness and rhetoric only beauty before al-Jurjani.",
+   "decision": "fixed",
+   "reason": "The section now credits earlier attention to meaning (Sibawayh on fronting, lesson 3.3; al-Mubarrad's three hearers, lesson 1.1) and presents al-Jurjani as building these insights into a systematic theory. The q7 model and rubric were revised, and the opening 'almost everything goes back to one man' now reads 'given its systematic form by'.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-054",
+   "severity": "medium",
+   "location": "12.2 Learn: al-Khattabi; q1; q6 model; cards",
+   "summary": "'Added an aspect others had neglected' implied a priority the text had not established.",
+   "decision": "fixed",
+   "reason": "Reworded to 'emphasises', with the claim that most people had overlooked this aspect attributed to al-Khattabi himself; the lesson notes that the course has not tested that priority. q1 now asks which of the four accounts in the lesson emphasises effect on souls, and the q6 model and card follow.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-055",
+   "severity": "medium",
+   "location": "12.2 Learn: al-Jurjani; q2; q6 model; Summary",
+   "summary": "Al-Jurjani's objection to sarfa was reduced to a single consequence.",
+   "decision": "fixed",
+   "reason": "The lesson now names the exclusive sarfa view as his target, as distinct from al-Rummani's sarfa as one aspect among seven. It outlines his reasoning in al-Risala al-shafiya, labelled as the course's paraphrase: the Arabs' astonishment was at the text, and a capacity taken away would move the wonder from the text to the loss. Learners are told to cite the page in their own copy; no page is invented. q2, the q6 model and the Summary were updated. Positions stay attributed, with no verdict from the course.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-056",
+   "severity": "high",
+   "location": "12.3 Learn: twelve claims, second six; q3",
+   "summary": "Claim 7, 'saj' in every clause', was keyed as shown by the text.",
+   "decision": "fixed",
+   "reason": "Claim 7 is now keyed as overclaimed: 'every' is not shown, since the narrator's formula is not a rhymed unit and a rhymed colon is not a syntactic clause. The Learn section and the q3 explanation give the shown version, which lists the rhymed units actually checked. q3 now sets allow_empty because none of the second six is shown as worded.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-057",
+   "severity": "high",
+   "location": "12.4 Learn: analysis under ma'ani; q6 model and rubric",
+   "summary": "The lesson said every command is joined by wa, but tasattar is the answer to a condition and lacks the expected fa.",
+   "decision": "fixed",
+   "reason": "The lesson now lists the wa-joined commands (tib, la tajza', kun, la turi), identifies tasattar as the answer to the condition introduced by wa-in, and adds the third fa-reason of line 5. It states the ordinary rule that a command answering in takes fa and tells learners not to add fa to the quotation. Two analyses are recorded without a verdict: dropping fa as a licence of verse (darura), or an understood answer with tasattar as a fresh command. Learners are told to check other wordings; the q6 model and rubric were corrected.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-058",
+   "severity": "medium",
+   "location": "12.4 Learn: analysis under bayan; c2; q6 model; checking section; worked example",
+   "summary": "The covering metaphor was classified from the cluster of words without parsing each construction.",
+   "decision": "fixed",
+   "reason": "Each construction is now parsed: ghita' in line 4 as a plain noun in the condition, tasattar bi-l-sakha'i, and yughattihi al-sakha'u. Two analyses are given, each with its indicator and what counts as reinforcement: an implicit metaphor in al-sakha' with the verb as indicator (murashshaha only on this reading), or derivative metaphors in the verbs. Learners state which they take and record the other. The 'which is dropped' wording was removed, and the c2 pair, q6 model, checking section and worked example now match.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  },
+  {
+   "id": "ARB301-R2-059",
+   "severity": "high",
+   "location": "12.4 Learn: analysis under badi'; checking the unseen analysis; worked example step 5",
+   "summary": "Showing humiliation and the enemies' gloating were called an implicit tibaq, but they are not opposites.",
+   "decision": "fixed",
+   "reason": "The tibaq is withdrawn. The pair is now described as cause and consequence, made explicit by the fa of fa-inna, and 'no tibaq in these lines' is given as the correct note. The checking section lists it under 'rejected on checking', with the reason that labelling it an inference cannot supply an absent opposition. The worked example's list of the learner's own judgements was updated.",
+   "commit": "0e77496be7685244d40eabb8b989d818422b503a"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

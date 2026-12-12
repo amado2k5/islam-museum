@@ -86,13 +86,24 @@ export const luma = (c: V3): F => dot(c, vec3(0.2126, 0.7152, 0.0722));
  * from one rock to the next and onto the ground between them), `up` how far the surface faces the sky.
  */
 export function reefGrowth(stone: V3, p: V3, up: F): V3 {
+  // Reef rock is almost never bare (the reef's reference board, R4 and R5: docs/gaming/dive/reference-board-reef-2026-12-09.md):
+  // olive turf and golden-brown leafy algae cover the faces that look up to the light, pink and mauve coralline crust
+  // the shaded and downward ones, and bare limestone shows only in small patches between them.
   const light = luma(stone);
   const crust = smoothstep(0.02, 0.3, mx_fractal_noise_float(p.mul(0.58).add(vec3(7.1, 0, 3.3)), 3, 2, 0.5));
   const violet = smoothstep(0.1, 0.5, mx_noise_float(p.mul(0.21).add(vec3(1.3, 4.4, 9.2))));
   const coralline = mix(vec3(1.25, 0.62, 0.72), vec3(0.84, 0.56, 1.0), violet).mul(light).mul(1.15);
-  const turf = smoothstep(0.05, 0.45, mx_noise_float(p.mul(1.9).add(vec3(3.7, 8.8, 1.1)))).mul(smoothstep(0.3, 0.8, up));
-  const crusted = mix(stone, coralline, crust.mul(0.46));
-  return mix(crusted, vec3(0.3, 0.34, 0.13).mul(light.mul(1.5).add(0.1)), turf.mul(0.42));
+  const shaded = smoothstep(0.6, -0.2, up);
+  // (a wall that stands upright is lit from above too, and carries turf, thinner than a ledge)
+  const lit = smoothstep(-0.6, 0.5, up);
+  const bare = smoothstep(0.25, 0.55, mx_noise_float(p.mul(0.9).add(vec3(5.5, 2.2, 8.1))));
+  const turf = smoothstep(-0.45, 0.25, mx_noise_float(p.mul(1.9).add(vec3(3.7, 8.8, 1.1)))).mul(lit).mul(float(1).sub(bare.mul(0.7)));
+  const leafy = smoothstep(0.15, 0.5, mx_fractal_noise_float(p.mul(3.1).add(vec3(9.4, 1.7, 6.2)), 2, 2, 0.5)).mul(lit);
+  const crusted = mix(stone, coralline, crust.mul(mix(float(0.42), float(0.78), shaded)).mul(float(1).sub(bare.mul(0.6))));
+  // (turf is a fur: its tone flickers at the scale of a finger)
+  const fur = mx_noise_float(p.mul(14)).mul(0.22).add(1);
+  const algae = mix(vec3(0.32, 0.36, 0.12), vec3(0.52, 0.37, 0.12), leafy).mul(light.mul(1.7).add(0.12)).mul(fur);
+  return mix(crusted, algae, turf.mul(0.85));
 }
 
 export type { THREE };

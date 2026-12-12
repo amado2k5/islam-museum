@@ -1,0 +1,80 @@
+id: figure/quran-hikma-named
+class: figure
+label:
+  ar: «الحكمة» في المصحف
+  en: The exact form “al-hikma” in the mushaf
+  ur: مصحف میں «الحكمة»
+  fr: La forme exacte « al-hikma » dans le mushaf
+  es: La forma exacta «al-hikma» en el mushaf
+  tr: Muşaftaki tam “al-hikma” biçimi
+  id: Bentuk persis “al-hikma” dalam mushaf
+summary:
+  ar: ١٨ مرة يرد فيها اللفظ المحدد «الحكمة» في المصحف — تعداد المتحف على النص المجمد من تنزيل الإملائي،
+    باللفظ مفردًا أو متصلًا بحروف وصل محددة هي الواو والفاء والباء والكاف وتراكيبها، لا بكل مشتقات الجذر؛
+    والمفرد منه ٥.
+  en: 18 times the exact form “al-hikma” occurs in the mushaf — the museum’s enumeration over the frozen
+    Tanzil simple-clean text, counting the standalone word and the same form with defined attached particles
+    (wa-, fa-, bi-, ka- and their combinations), not every derivative of the root; 5 are standalone.
+  ur: مصحف میں لفظ «الحكمة» کی مقررہ صورت ١٨ بار آئی ہے — تنزیل کے منجمد سادہ متن پر عجائب گھر کی شمار،
+    تنہا لفظ اور محدود ملحق حروف و، ف، ب، ک اور ان کے مرکبات کے ساتھ، نہ کہ جذر کی تمام مشتقات؛ ان میں
+    سے ٥ تنہا ہیں۔
+  fr: 18 fois, la forme exacte « al-hikma » apparaît dans le mushaf — dénombrement du musée sur le texte
+    Tanzil simple-clean gelé, comptant le mot isolé et la même forme avec des particules attachées définies
+    (wa-, fa-, bi-, ka- et leurs combinaisons), non tout dérivé de la racine ; 5 sont isolées.
+  es: 18 veces aparece la forma exacta «al-hikma» en el mushaf — enumeración del museo sobre el texto
+    Tanzil simple-clean congelado, contando la palabra aislada y la misma forma con partículas unidas
+    definidas (wa-, fa-, bi-, ka- y sus combinaciones), no todo derivado de la raíz; 5 son aisladas.
+  tr: Tam “al-hikma” biçimi mushafta 18 kez geçer — dondurulmuş Tanzil simple-clean metni üzerinde müzenin
+    sayımı; yalın sözcük ve aynı biçim tanımlı bitişik edatlarla (ve-, fe-, bi-, ke- ve birleşimleri)
+    sayıldı, kökün her türevi değil; 5 tanesi tek başınadır.
+  id: Bentuk persis “al-hikma” muncul 18 kali dalam mushaf — enumerasi museum atas teks Tanzil simple-clean
+    yang dibekukan, menghitung kata tunggal dan bentuk yang sama dengan partikel terikat yang ditentukan
+    (wa-, fa-, bi-, ka- dan gabungannya), bukan setiap turunan akar; 5 berdiri sendiri.
+unit:
+  ar: مرة
+  en: times
+  ur: بار
+  fr: fois
+  es: veces
+  tr: kez
+  id: kali
+nature: enumeration
+counted:
+  label:
+    ar: موارد اللفظ المحدد «الحكمة»
+    en: occurrences of the exact form “al-hikma”
+    ur: لفظ «الحكمة» کی مقررہ صورت کے مواقع
+    fr: occurrences de la forme exacte « al-hikma »
+    es: apariciones de la forma exacta «al-hikma»
+    tr: tam “al-hikma” biçiminin geçtiği yerler
+    id: kemunculan bentuk persis “al-hikma”
+  about:
+  - concept/mushaf
+tags:
+- numbers-browser
+- numbers-quran-text
+sources:
+- source/tanzil-quran
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch18-2026-12-10
+  source: numbers lane batch 18 (docs/plan/98-numbers-browser.md); exact-form counts reproduced programmatically
+    against the frozen Tanzil simple-clean text
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 18
+variants:
+- value: 5
+  note:
+    ar: المواضع المفردة فقط، بلا حروف وصل متصلة
+    en: standalone occurrences only, without attached particles
+    ur: صرف تنہا مواقع، ملحق حروف کے بغیر
+    fr: occurrences isolées seulement, sans particules attachées
+    es: apariciones aisladas solamente, sin partículas unidas
+    tr: yalnızca tek başına geçen kullanımlar, bitişik edatlar olmadan
+    id: hanya kemunculan tunggal, tanpa partikel terikat
+  sources:
+  - source/tanzil-quran

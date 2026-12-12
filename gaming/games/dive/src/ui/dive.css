@@ -426,7 +426,8 @@ body {
 .help a:focus-visible,
 .help button:focus-visible,
 .plaque a:focus-visible,
-.plaque button:focus-visible {
+.plaque button:focus-visible,
+.touch-button:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
@@ -439,6 +440,8 @@ body {
   max-block-size: min(72vh, 40rem);
   overflow: auto;
   padding: 1rem 1.15rem 0.9rem;
+  /* the close control is in the physical top-right corner in every language */
+  padding-right: 3.35rem;
   color: var(--ink);
   background: var(--card);
   border: 1px solid var(--line);
@@ -448,6 +451,27 @@ body {
 }
 .plaque[hidden] {
   display: none;
+}
+.plaque-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 1;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  padding: 0;
+  font: inherit;
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.plaque-close:hover {
+  color: var(--gold);
+  border-color: var(--gold);
 }
 .plaque-kicker {
   margin: 0 0 0.2rem;
@@ -526,6 +550,108 @@ body {
   border: 1px solid var(--line);
   border-radius: 999px;
   cursor: pointer;
+}
+
+/* ---- the touch controls: a stick in the lower left, the vertical buttons in the lower right. Their sides are
+   physical, not the writing's: a hand is asked for the same side in every language. */
+.hud > .touch-controls {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.touch-stick,
+.touch-flight,
+.touch-button {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.touch-stick {
+  position: absolute;
+  left: max(1rem, env(safe-area-inset-left));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  width: clamp(6.5rem, 24vmin, 8.5rem);
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(160 214 232 / 0.12) 0 34%, rgb(6 26 38 / 0.58) 35% 100%);
+  box-shadow: inset 0 0 0 1px rgb(4 20 31 / 0.5), 0 0.2rem 1rem rgb(0 0 0 / 0.22);
+  opacity: 0.84;
+  pointer-events: auto;
+}
+.touch-stick.held {
+  border-color: var(--gold);
+  opacity: 0.96;
+}
+.touch-stick-thumb {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 42%;
+  aspect-ratio: 1;
+  border: 1px solid rgb(255 255 255 / 0.34);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, rgb(234 246 251 / 0.5), rgb(65 135 165 / 0.58) 58%, rgb(12 54 75 / 0.78));
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.touch-flight {
+  position: absolute;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  grid-template-rows: repeat(2, auto);
+  gap: 0.55rem;
+  pointer-events: none;
+}
+.touch-button {
+  width: 3.25rem;
+  height: 3.25rem;
+  padding: 0;
+  font: inherit;
+  font-size: 1.15rem;
+  line-height: 1;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  box-shadow: 0 0.2rem 1rem rgb(0 0 0 / 0.22);
+  opacity: 0.88;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.touch-boost {
+  grid-column: 1;
+  grid-row: 2;
+  color: var(--gold);
+  font-size: 1.5rem;
+}
+.touch-up {
+  grid-column: 2;
+  grid-row: 1;
+}
+.touch-down {
+  grid-column: 2;
+  grid-row: 2;
+}
+.touch-button.held,
+.touch-button:active {
+  border-color: var(--gold);
+  background: rgb(26 76 101 / 0.86);
+  opacity: 1;
+}
+/* the radar and an open plaque keep their corner, above the stick rather than beneath it */
+.hud.with-touch .radar,
+.hud.with-touch .plaque {
+  inset-block-end: calc(max(1rem, env(safe-area-inset-bottom)) + clamp(6.5rem, 24vmin, 8.5rem) + 0.75rem);
+}
+.hud.with-touch .plaque {
+  max-block-size: min(52vh, 34rem);
 }
 
 /* Arabic and Urdu are set in a plain reading hand, never whatever ornamental face a system falls back to */
@@ -704,4 +830,44 @@ body {
   .boot-bar {
     transition: none;
   }
+}
+/* the radar, bottom left: a chart of its own, drawn on a canvas; it sits under the plaque when one is open */
+.radar {
+  position: absolute;
+  inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  inset-inline-start: max(1rem, env(safe-area-inset-left));
+  z-index: 1;
+  inline-size: 132px;
+  block-size: 132px;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 4px rgb(0 0 0 / 0.45));
+}
+.radar[hidden] {
+  display: none;
+}
+.radar canvas {
+  display: block;
+}
+.gfx-shows {
+  margin-block-start: 0.6rem;
+  padding-block-start: 0.6rem;
+  border-block-start: 1px solid var(--line);
+}
+.gfx-show {
+  justify-content: flex-start;
+}
+.gfx-box {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin: 0;
+  accent-color: var(--gold);
+}
+.gfx-box:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+/* an open plaque stands over the radar, which is under it in the same corner */
+.hud .plaque {
+  z-index: 2;
 }

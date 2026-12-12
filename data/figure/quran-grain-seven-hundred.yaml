@@ -1,0 +1,82 @@
+id: figure/quran-grain-seven-hundred
+class: figure
+label:
+  ar: سنابل الحبة السبع في المثل
+  en: The seven ears of the grain in the parable
+  ur: مثل میں دانے کی سات بالیں
+  fr: Les sept épis du grain dans la parabole
+  es: Las siete espigas del grano en la parábola
+  tr: Meseldeki danenin yedi başağı
+  id: Tujuh tangkai daripada sebutir benih dalam perumpamaan
+summary:
+  ar: 'مثل الذين ينفقون أموالهم في سبيل الله كمثل حبة أنبتت سبع سنابل في كل سنبلة مائة حبة، نص البقرة ٢٦١ — حبة واحدة فسبع سنابل فمائة حبة في كل سنبلة: سبعمائة حبة من حبة، والله يضاعف لمن يشاء.'
+  en: 'The likeness of those who spend their wealth in God''s way is a grain that grows seven ears, in each ear a hundred grains, al-Baqara 261 states — one grain, then seven ears, then a hundred grains in each ear: seven hundred grains from one, and God multiplies for whom He wills.'
+  ur: 'اللہ کے راستے میں اپنا مال خرچ کرنے والوں کی مثل اس دانے جیسی ہے جو سات بالیں اگائے، ہر بال میں سو دانے، البقرہ 261 کا نص — ایک دانا، پھر سات بالیں، پھر ہر بال میں سو دانے: ایک سے سات سو دانے، اور اللہ جسے چاہے بڑھا دے۔'
+  fr: 'Ceux qui dépensent leurs biens dans le chemin de Dieu ressemblent à un grain qui produit sept épis portant chacun cent grains, stipule al-Baqara 261 — un grain, puis sept épis, puis cent grains dans chaque épi : sept cents grains d''un seul, et Dieu multiplie pour qui Il veut.'
+  es: 'Quienes gastan su riqueza en el camino de Dios son como un grano que produce siete espigas con cien granos en cada una, establece al-Baqara 261 — un grano, luego siete espigas, luego cien granos en cada espiga: setecientos granos de uno, y Dios multiplica a quien Él quiere.'
+  tr: 'Allah yolunda mallarını harcayanların örneği, Bakara 261''de belirtildiği gibi, her başağında yüz dane bulunan yedi başak veren bir danedir — bir dane, sonra yedi başak, sonra her başakta yüz dane: birden yedi yüz dane; Allah dilediğine katlar.'
+  id: 'Perumpamaan orang yang membelanjakan hartanya di jalan Allah ialah sebutir benih yang menumbuhkan tujuh tangkai, setiap tangkai mengandungi seratus biji, nass al-Baqarah 261 — sebiji benih, kemudian tujuh tangkai, kemudian seratus biji dalam setiap tangkai: tujuh ratus biji daripada satu, dan Allah melipatgandakan bagi sesiapa yang dikehendaki-Nya.'
+unit:
+  ar: حبات
+  en: grains
+  ur: دانے
+  fr: grains
+  es: granos
+  tr: dane
+  id: biji
+nature: exact
+counted:
+  label:
+    ar: حصاد الحبة الواحدة في المثل
+    en: the yield of the single grain in the parable
+    ur: مثل میں ایک دانے کی پیداوار
+    fr: le rendement du grain unique dans la parabole
+    es: el rendimiento del grano único en la parábola
+    tr: meseldeki tek danenin verimi
+    id: hasil sebiji benih dalam perumpamaan
+  about:
+  - passage/quran-2-261
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch24-2026-12-10
+  source: numbers lane batch 24; stated Qur'anic numbers verified directly against the frozen Tanzil simple-clean text on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 700
+variants:
+- value: 7
+  unit:
+    ar: سنابل
+    en: ears
+    ur: بالیں
+    fr: épis
+    es: espigas
+    tr: başak
+    id: tangkai
+  note:
+    ar: سبع سنابل في النص
+    en: the seven ears in the text
+    ur: نص میں سات بالیں
+    fr: les sept épis dans le texte
+    es: las siete espigas en el texto
+    tr: nassdaki yedi başak
+    id: tujuh tangkai dalam nass
+  sources: *id001
+- value: 100
+  note:
+    ar: مائة حبة في كل سنبلة في النص
+    en: the hundred grains in each ear in the text
+    ur: نص میں ہر بال میں سو دانے
+    fr: les cent grains par épi dans le texte
+    es: los cien granos por espiga en el texto
+    tr: nassda her başaktaki yüz dane
+    id: seratus biji setiap tangkai dalam nass
+  sources: *id001

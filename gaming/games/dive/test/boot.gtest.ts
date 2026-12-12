@@ -34,3 +34,85 @@ describe("the loading screen's account of a start", () => {
     }
   });
 });
+
+// ---- the fifth outside review (9 December 2026): a true last word, failed files said, a start that can be stopped,
+// a kept place that is checked, and the turtle's skin painted in pieces
+import { BootProgress, Stopped } from "../src/ui/boot";
+import { store } from "../src/ui/graphics";
+import { turtleSkin, turtleSkinGently } from "../src/view/life/turtle";
+
+function fakeElements() {
+  const attrs: Record<string, string> = {};
+  const box = (): { textContent: string; style: Record<string, string> } => ({ textContent: "", style: {} });
+  const meter = { ...box(), setAttribute: (k: string, v: string) => (attrs[k] = v) };
+  return { el: { text: box(), bar: box(), meter, step: box() }, attrs };
+}
+
+function withPage<T>(run: () => Promise<T>): Promise<T> {
+  const g = globalThis as Record<string, unknown>;
+  const saved = { document: g.document, requestAnimationFrame: g.requestAnimationFrame, sessionStorage: g.sessionStorage };
+  const kept = new Map<string, string>();
+  g.document = { hidden: false, addEventListener: () => {}, removeEventListener: () => {} };
+  g.requestAnimationFrame = (f: () => void) => setTimeout(f, 0);
+  g.sessionStorage = { getItem: (k: string) => kept.get(k) ?? null, setItem: (k: string, v: string) => void kept.set(k, v), removeItem: (k: string) => void kept.delete(k) };
+  return run().finally(() => Object.assign(g, saved));
+}
+
+describe("the loading screen after the fifth outside review", () => {
+  it("ends at 100% in what is seen and in what is read aloud alike", () =>
+    withPage(async () => {
+      const { el, attrs } = fakeElements();
+      const p = new BootProgress(el as never, { load_step: "Step {step} of {steps} · about {pct}% ready" }, () => ({ done: 0, asked: 0 }));
+      await p.step("load_life");
+      p.done();
+      expect(el.step.textContent).toContain("100%");
+      expect(attrs["aria-valuenow"]).toBe("100");
+      expect(attrs["aria-valuetext"]).toBe(el.step.textContent);
+    }));
+
+  it("says how many files could not be fetched, and does not count them as come", () =>
+    withPage(async () => {
+      const { el } = fakeElements();
+      const files = { done: 0, asked: 0, failed: 0 };
+      const p = new BootProgress(el as never, { load_files: "{done} of {total} files", load_failed: "{n} could not be fetched" }, () => files);
+      await p.step("load_court");
+      Object.assign(files, { asked: 10, done: 10, failed: 2 });
+      await p.pause();
+      await new Promise((r) => setTimeout(r, 120));
+      await p.pause();
+      expect(el.step.textContent).toContain("8 of 10 files");
+      expect(el.step.textContent).toContain("2 could not be fetched");
+    }));
+
+  it("goes no further once stopped: the next step or pause throws Stopped", () =>
+    withPage(async () => {
+      const { el } = fakeElements();
+      const p = new BootProgress(el as never, {}, () => ({ done: 0, asked: 0 }));
+      await p.step("load_map");
+      p.stop("lost");
+      await expect(p.pause()).rejects.toBeInstanceOf(Stopped);
+      await expect(p.step("load_sea")).rejects.toBeInstanceOf(Stopped);
+      expect(p.isStopped).toBe(true);
+    }));
+
+  it("keeps a place only when it is numbers, and gives it back only for the same world, as often as asked", () =>
+    withPage(async () => {
+      expect(store.leave({ x: NaN, y: 0, z: 0, yaw: 0, pitch: 0 }, "w1")).toBe(false);
+      expect(store.resume("w1")).toBeUndefined();
+      expect(store.leave({ x: 1, y: -2, z: 3, yaw: 0.5, pitch: 0.1 }, "w1")).toBe(true);
+      expect(store.resume("w1")).toEqual({ x: 1, y: -2, z: 3, yaw: 0.5, pitch: 0.1 });
+      // (reading it no longer forgets it)
+      expect(store.resume("w1")).toBeDefined();
+      expect(store.resume("w2")).toBeUndefined();
+    }));
+
+  it("paints the turtle's skin in pieces to the same bytes as in one piece", async () => {
+    const whole = turtleSkin(7, 64);
+    let pauses = 0;
+    const pieces = await turtleSkinGently(7, 64, async () => void pauses++, 0);
+    expect(pauses).toBeGreaterThan(0);
+    const bytes = (t: { image: { data: Uint8Array } }) => Buffer.from(t.image.data).toString("base64");
+    expect(bytes(pieces.map as never)).toBe(bytes(whole.map as never));
+    expect(bytes(pieces.relief as never)).toBe(bytes(whole.relief as never));
+  });
+});

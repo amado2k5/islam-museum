@@ -1,0 +1,37 @@
+id: source/gastat-services-statistics-2024
+class: source
+kind: reference_data
+type: report
+label:
+  ar: إحصاءات الخدمات ٢٠٢٤ — الهيئة العامة للإحصاء
+  en: Services Statistics Publication 2024 — General Authority for Statistics
+  ur: خدمات کی شماریات ۲۰۲۴ — جنرل اتھارٹی برائے شماریات
+  fr: Publication des statistiques des services 2024 — Autorité générale des statistiques
+  es: Publicación de estadísticas de servicios 2024 — Autoridad General de Estadísticas
+  tr: Hizmet İstatistikleri Yayını 2024 — Genel İstatistik Kurumu
+  id: Penerbitan Perangkaan Perkhidmatan 2024 — Pihak Berkuasa Perangkaan Am
+summary:
+  ar: النشرة السنوية الرسمية السعودية لحصر الخدمات المتاحة في مناطق المملكة ومحافظاتها لعام ٢٠٢٤م، وتعتمد السجلات الإدارية للجهات المالكة للبيانات، ومن مؤشراتها عدد الجوامع والمساجد.
+  en: Saudi Arabia's official annual publication enumerating available services across the Kingdom's regions and governorates for 2024, based on the administrative records of the data-owning entities; among its indicators is the number of mosques and grand mosques.
+  ur: ۲۰۲۴ء کے لیے مملکت کے علاقوں اور اضلاع میں دستیاب خدمات کا سعودی سرکاری سالانہ شماریاتی حصر، جو متعلقہ اداروں کے انتظامی ریکارڈ پر مبنی ہے؛ اس کے اشاریوں میں جامع اور مساجد کی تعداد بھی شامل ہے۔
+  fr: Publication annuelle officielle saoudienne recensant les services disponibles dans les régions et gouvernorats du Royaume pour 2024, fondée sur les registres administratifs des entités détentrices des données ; l'un de ses indicateurs est le nombre de mosquées et grandes mosquées.
+  es: Publicación anual oficial saudí que enumera los servicios disponibles en las regiones y gobernaciones del Reino para 2024, basada en los registros administrativos de las entidades propietarias de los datos; entre sus indicadores figura el número de mezquitas y grandes mezquitas.
+  tr: Suudi Arabistan'ın 2024 yılına ait bölgelerdeki ve illerdeki hizmetleri sayan resmî yıllık yayını; veri sahibi kurumların idari kayıtlarına dayanır ve göstergeleri arasında cami ve ulu cami sayısı da vardır.
+  id: Penerbitan tahunan rasmi Arab Saudi yang menyenaraikan perkhidmatan tersedia di rantau dan daerah Kerajaan bagi 2024, berdasarkan rekod pentadbiran entiti pemilik data; antara penunjuknya ialah bilangan masjid dan masjid jamek.
+title: Services Statistics Publication 2024
+publisher: General Authority for Statistics, Kingdom of Saudi Arabia
+URL: https://www.stats.gov.sa/documents/20117/2435281/__Services+Statistics+2024+En.pdf/6046dff8-3898-d85d-83c1-51f0c748c09d
+language: en
+reliability_note: 'Official GASTAT publication. The English PDF was downloaded and text-extracted on 10 December 2026; the key-indicators passage reads verbatim: the number of mosques and grand mosques reached 78,094 for 2024. The publication''s methodology is administrative records of the data-owning entities.'
+open_access: true
+sources:
+- source/gastat-services-statistics-2024
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch25-2026-12-10
+  source: numbers lane batch 25; SIMAS statistics page fetched directly and GASTAT Services Statistics PDFs downloaded and text-extracted on 10 December 2026
+status:
+  review: published
+  generated_by: Devin (SWE-2.1 Medium)

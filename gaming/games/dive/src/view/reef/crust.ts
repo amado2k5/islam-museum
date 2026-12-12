@@ -319,7 +319,7 @@ export class Crust {
   }
   /** The same as `fill`, the same squares in the same order, with a pause whenever a slice of the page's time is
    * spent: the page's thread is given back between them, so the loading screen can move (ui/boot.ts). */
-  async fillGently(x: number, z: number, pause: () => Promise<void>, slice = 50): Promise<void> {
+  async fillGently(x: number, z: number, pause: () => Promise<void>, slice = 12): Promise<void> {
     this.take();
     let t0 = performance.now();
     for (let i = 0; i < 600 && this.update(x, z, true); i++) {

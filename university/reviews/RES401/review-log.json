@@ -1,0 +1,1382 @@
+{
+ "course": "RES401",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 432,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T21:50:00Z",
+  "chat_ended": "2026-12-10T23:40:00Z",
+  "model": null,
+  "note": "Two rounds in one ChatGPT chat. Round 1 produced 93 findings across the specification and all modules, with closer coverage of early lessons and targeted coverage later; round 2 produced 47 additional findings for lessons 3.4-12.4 after ChatGPT disclosed incomplete line-by-line coverage. Times are approximate, reconstructed from the saved review artifacts because the interface does not expose machine-readable timestamps; model not shown in the interface.",
+  "review_file": "reviews/RES401/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/RES401/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 38,
+   "medium": 98,
+   "low": 4
+  },
+  "total": 140,
+  "by_decision": {
+   "fixed": 140,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "partial_fixes": [
+  "RES401-001",
+  "RES401-002",
+  "RES401-003",
+  "RES401-007",
+  "RES401-012",
+  "RES401-034",
+  "RES401-046",
+  "RES401-051",
+  "RES401-057",
+  "RES401-061",
+  "RES401-063",
+  "RES401-065",
+  "RES401-073",
+  "RES401-074",
+  "RES401-081",
+  "RES401-R2-003",
+  "RES401-R2-041"
+ ],
+ "revision_commits": [
+  "401048205e6bb98dd180796225dd9b42bf7a91e6",
+  "da44b5825716594c6141e79d2fe5772f32af6696",
+  "72c8530cabdd0b70affa42901f8c81af3a901376"
+ ],
+ "data_side_issues": [],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale. Lesson prose, examples, exercises, answer keys, model answers or review cards changed across all 48 English lessons; all translations therefore need structural review and updating, not only wording updates."
+ },
+ "issues": [
+  {
+   "id": "RES401-001",
+   "severity": "high",
+   "location": "Course specification; all modules",
+   "summary": "The specification promises actual primary passages and document reproductions, but the PDF repeatedly uses composed substitutes (1.2, 4.2, 7.1–7.3, 10.4). In particular it promises three matched Ibn Khallikan/al-Dhahabi entries and a published papyrus, Geni...",
+   "decision": "fixed",
+   "reason": "Fixed in part. The specification and lessons no longer represent the exercises as published primary objects or passages; the papyrus, Geniza-style letter, deed, coin and paired biographical entries are explicitly synthetic training pieces. Where verified identifiers and exact reproductions could not be supplied without invention, the claim itself was removed or bounded rather than replaced by an invented citation.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-002",
+   "severity": "high",
+   "location": "Course specification; all modules",
+   "summary": "Many inline references are only author-level tags, even where exact wording, a specific scholarly opinion or a historical detail is taught. This defeats the course's own page-level traceability rule (9.1).",
+   "decision": "fixed",
+   "reason": "Fixed in part. Claim-level attribution and dependence language were tightened across the course, and several incorrect or misleading citations were corrected. Comprehensive edition-and-page citation for every instructional claim could not be verified within the review, so unsupported precision was softened rather than invented.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-003",
+   "severity": "medium",
+   "location": "Course specification; 8.1–8.4, 12.1",
+   "summary": "Several designated readings require purchase or library access; a learner without institutional access cannot reliably fulfil the primary-source work or twelve-item protocol requirement.",
+   "decision": "fixed",
+   "reason": "Fixed in part. Access and substitution must now be documented honestly, but a complete verified open-access packet could not be supplied without unverifiable links or edition claims.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-004",
+   "severity": "medium",
+   "location": "Course specification; 9.2–9.3, 11.1",
+   "summary": "Scope says no counting or computation but the course requires counts, percentages, group attributes and a question asking how often commodities and ports occur.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-005",
+   "severity": "medium",
+   "location": "All modules; especially 8.2, 11.2–12.4",
+   "summary": "The PDF provides many rigid answer keys and model responses, but the final protocol is open-ended and multiple evidence-based decisions can be valid. The supplied text does not demonstrate how alternative valid designs are recognised or how learners receive...",
+   "decision": "fixed",
+   "reason": "Fixed. The assessment language now recognises multiple evidence-based designs when criteria, records and consequences are explicit.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-006",
+   "severity": "medium",
+   "location": "All modules; especially 9.1 and 11.3",
+   "summary": "AI-authored source summaries are used as the basis for research but the course does not demonstrate a specific AI-source verification routine within the inspected lessons. This is particularly important when exercises use invented references.",
+   "decision": "fixed",
+   "reason": "Fixed. The example is now explicitly labelled as composed or fictional at the point of use, and its results are bounded so it cannot be mistaken for evidence about a real person, object or event.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-007",
+   "severity": "high",
+   "location": "1.1–1.4; 8.4 (first referenced lesson PDF pp. 22–31)",
+   "summary": "Al-Tabari's and al-Khatib's death dates are repeatedly called dates of writing and used as exact elapsed transmission distances, whereas 1.3 correctly acknowledges they are upper bounds. Al-Tabari's chronicle reaches 302 AH, not the date of his death in 310...",
+   "decision": "fixed",
+   "reason": "Fixed in part. Death dates are now treated as upper bounds where composition dates are not established, elapsed-distance wording was corrected, and the distinction between event, transmission, compilation and surviving witness is stated. Exact composition ranges were not invented.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-008",
+   "severity": "low",
+   "location": "1.1, 1.2 (first referenced lesson PDF pp. 22–31)",
+   "summary": "The course uses 145/762 as shorthand even when describing the entire Hijri year, which overlaps 763. This is a calendar precision issue, not an error in the April starting month.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-009",
+   "severity": "medium",
+   "location": "1.1, 1.3 (first referenced lesson PDF pp. 22–31)",
+   "summary": "Al-Ya'qubi's ability to see a standing city is turned into proof that he personally saw its features; even the answer claims gate names could be read off the city. Presence, date and personal observation are distinct.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-010",
+   "severity": "high",
+   "location": "1.1–1.4; 2.1–2.3 (first referenced lesson PDF pp. 22–31)",
+   "summary": "The assertion that no stone or document of the time was found, and that every claim about Baghdad rests solely on texts, expands an initial statement about the absence of exposed Round City walls. Coins of Madinat al-Salam and other material evidence are re...",
+   "decision": "fixed",
+   "reason": "Fixed. The Baghdad discussion now limits the absence claim to the selected packet and the exposed Round City fabric, and no longer denies the relevance of coins or other material evidence for early Baghdad.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-011",
+   "severity": "medium",
+   "location": "1.1–1.4 (first referenced lesson PDF pp. 22–31)",
+   "summary": "The phrase that al-Khatib 'repeats' or 'reuses' al-Ya'qubi's plan presupposes dependence, while 1.3 and 1.4 later say it is not checked.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-012",
+   "severity": "medium",
+   "location": "1.1, 1.3, 1.4 (first referenced lesson PDF pp. 22–31)",
+   "summary": "The astrologers' report is repeatedly routed through HIS201 rather than a primary locator. Pingree gives al-Ya'qubi, Buldan p. 228 and also al-Biruni, making the single-attestation label safe only within the chosen packet.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-013",
+   "severity": "medium",
+   "location": "1.1 (first referenced lesson PDF pp. 22–31)",
+   "summary": "The sentence interpreting Qur'an 49:6 as imposing a duty to verify news states a religious obligation in the course's voice. It is not a verbatim verse rendering, but sits close to the reference-only and no-ruling boundary.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected wording is now attributed to its scholar or tradition and bounded so the museum does not issue a religious ruling or authoritative interpretation.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-014",
+   "severity": "high",
+   "location": "1.2; 1.3 pre1; 3.4 (first referenced lesson PDF pp. 32–40)",
+   "summary": "Sharing a nearest transmitter does not automatically reduce two reports to one original witness. A common intermediary can transmit genuinely distinct earlier testimony; conversely different immediate transmitters can derive from one source.",
+   "decision": "fixed",
+   "reason": "Fixed. Shared transmitters are now treated as possible dependence or common transmission, not as proof that two reports reduce to one original witness; separate attestation and independence are assessed distinctly.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-015",
+   "severity": "medium",
+   "location": "1.2 (first referenced lesson PDF pp. 32–40)",
+   "summary": "Haddathani and haddathana are taught as first-link versus further-back formulas; their distinction is singular versus plural recipient, not chain position.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected chain discussion now distinguishes named transmitters, anonymous but structurally present links, omitted links, attribution claims and what transmission evidence cannot prove.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-016",
+   "severity": "medium",
+   "location": "1.2 (first referenced lesson PDF pp. 32–40)",
+   "summary": "In the composed granary example, the label exercise marks 'from his father' solely as formula and the model treats the father as wholly unnamed; the patronymic Mas'ada b. Yazid supplies an apparent given name, although full identity remains uncertain.",
+   "decision": "fixed",
+   "reason": "Fixed. The example is now explicitly labelled as composed or fictional at the point of use, and its results are bounded so it cannot be mistaken for evidence about a real person, object or event.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-017",
+   "severity": "medium",
+   "location": "1.2 (first referenced lesson PDF pp. 32–40)",
+   "summary": "The first granary report says the governor ordered building in spring; the third says it was built in autumn. The model declares a season contradiction without testing whether order and construction could be different stages.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-018",
+   "severity": "medium",
+   "location": "1.3 (first referenced lesson PDF pp. 41–49)",
+   "summary": "The q3 claim that distance counts in favour of a writer as collector is not a valid general inference; elapsed time may bring access to more sources or destroy them.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-019",
+   "severity": "high",
+   "location": "1.4 (first referenced lesson PDF pp. 50–58)",
+   "summary": "q7 treats a gate still unrepaired as contradicting a report that shops were rebuilt, despite recognizing the traveller may have seen only the gate.",
+   "decision": "fixed",
+   "reason": "Fixed. The rebuilt shops and the still-burned gate are now treated as distinct claims; agreement, difference and non-comparability are not forced into contradiction.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-020",
+   "severity": "medium",
+   "location": "1.4 (first referenced lesson PDF pp. 50–58)",
+   "summary": "The worked fire comparison calls the poet's dyers' lane the Tanners' Gate quarter without evidence linking them; the prose also says only one account gives rebuilding when A and B both do.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-021",
+   "severity": "medium",
+   "location": "1.4 (first referenced lesson PDF pp. 50–58)",
+   "summary": "The year of Baghdad's founding is scored 'divergent' from a vague claim that Lassner discusses variants, without giving the competing date or identifying whether it refers to planning, beginning or completion.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-022",
+   "severity": "medium",
+   "location": "2.1 (first referenced lesson PDF pp. 59–66)",
+   "summary": "The lesson says private words could not have been recorded and q4 implies they must have been composed. Participants could record, recall or report their own conversation.",
+   "decision": "fixed",
+   "reason": "Fixed. The example is now explicitly labelled as composed or fictional at the point of use, and its results are bounded so it cannot be mistaken for evidence about a real person, object or event.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-023",
+   "severity": "medium",
+   "location": "2.1 (first referenced lesson PDF pp. 59–66)",
+   "summary": "Account B's praise is taken as proof of what the later city collectively wished or believed; one author's rhetoric cannot stand for an entire population.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-024",
+   "severity": "medium",
+   "location": "2.1–2.2, 2.4 (first referenced lesson PDF pp. 59–66)",
+   "summary": "Statements that a narrative claim becomes evidence only if independently corroborated confuse evidence with conclusive proof. A single well-situated source can support a claim; independence is one factor, not a mandatory minimum.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson now separates attestations from independent routes, records dependence as established, possible or unknown, and avoids treating unverified agreement as corroboration.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-025",
+   "severity": "medium",
+   "location": "2.2, 7.1 (first referenced lesson PDF pp. 67–75)",
+   "summary": "The synthetic receipt assumes Muslim/Christian identities from names and presents a female payer of poll tax without explanation. Names are not sufficient to establish religion, and classical jizya liability typically distinguishes adult men from women, tho...",
+   "decision": "fixed",
+   "reason": "Fixed. Personal names are no longer treated as sufficient evidence of religion or origin; the receipt example was also changed away from the unexplained poll-tax scenario.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-026",
+   "severity": "medium",
+   "location": "2.2 (first referenced lesson PDF pp. 67–75)",
+   "summary": "Original versus copy is classified by physical sheet, signature or archive location alone. A contemporary duplicate, draft or certified later copy may also be a separate sheet with seals.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now distinguishes an original act or sheet from drafts, duplicates, later copies and the accessible witness, and calibrates evidentiary weight accordingly.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-027",
+   "severity": "medium",
+   "location": "2.2, 7.1, 7.2 (first referenced lesson PDF pp. 67–75)",
+   "summary": "The maxim that unintended testimony is reliable because nobody meant to persuade a later reader ignores contemporary incentives, administrative errors and formulaic categories. The invented receipt also generalizes from one payment to residents of the distr...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now distinguishes an original act or sheet from drafts, duplicates, later copies and the accessible witness, and calibrates evidentiary weight accordingly.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-028",
+   "severity": "high",
+   "location": "2.3, 7.3 (first referenced lesson PDF pp. 76–84)",
+   "summary": "A mint name and date are treated as firm proof of physical mint operation, exact striking date and standard weight from one coin, despite a later caveat about reused dies. Immobilized dates, imitations, mint attributions and clipping require checks.",
+   "decision": "fixed",
+   "reason": "Fixed. Coin legends are now treated as mint and date attributions whose exact operation, striking date, standard and volume require corroboration by catalogues, die links, metal, style, hoards and find context.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-029",
+   "severity": "high",
+   "location": "2.3 (first referenced lesson PDF pp. 76–84)",
+   "summary": "The Dome of the Rock paragraph says the extant inscription bears Abd al-Malik's name and then says it was replaced by al-Ma'mun's. The extant foundation text names al-Ma'mun while retaining the earlier date; the original patron is reconstructed from evidence.",
+   "decision": "fixed",
+   "reason": "Fixed. The Dome of the Rock wording now distinguishes the surviving al-Ma'mun inscription and retained date from the reconstruction of the original patron rather than claiming that the extant inscription bears and replaces the same name.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-030",
+   "severity": "high",
+   "location": "2.3 (first referenced lesson PDF pp. 76–84)",
+   "summary": "A reused foundation stone is treated as confirmation of a wall of the governor's time even though the source says it was found in a later gate and might originate elsewhere.",
+   "decision": "fixed",
+   "reason": "Fixed. The reused stone is explicitly allowed to originate elsewhere and no longer confirms the wall or governor by itself.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-031",
+   "severity": "high",
+   "location": "2.3 (first referenced lesson PDF pp. 76–84)",
+   "summary": "The worked example uses a coin in ash to date the burning to 104 or later, after correctly distinguishing the earliest date of sealing. The coin may enter an existing ash deposit later, or be intrusive.",
+   "decision": "fixed",
+   "reason": "Fixed. The coin in ash now gives at most a conditional terminus for deposition or sealing; intrusion, later entry and insecure association are separated from the date of the fire.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-032",
+   "severity": "medium",
+   "location": "2.3, 2.4 (first referenced lesson PDF pp. 76–84)",
+   "summary": "Lack of findspot is equated with inability to determine genuineness. Authenticity may still be investigated by metallurgical, stylistic, epigraphic and die studies.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-033",
+   "severity": "medium",
+   "location": "2.4 (first referenced lesson PDF pp. 85–92)",
+   "summary": "q2 says a widow sold the field on that occasion; a register records the sale, which may document a prior transaction or a claim rather than prove the act itself.",
+   "decision": "fixed",
+   "reason": "Fixed. Effects are no longer read directly as intentions; rival explanations and the need for evidence of purpose are stated.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-034",
+   "severity": "high",
+   "location": "3.1 (first referenced lesson PDF pp. 93–100)",
+   "summary": "The discussion of Sayf b. Umar and al-Waqidi foregrounds modern debate without reporting major classical Sunni transmitter criticism, which is especially relevant to a lesson on chains. It risks treating abundance of detail as the main reason for controversy.",
+   "decision": "fixed",
+   "reason": "Fixed in part. The lesson now expressly includes classical Sunni transmitter criticism and directs learners to attribute transmitted judgments to named scholars and contexts without issuing a course grading. Exact edition locators for every judgment were not invented.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-035",
+   "severity": "medium",
+   "location": "3.1 (first referenced lesson PDF pp. 93–100)",
+   "summary": "The assertion that the autumn date occurs in all three reports is false: only the third short report supplies autumn; versions A and B supply different detail and no season.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-036",
+   "severity": "medium",
+   "location": "3.1–3.4 (first referenced lesson PDF pp. 93–100)",
+   "summary": "The khabar is repeatedly defined as necessarily self-contained and chained, despite the course's own chainless, composite and context-dependent examples.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected chain discussion now distinguishes named transmitters, anonymous but structurally present links, omitted links, attribution claims and what transmission evidence cannot prove.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-037",
+   "severity": "high",
+   "location": "3.2 (first referenced lesson PDF pp. 101–108)",
+   "summary": "The preface paraphrase is expanded into a universal promise to name every transmitter and a categorical disclaimer of truth. The lesson subsequently adds an unsupported exception 'where available' and calls the simulated passage proof of compliance. In part...",
+   "decision": "fixed",
+   "reason": "Fixed. The al-Tabari preface is no longer flattened into a universal promise or total ban on reasoning: anonymous notices, limits of the paraphrase and the qualified role of reasoning are stated.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-038",
+   "severity": "medium",
+   "location": "3.2 (first referenced lesson PDF pp. 101–108)",
+   "summary": "Worked example step 4 says two named reports disagree, but only one names transmitters; the other is anonymous.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected chain discussion now distinguishes named transmitters, anonymous but structurally present links, omitted links, attribution claims and what transmission evidence cannot prove.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-039",
+   "severity": "low",
+   "location": "3.2 (first referenced lesson PDF pp. 101–108)",
+   "summary": "The opening assertion that most historians hide their methods, and modern books give footnotes only if lucky, is an unsupported caricature of modern scholarship.",
+   "decision": "fixed",
+   "reason": "Fixed. The procedure, search record or decision log now requires explicit inputs, outputs, dates, criteria, alternatives and effects so another reader can retrace the decision.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-040",
+   "severity": "medium",
+   "location": "3.3 (first referenced lesson PDF pp. 109–116)",
+   "summary": "The reported order of regions in Futuh al-buldan needs checking against the cited edition: the Hitti/Murgotten translation is in two parts and regional order should not be taught from memory.",
+   "decision": "fixed",
+   "reason": "Fixed. The bibliographic or edition discussion now records scope, provenance, access, textual basis and apparatus limits more precisely, and avoids treating catalogue agreement or absence as independent proof.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-041",
+   "severity": "medium",
+   "location": "3.3 (first referenced lesson PDF pp. 109–116)",
+   "summary": "Khalifa b. Khayyat is an essential example but his actual work and edition are not in the lesson's source list.",
+   "decision": "fixed",
+   "reason": "Fixed. The bibliographic or edition discussion now records scope, provenance, access, textual basis and apparatus limits more precisely, and avoids treating catalogue agreement or absence as independent proof.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-042",
+   "severity": "high",
+   "location": "3.4 (first referenced lesson PDF pp. 117–124)",
+   "summary": "The rule that first-person speech always belongs to the last named authority ignores embedded quotation, shifts of speaker, anonymous intermediaries and editorial insertions.",
+   "decision": "fixed",
+   "reason": "Fixed. First-person wording is tied to the speaker claimed by the report and embedded quotation or editorial shifts are not treated as impossible; the eyewitness claim is separated from verification.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-043",
+   "severity": "high",
+   "location": "3.4 (first referenced lesson PDF pp. 117–124)",
+   "summary": "The date-range explanation says a report cannot be older than its compiler allows and can predate the earliest name only if the chain is incomplete. It confuses reported origin, transmission and attestation; a report can be orally older and falsely attributed.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson now separates reported event, claimed transmission, attested circulation and compilation, so chain dates are hypotheses rather than guaranteed bounds.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-044",
+   "severity": "medium",
+   "location": "3.4 (first referenced lesson PDF pp. 117–124)",
+   "summary": "A recurring pair in chains is asserted to establish that one source book was used. Repeated oral transmission, multiple works by one collector or a mixed file are other possibilities.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected chain discussion now distinguishes named transmitters, anonymous but structurally present links, omitted links, attribution claims and what transmission evidence cannot prove.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-045",
+   "severity": "medium",
+   "location": "4.1 (first referenced lesson PDF pp. 125–133)",
+   "summary": "The account of biographical dictionaries attributes their early origin to hadith transmission needs in a way that risks making this the only origin.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-046",
+   "severity": "high",
+   "location": "4.2 (first referenced lesson PDF pp. 134–141)",
+   "summary": "The objective says reading Ibn Khallikan and al-Dhahabi, yet the source consists of two invented entries, with no authentic paired entries or Arabic text. Students cannot actually compare the scholars' terminology or assess their judgments.",
+   "decision": "fixed",
+   "reason": "Fixed in part. The course no longer pretends that the paired entries are authentic Ibn Khallikan and al-Dhahabi texts; they are labelled composed practice. Genuine matched entries were not substituted because exact verified passages and locators were not available.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-047",
+   "severity": "low",
+   "location": "4.2 (first referenced lesson PDF pp. 134–141)",
+   "summary": "Kunya is defined only as 'father of so-and-so', which excludes women's Umm forms and nonliteral kunyahs.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-048",
+   "severity": "medium",
+   "location": "4.3 (first referenced lesson PDF pp. 142–149)",
+   "summary": "The model says the local historian is a witness for his own day simply by contemporaneity. This repeats the observation/possibility error in module 1.",
+   "decision": "fixed",
+   "reason": "Fixed. Presence, contemporaneity, possible observation and verified firsthand testimony are now distinguished rather than collapsed.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-049",
+   "severity": "medium",
+   "location": "4.4 (first referenced lesson PDF pp. 150–158)",
+   "summary": "The model 'of the fifty people this author includes' generalizes a researcher table to the author's entire included population; a selection of fifty is not necessarily all entries.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-050",
+   "severity": "medium",
+   "location": "5.1 (first referenced lesson PDF pp. 159–167)",
+   "summary": "The invented army plausibility test compares a town's 40,000-dirham annual tax to the resources of a governor or whole province. A town's revenue alone does not bound provincial or external military resources.",
+   "decision": "fixed",
+   "reason": "Fixed. The example is now explicitly labelled as composed or fictional at the point of use, and its results are bounded so it cannot be mistaken for evidence about a real person, object or event.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-051",
+   "severity": "medium",
+   "location": "5.1 (first referenced lesson PDF pp. 159–167)",
+   "summary": "The source paraphrase and list of Ibn Khaldun's causes of error lack a precise edition/section; the course specification attributes the 1958 Rosenthal translation to Princeton University Press, whereas the lesson correctly identifies Pantheon for the origin...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now distinguishes an original act or sheet from drafts, duplicates, later copies and the accessible witness, and calibrates evidentiary weight accordingly.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-052",
+   "severity": "medium",
+   "location": "5.1 (first referenced lesson PDF pp. 159–167)",
+   "summary": "The teaching text places al-Tabari three centuries before Ibn Khaldun. The distance between their deaths is 498 Hijri years or 483 solar years; the composition of the Muqaddima was roughly 450 solar years after al-Tabari’s chronicle.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-053",
+   "severity": "medium",
+   "location": "5.1 (first referenced lesson PDF pp. 159–167)",
+   "summary": "The siege model calculates 30,000 armed men as six times the 5,000 residents but does not address feeding the inhabitants as well. It also assumes a siege excludes all access to outside provisioning, which is not invariably true.",
+   "decision": "fixed",
+   "reason": "Fixed in part. Access and substitution must now be documented honestly, but a complete verified open-access packet could not be supplied without unverifiable links or edition claims.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-054",
+   "severity": "high",
+   "location": "5.2 (first referenced lesson PDF pp. 168–175)",
+   "summary": "The paraphrase of al-Sakhawi's defence says naming faults is permitted to guard the community and that no one blames critics. The q6 model restates this as a general religious permission without the scholar explicitly named in the sentence or its limits.",
+   "decision": "fixed",
+   "reason": "Fixed. The defence and its wording on naming faults are attributed to al-Sakhawi and bounded as his reported argument, not restated as a general religious permission in the museum's voice.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-055",
+   "severity": "high",
+   "location": "5.3 (first referenced lesson PDF pp. 176–183)",
+   "summary": "The source commentary says report A has a 'full chain of named men', but its final link is an anonymous old man. Step 1 also calls it four names when there are three names and one anonymous reference.",
+   "decision": "fixed",
+   "reason": "Fixed. The chain is now described as three named transmitters followed by an anonymous old man rather than a full chain of named men.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-056",
+   "severity": "high",
+   "location": "5.3 (first referenced lesson PDF pp. 176–183)",
+   "summary": "The course does explicitly acknowledge that hadith scholars tested texts, but the 5.1 model calls a chain “perfect” on the basis of honesty alone; this does not establish continuity, precision or absence of hidden defects. The methodological contrast should...",
+   "decision": "fixed",
+   "reason": "Fixed. Formal continuity and upright transmitters are no longer treated as sufficient for precision, absence of hidden defects or truth, and the Sunni hadith-critical method is not reduced to a test of honesty alone.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-057",
+   "severity": "medium",
+   "location": "5.4 (first referenced lesson PDF pp. 184–192)",
+   "summary": "Bloch and Carr are represented through course summaries rather than the original argument; broad book-level citations are insufficient to establish what each says about historical facts and interpretation.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now distinguishes an original act or sheet from drafts, duplicates, later copies and the accessible witness, and calibrates evidentiary weight accordingly.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-058",
+   "severity": "medium",
+   "location": "6.1 (first referenced lesson PDF pp. 193–201)",
+   "summary": "A recension is taught largely as reshaping a prior author's text, with Ibn Hisham as example. A recension need not entail intentional rewriting; Ibn Hisham transmits Ibn Ishaq through a named recension route (al-Bakka'i), and other witnesses matter.",
+   "decision": "fixed",
+   "reason": "Fixed. Presence, contemporaneity, possible observation and verified firsthand testimony are now distinguished rather than collapsed.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-059",
+   "severity": "medium",
+   "location": "6.2 (first referenced lesson PDF pp. 202–209)",
+   "summary": "The exercise treats audience and purpose as readily inferable from rhetoric or a writer's position. Claims about motive are not equivalent to source-observable features.",
+   "decision": "fixed",
+   "reason": "Fixed. Presence, contemporaneity, possible observation and verified firsthand testimony are now distinguished rather than collapsed.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-060",
+   "severity": "high",
+   "location": "6.3 (first referenced lesson PDF pp. 210–217)",
+   "summary": "Similarity of wording is used as a means of deciding dependence. Shared formula, common genre, translation, common event or independent common source may produce similarity. A decision about independence cannot be made solely from wording.",
+   "decision": "fixed",
+   "reason": "Fixed. Similarity of wording is now only one indicator; genre, formulae, translation, shared events, common sources and transmission evidence are all considered before dependence is inferred.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-061",
+   "severity": "high",
+   "location": "6.4 (first referenced lesson PDF pp. 218–226)",
+   "summary": "Donner's four categories are modern Western historiographical approaches, not a classification of classical Sunni methods. Without clear distinction, a descriptive modern approach can be mistaken for traditional Muslim scholarship. Donner explicitly disting...",
+   "decision": "fixed",
+   "reason": "Fixed. Donner's categories are explicitly identified as modern Western historiographical approaches, not a taxonomy of classical Sunni methods, and the distinction is repeated in the seminar framing.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-062",
+   "severity": "medium",
+   "location": "6.4 (first referenced lesson PDF pp. 218–226)",
+   "summary": "The 'strongest objection' passages frequently refer to unnamed critics, including generic Muslim scholars. The invented statement 3 says oldest wording is the common wording, which is not a necessary conclusion of isnad-cum-matn comparison.",
+   "decision": "fixed",
+   "reason": "Fixed. Personal names are no longer treated as sufficient evidence of religion or origin; the receipt example was also changed away from the unexplained poll-tax scenario.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-063",
+   "severity": "high",
+   "location": "7.1 (first referenced lesson PDF pp. 227–235)",
+   "summary": "The course promises a published Arabic papyrus receipt; the lesson uses an invented order and receipt and infers what actually arrived from its second hand. No real identifier or transcription is supplied.",
+   "decision": "fixed",
+   "reason": "Fixed in part. The lesson now identifies the order and receipt as invented and says that they cannot prove anything about a real province; no fabricated papyrus identifier was added. A verified published papyrus exercise remains desirable but was not invented for this release.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-064",
+   "severity": "medium",
+   "location": "7.2 (first referenced lesson PDF pp. 236–244)",
+   "summary": "A waqf is defined as necessarily permanent, and deeds are said to end with judge validation, as if uniform across all periods and schools. Sunni jurists differed on some forms of time-limited endowment and documentary practices varied.",
+   "decision": "fixed",
+   "reason": "Fixed. The waqf discussion is now qualified by school, period and documentary practice rather than presented as a uniform perpetual form ending invariably in judge validation.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-065",
+   "severity": "high",
+   "location": "7.2 (first referenced lesson PDF pp. 236–244)",
+   "summary": "The promised actual Geniza letter and operative clauses of a deed are not presented as identifiable primary readings; the composed letter alone cannot teach source-level palaeographic or translation verification.",
+   "decision": "fixed",
+   "reason": "Fixed in part. The Geniza-style letter and deed are explicitly labelled composed training pieces and bounded accordingly; verified object identifiers or photographic reproductions were not fabricated.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-066",
+   "severity": "high",
+   "location": "7.3 (first referenced lesson PDF pp. 245–253)",
+   "summary": "The invented Wasit dirham of 112 AH uses a central reverse prophetic mission legend and a named governor as though representative of post-reform Umayyad dirhams. A standard Wasit dirham has the unity declaration in the obverse field, Qur'an 112 in the rever...",
+   "decision": "fixed",
+   "reason": "Fixed. The coin example now follows the standard anonymous post-reform type, places the Qur'anic reverse text by reference only, and does not invent a named governor or an incorrect central prophetic-mission legend.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-067",
+   "severity": "medium",
+   "location": "7.3 (first referenced lesson PDF pp. 245–253)",
+   "summary": "The narrative of the coinage reform compresses multiple metals, regions and transitional series into a switch from images to writing. A date for reformed gold is not a simultaneous date for all coinage.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-068",
+   "severity": "medium",
+   "location": "7.4 (first referenced lesson PDF pp. 254–262)",
+   "summary": "The method uses confirms/qualifies/contradicts as if evidence must fall into these categories. Non-comparable fiscal categories, jurisdiction, date, or genre may produce no test at all.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-069",
+   "severity": "medium",
+   "location": "8.1 (first referenced lesson PDF pp. 263–271)",
+   "summary": "The standard reference shelf is presented as sufficient to find authors' works; coverage, transliteration, language, edition and access constraints may make negative searches inconclusive.",
+   "decision": "fixed",
+   "reason": "Fixed. The bibliographic or edition discussion now records scope, provenance, access, textual basis and apparatus limits more precisely, and avoids treating catalogue agreement or absence as independent proof.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-070",
+   "severity": "medium",
+   "location": "8.2 (first referenced lesson PDF pp. 272–279)",
+   "summary": "The editing exercise contrasts apparatus/no apparatus but risks treating manuscript count, edition date or the absence of a variant as decisive. Selective apparatus can omit a variant deliberately; not all manuscripts are independent.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson now separates attestations from independent routes, records dependence as established, possible or unknown, and avoids treating unverified agreement as corroboration.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-071",
+   "severity": "medium",
+   "location": "8.3 (first referenced lesson PDF pp. 280–287)",
+   "summary": "The criteria for the Baghdad example say sources third to fifth Hijri centuries AND modern studies. A literal rule excludes modern scholarship, contrary to the stated intention.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-072",
+   "severity": "medium",
+   "location": "8.3, 11.3 (first referenced lesson PDF pp. 280–287)",
+   "summary": "PRISMA 2020 is a reporting guideline for systematic reviews, not a generic historical methodology or an assurance that a search is exhaustive. The source log needs enough metadata to reproduce historical searches.",
+   "decision": "fixed",
+   "reason": "Fixed. PRISMA is now described as a reporting guideline for systematic reviews, while historical searches require source-specific metadata, dates, interfaces, terms, filters and screening decisions.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-073",
+   "severity": "medium",
+   "location": "8.4 (first referenced lesson PDF pp. 288–295)",
+   "summary": "The example inventory gives partial edition descriptions and generic 'Library', not a reproducible access route, and mixes primary/secondary dates in a single field.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-074",
+   "severity": "medium",
+   "location": "9.1 (first referenced lesson PDF pp. 296–304)",
+   "summary": "The course teaches exact quotations, but a quotation note points to a wholly invented edition and an English-only passage; learners cannot verify quotation against a real page or distinguish translation from original.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now distinguishes an original act or sheet from drafts, duplicates, later copies and the accessible witness, and calibrates evidentiary weight accordingly.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-075",
+   "severity": "medium",
+   "location": "9.2 (first referenced lesson PDF pp. 305–313)",
+   "summary": "The codebook does provide secondary codes, a doubtful flag and an uncoded category, but the revised rule equates first-mentioned content with first stated cause. In P4 (refusal to march until pay), FIN is assigned primary although refusal is mentioned first...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-076",
+   "severity": "medium",
+   "location": "9.3 (first referenced lesson PDF pp. 314–322)",
+   "summary": "The chronology assumes Source A says the levy was lowered in 130; it says levy in 130 and lowering, with some saying 131. The default year may be inferred but not explicitly given in the composed wording.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-077",
+   "severity": "medium",
+   "location": "9.3 (first referenced lesson PDF pp. 314–322)",
+   "summary": "The relative 'second year' of the governor can mean calendar-year inclusive counting or second anniversary year; differing arrival years further complicate inference.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-078",
+   "severity": "high",
+   "location": "9.4 (first referenced lesson PDF pp. 323–330)",
+   "summary": "C2 specifies judge Ibrahim, but N3 says only 'the judge' and no note in this packet establishes identity. A graph link can support the role without the name.",
+   "decision": "fixed",
+   "reason": "Fixed. The graph separates the attested appeal to an unnamed judge from the unsupported identification of that judge as Ibrahim.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-079",
+   "severity": "medium",
+   "location": "9.4 (first referenced lesson PDF pp. 323–330)",
+   "summary": "C1 combines arrival and levy, and C3 combines amount and year; A/B agree on levy or reduction date but not every component. A single edge marked 'supports' obscures partial support and contradiction.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-080",
+   "severity": "medium",
+   "location": "10.1 (first referenced lesson PDF pp. 331–339)",
+   "summary": "The example infers peasant flight from landowners' complaints and falling revenue but neither observation necessarily identifies flight. The strongest explanation depends on alternatives, including assessment changes, exemptions and disrupted collection.",
+   "decision": "fixed",
+   "reason": "Fixed. Presence, contemporaneity, possible observation and verified firsthand testimony are now distinguished rather than collapsed.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-081",
+   "severity": "medium",
+   "location": "10.2 (first referenced lesson PDF pp. 340–348)",
+   "summary": "The correction to early Sunni/Shi'i labels invokes unspecified scholarly opinion. The labels developed historically; early alignments are not identical to later school identities, but this does not imply that Sunni or Shi'i precursors did not exist.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-082",
+   "severity": "medium",
+   "location": "10.3 (first referenced lesson PDF pp. 349–357)",
+   "summary": "The calibration exercise's fixed ladder of certainty terms can imply that words have a universal numerical or ordinal meaning across contexts.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-083",
+   "severity": "high",
+   "location": "10.4 (first referenced lesson PDF pp. 358–366)",
+   "summary": "The model describes a change in accounting unit as solidly established from 12 pre-reform and 6 post-reform receipts and concludes landowner opposition from two complaints. Different survival, geographic coverage, receipt type or tax category could explain...",
+   "decision": "fixed",
+   "reason": "Fixed. The receipt sample is now described as small and unmatched, with survival, geography, receipt type and fiscal category as rival explanations; complaints no longer directly establish opposition to the reform.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-084",
+   "severity": "medium",
+   "location": "11.1 (first referenced lesson PDF pp. 367–374)",
+   "summary": "The model preliminary search declares feasibility and widens from one mint to all Umayyad mints although the catalogue's count is not yet checked and no actual evidence for insufficient coins at one mint is supplied.",
+   "decision": "fixed",
+   "reason": "Fixed. The coin evidence is now limited to what the type, legend, attribution, condition and comparative evidence establish, with operation, chronology, volume and motive treated as separate questions.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-085",
+   "severity": "high",
+   "location": "11.2 (first referenced lesson PDF pp. 375–382)",
+   "summary": "The protocol redefines 'agreed' as two accounts plus no shared route found, conflicting with 1.4's explicit separation of agreement and independence. No shared name found is not proof of independence.",
+   "decision": "fixed",
+   "reason": "Fixed. Agreement and dependence are now separate fields, and failure to find a shared route is never treated as proof of independence.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-086",
+   "severity": "medium",
+   "location": "11.3 (first referenced lesson PDF pp. 383–390)",
+   "summary": "Decision log entry 4 says the period was widened by one century without specifying which end or the new bounds; dates omit year. Another reader cannot rerun the change.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-087",
+   "severity": "high",
+   "location": "11.4 (first referenced lesson PDF pp. 391–399)",
+   "summary": "The allegedly invented Salimiyya school and founder Salim coincide with a genuine Basran theological-mystical school associated with Ibn Salim and Sahl al-Tustari. Attributing fabricated doctrine and replies to its name is a material misrepresentation.",
+   "decision": "fixed",
+   "reason": "Fixed. The real Salimiyya name and founder were removed. The exercise now uses the deliberately nonhistorical Fictional Group X so no real group is misrepresented.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-088",
+   "severity": "medium",
+   "location": "11.4 (first referenced lesson PDF pp. 391–399)",
+   "summary": "The claim that a fair description 'would pass' a member's and critic's test cannot be guaranteed; a community may be internally diverse and critics may disagree. The course's ethics boundary also needs clear rules for public online data that may involve liv...",
+   "decision": "fixed",
+   "reason": "Fixed. Effects are no longer read directly as intentions; rival explanations and the need for evidence of purpose are stated.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-089",
+   "severity": "medium",
+   "location": "11.4; 2.2 (first referenced lesson PDF pp. 391–399)",
+   "summary": "The ethics lesson states that faith is never inferred without evidence, contradicting the illustrative papyrus lesson’s inference of Muslim and Christian identities from personal names.",
+   "decision": "fixed",
+   "reason": "Fixed. Personal names are no longer treated as sufficient evidence of religion or origin; the receipt example was also changed away from the unexplained poll-tax scenario.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-090",
+   "severity": "medium",
+   "location": "12.1 (first referenced lesson PDF pp. 400–407)",
+   "summary": "The sample procedure counts a teacher only if an entry states the subject studied with him; teacher, student, transmission and relative relations are not interchangeable, and multiple rows may describe the same person or relation.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-091",
+   "severity": "high",
+   "location": "12.2 (first referenced lesson PDF pp. 408–415)",
+   "summary": "S2, a deed dated 431 copied into a registry of 560 and printed in an article, is called the only contemporary source and assigned the weight of the claim. The underlying act date is contemporary, but the accessible text is a later witness; the deed may not...",
+   "decision": "fixed",
+   "reason": "Fixed. The deed is now described as a purported contemporary act preserved in a later copy and modern article, not as an inspected original; its text on dues must be read before it carries weight.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-092",
+   "severity": "medium",
+   "location": "12.3 (first referenced lesson PDF pp. 416–423)",
+   "summary": "The sample contains three chronicles but gives no titles; worked example says 'titles, no kind', even though the kind (chronicle) is stated. It also suggests scope has no source base although a rough corpus of three is given.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-093",
+   "severity": "medium",
+   "location": "12.4 (first referenced lesson PDF pp. 424–432)",
+   "summary": "The model search-log repair supplies 'one named university' without actually naming it, uses invented result counts and calls title relevance sufficient to retain sources. This is useful as a format demo, not a repeatable search.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-001",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4 (PDF pp. 117–124)",
+   "summary": "The roles and patterns sections call an unnamed link a missing link and initially say every report has an eyewitness role. The q7 exercise in fact has an unnamed uncle whose relationship is specified, and a report need not claim eyewitness testimony at all....",
+   "decision": "fixed",
+   "reason": "Fixed. Presence, contemporaneity, possible observation and verified firsthand testimony are now distinguished rather than collapsed.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-002",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1 (PDF pp. 125–133)",
+   "summary": "The five-person teaching example's commentary says Bishr taught Ahmad; the supplied arrangement only places both in layer two and gives unnamed teachers for Bishr and Ibrahim. The alleged teacher-pupil relation is absent.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-003",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1 (PDF pp. 125–133)",
+   "summary": "The lesson's five-work table describes al-Sakhawi's al-Daw' al-lami' scope but omits its arrangement, although the objective and table heading concern arrangement. The description of alphabetical order also leaves learners without guidance on finding women...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-004",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2 (PDF pp. 134–141)",
+   "summary": "The source commentary and worked example say Entry A adds a title, but it gives only a short work on grammar, without a title. Entry B's label grammarian is not equivalent to A explicitly naming a profession.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-005",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2 (PDF pp. 134–141)",
+   "summary": "Step 7 says two authors give the man's death in Baghdad. Entry B gives only 332 and calls him shaykh of Baghdad, without giving a place of death. The model on death dates also says A preferred 331; A's ordering does not expressly state a preference.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-006",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.3 (PDF pp. 142–149)",
+   "summary": "The worked example classifies Ibrahim from Nishapur as a teacher who taught for a few months. The source says he passed through and stayed a few months, not that he taught. The question about teachers is then answered by counting all six notices, including...",
+   "decision": "fixed",
+   "reason": "Fixed. Visitors, explicitly attested teachers and non-teaching occupants of the notices are now counted separately; Ibrahim is not converted into a teacher.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-007",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3 (PDF pp. 142–149)",
+   "summary": "The commentary says Maymun studied in Baghdad; the passage says he travelled there and returned. It does not name the purpose of travel.",
+   "decision": "fixed",
+   "reason": "Fixed. Effects are no longer read directly as intentions; rival explanations and the need for evidence of purpose are stated.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-008",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4 (PDF pp. 150–158)",
+   "summary": "The commentary says only one of the three teachers is dated, although Yunus and Ahmad both have death dates. The worked table also leaves out the stated book on the ranks of the learned while recording the inheritance book and the uncertain merits of Wasit...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-009",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4 (PDF pp. 150–158)",
+   "summary": "The age check treats 412 minus 342 = 70 as establishing that age 70 fits only the 342 variant. The earlier birth is expressly approximate; completed age also depends on birth month/day. The travel range 390–400 does not cover the full possible fifties for t...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-010",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1 (PDF pp. 159–167)",
+   "summary": "The siege example models population as known from a single figure without asking how the 5,000 residents were counted. The plausibility test depends on the reliability and contemporaneity of the comparator as well as the army figure; this issue is separate...",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-011",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2 (PDF pp. 168–175)",
+   "summary": "The q7 model says a defence proves that someone attacked the defended discipline. A defence can also be anticipatory, conventional, or respond to a perceived objection rather than a documented attack.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-012",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3 (PDF pp. 176–183)",
+   "summary": "The receipt is said to contradict A's claim of grain payment in the sixth year. A says people of a particular town paid in grain; the document concerns the province, with no proof it is the same town, levy, or exclusive mode of payment. Likewise a different...",
+   "decision": "fixed",
+   "reason": "Fixed. The receipt is no longer treated as contradicting the grain-payment report without matched town, levy, jurisdiction and officeholder evidence.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-013",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4 (PDF pp. 184–192)",
+   "summary": "The working rule uses an inscription giving a foundation year to support a date which the chronicle does not explicitly supply in the composed exercise. No inscription wording or date is supplied. The model therefore cannot compare actual year values.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-014",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1 (PDF pp. 193–201)",
+   "summary": "The q7 model gives a firm upper limit of 400 from the earliest dated copy. That is the upper limit for the attested textual state only if the date is authentic and the relevant passage belongs to that copy's original hand; the colophon may date another exem...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-015",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2 (PDF pp. 202–209)",
+   "summary": "The cloth-dealer model favors his count because his audience could check it. Audience ability is not proof of verification: access to all shops, counting scope, damage definition, hearsay and interest in compensation could affect his report.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-016",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3 (PDF pp. 210–217)",
+   "summary": "The motif section says unusual names, awkward numbers or local places are more likely to carry real information because the pattern does not supply them. Distinctive details can also be literary invention, later embellishment, corruption or interpolation.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-017",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.4 (PDF pp. 218–226)",
+   "summary": "Donner's own position is presented as merely midway between trust and doubt. In his conclusion he explicitly rejects the skeptical approach and identifies tradition criticism as the most promising strategy. This is a distinct misattribution beyond R1's clas...",
+   "decision": "fixed",
+   "reason": "Fixed. Donner's rejection of the sceptical approach and preference for tradition-critical analysis are now attributed accurately rather than presenting him as neutral at the midpoint.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-018",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4 (PDF pp. 218–226)",
+   "summary": "Statement 4 is assigned uniquely to the skeptical approach merely for asking whether a narrative agrees with coins and papyri. This is a normal check in other approaches as well, and the exercise does not express the skeptical thesis about recoverability of...",
+   "decision": "fixed",
+   "reason": "Fixed. The coin evidence is now limited to what the type, legend, attribution, condition and comparative evidence establish, with operation, chronology, volume and motive treated as separate questions.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-019",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1 (PDF pp. 227–235)",
+   "summary": "The order explicitly says laborers' names are written below, but the supplied transcription contains no list; the worked identification of missing elements notes seal and day but overlooks this textual lacuna.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-020",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1 (PDF pp. 227–235)",
+   "summary": "The model infers that existing village heads and local scribes were relied upon. The fictional order shows roles and names but not that these offices or incumbents predated the conquest or that the scribe was local; a Greek personal name does not establish...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-021",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2 (PDF pp. 236–244)",
+   "summary": "The letter commentary treats an unspecified festival as a season. Neither festival identity nor year is given, and some religious festivals move relative to the solar year. It cannot independently date the shipment.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson now separates attestations from independent routes, records dependence as established, possible or unknown, and avoids treating unverified agreement as corroboration.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-022",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2 (PDF pp. 236–244)",
+   "summary": "The worked waqf deed calls Layla a woman of means able to dispose of property, and says her capacity is why the act is valid. The synthetic summary asserts judge validation but does not establish all capacity or ownership facts, and the museum should not it...",
+   "decision": "fixed",
+   "reason": "Fixed. The waqf example no longer decides legal validity or infers every capacity and ownership fact; judge validation is described as documentary evidence within variable practice.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-023",
+   "severity": "low",
+   "location": "Module 7, Lesson 7.3 (PDF pp. 245–253)",
+   "summary": "The invented coin's introduction says the mint is invented, but the description names Wasit, a real historical mint. The fictitious specimen and governor should not be confused with the mint itself.",
+   "decision": "fixed",
+   "reason": "Fixed. The coin evidence is now limited to what the type, legend, attribution, condition and comparative evidence establish, with operation, chronology, volume and motive treated as separate questions.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-024",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4 (PDF pp. 254–262)",
+   "summary": "The worked overlap says both items concern a district under the governor's authority, but the chronicle explicitly gives no place and the receipt does not name Rashid. Shared subject matter and approximate year do not identify an administrative jurisdiction.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-025",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.1 (PDF pp. 263–271)",
+   "summary": "The worked example directs learners to look up al-Dhahabi (d. 748 AH) in Sezgin's history/hadith sections and compare titles. GAS volume 1 is scoped principally to authors and literature up to approximately 430 AH; later mentions may occur but it is not an...",
+   "decision": "fixed",
+   "reason": "Fixed. The worked example no longer sends learners to Sezgin volume 1 as a systematic bibliography for al-Dhahabi; its approximately pre-430 AH scope is stated and Brockelmann or later tools are used for the later author.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-026",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1 (PDF pp. 263–271)",
+   "summary": "Step 4 treats Brockelmann and Sezgin as independent catalogues. Sezgin's work belongs to the same scholarly bibliographic tradition and may use previous catalogues and overlapping manuscript records; agreement is not necessarily independent confirmation.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson now separates attestations from independent routes, records dependence as established, possible or unknown, and avoids treating unverified agreement as corroboration.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-027",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2 (PDF pp. 272–279)",
+   "summary": "The worked example claims A's apparatus puts a number on the support for each reading, but only the variant has an explicit count of one manuscript. It also claims B's reading is not an invention: existence in A's cited manuscript does not establish where B...",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-028",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3 (PDF pp. 280–287)",
+   "summary": "The worked rerun proposes comparing the first forty books with the original run, but the supplied log records only counts and no titles or IDs for those forty. Its claim that unchanged first forty implies nineteen newly added records also does not rule out...",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now distinguishes an original act or sheet from drafts, duplicates, later copies and the accessible witness, and calibrates evidentiary weight accordingly.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-029",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4 (PDF pp. 288–295)",
+   "summary": "The sample local-history inventory asserts provenance clear even though the commercial reprint has no named manuscripts, no title, editor, or identified scan. Publication/access information and textual provenance are not the same.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-030",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1 (PDF pp. 296–304)",
+   "summary": "The worked table notes introduce p. 89–91 facts and quotations not present in the displayed p. 88 excerpt, including the judge's identity and character phrase. They are labeled synthetic notes, but learners cannot perform the promised source-to-note check f...",
+   "decision": "fixed",
+   "reason": "Fixed. The example is now explicitly labelled as composed or fictional at the point of use, and its results are bounded so it cannot be mistaken for evidence about a real person, object or event.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-031",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2 (PDF pp. 305–313)",
+   "summary": "The coding exercise uses a single fictional chronicle and treats a revised codebook as a stable measurement. It needs a learner-facing way to check repeatability of judgments after revision, especially where multiple codes or ambiguity are allowed; a fixed...",
+   "decision": "fixed",
+   "reason": "Fixed. The assessment language now recognises multiple evidence-based designs when criteria, records and consequences are explicit.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-032",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3 (PDF pp. 314–322)",
+   "summary": "The chronology labels the levy reduction as only a conflict inside A even though B also gives 131. The main/variant distinction is useful but the table status hides the cross-source agreement on one variant and the conditional nature of the date in A.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-033",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4 (PDF pp. 323–330)",
+   "summary": "The graph declares that routes are independent unless dependence is shown; it simultaneously marks independence unknown for C1a. This reverses the burden of proof established in module 1. The count of two routes for A/B cannot be a count of independent atte...",
+   "decision": "fixed",
+   "reason": "Fixed. Attestations are counted separately from independent routes, independence is never assumed from absence of contrary evidence, and C1a is labelled supported with independence unknown.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-034",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.1 (PDF pp. 331–339)",
+   "summary": "Step 7 rewrites the unsupported generalization as a claim that a tax rise in the neighboring province was followed by flight from the land. The exercise actually says the earlier rise was followed by a similar fall in revenue, not flight. The correction its...",
+   "decision": "fixed",
+   "reason": "Fixed. The neighbouring-province analogy now reports the decline in revenue and does not invent migration or flight.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-035",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1 (PDF pp. 331–339)",
+   "summary": "The flood worked example infers author position to know and intact text because the chronicle is local and mentions nine other floods. Neither completeness nor reporting threshold is established. A local chronicler may not know about all river towns.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected lesson was revised to state the distinction, qualification or evidence limit identified in the finding, and unsupported precision was removed rather than replaced with unverifiable detail.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-036",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.2 (PDF pp. 340–348)",
+   "summary": "The model repair of the garrison sentence introduces troops acting together in 132 'over their pay'. Earlier source notes only give a mutiny and explicitly deny evidence that pay caused it (9.4). The repair therefore commits the same unsupported inference t...",
+   "decision": "fixed",
+   "reason": "Fixed. The repaired garrison sentence no longer asserts pay as the cause or concerted action beyond the supplied notes.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-037",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3 (PDF pp. 349–357)",
+   "summary": "The overconfident paragraph includes the claim that the governor then turned to the boats, but the supplied seven notes omit the boat levy and the worked revision simply drops it without explicitly identifying its evidential gap.",
+   "decision": "fixed",
+   "reason": "Fixed. Effects are no longer read directly as intentions; rival explanations and the need for evidence of purpose are stated.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-038",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4 (PDF pp. 358–366)",
+   "summary": "The argument map lists C4–C8 as supports for the thesis but omits C3 (landowners' complaints), then step 3 and step 5 explicitly use a C3-to-thesis connection. C8 also combines an observed revenue rise with inferred success and loss of landowner power, whic...",
+   "decision": "fixed",
+   "reason": "Fixed. Presence, contemporaneity, possible observation and verified firsthand testimony are now distinguished rather than collapsed.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-039",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1 (PDF pp. 367–374)",
+   "summary": "The women's-learning worked search treats two unnamed works and three unnamed modern studies as evidence that the field is neither empty nor crowded. A ten-minute query cannot establish the size of a research field, and no source identity is provided.",
+   "decision": "fixed",
+   "reason": "Fixed. The procedure, search record or decision log now requires explicit inputs, outputs, dates, criteria, alternatives and effects so another reader can retrace the decision.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-040",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2 (PDF pp. 375–382)",
+   "summary": "The prosopography procedure says to use indices to list every entry naming a woman teacher. Indexing practice may omit women mentioned within entries, variant names and relational formulas; an index is not a complete sampling frame by default.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-041",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3 (PDF pp. 383–390)",
+   "summary": "The fourth-account worked decision says including a lithograph keeps evidence complete, although no exhaustive search is shown and one additional accessible account cannot establish completeness. The decision log records the edition flag but not the source...",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-042",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4 (PDF pp. 391–399)",
+   "summary": "The fairness worked example treats 'claimed' as inherently a narrator's verdict. It may be a neutral reporting verb in contexts of disputed historical assertions; selectively avoiding it for one group while retaining it for others can itself introduce bias.",
+   "decision": "fixed",
+   "reason": "Fixed. Effects are no longer read directly as intentions; rival explanations and the need for evidence of purpose are stated.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-043",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1 (PDF pp. 400–407)",
+   "summary": "The q6 model adds teachers from S3 into the table for a question about what S1's dictionary records. Even if source IDs are retained, combining counts can change the denominator and answer a different question; S3 is a separate source base.",
+   "decision": "fixed",
+   "reason": "Fixed. The counting or sampling claim now names its frame and limits, separates typed relationships, and avoids generalising from an index, selection or small unmatched sample to a whole population.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-044",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.2 (PDF pp. 408–415)",
+   "summary": "The worked audit says three sources meet the course's minimum of two evidence kinds, but the authentic assignment additionally requires at least twelve items and six primary sources. As an audit of a miniature inventory, this should not imply it meets the a...",
+   "decision": "fixed",
+   "reason": "Fixed. The audit now distinguishes the evidence-kind minimum in the miniature from the authentic assignment's larger twelve-item and six-primary-source thresholds.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-045",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.3 (PDF pp. 416–423)",
+   "summary": "The ranked three recommendations omit the missing procedure and decision log, despite the review's level-1 reproducibility diagnosis. The commentary relegates the decision log to an optional short note. A student following the three fixes could still have n...",
+   "decision": "fixed",
+   "reason": "Fixed. A stepwise procedure plus search and decision log is now a top-ranked repair rather than an optional note.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-046",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3 (PDF pp. 416–423)",
+   "summary": "Step 5 calls the three chronicles late although the sample expressly says dates are not recorded. The same worked review correctly diagnoses missing dates elsewhere.",
+   "decision": "fixed",
+   "reason": "Fixed. The affected passage now separates explicit dates, variants, inferred dates and upper bounds, and states the counting assumptions or uncertainty instead of forcing a single date.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  },
+  {
+   "id": "RES401-R2-047",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4 (PDF pp. 424–432)",
+   "summary": "The cumulative worked example says the two chronicles rest on one route even though their independence has not been tested. It also converts a possible relationship into 'repeats it', which can imply copying. Unlike the earlier graph issue, this final asses...",
+   "decision": "fixed",
+   "reason": "Fixed. The final example now records two attestations with independence unresolved and does not reward copying or strong confirmation.",
+   "commit": "401048205e6bb98dd180796225dd9b42bf7a91e6"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-11",
+  "signed_off_by": "Devin (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Devin (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

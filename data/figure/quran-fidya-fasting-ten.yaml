@@ -1,0 +1,74 @@
+id: figure/quran-fidya-fasting-ten
+class: figure
+label:
+  ar: عشرة كاملة في صيام التمتع
+  en: The ten complete days of the tamattu fast
+  ur: تمتع کے روزوں کے دس پورے دن
+  fr: Les dix jours complets du jeûne de tamattu
+  es: Los diez días completos del ayuno de tamattu
+  tr: Temettü orucunun on tam günü
+  id: Sepuluh hari sempurna puasa tamattu
+summary:
+  ar: 'من لم يجد الهدي فصيام ثلاثة أيام في الحج وسبعة إذا رجعتم — تلك عشرة كاملة، نص البقرة ١٩٦ — ثلاثة وسبعة، والآية نفسها تسمي الجمع: عشرة كاملة.'
+  en: 'Whoever does not find the offering fasts three days during the hajj and seven when you return — that is ten complete, al-Baqara 196 states — three and seven, and the verse itself names the sum: ten complete.'
+  ur: 'جو قربانی نہ پائے وہ حج میں تین دن اور واپسی پر سات دن روزے رکھے — یہ دس پورے ہیں، البقرہ 196 کا نص — تین اور سات، اور آیت خود مجموعہ بتاتی ہے: دس پورے۔'
+  fr: 'Qui ne trouve pas d''offrande jeûne trois jours pendant le hajj et sept à votre retour — voilà dix complets, stipule al-Baqara 196 — trois et sept, et le verset lui-même nomme la somme : dix complets.'
+  es: 'Quien no encuentre la ofrenda ayuna tres días durante el hajj y siete cuando regreséis — eso es diez completos, establece al-Baqara 196 — tres y siete, y el versículo mismo nombra la suma: diez completos.'
+  tr: 'Kurbanı bulamayan, Bakara 196''da belirtildiği gibi, hacda üç gün ve döndüğünüzde yedi gün oruç tutar — işte on tam gün — üç ve yedi; ayetin kendisi toplamı söyler: on tam.'
+  id: 'Sesiapa yang tidak mendapat korban berpuasa tiga hari semasa haji dan tujuh hari apabila kamu kembali — itulah sepuluh yang sempurna, nass al-Baqarah 196 — tiga dan tujuh, dan ayat itu sendiri menyebut jumlahnya: sepuluh sempurna.'
+unit:
+  ar: أيام
+  en: days
+  ur: دن
+  fr: jours
+  es: días
+  tr: gün
+  id: hari
+nature: exact
+counted:
+  label:
+    ar: أيام صيام التمتع المنصوصة
+    en: the stated days of the tamattu fast
+    ur: تمتع کے روزوں کے نص شدہ دن
+    fr: les jours stipulés du jeûne de tamattu
+    es: los días estipulados del ayuno de tamattu
+    tr: temettü orucunun nass ile belirtilen günleri
+    id: hari-hari puasa tamattu yang dinyatakan
+  about:
+  - passage/quran-2-196
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch24-2026-12-10
+  source: numbers lane batch 24; stated Qur'anic numbers verified directly against the frozen Tanzil simple-clean text on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 10
+variants:
+- value: 3
+  note:
+    ar: ثلاثة أيام في الحج
+    en: three days during the hajj
+    ur: حج میں تین دن
+    fr: trois jours pendant le hajj
+    es: tres días durante el hajj
+    tr: hacda üç gün
+    id: tiga hari semasa haji
+  sources: *id001
+- value: 7
+  note:
+    ar: سبعة إذا رجعتم
+    en: seven when you return
+    ur: واپسی پر سات
+    fr: sept à votre retour
+    es: siete cuando regreséis
+    tr: döndüğünüzde yedi
+    id: tujuh apabila kembali
+  sources: *id001

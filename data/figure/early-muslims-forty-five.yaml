@@ -1,0 +1,66 @@
+id: figure/early-muslims-forty-five
+class: figure
+label:
+  ar: خمسة وأربعون مسلمًا في الشهور الأولى
+  en: Forty-five Muslims in the first months
+  ur: ابتدائی مہینوں میں پینتالیس مسلمان
+  fr: Quarante-cinq musulmans dans les premiers mois
+  es: Cuarenta y cinco musulmanes en los primeros meses
+  tr: İlk aylarda kırk beş müslüman
+  id: Empat puluh lima Muslim pada bulan-bulan awal
+summary:
+  ar: في حساب مقال دار الإفتاء المصرية عن السنوات الأولى، صار عدد المسلمين بعد ستة أشهر خمسة وأربعين. لا يقدم المقال
+    منهجًا تفصيليًا للعد، فيُعرض الرقم منسوبًا إلى حسابه لا بوصفه إجماعًا في كتب السيرة.
+  en: In the Egypt Dar al-Ifta article’s accounting of the first years, the Muslims numbered forty-five after six
+    months. The article gives no detailed counting method, so the number is presented as its account, not as a consensus
+    of the sira books.
+  ur: دارالافتاء مصر کے مضمون کے حساب میں چھ ماہ بعد مسلمان پینتالیس ہو گئے۔ مضمون شمار کی تفصیلی روش نہیں دیتا،
+    اس لیے یہ عدد اسی کے حساب کے طور پر پیش ہے، کتب سیر کے اتفاق کے طور پر نہیں۔
+  fr: Dans le compte de l’article du Dar al-Ifta égyptien sur les premières années, les musulmans étaient quarante-cinq
+    après six mois. L’article ne donne pas de méthode détaillée ; le nombre est donc présenté comme son compte,
+    non comme un consensus des livres de sira.
+  es: En el cómputo del artículo del Dar al-Ifta egipcio sobre los primeros años, los musulmanes eran cuarenta y
+    cinco tras seis meses. El artículo no da un método detallado ; la cifra se presenta como su cómputo, no como
+    consenso de los libros de sira.
+  tr: Mısır Darü’l-İfta makalesinin ilk yıllara dair hesabında altı ay sonra müslümanlar kırk beş kişiydi. Makale
+    ayrıntılı bir sayım yöntemi vermez; sayı bu yüzden siyer kitaplarının ittifakı değil makalenin hesabı olarak
+    sunulur.
+  id: Dalam hitungan artikel Dar al-Ifta Mesir tentang tahun-tahun awal, kaum Muslimin berjumlah empat puluh lima
+    setelah enam bulan. Artikel itu tidak merinci metode hitungnya, sehingga angka ini ditampilkan sebagai hitungan
+    artikel, bukan kesepakatan kitab-kitab sirah.
+unit:
+  ar: مسلم
+  en: Muslims
+  ur: مسلمان
+  fr: musulmans
+  es: musulmanes
+  tr: müslüman
+  id: Muslim
+nature: enumeration
+counted:
+  label:
+    ar: المسلمون بعد ستة أشهر في حساب المقال
+    en: the Muslims after six months in the article’s accounting
+    ur: مضمون کے حساب سے چھ ماہ بعد مسلمان
+    fr: les musulmans après six mois dans le compte de l’article
+    es: los musulmanes tras seis meses en el cómputo del artículo
+    tr: makalenin hesabında altı ay sonraki müslümanlar
+    id: kaum Muslimin setelah enam bulan dalam hitungan artikel
+  about:
+  - person/muhammad
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/dar-alifta-first-four-years
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch20-2026-12-10
+  source: numbers lane batch 20; seerah leads verified directly against the defined Dar al-Ifta, Islamweb and Raheeq
+    records on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 45

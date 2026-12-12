@@ -1,0 +1,1246 @@
+{
+  "course": "THE401",
+  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+  "pdf": {
+    "built": "2026-12-10",
+    "tool": "university/tools/review-pdf.mjs",
+    "pages": 460,
+    "committed": false
+  },
+  "chatgpt": {
+    "chat_started": "2026-12-10T21:50:00Z",
+    "chat_ended": "2026-12-10T23:55:00Z",
+    "model": null,
+    "note": "Two rounds in one ChatGPT chat. Round 1 produced 83 findings across the specification and all modules, with closer coverage of lessons 1.1-3.3 and selective coverage later; round 2 produced 37 additional findings for lessons 3.4-12.4 while disclosing that no later lesson had complete line-by-line coverage. Times are approximate, reconstructed from the saved review artifacts because the interface does not expose machine-readable timestamps; model not shown in the interface.",
+    "review_file": "reviews/THE401/chatgpt-review-2026-12-10.md",
+    "read_whole_pdf": true,
+    "extra_review_files": [
+      "reviews/THE401/chatgpt-review-2026-12-10-round2.md"
+    ]
+  },
+  "counts": {
+    "by_severity": {
+      "critical": 0,
+      "high": 48,
+      "medium": 71,
+      "low": 1
+    },
+    "total": 120,
+    "by_decision": {
+      "fixed": 120,
+      "rejected": 0,
+      "deferred-low": 0
+    }
+  },
+  "partial_fixes": [
+    "THE401-001",
+    "THE401-002",
+    "THE401-008",
+    "THE401-014",
+    "THE401-016",
+    "THE401-017",
+    "THE401-019",
+    "THE401-020",
+    "THE401-023",
+    "THE401-024",
+    "THE401-025",
+    "THE401-028",
+    "THE401-029",
+    "THE401-031",
+    "THE401-032",
+    "THE401-034",
+    "THE401-036",
+    "THE401-038",
+    "THE401-040",
+    "THE401-041",
+    "THE401-043",
+    "THE401-047",
+    "THE401-048",
+    "THE401-049",
+    "THE401-052",
+    "THE401-055",
+    "THE401-061",
+    "THE401-063",
+    "THE401-064",
+    "THE401-065",
+    "THE401-066",
+    "THE401-069",
+    "THE401-071",
+    "THE401-072",
+    "THE401-074",
+    "THE401-075",
+    "THE401-080",
+    "THE401-083",
+    "THE401-R2-001",
+    "THE401-R2-002",
+    "THE401-R2-004",
+    "THE401-R2-005",
+    "THE401-R2-006",
+    "THE401-R2-008",
+    "THE401-R2-011",
+    "THE401-R2-012",
+    "THE401-R2-014",
+    "THE401-R2-016",
+    "THE401-R2-017",
+    "THE401-R2-021",
+    "THE401-R2-022",
+    "THE401-R2-023",
+    "THE401-R2-024",
+    "THE401-R2-025",
+    "THE401-R2-027",
+    "THE401-R2-028",
+    "THE401-R2-029",
+    "THE401-R2-031",
+    "THE401-R2-033",
+    "THE401-R2-034",
+    "THE401-R2-037"
+  ],
+  "revision_commits": [
+    "bca7028f295",
+    "3308c328ba2"
+  ],
+  "data_side_issues": [],
+  "translation_note": {
+    "exercise_items_changed": [
+      "01-01",
+      "01-02",
+      "01-03",
+      "01-04",
+      "02-01",
+      "02-02",
+      "02-03",
+      "02-04",
+      "03-01",
+      "03-02",
+      "03-03",
+      "03-04",
+      "04-01",
+      "04-02",
+      "04-03",
+      "04-04",
+      "05-01",
+      "05-02",
+      "05-03",
+      "05-04",
+      "06-01",
+      "06-02",
+      "06-03",
+      "06-04",
+      "07-01",
+      "07-02",
+      "07-03",
+      "07-04",
+      "08-01",
+      "08-02",
+      "08-03",
+      "08-04",
+      "09-01",
+      "09-02",
+      "09-03",
+      "09-04",
+      "10-01",
+      "10-02",
+      "10-03",
+      "10-04",
+      "11-01",
+      "11-02",
+      "11-03",
+      "11-04",
+      "12-01",
+      "12-02",
+      "12-03",
+      "12-04"
+    ],
+    "note": "Translations were not edited and are stale. Lesson prose, examples, exercises, answer keys, model answers or review cards changed broadly across the English lessons; even where a particular exercise block is unchanged, surrounding prose and release metadata changed. All non-English lesson files therefore need structural review and updating, not only wording updates."
+  },
+  "issues": [
+    {
+      "id": "THE401-001",
+      "severity": "high",
+      "location": "Course specification, pp. 3–22; all modules",
+      "summary": "The specification and reading notes promise primary-text reading in Arabic, supported translations, and exact reconstruction. Most Read the source blocks actually give course summaries, often with instructions to confirm the wording, number, chapter or pages. This is not equivalent to the specified primary-text activity; the learner cannot tell whether an author actually made a particular inferential move. The essay requires Arabic quotations from the edition (pp. 20–21), while the assigned p...",
+      "decision": "fixed",
+      "reason": "Fixed in part. Every paraphrased evidence block is now explicitly labelled as paraphrase/reconstruction rather than author wording; the specification no longer requires unverified Arabic quotation, and paid books are marked supplementary where applicable. A complete edition-located self-contained passage pack was not created, so exact primary-text coverage remains limited.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-002",
+      "severity": "medium",
+      "location": "Course specification, pp. 15–18; all modules",
+      "summary": "Reading records frequently identify a book but not an actual edition-specific passage. The final course bibliography does not give editions of al-Najat, al-Isharat or al-Mawaqif, and several works are marked purchase or library without a free-access path to the required section. The programme may be free, but the essential activities cannot depend on a learner obtaining a paid book.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The specification now distinguishes inspectable evidence from optional paid reading and corrects the anthology description, but it does not add lawful links and edition-specific anchors for every work.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-003",
+      "severity": "medium",
+      "location": "Course specification pp. 19–20",
+      "summary": "The glossary defines a philosophical cause as that from which an effect follows necessarily, without distinguishing partial, preparatory and complete causes. It defines necessary knowledge as something that cannot be doubted, conflating immediacy with certainty in all contexts.",
+      "decision": "fixed",
+      "reason": "Fixed. The glossary now distinguishes complete sufficient causes from weaker causal roles, immediacy from certainty, and mass transmission from mere numerosity.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-004",
+      "severity": "high",
+      "location": "Course specification p. 21; M1 L1.4; M12 L12.1–12.3",
+      "summary": "The reconstruction rubric rewards making a reconstruction valid, even when the source may contain a genuine non sequitur or a non-deductive inference. Supplying a premise can turn an invalid inference into a formally valid one without faithfully representing the historical argument.",
+      "decision": "fixed",
+      "reason": "Fixed. The outcome, workshop objectives and essay rubric now reward fidelity and diagnosis of validity or non sequitur, and require repairs to be separated from the author's original inference.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-005",
+      "severity": "high",
+      "location": "M1 L1.1 pp. 23–32; M2 L2.1 pp. 62–68",
+      "summary": "The caveat that theologians claim rational certainty is good, but the repeated contrast in the worked examples, c2 feedback and q6–q7 models makes falsafa truth-seeking and kalam merely the defence of a prior commitment. Philosophers also use dialectic (L1.2 is a counterexample); theologians also claim demonstrative knowledge. The argument type cannot be inferred from subject, vocabulary or institutional purpose.",
+      "decision": "fixed",
+      "reason": "Fixed. The lesson now frames falsafa/kalam as overlapping disciplinary idioms rather than exclusive rules of proof and warns against inferring argument type from subject alone.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-006",
+      "severity": "medium",
+      "location": "M1 L1.1 pp. 28–29, worked example B",
+      "summary": "The composed argument concludes the world has a Maker without a premise connecting origination to an originator, and also needs a bridge from bodies to the world. Calling both examples valid-looking undermines the course’s own distinction between appearance and validity.",
+      "decision": "fixed",
+      "reason": "Fixed. The worked example no longer calls the incomplete kalam argument valid-looking; it identifies the missing whole/originator bridges.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-007",
+      "severity": "medium",
+      "location": "M1 L1.2 pp. 34, 40",
+      "summary": "The dedication is presented as uncertain between al-Mu‘tasim and his son Ahmad. Peter Adamson’s SEP account identifies the caliph al-Mu‘tasim as dedicatee and Ahmad as the pupil, two distinct relationships.",
+      "decision": "fixed",
+      "reason": "Fixed. The dedication is now given as al-Mu'tasim, with Ahmad identified separately as the pupil.",
+      "commit": "3308c328ba2"
+    },
+    {
+      "id": "THE401-008",
+      "severity": "medium",
+      "location": "M1 L1.2 pp. 34–40",
+      "summary": "The analogy with jurists and hadith transmitters is presented as al-Kindi’s persuasive strategy even though the course does not cite such an analogy in his preface. The account of what his unnamed opponents would say is likewise a hypothetical reconstruction, not evidence of their actual motives.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The jurist/transmitter analogies and opponents' motives are explicitly labelled course illustrations or possible reconstructions, but no scholar proposing that historical reconstruction was added.",
+      "commit": "3308c328ba2"
+    },
+    {
+      "id": "THE401-009",
+      "severity": "medium",
+      "location": "M1 L1.2 pp. 36, 39–41",
+      "summary": "The learner is asked to translate al-Kindi’s definition, but the Arabic string provided is explicitly composed for the course. q7 and the cards blur this difference.",
+      "decision": "fixed",
+      "reason": "Fixed. The exercise is now framed as restating a reported definition and the illustrative Arabic is expressly not a quotation from the primary text.",
+      "commit": "3308c328ba2"
+    },
+    {
+      "id": "THE401-010",
+      "severity": "high",
+      "location": "M1 L1.2 pp. 35, 38–41; L1.4 pp. 57–58",
+      "summary": "The dilemma yields either that the opponent philosophises or that his position lacks a reason. The further conclusion that the rejection does not stand requires bridge premises about self-undermining and the inadequacy of an ungrounded rejection. A critic might reason against a particular philosophical practice without opposing all reasoning. q2 and L1.4 q7 mark the argument valid merely because its split is exhaustive.",
+      "decision": "fixed",
+      "reason": "Fixed. The dilemma is labelled a charitable reconstruction and its contestable bridge premises are identified rather than treated as automatic.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-011",
+      "severity": "medium",
+      "location": "M1 L1.3 pp. 42–50",
+      "summary": "Argument B6 identifies the cause as the One on the basis of a beginning and a causal principle. The lesson acknowledges later parts do the identifying, but the numbered conclusion and comparison table still compress the two arguments.",
+      "decision": "fixed",
+      "reason": "Fixed. The causal conclusion is stopped at a cause; identification with the One/First Truth is separated as a further argument.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-012",
+      "severity": "medium",
+      "location": "M1 L1.3 pp. 43–50; M7 L7.2 pp. 253–262",
+      "summary": "The account uses “completed collection with no end” and the whole/part principle without separating physical magnitudes, number, order and cardinality. Historical denial of actual infinity is appropriately attributed but the opening countdown and later summaries can imply the invalidity of infinite mathematics itself.",
+      "decision": "fixed",
+      "reason": "Fixed. A modern mathematical qualification now distinguishes order/cardinality from the historical physical and metaphysical premises.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-013",
+      "severity": "medium",
+      "location": "M1 L1.4 pp. 53–58",
+      "summary": "The prescription to find the weakest premise that makes a proof valid is underspecified: a conditional from the existing premises to the conclusion always works formally, but is circular as a repair. The q7 model labels a premise “supplied” even though giving reasons is philosophising was explicitly stated in the prompt.",
+      "decision": "fixed",
+      "reason": "Fixed. Repairs must now be independent, plausible and non-circular, and the explicit premise is distinguished from the further supplied bridge.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-014",
+      "severity": "medium",
+      "location": "M2 L2.1 pp. 61–68",
+      "summary": "The text infers that a philosopher “stands above” the theologian from the location of kalam in the Enumeration and then says placement decides rank. The q4 feedback and common mistakes correctly warn that list order does not establish ranking. “Half of all knowledge” also mistakes a twofold taxonomy for equal proportions.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Classification is distinguished from rank and the twofold taxonomy from quantitative halves; no edition-located Kitab al-milla passage was added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-015",
+      "severity": "high",
+      "location": "M2 L2.2 pp. 71–77; L2.3 pp. 78–86; L2.4 pp. 90–95",
+      "summary": "The course counts ten intellects including the First and identifies the Active Intellect with the lunar sphere. This is incompatible with its own nine-sphere scheme: nine sphere-associated intellects plus the Active Intellect plus the First give eleven. The Active Intellect governs the sublunary realm; the lunar sphere is associated with the immediately preceding intellect. The error appears in the table, order exercise, q3, summary, review card and L2.3 pre1.",
+      "decision": "fixed",
+      "reason": "Fixed. The emanation count and Active Intellect placement were corrected in the prose, exercises, summary and cards; the Active Intellect now governs the sublunary realm rather than belonging to the lunar sphere.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-016",
+      "severity": "high",
+      "location": "M2 L2.2 pp. 72–76; M1 L1.3; M3 L3.3; M5 L5.2 and L5.4; M12 L12.4",
+      "summary": "The blanket claim that Sunni traditions agree the world was created after it was not, when used to mean that all created events have an absolute first moment, erases Ibn Taymiyya’s position. L5.4 acknowledges his perpetual divine acts but the early binary presents him with the temporal-first-moment theologians. He distinguishes each originated creature from a beginningless succession of voluntary creations; this is neither Avicennan necessary emanation nor a coeternal individual creature.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The course now distinguishes this world, individual creatures and Ibn Taymiyya's beginningless succession of voluntary acts, but exact lesson-by-lesson primary passages were not supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-017",
+      "severity": "medium",
+      "location": "M2 L2.2 pp. 70–77",
+      "summary": "The text confidently ascribes a beginningless world and necessity argument to al-Farabi, but the What it does not show section says his other works and whether he held beginninglessness are disputed. The exercises force the stronger position without that qualification.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Claims are scoped to the emanation scheme in the Mabadi' and the wider al-Farabi question is marked disputed.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-018",
+      "severity": "high",
+      "location": "M2 L2.3 pp. 79–86",
+      "summary": "Acquired intellect is defined as acquired because it is received from outside, and the q5 answer reinforces that as its distinguishing feature. In al-Farabi the acquired intellect is a perfected stage able to apprehend separate immaterial forms; the Active Intellect also assists the earlier stage, so outside assistance does not distinguish it.",
+      "decision": "fixed",
+      "reason": "Fixed. Actual and acquired intellect definitions and the affected answer key were corrected: outside assistance is no longer the distinguishing mark.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-019",
+      "severity": "medium",
+      "location": "M2 L2.3 pp. 81–86",
+      "summary": "The objections and replies are attributed variously to theologians in general, al-Ghazali, Ibn Taymiyya and “the philosophers,” yet the lesson promises each with its author. The claim that a perfect endowment would entail prophecy whether or not God sent the person is a reconstructed objection, not a demonstrated quotation from Taftazani. The purported answer is likewise hypothetical.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Unlocated objections are labelled course reconstructions and the wrong module cross-reference is corrected, but exact historical passages were not supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-020",
+      "severity": "medium",
+      "location": "M2 L2.4 pp. 89–95",
+      "summary": "The historical bodily qualifications for the first ruler are taught as a neutral checklist but no distinction is made between al-Farabi’s ideal and a contemporary assessment of disability or leadership. The course also omits his provisions for successor leadership when one person does not possess every required quality, although it mentions the rarity.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Bodily qualifications are now explicitly historical rather than modern leadership criteria, and successor arrangements are acknowledged, but no edition-specific passage was added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-021",
+      "severity": "medium",
+      "location": "M2 L2.4 pp. 90–95",
+      "summary": "The method “sort each claim by its introduction” treats bare statements as assumptions and marker words as arguments. Arguments may be implicit, and a statement not argued in the excerpt may be proved elsewhere; the model also treats an argued claim requiring a supplied premise as if this were an assumption.",
+      "decision": "fixed",
+      "reason": "Fixed. Marker words are now clues only, with categories distinguishing stated support, support elsewhere and missing evidence.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-022",
+      "severity": "high",
+      "location": "M3 L3.1 pp. 97–104",
+      "summary": "The triangle exercise classifies having angles summing to two right angles as a part of the essence because it follows from the definition. A necessary concomitant or demonstrable property is not automatically constitutive of essence. The geometrical result also assumes Euclidean geometry.",
+      "decision": "fixed",
+      "reason": "Fixed. The triangle material now distinguishes defining constituents, necessary concomitants and Euclidean scope; the exercise categories were corrected.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-023",
+      "severity": "high",
+      "location": "M3 L3.1 pp. 98–104; M9 L9.4; M12 L12.4",
+      "summary": "The lesson correctly notes a scholarly dispute about the metaphysical status of the essence/existence distinction, then settles it in the summary and models as merely “the mind’s” distinction between definition and fact. This is not equivalent to rejecting two separable objects and obscures Avicenna’s account of causal dependence. The horseness paraphrase also says it does not exist in mind or concrete things, rather than that neither mode belongs to its definition considered as such.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The lesson now keeps the ontological dispute open and corrects the horseness formulation, though exact Healing page anchors remain broad.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-024",
+      "severity": "medium",
+      "location": "M3 L3.1 pp. 99–104; M9 L9.4",
+      "summary": "The identity thesis is called “The Ash’ari position,” and the match exercise equates al-Ash’ari with the Ash’ari manuals collectively. Later manuals preserve disputes about existence; recording a founder’s reported thesis does not make it the unanimous school doctrine. The Basran doctrine of possible nonexistent things is presented as an essence that stands in the world, which risks reifying the technical distinction between thinghood and existence.",
+      "decision": "fixed",
+      "reason": "Fixed in part. School-wide labels were narrowed and the Basran doctrine bounded, but named textual proponents still require exact passages.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-025",
+      "severity": "high",
+      "location": "M3 L3.2 pp. 106–114; L3.3 pp. 115–124; L3.4 pp. 125–134",
+      "summary": "The fourth namat of al-Isharat, on existence and its causes, is repeatedly confused with Inati’s 1996 translation of Part Four, which concerns mysticism (the final mystical sections). The citation does not lead to the assigned metaphysical text.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The Inati bibliographic confusion was corrected across the affected lessons to the 2014 Physics and Metaphysics translation; detailed section/page identifiers remain to be confirmed.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-026",
+      "severity": "medium",
+      "location": "M3 L3.2 pp. 106–114",
+      "summary": "The definition and examples say a Necessary Existent has an essence that requires existence and that every essence falls into one of three divisions, whereas L3.1 and L3.4 say the Necessary Existent has no quiddity distinct from its existence. Impossible items are not existents.",
+      "decision": "fixed",
+      "reason": "Fixed. Necessity is now stated as impossibility of nonexistence considered in itself, without making an essence produce its own existence or treating impossibles as existents.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-027",
+      "severity": "medium",
+      "location": "M3 L3.2 pp. 108–114; M5 L5.2; M9 L9.4",
+      "summary": "The contrast with kalam presents origination as the usual ground of need without periodising the widespread later kalam adoption and modification of contingency-based proofs. Module 9 explicitly describes this absorption; the simplified opposition is misleading for a Year 4 course.",
+      "decision": "fixed",
+      "reason": "Fixed. Origination is now identified as one prominent kalam route and later contingency-based kalam uptake is acknowledged.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-028",
+      "severity": "high",
+      "location": "M3 L3.3 pp. 115–124",
+      "summary": "The proof combines different versions from al-Shifa, al-Najat and al-Isharat. Step 10 infers that a member cannot cause the whole from “no thing causes itself or its own causes,” but this requires the additional claim that causing the whole entails causing every member (including itself), or a more precise account of the totality of causes. Also the first book citation does not identify the full causal-chain proof in VIII.1–3.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The causal-proof bridge and distinct versions are now explicit, and Healing I.6-7 is distinguished from VIII.1-3, but precise edition anchors were not inserted.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-029",
+      "severity": "medium",
+      "location": "M3 L3.3 pp. 118–124; M9 L9.2 pp. 326–334",
+      "summary": "The account makes the exclusion of an infinite series the point al-Razi attacked and al-Tusi answered, but the relevant passages and objections are not located, and the model merges distinct objections to the aggregate and the causal regress.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The al-Razi/al-Tusi exchange is no longer asserted as documented without locations; composition examples are labelled modern illustrations unless exact passages are supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-030",
+      "severity": "high",
+      "location": "M3 L3.3 p. 116",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 41:53, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export generator was changed to render Qur'an references as references only, and a regenerated review HTML showed Qur'an 41:53 without expanded Arabic verse text.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-031",
+      "severity": "high",
+      "location": "M3 L3.4 pp. 125–134",
+      "summary": "The combined Ash’ari/Maturidi treatment of real eternal attributes and the Athari affirmation formula risks losing the Maturidi distinction of takwin from the created effect and the internal disputes over the relation of attributes to essence. Taftazani’s commentary is not a substitute for a Maturidi author’s own text.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Maturidi distinctions and takwin are acknowledged and al-Ash'ari attribution narrowed, but no traceable Maturidi extract was added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-032",
+      "severity": "medium",
+      "location": "M4 L4.1 pp. 135–143",
+      "summary": "The soul is glossed as the power that makes a thing alive. Avicenna’s technical definition concerns the first perfection of a natural organic body, not just one power among the body’s faculties. The five inner faculties are easily confused when compositive imagination and the specifically human cogitative faculty are not distinguished.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The technical first-perfection definition and faculty distinctions are now stated, while exact edition wording remains to be checked.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-033",
+      "severity": "high",
+      "location": "M4 L4.1 p. 136",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 17:85, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 17:85 as a numerical reference only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-034",
+      "severity": "medium",
+      "location": "M4 L4.2 pp. 144–152",
+      "summary": "The floating-man inference from awareness of X but not Y to nonidentity is not valid without a controversial principle about the epistemic transparency of self-awareness. The summary marks that premise, but learners need a concrete counterexample to substituting identicals in awareness contexts and a distinction between what the thought experiment alerts one to and an ontological proof.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The awareness/nonidentity inference is corrected with a countermodel, but exact separate locators for the Healing and Isharat versions remain broad.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-035",
+      "severity": "medium",
+      "location": "M4 L4.3 pp. 153–161; M5 L5.3",
+      "summary": "The prophet’s extraordinary efficacy is described as the “practical power” without distinguishing the practical intellect (deliberation/action) from exceptional psychic influence on external matter. This encourages the impression that practical reasoning itself causes miracles.",
+      "decision": "fixed",
+      "reason": "Fixed. The prophetic extraordinary power over matter is now distinguished from ordinary practical intellect throughout the affected wording and answer material.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-036",
+      "severity": "high",
+      "location": "M4 L4.4 pp. 162–171; M6 L6.3",
+      "summary": "The three charges are accurately presented as al-Ghazali’s, but Ibn Sina’s bodily resurrection position is not adequately separated by work and genre. The Healing Metaphysics IX.7 expressly assigns bodily resurrection to prophetic law; the Risala adhawiyya presents a different treatment. The course’s account cannot establish one simple verdict about Ibn Sina’s own commitment from a composite paraphrase.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Healing IX.7 and the Adhawiyya are now separated by genre and claim; exact wording and chapters remain to be checked.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-037",
+      "severity": "high",
+      "location": "M4 L4.4 p. 165",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 34:3, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 34:3 as a numerical reference only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-038",
+      "severity": "medium",
+      "location": "M5 L5.1 pp. 172–180",
+      "summary": "The contrast of indivisible atom and potentially divisible continuum needs scope: an atom may be conceptually described or mathematically considered without having physically separable parts, and atomist theories differ. “Not divided further in fact or in thought” is too strong without identifying which author uses that definition.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Atomism is now bounded by historical terminology and geometric/physical divisibility, but a named atomist's exact definition was not added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-039",
+      "severity": "high",
+      "location": "M5 L5.2 pp. 181–189",
+      "summary": "The four-premise argument plus “world is bodies and accidents” does not alone entail that the world has a first moment. Even if every body and accident has a beginning, a succession could be beginningless. L1.4 identifies the missing aggregate/regress premise, but the L5.2 summary declares the shorter argument valid.",
+      "decision": "fixed",
+      "reason": "Fixed. The argument from origination now makes the whole-succession bridge explicit and no longer declares the shorter form valid without it.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-040",
+      "severity": "high",
+      "location": "M5 L5.3 pp. 191–193; M12 L12.4",
+      "summary": "The Maturidi position is placed “between” Ash’ari and Mu’tazili theories with a blanket account that a servant’s real choice is followed by God’s creating the act. This risks a temporal sequence and does not specify the author, period, or whether power is concurrent with the act. The same issue recurs in the cumulative review.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The Maturidi position is no longer presented as a simple temporal midpoint, but exact passages from al-Maturidi and a later commentator were not supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-041",
+      "severity": "medium",
+      "location": "M5 L5.3 pp. 192–193",
+      "summary": "The Maturidi account of real created natures is attributed to Taftazani without a specific passage, and “all four accounts agree” that all reported events are real and signs overgeneralises philosophers’ acceptance of particular reports and definitions.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Natures, efficacy and assent to particular reports are now distinguished, but the precise Maturidi passage remains missing.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-042",
+      "severity": "high",
+      "location": "M5 L5.3 p. 192",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 21:69, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 21:69 as a numerical reference only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-043",
+      "severity": "high",
+      "location": "M5 L5.4 pp. 199–207; M12 L12.4",
+      "summary": "The heading promises an Ash’ari and Maturidi reply, but most identified authorities are al-Ash’ari, al-Ghazali and Taftazani. The specifically Maturidi material is attributed generically to commentaries. O7 requires each tradition from its own texts.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The missing Maturidi documentation is acknowledged and unattributed replies are labelled reconstructions; no replacement extract was supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-044",
+      "severity": "high",
+      "location": "M5 L5.4 p. 202",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 88:17, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 88:17 as a numerical reference only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-045",
+      "severity": "medium",
+      "location": "M6 L6.1 pp. 208–216",
+      "summary": "The contrast of al-Ghazali’s doubt as illness and recovery with Descartes’ doubt as method and foundation is an interpretive generalisation. The report is autobiographical and retrospective; the exact chronology relative to the later Baghdad departure should not be conflated with the two-month epistemic crisis.",
+      "decision": "fixed",
+      "reason": "Fixed. The epistemic crisis and later career/spiritual crisis are now distinguished, and the Descartes comparison bounded.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-046",
+      "severity": "high",
+      "location": "M6 L6.1 p. 211",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 6:125, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 6:125 as a numerical reference only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-047",
+      "severity": "medium",
+      "location": "M6 L6.2 pp. 217–225",
+      "summary": "The Isma’ili Ta’limiyya are introduced through al-Ghazali’s polemic; the statement that they demand an infallible imam needs their own source and a historical distinction between the particular movement he addressed and all Isma’ili thinkers.",
+      "decision": "fixed",
+      "reason": "Fixed in part. al-Ghazali's taxonomy is labelled polemical and modern-equation warnings added, but no named Isma'ili self-description was added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-048",
+      "severity": "medium",
+      "location": "M6 L6.3 pp. 226–234",
+      "summary": "The module practice requires mapping twenty discussions and locating the three charges, but the table groups topics without numbering every discussion, explicitly leaving numbers to confirm. This falls short of a primary-text navigation exercise.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The three relevant discussion numbers are stated and the heavens category was added to the exercise, but a complete verified numbered table of all twenty discussions was not inserted.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-049",
+      "severity": "medium",
+      "location": "M6 L6.4 pp. 235–243; M11 L11.4 pp. 415–423",
+      "summary": "The older decline thesis is described through anonymous “older view” evidence and a stronger reconstructed position without clearly naming an author who argues that exact combination of causal, institutional and geographical claims. The course risks attacking a constructed thesis.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The strongest composite decline thesis is now identified as partly a course reconstruction and evidence types separated; exact older-scholar passages remain to be documented.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-050",
+      "severity": "medium",
+      "location": "M7 L7.1 pp. 244–252",
+      "summary": "The statement that the philosophers hold that a “before” accompanies a maker’s possibility of acting conflates their argument against temporal origination with a positive theory of time. The historical debate includes multiple proofs and different senses of priority.",
+      "decision": "fixed",
+      "reason": "Fixed. The temporal-before claim is now tied to the reductio and distinguished from positive doctrines of time and causal priority.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-051",
+      "severity": "medium",
+      "location": "M7 L7.2 pp. 253–262",
+      "summary": "The comparison of Saturn and solar revolutions treats one set of revolutions as literally a part of the other, rather than comparing counts over a matched duration. The parity example treats an infinite collection as a finite integer subject to ordinary parity.",
+      "decision": "fixed",
+      "reason": "Fixed. The revolutions argument is now described with matched-duration and infinite-counting assumptions, without treating events as finite integers or literal subsets.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-052",
+      "severity": "high",
+      "location": "M7 L7.3 pp. 263–271; L7.4 pp. 272–280; M8 L8.3",
+      "summary": "The fire-cotton lesson collapses the structure of Discussion 17 into two positions, identifying the concession of created natures as simply “the second position.” In the text, the Second Position itself contains two approaches; the First Approach renews an occasionalist account and the Second Approach allows stable natures and alternative causes. The structure matters for the Marmura–Griffel dispute.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The lesson and exercise now distinguish the first position, the second position's occasionalist approach and its nature-allowing approach, and Marmura/Griffel are tied to that structure. The third maqam remains a separately delimited omission.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-053",
+      "severity": "medium",
+      "location": "M7 L7.3 pp. 264–267",
+      "summary": "The statement that “No sane person is troubled” by the possibility of a book becoming a bird is unnecessary stigmatizing language in a course for adult learners and blurs the distinction between ordinary expectations and philosophical certainty.",
+      "decision": "fixed",
+      "reason": "Fixed. The stigmatizing \"no sane person\" wording was replaced with ordinary-expectation language.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-054",
+      "severity": "high",
+      "location": "M7 L7.3 p. 265",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 21:69, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 21:69 as a numerical reference only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-055",
+      "severity": "high",
+      "location": "M7 L7.4 pp. 272–280",
+      "summary": "The [marmura] entry describes unnamed articles and explicitly directs confirmation of titles, volumes and pages before citing. The lesson nevertheless teaches a named scholar’s interpretation and tests it. Learners cannot verify the reading.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The placeholder article citation was replaced by the identifiable Marmura translation/notes and Griffel contrast, but the individual article bibliography demanded by the finding was not reconstructed.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-056",
+      "severity": "medium",
+      "location": "M8 L8.1 pp. 281–289",
+      "summary": "The title and legal argument appropriately concern Ibn Rushd, but the duty/permission of philosophy needs to retain his conditions about qualifications and the distinction between what is obligatory and what is recommended. Classifying all forms of philosophical study as duty for the capable is too broad.",
+      "decision": "fixed",
+      "reason": "Fixed. Ibn Rushd's historical legal argument is now bounded by qualification, audience and legal category and not stated as a course instruction.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-057",
+      "severity": "high",
+      "location": "M8 L8.1 pp. 282, 284",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 59:2, 7:185, 16:125, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 59:2, 7:185 and 16:125 as numerical references only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-058",
+      "severity": "medium",
+      "location": "M8 L8.2 pp. 290–298",
+      "summary": "The “dispute about naming” belongs specifically to the Fasl al-maqal passage distinguishing types of being. The lesson combines this with the reply in Tahafut al-tahafut; without exact anchors a learner may attribute every part of the combined answer to the latter.",
+      "decision": "fixed",
+      "reason": "Fixed. The Fasl passage is now separated from the Tahafut al-tahafut reply and the substantive disagreement is retained.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-059",
+      "severity": "high",
+      "location": "M8 L8.2 p. 293",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 11:7, 41:11, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 11:7 and 41:11 as numerical references only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-060",
+      "severity": "medium",
+      "location": "M8 L8.3 pp. 299–307",
+      "summary": "The contention that denial of causes denies knowledge needs scope. Ibn Rushd argues that knowledge of things depends on their causes/natures; al-Ghazali’s observation argument is about whether conjunction establishes efficient causal necessity. Treating both as simply “knowledge” obscures their different standards and the second approach within Discussion 17.",
+      "decision": "fixed",
+      "reason": "Fixed. Ibn Rushd's knowledge/cause argument is now scoped to natures and demonstrative intelligibility rather than a sweeping denial of all knowledge.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-061",
+      "severity": "medium",
+      "location": "M8 L8.4 pp. 308–316",
+      "summary": "The Kashf proofs of providence and invention are reduced to the suitability of the world and life arising in lifeless matter. This is easily misread as a modern scientific account of abiogenesis, and the claim that he was called the Commentator “where” he was translated obscures the specifically Latin scholastic epithet.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The Kashf proofs and Latin/Hebrew reception are now distinguished, but exact proof passages were not added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-062",
+      "severity": "medium",
+      "location": "M9 L9.1 pp. 317–325; L9.3 pp. 335–343",
+      "summary": "The summary makes Ibn Khaldun’s “later theologians” simply the kalam after al-Ghazali and al-Razi and conflates uptake of logic with the later merger of philosophical and theological problems. His account has stages and identifies later figures such as al-Baydawi.",
+      "decision": "fixed",
+      "reason": "Fixed. Ibn Khaldun's stages and the distinct logic/merger claims are now separated rather than flattened into one later-kalam story.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-063",
+      "severity": "medium",
+      "location": "M9 L9.2 pp. 326–334",
+      "summary": "The characterization of the two Isharat commentaries as objector and defender is a useful mnemonic but reductive; not every statement by al-Razi is an objection, nor every statement by al-Tusi agreement. The named example is not anchored to a specific place (see earlier proof finding).",
+      "decision": "fixed",
+      "reason": "Fixed in part. The objector/defender mnemonic and later adjudication layer are qualified, but no fully located sample exchange was inserted.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-064",
+      "severity": "medium",
+      "location": "M9 L9.3 pp. 335–343",
+      "summary": "The claim that the first four stations occupy the larger part of al-Mawaqif and the description of standard madrasa use do not specify whether text or commentary, edition, or region. There are also precise structural claims (marasid and aims) without an actual table of contents reference.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Quantitative curriculum claims are now explicitly edition-dependent, but no exact page counts or regional curriculum evidence was added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-065",
+      "severity": "high",
+      "location": "M9 L9.4 pp. 344–352",
+      "summary": "The lesson asks learners to read a page of Sharh al-Mawaqif, but the page is represented by paraphrased competing arguments with the actual judgements of al-Iji and al-Jurjani deferred to the text. The exercise cannot demonstrate which layer supplies a claim.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The composed manual page is now explicitly barred from proving which layer supplies a claim; no edition-specific replacement extract was supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-066",
+      "severity": "high",
+      "location": "M10 L10.1 pp. 353–361",
+      "summary": "Three definitions of knowledge and their objections are attributed generically to Ash’ari authors, Mu’tazila and philosophers; the lesson expressly leaves exact names and wording to the learner to confirm. Such broad labels cannot support the requested comparison of classical definitions. The philosophical definition of receiving forms also cannot be presumed to be every philosopher’s definition of divine knowledge.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Generic definitions are now disallowed as school representatives, and representational versus literal-reception objections are distinguished; exact proponents remain to be documented.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-067",
+      "severity": "low",
+      "location": "M10 L10.1 pp. 353–361; specification p. 13",
+      "summary": "“Every kalam manual opens with knowledge” is false as a universal claim; many creeds and theological works begin differently. The course itself distinguishes brief creeds and longer manuals.",
+      "decision": "fixed",
+      "reason": "Fixed. The universal claim is corrected to many systematic manuals.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-068",
+      "severity": "medium",
+      "location": "M10 L10.2 pp. 362–370",
+      "summary": "The account of mass-transmission uses a group too large to have agreed on a lie as the central test, but collusion is not the only route to shared error. The exercise should not allow numerosity alone to establish certainty.",
+      "decision": "fixed",
+      "reason": "Fixed. Mass transmission is now tied to independence, sensory basis and exclusion of collusion/shared error rather than numerosity alone.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-069",
+      "severity": "high",
+      "location": "M10 L10.3 pp. 371–379",
+      "summary": "The four-way rule of al-Razi is explained as four outcomes with only one surviving, which can sound like a course endorsement. In Ibn Taymiyya’s critique the symmetry of apparently conflicting proofs depends on their respective certainty; reason and revelation are not intrinsically one certain and one probable source.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The four-way rule is attributed to al-Razi and Ibn Taymiyya's certainty/probability cases are distinguished; exact text identification remains unfinished.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-070",
+      "severity": "high",
+      "location": "M10 L10.3 p. 375",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 17:15, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 17:15 as a numerical reference only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-071",
+      "severity": "high",
+      "location": "M10 L10.4 pp. 381–388",
+      "summary": "The first duty is reduced to reasoning (Mu’tazila and many Ash’aris), testimony (Atharis) and Ibn Rushd’s three kinds of assent. Knowledge, reasoning, first act of reasoning and intention to reason are noted but not assigned to named proponents, and the distinct Maturidi account is absent from the main match exercise. “Majority” claims about the follower’s faith lack a named source or bounded sample.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The first-duty positions now require separate named proponents and distinguish validity/culpability/capacity/reasoning, but a full named Maturidi/Ash'ari/Athari matrix was not inserted.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-072",
+      "severity": "medium",
+      "location": "M10 L10.4 pp. 383–384, 387",
+      "summary": "The sending of Mu’adh report has a Bukhari record identifier, but the fitra report is invoked repeatedly without a comparably precise hadith locator in the lesson source list. The common wording and variants need to be distinguished. No independent grading is established by the PDF.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The need to distinguish report variants and attribute grading is stated; exact edition-level hadith numbering was not added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-073",
+      "severity": "high",
+      "location": "M10 L10.4 pp. 383, 387",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 30:30, 7:172, 16:78, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 30:30, 7:172 and 16:78 as numerical references only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-074",
+      "severity": "medium",
+      "location": "M11 L11.1 pp. 389–397",
+      "summary": "The two readings of the ending of Hayy ibn Yaqzan are described broadly as harmony vs tension. The distinction is helpful but needs to distinguish Hayy’s fictional actions from what Ibn Tufayl argues and to identify a particular passage and proponent for each reading.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Harmony/tension is no longer a forced binary and narrative/authorial claims are separated, but named commentators and exact scenes remain to be supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-075",
+      "severity": "high",
+      "location": "M11 L11.2 pp. 398–406",
+      "summary": "The “later logicians answered” section presents several plausible defences of Aristotelian logic without identifying an actual later logician or a work replying to Ibn Taymiyya. The lesson objective and summary imply historical reception rather than a hypothetical response.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Later replies are labelled reconstructions unless a named post-Ibn Taymiyya passage is supplied; no documented replacement response was added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-076",
+      "severity": "medium",
+      "location": "M11 L11.2 pp. 398–406",
+      "summary": "The summary calls a fortiori reasoning “the permitted form” for speaking of God. This is Ibn Taymiyya’s theological position about forms of analogical inference, not a general rule to be taught in the museum’s voice.",
+      "decision": "fixed",
+      "reason": "Fixed. The a fortiori restriction is now explicitly attributed to Ibn Taymiyya rather than taught in the museum's voice.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-077",
+      "severity": "high",
+      "location": "M11 L11.2 p. 401",
+      "summary": "The review PDF displays Arabic Qur’anic verse text at the reference(s) 16:60, 30:27, contrary to the cover’s reference-only description. This is an output-level discrepancy, not proof that Claude manually typed the verse into the underlying lesson Markdown. In L7.3 the page explicitly says the text is not given while displaying it; the rendered page was visually inspected.",
+      "decision": "fixed",
+      "reason": "Fixed. The review export now keeps Qur'an 16:60 and 30:27 as numerical references only.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-078",
+      "severity": "high",
+      "location": "M11 L11.3 pp. 407–414; M3 L3.1 pp. 100–104",
+      "summary": "Suhrawardi is said to hold simply that essence is primary and Mulla Sadra reversed him. This treats the later asalat al-mahiyya/asalat al-wujud opposition as Suhrawardi’s own explicit thesis. Scholarship distinguishes his primacy of light and mind-dependent concepts of essence/existence from later reconstructions.",
+      "decision": "fixed",
+      "reason": "Fixed. The primacy-of-quiddity label is now identified as a later interpretive reconstruction, and the light ontology is separated from Mulla Sadra's later contrast.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-079",
+      "severity": "medium",
+      "location": "M11 L11.4 pp. 415–423",
+      "summary": "The course treats decline as a valuation in c1, yet decline can be an empirical claim when a metric, baseline, region and period are defined (e.g. number of surviving works or documented teaching sites). The exercise’s binary conflates evaluation with descriptive trend.",
+      "decision": "fixed",
+      "reason": "Fixed. Decline can now be classified as an operationalised empirical claim rather than forcing a fact/value binary.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-080",
+      "severity": "high",
+      "location": "M12 L12.1 pp. 424–432",
+      "summary": "The essay workshop requires copying the Arabic of key steps from editions and assessing a historically recorded objection and reply, yet the course’s own core examples often lack exact locators and use composed paraphrases. A self-paced learner cannot complete the rubric solely from what is provided.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The essay no longer requires uninspectable paid or unlocated Arabic evidence and may use supplied material, but a full replacement packet bank was not created.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-081",
+      "severity": "medium",
+      "location": "M12 L12.2 pp. 433–441",
+      "summary": "The signature test is framed as whether a long-dead thinker would sign a description. It is a valuable charity heuristic but cannot be verified and can conceal disagreements among interpreters or the author’s changes of view.",
+      "decision": "fixed",
+      "reason": "Fixed. The signature test is now an evidence-based fidelity heuristic rather than imagined authorial approval.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-082",
+      "severity": "medium",
+      "location": "M12 L12.3 pp. 442–450",
+      "summary": "The map and rubric tell the learner to mark unsupported boxes and improve weak sections, but the evidence standard for a citation is too easily satisfied by a book name and pages “to be confirmed.” The workshop should test entailment, not simply whether a reference exists.",
+      "decision": "fixed",
+      "reason": "Fixed. The evidence test now requires support, not mere existence of a citation, and distinguishes textual assertions from supplied premises.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-083",
+      "severity": "medium",
+      "location": "M12 L12.4 pp. 451–460",
+      "summary": "The cumulative review reproduces earlier simplifications (Avicenna’s distinction as mental, Maturidi human choice, generic Ash’ari claims) and does not give Maturidi primary-text exemplars the same specificity as other traditions. This undermines O7.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The cumulative review now carries the corrections and distinctions forward, but a named Maturidi exemplar and a new three-tradition unseen exercise were not added.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-001",
+      "severity": "high",
+      "location": "M3 L3.4, pp. 127–128; unity paragraph and comparison with tamanu'",
+      "summary": "The mutual-hindrance reconstruction starts with two gods whose wills differ, but does not establish why such a divergence must be possible. Two invariably agreeing wills are an unaddressed case. The sentence that neither proof was borrowed from the other also asserts a historical independence not demonstrated by the comparison.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The agreement objection and missing independence premise are now explicit, but no named manual reply was supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-002",
+      "severity": "medium",
+      "location": "M3 L3.4, pp. 127–128, 132; attributes explanation and model answer",
+      "summary": "The text says the attributes reduce to one of two things (negation or relation), then adds a third category, self-knowledge. The example of one person being father, son, neighbour and teacher illustrates relational predicates, not the identity of intellect, intellection and intelligible or the reduction of intrinsic perfection.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Negative, relational and positive/intrinsic predicates are now distinguished and the human-relationship analogy bounded; exact Healing combinations remain broad.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-003",
+      "severity": "medium",
+      "location": "M4 L4.1, pp. 136–139; outer senses and common sense",
+      "summary": "The statement that each external sense has its own object and that the outer senses report only when the object is present obscures common sensibles (shape, movement, number) and the distinction between the object and its presently received sensible form. The subsequent explanation risks treating the example of a moving point as evidence that physical objects are simultaneously in multiple places.",
+      "decision": "fixed",
+      "reason": "Fixed. Proper/common sensibles and temporal integration are now distinguished, and the theory is framed as historical psychology.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-004",
+      "severity": "medium",
+      "location": "M4 L4.2, pp. 144–152; q7 and feedback",
+      "summary": "The model attributes the objection about unawareness of one’s brain to al-Razi and others, without distinguishing the course’s modern brain example from an actual argument by al-Razi. Al-Razi is not a separately identified primary source in this lesson.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The brain example is now identified as a modern course illustration rather than al-Razi's example; no exact al-Razi passage was supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-005",
+      "severity": "medium",
+      "location": "M4 L4.3, pp. 153–161; stages of knowledge and q6",
+      "summary": "The answer says images are merely the occasion and not the source of intellectual forms, then attributes a difference of interpretation to Davidson and Gutas. This gives one interpretation as the default answer while acknowledging a scholarly dispute. Gutas’s account gives sensory experience and intellectual processing a significant role, not merely an occasion for an external gift.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The Davidson/Gutas interpretations are now explicitly alternative scholarly readings; exercises were not fully rewritten to accept every alternative.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-006",
+      "severity": "high",
+      "location": "M4 L4.3, pp. 156–161; What the theologians said and q7",
+      "summary": "The contrast between philosophers’ natural endowment and theologians’ gift of prophecy fails to distinguish acceptance of a psychological mechanism from the claim that prophethood is attainable at will. Al-Ghazali appropriated elements of Avicennan psychology within Ash’ari theology; presenting only a generic rejection hides an important Sunni historical development.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The Griffel counterexample and divine-election/psychology distinction were added, though the full exercise rubric remains only partially revised.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-007",
+      "severity": "high",
+      "location": "M4 L4.4, pp. 164–170; c2, worked example, q6–q7, summary and review cards",
+      "summary": "The claim that Michael Marmura’s 1962 interpretation affirms divine knowledge of every individual particular is a substantive reversal of his interpretation. His account permits atemporal knowledge of celestial individuals and events, but not numerically distinct sublunary individuals simply by knowledge of their kinds. The incorrect reading is marked correct in c2 and taught again in the model and cards.",
+      "decision": "fixed",
+      "reason": "Fixed. Marmura's restrictive reading is now correctly distinguished from broader interpretations in prose, answer keys, models and cards; the claim that he affirmed every numerically distinct sublunary individual was removed.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-008",
+      "severity": "high",
+      "location": "M4 L4.4, pp. 166–170; defenders and q7",
+      "summary": "The q7 model presents Marmura as an example of defenders who qualify all three doctrines. His cited 1962 paper addresses one specific epistemological problem and cannot support a composite defence of eternity, divine knowledge and bodily resurrection. This is distinct from the earlier finding about bodily resurrection itself.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Marmura is no longer used as an omnibus defender of all three doctrines; separate doctrine-specific sourcing is still incomplete.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-009",
+      "severity": "medium",
+      "location": "M5 L5.1, pp. 172–176; source list and account of atomism",
+      "summary": "Maimonides’s Guide of the Perplexed I.73 is classified as a secondary source. It is a medieval philosophical presentation of kalam by a Jewish thinker and critic, valuable as historical primary testimony but not a neutral modern secondary account or a Sunni self-description.",
+      "decision": "fixed",
+      "reason": "Fixed. Maimonides is now classified as primary historical testimony by a Jewish philosopher and critic, not as a neutral modern secondary source.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-010",
+      "severity": "medium",
+      "location": "M5 L5.2, p. 185; comparison table, row “Needs a beginning of the world?”",
+      "summary": "The table says the origination proof needs a beginning because that is its conclusion. This makes the argument sound circular and obscures the distinction between the intermediate conclusion of origination and the final inference to an originator. This is a separate table-design issue from R1’s missing aggregate premise.",
+      "decision": "fixed",
+      "reason": "Fixed. The comparison wording now separates temporal origination from the inference to an originator and distinguishes Ibn Sina's dependence claim.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-011",
+      "severity": "medium",
+      "location": "M5 L5.3, pp. 191–193; generated effects example and exercises",
+      "summary": "The example of pushing a stone and its motion illustrates a generated effect only if the originating act and its resulting effect are distinguished. The current description collapses pushing and moving, and may suggest all Mu’tazilis gave identical causal responsibility to agents.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The need to separate direct act from tawallud and to use a named Abd al-Jabbar passage is now explicit; the exact replacement example was not inserted.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-012",
+      "severity": "medium",
+      "location": "M5 L5.4, pp. 199–207; source list and Athari reply",
+      "summary": "Ibn Qudama’s Tahrim al-nazar is listed for the Athari position, but the lesson’s consolidated four objections are primarily those of Ibn Taymiyya. The historical context and target of Ibn Qudama’s text are absent, so the reader may infer both authors made the same critique of the same argument.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Ibn Qudama and Ibn Taymiyya are now separated in the cautionary note, but their distinct objections were not fully extracted.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-013",
+      "severity": "medium",
+      "location": "M6 L6.1, pp. 210–212; discussion of certainty",
+      "summary": "The sentence that the sophist whom the manuals argue against is the one al-Ghazali nearly became treats a retrospective episode of methodological doubt as equivalent to the doctrinal denial of knowledge described in later manuals.",
+      "decision": "fixed",
+      "reason": "Fixed. Temporary suspension of assent is now distinguished from a stable sceptical school or doctrinal denial of knowledge.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-014",
+      "severity": "medium",
+      "location": "M6 L6.2, pp. 219–221; account of kalam and its use",
+      "summary": "The statement that kalam guards the common believer’s creed and is not a means of producing faith generalizes the personal account of al-Munqidh into a uniform doctrine across al-Ghazali’s works. The course should distinguish protecting inherited assent from cases in which argument removes an impediment to assent or helps a particular learner.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The limits of kalam are now audience- and text-dependent rather than universal; no systematic comparison of Munqidh, Iqtisad and Iljam was inserted.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-015",
+      "severity": "medium",
+      "location": "M6 L6.3, pp. 227–228; table and c1",
+      "summary": "The main grouping table has five categories including the heavens, whereas c1 offers only four categories and omits the heavens. It therefore cannot assess the entire scheme and misses discussions 14–16 despite its explanation implying navigation of the whole book.",
+      "decision": "fixed",
+      "reason": "Fixed. The heavens category and an example item were added to the grouping exercise.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-016",
+      "severity": "medium",
+      "location": "M6 L6.4, pp. 235–243; scholarly debate",
+      "summary": "The debate’s main distinction between “older view” and “revision” leaves the status of Avicennism as philosophy versus theology insufficiently differentiated. Gutas’s account of the golden age of Arabic philosophy and Griffel’s account of al-Ghazali’s appropriation are not interchangeable claims about the identity of kalam and philosophy.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The decline debate is now divided into distinct empirical and disciplinary claims, though separate scholar-by-scholar rows were not built.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-017",
+      "severity": "high",
+      "location": "M7 L7.3–7.4, pp. 263–280; discussion structure and seminar",
+      "summary": "Round 1 identified the missing distinction between the two approaches within the second position. A further, distinct omission is the third maqam of Discussion 17: the course presents the two positions as exhaustive and does not teach the third objection/response. Griffel’s structural account explicitly distinguishes three opponent positions, the second with two approaches.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The third maqam omission is now explicitly disclosed and the reading delimited; the third objection/response itself was not reconstructed.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-018",
+      "severity": "high",
+      "location": "M8 L8.1, pp. 282–283; worked legal syllogism and c1",
+      "summary": "The argument-order exercise omits the indispensable bridge stated as step 5 in the lesson: the requirement of the most perfect method available. An injunction to infer and the claim that demonstration is best do not by themselves entail the obligation to study demonstration. The feedback incorrectly assures the learner every step follows.",
+      "decision": "fixed",
+      "reason": "Fixed. The missing normative bridge was added to the order exercise and the feedback no longer says the shorter inference follows automatically.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-019",
+      "severity": "high",
+      "location": "M8 L8.1, p. 284; paragraph after the three kinds of assent table",
+      "summary": "Separate from the Arabic export problem already recorded in Round 1, the English clause describing the call to the way of the Lord by wisdom, good preaching and argument in the best way closely renders part of Qur’an 16:125. Under the strict no-English-verse-renderings rule, a partial rendering is also a concern even when embedded in explanatory prose.",
+      "decision": "fixed",
+      "reason": "Fixed. The near-verbatim English rendering associated with Qur'an 16:125 was removed; only the numerical reference and Ibn Rushd's attributed association remain.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-020",
+      "severity": "high",
+      "location": "M8 L8.2, pp. 292–293; three kinds of being table and following paragraph",
+      "summary": "The third category is described as “not in time,” and the first as “in time.” Ibn Rushd’s distinction in Fasl al-maqal concerns whether time precedes the being’s existence, not whether the world exists in time. The intermediate category is the world as a whole and, in Ibn Rushd’s account, both disputants accept the three characteristics. Labelling it solely the philosophers’ account misstates the agreement.",
+      "decision": "fixed",
+      "reason": "Fixed. The three-kind table now turns on material source, agent and antecedent time rather than simply being \"in time\", and the intermediate kind is not assigned solely to the philosophers.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-021",
+      "severity": "medium",
+      "location": "M8 L8.4, pp. 308–316; reception and introductory account",
+      "summary": "The statement that the commentaries were written at the request of the Almohad caliph is too sweeping for the entire corpus, and does not distinguish the reported commission for clarifying Aristotle from the individual composition histories of the short, middle and long commentaries.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The commentary corpus is no longer treated as one commissioned work, but individual composition dates were not documented.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-022",
+      "severity": "medium",
+      "location": "M9 L9.2, pp. 326–334; opening historical scenario",
+      "summary": "The assertion that for two centuries the commentary a reader chose “said something about who he was” implies a binary confessional/intellectual alignment between readers of al-Razi and al-Tusi. This lacks evidence and ignores readers who studied or reconciled both.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The reader-identity inference is replaced by overlapping-readership and adjudication cautions, though a documented example was not fully developed.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-023",
+      "severity": "high",
+      "location": "M9 L9.4, pp. 346–347; second argument and c1",
+      "summary": "The argument from commonness treats a shared predicate as an identical object. From “man exists” and “horse exists,” even on a univocal reading of existence, it does not follow that each is numerically identical to one property or entity. The commonness argument needs an additional account of the sense of identity being denied; the lesson identifies only univocity as the contested premise.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Semantic univocity, predication and numerical identity are now distinguished in the accuracy note; the exercise logic itself remains only partly rebuilt.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-024",
+      "severity": "medium",
+      "location": "M9 L9.4, pp. 346–347; regress objection and c2",
+      "summary": "The regress reconstruction states that an endless series of existences is absurd but does not distinguish a regress in conceptual predication from an infinite series of externally existing causes. The objection may need a premise about explanatory viciousness rather than the bare assertion that endlessness is absurd.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Conceptual and causal regress are now distinguished and bare endlessness is not treated as self-evidently absurd; no full premise-level exercise rewrite was made.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-025",
+      "severity": "medium",
+      "location": "M10 L10.1, pp. 354–356; table of definitions",
+      "summary": "The objection that knowledge of a non-existent object is impossible if knowledge consists in a form arriving in the soul takes the expression as a causal transmission from an externally existent object. Philosophers recognize mental representations and conceptions of non-existent or impossible objects, so the objection needs to be stated as a particular historical criticism rather than an obvious entailment.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Representational content is now distinguished from literal reception from an external object, but exact attributed objection/reply locations remain missing.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-026",
+      "severity": "high",
+      "location": "M10 L10.2, pp. 365–366; responses to sophists",
+      "summary": "The alleged reply to the agnostic treats saying “I do not know whether I know” as necessarily claiming knowledge of one’s own state. A speaker may suspend judgment without claiming to know that they lack knowledge; a statement of doubt is not automatically a claim of higher-order knowledge. The course’s gloss makes the refutation look conclusive.",
+      "decision": "fixed",
+      "reason": "Fixed. Dogmatic denial and suspension of judgement are now distinguished, and the agnostic reply is no longer presented as conclusive.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-027",
+      "severity": "medium",
+      "location": "M10 L10.2, p. 365; response to the obstinate",
+      "summary": "The historical passage about responding to a denier with physical harm is summarized as a rhetorical rebuke, but the learner is not explicitly told that it is not an approved debate practice. Its presentation alongside practical replies can obscure that distinction.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The fire-and-beating passage is now identified as a historical polemical thought example and not approved practice, but the surrounding exercise was not fully replaced.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-028",
+      "severity": "medium",
+      "location": "M10 L10.2, pp. 363–364; source of true report and match exercise",
+      "summary": "The account says the messenger’s report gives acquired knowledge but does not teach the creed’s explicit comparison of its certainty and fixity with necessary knowledge. This omission invites conflating acquired knowledge with merely probable belief, especially in the transition to L10.3.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Acquired certainty is now distinguished from probability and the Elder reference is identified; the exact pagination caveat remains.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-029",
+      "severity": "medium",
+      "location": "M10 L10.3, pp. 371–373; four grades of assent table",
+      "summary": "The row “yaqin” lists firmness and exclusion of the other possibility but does not independently require truth, and the table may imply that conviction alone grounds a creed or ruling. The specification’s own glossary also requires matching fact and proof.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Yaqin is now distinguished from mere subjective firmness; the exact Jurjani entry was not inserted.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-030",
+      "severity": "medium",
+      "location": "M11 L11.1, pp. 389–397; sources and account of the tale",
+      "summary": "The lesson describes the fictional story as showing that a human could reach the stated knowledge unaided, although a narrative construction only explores the possibility under assumptions. It cannot establish that a real child deprived of language and human contact would have that capacity.",
+      "decision": "fixed",
+      "reason": "Fixed. Hayy is now explicitly a narrative thought experiment, not empirical evidence about child development.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-031",
+      "severity": "medium",
+      "location": "M11 L11.3, pp. 408–409; biography, c1 and M12 L12.4 timeline",
+      "summary": "Mulla Sadra’s death is described as occurring on the return from pilgrimage in Basra, with c. 1050/1640 as the sole date. The Stanford Encyclopedia’s biographical account gives the journey as toward his seventh pilgrimage and records evidence for 1045/1635–36 alongside the traditional 1050/1640–41 date.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The death-date uncertainty is now disclosed; quizzes were not comprehensively rewritten for both dates.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-032",
+      "severity": "high",
+      "location": "M11 L11.3, p. 409; illumination, first claim and c2",
+      "summary": "The account says “All things ... are lights of different intensity,” and describes darkness as only an absence. Suhrawardi’s ontology includes dark substances/barriers and accidental states alongside self-subsistent and accidental lights. This is distinct from the Round 1 problem of attributing the primacy-of-essence thesis to him.",
+      "decision": "fixed",
+      "reason": "Fixed. The light/dark ontology now includes incorporeal lights, inhering lights and dark substances/barriers rather than reducing everything to lights of different intensity.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-033",
+      "severity": "medium",
+      "location": "M11 L11.3, pp. 407–411; [asfar] source entry",
+      "summary": "The reading specifies al-Asfar and al-Masha’ir but gives an English translation of a different work, al-Hikma al-arshiyya (The Wisdom of the Throne), without saying that it is only a supplementary parallel text. A learner may treat it as the assigned translation of the cited passage.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Morris's Wisdom of the Throne is now explicitly supplementary rather than a translation of the assigned Asfar/Masha'ir passages; exact replacement passages were not supplied.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-034",
+      "severity": "medium",
+      "location": "M12 L12.1, pp. 424–432; source list and worked proof",
+      "summary": "The [shifa] locator points to the opening book “on the Necessary Existent” as the basis for the existence proof. Healing I.6–7 discusses modality, but the formal demonstration is located in VIII.1–3 by major scholarship. The workshop asking for exact location should distinguish the versions instead of encouraging a vague citation.",
+      "decision": "fixed",
+      "reason": "Fixed in part. Healing I.6-7 is now distinguished from VIII.1-3 in the essay guidance, but the workshop still lacks a complete version-specific source packet.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-035",
+      "severity": "medium",
+      "location": "M12 L12.2, pp. 433–441; loaded wording and correction exercises",
+      "summary": "The treatment of verbs such as “concedes” and “admits” as loaded wording discourages accurate reporting of a dialectical concession. In a course on exchanges of objection and reply, a concession is a legitimate technical description if the text actually grants a premise for argument’s sake.",
+      "decision": "fixed",
+      "reason": "Fixed. \"Concede\" and \"admit\" are now treated as accurate when the text actually records a dialectical concession, and loaded only when unsupported.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-036",
+      "severity": "medium",
+      "location": "M12 L12.3, pp. 443–444; argument-map rules and c1",
+      "summary": "The rule to attach a source passage to each non-conclusion box and repair boxes without one conflicts with the course’s requirement to mark supplied premises. A supplied bridging premise, a countermodel or the learner’s own evaluation need not have a corresponding textual line. The lesson later recognizes logical claims as a different type, but c1 does not encode this.",
+      "decision": "fixed",
+      "reason": "Fixed. Argument maps now distinguish textual assertions, historical inferences, supplied premises, logical tests and assessments, so supplied premises do not need fabricated citations.",
+      "commit": "bca7028f295"
+    },
+    {
+      "id": "THE401-R2-037",
+      "severity": "medium",
+      "location": "M12 L12.4, pp. 451–460; source list and cumulative activities",
+      "summary": "McGinnis and Reisman’s Classical Arabic Philosophy is marked secondary, whereas the specification classifies it primary. It is an anthology of primary texts in translation with secondary editorial apparatus. The cumulative review needs the distinction because it asks learners to identify authors and works.",
+      "decision": "fixed",
+      "reason": "Fixed in part. The anthology is now correctly described as primary texts in translation plus secondary editorial matter, though cumulative answer keys were not all rewritten.",
+      "commit": "bca7028f295"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-12",
+    "signed_off_by": "Devin (AI)",
+    "release_status": "released",
+    "human_review": "none",
+    "scope": "en",
+    "note": "Signed off after both saved ChatGPT review rounds were addressed. This records AI review and AI revision only; no scholar or other person reviewed or approved the course."
+  }
+}

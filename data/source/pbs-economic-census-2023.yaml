@@ -1,0 +1,37 @@
+id: source/pbs-economic-census-2023
+class: source
+kind: reference_data
+type: report
+label:
+  ar: التعداد الاقتصادي ٢٠٢٣ — مكتب الإحصاء الباكستاني
+  en: Economic Census 2023 — Pakistan Bureau of Statistics
+  ur: اقتصادی مردم شماری ۲۰۲۳ — پاکستان بیورو آف سٹٹسٹکس
+  fr: Recensement économique 2023 — Bureau pakistanais des statistiques
+  es: Censo económico 2023 — Oficina de Estadística de Pakistán
+  tr: Ekonomik Sayım 2023 — Pakistan İstatistik Bürosu
+  id: Banci Ekonomi 2023 — Biro Perangkaan Pakistan
+summary:
+  ar: أول تعداد اقتصادي رقمي في تاريخ باكستان، أُجري ضمن التعداد السابع للسكان والمساكن ٢٠٢٣م وأُعلنت نتائجه في أغسطس ٢٠٢٥م، ويحصر الوحدات الاقتصادية في البلاد بأنواعها ومنها المساجد.
+  en: Pakistan's first-ever digital economic census, conducted as part of the seventh Population and Housing Census 2023 with results released in August 2025; it enumerates the country's economic establishments by unit type, among them mosques.
+  ur: پاکستان کی پہلی ڈیجیٹل اقتصادی مردم شماری، جو ساتویں مردم شماری و خانہ شماری ۲۰۲۳ء کے حصے کے طور پر ہوئی اور جس کے نتائج اگست ۲۰۲۵ء میں جاری ہوئے؛ یہ ملک کے اقتصادی اداروں کو اقسام کے حساب سے شمار کرتی ہے جن میں مساجد بھی شامل ہیں۔
+  fr: Le tout premier recensement économique numérique du Pakistan, mené dans le cadre du septième recensement de la population et de l'habitat de 2023 et dont les résultats ont été publiés en août 2025 ; il dénombre les établissements économiques du pays par type d'unité, dont les mosquées.
+  es: El primer censo económico digital de Pakistán, realizado dentro del séptimo censo de población y vivienda de 2023 y con resultados publicados en agosto de 2025; enumera los establecimientos económicos del país por tipo de unidad, entre ellos las mezquitas.
+  tr: Pakistan'ın ilk dijital ekonomik sayımı; yedinci Nüfus ve Konut Sayımı 2023 kapsamında yapılmış, sonuçları Ağustos 2025'te yayımlanmıştır. Ülkedeki ekonomik birimleri türlerine göre sayar ve camiler de bunlar arasındadır.
+  id: Banci ekonomi digital pertama Pakistan, dijalankan sebagai sebahagian daripada Banci Penduduk dan Perumahan ketujuh 2023 dengan keputusan diumumkan pada Ogos 2025; ia menyenaraikan pertubuhan ekonomi negara mengikut jenis unit, termasuk masjid.
+title: Economic Census 2023 — Pakistan Bureau of Statistics
+publisher: Pakistan Bureau of Statistics, Ministry of Planning Development and Special Initiatives
+URL: https://www.pbs.gov.pk/pakistan-bureau-of-statistics-economic-statistics-production/
+language: en
+reliability_note: 'Official statistics. The Pakistan Bureau of Statistics page on the Economic Census was read on 10 December 2026 and states verbatim among the unit types: 600,403 mosques. The count derives from the listing questionnaire of the seventh Population and Housing Census 2023, released August 2025.'
+open_access: true
+sources:
+- source/pbs-economic-census-2023
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch26-2026-12-10
+  source: numbers lane batch 26; PBS economic census page fetched and read 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)

@@ -1,0 +1,53 @@
+id: source/tdv-miskal
+class: source
+kind: secondary
+type: website
+label:
+  ar: المثقال — موسوعة TDV الإسلامية
+  en: MİSKAL — TDV İslâm Ansiklopedisi
+  ur: مثقال — TDV اسلامی انسائیکلوپیڈیا
+  fr: MİSKAL — TDV İslâm Ansiklopedisi
+  es: MİSKAL — TDV İslâm Ansiklopedisi
+  tr: MİSKAL — TDV İslâm Ansiklopedisi
+  id: MİSKAL — TDV İslâm Ansiklopedisi
+summary:
+  ar: مدخل موسوعي تركي عن المثقال بوصفه وحدة وزن وعملة قديمة؛ يذكر أوزانًا سابقة سميت مثقالًا ثم يقرر أن وزن ٤٫٢٥ غرامًا صار
+    هو المثقال الشرعي، وهو وزن أول دنانير إسلامية ضربها عبد الملك.
+  en: A Turkish encyclopedia entry on the mithqal as an old weight and money unit; after reviewing earlier weights also called
+    mithqal, it identifies 4.25 grams as the shari‘i mithqal and the weight of the first distinctively Islamic dinars struck
+    under Abd al-Malik.
+  ur: مثقال کو قدیم وزنی اور مالیاتی اکائی کے طور پر بیان کرنے والا ترک انسائیکلوپیڈیا اندراج؛ پہلے مثقال کہلانے والے اوزان
+    بتانے کے بعد یہ ۴٫۲۵ گرام کو شرعی مثقال اور عبدالملک کے ابتدائی اسلامی دیناروں کا وزن بتاتا ہے۔
+  fr: Article encyclopédique turc sur le mithqal comme ancienne unité de poids et de monnaie ; après avoir passé en revue
+    des poids antérieurs également appelés mithqal, il identifie 4,25 grammes comme le mithqal shar‘i et le poids des premiers
+    dinars proprement islamiques frappés sous Abd al-Malik.
+  es: Entrada enciclopédica turca sobre el mithqal como antigua unidad de peso y moneda; tras repasar pesos anteriores también
+    llamados mithqal, identifica 4,25 gramos como el mithqal shar‘i y el peso de los primeros dinares propiamente islámicos
+    acuñados bajo Abd al-Malik.
+  tr: Miskali eski bir ağırlık ve para birimi olarak ele alan Türk ansiklopedisi maddesi; daha önce miskal denilen ağırlıkları
+    inceledikten sonra 4,25 gramı şer‘î miskal ve Abdülmelik dönemindeki ilk İslam dinarlarının ağırlığı olarak tanımlar.
+  id: Entri ensiklopedia Turki tentang mithqal sebagai satuan berat dan mata uang lama; setelah meninjau berat-berat sebelumnya
+    yang juga disebut mithqal, ia mengenal pasti 4,25 gram sebagai mithqal syar‘i dan berat dinar Islam pertama yang ditempa
+    pada zaman Abd al-Malik.
+title: MİSKAL — TDV İslâm Ansiklopedisi
+publisher: TDV İslâm Ansiklopedisi, web edition
+URL: https://islamansiklopedisi.org.tr/miskal
+language: tr
+reliability_note: TDV is a scholarly Turkish encyclopedia. The TDV page itself returned an anti-bot shell to direct command-line
+  fetching on 10 December 2026, so the identical KÜRE mirror was read directly through its llms.txt export; the mirror identifies
+  the same article and author. Cite the TDV article, not the mirror.
+open_access: true
+sources:
+- source/tdv-miskal
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch27-2026-12-10
+  source: numbers lane batch 27; TDV article text read through KÜRE mirror /tr/detay/miskal-2/llms.txt, 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+author:
+- family: Kallek
+  given: Cengiz

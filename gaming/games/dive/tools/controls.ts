@@ -8,7 +8,7 @@
 // clicked; that H, "?" and Esc open and close it; that the keyboard alone can open it, reach the way back to the
 // museum and close it; that it waits while the pointer is on it; that it reads in each of the seven languages
 // and fits the window; that on a French keyboard it shows the letters printed there; and, on a narrow screen
-// that is touched, that it fits and a finger turns the view.
+// that is touched, that it fits, a finger turns the view, and the stick and buttons swim.
 // Pictures of the card and the report go to <out dir> (controls.json). The exit code is 1 if anything failed.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -347,7 +347,7 @@ await small.waitForTimeout(600);
 const narrow = await card(small);
 check("on a narrow screen it fits the width and can be read to its end", !narrow.wide && narrow.box.left >= 0 && narrow.box.right <= narrow.window.w && narrow.box.bottom <= narrow.window.h, { box: narrow.box, window: narrow.window, scrolls: narrow.scrolls });
 check("on a narrow screen no line's keys break onto a second line", narrow.lines.every((l) => l.at.every(([, y]) => y === l.at[0]![1])), narrow.lines.filter((l) => !l.at.every(([, y]) => y === l.at[0]![1])));
-check("on a screen that is touched it says what a finger can do, and that swimming needs a keyboard", !!narrow.touch && /finger/.test(narrow.touch) && /keyboard/.test(narrow.touch), narrow.touch);
+check("on a screen that is touched it says how a finger looks around and how the stick and buttons swim", !!narrow.touch && /finger/.test(narrow.touch) && /stick/.test(narrow.touch) && /buttons/.test(narrow.touch) && !/keyboard/.test(narrow.touch), narrow.touch);
 await small.screenshot({ path: resolve(out, "controls-narrow-en.png") });
 await small.keyboard.press("Escape");
 await small.waitForTimeout(500);
@@ -363,6 +363,27 @@ await finger("touchEnd", 264, 620);
 await small.waitForTimeout(200);
 const turned = await state(small);
 check("a finger dragged across the sea turns the view", Math.abs(turned.pose.yaw - before.pose.yaw) > 0.2, { yaw: [+before.pose.yaw.toFixed(2), +turned.pose.yaw.toFixed(2)] });
+const stickBox = await small.locator(".touch-stick").boundingBox();
+const flightButtons = await small.locator(".touch-button").count();
+check("the stick and the rise, dive and tow buttons are there", !!stickBox && flightButtons === 3, { stick: !!stickBox, buttons: flightButtons });
+if (!stickBox) throw new Error("the touch stick is missing");
+const stickAt = { x: stickBox.x + stickBox.width / 2, y: stickBox.y + stickBox.height / 2 };
+await finger("touchStart", stickAt.x, stickAt.y);
+await finger("touchMove", stickAt.x, stickAt.y - stickBox.height * 0.38);
+await small.waitForTimeout(800);
+await finger("touchEnd", stickAt.x, stickAt.y);
+await small.waitForTimeout(200);
+const swumByStick = await state(small);
+const stickWent = Math.hypot(swumByStick.pose.x - turned.pose.x, swumByStick.pose.z - turned.pose.z);
+check("a finger pushed up on the stick swims the diver", stickWent > 0.2, { metres: +stickWent.toFixed(2) });
+const upBox = await small.locator(".touch-up").boundingBox();
+if (!upBox) throw new Error("the rise button is missing");
+await finger("touchStart", upBox.x + upBox.width / 2, upBox.y + upBox.height / 2);
+await small.waitForTimeout(800);
+await finger("touchEnd", upBox.x + upBox.width / 2, upBox.y + upBox.height / 2);
+await small.waitForTimeout(200);
+const risenByButton = await state(small);
+check("the rise button lifts the diver", risenByButton.pose.y > swumByStick.pose.y + 0.1, { metres: +(risenByButton.pose.y - swumByStick.pose.y).toFixed(2) });
 board.own = await small.evaluate("navigator.keyboard && navigator.keyboard.getLayoutMap ? navigator.keyboard.getLayoutMap().then((m) => ({ KeyW: m.get('KeyW'), KeyA: m.get('KeyA'), KeyQ: m.get('KeyQ'), KeyM: m.get('KeyM') }), (e) => String(e)) : 'the browser has no map of the keyboard'");
 const lastInfo = await small.evaluate("(() => { const d = window.__DV__.info(); return { backend: d.backend, tier: d.tier }; })()");
 await phone.close();

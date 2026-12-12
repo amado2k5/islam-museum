@@ -126,11 +126,13 @@ export class Screen {
             // 2026, read a screen of 120 a second as one of about 135, for the early ticks are the short ones.)
             this.refresh = snapRefresh(sorted[Math.floor(sorted.length / 2)]!);
           } else {
-            // once the sea is drawn, only a gap that is a screen's own rate shortens it: a faster screen than was
-            // heard, as when the window is moved to another screen
-            const low = sorted[Math.floor(sorted.length * 0.1)]!;
-            const rate = snapRefresh(low);
-            if (rate !== low) this.refresh = Math.min(this.refresh, rate);
+            // Once the sea is drawn, the middle gap, when it is a screen's own rate, may shorten it: a sea drawn at
+            // every tick of a faster screen than was heard (the window moved to another screen). A sea drawn more
+            // slowly has longer gaps and moves nothing. (Until the fifth outside review the tenth of the way up was
+            // used here too, and its early ticks walked a 120 Hz screen down to 6.3 ms, D5-21.)
+            const mid = sorted[Math.floor(sorted.length / 2)]!;
+            const rate = snapRefresh(mid);
+            if (rate !== mid) this.refresh = Math.min(this.refresh, rate);
           }
         }
       }

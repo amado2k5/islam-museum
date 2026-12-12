@@ -1,0 +1,57 @@
+id: source/tdv-kirat
+class: source
+kind: secondary
+type: website
+label:
+  ar: القيراط — موسوعة TDV الإسلامية
+  en: KIRAT — TDV İslâm Ansiklopedisi
+  ur: قیراط — TDV اسلامی انسائیکلوپیڈیا
+  fr: KIRAT — TDV İslâm Ansiklopedisi
+  es: KIRAT — TDV İslâm Ansiklopedisi
+  tr: KIRAT — TDV İslâm Ansiklopedisi
+  id: KIRAT — TDV İslâm Ansiklopedisi
+summary:
+  ar: مدخل موسوعي تركي عن القيراط بوصفه وحدة وزن قديمة للنقود والأدوية والأحجار الكريمة؛ يذكر متوسط الأوزان الزجاجية المصرية
+    للحروبة، ونسبة القيراط إلى المثقال في العراق وفي مكة ومصر والشام، ومعادلتي المالكية والحنفية بالغرامات.
+  en: A Turkish encyclopedia entry on the qirat as an old weight unit for coins, medicines and precious stones; it gives the
+    Egyptian glass harruba-weight average, the qirat’s ratio to the mithqal in Iraq and in Mecca, Egypt and Syria, and the
+    Maliki and Hanafi equations in grams.
+  ur: قیراط کو سکوں، ادویات اور قیمتی پتھروں کی قدیم وزنی اکائی کے طور پر بیان کرنے والا ترک انسائیکلوپیڈیا اندراج؛ یہ مصری
+    شیشے کے حروبہ اوزان کا اوسط، عراق اور مکہ، مصر و شام میں مثقال سے قیراط کی نسبت، اور مالکی و حنفی مساواتیں گرام میں دیتا
+    ہے۔
+  fr: Article encyclopédique turc sur le qirat comme ancienne unité de poids des monnaies, remèdes et pierres précieuses ;
+    il donne la moyenne des poids égyptiens en verre de la harruba, le rapport du qirat au mithqal en Iraq et à La Mecque,
+    en Égypte et en Syrie, ainsi que les équations malikite et hanafite en grammes.
+  es: Entrada enciclopédica turca sobre el qirat como antigua unidad de peso para monedas, medicamentos y piedras preciosas;
+    da el promedio de los pesos egipcios de vidrio de la harruba, la relación del qirat con el mithqal en Iraq y en La Meca,
+    Egipto y Siria, y las ecuaciones malikí y hanafí en gramos.
+  tr: Kıratı sikkelerin, ilaçların ve kıymetli taşların ölçümünde kullanılan eski bir ağırlık birimi olarak ele alan Türk
+    ansiklopedisi maddesi; Mısır cam harrûbe ağırlıklarının ortalamasını, kıratın Irak’ta ve Mekke, Mısır, Suriye’de miskale
+    oranını ve Mâlikî-Hanefî eşitliklerini gram cinsinden verir.
+  id: Entri ensiklopedia Turki tentang qirat sebagai satuan berat lama untuk mata uang, ubat dan batu mulia; ia memberikan
+    purata timbangan kaca harruba Mesir, nisbah qirat kepada mithqal di Iraq serta di Mekah, Mesir dan Syam, dan persamaan
+    Maliki serta Hanafi dalam gram.
+title: KIRAT — TDV İslâm Ansiklopedisi
+publisher: TDV İslâm Ansiklopedisi, web edition
+URL: https://islamansiklopedisi.org.tr/kirat
+language: tr
+reliability_note: TDV is a scholarly Turkish encyclopedia. The TDV page itself returned an anti-bot shell to direct command-line
+  fetching on 10 December 2026. The continuous article text was read through the identical KÜRE llms.txt mirror, while the
+  measurement tables omitted by that mirror were checked in indexed TDV article text; the mirror identifies the same article
+  and author. Cite the TDV article, not the mirror.
+open_access: true
+sources:
+- source/tdv-kirat
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch27-2026-12-10
+  source: numbers lane batch 27; TDV qirat article read through KÜRE /tr/detay/kirat/llms.txt and indexed TDV table text,
+    10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+author:
+- family: Kallek
+  given: Cengiz

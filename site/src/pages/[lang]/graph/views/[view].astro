@@ -15,7 +15,7 @@ import { ui, LANGS, type Lang } from "../../../../lib/i18n";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { repoPath } from "../../../../lib/paths";
-import { VIEWS, LIBRARIES, viewKey, SCRIPT_STRINGS, DEFAULTS, API, REPO } from "../../../../lib/graph-views";
+import { VIEWS, LIBRARIES, viewKey, SCRIPT_STRINGS, DEFAULTS, API, REPO, GUIDE } from "../../../../lib/graph-views";
 
 export function getStaticPaths() {
   return LANGS.flatMap((lang) => [...VIEWS.map((v) => v.id), "tools"].map((view) => ({ params: { lang, view }, props: { lang, view } })));
@@ -35,6 +35,10 @@ const config = {
   t: Object.fromEntries(SCRIPT_STRINGS.map((k) => [k, V[k]])),
 };
 const picker = (label: string, kinds = "") => ({ label, kinds });
+// "How to use this view": the examples' text names each control by the label the page gives it ({go} is V.go).
+const G = T.views_guide;
+const fill = (text: string) => text.replace(/\{([a-z_]+)\}/g, (m, k) => V[k] ?? m);
+const examples = meta ? (G[key] as Record<string, string>[]).map((ex, i) => ({ ...ex, ...GUIDE[view][i] })) : [];
 const crumbs = [{ label: T.nav.home, href: `/${lang}/` }, { label: T.graph.title, href: `/${lang}/graph/` }, { label: V.title, href: `/${lang}/graph/views/` }, { label: title }];
 ---
 <BaseLayout lang={lang} title={title} description={lede} path={`/${lang}/graph/views/${view}/`}>
@@ -97,6 +101,31 @@ const crumbs = [{ label: T.nav.home, href: `/${lang}/` }, { label: T.graph.title
           <h2>{V.limits}</h2>
           <p>{V.limits_body}</p>
           <p class="gv-credit ui">{V.built_with} {meta.libraries.map((id, i) => { const l = LIBRARIES.find((x) => x.id === id)!; return <Fragment>{i > 0 && ", "}<a href={l.url} rel="noopener">{l.name}</a> {l.version} <span dir="ltr">({l.licence})</span></Fragment>; })}.</p>
+        </section>
+
+        <section class="gv-guide ui-body" aria-labelledby="gv-guide-h" data-pagefind-body>
+          <h2 id="gv-guide-h">{G.heading}</h2>
+          <p class="reading">{G.intro}</p>
+          <noscript><p class="ui muted">{G.nojs}</p></noscript>
+          <ol class="gv-examples">
+            {examples.map((ex, i) => (
+              <li class="gv-ex" aria-labelledby={`gv-ex-${i + 1}`}>
+                <h3 id={`gv-ex-${i + 1}`}><span class="gv-ex-n">{G.example} {i + 1}</span> {ex.title}</h3>
+                <div class="gv-ex-body">
+                  <img class="gv-ex-shot" src={`/media/graph-views/guide/${ex.img}.webp`} alt={ex.alt} width="960" height="600" loading="lazy" decoding="async" />
+                  <div class="gv-ex-text">
+                    <h4>{G.steps}</h4>
+                    <ol class="gv-steps">{[ex.s1, ex.s2, ex.s3].map((s) => <li>{fill(s)}</li>)}</ol>
+                    <h4>{G.see}</h4>
+                    <p>{ex.see}</p>
+                    <h4>{G.tells}</h4>
+                    <p>{ex.tells}</p>
+                    <p class="ui"><a class="btn btn-lapis gv-ex-open" href={`/${lang}/graph/views/${view}/${ex.q}`}>{G.open}</a></p>
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ol>
         </section>
       </Fragment>
     )}

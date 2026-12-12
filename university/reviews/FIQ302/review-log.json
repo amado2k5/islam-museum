@@ -1,0 +1,1370 @@
+{
+ "course": "FIQ302",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 357,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T02:29:00Z",
+  "chat_ended": "2026-12-11T02:45:00Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (101 findings): ChatGPT reported extracting all 357 pages; modules 1-4 were examined most closely and modules 5-12 received a lighter review. Round 2 (42 findings, ids FIQ302-R2-*): a further targeted pass over modules 5-12 at our request; ChatGPT said it was not a completed line-by-line examination of all 32 lessons. Model not shown in the interface. Hadith numbers and statute articles suggested by the reviewer were cited only where Claude could check them; the rest are attributed to the cited scholar and the fix is marked partial.",
+  "review_file": "reviews/FIQ302/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FIQ302/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 39,
+   "medium": 94,
+   "low": 10
+  },
+  "total": 143,
+  "by_decision": {
+   "fixed": 143,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FIQ302-001",
+   "severity": "high",
+   "location": "Specification, pp. 3-23; all modules",
+   "summary": "Required primary readings not supplied in the review text: The specification promises vowelled Arabic from the Rahbiyya and the marriage primers, yet lessons 2.4, 6.4 and 7.2 rely on paraphrase/transliteration and tell the learner to find an edition.",
+   "decision": "fixed",
+   "reason": "Partial. Confirmed the lessons give the Rahbiyya and primer passages in transliteration and paraphrase, not vowelled Arabic. Did not type Arabic poem or primer text from memory (no edition verified). Rewrote the English module 2, 6 and 7 primary_source lines and the r1 and r4 reading notes to say what the lessons actually supply and that the learner reads the Arabic in an edition of their choosing; the Arabic text itself is stated as not yet printed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-002",
+   "severity": "high",
+   "location": "Specification; 1.2; all modules",
+   "summary": "Citation precision is not implemented: The stated standard is collection, book, chapter and number in a named edition.",
+   "decision": "fixed",
+   "reason": "Partial. Added a dated-limit paragraph to 1.2 stating the numbering conventions used, giving a verified example (al-Bukhari 6732, Muslim 1615) and saying plainly that manuals and commentaries are cited by work and chapter without volume and page, so finer school attributions are pointers to check. Added verified hadith numbers where findings named them across the course. Volume/page locators for manuals were not added: no edition could be verified.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-003",
+   "severity": "high",
+   "location": "Specification, pp. 21-22; 9.4, 12.1-12.4",
+   "summary": "Assessment demands an impossible universal tool check: The assessment rubric requires calculator verification for every estate;",
+   "decision": "fixed",
+   "reason": "Confirmed from the lab code and its test that the workbench has exactly eight fixed cases: Estate A is one, Estates B and C are not. Rewrote the authentic brief and the verification rubric levels to require the tool check only where the workbench has the case, to record its absence otherwise, and to require two separately derived hand checks (heirs and conditions re-checked from sources, then arithmetic). Lesson 9.4 objective in the spec aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-004",
+   "severity": "medium",
+   "location": "Specification; 2.4, 9.4, 12.4",
+   "summary": "Tutor/examiner dependencies in autonomous course: Lesson 9.4 tells the student to ask a tutor, 12.4 to read with a tutor, and 2.4 invokes examiners and teachers.",
+   "decision": "fixed",
+   "reason": "Removed every tutor and examiner dependency: 2.4 now points to the course's own exercises, 9.4 replaces 'ask your tutor' with a self-check routine (redo heirs and conditions, recompute, record an unresolved difference) and says the course has no tutor, 12.4 replaces reading with a tutor by checking the vowelling against the edition's marks.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-005",
+   "severity": "medium",
+   "location": "Specification, pp. 21-22; all modules",
+   "summary": "Practice sets and assessments not fully represented.",
+   "decision": "fixed",
+   "reason": "Partial. Rewrote the English formative and final descriptions in course.yaml: module practice sets are planned and not yet generated, minutes are effort estimates and not time limits, a repeat shows the same items, and the final is planned with no item bank yet. A separate fixture and answer-key export was not created (out of scope for a text revision).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-006",
+   "severity": "medium",
+   "location": "1.1, Learn; 1.4, summaries",
+   "summary": "Fatwa versus judicial judgment oversimplified: The taxonomy treats fatwa as necessarily a response to a particular person and judges as exclusively deciding disputes.",
+   "decision": "fixed",
+   "reason": "Added to 1.1 al-Qarafi's distinction by nature and binding force, and stated that the three-way list is a teaching simplification: fatwas may answer general or hypothetical questions, judges also perform non-contentious functions, and a judge may give a non-binding fatwa in a separate capacity. Summary line and review card aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-007",
+   "severity": "low",
+   "location": "1.2, Learn and q6 model",
+   "summary": "Verse-by-number model omits required verse numbers: The model gives three topics for Surat al-Talaq but does not identify individual verse numbers despite the prompt and rubric.",
+   "decision": "fixed",
+   "reason": "Learn text and q1 model in 1.2 now give 65:1 (timing, not expelling), 65:4 (waiting periods of those who do not menstruate and of pregnant women) and 65:6 to 65:7 (housing, maintenance, nursing payment), by reference only.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-008",
+   "severity": "medium",
+   "location": "1.2; 2.2-4.4; 6.1-8.1",
+   "summary": "Hadith finding examples do not model the promised standard: The Ibn Abbas residue report, guardian reports and other narrations are named without exact identifiers.",
+   "decision": "fixed",
+   "reason": "Partial. Checked the proposed numbers against a digital hadith edition (fawazahmed0 hadith-api, which carries the standard numbering and the gradings with their graders): al-Bukhari 6732 and Muslim 1615 (shares), Muslim 1472 (triple divorce), Abu Dawud 2085 and al-Tirmidhi 1101 (guardian), Muslim 1452 (five sucklings) all confirmed and added where the reports are discussed, with the numbering convention stated in 1.2. Reports not named by the finding were left with their book and chapter.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-009",
+   "severity": "medium",
+   "location": "1.3, Larger works behind the primers",
+   "summary": "Al-Hidaya is not directly a commentary on al-Quduri: The lesson calls al-Hidaya the most famous commentary on al-Quduri’s Mukhtasar.",
+   "decision": "fixed",
+   "reason": "Corrected 1.3: al-Hidaya is al-Marghinani's commentary on his own Bidayat al-mubtadi, which combines al-Quduri's Mukhtasar with al-Shaybani's al-Jami' al-saghir; al-Maydani's al-Lubab given as a direct commentary on al-Quduri.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-010",
+   "severity": "medium",
+   "location": "1.3, headings; 2.4, reading grid",
+   "summary": "Arabic heading task supplies romanization only: Learners are asked to read headings on sight and fill Arabic rows, but the lesson lists transliterations;",
+   "decision": "fixed",
+   "reason": "Partial. Added the Arabic script of each standard heading beside its transliteration and translation in 1.3 (heading words only, no primer text). The 2.4 worked grid still shows transliterated phrases because the course does not print the primer's Arabic; 2.4 now says so (see FIQ302-001).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-011",
+   "severity": "low",
+   "location": "1.3, classification c2",
+   "summary": "Non-exclusive classification categories: Before marriage, near the end and in its own book are not mutually exclusive properties of a text.",
+   "decision": "fixed",
+   "reason": "Replaced the non-exclusive categories of 1.3 c2 with three mutually exclusive descriptions of how each primer holds the shares; q1 restricted to the two primers it offers. Exercise items changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-012",
+   "severity": "medium",
+   "location": "1.4, Step 1 and q6 model",
+   "summary": "Inferences recorded as stated facts: The story does not actually say both parties are adults, although Step 1 calls them named adults.",
+   "decision": "fixed",
+   "reason": "1.4 Step 1 no longer calls Karim and Nur adults: their ages are now a stated missing fact, added to the missing-facts list and the worked summary. The q6 model now calls the dower named but unpaid and lists whether it was agreed to be deferred, and to when, as a missing fact, with the parties' ages.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-013",
+   "severity": "high",
+   "location": "1.4, Modern law beside the primers; 2.1, Writing and signs",
+   "summary": "Registration and legal effect conflated.",
+   "decision": "fixed",
+   "reason": "Replaced the global claim in 1.4 that registration is necessary for legal effect in most countries with a description that separates validity, proof, the duty to register, enforceability and penalties, says the consequences differ by country and period, and points to the dated Pakistani example of 5.4. The matching sentence in 2.1 (Writing and signs) softened the same way.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-014",
+   "severity": "medium",
+   "location": "2.1, Offer and acceptance; q6 model",
+   "summary": "Marriage contrasted with sale on time limit: Unlike a sale, marriage is said not to be time-limited;",
+   "decision": "fixed",
+   "reason": "2.1 Learn and q6 model now contrast marriage with a lease or other fixed-term contract, not with sale; the four schools' bar on fixed-term marriage kept and the Twelver mut'a view still labelled.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-015",
+   "severity": "medium",
+   "location": "2.1, Wording; 2.4, al-Quduri’s chapter",
+   "summary": "Imperative called future tense: The al-Quduri example “marry me” is an imperative, not a future-tense verb.",
+   "decision": "fixed",
+   "reason": "Al-Quduri's own wording does call the second form one 'expressing the future' (mustaqbal), so the paraphrase is kept as his, but 2.4 now says 'marry me' is grammatically an imperative request, that the Hanafi commentators treat the contract as concluded by the past-tense reply, and that a mere promise concludes nothing; 2.1 gives the same distinction in its list. The original Arabic formula was not typed (no edition at hand).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-016",
+   "severity": "medium",
+   "location": "2.1, parties and agents; 2.4, reading",
+   "summary": "Agency rule glosses over guardian authority: Either spouse is said to appoint an agent without distinguishing the schools in which the woman cannot independently contract and her guardian appoints the contracting agent.",
+   "decision": "fixed",
+   "reason": "Rewrote 2.1 'Agents in the contract': the husband may appoint an agent in all schools; on the woman's side the Maliki, Shafi'i and Hanbali guardian contracts or appoints the agent while her permission is still required where her school requires it; the Hanafi adult woman may appoint her own agent; consent is distinguished from contracting authority.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-017",
+   "severity": "medium",
+   "location": "2.2, majority proof and argument map",
+   "summary": "Hadith authentication claims lack named authorities: The lesson describes some reports as authentic but not explicit and others as disputed, but the precise judgment and the authority are not consistently identified.",
+   "decision": "fixed",
+   "reason": "2.2 now gives the guardian reports with verified numbers (Abu Dawud 2085, al-Tirmidhi 1101; 'A'isha: Abu Dawud 2083, al-Tirmidhi 1102; Muslim 1421 for the previously married woman) and attributes each grading to a named editor (Ahmad Shakir, al-Albani) as recorded in a digital edition carrying their gradings; the course gives none. The authentic-but-not-explicit judgment is now marked as Ibn Rushd's report of the debate. Added the Hanafi objections and the majority's rejoinder that the Muslim report concerns consent, not contracting authority, and told learners to map the two questions apart.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-018",
+   "severity": "high",
+   "location": "2.2, witnesses; worked example step 5",
+   "summary": "Presence of two men does not establish witness qualification: The example says two men meet three schools’ requirements, then lists qualifications as missing.",
+   "decision": "fixed",
+   "reason": "Worked example step 5 of 2.2 now says two men meet only the number and sex three schools require, lists the unstated qualifications (Islam, adulthood, sanity, probity where required, hearing both statements) and concludes nothing about validity.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-019",
+   "severity": "medium",
+   "location": "2.2, order of guardians; 3.4 pre1",
+   "summary": "Generic guardian hierarchy obscures Maliki/Hanbali differences: The overview begins with father and generally paternal grandfather, yet orders differ materially, including the Maliki priority of descendants in the relevant cases and treatment of testamentary guardians.",
+   "decision": "fixed",
+   "reason": "Replaced the single father-first order in 2.2 with a four-school outline table separating ordinary guardianship from the coercive power, including the Maliki and main Hanafi placing of a woman's son before her father and the testamentary guardian, marked as an outline to check in each manual. The 3.4 pre1 recall question is now restricted to the Shafi'i and Hanbali schools for a never-married woman, with feedback pointing to the table.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-020",
+   "severity": "medium",
+   "location": "2.2, witnesses; 1.4, 2.1, 2.4",
+   "summary": "Hanafi witnessing exception missing: The qualification list may be correct for a marriage between Muslims but is presented as universal.",
+   "decision": "fixed",
+   "reason": "2.2 now states the witness qualifications as those for a marriage between Muslims and reports the Hanafi difference for a Muslim man marrying a woman of the People of the Book (Abu Hanifa and Abu Yusuf accepting witnesses from her community, Muhammad and Zufar requiring Muslims). Wording of two men versus one man and two women made consistent in the text, the match item and the q model.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-021",
+   "severity": "high",
+   "location": "2.3, named dower, q1/q6, summary",
+   "summary": "Fair dower falsely presented as automatically owed whenever unnamed: The lesson says mahr al-mithl is owed whenever no dower was named, but its own next section recognizes the pre-consummation divorce gift exception.",
+   "decision": "fixed",
+   "reason": "2.3 now separates the contract's validity without a named dower from when the obligation becomes fixed: consummation or (where counted) valid privacy fixes the full fair dower; a later agreed sum replaces it; divorce before consummation gives a gift, not the fair dower; on death before consummation the Hanafis, Hanbalis and the preferred Shafi'i view give the fair dower and the Malikis none, as Ibn Rushd reports. q1 option and feedback, the q6 model and the summary aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-022",
+   "severity": "medium",
+   "location": "2.3, half the dower; 4.1",
+   "summary": "Half-dower rule loses exceptions: The unqualified half-dower review card overlooks waiver/remission in 2:237 and effects of valid seclusion in schools that count it.",
+   "decision": "fixed",
+   "reason": "2.3 half-dower paragraph, summary and review card now add remission under 2:237 (with the schools' difference over who may remit), settlement by agreement, and the effect of valid privacy by school (Hanafi, Hanbali, Maliki in some circumstances; not in the main Shafi'i doctrine).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-023",
+   "severity": "medium",
+   "location": "2.3, suitability and q7 model",
+   "summary": "Social hierarchy presented in undistanced language: “Not shamed” reads as the course adopting the historical social hierarchy;",
+   "decision": "fixed",
+   "reason": "2.3 now attributes the 'not shamed' rationale to the classical jurists as their own terms, describes the criteria (including freedom as opposed to slavery) as historical legal categories of that social order and not judgments of anyone's worth, and notes modern codes differ; q7 model aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-024",
+   "severity": "high",
+   "location": "2.4, Rules 5 and 6; worked grid, q4/q6; 2.1",
+   "summary": "Abu Shuja’s explicit exceptions removed: The lesson claims its strong restatement retains every condition, but the text expressly exempts the guardian of a dhimmi woman from Islam and the master of an enslaved woman from probity.",
+   "decision": "fixed",
+   "reason": "Restored in 2.4 the primer's own two exceptions after the six conditions (the dhimmiyya's guardian need not be Muslim; the enslaved woman's master need not be of good character), labelled as historical doctrine of the primer, and stated that the order of guardians is in the primer itself, which Ibn Qasim explains (adding the emancipator and his agnates before the ruler, as the primer has it). The strong restatement, the worked grid row, the q6 model and the review cards now keep the exceptions.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-025",
+   "severity": "medium",
+   "location": "2.4, glossary and questions",
+   "summary": "Bikr and thayyib mistranslated as marital history alone: A previously married but unconsummated woman can still be bikr in the technical legal sense;",
+   "decision": "fixed",
+   "reason": "2.4 glossary, c1 match, cloze and review cards now define bikr and thayyib as technical legal categories (in the Shafi'i commentaries, tied to whether virginity has ended through intercourse, so a woman divorced before consummation remains a bikr), with 'virgin' and 'previously married' marked as short renderings. Exercise items changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-026",
+   "severity": "high",
+   "location": "2.4, ijbar; 2.2; 3.4",
+   "summary": "Coercive guardianship needs precise historical framing.",
+   "decision": "fixed",
+   "reason": "2.4 rule 8 and the q6 model now state ijbar with the commentaries' conditions (no enmity, suitable husband), the recommendation to ask the adult virgin, silence when asked counting as permission, and the distinction between explicit permission, silence and absence of consent; the classical account is separated explicitly from modern codes' consent and minimum-age requirements, with no application to any person.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-027",
+   "severity": "high",
+   "location": "3.1, kinship tree and q1 feedback",
+   "summary": "Great-aunts and great-uncles omitted by shortcut: The shortcut stops at the grandparents’ immediate children, contradicting the inclusion of the father’s paternal aunts and other ascending generations.",
+   "decision": "fixed",
+   "reason": "3.1 rule, tree-marking step 4, q1 feedback and common mistakes now bar the immediate children of every ascendant beyond the parents (aunts and uncles at each generation, including great-aunts and great-uncles), not only the grandparents' children, and free their children (cousins of every degree).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-028",
+   "severity": "high",
+   "location": "3.1, temporary bars; q3/q7; 4.1, 4.2",
+   "summary": "Third-divorce remarriage conditions materially incomplete: The text repeatedly says another marriage and its ending suffice.",
+   "decision": "fixed",
+   "reason": "3.1 temporary-bars list, q3 match, q7 model, 4.1 lesser/greater irrevocability text, pre1, q6 model and summary now require a genuine marriage to another man, its consummation, its end and her waiting period, as the four schools read 2:230 with the report of Rifa'a's wife (al-Bukhari 5260, Muslim 1433, numbers verified); tahlil described as condemned in reports with the schools differing on its effect, with no instructions.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-029",
+   "severity": "high",
+   "location": "3.1, duration, worked tree; 4.4",
+   "summary": "Waiting period of first wife generalized for combination and fifth wife: The lesson implies the former wife’s waiting period always prevents marrying her sister or a fifth wife.",
+   "decision": "fixed",
+   "reason": "3.1 now distinguishes the revocable waiting period (still a wife in all four schools, bar continues) from the irrevocable one, where Hanafis and Hanbalis keep the bar until the waiting period ends and Malikis and Shafi'is lift it, as Ibn Rushd reports; the same difference noted for a fifth wife. The 4.4 cards are aligned under FIQ302-049.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-030",
+   "severity": "medium",
+   "location": "3.1, faith impediment",
+   "summary": "Key Qur’anic exception not cited: The rule concerning women of the People of the Book is attributed to 2:221 and 60:10, but 5:5 is central to the stated exception.",
+   "decision": "fixed",
+   "reason": "3.1 difference-of-faith bullet now cites 5:5 as the verse the four schools read for the exception of women of the People of the Book, with conditions and the disapproval some attach in particular circumstances; no verse wording typed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-031",
+   "severity": "medium",
+   "location": "3.1, fosterage; 3.3, foster father",
+   "summary": "Milk-father relation misdescribed: The woman’s husband is not automatically a milk father merely because he is her husband;",
+   "decision": "fixed",
+   "reason": "3.1 now describes the foster father as the man to whom the milk is attributed (laban al-fahl), cites the report of 'A'isha and Aflah (al-Bukhari 5103, verified) and says a husband she married after the milk came is not by that alone a foster father. 3.3 aligned under FIQ302-036.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-032",
+   "severity": "medium",
+   "location": "3.2, other relatives, q6",
+   "summary": "Hanbali maintenance criterion too broad: Every person who would inherit is an overbroad description without the exclusion of distant kindred and distinctions for ascendants/descendants.",
+   "decision": "fixed",
+   "reason": "Partial. 3.2 now gives the Hanbali circle, in the main report, as relatives who inherit by a fixed share or as residuaries (excluding the distant kindred), and adds the Hanafi conditions (inability to earn for relatives beyond parents and children, the payer's wealth); the match item, q6 model, summary and card aligned. Exact al-Mughni or al-Zuhayli page references were not added (no edition verified); the text marks the lines as an outline to check in those chapters.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-033",
+   "severity": "medium",
+   "location": "3.2, worked example",
+   "summary": "Children’s poverty invented and entitlement stated as outcome: The scenario says young children but does not say they have no property.",
+   "decision": "fixed",
+   "reason": "3.2 worked example now states the children's lack of property as an explicit fictional assumption and rephrases step 2 as a conditional comparison of the manuals' duties, not what Tariq owes. Also removed quoted English renderings of 2:233, 65:6 and 65:7 from the basis list, describing the readings instead.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-034",
+   "severity": "high",
+   "location": "3.3, minimum and maximum pregnancy; q1/q3",
+   "summary": "Classical legal presumptions confused with medical facts: The maximum periods of two to five years are historical legal presumptions, not medically possible gestations.",
+   "decision": "fixed",
+   "reason": "3.3 now calls six months the minimum legal term of filiation, counted in lunar months, and the two-to-five-year maxima historical legal presumptions built on reports, not medical findings; it says modern medicine does not recognise multi-year pregnancy and that the course makes no medical claim from the legal terms. q1, its feedback, the match item, summary and card aligned. No specific medical source was cited.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-035",
+   "severity": "medium",
+   "location": "3.3, source on five sucklings",
+   "summary": "Paraphrase suppresses the report’s difficult wording: Muslim 1452a includes a statement about what was recited when the Prophet died.",
+   "decision": "fixed",
+   "reason": "3.3 Read the source paraphrase now keeps the report's last clause faithfully (the words on five were still among what was recited when the Prophet died), states that those words are not in the compiled Qur'an, and gives al-Nawawi's classical explanation (late abrogation of the recitation, ruling retained for the Shafi'is) and the Hanafi and Maliki non-adoption as Ibn Rushd reports; al-Nawawi's Sharh Muslim added to the lesson's sources. No new interpretation added. Muslim 1452 verified and given in 1.2 and 3.1.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-036",
+   "severity": "medium",
+   "location": "3.3, fosterage effects; q4/cards",
+   "summary": "Fosterage described as only a marriage bar: The material says fosterage creates nothing more than marriage bars, omitting the related mahram status and its consequences in classical doctrine (while correctly denying ordinary inheritance and kinship maintenance).",
+   "decision": "fixed",
+   "reason": "3.3 now states that fosterage brings the marriage bars and the mahram status that goes with them (seeing, being alone, travelling) in the classical doctrine, while creating no filiation, inheritance or kinship maintenance; foster-father wording aligned with laban al-fahl; q4 feedback and explanation revised.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-037",
+   "severity": "medium",
+   "location": "3.4, custody table, q3/q7, cards",
+   "summary": "Maliki girl’s custody ends inconsistently: The teaching text specifies marriage and consummation;",
+   "decision": "fixed",
+   "reason": "The Maliki girl's custody now ends at 'her marriage and its consummation' everywhere in 3.4: table, c1 feedback, q3 match, worked example, q7 model and review card, matching the teaching text.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-038",
+   "severity": "high",
+   "location": "3.4, worked example",
+   "summary": "Age alone is treated as proof of self-reliance/eligibility: The example declares the eight-year-old self-reliant and allocates children to parents although ability, parental eligibility and competing custodians are not given.",
+   "decision": "fixed",
+   "reason": "3.4 worked example now states its assumptions (both parents eligible, no competing custodian, the boy self-reliant and discerning as the schools mean it, which age alone does not establish), phrases each step as a comparison of school rules allocating no child, and replaces automatic transfer on remarriage with the qualified rule (marriage to a stranger to the child; not, in several schools, to a relative within the child's prohibited degrees).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-039",
+   "severity": "medium",
+   "location": "3.4, basis and review card",
+   "summary": "Hadith wording conflated with juristic qualification: The review card says the Abu Dawud report itself ends custody on remarriage to a stranger to the child.",
+   "decision": "fixed",
+   "reason": "3.4 now cites Abu Dawud 2276 (the mother's priority) and 2277 (the boy's choice), both verified, says the report's wording is only 'as long as she did not marry', and marks the stranger-to-the-child qualification as the jurists' elaboration; the review card distinguishes the report from the juristic addition.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-040",
+   "severity": "high",
+   "location": "4.1, who may pronounce, q6",
+   "summary": "Capacity and revocability rules overgeneralized: Acting voluntarily is stated as a requirement even though Hanafi coerced talaq is described as effective.",
+   "decision": "fixed",
+   "reason": "4.1 conditions now say acting by choice is the majority view with the Hanafi exception for a compelled talaq, distinguish knowing speech from intending the legal consequence (jest effective), and make the revocable definition explicitly subject to the Hanafi allusive-words exception; q6 model and summary aligned. Also removed a quoted English rendering of 2:229 from this passage.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-041",
+   "severity": "medium",
+   "location": "4.1, sunna/bid’a; 4.2",
+   "summary": "Hanbali position on triple talaq timing omitted: The discussion singles out Hanafis and Malikis as treating three at once as innovated, without clearly stating the main Hanbali position that this manner is prohibited.",
+   "decision": "fixed",
+   "reason": "4.1 now separates timing from number and gives the four-school comparison on three at once: Hanafis and Malikis count it innovated and prohibited, Ahmad is reported with two positions and the later Hanbali manuals count it prohibited, the Shafi'is hold it not prohibited; it separates timing, number, sinfulness and legal effect. q6 model aligned. Removed a quoted English rendering of 65:1. Exact Hanbali text locator not added (no edition verified).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-042",
+   "severity": "high",
+   "location": "4.2, introduction, minority view, worked example",
+   "summary": "Count of one incorrectly equated with revocability: A single counted talaq may be the third over the history of the marriage or otherwise irrevocable;",
+   "decision": "fixed",
+   "reason": "4.2 introduction, the minority-view statement and the worked example now say the named minority view counts one talaq rather than three, revocable only if consummation, no compensation and no earlier talaqs making it the third hold; prior talaq history added to the scenario's missing facts. Muslim 1472 number (verified) added to the report.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-043",
+   "severity": "medium",
+   "location": "4.3, arbitration under 4:35, c2",
+   "summary": "Hanbali arbitration variants omitted: The statement that all other schools treat arbiters exclusively as agents misses reported Hanbali positions giving arbiters independent authority.",
+   "decision": "fixed",
+   "reason": "4.3 now presents the Maliki rule as adopted, the Hanafis as treating arbiters as agents, and the Shafi'is and Hanbalis as each reporting two positions (agents in the main doctrine, a second position, for the Hanbalis from Ahmad, giving arbiters authority to separate); c2 feedback revised so the classification is not exclusive. Exact locators not added.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-044",
+   "severity": "high",
+   "location": "4.3, li’an; table, q4, summary",
+   "summary": "Permanent bar universalized despite stated Hanafi difference: The text notes the permanent bar as majority doctrine, but the table, feedback and summary drop the qualification.",
+   "decision": "fixed",
+   "reason": "4.3 li'an paragraph, the comparison table, q4 feedback, q7 model and summary now time the separation by school (Hanafi by judgment, Shafi'i by the husband's oaths, Maliki and main Hanbali report on completion of both spouses' oaths) and give the permanent bar as the majority view with Abu Hanifa and Muhammad holding that it lifts if the husband retracts, as Ibn Rushd reports.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-045",
+   "severity": "medium",
+   "location": "4.3, ila’ definition and q7",
+   "summary": "Exactly four months omitted from Hanafi definition: The definition says more than four months or indefinitely, whereas Hanafi doctrine includes an oath for exactly four months.",
+   "decision": "fixed",
+   "reason": "4.3 ila' definition and q7 model now give the threshold by school: four months or more for the Hanafis (an oath for exactly four months counts), more than four months or indefinitely for the majority, kept apart from the consequence at four months.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-046",
+   "severity": "medium",
+   "location": "4.3, title, table and cards",
+   "summary": "Zihar classified as an oath: Zihar is a declaration/comparison, not necessarily a sworn oath in the sense of ila’ or the sworn attestations of li’an.",
+   "decision": "fixed",
+   "reason": "Renamed the lesson (lesson file and course.yaml English title) to 'Khul', separation by a judge, li'an, ila' and zihar', matching the existing Arabic title; the introduction, the comparison heading, table (now with a Form column), q3 match and summary call zihar a declaration and not an oath. Module summary in course.yaml aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-047",
+   "severity": "medium",
+   "location": "4.3, khul’ source paraphrase",
+   "summary": "Hadith wording softened in a legally relevant way: The Bukhari report of Thabit’s wife includes an instruction to divorce once;",
+   "decision": "fixed",
+   "reason": "4.3 now cites al-Bukhari 5273 (verified) and reports its wording that Thabit was told to accept the garden and divorce her once, notes that other versions in the chapter word the outcome differently, and explains how each side of the talaq/annulment question uses the wording, without deciding. The Read-the-source paraphrase corrected from 'separate' to 'divorce her once'. Also removed a quoted English rendering of 2:229.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-048",
+   "severity": "medium",
+   "location": "4.4, lengths, quru’ calculation",
+   "summary": "Difference overstated as one whole cycle: The purity-counting example ends at onset of the third menstruation and menstruation-counting at its end.",
+   "decision": "fixed",
+   "reason": "4.4 now explains that both counts end at the same third menstruation, so the difference is normally the length of that menstruation, not a whole cycle, and gives a fictional alternating timeline; worked example step 4 and q7 model corrected; school details on when the last menstruation counts are noted as the manuals' own. Also removed a quoted English rendering of 65:1.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-049",
+   "severity": "medium",
+   "location": "4.4, Who observes a waiting period",
+   "summary": "Unqualified no waiting before consummation contradicts seclusion rule: The first paragraph recognizes valid privacy in some schools then says a woman divorced before consummation has no waiting period without qualification.",
+   "decision": "fixed",
+   "reason": "4.4 'Who observes' now says no waiting period follows a divorce with neither consummation nor (in the schools that count it: Hanafi, Hanbali, Maliki in some circumstances) valid privacy, and that a widow always observes one; q2 feedback, q7 model, summary and review card aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-050",
+   "severity": "medium",
+   "location": "5.1, Ottoman decree; timeline",
+   "summary": "1919 repeal omitted: The account leaps from the 1917 decree to the 1926 Turkish Civil Code, implying uninterrupted operation.",
+   "decision": "fixed",
+   "reason": "Partial. 5.1 now says the Ottoman government repealed the 1917 law in 1919 while it was kept in force in territories detached from the empire (such as for Sunnis in Lebanon), and separates this from the 1926 Turkish civil code; q6 model and summary aligned. The exact day proposed (19 June 1919) was not added because it could not be verified here; the year is given.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-051",
+   "severity": "high",
+   "location": "5.1-5.4, statutes and comparison grid",
+   "summary": "Article citations missing even in article-reading seminar: The seminar demands article numbers but supplies historian paraphrases without article/section numbers in the worked grid.",
+   "decision": "fixed",
+   "reason": "Partial. 5.4 now gives the article numbers (Egypt Law 25/1929 art. 3; Morocco 2004 arts. 24 to 25; Pakistan 1961 s. 5, whose subsections (1) to (4) were checked against the published text in a transcription of the official Pakistan Code), puts them in the grid, distinguishes the published compilation from a dated version, and states plainly that the course does not print the Egyptian and Moroccan articles and that learners use the historians' summaries and say so. Original dated extracts and historian page numbers were not added (not verifiable here).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-052",
+   "severity": "medium",
+   "location": "5.2, Morocco 2004; 5.4",
+   "summary": "Minimum age treated as mere registration procedure: Age 18 is statutory marriage capacity, with judicial authorization under article 20, rather than merely a registration age.",
+   "decision": "fixed",
+   "reason": "5.2 now describes Morocco 2004's eighteen as the age of capacity with judicial authorisation below it and the legal representative's consent (arts. 19 to 21), classable as substantive, procedural or both rather than a registration age; q7 model, summary and 5.4 note aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-053",
+   "severity": "high",
+   "location": "5.2, Egypt 2000; 4.3; 5.4",
+   "summary": "Judicial khul’ financial waiver too broad: “Financial rights” without qualification may imply giving up children’s support or custody.",
+   "decision": "fixed",
+   "reason": "5.2, 5.4 and 4.3 now say Egypt's Law 1/2000 requires the wife to give up her own legal financial rights from the marriage and return the dower, that (art. 20, as Welchman summarises it) the khul' cannot be bought with the children's custody, maintenance or rights, and that the court first attempts reconciliation; the q6 model aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-054",
+   "severity": "high",
+   "location": "5.3, Pakistan 1961, worked example, q5/q7",
+   "summary": "Ninety-day rule omits start and pregnancy exception: Section 7 runs from delivery of notice to the chairman, not pronouncement, and subsection (5) postpones effectiveness to the later of the ninety days and the end of pregnancy.",
+   "decision": "fixed",
+   "reason": "Checked against a transcription of the ordinance (statutes.pk, from the Pakistan Code). 5.3 now states s. 7(1), (3), (5) and (6): notice to the chairman with a copy to the wife; effect, unless revoked, ninety days from delivery of the notice to the chairman, or the end of pregnancy if later; reconciliation attempt; remarriage without an intervening marriage unless it is the third. Anderson's 'one revocable talaq' wording now reported as a description of the statute's practical effect, not a reclassification; worked example, q7 model and review card corrected.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-055",
+   "severity": "medium",
+   "location": "5.3, Indonesia 1974",
+   "summary": "First-wife consent and minimum-age amendments incomplete: The first wife’s consent is stated absolutely though the original law provides exceptions;",
+   "decision": "fixed",
+   "reason": "Partial. 5.3 now cites Law 1/1974 arts. 3, 4, 5, 7 and 39, states the first wife's consent with its exceptions (wife cannot be asked or long unknown whereabouts), and identifies Law No. 16 of 2019 equalising the age at nineteen with court dispensation; marked as dated texts, not current law. Article contents are given from general knowledge of the statute, not from a consulted gazette text.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-056",
+   "severity": "medium",
+   "location": "5.4, seminar and comparison task",
+   "summary": "Three mutually exclusive techniques do not fit the course examples: The lesson says classify restatement, selection or procedure while admitting new interpretation and hybrid substantive/procedural effects.",
+   "decision": "fixed",
+   "reason": "5.4 grid, comparison note and q3 match now allow more than one technique label, add new interpretation and the hybrid procedural-with-substantive-effect case, and say a reasoned disagreement with the working label is what the seminar asks for. Exercise item text changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-057",
+   "severity": "high",
+   "location": "6.1, why tradition ranks it highly",
+   "summary": "Unnamed weak-hadith assessment: The half-of-knowledge report is described as judged weak by “some,” contrary to the stated named-scholar attribution requirement.",
+   "decision": "fixed",
+   "reason": "Verified in the hadith-api edition data: 6.1 now identifies Ibn Majah 2719 and names its critics (al-Albani, 'Abd al-Baqi and Zubair 'Ali Za'i weak; Shu'ayb al-Arna'ut very weak), and locates the Zayd report at al-Tirmidhi 3790 and Ibn Majah 154 with Shakir's and al-Albani's grading attributed; sources list, q6 model and common mistake aligned; the course gives no grading of its own.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-058",
+   "severity": "low",
+   "location": "6.1, rank and coverage; 1.3",
+   "summary": "Universal estate claim and poem length: Not every person leaves property;",
+   "decision": "fixed",
+   "reason": "6.1 now says a death often raises estate questions rather than that everyone leaves property (exercise feedback aligned) and that editions differ by a line, some catalogues counting 176 verses; the 'about 175' cloze in 1.3 is kept as an explicitly approximate figure. The 176 count is reported as a catalogue count, not verified against an edition.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-059",
+   "severity": "low",
+   "location": "6.1, six fractions; 10.2",
+   "summary": "Poem said to list six shares in one line: The standard text enumerates the six over several bayts in the chapter on prescribed shares.",
+   "decision": "fixed",
+   "reason": "Partial. 6.1 now says the Rahbiyya names the six fractions in its chapter on fixed shares over a few lines, not in one line; line numbers from a named edition and a vowelled passage were not added (no edition consulted).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-060",
+   "severity": "medium",
+   "location": "6.2, insolvency",
+   "summary": "Secured creditors lost in insolvency shortcut: The paragraph says all creditors share proportionally after burial, without preserving the preceding distinction about rights attached to specific property.",
+   "decision": "fixed",
+   "reason": "6.2 insolvency paragraph now keeps the order: a right attached to a specific asset is paid from it first (majority order), any school ranking (such as the Shafi'i priority for debts to God) applies next, and only then do same-ranking unsecured creditors share proportionally, with an invented numeric example (50 shared 30 and 20).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-061",
+   "severity": "medium",
+   "location": "6.3, no bequest to an heir",
+   "summary": "Hadith versions conflated: The standard Sunan wording “no bequest to an heir” is distinct from reports with an exception for heirs’ permission.",
+   "decision": "fixed",
+   "reason": "Partial. Verified in the hadith-api edition data: 6.3 now cites Abu Dawud 2870 and al-Tirmidhi 2120 for the short wording with al-Albani's gradings attributed, says the longer wording with the heirs' permission comes from other reports that the course has not located in a named edition (so nothing rests on it), and separates the jurists' consent doctrine from the hadith wording; sources line, worked step 4, rubric and q6 model aligned. The longer wording's location and grading were not verified.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-062",
+   "severity": "medium",
+   "location": "6.3, bequests and consent; glossary",
+   "summary": "Consent conditions and net estate terminology insufficient: The text mentions consent but omits the heirs’ capacity and effect of consent by only some heirs;",
+   "decision": "fixed",
+   "reason": "6.2 and 6.3 now define two terms (net estate after burial and debts, the base for the third; heirs' remainder after bequests, which the shares divide), and 6.3 adds the consenting heir's legal capacity and the personal, proportional effect of partial consent with an invented worked example (3,500, 2,500, 3,000); 6.2 model, rubric, summary and card and the 8.4 conversion aligned. Exercise model and card text changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-063",
+   "severity": "medium",
+   "location": "6.4, causes and impediments; 7.1, 8.1",
+   "summary": "Emancipator eligibility inaccurately restricted to male agnates: The male/female emancipators both may inherit through patronage;",
+   "decision": "fixed",
+   "reason": "6.4 and 7.1 now say the emancipator inherits whether man or woman, the emancipator's male agnates after them, and that the patron is a residuary ranked after the kinship residuaries, taking the residue left after kin's fixed shares (or the whole if there is no heir); framed as historical doctrine distinct from kinship and absent from modern statutes; 6.4 q6 model aligned. 8.1 is handled under FIQ302-074.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-064",
+   "severity": "medium",
+   "location": "6.4, slavery",
+   "summary": "All schools said to deny enslaved persons property: Classical schools differ over an enslaved person’s capacity to own property, notably Maliki accounts.",
+   "decision": "fixed",
+   "reason": "6.4 now separates the agreed impediment of slavery from the schools' differing doctrines on a slave's capacity to own property (the Malikis allowing a form of ownership the master could take back), labelled as historical law with no present application; q7 model aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-065",
+   "severity": "medium",
+   "location": "6.4, conditions, simultaneous deaths; 7.1",
+   "summary": "Unknown death order presented as universal exclusion: The worked rule and general conditions exclude relatives whose order is unknown, yet 11.3 describes the Hanbali mutual succession doctrine in specified circumstances.",
+   "decision": "fixed",
+   "reason": "6.4 and the 7.1 striking-out step now mark exclusion for unknown order of death as the majority rule and except the Hanbali doctrine of mutual inheritance in specified circumstances, pointing to 11.3 at the decision step.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-066",
+   "severity": "high",
+   "location": "7.1, heirs and non-heirs; 8.4, nil labels",
+   "summary": "Distant kindred incorrectly classified as non-heirs in general: Lesson 7.1 says they inherit only where no sharer or residuary is present, omitting the spouse exception correctly taught in 11.2.",
+   "decision": "fixed",
+   "reason": "7.1 now says the distant kindred are not on the core lists rather than non-heirs, that in Hanafi and Hanbali doctrine they inherit beside a spouse (taking what the spouse's share leaves), and that the early Maliki and Shafi'i treasury preference was later relaxed; the striking-out step, worked example, tree, q6 model, summary and card now 'set aside' them for this module's cases only. The 8.4 labels are handled with R2-024.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-067",
+   "severity": "low",
+   "location": "7.1, count of male heirs",
+   "summary": "Fifteen categories misexplained: The count of fifteen comes from splitting three kinds of brothers, two each of nephews, uncles and cousins, not adding the emancipator’s agnates as another counted category.",
+   "decision": "fixed",
+   "reason": "7.1 now shows the fifteen-category expansion explicitly (three kinds of brother, two each of nephew, uncle and cousin) and states that the emancipator's agnates and lower descendants are not separately counted; the female ten is explained in the same way.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-068",
+   "severity": "high",
+   "location": "7.1, three kinds of heir; 8.1",
+   "summary": "Father’s and grandfather’s sixth with male descendant omitted from classification: The lesson says they take the sixth with a female descendant and only residue when no descendant, but fails to state the crucial third possibility: fixed sixth alone with a male descendant.",
+   "decision": "fixed",
+   "reason": "7.1 now teaches the father's and grandfather's three cases (male descendant: sixth only; only a female descendant: sixth plus residue; no descendant: residue only, with the grandfather-and-siblings exception left to module 11); q6 model aligned. 8.1 is handled under FIQ302-074.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-069",
+   "severity": "high",
+   "location": "7.2-7.3, conditions of shares; 12.4",
+   "summary": "Son’s daughter’s conditions incomplete across generations: The half/two-thirds rules do not fully specify nearer qualifying male/female descendants at intermediate generations.",
+   "decision": "fixed",
+   "reason": "7.2 and 7.3 now state the son's daughter's half and two thirds with no nearer descendant at any higher level, read generation by generation, no son's son of her level, and the lower son's son only when she would otherwise take nothing (lesson 8.2); the sixth of completion adds the absence of a converting son's son; q6 model aligned. A genealogical diagram was not added.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-070",
+   "severity": "high",
+   "location": "7.2, spouses and other sharers",
+   "summary": "Minimum shares stated as invariant despite awl: The sentence says spouses always take at least quarter/eighth, then admits awl reduces those shares.",
+   "decision": "fixed",
+   "reason": "7.2 now calls the spouses' quarter and eighth nominal shares, separates exclusion (which never touches them) from proportional reduction by 'awl, and gives the pulpit case where the wife's eighth becomes 3/27, a ninth; summary aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-071",
+   "severity": "medium",
+   "location": "7.2, q2 feedback and summary",
+   "summary": "Misleading “only descendants through males”: A direct daughter plainly counts as an inheriting descendant;",
+   "decision": "fixed",
+   "reason": "7.2 q2 feedback and the common-mistake line now say the deceased's own sons and daughters count, and the children of sons however low, never the children of daughters. Exercise feedback changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-072",
+   "severity": "high",
+   "location": "7.3, two thirds, third and sixth",
+   "summary": "Conditions of consanguine siblings simplified inconsistently: The two-thirds rule says no full sibling, without explaining the single full sister and completion to a sixth, or presence of a consanguine brother as a converting heir.",
+   "decision": "fixed",
+   "reason": "7.3 now states full and consanguine sisters' two-thirds conditions with exclusion and conversion, adds a table for consanguine sisters (alone, beside one full sister: a sixth, beside two full sisters: nothing by share, with a consanguine brother: residue, with a female descendant: residue, beside a son, son's son, father or full brother: excluded), adds the excluders to the sixth entries, and separates loss of a fixed share from total exclusion.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-073",
+   "severity": "medium",
+   "location": "7.4, assignment template; 8.4, solution template",
+   "summary": "Workflow omits essential checks at early stages: Counting siblings before distinguishing impediments and ordinary exclusion can mislead;",
+   "decision": "fixed",
+   "reason": "7.4 template now keeps disqualified (impediment, treated as absent) and excluded-but-eligible heirs apart with the mother example, counts eligible siblings only, adds the fixed parts and checks for excess before any residue, and marks families with later rules as deferred. 8.4 template handled under FIQ302-077 and R2-024.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-074",
+   "severity": "medium",
+   "location": "8.1, classes and definition",
+   "summary": "Female emancipator excluded from definition: The definition of residuary by herself/himself lists male relatives and male emancipator, although the female emancipator also takes through wala’ and was listed in 7.1.",
+   "decision": "fixed",
+   "reason": "8.1 now defines the residuary by himself in two kinds: by kinship (male agnates) and by patronage (the emancipator, man or woman, the classical exception to the male description, then the emancipator's male agnates, after all kinship residuaries); it also qualifies 'no fixed share' for the father and grandfather's dual capacity; q6 model and summary aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-075",
+   "severity": "medium",
+   "location": "8.2, c1 feedback; 7.3",
+   "summary": "Same-level rule contradicted by lower-son exception: The c1 explanation says a male must be of the female’s own level and kind, although the teaching text correctly allows a lower son’s son to rescue a son’s daughter from exclusion.",
+   "decision": "fixed",
+   "reason": "8.2 now qualifies the 'own level and kind' description and the c1 feedback with the son's-daughter exception, and adds an invented case (two daughters, a son's daughter, a son's son's son: base 9, daughters 6, son's son's son 2, son's daughter 1) with the contrast where one daughter leaves her a sixth; q6 model aligned. Exercise feedback changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-076",
+   "severity": "medium",
+   "location": "8.3, grandmother rules",
+   "summary": "Grandmother priority flattened: The generalized nearer/remote grandmother and father exclusion rules need school-specific qualifications;",
+   "decision": "fixed",
+   "reason": "Partial. 8.3 now gives a decision table for grandmothers by school (mother present, same side, nearer maternal versus remoter paternal, nearer paternal versus remoter maternal, father present, grandfather present) with a small cross-school contrast, as the commentators report the schools, telling learners to check each school's manual. Exact page references were not added.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-077",
+   "severity": "medium",
+   "location": "8.4, Family 6 and summary",
+   "summary": "Shared case workshop incomplete as a solution: Family 6 gives the Hanafi/Hanbali result but only names the Maliki/Shafi’i rule, although the workshop asks for exact parts and verification.",
+   "decision": "fixed",
+   "reason": "8.4 Family 6 now shows the Maliki and Shafi'i result: base 18, husband 9/18, mother 3/18, each of three brothers 2/18, checked to 18/18; q7 model and summary aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-078",
+   "severity": "medium",
+   "location": "9.1, seven bases explanation",
+   "summary": "Denominator reasoning mathematically invalid: The text explains why no base 16 or 48 exists by saying eighth never meets quarter or third.",
+   "decision": "fixed",
+   "reason": "9.1 now derives the seven bases as the only possible least common multiples of 2, 3, 4, 6 and 8 (so 16 and 48 cannot arise on arithmetic alone), uses the legal rules only to say which combinations occur, and separates the seven original bases from head-count, corrected, raised and return bases.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-079",
+   "severity": "medium",
+   "location": "9.2, correction method; 9.3 steps; glossary",
+   "summary": "Inclusion case omitted from algorithm: When parts do not divide among heads, the algorithm only states concordance and difference, though the heads may be a multiple of parts.",
+   "decision": "fixed",
+   "reason": "9.2 now gives one exact formula for every group (multiplier = heads / gcd(heads, parts)), covering divisible, inclusion, concordance and difference, with 6 heads and 3 parts as the inclusion case; multipliers of several groups are still combined by the four relations (equivalent to the least common multiple); 9.3 step 3 points to the formula.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-080",
+   "severity": "high",
+   "location": "9.4, verification sheet and report; 12.1",
+   "summary": "Independent recomputation not independent enough: Recalculating the same assigned shares by converting fractions to parts catches some arithmetic slips but not wrong heirs or wrong school rules.",
+   "decision": "fixed",
+   "reason": "9.4 verification sheet now has rule identifiers per share and three checks: doctrine derived again from the family (the only one that catches a wrong heir or school rule), arithmetic (sum necessary, not sufficient, plus recompute), and the tool with case identifier, date and stated limits; worked example, q6 and q7 models, summary and card aligned. 12.1 is handled with R2-037.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-081",
+   "severity": "medium",
+   "location": "9.4, lab feedback and comparison",
+   "summary": "Tool discrepancy categories omit tool defect: The four categories are input error, hand error, unapplied rule and school difference.",
+   "decision": "fixed",
+   "reason": "9.4 now adds two kinds of difference (a tool defect or mislabelled case; an unresolved source disagreement), a four-step stop-and-retry diagnostic before either may be recorded, and says the tool is never presumed right; c1 match pairs revised. Exercise item changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-082",
+   "severity": "medium",
+   "location": "10.1, raised bases, examples",
+   "summary": "Largest raising ambiguous: The statement that 6 to 10 is the largest raising of any base is only true by relative increase or absolute increment (tied with 12 to 17? 12 to 17 is +5, larger than +4).",
+   "decision": "fixed",
+   "reason": "10.1 now calls 6 to 10 the largest proportional raising (10/6 = 5/3) and notes that 12 to 17 adds more units (five against four) but a smaller proportion, asking learners to name the measure.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-083",
+   "severity": "high",
+   "location": "10.2, classical Maliki/Shafi’i position",
+   "summary": "Rahbiyya falsely said to list treasury among opening heirs: The opening lists ten male and seven female categories;",
+   "decision": "fixed",
+   "reason": "10.2 no longer says the Rahbiyya lists the treasury among the heirs: it says the poem's lists (ten men, seven women) do not name the treasury and that the treasury rule comes from the school doctrine as Ibn Rushd and the commentary report it; the source line and the q6 model corrected.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-084",
+   "severity": "medium",
+   "location": "10.2, return and spouse alone; 11.2",
+   "summary": "Later-school positions are too homogeneous: Later Maliki and Shafi’i accommodations for irregular treasury are presented as one uniform position without author, date or scope;",
+   "decision": "fixed",
+   "reason": "Partial. 10.2 now attributes the later position to its two named sources (al-Maridini for the later Shafi'is, al-Zuhayli's summary for the Malikis), says the course does not claim all later scholars agreed or that the schools set the same conditions, and separates the classical treasury, the later doctrine and modern statutes; the spouse-alone rule is rewritten with the next claimants by school. Individual later authorities, dates and exact conditions were not added (not read).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-085",
+   "severity": "medium",
+   "location": "10.3, two cases of Umar and shared case",
+   "summary": "Reported Companion decisions lack primary traceability: The lesson attributes contrasting decisions and named-case history to Umar and others without a precise primary report reference, relying on generic commentary citations.",
+   "decision": "fixed",
+   "reason": "Partial. 10.3 now states that the reports on the cases of 'Umar and the shared case are taken from al-Mughni and Bidayat al-mujtahid in the named chapters, not traced to numbered entries in a collection, and are to be read as transmitted reports whose versions differ in detail. Exact primary report references were not added.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-086",
+   "severity": "high",
+   "location": "10.4, Akdariyya, why exactly this family; q answers",
+   "summary": "Consanguine sister wrongly excluded from Akdariyya pattern: The lesson says replacing a full sister with a consanguine sister changes the solution.",
+   "decision": "fixed",
+   "reason": "10.4 now says the Akdariyya applies with one sister, full or consanguine, with the same 9/27, 6/27, 8/27, 4/27, and adds the contrast with a full brother (base 6: 3, 2, 1, brother 0) beside the existing two-sisters contrast.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-087",
+   "severity": "medium",
+   "location": "10.4, introductory wording; 11.1",
+   "summary": "Grandfather chapter described as covered in full: 10.4 says 11.1 treats the subject in full, contrary to the specification and lesson’s explicitly outline-only treatment of mu’adda and exceptions.",
+   "decision": "fixed",
+   "reason": "10.4 introduction and Learn section now say module 11 treats the grandfather with siblings in outline, not in full.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-088",
+   "severity": "high",
+   "location": "11.1, agreed rules and best of several options",
+   "summary": "Grandfather with female descendant rule needs qualification: It says the grandfather takes sixth plus residue like the father with a female descendant, then allows siblings to share under Zayd.",
+   "decision": "fixed",
+   "reason": "11.1 now limits the 'sixth plus residue like the father' rule to cases with a female descendant and no full or consanguine siblings, says Zayd's followers let the grandfather choose between his sixth and sharing when siblings are present, and marks an invented mixed example (daughter, grandfather, full brother) as out of scope; q6 model aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-089",
+   "severity": "medium",
+   "location": "11.1, citations to Sirajiyya for Zayd rule",
+   "summary": "School-specific proof trail unclear: The Hanafi Sirajiyya is repeatedly used as a source for non-Hanafi grandfather sharing without identifying whether it is reporting a comparative variant.",
+   "decision": "fixed",
+   "reason": "11.1 now says Abu Yusuf and Muhammad held Zayd's sharing view, that the Sirajiyya expounds the sharing method as their view while Hanafi fatwa follows Abu Hanifa, and attributes the options to al-Maridini and Ibn Qudama for the Shafi'i and Hanbali schools with the Malikis in outline. No new Maliki passage was cited.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-090",
+   "severity": "medium",
+   "location": "11.2, distant kindred and treasury",
+   "summary": "Scope of treasury preference and kin categories vague: The lesson gives two broad methods without mapping them clearly to school and explaining the distinction between degree-priority and substitution.",
+   "decision": "fixed",
+   "reason": "11.2 now gives a labelled four-class table with examples, says membership is by kind of tie rather than closeness (a daughter's son is distant kindred, a cousin a residuary), maps nearness to the Hanafis and substitution to the Hanbalis (and later Malikis and Shafi'is who admit the kindred, as reported), works an invented daughter's daughter and full sister's son family under both (all to her; 1/2 each), and qualifies the later-school view with its two named sources.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-091",
+   "severity": "medium",
+   "location": "11.3, simultaneous deaths example",
+   "summary": "Example states “nothing else” then distributes to other heirs: Two brothers are described as each leaving a wife and nothing else, yet the remaining shares are said to go to other heirs or distant kindred.",
+   "decision": "fixed",
+   "reason": "11.3 example now says each brother leaves a wife and no other relative apart from each other, gives the majority result under a stated classical treasury assumption (wife 1/4, treasury 3/4, checked), says Hanafi and Hanbali schools would follow the later order of claimants, and explicitly defers the Hanbali mutual-inheritance computation.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-092",
+   "severity": "medium",
+   "location": "11.3, unborn child, general rule",
+   "summary": "Reserve described as largest unborn share rather than total withheld: In more complex cases, the amount withheld can include contingent adjustments to other heirs, not only the child’s largest share.",
+   "decision": "fixed",
+   "reason": "11.3 now defines the held amount as the estate minus every heir's safely payable minimum, distinguishes it from the child's largest share, reports the number of children assumed by school as al-Zuhayli gives them (Hanafi practice after Abu Yusuf one; Hanbalis two; others more cautious or delaying), and adds an outcome table for Nabil's case showing the held 17/24 also covers the wife's and father's increases if stillborn.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-093",
+   "severity": "high",
+   "location": "11.4, Egyptian obligatory bequest, 1946",
+   "summary": "Statutory eligibility materially incomplete: Article 76 requires the descendant not already be an heir, credits gratuitous lifetime transfers as well as existing bequests, and includes the parent dying simultaneously (including legally presumed simultaneity).",
+   "decision": "fixed",
+   "reason": "Verified against article 76 as quoted by Egypt's Supreme Constitutional Court: 11.4 now adds the parent dying with the grandparent even by legal presumption, the non-heir condition, the crediting of anything given without consideration by bequest or another disposition with a top-up, and the branch rules, citing articles 76 to 79; the worked family is stated to hold only on these conditions; worked example and q6 model aligned. Articles 77 to 79 were not read individually.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-094",
+   "severity": "medium",
+   "location": "11.4, Egyptian 1943 and Pakistan 1961",
+   "summary": "Statutory grandfather attribution and pending litigation not pinned down: Egyptian art.",
+   "decision": "fixed",
+   "reason": "Article 22 and articles 30 to 31 of Law 77/1943 were read in a published Arabic text: 11.4 now paraphrases article 22 (sharing as a brother, residue in stated cases, a floor of a sixth, excluded consanguine siblings not counted), says it lacks the option of a third and al-mu'adda so the comparison with Zayd is article by article, and cites article 30 for return to the spouse; section 4 of the 1961 ordinance is identified as the 1961 text now numbered 4(1), with no claim about its present status or litigation outcome.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-095",
+   "severity": "medium",
+   "location": "11.4, orphaned grandchild discussion",
+   "summary": "No obligatory bequest claim universalizes classical doctrine: The course says grandfather is not obliged to bequeath, then cites Ibn Hazm and earlier scholars as obligating bequests to non-inheriting relatives.",
+   "decision": "fixed",
+   "reason": "11.4 now attributes non-obligation to the four Sunni schools as the majority position, labels Ibn Hazm's obligation as a minority Zahiri view, and separates moral recommendation, the minority obligation and the statutory obligation; q6 model and summary aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-096",
+   "severity": "medium",
+   "location": "12.1, verification; 12.2, error taxonomy",
+   "summary": "Checks must account for original versus adjusted base: The audit requires checking whether the base is one of seven, but residue-only cases may have arbitrary head-count bases and valid corrected or returned bases outside the seven.",
+   "decision": "fixed",
+   "reason": "12.2 audit step 5 now checks the original base against the seven only where there are fixed shares, allows a head-count base with residuaries only, and names corrected, raised and returned bases as valid outside the seven (96, 7, 5); Solution 4's audit, q2 feedback and the c2 item now say 12 is the original base for a quarter and a sixth and that 10 is neither an original nor here a raised base; 9.1 and 12.4 aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-097",
+   "severity": "high",
+   "location": "12.2, solution 6 and sum-check discussion",
+   "summary": "Audit incorrectly says sum check catches planted error six: The flawed solution reduces sisters to 2 parts, giving husband 3 + sisters 2 + uterine brother 1 = 6 on base 6.",
+   "decision": "fixed",
+   "reason": "12.2 now says only Solution 5 fails the sum check as written (7 against base 4), that Solution 6 as written sums to 6 and passes it, failing only the share check because the four schools raise the base to 8 (3, 4, 1); summary line added.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-098",
+   "severity": "low",
+   "location": "12.2, worked example step 2",
+   "summary": "People versus heir groups miscounted: The wife, mother and two full brothers are called “all three” heirs.",
+   "decision": "fixed",
+   "reason": "12.2 worked step 2 now says all four people, in three heir groups, are heirs, and distinguishes groups for shares from persons for portions.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-099",
+   "severity": "medium",
+   "location": "12.3, scope analysis; specification",
+   "summary": "Assumptions omit completeness and possible excess consent: The scope template mentions proven kinship and no impediment, but should explicitly require a complete list of potential heirs and whether any bequest beyond a third was consented to;",
+   "decision": "fixed",
+   "reason": "12.3 assumptions now include the heirs' remainder after bequests, consent of heirs with capacity to any bequest beyond a third or to an heir, and completeness of the heir list (no unborn child, missing person or admissible distant kindred); the template, model paragraph, worked step 3, q6 and q7 models and summary aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-100",
+   "severity": "medium",
+   "location": "12.4, cumulative review, unseen estates",
+   "summary": "“Unseen” solutions shown before learner can attempt: The two unseen estates are immediately worked in the same teaching text, and q7 repeats the second.",
+   "decision": "fixed",
+   "reason": "Partial. 12.4 now states the two practice estates first under 'try them first', with the answers in separate sections afterwards (the page cannot hide them), renames 'unseen' to 'practice' in the lesson and in the course.yaml objective, and replaces q7 with a fresh estate (wife, daughter, son's daughter: Hanafi 4, 21, 7 of 32; classical Shafi'i 3, 12, 4 and 5 to the treasury of 24) whose answer appears only in the model. Hidden or delayed feedback in the site was not built. Exercise items changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-101",
+   "severity": "medium",
+   "location": "All lessons; especially 1.4, 2.4, 3.4, 5.4, 6.4, 9.4, 12.4",
+   "summary": "Self-study pedagogy relies heavily on retrieval and repeated models: Many activities reuse the teaching wording as cloze or matching and model answers are the same examples;",
+   "decision": "fixed",
+   "reason": "Partial. Several lessons now add novel invented cases (8.2 lower son's son, 10.4 brother contrast, 11.2 two kindred methods, 11.3 concordance in successive deaths), error diagnosis with a stop-and-retry routine (9.4), a tie category (11.1), source-identifier records (9.4, 12.1) and a fresh estate (12.4). A course-wide redesign of retrieval items, progressive hints and verification of keyboard accessibility of the live exercises was not done here and needs separate testing.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-001",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1 , Ottoman law, q6 and q7",
+   "summary": "Generalization from individual reforms to all grounds: The worked example and model describe desertion or serious disease as the selected grounds, and q7 says the Ottoman, Egyptian and British Indian enactments adopted the Maliki grounds as a group.",
+   "decision": "fixed",
+   "reason": "Partial. 5.1 now says no enactment took over the Maliki list as a whole: each chose particular grounds with its own waiting periods and proofs, outlines which grounds each enactment used as Anderson and Welchman describe them, separates the missing husband, the absent husband and failure to maintain, and makes doctrinal borrowing a claim to check ground by ground; the q7 model aligned. A per-statute article table was not added (articles not verifiable here).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-002",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2 , timeline, Syria 1953",
+   "summary": "Amendments are not distinguished from original enactment: The timeline presents provisions of Syrian Decree 59/1953 as a single historical text.",
+   "decision": "fixed",
+   "reason": "Partial. 5.2 now warns that the 1953 decree was amended, including by Law 34 of 1975, that the lesson follows historians' summaries rather than a dated text, and that it does not establish which wording of the second-wife and arbitrary-divorce provisions stood in 1953; the q6 model notes the amendment. Original articles 17 and 117 were not compared (no text available).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-003",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3 , 1937 Act, teaching and q6",
+   "summary": "Statutory scope overstates succession and waqf: Section 2 of Act 26/1937 is about intestate succession, not all succession.",
+   "decision": "fixed",
+   "reason": "5.3 now gives s. 2 of the 1937 Act as covering intestate succession and waqf other than charitable and religious endowments, says agricultural land was excluded from s. 2 with later local amendments extending it, adds s. 3's opt-in for adoption, wills and legacies, limits the daughters' example to property other than agricultural land, and revises the q6 model. The official India Code pages could not be read (a bot check); the section wording is from the well-known text of the Act.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-004",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3 , 1939 Act, Learn and q6",
+   "summary": "Option of puberty is misstated: The model says a wife married as a minor by her guardian could repudiate before eighteen.",
+   "decision": "fixed",
+   "reason": "5.3 now reports the option of puberty with all three conditions of s. 2(vii): married by father or guardian before fifteen, repudiated before eighteen, marriage not consummated; table, q6 model aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-005",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3 , 1939 Act, Learn and q6",
+   "summary": "Maliki basis wrongly attributed to the statutory preamble: The lesson says the preamble cited the Maliki school.",
+   "decision": "fixed",
+   "reason": "5.3 now says the 1939 preamble names no school and states its two purposes (consolidating the law on wives' suits for dissolution; the effect of a married Muslim woman's renunciation of Islam, treated in s. 4); the Maliki basis is placed in the bill's legislative background as historians describe it. q2 prompt and feedback, the c2 item, summary and card revised.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-006",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3 , 1939 Act, list of grounds",
+   "summary": "Further statutory thresholds and safeguards omitted.",
+   "decision": "fixed",
+   "reason": "5.3 now has a table of the s. 2 grounds of the original text with thresholds (impotence existing at marriage and continuing, insanity for two years, the named diseases, a final sentence of seven years or more, the six-month delay for disappearance) and notes later amendments differ by country, with India's 2019 removal of leprosy as an example.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-007",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3 , Pakistan 1961, second marriage",
+   "summary": "Arbitration Council control reduced to application only: The description omits prior written permission, disclosure of existing wife/wives’ consent and their participation through representatives, and the statutory consequences of a marriage without authorization.",
+   "decision": "fixed",
+   "reason": "Checked against a transcription of s. 6 of the ordinance from the Pakistan Code. 5.3 now distinguishes the application from the prior written permission, states that the existing wives' consent must be disclosed and that they nominate representatives (consultation, not a veto), and gives the original consequences (no registration, immediate payment of the whole dower, liability to imprisonment or fine on complaint), without advice or current provincial rules.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-008",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.3 , Other systems in the region",
+   "summary": "Singapore Syariah Court founding date wrong: The lesson says the 1966 Administration of Muslim Law Act set up the Syariah Court.",
+   "decision": "fixed",
+   "reason": "Verified on the Syariah Court's official history page: 5.3 now says the Muslims Ordinance 1957 established the court, which began operating on 25 November 1958, and that AMLA 1966, in force from July 1968, replaced the ordinance.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-009",
+   "severity": "high",
+   "location": "Module 5, Lesson 5.4 , Morocco comparison, article two",
+   "summary": "Witnessing provision is not simply an untouched classical rule: The note says the guardian article leaves other Maliki rules such as witnessing untouched.",
+   "decision": "fixed",
+   "reason": "5.4 now limits the Morocco comparison to the guardian articles (arts. 24 to 25) and says it does not show continuity of the rest of Maliki doctrine: art. 13 requires two notaries ('adul) to hear and record the offer and acceptance at the contract, with art. 14's regime for Moroccans abroad, unlike the classical Maliki allowance of witnessing before consummation.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-010",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4 , Pakistan comparison, article three",
+   "summary": "Penalty and reporting duty are imprecisely attributed: The summary treats failure to report or register as a general offence.",
+   "decision": "fixed",
+   "reason": "Checked against a transcription of s. 5 of the ordinance from the Pakistan Code. 5.4 now separates s. 5(1) (registration duty), 5(2) (Nikah Registrars), 5(3) (the solemniser's duty to report a marriage he solemnised) and 5(4) (the penalty tied to 5(3)), says the penalty does not fall on the spouses as such, and revises the worked example and cloze.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-011",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1 , three verses; fixed fractions",
+   "summary": "Direct textual statement and juristic extension are conflated.",
+   "decision": "fixed",
+   "reason": "Verified in the hadith-api edition data: 6.1 now separates the verse's wording on daughters described as more than two from the four schools' inclusion of exactly two, citing al-Tirmidhi 2092 and Abu Dawud 2891 (noting the variant naming Thabit ibn Qays), with al-Albani's hasan grading attributed, and the analogy of 4:176; no grading of the course's own.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-012",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2 , secured debts and burial, teaching paragraph",
+   "summary": "Specific property rights and unsecured deficit are not separated: The majority rule says the creditor is paid from the pledged item, but no distinction is made between the secured amount, surplus collateral value, and any shortfall on realization.",
+   "decision": "fixed",
+   "reason": "6.2 now states that only the secured amount comes first, not the whole pledged asset, with an invented illustration showing the creditor paid 60 from a shop worth 100, the surplus 40 returned to the estate, and, in a variant, a shortfall of 10 ranking as an ordinary unsecured debt; attributed to the majority order as the commentators describe it.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-013",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3 , definition and comparison table",
+   "summary": "Bequest revocability stated without exception: The course says a testator can revoke a bequest at any time before death.",
+   "decision": "fixed",
+   "reason": "6.3 now limits revocability to an ordinary bequest of property or a benefit and says the classical books treat special dispositions such as tadbir under their own rules, outside this course; q6 model aligned. Ibn Qudama's specific passage was not consulted, so it is not cited.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-014",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3 , gift and bequest compared",
+   "summary": "Children’s gift equality flattened into recommendation: The comparison says equality among children is recommended without school attribution.",
+   "decision": "fixed",
+   "reason": "6.3 table cell replaced; a new paragraph attributes the majority (Hanafi, Maliki, Shafi'i) view that equality among children in gifts is recommended and the Hanbali view that it is obligatory, notes the dispute over the measure (Abu Yusuf equal; Hanbalis and Muhammad ibn al-Hasan after the shares), and cites the report of al-Nu'man ibn Bashir (al-Bukhari 2586, Muslim 1623, checked in the hadith-api data) with a cross-reference to FIQ301, framed as historical doctrine.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-015",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4 , other questions on difference of religion",
+   "summary": "Hanafi apostate inheritance rule compressed into a single view: The statement that Hanafis give pre-apostasy property to Muslim heirs suppresses Abu Yusuf and Muhammad’s view concerning property acquired afterward and the distinct classical treatment of a female apostate.",
+   "decision": "fixed",
+   "reason": "6.4 now gives Abu Hanifa's distinction for a male apostate (pre-apostasy acquisitions to Muslim heirs, later ones to the treasury), Abu Yusuf's and Muhammad's view giving both to the heirs, the separate treatment of a female apostate, and the other schools' treasury doctrine with a report from Ahmad, as historical doctrine. Partial: no exact Hanafi chapter or edition is cited beyond the lesson's existing sources.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-016",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4 , worked example",
+   "summary": "Fourth school absent from the comparative accidental-killing example: The worked example explicitly computes Fadi’s eligibility for Shafi‘i, Hanafi and Maliki doctrine, then ends without applying the Hanbali liability test taught immediately above.",
+   "decision": "fixed",
+   "reason": "6.4 worked example now adds a Hanbali step conditional on whether the Hanbali manuals class the direct accidental killing as entailing blood money or expiation, says 'driving carefully' does not settle liability, and states that other missing facts prevent any verdict.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-017",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1 , grandmothers and worked tree",
+   "summary": "True-grandmother definition needs a precise chain criterion: The statement that the father’s mother and her mothers through females inherit omits legitimate paths via the paternal grandfather, before later mentioning one for Hanbalis.",
+   "decision": "fixed",
+   "reason": "7.1 now sets out grandmother paths separately in a table (mother's mother line, father's mother line, father's father's mother line, higher male-line grandmothers, and grandmothers through a male between two females) with each school's acceptance as the commentators report it, states the Hanafi and Shafi'i 'no non-inheriting grandfather in the line' criterion, the Hanbali three lines and the Maliki two, and leaves priority to 8.3.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-018",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2 , conditions as a chain, q6",
+   "summary": "Mnemonic equates all higher-ranking absences with one chain: The lesson says that each female takes half only when those above her in strength are absent.",
+   "decision": "fixed",
+   "reason": "7.2 now limits the chain to the nominal fixed half, uses eligible-heir status (an heir barred by impediment counts as absent), and adds the daughter with full sister case where the sister takes the remaining half as residue; q6 model and summary aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-019",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 , the mother and siblings",
+   "summary": "Reported Ibn Abbas dissent missing from the textual-disagreement explanation: The lesson presents two or more siblings as the four-school threshold and comments on the reading of 4:11.",
+   "decision": "fixed",
+   "reason": "Partial. 7.3 now gives the four schools' reading of the plural as two or more and labels Ibn 'Abbas's reported view (three or more) as a minority view reported by the commentators; an exact primary reference was not located, and the lesson says so. An unverified further claim attributed to him was removed. Exercises stay under the four schools.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-020",
+   "severity": "low",
+   "location": "Module 7, Lesson 7.4 , workshop; Family 4",
+   "summary": "Individual shares not stated in final worked step: The lesson gives the husband 3/7 and the sisters collectively 4/7 and checks 3 + 4 = 7.",
+   "decision": "fixed",
+   "reason": "7.4 Family 4 now gives the husband 3/7 and each sister 2/7 and checks 3/7 + 2/7 + 2/7 = 1.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-021",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1 , classes and residue examples",
+   "summary": "More distant uncles described without a complete ranking criterion.",
+   "decision": "fixed",
+   "reason": "8.1 now orders the uncles by ancestral line (the deceased's paternal uncles and all their descendants before the father's uncles and theirs, then the grandfather's), says the ancestor is compared before degree and strength, and gives the example of an uncle's son's son before the father's uncle, as the Sirajiyya and commentators give it. A drawn tree was not added.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-022",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2 , rationale of two-to-one",
+   "summary": "Equal parental shares example ignores the father’s additional residue: The paragraph says the mother and father “with a child each take a sixth” as a contrast to two-to-one.",
+   "decision": "fixed",
+   "reason": "8.2 now speaks of a nominal sixth for each parent, notes that with only a daughter the father also takes the residue, and gives an invented family (son, mother, father: 1/6, 1/6, 4/6) where final parental shares are equal.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-023",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3 , rule two and exception, q7",
+   "summary": "Only uterine exception taught even though lesson gives another: The section and q7 model describe uterine siblings with the mother as the exception to exclusion through an intervening relative.",
+   "decision": "fixed",
+   "reason": "8.3 introduction, Learn, the exception section, q7 model and summary now present the two rules as working rules qualified by the uterine-siblings exception (all four schools) and the Hanbali father's-mother exception.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-024",
+   "severity": "low",
+   "location": "Module 8, Lesson 8.4 , solution convention",
+   "summary": "No distinct notation for zero residue and legal exclusion: In mixed solutions, an heir assigned zero because fixed shares exhaust the estate is readily confused with an heir blocked by a nearer relative.",
+   "decision": "fixed",
+   "reason": "8.4 now has a notation that keeps four zeros apart (R=0 exhausted residue, E=0 excluded by a named heir, D=0 disqualified, K distant kindred not inheriting here), used in the labelling section, c2 feedback, summary and card; the template now tests fixed shares for excess, return and named cases before giving any residue (also covering FIQ302-073 for 8.4) and the distant-kindred label no longer reads as 'not an heir' (FIQ302-066).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-025",
+   "severity": "medium",
+   "location": "Module 9, Lessons 9.2-9.3; 10.3 , four relations and correction",
+   "summary": "Inclusion pairs are mislabeled as difference or concordance: 9.2 says test divisibility before coprimality, and defines concordance as non-inclusive.",
+   "decision": "fixed",
+   "reason": "9.2 now explains the two conventions: in the general order 6/3, 5/1, 2/1 and 4/2 are inclusion, while in comparing heads with parts the commentators use only concordance and difference; 9.3 and 10.3 labels now name the convention, the heads/gcd formula gives the same multipliers, and the 9.2 example is retitled 'inclusion in correction'.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-026",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2 , Euclid method",
+   "summary": "Subtraction algorithm has an undefined zero case: The directions say subtract until the remainder is less than the smaller and compare the smaller with that remainder.",
+   "decision": "fixed",
+   "reason": "9.2 now gives Euclid's method in two forms with explicit stop rules (subtraction: stop when the two numbers are equal; remainders: stop at remainder zero, the last non-zero divisor), worked on 12 and 8 and on 7 and 3.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-027",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4 , laboratory and source labels",
+   "summary": "Reported tool agreement cannot be reproduced from the export: The lab asserts particular workbench outputs and differences as observed facts without giving fixture identifiers, tool version, input snapshot, or output record.",
+   "decision": "fixed",
+   "reason": "9.4 now presents the workbench values as expected values of named fixture cases (wife-mother-son-2daughters, daughter-sister, umariyya-husband, awl-6-7) as checked by the workbench's own test file in the course repository (run here: 16 tests passed), says no live-page output was saved, and asks learners to record case identifier, date and what the page shows.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-028",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1 , tradition of Umar and dissent",
+   "summary": "Consensus phrasing not reconciled with reported dissent: The narrative says the Companions agreed, then immediately reports Ibn Abbas’s rejection after Umar’s death.",
+   "decision": "fixed",
+   "reason": "10.1 now distinguishes the reported acceptance of the Companions present in 'Umar's time from lasting unanimity, names Ibn 'Abbas's later dissent, and attributes both descriptions (consensus as some jurists explain it; majority with a named dissent) without asserting either.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-029",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.2 , when return arises and method with spouse",
+   "summary": "Return algorithm fails when there are no eligible return recipients: The two stated necessary conditions (surplus and no residuary) are not sufficient under Hanafi/Hanbali doctrine: a spouse alone meets both, but is not an eligible recipient of ordinary radd.",
+   "decision": "fixed",
+   "reason": "10.2 now requires a third condition, at least one sharer other than a spouse, says the return method does not apply to a spouse alone, routes that case to the school's next claimants (distant kindred for Hanafis and Hanbalis, treasury classically, later opinions and statutes after them), and adds two invented Hanafi tests (wife with a maternal aunt: 1/4 and 3/4; wife alone); q6 model aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-030",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3 , two cases of Umar",
+   "summary": "Restriction to father lacks the disputed grandfather example: The lesson does mention that a grandfather in place of father generally leaves the mother her full third.",
+   "decision": "fixed",
+   "reason": "10.3 now adds a labelled comparison (husband, mother, father: 1/2, 1/6, 1/3; husband, mother, paternal grandfather: 1/2, 1/3, 1/6) as the place where the grandfather does not stand in the father's place, on Ibn Qudama's majority rule, and says internal variants are not covered and must be checked in each school's manual. A quoted English rendering of 4:11 in the Ibn 'Abbas paragraph was also replaced with the transliterated term.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-031",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4 and Module 11, Lesson 11.1 , Akdariyya rationale",
+   "summary": "Grandfather’s sixth incorrectly characterized as inviolable and sister as always inheriting: 10.4 calls a sixth guaranteed and says sister is not excluded under Zayd’s rule;",
+   "decision": "fixed",
+   "reason": "10.4 now separates the grandfather's nominal sixth (a floor against sharing, still reducible by 'awl) from the claim that every sibling inherits (a residuary sibling can get nothing, shown in a new husband, mother, grandfather, full brother case where the brother gets 0 under Zayd), presents the Akdariyya as a named exception that recombines after 'awl, and notes the intermediate 1/9 against the final 8/27. 11.1 is aligned under FIQ302-088.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-032",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1 , c2 classification",
+   "summary": "Two equally optimal answers forced into one category: For grandfather and four full sisters, the exercise marks “A third” correct although sharing gives 2/(2+4) = 1/3 as well.",
+   "decision": "fixed",
+   "reason": "11.1 c2 now has a third category, 'A tie: either', for the grandfather with four full sisters (1/3 and 1/6 each either way), and the wife, grandfather and two full brothers case is described as a tie of sharing and a third of the remainder. Exercise categories changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-033",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2 , order of claimants and methods",
+   "summary": "Priorities after distant kindred described without the condition of acknowledgment: The Sirajiyya list includes a person acknowledged as a relative without proof.",
+   "decision": "fixed",
+   "reason": "11.2 now defines the Hanafi category as kinship acknowledged through another (al-muqarr lahu bi-l-nasab 'ala al-ghayr), with an example, the requirement that the deceased persisted until death, its rank after every relative, and an explicit statement that it is not inheritance on any unsupported claim; it points to the Sirajiyya's opening and gives no procedure for a real estate.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-034",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3 , successive deaths, steps 1-5",
+   "summary": "Combination recipe lacks explicit rescaling factors: The outline says compare deceased heir’s parts with second base, then multiply by second base or its wafq, and add surviving persons’ parts from both problems.",
+   "decision": "fixed",
+   "reason": "11.3 steps now give the exact rescaling (g = gcd(p, B); combined base A x B / g; first-problem parts x B/g; second-problem portions x p/g; add only after rescaling), restate the existing case in the formula, and add a worked concordance case (base 48 and 24, g = 2, combined 576: 100, 238, 119, 119, checked).",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-035",
+   "severity": "high",
+   "location": "Module 11, Lesson 11.3 , successive death example and q6",
+   "summary": "Second estate assumed to contain only first-estate inheritance.",
+   "decision": "fixed",
+   "reason": "11.3 now states the assumption that Adil had no other property and that his own burial costs, debts and bequests are settled or absent, that the example tracks only the part of Rafiq's estate passing through him, and that 13/48 and 35/48 are shares of Rafiq's estate only; the q6 model aligned.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-036",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4 , comparative example and q7",
+   "summary": "Pakistani statutory comparison omits a necessary survival condition in summary: The teaching paragraph correctly says section 4 refers to children alive when succession opens, but later summary/model use unconditional “children represent” phrasing.",
+   "decision": "fixed",
+   "reason": "11.4 c1 match, worked step 5, q7 model and summary now keep the survival-at-opening and per-stirpes conditions and label the provision as the 1961 text, without asserting how it operates today. Exercise text changed.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-037",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1 , verification record, worked example and q7",
+   "summary": "Verification record lacks a source-rule identifier: The worked record lists school, computed parts, tool result, and the difference between Umar’s decisions, but a repeatable doctrinal audit cannot be performed from those entries alone.",
+   "decision": "fixed",
+   "reason": "12.1 record now has rows for the source followed, a rule identifier for each share and exclusion (lesson and primer line or section), and the doctrine re-derived; the routine adds a doctrine re-derivation step (also covering FIQ302-080 for 12.1); the worked example, c1 match, q7 rubric and q7 model now carry the identifiers.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-038",
+   "severity": "low",
+   "location": "Module 12, Lesson 12.2 , Solution 5 and q6 model",
+   "summary": "Incorrect description of the stated denominator: The flawed solution begins from base 4, leaves it unscaled, and obtains 7 parts.",
+   "decision": "fixed",
+   "reason": "12.2 Solution 5 now states the total of 7 against the stated base of 4, that is 7/4, not one whole; the q6 model aligned; the corrected 8-part answer is unchanged.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-039",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3 , writing for several estates",
+   "summary": "Shared scope statement assumes identical facts across cases: The lesson instructs learners to write assumptions and unknowns once for all three assessed estates because they are the same.",
+   "decision": "fixed",
+   "reason": "12.3 now writes common assumptions once and adds each estate's specific assumptions (marriage subsisting, kind of sibling, treasury position), with a self-check asking whether changing a case-specific fact would change the numbers, and a reminder to use only the invented facts.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-040",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4 , six concepts, item 3",
+   "summary": "Maintenance measure contradicts earlier school comparison: The review says maintenance is measured by the husband’s means, the wife’s, or both.",
+   "decision": "fixed",
+   "reason": "12.4 maintenance item now follows 3.2: Shafi'is by the husband's means, Malikis and Hanbalis by the condition of both, Hanafis two positions, and separates sufficiency from the legal measure.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-041",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4 , six shares review table",
+   "summary": "Two-thirds mnemonic contradicts its own singular condition: The half row says each female is alone;",
+   "decision": "fixed",
+   "reason": "12.4 table now says the half requires a single female with stated exclusion and conversion conditions, and that two thirds has the same exclusion and conversion conditions except plurality instead of singularity, shared equally (two daughters 1/3 each); the residue paragraph adds the Hanbali grandmother exception.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  },
+  {
+   "id": "FIQ302-R2-042",
+   "severity": "low",
+   "location": "Module 12, Lesson 12.4 , q6 model",
+   "summary": "Model falls short of the task’s minimum length: The first extended-response item sets a 120-word minimum, but its model has 119 whitespace-delimited words in the text extraction.",
+   "decision": "fixed",
+   "reason": "12.4 q6 model lengthened from about 119 to about 133 words, comfortably above the 120-word minimum; the new q7 model has about 174 words for its 120 minimum.",
+   "commit": "3b7cbf1962067bafcaec01dbdc4f4a315e99be47"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-03",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-03",
+   "04-04",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-04",
+   "10-02",
+   "11-01",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

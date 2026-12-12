@@ -62,8 +62,15 @@ export interface ScanLook {
  * A scanned specimen, alive. The scan is of a dry skeleton, so its photograph gives only light and shade (the
  * dark between branches); the colour is the colony's own tissue, paler at the tips where it is growing, and from
  * close the polyps are there: a dot of shadow for each mouth, and the tissue raised round it.
+ *
+ * Package B (the reef's reference board, docs/gaming/dive/reference-board-reef-2026-12-09.md): a living colony is not
+ * one even colour. Its tissue varies in patches across it and is darker in its lower and inner parts (R2, R3), and
+ * its foot, where it meets the rock, is old skeleton, no longer alive: furred with olive turf, and crusted with pink
+ * coralline algae where it faces down and is shaded (R2, R4, R5). So a colony grows out of the reef instead of standing
+ * on it like a specimen. `sink` is the share of its height that is in the rock, so the dead foot begins where the
+ * rock ends.
  */
-export function scanMaterial(model: Model, look: ScanLook): THREE.MeshStandardNodeMaterial {
+export function scanMaterial(model: Model, look: ScanLook, sink = 0.1): THREE.MeshStandardNodeMaterial {
   const material = new THREE.MeshStandardNodeMaterial();
   const photo = texture(model.pair.c, uv()).rgb;
   const data = texture(model.pair.n, uv()).rgb;
@@ -74,13 +81,28 @@ export function scanMaterial(model: Model, look: ScanLook): THREE.MeshStandardNo
   const g = positionGeometry as unknown as V3;
   const [bx, by, bz] = model.info.bbox_m;
   const tipness = smoothstep(0.7, 1.0, max(g.y.div(by), vec2(g.x, g.z).length().div(Math.max(bx, bz) * 0.5).mul(0.9)));
-  let colour: V3 = mix(tone, rgb(look.tip), tipness.mul(look.tipShare)).mul(shade);
+  // the tissue in patches a few centimetres across, each colony's own (its seed moves the pattern), and darker low down
+  const patch = mx_fractal_noise_float(own().div(0.05).add(vec3(aux.x.mul(13.1), aux.x.mul(7.7), 0)), 3, 2, 0.5);
+  const height = g.y.div(by);
+  const low = smoothstep(0.05, 0.55, height).mul(0.32).add(0.68);
+  const living: V3 = tone.mul(patch.mul(0.34).add(1)).mul(mix(vec3(0.9, 0.95, 0.8), vec3(1, 1, 1), smoothstep(-0.3, 0.3, patch)));
+  let colour: V3 = mix(living.mul(low), rgb(look.tip), tipness.mul(look.tipShare)).mul(shade);
   const near = close();
   const mouth = smoothstep(0.42, 0.1, mx_worley_noise_float(own().div(look.polyp)));
   colour = mix(colour, colour.mul(vec3(0.5, 0.6, 0.46)), mouth.mul(near).mul(0.75));
+  // the dead foot: from where the rock ends to a ragged line a little above it
+  const ragged = mx_noise_float(own().div(0.03).add(vec3(aux.x.mul(5.3), 0, 0))).mul(0.06);
+  const foot = smoothstep(sink + 0.16, sink + 0.02, height.add(ragged));
+  const turf = mx_noise_float(own().div(0.008)).mul(0.25).add(1);
+  const under = smoothstep(0.2, -0.5, normalWorld.y);
+  // (the coralline comes in patches, mixed with the turf: laid evenly it read, through blue water, as a lilac sheet)
+  const pink = smoothstep(0.0, 0.35, mx_noise_float(own().div(0.04).add(vec3(0, aux.x.mul(3.1), 0)))).mul(under).mul(0.6);
+  const dead: V3 = mix(vec3(0.27, 0.27, 0.12).mul(turf), vec3(0.58, 0.3, 0.3), pink).mul(shade.mul(0.6).add(0.45));
+  colour = mix(colour, dead, foot);
   material.colorNode = colour;
-  material.normalNode = transformNormalToView(bumped(relief, positionWorld, mouth.mul(near).mul(-0.0012)));
-  material.roughnessNode = data.z.mul(0.2).add(0.5);
+  material.normalNode = transformNormalToView(bumped(relief, positionWorld, mouth.mul(near).mul(float(1).sub(foot)).mul(-0.0012)));
+  // living tissue is wet and a little glossy; the dead foot is matt
+  material.roughnessNode = mix(data.z.mul(0.2).add(0.42), float(0.85), foot);
   material.metalnessNode = float(0);
   return material;
 }
@@ -198,11 +220,11 @@ interface Species {
 const SCANS: Record<string, { look: ScanLook; species: Omit<Species, "kind" | "unit" | "name"> }> = {
   "acropora-cervicornis": {
     look: { tip: [0.86, 0.82, 0.72], tipShare: 0.8, polyp: 0.011 },
-    species: { size: [0.4, 1.1], along: 0.3, sink: 0.08, bulk: 1.3, foot: 0.55, palette: [[0.5, 0.36, 0.16], [0.42, 0.33, 0.15], [0.3, 0.3, 0.52], [0.28, 0.44, 0.3], [0.55, 0.36, 0.33]], habit: "top", zone: [1, 0.55, 0.05], patch: [0.6, 1.7] },
+    species: { size: [0.4, 1.1], along: 0.3, sink: 0.08, bulk: 1.3, foot: 0.55, palette: [[0.5, 0.36, 0.16], [0.42, 0.33, 0.15], [0.56, 0.42, 0.2], [0.46, 0.34, 0.22]], habit: "top", zone: [1, 0.55, 0.05], patch: [0.6, 1.7] },
   },
   "acropora-pagoensis": {
     look: { tip: [0.8, 0.84, 0.92], tipShare: 0.75, polyp: 0.012 },
-    species: { size: [0.25, 0.5], along: 0.35, sink: 0.1, bulk: 0.9, foot: 0.4, palette: [[0.3, 0.34, 0.5], [0.4, 0.3, 0.46], [0.46, 0.36, 0.2]], habit: "top", zone: [0.8, 0.5, 0.05], patch: [0.35, 0.8] },
+    species: { size: [0.25, 0.5], along: 0.35, sink: 0.1, bulk: 0.9, foot: 0.4, palette: [[0.46, 0.36, 0.2], [0.38, 0.33, 0.4], [0.42, 0.32, 0.2]], habit: "top", zone: [0.8, 0.5, 0.05], patch: [0.35, 0.8] },
   },
   "acropora-tutuilensis": {
     look: { tip: [0.86, 0.8, 0.7], tipShare: 0.6, polyp: 0.012 },
@@ -347,7 +369,7 @@ export function coralSet(scans: readonly Model[], m: Medium, seed: number): Cora
     // more than a hundred times its own size away: under about nine pixels tall in a picture 1080 pixels high.
     // Before it, those colonies drew the coarsest scanned shape and were six tenths of every triangle in the sea.
     const lods = four ? [...model.lods, farShape(model.lods[model.lods.length - 1]!)] : model.lods;
-    kinds.push(coarsened({ name: `coral:${model.id}`, lods, material: scanMaterial(model, s.look), capacity: four ? [6, 60, 420, 1500, 7000] : [6, 70, 1200], near: four ? [2.3, 8, 24, 100, 1e3] : [2.3, 8, 70], shadow: four ? [true, true, false, false, false] : [true, true, false] }, model.first));
+    kinds.push(coarsened({ name: `coral:${model.id}`, lods, material: scanMaterial(model, s.look, s.species.sink), capacity: four ? [6, 60, 420, 1500, 7000] : [6, 70, 1200], near: four ? [2.3, 8, 24, 100, 1e3] : [2.3, 8, 70], shadow: four ? [true, true, false, false, false] : [true, true, false] }, model.first));
     species.push({ ...s.species, palette: s.species.palette.map((c) => tissue(c)), name: model.info.scientific_name ?? model.id, kind: kinds.length - 1, unit: model.info.height_m });
   }
   // What is grown by rule is only what has stood alone in the test room (src/room.ts) and held: the sea fan, the

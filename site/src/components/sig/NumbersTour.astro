@@ -51,16 +51,22 @@ const abjad = [1, 2, 3, 4, 5, 6, 7, 8, 9];
   .tour-ornament { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--gold); opacity: .16; }
   .tour-row {
     position: relative; list-style: none; margin: 0; padding: 18px 14px;
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 10px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 10px;
   }
-  .tour-cell { margin: 0; }
+  /* Each cell is its own size container, so a long figure (3,161,573) is sized to its cell and never runs into
+     the next one; overflow-wrap is the last resort for a range. */
+  .tour-cell { margin: 0; min-width: 0; container-type: inline-size; }
   .tour-link {
     display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center;
-    padding: 14px 8px 12px; border-radius: 14px; color: inherit; text-decoration: none; height: 100%;
+    padding: 14px 8px 12px; border-radius: 14px; color: inherit; text-decoration: none; height: 100%; min-width: 0;
     border-inline-start: 3px solid transparent;
   }
   .tour-link:hover { background: color-mix(in srgb, var(--gold) 8%, transparent); border-inline-start-color: var(--gold); }
-  .tour-num { font-size: clamp(1.9rem, 4.5vw, 3rem); font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tour-num {
+    font-size: clamp(1.5rem, 3vw, 2.4rem); font-size: clamp(1.4rem, 15cqi, 2.8rem);
+    font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums;
+    max-width: 100%; overflow-wrap: anywhere;
+  }
   .tour-unit { font-size: .85rem; font-weight: 600; opacity: .85; }
   .tour-what { font-size: .82rem; opacity: .8; max-width: 20ch; }
   .tour-sec { margin-top: 6px; font-size: .72rem; letter-spacing: .02em; opacity: .7; }

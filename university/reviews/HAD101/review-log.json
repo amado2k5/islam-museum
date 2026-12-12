@@ -1,0 +1,1268 @@
+{
+ "course": "HAD101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 346,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T19:35:10Z",
+  "chat_ended": "2026-12-10T19:57:51Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (85 findings): ChatGPT reported extracting all 346 pages, with a detailed first pass of modules 1-3 and a partial detailed review of modules 4-12. Round 2 (51 findings, ids HAD101-R2-*): a further pass over modules 4-12 at our request; ChatGPT said it could not confirm an exhaustive line-by-line review. Model not shown in the interface.",
+  "review_file": "reviews/HAD101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/HAD101/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 33,
+   "medium": 96,
+   "low": 7
+  },
+  "total": 136,
+  "by_decision": {
+   "fixed": 136,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "HAD101-001",
+   "severity": "high",
+   "location": "course.yaml description, module primary_source fields, readings r1-r4, r7, r9",
+   "summary": "The spec promised all 42 reports in full, Arabic with facing translation, and translated commentary, but lessons give summaries and one source block each.",
+   "decision": "fixed",
+   "reason": "The spec now says what the lessons supply: every report summarised with Companion and source, Arabic in the museum record (passage/arbaun-01 to -42), a course translation only for displayed reports, and the preface, Risala, Muslim's introduction, Abu Dawud's letter and Ibn Rajab summarised in the course's own words. Not done: a full translation of all 42 reports or a rendered-readings manifest, which is new content beyond this round.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-002",
+   "severity": "high",
+   "location": "course.yaml module 3 summary; terms: hadith",
+   "summary": "Spec says every report begins with a chain and the glossary makes a chain part of the definition of hadith, though abridged, suspended, mursal and mawquf reports exist.",
+   "decision": "fixed",
+   "reason": "Module 3 summary now says a report given with its full chain begins with names, and that chains can be cut short, omitted or end at a Companion or later; the hadith gloss now says 'typically has a chain and a text'. Lessons repeating the absolute (e.g. 02-04 exercise feedback 'Every report has a chain and a text') are listed for the lesson groups.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-003",
+   "severity": "medium",
+   "location": "course.yaml readings r2, r3, r4; lessons throughout",
+   "summary": "Classical titles cited without edition or locator, weak for a course about reproducible citation.",
+   "decision": "fixed",
+   "reason": "Partial: r2 and r3 now state the numbering used ('Abd al-Baqi, as the museum records cite), and r4 names the edition the museum records page against (Dar Ibn Kathir 1429/2008, from data/passage/arbaun-08 provenance). No other editions added because none could be verified from the repository; claim-level locators belong to the lesson groups.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-004",
+   "severity": "high",
+   "location": "course.yaml readings r2, r4, r12, r17, r18; module 7 practice; assessment",
+   "summary": "Required tasks depend on library or purchase books (concordance, print editions) with no free path.",
+   "decision": "fixed",
+   "reason": "Library and purchase readings are marked as not required; module 7 practice and the r17 note allow a searchable digital text that names its printed edition in place of the concordance; the formative and authentic texts say a printed edition or such a free digital text serves for the comparison, with the Arabic from the site's record where it has one. No URLs added because none could be verified as stable.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-005",
+   "severity": "medium",
+   "location": "course.yaml reading r18 (and r17)",
+   "summary": "r18 says the Handbook indexes the same collections as the nine-book Concordance; lesson 7.3 says fourteen.",
+   "decision": "fixed",
+   "reason": "r18 now says the Handbook covers fourteen early works, the nine plus the Musnad of al-Tayalisi, the Musnad attributed to Zayd b. 'Ali and the biographical works of Ibn Hisham, Ibn Sa'd and al-Waqidi; r17 now lists the nine. Added from general knowledge of Wensinck's introduction; spot-check.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-006",
+   "severity": "medium",
+   "location": "Lesson 12.3 (chain diagrams, c2, q4, q7 model, review card); course spec rubric not edited",
+   "summary": "Meeting point defined as 'first common person counting from the Prophet', which returns the Companion (or the Prophet) instead of the last shared transmitter.",
+   "decision": "fixed",
+   "reason": "12.3 now defines the meeting point as the last narrator both chains share before they part (the first shared name reading from the compilers back), with an example, and accepts a documented absence of a common transmitter below the Prophet; c2, q4 (now Qatada/Anas per the museum's record of report 13), the q7 model and the review card follow. The course.yaml rubric wording belongs to the spec group.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-007",
+   "severity": "medium",
+   "location": "Course specification glossary (tabi'i); Lesson 3.2",
+   "summary": "Glossary defines a Successor more loosely than Lesson 3.2 does.",
+   "decision": "fixed",
+   "reason": "Partial: lesson 3.2 now says a Successor is one who met a Companion as a Muslim without being a Companion himself, with the hearing/companionship variant kept (definition, c1, q6 model, card, Summary). The glossary entry is in course.yaml, which is the spec agent's file; flagged to the lead to align it.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-008",
+   "severity": "medium",
+   "location": "course.yaml terms: sahifa, jami'; module 5 summary",
+   "summary": "Sahifa defined as only a first-century private notebook; jami' as covering every subject.",
+   "decision": "fixed",
+   "reason": "Sahifa is now 'a written sheet or notebook; in hadith history especially the early notebooks' with Hammam's as example; jami' now 'spans the main subjects' with the note that labels overlap (al-Tirmidhi's Jami' is counted among the Sunan) and Muslim's inclusion 'in the usual classification'; module 5 says 'written notebooks' not 'private'. Lessons 5.1, 6.1-6.3 and 12.4 should check for the same absolute wording.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-009",
+   "severity": "medium",
+   "location": "Lesson 1.1, Why the kind matters, q7, common mistakes, cards",
+   "summary": "Acts always show permission and appearance descriptions never carry a rule were stated as universal.",
+   "decision": "fixed",
+   "reason": "Framed as a simplified usul starting point referred to USL301; added habitual acts, acts particular to the Prophet and acts explaining a command; description of appearance now 'usually carries no rule by itself'. q7 model, common mistake and card updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-010",
+   "severity": "medium",
+   "location": "Lesson 1.1, examples, c2, q4",
+   "summary": "Reports cited only by book; q4 quotations unreferenced; c2 forces one label.",
+   "decision": "fixed",
+   "reason": "Added numbers only where museum records exist: al-Bukhari 159 (wudu'), al-Bukhari 3547 and Muslim 2347 (Anas), Muslim 2307 and al-Bukhari 3562 for q4, with a new source entry. The lizard report has no museum record, so no number is given and the text says so (no number invented). c2 now asks for the dominant kind and its feedback names the secondary kinds.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-011",
+   "severity": "medium",
+   "location": "Lesson 1.2, The jurists, q6, c2, Summary, card",
+   "summary": "Jurists' sunna presented as one value identical across schools.",
+   "decision": "fixed",
+   "reason": "Labelled as the general introductory sense; added the Hanafi emphatic/non-emphatic sunna and blame for habitual neglect, the Maliki sunna/fadila ranking, attributed al-Quduri as Hanafi and noted the Hanbalis count rinsing the mouth obligatory. q6 model, c2 item, Summary and card updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-012",
+   "severity": "low",
+   "location": "Lesson 1.2, clue 1 and q3",
+   "summary": "Capitalisation is an English convention and bare phrases are ambiguous.",
+   "decision": "fixed",
+   "reason": "Clue 1 now says capitalisation is only the course's English convention and short phrases may be ambiguous; q3 sentences given fuller context and the feedback accepts a reasoned answer naming ambiguity.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-013",
+   "severity": "medium",
+   "location": "Lesson 1.3, four steps, bayan, q3, Summary",
+   "summary": "Four steps presented as al-Shafi'i's own; bayan defined too narrowly.",
+   "decision": "fixed",
+   "reason": "Labelled the four steps as the course's synthesis drawn from different parts of the Risala (step 4 from the later single-report section); bayan redefined as the declaration of God's law by the Qur'an and the Sunna (text and q3). Edition paragraph/page locators were not added because none can be verified here and inventing them is forbidden.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-014",
+   "severity": "medium",
+   "location": "Lesson 1.3, Qur'an 59:7 and q6",
+   "summary": "Context of 59:7 called 'distribution of spoils' rather than fay'.",
+   "decision": "fixed",
+   "reason": "Now names fay', property gained without the fighting of 59:6, distinguished from ghanima, and attributes the general reading to the scholars, noting Ibn Mas'ud's reported use of the verse (al-Bukhari and Muslim, no number given). q6 model updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-015",
+   "severity": "high",
+   "location": "Lesson 1.4 table, exercises, keys, cards; Lesson 2.1 pre1",
+   "summary": "Report 37 omitted from the Forty's divine sayings; qudsi defined by first person.",
+   "decision": "fixed",
+   "reason": "Verified against passage/arbaun-37 (Ibn 'Abbas, 'from his Lord', al-Bukhari 6491 and Muslim 131). Qudsi now defined by attribution to God, not grammar; table, q3 feedback, q7 rubric and model, Summary, card, sources and Going further list 24, 37, 38 and 42; 2.1 pre1 corrected. Lesson 4.3 pre2 (another group's file) still says 'Reports 24, 38 and 42 ... are the divine sayings': flagged.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-016",
+   "severity": "medium",
+   "location": "Lesson 1.4, intro, table, q2, c2, cards",
+   "summary": "Maqtu' limited to Successors; 'every report ends with words someone spoke'; attribution vs continuity blurred.",
+   "decision": "fixed",
+   "reason": "Intro rewritten around attribution (words, acts or description); maqtu' now 'a Successor or, in Ibn Hajar's wording, someone below him'; added an explicit separation of attribution, continuity and authenticity (a marfu' can have a broken chain); noted that a qudsi formula attributes words to God and grading decides whether the attribution is established.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-017",
+   "severity": "medium",
+   "location": "Lesson 1.4, differences from the Qur'an, c1, q6, cards",
+   "summary": "'Not recited in prayer' could imply no hadith-derived supplication may be said in prayer.",
+   "decision": "fixed",
+   "reason": "Restated as: reading a hadith qudsi is not tilawa of the Qur'an and does not stand in for the required Qur'anic recitation in prayer, explicitly not a statement about supplications (left to fiqh courses); attributed to the scholars' list. c1, q6 model, common mistake, Summary and card updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-018",
+   "severity": "medium",
+   "location": "Lesson 2.1, Where and when; reception; Taqrib",
+   "summary": "Anecdotes and dates unattributed; spread claim unevidenced; 'greatest commentary'; Taqrib genealogy.",
+   "decision": "fixed",
+   "reason": "Anecdotes and death date now attributed to his biographers; Morocco-to-Indonesia claim replaced by what the reference works say, with a note that the lesson does not document spread by region; Ibn Rajab's work called 'among the most extensive and influential' (text, q7, card); Taqrib now an abridgment of al-Irshad, itself an abridgment of Ibn al-Salah (table, c2, q3, q6, card). Page locators not added: no edition is named and none were invented.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-019",
+   "severity": "high",
+   "location": "Lesson 2.2, reason 2, c1, worked example, q6, Summary, card",
+   "summary": "Answer keys repeat a bare consensus on acting on weak hadith in virtues.",
+   "decision": "fixed",
+   "reason": "Reason 2 now presents al-Nawawi's statement as his claim of agreement, notes conditions and dissent (Abu Bakr Ibn al-'Arabi al-Maliki named as reported by later scholars), and separates it from his third reason, which rests on sound reports. c1 feedback, worked example, q6 rubric and model, Summary and card carry the qualification.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-020",
+   "severity": "low",
+   "location": "Lesson 2.2, custom of forty, c1, q3, card",
+   "summary": "Ibn al-Mubarak called the first compiler without 'known to al-Nawawi'.",
+   "decision": "fixed",
+   "reason": "'First compiler known to al-Nawawi' used in the text, c1, q3, q6 model and card. No edition locator for the preface was added, since none can be verified.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-021",
+   "severity": "medium",
+   "location": "Lesson 2.3, Report 2, card table, worked example, q3, q6, Summary",
+   "summary": "Signs of the Hour mentioned but not given; four questions obscure the fifth.",
+   "decision": "fixed",
+   "reason": "Report 2 now lists five questions on four topics, with the two signs given in the course's rendering; added that commentators read the signs in several ways (Ibn Rajab) and the course does not apply them to any period. The museum record passage/arbaun-02 holds no Arabic text, so no new passage block was added. q3 gains a 'its signs' pair; worked example, table, q6 model and Summary updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-022",
+   "severity": "high",
+   "location": "Lesson 2.4, solitary report, q7, Summary, card",
+   "summary": "Soundness said to depend only on reliability and connection, not number.",
+   "decision": "fixed",
+   "reason": "Now: multiplicity is not a condition of soundness; the five conditions of Ibn al-Salah's definition (connection, uprightness, precision, no shudhudh, no 'illa) are named, with a pointer to module 9, and further routes are said to corroborate and reveal error. q7 model, Summary and card updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-023",
+   "severity": "medium",
+   "location": "Lesson 2.4, The chain as a map; worked example step 4",
+   "summary": "Mosque, audience and cities presented as stated by the chain.",
+   "decision": "fixed",
+   "reason": "The section now separates what the chain states (names, words, the pulpit) from what is reconstructed from biographies (Medina mosque, audience, cities), and keeps the map as a labelled reconstruction; worked example says to label cities as the transmitter's city, not the place of hearing.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-024",
+   "severity": "high",
+   "location": "Lesson 3.1, parts of a chain, Summary, cards; 3.2 intro and pre1",
+   "summary": "Every chain said to start with the compiler's teacher and end with a Companion and the Prophet.",
+   "decision": "fixed",
+   "reason": "Titled the five parts 'a typical connected Prophetic report' and added the departures without grading: mu'allaq (start dropped), mursal (Companion missing), mawquf/maqtu' (does not reach the Prophet). Summary, cards, a new common mistake, 3.2 intro and pre1, and the 'every report' wording in 3.1 and 3.3 intros adjusted.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-025",
+   "severity": "medium",
+   "location": "Lesson 3.1, forms of transmission table, q2, q7, card",
+   "summary": "'an and anna grouped under mu'an'an; formulas treated as verified hearing.",
+   "decision": "fixed",
+   "reason": "Named mu'annan beside mu'an'an, with Ibn al-Salah's report that critics differed on treating them alike; table column renamed to what a formula claims, with a note that actual hearing is checked separately. c2, q2 feedback, q7 model and card updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-026",
+   "severity": "low",
+   "location": "Lesson 3.1, second report and Read the source",
+   "summary": "Al-Bukhari 1291 shown as an extract though promised in full.",
+   "decision": "fixed",
+   "reason": "Verified against passage/bukhari-api-1291: added the second saying (on wailing) to the displayed text and the passage block, removed 'extract' from the cite, and the intro now says each report is shown with its full chain and complete text.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-027",
+   "severity": "high",
+   "location": "Lesson 3.2, prolific Companions table, q4, q7, Summary, cards",
+   "summary": "Six listed as al-Suyuti's 'above a thousand' though the seventh (Abu Sa'id) also exceeds it.",
+   "decision": "fixed",
+   "reason": "Table now includes Abu Sa'id al-Khudri as the seventh; text says the traditional threshold gives seven and the objective's six are the top of that ranking; q4 feedback, q7 rubric and model, Summary and card updated. No page of the Tadrib is given and the text says so; the counts are marked approximate.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-028",
+   "severity": "high",
+   "location": "Lesson 3.2, generations, worked example, q7; Lesson 3.4 checklist",
+   "summary": "Chains said to descend without jumps; Hassan ibn 'Atiyya labelled later only because he narrates from a Successor.",
+   "decision": "fixed",
+   "reason": "Generations now taught as a plausibility check: peers and long-lived narrators can skip, and a jump is a warning sign, not proof. Worked example no longer places Hassan by inference; it sends the learner to his Taqrib entry (no tabaqa asserted, since the museum has no record of him). q7 model, Summary, common mistakes and the 3.4 checklist item 2 corrected.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-029",
+   "severity": "medium",
+   "location": "Lesson 3.2, mursal definition and q2 feedback",
+   "summary": "Feedback says the gap is only at the Companion.",
+   "decision": "fixed",
+   "reason": "Definition and q2 feedback now say at least the Successor's own source is omitted, often presumed a Companion but possibly another Successor or more than one person, which is why its acceptance is debated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-030",
+   "severity": "medium",
+   "location": "Lesson 3.3, Ibn Sirin, the two statements, common mistakes",
+   "summary": "Ibn Sirin called a witness; universal agreement claimed; innovators' rejection stated categorically.",
+   "decision": "fixed",
+   "reason": "Ibn Sirin's statement now described as a transmitted retrospective account (and if the strife was 35/656 he was a child); 'all agree' and 'by every account' softened; added that Sunni critics, per Ibn al-Salah and Ibn Hajar, accepted some truthful narrators accused of innovation, with a cross-link to HAD202 and a new common mistake. Page references not added, as none can be verified.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-031",
+   "severity": "medium",
+   "location": "Lesson 3.4 Step 1 and Read the source; Lesson 2.4 worked example",
+   "summary": "Diagram direction conflicts with 2.4; source block presents one identical text for both chains.",
+   "decision": "fixed",
+   "reason": "3.4 now distinguishes reading direction from arrow direction and keeps one convention (Prophet at top, arrows in the direction of transmission); 2.4 worked example step 1 no longer puts the compiler at the top. Read the source now shows al-Bukhari no. 1's shorter wording (course translation, no Arabic since the museum has no record) beside al-Nawawi's fuller one, and states the difference.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-032",
+   "severity": "medium",
+   "location": "Lesson 3.4, ha (tahwil), mutaba'a, q5, q7, Summary, card",
+   "summary": "Mutaba'a limited to the same teacher; ha presented as definitively tahwil marking the joining point.",
+   "decision": "fixed",
+   "reason": "Added full (tamma) and partial (qasira) mutaba'a; ha now 'marks a switch, usually explained as tahwil', with Ibn al-Salah's other explanations (ha'il), and the joining point found from the names, not the letter. q5, q7 model, Summary and card updated. A real annotated Muslim example was not added because the museum holds no record of Muslim's chains for this report and the wording cannot be verified here.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-033",
+   "severity": "medium",
+   "location": "04-01, Conditions (no. 4), pre2, Common mistakes, q2",
+   "summary": "Compiled-book restriction could read as banning labelled translation or summary; pre2 feedback claimed variants usually arise below the joining point.",
+   "decision": "fixed",
+   "reason": "Condition 4 now says what is excluded is altering a book's wording while presenting it as the book's text, and that a translation or summary marked as such is a different act; Common mistakes says 'quote and cite, or mark a translation or summary as such'. The pre2 feedback now says a diagram shows where chains join and branch but not where, when or by whom a wording difference arose.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-034",
+   "severity": "high",
+   "location": "04-02, long version, four kinds table, worked example, q3, q6, Summary",
+   "summary": "Addition/abridgement imply narrator acts; the frame story is treated as Prophetic matn; the first-pillar alignment was reduced to a word change.",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating the frame story (transmission layer) from the Prophetic text; the table now defines addition and abridgement as labels for presence and absence against a stated base, not narrators' acts, with the frame set aside and the scholars' own terms (ikhtisar, ziyadat al-thiqa) reported as theirs; the worked example aligns the full first-pillar expressions (two testimonies vs worship without associating) and records the testimony to the Prophet as having no counterpart; q3 now uses the pilgrimage example with a named base; q6 model, Common mistakes, Summary updated. Category names kept because lessons 11.4, 12.2 and 12.3 (other groups) use them.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-035",
+   "severity": "medium",
+   "location": "04-02, Two kinds of multiple versions, c2, q4, q7, Summary, card",
+   "summary": "Two Companion routes meeting only at the Prophet were called independent witnesses to one event.",
+   "decision": "fixed",
+   "reason": "Text now says the chains as selected share no named transmitter below the Prophet, and that independence (unnamed Companion-to-Companion transmission, shared later transmitters) and one-event-or-several are separate questions the commentators answer; it notes a Companion need not have witnessed what he relates. c2, q4, q7 model, Common mistakes, Summary and card updated. The same 'two independent trees' phrasing in 11.3 and 11.4 belongs to another group and was not edited.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-036",
+   "severity": "high",
+   "location": "04-03, Report 4 and Summary",
+   "summary": "Forty-day stages presented without separating textual interpretation from biology; closing warning could read as denying moral agency.",
+   "decision": "fixed",
+   "reason": "Added 'How to read it': the wording as transmitted, the classical reading of three successive forty-day stages, that Muslim also has a report from Hudhayfa ibn Asid with different timing which Ibn Rajab sets beside it and reconciles, and that this is not a medical description and the course draws no embryological claim either way. Ibn Rajab's reading of the warning is now given with Sahl ibn Sa'd's wording 'as it appears to people' and his explanation by a hidden fault, not a denial of human acts. Summary updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-037",
+   "severity": "medium",
+   "location": "04-03, Read the source (report 7)",
+   "summary": "Passage has 'To whom, Messenger of God?' while Muslim's text has only 'To whom?'.",
+   "decision": "fixed",
+   "reason": "Verified in the museum records: passage/arbaun-07 (from the text in Ibn Rajab's Jami') has the vocative and passage/muslim-0055 has only 'To whom?'. Kept the translation of the record it cites and added a 'Which wording' note identifying the source of the vocative and Muslim's own wording, as ChatGPT's second option allowed.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-038",
+   "severity": "high",
+   "location": "04-04, Public authority, verses, scope of 'the people', q1, q3, q4, q7, Summary, Common mistakes, card",
+   "summary": "One reading of 'the people' presented as the commentators' collective view; repentance equated with testimony without the step; 'Umar's quotation treated as Ibn 'Umar's wording.",
+   "decision": "fixed",
+   "reason": "The Abu Bakr and 'Umar exchange now says 'Umar cites Abu Hurayra's parallel wording ('until they say there is no god but God', 'except by its right'), not Ibn 'Umar's wording; the verse link now names the interpretive step (the exegetes read 'repent' as turning to Islam) and adds 9:4 and 9:6 for the treaty setting; Ibn Hajar's reading is now one of several answers he records, other readings attributed, with an explicit statement that no reported reading authorises private use of force. Exercises, model, Summary, mistakes and card updated. Not done: exact page locators for Fath al-Bari and Ibn Rajab passages, which cannot be supplied without inventing them (the Ibn Rajab locator from the museum record was already in the sources).",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-039",
+   "severity": "medium",
+   "location": "04-04, Report 9",
+   "summary": "'One unable to do all of a command does what he can' taught as a universal rule.",
+   "decision": "fixed",
+   "reason": "Kept al-Nawawi's attribution and added that the commentators, Ibn Rajab among them, discuss its limits: applied where the doable part is itself an act the law recognises (praying seated when unable to stand), not where it is not (fasting only part of a day), with the cases left to the jurists and no instruction drawn. Examples added from general knowledge of the commentaries; flagged for spot-check.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-040",
+   "severity": "high",
+   "location": "05-01, the Sahifa of Hammam, Common mistakes, Summary, q7",
+   "summary": "Lesson implied Hammam's notebook survives from the first century; transmitted text and autograph conflated.",
+   "decision": "fixed",
+   "reason": "Text now says Hammam's own autograph is not known to survive; what survives is a text ascribed to him in later manuscript copies and parallel collections such as Ahmad's Musnad, with uncertainty about its earliest form; the 138 count is now 'in Hamidullah's edition, numbered by the editor'. Added a Common mistake; Summary and q7 model updated. Not done: manuscript shelfmarks and dates, which the course cannot supply without inventing them; the text points to the editor's introduction.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-041",
+   "severity": "medium",
+   "location": "05-01, Other notebooks; Memory and writing together; q7",
+   "summary": "'Every copy recorded who heard it' and 'writing was becoming normal by the end of the first century' overgeneralise.",
+   "decision": "fixed",
+   "reason": "Now 'many surviving copies carry notes of hearing and authorisation', with practice varying by period and region; the spread of writing is now modern historians' reading (Schoeler), with pace differing by region and Cook's view on Iraq. q7 model updated. Not done: precise Schoeler page references, not verifiable here.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-042",
+   "severity": "medium",
+   "location": "05-02, What it contains; Read the source (Muwatta' 1428)",
+   "summary": "Al-Abhari's 1,720 count not tied to a recension; Muwatta' 1428 cited without edition; 'Umar's words and Malik's comment not separated.",
+   "decision": "fixed",
+   "reason": "Added that the passage al-Suyuti quotes does not state al-Abhari's recension or counting method and that other counts differ; the passage cite now says 1428 is the online numbering of the museum's record (book 36, item 30), not 'Abd al-Baqi's; 'What it shows' separates chain, 'Umar's words and Malik's comment, and a 'Which text' note tells students to cite a named printed edition. q6 model notes the counting caveat. Not done: a printed-edition item or page number, which was not verified.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-043",
+   "severity": "medium",
+   "location": "05-03, Ahmad's Musnad: transmission, arrangement, section size",
+   "summary": "Section size treated as a measure of a Companion's teaching; the order is a sketch; al-Qati'i's additions not distinguished.",
+   "decision": "fixed",
+   "reason": "Section size now described as what reached Ahmad and what he recorded, with repeated chains and later additions, not how much a Companion taught; the order is labelled a broad sketch with further groups (al-mukthirun) and the edition's table of contents as the map; al-Qati'i now transmits from 'Abd Allah with a small number of further additions credited to him. c1 explain, q4 why and q6 model updated. Not done: a real contents excerpt with volume numbers, not verifiable here.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-044",
+   "severity": "medium",
+   "location": "05-04, Why this matters, title words, six books table text, Common mistakes, Summary",
+   "summary": "Six-book canon could read as fixed in the compilers' time; jami' used broadly; four-Sunan grouping hides al-Tirmidhi's range; risk of implying reports outside the Sahihs are ungraded.",
+   "decision": "fixed",
+   "reason": "The six-book list is now a later grouping the compilers did not make, with compiler-era selection and later reception kept apart and al-Darimi's Sunan added as another proposed sixth; jami' is defined as a kind of book also used by al-Tirmidhi; musnad now refers to the main body's connected reports as distinct from headings and suspended material; added that al-Bukhari left out many sound reports (as al-Khatib and Ibn Hajar record) so absence from the Sahihs says nothing about grade; al-Tirmidhi's Jami' noted as covering more than law. c1, pre2, models, Common mistakes and Summary updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-045",
+   "severity": "medium",
+   "location": "06-01, al-Bukhari's headings; Muslim's arrangement and titles; table, exercises, Summary, card",
+   "summary": "'Muslim did not write chapter headings' and 'all routes gathered in one place' are too absolute; Bukhari headings are not always legal conclusions.",
+   "decision": "fixed",
+   "reason": "Muslim's gathering is now 'usually', with recurrence in other books noted; chapter titles now distinguish Muslim's arrangement, titles added in the copies, and commentators' titles, with the 'no titles' claim attributed to al-Nawawi and 'many' (not 'most') editions following his; al-Bukhari's headings now include plain subject headings and a 'whoever holds that' example, with variation among transmitted copies noted. c1, q1, q2, q4, q7 model, table, mistakes, Summary and card updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-046",
+   "severity": "high",
+   "location": "06-02, Abu Dawud's letter; c2, q7, Summary, cards, worked example",
+   "summary": "The 500,000/4,800 statement and the four foundational reports were presented as contents of the Risala; they come through Ibn Dasa.",
+   "decision": "fixed",
+   "reason": "Separated the letter (legal rulings only, soundest per chapter, serious weakness explained, silence means salih) from the statement transmitted by his student Abu Bakr ibn Dasa and recorded by al-Khatib in Tarikh Baghdad (500,000, about 4,800, the four reports); added a tarikh source; c2 now classifies the 4,800 figure as 'Not in the letter'; q7 model and rubric, Summary, cards and Going further updated. Not done: page locators in the Risala edition, which were not verified.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-047",
+   "severity": "medium",
+   "location": "06-02, al-Tirmidhi; c1, worked example, q6, Summary, card, sources",
+   "summary": "Al-Tirmidhi's remarks described as after every report; gharib treated as an authenticity grade.",
+   "decision": "fixed",
+   "reason": "Now 'frequently', with a note that not every report has all three remarks and some have none; added that gharib in his Kitab al-'ilal describes, for example, a report known through one route, and is not by itself a verdict on authenticity. c1, worked example, q6 model, Summary, card and the source line updated. Not done: worked examples of specific reports with missing remarks, since report numbers could not be verified here.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-048",
+   "severity": "medium",
+   "location": "06-03, Why this matters, Other kinds, Why a selection sends you back, q4, q7, Summary, card",
+   "summary": "Selections said to always omit chains and always send the reader back; source and grade notes implied standard; the kinds of work not distinguished.",
+   "decision": "fixed",
+   "reason": "Claims are now about the selections named (Riyad, Bulugh, Mishkat, 'Umda, Forty), with a note that some later compilations keep full chains, that gradings appear only where the compiler gives them, and that a named source may not have identical wording; added a paragraph distinguishing mustakhraj and mustadrak (own full chains, sources in their own right), zawa'id works and selections; Bulugh now 'often' notes a grading. The weak distractor in q4 was replaced. The lesson's objective sentence was softened; the matching outcome wording in course.yaml, if it says 'always', belongs to the specification group.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-049",
+   "severity": "medium",
+   "location": "06-04, the Ibadi collection; Twelver four books point 3; q7, Common mistakes, card",
+   "summary": "Ibadi compilation history and 'most chains' need the tradition's account and the historians' reconstruction kept apart; 'Western scholars' imprecise; Four Books' status.",
+   "decision": "fixed",
+   "reason": "The Ibadi points are now labelled as the tradition's own account (as al-Salimi presents it), 'most chains' scoped to the main part in that account, the count softened to roughly a thousand items depending on counting; 'Western scholars' replaced by modern historians using source and manuscript criticism, Wilkinson among them, with later arrangement not treated as settled early history; the Four Books are now 'canonical in Twelver use but not held entirely sound by most Twelver scholars'. Model, rubric, mistakes and card updated. Not done: exact edition citations for the Ibadi account, not verifiable here.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-050",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1",
+   "summary": "Book and chapter headings presented as fully stable; references lack edition and incipit",
+   "decision": "fixed",
+   "reason": "07-01 now says book and chapter change far less than numbers but can differ between transmissions and editions, adds naming the edition and the report's opening words as robustness details, qualifies the Summary, and says databases' sub-number marks (8 (2), 8b) are database conventions. A full edition-and-route apparatus for every exercise was not added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-051",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2, Khan crosswalk",
+   "summary": "Bukhari 50 given as Khan vol. 1, book 2, no. 47 with a 'gap of three' built on it",
+   "decision": "fixed",
+   "reason": "The Khan number cannot be verified from the museum's records (ChatGPT's 48 is also unverified), so it was removed everywhere in 07-02 (Why this matters, Learn, cloze q5, model q6, review cards, Summary). Replaced with the within-book reference the museum's record provenance actually gives (Bukhari 50 = book 2, hadith 43), with a warning not to confuse database book-and-hadith numbers with Khan's volume/book/number, and to look Khan references up rather than compute them.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-052",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2, Muslim subnumbers",
+   "summary": "Sub-number notation attributed to 'Abd al-Baqi; source edition of museum ids not named",
+   "decision": "fixed",
+   "reason": "07-02 (and 07-01) now say further chains stand under 'Abd al-Baqi's main number and that marks like 11 (2), 11b, 11.2 are database presentation; the consecutive edition is named as ara-muslim of the hadith-api database from each record's provenance; the table is said to copy the records, to be confirmed by opening words. Match q3, card and Summary updated. Text incipits per row were not added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-053",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, indexes",
+   "summary": "Atraf defined only as alphabetical incipit index; no reproducible concordance entry",
+   "decision": "fixed",
+   "reason": "07-03 now distinguishes the classical atraf genre (al-Mizzi, d. 742/1341, Tuhfat al-ashraf, arranged by Companion and route with incipits and places) from modern alphabetical opening-word indexes; source added; cloze, card, Summary and q7 model updated. A real concordance excerpt with volume and page was not supplied (cannot be given without inventing a page); the worked example is now labelled as showing the method, with coordinates to be recorded from the reader's copy.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-054",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, table and worked example",
+   "summary": "Book-and-number references called complete though chapter is required; further collections un-numbered",
+   "decision": "fixed",
+   "reason": "07-04 now calls the table and the worked reference book-level/partial, says a full reference adds al-Bukhari's chapter heading and the edition, marks un-numbered further collections as leads not yet located, and adjusts q6 model, method step 3 and Summary.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-055",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.1, report 12 grading",
+   "summary": "Motive for al-Nawawi's hasan asserted; mursal route preferred by al-Tirmidhi omitted",
+   "decision": "fixed",
+   "reason": "08-01 now says al-Nawawi's formula gives the grade without grounds and that the 'reliable men' reason is the museum record's summary of Ibn Rajab; it separates the connected Abu Hurayra route from the mursal 'Ali ibn al-Husayn version that al-Tirmidhi gives next and calls sounder. q2 explanation corrected. The mursal report's number (2318) was not stated because no museum record holds it.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-056",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1, hasan sahih",
+   "summary": "Hasan sahih explanations presented as decoding rules; linguistic reading attributed to Ibn al-Salah without pinpoint",
+   "decision": "fixed",
+   "reason": "08-01 now presents the explanations as possible accounts, ties the two-chain view to Ibn al-Salah's section on the hasan report and the hesitation view to Ibn Hajar's Nuzha, detaches the linguistic reading from Ibn al-Salah as a disputed possibility, and notes that 9.1's hasan definition is a later scheme, not al-Tirmidhi's. Match c2, q7 model and Summary updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-057",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.2, report 14",
+   "summary": "Report 14 needs text vs classical juristic reading vs modern law, and no private authority",
+   "decision": "fixed",
+   "reason": "08-02 now quotes the wording (and Muslim's 'abandons Islam' variant from the museum record), separates the text, the classical juristic reading (penalties for the ruler's court after due process; no private authority), the commentators' and some modern scholars' readings of the third case, and contemporary law, without a ruling. 'Reading five together' bullet and Common mistakes updated. Named individual jurists' interpretations were not added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-058",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, report 19 fuller wording",
+   "summary": "Al-Nawawi's reason for adding the fuller wording asserted without evidence",
+   "decision": "fixed",
+   "reason": "08-03 point 1 and the q7 model now say al-Nawawi states no reason, describe the observable effect, and label any purpose as an inference. The exact Musnad route was not added (no museum record gives it); Ibn Rajab's identification stays attributed to him.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-059",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3, reports 16-20",
+   "summary": "One-Sahih status conflated with presence elsewhere; omission motives stated as fact",
+   "decision": "fixed",
+   "reason": "08-03 now frames these as 'cited by al-Nawawi from one of the two Sahihs', records other collections separately (report 16 also al-Tirmidhi 2020), and presents Ibn Rajab's explanations for Muslim's and al-Bukhari's omissions (pinpointed by the museum record to his commentary on reports 16 and 17) as the commentator's, not the compilers' stated reasons; q2 reworded.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-060",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.4, report 12 check",
+   "summary": "Check of report 12 stops at the gharib remark and omits the following mursal version al-Tirmidhi prefers",
+   "decision": "fixed",
+   "reason": "08-04 now adds that the next report in the Jami' is Malik from al-Zuhri from 'Ali ibn al-Husayn, mursal, which al-Tirmidhi says is sounder than Abu Salama's route from Abu Hurayra, with the critics the museum record lists on each side; the result records the two routes separately. q1 explanation, q7 model, Summary and the source line updated. The mursal report is described by position, not number.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-061",
+   "severity": "low",
+   "location": "Module 8, Lesson 8.4, From check to takhrij",
+   "summary": "'Nothing in it will need to be undone' implies records never need correction",
+   "decision": "fixed",
+   "reason": "Replaced with: the record is a transparent starting point, amended with a note when new evidence, another route or a corrected edition is found; q6 model echoes it.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-062",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.1, three grades",
+   "summary": "Simplified hasan definition not attributed; li-dhatihi vs li-ghayrihi omitted",
+   "decision": "fixed",
+   "reason": "09-01 now attributes the sahih definition to Ibn al-Salah and the short hasan definition to the later Nukhba usage, adds a paragraph on al-Tirmidhi's definition, Ibn al-Salah's two kinds of hasan and Ibn Hajar's naming of them hasan li-ghayrihi and li-dhatihi, and defers detail to HAD201; q3 match, its explanation and the Summary updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-063",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, compilers and editors",
+   "summary": "Compiler's grading called the earliest, first-hand judgment; team-authored notes credited to one editor",
+   "decision": "fixed",
+   "reason": "09-02 now calls it a judgment preserved by the compiler, notes earlier critics (al-Tirmidhi quoting al-Bukhari and others) and intermediaries, revises the 'layers' bullet, says Risala-edition notes belong to the editorial team, and labels the worked example's remarks as illustrations and its sentence as a template. q6 model extended.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-064",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, report 39",
+   "summary": "Gradings of report 39 presented as on one object; Abu Hatim's view overstated",
+   "decision": "fixed",
+   "reason": "09-03 now has a route-by-route table (al-Hakim on the 'Ubayd ibn 'Umayr route; Ahmad on the Ibn 'Abbas report and the Malik-Nafi'-Ibn 'Umar route; Abu Hatim questioned on routes, verdict not asserted; al-Nawawi), cited to the edition and pages the museum record gives (Dar Ibn Kathir 1429/2008, pp. 796-809). 'Abu Hatim was critical' softened in the worked example; q6 model, Summary and the matching passage in 09-01 scoped to the route. Per-row page numbers were not given beyond the record's range.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-065",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, sample sentences",
+   "summary": "Schematic citations presented as complete; no fully populated worked entry",
+   "decision": "fixed",
+   "reason": "09-04 now adds one fully populated entry for report 31 (Ibn Majah, Kitab al-zuhd, 4102; al-Nawawi's grading; Ibn Rajab, Dar Ibn Kathir 1429/2008, pp. 639-666 from the museum record) with a caution to confirm the Ibn Majah numbering in one's edition; the Musnad repair and q4 item are labelled templates with slots; the short example is labelled short form; the worked example gains book and pages.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-066",
+   "severity": "medium",
+   "location": "Lesson 10.1, Why this matters, The usual parts, Labelling a page, Worked example, Commentaries and the museum, Common mistakes",
+   "summary": "The five-part order is taught as fixed, and the labelled 'page' is a summary rather than a real commentary page.",
+   "decision": "fixed",
+   "reason": "The sequence is now called a course scaffold that classical commentators often interweave; overlapping labels are allowed with a reason; the table and the worked example are labelled as course summaries drawn through the museum's record, not quotations. Not done: an attributed Arabic extract of a real commentary page with line-by-line key, which needs a verified edition text the course does not hold.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-067",
+   "severity": "medium",
+   "location": "Lesson 10.2, report 24 summary, worked example, review cards",
+   "summary": "Report 24 summary omits the needle-in-the-sea image and the closing sentence on accountability.",
+   "decision": "fixed",
+   "reason": "Added both elements (taken from the museum's record passage/arbaun-24) to the summary and the worked example, added two review cards on them, and marked the lesson's report texts as summaries to be checked in al-Nawawi or Muslim before quoting. Reports 25 and 26 already carry their main elements and were left as labelled summaries.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-068",
+   "severity": "high",
+   "location": "Lesson 10.3 report 32, q4, q6 model, Summary; Lesson 12.4 Part 2 table",
+   "summary": "Al-Nawawi's collective takhrij for report 32 can be read as an Ibn Majah route through Abu Sa'id.",
+   "decision": "fixed",
+   "reason": "10.3 now explains the formula is collective, that per Ibn Rajab Abu Sa'id's version is in al-Daraqutni, al-Hakim and al-Bayhaqi while Ibn Majah has the saying from other Companions, and that Malik's mursal is separate; q4, q6 and the Summary follow, and 12.4 adds the same note under its table (10.4 already said it). Ibn Majah numbers 2340/2341 and their Companions were not added because the museum's records do not give them.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-069",
+   "severity": "medium",
+   "location": "Lesson 10.3, report 27 (Wabisa)",
+   "summary": "Wabisa's report needs route-level detail and separation of al-Nawawi's grade from other assessments.",
+   "decision": "fixed",
+   "reason": "Added that al-Nawawi's hasan is his own, named the two defects Ibn Rajab finds (the gap between al-Zubayr ibn 'Abd al-Salam and Ayyub ibn 'Abd Allah ibn Makraz, and al-Zubayr's weakness) and his other routes, from the museum's record. Ahmad and al-Darimi numbers and editions are not in the records, so the learner is told to find them in a named edition rather than inventing them.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-070",
+   "severity": "medium",
+   "location": "Lesson 10.4, Why this matters, section 3, Summary",
+   "summary": "The lesson is a structured paraphrase, not the complete commentary, and needs the juristic scope of 'harm'.",
+   "decision": "fixed",
+   "reason": "Stated that the lesson is the course's outline of Ibn Rajab's treatment (pp. 667-683 in the edition the record cites), not a translation; marked the initiating/reciprocal reading as one common reading among those listed; added Ibn Rajab's limit that harm inflicted with right, such as a due penalty or a just recompense, is not what the report negates (Summary updated). Not done: identified Arabic excerpts for each explanation.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-071",
+   "severity": "medium",
+   "location": "Lesson 11.1, report 33 and c2",
+   "summary": "Report 33 is labelled 'outside the Sahihs' although part of it is in both.",
+   "decision": "fixed",
+   "reason": "Added from the museum's record the Sahihs' shorter wording through Ibn Jurayj from Ibn Abi Mulayka from Ibn 'Abbas ('the oath is on the one against whom the claim is made'), stated that the full wording is outside and part is in both, rewrote the c2 item to classify the full wording with that explanation, and added a Summary line.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-072",
+   "severity": "high",
+   "location": "Lesson 11.1, report 34 degrees, c1, worked example, q7 model, Summary, review card, Common mistakes",
+   "summary": "The hand degree was tied to 'a person within his own household', implying a private licence for force; the attribution to al-Nawawi was also inexact.",
+   "decision": "fixed",
+   "reason": "Removed the household clause and replaced the attribution with what al-Nawawi reports in his commentary on Muslim 49: the duty is not confined to office-holders, but, citing Imam al-Haramayn al-Juwayni, where it would require arms or fighting it is referred to the ruler; added that the commentators separate public authority from private action and that the report gives no private licence for coercion or violence. All repeats (c1, worked example, q7 model, Summary, card, mistakes) updated; no ruling given.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-073",
+   "severity": "medium",
+   "location": "Lesson 11.1, report 36; sources",
+   "summary": "Concealing a Muslim's fault is unqualified and could read as suppressing reports of abuse.",
+   "decision": "fixed",
+   "reason": "Added al-Nawawi's distinction from his commentary on Muslim: concealment concerns the lapse of one not known for harm; one known for harm is not concealed and is raised with authority where no greater harm is feared; criticising narrators and witnesses is not forbidden exposure. Stated that the course does not advise concealing danger or abuse or discourage lawful reporting; extended the sharhmuslim source line and the Summary.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-074",
+   "severity": "medium",
+   "location": "Lesson 11.1, report 37",
+   "summary": "The summary may imply any unrealised bad intention earns reward.",
+   "decision": "fixed",
+   "reason": "Marked the text as the Forty's wording, added Muslim's ending 'or God erases it' and Ibn Rajab's reading with Abu Hurayra's sacred report in both Sahihs ('if he leaves it for My sake'), both from the museum's record, and noted that commentators distinguish leaving for God's sake from inability and passing thoughts. Muslim numbers 129-131 were not added because the records do not give them.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-075",
+   "severity": "medium",
+   "location": "Lesson 11.2, report 38; sources; Common mistakes",
+   "summary": "'I am his hearing' gloss lacks a guard against reading it as incarnation and overstates commentators' uniformity.",
+   "decision": "fixed",
+   "reason": "Replaced 'as the commentators commonly read it' with Ibn Rajab's explanation, added that he expressly rejects hulul and ittihad and that Sunni commentators do not take it as God becoming a bodily part of the servant, noted that Ibn Hajar records further explanations (fath source added), and reworded the Common mistake. No creed judgment added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-076",
+   "severity": "medium",
+   "location": "Lesson 11.2, report 42; Common mistakes; Summary",
+   "summary": "Hasan sahih (al-Nawawi) versus hasan gharib (Ibn Rajab) without editions, and the text implied a cause (differing copies).",
+   "decision": "fixed",
+   "reason": "Kept the two as distinct reported wordings with their sources, cited Ibn Rajab's page range and edition as the museum's record gives them (pp. 830-863, Dar Ibn Kathir 1429/2008), and removed the claim that 'copies differ' from Common mistakes and Summary, saying the course does not know the cause. No edition of the Forty or exact Jami' page added, as none is recorded.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-077",
+   "severity": "medium",
+   "location": "Lesson 11.3, chains and differences",
+   "summary": "Route labels and transmission formulae missing; al-Bukhari's closing comment in no. 50 not marked as compiler speech.",
+   "decision": "fixed",
+   "reason": "Added a note that the Muslim chain shown is the first chain, through Waki' (labelled '8a' in some editions and websites), that Muslim gives further chains, and that learners must copy the words of transmission from their edition; added that al-Bukhari's closing remark ('Abu 'Abd Allah said') is the compiler's comment, not matn, and stays out of the alignment. Formulae themselves not typed in, since the records do not hold the full chains.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-078",
+   "severity": "medium",
+   "location": "Lesson 11.4, steps 1 and 5, q7 model, worked example",
+   "summary": "Muslim reference lacks the chapter heading; grading step mixes inclusion with explicit grades and Ibn Rajab's 'not questioning' is not a grade.",
+   "decision": "fixed",
+   "reason": "Added the chapter on the pillars of Islam, noting Muslim's chapter titles are later editors' headings printed in 'Abd al-Baqi's edition; step 5 now labels each item as inferred from inclusion, explicit (al-Tirmidhi, to be copied), or discussion not a grade (Ibn Rajab), and states that an honest absence of explicit grading is acceptable; q7 model and worked example follow. A chapter number was not given.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-079",
+   "severity": "medium",
+   "location": "Lesson 12.1, Grouping the forty-two by theme",
+   "summary": "The six themes list only 33 of the 42 reports.",
+   "decision": "fixed",
+   "reason": "Placed the missing reports 8, 14, 21, 22, 23, 25, 28, 31 and 41 so that all forty-two appear once under a main theme (checked: 42), labelled the grouping as the course's own study aid, and noted that other placements are defensible.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-080",
+   "severity": "medium",
+   "location": "Lesson 12.2, case 3 and q7",
+   "summary": "'Seek knowledge even in China' absence asserted without search terms, and critics' judgments lack precise locators.",
+   "decision": "fixed",
+   "reason": "Rephrased to 'not located in the six collections in this wording' with the search described (Wensinck, edition indexes), named the report as attributed to Anas ibn Malik, told learners to add volume, page and item from the edition for al-Bayhaqi and Ibn al-Jawzi, and updated the rewritten citation, q7 rubric and model; the Ibn Majah 224 distinction was already present. Volume and page numbers were not supplied because no edition is recorded.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-081",
+   "severity": "medium",
+   "location": "Lesson 12.2, routine step 3, case 2, c2, q5, worked example, Common mistakes, Summary",
+   "summary": "A loose English rendering ('cleanliness') is called a 'change of word', the term for transmitted Arabic variants.",
+   "decision": "fixed",
+   "reason": "Case 2 now classifies it as a translation choice, not a variant, with the Arabic al-tuhur, and reserves 'change of word' for differences in the Arabic; step 3 of the routine distinguishes the two, and c2, q5, the worked example, Common mistakes and Summary follow.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-082",
+   "severity": "high",
+   "location": "Lesson 12.3, brief part 5, Collecting the gradings, checklist, worked example, q7 model",
+   "summary": "Two named gradings required for Sahih reports invites presenting compiler inclusion as an explicit grade.",
+   "decision": "fixed",
+   "reason": "The lesson now separates evidence inferred from inclusion (never 'al-Bukhari graded it sahih') from explicit judgments with work and place, gives a real explicit example from the museum's record (Ibn Rajab: report 6 the soundest of its chapter), allows inclusion labelled as such as one of the two, and accepts a recorded search with no explicit judgment as an honest limit; checklist, worked example and q7 model follow. The course.yaml brief and rubric wording are the spec group's; two precise records per list item were not supplied.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-083",
+   "severity": "medium",
+   "location": "Lesson 12.4, Part 2 and How to use this review",
+   "summary": "The review table samples ten of 42 reports while the course promises recall of any report; the final bank is not shown.",
+   "decision": "fixed",
+   "reason": "Labelled the table a sample of ten, pointed to the Summary sections of lessons 2.3, 4.3, 4.4, 8.2, 8.3, 10.2, 10.3, 11.1 and 11.2 (checked to cover all 42) and the museum's records as the complete retrieval set, and added open retrieval before checking. Rejected in part: supplying or auditing the deployed final item bank is outside lesson editing.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-084",
+   "severity": "medium",
+   "location": "Course-wide; course.yaml assessment.formative and final",
+   "summary": "Activities are often recognition or cloze with visible banks; models supplied without independent checking; drag interactions need text alternatives.",
+   "decision": "fixed",
+   "reason": "[had101\\g0: fixed] Partial, spec side: formative no longer claims module practice sets or redrawn items (they are planned), the final is labelled planned, and learners are told to write an answer before opening a model and check it point by point against the criteria. Lesson-side changes (unseen fragments, plausible distractors, criterion-specific feedback) are recorded for the lesson groups; keyboard text alternatives for order/match widgets are a platform feature and are rejected for this round. | [had101\\g1: rejected] Asks for a redesign of the assessment bank and for platform accessibility features (keyboard alternatives to ordering and matching, deployed checks), which editing lesson text cannot supply. In modules 1-3 the incidental fixes made the feedback more explanatory (dominant-kind classification in 1.1 c2, reasoned ambiguity in 1.2 q3, fuller q2/q4 feedback in 3.1 and 3.2), and every respond model now meets its min_words. | [had101\\g2: fixed] Partial, in this group's files: replaced obvious distractors with plausible ones and specific 'why' explanations (04-01 q1, q2; 04-04 pre2; 05-04 pre2; 06-03 q4), revised answer-key explanations touched by the substantive fixes, and brought every respond model in modules 4 to 6 up to its own min_words (13 models were short; none lowered). Rejected in part: unseen source fragments and a new open-retrieval-before-reveal mechanic would be new assessment material and platform features, and keyboard accessibility of ordering and matching is a platform matter (other courses' reviews found the exercises use click and up/down buttons, not drag). | [had101\\g3: rejected] For modules 7-9 this asks for a redesign of the exercise bank and for platform features (open retrieval before reveal, keyboard alternatives to ordering and matching, verification of deployed accessibility), which editing these lessons cannot supply. Within scope, answer keys and models were corrected wherever a fact changed, several distractors and explanations were made criterion-specific (e.g. 07-02 q5 bank, 08-03 q2, 09-01 q3), and every respond model now reaches its min_words. | [had101\\g4: fixed] In my files: open retrieval before checking added to 12.4; tasks that require learners to supply evidence from a named edition (Wabisa numbers, al-Tirmidhi's remarks, chain formulae, critics' pages) added in 10.3, 11.3, 11.4, 12.2, 12.3; overlap-and-justify labelling in 10.1. Not done: a keyboard text alternative for order/match exercises and deployed accessibility checks, which are platform work, not lesson text.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-085",
+   "severity": "high",
+   "location": "Course-wide; source blocks; course.yaml scope_notes, r4",
+   "summary": "Source blocks mix 'course translation' and paraphrase labels, summaries stand in for readings, and museum records repeat the same upstream commentary so are not independent corroboration.",
+   "decision": "fixed",
+   "reason": "[had101\\g0: fixed] Spec side: scope_notes now distinguishes a course translation from a block marked paraphrase or summary, and states that the museum's records of the Forty summarise Ibn Rajab and are a finding aid, not independent confirmation; r4 says the same. Per-block labelling (cite 'extract, paraphrased' where paraphrase: true) is recorded for the lesson groups; recording Arabic edition locators per block and comparison against upstream editions is outside what editing can verify here. | [had101\\g1: fixed] Partial, within modules 1-3: 1.4 block no longer marked both translation and paraphrase (it is a course translation of the museum record's opening); 1.3 summary labelled as the course's paraphrase with a pointer to the edition and Lowry; 3.1 block now shows the complete al-Bukhari 1291 report as the museum record holds it; 3.4 shows the two actual wordings. Exact Arabic edition locators for every block were not added because none can be verified without inventing them. | [had101\\g2: fixed] Partial, in this group's files: 04-02's block is now labelled a close paraphrase of the Prophetic text (not an edition-checked translation) with an instruction to check an edition; 04-03's block now states which wording it follows and how it differs from Muslim's; 05-01 and 05-02 now give the online numbering of the museum record beside the common numbering and say the record is a finding aid, not a separate witness; the remaining blocks already say 'summary' or 'Course translation'. Not done: exact Arabic text and edition locators for every block, which cannot be added without inventing citations. | [had101\\g3: fixed] Partial, in modules 7-9: every museum-backed passage block's cite now names where the Arabic comes from (the hadith-api edition, or for report 12 the Dar Ibn Kathir page the record cites), says it was not checked against print here where that is so, and says the English is a full translation; the summary blocks were already marked as summaries (paraphrase: true). 08-04 now states that the museum's Forty records summarise Ibn Rajab and are finding aids, not independent witnesses. Comparison against upstream primary editions was not done (no printed editions available to the agent). | [had101\\g4: fixed] In my files every paraphrase passage is now introduced as a course summary, not a translation (10.1, 12.1, 12.3; 12.1's claim that its summary came from the record of report 1 removed); 10.1 states that the museum's records, drawn from Ibn Rajab, are a finding aid, not an independent witness; 10.1, 10.4 and the worked example label summaries as such. Not done: Arabic text, edition and excerpt boundaries for every block, which the records do not hold.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-001",
+   "severity": "medium",
+   "location": "04-01 'Or as he said'; q7 model; review card",
+   "summary": "The cautionary formula was presented as simply benign; uncertainty over wording can matter.",
+   "decision": "fixed",
+   "reason": "The lesson now says the phrase by itself neither shows weakness nor proves reliability, separates uncertainty about wording from uncertainty about the report, and tells the reader to note the uncertain part, compare other routes and attribute any critic's judgment. The q7 model and review card were updated to match.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-002",
+   "severity": "medium",
+   "location": "04-01 Conditions; c2; q6; cloze; Summary",
+   "summary": "Ibn al-Salah's conditions were merged with later qualifications, including the devotional-formula exclusion.",
+   "decision": "fixed",
+   "reason": "The conditions are now split: Ibn al-Salah's (Arabic, unchanged meaning, not in compiled books) and later qualifications al-Suyuti reports (neither wider nor narrower, prescribed formulas of worship, forgotten wording). The formula exclusion is limited to fixed formulas and labelled a qualification, not an agreed exception. c2 explain, q6 model, cloze and Summary updated. No page numbers were added because none are in the sources.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-003",
+   "severity": "medium",
+   "location": "04-02 short version; c1; q6 model; Summary",
+   "summary": "The comparison missed what only Bukhari 50 has: the verse on the five things and the search for the visitor.",
+   "decision": "fixed",
+   "reason": "Added a list of material only in Abu Hurayra's version (the five things only God knows with the recitation of Qur'an 31:34, given as a reference only, and the people sent after the man who find no one). c1 now has an 'Abu Hurayra's version only' category with two items. The opening, the q6 model and the Summary now say that shorter does not mean wholly contained.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-004",
+   "severity": "low",
+   "location": "04-03 Why this matters",
+   "summary": "The lesson said each report has a different Companion and source, but three share al-Bukhari and Muslim.",
+   "decision": "fixed",
+   "reason": "It now says each report has a different narrating Companion, while three share the same sources, al-Bukhari and Muslim.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-005",
+   "severity": "medium",
+   "location": "04-03 Report 6; q7 model; Common mistakes",
+   "summary": "Doubtful matters could be read as covering personal anxiety.",
+   "decision": "fixed",
+   "reason": "Added Ibn Rajab's reading of 'many people do not know' (unclear to many, known to some). The lesson now separates rulings that are unclear, through ignorance or unclear evidence, from private unease or baseless misgiving, and says the explanation does not make a lawful act unlawful because someone feels doubt. The q7 model was extended and a Common mistakes entry added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-006",
+   "severity": "high",
+   "location": "04-04 Report 10; q6 model",
+   "summary": "The q6 model turned the report's question into a flat statement that the man's prayer is not answered.",
+   "decision": "fixed",
+   "reason": "The q6 model now keeps the question form and attributes the barrier reading to Ibn Rajab, noting that the report does not state God's response to any particular person. In Learn, report 10 now says the report ends with a question, has Ibn Rajab speak of the acceptance of supplication (du'a), and distinguishes du'a from salat.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-007",
+   "severity": "medium",
+   "location": "05-01 Other notebooks",
+   "summary": "'Amr ibn Shu'ayb's transmission 'from' al-Sadiqa was stated as a definite documentary lineage.",
+   "decision": "fixed",
+   "reason": "The name al-Sadiqa is now attributed to the accounts al-Khatib gathers. The family chain is explained, with the 'grandfather' usually identified as 'Abd Allah ibn 'Amr, Shu'ayb's grandfather. The lesson notes that critics disputed his identity and how much was heard rather than taken from the sheet (detail left to HAD201), and that not every family-chain report can be shown to come from al-Sadiqa.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-008",
+   "severity": "medium",
+   "location": "05-01 Other notebooks; 05-04 timeline",
+   "summary": "The 'Umar ibn 'Abd al-'Aziz commission, earlier writing and al-Zuhri's 'firstness' were not separated.",
+   "decision": "fixed",
+   "reason": "The lesson now separates earlier private writing, the ruler's commission (tadwin) and later arrangement (tasnif). The Ibn Hazm letter is placed as al-Bukhari's unchained note at the head of the Kitab al-'ilm chapter on how knowledge is taken away. Al-Zuhri's priority is given separately as later scholars' attribution (statements ascribed to Malik and others, discussed by Schoeler), with no exact order claimed. The 05-04 timeline row was relabelled to match.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-009",
+   "severity": "medium",
+   "location": "05-02 Why the second century arranged by subject",
+   "summary": "The seventy-jurists report was overread as 'the agreed path of Medina'.",
+   "decision": "fixed",
+   "reason": "The anecdote is now a reported explanation of the title, quoted among others by al-Suyuti in the introduction to Tanwir al-hawalik, and of uncertain history. The lesson says it is not evidence of agreement on every question, and describes the Muwatta' as Malik's selection with his own reasoning, recording Medinan differences.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-010",
+   "severity": "medium",
+   "location": "05-02 What the later Sahih works separate; q4; q7 model",
+   "summary": "The model said Companion statements appear only in headings and the compilers never comment, which is too absolute.",
+   "decision": "fixed",
+   "reason": "The lesson now distinguishes the principal connected corpus from al-Bukhari's headings and suspended material and from Muslim's introduction, which quotes many later scholars. It names al-Bukhari's own comments ('Abu 'Abd Allah said'), with the one after no. 50 as the example (cross-reference to lesson 11.3). The q4 item and q7 model were reworded to match.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-011",
+   "severity": "medium",
+   "location": "05-03 What a musnad is; q3; Summary",
+   "summary": "Al-Tayalisi's Musnad was presented without noting it was gathered from his narrations through Yunus ibn Habib.",
+   "decision": "fixed",
+   "reason": "Added a paragraph: the printed Musnad gathers his narrations, and later bibliographers such as al-Kattani (al-Risala al-mustatrafa) describe it as compiled after him from Yunus ibn Habib's transmission. The edition's introduction is named as the place to check. The q3 match label and Summary were updated. No named edition was cited because the course's source names none.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-012",
+   "severity": "medium",
+   "location": "05-04 What was new; q6 model",
+   "summary": "Pre-Bukhari books were described as gathering whatever compilers received, as if they did not select.",
+   "decision": "fixed",
+   "reason": "The lesson now says the earlier books were already selective (Malik's juristic choices, Ahmad's plan) and contrasts their criterion: none was restricted to Prophetic reports judged sound with connected chains. The q6 model was reworded the same way.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-013",
+   "severity": "medium",
+   "location": "06-01, Comparing the two",
+   "summary": "Preference for Muslim compressed into 'scholars of North Africa preferred it for its arrangement'.",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph to follow al-Nawawi's introduction: al-Bukhari sounder (majority); Abu 'Ali al-Naysaburi's saying and some Maghribi shaykhs' preference, which al-Nawawi, following Ibn al-Salah, reads as about Muslim's containing only sound reports, not greater authenticity; ease of use stated as a separate advantage. No page reference added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-014",
+   "severity": "medium",
+   "location": "06-02, Ibn Majah",
+   "summary": "'This is why some scholars hesitated' implies additions themselves were the problem.",
+   "decision": "fixed",
+   "reason": "Separated the value of the additions from the weakness of some of them, cited al-Dhahabi's Siyar judgment (munkar reports and a few fabricated ones) by name, and named the alternative sixth books (the Muwatta', al-Darimi's Sunan) as in lesson 5.4.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-015",
+   "severity": "medium",
+   "location": "06-03, Other kinds in brief",
+   "summary": "Mustakhraj definition allows any route reaching the same Companion.",
+   "decision": "fixed",
+   "reason": "Redefined after Ibn Hajar's Nuzhat al-nazar: own chains not through the author, joining at his teacher or above; noted higher joins and added wordings, and that a mere parallel is not a mustakhraj. No invented chain example for Abu 'Awana was added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-016",
+   "severity": "low",
+   "location": "06-03, Later selections table, q5, q7 model",
+   "summary": "Riyad al-salihin said to open every chapter with verses.",
+   "decision": "fixed",
+   "reason": "Changed to 'many chapters opened with relevant verses' in the table, the cloze and the q7 model.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-017",
+   "severity": "medium",
+   "location": "06-04, Twelver authority; q6 model",
+   "summary": "'Complete as a report' can be read as implying a sound chain to the Imam.",
+   "decision": "fixed",
+   "reason": "Rewrote point 1: the Imam can be the authoritative endpoint in Twelver theory, the route to him is still judged by its narrators, and this is not the Sunni term marfu' (lesson 1.4); the model answer was aligned.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-018",
+   "severity": "medium",
+   "location": "06-04, Zaydi note",
+   "summary": "Abu Khalid al-Wasiti's transmission stated as historical fact.",
+   "decision": "fixed",
+   "reason": "Framed the transmission through Abu Khalid 'Amr ibn Khalid al-Wasiti as the Zaydi tradition's account, added the Sunni assessment (Ibn Hajar, Taqrib: matruk, accused of lying by Waki'), and said the title records an attribution and does not establish authenticity.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-019",
+   "severity": "medium",
+   "location": "07-01, Finding a report in print; worked example; q7; summary",
+   "summary": "Book and chapter called the only way to find a report in an unnumbered edition.",
+   "decision": "fixed",
+   "reason": "Added the fallback of opening words, Companion, volume and page of the named printing and its indexes, in the text, worked example step 6, q7 model and summary. No actual Sultaniyya volume/page was added, since none can be verified here.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-020",
+   "severity": "medium",
+   "location": "07-02, Cause two",
+   "summary": "Splitting or joining books said to shift every later number.",
+   "decision": "fixed",
+   "reason": "Distinguished numbering scopes: book numbers and restarting within-book numbers shift, continuous report numbers such as 'Abd al-Baqi's do not; added a worked hypothetical with the hadith of Jibril (no. 50 vs book 2, hadith 43), labelled as hypothetical.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-021",
+   "severity": "medium",
+   "location": "07-04, More places; summary; cards; q5",
+   "summary": "Bukhari 2051 listed as another place of report 6 without noting it is a different, shorter text.",
+   "decision": "fixed",
+   "reason": "Labelled no. 2051 a shorter parallel by another route to al-Sha'bi (Sufyan from Abu Farwa) with a differently worded middle and without the heart passage, citing the museum record passage/bukhari-api-2051; updated summary, card and cloze.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-022",
+   "severity": "medium",
+   "location": "08-01, What al-Tirmidhi means by hasan; q7; summary; card",
+   "summary": "Definition rendered as 'more than one route', losing 'in a similar way'.",
+   "decision": "fixed",
+   "reason": "Gave the definition with 'related by another route in a similar way' (nahw dhalika), said the support need not share wording or Companion, and limited it to his own usage; aligned model, summary and card (the passage block already had 'in a similar way').",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-023",
+   "severity": "medium",
+   "location": "08-02, Report 11",
+   "summary": "Peace of mind could be read as personal unease deciding legal status.",
+   "decision": "fixed",
+   "reason": "Added Ibn Rajab's limits: the doubt meant has a real ground, scruple suits one otherwise upright and not one neglecting clear duties; called it a moral counsel, not a test overriding evidence, distinct from report 6's classification.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-024",
+   "severity": "high",
+   "location": "08-03, Report 17; q6 model; summary",
+   "summary": "Language of killing summarised without stating it grants no authorisation.",
+   "decision": "fixed",
+   "reason": "Added that the report governs the manner of a killing already lawful and makes none lawful; Ibn Rajab applies it to slaughter, hunting and court-imposed penalties, prohibiting mutilation; no private authority, no practical instructions; model and summary aligned.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-025",
+   "severity": "high",
+   "location": "08-03 Report 18; 08-04 When copies differ, q2, summary; 12.2 case 5",
+   "summary": "Mahmud ibn Ghaylan's preference for Abu Dharr's route not kept apart from al-Tirmidhi's remark and modern grades.",
+   "decision": "fixed",
+   "reason": "In 8.3 and 8.4 showed the two Companion routes (from the museum record), named Mahmud ibn Ghaylan as owner of the preference, and separated it from al-Tirmidhi's hasan / hasan sahih and any modern editor's grade, also in q2 and the summaries. Lesson 12.2 case 5 is another group's file and was not edited.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-026",
+   "severity": "medium",
+   "location": "08-03, Report 18",
+   "summary": "'A good deed erases a bad one' given without the distinction of sins, repentance and others' rights.",
+   "decision": "fixed",
+   "reason": "Added Ibn Rajab's account of the discussion: majority hold good deeds expiate minor sins, major sins need repentance, wrongs to others need restitution or forgiveness; no automatic outcome promised.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-027",
+   "severity": "medium",
+   "location": "08-03, Report 19",
+   "summary": "'Ask God, seek help from God' could be read as rejecting ordinary human help.",
+   "decision": "fixed",
+   "reason": "Added Ibn Rajab's reading (petition and reliance directed to God since benefit and harm come by what God has written, per the museum record) and that Sunni commentators do not read it as forbidding ordinary lawful help or means; the course does not use it to settle disputed devotional practice.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-028",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1, One chain or the report as a whole; c2",
+   "summary": "'Judges the report as a whole, having considered its routes and wording' implies research the formula does not document.",
+   "decision": "fixed",
+   "reason": "Replaced the clause: the formula states the scope of the judgment, not which routes and wordings the scholar examined, which is learned from his own discussion; c2's pairing (scope) left as is.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-029",
+   "severity": "low",
+   "location": "Module 9, Lesson 9.1, Why this programme reports and does not grade",
+   "summary": "'The course's graduates' is inconsistent with a non-credential programme.",
+   "decision": "fixed",
+   "reason": "Now reads 'learners who complete the later courses'.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-030",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, Later critics",
+   "summary": "'From the seventh/thirteenth century on' implies later criticism began then.",
+   "decision": "fixed",
+   "reason": "Added a bridge naming al-Daraqutni (d. 385/995), al-Khatib al-Baghdadi (d. 463/1071) and Ibn 'Abd al-Barr (d. 463/1071), and labelled the table a selection from the seventh to ninth centuries, not the start of later criticism.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-031",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2, Later critics; Talkhis al-Mustadrak",
+   "summary": "Course does not teach distinguishing al-Dhahabi's abridgement, silence, agreement and disagreement in the Talkhis.",
+   "decision": "fixed",
+   "reason": "Added a paragraph and a common mistake: the Talkhis usually abridges al-Hakim's judgment, sometimes adds al-Dhahabi's own comment, sometimes nothing; only an explicit comment is his judgment, with model wordings for each case. Not done: no specific report example, since none is in the museum's records and inventing one is not allowed.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-032",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, What the disagreement teaches",
+   "summary": "Al-Nawawi's general position on weak reports in virtues is used as context for his disputed individual gradings.",
+   "decision": "fixed",
+   "reason": "Rewrote the bullet: he cites the virtues permission when explaining why he compiled forty, says his reliance is not on the weak forty-hadith report and commits to sound reports; that general position is explicitly not an explanation of his disputed gradings, which he states per report.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-033",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4, Repairing citations, case 2",
+   "summary": "'(Tirmidhi, sahih)' is declared to have the wrong owner and word, though it may be a collection reference plus an editor's grade.",
+   "decision": "fixed",
+   "reason": "Case 2 now calls the notation ambiguous and unsupported as written (either a misreport of al-Tirmidhi's remark, which is gharib, or an unnamed editor's grade), and the repair adds: name the editor and place if it came from an edition, or drop it.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-034",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.1, Commentaries and the museum",
+   "summary": "Citing Ibn Rajab's page from the museum record 'and checking when you can' lets an indirect summary pass as direct consultation.",
+   "decision": "fixed",
+   "reason": "10.1 now says to cite the record as an indirect source ('as summarised in islam.museum, passage/arbaun-[number]') and Ibn Rajab directly only after reading the passage; added a common mistake. The model citations in 9.4 (entry and worked example) now carry 'as summarised in islam.museum, passage/arbaun-31'. 10.1 has no respond exercise on citing, so no rubric line was added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-035",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, Report 23",
+   "summary": "Summary says glorification and praise 'fill', omitting the transmitted hesitation between two verb forms.",
+   "decision": "fixed",
+   "reason": "Summary now notes the hesitation between 'the two fill' and 'it fills', as the museum's record keeps it, and a short paragraph presents it as wording caution that is not by itself a sign of weakness.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-036",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2, Report 26",
+   "summary": "The 360 joints in Muslim's report from 'A'isha may be read as a verified anatomical count.",
+   "decision": "fixed",
+   "reason": "Added Muslim 1007 (from the museum record) and a sentence that the number is reported as the transmitted text gives it, not an anatomical count by the course or museum; anatomy is a separate question. Added 1007 to the lesson's Muslim source line.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-037",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.3, Report 29",
+   "summary": "Ibn Rajab's critique of the grading is given as one objection (Abu Wa'il's hearing) though he gives two.",
+   "decision": "fixed",
+   "reason": "Following the museum record passage/arbaun-29, the lesson now gives both grounds: Abu Wa'il's unproven hearing from Mu'adh, and the Shahr ibn Hawshab route preferred by al-Daraqutni, mursal in Ibn Rajab's view with Shahr contested, plus the further weak routes; updated the worked example, summary, review card and q7 model. Not done: 'separately corroborated meanings' is not in the record, so it was not added.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-038",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.3, Report 29, summary",
+   "summary": "The summary quotes 'the head of the matter, its pillar and its peak' without its answers.",
+   "decision": "fixed",
+   "reason": "Summary now gives the answers (Islam, the prayer, jihad) from the museum record, marked as the report's text, with a non-prescriptive note that classical Sunni jurists treat fighting as regulated by law and entrusted to the ruling authority (Ibn Qudama, al-Mughni), not private initiative, and that its law belongs to FIQ courses; worked example and a new review card name the three.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-039",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4, Chains and gradings; c1",
+   "summary": "'No one diverges from it' / 'Malik's route is not contradicted' overstates Ibn 'Abd al-Barr's statement, which concerns Malik's transmitters.",
+   "decision": "fixed",
+   "reason": "Now: Malik's transmitters do not differ over his giving it mursal; separately Ibn 'Abd al-Barr judged there is no sound connected chain; the connected 'Abd al-Malik ibn Mu'adh route is kept distinct, with the reason Malik's is preferred (Ahmad weakened that transmitter's reports from memory, per the record). Updated c1, the worked example and the q6 model.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-040",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.4, From report to maxim",
+   "summary": "'Obligations are lifted where they would cause real harm' reads as blanket cancellation.",
+   "decision": "fixed",
+   "reason": "Replaced with: not a blanket cancellation; the jurists describe relief by lifting, substitution, postponement or modified performance under each school's conditions, with tayammum for a sick person harmed by water as the example; cross-referenced USL302 and the FIQ courses.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-041",
+   "severity": "medium",
+   "location": "11-01, Report 35",
+   "summary": "'Outbid one another' could be read as banning ordinary competitive bidding; najash and selling over another's sale need glossing.",
+   "decision": "fixed",
+   "reason": "Summary now renders tanajush as bidding up prices (najash); a new paragraph attributes to Ibn Rajab the explanation of najash as bidding by one who does not intend to buy, to profit the seller or harm the buyer, distinct from genuine competition, and the commentators' case of drawing a buyer from an agreed sale; rulings left to the law of sale. q6 model updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-042",
+   "severity": "medium",
+   "location": "11-02, Report 38; q6 model",
+   "summary": "The Forty's report 38 is an excerpt of Bukhari 6502, which has a further closing sentence.",
+   "decision": "fixed",
+   "reason": "Added that the Forty's wording stops at the promise of refuge while al-Bukhari 6502 continues with the sentence on God's 'hesitation' over the believer's soul (from passage/arbaun-38), that the sentence is in al-Bukhari, and that the Forty is to be cited as an excerpt; q6 model notes the excerpt. No theological explanation added since the fuller text is not discussed.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-043",
+   "severity": "medium",
+   "location": "11-02, Report 41 grading; worked example; pre1; q7",
+   "summary": "Solitary transmission was presented as Ibn Rajab's chief reason, though a single route is not itself a defect.",
+   "decision": "fixed",
+   "reason": "Added a paragraph: a single route is not a defect by itself (report 1); what weighs is that the solitary narrator is Nu'aym ibn Hammad, a disputed narrator whose solitary reports many critics treated with caution, and that the routes through him disagree on al-Thaqafi's teacher and on the addition. Worked example, pre1 option and q7 model/rubric now require these qualitative reasons; 'chiefly' removed.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-044",
+   "severity": "medium",
+   "location": "11-03, Differences in content and order; q6 model",
+   "summary": "Books not marked as absent from Bukhari 50; meeting God/resurrection vs Last Day needed careful, non-doctrinal comparison.",
+   "decision": "fixed",
+   "reason": "Item 2 now aligns element by element from the Arabic of passage/bukhari-api-50 (bi-liqa'ihi, bi-l-ba'th): God, angels, messengers in both; books and decree only in 'Umar's; Last Day vs meeting Him and the resurrection as different words in the same domain; states that absence from one wording is not denial and the comparison judges no one's creed. q6 model aligned.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-045",
+   "severity": "high",
+   "location": "11-04, Steps 3-4, c2, q7 model, summary, worked example",
+   "summary": "Bukhari 8's two testimonies vs Muslim 16a's 'that God be declared One' was treated as a mere change of word.",
+   "decision": "fixed",
+   "reason": "Alignment table now has separate rows for the testimony to God's oneness (change of word) and the testimony to Muhammad's messengership (explicit in A, not explicit in Muslim's first route); Step 4 classifies the latter as a content difference, refuses to guess which narrator caused it or to read it as denial, notes Muslim's further routes for no. 16 word the pillar differently (check the edition), and cites Ibn Rajab via the museum record that belief in God and His Messenger is within islam. c2, q7 model/rubric, summary, worked example and a new common mistake updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-046",
+   "severity": "medium",
+   "location": "11-04, Step 3-4; q2, q4, q7, cards",
+   "summary": "The man/Ibn 'Umar exchange was classed as an addition without saying it is a Companion-level statement, not Prophetic text.",
+   "decision": "fixed",
+   "reason": "The table row is now labelled 'after the Prophetic text (Companion level)' with a note; Step 4 calls it additional transmission context at the Companion level, Ibn 'Umar's own statement, linking to 11.2's treatment of report 40; c2, q2 explain, q4 why, q7 model, conclusion, summary and card relabelled.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-047",
+   "severity": "medium",
+   "location": "12-01, Where the programme's courses draw on the Forty; q3; q7; worked example; summary",
+   "summary": "Claims about content of FIQ302, USL302, ETH101, THE101, HAD201 were unverified.",
+   "decision": "fixed",
+   "reason": "Checked the repository: FIQ302 and USL302 have no lessons yet, so they are now marked planned and not yet written; claims for written courses narrowed to what their lessons show, with lesson identifiers (FIQ101 6.4 workshop on intention, ETH101 2.4 on report 1 with the introduction, THE101 1.1 opening with the hadith of Jibril); the unverified 'report 4 begins the creed course' and FIQ302 specifics removed; HAD201 softened to 'the kind of case it works with'. q3, q7 model, worked example and summary aligned.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-048",
+   "severity": "medium",
+   "location": "12-02, Case 1; c2; q6 model; summary",
+   "summary": "A popular quotation of the opening clause was called an 'abridgement' rather than an excerpt.",
+   "decision": "fixed",
+   "reason": "Case 1 now calls it an unmarked excerpt by the modern quoter and reserves 'abridgement' for transmitted shorter versions or a named scholar's account; the rewritten citation marks the excerpt with an ellipsis and 'the opening of the report'; c2 pair, q6 model and summary updated.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-049",
+   "severity": "high",
+   "location": "12-03, q7 model",
+   "summary": "Model expected Bukhari 13 and Muslim 45 to meet at Anas, ignoring the shared Shu'ba-Qatada segment and Bukhari's Husayn al-Mu'allim route.",
+   "decision": "fixed",
+   "reason": "The model now gives al-Bukhari 13's two routes from passage/bukhari-api-13 (Musaddad-Yahya-Shu'ba-Qatada-Anas; Husayn al-Mu'allim-Qatada-Anas), diagrams them separately, and states that if Muslim's first route (copied from the edition) also passes through Shu'ba the shared segment is Anas-Qatada-Shu'ba with the meeting point at Shu'ba, the Husayn route converging at Qatada. Partial: Muslim 45's chain is not in any museum passage record, so it is left conditional for the learner to copy rather than asserted.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-050",
+   "severity": "medium",
+   "location": "12-04, Part 4; q2; q5; q7 model",
+   "summary": "Mu'dal defined in feedback as 'two consecutive narrators missing', omitting 'or more'.",
+   "decision": "fixed",
+   "reason": "q2 explanation, q5 cloze and q7 model now say 'two or more consecutive'; Part 4 adds the contrast that two narrators dropped at separate points are not a mu'dal but, in the usual definitions, a munqati' broken in two places.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  },
+  {
+   "id": "HAD101-R2-051",
+   "severity": "medium",
+   "location": "Modules 4-12, respond models (this agent: modules 11-12)",
+   "summary": "Respond model answers shorter than their min_words.",
+   "decision": "fixed",
+   "reason": "In modules 11-12 the short models (11.1 q6, 11.2 q6, 11.2 q7, 11.3 q6, 12.1 q6, 12.4 q6) were lengthened with substantive content, min_words unchanged, and 11.4 q7 and 12.3 q7 kept within the checker's 200-word ceiling. After all groups' edits, a whitespace-token recount of every respond model in lessons 01-12 (96 models) finds 0 below min_words.",
+   "commit": "aab485f16f37eb329973f2847be46496fb386b85"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

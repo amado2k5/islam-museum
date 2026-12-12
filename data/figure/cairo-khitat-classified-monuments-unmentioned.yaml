@@ -1,0 +1,54 @@
+id: figure/cairo-khitat-classified-monuments-unmentioned
+class: figure
+label:
+  ar: مصنفات القاهرة الغائبة عن الخطط
+  en: Classified Cairo monuments absent from the Khitat
+  ur: خطط سے غائب قاہرہ کی درج بند عمارات
+  fr: Les monuments classés du Caire absents du Khitat
+  es: Los monumentos catalogados de El Cairo ausentes del Khitat
+  tr: Hitat’ta bulunmayan tasnifli Kahire anıtları
+  id: Monumen Kairo terdaftar yang absen dari Khitat
+summary:
+  ar: 19 معلمًا من 66 مصنفة للفترة 1250–1441 لا يذكرها المقريزي في الخطط بحسب مقابلة ريمون مع فهرس المعالم. وهذا غياب مصدر لا شهادة بعدم وجود المباني، ولذلك وسع ريمون corpusه بمصادر أخرى.
+  en: Nineteen of the 66 monuments classified for 1250–1441 in the Index are not mentioned in al-Maqrizi’s Khitat, by Raymond’s comparison. This absence is a fact about the source, not evidence that the buildings did not exist, and it is why Raymond widened his corpus with other sources.
+  ur: Index میں 1250–1441 کے لیے درج بند 66 عمارات میں سے 19 کا ذکر مقریزی کی خطط میں نہیں، ریمنڈ کے موازنے کے مطابق۔ یہ غیر موجودگی ماخذ کے بارے میں حقیقت ہے نہ کہ عمارتیں موجود نہ تھیں؛ اسی لیے ریمنڈ نے مدونة کو دیگر مصادر سے بڑھایا۔
+  fr: Dix-neuf des 66 monuments classés pour 1250–1441 dans l’Index ne sont pas mentionnés dans le Khitat d’al-Maqrizi, d’après la comparaison de Raymond. Cette absence tient à la source, non à l’inexistence des bâtiments ; c’est pourquoi Raymond a élargi son corpus par d’autres sources.
+  es: Diecinueve de los 66 monumentos catalogados para 1250-1441 en el Index no aparecen en el Khitat de al-Maqrizi, según la comparación de Raymond. Esta ausencia atañe a la fuente, no prueba que los edificios no existieran, y por eso Raymond amplió su corpus con otras fuentes.
+  tr: Index’te 1250–1441 için tasnif edilmiş 66 anıttan 19’u, Raymond’un karşılaştırmasına göre Makrizi’nin Hitat’ında anılmaz. Bu yokluk kaynağa dair bir gerçektir, binaların olmadığının kanıtı değildir; Raymond bu yüzden külliyatını başka kaynaklarla genişletti.
+  id: Sembilan belas dari 66 monumen terdaftar untuk 1250–1441 dalam Index tidak disebut dalam Khitat al-Maqrizi menurut perbandingan Raymond. Ketiadaan ini adalah fakta tentang sumber, bukan bukti bangunan itu tidak ada, dan karena itu Raymond memperluas corpusnya dengan sumber lain.
+unit:
+  ar: معالم
+  en: monuments
+  ur: عمارات
+  fr: monuments
+  es: monumentos
+  tr: anıt
+  id: monumen
+nature: enumeration
+counted:
+  label:
+    ar: المعالم المصنفة غير المذكورة في الخطط
+    en: the classified monuments not mentioned in the Khitat
+    ur: خطط میں غیر مذکور درج بند عمارات
+    fr: les monuments classés non mentionnés dans le Khitat
+    es: los monumentos catalogados no mencionados en el Khitat
+    tr: Hitat’ta anılmayan tasnifli anıtlar
+    id: monumen terdaftar yang tidak disebut dalam Khitat
+  about:
+  - work/al-khitat-al-maqrizi
+  - place/cairo
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/raymond-maqrizi-khitat-2003
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch28-2026-12-10
+  source: numbers lane batch 28; direct source verification 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 19

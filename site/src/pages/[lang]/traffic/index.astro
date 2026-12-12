@@ -15,6 +15,8 @@ const T = ui(lang);
 const TR = T.traffic;
 const n = (v: number) => num(v, lang);
 const pct = (v: number) => `${((v / data.worldwide.pageviews) * 100).toFixed(1)}%`;
+const tranco = [...data.rankings].filter((r: any) => r.provider === "Tranco" && r.value).sort((a: any, b: any) => a.id.localeCompare(b.id)).at(-1);
+const trancoDate = new Intl.DateTimeFormat(lang === "ar" ? "ar-EG-u-nu-latn" : lang, { dateStyle: "long", timeZone: "UTC" }).format(new Date(tranco.id.replace("tranco-", "")));
 const snap = new Intl.DateTimeFormat(lang === "ar" ? "ar-EG-u-nu-latn" : "en-GB", { dateStyle: "long", timeZone: "UTC" }).format(new Date(data.generated));
 const ctry = (key: string) => TR[`ctry_${key}`] ?? key;
 const td: any = { style: "padding:6px 10px;border-bottom:1px solid var(--line,#e5e0d5);text-align:start" };
@@ -41,12 +43,12 @@ const tbl: any = { style: "width:100%;border-collapse:collapse" };
           <table {...tbl}>
             <thead><tr><th {...th}>{TR.rank_head_list}</th><th {...th}>{TR.rank_head_result}</th><th {...th}>{TR.rank_head_date}</th><th {...th}>{TR.rank_head_status}</th></tr></thead>
             <tbody>
-              <tr><td {...td}>Tranco</td><td {...td}>{TR.rank_tranco_result.replace("{rank}", n(359938))}</td><td {...td}>2026-12-07</td><td {...td}>{TR.rank_verified}</td></tr>
+              <tr><td {...td}>Tranco</td><td {...td}>{TR.rank_tranco_result.replace("{rank}", n(tranco.value))}</td><td {...td}>{tranco.id.replace("tranco-", "")}</td><td {...td}>{TR.rank_verified}</td></tr>
               <tr><td {...td}>Cloudflare Radar</td><td {...td}>{TR.rank_radar_result.replace("{tier}", n(100000))}</td><td {...td}>2026-12-06</td><td {...td}>{TR.rank_verified}</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="muted">{TR.rank_note}</p>
+        <p class="muted">{TR.rank_note.replace("{rank}", n(tranco.value)).replace("{date}", trancoDate)}</p>
       </section>
 
       <section aria-labelledby="c-h">

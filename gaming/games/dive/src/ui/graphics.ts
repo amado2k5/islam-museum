@@ -47,13 +47,14 @@ export const store = {
       /* not kept */
     }
   },
-  /** Where the diver was when the page reloaded itself to build the sea again (read once, then forgotten). */
-  resume(): { x: number; y: number; z: number; yaw: number; pitch: number } | undefined {
+  /** Where the diver was last kept in this tab: when the page reloaded itself to build the sea again, after a lost
+   * graphics device, or a tab Chrome discarded. It is kept until the next is written (the fifth outside review, D5-07:
+   * reading it no longer forgets it), and only for the same world (`world`, the ocean's digest). */
+  resume(world?: string): { x: number; y: number; z: number; yaw: number; pitch: number } | undefined {
     try {
-      const raw = sessionStorage.getItem(RESUME);
-      sessionStorage.removeItem(RESUME);
-      const p = JSON.parse(raw ?? "null") as Record<string, unknown> | null;
+      const p = JSON.parse(sessionStorage.getItem(RESUME) ?? "null") as Record<string, unknown> | null;
       if (!p) return undefined;
+      if (world && typeof p.w === "string" && p.w !== world) return undefined;
       const n = (k: string): number => (typeof p[k] === "number" && Number.isFinite(p[k]) ? (p[k] as number) : NaN);
       const out = { x: n("x"), y: n("y"), z: n("z"), yaw: n("yaw"), pitch: n("pitch") };
       return Object.values(out).some(Number.isNaN) ? undefined : out;
@@ -61,11 +62,16 @@ export const store = {
       return undefined;
     }
   },
-  leave(pose: { x: number; y: number; z: number; yaw: number; pitch: number }): void {
+  /** Keep where the diver is. True when it was kept: a place that is not a number, or storage the browser refuses,
+   * keeps nothing, and the page says so rather than claim it. */
+  leave(pose: { x: number; y: number; z: number; yaw: number; pitch: number }, world?: string): boolean {
+    const v = { x: pose.x, y: pose.y, z: pose.z, yaw: pose.yaw, pitch: pose.pitch };
+    if (!Object.values(v).every(Number.isFinite)) return false;
     try {
-      sessionStorage.setItem(RESUME, JSON.stringify({ x: pose.x, y: pose.y, z: pose.z, yaw: pose.yaw, pitch: pose.pitch }));
+      sessionStorage.setItem(RESUME, JSON.stringify(world ? { ...v, w: world } : v));
+      return true;
     } catch {
-      /* the diver starts at the arrival again */
+      return false;
     }
   },
 };
@@ -116,6 +122,8 @@ export class Graphics {
   private readonly state = el("div", "gfx-state");
   private readonly apply = el("button", "help-close gfx-apply");
   private readonly fields: Record<string, HTMLSelectElement> = {};
+  /** the boxes for what is shown over the sea: not settings of the picture, so never kept and never a reason to rebuild */
+  private readonly shows = el("div", "gfx-fields gfx-shows");
   /** the settings as the card shows them: the live ones are already in force, the rest wait for "apply" */
   private shown: Settings;
 
@@ -179,7 +187,8 @@ export class Graphics {
       if (e.detail > 0) sea.focus({ preventScroll: true });
     });
     actions.append(this.apply, reset, close);
-    card.append(title, this.now, this.state, form, note, actions);
+    this.shows.hidden = true;
+    card.append(title, this.now, this.state, form, this.shows, note, actions);
     card.addEventListener("keydown", (e) => {
       // (the keys of the card are the card's: the diver does not swim while a list is being worked)
       e.stopPropagation();
@@ -191,6 +200,22 @@ export class Graphics {
     notice.hidden = true;
     this.write();
     this.tell(plan);
+  }
+
+  /** A box for something drawn over the sea (the radar): it takes effect at once and is not kept, so a page loaded
+   * again shows the thing again whatever the box said. */
+  addShown(key: string, label: string, on: boolean, change: (on: boolean) => void): void {
+    const row = el("div", "gfx-row gfx-show");
+    const box = el("input", "gfx-box");
+    box.type = "checkbox";
+    box.id = `gfx-show-${key}`;
+    box.checked = on;
+    const l = el("label", "", label);
+    l.htmlFor = box.id;
+    box.addEventListener("change", () => change(box.checked));
+    row.append(box, l);
+    this.shows.append(row);
+    this.shows.hidden = false;
   }
 
   private field(into: HTMLElement, key: string, label: string, options: readonly (readonly [string, string])[]): HTMLSelectElement {

@@ -1,0 +1,61 @@
+id: "figure/kuwait-towers-tallest-height"
+class: "figure"
+label:
+  ar: "ارتفاع أعلى أبراج الكويت"
+  en: "The height of the tallest Kuwait Tower"
+  ur: "سب سے اونچے Kuwait Tower کی اونچائی"
+  fr: "La hauteur de la plus haute tour du Koweït"
+  es: "La altura de la torre más alta de Kuwait"
+  tr: "En yüksek Kuveyt Kulesi'nin yüksekliği"
+  id: "Tinggi menara Kuwait tertinggi"
+summary:
+  ar: "يبلغ أعلى أبراج الكويت الثلاثة 185 مترًا في وصف أبراج الكويت على قائمة اليونسكو المؤقتة، وهي منشأة افتُتحت سنة 1977م."
+  en: "The tallest of the three Kuwait Towers is 185 m high in UNESCO's tentative-list description of Abraj Al-Kuwait, the complex opened in 1977."
+  ur: "تین Kuwait Towers میں سب سے اونچا برج 185 میٹر ہے؛ یونیسکو کی عارضی فہرست کے بیان کے مطابق Abraj Al-Kuwait کا یہ مجموعہ 1977ء میں کھولا گیا۔"
+  fr: "La plus haute des trois tours du Koweït mesure 185 m dans la description UNESCO de la liste indicative d'Abraj Al-Kuwait, ensemble ouvert en 1977."
+  es: "La más alta de las tres torres de Kuwait mide 185 m en la descripción de la lista indicativa de la UNESCO sobre Abraj Al-Kuwait, complejo inaugurado en 1977."
+  tr: "Üç Kuveyt Kulesi'nin en yükseği, UNESCO geçici liste açıklamasında 185 metredir; Abraj Al-Kuwait külliyesi 1977'de açıldı."
+  id: "Yang tertinggi dari tiga Menara Kuwait berukuran 185 m dalam uraian daftar tentatif UNESCO tentang Abraj Al-Kuwait, kompleks yang dibuka pada 1977."
+unit:
+  ar: "متر"
+  en: "metres"
+  ur: "میٹر"
+  fr: "mètres"
+  es: "metros"
+  tr: "metre"
+  id: "meter"
+nature: "exact"
+counted:
+  label:
+    ar: "ارتفاع أعلى أبراج الكويت"
+    en: "the height of the tallest Kuwait Tower"
+    ur: "سب سے اونچے Kuwait Tower کی اونچائی"
+    fr: "la hauteur de la plus haute tour du Koweït"
+    es: "la altura de la torre más alta de Kuwait"
+    tr: "en yüksek Kuveyt Kulesi'nin yüksekliği"
+    id: "tinggi menara Kuwait tertinggi"
+tags:
+  - "numbers-browser"
+  - "numbers-places"
+sources:
+  - "source/unesco-tl-kuwait-towers-5933"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; Gemini round-4 lead verified directly against the defined source on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+scope:
+  date:
+    edtf: "1977"
+    hijri: "1397"
+    calendar: "gregorian"
+    precision: "year"
+    status: "historical"
+    derived: true
+  places:
+    - "place/kuwait-city"
+value: 185

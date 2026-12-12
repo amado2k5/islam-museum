@@ -25,8 +25,7 @@ description:
     outputs, validate them against the figures in the source, and test how sensitive each result is to its
     measurements. The second thread is judgment: you learn to grade claims of priority, of influence and of
     decline against their evidence, and to rewrite an overstated claim so that it says what the sources support.
-    The course ends with a validated simulation and a lab report. The optional bridge unit BRG006 refreshes the
-    school mathematics the laboratories use.
+    The course ends with a checked simulation and a lab report. Module 1 includes a scored mathematics readiness diagnostic with solutions and links to BRG006; learners who already command fractions, square roots, similar triangles, circle geometry, basic trigonometry, inverse trigonometric functions, radians and sensitivity analysis may bypass the bridge after passing it.
 why:
   en: >-
     SSP410, SSP510 and SSP511 require this course and study the mathematical, astronomical and optical methods
@@ -49,7 +48,7 @@ modules:
     summary: { en: "You begin with a single problem from al-Khwarizmi, written entirely in words, and follow his steps before any theory is given. From it come the working rules of the course: keep what the source says, its modern restatement and what is known today in three separate columns; ask who a scientist was, where, when and in what language; and test any claim of a first by asking what the earliest source says. A short diagnostic points you to the bridge unit BRG006 if the mathematics needs refreshing." }
     outcomes: [SCI301.O1, SCI301.O6, SCI301.O7]
     practice_minutes: 50
-    practice: { en: "Fill the three columns for five short passages; place twenty scientists on a timeline and a map with language and patron; grade six one-sentence claims by the evidence supplied; take the mathematics diagnostic and note which bridge topics, if any, to revise." }
+    practice: { en: "Fill the three columns for five short passages; place twenty scientists on a timeline and a map with language and patron; grade six one-sentence claims by the evidence supplied; take the scored mathematics diagnostic, check its solutions, and record the exact BRG006 topics, if any, to revise." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "A problem written in words", ar: "مسألة مكتوبة بالكلمات" }, objectives: ["Follow al-Khwarizmi's solution of a square and ten roots equal to thirty-nine dirhams, step by step", "List what is unfamiliar: no symbols, no negative numbers, money as the unit", "Check his answer, a root of three, by substitution"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Reconstruction and modern science, kept apart", ar: "إعادة البناء التاريخي والعلم الحديث: الفصل بينهما" }, objectives: ["Sort statements about a method into three columns: what the source says, a modern restatement, and what is known today", "Explain why a modern formula is a translation and not what the author wrote", "Name two errors of hindsight and give an example of each"] }
@@ -178,7 +177,7 @@ modules:
     practice_minutes: 70
     practice: { en: "Cumulative retrieval of scientists, works, dates and methods; validate one supplied simulation against its source and find the planted fault in another; draft the method and validation sections of a practice report; grade five unseen claims." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 70, title: { en: "What validated means", ar: "معنى التحقق من المحاكاة" }, objectives: ["Define validation as agreement between a model and the figures or observations in its source", "Distinguish validating a model of a historical method from testing whether the method was right", "Choose test cases, including one the model should fail"] }
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "What validated means", ar: "معنى التحقق من المحاكاة" }, objectives: ["Define validation as agreement between a model and the figures or observations in its source", "Distinguish validating a model of a historical method from testing whether the method was right", "Choose test cases, including a boundary or invalid input the model must reject correctly"] }
       - { n: 2, kind: lab, minutes: 70, title: { en: "Laboratory: validating a small model", ar: "مختبر: التحقق من نموذج صغير" }, objectives: ["Set up al-Khwarizmi's rules as a model and run his three worked examples", "Confirm the roots he gives: three; three and seven; four", "Record inputs, outputs and the comparison in a table another person could check"] }
       - { n: 3, kind: workshop, minutes: 70, title: { en: "Writing the lab report", ar: "كتابة تقرير المختبر" }, objectives: ["Outline the report: source, method in the source's terms, model, parameters, validation, sensitivity, limits", "Keep the source's account and the modern restatement in separate sections", "Write a limits section that says what the simulation does not show"] }
       - { n: 4, kind: review, minutes: 70, title: { en: "Cumulative review", ar: "مراجعة شاملة" }, objectives: ["Place twenty scientists, works and institutions on a timeline without notes", "Explain three methods in their authors' terms", "Grade five unseen claims and rewrite the two weakest"] }
@@ -186,10 +185,10 @@ readings:
   - { id: r1, kind: primary, access: public-domain, cite: "Muhammad ibn Musa al-Khwarizmi (fl. c. 215/830), al-Kitab al-mukhtasar fi hisab al-jabr wa-l-muqabala. Arabic and English: The Algebra of Mohammed ben Musa, ed. and trans. Frederic Rosen (London: Oriental Translation Fund, 1831).", note: { en: "The set text of module 3. Its worked problems are read in Arabic with Rosen's translation." } }
   - { id: r2, kind: primary, access: library, cite: "Roshdi Rashed, Al-Khwarizmi: The Beginnings of Algebra (London: Saqi, 2009).", note: { en: "A modern critical edition of the Arabic with an English translation and a long historical introduction. Use it to check Rosen." } }
   - { id: r3, kind: primary, access: library, cite: "Abu al-Hasan al-Uqlidisi, Kitab al-fusul fi al-hisab al-hindi (341/952 to 953). English: The Arithmetic of al-Uqlidisi, trans. A. S. Saidan (Dordrecht: Reidel, 1978).", note: { en: "The earliest surviving Arabic arithmetic. A passage is worked in module 2." } }
-  - { id: r4, kind: primary, access: library, cite: "'Umar al-Khayyam (d. c. 526/1131), treatise on the demonstration of problems of algebra. English: The Algebra of Omar Khayyam, trans. Daoud S. Kasir (New York: Teachers College, Columbia University, 1931).", note: { en: "The source for the cubic equations of module 4." } }
+  - { id: r4, kind: primary, access: library, cite: "'Umar al-Khayyam (d. 517/1123 in one chronology; often given as c. 526/1131), treatise on the demonstration of problems of algebra. English: The Algebra of Omar Khayyam, trans. Daoud S. Kasir (New York: Teachers College, Columbia University, 1931).", note: { en: "The source for the cubic equations of module 4." } }
   - { id: r5, kind: primary, access: library, cite: "al-Biruni (d. c. 440/1048), Tahdid nihayat al-amakin li-tashih masafat al-masakin. English: The Determination of the Coordinates of Positions for the Correction of Distances between Cities, trans. Jamil Ali (Beirut: American University of Beirut, 1967).", note: { en: "Contains his account of measuring the Earth and his qibla for Ghazna. Read in modules 5 and 6." } }
   - { id: r6, kind: primary, access: library, cite: "Nasir al-Din al-Tusi (d. 672/1274), al-Tadhkira fi 'ilm al-hay'a. Arabic and English: F. J. Ragep, Nasir al-Din al-Tusi's Memoir on Astronomy, 2 vols (New York: Springer, 1993).", note: { en: "Contains the device of two circles. A passage is read in module 7." } }
-  - { id: r7, kind: primary, access: library, cite: "Ibn al-Haytham (d. c. 430/1040), Kitab al-Manazir. English: The Optics of Ibn al-Haytham, Books I to III: On Direct Vision, trans. A. I. Sabra, 2 vols (London: Warburg Institute, 1989).", note: { en: "The set text of module 8. The experiment with lamps and an aperture is read from Book I." } }
+  - { id: r7, kind: primary, access: library, cite: "Ibn al-Haytham (d. c. 430/1040), Kitab al-Manazir. English: The Optics of Ibn al-Haytham, Books I to III: On Direct Vision, trans. A. I. Sabra, 2 vols (London: Warburg Institute, 1989).", note: { en: "The set text of module 8. The experiment with lamps and an aperture is read from Book I, chapter 6." } }
   - { id: r8, kind: primary, access: public-domain, cite: "Abu Bakr al-Razi (d. c. 313/925), Kitab fi al-jadari wa-l-hasba. English: A Treatise on the Small-Pox and Measles, trans. William Alexander Greenhill (London: Sydenham Society, 1848).", note: { en: "A short clinical treatise. A passage is read in module 9." } }
   - { id: r9, kind: primary, access: library, cite: "Max Meyerhof, 'Thirty-Three Clinical Observations by Rhazes (circa 900 A.D.)', Isis 23 (1935).", note: { en: "Case notes of al-Razi with translation. Evidence for his method at the bedside, used in module 9." } }
   - { id: r10, kind: primary, access: library, cite: "Banu Musa ibn Shakir, Kitab al-hiyal. English: The Book of Ingenious Devices, trans. Donald R. Hill (Dordrecht: Reidel, 1979).", note: { en: "About a hundred devices of the third/ninth century. Two are studied in module 10." } }
@@ -240,7 +239,7 @@ terms:
   - { term: mizan al-hikma, ar: ميزان الحكمة, gloss: { en: "The balance of wisdom: al-Khazini's precision balance for weighing in air and water." } }
   - { term: reconstruction, gloss: { en: "Working a historical method again from its source, in its own terms." } }
   - { term: deterministic simulation, gloss: { en: "A model in which the same inputs always give the same outputs." } }
-  - { term: validation, gloss: { en: "Showing that a model reproduces the figures or observations of its source." } }
+  - { term: validation, gloss: { en: "Showing that a model reproduces specified figures or observations, whether from a source or from an independently computed check, within a stated tolerance." } }
   - { term: sensitivity, gloss: { en: "How much a result changes when one input changes a little." } }
   - { term: priority claim, gloss: { en: "A statement that someone was the first to do or know something." } }
 assessment:
@@ -248,17 +247,17 @@ assessment:
   authentic:
     title: { en: "A validated simulation and lab report" }
     minutes: 300
-    brief: { en: "Choose one of four documented methods: al-Biruni's measurement of the Earth from the dip of the horizon; Ibn al-Haytham's experiment with lamps and an aperture; the device of two circles of Nasir al-Din al-Tusi; or al-Khazini's weighing in air and in water. In the science laboratory, configure a deterministic simulation of the method; no programming is needed. Validate it against the figures or observations the source reports, with at least three test cases, one of which the model should fail. Test the sensitivity of the result to at least one input. Then write a lab report of 1,200 to 1,500 words with these sections: the source and its citation; the method in the source's own terms; the model in modern notation, kept apart from the source; parameters; validation; sensitivity and sources of error; one historical claim made about the method, graded as documented, probable, possible or unsupported with reasons; and limits. Attach the table of inputs and outputs so that another person can repeat the work." }
+    brief: { en: "Choose one of four documented methods: al-Biruni's measurement of the Earth from the dip of the horizon; Ibn al-Haytham's experiment with lamps and an aperture; the device of two circles of Nasir al-Din al-Tusi; or al-Khazini's weighing in air and in water. In the science laboratory, configure a deterministic simulation of the method; no programming is needed. Validate it with at least three labelled cases: an actual source case where the source supplies sufficient data, an independently computed or independently documented verification case, and a negative-domain case that the correct model should reject. Where a source supplies only one measured configuration or qualitative observations, say so and do not present invented numbers as source validation. Test the sensitivity of the result to at least one input. Then write a lab report of 1,200 to 1,500 words with these sections: the source and its citation; the method in the source's own terms; the model in modern notation, kept apart from the source; parameters; validation; sensitivity and sources of error; one historical claim made about the method, graded as documented, probable, possible or unsupported with reasons; and limits. Attach the table of inputs and outputs so that another person can repeat the work." }
     rubric:
       - { criterion: "Fidelity to the source", levels: ["The method is described from memory or from a popular account", "The source is cited but its steps are paraphrased loosely", "The method is stated in the source's own terms with a precise reference", "As before, with differences between translations or editions noted where they matter"] }
-      - { criterion: "Validation", levels: ["No comparison with the source", "One comparison, without a table", "Three test cases tabulated against the source, including one the model should fail", "As before, with every mismatch explained or honestly left open"] }
+      - { criterion: "Validation", levels: ["No comparison with the source", "One comparison, without a table", "Three test cases tabulated and labelled as source, independent verification or negative-domain cases, with expected rejection counted as a pass", "As before, with every mismatch explained or honestly left open"] }
       - { criterion: "Sensitivity and error", levels: ["No analysis of error", "Error is mentioned in general terms", "One input is varied and the effect on the result is measured and reported", "As before, with the sources of error ranked and tied to the instruments and conditions of the time"] }
       - { criterion: "Reconstruction and modern science kept apart", levels: ["Modern ideas are attributed to the historical author", "The two are separated in places but mixed in the argument", "The source's account and the modern restatement are in separate sections throughout", "As before, with a clear statement of what the author could not have known"] }
       - { criterion: "Evaluation of a historical claim", levels: ["A claim is repeated without evidence", "A grade is given without reasons", "The claim is graded with reasons drawn from the sources", "As before, and the claim is reworded so that it states exactly what the evidence supports"] }
       - { criterion: "Reproducibility", levels: ["Inputs or settings are missing", "Inputs are given but the steps cannot be followed", "Another person could repeat the work from the report and its table", "As before, with a limits section stating what the simulation does not show"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in four parts: people, works, institutions and dates; two historical procedures to carry out by hand and restate in modern notation; one supplied simulation to validate against its source, with a sensitivity question; and four claims of priority, influence or decline to grade and, where needed, rewrite. It is not timed and can be retaken with different procedures and claims." }
+    description: { en: "A cumulative assessment in four parts: people, works, institutions and dates; two historical procedures to carry out by hand and restate in modern notation; one supplied simulation to validate against a stated source or independent reference case, with a sensitivity question; and four claims of priority, influence or decline to grade and, where needed, rewrite. It is not timed and can be retaken with different procedures and claims." }
     blueprint:
       - { outcome: SCI301.O1, weight: 15, demand: evaluate }
       - { outcome: SCI301.O2, weight: 10, demand: remember }
@@ -276,9 +275,14 @@ scope_notes:
     the theory of humours is explained as history only. The qibla and timekeeping calculations are historical
     exercises and are not for use. The course does not read modern science into the Qur'an or the hadith and does
     not test scripture by science; that literature lies outside it. Alchemy and astrology appear only as context.
-    It claims no more for any scientist than the sources support. The methods in depth belong to SSP410, SSP510
+    It claims no more for any scientist than the sources support. The English lesson passages are often careful paraphrases rather than complete licensed translations. They orient the learner and identify what must be checked, but they do not by themselves replace consultation of the cited editions; library-only and purchase-only works are marked as such in the reading list. Citation labels sometimes identify a chapter or work rather than a page for every sentence, so claims that need exact collation are labelled as paraphrase or verification-limited rather than presented as quotation. Interactive simulations are specified in text with inputs, outputs and hand-calculation alternatives, so the core tasks remain inspectable without relying on inaccessible controls; the live interfaces require separate accessibility testing. The methods in depth belong to SSP410, SSP510
     and SSP511, and the routes of transmission to HIS301.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-11" }
+  revised_by: "Devin (AI)"
+  released: "2026-12-11"
+  human_review: none
+  scope: en
+  log: "reviews/SCI301/review-log.json"

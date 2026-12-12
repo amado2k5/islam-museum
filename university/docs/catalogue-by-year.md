@@ -7,7 +7,7 @@ AI draft that no qualified person has reviewed. "Lessons written" counts lesson 
 
 #### BRG001: Arabic script and pronunciation
 
-bridge · 30 hours · 32 lessons, 0 written
+bridge · 30 hours · 32 lessons, 32 written
 
 *Meet the twenty-eight Arabic letters one small family at a time, until you can say, read and write each of them.*
 
@@ -15,7 +15,7 @@ This optional unit is for anyone who has never read Arabic, or who tried once an
 
 #### BRG002: Reading and note-taking
 
-bridge · 15 hours · 16 lessons, 0 written
+bridge · 15 hours · 16 lessons, 16 written
 
 *Learn to read a study text so that it stays with you, and to keep notes you can trust later.*
 
@@ -23,7 +23,7 @@ This optional unit is for anyone who has not studied for a long time, or who was
 
 #### BRG003: Digital literacy and weighing sources
 
-bridge · 15 hours · 16 lessons, 0 written
+bridge · 15 hours · 16 lessons, 16 written
 
 *Keep your study files safe, search well, and learn to ask of anything you find online who says so and how they know.*
 
@@ -31,7 +31,7 @@ This optional unit is for anyone who is unsure with a computer or a phone as a t
 
 #### BRG004: Orientation to Islamic terms
 
-bridge · 15 hours · 16 lessons, 0 written
+bridge · 15 hours · 16 lessons, 16 written
 
 *A calm first meeting with the words, names and dates you will see on every page of the programme.*
 
@@ -39,7 +39,7 @@ This optional unit is for a learner to whom most of the vocabulary of Islam is n
 
 #### BRG005: Academic writing
 
-bridge · 25 hours · 24 lessons, 0 written
+bridge · 25 hours · 24 lessons, 24 written
 
 *From a clear sentence to a short essay with honest references, one small step at a time.*
 
@@ -47,7 +47,7 @@ This optional unit is for anyone who has never written an essay, has not written
 
 #### BRG006: Mathematical literacy for the labs
 
-bridge · 20 hours · 20 lessons, 0 written
+bridge · 20 hours · 20 lessons, 20 written
 
 *Fractions, ratios, angles and graphs, taken slowly, so that the inheritance and science labs hold no fear.*
 
@@ -61,9 +61,9 @@ This optional unit is for anyone who has not done mathematics since school, or w
 
 core · 80 hours · 48 lessons, 48 written
 
-*From the alphabet to reading fully vowelled text aloud, with the 400 words the rest of year 1 uses most.*
+*From the alphabet to reading fully vowelled text aloud, with a core vocabulary of about 400 words chosen from the terms of the other year 1 courses.*
 
-This course takes you from the alphabet to reading fully vowelled Arabic aloud, accurately and at a steady pace. It starts by consolidating the letters in families of shape and the sounds by their place in the mouth, so that the pairs a beginner confuses are told apart by ear and by tongue. You then learn how letters join, and you add the marks one layer at a time: short vowels and sukun, long vowels, tanwin and shadda, the hamza and its seats. With the marks in place you meet the definite article with the sun and moon letters, and the way words link and pause in reading. The last third of the course turns reading toward meaning: the three kinds of word, gender and number in outline, the attached pronouns and small words that recur on every line, and the root and pattern system that lets you recognise families of words. Throughout you build a core vocabulary of about 400 words taken from the terms of the other year 1 courses, and you keep a portfolio of reading and transcription. The course names no grammatical category beyond noun, verb and particle. The sentence belongs to Arabic II.
+This course takes you from the alphabet to reading fully vowelled Arabic aloud, accurately and at a steady pace. It starts by consolidating the letters in families of shape and the sounds by their place in the mouth, so that the pairs a beginner confuses are told apart by ear and by tongue. You then learn how letters join, and you add the marks one layer at a time: short vowels and sukun, long vowels, tanwin and shadda, the hamza and its seats. With the marks in place you meet the definite article with the sun and moon letters, and the way words link and pause in reading. The last third of the course turns reading toward meaning: the three kinds of word, gender and number in outline, the attached pronouns and small words that recur on every line, and the root and pattern system that lets you recognise families of words. Throughout you build a core vocabulary of about 400 entries chosen from the terms of the other year 1 courses (a few words recur in more than one set, for review), and you keep a portfolio of reading and transcription. Beyond noun, verb and particle, the grammar the course meets (gender, number, the article, the pronouns, a case ending seen in passing) is introduced for recognition in reading only. The sentence belongs to Arabic II.
 
 #### ISL101: Islamic literacy and the map of the disciplines
 
@@ -75,15 +75,15 @@ This is the first course of the programme and the one every other course leans o
 
 #### QUR101: Qur'an I: text, structure, reading and translation
 
-core · 80 hours · 48 lessons, 8 written
+core · 80 hours · 48 lessons, 48 written
 
 *How the copy of the Qur'an is built, how to find and cite any verse, and how to read a translation as a translation.*
 
-This course makes you at home in the copy of the Qur'an before you study what scholars have said about it. You begin with the difference between the Qur'an as recited speech and the mushaf as a written book. You then learn the parts of the copy in the order a reader meets them: the sura and its heading, the verse and its number, the divisions made for reading, and the script, signs and editions of the printed copy. You learn how recitation is described and what al-Nawawi wrote on the conduct of the reader. With the object in hand you turn to reading: the labels Makkan and Madinan, the habit of reading a verse with what surrounds it, and the study of translations as the work of named translators, compared side by side. The course ends with a first slow reading of the opening sura and of thirteen short suras with their meanings, and with the tools that find a verse from any kind of pointer. You do not need to read Arabic: terms are given in transliteration with the Arabic beside them, and the Arabic text of the Qur'an is shown by the site from a fixed copy.
+This course makes you at home in the copy of the Qur'an before you study what scholars have said about it. You begin with the difference between the Qur'an as recited speech and the mushaf as a written book. You then learn the parts of the copy in the order a reader meets them: the sura and its heading, the verse and its number, the divisions made for reading, and the script, signs and editions of the printed copy. You learn how recitation is described and what al-Nawawi wrote on the conduct of the reader. With the object in hand you turn to reading: the labels Makkan and Madinan, the habit of reading a verse with what surrounds it, and the study of translations as the work of named translators, compared side by side. The course ends with a first slow reading of the opening sura and of thirteen short suras with their meanings, and with the tools that find a verse from the common kinds of pointer, or narrow a vague one to a few candidates. You do not need to read Arabic: terms are given in transliteration with the Arabic beside them, and the Arabic text of the Qur'an is shown by the site from a fixed copy.
 
 #### SIR101: Seerah I: sources, Arabia and the Makkan period
 
-core · 80 hours · 48 lessons, 11 written
+core · 80 hours · 48 lessons, 48 written
 
 *The life of the Prophet to the eve of the Hijra, built from its sources, with every date and event tied to the report it rests on.*
 
@@ -91,7 +91,7 @@ This course studies the first part of the Prophetic biography and teaches you to
 
 #### SKL101: Learning, research literacy, adab and digital skills
 
-core · 80 hours · 48 lessons, 11 written
+core · 80 hours · 48 lessons, 48 written
 
 *How to study alone for five years, how to weigh and cite what you read, and how to use an AI assistant without being misled by it.*
 
@@ -99,57 +99,57 @@ This course teaches the working habits that every other course takes for granted
 
 #### THE101: Islamic beliefs I: foundations and terminology
 
-core · 80 hours · 48 lessons, 11 written
+core · 80 hours · 48 lessons, 48 written
 
-*The articles of faith and the words of theology, learned by reading the creed of al-Tahawi from its first line to its last.*
+*The articles of faith and the words of theology, learned by reading the main passages of the creed of al-Tahawi in order, with an outline of the whole text.*
 
-This course teaches what Muslims believe by reading one short classical text in full: the creed of al-Tahawi (d. 321/933), which Sunni Muslims of every theological tradition have taught for a thousand years. You begin with the words: iman, 'aqida, tawhid, and the names of the discipline that studies them. You meet the author, the plan of his text and its commentators. Then you work through the articles of faith in order, each time reading what the creed says, finding the verses and reports it rests on, and learning the terms scholars use: the oneness of God, His names and attributes, the angels and the unseen, the books and the messengers, the Last Day, and the decree. You go on to what the creed says about faith itself, its link to worship, and the restraint it demands in judging other people, and to its statements about the Companions and the community. The course closes with a first sight of the three Sunni theological traditions, a comparison of four short creeds, and a concept explanation that you write with sources. You do not need to read Arabic. Every position is attributed to the text or scholar that holds it, and none is ranked.
+This course teaches what Muslims believe by reading one short classical text: the creed of al-Tahawi (d. 321/933), which Sunni Muslims of every theological tradition have taught for a thousand years. You begin with the words: iman, 'aqida, tawhid, and the names of the discipline that studies them. You meet the author, the plan of his text and its commentators. Then you work through the articles of faith in the creed's order, each time reading its main passages, finding the verses and reports they rest on, and learning the terms scholars use: the oneness of God, His names and attributes, the angels and the unseen, the books and the messengers, the Last Day, and the decree. You go on to what the creed says about faith itself, its link to worship, and the restraint it demands in judging other people, and to its statements about the Companions and the community. An outline places every passage; a few, such as the night ascent, the covenant, the Throne and the ten promised Paradise, are named but not read closely. The course closes with a first sight of the three Sunni theological traditions, a comparison of four short creeds, and a concept explanation that you write with sources. You do not need to read Arabic. Every position is attributed to the text or scholar that holds it, and none is ranked.
 
 ### Semester 2
 
 #### ARB102: Arabic II: introductory syntax and morphology
 
-core · 80 hours · 48 lessons, 0 written · requires ARB101
+core · 80 hours · 48 lessons, 48 written · requires ARB101
 
-*The Arabic sentence, nominal and verbal, parsed word by word with the first half of the Ajurrumiyya as the guide.*
+*The Arabic sentence, nominal and verbal, parsed word by word with selected chapters of the Ajurrumiyya as the guide.*
 
-Arabic I taught you to read a vowelled line aloud. This course teaches you why each word ends as it does. Its guide is the first half of the Ajurrumiyya of Ibn Ajurrum (d. 723/1323), the short primer with which students have begun grammar for seven centuries, and you read it chapter by chapter in Arabic with a facing translation. You start with its definition of speech and the signs by which noun, verb and particle are told apart, then its account of i'rab: the change at the end of a word that shows its role. On that base you build the nominal sentence, the genitive with prepositions and the idafa, the adjective and the conjunctions, and the endings of the dual, the sound plurals and the five nouns. The second half of the course is the verb: the perfect, the verbal sentence with its doer and its object, the imperfect in the indicative, the imperative, prohibition and questions. Every module ends in parsing short sentences aloud and on paper in the traditional formula, and in translating them. You finish by parsing and translating a connected vowelled passage. The moods of the imperfect, the derived and weak verbs and the remaining chapters of the primer belong to Arabic III.
+Arabic I taught you to read a vowelled line aloud. This course teaches you why each word ends as it does. Its guide is the Ajurrumiyya of Ibn Ajurrum (d. 723/1323), a short primer that has been widely studied as a first book of grammar for centuries. You read selected chapters of it in Arabic with a facing translation, in an order chosen for teaching rather than the primer's own; the scope notes list them in the primer's order. You start with its definition of speech and the signs by which noun, verb and particle are told apart, then its account of i'rab: the change at the end of a word that shows its role. On that base you build the nominal sentence, the genitive with prepositions and the idafa, the adjective and the conjunctions, and the endings of the dual, the sound plurals and the five nouns. The second half of the course is the verb: the perfect, the verbal sentence with its doer and its object, the imperfect in the indicative, the imperative, prohibition and questions. Every module ends in parsing short sentences aloud and on paper in the traditional formula, and in translating them. You finish by parsing and translating a short connected vowelled passage. The moods of the imperfect, the derived and weak verbs and the remaining chapters of the primer belong to Arabic III.
 
 #### ETH101: Ethics, character and spiritual literature
 
-core · 80 hours · 48 lessons, 0 written · requires THE101
+core · 80 hours · 48 lessons, 48 written · requires THE101
 
-*The literature on character and the inner life, read in three of its most widely taught books, with its concepts compared across writers and a method for reasoning about fictional cases.*
+*The literature on character and the inner life, studied through three of its most widely taught books, with its concepts compared across writers and a method for reasoning about fictional cases.*
 
-Islamic learning has always held that knowledge is for the sake of character, and it produced a large literature on how character is formed. This course reads three of its most widely taught books. From the Riyad al-salihin of al-Nawawi (d. 676/1277) you read chapters of verses and hadith on sincerity, repentance, patience, truthfulness and conduct toward others. You read in full the Bidayat al-hidaya of al-Ghazali (d. 505/1111), a short manual that orders the day, guards the limbs and names the diseases of the heart. And you read selected aphorisms of the Hikam of Ibn 'Ata' Allah (d. 709/1309) with their commentators. Around these books you learn the vocabulary of the field, the map of the soul that its writers share, and the three approaches to character found in the tradition: hadith-based, Sufi and philosophical. You study the debates about Sufism with each side described fairly. In the last part you learn a method for reasoning about ethical cases, which are always fictional, and for examining your own reasoning. The course studies a literature. It does not direct anyone's spiritual life, and nobody's piety is graded.
+Many classical Muslim scholars taught that knowledge is sought for the sake of character and action, and they produced a large literature on how character is formed. This course studies three of its most widely taught books. From the Riyad al-salihin of al-Nawawi (d. 676/1277) you study chapters of verses and hadith on sincerity, repentance, patience, truthfulness and conduct toward others. You follow the whole plan of the Bidayat al-hidaya of al-Ghazali (d. 505/1111), a short manual that orders the day, guards the limbs and names the diseases of the heart, part by part. And you read selected aphorisms of the Hikam of Ibn 'Ata' Allah (d. 709/1309) with summaries of what their commentators say. The lessons give these books in summaries, paraphrases and selected reports, not in full (see the scope notes). Around these books you learn the vocabulary of the field, the map of the soul that its writers share, and the three approaches to character found in the tradition: hadith-based, Sufi and philosophical. You study the debates about Sufism with each side described fairly. In the last part you learn a method for reasoning about ethical cases, which are always fictional, and for examining your own reasoning. The course studies a literature. It does not direct anyone's spiritual life, and nobody's piety is graded.
 
 #### FIQ101: Fiqh I: worship, purification and prayer
 
-core · 80 hours · 48 lessons, 0 written · requires ISL101
+core · 80 hours · 48 lessons, 48 written · requires ISL101
 
 *Purification and prayer as the four Sunni schools describe them, read from one primer of each school, with the vocabulary and the reasons given and with every position attributed.*
 
-This is the first course in fiqh, and it begins where every book of fiqh begins: with purification and prayer. You read the chapters on them in four primers, one from each Sunni school, that students have read first for centuries: the Mukhtasar of al-Quduri (d. 428/1037) for the Hanafi school, the Risala of Ibn Abi Zayd (d. 386/996) for the Maliki, the short text of Abu Shuja' (d. after 500/1107) for the Shafi'i and the 'Umda of Ibn Qudama (d. 620/1223) for the Hanbali. You first learn to read such a book: its order, its vocabulary of legal values, and the words condition, pillar and invalidator. You then follow the chapters in turn, from water and wudu' to the times, conditions and description of the prayer, its repair, the congregation, the Friday prayer, travel and the other prayers. On each question you set the four primers side by side, say where they agree and where they differ, and report the reasons that named scholars give for a difference. Other Muslim traditions are described accurately beside them. The course describes the law. It gives no rulings, and every case you work on is plainly fictional.
+This is the first course in fiqh, and it begins where the legal chapters of the four primers read here, and many other manuals of worship, begin: with purification and prayer. You read the chapters on them in four primers, one from each Sunni school, that students have read first for centuries: the Mukhtasar of al-Quduri (d. 428/1037) for the Hanafi school, the Risala of Ibn Abi Zayd (d. 386/996) for the Maliki, the short text of Abu Shuja' (d. after 500/1107) for the Shafi'i and the 'Umda of Ibn Qudama (d. 620/1223) for the Hanbali. You first learn to read such a book: its order, its vocabulary of legal values, and the words condition, pillar and invalidator. You then follow the chapters in turn, from water and wudu' to the times, conditions and description of the prayer, its repair, the congregation, the Friday prayer, travel and the other prayers. On each question you set the four primers side by side, say where they agree and where they differ, and report the reasons that named scholars give for a difference. Other Muslim traditions are described accurately beside them. The course describes the law. It gives no rulings, and every case you work on is plainly fictional.
 
 #### HAD101: Hadith I: Sunna, collections, isnad and matn
 
-core · 80 hours · 48 lessons, 0 written · requires ISL101
+core · 80 hours · 48 lessons, 48 written · requires ISL101
 
 *What a hadith is made of, where the collections keep it and how to find it, learned by reading al-Nawawi's Forty in full.*
 
-This course teaches you to handle a hadith as scholars do: to see its two parts, to know where it is kept, to find it, to cite it, and to report how it has been judged. Its backbone is the Forty of al-Nawawi (d. 676/1277), forty-two reports that he chose as foundations of the religion, and you read all of them with their sources. You begin with the words sunna and hadith and with the argument Muslim scholars make for the authority of the Sunna. You study the chain and then the text: how a chain is built and why it was demanded, and how wording varies between narrators. You follow the reports from memory and private notebooks into the arranged books of the second and third centuries, learn how each of the great collections is organised, and learn to find a report by book, chapter and number and to explain why editions number differently. You learn how al-Nawawi cites his sources, how to report a grading in the name of the scholar who made it, and how a commentary works, with Ibn Rajab as the guide. You finish by comparing two transmitted versions of one report and documenting every step. You do not grade reports.
+This course teaches you to handle a hadith as scholars do: to see its two parts, to know where it is kept, to find it, to cite it, and to report how it has been judged. Its backbone is the Forty of al-Nawawi (d. 676/1277), forty-two reports that he chose as foundations of the religion. You meet all of them, each summarised with its Companion and source, its Arabic text in the museum's record. You begin with the words sunna and hadith and with the argument Muslim scholars make for the authority of the Sunna. You study the chain and then the text: how a chain is built and why it was demanded, and how wording varies between narrators. You follow the reports from memory and private notebooks into the arranged books of the second and third centuries, learn how each of the great collections is organised, and learn to find a report by book, chapter and number and to explain why editions number differently. You learn how al-Nawawi cites his sources, how to report a grading in the name of the scholar who made it, and how a commentary works, with Ibn Rajab as the guide. You finish by comparing two transmitted versions of one report and documenting every step. You do not grade reports.
 
 #### QUR102: Qur'an II: introductory tafsir and thematic reading
 
-core · 80 hours · 48 lessons, 0 written · requires QUR101
+core · 80 hours · 48 lessons, 48 written · requires QUR101
 
 *What a commentary is and what it draws on, learned by reading the Jalalayn on chosen passages, with a first practice of reading by context and by theme.*
 
-Qur'an I taught you to find a verse and to read a translation as a translation. This course opens the literature that explains the text. You begin with what commentary is, why a book that calls itself clear has always been explained, and what a commentator draws on: the Qur'an itself, the Sunna, the Companions and their students, the Arabic language and reasoned judgment. A first map sets the great commentaries in their places. Then you read one of them: the Tafsir al-Jalalayn of al-Mahalli (d. 864/1459) and al-Suyuti (d. 911/1505), the short commentary with which students have traditionally begun. You read it in translation, with its key terms in Arabic, on the short suras, on a narrative, and on a verse of belief and a passage of law, and you learn to say what kind of help each gloss gives. Beside it you meet the reports of the occasions of revelation and a second and third commentary for comparison. The last part teaches two disciplined ways of reading for yourself, by context and by theme, and their limits. You finish with a dossier that compares readings of one passage.
+Qur'an I taught you to find a verse and to read a translation as a translation. This course opens the literature that explains the text. You begin with what commentary is, why a book that calls itself clear has always been explained, and what a commentator draws on: the Qur'an itself, the Sunna, the Companions and their students, the Arabic language and reasoned judgment. A first map sets the great commentaries in their places. Then you read one of them: the Tafsir al-Jalalayn of al-Mahalli (d. 864/1459) and al-Suyuti (d. 911/1505), the short commentary with which students have traditionally begun. You read it in Feras Hamza's English translation, which the lessons summarise gloss by gloss with key terms in Arabic, on the short suras, on a narrative, and on a verse of belief and a passage of law, and you learn to say what kind of help each gloss gives. Beside it you meet the reports of the occasions of revelation and a second and third commentary for comparison. The last part teaches two disciplined ways of reading for yourself, by context and by theme, and their limits. You finish with a dossier that compares readings of one passage.
 
 #### SIR102: Seerah II: the Madinan period and the early community
 
-core · 80 hours · 48 lessons, 0 written · requires SIR101
+core · 80 hours · 48 lessons, 48 written · requires SIR101
 
 *The ten years from the Hijra to the death of the Prophet, read from the expedition literature, the hadith collections, the documents and the Madinan suras, with every event set in its chronology and context.*
 
@@ -161,7 +161,7 @@ Seerah I ended on the eve of the Prophet's departure from Makka. This course fol
 
 #### ARB201: Arabic III: intermediate grammar and regular and weak verbs
 
-core · 80 hours · 48 lessons, 0 written · requires ARB102
+core · 80 hours · 48 lessons, 48 written · requires ARB102
 
 *The rest of the Ajurrumiyya, the ten verb forms, the weak verbs and the root dictionary, practised until you can parse a vowelled passage and say why.*
 
@@ -169,15 +169,15 @@ You arrive able to parse a simple nominal or verbal sentence. This course finish
 
 #### FIQ201: Fiqh II: fasting, zakat and pilgrimage
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ101
+core · 80 hours · 48 lessons, 48 written · requires FIQ101
 
 *The fast, the alms and the pilgrimage as the four Sunni schools set them out in their primers, with their exceptions, and zakat worked out on fictional figures.*
 
-FIQ101 took you through purification and prayer in the four schools. This course completes the acts of worship with the same four primers open side by side: the Mukhtasar of al-Quduri for the Hanafis, the Risala of Ibn Abi Zayd for the Malikis, the Matn of Abu Shuja' for the Shafi'is and 'Umdat al-fiqh of Ibn Qudama for the Hanbalis. You study fasting first: who must fast, how the month begins, the intention, what breaks the fast and what is then owed, and the dispensations for the traveller, the sick and others. Then zakat: its conditions, the threshold and the year, the kinds of wealth, the recipients, with every calculation worked on plainly fictional figures. Then pilgrimage: the obligation, the state of ihram, the rites in order, and how each school ranks them as pillar, obligation or recommended act. For disputed points you read Ibn Rushd (d. 595/1198) on the evidence each side cites. You learn to apply a named school's rule to a fictional case, and to say where study ends and a ruling for a real person would begin.
+FIQ101 took you through purification and prayer in the four schools. This course completes the acts of worship with the same four primers, summarised in English, side by side: the Mukhtasar of al-Quduri for the Hanafis, the Risala of Ibn Abi Zayd for the Malikis, the Matn of Abu Shuja' for the Shafi'is and 'Umdat al-fiqh of Ibn Qudama for the Hanbalis. You study fasting first: who must fast, how the month begins, the intention, what breaks the fast and what is then owed, and the dispensations for the traveller, the sick and others. Then zakat: its conditions, the threshold and the year, the kinds of wealth, the recipients, with every calculation worked on plainly fictional figures. Then pilgrimage: the obligation, the state of ihram, the rites in order, and how each school ranks them as pillar, obligation or recommended act. For disputed points you read Ibn Rushd (d. 595/1198) on the evidence each side cites. You learn to apply a named school's rule to a fictional case, and to say where study ends and a ruling for a real person would begin.
 
 #### HAD201: Hadith II: terminology and the methods of transmission
 
-core · 80 hours · 48 lessons, 0 written · requires HAD101
+core · 80 hours · 48 lessons, 48 written · requires HAD101
 
 *The vocabulary hadith scholars use to classify reports, learned from the Bayquniyya and the Nukhba, and used to compare what named scholars have said about a report.*
 
@@ -185,33 +185,33 @@ In HAD101 you learned to tell a chain from a text, to find a report and to say w
 
 #### HIS201: Islamic history I: the caliphates and the histories of the regions
 
-core · 80 hours · 48 lessons, 0 written · requires SIR102
+core · 80 hours · 48 lessons, 48 written · requires SIR102
 
 *From the death of the Prophet to about the year 1000, told from the sources and with the sources compared, in the centre and in the regions.*
 
-SIR102 ended in 11/632 with a community in Madina. This course follows what came next, across four centuries and from the Atlantic to the Oxus. You start with the sources, because every later statement depends on them: the collectors of reports, the great compilers such as al-Baladhuri and al-Tabari (d. 310/923), and the papyri, coins, inscriptions and outside witnesses that can be set against them. Then you follow the caliphates in order: the first four caliphs, the conquests and the first civil war; the Umayyads of Damascus; the Abbasid revolution, Baghdad and Samarra; and the tenth century, when three caliphates stood at once. Four modules turn to the regions: Iran and Central Asia, Egypt and North Africa, al-Andalus, and the societies that formed under Muslim rule. Contested episodes are presented as Sunni, Shi'i and modern academic accounts each tell them, with attribution. Throughout you keep a timeline in both calendars and a map, and you finish by building a map of one event in which every point is tied to its evidence.
+SIR102 ended in 11/632 with a community in Madina. This course follows what came next, across four centuries and from the Atlantic to the Oxus. You start with the sources, because every later statement depends on them: the collectors of reports, the great compilers such as al-Baladhuri and al-Tabari (d. 310/923), and the papyri, coins, inscriptions and outside witnesses that can be set against them. Then you follow the caliphates in order: the first four caliphs, the conquests and the first civil war; the Umayyads of Damascus; the Abbasid revolution, Baghdad and Samarra; and the tenth century, when three caliphates stood at once. Four modules turn to the regions: Iran and Central Asia, Egypt and North Africa, al-Andalus, and the societies that formed under Muslim rule. Contested episodes are presented with the Sunni account first, then the Shi'i and modern academic accounts, each attributed. Throughout you keep your own timeline in both calendars and a map, and you finish by building a map of one event in which every point is tied to its evidence.
 
 #### LOG201: Logic I: argumentation and reasoning
 
-core · 80 hours · 48 lessons, 0 written · requires SKL101
+core · 80 hours · 48 lessons, 48 written · requires SKL101
 
 *How to find an argument, map it, test its form and weigh its evidence, with the classical primer of logic and the modern tools side by side.*
 
-Every discipline you will study from here on argues. This course teaches you to see the argument. You begin with real passages: finding the conclusion and the reasons, writing them in standard form, drawing a map that shows which reasons work together and which stand alone, and supplying what the author left unsaid. You learn what makes an inference valid, why a valid argument can still be false, and how to prove that a form of argument is invalid by building a counterexample. Then you study the logic that was taught for centuries in the Muslim schools, through the short primer of al-Abhari (d. 663/1265) called Isaghuji: how words signify, the five universals, definition, propositions, contradiction and conversion, the syllogism in its figures, conditional reasoning, and the kinds of premise from the certain to the merely persuasive. Each classical topic is paired with its modern counterpart. You finish with the fallacies and with a full analysis of an argument that you map, test and weigh yourself.
+Every discipline you will study from here on argues. This course teaches you to see the argument. You begin with real passages: finding the conclusion and the reasons, writing them in standard form, drawing a map that shows which reasons work together and which stand alone, and supplying what the author left unsaid. You learn what makes an inference valid, why a valid argument can still have a false premise and a false conclusion, and how to prove that a form of argument is invalid by building a counterexample. Then you study the logic that was taught for centuries in the Muslim schools, through the short primer of al-Abhari (d. 663/1265) called Isaghuji: how words signify, the five universals, definition, propositions, contradiction and conversion, the syllogism in its figures, conditional reasoning, and the kinds of premise from the certain to the merely persuasive. Each classical topic is paired with its modern counterpart. You finish with the fallacies and with a full analysis of an argument that you map, test and weigh yourself.
 
 #### QUR201: Qur'anic sciences I: revelation, compilation and context
 
-core · 80 hours · 48 lessons, 0 written · requires QUR102
+core · 80 hours · 48 lessons, 48 written · requires QUR102
 
 *How the Qur'an was revealed, written, collected and copied, and the categories scholars built to read it in context, studied from the reports themselves.*
 
-QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7? You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports in al-Bukhari, Ibn Abi Dawud and al-Wahidi for yourself. Throughout you keep one worksheet habit: what does the report say, who transmits it, in which book, in what words, and what did later scholars do when two reports disagree. You also meet the early manuscripts and the modern academic debate, reported fairly.
+QUR101 taught you to find your way in the written copy and QUR102 to read a commentary. This course asks the questions that stand behind both. How do the sources describe the coming of revelation? Who wrote the revelation down, who gathered it after the Prophet's death, and what exactly did the caliph 'Uthman send to the cities? How do scholars know that a sura is Makkan or Madinan, that a verse came down on a certain occasion, or that a ruling was later abrogated? What do the words clear and ambiguous mean in Qur'an 3:7? You study each question as the classical manuals set it out, chiefly al-Itqan of al-Suyuti (d. 911/1505) and al-Burhan of al-Zarkashi (d. 794/1392), and you read the key reports of al-Bukhari, Ibn Abi Dawud and al-Wahidi in translation or marked paraphrase, with the Arabic shown where the museum holds a checked text. Throughout you keep one worksheet habit: what does the report say, who transmits it, in which book, in what words, and what did later scholars do when two reports disagree. You also meet the early manuscripts and the modern academic debate, reported fairly.
 
 ### Semester 4
 
 #### ARB202: Arabic IV: applied syntax, morphology and reading
 
-core · 80 hours · 48 lessons, 0 written · requires ARB201
+core · 80 hours · 48 lessons, 48 written · requires ARB201
 
 *Taking the vowels away. The remaining grammar a reader needs, then unvowelled reports, biography and legal primers read with a dictionary and a reference grammar.*
 
@@ -219,7 +219,7 @@ Classical Arabic books are printed without most of their vowels, because the wri
 
 #### FIQ202: Fiqh III: schools, legal history and causes of disagreement
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ201
+core · 80 hours · 48 lessons, 48 written · requires FIQ201
 
 *How the four Sunni schools formed, who speaks for each and in which books, how a school ranks its own opinions, and why jurists differ, from Ibn Rushd.*
 
@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 0 written · requires HAD201
+core · 80 hours · 48 lessons, 48 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 0 written · requires HIS201
+core · 80 hours · 48 lessons, 48 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -243,7 +243,7 @@ HIS201 ended about 390/1000 with one caliphate become several states. In the fiv
 
 #### QUR202: Qur'anic sciences II: methods of tafsir and an overview of the readings
 
-core · 80 hours · 48 lessons, 0 written · requires QUR201
+core · 80 hours · 48 lessons, 48 written · requires QUR201
 
 *How commentators work and why they differ, from two classical treatises on principles, and what the canonical readings are, described with care.*
 
@@ -251,7 +251,7 @@ QUR102 let you read a commentary; this course teaches you to see how one is made
 
 #### THE201: Theology II: Sunni traditions and historical debates
 
-core · 80 hours · 48 lessons, 0 written · requires THE101, LOG201
+core · 80 hours · 48 lessons, 12 written · requires THE101, LOG201
 
 *The Athari, Ash'ari and Maturidi traditions, each from its own texts, and four debates that shaped them, with the Mu'tazila and others described accurately. No ranking.*
 
@@ -263,15 +263,15 @@ THE101 read one creed, that of al-Tahawi, and left its history aside. This cours
 
 #### ARB301: Arabic V: rhetoric, semantics and classical literature
 
-core · 80 hours · 48 lessons, 0 written · requires ARB202
+core · 80 hours · 48 lessons, 48 written · requires ARB202
 
 *The three sciences of Arabic rhetoric read from al-Qazwini's Talkhis, and how to say what a passage does without claiming more than it shows.*
 
-Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence was chosen and not another that says nearly the same thing. In this course you learn the three sciences of classical Arabic rhetoric from their standard school text, the Talkhis al-miftah of al-Qazwini, read in Arabic in selections with support. You begin with examples: two ways of saying one thing, and what changes. You then work through the science of meanings (statement and performative, emphasis, word order, omission, restriction, joining and separating, brevity and length), the science of figurative expression (simile, figurative use, metaphor, allusion) and the embellishments. Alongside, you study how words carry meaning: literal and figurative sense, polysemy, and how to use the classical dictionaries. The last third applies all of this to verse and prose: lines of the pre-Islamic and Abbasid poets, al-Jahiz, a maqama, short Prophetic sayings. Throughout you practise one discipline: every remark you make about a passage is tied to a feature of the text and to a named authority, and you say what your analysis does not establish. Verses of the Qur'an are discussed by reference only, and only through what named scholars wrote about them.
+Grammar tells you whether a sentence is correct. Rhetoric asks why this sentence was chosen and not another that says nearly the same thing. In this course you learn the three sciences of classical Arabic rhetoric from their standard school text, the Talkhis al-miftah of al-Qazwini, read in Arabic in selections with support. You begin with examples: two ways of saying one thing, and what changes. You then work through the science of meanings (statement and performative, emphasis, word order, omission, restriction, joining and separating, brevity and length), the science of figurative expression (simile, figurative use, metaphor, allusion) and the embellishments. Alongside, you study how words carry meaning: literal and figurative sense, polysemy, and how to use the classical dictionaries. The last third applies all of this to verse and prose: lines of the pre-Islamic and Abbasid poets, al-Jahiz, a maqama, short Prophetic sayings. Throughout you practise one discipline: every remark you make about a passage is tied to a feature of the text and either to a named authority or, if it is your own, marked as your observation, and you say what your analysis does not establish. Verses of the Qur'an are discussed by reference only, and only through what named scholars wrote about them.
 
 #### FIQ301: Fiqh IV: transactions, property and contracts
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ202
+core · 80 hours · 48 lessons, 48 written · requires FIQ202
 
 *Property, sale, riba, hire, partnership, security and endowment in the four schools, from their primers, with plainly fictional contracts. Study, not advice.*
 
@@ -279,7 +279,7 @@ The fiqh courses so far have dealt with worship. This one moves to the law of de
 
 #### HAD301: Hadith IV: takhrij and variant reports
 
-core · 80 hours · 48 lessons, 0 written · requires HAD202, ARB202
+core · 80 hours · 48 lessons, 48 written · requires HAD202, ARB202
 
 *Trace a report through the collections, draw its chains as a tree, set its wordings side by side, and report what named scholars said of it.*
 
@@ -287,41 +287,41 @@ Takhrij is the craft of finding where a report is recorded and with which chains
 
 #### HIS301: Intellectual history: schools, libraries and transmission
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202
+core · 80 hours · 48 lessons, 48 written · requires HIS202
 
 *How knowledge moved. Teachers and students, paper and books, translation, colleges, libraries and licences, traced from documents.*
 
-HIS201 and HIS202 told the history of states and societies. This course tells the history of knowledge inside them: who taught whom, from which books, in which buildings, paid for by whom, and how a text written in one city came to be studied in another three centuries later. You begin with the sources themselves, an entry in a biographical dictionary and a page of Ibn al-Nadim's Fihrist, read in Arabic. You then follow the story in order: teaching by audition, the coming of paper and the book trade; the translation of Greek, Syriac, Persian and Indian learning into Arabic, and what historians now say about the House of Wisdom; the classification of the sciences; the formation of the schools of law and theology as bodies that reproduce themselves; the madrasa and the endowment; libraries and their catalogues; the licence and the audition certificate; the culture of commentary; the passage of Arabic learning into Latin and Hebrew; and the arrival of print. Throughout you record each link between a person, a work, a place and an institution with its evidence and its degree of certainty. The course ends with a small knowledge graph of your own.
+HIS201 and HIS202 told the history of states and societies. This course tells the history of knowledge inside them: who taught whom, from which books, in which buildings, paid for by whom, and how a text written in one city came to be studied in another three centuries later. You begin with the sources themselves: a short entry composed for practice in Arabic in the manner of a biographical dictionary, then the real entry in Ibn Khallikan, and Ibn al-Nadim's own statement of the purpose of his Fihrist, given in English summary. You then follow the story in order: teaching by audition, the coming of paper and the book trade; the translation of Greek, Syriac, Persian and Indian learning into Arabic, and what historians now say about the House of Wisdom; the classification of the sciences; the formation of the schools of law and theology as bodies that reproduce themselves; the madrasa and the endowment; libraries and their catalogues; the licence and the audition certificate; the culture of commentary; the passage of Arabic learning into Latin and Hebrew; and the arrival of print. Throughout you record each link between a person, a work, a place and an institution with its evidence and its degree of certainty. The course ends with a small knowledge graph of your own.
 
 #### QUR301: Tafsir seminar I: selected classical texts
 
-core · 80 hours · 48 lessons, 0 written · requires QUR202, ARB202
+core · 80 hours · 48 lessons, 48 written · requires QUR202, ARB202
 
 *Close reading in Arabic of al-Tabari, Ibn Kathir, al-Qurtubi and al-Baydawi on set passages, telling each commentator's argument apart.*
 
-This is a reading seminar. Until now you have read about commentary and read the short Jalalayn. Now you read four of the great commentaries themselves, in Arabic, on set passages. You first learn how a commentary page works: lemma and comment, the formulas that introduce a report or a disagreement, and how to find a verse in a work of many volumes. Then each commentator is taken in turn, first his method from his own introduction, then a close reading. Al-Tabari is read on the opening sura and the first verse of al-Baqara; Ibn Kathir on verses of the same two suras and on Qur'an 2:67 to 2:73, where he handles Israelite reports; al-Qurtubi on the fasting verses, Qur'an 2:183 to 2:185, in his format of numbered questions; al-Baydawi on the opening sura and two short suras, where a whole discussion is compressed into a line. From these readings you build a typology of interpretive arguments, and you end by setting the four side by side on one passage. The verses are shown on the site from its fixed copy. You report what each commentator argues and how. You add no interpretation of your own.
+This is a reading seminar. Until now you have read about commentary and read the short Jalalayn. Now you read four of the great commentaries themselves, in Arabic, on set passages. You first learn how a commentary page works: lemma and comment, the formulas that introduce a report or a disagreement, and how to find a verse in a work of many volumes. Then each commentator is taken in turn, first his method from his own introduction, then a close reading. Al-Tabari is read on the opening sura and the first verse of al-Baqara; Ibn Kathir on verses of the same two suras and on Qur'an 2:67 to 2:73, where he handles Israelite reports; al-Qurtubi on the fasting verses, Qur'an 2:183 to 2:185, in his format of numbered questions; al-Baydawi on the opening sura and two short suras, where a whole discussion is compressed into a line. From these readings you build a typology of interpretive arguments, and you end by setting the four side by side on one passage. The verses are shown on the site and cited by number. The lessons outline each treatment; you read the Arabic in an edition or a free digital transcription. Background is recalled in the lessons; every task can be done alone. You report what each commentator argues and how, adding no interpretation of your own.
 
 #### USL301: Usul al-fiqh I: sources and interpretive principles
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ202, LOG201
+core · 80 hours · 48 lessons, 48 written · requires FIQ202, LOG201
 
 *How jurists justify a ruling. The legal value, the agreed and disputed sources, and the rules for reading a text, from al-Juwayni's Waraqat.*
 
-You already know rulings and the four schools. This course asks how a ruling is justified. It opens with disagreements you met in the fiqh courses and shows that behind each lies a difference of method. You then read al-Juwayni's Waraqat in Arabic, section by section, with al-Mahalli's commentary beside it, and widen each section with the Hanafi, Maliki and Hanbali manuals so that every school speaks in its own terms. The order is: the legal value and its kinds; the Qur'an and the Sunna as sources, and what kind of knowledge a report yields; the rules of language (clear and unclear, command and prohibition, general and specific, unqualified and qualified); abrogation and the handling of conflicting evidence; consensus; analogy and the search for the effective cause; and the sources the schools dispute, such as juristic preference, unattested benefit, custom and the practice of Madina. The course ends by following published arguments step by step and locating the exact step at which two schools part. You explain methods and attribute them. You derive no ruling.
+You already know rulings and the four schools. This course asks how a ruling is justified. It opens with disagreements you met in the fiqh courses and shows that behind each lies a difference of method. You then work through al-Juwayni's Waraqat section by section, with al-Mahalli's commentary beside it, and widen each section with the Hanafi, Maliki and Hanbali manuals so that every school speaks in its own terms. The order is: the legal value and its kinds; the Qur'an and the Sunna as sources, and what kind of knowledge a report yields; the rules of language (clear and unclear, command and prohibition, general and specific, unqualified and qualified); abrogation and the handling of conflicting evidence; consensus; analogy and the search for the effective cause; and the sources the schools dispute, such as juristic preference, unattested benefit, custom and the practice of Madina. The course ends by following published arguments step by step and locating the exact step at which two schools part. You explain methods and attribute them. You derive no ruling. For now the lessons give the classical texts in English summary with the key Arabic terms; a vowelled Arabic text is planned. Every exercise can be done from the lessons alone; library books are for going further.
 
 ### Semester 6
 
 #### ARB302: Arabic VI: advanced text seminar and translation
 
-core · 80 hours · 48 lessons, 0 written · requires ARB301
+core · 80 hours · 48 lessons, 48 written · requires ARB301
 
 *Sustained hard passages from law, theology, history and literature, translated with every real alternative stated.*
 
-This seminar joins two skills: reading sustained, difficult classical prose, and translating it responsibly. You begin with what translating a classical text involves and with a diagnostic passage. Two modules then train the eye on what makes Arabic sentences and words hard: long periods, the many functions of waw, pronouns with doubtful reference, ellipsis, polysemy and technical senses. The middle of the course is a tour of genres, each with set passages in Arabic: the historical report in al-Tabari; the argued prose of Ibn Khaldun and the travel narrative of Ibn Jubayr; the compressed law primer and the discursive legal argument; theological dialectic and al-Ghazali's account of his own search; aphorism and devotional prose; and the literary prose of al-Jahiz and the maqama, with the verse that prose writers quote. You translate each, compare your version with a published one, and record your alternatives. The last modules teach how to write a note of alternatives, how to criticise a translation fairly and how to annotate, and they prepare a portfolio. Passages that quote the Qur'an cite it by number and use a named published translation. You do not translate the Qur'an.
+This seminar joins two skills: reading sustained, difficult classical prose, and translating it responsibly. You begin with what translating a classical text involves and with a diagnostic passage. Two modules then train the eye on what makes Arabic sentences and words hard: long periods, the many functions of waw, pronouns with doubtful reference, ellipsis, polysemy and technical senses. The middle of the course is a tour of genres, each with a set passage, given in Arabic where the lesson reproduces it and otherwise located in a named edition for you to read: the historical report in al-Tabari; the argued prose of Ibn Khaldun and the travel narrative of Ibn Jubayr; the compressed law primer and the discursive legal argument; theological dialectic and al-Ghazali's account of his own search; aphorism and devotional prose; and the literary prose of al-Jahiz and the maqama, with the verse that prose writers quote. You translate each, compare your version with a published one, and record your alternatives. The last modules teach how to write a note of alternatives, how to criticise a translation fairly and how to annotate, and they prepare a portfolio. Passages that quote the Qur'an cite it by number and use a named published translation. You do not translate the Qur'an.
 
 #### ART301: Islamic art, architecture and material culture
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202
+core · 80 hours · 48 lessons, 48 written · requires HIS202
 
 *Buildings, scripts, patterns and objects from Cordoba to Delhi, described accurately, compared by region and traced to their patrons and makers.*
 
@@ -329,7 +329,7 @@ This course teaches you to look at the things Muslims made and built, and to say
 
 #### FIQ302: Fiqh V: family and inheritance studies
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ301, USL301
+core · 80 hours · 48 lessons, 48 written · requires FIQ301, USL301
 
 *Marriage, its ending and inheritance as legal concepts, with exact share arithmetic on invented estates. Study only, never a ruling.*
 
@@ -337,27 +337,27 @@ This course studies two neighbouring fields of the classical law as bodies of co
 
 #### SCI301: History of science and mathematics in Islamic civilization
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202
+core · 80 hours · 48 lessons, 48 written · requires HIS202
 
 *Algebra, the size of the Earth, planetary models, optics, medicine and machines, reworked from the sources and tested in simulations, with every claim graded by its evidence.*
 
-This course studies what the scientists of Islamic civilization did, by doing some of it again. It follows the main fields from the eighth to the fifteenth century: reckoning, algebra, geometry and trigonometry, the measurement of the Earth, astronomy, optics, medicine and engineering. In each you start from a documented text in translation, with its key terms in Arabic: a problem of al-Khwarizmi solved in words, al-Biruni's account of measuring the Earth from a mountain, Ibn al-Haytham's experiment with lamps and an aperture, a machine of al-Jazari. You work the method as its author did, restate it in modern notation, and keep the two apart. In the laboratories you run deterministic simulations, in which the same inputs always give the same outputs, validate them against the figures in the source, and test how sensitive each result is to its measurements. The second thread is judgment: you learn to grade claims of priority, of influence and of decline against their evidence, and to rewrite an overstated claim so that it says what the sources support. The course ends with a validated simulation and a lab report. The optional bridge unit BRG006 refreshes the school mathematics the laboratories use.
+This course studies what the scientists of Islamic civilization did, by doing some of it again. It follows the main fields from the eighth to the fifteenth century: reckoning, algebra, geometry and trigonometry, the measurement of the Earth, astronomy, optics, medicine and engineering. In each you start from a documented text in translation, with its key terms in Arabic: a problem of al-Khwarizmi solved in words, al-Biruni's account of measuring the Earth from a mountain, Ibn al-Haytham's experiment with lamps and an aperture, a machine of al-Jazari. You work the method as its author did, restate it in modern notation, and keep the two apart. In the laboratories you run deterministic simulations, in which the same inputs always give the same outputs, validate them against the figures in the source, and test how sensitive each result is to its measurements. The second thread is judgment: you learn to grade claims of priority, of influence and of decline against their evidence, and to rewrite an overstated claim so that it says what the sources support. The course ends with a checked simulation and a lab report. Module 1 includes a scored mathematics readiness diagnostic with solutions and links to BRG006; learners who already command fractions, square roots, similar triangles, circle geometry, basic trigonometry, inverse trigonometric functions, radians and sensitivity analysis may bypass the bridge after passing it.
 
 #### SOC301: Muslim societies, sociology and diaspora studies
 
-core · 80 hours · 48 lessons, 0 written · requires HIS202, SKL101
+core · 80 hours · 48 lessons, 48 written · requires HIS202, SKL101
 
 *Ibn Khaldun, the tools of sociology, and the craft of reading censuses and surveys about Muslim communities, with description kept apart from prescription.*
 
-This course studies Muslims as societies: how many, where, in what kinds of family, institution and community, and how these are changing. It does not say what Muslims ought to do; the normative disciplines of this programme do that, and the first skill taught here is to tell the two kinds of statement apart. You begin with Ibn Khaldun, reading in Arabic his account of why reports go wrong and his science of human society, and weighing how modern scholars use him. You then acquire a working toolkit: the main ideas of the sociology and anthropology of religion with their critics, and the craft of reading numbers, from a census table to a cross-national survey and a population projection, always traced to a named public source. The second half applies the toolkit to institutions, social change, migration and the Muslim communities of Europe, the Americas and the older minorities of Asia and Africa. The course ends with a comparative study of two communities made entirely from public sources, with every figure documented and no research on living persons.
+This course studies Muslims as societies: how many, where, in what kinds of family, institution and community, and how these are changing. It does not say what Muslims ought to do; the programme's fiqh, creed and ethics courses report attributed normative positions and their evidence, and the first skill taught here is to tell description from such attributed prescription. You begin with Ibn Khaldun, reading in Arabic his account of why reports go wrong and his science of human society, and weighing how modern scholars use him. You then acquire a working toolkit: the main ideas of the sociology and anthropology of religion with their critics, and the craft of reading numbers, from a census table to a cross-national survey and a population projection, always traced to a named public source. The second half applies the toolkit to institutions, social change, migration and the Muslim communities of Europe, the Americas and the older minorities of Asia and Africa. The course ends with a comparative study of two communities made entirely from public sources, with every figure documented and no research on living persons.
 
 #### USL302: Usul al-fiqh II: legal maxims, maqasid and disagreement
 
-core · 80 hours · 48 lessons, 0 written · requires USL301
+core · 80 hours · 48 lessons, 48 written · requires USL301
 
 *The five great maxims, al-Shatibi's purposes of the law, why jurists differ, and what ijtihad, taqlid and fatwa are, each studied with its limits.*
 
-USL301 studied the proofs one at a time. This course studies how jurists think across cases. It has four parts. The first is the legal maxims: starting from rulings you already know, you see how jurists gathered them under short general statements, and you study the five great maxims one by one with their sources, their sub-maxims and their exceptions, reading al-Suyuti, Ibn Nujaym and the opening articles of the Majalla in Arabic. The second is the purposes of the law: how the idea grew out of the theory of the effective cause in al-Juwayni and al-Ghazali, what al-Shatibi built in the Muwafaqat, read in Arabic in selections, and how modern writers have used and disputed it. The third is disagreement: its causes as Ibn Rushd, Ibn Taymiyya and Shah Wali Allah list them, mapped onto the chapters of USL301, and the ethics the jurists developed for living with it. The fourth is the jurist: ijtihad and its ranks, taqlid and its critics, the fatwa and the conduct of the mufti. Each tool is studied together with its limits, and every position is attributed. You write a comparative paper. You issue no ruling.
+USL301 studied the proofs one at a time. This course studies how jurists think across cases. It has four parts. The first is the legal maxims: starting from rulings you already know, you see how jurists gathered them under short general statements, and you study the five great maxims one by one with their sources, their sub-maxims and their exceptions, reading al-Suyuti, Ibn Nujaym and the opening articles of the Majalla in Arabic. The second is the purposes of the law: how the idea grew out of the theory of the effective cause in al-Juwayni and al-Ghazali, what al-Shatibi built in the Muwafaqat, read in Arabic in selections, and how modern writers have used and disputed it. The third is disagreement: its causes as Ibn Rushd, Ibn Taymiyya and Shah Wali Allah list them, mapped onto the chapters of USL301, and the ethics the jurists developed for living with it. The fourth is the jurist: ijtihad and its ranks, taqlid and its critics, the fatwa and the conduct of the mufti. Each tool is studied together with its limits, and every position is attributed. You write a comparative paper. You issue no ruling. The stated 80 hours include lesson work, practice and assessment estimates.
 
 ## Year 4
 
@@ -365,7 +365,7 @@ USL301 studied the proofs one at a time. This course studies how jurists think a
 
 #### ARB401: Arabic VII: advanced primary-source reading
 
-core · 80 hours · 48 lessons, 0 written · requires ARB302
+core · 80 hours · 48 lessons, 48 written · requires ARB302
 
 *Reading complex classical prose on your own: commentary and gloss, the technical language of the disciplines, and the page you have never seen.*
 
@@ -373,15 +373,15 @@ Six courses of Arabic have brought you to the point where you can translate a di
 
 #### CMP401: Comparative religion and interfaith literacy
 
-core · 80 hours · 48 lessons, 0 written · requires THE201
+core · 80 hours · 48 lessons, 48 written · requires THE201
 
 *Other religious traditions described as their own adherents would recognise them, and the classical Muslim writers on religions read as historical sources.*
 
-This course has two tasks and keeps them apart. The first is literacy: to describe Judaism, Christianity, Zoroastrianism, the Hindu traditions, Buddhism and others accurately, from their own scriptures and in terms their adherents would recognise. The second is historical: to read what Muslim scholars wrote about other religions, above all al-Biruni, al-Shahrastani and Ibn Hazm, as sources that show what was known, how it was learned and what purposes the writing served. You begin with al-Biruni's statement of method in his book on India, which sets the standard for the whole course. You then study each tradition through a primary text and a reliable modern introduction, with attention to its internal diversity and to the communities that lived in Muslim societies. The later modules read the Muslim comparative literature closely, distinguish description from refutation within it, and test its accounts against what the traditions say of themselves. The course ends with the modern study of religion, documents of interfaith encounter, and a comparative essay built on texts. It teaches you to describe and to compare. It does not adjudicate between religions, and it is not a course in debate.
+This course has two tasks and keeps them apart. The first is literacy: to describe Judaism, Christianity, Zoroastrianism, the Hindu traditions, Buddhism and others accurately, from their own scriptures and in terms their adherents would recognise. The second is historical: to read what Muslim scholars wrote about other religions, above all al-Biruni, al-Shahrastani and Ibn Hazm, as sources that show what was known, how it was learned and what purposes the writing served. You begin with al-Biruni's statement of method in his book on India, which sets the standard for the whole course. You then study each tradition through a primary text and a reliable modern introduction, with attention to its internal diversity and to the communities that lived in Muslim societies. The later modules read the Muslim comparative literature closely, distinguish description from refutation within it, and test its accounts against what the traditions say of themselves. The course ends with the modern study of religion, documents of interfaith encounter, and a comparative essay built on texts. It teaches you to describe and to compare. It does not adjudicate between religions, and it is not a course in debate. Where a lesson cannot give a source's original wording, it labels its text as a course summary or illustration; a check that needs an unavailable library book is recorded as not verified.
 
 #### HAD401: Advanced hadith research seminar
 
-core · 80 hours · 48 lessons, 0 written · requires HAD301, ARB301
+core · 80 hours · 48 lessons, 48 written · requires HAD301, ARB301
 
 *Editions and manuscripts of the collections, hidden defects, the great commentaries and modern scholarship on hadith, reported fairly and never graded.*
 
@@ -389,23 +389,23 @@ HAD301 taught you to trace a report through the sources and to tabulate its vari
 
 #### QUR401: Advanced Qur'anic interpretation seminar
 
-core · 80 hours · 48 lessons, 0 written · requires QUR301, ARB301
+core · 80 hours · 48 lessons, 48 written · requires QUR301, ARB301
 
 *Comparing how the great commentators handle hard passages: legal verses, theological verses and the limits of interpretation.*
 
-QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi closely. This seminar adds three commentators whose methods differ sharply, al-Zamakhshari, Fakhr al-Din al-Razi and Ibn 'Ashur, and turns from reading one commentary to comparing several on passages where the difficulty is real. You start by building the instrument of the course, a comparison table, on a single passage. You then study each of the three new commentators through his own preface and practice. The middle modules take legal verses, where grammar, variant readings and hadith feed different derivations in the schools, and theological verses, where Athari, Ash'ari, Maturidi and Mu'tazili readers part ways. A module on Qur'an 3:7 asks where interpretation stops, and one on coherence asks how commentators relate a verse to its surroundings. You meet other voices, Shi'i, Sufi and academic, in their own terms, and finish with an extended comparative analysis of a passage of your choice. No verse is typed in Arabic in this course: passages are cited by number and displayed from the site's copy.
+QUR301 taught you to read al-Tabari, Ibn Kathir, al-Baydawi and al-Qurtubi closely. This seminar adds three commentators whose methods differ sharply, al-Zamakhshari, Fakhr al-Din al-Razi and Ibn 'Ashur, and turns from reading one commentary to comparing several on passages where the difficulty is real. You start by building the instrument of the course, a comparison table, on a single passage. You then study each of the three new commentators through his own preface and practice. The middle modules take legal verses, where grammar, variant readings and hadith feed different derivations in the schools, and theological verses, where Athari, Ash'ari, Maturidi and Mu'tazili readers part ways. A module on Qur'an 3:7 asks where interpretation stops, and one on coherence asks how commentators relate a verse to its surroundings. You meet a Twelver Shi'i tradition, the allusive method practised by Sunni Sufis and the academic study of the Qur'an, in their own terms, and finish with an extended comparative analysis of a passage of your choice. No verse is typed in any language, whole or in part, and no lesson renders or closely paraphrases a verse: passages are cited by number and shown from the site's copy. Most commentary extracts are English summaries or labelled compositions; the Arabic is read in the editions or free digital copies the lessons name, and many statements about a page are reports to confirm there.
 
 #### RES401: Research methods I: historiography and qualitative evidence
 
-core · 80 hours · 48 lessons, 0 written · requires HIS301, SKL101
+core · 80 hours · 48 lessons, 48 written · requires HIS301, SKL101
 
 *How historians of Muslim societies turn sources into evidence, and how to design a study that another reader can check.*
 
-This course teaches you to work as a historian works. It starts with a case and not a definition: the founding of Baghdad as three writers tell it, and the question of what you can responsibly say happened. From there you sort the kinds of evidence a historian of Muslim societies meets (narrative, documentary, material) and learn what each can and cannot establish. You read the Arabic historians on their own craft: al-Tabari on transmitting reports, the biographical dictionaries as stores of data, Ibn Khaldun on why historians err and al-Sakhawi in defence of the discipline. You then learn source criticism step by step, read documents, find and assess editions with the standard bibliographic tools, and turn reading notes into evidence tables. The last third of the course is design: how to frame a question that sources can answer, how to argue without overclaiming, and how to write a protocol that records every decision, so that another reader can repeat your search and check your conclusions. You finish by writing a research protocol and auditing your own source list.
+This course teaches you to work as a historian works. It starts with a case and not a definition: the founding of Baghdad as three writers tell it, and the question of what you can responsibly say happened. From there you sort the kinds of evidence a historian of Muslim societies meets (narrative, documentary, material) and learn what each can and cannot establish. You read the Arabic historians on their own craft: al-Tabari on transmitting reports, the biographical dictionaries as stores of data, Ibn Khaldun on why historians err and al-Sakhawi in defence of the discipline. You then learn source criticism step by step, read documents, find and assess editions with the standard bibliographic tools, and turn reading notes into evidence tables. Several named bibliographic tools are commercial or library-based; where a learner cannot reach one, the protocol may use a freely reachable catalogue, manuscript record or edition, provided the substitution and access route are documented and checked rather than treated as the same source. The last third of the course is design: how to frame a question that sources can answer, how to argue without overclaiming, and how to write a protocol that records every decision, so that another reader can repeat your search and check your conclusions. You finish by writing a research protocol and auditing your own source list.
 
 #### THE401: Philosophy, kalam and epistemology
 
-core · 80 hours · 48 lessons, 0 written · requires THE201, LOG201
+core · 80 hours · 48 lessons, 48 written · requires THE201, LOG201
 
 *The philosophers, al-Ghazali's critique and Ibn Rushd's reply, later kalam and the theory of knowledge, with every argument reconstructed before it is weighed.*
 
@@ -417,7 +417,7 @@ Core courses:
 
 #### ECO401: Economic thought, waqf and Islamic finance studies
 
-core · 80 hours · 48 lessons, 0 written · requires FIQ301, SOC301
+core · 80 hours · 48 lessons, 48 written · requires FIQ301, SOC301
 
 *A history of economic ideas and institutions in Muslim societies, from the books on taxation to the modern Islamic bank: described from sources, compared by evidence, with no investment advice.*
 
@@ -425,15 +425,15 @@ This is a course in history and description. It asks how Muslim societies though
 
 #### EDU401: Islamic education, pedagogy and communication
 
-core · 80 hours · 48 lessons, 0 written · requires SKL101, ETH101
+core · 80 hours · 48 lessons, 48 written · requires SKL101, ETH101
 
 *How Muslims have taught and learned, what is known about how people learn, and how to design, teach and test one honest, accessible lesson grounded in its sources.*
 
-For four years you have been taught. This course turns you round to face the other way. It has a historical half and a practical half, and each tests the other. In the first you study how Muslims have taught: the manuals on the conduct of teachers from Ibn Sahnun to Ibn Jama'a, read this time from the teacher's side; the children's school, the study circle, the college and the licence to transmit; curricula from Lucknow to Mauritania; Ibn Khaldun's sharp criticism of the teaching of his day; and the changes brought by print, the modern state and the screen. In the second you learn the craft: what research shows about how people learn, how to write an outcome that can be tested, how to choose and attribute sources, how to explain a hard idea plainly, how to write a fair assessment, and how to make a lesson usable by people with different abilities, languages and connections. You also study public speaking and the answering of questions. The course ends when you teach a lesson of your own to a real listener or a recording, measure what was learned, and revise. It teaches about religion; it does not train preachers or license teachers.
+If you have come through this programme, you have so far been taught. This course turns you round to face the other way. It has a historical half and a practical half, and each tests the other. In the first you study how Muslims have taught: the manuals on the conduct of teachers from Ibn Sahnun to Ibn Jama'a, read this time from the teacher's side; the children's school, the study circle, the college and the licence to transmit; curricula from Lucknow to Mauritania; Ibn Khaldun's sharp criticism of the teaching of his day; and the changes brought by print, the modern state and the screen. In the second you learn the craft: what research shows about how people learn, how to write an outcome that can be tested, how to choose and attribute sources, how to explain a hard idea plainly, how to write a fair assessment, and how to make a lesson usable by people with different abilities, languages and connections. You also study public speaking and the answering of questions. The course ends when you teach a lesson of your own, to a willing adult listener, to a recording or, on the written route, on the page, gather what evidence you can, and revise. Every spoken task has a written route. It teaches about religion; it does not train preachers or license teachers, and awards no credit.
 
 #### ETH401: Contemporary ethical questions and professional boundaries
 
-core · 80 hours · 48 lessons, 0 written · requires ETH101, USL302
+core · 80 hours · 48 lessons, 48 written · requires ETH101, USL302
 
 *What named scholars and bodies have said on questions of medicine, environment, technology and money, and where teaching about those positions ends and advice begins.*
 
@@ -441,7 +441,7 @@ People bring their hardest questions to anyone who has studied: about a parent o
 
 #### HER401: Manuscripts, codicology and digital preservation
 
-core · 80 hours · 48 lessons, 0 written · requires ARB302, RES401
+core · 80 hours · 48 lessons, 48 written · requires ARB302, RES401
 
 *Reading a digitised Arabic manuscript as an object and as a text: describing it, transcribing it with every doubt marked, and checking what its images and metadata may be used for.*
 
@@ -449,7 +449,7 @@ Almost everything you have read in this programme reached print from handwritten
 
 #### RES402: Research methods II: quantitative and computational humanities
 
-core · 80 hours · 48 lessons, 0 written · requires RES401
+core · 80 hours · 48 lessons, 48 written · requires RES401
 
 *Building a dataset from historical sources, counting honestly, documenting bias, and leaving a notebook that someone else can rerun.*
 
@@ -459,7 +459,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP410: Advanced grammar
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 0 written · requires ARB401
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB401
 
 *The hard chapters of the Alfiyya with its commentaries, and Ibn Hisham's Mughni al-labib, for a reader who must justify every parsing.*
 
@@ -467,7 +467,7 @@ ARB401 kept the Alfiyya and Ibn 'Aqil at hand as a reference while reading prima
 
 #### CSP410: Regional historiography: how the regions of the Muslim world wrote their past
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401
+elective, specialization: History and civilization · 80 hours · 48 lessons, 48 written · requires HIS301, RES401
 
 *The historians of Iraq, Syria and Egypt, the Maghrib, Iran, the Ottoman lands, India, Africa and Southeast Asia, read as authors with methods, patrons and interests.*
 
@@ -475,7 +475,7 @@ The history courses so far have told you what happened. This course asks who tol
 
 #### DSP410: Instructional design: building lessons on evidence
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 0 written · requires SKL101, RES401
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 48 written · requires SKL101, RES401
 
 *Learn to design self-study instruction in Islamic subjects from clear outcomes, the science of memory and practice, the classical Muslim writers on teaching, and honest evaluation, claiming no benefit that has not been measured.*
 
@@ -483,7 +483,7 @@ Instructional design is the craft of arranging what a learner meets, in what ord
 
 #### ESP410: Sociology of Muslim societies: theories, debates and evidence
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 0 written · requires SOC301, RES401
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 48 written · requires SOC301, RES401
 
 *Read Ibn Khaldun closely, test the great sociological theories of religion against Muslim societies and their critics, and learn to weigh rival explanations with published studies and public data.*
 
@@ -491,7 +491,7 @@ SOC301 introduced Ibn Khaldun, the founders of modern sociology and the reading 
 
 #### FSP410: School-specific classical reading
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 0 written · requires FIQ301, USL302
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 48 written · requires FIQ301, USL302
 
 *Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic.*
 
@@ -499,7 +499,7 @@ The core fiqh courses met a first primer from each school. This course goes deep
 
 #### HSP410: Collection methods: how the hadith compilers worked
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 0 written · requires HAD202, HAD401
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 48 written · requires HAD202, HAD401
 
 *The method of each great compiler, read from his own preface, letter or chapter headings and from the scholars who studied him.*
 
@@ -507,7 +507,7 @@ HAD202 told you how each of the great collections came to be. This course asks a
 
 #### MSP410: Palaeography: reading Arabic-script hands
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires ARB302, ARB401, RES401
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 8 written · requires ARB302, ARB401, RES401
 
 *Learn to read, describe and cautiously date the hands of Arabic manuscripts, from early inscriptions and papyri to scholars' naskh, Maghribi, nasta'liq and chancery scripts, marking every doubtful reading.*
 
@@ -515,7 +515,7 @@ Palaeography is the skill of reading old handwriting and of describing it precis
 
 #### QSP410: Exegetical schools: the history and currents of Qur'an commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 0 written · requires QUR202, QUR401
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 written · requires QUR202, QUR401
 
 *A history in depth of the commentary tradition, read from the commentators' own prefaces and pages, school by school.*
 
@@ -531,7 +531,7 @@ SCI301 let you reproduce a few famous results. This course makes you a careful w
 
 #### TSP410: Classical creed texts
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 0 written · requires THE201, THE401
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 48 written · requires THE201, THE401
 
 *The short texts in which each tradition stated its creed, read in Arabic with their commentaries and compared clause by clause without ranking.*
 
@@ -545,7 +545,7 @@ Core courses:
 
 #### CAP501: Capstone I: question, proposal and pilot
 
-capstone · 80 hours · 48 lessons, 0 written · requires RES401, RES402
+capstone · 80 hours · 48 lessons, 48 written · requires RES401, RES402
 
 *Turn an interest into a question one person can answer, plan the work, test the plan on a small scale and write the proposal.*
 
@@ -553,7 +553,7 @@ The capstone is one project carried out over two courses and 160 hours. This fir
 
 #### HIS501: Global Islamic civilization: comparative synthesis
 
-core · 80 hours · 48 lessons, 0 written · requires HIS301, SOC301
+core · 80 hours · 48 lessons, 48 written · requires HIS301, SOC301
 
 *The early modern empires, Africa, Asia, Europe and the Americas, colonial rule and after, compared from sources.*
 
@@ -561,7 +561,7 @@ The earlier history courses ended in the fifteenth century. This one carries the
 
 #### RES501: Research ethics, open scholarship and reproducibility
 
-core · 80 hours · 48 lessons, 0 written · requires RES402, HER401
+core · 80 hours · 48 lessons, 48 written · requires RES402, HER401
 
 *How to make a piece of research honest, lawful to share and possible for someone else to check.*
 
@@ -569,7 +569,7 @@ You have learned to design a historical study (RES401), to build and analyse a d
 
 #### SEM501: Contemporary Islamic studies seminar
 
-core · 80 hours · 48 lessons, 0 written · requires THE401, USL302
+core · 80 hours · 48 lessons, 48 written · requires THE401, USL302
 
 *Present-day debates in Islamic studies, mapped fairly: who holds what, on what evidence, and what is still uncertain.*
 
@@ -579,7 +579,7 @@ Specialization courses (a learner takes the ones of their chosen specialization)
 
 #### ASP510: Classical rhetoric
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 0 written · requires ARB301, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB301, ASP410
 
 *Arabic rhetoric read in its sources: al-Jurjani's two books, al-Sakkaki's system, al-Qazwini's handbook and its commentaries.*
 
@@ -587,7 +587,7 @@ ARB301 taught the three sciences of rhetoric at the level of the Talkhis. This c
 
 #### ASP511: Literature and poetry
 
-elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 0 written · requires ARB401, ASP410
+elective, specialization: Arabic language and literature · 80 hours · 48 lessons, 48 written · requires ARB401, ASP410
 
 *The suspended odes, the Abbasid poets, the maqama and the prose of adab, read in Arabic with the classical commentaries.*
 
@@ -595,7 +595,7 @@ This course reads works that every educated reader of Arabic was once expected t
 
 #### CSP510: Networks and mobility: travellers, merchants, pilgrims and scholars on the move
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 48 written · requires HIS301, RES401, CSP410
 
 *How people, goods, books and ideas moved across the Muslim world, reconstructed tie by tie from travel accounts, letters, licences and biographical notices.*
 
@@ -603,7 +603,7 @@ HIS202 showed you that trade and learning tied the medieval Muslim world togethe
 
 #### CSP511: Histories of institutions and gender: endowments, courts, households and the people in the records
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 0 written · requires HIS301, RES401, CSP410
+elective, specialization: History and civilization · 80 hours · 48 lessons, 48 written · requires HIS301, RES401, CSP410
 
 *How endowments, courts, colleges, lodges and households worked, and what biographical dictionaries, deeds and court records show about the women and men who used them.*
 
@@ -611,7 +611,7 @@ This course studies the institutions through which Muslim societies organised pr
 
 #### DSP510: Corpus and graph methods: counting texts and mapping transmission
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 0 written · requires RES401, RES402
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 48 written · requires RES401, RES402
 
 *Learn to prepare Arabic texts as data, to count, compare and trace them, to model scholars and chains of transmission as graphs, and to validate every result against close reading, publishing your data and method.*
 
@@ -619,7 +619,7 @@ RES402 introduced tables, counting, text corpora, graphs and reproducible notebo
 
 #### DSP511: Assessment research: measuring learning honestly
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 0 written · requires EDU401, RES402, DSP410
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 48 written · requires EDU401, RES402, DSP410
 
 *Learn what it takes to claim that someone has learned something, from validity and reliability to item analysis, feedback research and the design of studies, and build a short test with its evidence and a plan to evaluate a unit.*
 
@@ -627,7 +627,7 @@ DSP410 ended with a design that was stated to be untested. This course teaches h
 
 #### ESP510: Ethics and pastoral studies: care and the classical literature on the soul
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 0 written · requires ETH101, ETH401, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 48 written · requires ETH101, ETH401, ESP410
 
 *Study the classical literature on the soul, its afflictions and their remedies, the forms that care has taken in Muslim societies, and the modern fields of chaplaincy and Islamic psychology, as a scholar and not as a practitioner.*
 
@@ -635,7 +635,7 @@ This is a course of study, not of training. It teaches you to read the classical
 
 #### ESP511: Economics and institutions: rules, contracts and endowments in Muslim societies
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 0 written · requires ECO401, SOC301, ESP410
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 48 written · requires ECO401, SOC301, ESP410
 
 *Study how taxes, partnerships, endowments, guilds and money actually worked, from documents and data, weigh the debate on long-run economic change, and examine modern Islamic finance and zakat as institutions.*
 
@@ -643,7 +643,7 @@ ECO401 introduced Muslim economic thought, market supervision, the endowment and
 
 #### FSP510: Comparative legal methods
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 0 written · requires USL302, FSP410
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 48 written · requires USL302, FSP410
 
 *How each school reasons from the sources, read in its own books of legal theory, and how differences of method produce differences of law.*
 
@@ -651,7 +651,7 @@ FIQ202 showed that the schools differ and USL302 listed the causes. This course 
 
 #### FSP511: Maxims and maqasid: legal maxims and the purposes of the Law
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 0 written · requires USL302, FSP410
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 48 written · requires USL302, FSP410
 
 *The books of legal maxims in each school and the theory of the Law's purposes from al-Juwayni to Ibn 'Ashur, read in Arabic and used with care.*
 
@@ -659,7 +659,7 @@ USL302 introduced the five great maxims and a first outline of al-Shatibi. This 
 
 #### HSP510: Narrator disambiguation
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 0 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 48 written · requires HAD401, HSP410
 
 *Who exactly is the person named in this chain? The classical sciences of names, and a method for answering with evidence.*
 
@@ -667,7 +667,7 @@ A chain says only "Sufyan" or "Hammad" or "a man", and two famous scholars bore 
 
 #### HSP511: Variant transmission analysis
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 0 written · requires HAD401, HSP410
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 48 written · requires HAD401, HSP410
 
 *Gather every route of a report, find where the transmitters part in chain and wording, and read what the critics made of it.*
 
@@ -691,7 +691,7 @@ An edition is an argument about what a text says, and a digital edition is the s
 
 #### QSP510: Thematic interpretation of the Qur'an
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 0 written · requires QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 written · requires QUR401, QSP410
 
 *How commentators, old and new, have read the Qur'an by word, by topic and by sura, and how to test such a reading.*
 
@@ -699,7 +699,7 @@ A verse-by-verse commentary follows the order of the written copy. Thematic inte
 
 #### QSP511: Arabic rhetoric in tafsir
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 0 written · requires ARB301, QUR401, QSP410
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 written · requires ARB301, QUR401, QSP410
 
 *How the commentators use the sciences of meanings, expression and embellishment, read in the Kashshaf, its glosses and their heirs.*
 
@@ -723,7 +723,7 @@ This course has two halves joined by one method: read the description, rebuild t
 
 #### TSP510: Kalam arguments
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 0 written · requires THE401, TSP410
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 48 written · requires THE401, TSP410
 
 *The great arguments of the theologians, reconstructed from their Arabic texts with the objections and replies of every tradition.*
 
@@ -731,7 +731,7 @@ TSP410 taught what each tradition professes. This course studies how the theolog
 
 #### TSP511: Philosophy and epistemology
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 0 written · requires THE401, LOG201, TSP410
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 48 written · requires THE401, LOG201, TSP410
 
 *What knowledge is and how it is reached, as the logicians, philosophers, theologians and their critics argued it in Arabic.*
 
@@ -743,7 +743,7 @@ Core courses:
 
 #### CAP502: Capstone II: research, writing and defence
 
-capstone · 80 hours · 48 lessons, 0 written · requires CAP501, RES501
+capstone · 80 hours · 48 lessons, 40 written · requires CAP501, RES501
 
 *Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.*
 
@@ -817,7 +817,7 @@ This is the last course of the Society, ethics and community track and it carrie
 
 #### FSP512: Contemporary published case analysis
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 0 written · requires USL302, FSP410, FSP510, FSP511
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 48 written · requires USL302, FSP410, FSP510, FSP511
 
 *Published resolutions and fatwas read as texts: how they are built, how they reason, and where two of them part. No ruling is given.*
 
@@ -825,7 +825,7 @@ This course closes the fiqh track. Its material is published documents only: the
 
 #### HSP512: Historical hadith research
 
-elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 0 written · requires HAD401, HSP410, HSP510, HSP511
+elective, specialization: Hadith and transmission · 80 hours · 48 lessons, 48 written · requires HAD401, HSP410, HSP510, HSP511
 
 *The history of hadith transmission and criticism as a research field, ending in a reproducible comparison of what named scholars have judged.*
 
@@ -841,7 +841,7 @@ This is the last course of the Manuscripts and digital heritage track and it car
 
 #### QSP512: Advanced comparative commentary
 
-elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 0 written · requires QUR401, QSP410, QSP510, QSP511
+elective, specialization: Qur'an and tafsir · 80 hours · 48 lessons, 48 written · requires QUR401, QSP410, QSP510, QSP511
 
 *Set the commentators side by side on one passage, account for every difference, and write the track's dossier.*
 
@@ -857,7 +857,7 @@ This is the last course of the Science and architecture track and it carries the
 
 #### TSP512: Modern intellectual history
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 0 written · requires HIS301, THE401, TSP410, TSP510, TSP511
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 16 written · requires HIS301, THE401, TSP410, TSP510, TSP511
 
 *Theological thought from the eighteenth century to the present, read from its texts and their editions, with every current stated in its own terms.*
 

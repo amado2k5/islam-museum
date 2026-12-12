@@ -1,0 +1,65 @@
+id: figure/hajj-external-pilgrims-2026
+class: figure
+label:
+  ar: حجاج الخارج في موسم ١٤٤٧هـ
+  en: The external pilgrims of the 1447 AH Hajj season
+  ur: ۱۴۴۷ھ حج موسم کے خارجی حاجی
+  fr: Les pèlerins externes de la saison du Hajj 1447 AH
+  es: Los peregrinos externos de la temporada del Hayy 1447 AH
+  tr: 1447 hac mevsiminde yurt dışından gelen hacılar
+  id: Jemaah luar musim haji 1447 H
+summary:
+  ar: أحصت الهيئة العامة للإحصاء ١٬٥٤٦٬٦٥٥ حاجًا وحاجة قدموا من خارج المملكة في موسم حج ١٤٤٧هـ الموافق ٢٠٢٦م اعتمادًا على سجلات وزارة الداخلية. الرقم مؤرخ بيوم النشر ٢٦ مايو ٢٠٢٦ لأنه إحصاء موسمي رسمي قابل للتحديث.
+  en: The General Authority for Statistics enumerated 1,546,655 pilgrims arriving from outside the kingdom in the 1447 AH Hajj season of 2026 from Ministry of Interior administrative records. The figure is dated to its publication day, 26 May 2026, because it is an official seasonal statistic subject to update.
+  ur: جنرل اتھارٹی برائے شماریات نے ۱۴۴۷ھ کے حج موسم، ۲۰۲۶ء، میں ۱٬۵۴۶٬۶۵۵ حاجی جو مملکت سے باہر آئے کی گنتی وزارت داخلہ کے انتظامی ریکارڈ سے کی۔ یہ عدد ۲۶ مئی ۲۰۲۶ء کی اشاعت کی تاریخ کا ہے، کیونکہ یہ سرکاری موسمی شماریات تازہ ہوسکتی ہیں۔
+  fr: L’Autorité générale des statistiques a dénombré 1 546 655 pèlerins venus de l’extérieur du royaume pendant la saison du Hajj 1447 AH de 2026 à partir des registres administratifs du ministère de l’Intérieur. Le chiffre est daté du jour de publication, le 26 mai 2026, car il s’agit d’une statistique saisonnière officielle susceptible d’être mise à jour.
+  es: La Autoridad General de Estadísticas enumeró 1.546.655 peregrinos llegados desde fuera del reino en la temporada del Hayy de 1447 AH de 2026 a partir de los registros administrativos del Ministerio del Interior. La cifra se fecha en el día de publicación, 26 de mayo de 2026, porque es una estadística estacional oficial sujeta a actualización.
+  tr: Genel İstatistik Kurumu, 2026’daki 1447 hac mevsiminde 1.546.655 yurt dışı hacısı sayısını İçişleri Bakanlığı idari kayıtlarından çıkardı. Sayı, resmi bir mevsimsel istatistik olduğu ve güncellenebileceği için yayımlandığı 26 Mayıs 2026 gününe tarihlendirilmiştir.
+  id: Otoritas Umum Statistik menghitung 1.546.655 jemaah luar pada musim haji 1447 H tahun 2026 berdasarkan catatan administratif Kementerian Dalam Negeri. Angka ini diberi tanggal publikasinya, 26 Mei 2026, karena merupakan statistik musiman resmi yang dapat diperbarui.
+unit:
+  ar: حاجًا
+  en: pilgrims
+  ur: حاجی
+  fr: pèlerins
+  es: peregrinos
+  tr: hacı
+  id: jemaah haji
+nature: enumeration
+volatile: true
+as_of: '2026-05-26'
+counted:
+  label:
+    ar: الحجاج القادمون من خارج المملكة في موسم ١٤٤٧هـ
+    en: the pilgrims arriving from outside the kingdom in the 1447 AH season
+    ur: ۱۴۴۷ھ موسم میں مملکت سے باہر آنے والے حاجی
+    fr: les pèlerins venus de l’extérieur du royaume en 1447 AH
+    es: los peregrinos llegados desde fuera del reino en 1447 AH
+    tr: 1447 mevsiminde krallık dışından gelen hacılar
+    id: jemaah yang tiba dari luar Arab Saudi pada musim 1447 H
+  about:
+  - practice/hajj
+  - place/mecca
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/gastat-hajj-statistics-2026
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch22-2026-12-10
+  source: numbers lane batch 22; GASTAT Hajj Statistics 2026 press release and English PDF checked directly on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 1546655
+scope:
+  date:
+    edtf: '2026'
+    hijri: '1447'
+    calendar: gregorian
+    precision: year
+    status: historical
+  places:
+  - place/mecca

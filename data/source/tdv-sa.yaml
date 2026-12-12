@@ -1,0 +1,49 @@
+id: source/tdv-sa
+class: source
+kind: secondary
+type: website
+label:
+  ar: الصاع — موسوعة TDV الإسلامية
+  en: SÂ‘ — TDV İslâm Ansiklopedisi
+  ur: ساع — TDV اسلامی انسائیکلوپیڈیا
+  fr: SÂ‘ — TDV İslâm Ansiklopedisi
+  es: SÂ‘ — TDV İslâm Ansiklopedisi
+  tr: SÂ‘ — TDV İslâm Ansiklopedisi
+  id: SÂ‘ — TDV İslâm Ansiklopedisi
+summary:
+  ar: مدخل موسوعي تركي عن الصاع بوصفه مكيالًا قديمًا؛ يقرر أن المتفق عليه وحده أن صاع النبي أربعة أمداد نبوية، ثم يعرض خلاف
+    المذاهب في مقداره بالأرطال.
+  en: A Turkish encyclopedia entry on the sa‘ as an old measure; it states that the only agreed point is that the Prophet’s
+    sa‘ equals four Prophetic mudds, then sets out the juristic disagreement over its capacity in ritls.
+  ur: صاع کو قدیم پیمانے کے طور پر بیان کرنے والا ترک انسائیکلوپیڈیا اندراج؛ یہ بتاتا ہے کہ متفقہ نکتہ صرف یہ ہے کہ نبوی صاع
+    چار نبوی مدوں کے برابر ہے، پھر رطل میں اس کی مقدار پر فقہی اختلاف دکھاتا ہے۔
+  fr: Article encyclopédique turc sur le sa‘ comme mesure ancienne ; il affirme que le seul point admis est que le sa‘ prophétique
+    vaut quatre mudd prophétiques, puis expose le désaccord juridique sur sa capacité en ritl.
+  es: Entrada enciclopédica turca sobre el sa‘ como medida antigua; afirma que el único punto acordado es que el sa‘ profético
+    equivale a cuatro mudd proféticos y expone después el desacuerdo jurídico sobre su capacidad en ritl.
+  tr: Sâ‘ı eski bir hacim ölçüsü olarak ele alan Türk ansiklopedisi maddesi; üzerinde uzlaşılan tek hususun Peygamber sâının
+    dört Peygamber müddüne denk geldiğini belirtir ve rıtl cinsinden kapasitesi hakkındaki fıkhî ihtilafı aktarır.
+  id: Entri ensiklopedia Turki tentang sa‘ sebagai ukuran lama; ia menyatakan bahwa satu-satunya titik sepakat adalah sa‘
+    Nabi setara empat mudd Nabi, lalu memaparkan perbedaan fikih tentang kapasitasnya dalam ritl.
+title: SÂ‘ — TDV İslâm Ansiklopedisi
+publisher: TDV İslâm Ansiklopedisi, web edition
+URL: https://islamansiklopedisi.org.tr/sa--olcek
+language: tr
+reliability_note: TDV is a scholarly Turkish encyclopedia. The TDV page itself returned an anti-bot shell to direct command-line
+  fetching on 10 December 2026, so the identical KÜRE mirror was read directly through its llms.txt export; the mirror identifies
+  the same article and author. Cite the TDV article, not the mirror.
+open_access: true
+sources:
+- source/tdv-sa
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch27-2026-12-10
+  source: numbers lane batch 27; TDV article text read through KÜRE mirror /tr/detay/sa-3/llms.txt, 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+author:
+- family: Kallek
+  given: Cengiz

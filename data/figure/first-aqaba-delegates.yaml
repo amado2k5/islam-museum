@@ -1,0 +1,70 @@
+id: figure/first-aqaba-delegates
+class: figure
+label:
+  ar: وفد بيعة العقبة الأولى
+  en: The delegation of the first pledge of Aqaba
+  ur: بیعت عقبہ اولیٰ کا وفد
+  fr: La délégation du premier serment d’al-Aqaba
+  es: La delegación del primer juramento de al-Aqaba
+  tr: Birinci Akabe biatı heyeti
+  id: Delegasi baiat Aqabah pertama
+summary:
+  ar: يذكر مقال دار الإفتاء المصرية أن وفد أهل يثرب في موسم حج عام 621م كان اثني عشر رجلًا، وأن هذه المقابلة تمت
+    فيها بيعة العقبة الأولى.
+  en: Egypt’s Dar al-Ifta article reports that the people-of-Yathrib delegation in the pilgrimage season of 621
+    CE consisted of twelve men, and that this meeting was the first pledge of Aqaba.
+  ur: دارالافتاء مصر کے مضمون کے مطابق 621ء کے موسم حج میں اہل یثرب کا وفد بارہ مردوں پر مشتمل تھا اور یہی ملاقات
+    بیعت عقبہ اولیٰ تھی۔
+  fr: L’article du Dar al-Ifta égyptien rapporte que la délégation des gens de Yathrib lors de la saison du pèlerinage
+    de 621 comptait douze hommes, et que cette rencontre fut le premier serment d’al-Aqaba.
+  es: El artículo del Dar al-Ifta egipcio informa que la delegación de la gente de Yathrib en la temporada de peregrinación
+    de 621 constaba de doce hombres, y que ese encuentro fue el primer juramento de al-Aqaba.
+  tr: Mısır Darü’l-İfta makalesi, 621 hac mevsiminde Yesrib halkı heyetinin on iki erkekten oluştuğunu ve bu buluşmanın
+    birinci Akabe biatı olduğunu bildirir.
+  id: Artikel Dar al-Ifta Mesir menyebut delegasi penduduk Yatsrib pada musim haji 621 terdiri dari dua belas laki-laki,
+    dan pertemuan itu adalah baiat Aqabah pertama.
+unit:
+  ar: رجل
+  en: men
+  ur: مرد
+  fr: hommes
+  es: hombres
+  tr: erkek
+  id: laki-laki
+nature: enumeration
+counted:
+  label:
+    ar: رجال وفد أهل يثرب في بيعة العقبة الأولى
+    en: the men of the people-of-Yathrib delegation at the first pledge of Aqaba
+    ur: بیعت عقبہ اولیٰ میں اہل یثرب کے وفد کے مرد
+    fr: les hommes de la délégation des gens de Yathrib au premier serment d’al-Aqaba
+    es: los hombres de la delegación de la gente de Yathrib en el primer juramento de al-Aqaba
+    tr: birinci Akabe biatında Yesrib halkı heyetinin erkekleri
+    id: laki-laki delegasi penduduk Yatsrib pada baiat Aqabah pertama
+  about:
+  - event/first-pledge-of-aqaba
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/dar-alifta-first-pledge-aqaba
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch20-2026-12-10
+  source: numbers lane batch 20; seerah leads verified directly against the defined Dar al-Ifta, Islamweb and Raheeq
+    records on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 12
+scope:
+  date:
+    edtf: 0621-07~
+    calendar: julian
+    precision: month
+    status: tradition
+  places:
+  - place/al-aqaba-mina
+  - place/medina

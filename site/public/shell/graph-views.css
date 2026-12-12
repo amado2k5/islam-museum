@@ -117,3 +117,19 @@
   .gv-field input[type="text"], .gv-field input[type="search"] { width: min(100%, 78vw); }
 }
 @media (prefers-reduced-motion: reduce) { .gv * { transition: none !important; animation: none !important; } }
+
+/* "How to use this view": worked examples with a screenshot each. Static, read without JavaScript. */
+.gv-guide { margin-block: 28px 8px; }
+.gv-examples { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 22px; }
+.gv-ex { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 14px 16px; }
+.gv-ex h3 { font-family: var(--serif); font-size: 1.15rem; margin: 0 0 12px; }
+.gv-ex-n { display: block; font-family: inherit; font-size: .82rem; color: var(--muted); }
+.gv-ex-body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.gv-ex-shot { display: block; inline-size: 100%; block-size: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+.gv-ex-text h4 { font-size: .9rem; margin: 0 0 4px; color: var(--muted); }
+.gv-ex-text h4 + * { margin-block-start: 0; }
+.gv-ex-text p, .gv-steps { margin: 0 0 12px; line-height: 1.6; }
+.gv-steps { padding-inline-start: 1.4em; }
+.gv-steps li + li { margin-block-start: 4px; }
+.gv-ex-open { display: inline-block; }
+@media (max-width: 760px) { .gv-ex-body { grid-template-columns: minmax(0, 1fr); } }

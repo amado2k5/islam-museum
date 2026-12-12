@@ -1,0 +1,64 @@
+id: figure/adudi-bimaristan-market-shops
+class: figure
+label:
+  ar: دكاكين سوق باب العضدي
+  en: The shops of the ‘Adudi gate market
+  ur: عدودی کے دروازے کے بازار کی دکانیں
+  fr: Les boutiques du marché de la porte de l’‘Adudi
+  es: Las tiendas del mercado de la puerta del ‘Adudi
+  tr: Adudi kapı çarşısının dükkânları
+  id: Toko pasar gerbang Adudi
+summary:
+  ar: مائة دكان كانت في السوق الذي على باب البيمارستان العضدي وقد دثرت، فأعادها عميد الملك في إصلاح سنة 449هـ عند العيني كما ينقل أحمد عيسى. الرقم يصف سوق الموقع المستعاد لا كل تجارة بغداد.
+  en: One hundred shops stood in the market at the gate of the ‘Adudi Bimaristan; they had fallen into ruin before ‘Amid al-Mulk restored them in the AH 449 rehabilitation reported by al-‘Ayni through Ahmad Isa. The number describes the hospital’s restored gate market, not the commerce of Baghdad as a whole.
+  ur: عدودی بیمارستان کے دروازے کے بازار میں سو دکانیں تھیں جو خستہ ہو چکی تھیں، پھر عمید الملک نے 449ھ کی مرمت میں انہیں بحال کیا، عینی سے احمد عیسیٰ کی روایت میں۔ یہ عدد ہسپتال کے بحال شدہ دروازہ بازار کا ہے، پورے بغداد کی تجارت کا نہیں۔
+  fr: Cent boutiques se trouvaient dans le marché à la porte du bimaristan ‘Adudi ; tombées en ruine, elles furent restaurées par ‘Amid al-Mulk lors de la réhabilitation de 449 H rapportée par al-‘Ayni chez Ahmad Isa. Le nombre décrit le marché de la porte de l’hôpital, non tout le commerce de Bagdad.
+  es: Cien tiendas había en el mercado junto a la puerta del Bimaristan ‘Adudi; estaban arruinadas y ‘Amid al-Mulk las restauró en la rehabilitación de 449 H que al-‘Ayni transmite en Ahmad Isa. El número describe el mercado de la puerta del hospital, no todo el comercio de Bagdad.
+  tr: Adudi Bimaristanının kapısındaki çarşıda yüz dükkân vardı; harap olmuşlardı ve Ayni’den Ahmed İsa’nın aktardığı H.449 ihyasında Amidülmülk onları yeniden kurdu. Sayı hastanenin kapı çarşısını anlatır, bütün Bağdat ticaretini değil.
+  id: Seratus toko berada di pasar depan gerbang Bimaristan Adudi; toko-toko itu telah rusak lalu dipulihkan Amid al-Mulk dalam pemugaran 449 H yang dilaporkan al-‘Ayni melalui Ahmad Isa. Angka itu menggambarkan pasar gerbang rumah sakit, bukan seluruh perdagangan Baghdad.
+unit:
+  ar: دكاكين
+  en: shops
+  ur: دکانیں
+  fr: boutiques
+  es: tiendas
+  tr: dükkân
+  id: toko
+nature: exact
+counted:
+  label:
+    ar: دكاكين السوق المستعاد على باب البيمارستان
+    en: the shops of the restored market at the bimaristan’s gate
+    ur: بیمارستان کے دروازے پر بحال بازار کی دکانیں
+    fr: les boutiques du marché restauré à la porte du bimaristan
+    es: las tiendas del mercado restaurado ante la puerta del bimaristan
+    tr: bimaristan kapısındaki ihyâ edilmiş çarşının dükkânları
+    id: toko pasar yang dipulihkan di gerbang bimaristan
+  about:
+  - building/bimaristan-adudi
+  - place/baghdad
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/ahmad-isa-tarikh-al-bimaristanat-1939
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch28-2026-12-10
+  source: numbers lane batch 28; direct source verification 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '1057~'
+    hijri: '0449'
+    calendar: julian
+    precision: year
+    status: historical
+    derived: true
+  places:
+  - place/baghdad
+value: 100

@@ -1,0 +1,51 @@
+id: source/tdv-mud
+class: source
+kind: secondary
+type: website
+label:
+  ar: المد — موسوعة TDV الإسلامية
+  en: MÜD — TDV İslâm Ansiklopedisi
+  ur: مد — TDV اسلامی انسائیکلوپیڈیا
+  fr: MÜD — TDV İslâm Ansiklopedisi
+  es: MÜD — TDV İslâm Ansiklopedisi
+  tr: MÜD — TDV İslâm Ansiklopedisi
+  id: MÜD — TDV İslâm Ansiklopedisi
+summary:
+  ar: مدخل موسوعي تركي عن المد بوصفه مكيالًا قديمًا؛ يقرر أن المتفق عليه وحده أن المد ربع صاع، ويعرض قول الحنفية إنه رطلان
+    بغداديان وقول المذاهب الثلاثة الأخرى إنه رطل وثلث.
+  en: A Turkish encyclopedia entry on the mudd as an old measure; it states that the only agreed point is that the mudd is
+    a quarter of a sa‘, and gives the Hanafi two-Baghdadi-ritl view beside the other three schools’ one-and-a-third-ritl view.
+  ur: مد کو قدیم پیمانے کے طور پر بیان کرنے والا ترک انسائیکلوپیڈیا اندراج؛ یہ بتاتا ہے کہ متفقہ نکتہ صرف یہ ہے کہ مد صاع
+    کا چوتھائی ہے، اور حنفی دو بغدادی رطل کے موقف کے ساتھ دیگر تین مذاہب کے یکہ و یک تہائی رطل کے موقف کو دیتا ہے۔
+  fr: Article encyclopédique turc sur le mudd comme mesure ancienne ; il affirme que le seul point admis est que le mudd vaut
+    un quart de sa‘, et donne le avis hanafite de deux ritl bagdadiens à côté du avis d’un ritl et un tiers des trois autres
+    écoles.
+  es: Entrada enciclopédica turca sobre el mudd como medida antigua; afirma que el único punto acordado es que el mudd es
+    un cuarto de sa‘, y da la opinión hanafí de dos ritl bagdadíes junto a la de un ritl y un tercio de las otras tres escuelas.
+  tr: Müddü eski bir hacim ölçüsü olarak ele alan Türk ansiklopedisi maddesi; üzerinde uzlaşılan tek hususun müddün çeyrek
+    sâ olduğunu belirtir ve Hanefîlerin iki Bağdat rıtlı görüşüyle diğer üç mezhebin bir buçuk rıtl görüşünü aktarır.
+  id: Entri ensiklopedia Turki tentang mudd sebagai ukuran lama; ia menyatakan bahwa satu-satunya titik sepakat adalah mudd
+    sama dengan seperempat sa‘, serta memberikan pandangan Hanafi dua ritl Baghdad di samping pandangan tiga mazhab lain satu
+    sepertiga ritl.
+title: MÜD — TDV İslâm Ansiklopedisi
+publisher: TDV İslâm Ansiklopedisi, web edition
+URL: https://islamansiklopedisi.org.tr/mud
+language: tr
+reliability_note: TDV is a scholarly Turkish encyclopedia. The TDV page itself returned an anti-bot shell to direct command-line
+  fetching on 10 December 2026, so the identical KÜRE mirror was read directly through its llms.txt export; the mirror identifies
+  the same article and author. Cite the TDV article, not the mirror.
+open_access: true
+sources:
+- source/tdv-mud
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch27-2026-12-10
+  source: numbers lane batch 27; TDV article text read through KÜRE mirror /tr/detay/mud/llms.txt, 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+author:
+- family: Kallek
+  given: Cengiz

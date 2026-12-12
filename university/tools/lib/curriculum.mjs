@@ -36,11 +36,12 @@ export function loadCurriculum({ withLessons = true } = {}) {
     let spec = null;
     if (fs.existsSync(file)) { try { spec = readYaml(file); } catch { spec = null; } }
     const c = { ...u, spec, hasSpec: !!spec, hours: spec?.hours ?? u.hours ?? 80 };
+    c.trLangs = spec ? applySpecTr(spec, u.code) : [];
     if (spec) {
       c.title = spec.title; c.short = spec.short; c.domain = spec.domain;
       if (u.kind === "elective") c.requires = spec.requires || [];
       c.lessons = [];
-      for (const m of spec.modules || []) for (const l of m.lessons || []) c.lessons.push({ id: `${pad2(m.n)}-${pad2(l.n)}`, module: m.n, n: l.n, title: l.title, kind: l.kind, minutes: l.minutes, objectives: l.objectives || [], written: false });
+      for (const m of spec.modules || []) for (const l of m.lessons || []) c.lessons.push({ id: `${pad2(m.n)}-${pad2(l.n)}`, module: m.n, n: l.n, title: l.title, kind: l.kind, minutes: l.minutes, objectives: l.objectives || [], objectivesTr: l.objectives_tr || {}, written: false });
     } else {
       c.title = { en: u.bridgeTitle?.en || u.code, ar: u.bridgeTitle?.ar || u.code }; c.short = { en: "", ar: "" }; c.lessons = [];
     }
@@ -58,6 +59,9 @@ export function loadCurriculum({ withLessons = true } = {}) {
         const res = checkLesson(parsed, c.spec, f.name);
         l.file = f.file; l.parsed = parsed; l.problems = res.errors; l.stats = res.stats;
         l.written = res.errors.length === 0;
+        // A translation of the lesson sits beside it as <id>.<lang>.md; the page in that language shows it instead of the English.
+        l.tr = {};
+        for (const tl of ["ar", "ur", "fr", "es", "tr", "id"]) { const tf = f.file.replace(/\.en\.md$/, `.${tl}.md`); if (fs.existsSync(tf)) l.tr[tl] = parseLesson(fs.readFileSync(tf, "utf8")); }
       }
     }
   }
@@ -95,4 +99,48 @@ export function coverage(cur) {
   }
   const sum = (f) => rows.reduce((s, r) => s + f(r), 0);
   return { rows, courses: rows.length, specified: sum((r) => (r.hasSpec ? 1 : 0)), lessons: sum((r) => r.lessons), written: sum((r) => r.written), failing: sum((r) => r.failing), words: sum((r) => r.words) };
+}
+
+/**
+ * The long texts of a course in another language (curriculum/courses/<CODE>/i18n/<lang>.yaml, written by
+ * tools/translate-word.mjs) laid over its specification. A language already in course.yaml is never overwritten.
+ * Returns the languages that have a file.
+ */
+export function applySpecTr(spec, code) {
+  const langs = [];
+  const dir = path.join(CUR, "courses", code, "i18n");
+  if (!fs.existsSync(dir)) return langs;
+  for (const f of fs.readdirSync(dir)) {
+    const m = /^([a-z]{2})\.yaml$/.exec(f); if (!m) continue;
+    const lang = m[1];
+    let map; try { map = readYaml(path.join(dir, f)) || {}; } catch { continue; }
+    langs.push(lang);
+    const put = (o, v) => { if (o && typeof o === "object" && typeof v === "string" && !o[lang]) o[lang] = v; };
+    for (const [k, v] of Object.entries(map)) {
+      const p = k.split(".");
+      if (["description", "why", "scope_notes", "title", "short"].includes(k)) put(spec[k], v);
+      else if (p[0] === "lesson" && p[2] === "title") {
+        const [mn, ln] = p[1].split("-").map(Number);
+        put((spec.modules || []).find((x) => x.n === mn)?.lessons?.find((x) => x.n === ln)?.title, v);
+      }
+      else if (p[0] === "outcome") put((spec.outcomes || []).find((x) => x.id === p.slice(1).join("."))?.text, v);
+      else if (p[0] === "module") put((spec.modules || []).find((x) => String(x.n) === p[1])?.[p[2]], v);
+      else if (p[0] === "lesson" && p[2] === "objective") {
+        const [mn, ln] = p[1].split("-").map(Number);
+        const l = (spec.modules || []).find((x) => x.n === mn)?.lessons?.find((x) => x.n === ln);
+        if (l) { l.objectives_tr ??= {}; (l.objectives_tr[lang] ??= [...(l.objectives || [])])[Number(p[3])] = v; }
+      } else if (p[0] === "reading") put((spec.readings || []).find((x) => x.id === p[1])?.note, v);
+      else if (p[0] === "term") put((spec.terms || []).find((x) => String(x.term) === p.slice(1, -1).join("."))?.gloss, v);
+      else if (k === "assessment.formative") put(spec.assessment?.formative, v);
+      else if (k === "assessment.authentic.title") put(spec.assessment?.authentic?.title, v);
+      else if (k === "assessment.authentic.brief") put(spec.assessment?.authentic?.brief, v);
+      else if (k === "assessment.final.description") put(spec.assessment?.final?.description, v);
+      else if (p[0] === "rubric") {
+        const r = spec.assessment?.authentic?.rubric?.[Number(p[1])]; if (!r) continue;
+        r.tr ??= {}; r.tr[lang] ??= { levels: [...(r.levels || [])] };
+        if (p[2] === "criterion") r.tr[lang].criterion = v; else r.tr[lang].levels[Number(p[3])] = v;
+      }
+    }
+  }
+  return langs;
 }

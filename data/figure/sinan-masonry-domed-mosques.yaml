@@ -1,0 +1,53 @@
+id: "figure/sinan-masonry-domed-mosques"
+class: "figure"
+label:
+  ar: "مساجد سنان الحجرية المقببة"
+  en: "Sinan's masonry domed mosques"
+  ur: "سنان کی پتھر کی گنبد والی مسجدیں"
+  fr: "Les mosquées à coupole en maçonnerie de Sinan"
+  es: "Las mezquitas abovedadas de mampostería de Sinan"
+  tr: "Sinan'ın kagir kubbeli camileri"
+  id: "Masjid kubah batu Sinan"
+summary:
+  ar: "تحدد دراسة تصنيفية نُشرت سنة 2025م ما عدده 48 مسجدًا حجريًا مقببًا منسوبًا إلى معمار سنان، بعد فرز 107 مساجد وردت في ثلاثة نصوص عثمانية؛ فالعدد عدّ الدراسة ونسبتها لا حكم مستقل للمتحف."
+  en: "A classification study published in 2025 identifies 48 masonry domed mosques attributed to Mimar Sinan after sorting 107 mosque entries in three Ottoman treatises; the count and attribution are the study's, not an independent museum verdict."
+  ur: "2025ء میں شائع ہونے والی درجہ بندی تحقیق تین عثمانی تذکروں کے 107 مساجد اندراجات چھان کر معمار سنان سے منسوب 48 پتھر کی گنبد والی مسجدیں بتاتی ہے؛ شمار اور نسبت تحقیق کی ہے، متحف کا آزاد فیصلہ نہیں۔"
+  fr: "Une étude de classification publiée en 2025 identifie 48 mosquées à coupole en maçonnerie attribuées à Mimar Sinan après avoir trié 107 mentions de mosquées dans trois traités ottomans ; le décompte et l'attribution sont ceux de l'étude, non un verdict indépendant du musée."
+  es: "Un estudio de clasificación publicado en 2025 identifica 48 mezquitas abovedadas de mampostería atribuidas a Mimar Sinan tras ordenar 107 entradas de mezquitas en tres tratados otomanos; el recuento y la atribución son del estudio, no un veredicto independiente del museo."
+  tr: "2025'te yayımlanan bir sınıflandırma çalışması, üç Osmanlı tezkiresindeki 107 cami kaydını eledikten sonra Mimar Sinan'a atfedilen 48 kagir kubbeli cami belirler; sayım ve atıf çalışmanındır, müzenin bağımsız hükmü değildir."
+  id: "Sebuah kajian klasifikasi yang terbit pada 2025 mengidentifikasi 48 masjid kubah batu yang diatribusikan kepada Mimar Sinan setelah menyaring 107 entri masjid dalam tiga risalah Ottoman; hitungan dan atribusi itu milik kajian, bukan putusan independen museum."
+unit:
+  ar: "مسجد"
+  en: "mosques"
+  ur: "مسجدیں"
+  fr: "mosquées"
+  es: "mezquitas"
+  tr: "cami"
+  id: "masjid"
+nature: "enumeration"
+counted:
+  label:
+    ar: "مساجد سنان الحجرية المقببة في الدراسة"
+    en: "the masonry domed mosques in the study"
+    ur: "تحقیق میں پتھر کی گنبد والی مسجدیں"
+    fr: "les mosquées à coupole en maçonnerie dans l'étude"
+    es: "las mezquitas abovedadas de mampostería en el estudio"
+    tr: "çalışmadaki kagir kubbeli camiler"
+    id: "masjid kubah batu dalam kajian"
+  about:
+    - "person/mimar-sinan"
+tags:
+  - "numbers-browser"
+  - "numbers-civilization"
+sources:
+  - "source/karakus-caliskan-sinan-mosques-2025"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; Gemini round-4 lead verified directly against the defined source on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+value: 48

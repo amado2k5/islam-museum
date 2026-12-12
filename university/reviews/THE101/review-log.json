@@ -1,0 +1,1421 @@
+{
+ "course": "THE101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 402,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T17:28:37Z",
+  "chat_ended": "2026-12-10T17:48:44Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (91 findings): ChatGPT reported extracting all 402 pages and identifying all 48 lessons, with the specification and modules 1-2 in detail and modules 3-12 in a targeted, less comprehensive review. Round 2 (62 findings, ids THE101-R2-*): a further pass over all 40 lessons of modules 3-12 at our request; ChatGPT said complete line-by-line verification remained unfinished. Model not shown in the interface.",
+  "review_file": "reviews/THE101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/THE101/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 23,
+   "medium": 123,
+   "low": 7
+  },
+  "total": 153,
+  "by_decision": {
+   "fixed": 153,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "THE101-001",
+   "severity": "high",
+   "location": "course.yaml short, description, r1 note, module 12 summary",
+   "summary": "The spec promises a reading of al-Tahawi's creed in full, but the lessons read its main passages and only name some clauses (ascent, covenant, Throne and Footstool, the ten).",
+   "decision": "fixed",
+   "reason": "Took the second option the finding offers: short, description, r1 note and the module 12 summary now say the course reads the main passages in order with an outline of the whole (lesson 2.3), and the description names the clauses that are only placed in the outline. Not done: a complete matn with facing translation and a clause-to-lesson map, which would need new lesson content.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-002",
+   "severity": "high",
+   "location": "course.yaml readings r1, r5, r6",
+   "summary": "The central matn and its commentaries are cited by topic and 'common editions' with no pinned edition or stable locator.",
+   "decision": "fixed",
+   "reason": "r1 now names its reference edition (Dar Ibn Hazm, Beirut, 1995, statements numbered 1 to 134, museum record source/aqida-tahawiyya) and says how statements are located (passage and opening words; a number refers to that edition). r5 names the museum's reference copy (Dar al-Hadith, Cairo, 2000). Partial: lesson citations still read 'wording as in common editions' with no page or number, and r6 has no museum edition record to pin; listed as lesson-side work.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-003",
+   "severity": "medium",
+   "location": "course.yaml assessment.formative, assessment.final",
+   "summary": "Module mixed practice sets and the final assessment are promised but do not exist as separate items.",
+   "decision": "fixed",
+   "reason": "Formative now says the module practice sets are planned and not yet offered, so the lesson exercises carry each module's practice, and that a repeat shows the same items in a new order (replacing the false 'later attempts draw different items'). Final now says no item bank exists yet and the site does not yet offer the final as a test. Hours and minutes unchanged. Supplying the sets and bank is out of scope.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-004",
+   "severity": "medium",
+   "location": "course.yaml assessment.authentic.brief, readings r5, r6",
+   "summary": "Required source work seems to depend on library or purchase works a free learner cannot reach.",
+   "decision": "fixed",
+   "reason": "The authentic brief now says everything the task needs is in the lessons (creed passages, verse and report references, the commentators' explanations as reported) and that works marked library or purchase are optional; r5 and r6 notes say the lessons report the commentators' explanations so no copy is needed. Rejected in part: free Arabic-English primary extracts for every task, annotated model answers and a self-check rubric are new content or an assessment bank.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-005",
+   "severity": "medium",
+   "location": "course.yaml terms (ghayb), module 5 summary",
+   "summary": "Ghayb was glossed as 'known only through revelation', conflating it with sam'iyyat and contradicting lesson 5.1's relative and absolute unseen.",
+   "decision": "fixed",
+   "reason": "The ghayb gloss now defines it as what is hidden from the senses, gives the absolute and relative unseen as lesson 5.1 does, and names sam'iyyat as the unseen matters known only through revelation; the module 5 summary no longer equates ghayb with what is known only by report. No new term added, to keep the forty terms the review lesson counts.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-006",
+   "severity": "medium",
+   "location": "course.yaml terms (ahl al-qibla, nifaq)",
+   "summary": "The ahl al-qibla gloss drops al-Tahawi's condition, and the nifaq gloss covers only hypocrisy in belief.",
+   "decision": "fixed",
+   "reason": "Ahl al-qibla now states al-Tahawi's condition (acknowledging what the Prophet brought and affirming all he said) and that the name describes the community, not a verdict on a person. Nifaq is labelled hypocrisy in belief, with hypocrisy in conduct distinguished and the majority Sunni view that it does not by itself put a person outside Islam; hadith numbers were not added to the gloss.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-007",
+   "severity": "medium",
+   "location": "course.yaml outcomes O3, O4, assessment.authentic.brief",
+   "summary": "Arabic terms are not consistently given, and the citation standard for hadith (collection name only) cannot locate a report.",
+   "decision": "fixed",
+   "reason": "O4 and the authentic brief now ask for the report's number, with the numbering it follows, where the lesson gives one, beside the collection; the spec's term list already gives Arabic, transliteration and gloss for all forty terms. Lesson vocabulary tables that use transliteration only are lesson-side work. Rejected in part: keyboard accessibility of exercises is a platform matter the text cannot settle.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-008",
+   "severity": "medium",
+   "location": "01-01 Learn: A stranger asks three questions; The six articles",
+   "summary": "Muslim no. 8 numbering convention unclear; repeated verb for the decree explained by the Basra dispute without evidence.",
+   "decision": "fixed",
+   "reason": "Now says the report opens the Book of Faith after Muslim's introduction and is no. 8 in 'Abd al-Baqi's running numbering; says Ibn 'Umar narrated it in answer to a question about qadar, and that the report gives no reason for the repeated verb and the course does not guess one.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-009",
+   "severity": "medium",
+   "location": "01-01 Learn: The word before the doctrine; Definition; q6; Summary; card",
+   "summary": "Lexical gloss tasdiq merged with Ibn Taymiyya's trust argument as if both were the dictionaries' definition.",
+   "decision": "fixed",
+   "reason": "Definition now gives only the dictionaries' gloss tasdiq; Ibn Taymiyya's added sense of trust is attributed to him as his argument; 12:17 is 'often cited to illustrate' the gloss, not a proof; q6 rubric accepts the tasdiq gloss alone; model answer, Summary and root card adjusted.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-010",
+   "severity": "low",
+   "location": "01-01 Worked example step 3",
+   "summary": "Unsupported prediction that books and decree are what a writer from memory drops; Bukhari variant used as evidence of memory error.",
+   "decision": "fixed",
+   "reason": "Prediction deleted; the step now says Bukhari's shorter wording is a different transmitted version, not a memory error, and says nothing about how the leaflet went wrong.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-011",
+   "severity": "medium",
+   "location": "01-01 Read the source (Bukhari 50); Two lists and one religion",
+   "summary": "Identity of event asserted too strongly; Arabic not shown in PDF; implication that outward acts are without belief.",
+   "decision": "fixed",
+   "reason": "Now calls them two transmitted versions of the Jibril report; adds that listing the five as acts says nothing about belief accompanying them. Not done: the Arabic is already shown on site from passage/bukhari-api-50 and the lesson already says where the extract ends; PDF rendering is outside the text.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-012",
+   "severity": "medium",
+   "location": "01-01 Learn: The word before the doctrine; Sources",
+   "summary": "Al-Zamakhshari used as lexical authority without labelling his Mu'tazili theology.",
+   "decision": "fixed",
+   "reason": "He is now identified as a Mu'tazili in theology, cited only for a point of grammar in his comment on 2:3 (the source entry already names the locus). No page number added; none could be verified.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-013",
+   "severity": "medium",
+   "location": "01-02 A statement of creed and an argument of kalam; Read the source; Common mistakes; cards; q4",
+   "summary": "Claim that al-Tahawi's creed contains no argument conflicts with later lessons showing reasons and proof-texts.",
+   "decision": "fixed",
+   "reason": "Creed texts now described as mostly, not entirely, declarative, with occasional reasons and proof-texts; al-Tahawi's text 'predominantly declarative'; Common mistake, card (now 'these opening lines') and q4 explain ('typically') scoped.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-014",
+   "severity": "medium",
+   "location": "01-02 Tawhid section; c1; Common mistakes; card",
+   "summary": "Tawhid treated as exclusively the believer's act and 'oneness' marked a mistake.",
+   "decision": "fixed",
+   "reason": "Now distinguishes form (verbal noun of an act) from use (also the doctrine and the discipline); renderings such as 'affirmation of divine oneness', 'divine unity', 'oneness of God' accepted in context; wahdaniyya kept for the quality. Common mistake, c1 explain and card rewritten.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-015",
+   "severity": "medium",
+   "location": "01-02 Al-Fiqh al-akbar section; sources",
+   "summary": "Unnamed 'many academic historians'; al-Fiqh al-absat and Ibn al-Nadim lack source entries; early title taken to attest surviving recension.",
+   "decision": "fixed",
+   "reason": "Unnamed historians removed (later work noted as not surveyed, Wensinck's dating a position, not a settled result); source entries added for al-Fiqh al-absat (via Abu Muti') and Ibn al-Nadim's al-Fihrist with markers; added that a title in a list does not show the surviving wording. Not done: no specific modern editions or page locators added, as none could be verified.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-016",
+   "severity": "medium",
+   "location": "01-03 Base text and commentary; c3; Worked example; Common mistakes; Summary; card",
+   "summary": "Matn defined as necessarily brief; evidence and argument assigned only to sharh; 'outside brackets' used as authorship test.",
+   "decision": "fixed",
+   "reason": "Matn now defined as the underlying text, brevity typical not necessary; note that a base text can cite evidence (Ibn Qudama) or name an opponent (al-Nasafi), difference being scale; c3 items reworded; added that in real editions text outside brackets may be a quotation of another writer, an editor's note or a variant; Summary, card and Common mistake aligned.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-017",
+   "severity": "low",
+   "location": "01-03 Read the source",
+   "summary": "Excerpts called beginnings though Ibn Qudama opens with praise; paraphrases not clearly marked.",
+   "decision": "fixed",
+   "reason": "Now 'extracts from the opening section', not necessarily first sentences (Ibn Qudama opens with praise); paraphrases stated not to be quotations and not comparable word for word. Arabic for the two paraphrased texts not added (not verifiable here).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-018",
+   "severity": "medium",
+   "location": "01-03 Why creeds were written; Why this matters; Summary; card",
+   "summary": "Dispute presented as the sole explanation for creeds; illustrative booklet called accurate.",
+   "decision": "fixed",
+   "reason": "Instruction/memorisation and request now given as purposes (with the Wasitiyya written at a Wasit judge's request); dispute attributed to Wensinck and Watt as their interpretation; booklet scene labelled illustrative; Summary and card updated. No page numbers for Watt and Wensinck added (not verifiable).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-019",
+   "severity": "high",
+   "location": "01-04 Three circles: fact file row 4; c2; q2",
+   "summary": "Caliphate row conflated historical succession with theological legitimacy.",
+   "decision": "fixed",
+   "reason": "Row 4 now states al-Tahawi 'affirms the caliphate' as rightful in this order, notes the chronology is undisputed, Twelver designation doctrine and varying Zaydi positions; added a sentence after row 2's note; c2 gets a new item (the historical sequence = All Muslims) to test the distinction; q2 item reworded to 'rightful first caliph'.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-020",
+   "severity": "medium",
+   "location": "01-04 'Muslims believe' or 'al-Tahawi states'; Worked example",
+   "summary": "Rule that creeds of more than one Sunni tradition justify 'Sunni Muslims hold' is weaker than the lesson's own three-tradition test.",
+   "decision": "fixed",
+   "reason": "Now: 'these Sunni creeds agree' once read; 'the Sunni creeds state' needs all three traditions agreeing and no known Sunni dissent, reports teaching not every individual; 'consensus/ijma'' only when a citable source reports it. Worked example wording narrowed to 'these creeds of the three Sunni traditions agree'.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-021",
+   "severity": "medium",
+   "location": "02-01 Where and when; q2; c1; Common mistakes; Summary",
+   "summary": "Ages and sequence assume the 239 birth date; Cairo date imprecise; mihna end not dated.",
+   "decision": "fixed",
+   "reason": "Cairo given as founded by the Fatimids in 358/969, 36 CE years after his death; added that the lesson uses 239 and flags dependent statements; Bukhari age given for both dates; mihna end placed early in al-Mutawakkil's reign (from 232/847) with both birth dates; q2 explain, c1 why, Common mistake and Summary qualified.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-022",
+   "severity": "medium",
+   "location": "02-01 Why a jurist wrote a creed; q5; q7 model; Summary; card",
+   "summary": "Contextual explanations presented as established motives; 'no separate profession' unsupported; Ibn Abi Zayd 'a century after'.",
+   "decision": "fixed",
+   "reason": "All three now marked as explanations, not motives, with the note that the preface names authorities but not occasion or motive; 'no separate profession' removed ('often did'); Ibn Abi Zayd now 'later in the same century'; Watt's view attributed; q5 options, q7 rubric/model, Summary and card reworded.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-023",
+   "severity": "medium",
+   "location": "02-01 What he wrote; c2; Read the source",
+   "summary": "Mushkil volume count, Ma'ani chapter-ending pattern, Ibn Khallikan's named source not reproducibly cited; 'by far the most read'.",
+   "decision": "fixed",
+   "reason": "Chapter formula now 'many chapters close', with variation noted; readership superlative removed from c2; the paraphrase notes it omits the earlier book Ibn Khallikan names and tells the reader to check a printed edition. Not done: no publication year or page examples added (could not verify); the sixteen-volume statement kept as it stands with the Arna'ut edition cited.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-024",
+   "severity": "medium",
+   "location": "02-02 The three jurists; chain diagram; c2; card",
+   "summary": "Chain diagram reads as a documented isnad for the creed; milla narrowly translated.",
+   "decision": "fixed",
+   "reason": "Diagram retitled and introduced as the general line of Hanafi teaching, explicitly not a chain for the creed; milla's range (religion/creed and the community following it, as in the milla of Abraham) explained, 'jurists of the religion' given as an alternative; c2 pair and card updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-025",
+   "severity": "medium",
+   "location": "02-02 Read the source: Tirmidhi 2166",
+   "summary": "Gharib glossed as 'known by a single route' in a way that suggests one route for the whole report.",
+   "decision": "fixed",
+   "reason": "Grade now given as hasan gharib with Arabic, with al-Tirmidhi's own scope (from Ibn 'Abbas by this route), a note that gharib can mark singularity at different points of a chain, and the passage translation adjusted. Checked against passage/tirmidhi-api-2166.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-026",
+   "severity": "medium",
+   "location": "02-02 Worked example step 3; q7 feedback; Notice the dates; Common mistakes",
+   "summary": "Composition dated 150 years after Abu Hanifa and over a century after al-Shaybani though the date is unknown.",
+   "decision": "fixed",
+   "reason": "Composition interval removed: step 3 now says when he wrote is not known and gives only birth/death intervals; q7 feedback says he was born decades after the last jurist died; birth-date variant noted in 'Notice the dates' and Common mistakes.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-027",
+   "severity": "medium",
+   "location": "02-03 Why the numbers differ; c3; Worked example; q2; q7 model; Summary; card",
+   "summary": "Dar Ibn Hazm 134 count taught as memorisable fact; hypothetical numbering presented as actual; 'gap never closes'.",
+   "decision": "fixed",
+   "reason": "134 count now reported as what the course reading list records, with an instruction to check the copy and not memorise counts; removed from Summary, q2 explain, q7 model, Worked example; card replaced by one on why bare numbers fail; three editors and c3 editions marked imagined/hypothetical; 'never closes' replaced by gaps that can widen, narrow or shift.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-028",
+   "severity": "high",
+   "location": "02-03 signpost table; q1; q5",
+   "summary": "Anti-takfir sentence quoted without its condition 'as long as he does not regard it as lawful'.",
+   "decision": "fixed",
+   "reason": "Full clause restored in the signpost table, q1 item and q5 correct option; q5 explain adds that the condition must not be dropped and that it describes the creed's position, not a licence to pronounce on individuals. The same abbreviated wording recurs in 09-03, 09-04, 11-02 and 12-04 (other groups): reported, not edited.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-029",
+   "severity": "medium",
+   "location": "02-04 comparison table",
+   "summary": "Column labelled Maturidi and Ash'ari but evidence is only al-Babarti and al-Maydani.",
+   "decision": "fixed",
+   "reason": "Column relabelled 'Al-Babarti and al-Maydani, in the Maturidi tradition'; added that no Ash'ari commentary on the sentence is cited and that cross-school acceptance does not mean identical interpretation.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-030",
+   "severity": "medium",
+   "location": "02-04 Read the source (Ibn Abi al-'Izz page); Worked example; q4; clue list",
+   "summary": "Paraphrased page treated as quotation; 'practitioners of kalam' used as post-Tahawi dating clue.",
+   "decision": "fixed",
+   "reason": "Page labelled a teaching paraphrase with imitated layout, not a quotation; Worked example step 1 compares meaning and tells the reader to check a printed edition; step 3 says the kalam phrase proves nothing about date; clue list warns that the group must really be later; q4 prompt names it the course's paraphrase. Not done: no real edition page reproduced (cannot verify layout and text here).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-031",
+   "severity": "medium",
+   "location": "02-04 The commentators; q2; q3; q8 model; Read the source (al-Subki); Summary; card",
+   "summary": "Four commentators taken as proof of unbroken millennium teaching and current readership ranking; al-Subki qualifier not stressed.",
+   "decision": "fixed",
+   "reason": "q2 now speaks of attested reception in several periods, not proof of unbroken teaching; 'the one most used' changed to 'widely used' in text, q3, Summary, card, q8 model; al-Subki's 'best of the Hanbalis' qualifier highlighted and his statements called attributed judgments, not a survey; q8 model notes small textual differences among copies. No exact al-Subki page added (not verifiable).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-032",
+   "severity": "medium",
+   "location": "03-01 Two kinds of sentence; q3; q8 rubric/model; Summary; card",
+   "summary": "8/9 count depends on segmentation; negative-grammar phrases with affirmative implication.",
+   "decision": "fixed",
+   "reason": "Added a Careful note: the sort is by grammar, the seventeen-phrase count is the course's division, phrases 4 and 8 imply something positive, and reasoned alternative counts are fair; q3 prompt/explain, q8 rubric (alternatives accepted), model, Summary and card scoped accordingly.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-033",
+   "severity": "medium",
+   "location": "03-02 Why this matters; Three kinds of echo; How a creed compresses scripture; c3; Worked example; Summary; card",
+   "summary": "Verses 'behind' clauses and four operations presented as al-Tahawi's documented compositional method.",
+   "decision": "fixed",
+   "reason": "'Verse behind' defined as a scriptural parallel identified by a commentator or by the course; gather/select/balance/fix labelled a teaching model for comparison, not a record of how al-Tahawi composed; operations rewritten in terms of the formula; c3, step 5, q7 model, Summary and card updated, and the 03-03 pre1 explain aligned. No new commentator page locators added.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-034",
+   "severity": "medium",
+   "location": "03-02 Read the source 2:255; q4; q7 model; card; 03-04 Worked example",
+   "summary": "'Verse of the Footstool or Throne' conflates kursi and 'arsh.",
+   "decision": "fixed",
+   "reason": "Now Ayat al-Kursi, commonly called the Throne Verse in English, with the note that the word is kursi not 'arsh, that al-Tahawi's creed names them separately, and that exegetes differ over the referent; 'Throne' corrected to kursi in the compression list, q4 cloze, q7 model, card and the 03-04 worked example.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-035",
+   "severity": "medium",
+   "location": "03-03 The second scheme; The two side by side; c3; q5; Common mistakes; Summary; card",
+   "summary": "Early passages treated as the modern tripartite wording; 'same substance' conceals disputed boundaries.",
+   "decision": "fixed",
+   "reason": "Ibn Batta, Ibn al-Qayyim and Ibn Abi al-'Izz now called conceptual precedents given in paraphrase, not the later standard wording; added that how the wording became standard is later history not traced here; 'same substance' replaced by a common core with two named disputed boundaries (attributes; which acts count as worship); c3, q5, Common mistakes, Summary and card updated. Not done: exact Arabic passages and a historical source for modern standardisation (not verifiable here).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-036",
+   "severity": "medium",
+   "location": "03-04 Greater and lesser shirk; q6 model; Summary",
+   "summary": "Mahmud ibn Labid report lacks Musnad number; al-Albani grading unlocated; distinction extended to all Sunni traditions without representatives.",
+   "decision": "fixed",
+   "reason": "Unlocated al-Albani grading removed; now states the lesson gives no Musnad edition number and reports the grade hasan recorded on the museum's source card (passage/islamenc-101-8328) as that encyclopedia's, separating chain grading from the doctrinal summary; distinction attributed to Ibn al-Qayyim 'among other Sunni scholars' with no survey claimed; q6 model and Summary narrowed; caution against classifying persons kept. Musnad number not added (not verifiable).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-037",
+   "severity": "medium",
+   "location": "04-01 Learn, Twenty names and their meanings",
+   "summary": "Name glosses rest only on a verse where the name occurs, not on lexical or commentary sources.",
+   "decision": "fixed",
+   "reason": "Relabelled the table as short teaching glosses drawn from the explanations surveyed by al-Ghazali and Gimaret, cited both, and stated that the reference shows usage while meanings come from lexicographers and commentators. Per-name loci in al-Ghazali or Gimaret were not added (cannot be verified page by page).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-038",
+   "severity": "medium",
+   "location": "04-01 Learn, hadith of the names; q2, c2, q6, summary, card",
+   "summary": "'Gathered from the Qur'an' presented as shown by the report; the other collection with a list is unnamed.",
+   "decision": "fixed",
+   "reason": "Named Ibn Majah's transmission with a different list (new source, book of supplication; no number given), described Ibn Hajar's report as the idraj (insertion) view, and separated the evidence (lists differ between transmissions) from the conjecture about compilation from the Qur'an. Updated q2, c2, q6 model, summary and card. Ibn Hajar's exact passage and the Ibn Majah number were not added because they could not be checked against an edition.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-039",
+   "severity": "medium",
+   "location": "04-02 Learn, Why the creed speaks of the attributes; How commentators read Statement 2",
+   "summary": "Mu'tazila called simply deniers of the attributes; three-school comparison not marked as introductory.",
+   "decision": "fixed",
+   "reason": "Rewrote the Mu'tazili description: they affirmed God as knowing, powerful and living but explained these as true by His essence, not by distinct eternal attributes; changed 'those who denied them' to 'those who denied that they are real attributes'. Marked the three-reading comparison as introductory. The finding's claim that only two examples are given is wrong (the lesson gives Athari, Maturidi and Ash'ari readings); exact page citations not added.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-040",
+   "severity": "high",
+   "location": "04-03 Learn, The verse on clear and ambiguous verses; summary; card",
+   "summary": "The pause in 3:7 is mapped directly onto tafwid versus ta'wil, ignoring the disputed meaning of ta'wil in the verse.",
+   "decision": "fixed",
+   "reason": "Added al-Tabari on 3:7 (new source; reports both readings and prefers the pause after 'Allah') and Ibn Taymiyya's account that ta'wil means ultimate reality on the first pause and explanation on the second, and stated that neither pause by itself settles the method for the attributes. Updated summary and review card. No exercise in this lesson tests 3:7; the course glossary is outside this group (see report).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-041",
+   "severity": "medium",
+   "location": "04-03 Learn, The same word, different boundaries; tafwid bullet; worked example step 5; q7 model",
+   "summary": "Readings of Ibn Qudama's sentence and reactions in the worked example are attributed to unnamed 'some'/'many' authors.",
+   "decision": "fixed",
+   "reason": "Gave the sentence more exactly (affirmed in wording, without entering into its meaning, knowledge referred to the One who said it) and relabelled the two readings as possible classifications set out by the course, not attested positions of named commentators. Removed the unnamed 'many Athari commentators on Ibn Qudama' from the tafwid bullet and q7 model, and reworded worked example step 5 as an application of al-Bajuri's line, not a report of authors.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-042",
+   "severity": "medium",
+   "location": "04-04 Read the source",
+   "summary": "Read the source gives Athari and Ash'ari excerpts only; no Maturidi excerpt.",
+   "decision": "fixed",
+   "reason": "Added a summary passage from Najm al-Din al-Nasafi's al-'Aqa'id (eternal attributes subsisting in the essence, neither He nor other than He; takwin as an eternal attribute distinct from what is brought into being) and rewrote 'What it shows' to cover three traditions and to say that each also uses reason and texts, so the difference is one of emphasis.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-043",
+   "severity": "medium",
+   "location": "05-01 Learn, Unseen to whom; Three headings",
+   "summary": "Limit sentence too broad (covers discoverable facts); three-part arrangement attributed generally to school texts.",
+   "decision": "fixed",
+   "reason": "Restricted the limit to the absolute unseen and matters only revelation reports, excluding facts hidden from one person but discoverable by another. Named the arrangement in al-Laqani's Jawhara and described al-Sanusi's order, and stated that the threefold scheme is a teaching convention, not the only classification.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-044",
+   "severity": "medium",
+   "location": "05-02 Learn, What angels are; q3; summary; sources",
+   "summary": "66:6 (angels over the Fire) used for all angels; white clothes detail is from Muslim 8, not Bukhari 50.",
+   "decision": "fixed",
+   "reason": "Said that 66:6 concerns the angels over the Fire and based the general statement on 21:26-27 and 16:50 as well (added to sources). Cited Muslim no. 8 ('Umar's account) for the white clothes and black hair, keeping Bukhari 50 for the man not recognised. Updated q3 pair and summary.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-045",
+   "severity": "medium",
+   "location": "05-02 Learn, Angels the Qur'an names; What angels do; worked example; q4; q6 model",
+   "summary": "Israfil's trumpet role asserted without a report; 2:97 generalised to all prophets.",
+   "decision": "fixed",
+   "reason": "Cited Muslim no. 770 (night-prayer supplication naming Israfil) for the name and labelled the trumpet association a traditional identification resting on other reports of varying strength. Changed the revelation function to 'Jibril to the Prophet (2:97)' with the extension to earlier prophets attributed to commentators. Updated worked example, q4 and q6 model.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-046",
+   "severity": "low",
+   "location": "05-03 Statement 2 and repeats (c4/q4, q6 model, card)",
+   "summary": "arwah al-'alamin rendered 'souls of all the worlds', inconsistent with 2.3 and awkward.",
+   "decision": "fixed",
+   "reason": "Rendered it 'the souls of all beings' in all four places, with a note that al-'alamin means literally 'the worlds', here the beings with souls, not every created thing, and that 'the angel of death' is a description from 32:11, not a name. Lesson 2.3 (another group) still says 'all creatures'; flagged.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-047",
+   "severity": "medium",
+   "location": "05-04 Learn, What the sources state; Iblis; summary; common mistakes",
+   "summary": "Binary test treats absence of a cited source as folklore; Iblis views not separated from 18:50's explicit wording.",
+   "decision": "fixed",
+   "reason": "Replaced the binary test with three classes (stated by a cited text; interpretation with named evidence; not established by the sources supplied) and said the third is not proof of falsehood. Separated the explicit wording of 18:50 from the reconciliations of 2:34 and stated that the angel view rests on reports recorded by al-Tabari and questioned by Ibn Kathir, not on a verse's wording. Updated summary and common mistakes.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-048",
+   "severity": "medium",
+   "location": "06-01 Learn, Two ways of distinguishing; The twenty-five; c1, q5, q6 model, summary",
+   "summary": "Law/book definition simplified and omits the 'commanded to convey' form; list of 25 presented as if given by the Qur'an.",
+   "decision": "fixed",
+   "reason": "Restated the widely taught definition as the 'commanded to convey' form with the new-law/book variants, labelled them simplified definitions and cited Isma'il (19:54, added to sources) as a case they must explain. Stated that the Qur'an gives no numbered list and the 25 is a teaching convention, with Dhu al-Kifl's place an inference. Updated c1, q5 cloze, q6 model and summary.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-049",
+   "severity": "high",
+   "location": "06-02 Learn, Protection from error; 53:3-4; c3, worked example, q7, summary, card",
+   "summary": "Blanket agreement on protection from major sins is overstated; 53:3-4 used without context; 'never sinned' comparison too broad.",
+   "decision": "fixed",
+   "reason": "Restated 'isma as a shared principle (reliable conveying without deliberate lying or concealment; protection from unbelief), a mainstream view (protection from deliberate major sins after commission) and disputes recorded by al-Iji (before prophethood, inadvertent lapses, minor slips). Added that commentators read 53:3-4 in the context of revelation conveyed. Rewrote c3 so the agreed items are only the shared ones, and updated the worked example (including the Twelver position covering prophets and imams), q7 rubric and model, summary and card. Individual theologians for each dispute were not named because their exact loci in al-Mawaqif could not be verified.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-050",
+   "severity": "medium",
+   "location": "06-03 Learn, The books the Qur'an names; q6 model; sources",
+   "summary": "Torah-to-Moses and Qur'an-to-Muhammad pairings rest on verses that do not name the recipient.",
+   "decision": "fixed",
+   "reason": "Added 17:2 and 6:154 (Scripture given to Moses) and 47:2 (revealed unto Muhammad) to the table and sources, and explained which pairings are stated in one verse and which come from reading passages together. Updated q6 model.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-051",
+   "severity": "medium",
+   "location": "06-03 Learn, Two views among Muslim scholars; c2, q3, worked example, q7 model, summary",
+   "summary": "The whole Bukhari chapter-heading gloss attributed to Ibn 'Abbas and used to class him as denying textual alteration.",
+   "decision": "fixed",
+   "reason": "Described the heading as quoting Ibn 'Abbas's gloss 'they remove' followed by the remark about no one removing the wording, noted that commentators discuss how much is Ibn 'Abbas's and how much al-Bukhari's, and presented it as one interpretive reading. Updated c2, q3, worked example, q7 model and summary. The Arabic heading and the Taghliq al-ta'liq page were not added (not verifiable here).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-052",
+   "severity": "medium",
+   "location": "06-04 Learn, Passage 2; summary",
+   "summary": "'Not created like the speech of creatures' could be read as denying only one mode of creation.",
+   "decision": "fixed",
+   "reason": "Added the creed's later statement as a passage (Arabic and course translation: 'We do not say that it is created'), explained that the two are read together as Sunni agreement on the uncreated Qur'an, and named the separate questions (voice, ink, paper, relation of the eternal attribute to the recited text) as left open. Updated summary.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-053",
+   "severity": "medium",
+   "location": "07-01 Learn, The sequence in outline",
+   "summary": "Nine-stage sequence presented as a fixed chronology; spec asks for twelve stages.",
+   "decision": "fixed",
+   "reason": "Labelled the list as one teaching arrangement following the broad order of commentators such as Ibn Abi al-'Izz, named the securely ordered relations, and stated that commentator-supported placements of basin, scale, intercession and bridge are acceptable. The twelve-stage wording in course.yaml (module 7 practice) is the spec's and is reported to the lead, not edited.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-054",
+   "severity": "medium",
+   "location": "07-02 Learn, The bridge: sirat; q6 model",
+   "summary": "Bridge described as one that 'people must cross' while the reports and the wurud readings are more nuanced.",
+   "decision": "fixed",
+   "reason": "Now: the creed affirms the bridge; per al-Bukhari/Muslim those who worshipped other than God first follow what they worshipped and the bridge is set for those who remain; who crosses is the commentators' inference; the readings of wurud in 19:71 (passing over vs entering/coming near) are reported. q6 model no longer says 'people must cross'. The course glossary's 'all must cross' is outside my files and is reported.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-055",
+   "severity": "medium",
+   "location": "07-03 Intercession passage, restatement, q6 model, summary",
+   "summary": "Translation supplies 'he' as subject of iddakharaha; great intercession and intercession for sinners not clearly distinguished.",
+   "decision": "fixed",
+   "reason": "Translation changed to 'The intercession stored for them is true'; added a note that the verb names no subject and that reading the Prophet as the one who stored it fits al-Bukhari 6304 / Muslim 199 (supplication kept as intercession), with God's permission (2:255) stressed; added an explicit distinction between the great intercession and intercession for those who committed major sins. Restatement, q6 model and summary updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-056",
+   "severity": "medium",
+   "location": "07-03 Paradise and the Fire; q1; q7 model",
+   "summary": "'Before the rest of creation' extrapolates the matn's 'before the creation'.",
+   "decision": "fixed",
+   "reason": "Restored the matn's wording 'before the creation', said the creed fixes no full order of creation and the course does not extend it, and kept the shared Sunni affirmation that both already exist; q1 option and q7 model updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-057",
+   "severity": "medium",
+   "location": "07-04 The ten signs report; reading the reports with care",
+   "summary": "Ibn Maja 4055 excerpt ungraded, remaining signs summarised, figurative readings attributed to unnamed modern writers, list could be read as chronological.",
+   "decision": "fixed",
+   "reason": "Marked the passage as an excerpt, noted that the museum record carries no grading and that the report's standing rests on Muslim's Sahih (no. 2901), spelled out the three collapses (east, west, Arabian peninsula) and the fire, said the versions differ in order so the list is not a timetable, and removed the vague claim about unnamed modern writers. A named grade and edition for Ibn Maja were not added because none is recorded and none may be invented.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-058",
+   "severity": "medium",
+   "location": "08-01 Two words; What belief in the decree includes; q4, q6, q7, summary",
+   "summary": "Unsourced third usage pattern; four levels and Ash'ari/Maturidi equivalence rest on al-Bajuri alone; 'differ only verbally' overstated.",
+   "decision": "fixed",
+   "reason": "Labelled the together/apart pattern as a teaching convention, attributed the four-level frame to Ibn Qayyim as his systematisation, limited the attributes-based arrangement to Ash'ari texts such as al-Bajuri's and said the lesson quotes no Maturidi text (left to THE201), and scoped 'differ only in vocabulary' to the definitions reported while noting substantive differences elsewhere. No Maturidi primary source was added because none is in the lesson's evidence.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-059",
+   "severity": "high",
+   "location": "08-02 Passage 3, Abu Dawud 4700; c2, q5, q6 model, summary, card",
+   "summary": "Abu Dawud 4700 taught categorically as 'the Pen was the first created thing'.",
+   "decision": "fixed",
+   "reason": "Translation now shows both readings ('The first thing God created was the Pen [or: When God first created the Pen]'), with the note that the museum record's vowelling (al-qalama) allows the second; compared Muslim 2653 including 'and His Throne was on the water'; reported that Ibn Abi al-'Izz takes the Throne-first reading; told students not to teach either order as settled. All recall items no longer require 'first created'.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-060",
+   "severity": "medium",
+   "location": "08-02 Passage 2 and warning",
+   "summary": "Excerpt shorter than the matn's warning; 'probing by thinking or doubt' may conflate study and involuntary doubt with condemned speculation.",
+   "decision": "fixed",
+   "reason": "Added a description of the rest of the warning (whoever asks 'why did He do it' rejects the Book's judgement; the two kinds of knowledge, present and absent, denying the one and claiming the other), attributed the reading to commentators such as Ibn Abi al-'Izz, and stated that it is al-Tahawi's statement on claiming hidden knowledge, not a verdict on sincere questions, ordinary study or unbidden thoughts. The Arabic of the continuation was described in English, not added as a quotation.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-061",
+   "severity": "medium",
+   "location": "08-03 Statement 1; worked example; q6 model; summary; also 08-01 Creation",
+   "summary": "37:96 used as if an explicit statement of the creation of human acts, without its Abrahamic context or the ma ambiguity.",
+   "decision": "fixed",
+   "reason": "Added 37:95 for context, explained the two readings of ma ('what you make', the idols, vs 'your making'), attributed the use for creation of acts to commentators including Ibn Abi al-'Izz and the contrary reading to the Mu'tazila, put 39:62 first, and updated worked example, q6 model, summary and the 08-01 Creation paragraph.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-062",
+   "severity": "high",
+   "location": "08-04 How the seminar runs; Questions for discussion; worked example",
+   "summary": "Seminar requires a study group, forum and referral, which a solo self-paced learner cannot do.",
+   "decision": "fixed",
+   "reason": "Rewrote the section as a solo written seminar: same ground rules without a group, five numbered prompts, two contrasting sample arguments, cited model answers, a compare-and-revise checklist and an optional repeat; any group comparison is marked optional. 'A classmate writes' became 'Someone writes'. The course's boundary against personal counsel is kept.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-063",
+   "severity": "medium",
+   "location": "08-04 Reading 2 and 3; seminar question 4",
+   "summary": "Explanations lack precise citations; 'written together with its causes' treated like Ibn Hajar's own phrase; repentance asserted without verse.",
+   "decision": "fixed",
+   "reason": "Cited 2:37 and 20:122 for Adam's repentance, separated what the report states from the commentators' explanations, and labelled 'written together with its causes' and the two explanations as the course's paraphrase. Edition and page locators were not added, since none is recorded and none may be invented.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-064",
+   "severity": "high",
+   "location": "09-01 Why both elements?; c1; summary",
+   "summary": "Refusal case collapses the Hanafi/Maturidi debate on iqrar; inability deferred; tasdiq vs knowledge not distinguished; exercise judges cases.",
+   "decision": "fixed",
+   "reason": "Added the two Hanafi/Maturidi accounts of the tongue (a part that falls away in inability or compulsion, 16:106; or, reported from al-Maturidi, a condition for worldly rulings) attributed to al-Taftazani's Sharh al-'Aqa'id al-Nasafiyya (new source entry), noted that stubborn refusal fails the definition on both, and distinguished assent from bare knowledge. c1 is now framed as textbook descriptions with an inability item; summary updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-065",
+   "severity": "medium",
+   "location": "09-02 How Ibn Abi al-'Izz describes the difference; Why the agreement matters; c2; summary; card",
+   "summary": "Ibn Abi al-'Izz's 'largely verbal' assessment risks reading as the course's reconciliation.",
+   "decision": "fixed",
+   "reason": "Stated that it is his assessment, not the course's settlement, gave the Hanafi/Maturidi defence (al-Ghunaymi: the root is assent, which does not increase), distinguished agreed practical duties from the disputed definition, retitled the section 'What both definitions stand against', and updated c2 explain, summary and card.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-066",
+   "severity": "high",
+   "location": "09-03 Between feeling safe and despairing; outcomes line; q7; summary",
+   "summary": "Restatement softens 'take a person out of millat al-Islam' to 'outside the right path'; following clause on denial omitted.",
+   "decision": "fixed",
+   "reason": "Restatement now keeps the creed's wording 'out of the religion of Islam (millat al-islam)', adds the following sentence that a servant leaves faith only by denying what brought him into it, attributes the settled-conviction reading to Ibn Abi al-'Izz, and excludes passing fear, hope, sadness or distress; q7 prompt and model and the summary updated. The objective in course.yaml still says 'out of the right path' and is reported.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-067",
+   "severity": "medium",
+   "location": "09-03 Three cautions; Where the positions came from; c1",
+   "summary": "Khawarij treated as one doctrine; Wasil story's location in the heresiographies not given.",
+   "decision": "fixed",
+   "reason": "Qualified the doctrine as attributed to particular Kharijite groups in al-Shahrastani and al-Baghdadi, noted the later polemical use of the label and the Ibadi rejection of it (labelled as the Ibadi view), located the Wasil story in al-Shahrastani's section on the Mu'tazila under the Wasiliyya, and qualified c1. Izutsu remains the modern discussion; no new modern title was added.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-068",
+   "severity": "high",
+   "location": "09-04 Who are the people of the qibla; c1",
+   "summary": "c1 accepts 'prays toward the qibla, so Muslim' though the rule requires acknowledgement; Arabic said to omit 'ghayr munkirin'.",
+   "decision": "fixed",
+   "reason": "c1 item now states the textbook case of praying toward the qibla and acknowledging what the Prophet brought, the prompt says these are textbook examples, not judgements on real people, and the lead-in says prayer alone is not the whole condition. The claim that common versions contain 'ghayr munkirin' could not be verified in the museum's records or the lesson's sources, so the Arabic was left unchanged (partly rejected).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-069",
+   "severity": "medium",
+   "location": "09-04 Usama report; c2; q5; card; sources",
+   "summary": "Heart-splitting question attributed to both al-Bukhari 4269 and Muslim 96.",
+   "decision": "fixed",
+   "reason": "Described al-Bukhari 4269 (repeated 'did you kill him after he said...', Usama's wish) separately and attributed the heart question to Muslim 96, matching the museum record passage/muslim-0096; c2, q5, the review card and the source line updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-070",
+   "severity": "medium",
+   "location": "10.1 Learn, narrow sense",
+   "summary": "Al-Jurjani's definition presented as if it restricted worship to the fiqh 'ibadat chapters.",
+   "decision": "fixed",
+   "reason": "Separated the fiqh chapter arrangement (a way of ordering law, not a definition) from al-Jurjani's dictionary definition, said his definition is not limited to ritual acts and that the two overlap; adjusted the worked example and summary. No named fiqh manual added (would need a verified locator).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-071",
+   "severity": "medium",
+   "location": "10.2 Learn, the example",
+   "summary": "Hijra example read as a historical record of one journey with identical acts.",
+   "decision": "fixed",
+   "reason": "Reframed as the hadith's illustrative contrast between two emigrants; added that Ibn Rajab mentions the Umm Qays emigrant story but does not treat it as an established occasion of the hadith.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-072",
+   "severity": "medium",
+   "location": "10.3 shared acts; c2",
+   "summary": "Overgeneral statements on congregation, Ramadan and ihram dress; exclusive matching.",
+   "decision": "fixed",
+   "reason": "Now 'many prayers are performed in congregation', Ramadan fasted by those obliged with exemptions noted; al-Ghazali's hajj imagery labelled contemplative, not dress law (white garments described as men's custom, dress left to fiqh); c2 prompt and explanation and the worked example say the links are not exclusive.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-073",
+   "severity": "medium",
+   "location": "10.4 What benefits the dead; c1",
+   "summary": "Muslim 1631 is not direct evidence for charity given by others for the dead.",
+   "decision": "fixed",
+   "reason": "Added that 1631 concerns the person's own continuing works and a child's prayer; added the 'A'isha report on charity for a dead mother (al-Bukhari 1388, Muslim 1004) with sources, a c1 pair and the summary.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-074",
+   "severity": "medium",
+   "location": "10.4 restatement",
+   "summary": "Restatement 'to think one can is to deny Him' reads as a ruling on passing thoughts.",
+   "decision": "fixed",
+   "reason": "Restatement now says the creed condemns as unbelief the conviction that a creature can do without God, and notes it is not a judgment on a passing thought; added a sentence distinguishing du'a' from salat.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-075",
+   "severity": "medium",
+   "location": "11.1 Companion definition; wives and family",
+   "summary": "Companion definition imprecise; overlapping categories not explained.",
+   "decision": "fixed",
+   "reason": "Definition now 'met him believing in him and died upon Islam', cited to Ibn Hajar's introduction to al-Isaba (new source) with the apostasy-and-return point; learners told not to adjudicate individuals; added a sentence on how Companions, wives and descendants overlap; summary and card updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-076",
+   "severity": "high",
+   "location": "11.2 Passage 2 and summary",
+   "summary": "Al-Tahawi's no-rebellion wording presented as the whole Sunni doctrine.",
+   "decision": "fixed",
+   "reason": "Added a section attributing the wording to al-Tahawi as the prevailing position, citing 'Ubada's report 'unless you see manifest unbelief' (Muslim 1709) without applying it to any ruler, noting the early juristic difference and the law of rebels (Abou El Fadl), and separating refusing a sinful order, verbal counsel and armed revolt, with private violence still excluded; summary and common mistakes updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-077",
+   "severity": "medium",
+   "location": "11.2 historical setting; 5:32",
+   "summary": "One uniform historical lesson stated as fact; 5:32 context and legal exception unqualified.",
+   "decision": "fixed",
+   "reason": "Historical conclusion attributed to Abou El Fadl's interpretation and to most Sunni scholars over time; 5:32 now notes its context (the Children of Israel) and the commentators' general moral inference; legal exceptions left to courts and law, with the conclusion that none licenses private violence. No chapter/page added for Abou El Fadl (not verifiable here).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-078",
+   "severity": "high",
+   "location": "11.3 wiping, worked example, summary",
+   "summary": "Not wiping equated with rejecting the practice; Twelver rule unqualified.",
+   "decision": "fixed",
+   "reason": "Marker now defined as the position on validity, not the practice; added that wiping is a permission and a Sunni who washes holds the same position, so practice says nothing about school; Twelver rule cited to al-Muhaqqiq al-Hilli's Shara'i' al-Islam with its necessity exception; q4, q6 model, worked example and common mistakes updated. Ibadi position left as 'reported' without a named Ibadi manual.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-079",
+   "severity": "medium",
+   "location": "11.3 article or marker table",
+   "summary": "'Denying a marker marks another tradition, not unbelief' too sweeping.",
+   "decision": "fixed",
+   "reason": "Table row limited to the wiping example; added a paragraph distinguishing legal disagreement, rejecting an established report and denying a known obligation, with no judgment issued, and separating doctrine, evidence and practice; summary line scoped.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-080",
+   "severity": "medium",
+   "location": "11.4 Twelver and Zaydi",
+   "summary": "Occultation as one event; uniform clerical authority; 'no hidden imam' unqualified.",
+   "decision": "fixed",
+   "reason": "Added minor (260-329/874-941) and major occultation (Momen), and that the extent of scholars' authority, especially political, is debated among Twelvers; Zaydi point now a contrast with Twelver doctrine, and Batri versus Jarudi views of the first caliphs added (Haider, al-Shahrastani); summary, card and q6 model updated. No Haider chapter number added.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-081",
+   "severity": "medium",
+   "location": "11.4 Isma'ili and Ibadi",
+   "summary": "Isma'ili division presented as exhaustive; 'East Africa' vague.",
+   "decision": "fixed",
+   "reason": "Nizari and Musta'li-Tayyibi now 'the principal living branches discussed here', with later Tayyibi da'i splits (Da'udi, Sulaymani) and the extinct Hafizis noted; Ibadi distribution now Oman, named North African communities, and historically the East African coast and Zanzibar under Omani rule. No page numbers added for Daftary or Hoffman.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-082",
+   "severity": "medium",
+   "location": "11.4 closing groups",
+   "summary": "Labels called 'schools'; the creed's polemical closing passage omitted.",
+   "decision": "fixed",
+   "reason": "Added the full closing passage (Arabic and course translation) attributed to al-Tahawi and not adopted by the museum; distinguished the self-designated Mu'tazila from heresiographical categories applied by opponents, and warned against applying the verdict to anyone today.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-083",
+   "severity": "medium",
+   "location": "12.1 traditions and al-Tahawi's text",
+   "summary": "Unanimous reception implied; al-Tahawi retroactively made Maturidi.",
+   "decision": "fixed",
+   "reason": "Placed al-Tahawi in the earlier Hanafi theological tradition, not a Maturidi; 'Maturidis/Ash'aris/Atharis' became 'many', with named commentators as examples; 'accepted and taught by all three' became 'taught and commented on by scholars of all three'; regions labelled an introductory map of historical concentrations, not a census.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-084",
+   "severity": "high",
+   "location": "12.2 four texts vs course.yaml r9",
+   "summary": "Lab used al-Sanusi instead of the specified al-Ghazali Qawa'id al-'aqa'id, which does not address the Qur'an.",
+   "decision": "fixed",
+   "reason": "Lesson made consistent with the spec: al-Ghazali's Qawa'id passage on speech and the Qur'an (course translation, abridged, located in its first section) replaces al-Sanusi as the fourth text, with a note explaining why al-Sanusi's creed is not usable for this article; table, c1, c2, step 4, genre section, worked example, q2, q5, q6, summary and card updated. No spec change needed.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-085",
+   "severity": "high",
+   "location": "12.2 Ibn Qudama and al-Nasafi excerpts; table",
+   "summary": "Nonconsecutive clauses joined without ellipses; 'not stated' implied whole-creed silence.",
+   "decision": "fixed",
+   "reason": "Excerpts now marked as abridged with ellipses; Ibn Qudama's following clauses summarised in brackets including 'heard by ears', al-Nasafi's omitted clause marked; table uses 'not in this excerpt' and the worked example no longer says only al-Nasafi mentions hearing. Arabic incipits not added.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-086",
+   "severity": "medium",
+   "location": "12.2 table; al-Taftazani date",
+   "summary": "Silence in an excerpt treated as absence; al-Taftazani 793 vs 792.",
+   "decision": "fixed",
+   "reason": "Table now distinguishes 'says it', 'in other words' and 'not in this excerpt', with a note that silence says nothing of the author's wider view; al-Taftazani standardised to 792/1390 (the date used elsewhere in the course) in 12.1 and 12.2.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-087",
+   "severity": "medium",
+   "location": "12.3 sources; Read the source",
+   "summary": "Craft of Research 4th ed. citation omits Bizup and FitzGerald; no locator.",
+   "decision": "fixed",
+   "reason": "Cited all five credited authors, 4th ed., University of Chicago Press 2016, with part III on making an argument as locator; in-text references and Going further updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-088",
+   "severity": "medium",
+   "location": "12.3 Part 3 example; worked example",
+   "summary": "35:1 and 66:6 used beyond their scope for 'angels are messengers who always obey'.",
+   "decision": "fixed",
+   "reason": "Examples now say 35:1 describes God appointing angels messengers and 66:6 concerns the angels over the Fire, with the generalisation attributed to commentators citing 16:50 and 21:27; added a note on stated versus inferred, and a self-check step showing a citation (35:1 for 'created from light') that does not support its claim.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-089",
+   "severity": "high",
+   "location": "12.4 outline table; Part 2",
+   "summary": "Reception claim in a 'statement of the creed' column; anti-takfir clause shortened; four levels as creed text.",
+   "decision": "fixed",
+   "reason": "Module 12 cell marked as a course summary with named commentators, column header clarified; module 9 cell restores 'so long as he does not hold it lawful'; the four levels attributed to Ibn Qayyim's teaching arrangement in Part 2 and the worked example.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-090",
+   "severity": "medium",
+   "location": "12.4 forty key terms",
+   "summary": "Tafwid glossed in one sense; slash-paired terms collapse definitions.",
+   "decision": "fixed",
+   "reason": "Glossary now has forty numbered single-term cells with Arabic script; tafwid given both senses with holders (lesson 4.3), nabi and rasul, qada' and qadar given separate attributed entries; to keep the specified forty, wahy and al-lawh al-mahfuz were moved to a note; the tafwid card now asks for both senses.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-091",
+   "severity": "low",
+   "location": "12.4 How to use this review",
+   "summary": "Maxim on corrected wrong answers attributed to Roediger and Karpicke.",
+   "decision": "fixed",
+   "reason": "Now says retrieval followed by checking can support retention and that the checking step is the course's own recommendation; opening claim and summary softened to what the study tested; DOI added to the citation.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-001",
+   "severity": "medium",
+   "location": "Lesson 3.1, Read the source Group B phrase 8; Your turn q1",
+   "summary": "Restatement of phrase 8 turned an exclusion into a causal explanation.",
+   "decision": "fixed",
+   "reason": "Phrase 8 restatement changed to 'Nothing happens outside His will.' in the table, q1 pair and q8 model; q1 explain now notes that how His will relates to created causes is for the commentators and module 8.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-002",
+   "severity": "medium",
+   "location": "Lesson 3.1 Group D phrase 13; Lesson 3.4 Worked example item 2",
+   "summary": "'God sustains Himself' implies self-maintenance rather than independence.",
+   "decision": "fixed",
+   "reason": "3.4 worked example now reads 'God subsists without depending on anything, and sustains all created things'; 3.1's restatement ('stands by Himself and upholds everything') and qayyum note were already sound and left as they are.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-003",
+   "severity": "medium",
+   "location": "Lesson 3.2, The map: phrase to verse, phrase 16",
+   "summary": "91:15 keyed as a direct source for 'giver of death, without fear' despite its Thamud context.",
+   "decision": "fixed",
+   "reason": "The map labels 91:15 a thematic parallel suggested by the course, and a new paragraph gives its context (end of the Thamud account, 91:11-15), notes that commentators differ over its pronoun, and says no commentator is cited for the pairing. No named commentary added, since none is in the lesson's sources.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-004",
+   "severity": "low",
+   "location": "Lesson 3.2, Sura 112 and Read the source",
+   "summary": "'Four statements' conflicts with the count of five propositions.",
+   "decision": "fixed",
+   "reason": "Read-the-source note now says a command to say, then four verses, which hold two affirmations and three denials as propositions; q2 prompt and explain now speak of verses and propositions.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-005",
+   "severity": "medium",
+   "location": "Lesson 3.3, What each tradition has said about the other's scheme; q7",
+   "summary": "Replies to Ibn Taymiyya and the al-Dijwi objection are not tied to named works.",
+   "decision": "fixed",
+   "reason": "The Ash'ari reply is now marked as a course synthesis drawn from the texts already cited (al-Sanusi, al-Bajuri). The al-Dijwi paragraph says no work or article of his is cited, so it is the course's summary. The q7 rubric now asks for the criticism as the lesson presents it. No work by al-Dijwi was added, because no title could be checked.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-006",
+   "severity": "medium",
+   "location": "Lesson 3.3, Worked example step 6; q7 model",
+   "summary": "Al-Sanusi's Ash'ari creed used as evidence for the combined Ash'ari/Maturidi category.",
+   "decision": "fixed",
+   "reason": "Steps 3 and 6 of the worked example now name 'Ash'ari texts, such as al-Sanusi's Umm al-barahin'. The Learn section says the Maturidi use of the scheme is reported but not shown from a Maturidi text, and the q7 model calls al-Sanusi's creed Ash'ari. No Maturidi text was added.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-007",
+   "severity": "medium",
+   "location": "Lesson 3.4, What a denial adds; Worked example item 1",
+   "summary": "'Created life ends' clashes with the everlasting life of Paradise.",
+   "decision": "fixed",
+   "reason": "Item 1 now says created life is contingent and depends on God, and the creed affirms God's life is not subject to death; point 1 of 'What a denial adds' and the q7 model now say created things depend on God for their continuance, not that they all end. The attribution to Ibn Taymiyya is kept.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-008",
+   "severity": "low",
+   "location": "Lesson 4.1, Twenty names and their meanings",
+   "summary": "Twenty rows hold twenty-one names.",
+   "decision": "fixed",
+   "reason": "A note under the table says it holds twenty-one names in twenty entries and that the First and the Last count separately; the Summary line updated. The table structure and the course.yaml objective (another group's file) unchanged.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-009",
+   "severity": "medium",
+   "location": "Lesson 4.1, Worked example steps 2-3",
+   "summary": "Meaning of al-Mutakabbir given only to unnamed commentators.",
+   "decision": "fixed",
+   "reason": "Step 3 now marks al-Mutakabbir as a name beyond the study table and gives al-Ghazali's explanation from al-Maqsad al-asna (the One who sees all things as lowly in relation to His essence and greatness as His alone), cited [ghazali].",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-010",
+   "severity": "medium",
+   "location": "Lesson 4.1, q7 model",
+   "summary": "'Stages of creating' may imply a temporal sequence or deliberation in God.",
+   "decision": "fixed",
+   "reason": "q7 model now attributes to al-Ghazali a conceptual distinction (determining, bringing into existence, giving form, illustrated by a builder's plan, construction and finishing) and says the analogy does not imply stages or deliberation in God.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-011",
+   "severity": "medium",
+   "location": "Lesson 4.2, Statement 2 and Reading the comparison; q6 model",
+   "summary": "The creed's comparison and its stated reason are not displayed, and the model omits the reason.",
+   "decision": "fixed",
+   "reason": "Added a passage block with a course translation of the continuation (the comparison and 'That is because He has power over all things'), named its three parts, added the reason to the q6 model and a rubric line keeping it apart from the learner's explanation. The Arabic was not typed, because it is in no museum record and the brief forbids typing it from memory.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-012",
+   "severity": "medium",
+   "location": "Lesson 4.2, Reading the comparison",
+   "summary": "'Before the resurrection has happened' implies that no one has yet been raised from death.",
+   "decision": "fixed",
+   "reason": "The paragraph now presents al-Tahawi's argument as one about when the name applies (He was entitled to it before giving life). It distinguishes the future general resurrection from the earlier instances the Qur'an reports (2:259-260; 3:49, by God's permission).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-013",
+   "severity": "medium",
+   "location": "Lesson 4.3, definition of ta'til; q3; q6 model",
+   "summary": "The invented ta'til sentence could be taken as a Mu'tazili profession.",
+   "decision": "fixed",
+   "reason": "The Learn section, the q3 explain and the q6 model now label the sentence an invented teaching example. The Learn section states the Mu'tazili position (God knowing by His essence, with no distinct eternal attribute), notes that Sunni critics called it ta'til and that its holders rejected the label, and points back to lesson 4.2.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-014",
+   "severity": "medium",
+   "location": "Lesson 4.4, What the three share",
+   "summary": "Claim about inclusive and narrow usage of ahl al-sunna has no named example.",
+   "decision": "fixed",
+   "reason": "Now cites al-Saffarini's threefold classification (Lawami' al-anwar, added to the sources with the same citation as lesson 2.2). It says the narrower usages are not documented with named examples in this lesson and are left to THE201.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-015",
+   "severity": "medium",
+   "location": "Lesson 4.4, Where you will meet each tradition today",
+   "summary": "Present-tense regional and institutional teaching claims are unsupported by curricula.",
+   "decision": "fixed",
+   "reason": "Rewritten as broad historical associations from general histories [winter] [rudolph]. It says this is not a survey of present-day curricula, and it warns against inferring anyone's creed from region or school of law.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-016",
+   "severity": "medium",
+   "location": "Lesson 5.1, Unseen to whom; q6 model",
+   "summary": "The relative unseen is conflated with unseen disclosed to messengers.",
+   "decision": "fixed",
+   "reason": "The absolute unseen is now what God alone knows by Himself, part of which He may disclose to a chosen messenger (72:26-27). The relative unseen is defined separately as ordinary information hidden from one observer but open to another. The q6 model, its rubric, Common mistakes and the Summary are updated to match.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-017",
+   "severity": "medium",
+   "location": "Lesson 5.1, Why matters of report are argued differently; q7 model",
+   "summary": "Implies any sound hadith settles a matter of creed, ignoring the ahad debate.",
+   "decision": "fixed",
+   "reason": "Added a paragraph separating authenticity from certainty: al-Nasafi/al-Taftazani on mutawatir report giving certain knowledge and many kalam authors treating ahad as probable in creed, versus hadith scholars and Athari authors accepting sound ahad, argued by Ibn al-Qayyim in al-Sawa'iq al-mursala (source added); left to THE201. The q7 model, the rubric and the Summary are updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-018",
+   "severity": "medium",
+   "location": "Lesson 5.2, What angels are",
+   "summary": "Not eating and not being female are drawn loosely from texts that do not establish them.",
+   "decision": "fixed",
+   "reason": "The inferences are now separated: obedience from 66:6, 21:26-27 and 16:50; not eating from Abraham's guests (11:69-70; 51:24-28), with a note that the creation report is silent on it. On 43:19 the text says the verse rejects calling angels female without giving an account of their nature. The verses are added to the sources. No named tafsir added for each inference (partial).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-019",
+   "severity": "medium",
+   "location": "Lesson 5.2, q6 model; c1; angels the Qur'an names",
+   "summary": "'Will gather' risks confusion with hashr; c1 says 'names' for the unnamed angel; Mika'il missing.",
+   "decision": "fixed",
+   "reason": "A note after 32:11 glosses Pickthall's 'gather' as taking the soul in death (yatawaffakum), distinct from hashr, which the verse mentions separately. The q6 and q7 models now say he takes souls. The c1 prompt now reads 'names or refers to', and Mika'il (2:98) was added.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-020",
+   "severity": "medium",
+   "location": "Lesson 5.3, Why the recording angels in particular; q7",
+   "summary": "Pedagogical inferences presented as al-Tahawi's motives and as commentators' reasons.",
+   "decision": "fixed",
+   "reason": "Reasons 1 and 2 are now labelled as the course's readings of the creed's structure. Reason 3 is attributed to Ibn Abi al-'Izz and al-Ghunaymi as an explanation of why a record is kept, and the unsourced claim about contemporaries' doubts was removed. The opening, worked example step 5, the q7 prompt, rubric and model, and the Summary are aligned.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-021",
+   "severity": "medium",
+   "location": "Lesson 5.3, Statement 2; source list",
+   "summary": "39:42 used in the reconciliation but absent from the source list and display.",
+   "decision": "fixed",
+   "reason": "Added 39:42 to the [quran] source and displayed 32:11, 39:42 and 6:61 side by side. The reconciliation stays attributed to Ibn Abi al-'Izz and al-Ghunaymi, as before.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-022",
+   "severity": "medium",
+   "location": "Lesson 5.4, What the sources state; q6 model",
+   "summary": "34:14 overstated as proving jinn can never know anything hidden or foretell.",
+   "decision": "fixed",
+   "reason": "34:14 is now read as showing that those jinn did not know of Solomon's death. Read with 27:65 and 72:26-27, it is taken to mean that jinn have no independent knowledge of the absolute unseen, not that they cannot learn things hidden from humans. The table, c1, c2, q4, the q6 model, 'Why the test matters', the Summary and a card are updated, and 27:65 and 72:26-27 are added to the sources.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-023",
+   "severity": "medium",
+   "location": "Lesson 6.1, Two words; q6 model; Summary",
+   "summary": "'Every messenger is a prophet' left unqualified although the Qur'an calls angels messengers (35:1).",
+   "decision": "fixed",
+   "reason": "Scoped the rule to human messengers in the Learn text, the q6 model and the Summary, and added a short paragraph distinguishing the wider lexical and Qur'anic use of rasul (angels as messengers, 35:1, Pickthall wording checked against data/passage/quran-35-1.yaml); 35:1 added to the source list.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-024",
+   "severity": "medium",
+   "location": "Lesson 6.1, What all the prophets share; source list",
+   "summary": "Rank/acceptance distinction relies on 2:253 and 2:285, which are missing from the sources, and Ibn Kathir is not cited on those verses; 4:150-152 not used.",
+   "decision": "fixed",
+   "reason": "Added 2:253, 2:285 and 4:150-152 to the Qur'an source, extended the Ibn Kathir locator to 2:253 and 2:285, attributed the reconciliation to his commentary on those verses, and added 4:150-152 (Pickthall wording from the museum records) as the direct passage on making no distinction between the messengers.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-025",
+   "severity": "medium",
+   "location": "Lesson 6.2, The wonder of a saint; c1; q6 model",
+   "summary": "Mary's provision (3:37) treated as an unqualified karama although some Sunni scholars held Mary was a prophet.",
+   "decision": "fixed",
+   "reason": "Attributed the karama reading to Ibn Kathir on 3:37 (new source entry), stated that it rests on the majority view that Mary was not a prophet, and noted the minority view (Ibn Hazm) without ranking; updated the c1 explanation and the q6 model to match.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-026",
+   "severity": "medium",
+   "location": "Lesson 6.2, Twelver Shi'i view; q7 model; Summary",
+   "summary": "Twelver extension of 'isma omits Fatima and the doctrine of the Fourteen Infallibles.",
+   "decision": "fixed",
+   "reason": "Added a labelled sentence on the Fourteen Infallibles (the Prophet, Fatima and the twelve imams) under Momen, kept separate from the Sunni account, and updated the q7 model and the Summary; no page locator added because none could be verified.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-027",
+   "severity": "medium",
+   "location": "Lesson 6.3, The books the Qur'an names; Common mistakes",
+   "summary": "Calling the Gospels 'accounts of Jesus written by others' conflates traditional attribution with historical authorship.",
+   "decision": "fixed",
+   "reason": "Rewrote the sentence: the canonical Gospels are accounts of Jesus' life and teaching transmitted in the New Testament and, in Muslim interpretation, not simply identical with the Qur'anic Injil; authorship is named as a separate historical question the course does not settle.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-028",
+   "severity": "medium",
+   "location": "Lesson 6.3, How to treat what earlier scripture says; q4; Summary",
+   "summary": "The threefold rule is presented as a direct deduction from the single hadith in al-Bukhari 4485.",
+   "decision": "fixed",
+   "reason": "Separated the hadith's own statement (neither believe nor disbelieve) from the threefold rule, identified the rule as a later scholarly synthesis set out by Ibn Kathir in the introduction to his tafsir (locator added to the source), and corrected the q4 explanation and the Summary line.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-029",
+   "severity": "medium",
+   "location": "Lesson 6.4, Reading the titles carefully",
+   "summary": "The order of the titles is called deliberate and given an authorial motive al-Tahawi never states.",
+   "decision": "fixed",
+   "reason": "Removed 'the order is deliberate', marked the grouping as an interpretive reading by commentators and the course, and attributed the reading of 'servant' to Ibn Abi al-'Izz as a commentator's reading, not al-Tahawi's stated motive.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-030",
+   "severity": "medium",
+   "location": "Lesson 6.4, Why these two passages belong together",
+   "summary": "The juxtaposition of Prophet and Qur'an is given a documented authorial reason that is only an inference.",
+   "decision": "fixed",
+   "reason": "Reworded as a teaching reason to read them together, said that the creed does not state why it places them so, and cited the scriptural links (47:2, 33:40; 47:2 added to the source list).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-031",
+   "severity": "medium",
+   "location": "Lesson 7.1, The sequence; The interval; Common mistakes; Summary",
+   "summary": "Placing the interval 'in the grave' invites the inference that burial is a condition of barzakh.",
+   "decision": "fixed",
+   "reason": "Clarified that barzakh begins at death whatever becomes of the body, citing Ibn Abi al-'Izz that the punishment of the barzakh reaches whoever deserves it, buried or not, and saying the manner is not described; adjusted the sequence item, added a Common mistakes line and a Summary clause, and extended the source locator.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-032",
+   "severity": "high",
+   "location": "Lesson 7.2, Resurrection: ba'th",
+   "summary": "The quotation of 39:68 omits the exception 'save him whom Allah willeth'.",
+   "decision": "fixed",
+   "reason": "Restored the full Pickthall wording of 39:68 (checked against data/passage/quran-39-68.yaml) with the exception, and added that the verse does not name those excepted and that commentators' identifications are not settled here.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-033",
+   "severity": "medium",
+   "location": "Lesson 7.3, The basin; Why this matters; q6 model",
+   "summary": "Restatement says the Prophet's community will drink from the basin without qualification.",
+   "decision": "fixed",
+   "reason": "Restated the basin as relief for his community from which those granted access drink, added al-Bukhari nos. 6582-6583 on people turned away from it (source locator extended) with a note that the course uses them to judge no individual or group, and updated the opening and the q6 model.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-034",
+   "severity": "medium",
+   "location": "Lesson 7.4, q7 model, final corrected statement",
+   "summary": "'No source gives their time or place' is broader than defensible; some reports describe places connected with the Dajjal.",
+   "decision": "fixed",
+   "reason": "Replaced the closing clause with 'the sources cited do not establish' the claimed country, date or sighting, and added that describing a sign is not identifying it with a present-day country or event.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-035",
+   "severity": "medium",
+   "location": "Lesson 8.1, The four levels table; Writing; worked example; q7 model; Summary (also 8.2 c1)",
+   "summary": "57:22, which speaks of calamities, is used as if it proved that all things are written.",
+   "decision": "fixed",
+   "reason": "Distinguished 57:22 as an example (calamities) from the general claim supported by Muslim 2653 in the table, the Writing paragraph, the worked example, the q7 model and the Summary; the matching c1 explanation in 8.2 now cites Muslim 2653 as well.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-036",
+   "severity": "medium",
+   "location": "Lesson 8.2, A question about change: 13:39",
+   "summary": "Abrogation and forgiveness readings of 13:39 are given to unnamed commentators.",
+   "decision": "fixed",
+   "reason": "Named al-Tabari's commentary on 13:39 (new source entry) as the collection of transmitted readings, attributed the abrogation reading to Qatada (with 2:106, added to sources), kept the forgiveness reading as transmitted in that collection without naming an authority that could not be verified, and told the learner to keep al-Tabari's transmitted reports apart from his own preferred reading; his preferred reading is not stated because it could not be verified.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-037",
+   "severity": "medium",
+   "location": "Lesson 8.3, Statement 2 table; c2; q7 model; Summary; Review card",
+   "summary": "The table turns the creed's 'such as' (tawfiq) into a definition of the capacity with the act.",
+   "decision": "fixed",
+   "reason": "Table, c2 explanation, q7 model, Summary and review card now speak of the actualising capacity exemplified by tawfiq, and a short note explains the creed's 'such as' and that commentators (Ibn Abi al-'Izz, al-Ghunaymi) define the two capacities in their own terms.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-038",
+   "severity": "medium",
+   "location": "Lesson 8.4, Worked example; q4; q7 model",
+   "summary": "The personal-counsel example promises a result (studying three hours a day leads to passing).",
+   "decision": "fixed",
+   "reason": "Replaced the example with 'Try a regular study schedule, and revise it if needed', explained that counsel is defined by being addressed to a particular person, not by a promise, and kept it distinct from a religious ruling; updated the q4 explanation and the q7 model to match.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-039",
+   "severity": "medium",
+   "location": "09-01 Learn, Why a creed defines faith at all",
+   "summary": "Claim that both Sunni definitions were formulated against the two extremes assigns them a single origin without evidence.",
+   "decision": "fixed",
+   "reason": "Replaced the claim with: the early debates help explain why the definitions mattered; each definition has its own history of transmission, and the course claims only that later commentators often set both against those positions (Izutsu, Ibn Abi al-'Izz).",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-040",
+   "severity": "high",
+   "location": "09-02 Learn, Faith has branches; q5; q6 model; Summary; sources",
+   "summary": "Full highest/lowest wording of the branches hadith attributed to both Muslim 35 and al-Bukhari 9.",
+   "decision": "fixed",
+   "reason": "Separated the wordings: al-Bukhari 9 (sixty-some branches, modesty) and Muslim 35 (fuller, sometimes numbered 35b, with the narrator's hesitation and the highest and lowest branches); corrected the sources list, the cloze (q5), the q6 model and the Summary.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-041",
+   "severity": "medium",
+   "location": "09-02 Learn, Faith has branches",
+   "summary": "Categories reduce faith to words, deeds and a state of the heart, omitting acts of the heart.",
+   "decision": "fixed",
+   "reason": "Added the Athari fourfold division (speech and action of the heart, speech of the tongue, action of the limbs) attributed to Ibn Taymiyya's Kitab al-Iman (new source entry), with modesty as an act of the heart that also shows outwardly, and a link to lesson 10.4.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-042",
+   "severity": "high",
+   "location": "09-03 sources; Learn, reports of those brought out of the Fire",
+   "summary": "Muslim 185 and museum 184 called alternative numberings of the same report.",
+   "decision": "fixed",
+   "reason": "Cite now gives Muslim no. 185 in 'Abd al-Baqi's numbering (185a on some sites), Book of Faith, chapter on intercession and bringing the people of God's oneness out of the Fire, from Abu Sa'id, and says the museum's 184 is the record's identifier, not an equivalent numbering. The record's own provenance gives 'Abd al-Baqi 184, which appears wrong; editing the record is outside this task and is flagged to the lead.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-043",
+   "severity": "medium",
+   "location": "09-03 Your turn, q6 model",
+   "summary": "Model says the creed rejects only the first and last of three positions, though it also differs from the Mu'tazila.",
+   "decision": "fixed",
+   "reason": "The model now states how the creed differs from all three as the heresiographers report them, including the Mu'tazili intermediate position and eternal punishment, without implying every branch held the same view.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-044",
+   "severity": "high",
+   "location": "09-04 sources; hadith section; q2; q6 model; Common mistakes; Summary; Review cards",
+   "summary": "Al-Bukhari 6103 and 6104 both given to Ibn 'Umar, and the conditional wording presented as shared.",
+   "decision": "fixed",
+   "reason": "Separated narrators and wordings everywhere in 9.4: al-Bukhari 6103 (Abu Hurayra) and 6104 (Ibn 'Umar), shorter wordings; Muslim 60 (Ibn 'Umar, fuller conditional wording, numbered 60b on some sites). The 12.3 q6 example is in another group's file and was not edited; flagged to the lead.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-045",
+   "severity": "medium",
+   "location": "09-04 Learn, Two sentences of restraint; q6 model; Summary; Review cards",
+   "summary": "Restraint in assigning Garden or Fire stated without distinguishing it from revelation's explicit designations.",
+   "decision": "fixed",
+   "reason": "Limit 2 now says the restraint concerns unsupported judgements about individuals, not a denial that revelation names anyone, citing al-Tahawi's own statement in his section on the Companions on the ten given the good news of the Garden (added to the tahawi source cite); q6 model, Summary and card updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-046",
+   "severity": "medium",
+   "location": "09-04 Learn, Who are the people of the qibla?; sources",
+   "summary": "Qibla toward the Ka'ba cited to 2:143 alone.",
+   "decision": "fixed",
+   "reason": "Now cites 2:144 as the direct command (repeated in 2:149-150), with 2:143 as context on the earlier direction and its change; verse list updated. The 12.3 q6 model is another group's file; flagged to the lead.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-047",
+   "severity": "low",
+   "location": "10-01 Why this matters; Learn, The narrow sense",
+   "summary": "Claim that every book of Islamic law opens with al-'ibadat is overgeneral.",
+   "decision": "fixed",
+   "reason": "Now says many comprehensive manuals of positive law open with the ritual acts, usually purification and prayer, names al-Quduri's Mukhtasar as an example (new source entry), and notes that legal theory and single-topic works are arranged differently.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-048",
+   "severity": "high",
+   "location": "10-02 Learn, hadith of intentions; passage cite; Worked example; q6 model; sources",
+   "summary": "Fuller wording with the positive emigration clause attributed to al-Bukhari 1 as well as Muslim 1907 and al-Nawawi 1.",
+   "decision": "fixed",
+   "reason": "The text and passage cite now identify the quoted fuller wording as al-Nawawi's hadith 1 and Muslim 1907, with al-Bukhari 1 as a shorter parallel lacking the clause on emigration to God and His Messenger; worked example and q6 model distinguish the variants.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-049",
+   "severity": "high",
+   "location": "10-03 Learn, The hadith that names them; passage cite; q6 model; sources",
+   "summary": "'His servant and messenger' presented as the wording of al-Nawawi 3 and al-Bukhari 8.",
+   "decision": "fixed",
+   "reason": "The museum record arbaun-03 (taken from Ibn Rajab's Jami' al-'ulum) reads 'His servant and messenger', so the passage keeps it but its cite now says so; the prose and q6 model give 'the Messenger of God' as the wording of al-Bukhari 8 and common printings of the Forty, noting that one of Muslim's transmissions of no. 16 reads 'His servant and messenger'. No Muslim sub-number was added.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-050",
+   "severity": "medium",
+   "location": "10-03 Learn, Prayer; Worked example; q7 model",
+   "summary": "'Belief in God as present' and 'remembered and present' are undefined and may suggest a spatial sense.",
+   "decision": "fixed",
+   "reason": "Replaced with remembrance of God and awareness that He knows and hears; 20:14 now noted as addressed to Moses; 'presence of heart' glossed as the worshipper's attention and the reading attributed to al-Ghazali's book on the secrets of prayer.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-051",
+   "severity": "medium",
+   "location": "10-04 Why this matters; Restatement; c2; Worked example; q6 model; Summary",
+   "summary": "Benefit to the dead stated as unconditional for every instance.",
+   "decision": "fixed",
+   "reason": "Now 'can benefit' throughout, with an added sentence that the creed affirms the benefit as a category and does not claim to know the acceptance or effect of a particular act.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-052",
+   "severity": "medium",
+   "location": "10-04 Learn, Passage 2: calling upon God; Summary; sources",
+   "summary": "'Supplication is worship' given without collection or narrator.",
+   "decision": "fixed",
+   "reason": "Attributed to al-Nu'man ibn Bashir, Abu Dawud no. 1479 and al-Tirmidhi no. 2969 (graded hasan sahih by al-Tirmidhi), with new source entries and the Summary updated.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-053",
+   "severity": "medium",
+   "location": "Lesson 11.1, Passage 1 restatement",
+   "summary": "Restatement softened al-Tahawi's 'unbelief, hypocrisy and transgression' to 'a grave matter'.",
+   "decision": "fixed",
+   "reason": "The restatement now keeps al-Tahawi's own terms (religion, faith and excellence; unbelief, hypocrisy and transgression), followed by a separately attributed note that Ibn Abi al-'Izz and al-Ghunaymi apply them to hatred of the Companions as Companions, not to historical disagreement, and that the sentence is not a verdict on anyone today.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-054",
+   "severity": "medium",
+   "location": "Lesson 11.2, Passage 1 and q1, q6, Summary",
+   "summary": "Prayer behind any righteous or sinful Muslim restated as a general guarantee of validity.",
+   "decision": "fixed",
+   "reason": "Restatement, explanation, q1 explain, q6 model and Summary now say the creed rejects a leader's sin, by itself, as invalidating prayer behind him; the conditions of prayer and the appointment of an imam are separate fiqh questions (FIQ101), with Ibn Abi al-'Izz cited for keeping validity and appointment apart.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-055",
+   "severity": "medium",
+   "location": "Lesson 11.3, Passage 3 (Muslim 2230), q7 model, Review cards",
+   "summary": "'No prayer accepted for forty nights' could be read as release from prayer.",
+   "decision": "fixed",
+   "reason": "Added an attributed explanation from al-Nawawi's al-Minhaj sharh Sahih Muslim on no. 2230 (new source entry): 'not accepted' means no reward, while the prayer still discharges the duty and is not repeated; the hadith wording is unchanged; the card and q7 model carry the same qualification.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-056",
+   "severity": "high",
+   "location": "Lesson 11.4, Sources, five principles section, c2, q7 model",
+   "summary": "Printed Sharh al-usul al-khamsa credited directly to 'Abd al-Jabbar though it is Mankdim Shashdiw's Ta'liq.",
+   "decision": "fixed",
+   "reason": "The source entry now credits Mankdim Shashdiw (d. 425/1034), Ta'liq Sharh al-usul al-khamsa, printed under 'Abd al-Jabbar's name (ed. 'Abd al-Karim 'Uthman, Cairo, 1965), citing Gimaret's 1979 Annales islamologiques study; the text explains the relationship, and c2 and the q7 model attribute the order to the Sharh as Mankdim's recension of 'Abd al-Jabbar.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-057",
+   "severity": "medium",
+   "location": "Lesson 11.4, Twelver, Zaydi, Isma'ili and Ibadi sections",
+   "summary": "Claims to give each tradition's self-description but rests on modern secondary histories.",
+   "decision": "fixed",
+   "reason": "Partial fix: the lesson now says plainly that its outlines are the historians' (Momen, Haider, Daftary, Hoffman) reports of each tradition's scholars, not quotations, and does not rely on Sunni heresiography; each 'as their scholars state it' is reattributed to the study; Going further names one standard primary work per tradition (al-Kulayni's al-Kafi, Kitab al-hujja; al-Hadi ila al-Haqq; al-Qadi al-Nu'man's Da'a'im al-Islam; the Ibadi texts translated by Hoffman). Translated primary extracts with locators were not added, since none is in the museum's records and they cannot be supplied verified from memory.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-058",
+   "severity": "medium",
+   "location": "Lesson 12.1, How the traditions relate; Worked example step 3; q7 model; Summary; card",
+   "summary": "Al-Subki's comparison of Ash'ari and Hanafi differences in al-Sayf al-mashhur used as evidence for reception of al-Tahawi's text.",
+   "decision": "fixed",
+   "reason": "Added the Mu'id al-ni'am source (as in lesson 2.4) as the direct testimony that the schools received the creed, separated from it the al-Sayf al-mashhur comparison and labelled the step from it to the creed as an inference; the worked example, q7 model, Summary and card follow.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-059",
+   "severity": "medium",
+   "location": "Lesson 12.2, A second article to try",
+   "summary": "Optional second comparison depends on a study session and another student.",
+   "decision": "fixed",
+   "reason": "Partial fix: the exercise is now explicitly solo, starts from al-Tahawi's passage on the vision in lesson 7.3, and replaces the peer comparison with a four-question self-check and revise step. Parallel excerpts of the other three creeds and a hidden reference table were not supplied, because the course has no verified texts of them on this article and they cannot be typed from memory.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-060",
+   "severity": "medium",
+   "location": "Lesson 12.3, pre2",
+   "summary": "Precheck assumes the learner took SKL101, which is not a prerequisite.",
+   "decision": "fixed",
+   "reason": "pre2 now gives the definition of quotation and paraphrase in the prompt, notes that SKL101 treats it at length as an optional pointer, and its explain adds a worked example of each.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-061",
+   "severity": "medium",
+   "location": "Lesson 12.3, q6 rubric and model; Part 5",
+   "summary": "Model's Differences part is nominal and the rubric tests only presence of headings.",
+   "decision": "fixed",
+   "reason": "The model now states the agreement with its evidence (al-Tahawi; al-Ghazali's Faysal al-tafriqa arguing likewise for caution) and claims no difference, since the course documents none; the rubric adds criteria for source scope and for a documented difference or evidenced agreement; Part 5 now says not to invent a difference to fill the heading.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  },
+  {
+   "id": "THE101-R2-062",
+   "severity": "medium",
+   "location": "Lesson 12.4, Part 1, outline of the creed",
+   "summary": "Module order presented as though it were the sequence of the classical text.",
+   "decision": "fixed",
+   "reason": "Part 1 now separates the text's own order (the fifteen blocks in five sweeps of lesson 2.3, with the note that al-Tahawi returns to subjects) from the course's thematic order, labels the table as the latter, and adds an order exercise (c3) testing recall of the text's own sweeps separately from the module order.",
+   "commit": "4209fbfa1ca415ad922d9fdcc2002c398e59e5cb"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

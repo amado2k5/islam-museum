@@ -1,0 +1,61 @@
+id: figure/zamzam-pumping-rate
+class: figure
+label:
+  ar: معدل ضخ بئر زمزم
+  en: The pumping rate of Zamzam Well
+  ur: زمزم کے کنویں کی پمپنگ کی شرح
+  fr: Le débit de pompage du puits de Zamzam
+  es: El caudal de bombeo del pozo de Zamzam
+  tr: Zemzem kuyusunun pompalama debisi
+  id: Laju pemompaan sumur Zamzam
+summary:
+  ar: يضخ بئر زمزم بمعدل أدنى أحد عشر لترًا في الثانية وأقصى ثمانية عشر لترًا ونصف في الثانية، بمضختين عملاقتين قدرة كل منهما 360 مترًا مكعبًا في الساعة تعملان بالتناوب، على ما تنقله الموسوعة السعودية في
+    مقال البئر.
+  en: Zamzam Well pumps at a minimum rate of eleven litres per second and a maximum of eighteen and a half litres per second, through two giant pumps of 360 cubic metres per hour each working alternately,
+    as the Saudipedia article on the well transmits.
+  ur: زمزم کا کنواں کم از کم گیارہ لیٹر فی سیکنڈ اور زیادہ سے زیادہ ساڑھے اٹھارہ لیٹر فی سیکنڈ پمپ کرتا ہے، دو وسیع پمپوں سے جن میں سے ہر ایک کی وسعت 360 مکعب میٹر فی گھنٹہ ہے اور باری باری کام کرتے ہیں
+    — سعودی پیڈیا کے مضمون کی روایت۔
+  fr: Le puits de Zamzam pompe au minimum onze litres par seconde et au maximum dix-huit litres et demi par seconde, grâce à deux pompes géantes de 360 mètres cubes par heure chacune fonctionnant en alternance,
+    selon l'article de Saudipedia.
+  es: El pozo de Zamzam bombea un mínimo de once litros por segundo y un máximo de dieciocho litros y medio por segundo, mediante dos bombas gigantes de 360 metros cúbicos por hora cada una que trabajan
+    alternadamente, según transmite el artículo de Saudipedia.
+  tr: Zemzem kuyusu, Saudipedia makalesinin nakline göre, dönüşümlü çalışan ve her biri saatte 360 metreküp kapasiteli iki dev pompayla saniyede en az on bir, en çok on sekiz buçuk litre pompalar.
+  id: Sumur Zamzam memompa minimal sebelas liter per detik dan maksimal delapan belas setengah liter per detik, melalui dua pompa raksasa berkapasitas 360 meter kubik per jam yang bekerja bergantian, menurut
+    nukilan artikel Saudipedia.
+unit:
+  ar: لتر في الثانية
+  en: litres per second
+  ur: لیٹر فی سیکنڈ
+  fr: litres par seconde
+  es: litros por segundo
+  tr: litre/saniye
+  id: liter per detik
+nature: exact
+counted:
+  label:
+    ar: معدل ضخ ماء زمزم من البئر
+    en: the rate at which Zamzam water is pumped from the well
+    ur: کنویں سے زمزم کے پانی کی پمپنگ کی شرح
+    fr: le débit auquel l'eau de Zamzam est pompée du puits
+    es: el caudal al que se bombea el agua de Zamzam del pozo
+    tr: kuyudan Zemzem suyunun pompalanma debisi
+    id: laju pemompaan air Zamzam dari sumur
+tags:
+- numbers-browser
+- numbers-places
+sources:
+- source/saudipedia-zamzam-well
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch19-2026-12-10
+  source: numbers lane batch 19; round-5 leads verified directly against the defined sources on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  places:
+  - place/mecca
+value_min: 11
+value_max: 18.5

@@ -6,7 +6,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { parse } from "yaml";
 import { p } from "./lib.js";
-import { API, DEFAULTS, LIBRARIES, SCRIPT_STRINGS, VIEWS, viewKey } from "../site/src/lib/graph-views";
+import { API, DEFAULTS, GUIDE, LIBRARIES, SCRIPT_STRINGS, VIEWS, viewKey } from "../site/src/lib/graph-views";
 // @ts-expect-error a plain JavaScript module of the graph API Worker
 import { RELATION_GROUPS } from "../workers/graph-api/src/params.js";
 
@@ -136,5 +136,65 @@ describe("the views are reachable", () => {
     expect(readFileSync(p("site", "src", "components", "Landing.astro"), "utf8")).toContain("/graph/views/");
     expect(readFileSync(p("site", "src", "pages", "[lang]", "graph", "index.astro"), "utf8")).toContain("/graph/views/");
     expect(readFileSync(p("site", "src", "pages", "[lang]", "graph", "workbench", "index.astro"), "utf8")).toContain("/graph/views/");
+  });
+});
+
+describe("every view carries a plain guide with worked examples", () => {
+  type Example = Record<string, string>;
+  const guide = Object.fromEntries(LANGS.map((l) => [l, parse(readFileSync(p("i18n", `${l}.yaml`), "utf8")).views_guide as Record<string, string | Example[]>]));
+  const FIELDS = ["alt", "s1", "s2", "s3", "see", "tells", "title"];
+  const holes = (s: string) => (s.match(/\{[a-z_]+\}/g) ?? []).sort();
+
+  it("three examples per view, the same keys in all seven languages, none empty", () => {
+    const top = Object.keys(guide.en).sort();
+    for (const l of LANGS) {
+      expect(Object.keys(guide[l] ?? {}).sort(), l).toEqual(top);
+      for (const v of VIEWS) {
+        const ex = guide[l][viewKey(v.id)] as Example[];
+        expect(ex.length, `${l} ${v.id}`).toBe(3);
+        expect(GUIDE[v.id].length, v.id).toBe(3);
+        ex.forEach((e, i) => {
+          expect(Object.keys(e).sort(), `${l} ${v.id} ${i}`).toEqual(FIELDS);
+          for (const f of FIELDS) expect(String(e[f]).trim().length, `${l} ${v.id} ${i} ${f}`).toBeGreaterThan(0);
+        });
+      }
+    }
+  });
+
+  it("a step names a control by a label the page has, in every language", () => {
+    for (const l of LANGS) for (const v of VIEWS) (guide[l][viewKey(v.id)] as Example[]).forEach((e, i) => {
+      const en = (guide.en[viewKey(v.id)] as Example[])[i];
+      for (const f of FIELDS) {
+        expect(holes(e[f]), `${l} ${v.id} ${i} ${f}`).toEqual(holes(en[f]));
+        for (const h of holes(e[f])) expect(ui[l][h.slice(1, -1)], `${l} ${h}`).toBeTruthy();
+      }
+    });
+  });
+
+  it("every example has its screenshot, and every address is one the script reads", () => {
+    for (const v of VIEWS) for (const ex of GUIDE[v.id]) {
+      expect(existsSync(p("site", "public", "media", "graph-views", "guide", `${ex.img}.webp`)), ex.img).toBe(true);
+      for (const [k, val] of new URLSearchParams(ex.q)) {
+        expect(["root", "depth", "size", "mentions", "order"], `${v.id} ${k}`).toContain(k);
+        expect(val, `${v.id} ${k}`).toMatch(/^[a-z0-9_/-]{1,220}$/i);
+      }
+    }
+  });
+
+  it("the Arabic is written, Arabic-script parentheses are isolated, and no honorific is typed", () => {
+    for (const l of LANGS) for (const v of VIEWS) (guide[l][viewKey(v.id)] as Example[]).forEach((e, i) => {
+      for (const f of FIELDS) {
+        const s = String(e[f]);
+        if (l === "ar") expect(s, `${v.id} ${i} ${f}`).not.toBe((guide.en[viewKey(v.id)] as Example[])[i][f]);
+        expect(s, `${l} ${v.id} ${i} ${f}`).not.toMatch(/ﷺ|صلى الله عليه|عليه السلام|رضي الله عن|رحمه الله/);
+        if (l === "ar" || l === "ur") for (const m of s.matchAll(/\(([^)]*)\)/g)) if (/[؀-ۿ]/.test(m[1])) expect(s.includes(`⁦(${m[1]})⁩`), `${l} ${f}: ${m[0]}`).toBe(true);
+      }
+    });
+  });
+
+  it("the guide is static and indexed: the page renders it outside the hidden drawing", () => {
+    expect(page).toContain('class="gv-guide');
+    expect(page).toMatch(/gv-guide[^>]*data-pagefind-body/);
+    expect(page).toContain("alt={ex.alt}");
   });
 });

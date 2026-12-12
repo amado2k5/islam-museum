@@ -81,6 +81,7 @@ The founder asked on the same evening that the loading screen say what is happen
 - **the step under way**, one of ten, named as it begins: the map, the device, the photographs of the seabed, the water and light, the records, the scans of rock and coral, the court, the animals, the reef around the diver, and the graphics and the first picture;
 - **a bar with a percentage**, read out to screen readers as a progress bar. Each step carries the share of a start it took on the one machine measured. Within a step that fetches files the bar moves with the files, and the count is shown ("12 of 40 files"); within a step that builds, it moves with the time the step usually takes and stops at nine tenths of it. It never goes back, and it is not full before the sea shows;
 - **three lines of advice:** that building the sea takes from about ten seconds to a minute, longer on a slower computer or connection, and that the browser may stop answering for a few moments (if Chrome offers to wait or leave, choose Wait); to stay on the tab until the dive begins, for in a tab in the background the browser slows the start down; and to close the tab or the browser when done, for the sea uses a great deal of memory.
+  *Rewritten after the fifth outside review (9 December 2026):* the advice now says the browser may pause for a few moments and that a visitor may wait or close DIVE's tab (no longer "choose Wait" or close the browser), and that loading pauses while the tab is in the background, for the start now waits there instead of going on unseen.
 
 The percentage is an estimate and is called one ("about"). The shares were measured with the files already in the browser's cache.
 
@@ -114,7 +115,9 @@ The fourth outside review asks for timestamp queries to time the graphics chip; 
 
 ## 8. Checks done, and owed
 
-Done on 9 December 2026, with `tools/safety.ts` (`docs/gaming/evidence/dive/browser-safety/`): the loading screen's steps and percentage sampled every half second; the hidden tab, **simulated in the page** (Chrome as the test starts it counts a page as visible even when its window is minimised), with the place kept and then forgotten; and a lost context through WebGL 2 with `WEBGL_lose_context`, with the notice, the button, the place kept, and the diver put back at the same place after starting again. All passed.
+Done on 9 December 2026, with `tools/safety.ts` (`docs/gaming/evidence/dive/browser-safety/`): the loading screen's steps and percentage sampled every half second; the hidden tab, **simulated in the page** (Chrome as the test starts it counts a page as visible even when its window is minimised), with the place kept (since the fifth review it stays kept on return, and is written every five seconds while swimming); and a lost context through WebGL 2 with `WEBGL_lose_context`, with the notice, the button, the place kept, and the diver put back at the same place after starting again. All passed.
+
+Added after the fifth outside review (9 December 2026, `review-5-2026-12-09-chatgpt.md`): a start hidden part way waits and goes on when shown (simulated); a second tab is told a dive is open, "Dive here instead" moves it and the first tab stops drawing (one dive per browser, `src/ui/lease.ts`, Web Locks); and the browser's Long Tasks API is read while loading (evidence: `docs/gaming/evidence/dive/browser-safety/review-5/`). The longest task while loading was about 1.5 s (making the court), down from about 3.9 s (the turtle's skin): still owed.
 
 Owed:
 

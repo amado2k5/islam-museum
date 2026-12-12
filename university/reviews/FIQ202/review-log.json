@@ -1,0 +1,1485 @@
+{
+ "course": "FIQ202",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-11",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 447,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-11T13:34:00Z",
+  "chat_ended": "2026-12-11T13:57:00Z",
+  "model": null,
+  "note": "Two rounds in one chat (thread 6b1bee4d-add4-83e9-949f-e18bfd73907a). Round 1 (116 findings): ChatGPT reported extracting all 447 pages, with full sequential review of the specification and lessons 1.1-3.2 and selective review of the remaining lessons. Round 2 (39 findings, ids FIQ202-R2-*): a further targeted pass over lessons 3.3-12.4 at our request; ChatGPT expressly said this was selective and not a line-by-line certification of every section. Times are approximate because the interface does not expose machine-readable timestamps; model not shown in the interface.",
+  "review_file": "reviews/FIQ202/chatgpt-review-2026-12-11.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FIQ202/chatgpt-review-2026-12-11-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 20,
+   "medium": 118,
+   "low": 17
+  },
+  "total": 155,
+  "by_decision": {
+   "fixed": 155,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "partial_fixes": [
+  "FIQ202-054",
+  "FIQ202-077",
+  "FIQ202-081",
+  "FIQ202-103",
+  "FIQ202-R2-037"
+ ],
+ "data_side_issues": [],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "06-01",
+   "06-02",
+   "06-03",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-03",
+   "09-02",
+   "09-04",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale. Exercise content changed in these 33 lessons; 12-04 also gained one exercise item (11 to 12), so its translations need structural updates, not only wording updates."
+ },
+ "issues": [
+  {
+   "id": "FIQ202-001",
+   "severity": "medium",
+   "location": "Specification / readings, outcomes and assessment",
+   "summary": "Primary-source reading promised but not delivered in the PDF",
+   "decision": "fixed",
+   "reason": "Specification now describes course-prepared readings and honest quotation/paraphrase labels instead of promising complete Arabic/facing-translation source reading.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-002",
+   "severity": "high",
+   "location": "Specification / O6, authentic assessment rubric; Modules 8 and 12",
+   "summary": "Mandatory rank label even where the source supplies none",
+   "decision": "fixed",
+   "reason": "fixed: O6 and the dossier now require an explicit rank term only where the passage or a cited later authority states one; lessons permit an honest no-explicit-marker note and forbid inventing technical labels.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-003",
+   "severity": "medium",
+   "location": "Specification / final assessment blueprint",
+   "summary": "Outcome coverage not demonstrated",
+   "decision": "fixed",
+   "reason": "Final assessment description now includes non-four-school recall and correction of inaccurate or unsupported statements, matching O7 and O9.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-004",
+   "severity": "low",
+   "location": "Specification / 80 hours and lesson durations",
+   "summary": "Workload leaves no unallocated time",
+   "decision": "fixed",
+   "reason": "Study-time estimates now say source reading and lookup are included and are estimates rather than limits.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-005",
+   "severity": "medium",
+   "location": "Specification / readings r6–r22 and authentic brief",
+   "summary": "Unreliable access for independent learners",
+   "decision": "fixed",
+   "reason": "Assessment note now states that onsite primers and supplied passages suffice for required work; library readings are optional unless the needed passage is supplied.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-006",
+   "severity": "medium",
+   "location": "Specification / terms qadi al-qudat",
+   "summary": "Chief judge authority generalized",
+   "decision": "fixed",
+   "reason": "qadi al-qudat gloss now states that appointment and supervisory powers varied by period and polity.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-007",
+   "severity": "low",
+   "location": "Specification / terms tarjih",
+   "summary": "Tarjih narrowed to internal school choice",
+   "decision": "fixed",
+   "reason": "tarjih gloss now gives the wider legal-theoretical meaning and the course-specific application.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-008",
+   "severity": "medium",
+   "location": "Specification / scope and front matter",
+   "summary": "Programme status is not plainly stated in the export",
+   "decision": "fixed",
+   "reason": "Scope notes now explicitly state that the programme is unaccredited, gives no degree/diploma/credit/ijaza/licence, and does not qualify learners to issue rulings.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-009",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.1 / Three parts; What a school is not",
+   "summary": "All Sunni schools said to accept analogy",
+   "decision": "fixed",
+   "reason": "The method paragraph now limits the claim about consensus and analogy to the four surviving mainstream Sunni schools and explicitly notes the historical Zahiri rejection of analogy.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-010",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1 / What a school is not",
+   "summary": "Inter-school coexistence idealized",
+   "decision": "fixed",
+   "reason": "The coexistence claim now says practice varied across time and place and acknowledges rivalry and separate institutions.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-011",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.1 / Why this matters; throughout Hanafi travel references",
+   "summary": "Three-day travel shorthand",
+   "decision": "fixed",
+   "reason": "The first travel example and exercise feedback now explain that three days is a juristic measure of customary travel, not a modern exact 72-hour requirement.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-012",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2 / Why the city mattered; q6 model",
+   "summary": "Early writing denied",
+   "decision": "fixed",
+   "reason": "Lessons 1.2, 1.3 and 2.1 now distinguish early letters, notes and small collections from the absence of large organized legal collections in general circulation.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-013",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.2 / Who answered",
+   "summary": "Absence of preserved opinions confused with absence of questions",
+   "decision": "fixed",
+   "reason": "The lesson now says legal opinions survive from only a fraction of Companions and no longer infers that most were never asked.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-014",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2 / inheritance example, summary, q6 model",
+   "summary": "Hanbali inheritance position oversimplified",
+   "decision": "fixed",
+   "reason": "The inheritance shorthand now excludes an unqualified Hanbali position, notes multiple reports from Ahmad, and requires citation from a specific Hanbali authority.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-015",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.2 / Masruq report, Read the source",
+   "summary": "Unspecified sixth Companion",
+   "decision": "fixed",
+   "reason": "The Masruq report now states that transmitted versions differ over the sixth name, identifying Ubayy ibn Ka'b in one version and Mu'adh ibn Jabal in another.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-016",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.3 / grandmother and Mu'adh reports",
+   "summary": "Hadith assurance not attributed",
+   "decision": "fixed",
+   "reason": "The lesson no longer calls the grandmother report undisputed in its own voice; it names the Muwatta transmission through Qabisa ibn Dhu'ayb and distinguishes acceptance by jurists from chain continuity.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-017",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3 / first two caliphs, al-Darimi",
+   "summary": "Retrospective report treated as contemporary evidence",
+   "decision": "fixed",
+   "reason": "Maymun ibn Mihran's report is now explicitly labelled a later transmitted description, not eyewitness evidence of every judicial case.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-018",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3 / Consultation; c2 feedback",
+   "summary": "Knowledge of everyone consulted inferred",
+   "decision": "fixed",
+   "reason": "The plague exercise now says the report was introduced afterward and confirmed Umar's decision in the narrative, without asserting every participant's prior ignorance.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-019",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.3 / Reasoning by likeness; q5 and review",
+   "summary": "Muwatta attribution lacks transmission qualification",
+   "decision": "fixed",
+   "reason": "The wine report now gives the Muwatta chain through Thawr ibn Zayd al-Dili, notes that it is not eyewitness transmission, and presents analogy as a later juristic reading rather than a claim about all early vocabulary.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-020",
+   "severity": "low",
+   "location": "Module 1, Lesson 1.3 / Banu Qurayza",
+   "summary": "Report and later interpretation blurred",
+   "decision": "fixed",
+   "reason": "The Banu Qurayza analysis now distinguishes the compressed report from later jurists' literal/purposive explanatory frame and cites Ibn Hajar as a commentator.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-021",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4 / Abu Hurayra on fasting, Cause 1(b)",
+   "summary": "Withdrawal needs the correct report locator",
+   "decision": "fixed",
+   "reason": "The Abu Hurayra example now cites Muslim's fasting report for the extended withdrawal exchange and Bukhari separately for the wives' evidence.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-022",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4 / Fatima bint Qays, Cause 1(c)",
+   "summary": "Umar's statement incompletely represented",
+   "decision": "fixed",
+   "reason": "The Fatima bint Qays example now includes both the Book of God and the Sunna of the Prophet in Umar's transmitted objection and warns against turning it into a general rule about women's testimony.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-023",
+   "severity": "high",
+   "location": "Module 1, Lesson 1.4 / Worked example and q6 model, braids",
+   "summary": "Argument from silence made certain",
+   "decision": "fixed",
+   "reason": "The braids worked example and answer key now present Shah Wali Allah's classification as a proposed explanation and state that the report itself does not establish whether it reached Ibn Umar.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-024",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4 / Cause 5, q3 feedback",
+   "summary": "Variants collapsed into one weeping report",
+   "decision": "fixed",
+   "reason": "The weeping example now distinguishes the Hisham ibn Urwa and Malik/Amra routes, acknowledges variant formulations, and removes the claim that only one report is at issue.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-025",
+   "severity": "medium",
+   "location": "Module 1, Lesson 1.4 / From Companions to schools",
+   "summary": "Unproved causal genealogy",
+   "decision": "fixed",
+   "reason": "The lesson now treats later school positions as analogous reasoning rather than proof of direct genealogy, and no longer makes mistaken impressions the whole cause of the pilgrimage preferences.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-026",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1 / Madinan heirs and c4",
+   "summary": "Malik's formulas conflated with universal city practice",
+   "decision": "fixed",
+   "reason": "Fixed in 02-01: Malik formulas distinguished, no census/universal practice claim, c4 feedback qualified.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-027",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.1 / Read the source and worked example",
+   "summary": "Tashahhud chain used to prove a different chain",
+   "decision": "fixed",
+   "reason": "Fixed in 02-01: Aisha teaching chain no longer presented as the specific tashahhud report; worked example now gives actual Umar chain.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-028",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2 / Kufa, a new city",
+   "summary": "Ibn Mas'ud's teaching duration overstated",
+   "decision": "fixed",
+   "reason": "Fixed in 02-02: unsupported two-decade duration replaced by bounded wording.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-029",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2 / Why Iraq met more new cases, c2; 2.4 pre2",
+   "summary": "Speculative quantitative regional contrast",
+   "decision": "fixed",
+   "reason": "Fixed in 02-02 and 02-04 pre2: regional contrast framed as classical explanatory account, not measured quantitative fact; exercises/model/summary aligned.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-030",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.2 / Kufan caution and summary",
+   "summary": "First fitna and invention of isnad overspecified",
+   "decision": "fixed",
+   "reason": "Fixed in 02-02: Ali report no longer located in Kufa; Ibn Sirin wording not tied to a precise fitna/date/place or first fabrication claim.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-031",
+   "severity": "low",
+   "location": "Module 2, Lesson 2.3 / q2 numeric",
+   "summary": "Lunar and solar intervals mixed",
+   "decision": "fixed",
+   "reason": "Fixed in 02-03: numeric exercise asks difference between Hijri year labels and warns it is not exact elapsed solar years.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-032",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.3 / worked example, tashahhud",
+   "summary": "School-level preferences sourced only to report collections",
+   "decision": "fixed",
+   "reason": "Fixed in 02-03: tashahhud worked example now limits collections to transmitted wordings/chains; school preference and validity claims removed or deferred to school books.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-033",
+   "severity": "low",
+   "location": "Module 2, Lesson 2.3 / leading jurists and q1",
+   "summary": "Single leader per region treated as exhaustive",
+   "decision": "fixed",
+   "reason": "Fixed in 02-03: regional names reframed as representative major jurists rather than exhaustive single leaders; exercises/cards aligned.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-034",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4 / opening",
+   "summary": "False caricature partly endorsed",
+   "decision": "fixed",
+   "reason": "Fixed in 02-04: definitions and key idea now resist binary caricature and stress methodological variability.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-035",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4 / two labels table, q5 model",
+   "summary": "Chain soundness alone caricatures ahl al-hadith",
+   "decision": "fixed",
+   "reason": "Fixed in 02-04: table no longer reduces ahl al-hadith to sound-chain acceptance; solitary report/analogy treatment and period variation qualified.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-036",
+   "severity": "medium",
+   "location": "Module 2, Lesson 2.4 / Ibn Khaldun source",
+   "summary": "Classical three-way account truncated to two",
+   "decision": "fixed",
+   "reason": "Fixed in 02-04: Ibn Khaldun paraphrase and analysis now include his immediate third Zahiri category and explain the account as threefold.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-037",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1 / The man and his city",
+   "summary": "Persian ancestry stated unconditionally",
+   "decision": "fixed",
+   "reason": "Fixed in 03-01: precise Persian ancestry replaced with cautious non-Arab client-family wording and variation noted.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-038",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1 / opening and worked analogy",
+   "summary": "Course itself derives a ruling before attribution",
+   "decision": "fixed",
+   "reason": "Fixed in 03-01: opening analogy framed as a legal problem to test, not a course ruling; worked analogy explicitly attributed.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-039",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1 / al-Karkhi definition",
+   "summary": "Definition missing a retrievable source",
+   "decision": "fixed",
+   "reason": "Fixed in 03-01: al-Karkhi definition now tied to Kashf al-asrar as retrievable source and attribution wording aligned.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-040",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.1 / bird leftover explanation and cards",
+   "summary": "Legal rationale presented as biological fact",
+   "decision": "fixed",
+   "reason": "Fixed in 03-01: bird/beak explanation framed as the Hidaya's juristic rationale, not zoological measurement or biological fact.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-041",
+   "severity": "low",
+   "location": "Module 3, Lesson 3.2 / Abu Yusuf books",
+   "summary": "Count contradiction",
+   "decision": "fixed",
+   "reason": "Fixed in 03-02: Abu Yusuf list now says four works or paired works.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-042",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2 / q5 model and 3.3 pre1",
+   "summary": "No books versus no surviving authored legal manual",
+   "decision": "fixed",
+   "reason": "Fixed in 03-01/03-02/03-03: absolute no-books claims softened to no comprehensive surviving authored legal manual in general circulation.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-043",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.2 / q3 on Asr",
+   "summary": "Hanafi relied-upon time insufficiently qualified",
+   "decision": "fixed",
+   "reason": "Fixed in 03-02: Asr item now records attribution to Abu Hanifa without claiming uniform later fatwa; dissent and tarjih limitation stated.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-044",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.2 / worked example, farming contract",
+   "summary": "Validity stripped of conditions",
+   "decision": "fixed",
+   "reason": "Fixed in 03-02: farming-contract validity qualified by valid forms, known duration and shared produce conditions; invalid arrangements acknowledged.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-045",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3 / how the school spread",
+   "summary": "Ottoman judicial diversity flattened",
+   "decision": "fixed",
+   "reason": "Fixed in 03-03: Ottoman Hanafi administration no longer implies all judges/courts everywhere were Hanafi; local diversity noted.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-046",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3 / regions today",
+   "summary": "Modern distribution uses old general surveys",
+   "decision": "fixed",
+   "reason": "Fixed in 03-03: modern distribution framed as broad survey generalisation, not current census or numerical ranking.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-047",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4 / Step 2 and Step 4",
+   "summary": "Citation instructions insufficient for source lookup",
+   "decision": "fixed",
+   "reason": "Fixed in 03-04: citations now require section/exact masala or internal locator and edition/page only when actually consulted.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-048",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1 / Muwatta counts",
+   "summary": "Item-count tradition treated as fixed Yahya statistic",
+   "decision": "fixed",
+   "reason": "fixed in 04-01: count explicitly indirect, approximate, variable by transmission/counting method; exercise explanation qualified",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-049",
+   "severity": "low",
+   "location": "Module 4, Lesson 4.1 / Muwatta etymology",
+   "summary": "Title gloss overly concrete",
+   "decision": "fixed",
+   "reason": "fixed in 04-01: literal/passive-participle gloss qualified as common traditional gloss and title explanations separated",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-050",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2 / Mudawwana, stage 4",
+   "summary": "Composite editorial history simplified",
+   "decision": "fixed",
+   "reason": "fixed in 04-02: Mudawwana formation presented as conventional biographical account of composite layered text; dialogue voices no longer mechanical",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-051",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2 / Why the Mudawwana ranks; 8.3",
+   "summary": "Ibn al-Qasim precedence overgeneralized",
+   "decision": "fixed",
+   "reason": "fixed in 04-02: Ibn al-Qasim preference limited to Maghribi convention; mashhur distinguished from rajih and universal ranking removed",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-052",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.3 / Khalil, markers",
+   "summary": "Unmarked text equated with mashhur without evidence",
+   "decision": "fixed",
+   "reason": "fixed in 04-03: Khalil preface aim explicitly distinguished from rank labels on individual unmarked passages; markers framed as authority/disagreement/preference signals",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-053",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3 / Why it won",
+   "summary": "Rapid universal adoption unsupported",
+   "decision": "fixed",
+   "reason": "fixed in 04-03: universal within-a-century adoption replaced with gradual regional adoption in Egypt, Maghrib and later West Africa",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-054",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4 / letters and tone",
+   "summary": "Paraphrase replaces evidence for close reading",
+   "decision": "fixed",
+   "reason": "partially fixed in 04-04: passages and exercises now repeatedly frame tone as that of transmitted paraphrased excerpts, not independent original letters. Exact Arabic text and edition-specific page locators are not supplied because they could not be verified within this pass; this residual limitation is documented rather than papered over",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-055",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1 / Key idea",
+   "summary": "Unnecessary comparative superlative",
+   "decision": "fixed",
+   "reason": "fixed in 05-01: comparative superlative removed; direct study of rival methods retained without ranking",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-056",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1 / Why he changed",
+   "summary": "New Egyptian doctrine explained too confidently",
+   "decision": "fixed",
+   "reason": "fixed in 05-01: general biographical explanation labelled and not applied mechanically to every doctrinal change",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-057",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2 / Risala, rejection of istihsan",
+   "summary": "Historical terminology can become caricature",
+   "decision": "fixed",
+   "reason": "fixed in 05-02: istihsan dispute reframed as legitimacy/scope of method; explicit denial that Hanafis acted from mere whim",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-058",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3 / two routes and two shaykhs",
+   "summary": "Agreement treated as universally settling the school",
+   "decision": "fixed",
+   "reason": "fixed in 05-03 and specification: two-shaykh agreement is ordinarily mu'tamad subject to exceptions, not automatic settlement",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-059",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4 / Minhaj commentaries",
+   "summary": "Teacher attribution for al-Ramli needs precision",
+   "decision": "fixed",
+   "reason": "fixed in 05-04: Shams al-Din al-Ramli's principal teacher identified as his father; direct Zakariyya lineage not asserted",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-060",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4 / where it spread",
+   "summary": "Historical origin conflated with tomb-based school",
+   "decision": "fixed",
+   "reason": "fixed in 05-04: living Egyptian circle, later tomb institutions and Iraqi transmission separated",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-061",
+   "severity": "low",
+   "location": "Module 6, Lesson 6.1 / death and chronology",
+   "summary": "Age given without calendar",
+   "decision": "fixed",
+   "reason": "fixed in 06-01: age specified as approximate lunar age from Hijri dates",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-062",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1 / five principles, mursal definition",
+   "summary": "Mursal definition imprecise",
+   "decision": "fixed",
+   "reason": "fixed in 06-01: standard mursal definition distinguished from other broken chains and broader usage; omitted-link nuance added",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-063",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1 / what weak meant",
+   "summary": "Early hadith categories overstated",
+   "decision": "fixed",
+   "reason": "fixed in 06-01: Ibn al-Qayyim explicitly framed as retrospective explanation; weak/hasan overlap no longer universalized and no new grading issued",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-064",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1 / Musnad",
+   "summary": "Collection transmission incomplete",
+   "decision": "fixed",
+   "reason": "fixed in 06-01: Musnad transmission layers include Abdullah and al-Qati'i-associated additions; approximate count qualified by edition/counting method",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-065",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2 / riwaya and wajh",
+   "summary": "Explicit founder attribution not automatic",
+   "decision": "fixed",
+   "reason": "fixed in 06-02: riwaya citations now say transmitted/reported from Ahmad and distinguish explicit statements and inferred indications",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-066",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.3 / Saudi Arabia today",
+   "summary": "Modern judicial practice outdated",
+   "decision": "fixed",
+   "reason": "fixed in 06-03: modern Saudi practice updated using the 2023 Civil Transactions Law article 1; historical Hanbali influence distinguished from current codified law, with dated citation",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-067",
+   "severity": "low",
+   "location": "Module 6, Lesson 6.3 / follower numbers",
+   "summary": "Unsupported size ranking",
+   "decision": "fixed",
+   "reason": "fixed in 06-03: unsupported population-size ranking removed",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-068",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4 / timeline and 40 books",
+   "summary": "Author death dates treated as book dates",
+   "decision": "fixed",
+   "reason": "fixed in 06-04: plotted book dates explicitly marked author deaths/termini ante quem, not composition dates",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-069",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1 / al-Thawri and other schools",
+   "summary": "Loss of works used as cause of school decline",
+   "decision": "fixed",
+   "reason": "fixed: survival, contemporary circulation and transmission are now distinguished, and current loss of manuscripts is no longer treated as proof of the historical cause.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-070",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1 / al-Layth praise",
+   "summary": "Praise report treated as causal explanation",
+   "decision": "fixed",
+   "reason": "fixed: the al-Layth saying is framed as an attributed biographical judgment, with the course declining its ranking and noting institutional alternatives.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-071",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2 / Zahiri sources",
+   "summary": "Dawud and Ibn Hazm treated as identical",
+   "decision": "fixed",
+   "reason": "fixed: Dawud as founder and Ibn Hazm as the later systematiser are now distinguished; Ibn Hazm's own theory is not projected wholesale onto Dawud.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-072",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2 / q2, q4 model, cards",
+   "summary": "Presumption of permission universalized",
+   "decision": "fixed",
+   "reason": "fixed: original nonliability is now limited to ordinary worldly cases and explicitly does not authorise invented ritual obligations.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-073",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.2 / standing water, q5 model",
+   "summary": "Disputed doctrine generalized to four schools",
+   "decision": "fixed",
+   "reason": "fixed: the standing-water example now names the exact analogical point, keeps the four schools' detailed water doctrines distinct, and attributes Dawud's view as reported rather than equating it with Ibn Hazm.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-074",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3 / Ja'fari sources",
+   "summary": "Usuli four-source model presented as all Twelver law",
+   "decision": "fixed",
+   "reason": "fixed: the fourfold source model is expressly labelled the dominant later Usuli account, with Akhbari and internal variation foregrounded.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-075",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / Ja'fari Sunna",
+   "summary": "Fatima and infallible authority omitted",
+   "decision": "fixed",
+   "reason": "fixed: the lesson now mentions Fatima within Twelver discussions of the protected figures while leaving the precise theological/legal scope to the tradition's own jurists.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-076",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / Ja'fari ijtihad and marja",
+   "summary": "Following a living mujtahid stated without exceptions",
+   "decision": "fixed",
+   "reason": "fixed: following a living mujtahid is now qualified as the ordinary mainstream account, with precaution, continuation after death, and nonformal recognition noted.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-077",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / Zaydi method",
+   "summary": "Zaydi sources reduced to analogy and family consensus",
+   "decision": "fixed",
+   "reason": "partially fixed: the lesson now distinguishes Hadawi, Caspian and other Zaydi orientations and avoids identity with Hanafi method, but it still lacks a directly checked primary-source excerpt from a Zaydi legal work; the limitation remains explicit.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-078",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / Zaydi geography",
+   "summary": "Caspian community disappearance asserted broadly",
+   "decision": "fixed",
+   "reason": "fixed: political rule, local community survival and continuing textual transmission in the Caspian Zaydi case are now distinguished.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-079",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3 / Ibadi Musnad and lineage",
+   "summary": "Composite transmission history omitted",
+   "decision": "fixed",
+   "reason": "fixed: the Musnad's composite transmission and rearrangement/expansion history through al-Warjilani is now stated explicitly.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-080",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / Ibadi practice and sources",
+   "summary": "Distinct chain oversimplifies Ibadi authority",
+   "decision": "fixed",
+   "reason": "fixed: the Basran chain is now presented as central and foundational without claiming a single isolated channel or excluding engagement with other reports.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-081",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3 / sources and Shaltut reading",
+   "summary": "No direct self-description excerpts from living traditions",
+   "decision": "fixed",
+   "reason": "partially fixed: the lesson now expressly warns that the outline is mediated through modern academic studies rather than newly verified direct excerpts from the traditions' primary legal works, and corrects the descriptions where needed; direct self-description excerpts were not added because exact wording could not be verified without inventing an edition or quotation.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-082",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / current geographic lists",
+   "summary": "Decades-old surveys support 'today' claims",
+   "decision": "fixed",
+   "reason": "fixed: geographic lists now identify the dated studies they rely on and avoid unsupported population or timeless present-tense claims.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-083",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4 / no single decree",
+   "summary": "Institutional narrowing too linear",
+   "decision": "fixed",
+   "reason": "fixed: the narrowing is presented as local, uneven and multi-causal, with no single decree or universal date.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-084",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1 / book layers and later authorities",
+   "summary": "Linear layer heuristic encourages false authority",
+   "decision": "fixed",
+   "reason": "fixed: lesson 8.1 now explicitly limits the later-is-safer heuristic by genre, reception and the school's named decisive works rather than treating date or gloss status as automatically authoritative.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-085",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2 / jurist ranks",
+   "summary": "Competence ladder can be read as historical consensus",
+   "decision": "fixed",
+   "reason": "fixed: the rank ladders are now framed as particular historical taxonomies, not one universal consensus.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-086",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3 / Maliki ranking terms",
+   "summary": "Mashhur versus rajih too easily conflated",
+   "decision": "fixed",
+   "reason": "fixed: mashhur, rajih and court practice are now distinguished explicitly by evidentiary and reception criteria in Maliki usage.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-087",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3 / Nawawi code, al-nass",
+   "summary": "Nass defined only through contrast with weak/contrary view",
+   "decision": "fixed",
+   "reason": "fixed: al-nass is now defined positively as al-Shafi'i's explicit transmitted text, with wajh and qawl mukharraj distinguished from it.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-088",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4 / decisive book lookup",
+   "summary": "Reference method cannot substantiate universal reliance",
+   "decision": "fixed",
+   "reason": "fixed: lesson 8.4 now treats the eight books as starting references, notes linked textual chains and possible unresolved internal difference, and does not promise independent answers everywhere.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-089",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.4 / rank terms and Step 3",
+   "summary": "Internal rank language confused with prohibited school ranking",
+   "decision": "fixed",
+   "reason": "fixed: lesson 8.4 now permits exact attributed internal rank terms while prohibiting only the course's own comparative verdict across schools.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-090",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1 / Ibn Rushd's aim",
+   "summary": "Book structure generalized",
+   "decision": "fixed",
+   "reason": "fixed: the Bidaya chapter order is now described as recurring but not a mechanical uniform template; agreement statements are also carefully limited.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-091",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2 / words and six causes",
+   "summary": "Specific/general example presented as universal inference",
+   "decision": "fixed",
+   "reason": "fixed: the specific-meant-general example is now explicitly Ibn Rushd's characterisation and the contested boundary with analogy is noted.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-092",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2 / How list is built",
+   "summary": "Cause 5 contradicts single-text division",
+   "decision": "fixed",
+   "reason": "fixed: the list's structure now says causes 1 to 5 primarily concern linguistic relations, while unrestricted/restricted can compare wording across passages.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-093",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.2 / cause 3, grammatical inflection",
+   "summary": "Qur'anic reading and legal inference oversimplified",
+   "decision": "fixed",
+   "reason": "fixed: the feet-in-ablution cause now carefully distinguishes grammatical linkage, canonical readings, Prophetic practice and school-specific legal arguments.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-094",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2 / cause 4, Fatiha",
+   "summary": "Hanafi validity/completeness contrast insufficient",
+   "decision": "fixed",
+   "reason": "fixed: the Fatiha example no longer compresses Hanafi doctrine into validity versus completeness; it notes the more precise internal distinctions.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-095",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3 / Ibn Taymiyya, Shah Wali Allah",
+   "summary": "Excuses and historical explanations risk being treated as proof of motives",
+   "decision": "fixed",
+   "reason": "fixed: Ibn Taymiyya's excuses and Shah Wali Allah's historical explanations are explicitly attributed and cannot be applied to named jurists as proof of motives.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-096",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4 / cause classification",
+   "summary": "Forced choice can hide legitimate alternative analysis",
+   "decision": "fixed",
+   "reason": "fixed: classification now permits nearest-cause analysis, missing mappings and second causes with reasons rather than forcing one key.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-097",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1 / wiping the head",
+   "summary": "Partitive particle explanation too deterministic",
+   "decision": "fixed",
+   "reason": "Lesson now presents the particle as central in Ibn Rushd's analysis without claiming it mechanically determines every legal position; competing language and practice evidence are acknowledged.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-098",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1 / forelock report",
+   "summary": "Quarter inferred as if measured",
+   "decision": "fixed",
+   "reason": "The quarter is now explicitly a Hanafi juristic measure rather than report wording, with Ibn Abidin/Radd al-muhtar cited as the commentary source and the turban/footgear complication retained.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-099",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.1 / touching and ablution",
+   "summary": "School qualifications needed to make an accurate comparison",
+   "decision": "fixed",
+   "reason": "The touching comparison is narrowed to an explicit skin-to-skin case, with barriers, relations, age, agency and pleasure qualifications separated and repeated for exercises.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-100",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2 / prayer behind imam, worked example",
+   "summary": "Recommendation and obligation confused",
+   "decision": "fixed",
+   "reason": "The prayer exercise now distinguishes nonobligation from permissibility, recommendation, pauses and audible/silent recitation instead of treating every negative answer as one proposition.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-101",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2 / reports and reasoning",
+   "summary": "Comparative hadith grading must remain attributed",
+   "decision": "fixed",
+   "reason": "The lesson already attributes chain assessments and legal use separately; the new worked-example edits further avoid treating school acceptance as a course grading.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-102",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3 / zakat of child's wealth",
+   "summary": "Majority and Hanafi reasoning presented as exclusive alternatives",
+   "decision": "fixed",
+   "reason": "Worship versus right is now labelled Ibn Rushd's analytical contrast rather than an exclusive ontology, and the limits of inferring detailed Hanafi doctrine are stated.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-103",
+   "severity": "high",
+   "location": "Module 10, Lesson 10.3 / crescent, today's schools",
+   "summary": "Maliki position missing from four-school overview",
+   "decision": "fixed",
+   "reason": "Partially fixed: The later Maliki position is no longer omitted: the lesson notes its binding-sighting treatment and warns that exact Khalil/al-Dardir conditions must be verified. Because the precise commentary passage was not reproduced, the fix is partial rather than fixed.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-104",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.4 / comparison table",
+   "summary": "One cause assumed for every school",
+   "decision": "fixed",
+   "reason": "The comparison-table instructions now distinguish a question-level cause from possible school-specific reasons, permit multiple causes, and require unsupported fields to be marked not stated.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-105",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1 / four chief judges and institutional history",
+   "summary": "Institutional firsts need exact jurisdiction and dates",
+   "decision": "fixed",
+   "reason": "fixed: institutional firsts now specify jurisdiction and dates, including the Baghdad/Cairo distinction for four-school colleges and Baybars' Mamluk appointments.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-106",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2 / ijtihad and taqlid",
+   "summary": "Lay analogy risks slipping into advice",
+   "decision": "fixed",
+   "reason": "fixed: the patient analogy and Qur'an 16:43 use are now attributed technical descriptions, expressly not advice to learners.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-107",
+   "severity": "high",
+   "location": "Module 11, Lesson 11.3 / combining schools",
+   "summary": "Example claims every school rejects composite act without checking four",
+   "decision": "fixed",
+   "reason": "fixed: talfiq is now defined in terms of the schools actually involved in the composite example, with Ibn 'Abidin and the encyclopedia attributed and scope debate acknowledged.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-108",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3 / following and concessions",
+   "summary": "Anonymous positions and course-voice moral criterion",
+   "decision": "fixed",
+   "reason": "fixed: named positions, author disagreement and exact attribution now replace anonymous universal formulations; the lesson no longer supplies the museum's own moral rule.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-109",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.3 / maxim on denouncing",
+   "summary": "Course applies a disputed boundary independently",
+   "decision": "fixed",
+   "reason": "fixed: Ibn al-Qayyim's boundary is explicitly his own historical analysis and the course declines to adjudicate which new disagreement is legitimate.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-110",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4 / family codes",
+   "summary": "Statutes cited without provisions",
+   "decision": "fixed",
+   "reason": "fixed: the 1917 Ottoman provisions, Egypt Laws 25/1920 and 25/1929, and Egypt Law 71/1946 are now separated with article-level descriptions and historical-not-advice framing.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-111",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4 / collective deliberation, worked exercise",
+   "summary": "Fictional resolution does not test actual document literacy",
+   "decision": "fixed",
+   "reason": "fixed: the fictional scaffold was replaced with IIFA resolution no. 18 (3/6), third session, Amman 1986, and document-literacy steps tied to the real reference.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-112",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1 / dossier plan",
+   "summary": "Agreement field can encourage unsupported consensus",
+   "decision": "fixed",
+   "reason": "fixed: the dossier now distinguishes Ibn Rushd's report of agreement from binding consensus and expressly permits not-established-in-sources-consulted.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-113",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2 / Hanafi intention",
+   "summary": "Reward claim exceeds legal validity question",
+   "decision": "fixed",
+   "reason": "fixed: the ungrounded reward claim was removed; the lesson now limits itself to attributed legal validity and refuses to assign spiritual reward.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-114",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2 / Hanbali model dossier",
+   "summary": "Decisive authority not actually demonstrated",
+   "decision": "fixed",
+   "reason": "fixed by the accepted provisional-model alternative: the Hanbali row is explicitly labelled provisional pending direct checking of al-Iqna' and the Muntaha rather than falsely presented as a completed decisive-book demonstration.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-115",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3 / context paragraph",
+   "summary": "Distinctive method requirements encourage retrospective speculation",
+   "decision": "fixed",
+   "reason": "fixed: the context method now expressly permits no distinctive method established here, credits shared reasoning, and aligns the writing pattern with limits.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-116",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.4 / cumulative review",
+   "summary": "Non-four schools underrepresented in integration",
+   "decision": "fixed",
+   "reason": "fixed: the cumulative review now integrates extinct Zahiri method and living Ja'fari/Zaydi/Ibadi distinctions through misleading-attribution correction without ranking.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-001",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3 / Three kinds of book; library table; c1",
+   "summary": "Bada’i misclassified by the lesson’s own commentary definition",
+   "decision": "fixed",
+   "reason": "Fixed in 03-03: Bada'i described as systematic commentary/exposition associated with Tuhfa; genre labels no longer mutually exclusive.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-002",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3 / library table; al-Hidaya paragraph",
+   "summary": "Unmeasured Hidaya teaching superlative",
+   "decision": "fixed",
+   "reason": "Fixed in 03-03: Hidaya now widely taught/influential, Fath al-qadir especially well known, no comparative curriculum superlative.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-003",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.3 / The library; al-Fatawa al-Hindiyya",
+   "summary": "Compilation versus actual judicial use",
+   "decision": "fixed",
+   "reason": "Fixed in 03-03: Hindiyya framed as imperially sponsored juristic reference, not statute or proof of uniform judicial use.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-004",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4 / Step 1; Step 3 signals table",
+   "summary": "Hidaya parallel text and pronoun heuristic",
+   "decision": "fixed",
+   "reason": "Fixed in 03-04: corresponding rather than same sentence; exact wording and pronoun antecedents must be checked.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-005",
+   "severity": "low",
+   "location": "Module 3, Lesson 3.4 / Step 3, Nasb al-raya",
+   "summary": "Takhrij scope overstated",
+   "decision": "fixed",
+   "reason": "Fixed in 03-04: Nasb al-raya no longer said to trace every report; matches, parallels and limits distinguished.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-006",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1 / The Muwatta’, kinds of material",
+   "summary": "Disconnected report categories collapsed",
+   "decision": "fixed",
+   "reason": "fixed in 04-01: balagh and mursal distinguished; simplistic trusted-Madinan acceptance rule removed",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-007",
+   "severity": "low",
+   "location": "Module 4, Lesson 4.1 / The man and his city, permission to teach",
+   "summary": "Reported testimony treated as institutional procedure",
+   "decision": "fixed",
+   "reason": "fixed in 04-01: seventy-scholars anecdote limited to caution/standing, not proof of formal institutional accreditation",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-008",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1 / public interest and blocking means; Summary",
+   "summary": "Later doctrinal examples not necessarily Malik’s own reasoning",
+   "decision": "fixed",
+   "reason": "fixed in 04-01: maslaha examples explicitly labelled later Maliki theorist analysis, not direct proof of Malik technical usage",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-009",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2 / Summary, “Muwatta gives the founder’s evidence; Mudawwana gives his answers”",
+   "summary": "False division of the founding texts",
+   "decision": "fixed",
+   "reason": "fixed in 04-02: Muwatta/Mudawwana division changed from exclusive binary to different emphases",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-010",
+   "severity": "low",
+   "location": "Module 4, Lesson 4.3 / q5 extended response",
+   "summary": "Worked model does not meet its own minimum",
+   "decision": "fixed",
+   "reason": "fixed in 04-02: response minimum lowered to 140 so model satisfies it while substantive rubric retained",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-011",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.4 / Summary and Read the source, reception of correspondence",
+   "summary": "Absence of rupture inferred from letters",
+   "decision": "fixed",
+   "reason": "fixed in 04-04: comprehensive no-break claim narrowed to the transmitted letters not reporting a break",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-012",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.1 / biography and timeline; Summary",
+   "summary": "Continuous study until Malik’s death overstates chronology",
+   "decision": "fixed",
+   "reason": "fixed in 05-01: continuous study/residence until Malik death removed; chronology attributed to usual biographical account",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-013",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2 / c2, three relations of Sunna and Qur’an",
+   "summary": "Third category never tested",
+   "decision": "fixed",
+   "reason": "fixed in 05-02: c2 now tests all three Qur'an-Sunna relations with an attributed example",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-014",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2 / report of a single transmitter, conditions",
+   "summary": "Exact wording made an absolute transmission condition",
+   "decision": "fixed",
+   "reason": "fixed in 05-02: single-report conditions nuanced around meaning, wording, memory and writing; no blanket exact-wording rule",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-015",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2 / c3, Umar and the fingers",
+   "summary": "Example turned into a universal rule about practice",
+   "decision": "fixed",
+   "reason": "fixed in 05-02: Umar/fingers question asks the inference al-Shafi'i draws and avoids universal disproof of Maliki communal practice",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-016",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3 / two routes, Bringing them together",
+   "summary": "Ghazali’s three books described as three direct abridgements",
+   "decision": "fixed",
+   "reason": "fixed in 05-03: Basit/Wasit/Wajiz described as progressive sequence rather than three independent direct abridgements",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-017",
+   "severity": "low",
+   "location": "Module 5, Lesson 5.4 / library table and Fath al-wahhab",
+   "summary": "Intermediate base text unnamed",
+   "decision": "fixed",
+   "reason": "fixed in 05-04: Manhaj al-tullab named as the intermediate base text of Fath al-wahhab",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-018",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4 / The Minhaj, What it is",
+   "summary": "Authorial additions and voices overclaimed",
+   "decision": "fixed",
+   "reason": "fixed in 05-04: qultu markers framed as useful but limited; unmarked passages not treated as verbatim Rafi'i",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-019",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1 / The five principles, principle 3; comparison table",
+   "summary": "Two founders’ treatment of Companion disagreement assimilated",
+   "decision": "fixed",
+   "reason": "fixed in 06-01: Abu Hanifa and Ahmad comparison now distinguishes distinct selection/suspension criteria",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-020",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2 / Summary; Riwaya and wajh",
+   "summary": "Withheld answer not a negative ruling",
+   "decision": "fixed",
+   "reason": "fixed in 06-02: refusal/tawaqquf no longer treated as substantive negative riwaya; later inference separated",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-021",
+   "severity": "low",
+   "location": "Module 6, Lesson 6.3 / late authorities table; al-Buhuti paragraph",
+   "summary": "Two distinct Buhuti commentaries not named equally",
+   "decision": "fixed",
+   "reason": "fixed in 06-03: Daqa'iq uli al-nuha named and distinguished from Kashshaf al-qina' and al-Rawd al-murbi'",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-022",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1 / Five jurists, key idea",
+   "summary": "Tabari called a contemporary of the founders",
+   "decision": "fixed",
+   "reason": "fixed: the five jurists are no longer called collectively contemporary with all four founders; their different generations are stated.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-023",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.1 / What a school needed, Books",
+   "summary": "Written output of extinct schools dismissed",
+   "decision": "fixed",
+   "reason": "fixed: recorded titles, surviving texts and transmitted writings are now distinguished, avoiding dismissal of extinct schools' written output.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-024",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.2 / q3; review card on why four schools cite Zahiris",
+   "summary": "Comparative works do not record every known view",
+   "decision": "fixed",
+   "reason": "fixed: comparative works are now described as preserving selected positions, not every known view.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-025",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3 / Read the source, Shaltut; What it establishes",
+   "summary": "Personal fatwa represented as institutional determination",
+   "decision": "fixed",
+   "reason": "fixed: the Shaltut text is now attributed to him personally in office and expressly not represented as a formal institutional determination of al-Azhar; transmission is qualified.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-026",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / Read the source and Summary, Shaltut",
+   "summary": "Scope of circulated statement narrowed to worship",
+   "decision": "fixed",
+   "reason": "fixed: the partial paraphrase now notes the circulated continuation on transactions as well as worship and labels the excerpt partial.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-027",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / Zaydi paragraph, Scholars who crossed lines; q4",
+   "summary": "Shawkani’s later independent methodology insufficiently distinguished",
+   "decision": "fixed",
+   "reason": "fixed: al-Shawkani's Zaydi training is distinguished from his later independent anti-taqlid, hadith-based method and is not used as standard Hadawi doctrine.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-028",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3 / Ibadi book list; source notes",
+   "summary": "Jami‘ title risks suggesting a shared grading",
+   "decision": "fixed",
+   "reason": "fixed: sahih in al-Jami' al-sahih is now identified as part of its conventional Ibadi reception/title, not a shared cross-tradition grading.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-029",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4 / c1, al-Thawri’s Jami‘",
+   "summary": "Lack of a surviving book equated with lack of teachable material",
+   "decision": "fixed",
+   "reason": "fixed: al-Thawri's lost Jami' is now treated as making a stable curricular corpus harder, not as eliminating teachable oral or quoted material.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-030",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2 / rank table, rank 4; Key idea",
+   "summary": "Named taxonomy’s descriptive judgments made operative",
+   "decision": "fixed",
+   "reason": "fixed: Ibn Kamal's taxonomy is now treated as descriptive evidence of weighing rather than a sufficient operative test of every transmission or preference.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-031",
+   "severity": "high",
+   "location": "Module 8, Lesson 8.3 / Hanbali terms, c3 feedback",
+   "summary": "Tanbih indirectly inferred yet treated as Ahmad’s direct holding",
+   "decision": "fixed",
+   "reason": "fixed: tanbih is now consistently identified as a later jurist's inference from Ahmad's wording, distinct from a direct statement by Ahmad.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-032",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3 / Read the source, Minhaj preface, translation of qawl mukharraj",
+   "summary": "Shafi‘i technical category obscured in translation",
+   "decision": "fixed",
+   "reason": "fixed: qawl mukharraj is now translated/explained as an extrapolated qawl attributed through derivation, not an explicit founder statement.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-033",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4 / worked example, Ramadan sighting; summary and review cards",
+   "summary": "Maliki witness rule ignores mass reporting",
+   "decision": "fixed",
+   "reason": "fixed: the Maliki crescent record now includes widespread reporting and frames the comparison as the narrow public evidentiary case.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-034",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2 / Read the source, metadata",
+   "summary": "Paraphrase marked as translation",
+   "decision": "fixed",
+   "reason": "fixed: the paraphrase block no longer carries the misleading course-translation metadata.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-035",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2 / Cause 2, testimony after false accusation",
+   "summary": "Hanafi legal qualification of testimony omitted",
+   "decision": "fixed",
+   "reason": "fixed: testimony after false accusation is narrowed to the concrete legally defined case, with repentance and evidentiary capacity distinguished.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-036",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3 / comparison of lists, “reasons 1 to 5”",
+   "summary": "Forgotten evidence confused with nonacceptance",
+   "decision": "fixed",
+   "reason": "Lesson 9.3 already separates forgetting from nonreceipt and rejection and the wording has been checked against that distinction.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-037",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.3 / Reports each side cites, orphan wealth",
+   "summary": "Hanafi response to Umar report asserted without specific citation",
+   "decision": "fixed",
+   "reason": "Partially fixed: The unsourced Hanafi rationale was removed: the lesson no longer asserts a specific Hanafi answer to Umar's report and now marks any more specific answer as needing separate citation. Partial because no exact Hanafi commentary passage was verified and supplied.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-038",
+   "severity": "low",
+   "location": "Module 11, Lesson 11.4 / Councils of jurists; timeline; summary",
+   "summary": "Foundation and inaugural meeting should be distinguished",
+   "decision": "fixed",
+   "reason": "The Academy entry now distinguishes establishment by resolution in 1401/1981 from the first organisational session in 1404/1984.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  },
+  {
+   "id": "FIQ202-R2-039",
+   "severity": "low",
+   "location": "Module 12, Lesson 12.3 / q5 extended response",
+   "summary": "Model answer below minimum length",
+   "decision": "fixed",
+   "reason": "fixed: the exercise now has a coherent self-assessment contract: the minimum was lowered to 150 words and the model was compressed to about 166 words, so the model both meets the stated minimum and stays within the lesson schema's 60-to-200-word model-answer contract.",
+   "commit": "57004cead7c6073b57b87117e17718944deaa134"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-11",
+  "signed_off_by": "Devin (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Devin (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

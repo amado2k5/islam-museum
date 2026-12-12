@@ -86,7 +86,7 @@ export async function initSearch(): Promise<void> {
     const words = fold(q.value).split(/\s+/).filter(Boolean);
     if (!words.length) { out.innerHTML = ""; return; }
     const hits = idx.filter((e) => words.every((w) => e.f!.includes(w))).sort((a, b) => (fold(b.h).startsWith(words[0]) ? 1 : 0) - (fold(a.h).startsWith(words[0]) ? 1 : 0) || rank[a.k] - rank[b.k]).slice(0, 60);
-    out.innerHTML = hits.length ? hits.map((e) => `<li><a href="/${e.k === "l" && e.w ? "en" : lang}/${e.u}"><span class="r-k">${esc(kind[e.k])}<br>${e.c}</span><span><b>${esc(e.n || e.h)}</b>${e.a ? ` <span class="ar" lang="ar" dir="rtl">${esc(e.a)}</span>` : ""}<small>${esc(e.x)}</small></span></a></li>`).join("") : `<li class="muted">${esc(t("js.noResults"))}</li>`;
+    out.innerHTML = hits.length ? hits.map((e) => `<li><a href="/${lang}/${e.u}"><span class="r-k">${esc(kind[e.k])}<br>${e.c}</span><span><b>${esc(e.n || e.h)}</b>${e.a ? ` <span class="ar" lang="ar" dir="rtl">${esc(e.a)}</span>` : ""}<small>${esc(e.x)}</small></span></a></li>`).join("") : `<li class="muted">${esc(t("js.noResults"))}</li>`;
     history.replaceState(null, "", "?q=" + encodeURIComponent(q.value));
   };
   q.addEventListener("input", run);
@@ -104,7 +104,7 @@ export function initProgress(): void {
     $("[data-statebar]", dash)!.innerHTML = ORDER.map((s) => `<i class="ms-${s}" style="flex:${counts[s]}" title="${esc(t("state." + s))}: ${counts[s]}"></i>`).join("");
     for (const el of $$("[data-statecount]", dash)) el.textContent = `${counts[el.dataset.statecount!]} (${Math.round((counts[el.dataset.statecount!] / total) * 100)}%)`;
     const recent = Object.entries(state.lessons).filter(([, r]) => r.o).sort((a, b) => (b[1].d || b[1].o || "").localeCompare(a[1].d || a[1].o || "")).slice(0, 12);
-    if (recent.length) $("[data-recent]", dash)!.innerHTML = recent.map(([k, r]) => `<li data-ms="${lessonState(k)}"><a href="/en/courses/${k}/" data-ms="${lessonState(k)}"><i class="ms"></i><span>${esc(r.t || k)}</span><small>${esc(r.d || r.o || "")}</small></a></li>`).join("");
+    if (recent.length) $("[data-recent]", dash)!.innerHTML = recent.map(([k, r]) => `<li data-ms="${lessonState(k)}"><a href="/${lang}/courses/${k}/" data-ms="${lessonState(k)}"><i class="ms"></i><span>${esc(r.t || k)}</span><small>${esc(r.d || r.o || "")}</small></a></li>`).join("");
     const recs: string[] = [];
     for (let y = 1; y <= 5; y++) if (pct("year:" + y) >= 0.999) recs.push(`<div class="rec-card"><b>${esc(t("unit.year"))} ${y}</b><span>100%</span></div>`);
     for (const [code, c] of Object.entries(cat.courses)) if (c.l.length && coursePct(code) >= 0.999) recs.push(`<div class="rec-card st-${c.st}"><i class="sw"></i><b>${code}</b><span>${esc(title(c.t))}</span><small class="muted">${c.h} ${esc(t("unit.h"))}</small></div>`);
@@ -125,7 +125,7 @@ export async function initReview(): Promise<void> {
   async function cardsFor(lesson: string): Promise<{ q: string; a: string }[]> {
     if (cache.has(lesson)) return cache.get(lesson)!;
     let list: { q: string; a: string }[] = [];
-    try { const html = await (await fetch(`/en/courses/${lesson}/`)).text(); const m = /<div class="cards" data-cards><script type="application\/json">([\s\S]*?)<\/script>/.exec(html); if (m) list = JSON.parse(m[1]); } catch { /* offline and not saved */ }
+    try { const html = await (await fetch(`/${lang}/courses/${lesson}/`)).text(); const m = /<div class="cards" data-cards><script type="application\/json">([\s\S]*?)<\/script>/.exec(html); if (m) list = JSON.parse(m[1]); } catch { /* offline and not saved */ }
     cache.set(lesson, list); return list;
   }
   let queue = dueCards(), reviewed = 0, current: string | null = null;

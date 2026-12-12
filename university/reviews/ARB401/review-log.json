@@ -1,0 +1,1510 @@
+{
+ "course": "ARB401",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 421,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T21:45:00Z",
+  "chat_ended": "2026-12-10T22:25:00Z",
+  "model": null,
+  "note": "Two rounds in one ChatGPT chat. Round 1 produced 109 findings across the specification and all modules, with closer coverage of early lessons and selective coverage later; round 2 produced 46 additional findings for lessons 3.4-12.4 after ChatGPT disclosed incomplete line-by-line coverage. Times are approximate, reconstructed from the saved review artifacts because the interface does not expose machine-readable timestamps; model not shown in the interface.",
+  "review_file": "reviews/ARB401/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ARB401/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 54,
+   "medium": 95,
+   "low": 6
+  },
+  "total": 155,
+  "by_decision": {
+   "fixed": 155,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "partial_fixes": [
+  "ARB401-001",
+  "ARB401-002",
+  "ARB401-003",
+  "ARB401-005",
+  "ARB401-090",
+  "ARB401-095",
+  "ARB401-100",
+  "ARB401-102",
+  "ARB401-104",
+  "ARB401-109",
+  "ARB401-R2-040"
+ ],
+ "revision_commits": [
+  "8c202bf4d102808b10e70650111bb82dd114cc24"
+ ],
+ "data_side_issues": [],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-01",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale. Lesson prose, examples, exercises, answer keys, model answers or review cards changed broadly across the English lessons; even where a particular exercise block is unchanged, surrounding prose and release metadata changed. All non-English lesson files therefore need structural review and updating, not only wording updates."
+ },
+ "issues": [
+  {
+   "id": "ARB401-001",
+   "severity": "high",
+   "location": "Course specification / multiple modules; PDF pp. 3–20; cross-course.",
+   "summary": "Primary-source reading versus simulated prose: The specification promises real Arabic pages from named works, but many reading lessons instead supply an explicitly invented passage, a description of a genre, and a direction to choose one's own page. This does not establish that the learner can indep",
+   "decision": "fixed",
+   "reason": "Fixed in part. Several named authentic anchors were added and simulations are explicitly bounded, but the course still does not provide a complete fixed authentic passage bank with full keyed models for every genre; unsupported authenticity claims were softened rather than replaced with invented citations.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-002",
+   "severity": "high",
+   "location": "Course specification / multiple modules; PDF pp. 3–20; cross-course.",
+   "summary": "Citation auditability: The course requires learners to cite an edition, volume, page, chapter and incipit, but its own sources repeatedly say “standard editions,” “in substance,” or cite an entire book or chapter with no edition or exact locus. Bibliography and a source tag are not proof that a part",
+   "decision": "fixed",
+   "reason": "Fixed in part. Exact loci and verification limits were added at key points, but a complete edition-and-page register for every claim was not produced; unverifiable precision was softened or marked for collation instead of being invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-003",
+   "severity": "medium",
+   "location": "Course specification / multiple modules; PDF pp. 3–20; cross-course.",
+   "summary": "Free access and reproducible exercises: Readings r12, r17, r19–r21 include library or purchase access. Several assignments require an edition or published translation that is not reproduced or linked in the PDF. A learner without those resources cannot reproduce the prescribed exercise.",
+   "decision": "fixed",
+   "reason": "Fixed in part. Access expectations and reproducibility language were bounded, but not every library or purchase reading could be replaced with a verified free equivalent without inventing links or editions.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-004",
+   "severity": "medium",
+   "location": "Course specification / multiple modules; PDF pp. 3–20; cross-course.",
+   "summary": "Arabic oral-reading objectives: Objectives 3.4, 5.4 and 8.2 require correct aloud reading or correct pauses; the supplied material cannot assess oral performance, and the final rubric measures written work.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-005",
+   "severity": "medium",
+   "location": "Course specification / multiple modules; PDF pp. 3–20; cross-course.",
+   "summary": "Unseen assessment and rubric: The authentic task requires at least three alternative readings regardless of the actual passage, although the course also prohibits inventing alternatives. The rubric's absolute “correct throughout” conflicts with justified unresolved cruxes. The PDF does not include t",
+   "decision": "fixed",
+   "reason": "Fixed in part. The rubric now permits fewer justified alternatives and honest cruxes, but the static review copy still cannot prove platform rotation or live assessment behaviour.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-006",
+   "severity": "medium",
+   "location": "Course specification / multiple modules; PDF pp. 3–20; cross-course.",
+   "summary": "Reference definitions: The glossary defines 'amil as a word causing case/mood and tanazu' as two governors competing for one governed noun. Traditional theory recognizes abstract governors (e.g. ibtida') and tanazu' may involve a shared syntactic dependent, not only a noun in every description.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-007",
+   "severity": "high",
+   "location": "Module 1, lesson 1.1 (`01-01.en.md`); PDF pp. 21–28.",
+   "summary": "Self-commentaries excluded: The teaching text, summary and cards assert that every layer is by a different later person, and that a sharh is by a later author. This is contradicted by the course's own Ibn Hisham example: he wrote a commentary on his Qatr al-nada.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-008",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1 (`01-01.en.md`); PDF pp. 21–28.",
+   "summary": "Author count and chronology: The Minhaj, al-Mahalli, Qalyubi and 'Amira are four authors in three types of layer, not necessarily “up to three authors.” The claim none lived in the same century is also too strong: al-Mahalli and 'Amira overlap in the ninth AH / fifteenth CE century by birth/lifetime",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-009",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1 (`01-01.en.md`); PDF pp. 21–28.",
+   "summary": "Gloss authorship: “A statement in a gloss is the glossator's own” and the assertion that objections can only come from a later hand encourage misattribution; glosses quote earlier writers and authors can object to or qualify their own argument.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-010",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1 (`01-01.en.md`); PDF pp. 21–28.",
+   "summary": "Illustrative prayer-law claim: The invented example says purification “excludes a person who has no water” and speaks of removal of two impurities. Lack of water does not simply remove the purity requirement; tayammum and distinct exceptional cases require careful attributed treatment.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-011",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2 (`01-02.en.md`); PDF pp. 29–36.",
+   "summary": "Unreliable layer tests: The lesson repeatedly treats explanatory words, definitions, reasons, and removable clauses as identifying commentator rather than matn, and asserts a woven commentary has no qawluhu. These are clues, not determinate marks; authors may define their own terms or quote others w",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-012",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.2 (`01-02.en.md`); PDF pp. 29–36.",
+   "summary": "Unattributed invented rules: The sale, gift and prayer examples embed substantive legal propositions (including a majority attribution about coercion) without identifying any jurists. They are labelled illustrative, but the invented majority claim is unnecessary and potentially misleading.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-013",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3 (`01-03.en.md`); PDF pp. 37–43.",
+   "summary": "Quotation markers: The rule “any of [ay, qawluhu, qala] is a boundary” and the exercise distinguishing author/editor marks are overconfident. These words can occur inside a quotation, and kadha may belong to an author or a copied text, not only the editor.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-014",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3 (`01-03.en.md`); PDF pp. 37–43.",
+   "summary": "Apparatus model count: The worked reference line expands ت، هـ، ج، ص، ط, but concludes that all four abbreviations have been expanded. There are five signs.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-015",
+   "severity": "high",
+   "location": "Module 1, lesson 1.3 (`01-03.en.md`); PDF pp. 37–43.",
+   "summary": "Lithograph objective unsupported: The lesson describes layout and marginal reading but the source is an invented one-line note, not a lithographed page. The learner cannot locate actual slanted or interlinear notes using the provided material.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-016",
+   "severity": "high",
+   "location": "Module 1, lesson 1.4 (`01-04.en.md`); PDF pp. 44–51.",
+   "summary": "Worked example adds a rule not in source: Pass three says the base text states that subject and predicate are nominative. Its actual base sentence says the subject is nominative and the predicate completes the meaning; it never gives the predicate's case.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-017",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4 (`01-04.en.md`); PDF pp. 44–51.",
+   "summary": "Predicative clause link: q1 states that every sentence used as a predicate must contain a pronoun returning to the subject. Traditional grammar permits other links and exceptions, including a clause identical in meaning to the subject.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-018",
+   "severity": "high",
+   "location": "Module 1, lesson 1.4 (`01-04.en.md`); PDF pp. 44–51.",
+   "summary": "Zakat illustration: q6 invents a gloss implying the lunar year is just a particular school's view and a base rule that all qualifying property must be held a year. Lunar reckoning is not an arbitrary school preference, and the hawl requirement has important categories and exceptions (e.g. crops).",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-019",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4 (`01-04.en.md`); PDF pp. 44–51.",
+   "summary": "Colour-only and authentic practice: The exercise uses three colours and invented English pages where the specification calls for two unseen pages and real Arabic layers. Colour alone is not accessible to every learner.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-020",
+   "severity": "high",
+   "location": "Module 2, lesson 2.1 (`02-01.en.md`); PDF pp. 52–59.",
+   "summary": "Rhyme of the Alfiyya: The lesson says the second halves of all lines end in the same rhyme. The Alfiyya is a rajaz urjuza with rhyming couplets whose rhyme changes from line to line; the course's own first line and later cited lines refute a single rhyme.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-021",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 (`02-01.en.md`); PDF pp. 52–59.",
+   "summary": "Chapter map mislocates dual: The ninth block lists al-tathniya as a chapter near the end and q7 uses the dual as an example of the final block. Basic dual inflection is treated early under al-mu'rab wa-l-mabni, alongside the sound plurals.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-022",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 (`02-01.en.md`); PDF pp. 52–59.",
+   "summary": "Incorrect chapter transliteration and passive terminology: The chapter list gives “na'im wa-bi'sa” rather than ni'ma wa-bi'sa. Several exercises ask who is the “doer” of a passive; the agent is suppressed and the na'ib al-fa'il is not necessarily the semantic doer.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-023",
+   "severity": "high",
+   "location": "Module 2, lesson 2.2 (`02-02.en.md`); PDF pp. 60–67.",
+   "summary": "Kana followed by a verb: The application section says that if kana is followed by a verb the nominal-sentence rule does not apply. Kana can have a hidden ism and a verbal-clause khabar, e.g. كَانَ يَكْتُبُ, as the course itself teaches in 6.1.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-024",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.2 (`02-02.en.md`); PDF pp. 60–67.",
+   "summary": "Ibn 'Aqil commentary absent: The reading lesson promises to identify Ibn 'Aqil's rule, example and attested verse, but the supplied source is Ibn Malik's line and the commentary is a course paraphrase. The text even announces an illustrative commentary note that is not actually supplied as such.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-025",
+   "severity": "high",
+   "location": "Module 2, lesson 2.3 (`02-03.en.md`); PDF pp. 68–75.",
+   "summary": "Incorrect example derived from the fa'il line: The teaching asks why wajhuhu is nominative in “rajulun muniran wajhuhu.” Without a larger governing context, rajulun does not license the proposed accusative muniran as an attributive adjective. Ibn Malik's actual muniran is a hal in the verbal sentenc",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-026",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3 (`02-03.en.md`); PDF pp. 68–75.",
+   "summary": "Incomplete reference model: The workshop requires writing notes for three cases, but step 7 supplies only one incomplete template with missing rule, incipit, edition, volume and page. This assesses locating a book without demonstrating an actual successful lookup.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-027",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.4 (`02-04.en.md`); PDF pp. 76–83.",
+   "summary": "Attestation and school labels: The lesson appropriately distinguishes Basran and Kufan labels, but a made-up report about ism adds an anonymous third view and a specific preference. It cannot verify that the historical disagreement was reported in that form.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-028",
+   "severity": "high",
+   "location": "Module 3, lesson 3.1 (`03-01.en.md`); PDF pp. 84–92.",
+   "summary": "Passive valency rule false: The five tests and q1 explanation assert that a passive has no object and two nouns after a verb establish active voice. A ditransitive passive can retain an accusative object: عُلِّمَ زَيْدٌ النَّحْوَ. An attached object pronoun can also remain with suitable verbs.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-029",
+   "severity": "high",
+   "location": "Module 3, lesson 3.1 (`03-01.en.md`); PDF pp. 84–92.",
+   "summary": "Active/passive alternatives excluded without basis: كتبت الرسالة أمس can mean katabtu/katabta/katabti al-risalata amsi as well as kutibat al-risalatu amsi. تدرس العلوم and ترسل الرسائل can likewise be active with a hidden second/third-person subject. The inanimate noun cannot perform the action, but",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-030",
+   "severity": "high",
+   "location": "Module 3, lesson 3.1 (`03-01.en.md`); PDF pp. 84–92.",
+   "summary": "Form I versus Form II rule false: The lesson says 'alima takes one object or a clause, and a doer plus two objects proves 'allama. عَلِمَ in the sense of knowing/judging takes two objects (عَلِمْتُ زَيْدًا قَائِمًا), and a'lama can take three in the relevant construction.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-031",
+   "severity": "high",
+   "location": "Module 3, lesson 3.1 (`03-01.en.md`); PDF pp. 84–92.",
+   "summary": "Incorrect parse in q7: In قال الطالب إن الكتاب كتب في الصباح, al-kitaba is the ism of inna, not the direct object or deputy inside the embedded verbal clause as the rubric/model claim. The passive clause has an implicit deputy returning to al-kitab; an active reading needs a returning link such as ك",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-032",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1 (`03-01.en.md`); PDF pp. 84–92.",
+   "summary": "Misleading perfect/imperfect comparison: The lesson contrasts ‫اكتب الرسالة يا زيد‬ as imperative uktub against aktubu. In correctly spelled Arabic the first-person imperfect is أكتب with hamzat al-qat', while the imperative begins with hamzat al-wasl. The question is only ambiguous if the orthograp",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-033",
+   "severity": "high",
+   "location": "Module 3, lesson 3.2 (`03-02.en.md`); PDF pp. 93–101.",
+   "summary": "Particle spelling confusion: 'An (عن) does not have the same written consonants as an/anna (أن). Ila (إلى) and illa (إلا) differ in the final letter in normal spelling, even before vowel marks are supplied. Calling them “pairs spelled alike” obscures visible evidence.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-034",
+   "severity": "high",
+   "location": "Module 3, lesson 3.2 (`03-02.en.md`); PDF pp. 93–101.",
+   "summary": "Gold example has a viable verbal parse: ذهب كثير في المنجم is said to have no doer and thus must mean “much gold in the mine.” Kathir can be a person's name (كَثِيرٌ) or a substantivized quantity, and dhahaba does not obligatorily require a goal. The letters alone do not prove an adjectival reading.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-035",
+   "severity": "low",
+   "location": "Module 3, lesson 3.2 (`03-02.en.md`); PDF pp. 93–101.",
+   "summary": "King vocalisation: The model and q7 spell the king reading “malik,” which is easily mistaken for mālik (مالك, owner). The relevant short-vowel form is مَلِك (malik), not مَالِك. The course uses unmarked long vowels, making the distinction especially unclear.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-036",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2 (`03-02.en.md`); PDF pp. 93–101.",
+   "summary": "Relative ma with explicit returning pronoun: q2 says that ما كتبه المعلم has a missing element. It has an explicit -hu, the object returning to ma. The lesson's test describes elision, but this example does not contain it.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-037",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2 (`03-02.en.md`); PDF pp. 93–101.",
+   "summary": "Overgeneralised particle rules: Summary says lima is followed by a perfect and man by a verb. لِمَ may introduce an imperfect or nominal clause; man can introduce an interrogative nominal sentence (مَنْ هَذَا؟) or stand alone. The lesson also omits important source/non-duration ma from its table des",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-038",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2 (`03-02.en.md`); PDF pp. 93–101.",
+   "summary": "Worked example misses occurrences: The source paragraph contains three relative ma expressions (teacher wrote, was said, he wrote) and two instances of lam, but the explanation says “both ma” and the numbered task omits several occurrences despite asking for each.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-039",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 (`03-03.en.md`); PDF pp. 102–109.",
+   "summary": "Vowel-first dependency: Step 3 decides verb mood before step 4 identifies its governing particle. The key often uses the particle to decide mood, so the procedure is circular if followed rigidly.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-040",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 (`03-03.en.md`); PDF pp. 102–109.",
+   "summary": "Case signs and pausal forms: The routine and table give -u/-a/-i as if universal singular noun endings; indeclinables, diptotes, defective nouns and five nouns require distinctions. Pausing is not simply dropping the final short vowel: accusative tanwin often becomes -ā, and ta marbuta has its own p",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-041",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 (`03-03.en.md`); PDF pp. 102–109.",
+   "summary": "Full vowelling task answered in transliteration: q6 requires full vocalisation but model is romanised and not every lexical and inflectional detail is shown. It is not an adequate self-check for a learner writing Arabic script.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-042",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4 (`03-04.en.md`); PDF pp. 110–117.",
+   "summary": "Predicate parse: The composed commentary says يكتب خبره, and the English “writes is its predicate” can imply a finite word alone is the khabar. The whole verbal clause with its subject and complements is in محل رفع خبر.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-043",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4 (`03-04.en.md`); PDF pp. 110–117.",
+   "summary": "Practice is simulated, not a source page: The promised unvowelled page of commentary is a short invented passage. The exercise cannot show an actual commentator's usage or assess the stated page-reading outcome.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-044",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 (`04-01.en.md`); PDF pp. 118–125.",
+   "summary": "Clause-boundary test: The long model uses lack of a coordinator before jalasa as a key sign of the predicate. Absence of wa/fa is not decisive on its own; asyndetic clauses can have other functions, and a predicate may itself be coordinated.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-045",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1 (`04-01.en.md`); PDF pp. 118–125.",
+   "summary": "Passive verb in model answer: The q6 model identifies the subject of tuwuffiya as its “doer.” تُوُفِّيَ is passive; the concealed pronoun is the deputy (na'ib al-fa'il) in the predicate clause.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-046",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2 (`04-02.en.md`); PDF pp. 126–133.",
+   "summary": "Lawla ellipsis overgeneralised: The composed explanation says the predicate after lawla is necessarily omitted because the particle makes it unnecessary. Obligatory omission in the standard analysis pertains to a general existence predicate; a specific predicate can be expressed under the relevant c",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-047",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3 (`04-03.en.md`); PDF pp. 134–141.",
+   "summary": "Referent preference invented as fact: The mosque example prefers the shaykh because he is the one who sits in the mosque, although the base sentence only says the student saw him in his mosque. That rationale introduces context not provided.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-048",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3 (`04-03.en.md`); PDF pp. 134–141.",
+   "summary": "Separation pronoun analysis: The model categorically says huwa is not a second subject, although one recognized alternative analysis of such a sentence is huwa as a second mubtada' with al-'alim as its khabar. The model then admits disagreement but does not present that actual alternative.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-049",
+   "severity": "high",
+   "location": "Module 4, lesson 4.4 (`04-04.en.md`); PDF pp. 142–149.",
+   "summary": "Exception rule missing connected/disconnected distinction: The table prescribes accusative or preferred substitution for every complete negative exceptive clause, without distinguishing connected (muttasil) and disconnected (munqati') exceptions or dialect/school differences. The quoted examples are",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-050",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4 (`04-04.en.md`); PDF pp. 142–149.",
+   "summary": "Law semantics and amma exceptions: The composed text identifies law with non-occurrence of the consequent because of non-occurrence of the antecedent, and fa as required after amma without qualifications. The former is a traditional formula but not a universal logical entailment; the latter has reco",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-051",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4 (`04-04.en.md`); PDF pp. 142–149.",
+   "summary": "Ambiguous qalilan in exercise: The model in ma 'alima illa qalilan identifies qalilan as an accusative object without addressing the possibility of an understood masdar, “knew only a little,” or amount construction. The lesson's task is precisely to identify what governs the excepted term.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-052",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1 (`05-01.en.md`); PDF pp. 150–157.",
+   "summary": "Objection formula mistranslation: Wa-la yuqal is translated “And it is not said” in the composed debate; in context it preempts an objection (“It should not be objected that…” or “One cannot say…”). Wa-fihi nazar is awkwardly rendered “there is a consideration in it.”",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-053",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2 (`05-02.en.md`); PDF pp. 158–166.",
+   "summary": "Lafzi governors mistranslated: The definition of ibtida' translates العوامل اللفظية as “verbal governors,” which may be read as verbs only. These are expressed/lexical governors, including particles.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-054",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2 (`05-02.en.md`); PDF pp. 158–166.",
+   "summary": "Preference hierarchy: The invented page uses al-asahh, al-azhar and al-mu'tamad as a cluster of generic confidence signals and ascribes a view to “later scholars.” Their relative strength and technical conventions vary by author and discipline; the fictional example cannot substantiate that historic",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-055",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3 (`05-03.en.md`); PDF pp. 167–174.",
+   "summary": "Logic outline source: The nine-move passage on the definer is invented. The topic is genuine, but the stated objections and conclusions cannot be cited as a logician's actual argument.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-056",
+   "severity": "high",
+   "location": "Module 5, lesson 5.4 (`05-04.en.md`); PDF pp. 175–182.",
+   "summary": "Named reading not provided: The title and specification require a page of al-Taftazani's Sharh al-'Aqa'id. The first block merely describes a possible page; the Arabic block is an invented argument about whole and part, unrelated to a particular creed passage.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-057",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1 (`06-01.en.md`); PDF pp. 183–190.",
+   "summary": "Mood terminology: The Arabic parsing of ينال and يرتجي says فعل مضارع مرفوع; the English calls each “nominative” and its sign “nominative.” In standard English grammatical terminology imperfect raf' is indicative mood, not nominal nominative case.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-058",
+   "severity": "high",
+   "location": "Module 6, lesson 6.2 (`06-02.en.md`); PDF pp. 191–198.",
+   "summary": "Incorrect and incomplete fa'il definition: The composed definition restricts fa'il to a preceding complete verb and excludes a clause simply by “noun.” It omits verbal equivalents (active participle etc.) and interpreted nominal clauses (e.g. يعجبني أن تقوم). This conflicts with 2.3's own line on mu",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-059",
+   "severity": "high",
+   "location": "Module 6, lesson 6.2 (`06-02.en.md`); PDF pp. 191–198.",
+   "summary": "Qatr al-nada text missing: The named reading is Ibn Hisham's self-commentary, but the supplied real line is from Ibn Malik, and the rest is an invented page. Thus there is no actual comparison of Ibn Hisham's and Ibn 'Aqil's treatment.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-060",
+   "severity": "high",
+   "location": "Module 6, lesson 6.3 (`06-03.en.md`); PDF pp. 199–206.",
+   "summary": "Invented witness called a shahid: The lesson explicitly labels its half-line invented and not scanned for metre, yet the subsequent “What it shows” calls it a verse cited for the permissibility of advancing kana's predicate, and the simulated note says the usage is no poetic necessity. An invented h",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-061",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3 (`06-03.en.md`); PDF pp. 199–206.",
+   "summary": "Qur'anic parsing attribution: The note on 2:177 states a supplied verb of praise as the explanation without naming a grammarian in the note. This is a grammatical analysis of al-sabirin, not part of the revealed wording, and alternative traditional parses should not disappear.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-062",
+   "severity": "high",
+   "location": "Module 6, lesson 6.4 (`06-04.en.md`); PDF pp. 207–214.",
+   "summary": "Tashbih definition contradicts its own example: The composed explanation says the mushabbah, mushabbah bihi and wajh al-shabah are mentioned, then correctly classifies Zayd is a lion as tashbih baligh with the wajh and particle omitted.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-063",
+   "severity": "high",
+   "location": "Module 6, lesson 6.4 (`06-04.en.md`); PDF pp. 207–214.",
+   "summary": "Named Talkhis reading absent: The passage offered as a page of the Talkhis tradition is fabricated; the definition of isti'ara is limited to the explicit metaphor and risks being generalized to all metaphors.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-064",
+   "severity": "high",
+   "location": "Module 7, lesson 7.1 (`07-01.en.md`); PDF pp. 215–223.",
+   "summary": "Shafi'i ranking terminology under-specified: The lesson correctly distinguishes qawl from wajh in a caution, but its table treats wa-qila as unranked anonymous report and fi al-asahh as generic author preference. In the Minhaj preface, qila signals a weak wajh; asahh/correct concern awjuh, whereas a",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-065",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1 (`07-01.en.md`); PDF pp. 215–223.",
+   "summary": "Fictional rule inconsistency: The Lamp Society model requires membership to be adult and sane, then permits a child's joining under one view. Without clarifying whether the latter is an exception to the former, the propositions can be read as contradictory.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-066",
+   "severity": "high",
+   "location": "Module 7, lesson 7.2 (`07-02.en.md`); PDF pp. 224–232.",
+   "summary": "No primary page of al-Mahalli or Qalyubi: The four glosses and variant copy are invented and clearly labelled. They cannot satisfy the objective of listing actual points Qalyubi adds or corrects.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-067",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3 (`07-03.en.md`); PDF pp. 233–241.",
+   "summary": "Al-Mustasfa definition not supplied: The source section is a fabricated discussion of al-'amm and al-khass; it explicitly warns that its definitions may differ from the real book. This fails the objective of reading and analysing al-Ghazali's page.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-068",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4 (`07-04.en.md`); PDF pp. 242–250.",
+   "summary": "Misdefinition of technical 'illa: The glossary lists 'illa as “a weak letter” in grammar. A weak letter is حرف علة; 'illa may instead be a grammatical cause/reason or infirmity; the unqualified gloss conflates the term and compound.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-069",
+   "severity": "low",
+   "location": "Module 7, lesson 7.4 (`07-04.en.md`); PDF pp. 242–250.",
+   "summary": "Root versus lexeme: The statement about sahih “in two forms” actually involves the verb صحّ and adjective صحيح, not two inflections of the same lexeme.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-070",
+   "severity": "high",
+   "location": "Module 8, lesson 8.1 (`08-01.en.md`); PDF pp. 251–259.",
+   "summary": "Hadith and invented grammatical explanation: The composed commentary says khabar al-a'mal is omitted, estimated mu'tabara, without distinguishing the overt prepositional predicate bi-l-niyyat from its implicit attachment and the alternative semantic estimates discussed by named commentators. The fab",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-071",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1 (`08-01.en.md`); PDF pp. 251–259.",
+   "summary": "Hadith version conflation: The introduction describes Nawawi 1 and Bukhari 1 as the same report, but the displayed wording includes the migration-to-God clause not present in Bukhari's opening version. A reader learning textual variation needs a clear version boundary.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-072",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2 (`08-02.en.md`); PDF pp. 260–267.",
+   "summary": "Real scholar called invented: The text says every name in the composed page is invented but names Ibn 'Allan, an actual Shafi'i/Ash'ari hadith commentator (d. 1057 AH), and invents a position for him on the intentions hadith. This is a false attribution risk even with a general disclaimer.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-073",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2 (`08-02.en.md`); PDF pp. 260–267.",
+   "summary": "Fath al-bari reading not delivered: The learner is directed to choose a page; the supplied commentary is invented, including the ranking of three interpretive supplements. There is no actual Ibn Hajar word discussion and translation key.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-074",
+   "severity": "high",
+   "location": "Module 8, lesson 8.3 (`08-03.en.md`); PDF pp. 268–275.",
+   "summary": "Invented tafsir on a real verse: The page invents theological/rhetorical comments on 1:4 and a gloss's answer about annexation, although it is labelled not al-Baydawi or Shaykh Zadah. The scope prohibits the course drawing new interpretations, and the exercise may be mistaken for an authoritative ex",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-075",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3 (`08-03.en.md`); PDF pp. 268–275.",
+   "summary": "Qira'a attribution missing in worked source: The two readings are described only as with/without alif. This is a missed opportunity to distinguish accepted transmitted readings from mere spelling variants or anonymous passive quri'a.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-076",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4 (`08-04.en.md`); PDF pp. 276–283.",
+   "summary": "Repeated invented attribution to real scholar: The nested-citation exercise says three scholars are invented but again uses Ibn 'Allan (real author, see 8.2), inventing reports attributed to him. The exercise's purpose is precisely avoiding misattribution.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-077",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.4 (`08-04.en.md`); PDF pp. 276–283.",
+   "summary": "Mid-report source is not reproducibly located: The Abu Dawud extract is identified only by an internal record ID and starts mid-report; the citation gives no book/chapter or cross-edition number beyond a note that numbering differs.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-078",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1 (`09-01.en.md`); PDF pp. 284–293.",
+   "summary": "Modal versus temporal vocabulary: The classification includes qadim and hadith under modality alongside necessary/possible/impossible (e.g. matching hadith to modality). Beginninglessness and origination are temporal/ontological notions, not logical modalities themselves.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-079",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1 (`09-01.en.md`); PDF pp. 284–293.",
+   "summary": "Definition entries not actual Ta'rifat: The lesson's definitions are composed, not al-Jurjani's, yet the objective is to gloss twenty terms from his Ta'rifat. Only six synthetic entries are printed in the source block.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-080",
+   "severity": "high",
+   "location": "Module 9, lesson 9.2 (`09-02.en.md`); PDF pp. 294–303.",
+   "summary": "Beginningless series argument reconstructed without source: The Arabic objection concerns accidents with no first; the response says that their totality would exist بالفعل if infinite. The English uses “unending,” which suggests no last, not no first. A beginningless succession is not automatically ",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-081",
+   "severity": "high",
+   "location": "Module 9, lesson 9.2 (`09-02.en.md`); PDF pp. 294–303.",
+   "summary": "Actual Sharh not provided: A generic paraphrase is followed by an invented passage about origination, including an invented reservation. The objective to translate al-Taftazani's page is not met by this material.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-082",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3 (`09-03.en.md`); PDF pp. 304–313.",
+   "summary": "Invented metaphysical argument and incomplete alternatives: The composed text asserts that shared لفظ meanings would make the existent/non-existent division non-exhaustive. This is a specific contentious reasoning, not self-evident from the law of excluded middle. It is not a quotation of al-Iji or ",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-083",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3 (`09-03.en.md`); PDF pp. 304–313.",
+   "summary": "Sharh al-Mawaqif reading absent: The only Arabic page is invented and brackets a fictional matn. The learner cannot actually separate the two named authors or inspect the longest sentence of a specified edition.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-084",
+   "severity": "high",
+   "location": "Module 9, lesson 9.4 (`09-04.en.md`); PDF pp. 314–322.",
+   "summary": "Qur'an 21:22 argument not precisely attributed: The source note attributes a conditional/mutual-prevention reading to “many writers” and alternative views to unnamed readers. The conclusion denying the supposition is an inference from the verse, not an explicit separate conclusion in the verse.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-085",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4 (`09-04.en.md`); PDF pp. 314–322.",
+   "summary": "Argument categories: The example العدد إما زوج وإما فرد says “a number” is either even or odd; as a modern logical proposition this applies to integers, not every number. The lesson relies on exhaustiveness.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-086",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1 (`10-01.en.md`); PDF pp. 323–330.",
+   "summary": "Pausal rhyme and name: The composed preface analysis says the pronoun -hi is dropped at pause but then says the ending is ha. The suffix consonant h remains; the short vowel is dropped. It also renders title/nisba in romanisation without clear Arabic long vowels.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-087",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1 (`10-01.en.md`); PDF pp. 323–330.",
+   "summary": "Authentic preface objective: The entire source is fictional, omitting the basmala and prayer on purpose. Real prefaces do not uniformly follow a mandatory fixed order, so the exercise cannot demonstrate variation or actual rhetorical opening.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-088",
+   "severity": "high",
+   "location": "Module 10, lesson 10.2 (`10-02.en.md`); PDF pp. 331–338.",
+   "summary": "Biographical reading not from named authors: The source is an invented biography under a title naming Ibn Khallikan and al-Dhahabi. The exercise cannot validate historical names, dates, or actual biographical shorthand against either author.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-089",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2 (`10-02.en.md`); PDF pp. 331–338.",
+   "summary": "Age from year difference: The source invites 669−593 = 76 as an age derived from years. The arithmetic is correct, but without months/days the completed lunar age is 75 or 76, not an exact stated age.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-090",
+   "severity": "high",
+   "location": "Module 10, lesson 10.3 (`10-03.en.md`); PDF pp. 339–346.",
+   "summary": "Ibn Khaldun comparison not supplied: The named reading is a paragraph of the Muqaddima, but the passage is fabricated in his idiom; no matching published translation can exist for it, and the statement that museum scans are machine-read does not provide a verified alternative.",
+   "decision": "fixed",
+   "reason": "Fixed in part. A verified Ibn Khaldun locus and Rosenthal comparison were recorded, but the full Arabic still requires collation against a specified printed edition and page image before publication-quality citation.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-091",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4 (`10-04.en.md`); PDF pp. 347–354.",
+   "summary": "Poetic citation precision and rhyme: The authentic Imru' al-Qays opening is identified by incipit but not by an edition. The explanation calls the rhyme “-ili” in manzil and Haumal; the connected readings are manzili and Ḥawmali, with different preceding vowels; the rhyme consonant is lam with its k",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-092",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1 (`11-01.en.md`); PDF pp. 355–363.",
+   "summary": "Root extraction ambiguity: The general claim that a dictionary lists roots rather than words is overbroad, and the explanation of mawquf refers to “the waw” as both pattern and root letter. مَوْقُوف has two separate waws, first root radical and second pattern long vowel.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-093",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1 (`11-01.en.md`); PDF pp. 355–363.",
+   "summary": "Lane bibliographical limitation: The reading list and lesson characterize Lane as incomplete for later letters but do not make the important distinction between sparse later entries and the never-published second book. Learners may think the entire later alphabet is absent.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-094",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2 (`11-02.en.md`); PDF pp. 364–372.",
+   "summary": "Hal defined as word and accusative because optional: The synthetic passage defines hal as a lafz and says it is accusative because it is fadla and the sentence completes without it. Hal can be a clause or quasi-sentence, and fadla does not mean semantically dispensable or automatically accusative (e",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-095",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2 (`11-02.en.md`); PDF pp. 364–372.",
+   "summary": "Fifteen-line outcome not demonstrated: The source explicitly admits it is much shorter than the fifteen-line passage in the objective. The supplied model therefore does not demonstrate time, notes or dictionary decisions on authentic long prose.",
+   "decision": "fixed",
+   "reason": "Fixed in part. The miniature exercise is explicitly bounded, but a complete fifteen-line authentic practice passage with a completed lookup sheet was not supplied in this revision.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-096",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3 (`11-03.en.md`); PDF pp. 373–380.",
+   "summary": "Alternative parsing not source-verified: The two analyses of جاء زيد ركضا are stated by invented speakers; the lesson asks for references but its source is not an identified treatment of this precise disagreement.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-097",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3 (`11-03.en.md`); PDF pp. 373–380.",
+   "summary": "Model technical reference does not support technical gloss: The model response on fadla gives a general Lisan root and says it infers the technical definition from reference works, but does not name an actual technical grammar locus. It calls the result settled.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-098",
+   "severity": "low",
+   "location": "Module 11, lesson 11.3 (`11-03.en.md`); PDF pp. 373–380.",
+   "summary": "Transliteration of ركضا: The model answer labels the word “Rakdan”; the intended reading is rakḍan (رَكْضًا), with emphatic dad. In an advanced vocalisation course the consistent representation of ض matters.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-099",
+   "severity": "high",
+   "location": "Module 11, lesson 11.4 (`11-04.en.md`); PDF pp. 381–388.",
+   "summary": "Arabic text and worked example disagree: The analysis says the chain of conditions each has fa- in its answer. The Arabic answers نظر، رجع، اختار have no fa; the fa marks transitions before the conditions.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-100",
+   "severity": "high",
+   "location": "Module 11, lesson 11.4 (`11-04.en.md`); PDF pp. 381–388.",
+   "summary": "Capstone does not provide full capstone: The supplied “full unseen passage” is four lines, explicitly invented, with no layers or technical terms, and the worked example gives a partial translation and three abbreviated notes. It does not demonstrate the full course-level assignment.",
+   "decision": "fixed",
+   "reason": "Fixed in part. The miniature example is now explicitly not evidence of the full capstone, but the static lesson still lacks a complete independently usable 200-250-word capstone key with fifteen fully worked notes.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-101",
+   "severity": "high",
+   "location": "Module 12, lesson 12.1 (`12-01.en.md`); PDF pp. 389–396.",
+   "summary": "Invented fiqh dispute on real borrowing: The legal simulation invents competing liability positions and a conclusion that stipulated liability is followed. The disclaimer says no school position, but the example tracks a real disputed fiqh topic and can mislead learners about actual 'ariya rules.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-102",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1 (`12-01.en.md`); PDF pp. 389–396.",
+   "summary": "Unseen task only miniature: The provided text is a short invented legal paragraph, not an authentic unseen legal source. The learner is directed elsewhere for a longer page without a fixed answer key.",
+   "decision": "fixed",
+   "reason": "Fixed in part. The invented borrowing dispute was converted into an explicitly nonreligious club-policy simulation and its logic corrected, but a separate fixed authentic unvowelled legal passage with a full key was not added.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-103",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2 (`12-02.en.md`); PDF pp. 397–404.",
+   "summary": "Voice count versus discourse moves: The source analysis says “five voices” but enumerates a base, commentator explanation, objection, commentator reply, unnamed answer and commentator doubt. These are six moves and at most four identifiable voice categories, with the same commentator recurring.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-104",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2 (`12-02.en.md`); PDF pp. 397–404.",
+   "summary": "Unverified invented saying: The lesson asserts “knowledge is light” is a composed saying and attributed to nobody; العلم نور is a widespread maxim and may occur in historical texts. Lack of attribution in this exercise does not show the wording was newly invented.",
+   "decision": "fixed",
+   "reason": "Fixed in part. The maxim is now honestly described as unattributed illustrative wording, but no additional real attributed unseen passage was supplied here.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-105",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2 (`12-02.en.md`); PDF pp. 397–404.",
+   "summary": "Pronoun referent and translation: The model calls al-ishtirak “the shared word” when it means sharing/polysemy, and contrasts it with al-lafz, the word. “The base is its absence” is opaque in English.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-106",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3 (`12-03.en.md`); PDF pp. 405–412.",
+   "summary": "Citation standard misdescribed: The critique treats a page number from the student's own copy as inherently invalid. A page number is valid and useful if the edition, volume and publisher are specified; an edition-independent incipit is supplementary, not a substitute for exact pagination.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-107",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3 (`12-03.en.md`); PDF pp. 405–412.",
+   "summary": "Rubric weakest-note scoring: The explanation says a commentary cannot be trusted beyond its weakest note and requires the level met in every respect. That is an uncalibrated all-or-nothing grading policy and could collapse an otherwise strong criterion due to one minor typo or a properly marked crux",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-108",
+   "severity": "low",
+   "location": "Module 12, lesson 12.3 (`12-03.en.md`); PDF pp. 405–412.",
+   "summary": "Number of revisions: The q7 model says the “single change” needed is to replace both note 9 and note 13, while the previous scoring example cites only note 13 as evidence. The rubric instructions would be clearer if the required evidence and actions were aligned.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-109",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4 (`12-04.en.md`); PDF pp. 413–421.",
+   "summary": "Unverified mastery and fixed calendar assumption: The review says the learner will sit down “in a few weeks” and lists books “you can now use unaided.” The course is self-paced and the PDF does not establish individual mastery.",
+   "decision": "fixed",
+   "reason": "Fixed in part. Mastery and calendar claims were made conditional, but the reference-shelf self-check is not yet a separate bank of practical lookup tasks with independent answer keys.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-001",
+   "severity": "high",
+   "location": "Module 3, Lesson 3.4; `03-04.en.md`; PDF pp. 110–117.",
+   "summary": "Worked example step 2, passive reading: The argument that a passive يُكْتَبُ necessarily leaves no pronoun returning to الطالب overlooks the concealed subject of يسمع inside the relative clause. The model itself identifies that subordinate clause. The intended active reading is natural, but the stat",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-002",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4; `03-04.en.md`; PDF pp. 110–117.",
+   "summary": "q4 and q6 feedback, هي: The explanation calls ما the nearest feminine noun. The relative noun ما does not inherently have feminine gender. In a metalinguistic sentence هي can refer to the expression as كلمة or لفظة understood, not because ما is lexically feminine.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-003",
+   "severity": "medium",
+   "location": "Module 3, Lesson 3.4; `03-04.en.md`; PDF pp. 110–117.",
+   "summary": "Worked example step 3 and q5: The worked example explicitly permits مصدرية as an alternative, but q5 calls reading ما as مصدرية an error whenever الذي can replace it. Both constructions may be grammatical; the replacement test establishes the possibility of the relative reading, not its exclusivity.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-004",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.1; `04-01.en.md`; PDF pp. 118–125.",
+   "summary": "Three kinds of bracket, table and explanatory paragraph: The table requires a returning pronoun inside every circumstantial clause. A جملة حالية can be linked by واو الحال alone, e.g. جاء زيد والشمس طالعة, without any pronoun referring to Zayd.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-005",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1; `04-01.en.md`; PDF pp. 118–125.",
+   "summary": "Three kinds of bracket, c1: The classification labels the entire English phrase 'the student who travelled to a distant city' as a relative clause, though the head noun is outside it; likewise 'having heard that a shaykh lived in the city' includes more than the embedded anna clause.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-006",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.1; `04-01.en.md`; PDF pp. 118–125.",
+   "summary": "Finding the frame, Key idea: The heading says 'The predicate has no one to return to' and the immediately following sentence states that the predicate points to the subject. A clausal khabar often requires exactly such a رابط.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-007",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.2; `04-02.en.md`; PDF pp. 126–133.",
+   "summary": "When the supplied word matters: The lesson asserts that a supplied transitive verb makes the governed noun accusative, and an intransitive verb makes it nominative. Transitive verbs govern nominative subjects too, and intransitive verbs can govern accusative complements such as a masdar or hal.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-008",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.2; `04-02.en.md`; PDF pp. 126–133.",
+   "summary": "How a commentator puts the word back, table and c2: The table treats أي as normally signalling an omitted word, and equates الأصل with the sentence before omission. أي also introduces definitions, paraphrases and explanations with no deletion, and الأصل can be an underlying morphological or theoreti",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-009",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.3; `04-03.en.md`; PDF pp. 134–141.",
+   "summary": "Pronoun of the matter, c2 third item: إنه يكتب العلم كل يوم is keyed as necessarily an impersonal pronoun of the matter simply because no prior noun is printed. An ordinary ه referring to a contextually understood man, with a hidden subject in يكتب, is natural. If the initial pronoun were شأن, the e",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-010",
+   "severity": "medium",
+   "location": "Module 4, Lesson 4.3; `04-03.en.md`; PDF pp. 134–141.",
+   "summary": "The rule of nearest agreeing noun, c1: The rule that a non-human plural is treated as feminine singular is taught without qualification. Classical usage also permits feminine plural agreement in certain contexts, especially with broken plurals; the exercise's specific feminine singular is standard b",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-011",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.4; `04-04.en.md`; PDF pp. 142–149.",
+   "summary": "Conditional table, When the answer needs a fa-: The table says fa MAY begin an answer that cannot itself serve as a protasis, whereas the next paragraph says it is required. In the normal rule, a nominal or imperative answer requires the link; the distinction is not optional in the way implied.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-012",
+   "severity": "high",
+   "location": "Module 4, Lesson 4.4; `04-04.en.md`; PDF pp. 142–149.",
+   "summary": "Conditional table and amma paragraph: The course says the element after أما is a noun and always the subject whose predicate follows fa. In أما زيدًا فاضربْ, the accusative noun is analysed with اشتغال/understood verb, not as a nominative mubtadaʾ. Other fronted constituents occur too.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-013",
+   "severity": "low",
+   "location": "Module 4, Lesson 4.4; `04-04.en.md`; PDF pp. 142–149.",
+   "summary": "Worked example step 5: The note on exception sentence (c) calls the questioned word 'ithnan' (two), although the sentence is ما حضر الطلاب إلا زيد and the questioned noun is Zayd.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-014",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.2; `05-02.en.md`; PDF pp. 158–166.",
+   "summary": "Read the source, first opinion and later preference: The fabricated page says وهو الأصح, then later والأظهر عندنا ما ذهب إليه البصريون. It never identifies explicitly which of the initial three views the Basran position corresponds to. The exercise encourages equating them by implication rather than",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-015",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.3; `05-03.en.md`; PDF pp. 167–174.",
+   "summary": "q6 model, definition of ism: The model translates اسم as 'noun' but the traditional category includes pronouns and adjectives, not just nouns in the narrower English part-of-speech system. It also labels the qualification 'compound noun' without explaining whether المركب concerns compound expression",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-016",
+   "severity": "medium",
+   "location": "Module 5, Lesson 5.4; `05-04.en.md`; PDF pp. 175–182.",
+   "summary": "Read the source, translation of سلّمنا ذلك: The translation 'We grant that' comes immediately after denying that disagreement contradicts self-evidence. In disputation سلّمنا here is concessive for argument's sake; a learner could wrongly record both as simultaneously endorsed claims.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-017",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1; `06-01.en.md`; PDF pp. 183–190.",
+   "summary": "q7 model, yukrimu al-ustadhu al-talib al-mujtahid: The full parsing says al-talibu is accusative and al-mujtahidu is an accusative adjective. Both transliterations display nominative -u endings despite the stated analysis.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-018",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1; `06-01.en.md`; PDF pp. 183–190.",
+   "summary": "Read the source, What it does not show: It suggests that ما in ينال الفتى بالجد ما كان يرتجي could instead be the object of 'the omitted pronoun's verb'. The relative noun is the object of ينال; the internal object of يرتجي is the omitted returning pronoun, not the external relative noun itself.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-019",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.2; `06-02.en.md`; PDF pp. 191–198.",
+   "summary": "Read the source, Alfiyya opening: The translation 'noun, verb and then particle are the words' is too loose for واسم وفعل ثم حرف الكلم. الكلم is a technical collective category, not simply ordinary 'words', and كلامنا لفظ مفيد is about an expression conveying a complete sense, not just usefulness.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-020",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.3; `06-03.en.md`; PDF pp. 199–206.",
+   "summary": "q6 model, ما زال يعطي العلم من ...: The analysis calls العلم an object and من 'the other object' but does not specify which is المفعول الأول and which is المفعول الثاني. For أعطى, the recipient is the first object and the thing given is the second, even when the thing is placed first.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-021",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.4; `06-04.en.md`; PDF pp. 207–214.",
+   "summary": "Read the source, translation of القَرِينَة المانعة: The translation/model treats metaphor's 'clue' as any indicator, but the phrase is specifically a contextual indicator preventing the literal meaning from being intended. A clue by itself is not enough to distinguish istiʿāra from kināya.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-022",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.1; `07-01.en.md`; PDF pp. 215–223.",
+   "summary": "q6 and q7 model answers, exception logic: Both models infer positive sufficiency from a negative condition: 'not valid except with consent' becomes 'valid in that one case', and 'not valid except by a majority' becomes 'valid in that case'. The original rules may have additional necessary conditions",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-023",
+   "severity": "high",
+   "location": "Module 7, Lesson 7.3; `07-03.en.md`; PDF pp. 233–241.",
+   "summary": "Read the source, explanation of من جهة واحدة: The course's synthetic text states that the qualifier 'from one aspect' excludes the polysemous word. In the named primary work, al-Ghazali's immediate example for this qualifier involves two expressions/two aspects in a sentence about Zayd and ʿAmr. The",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-024",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4; `07-04.en.md`; PDF pp. 242–250.",
+   "summary": "q7 model, hukm: The technical glossary equates الحكم with the status given to an act in legal theory. Classical usul discussions distinguish the divine address concerning acts from its effect/status in fiqh and differ in formulation.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-025",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.1; `08-01.en.md`; PDF pp. 251–259.",
+   "summary": "q7 model and rubric, al-Fulani: The exercise treats al-Fulani (الفلاني, a deliberately unspecified placeholder) as a 'named scholar' and tells learners to record a view held by him, even though no real individual has been named.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-026",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.2; `08-02.en.md`; PDF pp. 260–267.",
+   "summary": "q6 model, والله أعلم: The model infers that the author 'leans and does not close the matter' simply because he ends with والله أعلم. This devotional formula is not on its own evidence of a lower degree of certainty; it can follow a firm conclusion.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-027",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.3; `08-03.en.md`; PDF pp. 268–275.",
+   "summary": "Read the source, first gloss and q6: The composed gloss applies the rule for an active participle with present/future meaning indiscriminately to the two readings مَلِك and مَالِك. Only the latter is the relevant active-participle pattern; the grammatical question is not identical for both words.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-028",
+   "severity": "medium",
+   "location": "Module 8, Lesson 8.4; `08-04.en.md`; PDF pp. 276–283.",
+   "summary": "q6 model and quotation chain: The model calls qala proof that the commentator quotes directly. قال may introduce a paraphrase or reported sense; without checking the earlier work or explicit wording marker it cannot establish verbatim identity. This contradicts the lesson's citation verification pur",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-029",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.1; `09-01.en.md`; PDF pp. 284–293.",
+   "summary": "Reading a definition and c3, laughing animal: The assertion 'Laughing belongs to human beings only' is stated as a factual biological claim. In traditional logical examples ضاحك is a dispositional property (capacity for laughter), not an assertion that every person is actually laughing or an empiric",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-030",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.1; `09-01.en.md`; PDF pp. 284–293.",
+   "summary": "Reading a definition, c3 third item: The item 'A body is what occupies space and can be divided' is keyed as hadd on the ground that it has a genus and narrowing feature, but neither an explicit nearest genus nor an essential differentia has been demonstrated, and a narrowing feature could be a prop",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-031",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.2; `09-02.en.md`; PDF pp. 294–303.",
+   "summary": "q6 model, hidden premise: The model calls the impossibility of a completed beginningless series unstated, even though the passage explicitly replies that an actual infinite totality is impossible. What is missing is the justification connecting a beginningless succession to such an actual totality.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-032",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3; `09-03.en.md`; PDF pp. 304–313.",
+   "summary": "q6 model, separating base and commentary: The model tells the learner to extend the marked base text if its marked words do not form a sentence. Base quotations in woven commentary are often fragments and can be grammatically incomplete in isolation; altering the boundary without a source check risk",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-033",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3; `09-03.en.md`; PDF pp. 304–313.",
+   "summary": "q7 model, mushtarak lafzi: The English 'verbal commonality' or 'verbally common' suggests verbs or shared wording. الاشتراك اللفظي is lexical equivocation/homonymy (one expression used for distinct meanings), in contrast to sharing a common meaning.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-034",
+   "severity": "high",
+   "location": "Module 9, Lesson 9.4; `09-04.en.md`; PDF pp. 314–322.",
+   "summary": "Four parts, conditional argument, universal strength: The lesson equates every true conditional with necessary entailment (malzum/lazim) and calls in/idha inherently weaker than kullama. Classical logic distinguishes implicative لزومية and coincidental اتفاقية conditionals, and an in-clause may expr",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-035",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.4; `09-04.en.md`; PDF pp. 314–322.",
+   "summary": "q6 model, lamp/day example: The proposed lamp counterexample to 'if the sun is up, day exists' is not a counterexample: light without sun concerns the reverse implication (or equivocation between day and light).",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-036",
+   "severity": "low",
+   "location": "Module 10, Lesson 10.1; `10-01.en.md`; PDF pp. 323–330.",
+   "summary": "Read the source title translation: مفتاح الطالب is rendered 'the Key of the Students'; الطالب is singular, potentially generic, not plural الطلبة/الطلاب.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-037",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.2; `10-02.en.md`; PDF pp. 331–338.",
+   "summary": "Read the source and biographical model, name ambiguity: The invented person's identifying label ابن الصباغ is a real historical naming formula shared by actual scholars. Unlike a bare Zayd example, the fabricated full name, scholarly career and exact dates look like a real biographical record if det",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-038",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.1; `11-01.en.md`; PDF pp. 355–363.",
+   "summary": "Worked example step 1, waqafa: The root extraction calls وقف a 'sound three-letter verb'. It is a weak-initial root (مثال واوي); yaqifu drops the initial waw, as the lesson's own entry shows.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-039",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.2; `11-02.en.md`; PDF pp. 364–372.",
+   "summary": "When to stop, crux rule: The text says every unseen passage has irresolvable points and a crux with no look-up is 'only laziness'. A passage can be fully resolved, and a resource can be inaccessible or a learner can have a disability-related constraint. The claim also biases students toward manufact",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-040",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4; `11-04.en.md`; PDF pp. 381–388.",
+   "summary": "Comparing with a model; preparation and c1: The fallback is a published translation and a teacher's notes, neither assured for an arbitrary chosen passage. A translation alone cannot validate all case endings, readings or citations, and the fixed autonomous programme does not provide teacher feedbac",
+   "decision": "fixed",
+   "reason": "Fixed in part. Teacher dependence was removed and translation-only comparison was bounded, but a complete static matched vocalisation/parse/translation bank for selectable unseen excerpts remains unavailable.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-041",
+   "severity": "medium",
+   "location": "Module 11, Lesson 11.4; `11-04.en.md`; PDF pp. 381–388.",
+   "summary": "What it shows and worked example, bayna/bayyana: The claim that بَيْنَ needs a second term after ما ترك is not a universal syntactic test: bayna can be annexed to a plural, dual or expression denoting a multiplicity. In this passage the coordinated verb بَيَّنَ is natural for semantic and structural",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-042",
+   "severity": "high",
+   "location": "Module 12, Lesson 12.1; `12-01.en.md`; PDF pp. 389–396.",
+   "summary": "Worked example step 3, fa-yusara: The model reads فيصار إلى شرطه as subjunctive by coordination under أن, but the translation makes following the stipulation the consequence of the owner's stipulating, not part of the exceptional condition. The subjunctive coordination as explained changes that scop",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-043",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1; `12-01.en.md`; PDF pp. 389–396.",
+   "summary": "Worked example step 7, objection and reply: The objector says permission does not entail absence of liability. The reply says permission is an indication of trust. The model labels this as a categorical denial of the objection, but an evidential indication is not logical entailment; both claims can ",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-044",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.1; `12-01.en.md`; PDF pp. 389–396.",
+   "summary": "q2 classification, final clause: The final proposition 'in that case the stipulation is followed' is classified as 'Condition', but it is the consequence/answer of the exceptional condition, not the condition itself.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-045",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.2; `12-02.en.md`; PDF pp. 397–404.",
+   "summary": "Read the source, translation of كيف يشبه به: The English 'so how is it likened to it?' preserves neither the referents nor the passive reading visibly; the intended comparison is knowledge with light, the immediately preceding masculine nouns.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  },
+  {
+   "id": "ARB401-R2-046",
+   "severity": "medium",
+   "location": "Module 12, Lesson 12.3; `12-03.en.md`; PDF pp. 405–412.",
+   "summary": "q6 model, rewriting the ashkala note: The model says 'I give the sense I read in the entry' rather than actually stating the dictionary's attested sense and exact source evidence. It thus demonstrates a promise to supply evidence, not the completed rewritten note being assessed.",
+   "decision": "fixed",
+   "reason": "Fixed. The lesson or specification was revised to correct the named error, bound the claim, label simulation or attribution honestly, or remove/soften precision that could not be verified. Where exact collation remained impossible, no replacement edition, page, date or quotation was invented.",
+   "commit": "8c202bf4d102808b10e70650111bb82dd114cc24"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Devin (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "scope": "en",
+  "note": "Signed off after both saved ChatGPT review rounds were addressed. This records AI review and AI revision only; no scholar or other person reviewed or approved the course."
+ }
+}

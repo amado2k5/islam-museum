@@ -1,0 +1,63 @@
+id: figure/moses-appointed-nights
+class: figure
+label:
+  ar: ليالي ميقات موسى
+  en: The nights of Moses’ appointed time
+  ur: موسیٰ کے میقات کی راتیں
+  fr: Les nuits du rendez-vous de Moïse
+  es: Las noches de la cita de Moisés
+  tr: Musa’nın tayin edilen buluşma geceleri
+  id: Malam-malam perjanjian Musa
+summary:
+  ar: تذكر سورة الأعراف في الآية ١٤٢ أن الموعدة كانت ثلاثين ليلة ثم أُتمت بعشر، فتم الميقات أربعين ليلة. يقف الرقم
+    عند نص المدة الكاملة، ويبين تركيبها من ثلاثين وعشر.
+  en: Sura al-A’raf 142 states that the appointment was thirty nights, completed by ten, so that the appointed time
+    was forty nights. The record keeps the exact full span and shows its composition of thirty plus ten.
+  ur: سورہ اعراف 142 میں ہے کہ وعدہ تیس راتوں کا تھا پھر دس سے پورا کیا گیا، اس طرح میقات چالیس راتیں ہوا۔ یہ ریکارڈ
+    پوری مدت کا نص پیش کرتا ہے اور تیس جمع دس کی ترکیب بتاتا ہے۔
+  fr: La sourate al-A’raf 142 dit que le rendez-vous était de trente nuits, complétées par dix, de sorte que le
+    terme fut de quarante nuits. La fiche garde la durée exacte et montre sa composition de trente plus dix.
+  es: La sura al-A’raf 142 dice que la cita fue de treinta noches, completadas con diez, de modo que el plazo fue
+    de cuarenta noches. La ficha conserva la duración exacta y muestra su composición de treinta más diez.
+  tr: A’raf suresi 142, buluşmanın otuz gece olduğunu ve on geceyle tamamlanarak kırk geceye ulaştığını bildirir.
+    Kayıt tam süreyi olduğu gibi verir ve otuz artı on biçimindeki oluşumunu gösterir.
+  id: Surah al-A’raf 142 menyatakan perjanjian itu tiga puluh malam, kemudian disempurnakan dengan sepuluh, sehingga
+    waktu yang ditentukan menjadi empat puluh malam. Rekaman ini mempertahankan tempoh penuh yang dinyatakan dan
+    menunjukkan susunannya tiga puluh tambah sepuluh.
+unit:
+  ar: ليلة
+  en: nights
+  ur: راتیں
+  fr: nuits
+  es: noches
+  tr: gece
+  id: malam
+nature: exact
+counted:
+  label:
+    ar: مدة ميقات موسى الكاملة المنصوصة
+    en: the stated full span of Moses’ appointed time
+    ur: موسیٰ کے میقات کی پوری منصوص مدت
+    fr: la durée complète stipulée du rendez-vous de Moïse
+    es: la duración completa estipulada de la cita de Moisés
+    tr: Musa’nın tayin edilen buluşmasının nass ile belirtilen tam süresi
+    id: tempoh penuh perjanjian Musa yang dinyatakan
+  about:
+  - person/musa
+  - passage/quran-7-142
+tags:
+- numbers-browser
+- numbers-wonders
+sources:
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch21-2026-12-10
+  source: numbers lane batch 21; stated Qur’anic numbers verified directly against the frozen Tanzil simple-clean
+    text on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 40

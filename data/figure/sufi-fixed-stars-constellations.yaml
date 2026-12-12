@@ -1,0 +1,61 @@
+id: "figure/sufi-fixed-stars-constellations"
+class: "figure"
+label:
+  ar: "مجموعات كتاب الصوفي النجمية"
+  en: "The constellations of al-Sufi's book"
+  ur: "صوفی کی کتاب کے تاریک خانے"
+  fr: "Les constellations du livre d'al-Sufi"
+  es: "Las constelaciones del libro de al-Sufi"
+  tr: "Sûfî'nin kitabındaki takımyıldızlar"
+  id: "Rasi bintang kitab al-Sufi"
+summary:
+  ar: "ثمانٍ وأربعون مجموعة نجمية في بنية كتاب «صور الكواكب الثابتة» للصوفي، إحدى وعشرون شمالية واثنتا عشرة زودياكية وخمس عشرة جنوبية، كما يفصّل تحقيق إحسان حفيظ لسنة 2010م."
+  en: "Forty-eight constellations structure al-Sufi's Book of the Fixed Stars — 21 northern, 12 zodiacal and 15 southern — as Ihsan Hafez's 2010 thesis edition details."
+  ur: "صوفی کی کتاب «صور الکواکب الثابتہ» کی بنیاد 48 تاریک خانوں پر ہے — 21 شمالی، 12 زوڈیاک اور 15 جنوبی — جیسا کہ احسان حفیظ کے 2010ء کے تحقیقی مقالے میں تفصیل ہے۔"
+  fr: "Quarante-huit constellations structurent le Livre des étoiles fixes d'al-Sufi — 21 septentrionales, 12 zodiacales et 15 australes — comme le précise l'édition de thèse d'Ihsan Hafez de 2010."
+  es: "Cuarenta y ocho constelaciones estructuran el Libro de las estrellas fijas de al-Sufi — 21 septentrionales, 12 zodiacales y 15 australes — como detalla la edición de tesis de Ihsan Hafez de 2010."
+  tr: "Sûfî'nin Sabit Yıldızlar Kitabı, Ihsan Hafez'in 2010 tarihli tez baskısında ayrıntılandığı gibi 48 takımyıldızla düzenlenir — 21 kuzey, 12 zodyak ve 15 güney."
+  id: "Empat puluh lapan rasi bintang membentuk Kitab Bintang Tetap al-Sufi — 21 utara, 12 zodiak dan 15 selatan — sebagaimana diperinci edisi tesis Ihsan Hafez tahun 2010."
+unit:
+  ar: "مجموعة نجمية"
+  en: "constellations"
+  ur: "تاریک خانے"
+  fr: "constellations"
+  es: "constelaciones"
+  tr: "takımyıldız"
+  id: "rasi bintang"
+nature: "exact"
+counted:
+  label:
+    ar: "المجموعات النجمية في كتاب الصوفي"
+    en: "the constellations in al-Sufi's book"
+    ur: "صوفی کی کتاب کے تاریک خانے"
+    fr: "les constellations du livre d'al-Sufi"
+    es: "las constelaciones del libro de al-Sufi"
+    tr: "Sûfî'nin kitabındaki takımyıldızlar"
+    id: "rasi bintang dalam kitab al-Sufi"
+  about:
+    - "person/abd-al-rahman-al-sufi"
+tags:
+  - "numbers-browser"
+  - "numbers-civilization"
+sources:
+  - "source/hafez-sufi-fixed-stars-2010"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; Gemini round-4 lead verified directly against the defined source on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+scope:
+  date:
+    edtf: "0964"
+    hijri: "0353"
+    calendar: "julian"
+    precision: "year"
+    status: "historical"
+    derived: true
+value: 48

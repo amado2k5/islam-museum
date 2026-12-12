@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
+import { checkReview } from "./release.mjs";
 
 export const UNI = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const REPO = path.join(UNI, "..");
@@ -111,7 +112,7 @@ export function parseLesson(raw) {
   return { meta, sections, blocks, prose: prose.join("\n"), errors, raw: text };
 }
 
-function checkExercise(x, at, E, W = () => {}) {
+export function checkExercise(x, at, E, W = () => {}) {
   if (!x || typeof x !== "object") return E(`${at}: empty exercise`);
   if (!EXERCISE_TYPES.includes(x.type)) return E(`${at}: type must be one of ${EXERCISE_TYPES.join(", ")}`);
   if (words(x.prompt) < 3) E(`${at}: prompt is missing`);
@@ -197,8 +198,9 @@ export function checkLesson(L, spec, fileName) {
     if (words(s?.cite) < 4) E(`sources[${i}]: cite must be a full citation`);
   });
   for (const id of sids) if (id && !new RegExp(`\\[${id}\\]`).test(L.raw)) W(`source "${id}" is never cited in the text as [${id}]`);
-  if (m.review?.status !== "draft") E('review.status must be "draft"');
-  if (!isStr(m.review?.authored_by)) E("review.authored_by is missing");
+  checkReview(m.review, E, { code: m.course });
+  // A lesson is released only with its course, and a course only whole (tools/lib/release.mjs).
+  if (m.review?.status === "released" && spec?.review?.status !== "released") E("review.status is released but the course is not");
 
   // Sections: the required ones, in order, and nothing else.
   const titles = L.sections.map((s) => s.title);

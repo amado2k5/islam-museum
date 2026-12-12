@@ -1,0 +1,122 @@
+id: figure/qadisiyya-muslim-army
+class: figure
+label:
+  ar: عدد جيش المسلمين في القادسية
+  en: The Muslim army at al-Qadisiyya
+  ur: قادسیہ میں مسلمان فوج کا عدد
+  fr: L'armée musulmane à al-Qadisiyya
+  es: El ejército musulmán en al-Qadisiyya
+  tr: Kadisiye'deki Müslüman ordusunun sayısı
+  id: Bilangan tentera Muslim di al-Qadisiyyah
+summary:
+  ar: يروي البلاذري أن المسلمين كانوا تسعة آلاف إلى عشرة آلاف، ويورد خليفة بن خياط روايات متداخلة بين ستة آلاف وتسعة آلاف،
+    ويقول الدينوري نحو عشرين ألفًا. لا يحسم المتحف العدد؛ تُعرض الروايات بمصادرها.
+  en: Al-Baladhuri reports nine to ten thousand Muslims; Khalifa ibn Khayyat transmits overlapping reports between six and
+    nine thousand, and al-Dinawari says about twenty thousand. The museum does not settle the number; the reports are shown
+    with their sources.
+  ur: بلاذری کے مطابق مسلمان نو ہزار سے دس ہزار تھے؛ خلیفہ بن خیاط چھ ہزار سے نو ہزار تک کی باہم متداخل روایتیں نقل کرتے ہیں،
+    اور دینوری تقریباً بیس ہزار کہتے ہیں۔ عجائب گھر عدد کا فیصلہ نہیں کرتا؛ روایتیں اپنے مآخذ کے ساتھ دکھائی جاتی ہیں۔
+  fr: Al-Baladhuri rapporte neuf à dix mille musulmans ; Khalifa ibn Khayyat transmet des récits qui se recouvrent entre six
+    et neuf mille, et al-Dinawari dit environ vingt mille. Le musée ne tranche pas le nombre ; les récits sont présentés avec
+    leurs sources.
+  es: Al-Baladhuri refiere entre nueve y diez mil musulmanes; Khalifa ibn Khayyat transmite relatos solapados de seis a nueve
+    mil, y al-Dinawari dice unos veinte mil. El museo no resuelve la cifra; los relatos se muestran con sus fuentes.
+  tr: Belâzurî Müslümanların dokuz ila on bin olduğunu rivayet eder; Halife bin Hayyat altı ile dokuz bin arasında örtüşen
+    rivayetler aktarır, Dîneverî ise yaklaşık yirmi bin der. Müze sayıya hükmetmez; rivayetler kaynaklarıyla gösterilir.
+  id: Al-Baladhuri meriwayatkan sembilan hingga sepuluh ribu Muslim; Khalifa ibn Khayyat membawa riwayat yang saling bertindih
+    antara enam dan sembilan ribu, dan al-Dinawari menyebut sekitar dua puluh ribu. Museum tidak memutuskan bilangan itu;
+    riwayat-riwayatnya ditampilkan dengan sumber masing-masing.
+unit:
+  ar: مقاتل
+  en: fighters
+  ur: جنگجو
+  fr: combattants
+  es: combatientes
+  tr: savaşçı
+  id: pejuang
+nature: estimate
+counted:
+  label:
+    ar: مقاتلو جيش المسلمين في وقعة القادسية
+    en: the fighting men of the Muslim army at the battle of al-Qadisiyya
+    ur: جنگ قادسیہ میں مسلمان فوج کے جنگجو
+    fr: les combattants de l’armée musulmane à la bataille d’al-Qadisiyya
+    es: los combatientes del ejército musulmán en la batalla de al-Qadisiyya
+    tr: Kadisiye Muharebesi’ndeki Müslüman ordusunun savaşçıları
+    id: pejuang tentera Muslim dalam Pertempuran al-Qadisiyyah
+  about:
+  - event/battle-of-al-qadisiyya
+tags:
+- numbers-browser
+- numbers-civilization
+sources:
+- source/futuh-buldan-maarif-1407
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch23-2026-12-10
+  source: numbers lane batch 23; classical transmitted army figures verified in the museum corpus against al-Baladhuri, Khalifa
+    ibn Khayyat and al-Dinawari, with every transmitted variant carried and no verdict
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+scope:
+  date:
+    edtf: '0635/0638'
+    hijri: '0015~'
+    calendar: julian
+    precision: year
+    status: debated
+  places:
+  - place/al-qadisiyya
+value_min: 9000
+value_max: 10000
+variants:
+- value_min: 7000
+  value_max: 8000
+  note:
+    ar: رواية أبي وائل عند خليفة بن خياط
+    en: Abu Wa'il's transmission in Khalifa ibn Khayyat
+    ur: خلیفہ بن خیاط میں ابو وائل کی روایت
+    fr: la transmission d'Abu Wa'il chez Khalifa ibn Khayyat
+    es: la transmisión de Abu Wail en Khalifa ibn Khayyat
+    tr: Halife bin Hayyat’ta Ebû Vâil rivayeti
+    id: riwayat Abu Wail dalam Khalifa ibn Khayyat
+  sources:
+  - source/tarikh-khalifa-umari-1985
+- value_min: 6000
+  value_max: 7000
+  note:
+    ar: رواية ابن إسحاق عند خليفة بن خياط
+    en: Ibn Ishaq's transmission in Khalifa ibn Khayyat
+    ur: خلیفہ بن خیاط میں ابن اسحاق کی روایت
+    fr: la transmission d'Ibn Ishaq chez Khalifa ibn Khayyat
+    es: la transmisión de Ibn Ishaq en Khalifa ibn Khayyat
+    tr: Halife bin Hayyat’ta İbn İshak rivayeti
+    id: riwayat Ibn Ishaq dalam Khalifa ibn Khayyat
+  sources:
+  - source/tarikh-khalifa-umari-1985
+- value_min: 8000
+  value_max: 9000
+  note:
+    ar: رواية إبراهيم عند خليفة بن خياط
+    en: Ibrahim's transmission in Khalifa ibn Khayyat
+    ur: خلیفہ بن خیاط میں ابراہیم کی روایت
+    fr: la transmission d'Ibrahim chez Khalifa ibn Khayyat
+    es: la transmisión de Ibrahim en Khalifa ibn Khayyat
+    tr: Halife bin Hayyat’ta İbrahim rivayeti
+    id: riwayat Ibrahim dalam Khalifa ibn Khayyat
+  sources:
+  - source/tarikh-khalifa-umari-1985
+- value: 20000
+  note:
+    ar: قول الدينوري في الأخبار الطوال
+    en: al-Dinawari's statement in al-Akhbar al-Tiwal
+    ur: دینوری کا قول در الاخبار الطوال میں
+    fr: la déclaration d'al-Dinawari dans al-Akhbar al-Tiwal
+    es: la afirmación de al-Dinawari en al-Akhbar al-Tiwal
+    tr: Dîneverî’nin el-Ahbâru’t-Tivâl’deki ifadesi
+    id: pernyataan al-Dinawari dalam al-Akhbar al-Thiwal
+  sources:
+  - source/akhbar-tiwal-amir

@@ -1,0 +1,87 @@
+id: figure/abyssinia-second-migration-women
+class: figure
+label:
+  ar: نساء الهجرة الثانية إلى الحبشة
+  en: The women of the second migration to Abyssinia
+  ur: حبشہ کی دوسری ہجرت کی عورتیں
+  fr: Les femmes de la seconde migration vers l’Abyssinie
+  es: Las mujeres de la segunda migración a Abisinia
+  tr: Habeşistan’a ikinci hicretin kadınları
+  id: Perempuan migrasi kedua ke Abyssinia
+summary:
+  ar: يذكر إسلام ويب أن نساء الهجرة الثانية إلى الحبشة ثماني عشرة امرأة أو تسع عشرة امرأة، ويؤيد مقال دار الإفتاء
+    المصرية رواية الثماني عشرة بصيغة قيل. يعرض المتحف الروايتين بلا ترجيح.
+  en: Islamweb gives the women of the second migration to Abyssinia as eighteen or nineteen, while Egypt’s Dar al-Ifta
+    article supports the eighteen-women report with the cautious wording “it was said”. Both transmissions are shown
+    with no verdict.
+  ur: اسلام ویب دوسری ہجرت کی عورتیں اٹھارہ یا انیس بتاتا ہے، جبکہ دارالافتاء مصر کا مضمون اٹھارہ والی روایت کو
+    قیل کے محتاط انداز میں نقل کرتا ہے۔ دونوں روایات بلا ترجیح پیش ہیں۔
+  fr: Islamweb donne les femmes de la seconde migration vers l’Abyssinie au nombre de dix-huit ou dix-neuf, tandis
+    que l’article du Dar al-Ifta égyptien soutient la transmission de dix-huit avec la formule prudente « il fut
+    dit ». Les deux sont présentées sans verdict.
+  es: Islamweb da las mujeres de la segunda migración a Abisinia como dieciocho o diecinueve, mientras el artículo
+    del Dar al-Ifta egipcio apoya la transmisión de dieciocho con la fórmula cautelosa «se dijo». Ambas se muestran
+    sin veredicto.
+  tr: İslamweb Habeşistan’a ikinci hicretin kadınlarını on sekiz veya on dokuz olarak verir; Mısır Darü’l-İfta makalesi
+    on sekiz kadın rivayetini “denildi ki” ihtiyat ifadesiyle destekler. İki rivayet de hükümsüz gösterilir.
+  id: Islamweb menyebut perempuan migrasi kedua ke Abyssinia berjumlah delapan belas atau sembilan belas, sedangkan
+    artikel Dar al-Ifta Mesir mendukung riwayat delapan belas dengan redaksi hati-hati “dikatakan”. Keduanya ditampilkan
+    tanpa vonis.
+unit:
+  ar: امرأة
+  en: women
+  ur: عورت
+  fr: femmes
+  es: mujeres
+  tr: kadın
+  id: perempuan
+nature: enumeration
+counted:
+  label:
+    ar: نساء فوج الهجرة الثانية إلى الحبشة
+    en: the women of the second migration party to Abyssinia
+    ur: حبشہ کی طرف دوسری ہجرت کے قافلے کی عورتیں
+    fr: les femmes du second groupe de migration vers l’Abyssinie
+    es: las mujeres del segundo grupo migratorio a Abisinia
+    tr: Habeşistan’a ikinci hicret kafilesinin kadınları
+    id: perempuan rombongan migrasi kedua ke Abyssinia
+  about:
+  - event/second-migration-to-abyssinia
+tags:
+- numbers-browser
+- numbers-prophet
+sources:
+- source/islamweb-abyssinia-migrants-count
+- source/dar-alifta-abyssinia-migration
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch20-2026-12-10
+  source: numbers lane batch 20; seerah leads verified directly against the defined Dar al-Ifta, Islamweb and Raheeq
+    records on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 18
+variants:
+- value: 19
+  note:
+    ar: تسع عشرة امرأة في رواية إسلام ويب البديلة
+    en: nineteen women in Islamweb’s alternative transmission
+    ur: اسلام ویب کی متبادل روایت میں انیس عورتیں
+    fr: dix-neuf femmes dans la transmission alternative d’Islamweb
+    es: diecinueve mujeres en la transmisión alternativa de Islamweb
+    tr: İslamweb’in başka rivayetinde on dokuz kadın
+    id: sembilan belas perempuan dalam riwayat alternatif Islamweb
+  sources:
+  - source/islamweb-abyssinia-migrants-count
+scope:
+  date:
+    edtf: 0616~
+    calendar: julian
+    precision: year
+    status: tradition
+  places:
+  - place/mecca
+  - place/aksum

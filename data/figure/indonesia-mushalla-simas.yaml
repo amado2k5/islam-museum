@@ -1,0 +1,58 @@
+id: figure/indonesia-mushalla-simas
+class: figure
+label:
+  ar: مصليات إندونيسيا المسجلة
+  en: Indonesia's registered mushallas
+  ur: انڈونیشیا کی درج مصلیں
+  fr: Les mushallas enregistrées d'Indonésie
+  es: Las mushallas registradas de Indonesia
+  tr: Endonezya'nın kayıtlı mescitleri
+  id: Musala berdaftar Indonesia
+summary:
+  ar: إلى جانب المساجد سجل النظام نفسه ٣٩٦٬٣٧٠ مصليًا — مواضع الصلاة الأصغر التي لا تقام فيها الجمعة عادة — في لقطة العاشر من ديسمبر ٢٠٢٦م نفسها.
+  en: Alongside the mosques, the same system recorded 396,370 mushallas — the smaller prayer spaces where Friday prayer is not normally held — in the same snapshot of 10 December 2026.
+  ur: مساجد کے علاوہ اسی نظام نے اسی ۱۰ دسمبر ۲۰۲۶ء کی تصویر میں ۳۹۶٬۳۷۰ مصلیں درج کی ہوئی تھیں — چھوٹے عبادت مقامات جہاں عموماً جمعہ نہیں ہوتا۔
+  fr: Aux côtés des mosquées, le même système comptait 396 370 mushallas — les espaces de prière plus petits où la prière du vendredi n'est pas normalement célébrée — dans le même instantané du 10 décembre 2026.
+  es: Junto a las mezquitas, el mismo sistema registraba 396 370 mushallas — los espacios de oración más pequeños donde normalmente no se celebra la oración del viernes — en la misma instantánea del 10 de diciembre de 2026.
+  tr: Camilerin yanında aynı sistem, 10 Aralık 2026 tarihli aynı anlık görüntüde 396.370 mescit kaydetmişti — cuma namazının normalde kılınmadığı daha küçük ibadet mekânları.
+  id: Di samping masjid, sistem yang sama merekodkan 396,370 musala — ruang solat yang lebih kecil di mana solat Jumaat biasanya tidak diadakan — dalam petikan yang sama pada 10 Disember 2026.
+unit:
+  ar: مصليات
+  en: mushallas
+  ur: مصلیں
+  fr: mushallas
+  es: mushallas
+  tr: mescit
+  id: musala
+nature: enumeration
+counted:
+  label:
+    ar: المصليات الإندونيسية المسجلة
+    en: the registered Indonesian mushallas
+    ur: درج انڈونیشیائی مصلیں
+    fr: les mushallas indonésiennes enregistrées
+    es: las mushallas indonesias registradas
+    tr: kayıtlı Endonezya mescitleri
+    id: musala Indonesia yang berdaftar
+  about:
+  - place/indonesia
+tags:
+- numbers-browser
+- numbers-umma
+sources:
+- source/simas-kemenag-statistik
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch25-2026-12-10
+  source: numbers lane batch 25; SIMAS statistics page fetched directly and GASTAT Services Statistics PDFs downloaded and text-extracted on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 396370
+volatile: true
+as_of: '2026-12-10'
+scope:
+  places:
+  - place/indonesia

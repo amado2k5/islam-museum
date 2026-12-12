@@ -1,0 +1,62 @@
+id: "figure/kairouan-minaret-height"
+class: "figure"
+label:
+  ar: "ارتفاع مئذنة جامع القيروان"
+  en: "The height of the Kairouan minaret"
+  ur: "قیروان مینار کی اونچائی"
+  fr: "La hauteur du minaret de Kairouan"
+  es: "La altura del alminar de Kairuán"
+  tr: "Kayrevan minaresinin yüksekliği"
+  id: "Tinggi menara Kairouan"
+summary:
+  ar: "ترتفع مئذنة جامع القيروان الكبير 32 مترًا في سجل متحف بلا حدود للجامع الذي أعيد بناؤه سنة 221هـ/836م."
+  en: "The minaret of the Great Mosque of Kairouan rises 32 m in the Museum With No Frontiers record for the mosque rebuilt in AH 221 / AD 836."
+  ur: "جامع قیروان کے مینار کی اونچائی 32 میٹر ہے، Museum With No Frontiers کے اس ریکارڈ میں جو مسجد کی 221ھ/836ء کی تعمیر نو بیان کرتا ہے۔"
+  fr: "Le minaret de la Grande Mosquée de Kairouan s'élève à 32 m dans la notice Museum With No Frontiers de la mosquée reconstruite en 221 H / 836."
+  es: "El alminar de la Gran Mezquita de Kairuán se eleva 32 m en la ficha de Museum With No Frontiers de la mezquita reconstruida en 221 H / 836 d.C."
+  tr: "Kayrevan Ulu Camii'nin minaresi, Museum With No Frontiers'in H.221/M.836'da yeniden inşa edilen cami kaydında 32 metre yükselir."
+  id: "Menara Masjid Agung Kairouan menjulang 32 m dalam catatan Museum With No Frontiers untuk masjid yang dibangun kembali pada 221 H/836 M."
+unit:
+  ar: "متر"
+  en: "metres"
+  ur: "میٹر"
+  fr: "mètres"
+  es: "metros"
+  tr: "metre"
+  id: "meter"
+nature: "exact"
+counted:
+  label:
+    ar: "ارتفاع مئذنة جامع القيروان"
+    en: "the height of the Kairouan minaret"
+    ur: "قیروان مینار کی اونچائی"
+    fr: "la hauteur du minaret de Kairouan"
+    es: "la altura del alminar de Kairuán"
+    tr: "Kayrevan minaresinin yüksekliği"
+    id: "tinggi menara Kairouan"
+  about:
+    - "building/jami-qayrawan"
+tags:
+  - "numbers-browser"
+  - "numbers-places"
+sources:
+  - "source/mwnf-discover-islamic-art"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; verified directly against MWNF monument record monument;ISL;tn;Mon01;2;en on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+scope:
+  date:
+    edtf: "0836"
+    hijri: "0221"
+    calendar: "julian"
+    precision: "year"
+    status: "historical"
+  places:
+    - "place/qayrawan"
+value: 32

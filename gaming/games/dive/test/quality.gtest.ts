@@ -212,6 +212,18 @@ describe("the screen's own interval", () => {
       }
       expect(s.refresh).toBeCloseTo(tick, 3);
     }
+    // and once the sea is drawn at every tick, the same jitter does not walk it down (D5-21 of the fifth review)
+    for (const hz of [60, 120, 144]) {
+      const s = new Screen();
+      const tick = 1000 / hz;
+      let t = 0;
+      for (let i = 0; i < 60; i++) s.tick((t += tick), true);
+      for (let i = 0; i < 2000; i++) {
+        t += tick;
+        s.tick(t + Math.sin(i * 1.7) * 1.4 + (i % 7 === 0 ? -1.2 : 0));
+      }
+      expect(s.refresh).toBeCloseTo(tick, 3);
+    }
     expect(snapRefresh(1000 / 120 - 0.25)).toBeCloseTo(1000 / 120, 6);
     expect(snapRefresh(18)).toBe(18);
   });

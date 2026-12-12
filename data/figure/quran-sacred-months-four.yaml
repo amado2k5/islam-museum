@@ -1,0 +1,64 @@
+id: figure/quran-sacred-months-four
+class: figure
+label:
+  ar: الأشهر الحرم الأربعة
+  en: The four sacred months
+  ur: چار حرمت والے مہینے
+  fr: Les quatre mois sacrés
+  es: Los cuatro meses sagrados
+  tr: Dört haram ay
+  id: Empat bulan haram
+summary:
+  ar: عدة الشهور عند الله اثنا عشر شهرًا في كتاب الله يوم خلق السماوات والأرض منها أربعة حرم، نص التوبة ٣٦ — اثنا عشر شهرًا، منها أربعة حرم، العددان معًا في آية واحدة.
+  en: The number of months with God is twelve months in God's register the day He created the heavens and the earth; of them four are sacred, at-Tawba 36 states — twelve months, of them four sacred, both numbers in one verse.
+  ur: اللہ کے ہاں مہینوں کی تعداد بارہ ہے، اللہ کی کتاب میں اس دن سے جب اس نے آسمانوں اور زمین کو پیدا کیا؛ ان میں سے چار حرمت والے ہیں، توبہ 36 کا نص — بارہ مہینے، جن میں چار حرمت والے، دونوں اعداد ایک ہی آیت میں۔
+  fr: Le nombre des mois auprès de Dieu est de douze mois dans le registre de Dieu le jour où Il créa les cieux et la terre ; quatre d'entre eux sont sacrés, stipule at-Tawba 36 — douze mois dont quatre sacrés, les deux nombres dans un seul verset.
+  es: El número de meses ante Dios es de doce meses en el registro de Dios el día en que creó los cielos y la tierra ; cuatro de ellos son sagrados, establece at-Tawba 36 — doce meses de los cuales cuatro sagrados, ambos números en un solo versículo.
+  tr: Tevbe 36'da belirtildiği gibi Allah katında ayların sayısı, gökleri ve yeri yarattığı günden beri Allah'ın kitabında on ikidir; bunlardan dördü haramdır — on iki ay, dördü haram, iki sayı tek ayette.
+  id: Bilangan bulan di sisi Allah ialah dua belas bulan dalam kitab Allah sejak hari Dia menciptakan langit dan bumi; empat daripadanya haram, nass at-Taubah 36 — dua belas bulan, empat daripadanya haram, kedua-dua bilangan dalam satu ayat.
+unit:
+  ar: أشهر
+  en: months
+  ur: مہینے
+  fr: mois
+  es: meses
+  tr: ay
+  id: bulan
+nature: exact
+counted:
+  label:
+    ar: الأشهر الحرم المنصوصة
+    en: the stated sacred months
+    ur: نص شدہ حرمت والے مہینے
+    fr: les mois sacrés stipulés
+    es: los meses sagrados estipulados
+    tr: nass ile belirtilen haram aylar
+    id: bulan-bulan haram yang dinyatakan
+  about:
+  - passage/quran-9-36
+tags:
+- numbers-browser
+- numbers-wonders
+sources: &id001
+- source/qurancomplex-mushaf-madina
+provenance:
+  layer: own-research
+  generated_by: Devin (SWE-2.1 Medium)
+  model: SWE-2.1 Medium
+  run: numbers-batch24-2026-12-10
+  source: numbers lane batch 24; stated Qur'anic numbers verified directly against the frozen Tanzil simple-clean text on 10 December 2026
+status:
+  review: draft
+  generated_by: Devin (SWE-2.1 Medium)
+value: 4
+variants:
+- value: 12
+  note:
+    ar: اثنا عشر شهرًا عدة الشهور كلها في الآية نفسها
+    en: twelve months in all, in the same verse
+    ur: اسی آیت میں کل بارہ مہینے
+    fr: douze mois en tout, dans le même verset
+    es: doce meses en total, en el mismo versículo
+    tr: aynı ayette toplam on iki ay
+    id: dua belas bulan kesemuanya, dalam ayat yang sama
+  sources: *id001

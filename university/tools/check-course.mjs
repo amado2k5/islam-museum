@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
+import { checkReview, checkCourseRelease } from "./lib/release.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CUR = path.join(ROOT, "curriculum");
@@ -221,8 +222,9 @@ export function checkCourse(code, spine = loadSpine()) {
   const target = targetHours * 60;
   if (minutes !== target) E(`workload does not add up: lessons + practice + assignment + final = ${minutes} minutes; the course is ${target} (${targetHours} h)`);
 
-  if (c.review?.status !== "draft") E('review.status must be "draft": nothing here has been reviewed by a qualified person yet');
-  if (!isStr(c.review?.authored_by)) E("review.authored_by is missing");
+  // draft, or released after the AI review with no human review (tools/lib/release.mjs, docs/authoring/ai-review.md).
+  checkReview(c.review, E, { code });
+  for (const m of checkCourseRelease(code, c.review, path.join(CUR, "courses", code, "lessons"))) E(m);
   if (!Array.isArray(c.labs)) W("labs is missing (use [] when the course uses none)");
 
   return { code, errors, warnings, stats: { modules: mods.length, lessons, minutes, readings: rs.length, terms: ts.length } };

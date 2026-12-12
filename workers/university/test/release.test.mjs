@@ -14,7 +14,7 @@ const PREFS = 'try{document.documentElement.dataset.theme="x"}catch(e){}';
 const page = (target, extra = "") => `<!doctype html><html lang="en" data-target="${target}"><head><meta name="robots" content="noindex, nofollow"><script>${PREFS}</script><script id="i18n" type="application/json">{}</script><script type="module" src="/assets/app.js"></script></head><body>${extra}</body></html>`;
 const TRUST = "7".repeat(64);
 /** A fixture built site. A release also gets the release-manifest.json the release build writes (unless told not to). */
-function site(target, pages = {}, { releaseManifest = true } = {}) {
+function site(target, pages = {}, { releaseManifest = true, rm = {} } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "oie-built-"));
   const kindFile = target === "preview" ? { "PREVIEW-NOT-FOR-RELEASE.txt": "fixture" } : {};
   const files = { ...kindFile, "index.html": page(target), "404.html": `<!doctype html><html data-target="${target}"><p>404</p></html>`, "_headers": "/*\n  X: y\n", "assets/app.js": "app", "release.json": JSON.stringify({ target, built: "2026-12-09T00:00:00Z" }), ...Object.fromEntries(LANGS.map((l) => [`${l}/index.html`, page(target)])), ...pages };
@@ -24,7 +24,7 @@ function site(target, pages = {}, { releaseManifest = true } = {}) {
   }
   if (target === "release" && releaseManifest) {
     const hashes = Object.fromEntries(Object.entries(files).map(([p, body]) => [p, createHash("sha256").update(body).digest("hex")]));
-    writeFileSync(join(dir, "release-manifest.json"), JSON.stringify({ commit: "0123456789abcdef0123456789abcdef01234567", working_tree_clean: true, policy: 1, trust_sha256: TRUST, registry_sha256: "8".repeat(64), units: ["FIXTURE101"], files: hashes }));
+    writeFileSync(join(dir, "release-manifest.json"), JSON.stringify({ commit: "0123456789abcdef0123456789abcdef01234567", working_tree_clean: true, policy: 1, trust_sha256: TRUST, registry_sha256: "8".repeat(64), units: ["FIXTURE101"], files: hashes, ...rm }));
   }
   return dir;
 }
@@ -176,4 +176,26 @@ test("pointer moves: release, no-op re-release, rollback", () => {
   assert.throws(() => rollbackPointer(p3, "t6"), /rolling back to it needs allow_preview/);
   assert.equal(rollbackPointer(p3, "t6", null, { allowPreview: true }).target, "preview");
   assert.throws(() => rollbackPointer(null, "t5"), /nothing has been released/);
+});
+
+test("AI release (founder's decision of 10 December 2026): a release with no trust root passes only if every unit is an AI release", () => {
+  const AI = { human_review: "none", scope: "en", units: ["FIXTURE101", "FIXTURE101/01-01"] };
+  const cases = [
+    ["ai only", { trust_sha256: null, policy: null, units: ["FIXTURE101", "FIXTURE101/01-01"], ai_release: AI }, null],
+    ["ai only, pin given", { trust_sha256: null, policy: null, units: ["FIXTURE101", "FIXTURE101/01-01"], ai_release: AI }, null, TRUST],
+    ["a registry unit without a trust root", { trust_sha256: null, units: ["FIXTURE101", "OTHER101"], ai_release: AI }, /names no trust root, but not every unit is an AI release/],
+    ["no ai record and no trust root", { trust_sha256: null }, /names no trust root, but not every unit is an AI release/],
+    ["an ai record claiming a human review", { trust_sha256: null, units: ["FIXTURE101"], ai_release: { ...AI, human_review: "scholar" } }, /does not say human_review none/],
+  ];
+  for (const [name, rm, want, pin] of cases) {
+    const built = site("release", {}, { rm });
+    const out = join(mkdtempSync(join(tmpdir(), "oie-pack-")), "r");
+    try {
+      pack(built, out, { target: "release", ...META });
+      const problems = checkRelease(out, { expectCommit: META.commit, expectTarget: "release", expectTrust: pin ?? null }).problems;
+      if (want) assert.match(problems.join("\n"), want, name); else assert.deepEqual(problems, [], name);
+    } finally {
+      rmSync(built, { recursive: true, force: true });
+    }
+  }
 });

@@ -1,0 +1,1601 @@
+{
+ "course": "QUR101",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 383,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-10T15:39:45Z",
+  "chat_ended": "2026-12-10T16:07:49Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (139 findings): ChatGPT reported extracting all 383 pages and examining every lesson, with the specification and modules 1-2 read in detail and modules 3-12 reviewed lesson by lesson in a targeted way. Round 2 (34 findings, ids QUR101-R2-*): a further pass over modules 3-12 at our request; ChatGPT said it had still not reached equal depth across all 40 lessons and had not independently verified every citation. Model not shown in the interface.",
+  "review_file": "reviews/QUR101/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/QUR101/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 44,
+   "medium": 118,
+   "low": 11
+  },
+  "total": 173,
+  "by_decision": {
+   "fixed": 172,
+   "rejected": 1,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "QUR101-R001",
+   "severity": "low",
+   "location": "course.yaml scope_notes (hours)",
+   "summary": "80 hours is a nominal estimate; readings and writing are not allocated.",
+   "decision": "fixed",
+   "reason": "scope_notes now give the 80 hours as a planning estimate with its breakdown, say they cover the reading, look-ups and exercises on the site but not optional readings or retakes, that many learners need longer, and that no pace is required. No pilot timings exist to cite, so none were added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R002",
+   "severity": "medium",
+   "location": "course.yaml description, O1, module 4 summary",
+   "summary": "'From any kind of pointer' overpromises; vague pointers resolve to ranges and page numbers depend on layout.",
+   "decision": "fixed",
+   "reason": "Replaced 'any kind of pointer' with 'the common kinds of pointer' in the description, O1 and module 4; O1 now asks for a passage or a short list of candidates with the copy or numbering named, and module 4 says a page number holds for one layout and a juz' or sura name alone points to a range. The assessment brief already names the pointer types; lessons 4.x and 12.x (other agents) may repeat the old phrase.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R003",
+   "severity": "high",
+   "location": "course.yaml module 6 summary, practice, 6.4 and 10.2 objectives",
+   "summary": "Required listening is not assessable for a learner who cannot hear or obtain a recording.",
+   "decision": "fixed",
+   "reason": "Module 6 summary, practice and 6.4 objectives now say the site supplies no recordings, the learner chooses one, and a learner without one marks and describes the printed pause signs instead; 10.2's objective is made conditional; the course 'does not teach, assess or certify' recitation. Partial: the lesson bodies of 6.4, 10.2 and 11.1 (other agents) still need the text-only alternative; no transcript was written.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R004",
+   "severity": "high",
+   "location": "course.yaml readings r2, r7, r8, r9 and module 6 and 10 primary sources",
+   "summary": "'Onsite' readings are really paraphrases; edition and free access are not stated; library and purchase works seem required.",
+   "decision": "fixed",
+   "reason": "Notes for r2 and r8 and the module 6 and 10 primary_source texts now say the site gives labelled course paraphrases, not the work itself, and name the optional full translations (Furber 2003, Hamza 2008, as cited in lessons 6.3 and 10.4); r7 names the Tanzil en.yusufali text the lessons quote; scope_notes say library and purchase readings are optional. Not done: the access enum of r2 and r8 was left as 'onsite' (a field outside the English text); supplying extracts or links for every work is beyond editing.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R005",
+   "severity": "medium",
+   "location": "course.yaml assessment.formative and final",
+   "summary": "Module practice sets and varied retakes are claimed but not supplied; the final has no items.",
+   "decision": "fixed",
+   "reason": "Formative text now says a repeat shows the same items, and that module practice sets are planned and not yet offered as separate sets; the final description says the specification sets parts and weights only, the items and keys are not part of it, and the site does not yet offer the final as a test. An item bank is outside what editing can supply.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R006",
+   "severity": "medium",
+   "location": "course.yaml readings r7, r9",
+   "summary": "Abdel Haleem is called a third comparison voice though comparisons use Sale, Pickthall and Yusuf Ali; Yusuf Ali text source is unclear.",
+   "decision": "fixed",
+   "reason": "r9 is now labelled optional, with the module 9 comparisons named as Sale, Pickthall and Yusuf Ali; r7 says it is compared with Sale and Pickthall and that lessons quote the Tanzil en.yusufali text, naming it in each citation, with the printed edition optional.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R007",
+   "severity": "medium",
+   "location": "course.yaml terms juz', riwaya, basmala, sajdat al-tilawa; module 4 summary",
+   "summary": "Glossary oversimplifies juz', riwaya, basmala and sajda.",
+   "decision": "fixed",
+   "reason": "juz' (and module 4 summary) now 'roughly equal length'; riwaya allows direct or mediated transmission (Hafs from 'Asim; al-Duri from Abu 'Amr through Yahya al-Yazidi); basmala gives the full formula in English, with Pickthall's wording, notes sura 9 and 27:30; sajda notes the schools differ on its status and its places.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R008",
+   "severity": "high",
+   "location": "course.yaml scope_notes; lesson source lists (all modules)",
+   "summary": "Citations lack edition, page or anchor; paraphrases read as the scholar's own words.",
+   "decision": "fixed",
+   "reason": "Partial, spec only: scope_notes now state that lessons cite a named work and where possible a chapter, verse or report number but rarely an edition and page, that passages from works the museum does not hold are labelled course paraphrases and are not the author's words, and that course translations are AI-made and unchecked. Adding locators and removing first-person paraphrase is lesson work for every module (other agents); no locators were invented.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R009",
+   "severity": "medium",
+   "location": "all lessons; export format",
+   "summary": "The PDF export cannot show rendered passages, running exercises or accessibility.",
+   "decision": "rejected",
+   "reason": "ChatGPT itself calls this a limitation of the evidence, not a defect: the site renders the passage blocks from museum records and runs the exercises. Making every exercise executable with keyboard equivalents is platform work, not something editing the text can supply.",
+   "commit": null
+  },
+  {
+   "id": "QUR101-R010",
+   "severity": "medium",
+   "location": "01-01 Learn (Qur'an: what is recited), c1, q7, Summary, cards",
+   "summary": "Etymology of qur'an used as if it were historical evidence for oral reception.",
+   "decision": "fixed",
+   "reason": "Text, c1 explain, q7 model and rubric, Summary and card now ground oral reception in 17:106, 7:204 and 72:1 and say the common derivation merely fits it; point 1 no longer infers writing from the name kitab.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R011",
+   "severity": "medium",
+   "location": "01-01 A text that names itself; How al-Suyuti's handbook treats the subject",
+   "summary": "Names said to be all self-coined; al-Suyuti said to give a reason for each of 55 names.",
+   "decision": "fixed",
+   "reason": "pre1, Summary now say the main names occur in the verses and longer lists add self-descriptions; al-Suyuti now gives reasons for the main names (step 3, q5, q6 rubric, q7 model). Not done: the author behind al-Zarkashi's 'more than ninety' is still unnamed, since I could not verify it from the sources to hand.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R012",
+   "severity": "medium",
+   "location": "01-01 Kitab: what is written; Summary",
+   "summary": "Lexical sense of kitab turned into a historical conclusion about early writing.",
+   "decision": "fixed",
+   "reason": "Added a caution that kitab means scripture, writing or decree and does not date the first writing down; Summary rewritten; the pairing is pointed to lesson 1.2 as a modern scholar's reading.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R013",
+   "severity": "low",
+   "location": "01-01 One Arabic word, several English ones (Careful box)",
+   "summary": "'The Reminder is not a name' conflates Arabic name and English rendering.",
+   "decision": "fixed",
+   "reason": "Box now says al-Dhikr is the Arabic name, 'the Reminder' is Pickthall's rendering, usable as a name if the original term is given.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R014",
+   "severity": "high",
+   "location": "01-02 Two supports table; Ibn al-Jazari conditions; q2, q5, q6, cards",
+   "summary": "Written outline called identical for all readers; Ibn al-Jazari's conditions stated imprecisely.",
+   "decision": "fixed",
+   "reason": "Conditions now: sound chain; agreement with Arabic even in one respect; agreement, even potentially, with one of 'Uthman's copies, with a note that the regional copies differed in a few recorded places. Table, q2, q5, q6 and card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R015",
+   "severity": "medium",
+   "location": "01-02 al-Ghazali definition and commentary",
+   "summary": "Tawatur equated with oral transmission; 'seven modes' unqualified.",
+   "decision": "fixed",
+   "reason": "Commentary now says tawatur is widespread transmission by any channel, here standing as the chain of transmitters (for the Qur'an chiefly reciters), and that the 'seven modes' are al-Ghazali's own wording, not a judgement on the ten. Not done: exact page of al-Mustasfa (no edition to hand).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R016",
+   "severity": "medium",
+   "location": "01-02 In the first gathering; Summary",
+   "summary": "Two-witnesses report used as settled procedure and over-interpreted.",
+   "decision": "fixed",
+   "reason": "Report now labelled as a different report from Zayd's Bukhari account, chain not examined here; the two explanations are called interpretations and the conclusion limited to what each establishes, conditional on the report. Summary updated. Chain and grade not supplied (not available).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R017",
+   "severity": "medium",
+   "location": "01-02 Worked example, sentence 3",
+   "summary": "Invented sentence about 'Hafsa' could be read as a biography of Hafsa bint 'Umar.",
+   "decision": "fixed",
+   "reason": "Replaced with 'Amina, a classmate', explicitly marked as an invented student, in the sentence and the rewrite.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R018",
+   "severity": "medium",
+   "location": "01-02 Read the source (Muslim 790); q7 model; Summary",
+   "summary": "Narrator's hesitation (masahif or Qur'an) dropped in conclusions.",
+   "decision": "fixed",
+   "reason": "Interpretation, 'what this establishes', q7 model and Summary now keep the doubt: the report supports repeated revision; written copies only on the first wording; the report alone does not prove the practice.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R019",
+   "severity": "medium",
+   "location": "01-02 Chain of recitation diagram; card",
+   "summary": "Linear chain through al-Sulami oversimplifies 'Asim's routes.",
+   "decision": "fixed",
+   "reason": "Diagram titled abridged; added note on reading direction (student to teacher), that it is the one route the Madina note names, and that 'Asim also read with Zirr ibn Hubaysh from Ibn Mas'ud, the route usually given for Shu'ba. Card updated. Image/colophon transcription not added (cannot supply images).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R020",
+   "severity": "high",
+   "location": "01-03 Who is speaking; c3, q2, q7, worked example, Summary",
+   "summary": "Capitalisation taught as a reliable rule for identifying God as speaker.",
+   "decision": "fixed",
+   "reason": "Capitals now taught as a translator's clue only (English capitalises I and sentence-initial We; 2:285 and 19:64 cited), to be confirmed by verbs of saying, context and commentary. q2 pair, explain, c3, q7 model and rubric, step 2 and Summary rewritten.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R021",
+   "severity": "medium",
+   "location": "01-03 Who is being addressed; q2; cards",
+   "summary": "Omits Arabic dual and gender; implies ye/you always plural.",
+   "decision": "fixed",
+   "reason": "Added that Arabic marks one, two, more and gender; thou/thee a strong singular sign in this translation, ye/you normally plural, the Arabic form settles doubt. q2, c3 option, Summary and card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R022",
+   "severity": "medium",
+   "location": "01-03 Worked example step 4 and table, 19:21",
+   "summary": "Asserted quotation boundary in 19:21 without commentary.",
+   "decision": "fixed",
+   "reason": "Step 4 and table now give two readings (God's quoted words continue, or the narration resumes), note that punctuation is the translator's and that a commentary on 19:21 is the place to check. No specific commentary cited, as none was to hand.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R023",
+   "severity": "low",
+   "location": "01-03 Five kinds of content; c1, q1, Summary, card",
+   "summary": "'What God is' label; overlapping kinds treated as exclusive.",
+   "decision": "fixed",
+   "reason": "Label changed to 'God's oneness and attributes' throughout (also in 02-02 pre2); q1 prompt now asks for the main form and states that kinds overlap; Summary notes the overlap.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R024",
+   "severity": "high",
+   "location": "01-04 An address in two numbers; Careful box; q8; Summary; cards; Common mistakes",
+   "summary": "'Same in all copies' and 'never cite a page' conflict with later lessons on other counts.",
+   "decision": "fixed",
+   "reason": "Kufan count named from the start; reference same in copies using it; a page may be added only with the edition named; check other books by content. Habit 3, box, q8 model, mistakes, Summary and card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R025",
+   "severity": "high",
+   "location": "01-04 What a passage box shows (103:1-3); q6; Common mistakes; Summary; cards",
+   "summary": "Basmala explanation ignores sura 1 (numbered verse) and sura 9 (none).",
+   "decision": "fixed",
+   "reason": "Added a three-case table (sura 1, sura 9, all others), said nothing is missing from the English; q6 option and explain, mistakes, Summary and card updated. Rejected part: rendering the unnumbered basmala distinctly on the site is a platform change.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R026",
+   "severity": "high",
+   "location": "01-04 Where the Arabic comes from; Read the source; Summary; cards",
+   "summary": "Tanzil terms summarised without the link and notice-retention conditions.",
+   "decision": "fixed",
+   "reason": "Verified the notice in data/work/quran-source/tanzil-uthmani-v1.1.txt; lesson now gives all four conditions (verbatim copies, no change, name source and link to tanzil.net, keep notice), the terms URL, an extended verbatim quote and two new commentary paragraphs; says the credit line is one condition and the lesson does not audit page-level compliance.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R027",
+   "severity": "medium",
+   "location": "01-04 Why the Arabic is never retyped; q5; q8; Summary; cards",
+   "summary": "One file comparison claimed to verify every future display.",
+   "decision": "fixed",
+   "reason": "Now distinguishes integrity of the stored text from verse selection, translation alignment and font rendering, says those need separate checks whose results the lesson does not report; q5, q8 model, Summary and card softened.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R028",
+   "severity": "low",
+   "location": "01-04 Where the Arabic comes from; inline Arabic example; worked example step 5",
+   "summary": "Wrong cross-reference (module 4) and inline Qur'an words with hover-only reference.",
+   "decision": "fixed",
+   "reason": "Cross-references corrected to module 5 (lesson 1); the inline example now names 2:255 in the sentence and explains that the words are drawn by verse and word position, not typed.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R029",
+   "severity": "medium",
+   "location": "02-01 Order of the copy; word-count table; pairs claim",
+   "summary": "Word counts and 'fifty of 113 pairs' lack a reproducible method.",
+   "decision": "fixed",
+   "reason": "Recomputed from the passage records (Tanzil Uthmani v1.1): space-separated tokens, standalone pause marks excluded, unnumbered basmala excluded (counted in sura 1). Method stated in the lesson; table corrected for suras 2, 10, 20 and 40 (6,120; 1,830; 1,340; 1,220); 50 of 113 pairs confirmed. Downloadable table/script not added to the course (outside lesson text).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R030",
+   "severity": "medium",
+   "location": "02-01 What a sura is; Order of the copy; q3; Summary",
+   "summary": "'Every copy since 'Uthman' has 114 suras in one order stated absolutely.",
+   "decision": "fixed",
+   "reason": "Limited to the standard copies descended from 'Uthman's; fragments, private selections and modern chronological arrangements set aside explicitly; q3 item and Summary say 'standard'.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R031",
+   "severity": "medium",
+   "location": "02-01 Why this matters; Order of revelation; q1, c3, Summary, cards",
+   "summary": "Chronological list not identified; sura 110 called last without qualification.",
+   "decision": "fixed",
+   "reason": "List identified as that printed in the Egyptian edition of 1924 and called one among several; opening now says 'last in this list, last complete sura' and mentions the report naming sura 9; q1, c3 explain, Summary and card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R032",
+   "severity": "medium",
+   "location": "02-02 Three ways a sura gets its name; c1, q5, q7, worked example, cards",
+   "summary": "Three naming categories overlap; fourth (place/theme) group left out of exercises.",
+   "decision": "fixed",
+   "reason": "Text says names may carry more than one label and not all are verbatim from the sura; c1 gains a fourth category with al-Fatiha and al-Ikhlas; q5, q7 model, worked example method and card include the fourth group.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R033",
+   "severity": "low",
+   "location": "02-02 q3 explain; Summary",
+   "summary": "Claim that the exercises place all thirty names overstates mastery.",
+   "decision": "fixed",
+   "reason": "q3 explain now says the learner has met all thirty in matching or ordering and should self-test both directions with the cards; Summary reworded. Randomised recall drills are a platform feature and were not built.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R034",
+   "severity": "medium",
+   "location": "02-02 First thirty names (Tabarak); One sura, several names",
+   "summary": "Unsourced frequency claim (Tabarak vs al-Mulk) and regional generalisations.",
+   "decision": "fixed",
+   "reason": "Removed 'at least as often'; both names now called attested. Regional claim softened to 'many copies' with a note that editions vary within regions. No dated sample editions added (none to hand).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R035",
+   "severity": "high",
+   "location": "02-03 Why this matters; basmala facts; Key idea; q2, q5, q7; worked example; Summary",
+   "summary": "Universal agreement asserted on recitation of the basmala at sura openings.",
+   "decision": "fixed",
+   "reason": "Separated writing (agreed) from reciting: every reader says it when beginning a sura other than 9; between suras readings differ (Hafs says it, Hamza may join without it); prayer practice differs by school. Key idea, q2 category and why, q5 explain, q7 model, step 5 table, Common mistakes and Summary updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R036",
+   "severity": "high",
+   "location": "02-03 Read the source (al-Tirmidhi report) and gradings; cards; q7",
+   "summary": "Report lacks a number; Shakir grading unlocated; contested status dropped in the model.",
+   "decision": "fixed",
+   "reason": "Added no. 3086 (common numbering) to text and source; gradings now: al-Tirmidhi hasan (Arabic given), al-Hakim sound, Ahmad Shakir in his notes on Ahmad's Musnad and al-Albani weak (da'if), naming Yazid al-Farisi; text says it is not the settled origin; q7 model and card keep the dispute. sunnah.com could not be fetched (HTTP 403), so the number and gradings rest on my knowledge: please spot-check.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R037",
+   "severity": "medium",
+   "location": "02-03 Why sura 9 has no basmala",
+   "summary": "Explanations lack locators and status; 'sent down with the sword' unexplained.",
+   "decision": "fixed",
+   "reason": "Explanations labelled as attributed and of differing grade; al-Qurtubi located at his comment on 9:1; al-Hakim report marked as cited via al-Qurtubi, chain not examined; al-Shatibi located in the basmala chapter of Hirz al-amani, the phrase explained (treaty dissolution, commands on fighting) and marked as the poet's stated reason, not a ruling. No verse number or named commentary on the poem added (not verifiable here).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R038",
+   "severity": "low",
+   "location": "02-03 Reading a sura heading; worked example step 2",
+   "summary": "'First word always sura' and 'two words' generalise one typography.",
+   "decision": "fixed",
+   "reason": "Scoped to the heading patterns described; Madina heading now 'the word sura and the name'. Facsimiles not added (images outside editing).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R039",
+   "severity": "high",
+   "location": "02-04 Key idea; Four groups; q1/q2 explain; c1; Summary",
+   "summary": "Traditional groups presented as a clean partition despite the lesson's own overlaps.",
+   "decision": "fixed",
+   "reason": "Key idea rewritten: descriptive groups, not a partition, with the seventh long sura, the hundreds, al-Anfal among the mathani and the mufassal's start as examples; learners told to name the convention. c1 and q1 explain and Summary updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R040",
+   "severity": "high",
+   "location": "02-04 The mufassal (Aws ibn Hudhayfa report); c2; Summary; cards",
+   "summary": "Aws report used without its grade (Abu Dawud 1393, weak per al-Albani).",
+   "decision": "fixed",
+   "reason": "Added no. 1393, al-Albani's da'if grading, that the course has not checked the Arabic wording, and a paragraph separating later widespread practice from what one report can establish; 'earliest Muslims' changed to 'some Companions'; c2, Summary and card updated. The same report is used in lesson 4.2 (another group's file).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R041",
+   "severity": "medium",
+   "location": "02-04 Read the source ('Umar's letter)",
+   "summary": "Letter said to prove the three-part division of the mufassal.",
+   "decision": "fixed",
+   "reason": "Now says the letter attests the term and a distinction of longer suras, not the three-part division or its boundaries; Muwatta' transmission (Yahya ibn Yahya) and record number (book 1, no. 7) added to the source.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R042",
+   "severity": "medium",
+   "location": "02-04 Why this matters; Why beginners start with the mufassal; q5, q8, Summary, cards",
+   "summary": "Universal claim about where children start; Ibn 'Abbas report overgeneralised.",
+   "decision": "fixed",
+   "reason": "Opening now 'a common approach' with variation acknowledged; one-sitting claim softened; reason 3 presented as one Companion's recollection, not a curriculum; q5 explain, q8 model, Summary and card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R043",
+   "severity": "medium",
+   "location": "03-01 The technical sense; Summary; cards",
+   "summary": "Verse ends conflated with pauses; no distinction from optional stopping.",
+   "decision": "fixed",
+   "reason": "Point 3 now says reports describe the Prophet pausing at verse ends, that a verse end is a transmitted boundary recorded by counting specialists such as al-Dani, not any pause, and that stopping rules are a separate subject; Summary and card updated. Exact Itqan passage not cited (no edition to hand).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R044",
+   "severity": "low",
+   "location": "03-01 The mark that ends a verse",
+   "summary": "Assumes Arabic I lesson 11.3 already taken; mark shape generalised.",
+   "decision": "fixed",
+   "reason": "Now gives the numeral key inline, points to lesson 1.4 of this course with ARB101 as optional, names the Madina copy layout and notes other mark shapes.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R045",
+   "severity": "medium",
+   "location": "03-02 Where the counts come from; Summary; cards",
+   "summary": "Six counts presented as exhaustive; Hims count omitted; totals not sourced precisely.",
+   "decision": "fixed",
+   "reason": "Table now 'the six principal counts' (five cities, two Madinan counts); added that wider literature records a count of Hims, often given as 6,232, and that editions may vary totals by one or two. Exact al-Dani edition/passage not cited.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R046",
+   "severity": "high",
+   "location": "03-02 What the differences are like; Key idea; Kufan count; Summary; Common mistakes",
+   "summary": "'Words identical' could make learners treat Warsh/Hafs differences as errors.",
+   "decision": "fixed",
+   "reason": "Now: holding the reading fixed, the count changes only division; Warsh and Hafs copies also differ in some words and vowels as transmitted readings (module 5, lesson 2), neither errors nor an effect of the count. Key idea, Warsh paragraph, mistakes and Summary updated; opening sentence reworded.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R047",
+   "severity": "medium",
+   "location": "03-02 The figure 6,666; q2; Summary; cards",
+   "summary": "6,666 judged by absence from two works plus an unsourced 'specialists' claim.",
+   "decision": "fixed",
+   "reason": "Now: not the total of any counting tradition described here; origin not settled by this course; 'specialists treat it' removed. q2, mistakes, Summary and card aligned.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R048",
+   "severity": "medium",
+   "location": "03-03 Resolving by numbers; opening words; Summary; cards",
+   "summary": "Checks can leave several valid results; ranges need both endpoints and count checked.",
+   "decision": "fixed",
+   "reason": "Added a range check (both ends and the count), reading surrounding verses, and an instruction to record a candidate set with the reason when more than one place fits; Summary and card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R049",
+   "severity": "medium",
+   "location": "03-03 Your turn q6",
+   "summary": "No genuinely unseen twenty-reference practice set with answer list.",
+   "decision": "fixed",
+   "reason": "Partial: q6 already supplies twenty mixed references with a model answer list, which I checked against the Pickthall text in the passage records; the prompt now says which are anchors and asks for candidate sets where ambiguous. A separate larger unseen bank was not written (assessment bank outside this edit).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R050",
+   "severity": "high",
+   "location": "03-04 What the difference looks like (opening sura); q2; cards",
+   "summary": "Flügel-Kufan mapping of the opening sura stated incoherently.",
+   "decision": "fixed",
+   "reason": "Corrected everywhere: Flügel 1-5 = Kufan 2-6; Flügel 6 and 7 = the two parts of Kufan 7; basmala unnumbered in Flügel; pointer to the seven-row table already in the lesson. Not re-verified against a copy of the 1834 edition (none to hand).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R051",
+   "severity": "high",
+   "location": "03-04 Converting with a table; q4; q7; Summary; cards",
+   "summary": "Table promised but unspecified; 'reading nearby verses always works' overstated.",
+   "decision": "fixed",
+   "reason": "Partial: text now says the lesson supplies no full table, the learner must name any table used and check it by content, and gives the checkable examples (1:1-7, 2:255 = Flügel 2:256); 'always works' replaced with 'usually' plus split/merge and recurring-phrase limits and candidate lists. A named, edition-identified table was not added because I could not verify one.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R052",
+   "severity": "medium",
+   "location": "03-04 Flügel's edition; Cairo edition; Key idea; q1; Summary; Common mistakes",
+   "summary": "Flügel's text called practically identical to Cairo; Cairo numbering said near-universal.",
+   "decision": "fixed",
+   "reason": "Flügel now described as a historical printing with its own spelling and editorial choices, often described as not following one reading consistently, separate from numbering; Cairo numbering said to predominate, not to be universal. q1 why, Key idea, mistakes and Summary updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R053",
+   "severity": "medium",
+   "location": "04-01 Learn, Thirty parts; summary",
+   "summary": "Parts and sections called equal; para/sipara etymology wrong",
+   "decision": "fixed",
+   "reason": "Now 'roughly equal' everywhere in 04-01 (and pre2/q2/pre1 in 04-02 and 04-04), with a sentence that boundaries fall at verse endings near the computed measure; para glossed as Persian 'piece, part' and sipara as si 'thirty' + para 'part', one of thirty parts; review card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R054",
+   "severity": "medium",
+   "location": "04-01 Finding a part; regional use",
+   "summary": "Madina marks treated as universal; regional copies said to use 'the same system'",
+   "decision": "fixed",
+   "reason": "Regional point now says South Asian and Maghribi printings commonly stress part or section, both build on the 30/60 scheme, but placing of smaller marks can differ between traditions, so check the copy held. Madina statements were already scoped 'in the Madina copy'; a metadata table was not added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R055",
+   "severity": "medium",
+   "location": "04-02 Seven stations; Completing the whole",
+   "summary": "Manzil convention and mnemonic presented as established by one report; normative daily pace",
+   "decision": "fixed",
+   "reason": "Lesson now separates the transmitted report, the later name and marks of the convention, and the mnemonic (labelled a later teaching device); notes that hadith critics discussed the chain (standing left to QUR201); replaced 'a day's recitation for a practised reader' with 'one day's portion in a seven-day rhythm; the report sets no pace'; summary and common-mistake line updated. No source for the mnemonic's origin was invented.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R056",
+   "severity": "medium",
+   "location": "04-02 Pages: the Madina copy; review",
+   "summary": "'604 pages of 15 lines' too literal; page count does not identify a layout",
+   "decision": "fixed",
+   "reason": "Now 'normally of 15 lines; the two decorated opening pages hold fewer'; added that the Complex issued the layout in more than one edition and some other 604-page copies differ, so name the edition; 'every printing' scoped to 'of that layout'; cloze, summary, card and 05-03 pre2 aligned.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R057",
+   "severity": "medium",
+   "location": "04-02 Ruku'; exercises",
+   "summary": "Ruku' presented as a paragraph ending at a subject; marginal numbering edition-dependent",
+   "decision": "fixed",
+   "reason": "Ruku' now labelled a conventional recitation division, not a ruling on subject boundaries (commentators may divide differently); numerals described as common but edition-dependent, read the copy's key; match, summary and card relabelled. A named sample with each numeral described was not added (no verified specimen at hand).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R058",
+   "severity": "high",
+   "location": "04-03 The mark of prostration; How many places",
+   "summary": "Museum voice says prostration is 'recommended'; Hanafi wajib status not distinguished",
+   "decision": "fixed",
+   "reason": "Removed the museum-voice 'recommended'; the lesson now attributes legal status by school per Ibn Rushd (Hanafi wajib; Malik and al-Shafi'i sunna; Hanbali sunna in the best-known view), notes differing listener conditions, cites al-Nawawi for Shafi'i details, and says the lesson identifies marks and prescribes nothing; summary line added; 22:77 and 38:24 distinctions untouched.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R059",
+   "severity": "medium",
+   "location": "04-03 Pause signs; matching exercise",
+   "summary": "Glosses 'stop'/'do not stop' read as absolute commands",
+   "decision": "fixed",
+   "reason": "Added a paragraph that the glosses summarise the editors' recitation guidance, not legal commands, and that teachers commonly teach resuming from a suitable earlier word after a forced breath; summary says 'editors' advice, not legal commands'. Signs already appear as text characters with names (screen-reader accessible); the exact Arabic wording of the Madina key was not reproduced.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R060",
+   "severity": "low",
+   "location": "04-03 Every printed copy has a key",
+   "summary": "Not every edition has a sign key",
+   "decision": "fixed",
+   "reason": "'Every copy' changed to 'most modern printed copies' in intro, Learn, cloze and summary; added a fallback for copies without a key (compare with a key from the same printer or tradition; do not assume Madina meanings).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R061",
+   "severity": "medium",
+   "location": "04-04 Two copies, one passage; c2 classification",
+   "summary": "Prose says only sura and verse are shared, answer key says part is too",
+   "decision": "fixed",
+   "reason": "Prose now distinguishes three dependencies: sura and verse (count), part and section (division followed), page (layout); c2 prompt fixes both the Kufan count and the thirty-part division, with matching explanations; card, q7 rubric and model, and summary aligned.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R062",
+   "severity": "medium",
+   "location": "04-04 navigation drills",
+   "summary": "20n-18 shortcut presumes Madina copy; timing treated as mastery",
+   "decision": "fixed",
+   "reason": "Shortcut labelled as valid only for the 604-page Madina layout, with fallback to the copy's own index or the Tanzil Project metadata (tanzil.net/docs/quran_metadata); drill routine now makes correctness and independence the measure and timing optional self-observation; 'within a minute' objective in the opening reworded. The course-level objectives are in course.yaml (another group) and were not edited.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R063",
+   "severity": "high",
+   "location": "05-01 Layer two: the signs",
+   "summary": "Clean chronology of dots and vowels; traditional attributions presented as fact",
+   "decision": "fixed",
+   "reason": "Rewrote the paragraph: letter dots appear sparsely and inconsistently in the earliest copies and became systematic later (traditional accounts credit Nasr ibn 'Asim and Yahya ibn Ya'mur); vowel dots and al-Khalil's shapes given as traditional attributions; several systems coexisted; i'jam, vowel signs and reading marks distinguished; table, pre1 explain, common mistake and summary aligned. Dated manuscript evidence and exact al-Zarkashi passages were not added (deferred to QUR201 as the text says).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R064",
+   "severity": "high",
+   "location": "05-01 Why keep the old spelling",
+   "summary": "'Every copy reproduces the same outline' ignores documented city-copy and editorial differences",
+   "decision": "fixed",
+   "reason": "Added that the city copies differed in a few places catalogued by al-Dani, with the example of 2:132 (an extra alif in the Madina and Syrian copies matching their readings), described in words only; continuity reason rewritten as one documented tradition with known regional and editorial spelling differences, not corruptions; q7 model and summary aligned. Juristic positions were already attributed (Malik via al-Dani, majority via al-Suyuti).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R065",
+   "severity": "medium",
+   "location": "05-01 word-level examples",
+   "summary": "Examples lack word positions and glyph descriptions",
+   "decision": "fixed",
+   "reason": "Partial: 2:2 and 2:43 examples now give word positions (2:2 word 2; 2:43 words 2 and 4) and describe the visible sign (small alif between t and b; waw with small alif above). A full side-by-side table with ordinary spelling was not added, to avoid typing Qur'anic word forms.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R066",
+   "severity": "high",
+   "location": "05-02 Reading, transmission, edition; summary",
+   "summary": "Riwaya defined as a student's line; two transmitters treated as each reader's direct and only students",
+   "decision": "fixed",
+   "reason": "Transmission redefined as the form handed down by one named transmitter, directly or through an intermediary; tariq (route) defined; the two transmitters described as selected canonical representatives, not the only pupils, with al-Duri's transmission of Abu 'Amr through Yahya al-Yazidi as the counterexample; key idea, match, classify explain, cloze, q7 model, summary and card aligned. Full chains from al-Nashr were not added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R067",
+   "severity": "medium",
+   "location": "05-02 Closing note; regional use",
+   "summary": "Every printed copy said to have a colophon; reading and count tied to region",
+   "decision": "fixed",
+   "reason": "Now 'many authoritative editions' have a closing note and some copies omit it; Warsh copies 'usually' name Warsh and 'usually' a Madinan count; added that transmission, route, count and spelling authorities are separate facts to check, not inferred from each other or the country; rubric, summary, card and common mistake aligned. Sample colophon transcriptions were not supplied (rejected part: needs verified scans).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R068",
+   "severity": "medium",
+   "location": "05-02 1:4 example",
+   "summary": "ASCII transliteration can lose vowel length; 'King' does not identify a Warsh source",
+   "decision": "fixed",
+   "reason": "Added plain-language forms 'maa-liki' (long aa) and 'ma-liki' (short a) beside the macron forms in the opening and table; added that an English rendering cannot by itself show which copy a translator used: 'King' corresponds to the short-vowel reading. The lesson did not in fact identify an edition from English; the worked example checks the Arabic copy.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R069",
+   "severity": "high",
+   "location": "05-03 The Cairo edition of 1924",
+   "summary": "Says it was printed at the Government Press in Bulaq; government committee vs al-Azhar conflated",
+   "decision": "fixed",
+   "reason": "Verified at qrnr.org/egypt-kfe/: composed and proofread at the Amiriyya press in Bulaq, printed and bound at the land-survey press in Giza; text, match, cloze, q7 model, summary and card corrected, and qrnr added as a source. The committee is now a committee of scholars appointed for the Egyptian government, among them scholars of al-Azhar, with government origin distinguished from later standing; frontmatter cite adjusted. Committee members were not named (not verified).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R070",
+   "severity": "medium",
+   "location": "05-03 The Madina copy; South Asian comparison",
+   "summary": "604-page layout treated as invented by the Complex; South Asian copies generalised",
+   "decision": "fixed",
+   "reason": "Added that 15-line verse-ending layouts were already familiar from Ottoman and Turkish printings and the Madina copy adopted and popularised it (intro, Learn, q7 model, summary); opening/printing dates attributed to the Complex's own account; South Asian section now says 'many'/'most', calls the table tendencies not rules, and tells the learner to describe the copy held. Named South Asian editions were not added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R071",
+   "severity": "medium",
+   "location": "05-03 Before 1924",
+   "summary": "Venice copy unqualified; attitudes attributed to Muslim scholars broadly",
+   "decision": "fixed",
+   "reason": "Now 'the earliest known complete printed Arabic text, set in movable type in Venice around 1537 to 1538' (card too); the preference for hand copies is framed as a reason historians commonly give, and 'Muslim scholars' scoped to 'in many Muslim lands'; added the movable-type versus lithography distinction for 19th-century presses. Named historical objectors were not added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R072",
+   "severity": "medium",
+   "location": "05-04 What an early leaf looks like",
+   "summary": "Parisino-petropolitanus said to be only in Paris and St Petersburg; Kufic label loose",
+   "decision": "fixed",
+   "reason": "Now held mainly in Paris (BnF Arabe 328) and St Petersburg (National Library of Russia), with single leaves in the Vatican Library and the Khalili Collection; added that 'Kufic' is a loose conventional label and that Deroche classifies the hands into groups and prefers 'early Abbasid' for many. Shelfmarks for the Vatican, Khalili and St Petersburg leaves were not added (not verified).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R073",
+   "severity": "medium",
+   "location": "05-04 Birmingham leaves; lab",
+   "summary": "'Over 95 per cent' instead of the stated 95.4% calibrated range",
+   "decision": "fixed",
+   "reason": "Verified on the university's 'What is the Birmingham Qur'an' page: 568 to 645 with 95.4% probability, test commissioned from the University of Oxford and carried out in 2014; all six occurrences changed to 95.4 per cent, the lab origin added, a sentence explaining a calibrated range added, the page added to the source cite; parchment-not-writing limitation kept.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R074",
+   "severity": "medium",
+   "location": "05-04 Where to find early leaves; lab",
+   "summary": "No folio, catalogue link, rights or accessible alternative for the image lab",
+   "decision": "fixed",
+   "reason": "Partial: learners must now record library, shelfmark, folio and side (r/v), catalogue address and rights statement, keep observations apart from catalogue assertions, and a text-only route from the catalogue's written description is given; q6 prompt, rubric and model aligned. Vetted specimens with full folio data and written visual descriptions were not supplied (not verifiable here).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R075",
+   "severity": "medium",
+   "location": "06-01 Three words; manual topics",
+   "summary": "Tajwid/tartil equated simply; 'letters made in the nose' too broad",
+   "decision": "fixed",
+   "reason": "Definition now 'giving the letters their rights and their due', with the common teachers' gloss of rights (inherent qualities) and due (positional qualities); added the saying attributed to 'Ali, reported by Ibn al-Jazari, that tartil is good articulation plus knowing the pauses, so the terms overlap; articulation point rewritten to separate oral places from the khayshum where ghunna resonance is made; q4 explain, cloze and opening line aligned.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R076",
+   "severity": "medium",
+   "location": "06-01 Why a teacher; objective",
+   "summary": "'Only' through training the tongue obscures what written study can achieve",
+   "decision": "fixed",
+   "reason": "Added that talaqqi is the traditional means of transmitting and checking oral performance, while written study teaches terms, rules and recognition of signs, which is all the course asks; it does not assess recitation or require a teacher; summary reworded to 'reliable recitation' with the same distinction.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R077",
+   "severity": "medium",
+   "location": "06-02 How a reciter is trained; licence",
+   "summary": "Four-stage path presented as invariant prerequisite to an ijaza",
+   "decision": "fixed",
+   "reason": "Path labelled a common model; recitation from memory or from a copy noted; added a paragraph on licences differing in scope (whole or part, one transmission or several readings, named route, memory or copy) and memorisation certificates as different documents; added that a sanad does not verify every other competence; c1, q1, common mistakes, summary and cards aligned.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R078",
+   "severity": "medium",
+   "location": "06-02 The three paces; Egyptian styles",
+   "summary": "Paces may imply madd lengths change freely; Nelson's styles presented as universal",
+   "decision": "fixed",
+   "reason": "Added that relative lengths stay governed by the reading and route (some fixed at every pace, proportions kept consistently), only permitted options vary; murattal/mujawwad now explicitly Nelson's observations of the Egyptian setting she studied, not universal categories; summary and common mistake aligned.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R079",
+   "severity": "high",
+   "location": "06-03 Five points; Read the source; Summary and review",
+   "summary": "Agreement that reciting without purity is permitted left unqualified",
+   "decision": "fixed",
+   "reason": "Every occurrence now says 'without wudu, in minor ritual impurity'; added a paragraph that al-Nawawi treats janaba and menstruation separately, stating his school does not permit recitation in those states and reporting other views, with no ruling in the course's voice; table, note, c2 item, worked example, q6 model, summary and card aligned. Exact chapter wording of al-Tibyan was not quoted.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R080",
+   "severity": "medium",
+   "location": "06-03 On handling the copy",
+   "summary": "Manners vs rulings split too cleanly; 'not placed on the floor' unattributed",
+   "decision": "fixed",
+   "reason": "Handling section now labels each statement by al-Nawawi's own force: the agreed obligation to protect and honour the copy, and the ruling that using it as a pillow is forbidden; floor and high-shelf practices moved to described community customs not put in his mouth; c2 pillow item replaced with a clearly recommended point; q6 and q7 models and the card aligned. Minority views on handling beyond those already reported were not added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R081",
+   "severity": "high",
+   "location": "06-04 procedure; Worked example",
+   "summary": "Worked example simulates a real listening observation of an unnamed recording",
+   "decision": "fixed",
+   "reason": "Worked example now opens with a note that the log is a sample written by the course, not a record of any recording; entries relabelled as sample entries using verse and clause positions, with what the display can confirm separated from what only listening tells; q6 and q7 model answers marked illustrative.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R082",
+   "severity": "medium",
+   "location": "06-04 What to listen for; exercises",
+   "summary": "Acoustic identification by non-Arabic readers is subjective and uncheckable",
+   "decision": "fixed",
+   "reason": "Added a table separating what the displayed text and signs show from what only listening can tell, a statement that the course assesses the form and honesty of the report, not hearing, and a text-only version of the lab using the sample log; q6 and q7 prompts and rubrics accept the text-only version. The listening lab itself is kept as course design.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R083",
+   "severity": "high",
+   "location": "06-04 Read the source; translation note",
+   "summary": "Defective digital Pickthall 103:2 asserted against an uncited 'printed edition'",
+   "decision": "fixed",
+   "reason": "In 06-04 the line is now called a defective digital witness lacking a word, most likely 'in'; the claim about what printed editions read was removed as uncited; learners are told not to quote it as Pickthall or supply the word as his until a dated print is checked; summary and card aligned. Not done here: data/passage/quran-103-2.yaml (read-only) and lessons 11-02, 12-02 and 12-03 (other groups), which still use or describe the line; reported to the lead.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R084",
+   "severity": "medium",
+   "location": "07-01 Why this matters; Testing the rule of thumb; Reading the label; q3, q4; Summary",
+   "summary": "Overstated claims that 'every count' labels sura 2 Madinan and that every commentary or heading gives a label.",
+   "decision": "fixed",
+   "reason": "Replaced 'every count' with al-Suyuti's list of agreed suras and the two named copies; changed 'every commentary/introduction' to 'most/many'; added that not every copy or commentary gives a label and that a verse count is a different thing; qualified q4 and the Summary.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R085",
+   "severity": "medium",
+   "location": "07-01 A Makkan sura with Madinan verses (73:20); q7; Summary; card",
+   "summary": "73:20 verse-level report presented without its dispute and without separating heading from report.",
+   "decision": "fixed",
+   "reason": "Now says some scholars report 73:20 as Madinan and al-Suyuti records the exception, while others held it Makkan, so the report is disputed; added a paragraph separating the copy's heading from the verse-level report. No page-level locator added, since none could be verified.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R086",
+   "severity": "high",
+   "location": "07-02 signs table; new test paragraph; Read the source; Summary; card",
+   "summary": "Prostration sign contradicts the Madina copy's labels for suras 22 and 13; 'obligations' sign ignores Makkan commands.",
+   "decision": "fixed",
+   "reason": "Table and a new paragraph test the prostration sign against 22:18/22:77 and 13:15 (both suras labelled Madinan in the Madina copy, labels disputed); added 17:23-37 as a Makkan passage of commands and glossed the sign as fixed penalties (hudud) and detailed obligations; stated signs are observations, not criteria; Summary and card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R087",
+   "severity": "medium",
+   "location": "07-02 What the features are good for; q6 rubric",
+   "summary": "Features are non-independent tendencies; 'cannot determine' should be a correct conclusion.",
+   "decision": "fixed",
+   "reason": "Added that the features are not independent, that stylistic observation and historical inference are separate steps, and that 'the features alone cannot determine the label' is a fully correct conclusion (suras 22, 108, 110); q6 rubric accepts it. No new counterexample exercises were added; suras 22, 108 and 110 already serve.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R088",
+   "severity": "high",
+   "location": "07-03 Read the source",
+   "summary": "Read-the-source block showed 107:1-3 only, omitting verses 4-7 it analyses.",
+   "decision": "fixed",
+   "reason": "Block changed to 107:1-7 so the whole sura is read in one view; intro sentence updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R089",
+   "severity": "medium",
+   "location": "07-03 4:43 example; Worked example; q7 model; Common mistakes; card",
+   "summary": "4:43 called a single rule whose partial quotation 'reverses' its sense; legal reading is disputed.",
+   "decision": "fixed",
+   "reason": "Limited the observation to: the opening prohibition is conditional and a truncated quote makes it absolute; noted the verse has several commands, conditions and exceptions whose legal reading (e.g. 'journeying upon the road', 'touched women') is disputed among the schools; replaced 'single rule' and 'reverses' throughout.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R090",
+   "severity": "medium",
+   "location": "07-03 Who is speaking (12:52-53); q2 explain; Common mistakes",
+   "summary": "Speaker identification needs to show what a translation's bracket can and cannot establish.",
+   "decision": "fixed",
+   "reason": "Passage block widened to 12:52-53; noted Pickthall's bracket '(Then Joseph said: I asked for)' in 12:52 (from the passage record) as his choice; added a layer table (Arabic, Pickthall, al-Tabari, Ibn Kathir) and stated that either attributed reading is correct in assessment.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R091",
+   "severity": "medium",
+   "location": "07-04 Read the source 24:34-36; q3; q6 model; Summary; Worked example 2:255",
+   "summary": "24:36 link to the lamp is Pickthall's bracketed addition, not a plain observation; 2:255 'Madinan in every count'.",
+   "decision": "fixed",
+   "reason": "Now says Pickthall opens 24:36 with the bracketed '(This lamp is found)', not in the Arabic, and that the attachment is discussed by commentators; q3 option, explain and q6 model follow. 'Madinan in every count' replaced by the Madina copy's label and al-Suyuti's list of agreed suras. No named commentator is cited for the grammatical discussion.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R092",
+   "severity": "medium",
+   "location": "07-04 The context note; Choosing the edges; Summary; card",
+   "summary": "Template forces before/after verses at sura edges and rigid word count invites padding.",
+   "decision": "fixed",
+   "reason": "Added rules: write 'no earlier/later verse in the sura' at edges, describe whole-sura structure for short suras, treat cross-sura links as a separate sourced claim; word count made a guide, notes judged on completeness and support. The checker's min_words values were not changed.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R093",
+   "severity": "high",
+   "location": "08-01 The consequence for prayer; q4 context; Summary; card; sources",
+   "summary": "Abu Hanifa's position on Persian recitation reduced and Hanafi development vague.",
+   "decision": "fixed",
+   "reason": "Added al-Marghinani's Hidaya (Book of Prayer) as a source and separated Abu Hanifa's reported original view (permitted even for one able to recite Arabic), the two companions' restriction to the unable, his reported return to their view, and the Hidaya's statement that this is relied on; stated the course gives no ruling. Summary and card updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R094",
+   "severity": "medium",
+   "location": "08-01 The position; Translators agree heading; q2 explain; Summary",
+   "summary": "'Carries none of the properties' too sweeping; 'Translators agree' generalises two prefaces.",
+   "decision": "fixed",
+   "reason": "Rewrote as a statement of status in the Sunni view as al-Zarqani sets it out (not recited as Qur'an in worship, not the inimitable text), adding that a translation can convey meaning, structure and effect imperfectly; heading changed to 'Two translators' prefaces', speaking for themselves only; Summary and q2 explain adjusted.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R095",
+   "severity": "medium",
+   "location": "08-02 timeline; Latin section; English section; Common mistakes; Summary",
+   "summary": "History skipped du Ryer (1647) and the 1649 English version, overstated Sale, and omitted earlier Muslim English translators.",
+   "decision": "fixed",
+   "reason": "Added 1647 du Ryer and the 1649 English 'Alcoran of Mahomet' (usually associated with Alexander Ross, translator uncertain) to timeline and text; Sale now 'first widely known English translation from the Arabic'; added Muslim English translators before Pickthall ('Abd al-Hakim Khan 1905, Mirza Abu'l-Fadl 1910s, Muhammad Ali 1917 of the Lahore Ahmadiyya movement, labelled). The external URL was not used as a source.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R096",
+   "severity": "medium",
+   "location": "08-02 Persian and the languages of Muslims; q3 explain; Common mistakes; Summary",
+   "summary": "Priority claim for Persian conflates reported early renderings with documented works.",
+   "decision": "fixed",
+   "reason": "Separated reported early renderings (e.g. al-Fatiha attributed to Salman, known only from later legal works) from the documented Samanid Persian Tabari of the later tenth century; labelled the timeline a selection; stated Shah Wali Allah's date as the one usually given (1151/1738). No page locators added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R097",
+   "severity": "medium",
+   "location": "08-02 Sale and Yusuf Ali descriptions; Stating a standpoint fairly; worked example; card",
+   "summary": "Evaluative claims (Sale standard for two centuries, Yusuf Ali freer and more poetic) and 'without labels' versus framing requirement.",
+   "decision": "fixed",
+   "reason": "Removed 'standard for two centuries' (now 'reprinted many times into the twentieth century'); Yusuf Ali's English 'often described as less literal' with an invitation to compare; Pickthall's method attributed to his foreword; added rule 5: state a documented affiliation neutrally with its source, never inferred from name or nationality. No page references added (not verifiable).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R098",
+   "severity": "medium",
+   "location": "08-03 Choice 1, taqwa; Summary",
+   "summary": "2:2 and 2:183 treated as the same phrase, though one is al-muttaqin and the other tattaqun.",
+   "decision": "fixed",
+   "reason": "Now quotes both renderings exactly from the passage records ('those who ward off (evil)' for al-muttaqin in 2:2; 'that ye may ward off (evil)' for tattaqun in 2:183) and separates root, form and function; Summary line added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R099",
+   "severity": "medium",
+   "location": "08-03 Choice 3 brackets; Archaic English; q6 rubric; Summary; card",
+   "summary": "English conventions risk being read as properties of the Arabic; unbracketed explicitation ignored.",
+   "decision": "fixed",
+   "reason": "Added that brackets show only marked additions and that unmarked explicitation exists; listed four distinct kinds of difference (visible addition, unmarked explicitation, inflection, register) and allowed overlap; noted the dual and that capitals and brackets are English conventions; added a plain modern paraphrase of 96:1 labelled as course explanation.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R100",
+   "severity": "high",
+   "location": "08-04 translations the site shows; sources; Summary; card; also 08-02",
+   "summary": "Jalandhari date 'about 1900' and public-domain status asserted without verified edition.",
+   "decision": "fixed",
+   "reason": "Date now 'often dated to about 1900, first edition and date not independently verified' (08-02 and 08-04); source entry rewritten as the Tanzil digital text with unverified first edition (dropped unverified 'Lahore'); public-domain status reported as the Tanzil Project's tag, not the course's verdict. No alternative date invented. Same date appears nowhere else in the course's English lessons.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R101",
+   "severity": "high",
+   "location": "08-04 public domain paragraph; Quoting translations under copyright; c2; q4; Read the source; Summary; card",
+   "summary": "Public-domain and short-quotation rules presented as universal.",
+   "decision": "fixed",
+   "reason": "Distinguished original work, revised edition and digital file; stated status varies by country and Pickthall's PD status holds in many but not necessarily all countries; replaced 'ordinary rules for short quotations' with scholarly practice plus country-dependent legal conditions; noted all compulsory tasks can use the public-domain site text; q4 answer and explanations adjusted. Licence metadata for other translations was not added (outside the text).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R102",
+   "severity": "medium",
+   "location": "08-04 Worked example",
+   "summary": "Abdel Haleem quotation left as ellipsis; 'God' treated as identifying.",
+   "decision": "fixed",
+   "reason": "Now treats 'God' as a clue only, gives a template citation for the book the student finds, explicitly permits '24:35 (translator unidentified)', and completes the example with a checkable Pickthall citation. Abdel Haleem's exact wording was not supplied because it could not be verified here.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R103",
+   "severity": "high",
+   "location": "09-01 Read the source table and Structure note; c1; q2; q6 model; Summary; card; also 09-04 q7 model and pre2",
+   "summary": "Sale's layout taken as evidence he used the Madinan count; row numbers conflated with his numbering.",
+   "decision": "fixed",
+   "reason": "Row labels declared modern Kufan alignment, not Sale's numbers; noted the Madinan count divides 1:7 so his six rows do not match it; course has not verified his edition's division, so only 'sets the basmala apart as a heading' is reported; q2 rewritten so the correct answer is the cautious report; table cell, Summary, card and 09-04 references updated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R104",
+   "severity": "medium",
+   "location": "09-01 Word choice 1:4; What a comparison can show; verdict table; q3; Summary; card",
+   "summary": "'King' presented as leading to the reading Sale used.",
+   "decision": "fixed",
+   "reason": "Now 'raises a question about readings': 'king' corresponds to maliki but may be a chosen sense or a commentator's preference; notes al-Baydawi discusses both readings at 1:4 and that Sale's own note would be needed; kept provisional throughout. Sale's note itself was not quoted (not verified).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R105",
+   "severity": "medium",
+   "location": "09-01 Four categories; c1 explain; Summary",
+   "summary": "Categories taught as single-choice despite overlapping example.",
+   "decision": "fixed",
+   "reason": "Categories declared non-exclusive; learners give a primary and secondary category with a reason, graded on the reason; examples of overlap given (Sale's joined names; '(portion)' as addition carrying interpretation). Existing single-answer classify items kept since each has a clear primary category.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R106",
+   "severity": "high",
+   "location": "09-02 The tools; procedure; q4; q6, q7 model; Summary; card",
+   "summary": "Procedure required roots from a written-form-only tool.",
+   "decision": "fixed",
+   "reason": "Split into two paths in a table: word explorer (written forms only) versus the Quranic Arabic Corpus (root, lemma, occurrences); showed din/dayn as a case a written-form search cannot link; procedure, q4 match, q6 prompt, q7 model, Summary and card now take roots only from the Corpus and require a root only when the resource gives it.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R107",
+   "severity": "medium",
+   "location": "09-02 dictionaries; procedure step 3; Summary",
+   "summary": "Gloss matching assumes one-to-one alignment; Wehr is a modern dictionary.",
+   "decision": "fixed",
+   "reason": "Added many-to-one, one-to-many and no-equivalent alignment with an annotated 1:5 counterexample (iyyaka, na'budu, '(alone)' with no token) and accepted uncertainty; Badawi and Abdel Haleem made the preferred dictionary, Wehr labelled a modern supplementary check.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R108",
+   "severity": "medium",
+   "location": "09-03 vocabulary table and notes; Summary",
+   "summary": "Table mixes lemmas with inflected forms in examples; Allah's derivation presented as settled.",
+   "decision": "fixed",
+   "reason": "Annotated example cells with the actual form (verb in 2:3, passive verb in 4:48, al-muttaqin in 2:2, al-siyam in 2:183, verbs in 2:37 and 2:218, participle in 2:254); corrected row 26 example from 2:62 'the Last Day' (al-yawm al-akhir) to 2:4 'the Hereafter'; added a note on dictionary form versus verse form and marked Allah as a proper name whose derivation was discussed. No new table column added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R109",
+   "severity": "medium",
+   "location": "09-03 Thirty words intro; Why this matters; q7; Summary",
+   "summary": "List called frequent without counts; exercise says 'always translate'.",
+   "decision": "fixed",
+   "reason": "Described as a teaching selection, not a ranked frequency list, with the Corpus named for lemma counts; q7 now asks for words usually translated with a preferred rendering and when to depart from it; model and rubric adjusted.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R110",
+   "severity": "medium",
+   "location": "09-04 Dividing a long verse; compare table labels; Summary; card",
+   "summary": "Phrase boundaries defined by where all translations pause.",
+   "decision": "fixed",
+   "reason": "Boundaries now taken from the Arabic: pause signs after words 7, 12, 19, 26, 32, 40, 44 and 47 of the 50-word Tanzil text (counted from data/passage/quran-2-255.yaml), with word ranges added to every table row label; merged/split cells and reorderings to be noted.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R111",
+   "severity": "medium",
+   "location": "09-04 Finding the verse; Checking quotations; Read the source; table phrase 5; card",
+   "summary": "Project Gutenberg transcription treated as Sale's 1734 edition; typo corrected inside quotation.",
+   "decision": "fixed",
+   "reason": "Identified as 'the Project Gutenberg text of Sale (ebook 7440)', with its print source stated as unidentified and uncollated; table now keeps 'than [read: that]' with the correction in brackets; learners told not to attribute the error to printer or transcriber without collation. 09-01 source line also reworded. The source print edition of the e-text was not identified.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R112",
+   "severity": "high",
+   "location": "Lesson 10.1, place in the daily prayer; opening, summary, cards",
+   "summary": "'Recited in every rak'a, at least seventeen times a day' ignores school differences.",
+   "decision": "fixed",
+   "reason": "Seventeen is now stated as the units of a resident's five obligatory prayers; added the attributed Hanafi/Shafi'i differences on the follower and on later units; rewrote q1, worked example, summary and the review card so no universal count of recitations remains.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R113",
+   "severity": "medium",
+   "location": "Lesson 10.1, Read the source, Muwatta' report on Ubayy",
+   "summary": "Muwatta' report lacks recension and status; Bukhari parallel not distinguished.",
+   "decision": "fixed",
+   "reason": "From the museum record (Ma'ruf ed.): Yahya recension no. 222, mursal via Abu Sa'id mawla 'Amir ibn Kurayz, the fuller Abu Hurayra chain judged sound by al-Tirmidhi, and the stronger Bukhari parallel from Abu Sa'id ibn al-Mu'alla (nos. 4474, 4647, 4703, added to the source line); noted that the report does not settle the exegesis of 15:87.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R114",
+   "severity": "medium",
+   "location": "Lesson 10.2, What the two translations agree on",
+   "summary": "Agreement of two translators presented as reliable meaning.",
+   "decision": "fixed",
+   "reason": "Summaries are now labelled the shared sense of two named translations, not independent proof; added the 1:4 reading example (Hafs 'Master' vs Nafi' 'King') and the al-Rahman/al-Rahim nuance, citing Badawi.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R115",
+   "severity": "medium",
+   "location": "Lesson 10.2, key terms and following a recitation",
+   "summary": "Arabic key terms and compulsory listening without an Arabic prerequisite.",
+   "decision": "fixed",
+   "reason": "Added a word-position method via the word-by-word view (position, gloss, transliteration, root), made listening optional with a text-only verse-ending list, and gave q7 a text-only alternative with matching rubric; no long-vowel transliteration scheme added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R116",
+   "severity": "high",
+   "location": "Lesson 10.3, The dialogue in the report; Summary, worked example, q6 model, card",
+   "summary": "Muslim 395 said to divide the sura exactly like the three-movement outline.",
+   "decision": "fixed",
+   "reason": "Now shows the report's own grouping (two halves, starts at 1:2, praise to God, 1:5 shared, 1:6-7 to the servant) apart from the course's analytical outline, and says that no verse count or ruling is drawn from the report alone; updated every repetition in the lesson.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R117",
+   "severity": "medium",
+   "location": "Lesson 10.3, the request and the next sura",
+   "summary": "Al-Biqa'i's munasaba between 1:6 and 2:2 presented as a necessary link.",
+   "decision": "fixed",
+   "reason": "Now separates the observation (the word 'guidance' across the boundary) from the reading (one exegetical proposal, not stated in the text, not the only explanation); updated q7 rubric and model, card and summary. No page locator added because none could be verified.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R118",
+   "severity": "high",
+   "location": "Lesson 10.4, Identification (1:7) in the Jalalayn",
+   "summary": "Jews/Christians identification could be taught as a blanket label.",
+   "decision": "fixed",
+   "reason": "The identification is now presented as a classical Sunni exegesis of the categories, with Ibn Kathir's supporting report from 'Adi ibn Hatim (via Ahmad and al-Tirmidhi), his qualities-based explanation, and a statement that it is no judgement by the museum on anyone today; q3 asks only for correct attribution. No hadith grade added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R119",
+   "severity": "medium",
+   "location": "Lesson 10.4, Read the source introduction",
+   "summary": "'Everything else is the commentator's' hides the course paraphrase voice.",
+   "decision": "fixed",
+   "reason": "Intro now names four voices: the Arabic (by reference), Pickthall's English, al-Mahalli's meaning, and the course's English paraphrase (not verbatim, not Hamza's); Hamza is recommended for quoting rather than cited as the source of the paraphrase.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R120",
+   "severity": "medium",
+   "location": "Lesson 10.4, Gloss on mercy",
+   "summary": "Mercy as 'willing good' stands as the only Sunni explanation.",
+   "decision": "fixed",
+   "reason": "Attributed the gloss to al-Mahalli as one classical Sunni theological approach and noted that other Sunni scholars affirm mercy as an attribute without explaining it as will, without ranking; deferred to the creed courses.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R121",
+   "severity": "medium",
+   "location": "Lesson 11.1, a report on sura 112",
+   "summary": "Threefold 'third' explanation unlocated; merit vs substitution unclear.",
+   "decision": "fixed",
+   "reason": "Gave Muslim nos. 811 (Abu al-Darda') and 812 (Abu Hurayra); attributed the three-part explanation to al-Mazari as reported by al-Nawawi in his commentary on Muslim (new source line); stated that the report is about merit, not substitution, here and in the summary.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R122",
+   "severity": "medium",
+   "location": "Lesson 11.1, suras of refuge in practice; q1",
+   "summary": "Morning/evening practice rested on the illness report; Makkan labels universalised.",
+   "decision": "fixed",
+   "reason": "Separated the reports: illness Bukhari 5016, bedtime Bukhari 5017, morning and evening the report of 'Abd Allah ibn Khubayb in Abu Dawud and al-Tirmidhi (new source line, no number or grade given); q1 feedback now keeps the disputed Madinan view.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R123",
+   "severity": "high",
+   "location": "Lesson 11.2, sura 105 and 106 history; Read the source; summary",
+   "summary": "Abraha narrative, exact date and sura link presented too confidently.",
+   "decision": "fixed",
+   "reason": "Separated three layers (the verses, what al-Tabari/Ibn Kathir transmit, outside evidence); the date is now a later reckoning 'around 570 or 571 CE' per the museum's event record, with al-Mubarakpuri's 571 attributed; caravan routes and the 105-106 link are attributed as reports and proposals.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R124",
+   "severity": "medium",
+   "location": "Lesson 11.2, forms table; suras 106 and 108",
+   "summary": "'Address' misdescribes 106 (third-person command) and oversimplifies 108.",
+   "decision": "fixed",
+   "reason": "106 is now an exhortation (statement about Quraysh ending in a third-person command), 108 an address with commands; the table invites descriptive labels and requires the textual signal; updated c1, worked example, summary and card.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R125",
+   "severity": "medium",
+   "location": "Lesson 11.2, sura 109",
+   "summary": "Repetition in 109:2-5 and 109:6 risk misreading as policy.",
+   "decision": "fixed",
+   "reason": "Added Ibn Kathir's reported views (present/future, emphasis, his own object/manner of worship view) and a note that 109:6 alone does not settle legal or interreligious policy; q6 model updated; Ibn Kathir source line extended to sura 109.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R126",
+   "severity": "medium",
+   "location": "Lesson 11.3, al-Qadr and 2:185",
+   "summary": "Night of 97:1 and Ramadan read as a single historical mechanism.",
+   "decision": "fixed",
+   "reason": "Added attributed accounts: Ibn Kathir's report from Ibn 'Abbas of the whole Qur'an sent to the lowest heaven then revealed in parts, and the view that revelation began that night; no calendar date, details deferred to QUR201; added a summary line.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R127",
+   "severity": "medium",
+   "location": "Lesson 11.3, al-Nasr, last sura; worked example; q7; summary; card",
+   "summary": "Last-complete-sura report blurred with last passage and conquest reading.",
+   "decision": "fixed",
+   "reason": "Added Muslim no. 3024 (numbering caveat) with its speakers ('Ubayd Allah answers, Ibn 'Abbas confirms), Bukhari 4969-4970, and a cross-reference to the al-Bara' report naming sura 9 (lesson 2.1); distinguished last complete sura, last passage and the inferred significance, and the conquest reading from the death-announcement reading.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R128",
+   "severity": "high",
+   "location": "Lesson 11.4, locating; worked example; summary",
+   "summary": "'Throne' conflates kursi and 'arsh.",
+   "decision": "fixed",
+   "reason": "Kept the title Ayat al-Kursi, explained that Pickthall and Yusuf Ali render kursi 'throne' while 'arsh (e.g. 7:54, 9:129) is also rendered 'Throne'; attributed Ibn Kathir's reports from Ibn 'Abbas (place of the feet; knowledge) with no doctrinal verdict; added a common mistake and a review card.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R129",
+   "severity": "medium",
+   "location": "Lesson 11.4, What the context shows; Read the source",
+   "summary": "Proposed links between 2:254-257 called what the text shows; source block shows 2:255 alone.",
+   "decision": "fixed",
+   "reason": "Recurring topics are now observations and the 'answers 2:254' link a reading; the source instruction points back to the existing 2:253-257 block; q2, card and worked example reworded. No commentary locator for links added.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R130",
+   "severity": "medium",
+   "location": "Lesson 12.1, Kassis and 'Abd al-Baqi",
+   "summary": "No English-to-root pathway; root vs concept search not taught.",
+   "decision": "fixed",
+   "reason": "Added the pathway (English search, then the free Quranic Arabic Corpus word-by-word root, then root concordance or Kassis) with the 94:5 to '-s-r example, the QAC as a reverse index, and a root-versus-concept paragraph. Partial: no page-level entries or fuller edition details for either printed concordance were added, as they could not be verified.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R131",
+   "severity": "medium",
+   "location": "Lesson 12.1, Read the source, orphans",
+   "summary": "Root search promised as establishing all verses on orphans.",
+   "decision": "fixed",
+   "reason": "Now says a root search finds explicit occurrences only, to be combined with a subject index and reading in context, reported with its inclusion rule and limits, never as exhaustive; q6 model and summary aligned.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R132",
+   "severity": "high",
+   "location": "Lesson 12.2, worked example 109:5 and Form 2 94:7; check step 2; q5",
+   "summary": "Non sequitur: 'no basmala question' used to rule out a counting difference.",
+   "decision": "fixed",
+   "reason": "Step 2 now says counts can differ at other verse ends and must be checked (al-Suyuti); the 109 and 94 examples now conclude the label does not match the Kufan count and the cause is unknown; q5 cloze and a common mistake updated. Al-Dani's tables were not consulted.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R133",
+   "severity": "medium",
+   "location": "Lesson 12.2, compare wording; display; choosing a copy",
+   "summary": "Beginners told to judge Arabic; site claimed to meet all criteria.",
+   "decision": "fixed",
+   "reason": "Learners without Arabic now record reference, source, edition, script and transmission and mark the Arabic 'not yet identified', since differences may be readings, spelling conventions or display; browser-dependent changes reported as display differences; the claim that the site meets all criteria was narrowed to what its source line names.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R134",
+   "severity": "medium",
+   "location": "Lesson 12.2, Read the source forms 1 and 2; c2; q6 model",
+   "summary": "Unattributed English declared 'another translation'; picture example unverifiable.",
+   "decision": "fixed",
+   "reason": "Both forms are now labelled constructed examples with the evidence stated in the text; wording reported as 'not Pickthall's; translator or paraphrase unknown' here, in c2 and in the q6 model.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R135",
+   "severity": "high",
+   "location": "Lesson 12.3, assignment pointers and rules",
+   "summary": "No actual set of ten pointers or answer key; page-604 first-verse rule appears only here.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says plainly that no fixed set or key is published, has learners fix their own ten (at least one of each kind, none from the practice passages), states explicit rules and accepted alternatives for multi-sura pages, mid-sura divisions, repeated phrases and unresolved pointers, and points to the course rubric. Not done: a validated ten-item set with an answer key and a full sample submission, which would need verified page and hizb data and is a spec-level item.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R136",
+   "severity": "medium",
+   "location": "Lesson 12.3, sura 103 comparison table",
+   "summary": "One row per verse, disputed 103:2 witness, columns lack exact witnesses.",
+   "decision": "fixed",
+   "reason": "Column headers now name each witness (site digital text, Tanzil en.yusufali, Gutenberg ebook 7440); 103:3 split into three clause rows; the 103:2 cell flagged as the site's digital reading with no printed edition checked; Sale's footnote marked; added a sample classified row with practice answers.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R137",
+   "severity": "medium",
+   "location": "Lesson 12.3, context notes for whole suras",
+   "summary": "'Before and after' for a whole sura invites ungrounded cross-sura links.",
+   "decision": "fixed",
+   "reason": "Whole-sura structure is now the primary context, neighbouring suras are location metadata only, and any literary link needs a named commentator; added guidance for beginning, end and whole-sura cases, a common mistake and an updated q6 model. The rubric in course.yaml was not edited (spec group).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R138",
+   "severity": "medium",
+   "location": "Lesson 12.4, Read the source and Worked example (96:1-5)",
+   "summary": "96:1-5 called unseen though used in 8.3 and module 2.",
+   "decision": "fixed",
+   "reason": "Relabelled as a worked cumulative review of familiar material, citing lesson 8.3 and module 2; the practice suggestion dropped sura 99 (used in lesson 1.3) and kept 95 and 100.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R139",
+   "severity": "medium",
+   "location": "Lesson 12.4, cumulative review and final assessment",
+   "summary": "Review is recall only; retake mechanism claimed but not visible.",
+   "decision": "fixed",
+   "reason": "Added a four-task transfer table mapping each task to an outcome with answers (count conversion at 1:6/1:7, a misattributed Sale quotation, a disputed label, context for 2:256) and stated that the final and its retakes are planned but not offered by the site. Partial: no full outcome-by-item matrix for the final, which is not part of the lesson text.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-001",
+   "severity": "medium",
+   "location": "Lesson 3.1, Learn: The word in the Qur'an",
+   "summary": "Claim that the Qur'an uses aya in all four lexical senses is not demonstrated.",
+   "decision": "fixed",
+   "reason": "Replaced 'uses aya in all these senses' with a statement that the table gathers the lexicographers' senses, that the 'group' sense explains the name rather than being a Qur'anic usage, and that the verses shown illustrate sign/token, sign in creation and verse/revelation.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-002",
+   "severity": "medium",
+   "location": "Lesson 3.1, Read the source: The method of the passage",
+   "summary": "'It is said ... and it is said' wrongly glossed as two views of equal standing.",
+   "decision": "fixed",
+   "reason": "Now says both explanations are reported, that the wording alone does not show their relative strength or al-Suyuti's preference, and that reporting a view is not grading it.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-003",
+   "severity": "medium",
+   "location": "Lesson 3.2, Before you start, pre2",
+   "summary": "Answer key treats the verse count as always present in a sura heading, contradicting lesson 2.3 on the Madina heading.",
+   "decision": "fixed",
+   "reason": "Prompt now asks about an Egyptian-style copy such as the 1924 edition; the item's feedback notes the Madina heading gives only the word sura and the name (other details in the index at the back), and the explanation says heading content depends on the edition.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-004",
+   "severity": "medium",
+   "location": "Lesson 3.2, Read the source: How to read the box",
+   "summary": "Basmala described as standing in front of verse 1 and numbered as part of it, rather than being the whole of Kufan 1:1.",
+   "decision": "fixed",
+   "reason": "Rewritten: in the Kufan count the basmala of sura 1 is the whole of verse 1, closing with the mark numbered 1, as in the alignment table; contrasted with the unnumbered basmala at the head of other suras (except sura 9).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-005",
+   "severity": "medium",
+   "location": "Lesson 3.3, Your turn q6 prompt and model",
+   "summary": "Task asks for five words for every verse but several verses are shorter, and the model gave four words for 114:6.",
+   "decision": "fixed",
+   "reason": "Prompt now asks for up to the first five words (all words when shorter), with counting rules (space-separated words, a bracketed word counts as one, keep Pickthall's punctuation); model for 114:6 corrected to 'Of the jinn and of' and all twenty model entries checked against the passage records.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-006",
+   "severity": "medium",
+   "location": "Lesson 3.4, Your turn q6 model",
+   "summary": "Model answer presents an unnamed scanned translation as if actually consulted.",
+   "decision": "fixed",
+   "reason": "Model now opens by saying it illustrates the shape of an answer, not a real search, uses placeholders for title, translator, year and library, and says 'Suppose its preface says...'; the real answer must name the book.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-007",
+   "severity": "medium",
+   "location": "Lesson 3.4, Your turn q5 and Converting with a table step 4",
+   "summary": "Rule to use only the Kufan number after first mention is safe only for repeats of the same verse.",
+   "decision": "fixed",
+   "reason": "Step 4, the q5 cloze and its explanation, and the Common mistakes line now say each distinct verse from a source with another numbering gets both numbers the first time it is cited, with a second worked example (1:6, Flügel 1:5) and the reason (the shift is not uniform).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-008",
+   "severity": "high",
+   "location": "Lesson 4.1, Read the source: Part 2 in mid-sura",
+   "summary": "Wrong page arithmetic: sura began twenty pages (not twenty-one) earlier and continues about 1.4 parts, not more than a part and a half.",
+   "decision": "fixed",
+   "reason": "Now: the sura began on page 2, twenty pages earlier, and after 2:142 continues through the whole of part 2 and ends at 2:286 on page 49, within part 3. Verified against the Tanzil page metadata (page 2 starts 2:1, page 22 starts 2:142, page 50 starts 3:1).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-009",
+   "severity": "medium",
+   "location": "Lesson 4.1, Before you start, pre1",
+   "summary": "Question conflates the transmitted sura with its editorial heading.",
+   "decision": "fixed",
+   "reason": "Prompt now asks which is a structural unit transmitted with the text; the correct option's feedback and the explanation say the printed heading is separate editorial information (lesson 2.3).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-010",
+   "severity": "high",
+   "location": "Lessons 4.1, 4.2, 4.4 (and 5.3): every part at the top of a page; 20n-18",
+   "summary": "Not every juz begins at the top of a page and 20n-18 is not exact: parts 7 and 11 start a page earlier and parts 4, 7, 11 start mid-page.",
+   "decision": "fixed",
+   "reason": "Verified in the Tanzil metadata (juz 4 3:93 on p. 62 which starts 3:92; juz 7 5:82 on p. 121, p. 122 starts 5:83; juz 11 9:93 on p. 201, p. 202 starts 9:94). 'Every part' became 'most parts' in 4.1, 4.2 and 5.3 (text, cloze, summary); 4.2 names the three exceptions; 4.4 recasts 20n-18 as an approximate memory aid to be checked against the index (route text, c1, q5 cloze, worked example, summary, card, common mistake) and adds how to read the part on a shared page.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-011",
+   "severity": "high",
+   "location": "Lesson 4.2 and 5.1, Read the source: al-Burhan extract",
+   "summary": "The museum's OCR record reads al-Zubayr where a printed edition reads al-Zubaydi.",
+   "decision": "fixed",
+   "reason": "Partial: confirmed that a printed al-Burhan (lib.rafed.net, page 358) reads al-Zubaydi with a footnote identifying Abu Bakr al-Zubaydi of Seville, author of Tabaqat al-nahwiyyin. Both course translations now mark '[so the machine-read record; another printing reads al-Zubaydi]' and the prose in 4.2 and 5.1 explains it; the museum record (data/) was not edited and the 2006 scan was not compared, which the lead should pass on; al-Qurtubi's parallel was not checked and is not cited.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-012",
+   "severity": "medium",
+   "location": "Lesson 4.2, Read the source: introductory note",
+   "summary": "Lesson asserts, without showing, that a stray letter is a remnant of an honorific and tells students to pass over it.",
+   "decision": "fixed",
+   "reason": "Note now says the record is an uncorrected OCR reading (as its own provenance states), that the stray fa' is not part of the sentence and is probably the machine's reading of a printed honorific symbol, that the course has not checked the scan, and that the course translation omits it. Correcting the museum record itself is outside the course text.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-013",
+   "severity": "medium",
+   "location": "Lesson 4.3, Learn: pause signs table (mu'anaqa), q1, summary, card",
+   "summary": "Mu'anaqa glossed as 'stop at one of the two places', implying a stop is required.",
+   "decision": "fixed",
+   "reason": "Table, q1 feedback, summary and review card now say a pause is allowed at either place but not both, and that continuing through both, stopping at the first only, or at the second only are the three patterns. No verse example was added (it would need a checked sign location).",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-014",
+   "severity": "medium",
+   "location": "Lesson 4.3, Learn: prostration marks",
+   "summary": "Lesson covers differing totals but not that the exact verse of a prostration can differ.",
+   "decision": "fixed",
+   "reason": "Added a short paragraph: at a few places the schools differ over the exact verse, the best-known case being sura 41 (Madina copy 41:38, some jurists 41:37), so compare the marked verse, not only totals; a printed mark records the editors' choice, not a ruling. The 27:25-26 case was not added, not being verified.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-015",
+   "severity": "high",
+   "location": "Lesson 5.2, comparison table, worked example, intro, q3, summary, card",
+   "summary": "1:4 used as the address of maliki in a Warsh copy, whose Madinan count numbers it verse 3.",
+   "decision": "fixed",
+   "reason": "Table header now 'Kufan 1:4'; a note after the table says addresses are Kufan and that a Warsh copy numbers the same words verse 3 (lesson 3.2), to be cited as 'Kufan 1:4, verse 3 in the copy's Madinan count'; intro, worked example step 3, q3 prompt, 'What the site shows', summary and card give both identifiers.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-016",
+   "severity": "medium",
+   "location": "Lesson 5.4, Read the source: What you will not see",
+   "summary": "Small alifs, pause signs and headings assigned to print, obscuring their long manuscript history.",
+   "decision": "fixed",
+   "reason": "Now says these features are absent on these particular leaves, that many later handwritten copies carry sura titles, vowel signs, small alifs and reading marks (by the first scribe or later hands), and that what print adds is a standardised keyed set of signs and a fixed layout.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-017",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.1, Read the source, The museum's text",
+   "summary": "Telling learners to translate what a garbled OCR sentence 'must say' invites conjectural restoration; the 'printed edition' was unnamed.",
+   "decision": "fixed",
+   "reason": "The note now says the record is uncorrected machine reading and that 'he had a portion' is the course's proposed correction, not checked against a named printed edition; learners are told to record the reading as it stands, give the correction separately with a reason, mark unresolved words uncertain and check against an identified edition or scan. No edition was named because none could be verified.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-018",
+   "severity": "medium",
+   "location": "Module 6, Lesson 6.1, Read the source, A portion",
+   "summary": "The explanation turned 'a portion he did not neglect' into a daily portion the extract does not establish.",
+   "decision": "fixed",
+   "reason": "Changed to 'a regular portion, which he kept up', added that the extract does not say how often, and stated that the comparison with the later stations and parts is an analogy, not a claim about the Prophet's practice.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-019",
+   "severity": "high",
+   "location": "Module 6, Lesson 6.3, Learn; Read the source; Your turn q6",
+   "summary": "The q6 model labelled sincerity as M (manners) although al-Nawawi puts it first as what the reciter must do.",
+   "decision": "fixed",
+   "reason": "Added a paragraph after the five-point table, a line in the Key idea, the Read the source note and the worked example marking sincerity as a requirement of intention grounded in the reports, neither a courtesy nor a school ruling; q6 now has a third mark (I), its rubric requires sincerity as I, and the model marks it so. The round-1 fixes on honouring the copy are kept.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-020",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.3, Learn, Three examples of missing context, 5:32",
+   "summary": "The 5:32 example points back to the story in 5:27-31 but displayed only 5:32.",
+   "decision": "fixed",
+   "reason": "The passage block now shows 5:27-32, with a pointer to 5:33-34 on the site, a paragraph separating the story, the decree as the verse frames it, and attributed commentary, and a new check exercise (c3) that sorts statements into those three layers.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-021",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, A worked note: 49:13; Choosing the edges; Read the source",
+   "summary": "The worked note summarises 49:11-12 but the block began at 49:12; the 24:35 block gave one verse each side after recommending three.",
+   "decision": "fixed",
+   "reason": "The 49:13 block now shows 49:11-14, covering every verse the note describes, and the 24:35 block shows 24:32-38, three verses on each side, with a sentence saying the reading covers the range while the note can stay short. The wider 49:10-16 range was not displayed; the note does not describe 49:10 or 49:15-16.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-022",
+   "severity": "medium",
+   "location": "Module 7, Lesson 7.4, Learn, Three kinds of statement, c1",
+   "summary": "The 'text shows' category presented Pickthall's English wording of 24:35 as the text itself.",
+   "decision": "fixed",
+   "reason": "The 'text shows' definition now says the observation is about the Arabic and that English words quoted for it are a translator's, to be named, with the 49:13 example worded accordingly; the c1 item now says 'in Pickthall's English' and its feedback names him. The category name was kept short rather than renamed, since the qualification is in the definition.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-023",
+   "severity": "low",
+   "location": "Module 8, Lesson 8.4, Read the source, What you notice now",
+   "summary": "Capitalised 'Him' and 'His' were given as examples of archaic English.",
+   "decision": "fixed",
+   "reason": "The examples are now the archaic verb forms in Pickthall's 2:255 as the site shows it ('overtaketh', 'belongeth', 'intercedeth', 'knoweth'), and a separate sentence says the capital in 'Him' and 'His' is a convention of reverent capitalisation, not an archaism.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-024",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, Learn, Thirty words, entry 12",
+   "summary": "The example for sawm, 2:183, has the noun al-siyam, not sawm.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already addresses it: entry 12 now reads '\"fasting\" (2:183, al-siyam, another noun of the root)', and the paragraph before the table explains that examples may show another form of the root. No further change.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-025",
+   "severity": "medium",
+   "location": "Module 9, Lesson 9.3, Learn, Thirty words, entry 26",
+   "summary": "The example for al-akhira, 2:62, has al-yawm al-akhir, not the noun al-akhira.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already addresses it: entry 26 now cites 2:4, 'the Hereafter', where the noun al-akhira occurs, exactly as the finding proposes. No further change.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-026",
+   "severity": "low",
+   "location": "Module 9, Lesson 9.3, Learn the list in groups",
+   "summary": "The suggested groups omit entry 4, din.",
+   "decision": "fixed",
+   "reason": "The faith group is now 'about religion, faith and its opposite (4-9)', so the six groups cover all thirty entries exactly once, and the text says so. The claim that the review cards and practice set use the groups was false (the cards are not grouped, the practice set is planned), so it now tells the learner to sort their own cards the same way.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-027",
+   "severity": "medium",
+   "location": "Module 10, Lesson 10.1, Learn, The names of the sura",
+   "summary": "Rendering al-Ruqya as 'the Charm of healing' suggests a talisman.",
+   "decision": "fixed",
+   "reason": "Rendered as 'the Healing Recitation', with a sentence that a ruqya here is words recited over a sick person, not an object worn or carried; Sahih al-Bukhari no. 5736 (Abu Sa'id al-Khudri's report) added to the bukhari source beside 5737. The al-Itqan citation already names chapter 17 on the names of the suras; no page is given because none is verified.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-028",
+   "severity": "medium",
+   "location": "11-01 Learn, Merit and use, exercise c2",
+   "summary": "Pickthall's English of 112:3 was classified as 'The text' while its feedback called it a translation.",
+   "decision": "fixed",
+   "reason": "Category renamed 'A verse, in a named translation'; the item now names Pickthall and the feedback says it is his English, not the Arabic text. The same defect in 11-03 q4 (Pickthall's 110:2) was fixed the same way.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-029",
+   "severity": "high",
+   "location": "11-04 Learn, Why the verse is so often seen alone",
+   "summary": "'None of this is a misuse' gave a blanket verdict covering both recitation and decorative inscriptions.",
+   "decision": "fixed",
+   "reason": "The verdict sentence is removed; recitation and inscription are now separate paragraphs, recitation before sleep is tied to Abu Hurayra's report in al-Bukhari no. 2311 (source added), and inscription is described as art with its questions of treatment left to the jurists and no ruling given.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-030",
+   "severity": "medium",
+   "location": "12-01 Learn, Searching a translation; Worked example",
+   "summary": "Claim that searching Pickthall for 'God' finds thousands of verses is unsupported and ignores his use of 'Allah'.",
+   "decision": "fixed",
+   "reason": "Replaced with the point that Pickthall writes 'Allah' and often 'Lord' (too many hits) and that 'God' does not find the divine name; no counts are given, and learners are told to report translation, search word and settings with any count. The q4 feedback ('thousands of verses') and the worked example ('finds 94:5 and 94:6') were softened too. No live count was run, so none is stated.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-031",
+   "severity": "medium",
+   "location": "12-02 Learn, How copied text goes wrong, item 2",
+   "summary": "Unicode normalisation was presented as a risk without separating canonical equivalence from real loss or substitution.",
+   "decision": "fixed",
+   "reason": "Item 2 now says NFC/NFD conversion of canonically equivalent sequences changes storage, not wording, and names what can alter the text (stripping marks, compatibility conversion, wrong word splits, retyped look-alike letters); learners judge by what is written against the named source.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-032",
+   "severity": "medium",
+   "location": "12-04 Learn, How to use this review",
+   "summary": "Sura 99 was recommended as unseen practice though lesson 1.3 used it.",
+   "decision": "fixed",
+   "reason": "The round-1 revision already addresses it: the text recommends suras 95 and 100 and says sura 99 is not suitable because lesson 1.3 used it (a grep confirms no lesson studies 95 or 100). Added that a passage met before is review, not unseen practice, and dropped the unchecked claim that both suras show clear translation differences.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-033",
+   "severity": "medium",
+   "location": "12-04 Learn, Five things to keep apart; exercise c2",
+   "summary": "'The transmission of Hafs from 'Asim' was filed under Reading, collapsing qira'a and riwaya.",
+   "decision": "fixed",
+   "reason": "The table row now defines a reading (qira'a) and its transmissions (riwaya) with lesson 5.2, giving 'the reading of 'Asim, in the transmission of Hafs'; the c2 category is 'Reading or transmission' with feedback that names the item a riwaya of 'Asim's qira'a; the q6 model answer is aligned.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  },
+  {
+   "id": "QUR101-R2-034",
+   "severity": "low",
+   "location": "12-04 Learn, How to use this review",
+   "summary": "Remediation sent every error back to summary and cards only.",
+   "decision": "fixed",
+   "reason": "Remediation is now targeted: forgotten facts to summary and cards, misapplied methods to worked example and practice, attribution or reasoning errors to the teaching section and its source, then a retry a day later or on a similar item.",
+   "commit": "0a8a3dd9074424300779f9907c25e29419425e9b"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

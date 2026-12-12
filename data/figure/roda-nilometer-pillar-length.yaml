@@ -1,0 +1,83 @@
+id: "figure/roda-nilometer-pillar-length"
+class: "figure"
+label:
+  ar: "طول عمود مقياس النيل"
+  en: "The length of the Roda Nilometer pillar"
+  ur: "روڈہ نیلو میٹر کے ستون کی لمبائی"
+  fr: "La longueur du pilier du nilomètre de Roda"
+  es: "La longitud del pilar del nilómetro de Roda"
+  tr: "Roda Nilometresi sütununun uzunluğu"
+  id: "Panjang pilar Nilometer Roda"
+summary:
+  ar: "يمتد عمود الرخام الثماني في وسط مقياس النيل بجزيرة الروضة 10.50 مترًا، وهو المقدار المتري الذي يورده سجل متحف بلا حدود إلى جانب قياسه البالغ 16 ذراعًا؛ المقياس من سنة 247هـ/861م."
+  en: "The octagonal marble pillar at the centre of the Roda Nilometer extends 10.50 m, the metric length Museum With No Frontiers gives beside its 16-cubit measure; the nilometer dates to AH 247 / AD 861."
+  ur: "روڈہ نیلو میٹر کے مرکز میں ہشت پہلو ماربل ستون 10.50 میٹر ہے؛ Museum With No Frontiers نے 16 ذراع کے ساتھ یہ میٹریک قدر دی، نیلو میٹر 247ھ/861ء کا ہے۔"
+  fr: "Le pilier octogonal en marbre au centre du nilomètre de Roda mesure 10,50 m, longueur métrique que Museum With No Frontiers donne avec sa mesure de 16 coudées ; le nilomètre date de 247 H / 861."
+  es: "El pilar octogonal de mármol en el centro del nilómetro de Roda mide 10,50 m, la longitud métrica que Museum With No Frontiers da junto a su medida de 16 codos; el nilómetro data de 247 H / 861 d.C."
+  tr: "Roda Nilometresi'nin merkezindeki sekizgen mermer sütun, Museum With No Frontiers'in 16 arşın ölçüsünün yanında verdiği metrik karşılıkla 10,50 metredir; nilometre H.247/M.861 tarihlidir."
+  id: "Pilar marmer segi delapan di tengah Nilometer Roda berukuran 10,50 m, panjang metrik yang diberikan Museum With No Frontiers di samping ukuran 16 hastanya; nilometer itu bertarikh 247 H/861 M."
+unit:
+  ar: "متر"
+  en: "metres"
+  ur: "میٹر"
+  fr: "mètres"
+  es: "metros"
+  tr: "metre"
+  id: "meter"
+nature: "exact"
+counted:
+  label:
+    ar: "طول العمود الرخامي في مقياس الروضة"
+    en: "the length of the Roda Nilometer's marble pillar"
+    ur: "روڈہ نیلو میٹر کے ماربل ستون کی لمبائی"
+    fr: "la longueur du pilier de marbre du nilomètre de Roda"
+    es: "la longitud del pilar de mármol del nilómetro de Roda"
+    tr: "Roda Nilometresi'nin mermer sütununun uzunluğu"
+    id: "panjang pilar marmer Nilometer Roda"
+  about:
+    - "building/nilometer-of-rawda"
+tags:
+  - "numbers-browser"
+  - "numbers-places"
+sources:
+  - "source/mwnf-discover-islamic-art"
+provenance:
+  layer: "own-research"
+  generated_by: "Devin (SWE-2.1 Medium)"
+  model: "SWE-2.1 Medium"
+  run: "numbers-batch17-2026-12-10"
+  source: "numbers lane batch 17; verified directly against MWNF monument record monument;ISL;eg;Mon01;1;en on 10 December 2026"
+status:
+  review: "draft"
+  generated_by: "Devin (SWE-2.1 Medium)"
+scope:
+  date:
+    edtf: "0861"
+    hijri: "0247"
+    calendar: "julian"
+    precision: "year"
+    status: "historical"
+  places:
+    - "place/cairo"
+value: 10.5
+variants:
+  -
+    value: 16
+    unit:
+      ar: "ذراع"
+      en: "cubits"
+      ur: "ذراع"
+      fr: "coudées"
+      es: "codos"
+      tr: "arşın"
+      id: "hasta"
+    note:
+      ar: "القياس بالذراع كما في السجل نفسه"
+      en: "the cubit measure in the same record"
+      ur: "اسی ریکارڈ میں ذراع کی پیمائش"
+      fr: "la mesure en coudées dans la même notice"
+      es: "la medida en codos en la misma ficha"
+      tr: "aynı kayıttaki arşın ölçüsü"
+      id: "ukuran hasta dalam catatan yang sama"
+    sources:
+      - "source/mwnf-discover-islamic-art"
