@@ -467,7 +467,7 @@ ARB401 kept the Alfiyya and Ibn 'Aqil at hand as a reference while reading prima
 
 #### CSP410: Regional historiography: how the regions of the Muslim world wrote their past
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 17 written · requires HIS301, RES401
+elective, specialization: History and civilization · 80 hours · 48 lessons, 16 written · requires HIS301, RES401
 
 *The historians of Iraq, Syria and Egypt, the Maghrib, Iran, the Ottoman lands, India, Africa and Southeast Asia, read as authors with methods, patrons and interests.*
 
@@ -817,7 +817,7 @@ This is the last course of the Society, ethics and community track and it carrie
 
 #### FSP512: Contemporary published case analysis
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 36 written · requires USL302, FSP410, FSP510, FSP511
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 40 written · requires USL302, FSP410, FSP510, FSP511
 
 *Published resolutions and fatwas read as texts: how they are built, how they reason, and where two of them part. No ruling is given.*
 
