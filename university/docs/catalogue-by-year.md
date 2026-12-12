@@ -731,7 +731,7 @@ TSP410 taught what each tradition professes. This course studies how the theolog
 
 #### TSP511: Philosophy and epistemology
 
-elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 0 written · requires THE401, LOG201, TSP410
+elective, specialization: Theology and intellectual history · 80 hours · 48 lessons, 4 written · requires THE401, LOG201, TSP410
 
 *What knowledge is and how it is reached, as the logicians, philosophers, theologians and their critics argued it in Arabic.*
 
