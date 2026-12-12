@@ -1,0 +1,1010 @@
+{
+ "course": "BRG001",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-10",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 206,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T13:16:23Z",
+  "chat_ended": "2026-12-12T13:34:20Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (77 findings): ChatGPT extracted the complete 206-page PDF; the specification and lessons 1.1-5.3 were read closely and the rest selectively. Round 2 (27 findings, ids BRG001-R2-*): a deeper pass at our request; lessons 5.4-8.4 read fully. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (publisher contents PDFs, ar.wikisource for the Jazariyya, Wiktionary); unverified references were left out.",
+  "review_file": "reviews/BRG001/chatgpt-review-2026-12-10.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/BRG001/chatgpt-review-2026-12-10-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 26,
+   "medium": 56,
+   "low": 22
+  },
+  "total": 104,
+  "by_decision": {
+   "fixed": 104,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "BRG001-001",
+   "severity": "high",
+   "location": "Specification; 1.4; 4.4; 7.4; 8.3–8.4 (pp. 2–13, 36, 107–111, 177–182, 195–206)",
+   "summary": "4: Assessment validity",
+   "decision": "fixed",
+   "reason": "Outcomes O2, O4 and O6 rewritten in course.yaml: pronunciation is described and optional, decoding and transcription are shown in writing, discrimination is by eye; formative, authentic brief, rubric ('Sounds' self-assessed, unverified), final description and lessons 1.4, 4.4, 7.4, 8.3 and 8.4 no longer depend on recordings or listeners.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-002",
+   "severity": "high",
+   "location": "Specification pp. 12–13; 1.4 p. 36; 4.4 pp. 107, 110–111; 5.4 p. 135; 8.3 p. 196",
+   "summary": "4: Autonomous delivery",
+   "decision": "fixed",
+   "reason": "Every request to a teacher, friend, family member, helper or neighbour removed (course.yaml brief, 1.4, 4.4, 7.4, 8.3, 6.4, 5.4); scope note says the unit is no ijaza and no substitute for a qualified teacher, without requiring one.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-003",
+   "severity": "high",
+   "location": "Specification pp. 2–13; 2.1–8.4",
+   "summary": "1, 4: Scope and sequencing",
+   "decision": "fixed",
+   "reason": "Basic long-vowel rule (alif after fatha, ya after kasra, waw after damma) taught in 1.3 and stated in scope_notes; '(long a/i/u)' notes added in keys where long vowels occur; 8.4 recasts long vowels as the rule from 1.3 that ARB101 develops.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-004",
+   "severity": "high",
+   "location": "Specification pp. 2–13; throughout",
+   "summary": "4: Notation",
+   "decision": "fixed",
+   "reason": "partial: house rule forbids macrons and special marks, so no new transliteration system; a notation subsection in 1.3 and the scope note say the Latin spelling merges pairs and the Arabic letter is the key; heavy za written 'heavy dh'; 7.4 and 8.3 keys add a 'letters to watch' column naming which s, h, t, d, dh, 'ayn/hamza and long vowels are meant.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-005",
+   "severity": "medium",
+   "location": "Specification pp. 3–9, 12–13; all lessons",
+   "summary": "4: Duration",
+   "decision": "fixed",
+   "reason": "partial: formative text now states the 30 h as a planned estimate with its arithmetic (32x40 + 8x40 + 120 + 80 = 1,800 min), not a measured norm; per-lesson embedded practice was not re-timed.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-006",
+   "severity": "high",
+   "location": "Specification pp. 12–13 and 8.4 pp. 203–206",
+   "summary": "4: Assessment completeness",
+   "decision": "fixed",
+   "reason": "partial: the authentic brief and final description now say a standalone package (blank table, lists, keys) and a full item set are planned, and point to the existing table and keys of 8.1, 7.4, 8.2 and 8.3; 8.2 now has 15+15 items with keys and 8.3 a full written key. The standalone package itself is not written.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-007",
+   "severity": "medium",
+   "location": "Specification pp. 10–11; all modules",
+   "summary": "2, 3: Citation precision",
+   "decision": "fixed",
+   "reason": "partial: Ryding cited everywhere as chapter 2, Phonology and script, pp. 10 to 43 (verified on the Cambridge contents PDF); section-level locators (e.g. section 7 Word stress p. 36) used in prose only where verified; finer claims softened rather than given invented pages.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-008",
+   "severity": "medium",
+   "location": "Specification pp. 10–11; all modules citing Haywood, Wright, Daniels and Mitchell",
+   "summary": "2, 3: Source granularity",
+   "decision": "fixed",
+   "reason": "partial: generic stroke and posture claims no longer attributed to Mitchell; Daniels and Bright chapter author not added because it could not be verified; whole-chapter cites kept where the claim is general.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-009",
+   "severity": "high",
+   "location": "Specification pp. 10–11; M1–8",
+   "summary": "2: Alif Baa locators",
+   "decision": "fixed",
+   "reason": "Alif Baa 3rd-edition unit locators corrected in every lesson source line and 'Going further' line to the publisher's contents (Georgetown TOC PDF, opened and read): units only, no pages; unverified 'listening drills' and 'pictures' claims removed.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-010",
+   "severity": "high",
+   "location": "Specification pp. 11–12; 4.2–4.4; 5.4",
+   "summary": "5: Terminology",
+   "decision": "fixed",
+   "reason": "4.2 adds a terms note: itbaq letters are four, isti'la letters seven (adding kha, ghayn, qaf), and ra/lam have heavy realisations in recitation, attributed to Ibn al-Jazari [jazari] (verified on ar.wikisource); glossary 'heavy letter' scoped to the modern description.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-011",
+   "severity": "high",
+   "location": "1.1 pp. 15–16; 2.4 pp. 60–64; 3.2–3.4; 6.1; 8.1–8.2",
+   "summary": "1, 4: Joining terminology",
+   "decision": "fixed",
+   "reason": "Positional forms explained as joining contexts in 1.1, 2.4, 3.2, 3.4, 6.1 and 8.1 (e.g. last ba of baab takes the alone form; medial dal after a non-joiner); 2.4 q5 cloze text and explanation rewritten.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-012",
+   "severity": "medium",
+   "location": "1.1 pp. 15–20",
+   "summary": "1: Script history",
+   "decision": "fixed",
+   "reason": "1.1 drops the causal capitals claim and states the script's descent from Nabataean Aramaic writing in hedged general terms.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-013",
+   "severity": "medium",
+   "location": "1.1 pp. 15–20",
+   "summary": "4: Word boundaries",
+   "decision": "fixed",
+   "reason": "1.1 word-space rule hedged: spaces usually larger, but fonts, justification and non-joining letters can mislead; a word may contain several joined pieces.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-014",
+   "severity": "medium",
+   "location": "1.2 pp. 22–27",
+   "summary": "1, 4: Dot conventions",
+   "decision": "fixed",
+   "reason": "1.2 scopes 'always writes the dots' and the count of dotted-below letters to the standard printed chart and notes regional conventions (dotless final ya, Maghribi fa/qaf).",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-015",
+   "severity": "low",
+   "location": "1.2 pp. 22–27",
+   "summary": "4: Beginner overload",
+   "decision": "fixed",
+   "reason": "1.2 practice count made optional, and q5 now tells the learner to use the alphabet line printed in the lesson without memorising it.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-016",
+   "severity": "high",
+   "location": "1.3 pp. 29–33",
+   "summary": "1, 4: Abjad explanation",
+   "decision": "fixed",
+   "reason": "1.3 now says most letters write consonants and that alif, waw and ya also write long vowels; key idea, summary and card revised.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-017",
+   "severity": "medium",
+   "location": "1.3 pp. 29–33; 2.1; 4.2–4.4; 7.1",
+   "summary": "4: Vowel approximations",
+   "decision": "fixed",
+   "reason": "English vowel words given as rough approximations with a quality description in 1.3, 2.1 and 7.1.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-018",
+   "severity": "medium",
+   "location": "1.3 p. 30",
+   "summary": "1, 5: Qur'an vocalization",
+   "decision": "fixed",
+   "reason": "1.3 qualifies Qur'an vocalisation: printed copies today are usually fully marked; early manuscripts were not.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-019",
+   "severity": "high",
+   "location": "1.3 p. 31; 2.4; 3.3; 5.3; 6.4; 7.2–7.4; 8.3",
+   "summary": "1, 4: Final marks",
+   "decision": "fixed",
+   "reason": "Pause-form convention taught in 1.3: a word read alone has its unmarked last letter read without a vowel; the sukun is the explicit sign; unmarked does not mean no vowel in connected text. Applied in 2.x, 3.3, 5.3, 6.4, 7.2 ('What unmarked text does', passage note), 7.3 and 8.3.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-020",
+   "severity": "medium",
+   "location": "1.4 pp. 35–40; 2.1 p. 43; 2.4 p. 62",
+   "summary": "1, 4: Stroke consistency",
+   "decision": "fixed",
+   "reason": "1.4 distinguishes alone alif (top down) from joined alif (rising from the line); exercise options and cards aligned.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-021",
+   "severity": "medium",
+   "location": "1.4 pp. 35–40",
+   "summary": "4: Handwriting models",
+   "decision": "fixed",
+   "reason": "partial: 1.4 passage note says the printed row has no ruled baseline and tells the learner to rule one; worked example and rubric adjusted; no reusable worksheet supplied.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-022",
+   "severity": "low",
+   "location": "2.1 pp. 42–46; 5.3 p. 125; 3.4 p. 86; 4.1 p. 92",
+   "summary": "1: Loan sounds",
+   "decision": "fixed",
+   "reason": "p, v and ch statements scoped to 'the twenty-eight letters' with a note that writers borrow extra letters for foreign names (2.1, 3.4, 4.1, 5.3).",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-023",
+   "severity": "medium",
+   "location": "2.2 pp. 48–52; 3.2 pp. 72–76; 6.1 pp. 137–141",
+   "summary": "1, 4: Voicing and aspiration",
+   "decision": "fixed",
+   "reason": "2.2 hedges aspiration (stem t as a rough model, pronunciations vary); 3.2 voicing test reworded as a feel for buzzing, not a measurement.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-024",
+   "severity": "medium",
+   "location": "2.2 pp. 49–50",
+   "summary": "4: Premature letter",
+   "decision": "fixed",
+   "reason": "2.2 passage note labels nabata as a preview of nun, taught in 2.3.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-025",
+   "severity": "low",
+   "location": "2.3 pp. 54–58",
+   "summary": "1, 4: Yāʾ and letter frequency",
+   "decision": "fixed",
+   "reason": "2.3 drops 'most useful' and the easiest/hardest rankings; alif maqsura ى named for the dotless final shape.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-026",
+   "severity": "medium",
+   "location": "2.4 pp. 61–64",
+   "summary": "4: Syllabification and output",
+   "decision": "fixed",
+   "reason": "2.4 worked example steps 1 and 8 and q3 right-hand texts rewritten with '(long a)' notes, so no extra a is implied.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-027",
+   "severity": "high",
+   "location": "3.1 pp. 66–70",
+   "summary": "1, 4: Articulation and safety",
+   "decision": "fixed",
+   "reason": "3.1 breathy ha drill rewritten as a gentle narrowing in the middle of the throat with no force or strain; model, rubric, mistakes and card aligned; 6.2 and 6.3 'squeezed/strong whisper' options also replaced.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-028",
+   "severity": "medium",
+   "location": "3.1 pp. 66–70; 5.2, 5.4",
+   "summary": "1, 5: Kha location",
+   "decision": "fixed",
+   "reason": "3.1, 5.2, 5.4 and 8.4 separate the traditional frame (kha in the nearest part of the throat, Ibn al-Jazari) from the modern velar/uvular description; loch hedged ('if you already say loch with that sound').",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-029",
+   "severity": "low",
+   "location": "3.1 p. 68",
+   "summary": "4: Missing example",
+   "decision": "fixed",
+   "reason": "3.1 'Read the source' text no longer promises a word example that the worked example does not contain.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-030",
+   "severity": "medium",
+   "location": "3.2 pp. 72–76",
+   "summary": "1, 4: Conditional joins",
+   "decision": "fixed",
+   "reason": "3.2 makes the medial join conditional (hadatha joined vs warada unjoined) and adds the rule to the table headers.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-031",
+   "severity": "medium",
+   "location": "3.3 pp. 78–82; 8.4",
+   "summary": "1, 5: Rāʾ",
+   "decision": "fixed",
+   "reason": "3.3 describes ra as a tap, sometimes a short trill; 'full/light' quality given as a rough guide with recitation rules attributed to the manuals.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-032",
+   "severity": "high",
+   "location": "3.4 pp. 84–88",
+   "summary": "1, 4: Wāw contradiction",
+   "decision": "fixed",
+   "reason": "3.4: conjunction wa is written attached with no space, but its waw does not join the next letter (example wa-bab); text and card corrected.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-033",
+   "severity": "low",
+   "location": "3.4 p. 85",
+   "summary": "1: Mnemonic count",
+   "decision": "fixed",
+   "reason": "3.4 mnemonic now 'alif, then two pairs and a single'.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-034",
+   "severity": "medium",
+   "location": "3.4 pp. 85–88; 8.2",
+   "summary": "1, 4: Rule domain",
+   "decision": "fixed",
+   "reason": "3.4 and 8.2 scope the rule to the twenty-eight letters, distinguish pen lifts for dots or strokes from breaks in the join, and note the standalone hamza as unjoined.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-035",
+   "severity": "medium",
+   "location": "4.1 pp. 90–93",
+   "summary": "1, 4: Teeth",
+   "decision": "fixed",
+   "reason": "4.1 scopes the teeth and triangle checks to dotted print in this course's font.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-036",
+   "severity": "low",
+   "location": "4.1 pp. 91–93",
+   "summary": "4: Practice target",
+   "decision": "fixed",
+   "reason": "4.1 c1 now includes three real glyph items (سـ, شـ, بتنـ) beside the descriptions.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-037",
+   "severity": "high",
+   "location": "4.2 pp. 95–99; 4.3–4.4",
+   "summary": "1, 4: Emphasis",
+   "decision": "fixed",
+   "reason": "4.2-4.4 describe emphasis as the back of the tongue drawn up and back (with tongue-root involvement in modern accounts), no lip rounding, and the darker vowel as a cue, not proof.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-038",
+   "severity": "medium",
+   "location": "4.2 pp. 96–99; 8.4 p. 202",
+   "summary": "5: Ḍād distinction",
+   "decision": "fixed",
+   "reason": "4.2 gives the traditional dad articulation (side of the tongue against the upper molars, left or right) per Ibn al-Jazari, verified on ar.wikisource; 'language of the dad' hedged as a traditional name; 8.4 recap now says dad is at the side of the tongue in the traditional map. The historical epithet source was not added (none verified).",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-039",
+   "severity": "high",
+   "location": "4.3 pp. 100–105",
+   "summary": "1, 4: Ẓāʾ",
+   "decision": "fixed",
+   "reason": "Heavy za written 'heavy dh' and nadhara throughout (4.3, 4.4, 7.4, 8.3); the Latin-name etymology claim removed.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-040",
+   "severity": "medium",
+   "location": "4.3 pp. 102–104",
+   "summary": "4: Contrast examples",
+   "decision": "fixed",
+   "reason": "4.3 figs/clay pair given as tin (long i) light and heavy; the dark-a model now uses a pairs with a.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-041",
+   "severity": "high",
+   "location": "4.4 pp. 107–111",
+   "summary": "4: Circular listening assessment",
+   "decision": "fixed",
+   "reason": "4.4 reworked: a self-recording is not an ear test; a written route for everyone and a listening route only with a trusted recording; model and rubric rewritten.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-042",
+   "severity": "medium",
+   "location": "4.4 pp. 108–111",
+   "summary": "4: Rubric mismatch",
+   "decision": "fixed",
+   "reason": "4.4 checkpoint limits darker-vowel expectations to a (i and u change less) and drops the 14/18 score benchmarks and the score-rise claim.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-043",
+   "severity": "high",
+   "location": "5.1 pp. 112–117",
+   "summary": "1, 4: ʿAyn",
+   "decision": "fixed",
+   "reason": "5.1 describes 'ayn as a gentle voiced consonant from the middle of the throat, not a vowel and not hamza; bleat and strain advice removed.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-044",
+   "severity": "medium",
+   "location": "5.1 pp. 114–115",
+   "summary": "4: Long vowel and examples",
+   "decision": "fixed",
+   "reason": "5.1 ba'a marked long a; the 'arab example explained as a consonant.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-045",
+   "severity": "medium",
+   "location": "5.2 pp. 119–123",
+   "summary": "1, 4: Ghayn",
+   "decision": "fixed",
+   "reason": "5.2 ghayn given as velar/uvular voiced partner of kha; gargle as analogy only; French r a rough guide; 'differ mainly in voice'; extra common-mistake item added.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-046",
+   "severity": "medium",
+   "location": "5.3 pp. 125–129",
+   "summary": "1: Regional dotting",
+   "decision": "fixed",
+   "reason": "5.3 Maghribi dotting hedged: both conventions are in use in the region.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-047",
+   "severity": "medium",
+   "location": "5.3 pp. 125–128; 5.4",
+   "summary": "1, 4: Qāf",
+   "decision": "fixed",
+   "reason": "5.3 qaf described as a voiceless uvular stop with no force; darker vowel a cue.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-048",
+   "severity": "high",
+   "location": "5.4 pp. 130–135",
+   "summary": "3, 5: Articulation map",
+   "decision": "fixed",
+   "reason": "5.4 now presents traditional and modern maps in separate columns and says they broadly agree on order but are not the same map; summary no longer says Ibn al-Jazari gives the same map.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-049",
+   "severity": "medium",
+   "location": "5.4 pp. 131–135",
+   "summary": "4: Missing anatomical model",
+   "decision": "fixed",
+   "reason": "partial: no image could be supplied; the course.yaml summary and 5.4 now make the drawing optional and present the table as the map; the finger-on-throat test limited to feeling voicing.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-050",
+   "severity": "medium",
+   "location": "6.1 pp. 137–141",
+   "summary": "1, 4: Lām/alif and article",
+   "decision": "fixed",
+   "reason": "6.1: 'the' is written alif-lam; lam joins forward when a letter follows; the gap test hedged.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-051",
+   "severity": "low",
+   "location": "6.2 pp. 143–147",
+   "summary": "4: Incorrect example promise",
+   "decision": "fixed",
+   "reason": "6.2 passage now includes وَجْه wajh (face, verified on Wiktionary) to show a joined final consonantal h; the promise matches.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-052",
+   "severity": "low",
+   "location": "6.2 pp. 143–147",
+   "summary": "1, 4: Letter shape and pronunciation",
+   "decision": "fixed",
+   "reason": "6.2 ha shape wording clarified and mim/ha told apart by an elimination test (dots, tail, joins), not size alone.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-053",
+   "severity": "high",
+   "location": "6.3 pp. 148–152",
+   "summary": "1, 4: Hamza",
+   "decision": "fixed",
+   "reason": "6.3: hamza at the start of 'most words' sits on alif; madda آ and the linking hamza noted; apostrophe ambiguity stated; hamza described as a brief closure.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-054",
+   "severity": "high",
+   "location": "6.4 p. 154; pp. 155–158",
+   "summary": "1, 4: Lām-alif hamza reading",
+   "decision": "fixed",
+   "reason": "6.4 drops the la'/li' readings and says lam's vowel is shown by its own mark.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-055",
+   "severity": "high",
+   "location": "6.4 pp. 154–156",
+   "summary": "1, 4: Tāʾ marbūṭa example",
+   "decision": "fixed",
+   "reason": "6.4 corrects shajara: after ra the tied ta stands unjoined; waraqa shows the joined final form.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-056",
+   "severity": "medium",
+   "location": "6.4 pp. 154–158; 8.2",
+   "summary": "4: Scope of tāʾ marbūṭa",
+   "decision": "fixed",
+   "reason": "6.4 tied ta labelled as outside the twenty-eight, read a in pause, recognition only; 8.2 and 8.4 items consistent.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-057",
+   "severity": "medium",
+   "location": "7.1 pp. 160–164",
+   "summary": "1, 4: Vowel-mark placement",
+   "decision": "fixed",
+   "reason": "7.1 mark placement made font-dependent; initial vowels shown on hamza-on-alif.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-058",
+   "severity": "medium",
+   "location": "7.1 pp. 160–164",
+   "summary": "1, 4: Length contrast",
+   "decision": "fixed",
+   "reason": "7.1 uses kaataba for the long form (the only doubled-vowel spelling), and bee/boo comparisons made approximate.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-059",
+   "severity": "high",
+   "location": "7.2 pp. 166–170",
+   "summary": "1, 4: Syllable algorithm",
+   "decision": "fixed",
+   "reason": "7.2 replaces the cutting rule with a method for the unit's patterns: one vowel per syllable, start on the vowelled consonant, give every vowelless consonant (sukun or pause-final) to the syllable before; scope stated; long vowels and bayt handled.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-060",
+   "severity": "medium",
+   "location": "7.2 pp. 166–170; 7.3",
+   "summary": "1, 4: Syllable weight and diphthong",
+   "decision": "fixed",
+   "reason": "7.2 calls qalb/shams one syllable ending in two consonants (superheavy) and treats bayt's ya as a consonant glide; 7.3 aligned.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-061",
+   "severity": "medium",
+   "location": "7.3 pp. 172–176",
+   "summary": "1, 4: Word-count claim",
+   "decision": "fixed",
+   "reason": "7.3 introduces the list as words of one, two or three syllables; the Read column now shows syllable divisions.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-062",
+   "severity": "medium",
+   "location": "7.3 pp. 172–176",
+   "summary": "1, 4: Word stress",
+   "decision": "fixed",
+   "reason": "7.3 restricts the first-syllable shortcut to the short-vowel words of the lesson, says it is not a general rule, and cites Ryding's rule (closed or long syllable near the end); stress described as louder, longer or higher.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-063",
+   "severity": "medium",
+   "location": "7.3 pp. 172–176",
+   "summary": "4: Reading pedagogy",
+   "decision": "fixed",
+   "reason": "7.3 describes fluent recognition as resting on letters, vocabulary and grammar, not shape guessing; q1 option revised.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-064",
+   "severity": "high",
+   "location": "7.4 pp. 177–182",
+   "summary": "4: Dictation validity",
+   "decision": "fixed",
+   "reason": "7.4 replaces self-dictation with a written route (cover the Arabic, write from Latin spelling plus letter clue) and a listening route only with a trusted recording; q2 now marks self-recording as not an ear test; q6 model rewritten.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-065",
+   "severity": "medium",
+   "location": "7.4 pp. 179–182",
+   "summary": "4: Error diagnosis",
+   "decision": "fixed",
+   "reason": "7.4 c2 categories now wrong letter, wrong mark, omitted mark (fatha for sukun is a wrong mark; an extra omitted-sukun item added); text says causes may be hearing, memory, handwriting or notation.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-066",
+   "severity": "medium",
+   "location": "8.1 pp. 183–188",
+   "summary": "4: Form chart",
+   "decision": "fixed",
+   "reason": "partial: 8.1 explains the columns as joining contexts and that repeated cells for the six letters are printed for completeness; the practice describes a hand-ruled blank grid; no printed template supplied.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-067",
+   "severity": "medium",
+   "location": "8.2 pp. 189–194",
+   "summary": "1, 4: Join algorithm",
+   "decision": "fixed",
+   "reason": "8.2 explains that a join needs both letters to allow it, that all twenty-eight accept a join from the right, and gives the tied ta and standalone hamza exceptions; a lam-alif split step added to separation.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-068",
+   "severity": "medium",
+   "location": "8.2 pp. 190–194",
+   "summary": "4: Missing exercise bank",
+   "decision": "fixed",
+   "reason": "partial: 8.2 now provides 15 strings to join and 15 words to separate, each with a key; items are drawn from earlier lessons, labelled as review rather than unseen transfer.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-069",
+   "severity": "high",
+   "location": "8.3 pp. 195–200",
+   "summary": "4: Reading model",
+   "decision": "fixed",
+   "reason": "partial: 8.3 now has a complete written key for all 60 words (syllables plus which s, h, t, d, dh, 'ayn/hamza and long vowels), checking is written, errors sorted by feature, and six unseen words with a key added; speech stays optional and unverified.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-070",
+   "severity": "medium",
+   "location": "8.3 pp. 195–200",
+   "summary": "4: Typeface transfer",
+   "decision": "fixed",
+   "reason": "partial: no second font or handwriting sample can be embedded; 8.3 says the samples are planned, makes the font-change step optional and removes the person; course.yaml objective now describes what changes across styles.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-071",
+   "severity": "low",
+   "location": "8.3 pp. 196–199",
+   "summary": "1, 4: Review wording",
+   "decision": "fixed",
+   "reason": "8.3 passage note says fifty-four words, names the final sin of shams and the middle sin of masjid versus the initial shin, drops the tied ta, and marks ruq'a shapes as varying by writer.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-072",
+   "severity": "medium",
+   "location": "8.4 pp. 202–206",
+   "summary": "1, 4: Hamza and makhraj recap",
+   "decision": "fixed",
+   "reason": "8.4: hamza described as made by many English speakers in uh-oh but not written as a letter; kha noted for loch speakers; table separates jim/shin (behind the ridge) from ya (hard palate), with a note on Ibn al-Jazari's middle-tongue grouping.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-073",
+   "severity": "medium",
+   "location": "8.4 pp. 202–204",
+   "summary": "1, 4: Definite article",
+   "decision": "fixed",
+   "reason": "8.4 table, passage note, match item and new card: ال is alif then lam, attached with no space; alif does not join the lam; contrasted with lam-alif لا. ARB101 sequence verified against curriculum/courses/ARB101/course.yaml and the text now says ARB101 opens with its own review.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-074",
+   "severity": "high",
+   "location": "8.4 pp. 203–206; specification pp. 12–13",
+   "summary": "4: Readiness denominator",
+   "decision": "fixed",
+   "reason": "8.4 check is written, with explicit denominators (28, 20, 10, 10), the full 28-row table for part 1, an advisory target of about four in five, and pronunciation recorded as outside the decision; q5, q6 model and cards aligned.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-075",
+   "severity": "medium",
+   "location": "8.4 pp. 203–206",
+   "summary": "4: Readiness decision logic",
+   "decision": "fixed",
+   "reason": "8.4 decision uses error-to-module mapping (sort errors by feature) instead of counting failed parts; learner may go on or revisit; q5 scenarios and model aligned.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-076",
+   "severity": "medium",
+   "location": "All lessons, q6 and interactive blocks",
+   "summary": "4: Adult beginner accessibility",
+   "decision": "fixed",
+   "reason": "partial: min_words lowered from 60 to 30 in every respond block (validator minimum is 10); glyph items added in 4.1, 5.x and 8.4; site keyboard accessibility not verified and checkbox/typed-Arabic alternatives not added.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-077",
+   "severity": "low",
+   "location": "All modules, especially M4–M8",
+   "summary": "4: Claims about pace",
+   "decision": "fixed",
+   "reason": "Pace claims softened: 'should have fewer circles' (8.1), 'most will now be easy' (7.3), 'some weeks' (4.2), 'easy' sounds (2.2, 3.3, 4 summary), 4.4 score benchmarks; spaced, untimed practice kept.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-001",
+   "severity": "high",
+   "location": "5.4, p. 133, Read the source → What it does not show",
+   "summary": "Traditional jahr/hams is not modern phonetic voicing",
+   "decision": "fixed",
+   "reason": "5.4 states that traditional jahr/hams is not modern voicing (qaf, for example, is classed differently), with the hams letters from the Jazariyya verified on ar.wikisource.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-002",
+   "severity": "low",
+   "location": "5.4, pp. 130, 132; 8.4, pp. 202, 206",
+   "summary": "English-variety generalization excludes learners who already have khāʾ-like sounds",
+   "decision": "fixed",
+   "reason": "5.4 opening says the sounds may be unfamiliar to speakers of many English varieties and that some already have kha (loch); 8.4 list and card aligned.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-003",
+   "severity": "medium",
+   "location": "5.4, p. 132, Checkpoints and rubric",
+   "summary": "The pronunciation checkpoint omits qāf",
+   "decision": "fixed",
+   "reason": "5.4 checkpoint and categories now include qaf/kaf (kaf item added to q4).",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-004",
+   "severity": "low",
+   "location": "6.1, p. 137, Lam: shape and sound; pp. 139–141 q4, model, summary, cards",
+   "summary": "Lām is presented as invariably clear",
+   "decision": "fixed",
+   "reason": "6.1 keeps a clear l as the starting target and notes darker realisations (including in the divine name in recitation) without giving a rule.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-005",
+   "severity": "medium",
+   "location": "6.2, p. 143, Mim: a small loop",
+   "summary": "A static glyph cannot tell a novice its stroke direction",
+   "decision": "fixed",
+   "reason": "6.2 no longer asks the learner to infer stroke direction from a static glyph; direction given as a suggestion.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-006",
+   "severity": "high",
+   "location": "6.2, p. 144, Read the source → What it shows",
+   "summary": "Wrong hāʾ form identified in dhahab",
+   "decision": "fixed",
+   "reason": "6.2: ha in dhahab takes the start form after the non-joining dhal.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-007",
+   "severity": "medium",
+   "location": "6.2, pp. 144–147, final hāʾ explanation, example list and q6",
+   "summary": "No actual word tests the final consonantal /h/ being taught",
+   "decision": "fixed",
+   "reason": "6.2 passage adds وَجْه wajh (face) as a sukun preview with a joined final consonantal h.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-008",
+   "severity": "medium",
+   "location": "6.3, pp. 149, 150, 152, Key idea, worked example and summary",
+   "summary": "Hamza position is not a complete vowel key",
+   "decision": "fixed",
+   "reason": "6.3 summary and key idea say hamza above alif can be a or u; below is i.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-009",
+   "severity": "medium",
+   "location": "6.3, p. 149, What the hamza is → step 2",
+   "summary": "Holding glottal closure is an unnecessary practice instruction",
+   "decision": "fixed",
+   "reason": "6.3 hamza drill is a brief closure with no hold.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-010",
+   "severity": "medium",
+   "location": "6.4, pp. 154, 157, ligature explanation, q6 model and Common mistakes",
+   "summary": "Lām-alif component orientation is style-dependent",
+   "decision": "fixed",
+   "reason": "partial: 6.4 says lam-alif shapes depend on the style and teaches reading it as lam then alif without assigning strokes; the al-Dani style detail was not verified and is not cited.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-011",
+   "severity": "low",
+   "location": "7.1, p. 161, Through the whole alphabet; This module’s practice",
+   "summary": "Direction reversal and uncontrolled random practice",
+   "decision": "fixed",
+   "reason": "7.1 replaces backwards reading with shuffled cards and a balanced 60-item set.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-012",
+   "severity": "low",
+   "location": "7.2, p. 165, Why this matters",
+   "summary": "Incorrect statement about prior learning",
+   "decision": "fixed",
+   "reason": "7.2 opening acknowledges earlier bare final consonants (bab, qalam) and the sukun preview.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-013",
+   "severity": "low",
+   "location": "7.2, pp. 166, 168–170, sukūn explanation, q1 and cards",
+   "summary": "Alternative sukūn shape is acknowledged but not usable in the checks",
+   "decision": "fixed",
+   "reason": "7.2 says the sukun is usually a circle but some printing uses another small tailless shape; c1 item, explain and card key it by meaning.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-014",
+   "severity": "medium",
+   "location": "7.2, p. 169, Common mistakes, first item",
+   "summary": "The example diagnoses the wrong vowel error",
+   "decision": "fixed",
+   "reason": "7.2 common mistakes separate ignoring the sukun (ma-ka-tab) from adding a final vowel (mak-ta-ba).",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-015",
+   "severity": "low",
+   "location": "7.3, p. 171, Why this matters",
+   "summary": "Unsupported probability of misreading",
+   "decision": "fixed",
+   "reason": "7.3 drops 'two times out of three' for a qualitative statement.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-016",
+   "severity": "low",
+   "location": "7.3, p. 174, What it shows; pp. 175–176, Common mistakes and Summary",
+   "summary": "Inconsistent rereading instructions",
+   "decision": "fixed",
+   "reason": "7.3 summary aligned: mark, finish the list, then reread at once; on-the-spot correction allowed in slow untimed drills.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-017",
+   "severity": "low",
+   "location": "7.4, p. 178, Writing from what you hear, last paragraph; pp. 181–182, review card and Common mistakes",
+   "summary": "Question-mark annotation can be mistaken for an Arabic mark",
+   "decision": "fixed",
+   "reason": "7.4 question mark goes in the margin by the item number; 'not sure' allowed.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-018",
+   "severity": "medium",
+   "location": "7.4, p. 179, dictation list and explanation",
+   "summary": "The claimed contrast coverage is weaker at the word level",
+   "decision": "fixed",
+   "reason": "7.4 labels the ten words as mixed review with a 'Tests' column; only qalb/kalb is called a true pair.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-019",
+   "severity": "low",
+   "location": "7.4, p. 181, q6 model",
+   "summary": "The model’s remedial plan drops one of its own identified confusions",
+   "decision": "fixed",
+   "reason": "7.4 q6 model plan covers ta and the heavy ta as well.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-020",
+   "severity": "low",
+   "location": "8.1, pp. 185–188, change-most table, q2, cards",
+   "summary": "Subjective shape-change ranking is treated as a fact",
+   "decision": "fixed",
+   "reason": "8.1 table relabelled 'change noticeably' as a typeface-specific description; q2 prompt, summary and card no longer rank a single maximum.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-021",
+   "severity": "medium",
+   "location": "8.1, p. 187, q6; 7.4, p. 181, q6; 8.3, p. 199, q6",
+   "summary": "Rubrics assume the learner must have errors",
+   "decision": "fixed",
+   "reason": "Rubrics in 7.4, 8.1, 8.3 and 8.4 accept zero errors and ask for a keep-the-skill plan instead.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-022",
+   "severity": "medium",
+   "location": "8.2, p. 191, Copying neatly on the line",
+   "summary": "Baseline rule omits isolated and some medial descenders",
+   "decision": "fixed",
+   "reason": "8.2 descender list covers alone and end forms, notes style variation (middle mim) and says not to mark normal descenders as faults.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-023",
+   "severity": "low",
+   "location": "8.2, p. 192, Worked example, step 6",
+   "summary": "The body-only writing model already has dots",
+   "decision": "fixed",
+   "reason": "8.2 worked example writes the qaf-tied ta group undotted first, then labels قة as the dotted result.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-024",
+   "severity": "medium",
+   "location": "8.3, p. 196, line-to-module guidance; p. 200, final review card",
+   "summary": "A line number is not a reliable diagnosis of which module to revisit",
+   "decision": "fixed",
+   "reason": "8.3 errors are sorted by feature, not by line; line numbers only locate words; worked example, q-items, card and mistakes aligned.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-025",
+   "severity": "low",
+   "location": "8.3, pp. 198–200, worked example step 2; q5 and review card",
+   "summary": "Slow correct reading is conflated with hesitation",
+   "decision": "fixed",
+   "reason": "8.3 hesitation defined as a pause, restart or doubt; slow careful reading is accurate; worked example step 2, q5 and card aligned.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-026",
+   "severity": "medium",
+   "location": "8.4, pp. 202–205, readiness check q1 and q2",
+   "summary": "The sample readiness items conflate different skill types and error contrasts",
+   "decision": "fixed",
+   "reason": "8.4 q1 uses core letters only (lam-alif and tied ta checked separately and unscored); q2 options each change one feature (s/sad, gh/kh, gh/'ayn, long/short i) and are labelled a written decoding check, not a speech test.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  },
+  {
+   "id": "BRG001-R2-027",
+   "severity": "medium",
+   "location": "8.4, p. 205, q5 first scenario and feedback",
+   "summary": "Readiness decision omits the guide’s own pronunciation condition",
+   "decision": "fixed",
+   "reason": "8.4 guide removes pronunciation from the decision; q5 includes a scenario with no reading aloud that is still 'ready'.",
+   "commit": "b73730f98fedf96a2af95cb7b2a94009dddd266b"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-04",
+   "02-04",
+   "03-01",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-02",
+   "08-03",
+   "08-04",
+   "ALL: min_words changed from 60 to 30 in every lesson's respond block (q6)"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-10",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
