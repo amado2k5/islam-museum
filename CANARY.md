@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- SSP511 module 2, Ibn al-Haytham and the Book of Optics: four lessons on the plan of the seven books and their Latin reception, the preface on doubt, mathematics and nature, a lab rebuilding the sighting-tube test, and a seminar on what i'tibar means and what the text supports about his method. Written in full; review by AI is pending.
 - SSP511 module 1, Light and sight before Ibn al-Haytham: four lessons on the three ancient accounts of sight, Euclid's visual cone with computed visual angles, al-Kindi's arguments for straight rays, and the eye in Hunayn ibn Ishaq's medical tradition set beside modern anatomy, labelled modern. Written in full; review by AI is pending.
 - University, SYN501 (Integrative classical text seminar) module 1, four lessons on one passage and three instruments: what the seminar does with al-Tabari's commentary on Qur'an 2:238; obtaining and citing an edition of Jami' al-bayan; the opinions on the middle prayer met first in the museum's own report records; and the working dossier. No Qur'anic wording is typed and no report is graded. Written in full; review by AI is pending.
 - SSP510 module 12, The crescent, historical and modern astronomy, and your report: four lessons on crescent visibility as computation (with no calendar decision), sorting model, observation and modern account, planning the reconstruction report, and a review of the course; SSP510 is now complete at 48 lessons. Written in full; review by AI is pending.
