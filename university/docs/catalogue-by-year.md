@@ -743,7 +743,7 @@ Core courses:
 
 #### CAP502: Capstone II: research, writing and defence
 
-capstone · 80 hours · 48 lessons, 28 written · requires CAP501, RES501
+capstone · 80 hours · 48 lessons, 32 written · requires CAP501, RES501
 
 *Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.*
 
