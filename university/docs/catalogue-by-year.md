@@ -523,7 +523,7 @@ QUR202 gave you a first map of the schools of commentary and QUR301 and QUR401 m
 
 #### SSP410: Historical mathematics: reckoning, algebra, geometry and trigonometry from the sources
 
-elective, specialization: Science and architecture · 80 hours · 48 lessons, 44 written · requires SCI301, HIS301
+elective, specialization: Science and architecture · 80 hours · 48 lessons, 48 written · requires SCI301, HIS301
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
@@ -747,7 +747,7 @@ capstone · 80 hours · 48 lessons, 48 written · requires CAP501, RES501
 
 *Carry out the project you proposed, write it up, revise it under review and defend its conclusions and its limits.*
 
-This course is the second half of the capstone: eighty hours to carry out the project that Capstone I planned and piloted. Its twelve modules are the stages of the work. Each opens with the instruction a researcher working alone needs at that stage and then gives most of its time to the project itself. You turn the proposal into a working routine, gather your sources or data by the method you stated, and work closely on your primary sources in the original language. You move from material to findings, then test those findings against counter-evidence and grade them by how firmly they stand. You plan the final work, draft it, frame it with the statements every capstone must carry (contribution, limitations, uncertainty, reproducibility), and revise it at the levels of structure and sentence in the light of review. You run the final audits, assemble the capstone file, and prepare and give a defence, oral or written. All seven formats are provided for. No research with human participants is done without ethics approval and trained oversight.
+This course is the second half of the capstone: eighty hours to carry out the project that Capstone I planned and piloted. Its twelve modules are the stages of the work. Each opens with the instruction a researcher working alone needs at that stage and then gives most of its time to the project itself. You turn the proposal into a working routine, gather your sources or data by the method you stated, and work closely on your primary sources in the original language. You move from material to findings, then test those findings against counter-evidence and grade them by how firmly they stand. You plan the final work, draft it, frame it with the statements every capstone must carry (contribution, limitations, uncertainty, reproducibility), and revise it at the levels of structure and sentence in the light of review. You run the final audits, assemble the capstone file, and give a defence, written or oral; the written form needs no recording. Every review and check has a self-run route, and outside readers are optional. All seven formats are provided for as document-, data- or object-based projects. No research with human participants is done without ethics approval and trained oversight; the programme provides neither, so such a design is redesigned to use published sources. The eighty hours include the project sessions.
 
 #### HER501: Public heritage, museum scholarship and open education
 
