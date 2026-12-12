@@ -235,7 +235,7 @@ HAD201 taught the terms by which reports are classified; most of those terms res
 
 #### HIS202: Islamic history II: medieval societies and exchanges
 
-core · 80 hours · 48 lessons, 24 written · requires HIS201
+core · 80 hours · 48 lessons, 28 written · requires HIS201
 
 *The eleventh to the fifteenth century, from Seville to Samudra and from Kilwa to Samarqand, and the routes of trade and learning that tied the regions together.*
 
@@ -643,7 +643,7 @@ ECO401 introduced Muslim economic thought, market supervision, the endowment and
 
 #### FSP510: Comparative legal methods
 
-elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 24 written · requires USL302, FSP410
+elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 28 written · requires USL302, FSP410
 
 *How each school reasons from the sources, read in its own books of legal theory, and how differences of method produce differences of law.*
 
