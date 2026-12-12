@@ -495,7 +495,7 @@ elective, specialization: Fiqh and usul · 80 hours · 48 lessons, 48 written ·
 
 *Choose one of the four schools and read its intermediate law text with its classical commentary, chapter by chapter, in Arabic.*
 
-The core fiqh courses met a first primer from each school. This course goes deep into one. You choose one of four reading routes, Hanafi, Maliki, Shafi'i or Hanbali, and for the whole course you read the intermediate text of that school with its classical commentary in Arabic: al-Mawsili's al-Mukhtar with his own al-Ikhtiyar; al-Dardir's Aqrab al-masalik with his al-Sharh al-saghir; al-Nawawi's Minhaj al-talibin with al-Shirbini's Mughni al-muhtaj; or al-Hajjawi's Zad al-mustaqni' with al-Buhuti's al-Rawd al-murbi'. The four routes run in parallel through the same twelve modules. Each module teaches one reading skill in lessons common to all routes and then applies it to the same chapter in each route's own text, so that every learner studies the preface, wiping over footgear, the prayer, fasting, options in sale, oaths, and judgeship in the words of their own school. You learn how the text marks the standing of an opinion, how the commentary defines, restricts and argues, what a gloss adds, and how to follow an issue upward into the school's larger works. No route mixes the schools into one ruling, and none is ranked above another. The course teaches reading and gives no ruling for anyone's case.
+This course goes deep into one school. You choose one of four reading routes, Hanafi, Maliki, Shafi'i or Hanbali, and for the whole course you read the intermediate text of that school with its classical commentary in Arabic: al-Mawsili's al-Mukhtar with his own al-Ikhtiyar; al-Dardir's Aqrab al-masalik with his al-Sharh al-saghir; al-Nawawi's Minhaj al-talibin with al-Shirbini's Mughni al-muhtaj; or al-Hajjawi's Zad al-mustaqni' with al-Buhuti's al-Rawd al-murbi'. The four routes run in parallel through twelve modules, each teaching one reading skill and applying it to the same chapter in each route's own text. You learn how the text marks the standing of an opinion, how the commentary defines, restricts and argues, what a gloss adds, and how to follow an issue into the school's larger works. No route mixes the schools into one ruling, and none is ranked above another. The course teaches reading and gives no ruling for anyone's case. You need your own Arabic edition: the course names the works but supplies neither their text nor links, and its passages are labelled course summaries or composed examples. It carries no degree or credit and confers no ijaza, licence or qualification to teach, judge or give fatwa.
 
 #### HSP410: Collection methods: how the hadith compilers worked
 
@@ -683,7 +683,7 @@ HER401 showed you the parts of a codex and a basic catalogue entry, and MSP410 t
 
 #### MSP511: Digital editions and OCR: from the witnesses to a published text
 
-elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 0 written · requires HER401, RES402, MSP410
+elective, specialization: Manuscripts and digital heritage · 80 hours · 48 lessons, 4 written · requires HER401, RES402, MSP410
 
 *Learn how a text is established from its witnesses, in the classical tradition and in modern textual criticism, then encode a transcription and apparatus in TEI, link it to images, and measure what automatic transcription really delivers.*
 
