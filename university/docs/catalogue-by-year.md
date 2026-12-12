@@ -751,7 +751,7 @@ This course is the second half of the capstone: eighty hours to carry out the pr
 
 #### HER501: Public heritage, museum scholarship and open education
 
-core · 80 hours · 48 lessons, 44 written · requires HER401, EDU401
+core · 80 hours · 48 lessons, 48 written · requires HER401, EDU401
 
 *Turn scholarship into something the public can use: an object record, a label, a lesson, with every right cleared.*
 
