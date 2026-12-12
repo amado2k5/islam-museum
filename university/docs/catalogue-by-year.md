@@ -227,7 +227,7 @@ FIQ101 and FIQ201 showed you the four schools side by side on worship, and often
 
 #### HAD202: Hadith III: narrator studies and the major collections
 
-core · 80 hours · 48 lessons, 24 written · requires HAD201
+core · 80 hours · 48 lessons, 28 written · requires HAD201
 
 *Who the transmitters were and how we know. Names, generations, the critics and their vocabulary, the biographical dictionaries, and how the great collections were compiled and handed down.*
 
@@ -441,7 +441,7 @@ People bring their hardest questions to anyone who has studied: about a parent o
 
 #### HER401: Manuscripts, codicology and digital preservation
 
-core · 80 hours · 48 lessons, 20 written · requires ARB302, RES401
+core · 80 hours · 48 lessons, 24 written · requires ARB302, RES401
 
 *Reading a digitised Arabic manuscript as an object and as a text: describing it, transcribing it with every doubt marked, and checking what its images and metadata may be used for.*
 
