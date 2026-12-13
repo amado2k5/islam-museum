@@ -7,29 +7,29 @@ label:
   es: "Oración de Witr"
   fr: "Prière de Witr"
   ur: "وتر کی نماز"
-  tr: "Witr duası"
-  id: "Doa Witr"
+  tr: "Vitir namazı"
+  id: "Salat Witir"
 summary:
-  ar: "الصلاة المفردة الركعات التي تختم صلاة الليل؛ سنّة مؤكدة عند الجمهور وواجبة عند الحنفية."
-  en: "Witr prayer"
-  es: "Oración de Witr"
-  fr: "Prière de Witr"
-  ur: "وتر کی نماز"
-  tr: "Tek namaz, gece namazını bitiren rekatlardır; çoğunluğa göre onaylanmış bir sünnet, Hanefilere göre ise zorunludur."
-  id: "Satu-satunya shalat adalah rak'ah yang mengakhiri shalat malam; Sunnah yang dikonfirmasi menurut mayoritas dan wajib menurut Hanafi."
-wings: []
+  ar: "صلاة وتر العدد تُصلى بين العشاء وطلوع الفجر وتُختم بها صلاة الليل؛ سنة مؤكدة عند الجمهور وواجبة عند أبي حنيفة."
+  en: "A prayer of an odd number of units, performed between the night prayer and dawn to seal the prayers of the night; an emphatic sunna for the majority and obligatory for Abu Hanifa."
+  ur: "طاق رکعتوں والی نماز جو عشا اور طلوعِ فجر کے درمیان پڑھی جاتی ہے اور رات کی نماز کا اختتام ہوتی ہے؛ جمہور کے نزدیک سنتِ مؤکدہ اور ابو حنیفہ کے نزدیک واجب ہے۔"
+  es: "Oración de un número impar de unidades que se reza entre la oración de la noche y el alba y cierra las plegarias nocturnas; sunna muy recomendada para la mayoría y obligatoria para Abu Hanifa."
+  fr: "Prière d'un nombre impair d'unités, accomplie entre la prière de la nuit et l'aube pour clore les prières nocturnes ; sunna fortement recommandée pour la majorité et obligatoire pour Abu Hanifa."
+  tr: "Yatsı ile şafak arasında tek sayıda rekât olarak kılınan ve gece namazını sona erdiren namaz; çoğunluğa göre müekked sünnet, Ebu Hanife'ye göre vaciptir."
+  id: "Salat dengan jumlah rakaat ganjil yang dikerjakan antara Isya dan terbit fajar sebagai penutup salat malam; sunnah muakkadah menurut mayoritas dan wajib menurut Abu Hanifah."
+wings: [living]
 themes: [worship-and-the-pillars]
 obligation: recommended
 basis:
 - tradition: sunni
   value: prophetic-practice
-sources: [source/wikidata, source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/wikidata, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/sahih-al-bukhari, source/sahih-muslim, source/jami-al-tirmidhi]
 provenance:
   layer: own-research
-  source: Fiqh of the four madhhabs; Qur'an refs via Tanzil
+  source: Fiqh of the four madhhabs; Qur'an refs via Tanzil (enriched 13 December 2026, Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-3)
   generated_by: Devin (SWE-2 High), practices lane
 status:
-  review: draft
+  review: published
   completeness: 3
   generated_by: Devin (SWE-2 High), 2026-10-16
 tags: [ibadat-browser, ibadat-practices, ibadat-salah, ahkam-browser, ahkam-mustahabb, ahkam-wajib]

@@ -161,7 +161,7 @@ export function coursePage(site, lang, c) {
     <section class="side-box"><h2>${esc(T("course.workload"))}</h2><div class="wlbar">${wl}</div><p class="muted">${(total / 60).toFixed(1)} ${esc(T("unit.hours"))}</p></section>
     ${labs ? `<section class="side-box"><h2>${esc(T("course.labs"))}</h2><p class="chips">${labs}</p></section>` : ""}
     <section class="side-box"${lang === "en" || c.trLangs?.includes(lang) ? "" : ' lang="en" dir="ltr"'}><h2>${esc(T("course.scope"))}</h2><p>${esc(bi(s.scope_notes, lang))}</p></section>
-    <section class="side-box status-box"><h2>${esc(T("course.status"))}</h2><p>${esc(s.review?.status === "released" ? T("course.statusReleased", { by: s.review.authored_by || "", ai: s.review.ai_review?.date || "", date: s.review.released || "", reviser: s.review.revised_by || "" }) : T("course.statusDraft", { by: s.review?.authored_by || "", needs: (s.review?.needs || []).join(", ") }))}</p></section>
+    <section class="side-box status-box"><h2>${esc(T("course.status"))}</h2><p>${esc(s.review?.status === "released" ? T("course.statusReleased", { by: (s.review.authored_by || "").replace(/^AI draft \(([^)]*)\)/, "$1"), ai: s.review.ai_review?.date || "", date: s.review.released || "", reviser: s.review.revised_by || "" }) : T("course.statusDraft", { by: s.review?.authored_by || "", needs: (s.review?.needs || []).join(", ") }))}</p></section>
   </aside>
 </div>`;
   return shell(site, lang, { page: "course", title: `${c.code} ${bi(s.title, lang)}`, desc: bi(s.short, lang), body, rest: `courses/${c.code}/` });

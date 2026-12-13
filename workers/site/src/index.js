@@ -59,6 +59,12 @@ export default {
   async fetch(request, env) {
     if (request.method !== "GET" && request.method !== "HEAD") return env.ASSETS.fetch(request);
     const url = new URL(request.url);
+    // www is a duplicate of the apex (GSC duplicate-canonical report):
+    // permanent-redirect it, path and query intact. no-store because
+    // Workers Caching keys by path only, never by host.
+    if (url.hostname === "www.islam.museum") {
+      return new Response(null, { status: 301, headers: { location: `https://islam.museum${url.pathname}${url.search}`, "cache-control": "no-store" } });
+    }
     const { hostRewrites, noindex } = settingsFor(env);
     const respond = async (response) => {
       let out = withHeaders(response, rules.headers, url.pathname);

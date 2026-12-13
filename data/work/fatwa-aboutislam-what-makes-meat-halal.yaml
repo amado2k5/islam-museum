@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-what-makes-meat-halal
+class: work
+kind: fatwa
+label: { ar: "مفهوم اللحم الحلال", en: "What makes meat halal", ur: "حلال گوشت کا مفہوم", fr: "Ce qui rend une viande licite", es: "Qué hace que la carne sea halal", tr: "Helal etin ölçütleri", id: "Apa yang membuat daging halal" }
+summary:
+  ar: "سؤال عن اقتصار مفهوم اللحم الحلال على طريقة الذبح أو شموله لتربية الحيوان وتغذيته، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 20 نوفمبر 2019."
+  en: "A question about whether halal meat concerns only the method of slaughter or also how animals are raised, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 20 November 2019."
+  ur: "حلال گوشت کا تعلق صرف ذبح کے طریقے سے ہونے یا جانور کی پرورش سے بھی ہونے کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 20 نومبر 2019 ہے۔"
+  fr: "Une question sur la question de savoir si la viande licite tient à la seule méthode d'abattage ou aussi à l'élevage, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 20 novembre 2019."
+  es: "Una pregunta sobre si la carne halal depende solo del sacrificio o también de la crianza del animal, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 20 de noviembre de 2019."
+  tr: "Konu: helal etin yalnız kesim usulüne mi yoksa hayvanın yetiştirilmesine de mi bağlı olduğu. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 20 Kasım 2019."
+  id: "Pertanyaan tentang apakah daging halal hanya menyangkut cara sembelih atau juga cara pemeliharaan hewan, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 20 November 2019."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/food-slaughter/concept-halal-meat/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/halal-haram, sources: [source/aboutislam] }
+  - { type: about, target: practice/dhabihah, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 20 November 2019; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-2
+status: { review: published, completeness: 1 }

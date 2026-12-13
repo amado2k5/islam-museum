@@ -34,7 +34,7 @@ on:
         type: string
         default: ""
       allow_preview:
-        description: "Allow a preview build (every page labelled as an unreviewed draft, closed to search engines)."
+        description: "Allow a preview build (every page labelled as an unreviewed draft, open to crawlers, drafts labelled)."
         required: false
         type: boolean
         default: false

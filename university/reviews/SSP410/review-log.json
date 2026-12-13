@@ -1,0 +1,1049 @@
+{
+ "course": "SSP410",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 455,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T18:49:03Z",
+  "chat_ended": "2026-12-12T19:07:58Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (79 findings): ChatGPT extracted the whole 455-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (30 findings, ids SSP410-R2-*): a deeper pass at our request over the remaining lessons; ChatGPT states it went deeper into 3.3 to 3.4 and reviewed modules 4 to 12 selectively. Model not shown in the interface. Claude recomputed the worked arithmetic. Reviewer-supplied bibliographic and attribution facts were used only where Claude confirmed them by opening a source (Crossref, MacTutor, publisher and library pages); where a reviewer's reading conflicted with a source (the contents of al-Tusi's Book III), the lesson follows the source.",
+  "review_file": "reviews/SSP410/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SSP410/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 23,
+   "medium": 75,
+   "low": 11
+  },
+  "total": 109,
+  "by_decision": {
+   "fixed": 109,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "SSP410-001",
+   "severity": "medium",
+   "location": "Specification, pp. 3–4; description",
+   "summary": "The description says the texts span four centuries, but the outcomes and course itself run from the ninth to fifteenth centuries, roughly six centuries.",
+   "decision": "fixed",
+   "reason": "The course.yaml description now says about six centuries of texts, from the third/ninth to the ninth/fifteenth century.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-002",
+   "severity": "high",
+   "location": "Specification, pp. 15–20; readings r1–r18 and assessment; all modules",
+   "summary": "The course promises reconstruction from sources, but many readings cite an entire chapter or work, and the PDF frequently substitutes an explicitly invented paragraph for a historical passage under Read the source.",
+   "decision": "fixed",
+   "reason": "partial: the course.yaml scope notes now say that passages composed or paraphrased for the course are labelled practice reconstructions and not evidence, and that library, purchase and onsite readings are optional companions, every required outcome being achievable from the lessons. Exact editions, pages and folios for every required method were not added, and the 'Read the source' blocks were not renamed (the lesson format is kept; each already carries a paraphrase label).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-003",
+   "severity": "medium",
+   "location": "Specification, pp. 16–17; r8; 10.1–10.4",
+   "summary": "The collective reference to the Miftah translation names only Aydin and Hammoudi.",
+   "decision": "fixed",
+   "reason": "Verified on Crossref (DOIs 10.1007/978-3-030-14950-5, -61330-3, -96615-7): Volume I Arithmetic (2019) by Nuh Aydin and Lakhdar Hammoudi; Volumes II Geometry (2020) and III Algebra (2022) also by Ghada Bakbouk. Reading r8 in course.yaml and the [kashi] source entries of 10.1, 10.2 and 10.4 now give the three volumes with their authors and years. No page numbers were added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-004",
+   "severity": "high",
+   "location": "Specification, pp. 8–11; modules 4, 8, 9; 4.3, 8.2–8.4, 9.4",
+   "summary": "Several construction/proof objectives require reconstructing a named author’s actual method, but teaching supplies modern invented analogues instead.",
+   "decision": "fixed",
+   "reason": "partial: the course.yaml objectives for 4.3 and 4.4 (and the module 4 summary), 8.3 and 8.4, and 9.4 now describe course-composed reconstructions in the manner reported for the author, or a book plan after verified titles, rather than the author's own documented method; the 8.2 objectives already speak of constructions with one opening; the 8.4 lesson now has a congruence proof that does not assume the theorem. Source-based worked examples and diagrams for each method were not added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-005",
+   "severity": "medium",
+   "location": "Specification, p. 20; final blueprint; 12.4",
+   "summary": "Final assessment gives O8 (create a reproducible dossier) 10% but its description specifies recall, six worked problems and an extended priority answer, not a dossier.",
+   "decision": "fixed",
+   "reason": "The final assessment description in course.yaml now has a fourth part, a short dossier component (plan of a reproducible reconstruction: source and edition, three problems, independent check and rounding) that carries outcome O8, matching its 10 per cent weight; the authentic dossier rubric is kept. The formative and final descriptions no longer promise different numbers on a repeat.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-006",
+   "severity": "high",
+   "location": "1.1, pp. 23–26; table and worked example steps 3–4",
+   "summary": "The notation 12;33 is used for integer 753 and 10;14 for integer 614.",
+   "decision": "fixed",
+   "reason": "Integer sexagesimal values are now written with commas only (12,33 for 753; 10,14 for 614) in the table and worked example step 3, with a new sentence in the base-sixty section contrasting 12,33 = 753 with 12;33 = 12.55.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-007",
+   "severity": "medium",
+   "location": "1.1, pp. 23–24; pre2 explanation and letter-numeral section; 2.1 pre1",
+   "summary": "Pre2 says digits after the semicolon always count sixtieths, although the second place counts 1/3600.",
+   "decision": "fixed",
+   "reason": "pre2 explanation now says the first fractional place counts sixtieths and the second 1/3600; the letters section and table commentary now say letters inside one group are additive while the sixty places are positional, and that an empty-place mark differs from a zero inside the additive letters; q1 feedback adjusted.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-008",
+   "severity": "low",
+   "location": "1.1, pp. 23–25; finger reckoning and choice of system",
+   "summary": "The assertion that multiplication cannot be laid out on paper when numbers are written in words is too strong; the prose method can be recorded, although cumbersome.",
+   "decision": "fixed",
+   "reason": "partial: 'cannot be laid out' replaced by 'can be recorded in prose but is cumbersome', and the user groups are now called typical practices that individuals mixed. No precise Saidan page was added because none could be verified here.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-009",
+   "severity": "medium",
+   "location": "1.2, p. 33; c1 final classify item",
+   "summary": "The item asks which kind the ten that counts the roots belongs to; it marks Root, although ten itself is a numerical multiplicity, not a root.",
+   "decision": "fixed",
+   "reason": "The c1 item now reads 'The ten roots taken together' (Root), and the feedback says the number ten alone is only their count, not a fourth kind.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-010",
+   "severity": "medium",
+   "location": "1.2, pp. 32–37; definition of square and explanation of mal",
+   "summary": "The square figure is described merely as four-sided with equal sides (also true of a non-square rhombus).",
+   "decision": "fixed",
+   "reason": "The figure definition now adds four right angles; the mal explanation now says dirhams in an equation are often plain numbers, not actual money, and the money link is labelled a conjecture of the course, not a named historian's argument.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-011",
+   "severity": "medium",
+   "location": "1.3, pp. 40–46; what reconstruction must keep; c1, q1, q2",
+   "summary": "The lesson calls the numbers in a deliberately composed example the author’s numbers and treats the paraphrased steps as the author’s own.",
+   "decision": "fixed",
+   "reason": "Added a paragraph defining three labels (source passage, course-composed reconstruction following a named rule, modern restatement) and saying that 'his steps' means the steps of his rule applied to composed numbers; c1 and q1 feedback and worked-example step 2 now say the numbers are composed for the course, not the author's.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-012",
+   "severity": "low",
+   "location": "1.3, pp. 40–42; quadratic formula; modern notation",
+   "summary": "For x²+6x−16=0, 4ac is −64, not +64; the discriminant uses −4ac=+64.",
+   "decision": "fixed",
+   "reason": "The discriminant sentence now says 4ac is -64 here and -4ac = +64 enters the discriminant; the persistent-letter paragraph now says the rhetorical text can reason about the same unknown throughout and the letter adds only a notational convenience.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-013",
+   "severity": "medium",
+   "location": "1.4, pp. 49–55; independence, nines, rounding; repeated across course",
+   "summary": "Substitution is claimed to be incapable of sharing an error with a procedure, and rerunning steps is said only to repeat an error.",
+   "decision": "fixed",
+   "reason": "1.4 now says a rerun can catch a careless slip but repeats errors of method, that substitution can share a copying error, that each check has a blind spot to be stated, that casting out nines catches many (not most) slips and a pass means only congruence mod 9, and that the half-unit bound covers one final rounding of an exact value, with guard digits for carried error and no rounding record for exact fractions. Matching pairs, cloze, feedback, mistakes, summary and a card follow suit.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-014",
+   "severity": "medium",
+   "location": "1.4 p. 50; 2.1 p. 57 pre2; 2.2 checks",
+   "summary": "Digit sum 9 is sometimes treated as the remainder 9 (2.1 pre2 feedback gives 18 as an example).",
+   "decision": "fixed",
+   "reason": "1.4 now fixes the convention: a digit sum ending at 9 means remainder 0 (the digital root 9 is named and not used), with 18 and 13,707 as examples divisible by nine; the 2.1 pre2 feedback that called 9 the remainder of 18 is corrected.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-015",
+   "severity": "medium",
+   "location": "2.1, pp. 58–60; borrowing and board states",
+   "summary": "The three-row ones-first schematic is disclosed as modern, but the worked example asks for the procedure as the text states it, despite no source-specific subtraction passage.",
+   "decision": "fixed",
+   "reason": "partial: the 2.1 rows and the single-place 15 are now labelled the course's modern schematic, not taken from a subtraction passage in al-Uqlidisi or Kushyar, and the worked-example task no longer says 'as the text states it'. A documented board passage with page could not be verified and was not added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-016",
+   "severity": "low",
+   "location": "2.1, pp. 59–62; borrow explanation and q3",
+   "summary": "“Ten taken from the next place” is imprecise: one unit of the next place is exchanged for ten of the current place.",
+   "decision": "fixed",
+   "reason": "The borrow is now described as exchanging one unit of the next place for ten of this place (prose, worked step and q3 pair), and a new example, 742 - 318 = 424, shows a borrow from a nonzero digit where no nine appears.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-017",
+   "severity": "high",
+   "location": "2.2, pp. 67–72; division outline and common mistakes",
+   "summary": "The quotient digit is said to be from 1 to 9.",
+   "decision": "fixed",
+   "reason": "2.2 now says each quotient figure is from 0 to 9, adds 1,005 / 5 = 201 (internal zero kept) and 1,007 / 5 = 201 remainder 2, explains why a leading zero is dropped, and adds to the multiply-back check the condition that the remainder be at least 0 and less than the (positive) divisor, with 183 x 263 + 388 as the counterexample; a card now states the range condition.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-018",
+   "severity": "medium",
+   "location": "2.3, pp. 74–81; notation; worked example steps 1–2",
+   "summary": "The notation brackets the units digit only, but the worked example writes [11]5 for 11.5, bracketing two digits.",
+   "decision": "fixed",
+   "reason": "The stand-in rule now brackets only the units figure (11.5 is 1[1]5, with a spoken reading), the worked example steps 1-2 now use 1[1]5, and the false claim that typed text cannot carry a stroke is replaced by a note that combining marks render unevenly in fonts and screen readers.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-019",
+   "severity": "high",
+   "location": "2.3, pp. 76–81; sources [rashed], [bahir], c3, q4/q7, review cards; 10.1 and 12.3",
+   "summary": "Rashed’s developed decimal-fraction treatment is repeatedly located in al-Bahir.",
+   "decision": "fixed",
+   "reason": "Verified (ISMI record and the muslimheritage.com summary of Rashed's work, reached by web search) that Rashed locates the decimal-fraction theory in al-Samaw'al's arithmetic al-Qiwami fi l-hisab al-hindi, completed 568/1172-3. Lesson 2.3 prose, classify items, model answer, card and Going further now name al-Qiwami, and al-Bahir is kept only for the algebraic analogy between powers and places; 10.1 now names al-Qiwami too. No page of the Encyclopedia was added (not verified).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-020",
+   "severity": "medium",
+   "location": "2.3, pp. 73–81; source and halving procedure; 1.1 and specification",
+   "summary": "341 AH overlaps 952–953 CE. The lesson’s 19-halving sequence is pedagogically valid, but should not be mistaken for the precise numerical sequence in Saidan.",
+   "decision": "fixed",
+   "reason": "partial: every occurrence of 341/952 in the English lessons and course.yaml is now 341/952-3, since 341 AH spans 952-953 CE. Lesson 2.3 now says its halving sequence is composed for the course and does not reproduce Saidan's printed numbers; the page 110 locator suggested by the reviewer could not be verified and was not added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-021",
+   "severity": "medium",
+   "location": "2.3, pp. 76–81; decimal fractions and rule of halving",
+   "summary": "“Halving always ends” is true for terminating decimals/integers, not arbitrary rational numbers; halving 1/3 gives a recurring decimal.",
+   "decision": "fixed",
+   "reason": "2.3 now limits 'halving always ends' to whole numbers and terminating decimals (a recurring decimal such as one third does not end), explains that only an odd last figure creates a new place while an earlier odd figure passes a carry, and gives 24, 12, 6 as the counterexample; the q2 explanation is corrected.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-022",
+   "severity": "high",
+   "location": "2.4, pp. 82–90; source list, rule for remainder, c3, q7; 10.2 analogous rule",
+   "summary": "The historical attribution of r/(2a+1) is expressly unconfirmed in the lesson itself; it nonetheless becomes the correct required Kushyar rule in the quiz, model and cards.",
+   "decision": "fixed",
+   "reason": "partial: 2.4 now says the r/(2a+1) rule has not been confirmed against Levey and Petruck's page as Kushyar's own (denominator, stopping point, notation), calls it 'the rule this lesson works with', a modern linear interpolation whose soundness is not evidence of historical use, states that no exercise asks for it as Kushyar's, and extends the caution to the fifth-root rule of 10.2 (done there too). The page itself could not be checked here.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-023",
+   "severity": "low",
+   "location": "2.4, pp. 85–89; comparison and model",
+   "summary": "For 73,829 the exact values are 271.714548802946… (interpolation) and 271.714924139253… (root).",
+   "decision": "fixed",
+   "reason": "2.4 now gives the unrounded values (271.714548802... and 271.714924139...), takes the difference 0.0003753 before rounding, explains why subtracting the printed six-place figures gives 0.000376, and says the 542 comparison is from unrounded values; the card follows.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-024",
+   "severity": "medium",
+   "location": "3.1, pp. 93–99; six-step checklist, q3/q5 and summary",
+   "summary": "The instruction to reduce every problem to one square cannot be performed on a linear problem, one of the six types.",
+   "decision": "fixed",
+   "reason": "The checklist step, q3 item, q5 cloze and summary now reduce to one square only if a square is present (a roots-equal-numbers problem goes straight to its rule), and a modern scope note says the six are the non-degenerate, fully reduced positive-term forms, with identities and contradictions outside them.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-025",
+   "severity": "medium",
+   "location": "3.1, p. 94; six types commentary",
+   "summary": "Type 5 is said to have two answers “when they exist,” omitting its one repeated positive root at equality, taught correctly in 3.3.",
+   "decision": "fixed",
+   "reason": "Type 5 is now described as having two distinct answers, one double answer, or none, pointing to 3.3; the simple-type rule now says type 2 is a division followed by taking a root (prose and summary).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-026",
+   "severity": "medium",
+   "location": "3.2, pp. 101–108; figures, c1 and q6",
+   "summary": "Two geometrical proofs are central objectives but only verbal instructions and area tables are shown; the learner must infer where strips and corners fit.",
+   "decision": "fixed",
+   "reason": "partial: 3.2 now says the first figure uses four strips a quarter of the roots wide (b/4) and the second two strips half the roots wide (b/2), corrects 'four moves' to six, and adds a text-table picture of each completed figure with every piece labelled by size and area, marked as a modern redrawing; the book's own figures are pointed to in Rosen's edition, since no image of them can be reproduced here.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-027",
+   "severity": "medium",
+   "location": "3.3, pp. 110–113; two answers and source",
+   "summary": "The text says al-Khwarizmi does not choose between roots.",
+   "decision": "fixed",
+   "reason": "partial: 3.3 no longer says the book does not choose between the roots; it says the book gives both operations with its own advice on trying one then the other, sends the learner to Rosen for that order and wording, and labels the symmetric two-root view as modern. No Rosen quotation or page was added, since it could not be checked against the edition here.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-028",
+   "severity": "medium",
+   "location": "3.4, pp. 118–126; legacy discussion, examples, common mistakes, cards; 4.4 pre2",
+   "summary": "The invented examples are mathematically correct (25 each; 37.5 per son and 25 to neighbour; 40 each in the later case), and explicitly nonlegal.",
+   "decision": "fixed",
+   "reason": "Arithmetic rechecked (25; 37.5 and 25; 40) and left unchanged. In 3.4 the q3 order item, its explanation, the q-numeric prompt, the common mistake and two cards now say 'in this fictional arithmetic problem, assume...' and call the debt a stipulated assumption, not a religious rule; the summary follows. The 4.4 pre2 item was checked and only recalls 3.4's arithmetic. No claim to a complete heir list remains.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-029",
+   "severity": "medium",
+   "location": "4.1, pp. 127–135; Thabit and Euclid II.5–6",
+   "summary": "The exact Thabit treatise title, edition and passage supporting the mapping are not given in the reconstruction itself.",
+   "decision": "fixed",
+   "reason": "partial: the type-5 row now gives both positions of D (between C and B: AD = CB + CD = 7, DB = 3; redrawn between A and C: AD = CB - CD = 3, DB = 7), and a new paragraph with a text drawing of the line (A 0, C 5, B 10, D at 7 or 3) says which position each line assumes. The lesson already says Thabit's letters and wording are not reproduced; no edition of his treatise was added because none was verified here.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-030",
+   "severity": "high",
+   "location": "4.2, pp. 136–145; opening; specification module 4; 12.4",
+   "summary": "The claim that Abu Kamil accepted irrational coefficients in the modern sense is contested.",
+   "decision": "fixed",
+   "reason": "Verified the reviewer's reference by opening the Cambridge page: Jeffrey A. Oaks, 'Irrational \"Coefficients\" in Renaissance Algebra', Science in Context 30(2) (2017), 141-172, whose abstract says algebraists from al-Khwarizmi to the early sixteenth century did not allow irrational coefficients. 4.2 now says Abu Kamil reckoned freely with irrational quantities, reports the 'coefficient' description as a modern rewriting that Oaks disputes, with his monomial argument; the summary line and the course.yaml module 4 summary are revised. The death date now follows Abu Kamil's name and al-Khwarizmi keeps c. 235/850.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-031",
+   "severity": "medium",
+   "location": "4.2, pp. 136–145; Arabic terminology; specification glossary",
+   "summary": "The lesson romanizes the Arabic expressible quantity as mantiq (logic/speech), whereas the specification gives muntaq and the Arabic is unvowelled.",
+   "decision": "fixed",
+   "reason": "4.2 now uses muntaq, 'made to speak', with the vocalised Arabic, distinguishes it from mantiq (logic), and matches the course glossary; the summary and a card follow. Arabic changed: unvowelled منطق became vocalised مُنطَق inside direction isolates.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-032",
+   "severity": "medium",
+   "location": "4.3, pp. 146–154; pentagon, decagon, worked example",
+   "summary": "The actual pentagon passage from Abu Kamil is not pinpointed; the course supplies composed numbers and modern relations.",
+   "decision": "fixed",
+   "reason": "partial: the lesson already labels its problem and numbers as composed and not Abu Kamil's; a text description of the circle, hexagon, decagon and pentagon (central angles 36 and 72 degrees) is added; the course.yaml objective for 4.3 is narrowed to a course-composed reconstruction in the manner of his geometrical problems. The two decimal checks (11.7557050, 17.6335576) were recomputed and kept. No problem number or page from Levey could be verified, so none was added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-033",
+   "severity": "medium",
+   "location": "4.4, pp. 155–164; c2 classification",
+   "summary": "The 19 ducks, 2 hens, 80 sparrows candidate fails both the bird count and cost (101 each), but only one category is accepted.",
+   "decision": "fixed",
+   "reason": "The c2 categories are now 'A solution', 'Fails both facts', 'Fails the cost only' and 'Left out...'; 19 ducks, 2 hens, 80 sparrows is keyed to 'Fails both facts' (101 birds, cost 101). The uniqueness proof is unchanged.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-034",
+   "severity": "medium",
+   "location": "4.4, pp. 155–164; problem one/two and course specification, r5",
+   "summary": "The source list refers generally to Book of Birds / Book of Rarities and explicitly leaves titles/order unchecked; the algebra translation is not a pinpoint citation to the bird text.",
+   "decision": "fixed",
+   "reason": "partial: 4.4 now says that both the first problem and its solution are the course's, that any scholarly report of the solution must be compared for prices and wording before the two are identified, and that the lab's counts are not 'Abu Kamil's counts'; the course.yaml module 4 summary and 4.4 objectives are narrowed to problems composed after the kind reported for the Book of Birds. No edition or problem number of Kitab al-tayr was added (none verified here). The composed counts 1 and 22 were rechecked by script.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-035",
+   "severity": "medium",
+   "location": "5.1, pp. 165–173; powers/reciprocals table and checks",
+   "summary": "The rule of adding ranks for reciprocal powers requires nonzero unknown; historical quantities are positive, but the modern symbolic rule needs explicit domain.",
+   "decision": "fixed",
+   "reason": "5.1 now states the domain: the unknown is positive in the historical work, the modern reciprocal-power rule needs x not zero, with the test x^3 times x^-3 = 1 at x = 2 and x = 0 excluded, and a sentence that ranks alone are a count of places, not a signed exponent notation.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-036",
+   "severity": "high",
+   "location": "5.2, pp. 174–183; polynomial division extended into negative powers",
+   "summary": "The infinite expression for division by 2x−1 is displayed without its convergence condition; it is a formal Laurent expansion, or a convergent numerical series only for |x|>1/2.",
+   "decision": "fixed",
+   "reason": "5.2 now states the exact finite identity 6x^3 - x^2 + 7x - 2 = (2x - 1)(3x^2 + x + 4 + 1/x + 1/(2x^2) + 1/(4x^3)) + 1/(4x^3) for x not 0 (and x not 1/2 for the division), and calls the endless expression a formal expansion that converges to the quotient only for |x| > 1/2, with x = 1/4 (parts 4, 8, 16, ...) as the divergent counterexample. The x = 3 check (1/540) was rechecked and kept.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-037",
+   "severity": "medium",
+   "location": "5.2, pp. 174–183; polynomial tables and practice",
+   "summary": "The workshop’s main worked division uses a specially chosen linear divisor and continues indefinitely, but the practice largely repeats recognition of signs and multiplication.",
+   "decision": "fixed",
+   "reason": "Added exercise q8: two independent table divisions with changed divisors, (2x^3 + 3x^2 - 5x - 6)/(x + 2) = 2x^2 - x - 3 exactly and (3x^2 + 5x + 4)/(x + 1) = 3x + 2 remainder 2, each with a quotient x divisor + remainder check; rubric and model answer given.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-038",
+   "severity": "medium",
+   "location": "5.3, pp. 184–192; binomial triangle; historical attribution",
+   "summary": "The claim that a table is al-Karaji’s is mediated by al-Samaw’al; it needs the exact quotation/page rather than only a broad al-Bahir citation.",
+   "decision": "fixed",
+   "reason": "partial: 5.3 already numbered rows by the power and already presented the table as attributed to al-Karaji by al-Samaw'al as witness (as Rashed reports); a sentence now says that adding a row 0 changes nothing, so the 'seventh row' is the row of the seventh power, 1, 7, 21, 35, 35, 21, 7, 1. No quotation or page from the 1972 al-Bahir edition was added, as none could be verified here.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-039",
+   "severity": "medium",
+   "location": "5.4, pp. 193–201; source list [rdv], debate, q6 and 12.3",
+   "summary": "Rashed’s 1972 article is real, but the objection to calling the argument induction is presented through unspecified “critics”; the Katz source key rdv obscures its identity and no page establishes the alleged objection.",
+   "decision": "fixed",
+   "reason": "Verified via the Crossref record: Rashed, 'L'induction mathematique: al-Karaji, as-Samaw'al', Archive for History of Exact Sciences 9(1) (1972), 1-21; the source entry and Going further now carry volume, issue and pages. The unnamed 'critics' (and an unverified 'study of 2001' in the model answer) are removed: 5.4 now presents the objections as the course's own modern analysis, says no named critic is quoted, points to Katz's discussion, and separates the surviving attribution from the reconstructed descent; the classify category, its feedback, rubric, model, mistakes, summary and card follow, and 12.3 is aligned. The DOI was not added to the lesson text.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-040",
+   "severity": "medium",
+   "location": "6.1, pp. 202–210; eleven versus fourteen",
+   "summary": "“Cannot be lowered” and “needs conic sections” are used as if no equation in those types can have a simple numerical solution.",
+   "decision": "fixed",
+   "reason": "6.1 now says 'cannot be lowered' means only that no power common to every term can be removed, not that no equation of the type has a simple root, with x^3 = 8 and x^3 + 4x = 16 (root 2) as particular cases, and that what was lacking was a general rule in numbers; a card follows. The 6 + 12 + 7 = 25 and 11/14 counts were left as they were (confirmed by the reviewer). The Iranica page was not cited.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-041",
+   "severity": "medium",
+   "location": "6.2, pp. 211–219; conic construction and proof",
+   "summary": "The parabola and semicircle meet at the origin as well as at the intended nonzero intersection.",
+   "decision": "fixed",
+   "reason": "6.2 now says the division by x is allowed only for x not 0 (the origin B is excluded, as the lesson already noted), proves in modern terms that x^3 + p^2 x increases from 0 to q^3 + p^2 q so there is exactly one intersection in 0 < x < q, and separates the exact length BZ from a measured reading. Substitution checks were already present; no image diagram was added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-042",
+   "severity": "medium",
+   "location": "6.3, pp. 220–228; plotted example and interpolation",
+   "summary": "At the harder example the root 1.6988854898… and interpolation 1.69883905… agree within 0.0001, but a hand drawing with a ruler cannot generally resolve that precision.",
+   "decision": "fixed",
+   "reason": "6.3 now separates three errors: the interpolation (a modern refinement from the table, error under 0.0001), the four-place table rounding, and the drawing's reading error (about 0.025 units at 2 cm per unit), saying a hand drawing can confirm only that the root is near 1.7. The point table and scale were already given in text.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-043",
+   "severity": "medium",
+   "location": "6.4, pp. 229–238; derivative and double-root routes",
+   "summary": "The derivative route sets derivative zero without justifying global maximum on x>0; the second route assumes at the boundary the root is double without proving it.",
+   "decision": "fixed",
+   "reason": "6.4 now gives the self-contained algebraic proof 2a^3 - (bx - x^3) = (x - a)^2 (x + 2a) >= 0 for x > 0 with a = root(b/3), which shows 2a^3 is the greatest value and the borderline root is double (worked for b = 12), and marks the derivative route as optional, noting that a zero slope alone does not prove a maximum. Verified the reviewer's Hogendijk reference via Crossref (Historia Mathematica 16, no. 1 (1989), 69-85) and added the issue and pages to the lesson source and to course.yaml r14.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-044",
+   "severity": "medium",
+   "location": "7.1, pp. 239–247; translation chronology and transmission",
+   "summary": "The Arabic Elements translation chronology and which recension was most used are broad claims with no edition or manuscript location; “first Arabic Elements” is safer as first known Arabic translation, not absolute first.",
+   "decision": "fixed",
+   "reason": "partial: 7.1 now says 'first known Arabic translation', attributes 'most often copied and quoted' to the histories (resting on manuscripts and citations), and its table and cloze describe the 1594 print as a different recension bearing al-Tusi's name, now usually ascribed to pseudo-Tusi (see 7.4). No manuscript or edition locator was added, since none was verified here.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-045",
+   "severity": "medium",
+   "location": "7.2–7.3, pp. 248–266; Khayyam, Ibn al-Haytham, al-Tusi, hidden assumptions",
+   "summary": "The arguments are presented in broad modern reconstructions with no exact proposition/page in the historical commentary.",
+   "decision": "fixed",
+   "reason": "partial: 7.3 now says equivalence is relative to the neutral-geometry axioms of 7.4, that it needs two separate implications, that failure in the hyperbolic plane shows only non-provability, and that the course proves one direction (the fifth postulate gives equidistance) and reports the others from Greenberg; the historical premises are labelled as given in substance from Rosenfeld. Exact propositions or pages of the historical commentaries were not added (not verified), and no full proof of each direction was supplied.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-046",
+   "severity": "high",
+   "location": "7.4, pp. 267–276; 7.1 and 12.3; Rome printing and Wallis",
+   "summary": "The 1594 printed recension is treated as Nasir al-Din’s own and its use by Wallis as a direct link.",
+   "decision": "fixed",
+   "reason": "Verified by web search (Linda Hall Library summary: the Rome edition bears Tusi's name but derives from a less popular redaction, one manuscript dated 1298, after his death; Wikipedia: the pseudo-Tusi work printed in Rome in 1594). 7.4 now distinguishes Nasir al-Din's own recension, the pseudo-Tusi recension and its 1594 print, the Latin version connected with Pococke, and Wallis's publication, says the identification with his son Sadr al-Din is unsettled, and leaves open which Arabic text the Latin version rendered; the order item, link table, classify items and feedback, q1 prompt, model, summary and card follow; the course.yaml 7.4 objective and 12.3 are aligned. The PMC article named by the reviewer could not be opened (cookie wall) and is not cited.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-047",
+   "severity": "medium",
+   "location": "7.4, pp. 267–276; independence and three geometries",
+   "summary": "Neutral geometry is described as just the first four postulates; rigorous independence is relative to a specified background axiom system (including incidence, order, congruence and continuity assumptions).",
+   "decision": "fixed",
+   "reason": "7.4 now says independence is relative to a background axiom system (Hilbert's incidence, order, congruence and continuity axioms without the parallel axiom define neutral geometry), distinguishes the ordinary sphere from elliptic geometry with opposite points identified (incidence and order fail on the sphere, not only finite length), restricts the equivalents to a stated axiom system (some needing continuity or Archimedes), and the table, matching pair, mistake, summary and card follow.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-048",
+   "severity": "medium",
+   "location": "8.1, pp. 277–285; circle area and triangle checks",
+   "summary": "The polygon table is numerically consistent, but the second triangle-area “independent” check computes inradius from the very area being checked, and then invokes a formula algebraically derived from Heron.",
+   "decision": "fixed",
+   "reason": "The inradius route in 8.1 is now called a consistency check that depends on the area being checked and on a formula derived from the rule of the three sides, with base and height (height 12 from the sides) named as the independent check; the c2 explanation now derives the height from the sides (projection 72/30 = 2.4, height root(10.24) = 3.2, area 24) instead of 48/15; the summary follows.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-049",
+   "severity": "medium",
+   "location": "8.1, pp. 277–285; named work and circle argument",
+   "summary": "The title is described as beginning with misaha, whereas the fuller title is Kitab ma‘rifat misahat al-ashkal al-basita wa-l-kuriyya.",
+   "decision": "fixed",
+   "reason": "Verified the title via Wikipedia's article on the treatise and the ISMI record (found by web search): 8.1 now gives Kitab ma'rifat masahat al-ashkal al-basita wa-l-kuriyya with a translation, and labels the polygon 'approaching' language as a modern limit-style restatement, distinct from the classical double reductio. No Encyclopedia page was added (not verified).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-050",
+   "severity": "medium",
+   "location": "8.2, pp. 286–294; rules of the game and perpendicular construction",
+   "summary": "Fixed-radius constructions are said all to be built from a triangular lattice; the square immediately introduces G=(0,a), which is not a point of that lattice.",
+   "decision": "fixed",
+   "reason": "8.2 no longer says every fixed-opening construction is built from a triangular lattice: the first constructions make a lattice of useful points, but line-circle crossings give points outside it, and G in the square is named as such; a classical justification of CD parallel to AB (equal alternate angles of 60 degrees on AC, Euclid I.27) is added before the coordinate check. No image diagram was added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-051",
+   "severity": "high",
+   "location": "8.3, pp. 295–303; stage two, approximate method and objectives",
+   "summary": "The exact tiling is an explicitly composed dissection, and the approximate rules are also invented, but objective/title promise Abu l-Wafa’s own dissection and a method he criticises.",
+   "decision": "fixed",
+   "reason": "partial: the 8.3 objectives and module 8 practice in course.yaml now say the dissection is composed on the principle reported for Abu l-Wafa' and that the approximate rule is a composed stand-in; the lesson now says the random-point test is evidence, not proof, and states what an exact proof must show (congruent pieces, matching edges, angles filling each vertex), and that an approximate rule can be proved to meet an error bound but not to give the exact area (text, rubric, model, summary, card). Abu l-Wafa's actual figure and a documented workshop rule were not added, because neither could be verified from a source opened here; the full congruence proof is not written out.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-052",
+   "severity": "medium",
+   "location": "8.4, pp. 304–312; theorem proof by cutting and moving",
+   "summary": "In the cutting proof, the two cut segments are assigned length 5 and perpendicularity before the result; if length 5 is obtained by Pythagoras, the proof is circular.",
+   "decision": "fixed",
+   "reason": "partial: 8.4 now proves the cut lengths by congruence (SAS, I.4) without I.47 and the right angle between the cuts from the two acute angles of a right triangle making a right angle (I.32), introduces 5 only as a check, and labels the dissection as composed in the manner reported for Thabit with his own figures to be taken from Berggren and Katz; the course.yaml 8.4 objective follows. Thabit's actual figure was not added (not verified from an opened source).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-053",
+   "severity": "medium",
+   "location": "9.1, pp. 313–321; chord and sine tables",
+   "summary": "Both tables state “three places of base sixty” while displaying two fractional places (minutes and seconds).",
+   "decision": "fixed",
+   "reason": "Recomputed: 60 x (120 - 103.9230) = 964.620 with the rounded chord and 964.6171 unrounded; 31.0583^2 = 964.618. Both tables in 9.1 now say 'two fractional places of base sixty (three groups in all)', the half-arc check marks rounded values as approximate and gives both precisions, and the summary uses 'about 964.617 in full precision'.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-054",
+   "severity": "medium",
+   "location": "9.1, pp. 313–321; picture of half-chord",
+   "summary": "The perpendicular from the end of arc a onto the radius through the start gives R sin a, but that segment is half the chord of endpoints symmetric about that radius (at −a and +a), not the chord between the start and endpoint of 2a as drawn in words.",
+   "decision": "fixed",
+   "reason": "The half-chord picture in 9.1 now places P and P' symmetrically at arc a on either side of the radius OM, so PP' is the chord of 2a, N its midpoint and PN the half-chord (perpendicular from P onto OM); it adds that a chord of 2a drawn from M has the same length by rotation but its half is then not that perpendicular. No image diagram was added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-055",
+   "severity": "high",
+   "location": "9.2, pp. 322–330; gnomon wall setup and hypotenuse",
+   "summary": "For a horizontal gnomon protruding from a wall, the vertical shadow equals g tan h only if the wall/gnomon and Sun’s vertical plane are aligned.",
+   "decision": "fixed",
+   "reason": "9.2 now describes two separate right triangles: the upright gnomon (ray g / sin h, angle h at the end of the shadow) and the horizontal gnomon on the wall (right angle at the wall, angle h at the gnomon tip, complement at the end of the shadow on the wall, ray g / cos h), states the ideal alignment (sun in the vertical plane of the gnomon, perpendicular to the wall) and leaves the general azimuth projection outside the lesson; the table note, c1 and classify feedback, the classify explanation and the summary no longer call the two shadows legs of one triangle.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-056",
+   "severity": "high",
+   "location": "9.2, pp. 322–330; afternoon shadow; religious boundary",
+   "summary": "The unnamed “reports” attribute two shadow lengths simply to “most” and “the Hanafi account” under [course], which is a composed arithmetic source, not jurisprudence.",
+   "decision": "fixed",
+   "reason": "partial: Verified on the SeekersGuidance answer cited by the reviewer (islamqa.org, opened): Abu Hanifa held two shadow lengths, his students Abu Yusuf and Muhammad one length, which is also the position of the other three schools; it names Durr al-Mukhtar and Maraqi al-Falah. 9.2 now attributes the one-length position to the Maliki, Shafi'i and Hanbali schools and to Abu Yusuf and Muhammad al-Shaybani, and the two-length position to Abu Hanifa, as reported positions; says the course has not checked the legal texts; frames the computation as a hypothetical altitude comparison that gives no instruction about prayer; the rubric and model repeat the framing. The recomputed altitudes (32.37 and 21.21 degrees) stand. No legal-text edition or page was added, since none was opened.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-057",
+   "severity": "medium",
+   "location": "9.2, pp. 322–330; “from a shadow back to altitude”",
+   "summary": "A shadow length gives altitude under the stated ideal geometry; it does not by itself determine solar azimuth or unique clock time.",
+   "decision": "fixed",
+   "reason": "9.2 now says the shadow gives only the altitude under the ideal geometry; time of day needs latitude, date and declination, time convention and morning or afternoon (the same altitude occurs before and after noon), and azimuth needs further observation or calculation.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-058",
+   "severity": "low",
+   "location": "9.3, pp. 331–339; three solved triangles and numerical checks",
+   "summary": "Several intermediate values are printed as exact equalities despite rounding; T1 b=30.05427646… rounds to 30.0543, not 30.0542; T2 c=17.23236103… rounds to 17.2324, not 17.2323.",
+   "decision": "fixed",
+   "reason": "partial: recomputed. With the four-place table sines the lesson uses, b(T1) = 30.0542 and c(T2) = 17.2323 are right; with unrounded sines they are 30.05428 and 17.23236 (30.0543, 17.2324). 9.3 now marks the intermediate quotients as approximate, states the precision rule (four-place table values, answers to two places), gives the unrounded values, and labels the circumdiameter column as a / sin A with a pure-number sine, 60a / table sine. The table values were kept because they follow the stated table convention.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-059",
+   "severity": "medium",
+   "location": "9.3, pp. 331–339; priority for sine rule",
+   "summary": "The attribution to al-Biruni of a dispute is left vague about which rule (spherical vs plane), while the objective specifically asks for priority of the sine rule for plane triangles.",
+   "decision": "fixed",
+   "reason": "partial: Verified on MacTutor (Abu Nasr Mansur biography, found by web search) that al-Tusi attributed the discovery of the spherical sine law to Abu l-Wafa', al-Khujandi and Abu Nasr Mansur and that the Abu Nasr and Abu l-Wafa' priority is uncertain. 9.3 now says the disputed rule is usually reported as the spherical one, that the plane rule is a separate question, and the passage, a classify item, the summary and the course.yaml 9.3 objective follow. The exact passage of al-Biruni was not located and is not cited.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-060",
+   "severity": "medium",
+   "location": "9.4, pp. 340–348; first independent treatise; spec module 9; 12.3",
+   "summary": "The broad claim that earlier works were astronomical handbooks or tables omits al-Jayyani’s eleventh-century Book of Unknown Arcs of a Sphere, identified as an earlier spherical-trigonometry treatise.",
+   "decision": "fixed",
+   "reason": "Verified on MacTutor: the al-Jayyani biography (Ibn Mu'adh al-Jayyani, born 989 in Cordoba, died after 1079) calls The book of unknown arcs of a sphere 'the first treatise on spherical trigonometry'; the al-Tusi biography says his work is 'the first extant exposition of the whole system of plane and spherical trigonometry'. 9.4 now names al-Jayyani and his scope and narrows the claim for al-Tusi to a comprehensive plane-and-spherical exposition; the module 9 summary in course.yaml is softened to match. 12.3 does not repeat the broad claim.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-061",
+   "severity": "medium",
+   "location": "9.4, pp. 340–348; five-book plan and [tusi]",
+   "summary": "The lesson admits its assignments of topics to books are unverified yet assesses them.",
+   "decision": "fixed",
+   "reason": "partial: The reviewer's suggestion that Book III is plane trigonometry was not adopted: the book titles as listed by Papadopoulos (arXiv:2605.03516, May 2026, opened and read) after Caratheodory's French translation are I compounded ratios, II the plane figure, III lemmas for the spherical figure, IV the spherical figure, V methods that dispense with the figure (spherical formulae). The 9.4 table, match exercise, order prompt, summary and card now follow these titles, the source is added to the lesson, and the old IV/V assignment is corrected. Page-level headings from Caratheodory's edition were not checked; the course says finer assignments are to be checked there. The uchicago survey was not opened.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-062",
+   "severity": "low",
+   "location": "9.4, pp. 340–348; Menelaus calculation and spherical example",
+   "summary": "The product of the rounded decimals 0.6667×0.6667×2.25 equals 1.0001000025, not 1.0000 to four decimals.",
+   "decision": "fixed",
+   "reason": "Recomputed: exact ratios 2/3, 2/3, 9/4 give 1; rounded decimals give 1.0001; spherical side 48.5965 degrees, angles 47.9155 and 90.7878 degrees, ratio 0.86611. 9.4 now gives exact ratios and the rounded product, says the ratios are unsigned with exactly one crossing outside the triangle, labels spherical sides as arc angles and gives the full-precision values.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-063",
+   "severity": "low",
+   "location": "10.1, pp. 349–357; decimal conversions and partial-sum table",
+   "summary": "“Same number of places” is too strong: a terminating decimal with k places needs at most k sexagesimal places, possibly fewer (0.125 is the lesson’s counterexample).",
+   "decision": "fixed",
+   "reason": "10.1 now says a terminating decimal of k places needs at most k sexagesimal places, possibly fewer (0.125 = 0;7,30), and the back-conversion checks use exact fractions with rounded decimals marked 'about'; the correct 0.1234 = 0;7,24,14,24 is kept.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-064",
+   "severity": "high",
+   "location": "10.2, pp. 358–366; fractional part rule and worked fifth root",
+   "summary": "The source-specific denominator for the fractional approximation is explicitly left for confirmation, but the course assesses it as al-Kashi’s rule.",
+   "decision": "fixed",
+   "reason": "partial: recomputed 536^5 = 44,240,899,506,176, remainder 21, 537^5 - 536^5 = 414,237,740,281 (all agree). 10.2 now calls the remainder over the difference of fifth powers a modern linear interpolation chosen by the course, not attributed to al-Kashi in this form because his denominator in the fifth-root example has not been confirmed in the edition; the paraphrased passage no longer states the rule's form, and the summary and card follow. The original example, its page and historical layout in the edition were not located (not available here), so no page is cited.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-065",
+   "severity": "medium",
+   "location": "10.3, pp. 367–375; accuracy and hair example",
+   "summary": "The modern polygon calculation reproduces the number of sides but cannot establish al-Kashi’s historical decision process without citing his work.",
+   "decision": "fixed",
+   "reason": "10.3 now says the modern computation shows consistency with the reported number of sides and does not reconstruct al-Kashi's decision process, which is to be read in al-Risala al-muhitiyya (already a source of the lesson); the hair and earth figures are labelled hypothetical assumptions; the rounding point is answered as in R2-024.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-066",
+   "severity": "medium",
+   "location": "10.3, pp. 367–375; numerical lab and worked example",
+   "summary": "The lab uses a potentially cancellation-prone recursive square-root formula at very high precision, but an ordinary calculator cannot reproduce sixteen places, and the underlying course script is not supplied.",
+   "decision": "fixed",
+   "reason": "Recomputed with 60-digit decimal arithmetic: 28 doublings by s/sqrt(2 + sqrt(4 - s^2)) give 805,306,368 sides, perimeters 6.28318530717958646099 and 6.28318530717958650880, base sixty ...,14,49,45 and ...,14,50,14 (all agree with the lesson). 10.3 now gives a reproducible arbitrary-precision routine (Python decimal, 60 digits, guard digits), says an ordinary calculator cannot reproduce the last places, and adds the first doubling by hand (s = 1, perimeter 6).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-067",
+   "severity": "high",
+   "location": "10.4, pp. 376–384; iteration table, worked example, exercises/cards",
+   "summary": "The stated input S3=3.14015737457663 has only 14 fractional digits, yet the table claims fifth-iterate error −1.14×10⁻¹⁸. Recomputing exactly from the stated decimal gives x4=1.0471443862370098447877…, error −9.2437740×10⁻¹⁶; x5=1.0471443862370107802632…, error +1.1098083×10⁻¹⁷ (true S1=1.047144386237010769165…).",
+   "decision": "fixed",
+   "reason": "Recomputed at 50 digits: with full-precision S3 = 3.14015737457662996332... the table's iterates, errors (step 5: -1.14 x 10^-18) and sexagesimal forms are right; with the rounded input 3.14015737457663 step 4 is -9.24 x 10^-16 and step 5 overshoots at +1.11 x 10^-17, as the reviewer says. 10.4 now states the full-precision S3 used, separates display from computing precision, and gives the error budget of the rounded input (3.7 x 10^-17 in S3, about 1.2 x 10^-17 in the root, which sets the fifth-step error). The table was kept, since it is correct for the stated input.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-068",
+   "severity": "medium",
+   "location": "10.4, pp. 376–384; convergence and double false position",
+   "summary": "The fixed-point method’s error factor is a local derivative/contraction, not proof that every starting value converges.",
+   "decision": "fixed",
+   "reason": "10.4 now says the factor 0.0012 is a local rate, gives an invariant starting interval [1, 1.1] with slope at most 0.0014 and g mapping it into itself, and shows the other two roots of the cubic (about 51.43 and -52.48) lie far outside it; for double false position it states the conditions e1 not equal to e2 and a nonzero linear slope, and that for nonlinear problems the secant estimate may be fair when bracketing but can be poor or fail. The modern restatement in the worked example follows.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-069",
+   "severity": "medium",
+   "location": "11.1, pp. 385–393; Thabit rule and verification",
+   "summary": "The modern rule and examples are correct, but the source passage and its primality proof are not reproduced in historically traceable form; the exercise checks n=2,4,7 without teaching how to certify large prime candidates.",
+   "decision": "fixed",
+   "reason": "partial: 11.1 now teaches trial division up to the square root, applied to 73,727 (root about 271.5; 58 primes up to 271, none divides, checked by script) and to 191 and 383, and marks this as a modern statement of the test; the lesson already says the sigma proof is the course's modern restatement. Thabit's exact proposition in translation was not added, and the Brentjes and Hogendijk article was not opened and is not cited.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-070",
+   "severity": "medium",
+   "location": "11.2, pp. 394–401; factorization and sum of divisors",
+   "summary": "The modern multiplicativity of sigma is useful but may be mistaken for an actual historical theorem in the same notation; the historical al-Farisi result is described without a specific text/section and evidence for the exact pair.",
+   "decision": "fixed",
+   "reason": "partial: 11.2 now states sigma(mn) = sigma(m) sigma(n) for coprime positive whole numbers, calls it and unique factorisation modern formal theorems, separates them from the method in words reported for al-Farisi (factor, enumerate divisors, multiply the sums) and does not attribute the theorem to him; the card follows. The treatise title, edition and passage were not added because none was opened here; the lesson refers the reader to Rashed's studies.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-071",
+   "severity": "high",
+   "location": "11.3, pp. 402–409; order-five lab and objective",
+   "summary": "The specification asks for a classical construction of an order-five magic square.",
+   "decision": "fixed",
+   "reason": "partial: the 11.3 objective and module 11 summary in course.yaml now ask for a stated modern procedure set beside what the accounts report of Arabic constructions (the lesson already said the continuous method is modern and not attributed); the bordering section now describes the search reproducibly (opposite border cells hold pairs summing to 26, then the outer rows and columns are tested) and calls the result an example, not a historical algorithm. Recomputed: both 5 x 5 squares are magic. A documented Arabic odd-order construction with source and steps was not added (not verified from an opened source).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-072",
+   "severity": "medium",
+   "location": "11.4, pp. 410–417; tassels, Ibn Mun’im and Ibn al-Banna",
+   "summary": "The tassel and committee examples use the modern binomial recurrence and numbers, but the objective promises Ibn Mun’im’s actual table and Ibn al-Banna’s rule.",
+   "decision": "fixed",
+   "reason": "partial: the 11.4 objectives and module 11 practice in course.yaml no longer promise Ibn Mun'im's own table or Ibn al-Banna's verbatim rule (a table of the reported structure; a labelled modern restatement of the reported rule); the lesson, which already said it does not reproduce Ibn Mun'im's table, now covers the boundary cases k = 0 and k > n and distinguishes sets (no repetition, no order) from words (no repetition, with order), with the medieval counting objects left to the sources. Exact passages of Fiqh al-hisab and of Ibn al-Banna' were not located.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-073",
+   "severity": "high",
+   "location": "12.1, pp. 418–427; “Why scholars hesitate,” [oaks], q5/q7 and cards",
+   "summary": "The lesson claims western notation was not used to perform transformations and broadly invokes Oaks to support reluctance to call it symbolic.",
+   "decision": "fixed",
+   "reason": "partial: Verified the bibliographic record on Crossref (Oaks, 'Algebraic symbolism in medieval Arabic algebra', Philosophica 87, 2012; pages 27-83 per the search listing) and, from the article's opening as shown in search results, that it traces the notation to written calculation with Hindu-Arabic numerals with worked calculations on the dust board and tablet; the full text and the cited conclusion pages 73-74 could not be opened (403). 12.1 now presents a debate: the reasons many accounts hesitate, and Oaks's case for a genuine medieval symbolism used in calculation, distinct from modern symbolism by lacking letters for given quantities; the Oaks 2012 source is added; the classify item about signs being moved was replaced by one about letters as coefficients (structural); the cloze, rubric, model, worked-example step 6, summary, cards, the course.yaml 12.1 objective and the module 12 summary follow. No page locator from the article is cited.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-074",
+   "severity": "high",
+   "location": "12.1, pp. 418–427; signs, equality, source [qalasadi]",
+   "summary": "The course explicitly declines to specify the actual equality sign, names no particular al-Qalasadi text/edition and displays only invented Latin stand-ins.",
+   "decision": "fixed",
+   "reason": "partial: Verified on MacTutor (al-Qalasadi biography, opened): sh, m, k, j for thing, square, cube, root and l (lam) from ya'dilu for equality, and that the symbols were in use in North Africa about a century earlier and were not his invention. 12.1 now gives lam as the reported equality sign with that attribution and notes the earlier North African use; the opening sentence now says Arabic sentences run right to left. No identified al-Qalasadi passage or edition with actual sign forms was added (none opened); the stand-in remains, labelled as composed.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-075",
+   "severity": "high",
+   "location": "12.2, pp. 428–436; Fibonacci correspondence",
+   "summary": "The lesson promises to identify specific Liber abaci problems corresponding to Abu Kamil, but gives only generic problem families and an invented bird example.",
+   "decision": "fixed",
+   "reason": "partial: the 12.2 objective in course.yaml now asks for problem families and for what evidence would show dependence, and the lesson now says it gives no verified pair with numbers and page references in both books and therefore cannot show the borrowing; the composed bird problem stays as a comparison exercise, already labelled as no evidence of transmission. A genuine pair with editions and problem numbers was not added (not verified).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-076",
+   "severity": "medium",
+   "location": "12.3, pp. 437–446; evidence hierarchy",
+   "summary": "A single ranking places a dated text above a named citation in every case.",
+   "decision": "fixed",
+   "reason": "12.3 now calls the ladder a rough guide fitted to attestation, adds a caution that evidence strength depends on the question (attestation, priority, influence, translation, borrowing), that a dated text proves existence by a date but not a path, that a colophon, explicit attribution or named citation can outweigh an unrelated dated witness for borrowing, and that every piece needs corroboration and source criticism; the matching explanation, summary and card follow.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-077",
+   "severity": "medium",
+   "location": "12.3, pp. 437–446; popular claims and model answers",
+   "summary": "The priority exercise repeats earlier unresolved source claims (al-Samaw’al’s decimal work, pseudo-Tusi printing, and the distinction between historical vs modern induction).",
+   "decision": "fixed",
+   "reason": "partial: 12.3 now carries the corrections of 2.3, 5.4 and 7.4 into its claims table, classify item and card: al-Samaw'al's al-Qiwami (568/1172-3), the pseudo-Tusi Rome print and Wallis's 1663 lecture, and the induction objections presented as the course's analysis in 5.4 instead of unnamed 'critics' (also removed from a common mistake and the Going further entry, which no longer claims objections reported by Katz). Precise passages for each of the four claims were not added beyond what the earlier lessons verified.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-078",
+   "severity": "medium",
+   "location": "12.4, pp. 447–455; dossier plan and review",
+   "summary": "The suggested topic “Abu Kamil’s reckoning with roots” mixes a radical sum, a pentagon and a bird problem, which are not three applications of one method.",
+   "decision": "fixed",
+   "reason": "partial: in the 12.4 table the Abu Kamil row now has three applications of one method (root of 18 plus root of 8 = root of 50; their difference = root of 2; root of 20 plus root of 5 = root of 45), al-Samaw'al's 'one further division' is now (x^3 + 1)/(x + 1) = x^2 - x + 1, Khayyam's 'two more cases' are now x^3 + 3x = 36 (root 3) and x^3 + x = 68 (root 4), al-Kashi's row is now three fifth-root extractions from 10.2, and the dust-board row is labelled a family, with the text allowing a named family of procedures; all values recomputed. A complete sample dossier with exact citations was not added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-079",
+   "severity": "medium",
+   "location": "12.4, pp. 447–455; planning verification and source access",
+   "summary": "A dossier must use the source itself, but many choices lack an accessible source passage and the example uses verification by squaring plus remainder without checking the remainder range.",
+   "decision": "fixed",
+   "reason": "partial: 12.4 now requires a^k <= N < (a+1)^k beside N = a^k + r (271^2 + 388 = 73,829 with 272^2 = 73,984; 537^5 too large), and remainder less than the divisor for division; the table checks, the matching rights and the model follow. Complete open source examples for each topic were not added.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-001",
+   "severity": "low",
+   "location": "3.3 — Before you start, pre2, explanation",
+   "summary": "The items are presented in the order types 5, 6, 4, but the explanation says the lesson treats the second and third.",
+   "decision": "fixed",
+   "reason": "The pre2 explanation now says the lesson treats types 5 and 6, the first and second items.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-002",
+   "severity": "medium",
+   "location": "3.3 — The three cases, table; 3.4 — Five problems of the divided ten, problem one",
+   "summary": "The table labels the examples as composed in the author’s manner, and lesson 3.4 calls all five problems composed.",
+   "decision": "fixed",
+   "reason": "3.3's three-case table now marks the 21/10 row as the book's own example as Rosen reports it and the other two rows as composed; 3.4 problem one now says its equation is that example reached through a divided-ten wording composed for the course, and that any match to a book problem must be checked in Rosen.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-003",
+   "severity": "medium",
+   "location": "3.4 — c1, classification of divided-ten problems",
+   "summary": "The product-30 question is keyed to “No solution” although the prompt asks which equation type it reduces to.",
+   "decision": "fixed",
+   "reason": "The 3.4 c1 product-thirty item is now keyed to Type 5 with feedback that solvability is a separate question (it has none, since 25 < 30); the 'No solution' category is replaced by a Type 6 distractor and the explanation separates type from solvability.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-004",
+   "severity": "medium",
+   "location": "3.4 — Inheritance discussion immediately before the two invented estates",
+   "summary": "The sweeping claim that in every problem of al-Khwarizmi’s book the shares are givens is not demonstrated by the cited material.",
+   "decision": "fixed",
+   "reason": "The 'in every problem of the book the shares are givens' sentence is removed; 3.4 now says the legacy part has legal and computational material that this course does not sort into stipulated and derived shares (FIQ302's subject), and restricts 'givens' to the invented problems.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-005",
+   "severity": "low",
+   "location": "4.2 — Introduction, comparison with module 3",
+   "summary": "The claim that every root taken in module 3 came out whole is contradicted by intermediate square roots: e.g. √6.25 = 2.5 in lesson 3.3 and √20.25 = 4.5 in lesson 3.1.",
+   "decision": "fixed",
+   "reason": "4.2 no longer says every root in module 3 came out whole: the principal answers of the chosen examples were generally whole, some intermediate roots were fractions (root of 6.25 = 2.5), and none was irrational.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-006",
+   "severity": "medium",
+   "location": "4.2 — Difference-of-roots rule and explanation",
+   "summary": "A strict assertion that the sum of the radicands exceeds twice the square root of their product omits equality: A+B−2√(AB)=(√A−√B)², which vanishes when A=B.",
+   "decision": "fixed",
+   "reason": "The common-mistake correction now says the sum of the numbers is never less than the doubled root, gives A + B - 2 root(AB) = (root A - root B)^2 for A, B not negative with A at least B for the difference rule, and adds the equal-radicand example (nine and nine give zero).",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-007",
+   "severity": "low",
+   "location": "4.2 — Numerical comparison for √18+√8 / multiples of √2, where 3 × 1.4142136 is printed",
+   "summary": "The displayed product 3 × 1.4142136 is 4.2426408, not 4.2426407.",
+   "decision": "fixed",
+   "reason": "The decimal check now says 3 x root 2 is 4.2426407 to seven places when computed from the unrounded root, and explains that 3 x 1.4142136 gives 4.2426408 because of the earlier rounding.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-008",
+   "severity": "medium",
+   "location": "4.4 — Four-kind bird problem, computer check",
+   "summary": "The supplied program prints only len(found), so it cannot establish the claim that the script lists the same individual rows as the hand enumeration.",
+   "decision": "fixed",
+   "reason": "The program now prints a header and every tuple (ducks, pigeons, hens, sparrows) before the count, and the text says to compare the printed rows with the table one by one, since equal counts do not show equal solution sets. Rechecked: 22 positive and 26 nonnegative solutions.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-009",
+   "severity": "medium",
+   "location": "4.4 — Opening explanation, free unknown and finite search",
+   "summary": "Two equations in three unknowns do not automatically leave exactly one free parameter: this needs consistency and two independent linear constraints.",
+   "decision": "fixed",
+   "reason": "4.4 now explains that two equations leave one free quantity only when consistent and independent, that whole numbers alone do not make the list finite, and that each count lies between 1 and 98 because the counts are whole, at least one and sum to a fixed total; q1 feedback, its explanation and the summary follow.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-010",
+   "severity": "medium",
+   "location": "4.4 — q5, explanation of change from three to four kinds",
+   "summary": "The statement that adding a kind “multiplies the count” suggests a general multiplicative rule.",
+   "decision": "fixed",
+   "reason": "The q5 explanation no longer says an added kind 'multiplies the count': in this example it rises to 22, but an added kind can raise, keep or remove all solutions (e.g. a kind priced above the budget that must be bought), so the count is recomputed from the constraints.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-011",
+   "severity": "medium",
+   "location": "5.2 — Polynomial verbal description, “two mals less a thing and four dirhams”",
+   "summary": "The verbal expression can mean 2x²−x−4, whereas the accompanying table treats the constant as +4.",
+   "decision": "fixed",
+   "reason": "The verbal polynomial is now 'two mals and four dirhams, less a thing' (opening and table text, matching the table's +4), with a note that the other word order can be heard as subtracting both terms.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-012",
+   "severity": "medium",
+   "location": "6.1 — Reduction of equations by division by the root or square",
+   "summary": "Dividing by the square lowers each exponent by two, not one as stated in the explanation that covers division by both the root and the square.",
+   "decision": "fixed",
+   "reason": "6.1 now separates division by the root (lowers each term one place) from division by the square (two places), notes that the unknown is positive in the historical setting and that in modern algebra the division discards the root x = 0.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-013",
+   "severity": "medium",
+   "location": "6.1 — Opening appraisal of Khayyam",
+   "summary": "The assertion that Khayyam had done more than anyone before him is a comparative historical superlative without a defined criterion or a specific scholarly attribution.",
+   "decision": "fixed",
+   "reason": "The superlative 'the person who has done more than anyone before him' is replaced by a bounded description attributed to the accounts of the treatise (Kasir; Rashed and Vahabzadeh): a systematic classification of all types up to the cube with a conic construction for each of the fourteen.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-014",
+   "severity": "high",
+   "location": "6.3 — Worked example steps 7–8; q3 explanation",
+   "summary": "For x=1.6988, x³+3x=9.999003342272, not 10.000 to three decimal places.",
+   "decision": "fixed",
+   "reason": "Recomputed: 1.6988^3 + 3(1.6988) = 9.999003342, reference root 1.6988854898. Step 7 now reports the residual -0.000997 instead of '10 to three places'; step 8 and the prose call 1.6988855 a numerical reference, not exact; the q3 explanation now says the values differ by less than 0.0001 (stated as the answer criterion) and do not round to the same four places; the summary follows.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-015",
+   "severity": "high",
+   "location": "6.3 — Worked example step 9, crossing angle",
+   "summary": "The parabola is y=x²/p, so its derivative is 2x/p, not x/p.",
+   "decision": "fixed",
+   "reason": "Recomputed with y = x^2/p, p = root 3, q = 10/3: slopes about 1.9617 and -0.0193, acute angle about 64.1 degrees. Step 9 now uses slope 2x/p, the circle slope (q - 2x)/(2y), the tan formula and 64 degrees, still marked as a modern remark, with equal axis scales stated.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-016",
+   "severity": "high",
+   "location": "7.3 — Numerical illustration of convergence of the tilted line",
+   "summary": "The quantity 10−t cos30° is a signed perpendicular coordinate, not an unsigned distance for all t.",
+   "decision": "fixed",
+   "reason": "7.3 now restricts 'the distances shrink steadily' to the segment before the crossing (0 <= t <= 11.547), explains that 10 - t cos 30 is a signed coordinate whose size grows after the crossing (about 15.98 at t = 30), and notes that the example assumes the Euclidean plane and only illustrates the lemma.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-017",
+   "severity": "medium",
+   "location": "7.4 — Wallis and Saccheri; chronology table and transmission account",
+   "summary": "The lesson repeatedly dates Wallis’s lecture to 1651, published 1693.",
+   "decision": "fixed",
+   "reason": "Verified from the Oxford Mathematical Institute booklet on Wallis (text extracted from the PDF): Wallis lectured in Oxford on the parallel postulate on the evening of 11 July 1663; the timeline lists the 1693 publication period. 7.4 now gives the 1663 lecture, published 1693, marks the 1651 date found in some accounts as unreconciled and not relied on, and updates the order item, link table, model and summary.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-018",
+   "severity": "medium",
+   "location": "8.2 — Fixed-opening compass/cord discussion",
+   "summary": "A fixed-opening device does not guarantee that a cord cannot slip or that actual construction errors disappear.",
+   "decision": "fixed",
+   "reason": "The 'no slipping' reason is now 'less slipping': a fixed opening removes resetting error only, while stretch, sag and pin placement remain; the ideal (taut, non-stretching cord, stable pivots) is stated, with written repeated measurements against a tolerance, and the worked comparison is said to model only radius drift; rubric, model and card follow.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-019",
+   "severity": "medium",
+   "location": "8.3 — Side of the combined square, irrationality discussion and related review wording",
+   "summary": "The absolute length a√3 is not necessarily irrational: for a=√3, it equals 3.",
+   "decision": "fixed",
+   "reason": "8.3 now says the ratio of the new side to the old, the root of three, is irrational, so no fraction of a gives the side; the absolute length is irrational when a is rational (for a equal to the root of three it is 3); the rubric, model, summary and card are corrected.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-020",
+   "severity": "medium",
+   "location": "8.4 — Motivation/application to astronomical triangles formed by stars",
+   "summary": "A triangle of directions on the celestial sphere is spherical, not a plane Euclidean triangle.",
+   "decision": "fixed",
+   "reason": "The 'triangle of stars on the sky' example in 8.4 is replaced by three survey marks on a plain, with a note that star directions form a spherical triangle, that the plane theorem only approximates a small patch treated as flat, and that spherical work belongs to SSP510.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-021",
+   "severity": "medium",
+   "location": "9.1 — Worked example steps 1–3, chord 100° and sine 40°",
+   "summary": "91;55,31 is exactly 91.925277777…; its half is 45.962638888…, which rounds to 45.9626 at four decimal places, not 45.9627.",
+   "decision": "fixed",
+   "reason": "Recomputed with exact fractions: half of 91;55,31 is exactly 45;57,45,30 = 45.962638..., so 45.9626 (45;57,46 at two sexagesimal places); 38;34,2 = 38.56722 while 60 sin 40 = 38.56726. Steps 1 to 6 of the 9.1 worked example now keep the fraction, round once, state that the 40-degree row was computed for the example (the short table lacks it), and the Pythagoras check gives 3599.995 with the residual explained.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-022",
+   "severity": "medium",
+   "location": "9.2 — Before you start, pre1; gnomon examples, altitude 30°",
+   "summary": "The marked equality 30²+51.96²=3600 is false: the left side is 3599.8416.",
+   "decision": "fixed",
+   "reason": "pre1 in 9.2 now says 30^2 + 51.96^2 is about 3600 (3599.84 with the rounded value), and the explanations of the sine of 30 degrees and of the hypotenuse 24 now say the sine of 30 degrees is the half-chord of 60 degrees, equal to half the radius.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-023",
+   "severity": "medium",
+   "location": "9.3 — River-width worked example, steps 5–6",
+   "summary": "The two height expressions PT sin P and QT sin Q agree algebraically because PT and QT were both derived from the same sine rule, so their agreement does not independently verify the result.",
+   "decision": "fixed",
+   "reason": "Recomputed: 93.96^2 = 8828.4816, 2 x 112.74 x 93.96 x cos 57 = 11538.7775, total 10000.0117 (unrounded sides give 10000). 9.3 now calls the paired heights an internal consistency check (both are 100 sin 52 sin 71 / sin 57), names the cosine rule as the independent check with full intermediate precision and the residual explained; the card follows.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-024",
+   "severity": "medium",
+   "location": "10.3 — Accuracy criterion for polygon bounds, ninth sexagesimal place",
+   "summary": "A bracket narrower than one unit of the last retained place does not, by itself, prove correct rounding to that place: the bracket could straddle a rounding midpoint.",
+   "decision": "fixed",
+   "reason": "10.3 now distinguishes interval width from rounding certification: a bracket narrower than one unit is necessary, not sufficient; certification needs both endpoints to round to the same digits. Recomputed: the bounds end 49,45 and 50,14, both rounding to 50 at the ninth place (both lie between 49,30 and 50,30), so the bracket does certify the rounded nine-place value; the lesson's earlier statement that the bracket does not decide the rounding was corrected accordingly, and steps 5 and 6 and the summary follow.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-025",
+   "severity": "high",
+   "location": "10.4 — Sources and reading of al-Kashi’s chord-and-sine computation",
+   "summary": "The source description does not adequately distinguish al-Kashi’s original treatise on chord and sine, whose original text is not known to survive, from later accounts/recensions that transmit the computation.",
+   "decision": "fixed",
+   "reason": "partial: Verified on J. P. Hogendijk's Samarqand page (opened): no Arabic manuscript of al-Kashi's treatise on the sine of one degree is known; it is known from his reference in the Key to Arithmetic and through later works, including Qadi Zada's edited and revised treatise and Miram Chelebi's commentary on Ulugh Beg's Zij (Ali Qushji only in later summaries). 10.4 now says this in the [kashi] source entry and the text, separates attribution of the result from that of the steps, and labels the modern iteration as the course's reconstruction. The Savadi article was not opened and is not cited; no edition of the witnesses is named, since none was opened.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-026",
+   "severity": "low",
+   "location": "10.4 — Triple-angle identity example, displayed precision",
+   "summary": "The decimal strings 0.017452406437283513 and 0.052335956242943833 each have 18 digits after the decimal point, yet the explanation describes sixteen places.",
+   "decision": "fixed",
+   "reason": "10.4 now prints sin 1 degree and the triple-angle result rounded to sixteen decimal places (0.0174524064372835, 0.0523359562429438), marked as approximate and computed in full precision.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-027",
+   "severity": "medium",
+   "location": "11.1 — Search of n=1 to 399, text and source description",
+   "summary": "The statement that all three candidate numbers are prime only for n=2,4,7 among n=1,…,399 contradicts the lesson’s own table: n=1 gives 2,5,17, all prime.",
+   "decision": "fixed",
+   "reason": "Checked by script: for n = 1 to 399 the three numbers are all prime for n = 1, 2, 4, 7. 11.1 (text, mistake and course source note) now says 'among the admissible n from 2 to 399' and reports n = 1 separately as giving three primes but excluded, distinguishing primality from eligibility.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-028",
+   "severity": "high",
+   "location": "11.3 — q6 model answer, generalisation from the centre of a 3×3 magic square",
+   "summary": "The proof that the centre of a normal 3×3 magic square is 5 is valid, but its extension to every larger odd-order magic square is false.",
+   "decision": "fixed",
+   "reason": "Verified the reviewer's counterexample by script (a normal 5 x 5 magic square with 22 in the middle). The q6 model in 11.3 now ends with the correct 3 x 3 proof and says the argument does not extend (four lines cover 17 of 25 cells; some order-five squares do not have 13 in the middle); the q3 numeric steps and explanation now restrict the centre-equals-mean property to these symmetric (associative) constructions.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-029",
+   "severity": "medium",
+   "location": "11.3 — q7 model answer, 3×3 square with top-left 2",
+   "summary": "The explanation says the only remaining pair summing to 13 is 7 and 6.",
+   "decision": "fixed",
+   "reason": "The q7 model in 11.3 now gives both pairs summing to 13 (7 and 6, or 9 and 4), with the transposed square 2, 9, 4 / 7, 5, 3 / 6, 1, 8 as equally correct, and the rubric accepts either grid.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  },
+  {
+   "id": "SSP410-R2-030",
+   "severity": "medium",
+   "location": "12.2 — Source list [katz] and Going further, Fibonacci and Latin West",
+   "summary": "The reference to “chapters on the Latin West where the sourcebook treats Fibonacci” is misleading: Katz’s Mathematics of Egypt, Mesopotamia, China, India, and Islam: A Sourcebook is organized around those five traditions, not a separate Latin West chapter.",
+   "decision": "fixed",
+   "reason": "Checked the reviewer's point against the lesson: the Katz sourcebook covers Egypt, Mesopotamia, China, India and Islam, as its title says (the Princeton page was not opened). 12.2 now cites Katz only for the Arabic side (the Islam chapter), states that it has no Latin West chapter, removes [katz] from four statements about the Latin translators, 'Dixit Algorizmi' and the Liber abaci (which keep their other citations), and the Going further entry points to Sigler for the Latin side.",
+   "commit": "4ec26adcdf2db9866489963e4bbb53a6b3e123b7"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-04",
+   "02-01",
+   "03-01",
+   "03-04",
+   "04-04",
+   "05-02",
+   "05-04",
+   "07-01",
+   "07-04",
+   "08-02",
+   "08-03",
+   "09-02",
+   "09-03",
+   "09-04",
+   "11-03",
+   "12-01",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

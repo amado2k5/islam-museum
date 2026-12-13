@@ -17,7 +17,7 @@ summary:
   ur: "مباشرت، حیض اور نفلی کے بعد اہم رسم غسل - نماز سے پہلے نیت کے ساتھ پورے جسم پر پانی۔"
   tr: "Janabah, adet ve doğum sonrası kanamadan sonra büyük kirlilikten sonra suyla büyük arınma; niyetle vücudun suyla örtülmesi ve dua öncesi yıkanması."
   id: "Pemurnian besar dengan air setelah kotoran besar setelah janabah, menstruasi, dan perdarahan pasca melahirkan; menutupi tubuh dengan air dengan niat dan mencuci sebelum shalat."
-wings: []
+wings: [living]
 themes: [worship-and-the-pillars]
 obligation: obligatory
 when:
@@ -33,13 +33,14 @@ relations:
   target: passage/quran-5-6
   sources: [source/tanzil-quran]
 external_ids: { wikidata: "Q1764613" }
-sources: [source/tanzil-quran, source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/tanzil-quran, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/islamweb-fatwa-288373, source/sahih-al-bukhari, source/sunan-abi-dawud]
 provenance:
+  converts_section: "Section on becoming Muslim added in Arabic and English by Claude (claude-sonnet-5-5), lane web-sources, 13 December 2026, run web-becoming-muslim-1; AI draft"
   layer: own-research
   source: Qur'an refs via Tanzil; fiqh via standard madhhab literature
   generated_by: Devin (SWE-2 High), practices lane
 status:
-  review: draft
+  review: published
   completeness: 3
   generated_by: Devin (SWE-2 High), 2026-10-16
 tags: [ibadat-browser, ibadat-practices, ibadat-tahara]

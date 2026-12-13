@@ -86,7 +86,7 @@ test("a UAT run is refused if it names anything of production, and production is
   for (const guard of ['[ "$R2_BUCKET" = "islam-museum-search" ] || fail', '[ "$R2_BUCKET" != "islam-museum-search" ] || fail']) assert.ok(media.includes(guard), guard);
 });
 
-test("the Worker's configuration names DIVE's two hosts and buckets, and offers neither to a search engine", () => {
+test("the Worker's configuration names DIVE's two hosts and buckets, and offers both to search engines", () => {
   const text = file("workers/dive/wrangler.production.toml").split("\n").filter((line) => !line.trim().startsWith("#")).join("\n");
   const at = text.indexOf("[env.uat]");
   assert.ok(at > 0, "there is a uat environment");
@@ -97,8 +97,8 @@ test("the Worker's configuration names DIVE's two hosts and buckets, and offers 
   assert.match(uat, /^routes = \[\{ pattern = "uat-dive\.islam\.museum", custom_domain = true \}\]$/m);
   assert.match(uat, /^binding = "DIVE_BUCKET"\nbucket_name = "islam-museum-uat"$/m);
   assert.ok(!uat.includes("islam-museum-search") && !/"dive\.islam\.museum"/.test(uat), "the uat section names nothing of production");
-  // A prototype: no page is offered to a search engine until the founder releases it.
-  for (const section of [production, uat]) assert.match(section, /^ROBOTS = "disallow"$/m);
+  // Crawlers and AI are welcome on both hosts (founder, 13 Dec 2026): every page is offered to a search engine.
+  for (const section of [production, uat]) assert.match(section, /^ROBOTS = "allow"$/m);
   // One bucket binding per environment and nothing else: no other bucket, no key-value store, no secret.
   assert.equal([...text.matchAll(/^binding = /gm)].length, 2);
 });

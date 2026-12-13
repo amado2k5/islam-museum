@@ -83,19 +83,19 @@ modules:
     summary: { en: "Long-distance trade needs ways to join one person's capital with another's labour and to move value without moving coin. You study the partnership of capital and labour and the forms of joint partnership as the Hanafi and Maliki jurists set them out and as Udovitch analyses them, the letter of credit and the transfer of debt, and the question of whether the Italian commenda derived from the Islamic contract." }
     outcomes: [ESP511.O4, ESP511.O3, ESP511.O1]
     practice_minutes: 80
-    practice: { en: "Compute the division of profit and the bearing of loss in six partnership cases under stated terms; compare the rules of two schools on a limited and an unlimited partnership in a table; set out the evidence for and against an Islamic origin of the commenda." }
+    practice: { en: "Compute the division of profit and the bearing of loss in six partnership cases under stated terms; compare the rules of two schools on the restricted ('inan) and the general (mufawada) partnership in a table; set out the evidence for and against an Islamic origin of the commenda." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Capital and labour: the mudaraba", ar: "رأس المال والعمل: المضاربة" }, objectives: ["State the rules of the partnership of capital and labour on profit and on loss", "Explain why the agent is not liable for loss without fault", "Identify the economic problem the contract solves"] }
       - { n: 2, kind: lab, minutes: 70, title: { en: "Dividing profit and bearing loss", ar: "قسمة الربح وتحمّل الخسارة" }, objectives: ["Compute each party's share of profit under an agreed ratio", "Compute the outcome of a loss for investor and agent", "Compute the result for a partnership of two investors with unequal capital"] }
-      - { n: 3, kind: lesson, minutes: 70, title: { en: "Forms of joint partnership and instruments of credit", ar: "أنواع الشركة وأدوات الائتمان" }, objectives: ["Distinguish limited from unlimited partnership as the Hanafis define them", "Describe the letter of credit and the transfer of debt", "Explain Udovitch's view that the law served the needs of trade"] }
+      - { n: 3, kind: lesson, minutes: 70, title: { en: "Forms of joint partnership and instruments of credit", ar: "أنواع الشركة وأدوات الائتمان" }, objectives: ["Distinguish the restricted partnership ('inan) from the general partnership (mufawada) as the Hanafis define them", "Describe the letter of credit and the transfer of debt", "Explain Udovitch's view that the law served the needs of trade"] }
       - { n: 4, kind: seminar, minutes: 70, title: { en: "The commenda: a borrowed contract?", ar: "عقد الكومندا: هل هو مقتبس؟" }, objectives: ["Describe the Italian commenda and its date of appearance", "State Udovitch's comparison of the possible origins", "Say what evidence would settle the question and whether it exists"] }
   - n: 5
     title: { en: "Merchants and the enforcement of agreements: the Geniza debate", ar: "التجار وإنفاذ الاتفاقات: الجدل حول وثائق الجنيزة" }
     summary: { en: "Thousands of letters of Jewish merchants of the fifth/eleventh century survive from a storeroom in Old Cairo, and show trade across the Islamic Mediterranean from the inside. Greif argued from them that the merchants enforced honesty by reputation within a closed group, without courts. Edwards and Ogilvie, and Goldberg from a fuller reading, replied that they used law, courts and many kinds of tie. You read letters and weigh the debate." }
     outcomes: [ESP511.O4, ESP511.O5]
     practice_minutes: 80
-    practice: { en: "Extract from three translated letters the goods, the routes, the relations between the parties and any reference to courts or to reputation; set out Greif's model and its assumptions; list the evidence his critics bring and say which points you find decisive." }
-    primary_source: { en: "Letters of merchants from the Cairo Geniza in Goitein's translation: the learner extracts from each the goods, the routes, the relations between the correspondents and every reference to courts, witnesses or reputation." }
+    practice: { en: "Extract from two letters composed for the course in the manner of the Geniza letters, and from up to three translated letters of your own choice if you hold Goitein's book, the goods, the routes, the relations between the parties and any reference to courts or to reputation; set out Greif's model and its assumptions; list the evidence his critics bring and say which points you find decisive." }
+    primary_source: { en: "Letters of merchants from the Cairo Geniza in Goitein's translation, which the course names but does not reproduce: the lessons practise on letters composed in their manner, and a learner who holds the book applies the same extraction to real letters, citing each by its number." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "The Geniza and its merchants", ar: "الجنيزة وتجّارها" }, objectives: ["Explain what the Cairo Geniza is and why its papers survived", "Describe the merchants' trade and its geography", "State what the letters show of the wider Islamic commercial world and its limits as a sample"] }
       - { n: 2, kind: lab, minutes: 70, title: { en: "Reading merchants' letters", ar: "قراءة رسائل التجار" }, objectives: ["Extract goods, prices and routes from a letter", "Identify the relation between the correspondents", "Record every reference to courts, witnesses or reputation"] }
@@ -106,7 +106,7 @@ modules:
     summary: { en: "ECO401 presented the endowment and its rules. Here you study it at work. Endowments paid for mosques, schools, hospitals, fountains and bridges with the income of shops, baths and farms. You read a deed for its assets, its beneficiaries and its conditions, study the devices that kept old endowments alive (exchange and long lease), the Ottoman dispute over endowments of cash, and the opposing assessments of Cizakca and Kuran." }
     outcomes: [ESP511.O4, ESP511.O5, ESP511.O3]
     practice_minutes: 80
-    practice: { en: "Extract founder, assets, beneficiaries, administrator and conditions from one published endowment deed; compute the yearly income and spending of a described endowment and the effect of a fall in rents; set out both sides of the dispute over endowments of cash with their arguments." }
+    practice: { en: "Extract founder, assets, beneficiaries, administrator and conditions from one endowment deed (a deed composed for the course; a published deed if you have access to one); compute the yearly income and spending of a described endowment and the effect of a fall in rents; set out both sides of the dispute over endowments of cash with their arguments." }
     lessons:
       - { n: 1, kind: lab, minutes: 70, title: { en: "Reading an endowment deed", ar: "قراءة وقفية" }, objectives: ["Identify the founder, the assets and the beneficiaries in a deed", "Identify the administrator and the conditions", "Compute the income and the spending the deed implies"] }
       - { n: 2, kind: lesson, minutes: 70, title: { en: "Public goods without a public budget", ar: "خدمات عامة من غير ميزانية عامة" }, objectives: ["List the services endowments provided in a city", "Explain why founders had reasons of piety, family and security of property", "Describe exchange and long lease as devices for ruined properties"] }
@@ -129,7 +129,7 @@ modules:
     summary: { en: "Who worked at what, and how were crafts organised? Shatzmiller counted hundreds of named occupations in the sources. The existence of guilds before the Ottoman period is disputed: an older view saw them early, while Cahen and Stern found no evidence. Ottoman guilds are well documented in court records. You study the evidence, including market inspectors' manuals read as a source for craft practice." }
     outcomes: [ESP511.O4, ESP511.O5, ESP511.O8]
     practice_minutes: 80
-    practice: { en: "Classify thirty occupational names from a published list by sector; set out the evidence for and against guilds before the Ottoman period; extract from one published court case the parties, the dispute and what it shows of a guild's rules." }
+    practice: { en: "Classify thirty occupational names from a composed teaching list of real occupational words by sector; set out the evidence for and against guilds before the Ottoman period; extract from one court entry, composed in the manner of the registers or taken from a published study if you have one, the parties, the dispute and what it shows of a guild's rules." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "The division of labour in the sources", ar: "تقسيم العمل في المصادر" }, objectives: ["Describe Shatzmiller's method of counting occupations", "Classify occupational names by sector", "State the limits of names as evidence for numbers of workers"] }
       - { n: 2, kind: seminar, minutes: 70, title: { en: "Were there guilds before the Ottomans?", ar: "هل وُجدت طوائف حرفية قبل العثمانيين؟" }, objectives: ["State the older view that guilds existed early", "State the objections of Cahen and Stern", "Define what would count as evidence of a guild"] }
@@ -151,7 +151,7 @@ modules:
     summary: { en: "From about 1800 the economies of the region were tied to world markets on new terms. You follow the commercial treaties and the privileges of foreign merchants, the growth of cotton and other export crops, state borrowing and the foreign control of Ottoman and Egyptian finances, the land laws, and the nationalisation or reform of endowments. The module supplies the history without which modern Islamic economics cannot be understood." }
     outcomes: [ESP511.O8, ESP511.O4]
     practice_minutes: 80
-    practice: { en: "Build a timeline of ten institutional changes between 1800 and 1960 with their dates; compute debt service as a share of revenue from a published table for two dates; describe what happened to the endowments of one country in the twentieth century." }
+    practice: { en: "Build a timeline of ten institutional changes between 1800 and 1960 with their dates; compute debt service as a share of revenue from a table for two dates (a composed table in the lab, and a published one if you have access to the studies); describe what happened to the endowments of one country in the twentieth century." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Trade treaties and foreign privilege", ar: "المعاهدات التجارية والامتيازات الأجنبية" }, objectives: ["Describe the privileges granted to foreign merchants and how they grew", "Explain the effect of the commercial treaties of the nineteenth century on tariffs", "Describe the rise of export crops as Owen presents it"] }
       - { n: 2, kind: lab, minutes: 70, title: { en: "Debt and foreign control", ar: "الديون والرقابة الأجنبية" }, objectives: ["Describe the Ottoman and Egyptian state borrowing of the nineteenth century", "Compute debt service as a share of revenue from a published table", "Describe the administration set up in 1881 to collect Ottoman revenues for creditors"] }
@@ -173,7 +173,7 @@ modules:
     summary: { en: "Several states collect or supervise zakat, and researchers have asked how much is raised and whom it reaches. Public data such as the World Bank's indicators and its Global Findex survey allow comparison of saving, borrowing and account ownership across countries, including answers that cite religious reasons. You read such tables with the cautions learned in ESP410, and plan the institutional analysis that completes the course." }
     outcomes: [ESP511.O6, ESP511.O7, ESP511.O3]
     practice_minutes: 80
-    practice: { en: "Compare two published accounts of state zakat collection by coverage, cost and reach; read a table of account ownership and of stated reasons for having no account across eight countries and write what it does and does not show; draft the plan of your analysis and complete a cumulative retrieval set." }
+    practice: { en: "Compare two state systems of zakat collection by coverage, cost and reach, using composed figures and, where you can, published accounts; read a constructed table of account ownership and of stated reasons for having no account across eight countries, built on the bases the Global Findex survey uses, and write what it does and does not show; draft the plan of your analysis and complete a cumulative retrieval set." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Zakat administered by states", ar: "الزكاة بإدارة الدولة" }, objectives: ["Describe compulsory and voluntary systems of zakat collection in named countries", "List the questions researchers ask: amount, cost, reach and trust", "State why figures of collection do not by themselves measure relief of poverty"] }
       - { n: 2, kind: lab, minutes: 70, title: { en: "Reading data on financial inclusion", ar: "قراءة بيانات الشمول المالي" }, objectives: ["Read a table of account ownership across countries", "Interpret the share of adults who cite religious reasons for having no account", "State two reasons why country comparisons need caution"] }
@@ -186,7 +186,7 @@ readings:
   - { id: r4, kind: primary, access: onsite, cite: "Abu al-Fadl Ja'far ibn 'Ali al-Dimashqi (fl. fifth/eleventh or sixth/twelfth century), al-Ishara ila mahasin al-tijara.", note: { en: "A merchant's handbook on goods, prices and prudence. Read in module 3." } }
   - { id: r5, kind: primary, access: library, cite: "al-Maqrizi (d. 845/1442), Ighathat al-umma bi-kashf al-ghumma. English: Adel Allouche, Mamluk Economics: A Study and Translation of al-Maqrizi's Ighathah (University of Utah Press, 1994).", note: { en: "A historian's analysis of famine and money. Read in module 7." } }
   - { id: r6, kind: primary, access: library, cite: "S. D. Goitein (trans.), Letters of Medieval Jewish Traders (Princeton University Press, 1973).", note: { en: "Translated letters from the Cairo Geniza, used as documents in module 5." } }
-  - { id: r7, kind: primary, access: library, cite: "Accounting and Auditing Organization for Islamic Financial Institutions, Shari'ah Standards (Manama: AAOIFI).", note: { en: "The industry's own statement of its contracts. Consulted in module 11 to see how products are defined." } }
+  - { id: r7, kind: primary, access: library, cite: "Accounting and Auditing Organization for Islamic Financial Institutions, Shari'ah Standards (Manama: AAOIFI).", note: { en: "The industry's own statement of its contracts, issued and revised in successive editions. Consulted in module 11 to see how products are defined; the lessons describe the standards in outline and quote no dated clause." } }
   - { id: r8, kind: secondary, access: library, cite: "Douglass C. North, Institutions, Institutional Change and Economic Performance (Cambridge University Press, 1990).", note: { en: "The source of the framework introduced in module 1." } }
   - { id: r9, kind: secondary, access: library, cite: "Abraham L. Udovitch, Partnership and Profit in Medieval Islam (Princeton University Press, 1970).", note: { en: "The standard study of the partnership contracts. The basis of module 4." } }
   - { id: r10, kind: secondary, access: library, cite: "Avner Greif, 'Reputation and Coalitions in Medieval Trade: Evidence on the Maghribi Traders', Journal of Economic History 49 (1989).", note: { en: "The model examined in module 5." } }
@@ -218,7 +218,7 @@ terms:
   - { term: "ihtikar", ar: "الاحتكار", gloss: { en: "Hoarding goods to raise their price." } }
   - { term: "mudaraba", ar: "المضاربة", gloss: { en: "A partnership of one party's capital with another's labour; also called qirad." } }
   - { term: "sharika", ar: "الشركة", gloss: { en: "Partnership in capital or in work." } }
-  - { term: "'inan", ar: "شركة العِنان", gloss: { en: "A limited partnership in a stated capital or trade." } }
+  - { term: "'inan", ar: "شركة العِنان", gloss: { en: "A restricted partnership in a stated capital or trade, in which each partner is the other's agent but not his guarantor; not a modern limited-liability entity." } }
   - { term: "suftaja", ar: "السُّفتجة", gloss: { en: "A letter of credit by which money is paid in another place." } }
   - { term: "hawala", ar: "الحوالة", gloss: { en: "The transfer of a debt from one debtor to another." } }
   - { term: "waqf", ar: "الوقف", gloss: { en: "An endowment whose income is devoted to a stated purpose." } }
@@ -236,11 +236,11 @@ terms:
   - { term: "hisba", ar: "الحسبة", gloss: { en: "The supervision of markets and public conduct." } }
   - { term: "murabaha", ar: "المرابحة", gloss: { en: "A sale at cost plus a stated profit, the most common contract in modern Islamic banking." } }
   - { term: "ijara", ar: "الإجارة", gloss: { en: "Lease or hire, used in modern finance for leasing." } }
-  - { term: "sukuk", ar: "الصكوك", gloss: { en: "Certificates of ownership in assets, used as tradable investments." } }
+  - { term: "sukuk", ar: "الصكوك", gloss: { en: "Certificates representing specified interests, such as shares in leased assets, a receivable or a venture, as the standard-setters define them; whether they may be traded depends on what lies behind them." } }
   - { term: "zakat", ar: "الزكاة", gloss: { en: "The obligatory alms, studied here in its administration." } }
   - { term: "financial inclusion", gloss: { en: "The share of people who have and use basic financial services." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check and closes with a computation, a document exercise or an argument to test, each checked against a worked answer. Every module ends with a mixed set that includes one calculation and one claim to weigh. Nothing is timed and everything can be repeated; later attempts draw different figures and documents." }
+  formative: { en: "Every lesson opens with a short recall check and closes with a computation, a document exercise or an argument to test, each checked against a worked answer. Every module ends with a mixed set that includes one calculation and one claim to weigh. The 80 hours are estimates: 48 lessons of 70 minutes, 12 module practice sets of 80 minutes, 300 minutes for the final analysis and 180 for the final assessment (4,800 minutes). The reading of each lesson's source passages and its exercises are counted inside the lesson's 70 minutes; reading further in the books listed is extra. The 300 minutes for an analysis of 1,800 to 2,200 words assume the sources are already chosen in the planning of lesson 12.4, and many learners will need longer. Nothing is timed and everything can be repeated; a repeat shows the same items." }
   authentic:
     title: { en: "An institutional analysis of one economic institution" }
     minutes: 300
@@ -267,12 +267,18 @@ scope_notes:
   en: >-
     This course describes and analyses economic institutions; it does not train advisers. It gives no
     investment, financial or legal advice, recommends no product or bank, and rules on the lawfulness of no
-    contract: rulings belong to the courses on law and to qualified scholars. Juristic texts are read as
+    contract. The courses on law also describe juristic positions with their attributions and issue no rulings;
+    rulings belong to qualified scholars. Juristic texts are read as
     evidence of rules and debates, and are kept apart from practice shown in documents. No modern economic
     theory is attributed to a classical author. Explanations of long-run change are reported with their authors
     and weighed; none is adopted as the course's own. Muhammad Baqir al-Sadr is identified as a Twelver Shi'i
     jurist where his work is discussed. All work uses published documents, studies and public data.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/ESP511/review-log.json"

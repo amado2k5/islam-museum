@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-medical-research-on-embryos-eggs-and-sperm
+class: work
+kind: fatwa
+label: { ar: "البحث الطبي على الأجنة والأمشاج", en: "Medical research on embryos and gametes", ur: "جنین اور تولیدی خلیوں پر طبی تحقیق", fr: "La recherche médicale sur les embryons et les gamètes", es: "La investigación médica con embriones y gametos", tr: "Embriyo ve üreme hücreleri üzerinde tıbbi araştırma", id: "Riset medis pada embrio dan sel kelamin" }
+summary:
+  ar: "سؤال عن إجراء أبحاث طبية على الأجنة والبويضات والحيوانات المنوية، أجابت عنه دار الإفتاء المصرية، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 7 يوليو 2020، وفي بياناتها الوصفية 6 يوليو 2020."
+  en: "A question about medical research on embryos, eggs and sperm to improve treatment, answered by Dar al-Ifta al-Misriyya and published in AboutIslam's Ask the Scholar section. The page is dated 7 July 2020 and its metadata 6 July 2020."
+  ur: "علاج کی بہتری کے لیے جنین، بیضہ اور نطفہ پر طبی تحقیق کے بارے میں سوال، جس کا جواب دار الافتاء المصریہ نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 7 جولائی 2020 اور اس کے میٹا ڈیٹا میں 6 جولائی 2020 ہے۔"
+  fr: "Une question sur la recherche médicale sur les embryons, les ovules et les spermatozoïdes pour améliorer les soins, à laquelle a répondu Dar al-Ifta al-Misriyya, la maison de la fatwa d'Égypte, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 7 juillet 2020 et ses métadonnées du 6 juillet 2020."
+  es: "Una pregunta sobre la investigación médica con embriones, óvulos y esperma para mejorar tratamientos, respondida por Dar al-Ifta al-Misriyya, la casa de la fatua de Egipto y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 7 de julio de 2020 y sus metadatos del 6 de julio de 2020."
+  tr: "Konu: tedaviyi geliştirmek amacıyla embriyo, yumurta ve sperm üzerinde araştırma. Soruyu cevaplayan: Mısır Fetva Kurumu Dârü'l-İftâ. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 7 Temmuz 2020, üst verilerindeki tarih ise 6 Temmuz 2020."
+  id: "Pertanyaan tentang riset medis pada embrio, sel telur, dan sperma untuk memperbaiki pengobatan, dijawab oleh Darul Ifta Mesir dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 7 Juli 2020 dan metadatanya 6 Juli 2020."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/health-science/is-performing-medical-research-on-embryos-permissible/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/tadawi, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Dar al-Ifta al-Misriyya; page date as shown 7 July 2020; page metadata datePublished 2020-07-06 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-12
+status: { review: published, completeness: 1 }

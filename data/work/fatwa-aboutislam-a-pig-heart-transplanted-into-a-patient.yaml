@@ -1,0 +1,25 @@
+id: work/fatwa-aboutislam-a-pig-heart-transplanted-into-a-patient
+class: work
+kind: fatwa
+label: { ar: "زراعة قلب خنزير للمريض", en: "Transplanting a pig's heart into a patient", ur: "مریض میں سور کے دل کی پیوند کاری", fr: "La greffe d'un cœur de porc à un malade", es: "El trasplante de un corazón de cerdo a un paciente", tr: "Hastaya domuz kalbi nakli", id: "Transplantasi jantung babi ke pasien" }
+summary:
+  ar: "سؤال عن زرع قلب خنزير معدل وراثيًّا في جسم إنسان لإنقاذ حياته، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 30 يناير 2022، وفي بياناتها الوصفية 29 يناير 2022."
+  en: "A question about transplanting a genetically modified pig heart into a person to save a life, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 30 January 2022 and its metadata 29 January 2022."
+  ur: "جان بچانے کے لیے انسان میں سور کا دل لگانے کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 30 جنوری 2022 اور اس کے میٹا ڈیٹا میں 29 جنوری 2022 ہے۔"
+  fr: "Une question sur la transplantation d'un cœur de porc chez l'homme pour sauver une vie, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 30 janvier 2022 et ses métadonnées du 29 janvier 2022."
+  es: "Una pregunta sobre trasplantar un corazón de cerdo a una persona para salvar su vida, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 30 de enero de 2022 y sus metadatos del 29 de enero de 2022."
+  tr: "Konu: hayat kurtarmak için insana domuz kalbi nakledilmesi. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 30 Ocak 2022, üst verilerindeki tarih ise 29 Ocak 2022."
+  id: "Pertanyaan tentang pencangkokan jantung babi ke manusia untuk menyelamatkan nyawa, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 30 Januari 2022 dan metadatanya 29 Januari 2022."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/health-science/transplanting-pig-hearts-into-humans-islamic-view/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/tadawi, sources: [source/aboutislam] }
+provenance:
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 30 January 2022; page metadata datePublished 2022-01-29 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-25
+status: { review: published, completeness: 1 }

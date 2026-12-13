@@ -26,8 +26,11 @@ description:
     structure of Arabic names, how biographical dictionaries become data, and the mathematics of graphs: degree,
     paths, components, centrality and communities. You then model chains of transmission, teacher and student
     relations and citations as graphs, and learn what such a picture shows and what it leaves to the specialist.
-    Every method is validated against close reading, and every exercise publishes its data and method. The
-    course names only tools and datasets that exist and are openly available.
+    Every method is validated against close reading, and every study is documented so that its data and
+    method can be published or released as a package. The course names only tools and datasets that exist,
+    and their terms differ: some are open source, some are free to use for research only, and some data are
+    licensed, so each is used under its own terms; the worked examples run in Python with its standard
+    library and the open-source networkx package.
 why:
   en: >-
     The course supplies the Education and computational humanities track with its handling of sources as data.
@@ -42,7 +45,7 @@ outcomes:
   - { id: DSP510.O5, level: analyze, text: { en: "Analyse the output of morphological analysis, text-reuse detection or stylometry by measuring its error against a checked sample and by close reading." } }
   - { id: DSP510.O6, level: analyze, text: { en: "Model persons, works and transmissions from a biographical or hadith source as data, recording ambiguous identities as ambiguous." } }
   - { id: DSP510.O7, level: evaluate, text: { en: "Evaluate a published computational study for its data, its method, its validation and the reach of its claims." } }
-  - { id: DSP510.O8, level: create, text: { en: "Produce a small reproducible corpus or graph study with its data, method and documentation published." } }
+  - { id: DSP510.O8, level: create, text: { en: "Produce a small reproducible corpus or graph study with its data, method and documentation published or packaged for release." } }
 modules:
   - n: 1
     title: { en: "From reading to counting", ar: "من القراءة إلى الإحصاء" }
@@ -87,7 +90,7 @@ modules:
     lessons:
       - { n: 1, kind: lab, minutes: 70, title: { en: "Frequency and its normalisation", ar: "التكرار وتوحيد قياسه" }, objectives: ["Compute frequency per million words", "Explain why a few words account for most of any text", "Compare two corpora of different size fairly"] }
       - { n: 2, kind: lab, minutes: 70, title: { en: "The concordance", ar: "الكشّاف السياقي" }, objectives: ["Produce a concordance of a term with its context on both sides", "Sort the lines by the word before and the word after", "Classify the senses of a term from fifty lines"] }
-      - { n: 3, kind: lab, minutes: 70, title: { en: "Collocation", ar: "التلازم اللفظي" }, objectives: ["Define a collocate and the window in which it is counted", "Compute mutual information for a word pair from given counts", "Explain why mutual information favours rare pairs and how a frequency floor corrects this"] }
+      - { n: 3, kind: lab, minutes: 70, title: { en: "Collocation", ar: "التلازم اللفظي" }, objectives: ["Define a collocate and the window in which it is counted", "Compute mutual information for a word pair from given counts", "Explain why mutual information favours rare pairs and how a frequency floor guards against this"] }
       - { n: 4, kind: lab, minutes: 70, title: { en: "Keyness: what marks a corpus", ar: "التميّز: ما الذي يميّز مدوّنة" }, objectives: ["Compare the frequency of a word in a study corpus and a reference corpus", "Interpret a keyness list produced by a tool", "Check a key word by reading its lines before interpreting it"] }
   - n: 5
     title: { en: "Morphology by machine", ar: "التحليل الصرفي الآلي" }
@@ -121,10 +124,10 @@ modules:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Style as measurable habit", ar: "الأسلوب عادةً قابلة للقياس" }, objectives: ["Explain why common words carry an author's habits", "Describe how frequencies are standardised across texts", "State the conditions a comparison requires"] }
       - { n: 2, kind: lab, minutes: 70, title: { en: "Computing Delta", ar: "حساب مقياس دلتا" }, objectives: ["Standardise the frequencies of ten words across a set of texts", "Compute Delta as the mean absolute difference of the standardised values", "Rank three candidates by their distance from a sample"] }
       - { n: 3, kind: seminar, minutes: 70, title: { en: "When attribution fails", ar: "متى تخفق نسبة النص إلى مؤلفه" }, objectives: ["List the effects of genre, quotation and edition on a stylometric result", "Explain why heavy reuse of sources blurs an author's signal", "State what an attribution study must report to be credible"] }
-      - { n: 4, kind: lesson, minutes: 70, title: { en: "Topic models in outline", ar: "نماذج الموضوعات بإيجاز" }, objectives: ["Explain the idea of a topic as a group of words that occur together", "State that the number of topics is chosen by the analyst", "List two reasons to treat topic labels with caution"] }
+      - { n: 4, kind: lesson, minutes: 70, title: { en: "Topic models in outline", ar: "نماذج الموضوعات بإيجاز" }, objectives: ["Explain the idea of a topic as a probability distribution over words, in which words that occur together carry high weight", "State that the number of topics is chosen by the analyst", "List two reasons to treat topic labels with caution"] }
   - n: 8
     title: { en: "From text to data about people", ar: "من النص إلى بيانات عن الأشخاص" }
-    summary: { en: "Biographical dictionaries record tens of thousands of scholars with their names, places, teachers and dates. A classical name is itself data: a given name, a name of fatherhood, a chain of ancestors, honorifics, and attributions to places, tribes, schools and trades. You learn this structure, how Romanov extracted dates and attributions from al-Dhahabi's history, and the hard problem of deciding when two names are one person." }
+    summary: { en: "Biographical dictionaries record tens of thousands of scholars with their names, places, teachers and dates. A classical name is itself data: a given name, a name of fatherhood, a chain of ancestors, honorifics, and attributions to places, tribes, schools and trades. You learn this structure, how Romanov tagged dates, places and attributions in a large bio-bibliographical collection, and the hard problem of deciding when two names are one person." }
     outcomes: [DSP510.O6, DSP510.O5]
     practice_minutes: 80
     practice: { en: "Parse twenty full names into their parts and tag each attribution as place, tribe, school or trade; extract name, death date and teachers from ten biographical entries into a table; resolve five pairs of similar names and record your evidence and your remaining doubt." }
@@ -158,13 +161,13 @@ modules:
       - { n: 4, kind: seminar, minutes: 70, title: { en: "What the sources left out", ar: "ما الذي أغفلته المصادر" }, objectives: ["List who is over-represented and under-represented in biographical sources", "Explain how an author's interests shape the graph made from his book", "State the limits to place on any claim of importance drawn from centrality"] }
   - n: 11
     title: { en: "Graphs of transmission", ar: "شبكات الرواية والنقل" }
-    summary: { en: "A chain of transmitters is a path, and many chains for one report form a graph that converges on certain names. Western scholars built theories on such pictures: Juynboll on the common link, Motzki on combining the analysis of chains with that of texts. You draw such graphs from a source, learn what they record, and keep the boundary: a graph describes what a book reports and grades nothing. You also meet knowledge graphs made of triples." }
+    summary: { en: "In the classical Sunni method, as Ibn Hajar sets it out, a report was judged by the integrity and precision of its transmitters, the continuity of its chain and the absence of anomaly and hidden defect, and the number of its routes was described in classes such as gharib, aziz, mashhur and mutawatir. A chain of transmitters is a path, and many chains for one report form a graph that converges on certain names. Western scholars later built theories on such pictures: Juynboll on the common link, Motzki on combining the analysis of chains with that of texts. You draw such graphs, learn what they record, and keep the boundary: a graph describes what a book reports and grades nothing. You also meet knowledge graphs of triples." }
     outcomes: [DSP510.O6, DSP510.O4, DSP510.O1]
     practice_minutes: 80
-    practice: { en: "Draw the graph of eight chains for one report from a stated source and compute the in-degree and out-degree of each transmitter; state what Juynboll and what Motzki would each infer from the picture; write five statements about a scholar as triples and one query that retrieves his teachers." }
+    practice: { en: "Draw the graph of the eight constructed chains of lesson 11.1, or of up to eight chains you record from a named edition with the report and page of each, kept apart from constructed examples, and compute the in-degree and out-degree of each transmitter; state, from Ibn Hajar's account, what the classical critics required of a sound report, without grading any chain; state what Juynboll and what Motzki would each infer from the picture; write five statements about a scholar as triples and one query that retrieves his teachers." }
     lessons:
       - { n: 1, kind: lab, minutes: 70, title: { en: "Chains as paths, bundles as graphs", ar: "الأسانيد مساراتٍ ومجموعها شبكةً" }, objectives: ["Represent a chain as a directed path", "Merge several chains for one report into one graph", "Compute the in-degree and out-degree of each transmitter"] }
-      - { n: 2, kind: seminar, minutes: 70, title: { en: "The common link debate", ar: "الجدل حول مدار الإسناد" }, objectives: ["State Juynboll's interpretation of the transmitter on whom chains converge", "State Motzki's criticisms and his method of combining chains with texts", "State that the classical critics assessed transmitters by other evidence, studied in the hadith courses"] }
+      - { n: 2, kind: seminar, minutes: 70, title: { en: "The common link debate", ar: "الجدل حول مدار الإسناد" }, objectives: ["State what the classical critics required of a sound report, in Ibn Hajar's account, and that they assessed transmitters by evidence studied in the hadith courses", "State Juynboll's interpretation of the transmitter on whom chains converge", "State Motzki's criticisms and his method of combining chains with texts"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "Teachers, students and citations", ar: "الشيوخ والتلاميذ والاستشهادات" }, objectives: ["Build a graph of teacher and student relations from biographical entries", "Build a graph of which work cites which", "Explain why the two graphs answer different questions"] }
       - { n: 4, kind: lab, minutes: 70, title: { en: "Knowledge graphs and triples", ar: "شبكات المعرفة والثلاثيات" }, objectives: ["Write a fact as a triple of subject, relation and object", "Explain the use of shared identifiers such as those of Wikidata", "Write a simple query that retrieves the teachers of a scholar, with the source of each relation"] }
   - n: 12
@@ -179,16 +182,16 @@ modules:
       - { n: 3, kind: workshop, minutes: 70, title: { en: "Publishing data and method", ar: "نشر البيانات والمنهج" }, objectives: ["Choose a licence compatible with the sources of the data", "Write the citation with version and identifier", "Write a limits section that states what the corpus cannot support"] }
       - { n: 4, kind: review, minutes: 70, title: { en: "Planning the study, and review", ar: "تخطيط الدراسة والمراجعة" }, objectives: ["Choose a question, a dataset and a method", "Plan the validation and the files to be published", "Recall the measures, tools and cautions of all twelve modules"] }
 readings:
-  - { id: r1, kind: primary, access: open, cite: "Open Islamicate Texts Initiative (OpenITI), OpenITI: A Machine-Readable Corpus of Islamicate Texts, versioned releases deposited on Zenodo, with metadata and release notes.", note: { en: "The main corpus used in modules 2 to 8." } }
+  - { id: r1, kind: primary, access: open, cite: "Open Islamicate Texts Initiative (OpenITI), OpenITI: A Machine-Readable Corpus of Islamicate Texts, versioned releases deposited on Zenodo, with metadata and release notes.", note: { en: "The main corpus used in modules 2 to 8. Its documentation states the licence, CC BY-NC-SA 4.0; cite the release you use by its version number." } }
   - { id: r2, kind: primary, access: open, cite: "Tanzil Project, Tanzil Quran Text, with its documentation of verification.", note: { en: "The verified text of the Qur'an used wherever Qur'anic data are needed. Never retyped." } }
   - { id: r3, kind: primary, access: open, cite: "Kais Dukes, The Quranic Arabic Corpus (University of Leeds), morphological and syntactic annotation.", note: { en: "Manually checked annotation, used in module 3 and as a standard of comparison in module 5." } }
   - { id: r4, kind: primary, access: public-domain, cite: "Ibn Khallikan (d. 681/1282), Wafayat al-a'yan wa-anba' abna' al-zaman. English: Ibn Khallikan's Biographical Dictionary, trans. William MacGuckin de Slane, 4 vols (Paris, 1842 to 1871).", note: { en: "A source of biographical entries for the labs of module 8." } }
-  - { id: r5, kind: primary, access: onsite, cite: "al-Dhahabi (d. 748/1348), Ta'rikh al-Islam wa-wafayat al-mashahir wa-l-a'lam.", note: { en: "The large biographical history analysed by Romanov. Entries are used in module 8." } }
+  - { id: r5, kind: primary, access: onsite, cite: "al-Dhahabi (d. 748/1348), Ta'rikh al-Islam wa-wafayat al-mashahir wa-l-a'lam.", note: { en: "A large biographical history arranged by year, the model for the constructed entries of module 8. Romanov cites it as an example of scale; the collection his article analyses is a different one." } }
   - { id: r6, kind: primary, access: onsite, cite: "Malik ibn Anas (d. 179/795), al-Muwatta'.", note: { en: "A source of chains of transmission for the graphs of module 11, described and not graded." } }
   - { id: r7, kind: secondary, access: library, cite: "Nizar Y. Habash, Introduction to Arabic Natural Language Processing (Morgan and Claypool, 2010).", note: { en: "The standard introduction to the computational handling of Arabic. Background for modules 2 and 5." } }
   - { id: r8, kind: secondary, access: library, cite: "Tony McEnery and Andrew Hardie, Corpus Linguistics: Method, Theory and Practice (Cambridge University Press, 2012).", note: { en: "The methods of module 4 with their theory and limits." } }
   - { id: r9, kind: secondary, access: open, cite: "Ossama Obeid and others, 'CAMeL Tools: An Open Source Python Toolkit for Arabic Natural Language Processing', Proceedings of the Language Resources and Evaluation Conference (2020).", note: { en: "Describes one of the toolkits evaluated in module 5." } }
-  - { id: r10, kind: secondary, access: library, cite: "Maxim Romanov, 'Algorithmic Analysis of Medieval Arabic Biographical Collections', Speculum 92, supplement 1 (2017).", note: { en: "The study read in module 8." } }
+  - { id: r10, kind: secondary, access: library, cite: "Maxim Romanov, 'Algorithmic Analysis of Medieval Arabic Biographical Collections', Speculum 92, supplement 1 (2017).", note: { en: "The study read in module 8. The article states that it is open access, under a CC BY-NC 4.0 licence." } }
   - { id: r11, kind: secondary, access: library, cite: "Richard W. Bulliet, Conversion to Islam in the Medieval Period: An Essay in Quantitative History (Harvard University Press, 1979).", note: { en: "An early quantitative use of biographical dictionaries, examined with its critics in module 1." } }
   - { id: r12, kind: secondary, access: library, cite: "David A. Smith, Ryan Cordell and Abby Mullen, 'Computational Methods for Uncovering Reprinted Texts in Antebellum Newspapers', American Literary History 27 (2015).", note: { en: "Describes the passim method of text-reuse detection, later applied to Arabic. Used in module 6." } }
   - { id: r13, kind: secondary, access: library, cite: "John Burrows, 'Delta: A Measure of Stylistic Difference and a Guide to Likely Authorship', Literary and Linguistic Computing 17 (2002).", note: { en: "The measure computed by hand in module 7." } }
@@ -223,7 +226,7 @@ terms:
   - { term: "alignment", gloss: { en: "Setting two passages side by side so that matching words correspond." } }
   - { term: "stylometry", gloss: { en: "The measurement of style, often to compare authors." } }
   - { term: "Delta", gloss: { en: "Burrows's measure of stylistic distance based on common words." } }
-  - { term: "topic model", gloss: { en: "A statistical model that groups words which tend to occur together." } }
+  - { term: "topic model", gloss: { en: "A statistical model that treats each topic as a probability distribution over words, so that words which tend to occur together carry high weight, and each document as a mixture of topics." } }
   - { term: "ism", ar: "الاسم", gloss: { en: "The given name of a person." } }
   - { term: "kunya", ar: "الكنية", gloss: { en: "A name of the form father of or mother of someone." } }
   - { term: "nasab", ar: "النسب", gloss: { en: "The chain of ancestors in a name: son of, son of." } }
@@ -247,7 +250,7 @@ assessment:
   authentic:
     title: { en: "A small reproducible corpus or graph study" }
     minutes: 300
-    brief: { en: "Carry out one small study with either a corpus method or a graph method. State a question that a count, a comparison or a graph can answer. Assemble the data from open sources whose licence allows reuse: for example a documented sample of texts from an open corpus, or a table of persons and relations extracted from a biographical or hadith source. Document every choice of normalisation, tokenisation, extraction and identity. Apply the method and present the result in one table or figure. Validate it by reading a random sample of at least thirty cases and report the error rate. Write a report of 1,500 to 2,000 words: question, data, method, result, validation, and limits of the corpus and the method. Publish the data, the method or code, a read-me file, a licence and a citation with version, so that another person can repeat the work. Grade no hadith, draw no ruling, and claim nothing beyond what you measured." }
+    brief: { en: "Carry out one small study with either a corpus method or a graph method. State a question that a count, a comparison or a graph can answer. Assemble the data from open sources whose licence allows reuse: for example a documented sample of texts from an open corpus, or a table of persons and relations extracted from a biographical or hadith source. Document every choice of normalisation, tokenisation, extraction and identity. Apply the method and present the result in one table or figure. Validate it by reading a random sample of at least thirty cases and report the error rate. Write a report of 1,500 to 2,000 words: question, data, method, result, validation, and limits of the corpus and the method. Publish the data, the method or code, a read-me file, a licence and a citation with version, so that another person can repeat the work; if a public deposit is not possible or not wanted, prepare the same files as a local release package and rerun it yourself from a clean copy. Grade no hadith, draw no ruling, and claim nothing beyond what you measured." }
     rubric:
       - { criterion: "Question and data", levels: ["No clear question; data of unknown origin", "A question is stated; data are undocumented", "An answerable question with documented, lawfully reusable data", "As before, with a datasheet that states what the data cannot support"] }
       - { criterion: "Method and correctness", levels: ["The method is misapplied or results are wrong", "The method is applied with undocumented choices", "The method is applied correctly with every choice documented", "As before, with the effect of at least one alternative choice shown"] }
@@ -274,9 +277,18 @@ scope_notes:
     reports belong to the hadith courses and to qualified scholars. Counts made on the Qur'an use verified
     digital text, are presented as description of language, and support no argument about doctrine. The course
     is not a programming course and not a course in machine learning; statistical models are explained in
-    outline. It names only tools and datasets that are openly available, and it uses each under its licence.
+    outline. It names only tools and datasets that exist, and it uses each under its own terms, which differ
+    between open-source software, tools free for research only and licensed data. Work on the Qur'an keeps the
+    verified text unchanged: marks are removed only in memory, for counting, and what is published is
+    references, code, checksums and aggregate counts, never a modified text, with the Tanzil notice where its
+    terms require it.
     Attribution of classical works by stylometry is treated as a hypothesis to be tested, never as a verdict.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/DSP510/review-log.json"

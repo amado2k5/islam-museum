@@ -1,0 +1,25 @@
+id: work/fatwa-aboutislam-appointing-someone-to-perform-hajj
+class: work
+kind: fatwa
+label: { ar: "الإنابة في الحج", en: "Appointing someone to perform Hajj", ur: "حج کے لیے کسی کو نائب بنانا", fr: "Mandater une personne pour accomplir le hajj", es: "Delegar en otra persona el hach", tr: "Hac için vekil tayin etmek", id: "Mewakilkan haji" }
+summary:
+  ar: "سؤال عن توكيل من يحج عن الحي العاجز أو عن الميت، أجابت عنه دائرة الإفتاء العام الأردنية، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 1 يونيو 2024، وفي بياناتها الوصفية 31 مايو 2024."
+  en: "A question about appointing another person to perform Hajj on one's behalf or for the dead, answered by Jordan's General Iftaa Department and published in AboutIslam's Ask the Scholar section. The page is dated 1 June 2024 and its metadata 31 May 2024."
+  ur: "عاجز زندہ یا میت کی طرف سے حج کے لیے نائب مقرر کرنے کے بارے میں سوال، جس کا جواب اردن کے جنرل افتاء ڈیپارٹمنٹ نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 1 جون 2024 اور اس کے میٹا ڈیٹا میں 31 مئی 2024 ہے۔"
+  fr: "Une question sur le fait de mandater quelqu'un pour le hajj au nom d'un vivant empêché ou d'un défunt, à laquelle a répondu le Département général de l'iftaa de Jordanie, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 1er juin 2024 et ses métadonnées du 31 mai 2024."
+  es: "Una pregunta sobre encargar a otro el hach en nombre de un vivo impedido o de un difunto, respondida por el Departamento General de Iftaa de Jordania y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 1 de junio de 2024 y sus metadatos del 31 de mayo de 2024."
+  tr: "Konu: âciz durumdaki kimse veya ölü adına hac için vekil gönderilmesi. Soruyu cevaplayan: Ürdün Genel Fetva Dairesi. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 1 Haziran 2024, üst verilerindeki tarih ise 31 Mayıs 2024."
+  id: "Pertanyaan tentang mewakilkan haji untuk orang yang tidak mampu atau yang telah wafat, dijawab oleh Departemen Fatwa Umum Yordania dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 1 Juni 2024 dan metadatanya 31 Mei 2024."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/hajj/authorizing-someone-perform-hajj-behalf-another-allowed/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/hajj, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Jordan's General Iftaa Department; page date as shown 1 June 2024; page metadata datePublished 2024-05-31 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-4
+status: { review: published, completeness: 1 }

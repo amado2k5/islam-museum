@@ -118,12 +118,12 @@ modules:
     summary: { en: "Medicine put questions the old books had not met in this form. You read the two best-known resolutions on the definition of death, one from the International Islamic Fiqh Academy and one from the Islamic Fiqh Council in Makka, which are worded differently, and the Academy's resolution on organ transplantation beside an earlier fatwa. You study how medical facts enter the reasoning, who supplies them, and which maxims and purposes the documents invoke. The cases are documents; nothing here is medical or legal advice." }
     outcomes: [FSP512.O3, FSP512.O4, FSP512.O5]
     practice_minutes: 60
-    practice: { en: "Enter the two resolutions on the definition of death in the record and mark each difference of wording; list the maxims and purposes the transplantation resolution invokes with the classical source of each; state where the two bodies part and whether the difference is one of fact, characterisation or method." }
+    practice: { en: "Enter the two resolutions on the definition of death in the record and mark each difference of wording; list the purposes the transplantation resolution itself names and, separately, the maxims a reader maps onto it, with a classical source for each; state where the two bodies part and whether the difference is one of fact, characterisation or method." }
     primary_source: { en: "The resolution of the International Islamic Fiqh Academy on resuscitation equipment, adopted at Amman in 1986, and the resolution of the Islamic Fiqh Council of the Muslim World League on the same subject, adopted at Makka in 1987: read in Arabic, side by side." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "The question and the documents", ar: "المسألة ووثائقها" }, objectives: ["State the question as each body framed it", "Describe the part played by medical seminars and expert testimony", "List the documents and their dates in order"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "Two resolutions on the definition of death", ar: "قراران في تعريف الوفاة" }, objectives: ["Read both resolutions in Arabic", "Record the exact wording of each on when death is established", "State what each permits and on what condition"] }
-      - { n: 3, kind: reading, minutes: 70, title: { en: "A resolution on transplantation and an earlier fatwa", ar: "قرار في زراعة الأعضاء وفتوى سابقة" }, objectives: ["Read the resolution and one earlier published fatwa in Arabic", "List the cases each distinguishes and the conditions attached", "Identify the maxims and purposes each invokes"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A resolution on transplantation and an earlier fatwa", ar: "قرار في زراعة الأعضاء وفتوى سابقة" }, objectives: ["Read the resolution and one earlier published fatwa in Arabic", "List the cases each distinguishes and the conditions attached", "Identify the maxims and purposes each names, keeping later mapping apart"] }
       - { n: 4, kind: seminar, minutes: 70, title: { en: "How facts enter legal reasoning", ar: "كيف تدخل الوقائع العلمية في الاستدلال الفقهي" }, objectives: ["Summarise the analysis of Padela and his co-authors of the deliberations on brain death", "Distinguish a disagreement about medical fact from one about legal characterisation", "Explain why later medical knowledge can date a document without faulting its method"] }
   - n: 8
     title: { en: "Financial documents", ar: "وثائق في المعاملات المالية" }
@@ -156,7 +156,7 @@ modules:
     practice: { en: "Set out how the resolution on modern communication characterises the contracting session and what it excepts; state the reasoning by which paper money was given the rulings of gold and silver; analyse one document that defers a question and list the reasons it gives." }
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "Contracts by modern means of communication", ar: "إجراء العقود بآلات الاتصال الحديثة" }, objectives: ["Read the resolution in Arabic", "State how it treats parties who are present in speech and absent in place", "List the contracts it excepts and the reason given"] }
-      - { n: 2, kind: lesson, minutes: 70, title: { en: "Paper money and rights in intellectual work", ar: "النقود الورقية والحقوق المعنوية" }, objectives: ["State the characterisation of paper money the academies adopted and the alternatives they set aside", "State the consequence for exchange and for alms", "Describe the resolution on intellectual rights and the concept of property it relies on"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "Paper money and rights in intellectual work", ar: "النقود الورقية والحقوق المعنوية" }, objectives: ["State the characterisation of paper money the academies adopted and the alternatives they set aside", "State the consequence for exchange and for alms", "Describe the resolution on intellectual rights and say what it does and does not state about the concept of property"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "Digital currencies: differing and deferring", ar: "العملات الرقمية: اختلاف وتوقّف" }, objectives: ["Describe at least two published positions and one deferral", "Identify the factual questions on which the documents say more is needed", "Explain why a deferral is recorded as a position and not as silence"] }
       - { n: 4, kind: workshop, minutes: 70, title: { en: "Testing completeness and consistency", ar: "اختبار تمام الاستدلال واتساقه" }, objectives: ["State five checks of a document by its own method: facts, characterisation, evidence, treatment of objections and conditions", "Apply them to one document from this module", "Report what the document shows and does not show, without stating a ruling"] }
   - n: 11
@@ -201,8 +201,8 @@ readings:
   - { id: r17, kind: secondary, access: library, cite: "M. B. Hooker, Indonesian Islam: Social Change through Contemporary Fatawa (Allen and Unwin; University of Hawai'i Press, 2003).", note: { en: "On the fatwa bodies of Indonesia and their documents. Read for module 4." } }
   - { id: r18, kind: secondary, access: library, cite: "Wael B. Hallaq, Shari'a: Theory, Practice, Transformations (Cambridge University Press, 2009).", note: { en: "For the classical institution of the mufti and its modern transformation." } }
   - { id: r19, kind: secondary, access: library, cite: "Mahmoud A. El-Gamal, Islamic Finance: Law, Economics, and Practice (Cambridge University Press, 2006).", note: { en: "Documents and analyses the financial resolutions and their critics. Read for module 8." } }
-  - { id: r20, kind: secondary, access: library, cite: "Alexandre Caeiro, 'The Shifting Moral Universes of the Islamic Tradition of Ifta': A Diachronic Study of Four Adab al-Fatwa Manuals', The Muslim World 96 (2006).", note: { en: "Compares four manuals on the mufti across periods. Read for module 2." } }
-  - { id: r21, kind: secondary, access: library, cite: "Aasim I. Padela, Ahsan Arozullah and Ebrahim Moosa, 'Brain Death in Islamic Ethico-Legal Deliberation: Challenges for Applied Islamic Bioethics', Bioethics 27 (2013).", note: { en: "An analysis of the deliberations behind the resolutions on death. Read for module 7." } }
+  - { id: r20, kind: secondary, access: library, cite: "Alexandre Caeiro, 'The Shifting Moral Universes of the Islamic Tradition of Ifta': A Diachronic Study of Four Adab al-Fatwa Manuals', The Muslim World 96 (2006).", note: { en: "Compares four manuals on the mufti across periods. Read for module 2. For module 4, see also his article on how the European Council for Fatwa and Research produces its fatwas: Archives de sciences sociales des religions 155 (2011), 81-100." } }
+  - { id: r21, kind: secondary, access: library, cite: "Aasim I. Padela, Ahsan Arozullah and Ebrahim Moosa, 'Brain Death in Islamic Ethico-Legal Deliberation: Challenges for Applied Islamic Bioethics', Bioethics 27 (2013), 132-139.", note: { en: "An analysis of deliberations on brain death, focused on the OIC academy and the Islamic Organization for Medical Sciences; erratum in Bioethics 29 (2015). Read for module 7." } }
   - { id: r22, kind: secondary, access: library, cite: "Muhammad Qasim Zaman, Modern Islamic Thought in a Radical Age: Religious Authority and Internal Criticism (Cambridge University Press, 2012).", note: { en: "For the modern debates on consensus and collective reasoning. Read for module 4." } }
 terms:
   - { term: fatwa, ar: الفتوى, gloss: { en: "A scholar's non-binding answer to a question of law." } }
@@ -222,9 +222,9 @@ terms:
   - { term: tasawwur al-mas'ala, ar: تصوّر المسألة, gloss: { en: "Forming an accurate picture of the facts before ruling." } }
   - { term: takyif fiqhi, ar: التكييف الفقهي, gloss: { en: "Characterising a new matter in the categories of the law." } }
   - { term: takhrij, ar: التخريج, gloss: { en: "Deriving the answer to a new case from a school's precedent." } }
-  - { term: tahqiq al-manat, ar: تحقيق المناط, gloss: { en: "Verifying that the ground of a rule is present in a case." } }
+  - { term: tahqiq al-manat, ar: تحقيق المناط, gloss: { en: "Verifying that the ground of a rule is present in particular cases; a wider step than applying a ruling to one person." } }
   - { term: mustanad, ar: المستند, gloss: { en: "The stated basis of a ruling or a standard." } }
-  - { term: darura, ar: الضرورة, gloss: { en: "Necessity, which permits what is otherwise forbidden on strict conditions." } }
+  - { term: darura, ar: الضرورة, gloss: { en: "A pressing threat to an essential interest; maxim works, such as al-Suyuti's, state that necessities make forbidden things permitted, limited to their extent, and jurists attach conditions and differ in applying them. Studied as a concept; applied to no one's case." } }
   - { term: haja, ar: الحاجة, gloss: { en: "Need, a lesser degree than necessity." } }
   - { term: "'umum al-balwa", ar: عموم البلوى, gloss: { en: "A hardship so widespread that it is hard to avoid." } }
   - { term: talfiq, ar: التلفيق, gloss: { en: "Combining the opinions of different schools within one act." } }
@@ -243,7 +243,7 @@ assessment:
   authentic:
     title: { en: "A comparison of documented scholarly reasoning on one question" }
     minutes: 540
-    brief: { en: "This is the culminating work of the fiqh track. Choose from the course list one question on which at least three published documents by different bodies or scholars exist, at least two of which reach different conclusions or reach one conclusion by different reasoning. Consult each document in its official publication and record it in the fixed form. Set the documents in a matrix by field: the question as framed, the facts assumed, the characterisation, the evidence, the method, the ruling, its conditions and any dissent. Locate the first field in which they diverge and classify the divergence. Trace each side's key step to the school position, principle of method, maxim or purpose it relies on, with a reference to a classical source read in Arabic. Report any published criticism of each document. Write 3,500 to 4,500 words with a statement of scope and limits, the matrix and an audit log. Give no fatwa. Do not say which document is right, do not rank schools or bodies, and do not apply anything to a real person's case." }
+    brief: { en: "This is the culminating work of the fiqh track. Choose from the course list one question on which at least three published documents by different bodies or scholars exist, at least two of which reach different conclusions or reach one conclusion by different reasoning. Consult each document in its official publication and record it in the fixed form. Set the documents in a matrix by field: the question as framed, the facts assumed, the characterisation, the evidence, the method, the ruling, its conditions and any dissent. Locate the first field in which they diverge and classify the divergence. Trace each side's key step to the school position, principle of method, maxim or purpose it relies on, with a reference to a classical source read in Arabic. Report any published criticism of each document. Write 3,500 to 4,500 words with a statement of scope and limits, the matrix and an audit log. Give no fatwa. Do not say which document is right, do not rank schools or bodies, and do not apply anything to a real person's case. The 540 minutes are an estimate, not a deadline, and include finding the documents and reading them in Arabic, which may take longer for some learners; one possible split is retrieving and recording (150), matrix (90), classical tracing (120), writing (135) and audit (45). The course document list in lesson 1.2 and the suggested questions in lesson 1.4 give a starting set; a reproduction of a text is checked against the body's own collection, or recorded in a limited-source log." }
     rubric:
       - { criterion: "Documentation", levels: ["Documents are quoted from summaries or reports", "Documents are identified but publication data are incomplete", "Each document is consulted in its official publication and fully recorded", "Background papers and recorded dissents are also used, and the audit log shows the citations were rechecked"] }
       - { criterion: "Analysis of each document", levels: ["Conclusions are listed without reasoning", "Reasoning is summarised without its parts", "Each document is taken apart by field and its moves are named correctly", "The analysis also shows what each document assumes without stating and tests it by its own method"] }
@@ -270,8 +270,14 @@ scope_notes:
     publication, and each is treated as a text to study and not as guidance to follow or reject. The course does
     not say which resolution is correct, does not answer real questions, and offers no medical, financial or legal
     advice. Every practice case is plainly fictional. Documents on political conflict are outside its list of
-    questions. A learner with a real question is directed to qualified scholars.
+    questions. A learner with a real question is directed to qualified scholars. Completing the course gives no
+    degree, diploma, credit, ijaza or licence and does not qualify anyone as a mufti, judge or jurist.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/FSP512/review-log.json"
