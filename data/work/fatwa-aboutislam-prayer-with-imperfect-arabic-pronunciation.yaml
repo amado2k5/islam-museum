@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-prayer-with-imperfect-arabic-pronunciation
+class: work
+kind: fatwa
+label: { ar: "صلاة من لا يحسن نطق بعض الحروف", en: "Prayer with imperfect Arabic pronunciation", ur: "عربی تلفظ کی کمی کے ساتھ نماز", fr: "La prière avec une prononciation arabe imparfaite", es: "La oración con pronunciación árabe imperfecta", tr: "Arapça telaffuzu eksik olanın namazı", id: "Salat dengan pelafalan Arab yang belum sempurna" }
+summary:
+  ar: "سؤال عن قبول صلاة من يعجز عن نطق بعض الحروف العربية على وجهها، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 30 أغسطس 2022، وفي بياناتها الوصفية 29 أغسطس 2022؛ وتذكر الصفحة أن الجواب نُشر أول مرة قبل ذلك."
+  en: "A question about whether prayer is accepted from someone who cannot pronounce some Arabic letters properly, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 30 August 2022 and its metadata 29 August 2022; the page says the answer was first published earlier."
+  ur: "بعض عربی حروف صحیح ادا نہ کر سکنے والے کی نماز کی قبولیت کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 30 اگست 2022 اور اس کے میٹا ڈیٹا میں 29 اگست 2022 ہے؛ صفحے کے مطابق جواب اس سے پہلے شائع ہو چکا تھا۔"
+  fr: "Une question sur l'acceptation de la prière de celui qui ne prononce pas correctement certaines lettres arabes, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 30 août 2022 et ses métadonnées du 29 août 2022; la page indique que la réponse avait d'abord été publiée plus tôt."
+  es: "Una pregunta sobre si se acepta la oración de quien no pronuncia bien algunas letras árabes, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 30 de agosto de 2022 y sus metadatos del 29 de agosto de 2022; la página indica que la respuesta se publicó por primera vez antes."
+  tr: "Konu: bazı Arapça harfleri doğru çıkaramayanın namazının kabul edilip edilmeyeceği. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 30 Ağustos 2022, üst verilerindeki tarih ise 29 Ağustos 2022; sayfa, cevabın ilk kez daha önce yayımlandığını belirtir."
+  id: "Pertanyaan tentang diterima tidaknya salat orang yang belum bisa melafalkan sebagian huruf Arab, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 30 Agustus 2022 dan metadatanya 29 Agustus 2022; halaman itu menyebut jawaban ini pertama kali terbit lebih awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/prayer/is-your-prayer-accepted-if-your-arabic-is-not-perfect/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/salah, sources: [source/aboutislam] }
+  - { type: about, target: concept/arabiyya, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 30 August 2022; page metadata datePublished 2022-08-29 (UTC); the page says the answer was first published earlier; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-15
+status: { review: published, completeness: 1 }

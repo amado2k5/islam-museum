@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-eating-alligator-meat
+class: work
+kind: fatwa
+label: { ar: "أكل لحم التمساح", en: "Eating alligator meat", ur: "مگرمچھ کا گوشت کھانا", fr: "Manger de la viande d'alligator", es: "Comer carne de caimán", tr: "Timsah eti yemek", id: "Memakan daging buaya" }
+summary:
+  ar: "سؤال عن حكم أكل لحم التمساح المقدم في وليمة، أجاب عنه الشيخ محمد بن صالح العثيمين، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 30 يونيو 2024، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 15 مايو 2023، وهو أقدم تاريخ فيُعتمد هنا؛ وتذكر الصفحة أن الجواب نُشر أول مرة قبل ذلك."
+  en: "A question about whether alligator meat served at a banquet may be eaten, answered by Sheikh Muhammad ibn Salih al-Uthaymin and published in AboutIslam's Ask the Scholar section. The page shows 30 June 2024, but its metadata records first publication on 15 May 2023, taken here as the earliest date; the page says the answer was first published earlier."
+  ur: "دعوت میں پیش کیے گئے مگرمچھ کے گوشت کے کھانے کے بارے میں سوال، جس کا جواب شیخ محمد بن صالح العثیمین نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 30 جون 2024 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 15 مئی 2023 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے؛ صفحے کے مطابق جواب اس سے پہلے شائع ہو چکا تھا۔"
+  fr: "Une question sur la consommation de viande d'alligator servie à un banquet, à laquelle a répondu le cheikh Muhammad ibn Salih al-Uthaymin, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 30 juin 2024, mais ses métadonnées indiquent une première publication le 15 mai 2023, date la plus ancienne retenue ici; la page indique que la réponse avait d'abord été publiée plus tôt."
+  es: "Una pregunta sobre si puede comerse carne de caimán servida en un banquete, respondida por el jeque Muhammad ibn Salih al-Uthaymin y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 30 de junio de 2024, pero sus metadatos registran una primera publicación el 15 de mayo de 2023, la fecha más antigua y la que aquí se toma; la página indica que la respuesta se publicó por primera vez antes."
+  tr: "Konu: bir ziyafette sunulan timsah etinin yenip yenemeyeceği. Soruyu cevaplayan: Şeyh Muhammed bin Salih el-Useymin. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 30 Haziran 2024 tarihi görünür; ancak üst verileri ilk yayımı 15 Mayıs 2023 olarak kaydeder ve burada bu en erken tarih esas alınır; sayfa, cevabın ilk kez daha önce yayımlandığını belirtir."
+  id: "Pertanyaan tentang boleh tidaknya memakan daging aligator yang dihidangkan dalam jamuan, dijawab oleh Syekh Muhammad bin Salih al-Utsaimin dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 30 Juni 2024, tetapi metadatanya mencatat penerbitan pertama pada 15 Mei 2023, yang di sini diambil sebagai tanggal paling awal; halaman itu menyebut jawaban ini pertama kali terbit lebih awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/food-slaughter/is-eating-alligator-meat-permissible/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/halal-haram, sources: [source/aboutislam] }
+  - { type: about, target: concept/al-atima-al-muharrama-wal-mubaha, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Muhammad ibn Salih al-Uthaymin; page date as shown 30 June 2024; page metadata datePublished 2023-05-15 (UTC), kept as the earliest defensible date; the page says the answer was first published earlier; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-8
+status: { review: published, completeness: 1 }

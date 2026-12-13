@@ -1,0 +1,1290 @@
+{
+ "course": "SSP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 351,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T03:22:13Z",
+  "chat_ended": "2026-12-13T03:34:23Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (91 findings): ChatGPT extracted the whole 351-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (43 findings, ids SSP512-R2-*): a further selective pass at our request. Model not shown in the interface. Facts were confirmed on opened pages (charter PDFs, journal and translation pages, encyclopaedia pages); missing plates, excerpts and page numbers are stated as missing or composed. One error the review missed was also corrected (Muller's count of wallpaper groups).",
+  "review_file": "reviews/SSP512/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/SSP512/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 47,
+   "medium": 81,
+   "low": 6
+  },
+  "total": 134,
+  "by_decision": {
+   "fixed": 134,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "SSP512-001",
+   "severity": "high",
+   "location": "All / specification",
+   "summary": "Required primary-source readings are not actually supplied in the English export.",
+   "decision": "fixed",
+   "reason": "Partial: every lesson now says examples and figures are composed, no source files or plates are supplied and what a learner without a library can do; primary-source descriptions in course.yaml say the edition needs a library; open copies confirmed and added to source cites for al-Kashi/Dold-Samplonius, Venice, Nara, Burra, Grunbaum and Kaplan. No new excerpts or annotated diagrams were made.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-002",
+   "severity": "high",
+   "location": "All / specification and 1.1–12.4",
+   "summary": "Repeated source blocks explicitly say the page, wording or details have not been checked; the model answers routinely instruct learners to check every reference.",
+   "decision": "fixed",
+   "reason": "Partial: every lesson states page references and source wording are unchecked; unverifiable claims were softened or removed and some sources confirmed (Dold-Samplonius pages, charter articles, Grunbaum). No page numbers were invented for the remaining books.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-003",
+   "severity": "high",
+   "location": "All / practical exercises",
+   "summary": "Many activities require unnamed photographs, plans, tracings or published dimensions, while the text supplies only descriptions and often an invented model.",
+   "decision": "fixed",
+   "reason": "Partial: invented plans, photographs and figures are now labelled as invented or composed, and checkable composed data were added (cumulative set, facet counts, raw readings); no open image dataset is supplied.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-004",
+   "severity": "medium",
+   "location": "All / study partner blocks; 11.4 and 12.3",
+   "summary": "Most partner blocks are optional, but the worked protocol and report test rely on a second observer/peer.",
+   "decision": "fixed",
+   "reason": "Solo equivalents added in the 11.4 protocol (blind remeasurement and redraw) and 12.3 (replay against a reference); partner blocks were already optional.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-005",
+   "severity": "medium",
+   "location": "All / specification",
+   "summary": "48 × 65 minutes + 12 × 75 minutes + 600 project minutes + 180 final minutes = 4,800 minutes (80 h), but repeated practice, finding library sources and a 2,500–3,500-word experiment with a historical reconstruction can exceed the allocated time; the course has no scoped minimum experiment or time budget per stage.",
+   "decision": "fixed",
+   "reason": "Partial: a minimum viable experiment with a time plan added to 11.4 and to the authentic-assessment brief; reading times are estimates only.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-006",
+   "severity": "medium",
+   "location": "All / specification scope notes and first lesson",
+   "summary": "The non-professional boundary is explicit in the specification, but the visible learner text should not depend on a YAML scope note; practical conservation and structural exercises can be extracted from context.",
+   "decision": "fixed",
+   "reason": "Every lesson now carries a notice: no degree, credit or licence, no intervention on historic fabric, no safety assessment.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-007",
+   "severity": "medium",
+   "location": "1.1 / sources and read the source",
+   "summary": "The anonymous Persian text's approximate composition date is given but the later Paris manuscript's date is not distinguished from it.",
+   "decision": "fixed",
+   "reason": "Composition date and manuscript-copy date are now separated and the shelfmark and folios (Persan 169, 180r-199r, confirmed by search of the BnF/Brill record) given; partial, no introduction pages cited.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-008",
+   "severity": "medium",
+   "location": "1.1 / four sources; specification r2",
+   "summary": "The anonymous treatise is called the only known step-by-step ornament treatise; the category is too absolute without a scope and source.",
+   "decision": "fixed",
+   "reason": "Title corrected to Similar and Complementary Interlocking Figures; the 'only known treatise' wording in course.yaml r2 narrowed.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-009",
+   "severity": "low",
+   "location": "1.1 / c1 and q6",
+   "summary": "The objective is four sources with dates, but matching c1 tests only three and the model gives no actual date for the scrolls.",
+   "decision": "fixed",
+   "reason": "c1 now matches all four sources, including the treatise with its debated range; model gives the scroll date.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-010",
+   "severity": "high",
+   "location": "1.2 / pentagon and octagon",
+   "summary": "The exact pentagon construction and two octagon constructions are assigned to Abu l-Wafa via summaries, yet the source entry says edition to be checked; mathematical equivalence to Euclid does not prove historical identity of the steps.",
+   "decision": "fixed",
+   "reason": "Pentagon steps relabelled a classical teaching reconstruction not shown to be Abu l-Wafa's own.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-011",
+   "severity": "medium",
+   "location": "1.2 / octagon step 2",
+   "summary": "Bisecting each side of the square does not by itself produce new points on the circle; the instruction to extend the bisectors is ambiguous between side bisectors and angle bisectors.",
+   "decision": "fixed",
+   "reason": "Octagon step 2 rewritten: rays from O through each side midpoint, naming the four new points.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-012",
+   "severity": "medium",
+   "location": "1.2 / read the source",
+   "summary": "AI-generated paraphrase of Abu l-Wafa uses first-person speech, though the text says it is a summary via Ozdural, not his words.",
+   "decision": "fixed",
+   "reason": "Paraphrase rewritten in the third person; the accumulating-error reason labelled a teaching explanation.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-013",
+   "severity": "high",
+   "location": "1.3 / error, worked example, q4, q6, summary",
+   "summary": "Seven times the chord-length deficit (0.01219R) is not the closure gap around a circle.",
+   "decision": "fixed",
+   "reason": "Recomputed by script: angular gap 0.775 degrees (0.01353 R): 6.8 mm at R 50 cm, 1.1 mm at 8 cm; lesson, q4, model, summary updated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-014",
+   "severity": "medium",
+   "location": "1.3 / approximation scope and summary",
+   "summary": "The lesson says some polygons have only an approximation, although it later accurately mentions exact constructions with conics or marked rulers.",
+   "decision": "fixed",
+   "reason": "Impossibility qualified to unmarked straightedge and compass; redistributing the gap labelled a possible modern choice, not documented practice.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-015",
+   "severity": "medium",
+   "location": "1.4 / sorting statements 4, 5, 7; q3",
+   "summary": "The attested/inferred/unsupported classification mixes compound claims and grades a fit alone as evidence for actual historical use.",
+   "decision": "fixed",
+   "reason": "Compound statement split, the heptagon statement made 'insufficient evidence', and the sorting rule says a fit shows only possibility.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-016",
+   "severity": "medium",
+   "location": "2.1 / units and modular planning",
+   "summary": "The broad cubit and gaz ranges and attribution to Hinz are not pinned to a table entry; no historical named building/grid or actual adopted gaz value is supplied despite the objective.",
+   "decision": "fixed",
+   "reason": "Partial: unit ranges labelled rough and to be taken from Hinz; the lesson says no named Timurid plan or gaz value is given.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-017",
+   "severity": "medium",
+   "location": "2.1 / read the source",
+   "summary": "The paraphrase attributes both the Tashkent grids and design on squared paper to Golombek and Wilber without a page, while the lesson elsewhere attributes the scroll interpretation to Necipoglu.",
+   "decision": "fixed",
+   "reason": "Tashkent scroll reading (Necipoglu) and building reading (Golombek and Wilber) separated; ruled grid distinguished from inference about setting out.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-018",
+   "severity": "medium",
+   "location": "2.2 / verification and worked example",
+   "summary": "For independently bounded ±0.1 cm uncertainties in both lengths, the ratio 17.0/12.0 has extrema 16.9/12.1=1.397 and 17.1/11.9=1.437, not ±0.01.",
+   "decision": "fixed",
+   "reason": "Uncertainty model stated; bounds 1.397 to 1.437 and quadrature 0.015 used; root-three bound corrected to about 0.03.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-019",
+   "severity": "low",
+   "location": "2.2 / root-two rectangle review cards",
+   "summary": "Halving a root-two rectangle only preserves the aspect ratio if cut perpendicular to the long side into two equal pieces; the summary/card omit direction.",
+   "decision": "fixed",
+   "reason": "Cut direction stated (perpendicular to the long sides); partial, no diagram added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-020",
+   "severity": "medium",
+   "location": "2.3 / chance fits",
+   "summary": "The ~6% chance of fitting the interval is conditional on uniformly distributed length-to-width ratios between 1 and 2, not on merely falling anywhere in that interval.",
+   "decision": "fixed",
+   "reason": "6 per cent figure conditioned on a uniform toy null, stated not a significance test.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-021",
+   "severity": "medium",
+   "location": "2.3 / measurement error",
+   "summary": "Adding relative uncertainties is a first-order worst-case bound, not the only way to propagate errors; it is presented as Taylor's general rule.",
+   "decision": "fixed",
+   "reason": "Bounded, independent, correlated errors and construction tolerance distinguished; ambiguous cases to be reported.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-022",
+   "severity": "high",
+   "location": "2.3–2.4 / published tests and model answers",
+   "summary": "The core task claims to test published dimensions but both worked examples are synthetic.",
+   "decision": "fixed",
+   "reason": "Partial: unknown is no longer called absent; the lesson says article figures are not supplied and marks rows unknown, and the invented courtyard is the practice case.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-023",
+   "severity": "medium",
+   "location": "2.4 / module practice note",
+   "summary": "The assignment explicitly asks for a claim that fails, which invites selecting a negative outcome despite pre-registration principles.",
+   "decision": "fixed",
+   "reason": "Practice now asks for a note on a claim chosen before testing, whatever its result (lessons and course.yaml).",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-024",
+   "severity": "high",
+   "location": "3.1 / repeat unit, q4, common mistakes",
+   "summary": "The smallest translational cell method checks only interior identical points, missing lattice points on boundaries, and visual identity of a motif is insufficient for a translation of the whole pattern.",
+   "decision": "fixed",
+   "reason": "Whole-pattern and boundary checks added; primitive versus larger cells distinguished.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-025",
+   "severity": "medium",
+   "location": "3.1 / notation and star definition",
+   "summary": "{6/2}, {8/2}, {10/4} and {12/4} are compounds of multiple polygons, not single connected Schläfli polygons.",
+   "decision": "fixed",
+   "reason": "Added 1 <= k < n/2 and compound figures ({6/2}, {10/4}, {12/4}).",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-026",
+   "severity": "high",
+   "location": "3.2 / twelve-pointed pattern",
+   "summary": "The worked example constructs a single star, not the repeating pattern; the procedure says to place stars on a larger grid and fill spaces with unspecified shapes, without spacing, phase or extension/intersection rules.",
+   "decision": "fixed",
+   "reason": "Partial: a reproducible composed repeat (12-point stars on a triangular lattice of spacing 2r, verified by angle arithmetic) added, labelled not historical.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-027",
+   "severity": "high",
+   "location": "3.3 / star and cross worked example",
+   "summary": "The specified star placement only ensures tip contact, not the claimed unique edge-to-edge star-and-cross geometry; orientation and which internal edges to erase are not specified.",
+   "decision": "fixed",
+   "reason": "Partial: star orientation and tip contact stated and the cross shown to be the remaining region; no comparison with an identified Kashan pair.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-028",
+   "severity": "high",
+   "location": "3.3 / eight-fold rosette",
+   "summary": "Extending both {8/3} tip edges outward does not automatically yield meeting points on an arbitrarily chosen circle of radius 1.4–1.6R.",
+   "decision": "fixed",
+   "reason": "Partial: the outward-extension construction was wrong (some extensions are parallel); replaced with a checkable composed petal and labelled non-historical; Bonner figures not reproduced.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-029",
+   "severity": "low",
+   "location": "3.4 / width and material",
+   "summary": "Band width one-tenth to one-fifteenth of the repeat unit has no named measurement or source; a repeat unit is a region rather than a length.",
+   "decision": "fixed",
+   "reason": "Band width labelled a drawing suggestion against the side of the unit; the material generalisation softened.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-030",
+   "severity": "medium",
+   "location": "3.4 / alternating weave and answer keys",
+   "summary": "The existence statement lacks hypotheses about planar strands, closed loops, transverse double crossings and boundary/periodic conditions.",
+   "decision": "fixed",
+   "reason": "Alternating-weave statement given its conditions and the possibility of a doubled period; non-alternation is not called an error.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-031",
+   "severity": "medium",
+   "location": "3.4 / colour and repeat",
+   "summary": "The statement colour cannot make a smaller repeat assumes the underlying geometry remains distinguishable.",
+   "decision": "fixed",
+   "reason": "Colour answer and worked text now specify the same underlying lines and primitive-cell doubling; A/B or hatching added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-032",
+   "severity": "medium",
+   "location": "4.1 / three steps and alternatives",
+   "summary": "The method is presented as if every polygon pairing works.",
+   "decision": "fixed",
+   "reason": "Kaplan's unmatched rays and escaping paths added (opened paper); Broug and Cromwell added to sources and cited.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-033",
+   "severity": "high",
+   "location": "4.2 / tiling lab",
+   "summary": "Angle sums of 360° are local necessities, not proof that arbitrary successive placements extend to a gap-free rectangular patch.",
+   "decision": "fixed",
+   "reason": "Partial: a verified patch (decagon ringed by ten pentagons, checked by angle sums) replaces the vague step, with local-versus-global caution and recording of failures; no templates supplied.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-034",
+   "severity": "high",
+   "location": "4.3 / worked median construction",
+   "summary": "The instruction 'next midpoint but one' does not match the stated {10/3} full star polygon (which connects midpoint i to i+3); if it instead describes intersections of rays to form an outline, it must distinguish those from star chords.",
+   "decision": "fixed",
+   "reason": "Rays now stop at the neighbouring midpoint's ray (star outline) and full chords of {10/3} distinguished, checked geometrically.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-035",
+   "severity": "medium",
+   "location": "4.3 / family definitions",
+   "summary": "Bonner's named categories are real, but the specific 36°, 72°, 108° values are presented as his canonical values while the draft says to check them.",
+   "decision": "fixed",
+   "reason": "36/72/108 are now stated as this lesson's illustrative angles, not attributed to Bonner as canonical.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-036",
+   "severity": "high",
+   "location": "4.4 / worked example and q6",
+   "summary": "The scroll-reading model claims specific visible half-decagons, dotted polygons and layer order for an unnamed panel; the answer cannot be audited and simulates observation without an actual object.",
+   "decision": "fixed",
+   "reason": "Partial: worked example labelled invented, mirror quarter distinguished from translational repeat; no real panel plate supplied.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-037",
+   "severity": "medium",
+   "location": "4.4 / order of drawing",
+   "summary": "Visual overlap on a reproduction may suggest sequence but does not always prove which stroke was made first; scored lines need not invariably be pre-inking guides.",
+   "decision": "fixed",
+   "reason": "Order-of-drawing statements hedged, including summary and card.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-038",
+   "severity": "medium",
+   "location": "5.1 / glide reflection and rotation",
+   "summary": "Glide reflection is defined as slide by half a repeat, which applies to primitive glide operations in typical examples, not all glide reflections.",
+   "decision": "fixed",
+   "reason": "Glide defined with any non-zero slide; rotation order as smallest positive turn; groups scoped to discrete doubly periodic patterns.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-039",
+   "severity": "medium",
+   "location": "5.1 / star examples and q6",
+   "summary": "A square grid of eight-pointed stars gives order 4 only if the motifs have consistent orientation and all surrounding features/colour preserve that rotation.",
+   "decision": "fixed",
+   "reason": "Order-4 claim conditioned on identical oriented stars and background; local centre versus highest order separated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-040",
+   "severity": "high",
+   "location": "5.2 / eight classifications and interlace section",
+   "summary": "Interlace does not universally destroy mirrors or preserve rotations.",
+   "decision": "fixed",
+   "reason": "Interlace removal of mirrors now stated as usual, not universal, with the case of a mirror along a strand; examples made conditional.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-041",
+   "severity": "high",
+   "location": "5.2 / decision lab and ambiguous patterns",
+   "summary": "The eight cases have no actual diagrams, motif orientations or precise brick geometry.",
+   "decision": "fixed",
+   "reason": "Partial: eight cases now state idealising assumptions and ask the learner to draw each; no diagrams supplied.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-042",
+   "severity": "medium",
+   "location": "5.3 / claims and comparison exercise",
+   "summary": "The lesson gives Müller’s 11 but no detailed counts for named later authors, while asking learners to list how the count changes with rules.",
+   "decision": "fixed",
+   "reason": "Real count problem found: the lesson said Muller reported eleven groups, but Grunbaum (opened) says twelve; corrected, with Montesinos and Grunbaum's 1983 finding and the counting rules. The proposed 'Muller 11' was not used.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-043",
+   "severity": "high",
+   "location": "5.4 / definition of quasiperiodicity and Penrose tiles",
+   "summary": "Nonperiodicity plus recurrence of finite patches is not a sufficient general mathematical definition of quasiperiodicity; recurrent aperiodic structures need not be quasiperiodic in the stricter sense.",
+   "decision": "fixed",
+   "reason": "Quasi-periodicity given one sense, distinguished from non-periodicity; Penrose matching rules stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-044",
+   "severity": "high",
+   "location": "5.4 / Darb-i Imam date, worked example, cards",
+   "summary": "The 1453 date is the shrine date and the date used by Lu and Steinhardt; the specific mosaic panel's date is disputed.",
+   "decision": "fixed",
+   "reason": "Lauwers 2018 (1715 to 1717) added with citation, both dates attributed across text, worked example, model and cards.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-045",
+   "severity": "high",
+   "location": "5.4 / what tile work shows",
+   "summary": "The five girih shapes and two-level subdivision are analytical decompositions of visible strapwork, not necessarily physically distinct tiles or directly observed construction lines on this particular monument.",
+   "decision": "fixed",
+   "reason": "Visible lines, analytical overlay, infinite extension and intent separated in the table and grading.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-046",
+   "severity": "medium",
+   "location": "6.1 / cell and intermediate element",
+   "summary": "A cell is described as one concave facet; this conflates a 3D element and the facets making it.",
+   "decision": "fixed",
+   "reason": "Partial: cell, facet, tier and module redefined from Dold-Samplonius's translation (opened); no labelled drawing supplied.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-047",
+   "severity": "medium",
+   "location": "6.1 / photo worked example",
+   "summary": "Seven cells across a 3.5 m hood do not establish a 0.5 m base module without equal base widths, projection and geometric definition; visual material and facet shape do not uniquely identify region or al-Kashi type.",
+   "decision": "fixed",
+   "reason": "Seven cells now give only an illustrative average; kind and region no longer inferred from a photo.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-048",
+   "severity": "high",
+   "location": "6.2 / historical procedure, worked example and downstream 12.2",
+   "summary": "No historical surface calculation is actually demonstrated.",
+   "decision": "fixed",
+   "reason": "Partial: the generic plan-area method replaced by al-Kashi's facet and roof coefficients from Dold-Samplonius pp. 226-228; element counts are composed and labelled so.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-049",
+   "severity": "high",
+   "location": "6.2 / illustrative surface model",
+   "summary": "Four square and four half-square projections do not establish eight vertical faces each 40×60 cm or a common slope of 60°.",
+   "decision": "fixed",
+   "reason": "The invented 38,400 square centimetre slope model was removed and replaced by the coefficient calculation.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-050",
+   "severity": "high",
+   "location": "6.3 / plan as stack, worked example",
+   "summary": "A plan need not encode tiers by simple concentric rings; different three-dimensional realizations may share a projection.",
+   "decision": "fixed",
+   "reason": "Partial: ring reading and counts labelled simplifications; cap height must be stated; no net or digital model.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-051",
+   "severity": "medium",
+   "location": "6.3 / Takht-i Sulayman",
+   "summary": "The approximate 50×50 cm slab dimension is unpinned; Harb's reconstruction is presented without later competing decoding schemes.",
+   "decision": "fixed",
+   "reason": "Partial: plate size given as reported 42 to 50 cm, Dold-Samplonius and Harmsen 2005 added as a competing reading.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-052",
+   "severity": "high",
+   "location": "6.4 / Imam Dur and theology",
+   "summary": "Imam al-Dur is described as an early surviving dome; the building was destroyed in 2014.",
+   "decision": "fixed",
+   "reason": "Imam al-Dur now past tense, destroyed 2014, disputed burial attribution with Shi'a context (opened Wikipedia).",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-053",
+   "severity": "high",
+   "location": "6.4 / Tabbaa and Bloom",
+   "summary": "An architectural-symbolic interpretation is not a doctrinal source.",
+   "decision": "fixed",
+   "reason": "Partial: Ash'ari account marked as Tabbaa's use, Bloom's critique no longer asserted in detail, Blair and Bloom marked not evidence for early examples; no Tabbaa pages or classical Ash'ari texts cited.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-054",
+   "severity": "medium",
+   "location": "7.1 / course objective and four-centred arch",
+   "summary": "The course promises al-Kashi's procedures but the arch constructions are modern coordinate constructions and the four-centred example is expressly invented.",
+   "decision": "fixed",
+   "reason": "7.1 states its constructions are modern illustrations, not al-Kashi's procedures.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-055",
+   "severity": "medium",
+   "location": "7.1 / four-centred arch drawing",
+   "summary": "The mirror centres and rise are numerically consistent, but a learner needs an explicit reflected P, choice of minor arcs, and how to locate centre L at distance 8 from P on the correct ray.",
+   "decision": "fixed",
+   "reason": "Arc angles, mirrored centres and point P' stated; rise 3.654 confirmed.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-056",
+   "severity": "high",
+   "location": "7.2 / historical dome rule and assessment",
+   "summary": "The 1.5D² formula is expressly illustrative, not a verified al-Kashi rule, but is used as the sole worked comparison in a lesson whose outcome is applying his rule.",
+   "decision": "fixed",
+   "reason": "Partial: the 1.5 d^2 rule labelled invented, curved surface defined, adequacy judgement removed, lesson and course.yaml objective changed to a rule of approximation; no al-Kashi rule reproduced.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-057",
+   "severity": "medium",
+   "location": "7.3 / pendentives and examples",
+   "summary": "The sphere radius s/√2 and dome diameter s require a specific ideal geometry (semicircular wall arches and a common spherical pendentive).",
+   "decision": "fixed",
+   "reason": "Ideal-geometry assumption stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-058",
+   "severity": "high",
+   "location": "7.3 / octagonal support comparison",
+   "summary": "The claim that eight piers carry about half the load each compared with four is not valid in general: reactions depend on total weight, geometry, stiffness, load paths and lateral thrust.",
+   "decision": "fixed",
+   "reason": "Load-halving confined to a stated toy case; floor-area claim removed.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-059",
+   "severity": "high",
+   "location": "7.4 / safe theorem and model",
+   "summary": "The theorem is conditional on ideal masonry (no tension, effectively unlimited compression, no sliding) and equilibrium/support/load assumptions.",
+   "decision": "fixed",
+   "reason": "Assumptions repeated at theorem and worked example; safe tabletop instruction and no real-building finding added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-060",
+   "severity": "high",
+   "location": "7.4 / thrust and hinges",
+   "summary": "The objective asserts pointed arches thrust outward less than round arches of equal span; horizontal thrust depends on load distribution, rise and supports.",
+   "decision": "fixed",
+   "reason": "Thrust now compared under stated uniform horizontal load (H = wL^2/8f), hinge mechanism qualified; course.yaml objective revised.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-061",
+   "severity": "high",
+   "location": "8.1 / qibla formula and practice",
+   "summary": "The tangent expression does not resolve the azimuth quadrant; ordinary arctan returns a negative angle for Cairo.",
+   "decision": "fixed",
+   "reason": "Partial: atan2 formula with quadrant and sign convention (136.1 degrees recomputed); no historical table or algorithm, and the objective now says modern computation and a description.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-062",
+   "severity": "medium",
+   "location": "8.1 / worked example and uncertainty",
+   "summary": "The three readings' ±1° half-range plus a ±1.5° bounded arrow uncertainty gives ±2.5° worst-case, not ±2°.",
+   "decision": "fixed",
+   "reason": "Bound and quadrature distinguished (2.5 and 1.8 degrees); case labelled invented; cause undetermined.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-063",
+   "severity": "medium",
+   "location": "8.1 / historical religious orientation",
+   "summary": "The discussion lists mathematical and folk methods via King but does not give an attributed Sunni juristic account of how orientation was understood or distinguish scholarly prescriptions from physical observation.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson says it does not set out juristic positions and points to King's article; no named jurist accounts added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-064",
+   "severity": "medium",
+   "location": "8.2 / sun and shade",
+   "summary": "D=P tan(altitude) assumes the sun is perpendicular in plan to the façade, a horizontal overhang, vertical wall, and sun in front.",
+   "decision": "fixed",
+   "reason": "Signed-declination formula, geometry and tropics conditions stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-065",
+   "severity": "medium",
+   "location": "8.3 / privacy and openings",
+   "summary": "The worked answer says people outside cannot see in; privacy depends on light ratio, angle, distance and night-time conditions.",
+   "decision": "fixed",
+   "reason": "Privacy and view statements made conditional; opening sizes labelled invented.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-066",
+   "severity": "medium",
+   "location": "8.4 / wind catcher",
+   "summary": "Evaporative cooling, night-cooled masonry and stack ventilation are presented as general effects; direction and net heat transfer depend on pressure, humidity, temperatures and openings.",
+   "decision": "fixed",
+   "reason": "Mechanisms separated with conditions; diagram labelled an illustrative hybrid.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-067",
+   "severity": "medium",
+   "location": "8.4 / sabil and bath",
+   "summary": "Annual filling with Nile water and the endowment's expenses are generalized without a specific deed/building; the bath sequence and hypocaust are a type description rather than universal.",
+   "decision": "fixed",
+   "reason": "Partial: cistern filling and deed terms no longer generalised; no named deed or school cited.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-068",
+   "severity": "medium",
+   "location": "9.1 / brick and stucco lab",
+   "summary": "The worked photo is unnamed and dimensions, glazed letters and joint plugs cannot be independently checked.",
+   "decision": "fixed",
+   "reason": "Photo labelled invented; reading versus recognising square script stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-069",
+   "severity": "medium",
+   "location": "9.2 / tile technique identification",
+   "summary": "Dark resist lines, cut edges and monochrome pieces are useful clues, not exclusive identifiers; surface images cannot conclusively establish glaze chemistry or firing process.",
+   "decision": "fixed",
+   "reason": "Signs framed as clues, not proof; precision claim limited.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-070",
+   "severity": "medium",
+   "location": "9.3 / woodwork and minbar",
+   "summary": "The course treats unglued frame-and-panel assembly as universal and implies the Kutubiyya minbar's complex marquetry is simply that system.",
+   "decision": "fixed",
+   "reason": "Partial: structure and decorative layers distinguished, current location and start date stated (opened Wikipedia); conservation publication not opened, step count hedged.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-071",
+   "severity": "medium",
+   "location": "9.3 / joggled flat arch",
+   "summary": "Joggling is said to hold stones against slipping, with no qualification that overall equilibrium, abutments and structural details govern load-bearing behavior.",
+   "decision": "fixed",
+   "reason": "Joggling function hedged: stability depends on the whole arrangement.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-072",
+   "severity": "medium",
+   "location": "9.4 / damage and worked photograph",
+   "summary": "White powder is called efflorescence, grey patches cement, diagonal cracking settlement and tide line rising damp.",
+   "decision": "fixed",
+   "reason": "Observed versus possible causes; damp height as an example; no sampling or probing by learner.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-073",
+   "severity": "high",
+   "location": "10.1 / waqf definition, ordering exercise",
+   "summary": "The lesson universalizes perpetuity, charitable purpose and repair priority from Cairene examples; waqf can also involve family beneficiaries, differing school doctrine and deed-specific arrangements.",
+   "decision": "fixed",
+   "reason": "Partial: repair priority no longer universal; family waqf and Hanafi/Maliki differences reported from a general reference, no ruling.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-074",
+   "severity": "medium",
+   "location": "10.1 / conservation schools worked example",
+   "summary": "Viollet-le-Duc is made to necessarily remove an eighteenth-century minaret and reconstruct a hypothetical earlier one; Ruskin and Morris are made to necessarily repair it.",
+   "decision": "fixed",
+   "reason": "Partial: worked example labelled invented applications, not the authors' verdicts; original texts not cited.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-075",
+   "severity": "high",
+   "location": "10.2 / Venice article 15 minaret worked example",
+   "summary": "The worked example treats anastylosis as automatically permitted for a collapsed standing minaret based on photographs.",
+   "decision": "fixed",
+   "reason": "Article 15 context (excavations) and evidence limits stated; thought exercise, not permission.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-076",
+   "severity": "medium",
+   "location": "10.2 / Nara",
+   "summary": "The statement Nara would recognize traditional rebuilding as authentic goes beyond a document that enumerates possible information sources and context-dependent judgments.",
+   "decision": "fixed",
+   "reason": "Nara paragraphs 9 to 13 pinned and the implied endorsement removed.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-077",
+   "severity": "high",
+   "location": "10.3 / treatment worked example",
+   "summary": "A loose historic stucco section 'about to fall' is followed by specific adhesive selection and filling instructions; weak adhesive is not necessarily reversible or safe, and a gypsum/lime adhesive may be inappropriate.",
+   "decision": "fixed",
+   "reason": "Treatment instructions removed; replaced by a paper comparison with an explicit no-touch warning.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-078",
+   "severity": "medium",
+   "location": "10.3 / principles and glossary",
+   "summary": "The course treats conservation→maintenance→restoration→reconstruction as a monotonic gradient of fabric loss and intervention, although removal in restoration can be more destructive than some reconstruction, and the Burra definitions are charter-specific rather than universal.",
+   "decision": "fixed",
+   "reason": "Burra articles 1.4 to 1.8 and 3.1 cited; no single gradient.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-079",
+   "severity": "high",
+   "location": "10.4 / Mostar",
+   "summary": "The lesson states recovered river stones were used in the rebuilt bridge; UNESCO's account says the new blocks came from the original quarry and remnants were displayed.",
+   "decision": "fixed",
+   "reason": "Mostar works June 2001 to July 2004, recovered stones mostly unusable, new tenelia limestone (opened Wikipedia).",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-080",
+   "severity": "medium",
+   "location": "10.4 / Delhi and Bam",
+   "summary": "The AKTC entry for Humayun's Tomb explicitly says reports to be checked and the Bam entry lists generic reports over many years.",
+   "decision": "fixed",
+   "reason": "Partial: Humayun claims marked reported and unchecked, debate claim removed; no report pinpoints.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-081",
+   "severity": "medium",
+   "location": "10.4 / Djenne",
+   "summary": "Annual replastering is described as complete surface replacement (little original plaster survives); that inference requires actual fabric studies and the frequency and timing vary.",
+   "decision": "fixed",
+   "reason": "Partial: replacement and authenticity claims made analytical; no dated photograph or campaign named.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-082",
+   "severity": "medium",
+   "location": "11.1 / measured survey",
+   "summary": "The worked tomb example has no identified plan/section and a numerical scale may be invalid when resized or printed; its assumed ±1 mm reading error omits drawing and survey uncertainty.",
+   "decision": "fixed",
+   "reason": "Partial: tomb example labelled invented, survey error added; no paired diagram.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-083",
+   "severity": "high",
+   "location": "11.2 / rectification",
+   "summary": "The procedure allows a rectangle of known proportions but tells learners to warp its corners to a square; this distorts angles and lengths unless the original is square.",
+   "decision": "fixed",
+   "reason": "Partial: rectangle maps to rectangle, coplanar independent control points, not motif-defined, check points; no sample file.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-084",
+   "severity": "medium",
+   "location": "11.2 / measurement uncertainty",
+   "summary": "A 1200-pixel output for a 120 cm square gives nominal 1 mm/pixel, not 1 mm measurement accuracy.",
+   "decision": "fixed",
+   "reason": "Pixel scale separated from accuracy; repeatability and unknown systematic error stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-085",
+   "severity": "medium",
+   "location": "11.3 / condition mapping",
+   "summary": "Grey patches are identified as cement repairs and weathered arch stones as likely original; those attributes do not establish composition, date or intervention history.",
+   "decision": "fixed",
+   "reason": "Composition and date marked unknown; symbols and hatching instead of colour.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-086",
+   "severity": "high",
+   "location": "11.4 / protocol worked example",
+   "summary": "The question asks if tip angles (all) are within 1° but success is defined by the mean alone, allowing large opposing errors.",
+   "decision": "fixed",
+   "reason": "All ten tips must pass, independent redraw, solo blind remeasurement, failed attempts kept.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-087",
+   "severity": "medium",
+   "location": "11.4 / experiment options",
+   "summary": "The ten-point star joining every fourth vertex is mathematically a compound; the precise historical attestation for that star construction is not supplied.",
+   "decision": "fixed",
+   "reason": "Partial: {10/4} identified as a compound, method labelled modern when unsourced, Harb plan said to need the book.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-088",
+   "severity": "medium",
+   "location": "12.1 / logging and worked example",
+   "summary": "Three repeated readings of the same feature estimate repeatability only, not accuracy; a change from 2 mm to 5 mm grid may create systematic construction bias, not merely reduced precision.",
+   "decision": "fixed",
+   "reason": "Repeatability versus accuracy and grid bias stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-089",
+   "severity": "high",
+   "location": "12.2 / worked comparison",
+   "summary": "The model attributes 9.6 square modules to al-Kashi's rule with no stated plan, coefficients or computation, compared to 10.1 measured.",
+   "decision": "fixed",
+   "reason": "9.6 and 10.1 labelled invented, not al-Kashi's; uncertainty of both sides required.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-090",
+   "severity": "medium",
+   "location": "12.3 / report rubric and FAIR",
+   "summary": "The worked self-review requires a peer to follow instructions; the file list lacks explicit source-image rights constraints despite using published material.",
+   "decision": "fixed",
+   "reason": "Solo replay, rights and provenance, identifiers instead of redistribution added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-091",
+   "severity": "high",
+   "location": "12.4 / cumulative review",
+   "summary": "The retrieval set repeats the unsupported historical muqarnas method and family/symmetry simplifications from previous lessons and does not actually supply the advertised cumulative assessment with four independently checkable constructions or a scored final blueprint exercise set in this PDF.",
+   "decision": "fixed",
+   "reason": "Partial: a composed cumulative practice set with four checkable items and a claim test added to 12.4; no diagrams.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-001",
+   "severity": "medium",
+   "location": "3.3 / Where eight-fold patterns appear; summary and review card on dated Kashan tiles",
+   "summary": "The card restricts dated Kashan star tiles to the later thirteenth and early fourteenth centuries.",
+   "decision": "fixed",
+   "reason": "Kashan dating widened to before 1224 and after about 1250 (opened Wikipedia Lustreware); the Met accession was not used because metmuseum.org refused (429).",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-002",
+   "severity": "medium",
+   "location": "3.3 / c1, q6 model: overlap versus star",
+   "summary": "The overlap of two concentric squares is the intersection, a central regular octagon, not the eight-pointed star.",
+   "decision": "fixed",
+   "reason": "Union, intersection and compound lines distinguished in 3.3 and the model.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-003",
+   "severity": "medium",
+   "location": "3.4 / colour c3 and worked example, accessibility",
+   "summary": "The exercise teaches blue/green alternation as the sole visible encoding for the colour-sensitive repeat; there is no companion symbolic version for readers unable to reliably distinguish those hues or reproduce colours.",
+   "decision": "fixed",
+   "reason": "A/B or hatching labels added with the colour version.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-004",
+   "severity": "high",
+   "location": "4.1 / Hankin, q1, review cards; specification r9",
+   "summary": "The chronology repeatedly identifies 1925 as the proposal of the method and the specification calls that memoir the first statement.",
+   "decision": "fixed",
+   "reason": "1905 paper (Journal of the Society of Arts 53, 461-477) and 1925 memoir stated (opened Wikipedia); course.yaml r9 updated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-005",
+   "severity": "high",
+   "location": "4.1 / worked example, square and octagon contact angles",
+   "summary": "With a square of side a, midpoint coordinates (a/2,0) and (a,a/2), inward rays at 45° to their edges run along the same segment between those midpoints.",
+   "decision": "fixed",
+   "reason": "Confirmed by geometry: at 45 degrees a square gives a diamond; worked example rewritten.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-006",
+   "severity": "medium",
+   "location": "4.2 / equal edges matter and q6",
+   "summary": "Saying every edge midpoint is in the same relative place because edges have equal lengths confuses matching segment lengths with the definition of a midpoint: even unequal edges each have a midpoint halfway along.",
+   "decision": "fixed",
+   "reason": "Midpoint explanation corrected to shared endpoints.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-007",
+   "severity": "medium",
+   "location": "4.3 / two-point family, c3 and review cards",
+   "summary": "The four-family lesson defines two points per edge without specifying whether they are equidistant from the midpoint, how their distances are chosen, which directions the rays take or how contact is maintained on adjoining tiles.",
+   "decision": "fixed",
+   "reason": "A two-point construction with separated contact points added from Kaplan, labelled modern and not Bonner's definition.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-008",
+   "severity": "medium",
+   "location": "4.4 / repeat unit section, c1, common mistakes",
+   "summary": "The lesson asks learners to reduce a rectangle to a reflected quarter when looking for its smallest repeat unit.",
+   "decision": "fixed",
+   "reason": "Translational cell and reflection template separated in 4.4.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-009",
+   "severity": "medium",
+   "location": "4.4 and 6.3 / Necipoglu citation and muqarnas analyses",
+   "summary": "The course treats the complete scroll publication as one author's primary source, but its separate geometrical analysis of a muqarnas is by Mohammad al-Asad.",
+   "decision": "fixed",
+   "reason": "Partial: al-Asad's essay distinguished from the scroll and catalogue (Getty page); page range not confirmed and not given.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-010",
+   "severity": "low",
+   "location": "5.1 / Four motions, match c1, q6 model",
+   "summary": "The matching check for the four isometries only tests translation, rotation and glide reflection.",
+   "decision": "fixed",
+   "reason": "Reflection added to c1; rotation distinguished from periodic rotation symmetry, including model.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-011",
+   "severity": "medium",
+   "location": "5.2 / checkerboard worked example step 1",
+   "summary": "A quarter-turn about a star centre does not carry each star to itself; it fixes that centre and permutes the other stars.",
+   "decision": "fixed",
+   "reason": "Checkerboard mapping (i,j) to (-j,i) with parity explained.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-012",
+   "severity": "medium",
+   "location": "5.3 / Müller and group-count claims, wording of worked example",
+   "summary": "The example grades the descriptive proposition that all 17 groups occur as unsupported partly because readers might interpret it as an assertion of the makers' knowledge.",
+   "decision": "fixed",
+   "reason": "Catalogue claim and makers' knowledge now tested separately.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-013",
+   "severity": "medium",
+   "location": "5.4 / modern background and terminology",
+   "summary": "The phrase five- or ten-fold symmetry in a statistical sense does not distinguish exact rotational symmetry of a particular infinite tiling, statistical symmetry of a family, local rotational motifs and diffraction symmetry of a material.",
+   "decision": "fixed",
+   "reason": "Exact, statistical, local and diffraction senses distinguished.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-014",
+   "severity": "high",
+   "location": "6.1 / al-Kashi's four kinds and matching, model and cards",
+   "summary": "The lesson explains the clay-plastered type mainly by the material and the curved type by curved backs, overlooking the distinguishing geometry.",
+   "decision": "fixed",
+   "reason": "Four types rewritten from Dold-Samplonius pp. 226-230 (opened); exercises updated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-015",
+   "severity": "high",
+   "location": "6.1–6.2 / module definition; glossary miqyas",
+   "summary": "The module is described as the length of a cell's base or usually its width.",
+   "decision": "fixed",
+   "reason": "Module defined as base of the largest facet in 6.1, glossary and 6.2.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-016",
+   "severity": "high",
+   "location": "6.2 / plane figures and terminology",
+   "summary": "The list introduces a jug but omits the biped (dhat al-rijlayn), the complement of the almond to a rhombus.",
+   "decision": "fixed",
+   "reason": "Lower-side and roof figures listed with biped and upper-tier barley-kernel; jug removed.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-017",
+   "severity": "medium",
+   "location": "6.2 / area terminology, height and rationale",
+   "summary": "The course says the practical purpose was specifically the cost of gilding, painting or plastering and that the height is a multiple of the module.",
+   "decision": "fixed",
+   "reason": "Payment by area marked as Dold-Samplonius's suggestion; tier height 'in most cases' one module; clay-plastered differences stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-018",
+   "severity": "medium",
+   "location": "6.3 / sources and reconstruction alternatives",
+   "summary": "The source list labels Shiro Takahashi's online study only as Kyoto, to be checked, without an address, date or identifiable version; it also cites the Necipoglu book as a source of vault projection but omits al-Asad's geometric essay.",
+   "decision": "fixed",
+   "reason": "Takahashi entry removed (no verifiable page); al-Asad and Dold-Samplonius and Harmsen added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-019",
+   "severity": "medium",
+   "location": "6.4 / Fatimid Cairo and theological comparison, cards",
+   "summary": "The lesson names Fatimid Egypt as a counterexample to a Sunni-revival explanation but does not explain the relevant difference in religious affiliation.",
+   "decision": "fixed",
+   "reason": "Fatimid Isma'ili Shi'a affiliation stated as context, separate from the population's.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-020",
+   "severity": "high",
+   "location": "7.3 / specification objectives versus lesson and assessment",
+   "summary": "The specification requires a dated example each of squinch and pendentive and comparison of the dimensions of two Sinan domes from published figures.",
+   "decision": "fixed",
+   "reason": "Partial: dated examples (Samanid mausoleum squinches, Hagia Sophia pendentives) and Suleymaniye and Selimiye diameters from general reference works added; objectives and q6 aligned.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-021",
+   "severity": "medium",
+   "location": "7.4 / model and conclusion, wording of historical attribution",
+   "summary": "The chain model's final sentence asserts that the builders' method was geometric although the exercise concerns an invented ideal equilateral arch with no identified building or historical source for its construction.",
+   "decision": "fixed",
+   "reason": "Final statement now claims nothing about any builder's method.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-022",
+   "severity": "high",
+   "location": "8.1 / measuring the axis from a plan, step 3",
+   "summary": "The line perpendicular to the qibla wall has two bearings differing by 180°.",
+   "decision": "fixed",
+   "reason": "Arrow direction from hall through mihrab, grid convergence and shortest angular difference added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-023",
+   "severity": "medium",
+   "location": "8.2 / worked example steps 3–6",
+   "summary": "The required minimum summer-noon overhang is computed as approximately 0.068 m (rounded 0.07 m), but the winter check switches to 0.3 m without declaring it a separately chosen design.",
+   "decision": "fixed",
+   "reason": "Minimum 0.068 m and separate 0.30 m design both checked (recomputed).",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-024",
+   "severity": "medium",
+   "location": "8.2 / Southern latitudes paragraph",
+   "summary": "The categorical statement that the December noon sun in the Southern Hemisphere stands to the north fails in the tropics.",
+   "decision": "fixed",
+   "reason": "Tropical counterexample and signed rule stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-025",
+   "severity": "medium",
+   "location": "8.3 / wood screen air and moisture; teaching and answer explanations",
+   "summary": "Wood's night-time moisture uptake and daytime release are presented as a cooling and humidification mechanism.",
+   "decision": "fixed",
+   "reason": "Fathy's mechanism attributed with limits; separated from evaporation.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-026",
+   "severity": "medium",
+   "location": "8.4 / bath and public fountain religious context",
+   "summary": "The course teaches the hammam purely as a heating/water system and the sabil-kuttab as an institutional type, without distinguishing ordinary bathing from ritual ablution or historical mosque facilities.",
+   "decision": "fixed",
+   "reason": "Partial: a descriptive sentence separates social bathing from ritual washing and gives no ruling; no named juristic source.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-027",
+   "severity": "medium",
+   "location": "9.1 / Common mistakes, square-script reading; 3.3, 8.3, 9.3 inscription activities",
+   "summary": "The course encourages learners to read inscriptions and record a dated tile inscription, but does not give an instruction at the point of use about distinguishing Qur'anic inscriptions from foundation records, poetry, names and other texts.",
+   "decision": "fixed",
+   "reason": "Inscription safeguard (reference only, no typed Qur'an) added at 3.3, 8.3, 9.1 and 9.3.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-028",
+   "severity": "medium",
+   "location": "9.2 / underglaze tile description",
+   "summary": "White fritware is described as the surface directly painted.",
+   "decision": "fixed",
+   "reason": "Body, white slip, painting and glaze layers described for Iznik.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-029",
+   "severity": "high",
+   "location": "9.3 / Kutubiyya minbar, construction and source authors",
+   "summary": "The cited conservation publication's El Mostafa Hibi chapter (printed p. 85) describes an eight-step staircase leading to a high seat, whereas the lesson states nine steps.",
+   "decision": "fixed",
+   "reason": "Partial: the eight-step reading and the author's spelling could not be checked (Met refused); step count now hedged; lesson names no author so no spelling change.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-030",
+   "severity": "medium",
+   "location": "9.4 / Signs on images, matching c2, review material",
+   "summary": "Honeycomb-like alveolization is keyed specifically to salt crystallisation.",
+   "decision": "fixed",
+   "reason": "Alveolization given as appearance only; key changed to cause not established.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-031",
+   "severity": "high",
+   "location": "10.2 / Venice Charter teaching and additions objective",
+   "summary": "The objective promises the articles on restoration, additions and reassembly, but the summary omits Article 13 on additions and Article 10 on scientific evidence and experience for modern consolidation techniques.",
+   "decision": "fixed",
+   "reason": "Venice articles 2, 10, 11 exceptions and 13 added from the official text, with a card and summary.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-032",
+   "severity": "medium",
+   "location": "10.2 / Nara background and paragraph numbers",
+   "summary": "The course presents 'authenticity is relative to culture' as a broad conclusion, omitting Nara's requirement to evaluate the credibility of sources of information; this is not a licence for arbitrary authenticity judgments.",
+   "decision": "fixed",
+   "reason": "Credibility requirement (paragraphs 9 to 13) added; Japanese example marked to check.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-033",
+   "severity": "low",
+   "location": "10.3 / sources, Appleton Charter; distinctions in teaching",
+   "summary": "The 1983 Appleton Charter is classified as secondary although the charter itself is a primary normative document for the history of Canadian conservation principles.",
+   "decision": "fixed",
+   "reason": "Appleton marked as a primary charter; no open copy link added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-034",
+   "severity": "medium",
+   "location": "10.4 / Bam comparison; wording of World Heritage status",
+   "summary": "The case says Bam entered the World Heritage and Danger lists in 2004 but never records the subsequent Danger-list removal in 2013.",
+   "decision": "fixed",
+   "reason": "Removal from the Danger list in 2013 added (opened Wikipedia; unesco.org refused).",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-035",
+   "severity": "medium",
+   "location": "11.1 / plan, section and elevation; image-based survey",
+   "summary": "The lesson describes laser scanning as a kind of image-based survey that computes or records surfaces; a laser scanner primarily measures ranges and angles, unlike photogrammetry's inference from overlapping images.",
+   "decision": "fixed",
+   "reason": "Image-based and range-based methods separated with limits.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-036",
+   "severity": "medium",
+   "location": "11.2 / repeat unit and measurements, illustrative record and irregularities",
+   "summary": "The lab permits the largest-minus-smallest range or a standard deviation under the same label 'spread', then compares individual deviations against 'the measurement spread' without fixing which measure is used.",
+   "decision": "fixed",
+   "reason": "Range and sample standard deviation (0.97) reported separately; decision measure to be stated.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-037",
+   "severity": "medium",
+   "location": "11.3 / site-only evidence and condition map categories",
+   "summary": "Tapping, sampling and probing are listed in the site-only sections here and in 9.4.",
+   "decision": "fixed",
+   "reason": "Learner prohibition on tapping, probing and sampling added in 9.4 and 11.3.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-038",
+   "severity": "medium",
+   "location": "11.4 / protocol, sample question and selection of comparison values",
+   "summary": "The 10% proposed surface-comparison tolerance has no justification or definition of denominator, and the project protocol provides no requirement to propagate errors of both calculated and model-measured surface areas.",
+   "decision": "fixed",
+   "reason": "Percentage definition, threshold justification and inconclusive outcome added.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-039",
+   "severity": "medium",
+   "location": "12.1 / raw and derived records, model and cards",
+   "summary": "The worked example claims 16 facet areas were read twice and a total/spread computed but contains none of those 32 numerical readings.",
+   "decision": "fixed",
+   "reason": "Synthetic raw and derived table for three facets added, with no unsupported 16-facet total.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-040",
+   "severity": "medium",
+   "location": "12.2 / limits of what the experiment shows and evaluation language",
+   "summary": "The limits section says comparison to a particular object is the condition for exact reproduction, but finite and uncertain comparisons can establish agreement only within measured tolerances, not identity of every property or original making method.",
+   "decision": "fixed",
+   "reason": "'Exactly' replaced with agreement on observed properties within uncertainty.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-041",
+   "severity": "high",
+   "location": "12.3 / rubric checklist, worked self-review, q6",
+   "summary": "The course specification authentic assessment requires testing at least one published claim, with an explicit rubric criterion.",
+   "decision": "fixed",
+   "reason": "Claim-testing added to checklist, worked review, q6 model, rubric line, summary and card; checklist declared formative against the four-level rubric.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-042",
+   "severity": "high",
+   "location": "12.4 / capstone paragraph, q4, q6 model, summary and review cards",
+   "summary": "The lesson requires a capstone to add a real building recorded under supervision and external specialist review; q4 marks external review as correct and q6 repeats it.",
+   "decision": "fixed",
+   "reason": "External supervision and review removed from 12.4 teaching, exercises, model and cards.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  },
+  {
+   "id": "SSP512-R2-043",
+   "severity": "low",
+   "location": "12.4 / q3 track matching and retrieval answer completeness",
+   "summary": "The four-course matching exercise contains only SSP410, SSP510 and SSP512, despite explaining that the track has four courses; SSP511 is absent.",
+   "decision": "fixed",
+   "reason": "SSP511 added to the match.",
+   "commit": "7e9e17e24d5fe81ef90a1c74c2c2c28fa036e392"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-03",
+   "02-02",
+   "02-04",
+   "03-01",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-04",
+   "07-01",
+   "07-03",
+   "07-04",
+   "08-01",
+   "08-03",
+   "09-04",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-umra-before-ever-performing-hajj
+class: work
+kind: fatwa
+label: { ar: "العمرة قبل أداء الحج", en: "Umra before performing Hajj", ur: "حج سے پہلے عمرہ", fr: "La omra avant le hajj", es: "La umra antes del hach", tr: "Hacdan önce umre", id: "Umrah sebelum berhaji" }
+summary:
+  ar: "سؤال عن صحة عمرة من لم يحج بعد، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 18 مايو 2025، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 10 أغسطس 2017، وهو أقدم تاريخ فيُعتمد هنا."
+  en: "A question about whether an umra counts for someone who has not yet performed Hajj, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page shows 18 May 2025, but its metadata records first publication on 10 August 2017, taken here as the earliest date."
+  ur: "جس نے ابھی حج نہ کیا ہو اس کے عمرے کی صحت کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 18 مئی 2025 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 10 اگست 2017 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے۔"
+  fr: "Une question sur la validité de la omra de celui qui n'a pas encore fait le hajj, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 18 mai 2025, mais ses métadonnées indiquent une première publication le 10 août 2017, date la plus ancienne retenue ici."
+  es: "Una pregunta sobre si es válida la umra de quien aún no ha hecho el hach, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 18 de mayo de 2025, pero sus metadatos registran una primera publicación el 10 de agosto de 2017, la fecha más antigua y la que aquí se toma."
+  tr: "Konu: henüz haccetmemiş kişinin umresinin geçerli olup olmadığı. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 18 Mayıs 2025 tarihi görünür; ancak üst verileri ilk yayımı 10 Ağustos 2017 olarak kaydeder ve burada bu en erken tarih esas alınır."
+  id: "Pertanyaan tentang sah tidaknya umrah orang yang belum berhaji, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 18 Mei 2025, tetapi metadatanya mencatat penerbitan pertama pada 10 Agustus 2017, yang di sini diambil sebagai tanggal paling awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/hajj/umrah-accepted-performing-hajj/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/umrah, sources: [source/aboutislam] }
+  - { type: about, target: practice/hajj, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 18 May 2025; page metadata datePublished 2017-08-10 (UTC), kept as the earliest defensible date; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-15
+status: { review: published, completeness: 1 }

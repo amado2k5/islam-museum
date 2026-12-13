@@ -1,41 +1,59 @@
 id: practice/zakat-al-fitr
 class: practice
 kind: ritual
-tags: [islamic-economy-browser, islamic-economy-money, ibadat-browser, ibadat-practices, ibadat-zakat]
+tags:
+- islamic-economy-browser
+- islamic-economy-money
+- ibadat-browser
+- ibadat-practices
+- ibadat-zakat
 label:
   ar: زكاة الفطر
   en: Zakat al-Fitr
-  es: "Zakat al-Fitr"
-  fr: "Zakat al-Fitr"
-  ur: "زکوۃ الفطر"
-  tr: "Zekât el-Fitr"
-  id: "Zakat al-Fitr"
+  es: Zakat al-Fitr
+  fr: Zakat al-Fitr
+  ur: زکوۃ الفطر
+  tr: Zekât el-Fitr
+  id: Zakat al-Fitr
 summary:
-  ar: "صدقة الفطر الواجبة قبل صلاة العيد؛ صاع من طعام عن كل مسلم، فرضها النبي في حديث ابن عمر."
-  en: "Zakat al-Fitr"
-  es: "Zakat al-Fitr"
-  fr: "Zakat al-Fitr"
-  ur: "زکوۃ الفطر"
-  tr: "Bayram namazı öncesi zorunlu olan Zekat al-Fitr, her Müslüman için bir yiyecek sâ'sidir ve Peygamber'in İbn Ömer hadisinde zorunlu kılınmıştır."
-  id: "Zakat al-Fitr yang wajib sebelum shalat Idul Fitri adalah sa' makanan bagi setiap umat Islam, yang diwajibkan oleh Nabi dalam hadits Ibn Umar."
-wings: [living]
-themes: [worship-and-the-pillars]
+  ar: صدقة تجب بالفطر من رمضان، يخرجها المسلم عن نفسه وعمن تلزمه نفقته قبل صلاة العيد، وهي صاع من طعام، ومنه التمر والشعير المذكوران في حديث ابن عمر، مع خلاف الفقهاء في القيمة والمصرف {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}.
+  en: The alms due at the end of the Ramadan fast, paid by a Muslim for himself and his dependants before the feast prayer as a measure of food; jurists differ on paying its value and on its recipients {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}.
+  ur: رمضان کے روزوں کے اختتام پر واجب صدقہ، جو مسلمان اپنی اور اپنے زیرِ کفالت افراد کی طرف سے نمازِ عید سے پہلے خوراک کی ایک مقدار کی صورت میں ادا کرتا ہے؛ قیمت ادا کرنے اور مصارف میں فقہا کا اختلاف ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}۔
+  fr: Aumône due à la fin du jeûne de ramadan, que le musulman acquitte pour lui-même et ceux à sa charge avant la prière de la fête sous forme d'une mesure de nourriture ; les juristes divergent sur le paiement en valeur et sur les bénéficiaires {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}.
+  es: Limosna que se debe al terminar el ayuno de ramadán, que el musulmán paga por sí y por quienes mantiene antes de la oración de la fiesta, como una medida de alimento; los juristas difieren sobre pagar su valor y sobre los destinatarios {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}.
+  tr: Ramazan orucunun sonunda vacip olan sadaka; Müslüman bunu kendisi ve bakmakla yükümlü olduğu kimseler için bayram namazından önce bir ölçek gıda olarak verir; bedelinin ödenmesi ve verileceği kimseler konusunda fakihler ihtilaf etmiştir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}.
+  id: Sedekah yang wajib pada akhir puasa Ramadan, dibayarkan seorang muslim untuk dirinya dan tanggungannya sebelum salat Id berupa satu takaran makanan; para fukaha berbeda pendapat tentang membayar dengan nilai uang dan tentang penerimanya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}.
+wings:
+- living
+themes:
+- worship-and-the-pillars
 obligation: obligatory
 basis:
 - tradition: sunni
   value: prophetic-practice
-external_ids: { wikidata: "Q4917977" }
-sources: [source/wikidata, source/usul-iqtisad-islami-0660, source/fiqh-mawsua-kuwaitiyya-noor-v3]
+external_ids:
+  wikidata: Q4917977
+sources:
+- source/wikidata
+- source/usul-iqtisad-islami-0660
+- source/fiqh-mawsua-kuwaitiyya-noor-v3
+- source/sahih-al-bukhari
+- source/aboutislam-fitr-wisdom-alouda
+- source/terminologyenc
 provenance:
   layer: own-research
-  source: Fiqh of the four madhhabs; Qur'an refs via Tanzil
+  source: 'Fiqh of the four madhhabs; Qur''an refs via Tanzil; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-8): Arabic and English rewritten from the fiqh encyclopaedia pp.9181-9191 and al-Bukhari 1503, 1508 and 1511, replacing a faulty machine translation; summaries rewritten in seven languages'
   generated_by: Devin (SWE-2 High), practices lane
 importance: 2
 status:
-  review: draft
+  review: published
   completeness: 3
-  generated_by: Devin (SWE-2 High), 2026-10-16
-
+  generated_by: Claude Code (claude-sonnet-5-5); run web-aboutislam-topics-8
 education:
-  levels: [scholars]
-  provenance: { generated_by: "Devin", model: "Devin (Cognition)", run: "education-E5-leveled-b6", note: "Leveled texts restated from this record's own prose in ar, en and ur; draft, pending the founder's review and scholar review of the child levels." }
+  levels:
+  - scholars
+  provenance:
+    generated_by: Devin
+    model: Devin (Cognition)
+    run: education-E5-leveled-b6
+    note: Leveled texts restated from this record's own prose in ar, en and ur; draft, pending the founder's review and scholar review of the child levels.

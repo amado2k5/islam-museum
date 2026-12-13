@@ -21,6 +21,6 @@ summary:
 wings: [ideas]
 themes: [worship-and-the-pillars]
 regions: [global]
-sources: [source/assabile-omar-abdelkafy]
-provenance: { layer: copyrighted-reference, source: "Assabile, sharh-ketab-al-fawaed (transcripts pass5-qwen; engine Qwen3-ASR, oddadmix/qwen3-asr-1.7b-arabic-dialectal-v2)", generated_by: "Claude Code (claude-haiku-5-5)", model: claude-haiku-5-5, run: omar-abdelkafy-sharh-ketab-1 }
+sources: [source/assabile-omar-abdelkafy, source/sahih-al-bukhari, source/sahih-muslim, source/sunan-ibn-majah, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/aboutislam-sadaqa-jariya-team, source/tanzil-quran]
+provenance: { layer: copyrighted-reference, source: "Assabile, sharh-ketab-al-fawaed (transcripts pass5-qwen; engine Qwen3-ASR, oddadmix/qwen3-asr-1.7b-arabic-dialectal-v2) (enriched 13 December 2026, Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-3)", generated_by: "Claude Code (claude-haiku-5-5)", model: claude-haiku-5-5, run: omar-abdelkafy-sharh-ketab-1 }
 status: { review: published, generated_by: "Claude Code (claude-haiku-5-5); run omar-abdelkafy-sharh-ketab-1; needs_source annotations in prose" }

@@ -1,0 +1,1056 @@
+{
+ "course": "DSP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 519,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T03:50:42Z",
+  "chat_ended": "2026-12-13T03:59:33Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (75 findings): ChatGPT extracted the whole 519-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (35 findings, ids DSP512-R2-*): a selective second pass at our request over lessons 3.3 to 12.4, none certified as read line by line. Model not shown in the interface. Every new or changed program was run by Claude. Licence, standard and WCAG facts were confirmed on their own pages (semver.org, the CFF schema guide, w3.org, Zenodo help, Crossref). The statistics in lesson 12.2 were replaced by an exact test on a constructed dataset, labelled as constructed.",
+  "review_file": "reviews/DSP512/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/DSP512/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 35,
+   "medium": 70,
+   "low": 5
+  },
+  "total": 110,
+  "by_decision": {
+   "fixed": 110,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "DSP512-001",
+   "severity": "high",
+   "location": "Specification, module 3 summary and 3.1 objectives",
+   "summary": "The module 3 summary and lesson 3.1 objective said unlicensed work may never be reused, ignoring public domain, facts and statutory exceptions.",
+   "decision": "fixed",
+   "reason": "Module 3 summary and 3.1 objective rewritten: a licence is the usual basis; public domain, unprotected facts and statutory exceptions named; course policy stated as a cautious choice. Same correction carried into 11.1.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-002",
+   "severity": "high",
+   "location": "Specification, pp. 19–20; 1.4; 10.4; 12.3",
+   "summary": "The specification required publishing all evaluation data, which conflicts with privacy of volunteers.",
+   "decision": "fixed",
+   "reason": "Course brief, rubric, scope notes, why text, 12.4 objective and lessons 1.4, 10.4, 12.2, 12.3 now say 'the evaluation data that are safe to share', with withheld items, aggregate or synthetic rows, private consent records and a withdrawal cut-off.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-003",
+   "severity": "high",
+   "location": "Specification, pp. 19–21; 1.4; 11.3",
+   "summary": "Accessibility outcome and brief implied full WCAG 2.2 AA conformance from a sample audit.",
+   "decision": "fixed",
+   "reason": "O5, the brief and the rubric now speak of level A and AA criteria within a stated scope; 1.4, 11.3 and 12.3 use language that reports a sample audit, not full conformance.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-004",
+   "severity": "medium",
+   "location": "Specification, pp. 3–21",
+   "summary": "Time allocations of the project did not reconcile with the lesson hours.",
+   "decision": "fixed",
+   "reason": "Hours checked (48x65 + 12x75 + 600 + 180 = 4800 min = 80 h) and a sentence added stating that the 600 project minutes are additional to the 65-minute lessons of modules 11 and 12.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-005",
+   "severity": "medium",
+   "location": "Specification, glossary: Unicode; screen reader; lock file",
+   "summary": "Glossary definitions of Unicode, screen reader and lock file were inaccurate or overstated.",
+   "decision": "fixed",
+   "reason": "Three glossary entries reworded in course.yaml (Unicode does not encode every script; screen reader; lock file records exact versions and may record hashes).",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-006",
+   "severity": "medium",
+   "location": "1.1, Learn, Skinner; summary",
+   "summary": "Skinner's programmed instruction was described with an inaccurate first step and no attribution of branching.",
+   "decision": "fixed",
+   "reason": "partial: steps rewritten around reinforcement and Crowder's branching added with a cited source (Crowder 1959 in Galanter ed.); no page anchors added for Skinner beyond the existing source.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-007",
+   "severity": "medium",
+   "location": "1.1, worked example steps 2–5; q7",
+   "summary": "The 1.1 worked example invented a mechanism and mixed opinion with uptake.",
+   "decision": "fixed",
+   "reason": "Steps 2 and 5 rewritten: uptake and opinion separated, conditional reasoning with no invented mechanism; summary bullets aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-008",
+   "severity": "medium",
+   "location": "1.2, Common mistakes; c2",
+   "summary": "A common-mistake line claimed what 'most trials' showed and c2 ignored confounding.",
+   "decision": "fixed",
+   "reason": "Unsupported 'most trials' claim removed; c2 why text acknowledges confounding.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-009",
+   "severity": "medium",
+   "location": "1.3, c1; worked example; summary",
+   "summary": "The 1.3 classification treated satisfaction and participation as learning evidence.",
+   "decision": "fixed",
+   "reason": "c1 categories now Participation, Opinion, Learning; satisfaction moved to Opinion; delayed-test explanation rewritten.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-010",
+   "severity": "medium",
+   "location": "1.3, Learn, MOOC Pivot; q1",
+   "summary": "The MOOC Pivot paragraph and q1 overstated what Reich and Ruiperez-Valiente measured.",
+   "decision": "fixed",
+   "reason": "Paragraph rewritten from the paper (data scope, retention, completion trend, strategic pivot as discussed, not measured); q1 correct option and explanations rewritten.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-011",
+   "severity": "medium",
+   "location": "1.4, claim ladder and c1",
+   "summary": "The claim ladder was presented as a chain of proof.",
+   "decision": "fixed",
+   "reason": "Ladder described as increasing demand, not a chain of proof; c1 explanation and summary aligned; Accessible row scoped.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-012",
+   "severity": "medium",
+   "location": "1.4, worked example; q6",
+   "summary": "The 1.4 worked example and q6 model invented scheduling details and licences.",
+   "decision": "fixed",
+   "reason": "Step 6 and the q6 and q7 models rewritten without invented details.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-013",
+   "severity": "low",
+   "location": "2.1, c2, rename condition",
+   "summary": "The c2 category 'Meets the criteria' suggested a pass from the absence of one failure.",
+   "decision": "fixed",
+   "reason": "Category renamed 'No failure from this term' with its why text.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-014",
+   "severity": "medium",
+   "location": "2.2, q3 chronology",
+   "summary": "q3 put the UNESCO forum before the Budapest declaration.",
+   "decision": "fixed",
+   "reason": "Order swapped (Budapest February 2002, UNESCO forum July 2002) and explanation updated.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-015",
+   "severity": "medium",
+   "location": "2.2–2.4, UNESCO and NC discussion",
+   "summary": "The UNESCO and NC discussion implied UNESCO forbids commercial use and that practice is settled.",
+   "decision": "fixed",
+   "reason": "Text now says the Recommendation is silent on commercial use and practice is divided; strict-policy paragraph and table rows rewritten.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-016",
+   "severity": "high",
+   "location": "2.3, sources and Read the source",
+   "summary": "The 2.3 source for Ibn Jama'a carried an unconfirmed edition claim and the reading treated an excerpt as verified.",
+   "decision": "fixed",
+   "reason": "partial: unconfirmed Hyderabad printing removed; the reading now poses questions to the text and does not present an excerpt; no edition or page was added because none was confirmed.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-017",
+   "severity": "high",
+   "location": "2.3, Endowing books; q2/q6/cards",
+   "summary": "Waqf of books was described as simple and uniform, with q2, q6 and cards repeating it.",
+   "decision": "fixed",
+   "reason": "Definition rewritten with the schools differing (confirmed on the Waqf article), 'no longer his to sell or bequeath', and q2, q4, q7, summary and cards aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-018",
+   "severity": "medium",
+   "location": "2.3, Attribution; c2/q4/cards",
+   "summary": "Attribution in manuscript culture was said to be enforced by reputation alone, with c2, q4 and cards repeating it.",
+   "decision": "fixed",
+   "reason": "Now 'upheld above all by reputation' with no claim that courts never mattered; c2, q4 and cards aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-019",
+   "severity": "medium",
+   "location": "2.3, opening and comparison table",
+   "summary": "The 2.3 opening and comparison table overstated printing and cost claims.",
+   "decision": "fixed",
+   "reason": "Opening sentence, table row and the non-rival cost sentence rewritten.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-020",
+   "severity": "high",
+   "location": "2.4, worked example steps 3/6; c2",
+   "summary": "The 2.4 worked example misread BY-NC-ND as forbidding non-commercial sharing.",
+   "decision": "fixed",
+   "reason": "Step 3 now says BY-NC-ND 4.0 permits non-commercial sharing of unmodified copies (section 2(a)(1)) and flags the conflict with the site's wording; step 6 and q5 aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-021",
+   "severity": "medium",
+   "location": "2.4, source list; Open Source AI paragraph",
+   "summary": "The 2.4 Open Source AI paragraph lacked a source and misdescribed the data requirement.",
+   "decision": "fixed",
+   "reason": "OSAID 1.0 source added and the data-information requirement described from the definition.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-022",
+   "severity": "medium",
+   "location": "3.1, Berne read-source commentary",
+   "summary": "The 3.1 Berne commentary misstated what the convention requires.",
+   "decision": "fixed",
+   "reason": "Paragraph rewritten from articles 2(2) and 5 of the Berne Convention.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-023",
+   "severity": "medium",
+   "location": "3.1, TASL, attribution and q7",
+   "summary": "TASL was presented as the legal requirement of CC BY and q7 cited the wrong section.",
+   "decision": "fixed",
+   "reason": "Attribution passage rewritten from section 3(a) (reasonable manner, TASL as a recommendation, sections 6(a)/(b) reinstatement); q7 model cites 3(a)(1)(B).",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-024",
+   "severity": "medium",
+   "location": "3.2, opening and worked example",
+   "summary": "The 3.2 opening and worked example mixed licences in a way that did not illustrate the duties.",
+   "decision": "fixed",
+   "reason": "Opening now four pieces (MIT, Apache, GPL, unlicensed blog routine); worked example task and steps rewritten.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-025",
+   "severity": "high",
+   "location": "3.2, permissive/copyright and GPL sections; summary/cards",
+   "summary": "Permissive duties, GPL combination and network use were misdescribed in 3.2, its summary and cards.",
+   "decision": "fixed",
+   "reason": "Permissive duties, GPL combined work versus aggregate (section 5) and network interaction versus conveyed JavaScript (section 0) rewritten; summary and cards aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-026",
+   "severity": "medium",
+   "location": "3.2, Apache patent grant and model",
+   "summary": "The Apache patent grant and retaliation clause were stated loosely.",
+   "decision": "fixed",
+   "reason": "Grant and termination bullets rewritten from section 3 of the licence, with the card.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-027",
+   "severity": "high",
+   "location": "3.3, Tanzil terms; 3.4; 5.4",
+   "summary": "The Tanzil terms were summarised without the licence the notice names and its no-change condition.",
+   "decision": "fixed",
+   "reason": "3.3, 3.4 and 5.4 now say the notice names CC BY 3.0 and also forbids change; both are recorded and the stricter rule followed.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-028",
+   "severity": "high",
+   "location": "3.3, Why open practice prefers BY and BY-SA; q2",
+   "summary": "The 3.3 discussion of BY and BY-SA misstated NC, ND and CC0.",
+   "decision": "fixed",
+   "reason": "NC, SA, ND, BY, OFL and CC0 bullets rewritten from the legal codes; q2 option and summary aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-029",
+   "severity": "medium",
+   "location": "3.3, Data; c3 and summary",
+   "summary": "The data paragraph, c3 and summary in 3.3 overstated CC0.",
+   "decision": "fixed",
+   "reason": "CC0 limits (no patent or trademark waiver, fallback licence) stated; c3 cloze and summary aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-030",
+   "severity": "medium",
+   "location": "3.3, worked example Item A",
+   "summary": "Worked example Item A treated a collection as an adaptation.",
+   "decision": "fixed",
+   "reason": "Item A now distinguishes a collection from an adaptation.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-031",
+   "severity": "medium",
+   "location": "3.4, rights inventory and model",
+   "summary": "The 3.4 rights inventory model did not record composite or custom terms.",
+   "decision": "fixed",
+   "reason": "LicenseRef and REUSE LICENSES/ convention added (LicenseRef-Tanzil), compatibility table and q6 updated.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-032",
+   "severity": "medium",
+   "location": "4.1, Plain formats compared",
+   "summary": "The plain-formats comparison overstated EPUB and UTF-8 claims.",
+   "decision": "fixed",
+   "reason": "EPUB described as packaged with a round-trip test; UTF-8 sentence corrected; summary and rubric aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-033",
+   "severity": "low",
+   "location": "4.1, metadata discussion",
+   "summary": "The metadata discussion assumed Dublin Core would be read by any system.",
+   "decision": "fixed",
+   "reason": "partial: text now says to test with the target system; no specific repository behaviour asserted.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-034",
+   "severity": "high",
+   "location": "4.2, SCORM/LTI and worked example",
+   "summary": "The SCORM and LTI section gave no security checks and the worked example implied conformance testing.",
+   "decision": "fixed",
+   "reason": "partial: LTI 1.3 verification checklist added from the 1EdTech Security Framework; worked example states no package or validator is supplied and a mock adapter is not conformance; no runnable fixture was added.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-035",
+   "severity": "high",
+   "location": "4.3, lab has_required_parts",
+   "summary": "The xAPI lab checked statements only superficially.",
+   "decision": "fixed",
+   "reason": "partial: tested program now checks actor, verb, object, exactly one identifier, account fields, IRI shape and scaled score, with five statements and a failing example; it is a structural check, not a full validator, and says so.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-036",
+   "severity": "high",
+   "location": "4.3–4.4, random account and local storage",
+   "summary": "A random account and local storage were presented as anonymous and private.",
+   "decision": "fixed",
+   "reason": "4.3 and 4.4 now say pseudonymous, local storage is not a guarantee, with network-panel, clearing and shared-device steps.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-037",
+   "severity": "medium",
+   "location": "5.1, Unicode and normalisation",
+   "summary": "Unicode and normalisation were described loosely.",
+   "decision": "fixed",
+   "reason": "Grapheme clusters, unencoded scripts and a normalisation policy (source kept as received, NFC on a derived copy) added.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-038",
+   "severity": "medium",
+   "location": "5.2, parenthetical isolates and markup lab",
+   "summary": "The isolate convention was presented as general practice.",
+   "decision": "fixed",
+   "reason": "The museum's LRI convention distinguished from general RLI, LRI, FSI and bdi practice, with test cases.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-039",
+   "severity": "medium",
+   "location": "5.3, font test",
+   "summary": "The font test did not confirm which font actually rendered.",
+   "decision": "fixed",
+   "reason": "Font proof now loads the exact files, confirms the rendered font in developer tools, records the version and adds a fallback row and 200 per cent zoom.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-040",
+   "severity": "high",
+   "location": "5.4, build_index in sacred.py",
+   "summary": "build_index in sacred.py lost references sharing a key and mishandled empty queries.",
+   "decision": "fixed",
+   "reason": "Tested sacred.py: index maps each key to a list of references; an empty query returns nothing.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-041",
+   "severity": "high",
+   "location": "5.4, load/verse/check_integrity",
+   "summary": "load and verse did not enforce integrity and accepted malformed files.",
+   "decision": "fixed",
+   "reason": "load always runs check_integrity first and refuses CR, malformed lines, non-ASCII digits, duplicates, out-of-range and missing references; tested.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-042",
+   "severity": "medium",
+   "location": "5.4, sample manifest and code in PDF",
+   "summary": "The sample file and manifest could not be reproduced byte for byte from the PDF.",
+   "decision": "fixed",
+   "reason": "make_sample.py writes the exact bytes from code-point escapes; the printed SHA-256 was verified by extracting and running the code from the lesson.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-043",
+   "severity": "medium",
+   "location": "6.1, WCAG 2.2 criteria table",
+   "summary": "Consistent Help was summarised as 'same place on each page'.",
+   "decision": "fixed",
+   "reason": "3.2.6 row now states the four mechanisms, same relative order within a set, and the user-initiated exception (w3.org WCAG 2.2).",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-044",
+   "severity": "medium",
+   "location": "6.2 and 6.4, links and landmarks",
+   "summary": "The protocol failed 'read more' links under 2.4.4 without considering programmatic context.",
+   "decision": "fixed",
+   "reason": "Step rewritten: purpose from link text with its programmatically determined context; 2.4.9 named as the AAA link-only criterion; worked step states why its links fail.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-045",
+   "severity": "medium",
+   "location": "6.3, keyboard and status messages",
+   "summary": "2.1.1 omitted the path-dependent exception and role=alert was framed as required by 4.1.3.",
+   "decision": "fixed",
+   "reason": "2.1.1 exception added; 4.1.3 described as programmatically determinable status, with role=status versus role=alert chosen by urgency and tested without moving focus.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-046",
+   "severity": "medium",
+   "location": "6.4, screen-reader protocol and Arabic",
+   "summary": "One screen reader was presented without versions or untested combinations, and only language tagging was treated as a page fault.",
+   "decision": "fixed",
+   "reason": "partial: report names reader, browser and system with versions and lists untested combinations; reading order, missing text and hidden labels added with an accessibility-tree check; shaping-specific tests not added.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-047",
+   "severity": "medium",
+   "location": "7.1, heuristic detection probabilities",
+   "summary": "The 1-(1-L)^i model was presented with false precision and unstated assumptions.",
+   "decision": "fixed",
+   "reason": "Constant detection and independence made explicit; table labelled as illustration; report observed overlap and unknown remainder instead.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-048",
+   "severity": "medium",
+   "location": "7.2, SUS and think-aloud",
+   "summary": "A t interval was computed for five convenience participants as if inferential.",
+   "decision": "fixed",
+   "reason": "Figures kept descriptive; the interval is shown only as arithmetic under stated assumptions and not reported as a result.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-049",
+   "severity": "high",
+   "location": "7.3, service worker sketch, activate handler",
+   "summary": "The service worker deleted every cache on the origin.",
+   "decision": "fixed",
+   "reason": "Project-specific prefix; activation deletes only this project's old caches; GET-only fetch with an offline fallback; syntax checked with node --check.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-050",
+   "severity": "medium",
+   "location": "7.3, worker precache and file weighing",
+   "summary": "The precache list was incomplete and the weighing script was top-level only with gzip size presented as transfer size.",
+   "decision": "fixed",
+   "reason": "Recursive asset-manifest script (tested), recursive weighing script (tested), and the gzip figure labelled as a local estimate with the network panel as the transfer measure.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-051",
+   "severity": "medium",
+   "location": "7.4, Arabic plural rules and examples",
+   "summary": "plural_ar returned few or many for fractions and the text claimed all fractions are other.",
+   "decision": "fixed",
+   "reason": "Function restricted to whole numbers from 0 with a ValueError (tested); decimals referred to a CLDR library; the fraction claim removed.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-052",
+   "severity": "medium",
+   "location": "8.1, Git lab",
+   "summary": "git init followed by git switch main assumed the default branch, and identity was only described.",
+   "decision": "fixed",
+   "reason": "git init -b main with a fallback, repository-local synthetic identity commands, and staged versus committed explained; sequence tested.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-053",
+   "severity": "high",
+   "location": "8.2, clean build code",
+   "summary": "The build never cleared stale pages and wrote files from unvalidated ids.",
+   "decision": "fixed",
+   "reason": "Tested build.py validates ids and duplicates, fails on empty input, builds into a temporary folder and replaces site/ only on success; deletion tested.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-054",
+   "severity": "medium",
+   "location": "8.2, dependencies and lock file",
+   "summary": "pip freeze was presented as a reproducible environment.",
+   "decision": "fixed",
+   "reason": "Limits stated (no hashes, one environment, platform-specific needs); Python, OS and architecture recorded; functional versus byte-identical build distinguished.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-055",
+   "severity": "high",
+   "location": "8.3, checks.py main, links, integrity",
+   "summary": "checks.py passed on an empty site, misresolved links and ran sacred.py in the caller's folder.",
+   "decision": "fixed",
+   "reason": "Tested checks.py fails on no pages or missing pages, parses URLs (query, root-relative, folder, fragment ids), reports links leaving the site, and runs sacred.py with cwd=ROOT.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-056",
+   "severity": "medium",
+   "location": "8.3, search_key and unit test",
+   "summary": "search_key removed every Mn mark across scripts and the escapes were not shown.",
+   "decision": "fixed",
+   "reason": "search_key removes a named list of Arabic marks only; tests use code-point escapes and add preservation tests (Latin accent, hamza above); four tests pass.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-057",
+   "severity": "high",
+   "location": "8.4, schema and validator",
+   "summary": "The schema allowed empty and unknown fields, duplicate ids and impossible verse references.",
+   "decision": "fixed",
+   "reason": "Schema tightened at every level (additionalProperties false, patterns, non-empty cite, ar field); validator checks unique source and card ids, card source references and sacred references against the verified file; tested with fixtures.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-058",
+   "severity": "medium",
+   "location": "9.1, documentation practice",
+   "summary": "The course had no single starter tree mapping labs to files.",
+   "decision": "fixed",
+   "reason": "partial: a project map of the one folder tree, each file with the lesson that makes it, added to 9.1; no separate starter repository was created, since course files outside the lessons were out of scope.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-059",
+   "severity": "medium",
+   "location": "9.2, SemVer in learning resources",
+   "summary": "A SemVer decision for content was ambiguous without a declared contract.",
+   "decision": "fixed",
+   "reason": "9.2 now cites SemVer's rule that a public API must be declared, asks for the contract in the read-me, and separates editorial corrections.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-060",
+   "severity": "high",
+   "location": "9.3, check_citation.py",
+   "summary": "check_citation.py accepted empty authors, invalid dates and missing required keys.",
+   "decision": "fixed",
+   "reason": "Tested checker requires the four CFF keys plus the project's two, a non-empty named author list and a real date, and compares the exact release version and dates with the changelog.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-061",
+   "severity": "medium",
+   "location": "9.4, manifest generator",
+   "summary": "The manifest script excluded by basename anywhere and a manifest was treated as preservation.",
+   "decision": "fixed",
+   "reason": "Exclusions are exact top-level paths (tested with nested names); inventory and restore test explained.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-062",
+   "severity": "medium",
+   "location": "10.1, Eghbal and bus factor",
+   "summary": "Eghbal's observations were generalised and the 80 per cent proxy was called the bus factor.",
+   "decision": "fixed",
+   "reason": "Eghbal's account bounded to the cases it examines; proxy labelled a heuristic; operational knowledge listed.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-063",
+   "severity": "medium",
+   "location": "10.2, four kinds of evidence",
+   "summary": "Evidence kinds were treated as disjoint and usage folded into usability.",
+   "decision": "fixed",
+   "reason": "Usability row separates observed task performance, satisfaction and reach; overlap acknowledged.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-064",
+   "severity": "medium",
+   "location": "10.3, Hilton 2016; Read the source",
+   "summary": "Hilton 2016 was used for methodological conclusions without locating them.",
+   "decision": "fixed",
+   "reason": "partial: DOI added (confirmed on Crossref) and the course's interpretation separated from the review's three abstract findings; no study-level page citations added because they were not read.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-065",
+   "severity": "high",
+   "location": "10.4, evaluation design and sample size",
+   "summary": "The paired gain calculation was mixed with a causal design and the support rule did not show a benefit of the threshold size.",
+   "decision": "fixed",
+   "reason": "Calculation labelled paired descriptive planning only; estimand and design required; two separate support endings (lower bound above zero; above the threshold).",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-066",
+   "severity": "medium",
+   "location": "11.1, rights/specification",
+   "summary": "The all-open requirement conflicted with the verbatim-only Tanzil component.",
+   "decision": "fixed",
+   "reason": "11.1 makes a component-level exception, never claims the whole bundle open, and excludes unresolved items from openness claims.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-067",
+   "severity": "high",
+   "location": "11.2, card_html and source checks",
+   "summary": "The renderer used an ar field the schema lacked and the test only searched the page.",
+   "decision": "fixed",
+   "reason": "ar added to the 8.4 schema; 11.2 test parses the page and checks the sacred element equals the reference's text exactly, appears once, and the link and notice are present; tested.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-068",
+   "severity": "high",
+   "location": "11.3, audit scope",
+   "summary": "A sample audit was reported as full conformance.",
+   "decision": "fixed",
+   "reason": "11.3 and 12.3 use language that reports a sample audit, not full conformance with scope stated (handled earlier with 003).",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-069",
+   "severity": "medium",
+   "location": "11.4, clean rebuild commands and release tag",
+   "summary": "git clone used a placeholder and a pushed tag was taken as proof of a clean rebuild.",
+   "decision": "fixed",
+   "reason": "Concrete REPO and COMMIT variables, local clone, detached checkout of the exact commit and later the tag; publishing optional; tested.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-070",
+   "severity": "medium",
+   "location": "12.1, constraint tests and volunteer results",
+   "summary": "320 px with 200 per cent text was presented as establishing both 1.4.4 and 1.4.10.",
+   "decision": "fixed",
+   "reason": "Two separate checks with each criterion's exceptions; the combined test kept only as a stress test. The inconclusive volunteer result was already preserved.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-071",
+   "severity": "high",
+   "location": "12.2, randomisation test, c3 and propagated report",
+   "summary": "The randomisation test reshuffled within occasions, not matching the item split, so p=0.5226 was invalid.",
+   "decision": "fixed",
+   "reason": "Replaced by an exact test over the 924 item splits with constructed per-item counts (p = 0.55), sharp null and no-interference stated; old p removed from c3, passage, worked example, models, summary and cards.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-072",
+   "severity": "high",
+   "location": "12.2, confidence interval and interpretation",
+   "summary": "An independent-binomial interval was used for repeated answers on the same items.",
+   "decision": "fixed",
+   "reason": "Interval removed; descriptive totals and per-item spread reported instead.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-073",
+   "severity": "high",
+   "location": "12.3, claims validation code",
+   "summary": "The claims checker accepted directories and arbitrary paths and allowed contradictions.",
+   "decision": "fixed",
+   "reason": "Tested check_claims.py requires unique non-empty ids, valid status, a limit, a regular file inside evaluation/ matching the manifest, and no evidence for unmeasured claims; semantic and privacy checks kept separate.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-074",
+   "severity": "high",
+   "location": "12.4, archive code and worked example",
+   "summary": "The archive code omitted most of the release and opened directories.",
+   "decision": "fixed",
+   "reason": "Archive made from the tag with git archive (all tracked files, deterministic, tested twice for the same checksum) with a restore test; invented model size and checksum removed.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-075",
+   "severity": "medium",
+   "location": "12.4, final commit and release",
+   "summary": "The final commit differed from the tested candidate without retesting.",
+   "decision": "fixed",
+   "reason": "Worked example lists changes with git diff --stat, reruns every check on the final commit, archive and restored copy, and says which checks cover the final state.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-001",
+   "severity": "medium",
+   "location": "3.3 — Six CC licences; c1; summary",
+   "summary": "The six CC licences list, c1 and summary misdescribed NC or ND terms.",
+   "decision": "fixed",
+   "reason": "Handled with 028: rows and bullets rewritten from the legal codes.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-002",
+   "severity": "medium",
+   "location": "3.3 — Six CC licences; c1; BY is the simplest",
+   "summary": "'BY is the simplest' passage misstated BY obligations.",
+   "decision": "fixed",
+   "reason": "BY bullet rewritten from sections 3(a), 3(a)(4) and 2(a)(5)(B).",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-003",
+   "severity": "medium",
+   "location": "3.3 — OFL discussion and Read the source",
+   "summary": "The OFL discussion misstated the Reserved Font Name and sale conditions.",
+   "decision": "fixed",
+   "reason": "OFL bullets and passage paraphrase rewritten from conditions 3 and 5.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-004",
+   "severity": "high",
+   "location": "3.4 — Checking that licences fit, SA rule",
+   "summary": "The SA rule said BY-SA material may be combined with any SA licence.",
+   "decision": "fixed",
+   "reason": "Only officially designated compatible licences (FAL 1.3, GPLv3 one-way) named, from the CC compatibility page.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-005",
+   "severity": "medium",
+   "location": "3.4 — Checking that licences fit, GPL row",
+   "summary": "The GPL row in the compatibility table ignored aggregate versus combined works.",
+   "decision": "fixed",
+   "reason": "GPL row rewritten (combined work versus aggregate).",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-006",
+   "severity": "low",
+   "location": "4.1 — Plain formats; metadata",
+   "summary": "Plain formats and metadata discussion overstated portability.",
+   "decision": "fixed",
+   "reason": "Handled with 032 and 033.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-007",
+   "severity": "high",
+   "location": "4.2 — LTI launch; c2",
+   "summary": "The LTI launch description and c2 omitted signature and claim checks.",
+   "decision": "fixed",
+   "reason": "Verification checklist added and c2 correct option and explanation rewritten.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-008",
+   "severity": "medium",
+   "location": "4.3 — Actor privacy table, row No identity, only a session",
+   "summary": "The privacy table row 'No identity, only a session' was presented as anonymous.",
+   "decision": "fixed",
+   "reason": "Rows rewritten as pseudonymous; no xAPI actor or aggregate counts option given.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-009",
+   "severity": "medium",
+   "location": "4.4 — Open Badges explanation and sketch",
+   "summary": "Open Badges were explained without version differences and the sketch looked conformant.",
+   "decision": "fixed",
+   "reason": "Verification by version (2.0 hosted or signed; 3.0 verifiable credential with JWT or embedded proof) added; sketch labelled nonconforming.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-010",
+   "severity": "medium",
+   "location": "5.1 — Joined shapes; review material",
+   "summary": "Joined shapes were described without Unicode joining types.",
+   "decision": "fixed",
+   "reason": "Joining types paragraph added from ArabicShaping.txt.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-011",
+   "severity": "low",
+   "location": "5.1, 5.3, 5.4 — source lists [dsp512-33] and [dsp512-34]",
+   "summary": "Source lists in 5.1, 5.3 and 5.4 carried stale lesson titles.",
+   "decision": "fixed",
+   "reason": "Titles corrected to 'Content, fonts and data' and 'The rights inventory'.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-012",
+   "severity": "high",
+   "location": "5.4 — Integrity section, initial verification",
+   "summary": "Integrity relied on a manifest beside the file, which can be replaced together with it.",
+   "decision": "fixed",
+   "reason": "Approved digest kept in the versioned program as a trusted baseline; tamper test of file and manifest together added; tested.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-013",
+   "severity": "medium",
+   "location": "6.1 — What version 2.2 added",
+   "summary": "The reason given for removing 4.1.1 Parsing was inaccurate.",
+   "decision": "fixed",
+   "reason": "Rationale rewritten from the W3C Understanding page (assistive technology relies on the browser; problems now under 1.3.1 and 4.1.2).",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-014",
+   "severity": "medium",
+   "location": "6.1 — Register, 3.1.2 Language of Parts",
+   "summary": "3.1.2 Language of Parts was given without its exceptions.",
+   "decision": "fixed",
+   "reason": "Exceptions (proper names, technical terms, indeterminate words, vernacular words) added to text and register.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-015",
+   "severity": "medium",
+   "location": "6.1 — Added criteria table, 2.5.7",
+   "summary": "2.5.7 Dragging Movements was given without its exceptions.",
+   "decision": "fixed",
+   "reason": "Essential and user-agent exceptions added, and that a keyboard alternative alone does not meet it.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-016",
+   "severity": "high",
+   "location": "6.2 — Alternatives for manuscript images",
+   "summary": "A reference text was presented as a transcription of the manuscript.",
+   "decision": "fixed",
+   "reason": "Qur'an and hadith text labelled as reference text, not a transcription of the witness; differences only via cited scholarship, no verse typed, no judgement between readings.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-017",
+   "severity": "high",
+   "location": "6.3 — Focus CSS and following paragraph",
+   "summary": "Focus CSS was said to serve target size.",
+   "decision": "fixed",
+   "reason": "Focus rules tied to 2.4.7 and 2.4.11; separate min-size CSS and the spacing and other exceptions of 2.5.8 added.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-018",
+   "severity": "medium",
+   "location": "6.3 — Contrast q2 matching task, input border",
+   "summary": "The contrast match pair implied every input border needs 3 to 1.",
+   "decision": "fixed",
+   "reason": "Pair, table row, explain, summary and card now say the border needs 3 to 1 when it is the visual information identifying the control, with exceptions.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-019",
+   "severity": "medium",
+   "location": "7.2 — SUS scorer",
+   "summary": "The SUS scorer used assert and accepted bad input.",
+   "decision": "fixed",
+   "reason": "ValueError checks for length, missing, non-integer and out-of-range answers; tested on 0, 6, 2.5, a gap and a short form.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-020",
+   "severity": "medium",
+   "location": "7.3 — Request inventory and images",
+   "summary": "The request inventory counted static references as requests and lazy loading was overstated.",
+   "decision": "fixed",
+   "reason": "Static references distinguished from network requests (cold and warm visits); lazy loading described as browser-deferred; srcset mentioned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-021",
+   "severity": "low",
+   "location": "7.3 — Compression discussion and source list",
+   "summary": "Brotli was cited to the gzip source.",
+   "decision": "fixed",
+   "reason": "Separate RFC 7932 source added and cited.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-022",
+   "severity": "medium",
+   "location": "7.4 — Calendrical conversion lab",
+   "summary": "hijri_to_jdn accepted impossible dates and the comparison harness was missing.",
+   "decision": "fixed",
+   "reason": "Validation, leap rule, integer JDN convention, Gregorian conversion and a reproducible Node and Python harness added; rerun gave 3653 days, 0 differences; Umm al-Qura count period stated exactly; no-observance boundary kept.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-023",
+   "severity": "high",
+   "location": "8.4 — check_file and extra_rules",
+   "summary": "A schema error did not stop extra_rules, and YAML errors crashed the validator.",
+   "decision": "fixed",
+   "reason": "Extra rules run only after the schema passes; YAML and UTF-8 errors reported with location; null cards and list ids tested.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-024",
+   "severity": "medium",
+   "location": "8.4 — validator input parsing",
+   "summary": "yaml.safe_load silently accepted duplicate keys.",
+   "decision": "fixed",
+   "reason": "A SafeLoader subclass rejects duplicate keys with the line; negative fixture tested.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-025",
+   "severity": "medium",
+   "location": "9.2 — parse(), tag_exists() and changelog checker",
+   "summary": "parse accepted leading zeros and non-ASCII digits, dates were not validated and git failures were read as no tag.",
+   "decision": "fixed",
+   "reason": "semver.org regex with re.ASCII and fullmatch, date.fromisoformat, git return code and cwd checked; tests for 01.2.3, Arabic-Indic digit, impossible date and git failure pass.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-026",
+   "severity": "high",
+   "location": "9.3, 11.4 — newest_version() and release-candidate CFF",
+   "summary": "The citation checker could not pass a release candidate.",
+   "decision": "fixed",
+   "reason": "Checker takes the release version and parses full SemVer; rc.1 passes and rc.2 fails as tested; 11.4 command updated.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-027",
+   "severity": "medium",
+   "location": "9.3 — CFF example and license explanation",
+   "summary": "The CFF example assigned the lesson-text licence to a software record.",
+   "decision": "fixed",
+   "reason": "CFF list means OR (confirmed in the CFF schema guide), so the license field is left out for this AND case, the abstract names both licences and the rights inventory stays the authority; 9.3 and 11.4 updated.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-028",
+   "severity": "medium",
+   "location": "9.4 — FAIR principles table and c1",
+   "summary": "Interoperability was claimed from a schema and licence identifiers alone.",
+   "decision": "fixed",
+   "reason": "FAIR4RS I1 and I2 quoted from the paper (Europe PMC full text); last column relabelled as steps; exchange test named as evidence; c1 item aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-029",
+   "severity": "medium",
+   "location": "10.2 — Simulation, Usage counts and satisfaction",
+   "summary": "Simulated scores were called out of 100 and the heavy/light split code was missing.",
+   "decision": "fixed",
+   "reason": "Scores labelled latent and unbounded with their range; split code with the tie rule (ties counted heavy) added and rerun to the same figures.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-030",
+   "severity": "medium",
+   "location": "10.3 — sections.py and interpretation",
+   "summary": "91.2 per cent of simulated terms were said to find a large effect.",
+   "decision": "fixed",
+   "reason": "Reworded as an observed gap above two points, with no test run and no false-positive reading.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-031",
+   "severity": "high",
+   "location": "11.2 — card_html, Tanzil attribution",
+   "summary": "card_html showed no link and no notice for the Tanzil text.",
+   "decision": "fixed",
+   "reason": "card_html renders a visible link and the notice read unchanged from sacred/NOTICE.txt; test checks both.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-032",
+   "severity": "medium",
+   "location": "11.2 — Month names in running project",
+   "summary": "11.2 and 12.2 used different month spellings.",
+   "decision": "fixed",
+   "reason": "12.2 now uses the spellings fixed in 11.2 (same split output verified); 11.2 records accepted variants and the scoring key accepts them.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-033",
+   "severity": "medium",
+   "location": "12.2 — Repeat the plan with a different split",
+   "summary": "Repeating on a new split of the same studied items invites carryover.",
+   "decision": "fixed",
+   "reason": "Repeat requires fresh matched items or a declared counterbalanced design with carryover stated; results stay descriptive.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-034",
+   "severity": "high",
+   "location": "12.2 — wider study analysis; q7 model",
+   "summary": "The wider study claimed all assigned were analysed without handling missing outcomes.",
+   "decision": "fixed",
+   "reason": "ITT estimand, attrition by group, complete-case primary analysis so labelled, and a pre-fixed sensitivity analysis; q7 model and rubric aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  },
+  {
+   "id": "DSP512-R2-035",
+   "severity": "medium",
+   "location": "12.4 — Depositing it, step 1",
+   "summary": "12.4 said a DOI cannot exist before deposit, ignoring Zenodo reservation.",
+   "decision": "fixed",
+   "reason": "Both routes taught (reserve in a manual draft; automatic route adds the DOI afterwards), with the conditions from the Zenodo help page; exercises, common mistake and card aligned.",
+   "commit": "08e92b19673c3291dcca25d8c110ce0b0169dee0"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "06-03",
+   "09-04",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

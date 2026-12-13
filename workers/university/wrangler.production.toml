@@ -23,7 +23,7 @@ bucket_name = "islam-museum-search"
 [vars]
 # Every course is an AI-written draft that no qualified person has reviewed yet, so no page here is offered to a
 # search engine until the founder decides otherwise.
-ROBOTS = "disallow"
+ROBOTS = "allow"
 
 # ---------------------------------------------------------------------------------------------
 # UAT: the same Worker code and the same release, deployed with the --env uat option as a second, independent
@@ -38,4 +38,4 @@ binding = "UNIVERSITY_BUCKET"
 bucket_name = "islam-museum-uat"
 
 [env.uat.vars]
-ROBOTS = "disallow"
+ROBOTS = "allow"

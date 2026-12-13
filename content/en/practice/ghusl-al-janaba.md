@@ -15,3 +15,6 @@ The Hanafis, Malikis and Shafi'is required the semen to exit the organ; the Hanb
 
 ## Finding traces without recollection
 One who wakes to find semen without recalling a dream must perform ghusl; one who recalls a dream but finds nothing need not — per A'isha's report that the Prophet was asked about a man who finds wetness without remembering, and said "let him wash", and about one who remembers but finds nothing, and said "no ghusl is upon him". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.12067}
+
+## Bathing on entering Islam
+It is reported that Thumama ibn Uthal bathed and then entered the mosque and made the testimony {cite:sahih-al-bukhari 4372}, and that the Prophet told Qays ibn Asim, on his accepting Islam, to bathe with water and lote leaves {cite:sunan-abi-dawud 355}. Scholars differ on the ruling; the positions that follow are as the fatwa centre of Islamweb reports them. The Hanbalis, and the Malikis in one view, make it obligatory. The Hanafis and Shafi'is recommend it for a convert who is not in a state of major impurity, arguing that many accepted Islam without being told to bathe; the Shafi'is require it of one who is in that state {cite:islamweb-fatwa-288373}.

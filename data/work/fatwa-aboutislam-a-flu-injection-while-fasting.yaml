@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-a-flu-injection-while-fasting
+class: work
+kind: fatwa
+label: { ar: "لقاح الإنفلونزا أثناء الصيام", en: "A flu injection while fasting", ur: "روزے میں فلو کا ٹیکہ", fr: "Le vaccin contre la grippe pendant le jeûne", es: "La vacuna contra la gripe durante el ayuno", tr: "Oruçluyken grip aşısı", id: "Suntikan flu saat berpuasa" }
+summary:
+  ar: "سؤال عن أثر أخذ حقنة الإنفلونزا على صحة الصيام، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 10 مارس 2026، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 26 مارس 2024، وهو أقدم تاريخ فيُعتمد هنا."
+  en: "A question about whether receiving a flu injection affects the fast, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page shows 10 March 2026, but its metadata records first publication on 26 March 2024, taken here as the earliest date."
+  ur: "فلو کا ٹیکہ لگوانے سے روزے پر پڑنے والے اثر کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 10 مارچ 2026 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 26 مارچ 2024 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے۔"
+  fr: "Une question sur l'effet d'une injection contre la grippe sur le jeûne, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 10 mars 2026, mais ses métadonnées indiquent une première publication le 26 mars 2024, date la plus ancienne retenue ici."
+  es: "Una pregunta sobre si ponerse la vacuna de la gripe afecta al ayuno, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 10 de marzo de 2026, pero sus metadatos registran una primera publicación el 26 de marzo de 2024, la fecha más antigua y la que aquí se toma."
+  tr: "Konu: grip aşısı yaptırmanın orucu bozup bozmadığı. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 10 Mart 2026 tarihi görünür; ancak üst verileri ilk yayımı 26 Mart 2024 olarak kaydeder ve burada bu en erken tarih esas alınır."
+  id: "Pertanyaan tentang apakah suntikan flu memengaruhi puasa, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 10 Maret 2026, tetapi metadatanya mencatat penerbitan pertama pada 26 Maret 2024, yang di sini diambil sebagai tanggal paling awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/fasting/can-you-take-flu-shot-while-fasting/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: practice/sawm-ramadan, sources: [source/aboutislam] }
+  - { type: about, target: concept/tadawi, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 10 March 2026; page metadata datePublished 2024-03-26 (UTC), kept as the earliest defensible date; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-15
+status: { review: published, completeness: 1 }

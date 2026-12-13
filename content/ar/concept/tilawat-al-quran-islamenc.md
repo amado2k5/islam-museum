@@ -1,12 +1,23 @@
 ---
-id: concept/tilawat-al-quran-islamenc
-lang: ar
-source_lang: ar
+id: "concept/tilawat-al-quran-islamenc"
+lang: "ar"
+source_lang: "ar"
 translators: []
+provenance: {"generated_by": "Claude Code (claude-sonnet-5-5)", "model": "claude-sonnet-5-5", "run": "web-aboutislam-topics-6", "source": "sources cited in the text; see the data record"}
 ---
-
 ## موجز
 تذكر البطاقة أن الله جعل آية نبينا كتابًا يتلى إلى يوم القيامة وأن من آمن به وفق ومن عمل به فاز.
+
+## المعنى
+التلاوة من «تلا» بمعنى قرأ، ويأتي الفعل بمعنى تبع. وهي في الاصطلاح القراءة، وفُسِّر قوله في [[passage/quran-2-121|البقرة 121]] باتباع الأمر والنهي والعمل بما تضمنه القرآن. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5762} {cite:tanzil-quran} والترتيل أخص منها، فكل ترتيل تلاوة ولا عكس. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5763}
+
+## فضلها في الحديث
+في حديث عثمان أن خير الناس من تعلم القرآن وعلمه. {cite:sahih-al-bukhari 5027} وفي حديث أبي أمامة أن القرآن يأتي يوم القيامة شفيعًا لأصحابه. {cite:sahih-muslim 804} وفي حديث عائشة أن الماهر بالقرآن مع السفرة الكرام البررة، وأن من يقرؤه ويتتعتع فيه وهو عليه شاق له أجران. {cite:sahih-muslim 798} وفي حديث ابن مسعود أن لمن قرأ حرفًا من كتاب الله حسنة، والحسنة بعشر أمثالها. {cite:jami-al-tirmidhi 2910} وفي حديث عبد الله بن عمرو أنه يقال لصاحب القرآن: اقرأ وارتق. {cite:sunan-abi-dawud 1464} ويستحب الإكثار من قراءته خارج الصلاة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5763}
+
+وانظر [[concept/adab-al-tilawa|آداب التلاوة]].
+
+## مقال في AboutIslam
+يرى خرم مراد، في مقال على AboutIslam، أن المعنى الأول للتلاوة هو الاتباع وأن القراءة معنى تابع، وأنها تشرك اللسان والعقل والقلب والجسد. {cite:aboutislam-tilawa-murad}
 
 ## في موسوعة المحتوى الإسلامي
 تذكر البطاقة أن الله أنزل على كل نبي من الآيات ما يكون حجة له على قومه وجعل آية نبينا كتابًا يتلى إلى يوم القيامة، وأن من آمن به فقد وفق ومن قال به فقد صدق ومن تمسك به فقد هدي ومن عمل به فقد فاز. {cite:islamenc 114/22426}

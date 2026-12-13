@@ -1,21 +1,27 @@
 ---
 id: concept/adl
 lang: ur
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/adl.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-13), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-13, source: content/en/concept/adl.md}
 ---
 ## خلاصہ
-زبان میں انصاف ناانصافی کے برعکس ہے، جو معاملات میں نیت اور زیادتی اور غفلت کے درمیان درمیانی راستہ ہے۔ فقیہ کی اصطلاح میں، یہ وہ شخص ہے جس کے اچھے اعمال اس کے برے اعمال پر غالب ہوں، اور جو بغیر الزام کے شریف کردار کا حامل ہو {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512}.
+لسانی طور پر، ADL ناانصافی کے بالکل برعکس ہے: صحیح کو نشانہ بنانا اور زیادتی اور کمی کے درمیان کھڑا رہنا۔ فقہاء کے استعمال میں، ADL وہ ہوتا ہے جس کے اچھے اعمال اس کے برے اعمال سے زیادہ ہوں، ایک اچھا شخص جو شک کے لیے کھلا نہ ہو {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512}۔
+
+## قرآن میں
+قرآن 16:90 [[passage/quran-16-90|میں انصاف اور عمدگی کا حکم]] دیتا ہے، قرآن 4:58 [[passage/quran-4-58|میں انصاف کے ساتھ انصاف اور امانت کی واپسی کا حکم]] دیتا ہے، قرآن 4:135 [[passage/quran-4-135|میں خود، والدین اور رشتہ داروں کے خلاف بھی انصاف کے لیے کھڑے]] ہونے کی دعوت دیتا ہے، اور قرآن 5:8 [[passage/quran-5-8|میں کسی قوم کے خلاف دشمنی سے ناانصافی]] کی اجازت نہیں دیتا ہے۔ {cite:tanzil-quran}
+
+## حدیث میں
+صحیح مسلم میں بتایا گیا ہے کہ نیک لوگ اللہ کے ساتھ روشنی کے منبروں پر ہوں گے: وہ جو اپنے احکام، اپنے خاندانوں اور ذمہ داریوں میں انصاف کرتے ہیں۔ {cite:sahih-muslim 1827} عادل حکمران سات میں سے پہلا ہوتا ہے جسے اللہ سایہ دے گا، یہ حدیث بخاری کی ایک حدیث میں ہے۔ {cite:sahih-al-bukhari 660} انصاف کے برعکس بدکاری ہے: ایک مقدس حدیث میں اللہ فرماتا ہے کہ اس نے اسے اپنے لیے حرام کیا اور اپنے بندوں میں حرام کر دیا ہے {cite:sahih-muslim 2577}، اور ابن عمر کی حدیث میں ظلم قیامت کے دن تاریکی ہے۔ {cite:sahih-al-bukhari 2447} النعمان ابن بشیر کی حدیث میں ان کے والد نے انہیں وہ تحفہ دیا جو ان کے دوسرے بچوں کو نہیں دیا گیا، اور نبی نے انہیں واپس لینے کو کہا۔ {cite:sahih-al-bukhari 2586}
+
+## اباؤٹ اسلام پر ایک مضمون
+مصنفہ کلاڈیا عزیزہ کا ماننا ہے کہ انصاف میں لوگوں کو ان کا حق دینا، تعصب سے گریز کرنا اور جانوروں اور ماحول کو نقصان پہنچانے سے گریز کرنا شامل ہے، اور یہ خاندان سے شروع ہوتا ہے۔ {cite:aboutislam-justice-azizah}
 
 ## متعلقہ اصطلاحات
-انصاف اپنے معنی میں انصاف سے وسیع ہے، اور ناانصافی ناانصافی اور حدود سے تجاوز کرنے سے پیدا ہوتی ہے، اور بے اخلاقی اطاعت سے انحراف ہے، جو ناانصافی سے وسیع ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}.
+Qist معنی میں ADL سے وسیع ہے؛ zulm اصل میں ناانصافی اور حد سے تجاوز کا مطلب رکھتا ہے؛ fisq کا مطلب اطاعت سے باہر جانا، اور zulm اس سے وسیع ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}۔
 
-## مجموعی فیصلہ
-فقہاء مختلف معاملات میں انصاف کا تقاضا کرتے ہیں، اور ان میں سے کچھ پر اختلاف پایا جاتا ہے: نمازوں کی امبالات؛ نہ حنفیوں اور نہ شافعیوں نے اس کا تقاضا کیا، لیکن حنبلی نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}؛ اور زکات دینے والا، جس پر اتفاق ہے کہ اس میں انصاف کی ضرورت ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}؛ اور رمضان کے ہلال کا مشاہدہ، قبلہ، پانی کی پاکیزگی اور نجاست، نکاح کی سرپرستی، سرپرستی، اوقاف کی نگرانی، نابالغ کی سرپرستی، بڑی اموت، عدلیہ، شہادت، اور حدیث کی روایت، جس میں ظاہری اور پوشیدہ کے درمیان انصاف کی قسم میں فرق ہوتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11516} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11517} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11518}. راوی کی ترمیم اور تنقید میں، تشریح کی گئی تنقید میٹنگ میں کی گئی تبدیلی پر فوقیت رکھتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11519}. انصاف کو عوام کے درمیان فیصلے میں اور بیویوں اور بچوں کے درمیان تحائف میں انصاف کا مظاہرہ کرنا چاہیے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
+## عمومی فیصلہ
+فقہاء کئی معاملات میں درستگی کا تقاضا کرتے ہیں اور بعض معاملات میں اختلاف رکھتے ہیں: نماز کی امامت کرنا، جہاں حنفی اور شافعی اس کی ضرورت نہیں، جبکہ حنبلی اور معروف مالکی نظریہ واجب ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}؛ زکات جمع کرنے والا، جہاں سب متفق ہوں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}؛ رمضان کے ہلال کو دیکھنا، قبلہ، پانی کی پاکیزگی یا ناپاکی، نکاح کے سرپرست، وصیت کنندہ، وقف کے امین صاحب، نابالغ کے سرپرست، اعلیٰ اموت، قاضی، شہادت اور حدیث کی نقل، اس بات پر اختلاف کہ درکار پاکیزگی ظاہری ہے یا باطنی {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11516} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11517} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11518}۔ راوی کے لیے، معقول تنقید کو محض تعریفی کلمات پر ترجیح دی جاتی ہے جب دونوں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11519} ہوں۔ فقیہ کے ماہرین اپنے اختیار میں انصاف کے فیصلے میں، بیویوں کے درمیان انصاف، اور بچوں کے درمیان تحائف میں انصاف {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521} پر بھی گفتگو کرتے ہیں۔
 
-## مقامات تلاش کریں
-انصاف کے مسائل کو ان کے متعلقہ سیاق و سباق میں ذکر کریں: اصطلاحات 'نماز کی قیادت'، 'عدلیہ'، 'سرپرستی'، 'گواہی'، 'اوقاف'، 'بڑی امامت'، 'ہلال کا دیکھنا'، اور 'بیویوں اور بچوں کے درمیان انصاف میں تصفیہ' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
-
-## اسلامی مواد کے انسائیکلوپیڈیا میں
-کارڈ میں ذکر ہے کہ انصاف تعمیر اور ترقی کا سب سے اہم ستون ہے اور وہ بنیاد ہے جس پر ریاستیں اور نظام قائم ہوتے ہیں، اور اسلام کی ایک خصوصیت اخراجات اور احکامات میں انصاف ہے، اور شریعت کے سامنے لوگ برابر ہیں۔ {cite:islamenc 114/22432}
+## جہاں اس پر بات کی جاتی ہے
+درستگی کے معاملات اپنے اندراجات میں بیان کیے گئے ہیں: نماز کی قیادت، عدالت، سرپرستی، گواہی، اوقاف، اعلیٰ اموت، ہلال کی دیکھنا، اور بیویوں اور بچوں کے درمیان مساوات {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}۔

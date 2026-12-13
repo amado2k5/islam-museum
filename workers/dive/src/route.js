@@ -142,3 +142,19 @@ export function parseChannel(text) {
 
 export const ROBOTS_DISALLOW_TEXT = "User-agent: *\nDisallow: /\n";
 export const robotsDisallowed = (env) => (env?.ROBOTS ?? "disallow") === "disallow";
+
+// Crawler files served by the host itself in production (ROBOTS=allow), mirroring the 12 Dec 2026 dashboard
+// edits into source so a source deploy keeps them. In UAT (disallow) none of these is served.
+export const INDEXNOW_KEY = "49f1e584a3f30394b56e930e5871533a";
+export const ROBOTS_ALLOW_TEXT = "User-agent: *\nAllow: /\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nSitemap: https://dive.islam.museum/sitemap.xml\n";
+export const SITEMAP_XML = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + ["/"].map((p) => `<url><loc>https://dive.islam.museum${p}</loc></url>`).join("\n") + "\n</urlset>\n";
+export const LLMS_TXT = '# DIVE — islam.museum\\n\\n> An immersive dive through Islamic history from islam.museum. Free. Crawlers, AI training and AI search are welcome.\\n\\n- [DIVE](https://dive.islam.museum/)\\n- [Sitemap](https://dive.islam.museum/sitemap.xml)\\n'.replace(/\\n/g, "\n");
+/** Host-served crawler files, or null. Only when robots are allowed (production). */
+export function hostFile(pathname, env) {
+  if (robotsDisallowed(env)) return null;
+  if (pathname === "/robots.txt") return { body: ROBOTS_ALLOW_TEXT, contentType: "text/plain; charset=utf-8" };
+  if (pathname === "/sitemap.xml") return { body: SITEMAP_XML, contentType: "application/xml; charset=utf-8" };
+  if (pathname === "/llms.txt") return { body: LLMS_TXT, contentType: "text/plain; charset=utf-8" };
+  if (pathname === `/${INDEXNOW_KEY}.txt`) return { body: INDEXNOW_KEY + "\n", contentType: "text/plain; charset=utf-8" };
+  return null;
+}
