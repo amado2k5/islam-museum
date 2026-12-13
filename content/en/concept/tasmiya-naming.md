@@ -24,3 +24,6 @@ Before the 'Book of Names,' al-Nawawi places a chapter for the call to prayer in
 
 ## In the Encyclopedia of Translated Islamic Terms and Dictionaries
 The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "Tasmiyyah" and classifies it under "The Holy Quran and Its Sciences, then Qira'at and Tajweed, then the Science of Tajweed." Its title is translated into English as "Saying: In the name of Allah," into Urdu as "Bismillah Recitation," into French as "Appellation / Dénomination," and into Indonesian as "Membaca Basmalah." {cite:terminologyenc 14819}
+
+## The name of a person who becomes Muslim
+Ibn Baz holds that a person who accepts Islam need not change their name unless it expresses servitude to another than God, though improving it is legitimate {cite:binbaz-fatwa-16969}. The fatwa centre of Islamweb answers alike: changing a name that is not forbidden is good rather than required {cite:islamweb-fatwa-363010}. See [[question/must-a-new-muslim-change-their-name|Must a new Muslim change their name?]].

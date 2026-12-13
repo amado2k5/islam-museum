@@ -5,6 +5,8 @@
  *   node scripts/indexnow.mjs                 URLs changed in the last commit (git diff HEAD~1 HEAD)
  *   node scripts/indexnow.mjs --all          every URL in the live sitemaps (one-time bootstrap)
  *   node scripts/indexnow.mjs --sitemaps      only the sitemap index and sitemaps
+ *   node scripts/indexnow.mjs --host university.islam.museum   that host's sitemap URLs + root
+ *   node scripts/indexnow.mjs --host dive.islam.museum         likewise (also games.islam.museum)
  *
  * Every mode also names the sitemap files listed in the live sitemap-index.xml (read past the edge cache), so the
  * search engines learn about all of them, the newest included.
@@ -22,8 +24,9 @@
  * a deploy. Needs a checkout with at least fetch-depth 2 for the default mode.
  *
  * Production only: this script hard-fails for any host other than
- * islam.museum, so the staging twin (uat.islam.museum) can never be
- * announced to search engines through it. See docs/indexnow.md.
+ * islam.museum and its production subdomains university/dive/games, so
+ * staging twins (uat*.islam.museum) can never be announced. Each host has
+ * its own distinct key, served at that host's root. See docs/indexnow.md.
  */
 import { readFile, readdir } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
@@ -31,15 +34,23 @@ import { promisify } from 'node:util';
 
 const execFileAsync = promisify(execFile);
 
-const siteUrl = (process.env.PUBLIC_SITE_URL || 'https://islam.museum').replace(/\/$/, '');
+const argv = process.argv.slice(2);
+const hostArg = (() => { const i = argv.indexOf('--host'); return i >= 0 ? argv[i + 1] : null; })();
+const siteUrl = (hostArg ? `https://${hostArg}` : (process.env.PUBLIC_SITE_URL || 'https://islam.museum')).replace(/\/$/, '');
 const host = new URL(siteUrl).host;
-// Production only — hard fail. IndexNow must never announce the staging twin
-// (uat.islam.museum, uat-api.islam.museum) or any other host to search engines.
-// The deploy workflow already gates its IndexNow job to production; this guard
-// keeps that true however the script is invoked.
-if (host !== 'islam.museum') {
-  throw new Error(`IndexNow is production-only: refusing to submit for host "${host}" — only islam.museum may be announced.`);
+// Production only — hard fail. IndexNow must never announce staging twins
+// (uat.islam.museum, uat-api.islam.museum, uat-dive/uat-games) or any other
+// host. Deploy workflows gate to production; this guard keeps it true always.
+const ALLOWED_HOSTS = ['islam.museum', 'university.islam.museum', 'dive.islam.museum', 'games.islam.museum'];
+if (!ALLOWED_HOSTS.includes(host)) {
+  throw new Error(`IndexNow is production-only: refusing to submit for host "${host}" — only ${ALLOWED_HOSTS.join(', ')} may be announced.`);
 }
+// Distinct public key per subdomain (served at that host's root by its build/Worker).
+const SUBDOMAIN_KEYS = {
+  'university.islam.museum': '7681bf51e08bebdfd27c2febf5bed934',
+  'dive.islam.museum': '49f1e584a3f30394b56e930e5871533a',
+  'games.islam.museum': 'bd61acf7f31c8b82c6ffa0d125ef28cd',
+};
 const ENDPOINT = 'https://api.indexnow.org/indexnow';
 const BATCH_SIZE = 10000; // IndexNow accepts up to 10,000 URLs per request.
 // Right after a fresh deploy IndexNow can take a few minutes to re-fetch the key
@@ -47,13 +58,19 @@ const BATCH_SIZE = 10000; // IndexNow accepts up to 10,000 URLs per request.
 const MAX_ATTEMPTS = 8;
 const RETRY_DELAY_MS = 20000;
 
-const args = process.argv.slice(2);
+const args = argv;
 const flag = name => args.includes(`--${name}`);
 const dryRun = flag('dry-run');
 
-const keyFileName = (await readdir('site/public')).find(name => /^[a-fA-F0-9-]{8,128}\.txt$/.test(name));
-if (!keyFileName) throw new Error('No IndexNow key file in site/public/ (expected <key>.txt).');
-const key = (await readFile(`site/public/${keyFileName}`, 'utf-8')).trim();
+let keyFileName, key;
+if (SUBDOMAIN_KEYS[host]) {
+  key = SUBDOMAIN_KEYS[host];
+  keyFileName = `${key}.txt`;
+} else {
+  keyFileName = (await readdir('site/public')).find(name => /^[a-fA-F0-9-]{8,128}\.txt$/.test(name));
+  if (!keyFileName) throw new Error('No IndexNow key file in site/public/ (expected <key>.txt).');
+  key = (await readFile(`site/public/${keyFileName}`, 'utf-8')).trim();
+}
 const keyLocation = `${siteUrl}/${keyFileName}`;
 
 const unescape = value => value.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
@@ -116,6 +133,17 @@ async function urlsFromLiveSitemaps() {
 }
 
 let urlList;
+if (SUBDOMAIN_KEYS[host]) {
+  const urls = new Set([`${siteUrl}/`, `${siteUrl}/sitemap.xml`]);
+  try {
+    const res = await fetch(`${siteUrl}/sitemap.xml?nocache=${Date.now()}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    for (const m of (await res.text()).matchAll(/<loc>(.*?)<\/loc>/g)) urls.add(unescape(m[1]));
+  } catch (err) {
+    console.log(`Could not read ${siteUrl}/sitemap.xml (${err.message}); submitting root + sitemap only.`);
+  }
+  urlList = [...urls].filter(u => { try { return new URL(u).host === host; } catch { return false; } });
+} else {
 let sitemapUrls = [`${siteUrl}/sitemap.xml`, ...(await liveSitemapUrls())];
 if (flag('all') || flag('sitemaps')) {
   const live = await urlsFromLiveSitemaps();
@@ -132,6 +160,7 @@ if (flag('all') || flag('sitemaps')) {
     console.log(`${git.entityChanges} entity file changes -> ${git.urls.length} page URLs.`);
     urlList = [...git.urls, ...sitemapUrls];
   }
+}
 }
 
 urlList = [...new Set(urlList)];

@@ -417,3 +417,9 @@ Written by DeepSeek only. Lane document: [`../agents/lanes/prose-gaps.md`](../ag
 - **12 Dec 2026, packet `deepseek-work-152` (4 event pages).** Fars, Azerbaijan, the Niger bend and the Black Sea coast.
 - **12 Dec 2026, packet `deepseek-work-153` (4 event pages).** Azerbaijan, Epirus, Armenia and Borneo.
 - **12 Dec 2026, packet `deepseek-work-154` (4 event pages).** Nigeria, Gujarat, Bessarabia and Sicily.
+- **13 Dec 2026, packet `deepseek-work-155` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-156` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-157` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-158` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-159` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
+- **13 Dec 2026, packet `deepseek-work-160` (4 event pages).** Generated from the records' own sides and dates; gates run per train.
