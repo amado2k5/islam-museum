@@ -1,0 +1,923 @@
+{
+ "course": "ESP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 496,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T21:03:33Z",
+  "chat_ended": "2026-12-12T21:23:56Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (60 findings): ChatGPT extracted the whole 496-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (35 findings, ids ESP511-R2-*): a deeper but still selective pass at our request over lessons 3.3 to 12.4, none certified as read line by line. Model not shown in the interface. Worked figures were recomputed; two of the reviewer's own figures were wrong and the lesson's correct values were kept or used. Every new fact was confirmed on an opened page (World Bank Findex questionnaire, State Bank of Pakistan circular, journal and encyclopaedia pages); an unconfirmed AAOIFI standard number was removed.",
+  "review_file": "reviews/ESP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ESP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 40,
+   "medium": 51,
+   "low": 4
+  },
+  "total": 95,
+  "by_decision": {
+   "fixed": 95,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ESP511-001",
+   "severity": "medium",
+   "location": "Specification, hours",
+   "summary": "Hours add up, but reading and assessment time is not explained.",
+   "decision": "fixed",
+   "reason": "Recomputed 48x70 + 12x80 + 300 + 180 = 4,800 min = 80 h. The formative text now gives this breakdown, calls the times estimates, says source reading and exercises are inside each lesson's 70 minutes and further reading is extra, and says many learners will need more than 300 minutes for the 1,800-2,200 word analysis. The false claim that repeats draw different figures was replaced with 'a repeat shows the same items'.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-002",
+   "severity": "medium",
+   "location": "Specification, scope notes",
+   "summary": "'Rulings belong to the courses on law' implies law courses issue rulings.",
+   "decision": "fixed",
+   "reason": "Scope note now says the law courses also describe attributed juristic positions and issue no rulings, and that rulings belong to qualified scholars.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-003",
+   "severity": "medium",
+   "location": "1.1, transaction costs",
+   "summary": "Expected default loss is counted as a transaction cost without separating it from direct costs.",
+   "decision": "fixed",
+   "reason": "The example now separates direct costs (60 and 20) from expected credit losses (50 and 10), states that nothing is recovered on default, and says strictly the credit loss is risk rather than resources spent. q5 prompt shows both parts. Totals 110 and 30 are unchanged.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-004",
+   "severity": "medium",
+   "location": "1.1, worked example",
+   "summary": "Says refusing to deliver costs the seller nothing; treats reputation as conscience.",
+   "decision": "fixed",
+   "reason": "Step 3 now says refusal avoids court time but costs the margin on future sales and the search for a new customer, and that the baker's wish for a good name may be partly conscience and partly an outside incentive, so the analysis must say which it assumes.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-005",
+   "severity": "medium",
+   "location": "1.1, learn and cards",
+   "summary": "'A rule with no enforcement is only advice' overgeneralises.",
+   "decision": "fixed",
+   "reason": "The definition, cloze, common mistake, summary and card now keep apart whether a rule exists, whether it is accepted as legitimate and how well it is enforced; a weakly enforced rule is said to shape behaviour less reliably, not to be mere advice.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-006",
+   "severity": "high",
+   "location": "1.2, simulation",
+   "summary": "Proportional adoption is a Polya urn, a martingale: an early lead does not grow and nothing locks in; outputs cannot be reproduced.",
+   "decision": "fixed",
+   "reason": "Partial. Checked the model: expected next share equals current share. The lesson now teaches reinforcement and persistent random shares; it says outright that the model does not make a lead grow and, having no switching cost, shows persistence rather than lock-in. The q3 ordering item, the summary sentence and the card were revised to match. It also says the program and seeds are not printed, so the exact figures cannot be reproduced, though any re-run shows the same scatter, and that the run record does not say whether the two starting users are counted in the 1,000. No code or seeds were added: the original seeds are unknown.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-007",
+   "severity": "medium",
+   "location": "1.2, opening and coin example",
+   "summary": "'Almost every record' priced in dirhams and dinars, and the motive for keeping the coin name, are unsupported.",
+   "decision": "fixed",
+   "reason": "Narrowed to 'many of the monetary records this course reads' and 'in some places'. Contract continuity is now given as one possible reason that would need documentary evidence in each case.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-008",
+   "severity": "medium",
+   "location": "1.2, pre2",
+   "summary": "Says debasement necessarily makes a coin buy less.",
+   "decision": "fixed",
+   "reason": "The distractor's explanation now separates metal content from purchasing power, which need not follow it exactly, and points to lesson 7.3.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-009",
+   "severity": "low",
+   "location": "1.3, source typology",
+   "summary": "Documents and normative texts are treated as mutually exclusive.",
+   "decision": "fixed",
+   "reason": "Added that the line is not a wall: deeds and court records also state rules, so each claim is classified by what it is evidence of, not each document by genre.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-010",
+   "severity": "high",
+   "location": "1.4, phase 2 and cloze",
+   "summary": "Baghdad is made the Abbasid centre from 132/750, before it was founded.",
+   "decision": "fixed",
+   "reason": "Phase 2 now separates the Abbasid accession (132/750) from al-Mansur beginning to build Baghdad in 762 CE (confirmed on Wikipedia, 'Round city of Baghdad'; no Hijri year was confirmed on an opened page, so CE only). The cloze now tests only the 132/750 accession and the Mamluk end in 1517; the summary skeleton was updated.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-011",
+   "severity": "high",
+   "location": "1.4, timeline",
+   "summary": "Fatimid 'in Egypt' from 909 and Mamluk Syria from 1250 are wrong.",
+   "decision": "fixed",
+   "reason": "Now: Fatimids founded in Ifriqiya in 297/909, conquered Egypt in 969 CE, ended in 1171 CE (Wikipedia, 'Fatimid Caliphate'). Mamluks ruled Egypt from 648/1250 and Syria after 'Ayn Jalut in 1260 CE (Wikipedia, 'Mamluk Sultanate'). Hijri years for 969, 1171 and 1260 were not confirmed on an opened page, so only CE is given. The summary skeleton was updated.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-012",
+   "severity": "medium",
+   "location": "1.4, phase 7",
+   "summary": "Dates modern Islamic finance from the 1970s and omits the 1960s experiments.",
+   "decision": "fixed",
+   "reason": "Now reads: 1960s small experiments, then a wider expansion of institutions from the 1970s, with a reference to module 11, which teaches Mit Ghamr from 1963.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-013",
+   "severity": "medium",
+   "location": "1.4, coins",
+   "summary": "Coins are said always to show date, mint and ruler, and to show the medium in which tax was paid.",
+   "decision": "fixed",
+   "reason": "Now: many coins name date, place and ruler but not all do; metal and weight come from weighing and testing; attribution is a specialist judgement; circulating coins cannot show how a tax was paid, which needs receipts or registers. Worked-example step 6 and a classify item's explanation were corrected to match.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-014",
+   "severity": "high",
+   "location": "2.1, sadaqa rates",
+   "summary": "Zakat thresholds and rates are taught as universal rules; 'passes' the minimum; holding year; 'small'.",
+   "decision": "fixed",
+   "reason": "Partial. Rates are now attributed to Abu 'Ubayd and stated as 'reaches' the minimum and 'held for the year the books require', with the note that the Sunni schools discuss details (how the year is counted, which holdings are added) that the lesson does not take up. The composed table assumes qualifying holdings and an elapsed year and calculates nobody's obligation. 'Small' was removed: whether the levy is large relative to profit depends on turnover and margin. No school-by-school detail was added because none was verified on an opened page.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-015",
+   "severity": "high",
+   "location": "2.1, worked ledger",
+   "summary": "Invented ledger proportions are used to explain why jurists wrote most about land tax.",
+   "decision": "fixed",
+   "reason": "Recomputed shares: 82.8, 9.4 and 7.8 per cent. These are now printed, and the causal inference was replaced with a statement that composed figures cannot show what treasuries received or why jurists wrote as they did.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-016",
+   "severity": "medium",
+   "location": "2.1, khums, treasury and q6",
+   "summary": "A universal fifth and treasury scheme glosses over school differences; q6 implies an absolute ban on spending zakat on canals.",
+   "decision": "fixed",
+   "reason": "The scheme is attributed to Abu 'Ubayd and al-Mawardi. The lesson notes school differences on rikaz, mines and the heads of spending, and gives no present-day ruling. The q6 model answer now attributes the separation of accounts to these jurists.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-017",
+   "severity": "high",
+   "location": "2.2, argument step 3 and q4",
+   "summary": "Step 3 says the cultivator keeps more in good years under a share, contradicting 2.3; attribution switches; q4 says 'anticipates modern taxation'.",
+   "decision": "fixed",
+   "reason": "Step 3 now says a share spares the cultivator in poor years and that the good-year result depends on the rates, citing 2.3's 980 against 1,100. It is labelled as the book's judgement restated by the lesson, and the later sentence speaks of 'the lesson's restatement of steps 3 and 4'. The q4 item now reads as a labelled comparison a reader makes, not an anticipation.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-018",
+   "severity": "high",
+   "location": "2.2, abuses and Hims report",
+   "summary": "The Abu Dawud Hims report is presented as the report Abu Yusuf cites, with no locator.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the report is from Abu Dawud's Sunan, has not been located in the Kitab al-Kharaj, and is used only as a parallel showing the kind of authority the book cites. The worked example and c3 model were corrected to match. The 'check the wording in Ben Shemesh' note now says the summary is unchecked. No edition or page was added: none was verified.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-019",
+   "severity": "medium",
+   "location": "2.2, appraisal",
+   "summary": "Selecting and monitoring officials is dismissed as 'a hope, not a mechanism'.",
+   "decision": "fixed",
+   "reason": "Now: selection and oversight are themselves enforcement mechanisms in the sense of 1.1, and how well they worked is an empirical question the book cannot answer.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-020",
+   "severity": "high",
+   "location": "2.3, one-year table",
+   "summary": "The bad-year fixed payment of 300 contradicts the seed-first rule; assessed and collected amounts are mixed.",
+   "decision": "fixed",
+   "reason": "The table now shows 300 assessed, 250 paid and 150 kept. The text gives 50 of arrears and a shortfall of 500, or 550 if the full 300 were taken. q1 and its card now say 'assess', and the q6 model uses 500 with the arrears. This is consistent with the six-year totals of 1,000 and 740.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-021",
+   "severity": "high",
+   "location": "2.3, risk",
+   "summary": "'All risk on the farmer' holds only if the fixed charge is paid in full.",
+   "decision": "fixed",
+   "reason": "Recomputed with probabilities .25/.5/.25. Harvest SD 357.07; capped receipts 300/300/250 SD 21.65; retained 1,100/700/150 SD 337.96 (the review's 337.19 is a slip); share 107.12 and 249.95. Both variants are now taught. The key idea, the c3 item, the q2 pair, the q4 cloze, the q6 rubric and model, the summary and the cards all say 'paid in full', with 'nearly all' for the capped case.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-022",
+   "severity": "high",
+   "location": "2.3, break-even and q3",
+   "summary": "2.85 per jarib is break-even only under full collection; q3 merges two definitions.",
+   "decision": "fixed",
+   "reason": "Both break-evens are now shown. Under full collection: 2.85, assessed difference 15 (5.3 per cent). Under the cap: 0.75F + 0.25 x 250 = 285 gives F = 296.67, or 2.97 per jarib, with a collected difference of 2.5 (0.9 per cent). The q3 prompt, its correct option and its explanation now separate the two.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-023",
+   "severity": "medium",
+   "location": "2.3, six-year model and q7",
+   "summary": "Totals are right, but the arrears, household carryover and starting-balance assumptions are not stated, and q7's wording on arrears is wrong.",
+   "decision": "fixed",
+   "reason": "Totals 1,700/1,560 and shortfalls 1,000/740 rechecked. Stated: zero starting balances, no arrears recovered, no household carryover; a negative balance is a deficit met by reserve, borrowing or unpaid bills. The q7 model now says the receipts count only collections: recovering the arrears would raise them, remitting them changes nothing.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-024",
+   "severity": "high",
+   "location": "2.4, school table",
+   "summary": "School positions are marked in exercises though not checked against each school's texts.",
+   "decision": "fixed",
+   "reason": "Partial. The table is now labelled as how al-Mawardi and later summaries report the schools, not verified doctrine, and the exercises are said to test the reading of this summary only. The 'to be checked in Nyazee' placeholder became an honest note. School-specific texts were not cited: none was verified.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-025",
+   "severity": "high",
+   "location": "2.4, constructed report",
+   "summary": "The model entry invents an action by the Prophet and a Companion, with an invented chain.",
+   "decision": "fixed",
+   "reason": "The model entry now concerns invented governors of an invented province, with no chain shown. No prophetic or Companion report is invented anywhere in the lesson.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-026",
+   "severity": "medium",
+   "location": "2.4, method",
+   "summary": "Falsely contrasts juristic books (trust the reasoning) with report collections.",
+   "decision": "fixed",
+   "reason": "Partial. The genre generalisation was removed: many juristic books also set out evidence. The comparison is now between the two actual books, Abu Yusuf's counsel and Abu 'Ubayd's collection. No real entry was supplied for the five-move exercise because none was verified.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-027",
+   "severity": "low",
+   "location": "3.1, attribution",
+   "summary": "Says two kinds of evidence, then lists three; no named study.",
+   "decision": "fixed",
+   "reason": "Partial. Now 'three kinds'. Added the distinction between the date of the surviving layer and the date of the attributed text, and stated that no particular study or named summaries are given because none was checked.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-028",
+   "severity": "medium",
+   "location": "3.1, camel report",
+   "summary": "The camel saying has no collection or number.",
+   "decision": "fixed",
+   "reason": "Partial. The proposed Jami' al-Tirmidhi number could not be confirmed on an opened page (the site refused access and the museum holds no such record). The lesson now says it gives no collection or number because none was verified, reports no grading, and uses the saying only as an example of a compact argument.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-029",
+   "severity": "high",
+   "location": "3.1, ranking",
+   "summary": "Invented scores rate trade low on 'doubtful dealing' and score 'likeness to the first community', implying religious judgements.",
+   "decision": "fixed",
+   "reason": "Partial. The criteria were replaced with non-religious invented ones (demand, independence, steady income, cheap to start), keeping the scores, so every output (17/16/14/12; 26/25/22/16; 25/24/20/18) and the c-exercise stay correct. The lesson now says these are not the book's or any jurist's criteria. Named juristic comparisons were not added because none was verified.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-030",
+   "severity": "high",
+   "location": "3.1, report interpretation",
+   "summary": "The paraphrase turns 'his child is from his earning' into the child's earning being counted as his.",
+   "decision": "fixed",
+   "reason": "The attributed wording 'from his earning' is now kept apart from interpretation. The lesson says its implications are for the commentators and draws no rule or entitlement from it.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-031",
+   "severity": "medium",
+   "location": "3.2, model returns",
+   "summary": "Says the three-cargo total should be 27.04, not 27.02, and asks for the assumptions.",
+   "decision": "fixed",
+   "reason": "Partial. Recomputed 140 x 0.9775 x 0.9 x 0.95 - 108 = 9.00675 per cargo, so 27.02 is correct. The review's 9.01475 is a miscalculation, and that part is rejected (the 30 per cent case, 6.3135, matches). The lesson now prints the exact value and states the assumptions: simultaneous independent cargoes, commission on the remittance after road loss, road loss as an average 10 per cent, and carriage on top of capital, so three cargoes need 324, not 300.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-032",
+   "severity": "medium",
+   "location": "3.2, quotations",
+   "summary": "Agreement among informants does not show accuracy if they share a biased source.",
+   "decision": "fixed",
+   "reason": "Means and medians rechecked (108.2/101; 100.875/100.5). Added that agreement shows precision, not accuracy, and requires independent informants quoting the same quality at the same date.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-033",
+   "severity": "high",
+   "location": "3.2, handbook source",
+   "summary": "The main reading is an unverified summary of an unnamed edition; labels deferred to the learner.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says plainly that it has not consulted an edition, gives no Arabic labels, chapter order, edition or page, rests on the secondary outline, and that a learner without a library can still practise the method. No edition was invented.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-034",
+   "severity": "high",
+   "location": "3.3-3.4, sources",
+   "summary": "Price-fixing hadith numbers and Ibn Khaldun locators are deferred.",
+   "decision": "fixed",
+   "reason": "Partial. 3.3 now has an explicit caution that no Muqaddima section, Rosenthal page or numbers for the parallel reports are given because none was verified, and that specific wording should be treated as unverified. The proposed hadith numbers could not be confirmed on an opened page, so none was added.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-035",
+   "severity": "high",
+   "location": "4.1-4.3, partnership",
+   "summary": "Coverage is mainly Hanafi and Maliki; Shafi'i and Hanbali cells are hedged, with citations left to check.",
+   "decision": "fixed",
+   "reason": "Partial. 4.3 now says the Shafi'i and Hanbali cells are unchecked summaries from secondary accounts and that the table covers only two questions, with no four-school rows on capital, liability, termination, credit or labour partnerships. No four-school table was built: the texts were not verified.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-036",
+   "severity": "high",
+   "location": "4.3 and glossary, terminology",
+   "summary": "'Limited' and 'unlimited' partnership suggest modern limited liability.",
+   "decision": "fixed",
+   "reason": "Throughout 4.3, 'inan is now the restricted partnership (agency without surety) and mufawada the general partnership (mutual agency and surety), with a note that some English studies say 'limited/unlimited' and that neither is a modern limited-liability entity. The classify categories changed accordingly. The glossary entry 'inan, the module 4 practice line and the 4.3 objective were revised.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-037",
+   "severity": "medium",
+   "location": "4.4, commenda",
+   "summary": "Document numbers and origin-argument pages are unchecked.",
+   "decision": "fixed",
+   "reason": "Partial. 4.4 now says no archive or document numbers or page references are given because none was checked, points to Lopez and Raymond and the two articles, and separates resemblance of form from evidence of transmission.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-038",
+   "severity": "high",
+   "location": "5.1-5.2 and specification, merchant letters",
+   "summary": "The specification promises three translated Goitein letters; the lessons use composed letters.",
+   "decision": "fixed",
+   "reason": "Partial. The module 5 practice line and primary_source now describe what the lessons do: two composed letters, with real letters applied by a learner who holds Goitein's book, cited by number. No shelfmarks were invented.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-039",
+   "severity": "medium",
+   "location": "5.3, simulation",
+   "summary": "The constructed wage model is not Greif's estimates; source pages are deferred.",
+   "decision": "fixed",
+   "reason": "Partial. 5.3 now shows the full derivation and timing of the bilateral wage formula and says it is the course's simplified calculation, not Greif's equations, reported without page references (see R2-010). Greif's equations and pages were not supplied.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-040",
+   "severity": "high",
+   "location": "5.4, debate",
+   "summary": "Greif's response to criticism is not reported.",
+   "decision": "fixed",
+   "reason": "Added Greif, 'The Maghribi traders: a reappraisal?', Economic History Review 65(2) (2012), 445-469, as a new source. Its content is reported only from the published abstract, confirmed on ehs.org.uk and IDEAS/RePEc. The learner is asked to read it beside Edwards and Ogilvie and Goldberg. The greif06 book is now cited in the text.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-041",
+   "severity": "high",
+   "location": "6.1, deed",
+   "summary": "The required published deed is replaced by a composed deed.",
+   "decision": "fixed",
+   "reason": "Partial. 6.1 now says the course does not reproduce the published deed the specification planned, and that a learner should apply the sheet to a published deed in the works under Going further, marking unstated sums as unknown. The module 6 practice line was relabelled. No deed or shelfmark was invented.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-042",
+   "severity": "high",
+   "location": "6.2-6.4, waqf",
+   "summary": "The Ottoman Hanafi cash-waqf dispute stands in for a four-school baseline; locators unchecked.",
+   "decision": "fixed",
+   "reason": "Partial. 6.3 now says this was a quarrel within the Ottoman Hanafi school, that the four schools' positions on permanence, movables and cash are not set out, that no primary passages or pages are given, and that the dispute is not the Sunni baseline. The school positions were not added: none was verified.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-043",
+   "severity": "high",
+   "location": "7.1, riba and sarf",
+   "summary": "Maliki and Shafi'i rationales are grouped and Hanbali is vague, with no direct texts.",
+   "decision": "fixed",
+   "reason": "Partial. 7.1 now attributes the Maliki/Shafi'i 'serving as price' reason to secondary presentations, says no Maliki or Shafi'i manual was checked or cited, notes that the two schools differ on the foods (not detailed), says same-kind, cross-kind and deferment rules are not set out, and applies nothing to current products.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-044",
+   "severity": "medium",
+   "location": "7.3, price index",
+   "summary": "The price index is composed though the specification stresses historical figures.",
+   "decision": "fixed",
+   "reason": "Partial. 7.3 now says no historical series is reproduced because none was checked, that the composed figures are practice and not evidence, and that a learner can repeat the steps on Pamuk's or Ashtor's published series.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-045",
+   "severity": "medium",
+   "location": "8.1, occupation list",
+   "summary": "The thirty names are composed, not from the published list the specification promises.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson already labels the list as a composed list of real words. The module 8 practice line now says so instead of promising a published list. No Shatzmiller sample was added because none was checked.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-046",
+   "severity": "high",
+   "location": "8.2-8.3, guild evidence",
+   "summary": "The feature test and court entry are constructed; the specification promises a published case.",
+   "decision": "fixed",
+   "reason": "Partial. 8.2 already marks the seven-feature test as the lesson's own device, not any scholar's definition. 8.3 now says the planned published case is not reproduced because no register, folio or date was checked. The module 8 practice line was relabelled.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-047",
+   "severity": "medium",
+   "location": "8.4, inspector manual",
+   "summary": "The manuals' relation to earlier texts is unchecked.",
+   "decision": "fixed",
+   "reason": "Partial. 8.4 now says the extent of borrowing was not checked chapter by chapter, so for any one fraud it cannot say whether a passage was borrowed or independently observed. The lab already sends learners to Buckley's translation for chapters.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-048",
+   "severity": "high",
+   "location": "9.1-9.2, inheritance and firm",
+   "summary": "Hanafi manual locators are deferred; model inheritance cases could be used as estate calculators.",
+   "decision": "fixed",
+   "reason": "Partial. 9.2 now stipulates a net estate after burial costs, debts and bequests, with the named heirs as the only heirs, says the invented cases are not an estate calculator, and says the Hanafi rule on partnership at death is unlocated, with other schools not set out. Estate arithmetic rechecked (2,400 and 3,600).",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-049",
+   "severity": "high",
+   "location": "9.3-9.4, divergence",
+   "summary": "Pamuk and Shatzmiller data are left to check; early growth must not be treated as refuting a later handicap.",
+   "decision": "fixed",
+   "reason": "Partial. 9.3 now says the three accounts are reported in substance without datasets, tables, dates or pages and are to be tested against the books. The existing exercise already rejects reading early growth as a refutation of Kuran.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-050",
+   "severity": "medium",
+   "location": "10.1, treaties",
+   "summary": "Owen and treaty passages are given without pages.",
+   "decision": "fixed",
+   "reason": "Partial. The placeholder telling learners to find the tariff percentages was replaced: the lesson gives no percentages, article numbers or Owen export series because none was checked, and asks readers to keep import duties, export duties and internal or transit charges apart.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-051",
+   "severity": "high",
+   "location": "10.2, debt lab",
+   "summary": "A composed state replaces the published table the specification promises.",
+   "decision": "fixed",
+   "reason": "Partial. 10.2 now says the planned published table is not reproduced because none was checked, and lists what to record from a real one (currency, accounting year, revenue and debt-service definitions, page). The module 10 practice line was relabelled.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-052",
+   "severity": "medium",
+   "location": "10.3-10.4, land and waqf reform",
+   "summary": "Claims are cited to broad works; 10.4 uses a composed provision.",
+   "decision": "fixed",
+   "reason": "Partial. 10.4 now says it quotes no article of any real law and that enacted provisions and outcomes must be checked in official texts and studies. Its ideal-type table was also qualified (see R2-023).",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-053",
+   "severity": "high",
+   "location": "11.1-11.2, standards",
+   "summary": "AAOIFI standards are cited across editions without version or clause; numbers left to check.",
+   "decision": "fixed",
+   "reason": "Partial. Standards 8 (murabahah) and 30 (monetization, tawarruq) were confirmed in a State Bank of Pakistan circular of 2026 that quotes them, and the 11.2 cite now says so. The unconfirmed number for investment sukuk was removed. The cite and reading r7's note say no clause or edition is quoted. Standard-setter positions remain separate from classical doctrine in the lessons.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-054",
+   "severity": "medium",
+   "location": "11.2 and glossary, sukuk",
+   "summary": "Sukuk are glossed categorically as tradable.",
+   "decision": "fixed",
+   "reason": "The 11.2 definition, the card and the glossary now describe certificates representing specified interests as standard-setters define them, with tradability depending on what lies behind them. No verdict on any current product.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-055",
+   "severity": "medium",
+   "location": "11.3, form and substance",
+   "summary": "Usmani and El-Gamal are given through broad summaries with pages deferred.",
+   "decision": "fixed",
+   "reason": "Partial. The defenders' 'law's method' reply is now attributed to some defenders, not the Shafi'i school, with no named author known, and the juristic and economic arguments are kept separate (see R2-025). No page locators were added: none was verified.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-056",
+   "severity": "medium",
+   "location": "11.4, banking evidence",
+   "summary": "Constructed banks are used; the second study is unchecked; association is not distinguished from causation.",
+   "decision": "fixed",
+   "reason": "Partial. The Beck et al. citation, already with DOI 10.1016/j.jbankfin.2012.09.016, was confirmed on IDEAS/RePEc. Added that 'better capitalised' is an association with controls, not a causal effect, and that capitalisation is not safety. The Cihak and Hesse study remains marked as unchecked.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-057",
+   "severity": "high",
+   "location": "12.1, state zakat",
+   "summary": "Named jurisdictions are left to check; two published accounts are promised but composed cases are used.",
+   "decision": "fixed",
+   "reason": "Partial. The 12.1 table intro is now dated December 2026, sourced to the studies rather than current law, and called a historical outline, not guidance on present obligations. It says the planned published accounts are replaced by composed states, whose figures are not evidence. The module 12 practice line was relabelled.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-058",
+   "severity": "high",
+   "location": "12.2, Findex lab",
+   "summary": "The eight countries are invented despite the promise of public data.",
+   "decision": "fixed",
+   "reason": "Partial. The constructed table is now on explicitly aligned bases, and the lesson describes the real 2021 questionnaire routing (FIN11, the eight reasons, religious reasons fifth), confirmed in the World Bank's 2021 Global Findex Questionnaire PDF (see R2-030). No real country rows were added because none was extracted and checked. The module 12 practice line was relabelled.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-059",
+   "severity": "medium",
+   "location": "12.2, denominator wording",
+   "summary": "'5.88 per cent of all adults without an account' is ambiguous.",
+   "decision": "fixed",
+   "reason": "Recomputed the products. The worked sentence now says 5.88 per cent of all adults both lacked an account and named religious reasons, with 14 per cent as the conditional share. The table header was clarified the same way.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-060",
+   "severity": "high",
+   "location": "12.3-12.4, analysis planning",
+   "summary": "The capstone model rests on constructed examples with no real-data model analysis.",
+   "decision": "fixed",
+   "reason": "Partial. 12.4 now says no complete real-data model analysis is supplied and why, that the learner's analysis must use cited published sources and never the course's invented figures, that the plan shows shape only and is not guidance on choosing a product, and points to the rubric for self-assessment.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-001",
+   "severity": "high",
+   "location": "3.3, composed market",
+   "summary": "The compelled sale 'restores' quantity without removing the collusion constraint; a poor harvest is grouped with demand rises as moving price and quantity together.",
+   "decision": "fixed",
+   "reason": "Recomputed (20,60), (24,52), (23,72), (35,30), shortages 30 and 48. The table row and text now say restoration assumes the quantity restriction is also removed and enforced and sellers return to the original supply schedule. They separate demand shifts (price and quantity both up) from a poor harvest (price up, quantity down), and say the model does not prove the jurist's normative judgement. The q3 cloze and the summary were revised.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-002",
+   "severity": "medium",
+   "location": "3.3, loaf example",
+   "summary": "Cost plus levy is equated with price without stating the assumptions.",
+   "decision": "fixed",
+   "reason": "70, 77 and 93.5 are now 'cost including the levy'. To call them prices needs zero further margin and full pass-through, and the example is not a theory of tax incidence.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-003",
+   "severity": "medium",
+   "location": "3.4, priority test",
+   "summary": "The checklist makes a schedule and clearing price necessary for any supply-and-demand theory.",
+   "decision": "fixed",
+   "reason": "Added three levels (qualitative observation, general explanatory theory, mathematical equilibrium model), with the instruction to assess a claim at the level it asserts. The schedule and clearing price are explained as tests only for the textbook-law claim.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-004",
+   "severity": "medium",
+   "location": "4.1, opening",
+   "summary": "'The capital is returned' can read as a guarantee of principal.",
+   "decision": "fixed",
+   "reason": "Now: whatever remains of the capital is returned and any net profit divided; the capital is not guaranteed.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-005",
+   "severity": "high",
+   "location": "4.1, fixed sum and riba",
+   "summary": "An invalid fixed-profit stipulation is equated with a loan and riba.",
+   "decision": "fixed",
+   "reason": "The lesson now separates a fixed amount of venture profit (an invalid profit term in the books cited), a guaranteed capital plus return (resembles a loan with an addition) and pay under another contract. It says an invalid term does not by that fact become a loan or riba, and that classification and consequences depend on school and case. The 'three difficulties' paragraph and its card now say 'resemble'.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-006",
+   "severity": "medium",
+   "location": "4.3, Udovitch thesis",
+   "summary": "Calls the commenda part of Hanafi law.",
+   "decision": "fixed",
+   "reason": "Now: the Hanafi law of partnership and of the mudaraba, which Udovitch compares with the Italian commenda, using 'commenda' as a comparative label, not a Hanafi contract name.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-007",
+   "severity": "medium",
+   "location": "4.4, origins seminar",
+   "summary": "Treats direct testimony as the only way to show transmission.",
+   "decision": "fixed",
+   "reason": "Added that the order is a rough guide: direct testimony can be mistaken, and converging independent indirect evidence can build a case if weighed against rival explanations. The c3 explanation and the summary were revised.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-008",
+   "severity": "high",
+   "location": "5.1, Geniza sampling",
+   "summary": "Calls the Geniza a 'chance sample'.",
+   "decision": "fixed",
+   "reason": "Replaced throughout 5.1 (and one rubric line in 5.4) with 'unplanned, non-random surviving corpus', explaining selection at deposit, survival, discovery, study and publication, and how this bears on frequency claims about courts and reputation. The option, summary, card and rubric lines were updated.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-009",
+   "severity": "low",
+   "location": "5.2, extraction table",
+   "summary": "Tells learners to copy the letter's words in their own paraphrase.",
+   "decision": "fixed",
+   "reason": "The instruction now separates locator, short exact phrase where allowed, paraphrase and inference, and allows 'not stated' or 'uncertain'.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-010",
+   "severity": "medium",
+   "location": "5.3, bilateral punishment",
+   "summary": "The n-principal formula and timing are omitted.",
+   "decision": "fixed",
+   "reason": "Verified the review's formula against every printed value (67, 97.27, 122.5, 162.14, 224.74) and the 985/1090 check, and added the derivation with its assumptions: equal principals, no replacement, G replacing the current wage. It also says a G on top of the wage changes the condition, that this is the course's simplification, not Greif's equations, and that it does not generalise to other contracts.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-011",
+   "severity": "medium",
+   "location": "6.1, shortage clause",
+   "summary": "Clause 4 is ambiguous about partial payment; the poor are said to receive nothing though feast bread reaches them; q6 says the lamp gains under pro rata.",
+   "decision": "fixed",
+   "reason": "Clause 4 now says the first line not paid in full receives the remainder and later lines nothing. The text separates the residual share of the poor (0) from the 40 of feast bread. The q6 rubric and model now say the lamp loses under pro rata (37.24 against 40, recomputed); a card was revised.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-012",
+   "severity": "high",
+   "location": "6.2, lease comparison",
+   "summary": "Counts the 500 advance as revenue though it funds rebuilding, and gives the market alternative a rebuilt asset at no cost.",
+   "decision": "fixed",
+   "reason": "The comparison is now called gross contractual receipts only. The lesson explains what a consistent net comparison would need (same starting asset, who pays reconstruction, capital cost, terminal value) and says the table cannot show fairness. The option, explanation, worked step, summary and card were revised. Arithmetic is retained.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-013",
+   "severity": "medium",
+   "location": "6.3, cash endowment model",
+   "summary": "The floor hides unpaid distributions; return and loss timing assumptions are unstated.",
+   "decision": "fixed",
+   "reason": "Recomputed the 100-spending path: full payment for 17 years, 80 in year 18, then nothing. Added the rule, the opening-capital and smooth-loss assumptions, the cap on spending, the hidden unmet commitments, and the three columns a full account would print. No prescription for real endowments.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-014",
+   "severity": "medium",
+   "location": "6.4, drift model",
+   "summary": "'Near a third' confuses the fifth-generation value with the limit.",
+   "decision": "fixed",
+   "reason": "Recomputed the recurrence and fixed point. The text now gives 0.320 after five generations and a limit of 37.5 per cent for p = 0.2; 0.129 and about 13.0 per cent for p = 0.5; 100 per cent with no redirection; and states the costless-redirection assumption.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-015",
+   "severity": "medium",
+   "location": "6.4, Wilson table",
+   "summary": "The first row is 6/12 = 50 per cent, not the stated 37.5 per cent.",
+   "decision": "fixed",
+   "reason": "The first row is now 6 of 16, 0.375, Wilson 95 per cent interval 0.185 to 0.614 (recomputed), so all four rows share the same observed share.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-016",
+   "severity": "medium",
+   "location": "7.1, exchange-rate table",
+   "summary": "'Silver in 40 dinars' suggests gold coins contain silver.",
+   "decision": "fixed",
+   "reason": "Column renamed to 'silver equivalent of 40 gold dinars at the stated rate', with the rates marked hypothetical. Added that the coins hold 170 g of gold and no silver.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-017",
+   "severity": "high",
+   "location": "7.3-7.4, debasement inference",
+   "summary": "An accounting conversion is treated as a causal explanation of price rises.",
+   "decision": "fixed",
+   "reason": "Throughout 7.3 and 7.4 (text, option, explanation, summaries, cards, worked steps 5 and 9), 'the coin explains' is now 'accounts arithmetically for'. Each place notes that silver conversion is an identity holding silver prices fixed, and that a causal claim needs the monetary regime, exchange rates, other shocks and a counterfactual.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-018",
+   "severity": "medium",
+   "location": "7.4, fiscal motive",
+   "summary": "Says the mint's gain falls to nothing once prices adjust.",
+   "decision": "fixed",
+   "reason": "Now limited to the temporary purchasing-power gain in the simplified example. Added that 357/476/714 are metal equivalents before mint costs and rounding, and that mint fees, nominal debts and taxes, and acceptance change who gains.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-019",
+   "severity": "low",
+   "location": "8.1, labour-day exercise",
+   "summary": "11.25 is printed as 11.2 with no rounding convention.",
+   "decision": "fixed",
+   "reason": "Now prints 11.25 days and notes that whole working days would need 12. The q4 explanation was updated.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-020",
+   "severity": "medium",
+   "location": "8.4, fraud gain c2",
+   "summary": "Asks for the extra charged to buyers, but 280 is the input-cost saving.",
+   "decision": "fixed",
+   "reason": "The c2 prompt now gives the input costs (9 and 2), the same sale price and unchanged other costs, and asks for the dye cost avoided, which equals the extra margin under those assumptions. The explanation says this is not necessarily the extra charged to buyers. Answer 280 unchanged.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-021",
+   "severity": "medium",
+   "location": "9.1, inheritance narrative",
+   "summary": "'Seventh-century Arabia gave women little' is a broad claim presented as part of Kuran's argument.",
+   "decision": "fixed",
+   "reason": "Partial. Kuran's passage could not be located, so the sentence is now attributed to the lesson's summary of Kuran (passage not located by page). It speaks of reported earlier customs in parts of Arabia that varied by place and group, and adds that the lesson makes no general judgement of its own.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-022",
+   "severity": "medium",
+   "location": "9.4, extra-growth calculation",
+   "summary": "'Extra growth' is ambiguous between relative growth and a percentage-point gap.",
+   "decision": "fixed",
+   "reason": "Added the definition (1 + g_B)/(1 + g_A) = 1 + g with g = 2^(1/n) - 1, distinguished it from a percentage-point gap that depends on the baseline, and labelled the timing runs as constructed experiments, not estimates.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-023",
+   "severity": "medium",
+   "location": "10.4, classical and ministry classification",
+   "summary": "The answer key treats continuous supervision as uniquely modern.",
+   "decision": "fixed",
+   "reason": "The table and classify exercise are now labelled as two simplified ideal types that real cases could mix. The text notes that premodern rulers and judges also supervised through offices and registers and that modern reforms varied. Item explanations revised; keys unchanged.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-024",
+   "severity": "medium",
+   "location": "11.2, flat mark-up",
+   "summary": "Describes the mark-up as accruing on the full amount for the full year, and gives generic advice on comparing offers.",
+   "decision": "fixed",
+   "reason": "Now: a fixed increment set once in the price, not accruing, and re-expressed as a declining-balance rate only for a cash-flow comparison. The 'compare two offers of any kind' advice was replaced with a description of the constructed equivalence that leaves out fees, rights, risks and payment dates and says nothing about which contract to choose. The option, explanation, rubric, model and common mistake were revised.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-025",
+   "severity": "high",
+   "location": "11.3, classical form/purpose",
+   "summary": "The Shafi'i position is reduced and turned into a modern defenders' argument; the Hanafi position is absent.",
+   "decision": "fixed",
+   "reason": "Partial. Added the distinctions between written condition and unstated motive, between coordinated contracts and a single contract, and between judicial validity and moral evaluation. The 'law's method' reply is now attributed to some defenders, not the Shafi'i school. The lesson now states that the Hanafi position is not set out and that no Shafi'i or Hanafi work is cited directly. The pre2 explanation was revised. No school texts were added: none was verified.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-026",
+   "severity": "medium",
+   "location": "11.4, pairwise probability",
+   "summary": "50 per cent is described as 'no difference at all'; ties ignored; capitalisation treated as safety.",
+   "decision": "fixed",
+   "reason": "Now: 50 per cent means no directional advantage on that measure, not identical distributions. Ties are addressed (none in the constructed data), and capitalisation is kept distinct from safety in the text, option and explanation.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-027",
+   "severity": "high",
+   "location": "12.1, payment table",
+   "summary": "Average payments of 574 and 392 divide all distributions by poor-household recipients.",
+   "decision": "fixed",
+   "reason": "Recomputed. The table now labels 574/392 as all distributions over receiving households and adds 402/333 as poor-and-needy money per receiving household, valid only if it all goes to exactly those households. The text explains that otherwise the average is unknown.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-028",
+   "severity": "medium",
+   "location": "12.1, direct giving",
+   "summary": "Claims a reversal of the P/Q ranking that cannot be inferred.",
+   "decision": "fixed",
+   "reason": "Now: Q's measured channels (25 + 45 = 70) exceed P's agency-only 55, but P's direct giving is unmeasured, so total giving cannot be ranked. The common-mistake line was revised.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-029",
+   "severity": "medium",
+   "location": "12.1, shortfall interpretation",
+   "summary": "Allocation as a share of the shortfall is presented as relief.",
+   "decision": "fixed",
+   "reason": "The row is now an 'allocation-to-gap ratio (not measured relief)'. The text explains why gross allocation is not poverty-gap reduction and what household-level data would be needed.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-030",
+   "severity": "high",
+   "location": "12.2 and 12.4 pre2, Findex bases",
+   "summary": "The reasons question uses the complement of combined ownership (including mobile money) as its base; real FIN11 excludes mobile money.",
+   "decision": "fixed",
+   "reason": "Confirmed in the World Bank 2021 Global Findex Questionnaire PDF: FIN11 is asked after FIN1/FIN2 routing of those with no account at a bank or other formal financial institution and no debit card, before the mobile money section, with 'because of religious reasons' as FIN11E. Lesson text, table headers, the c1 match pairs and the 12.4 pre2 option and explanation now use the financial-institution base. The constructed table is declared to be on aligned bases. The questionnaire was added as source findex2021q.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-031",
+   "severity": "medium",
+   "location": "12.2, uncertainty and rank",
+   "summary": "The Wald intervals use nominal counts; overlap is used as a test.",
+   "decision": "fixed",
+   "reason": "The table is now marked nominal and approximate (13.2 people noted). The overlap comparison of E and H was replaced with a direct difference interval: 2 points, SE 2.08 (recomputed), 95 per cent range about -2.1 to 6.1. The lesson notes that Wilson or design-based intervals suit small groups, and the common-mistake line was revised.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-032",
+   "severity": "high",
+   "location": "12.3, event study",
+   "summary": "6.34 is treated as evidence of an extremely unlikely chance event.",
+   "decision": "fixed",
+   "reason": "The text and c3 explanation now call 6.3 a standardised descriptive magnitude only. They explain why it is not a standard error of a mean of three (and ignores serial correlation and seasonality), and say a probability statement needs a stated null and a placebo-event distribution with inputs and seed.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-033",
+   "severity": "medium",
+   "location": "12.3-12.4, capstone rivals",
+   "summary": "Lessons allow self-framed rivals while the brief and rubric require two named views.",
+   "decision": "fixed",
+   "reason": "Aligned with the brief (rivals by named scholars). 12.3 and 12.4 now say the final analysis needs an institution on which named authors differ, and that the learner's own reading may only be added as a labelled further hypothesis. The zakat row of the 12.4 table, the common mistake and the card were revised.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-034",
+   "severity": "medium",
+   "location": "12.4, rubric sorting",
+   "summary": "Says the judge 'reviewed accounts each year' from a deed.",
+   "decision": "fixed",
+   "reason": "The item now reads 'the deed required the administrator to submit the accounts to the judge for review each year', and its explanation says actual review needs a document of practice.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  },
+  {
+   "id": "ESP511-R2-035",
+   "severity": "medium",
+   "location": "12.4, retrieval q3",
+   "summary": "Calls the formula 'Greif's repeated-game model'.",
+   "decision": "fixed",
+   "reason": "The prompt now says 'the course's simplified illustration of Greif's enforcement mechanism (invented figures, not Greif's own equations)'. Answer 67 unchanged.",
+   "commit": "13c562c589dda19249b4965132b20f636da1ff85"
+  }
+ ],
+ "data_side_issues": [
+  "passage/abudawud-api-3450 (used in 3.3): the 3.3 source line already notes that the museum record holds an excerpt that ends mid-sentence; the lesson relies on the full report only in substance. Record not changed."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-04",
+   "02-02",
+   "02-03",
+   "03-01",
+   "03-03",
+   "04-03",
+   "05-01",
+   "06-02",
+   "07-03",
+   "08-04",
+   "10-04",
+   "11-02",
+   "12-02",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
