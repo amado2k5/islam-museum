@@ -19,6 +19,7 @@ open a new block on top with the new version and today's date.
 - Crawlers are now allowed everywhere on islam.museum hosts: Open Islamic Education preview builds (draft labels kept), games and the main site, production and UAT alike, serve robots Allow with no noindex header; only an explicit ROBOTS=disallow setting closes a host.
 
 ### Added
+- Four event pages from the records' own sides and dates: معركة أوست لابينسك سنة 1761م بين خانية القرم وشعب التميرغوي; معركة ورداناكيرت سنة 702م بين الدولة الأموية وإمارة أرمينية; معركة فاسبوراكان سنة 1046م بين الإمبراطورية البيزنطية والدولة السلجوقية; معركة نهر الفولغا سنة 737م بين الدولة الأموية وخانية الخزر
 - The fatwa index gains twenty-four more AboutIslam questions on money, family, inheritance and funerals, each with who answered, the page date and a link and no answer text.
 - The fatwa index gains twenty-five more AboutIslam questions, mostly on zakat and the pilgrimage, each with who answered, the page date and a link and no answer text.
 - The fatwa index gains twenty-five more AboutIslam questions, mostly on fasting and food, each with who answered, the page date and a link and no answer text.
