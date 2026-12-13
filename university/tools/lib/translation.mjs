@@ -324,7 +324,10 @@ export function translatedFrontmatter(md, info) {
     `  date: "${info.date}"`,
     "  read_by_human: false",
   ].join("\n");
-  return md.replace(/^---\n([\s\S]*?)\n---\n/, (all, y) => `---\n${y}\n${block}\n---\n`);
+  // The English review (released, with its AI sign-off and scope: en) speaks for the English only: a translation is
+  // a draft of its own, so it keeps the authorship and nothing else (12 December 2026).
+  const draft = (y) => y.replace(/^review: \{.*\}$/m, (line) => { const a = /authored_by: ("(?:[^"\\]|\\.)*")/.exec(line); return `review: { status: draft${a ? `, authored_by: ${a[1]}` : ""} }`; });
+  return md.replace(/^---\n([\s\S]*?)\n---\n/, (all, y) => `---\n${draft(y)}\n${block}\n---\n`);
 }
 
 // ---------- the checker ----------
@@ -353,9 +356,14 @@ export function checkTranslation(enRaw, trRaw, lang, { forbidden, typedQuran, ch
   if (tm.read_by_human !== false) E("translation must say read_by_human: false (a machine translation no person has read)");
   for (const k of ["source", "source_sha256", "engine", "date"]) if (!tm[k]) E(`translation.${k} is missing`);
   if (tm.source_sha256 && tm.source_sha256 !== sha256(enRaw.replace(/\r\n/g, "\n"))) W("the English lesson has changed since this translation was made: retranslate it");
-  const { translation, ...rest } = t.meta;
-  if (JSON.stringify(rest) !== JSON.stringify(en.meta)) E("the frontmatter differs from the English (only the translation block may be added)");
-  if (t.meta.review?.status !== "draft") E('review.status must stay "draft"');
+  // Same frontmatter as the English, except the translation block and the review: a translation is a draft of its own
+  // even when the English is released (the English review says scope: en), keeping only the English authorship.
+  const { translation, review, ...rest } = t.meta, { review: enReview, ...enRest } = en.meta;
+  if (JSON.stringify(rest) !== JSON.stringify(enRest)) E("the frontmatter differs from the English (only the translation block and a draft review may differ)");
+  if (review?.status !== "draft") E('review.status must be "draft": a machine translation is a draft whatever the English review says');
+  if (review?.authored_by !== enReview?.authored_by) E("review.authored_by must be the English one");
+  const extra = Object.keys(review || {}).filter((k) => k !== "status" && k !== "authored_by");
+  if (extra.length) E(`a translation's review holds only status and authored_by, not ${extra.join(", ")}`);
   // Structure.
   if (JSON.stringify(t.sections.map((s) => s.title)) !== JSON.stringify(en.sections.map((s) => s.title))) E("the ## sections differ from the English");
   let ske, skt;
