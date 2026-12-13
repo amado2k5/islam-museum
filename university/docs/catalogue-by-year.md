@@ -511,7 +511,7 @@ elective, specialization: Manuscripts and digital heritage · 80 hours · 48 les
 
 *Learn to read, describe and cautiously date the hands of Arabic manuscripts, from early inscriptions and papyri to scholars' naskh, Maghribi, nasta'liq and chancery scripts, marking every doubtful reading.*
 
-Palaeography is the skill of reading old handwriting and of describing it precisely enough to compare one hand with another. This course trains that skill on Arabic-script manuscripts, using page images that libraries publish openly, each cited by institution, shelfmark and folio with its rights statement recorded. You begin with method: what to look at in a hand and how to write down a reading you are not sure of. You then follow the scripts in order: the dated inscriptions and papyri of the first century, the early Qur'anic scripts and their modern classification, proportioned script and the six pens, the working naskh of scholars, the Maghribi and West African hands, the Persianate hands, and the chancery and Ottoman scripts. Three modules treat what scribes and readers added to a text: marks of correction and collation, abbreviations and numerals, colophons, dates, ownership notes and audition certificates. The last modules teach how to argue for a date and place, and how to transcribe without silently correcting. Qur'an leaves are described by their letterforms only; their text is never transcribed in this course.
+Palaeography is the skill of reading old handwriting and of describing it precisely enough to compare one hand with another. This course trains that skill on Arabic-script manuscripts, using page images that libraries publish openly, each cited by institution, shelfmark and folio with its rights statement recorded. You begin with method: what to look at in a hand and how to write down a reading you are not sure of. You then follow the scripts in order: the dated inscriptions and papyri of the first century, the early Qur'anic scripts and their modern classification, proportioned script and the six pens, the working naskh of scholars, the Maghribi and West African hands, the Persianate hands, and the chancery and Ottoman scripts. Three modules treat what scribes and readers added to a text: marks of correction and collation, abbreviations and numerals, colophons, dates, ownership notes and audition certificates. The last modules teach how to argue for a date and place, and how to transcribe without silently correcting. Qur'an leaves are described by their letterforms only; their text is never transcribed in this course. Worked examples are composed practice, not handwriting; the reading is done on real library images you find and cite.
 
 #### QSP410: Exegetical schools: the history and currents of Qur'an commentary
 
@@ -793,7 +793,7 @@ The track ends with the reader becoming a translator. ARB302 introduced translat
 
 #### CSP512: Comparative global history: comparing and connecting Muslim societies
 
-elective, specialization: History and civilization · 80 hours · 48 lessons, 16 written · requires HIS301, RES401, CSP410, CSP510, CSP511
+elective, specialization: History and civilization · 80 hours · 48 lessons, 20 written · requires HIS301, RES401, CSP410, CSP510, CSP511
 
 *The methods and the pitfalls of comparing regions and tracing connections between them, ending in a multi-source historical study of your own.*
 
