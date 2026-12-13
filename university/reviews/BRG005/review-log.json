@@ -2,7 +2,7 @@
  "course": "BRG005",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 155,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T14:41:26Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (107 findings): ChatGPT extracted all 155 pages and considered the specification and all 24 lessons in a detailed first pass. Round 2 (47 findings, ids BRG005-R2-*): a deeper pass at our request; modules 4 to 6 re-read in full text, modules 1 to 3 revisited selectively. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (publisher and catalogue pages for The Craft of Research, Weston and Turabian, the Met collection API, Crossref, Open Library, an Islamweb transcription of al-Qurtubi); unverified dates and locators were left out.",
-  "review_file": "reviews/BRG005/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/BRG005/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/BRG005/chatgpt-review-2026-12-10-round2.md"
+   "reviews/BRG005/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1453,7 +1453,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",
