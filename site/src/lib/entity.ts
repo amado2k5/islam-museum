@@ -171,6 +171,16 @@ export function jsonLd(n: Node, lang: Lang, path: string) {
     if (place) {
       ld.location = { "@type": "Place", name: labelOf(place, lang), address: postalAddressOf(place, lang), ...(place.coordinates ? { geo: { "@type": "GeoCoordinates", latitude: place.coordinates[0], longitude: place.coordinates[1] } } : {}) };
     }
+    if (!ld.startDate || !ld.location) {
+      // Google requires both startDate and location on an Event; a record
+      // that attests neither date nor place must not invent them. Describe
+      // it as a CreativeWork instead, keeping whatever it does attest as
+      // temporal/spatial coverage (GSC Events report, Dec 2026: 30 invalid).
+      ld["@type"] = "CreativeWork";
+      if (ld.startDate) ld.temporalCoverage = ld.endDate ? `${ld.startDate}/${ld.endDate}` : ld.startDate;
+      if (ld.location) ld.spatialCoverage = ld.location;
+      delete ld.startDate; delete ld.endDate; delete ld.location;
+    }
   }
   if (n.class === "place") {
     ld.address = postalAddressOf(n, lang);

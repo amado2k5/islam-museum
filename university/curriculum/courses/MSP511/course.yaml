@@ -26,7 +26,9 @@ description:
     linking of text to image regions through IIIF. The third is automation: how optical and handwritten text
     recognition work in outline, how to make ground truth, how to compute a character error rate, how to correct
     machine output with a log, and how to check an automatic collation. You finish by publishing a small edition
-    with its principles, its data and its rights statement.
+    with its principles, its data and its rights statement. The 80 hours count lesson, practice and assessment time;
+    finding manuscripts and reading the listed books are extra and optional, and the short invented examples in the
+    lessons can stand in where you have no material.
 why:
   en: >-
     This course turns the transcription rules of MSP410 into a method for establishing and publishing a text.
@@ -56,7 +58,7 @@ modules:
       - { n: 4, kind: seminar, minutes: 70, title: { en: "The editor's duty of visibility", ar: "واجب المحقق في إظهار كل تغيير" }, objectives: ["State the rule that no editorial change is made without a visible record", "Find silent changes in a commercial edition by comparison with its source", "Explain why a silent correction cannot be checked or undone"] }
   - n: 2
     title: { en: "The classical craft of establishing a text", ar: "صنعة ضبط النص عند القدماء" }
-    summary: { en: "Muslim scholars transmitted books through named chains, checked copies against their models and recorded the variants of other transmissions in the margins. The fullest example is the work of al-Yunini, who in Damascus in the 660s of the Hijra collated Sahih al-Bukhari from several transmissions, with the grammarian Ibn Malik present, and marked each variant with a letter. You study the system from the Bulaq printing that reproduces it." }
+    summary: { en: "Muslim scholars transmitted books through named chains, checked copies against their models and recorded the variants of other transmissions in the margins. The fullest example is the work of al-Yunini, who in Damascus in the 660s of the Hijra collated Sahih al-Bukhari from several transmissions, with the grammarian Ibn Malik present, and marked each variant with a letter. You study the system from the Bulaq printing, which carries signs in that line." }
     outcomes: [MSP511.O1, MSP511.O2]
     practice_minutes: 80
     practice: { en: "Decode the marginal sigla on two pages of the Bulaq printing and list the variants each records; compare al-Yunini's procedure with a modern apparatus in a table; summarise Ibn al-Salah's rules for collation in six points." }
@@ -149,10 +151,10 @@ modules:
     outcomes: [MSP511.O6, MSP511.O5]
     practice_minutes: 80
     practice: { en: "Correct the line segmentation of two pages in the workspace; write one page of transcription rules for ground truth, covering dots, vowels, abbreviations and corrections; transcribe thirty lines to those rules and set ten aside as a test set." }
-    primary_source: { en: "Page images of one openly published manuscript and the thirty lines of ground truth the learner makes from them, with the machine output supplied for the same lines: the learner works on these as the data of modules 10 and 11." }
+    primary_source: { en: "Page images of one openly published manuscript, chosen by the learner, the thirty lines of ground truth made from them, and machine output for the same lines produced with a tool such as eScriptorium: the data of modules 10 and 11." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "From page to lines to characters", ar: "من الصفحة إلى الأسطر إلى الحروف" }, objectives: ["Describe layout analysis, line segmentation and recognition as separate steps", "Explain in outline that a recognition model learns from transcribed examples", "State why connected script and dots make Arabic harder for recognition"] }
-      - { n: 2, kind: lesson, minutes: 70, title: { en: "The tools and their formats", ar: "الأدوات وصيغ ملفاتها" }, objectives: ["Name Kraken, eScriptorium, Transkribus and Tesseract and state which are open source", "Describe the ALTO and PAGE formats that store lines with their coordinates", "Summarise the results reported by Romanov and his colleagues for printed Arabic"] }
+      - { n: 2, kind: lesson, minutes: 70, title: { en: "The tools and their formats", ar: "الأدوات وصيغ ملفاتها" }, objectives: ["Name Kraken, eScriptorium, Transkribus and Tesseract and state which are open source", "Describe the ALTO and PAGE formats that store lines with their coordinates", "Summarise the results reported by Kiessling, Miller and colleagues for printed Arabic"] }
       - { n: 3, kind: workshop, minutes: 70, title: { en: "Rules for ground truth", ar: "قواعد بيانات التدريب المرجعية" }, objectives: ["Explain why ground truth must follow written rules", "Decide how to transcribe vowels, abbreviations and corrections for training", "Explain why a test set must be kept apart from the training set"] }
       - { n: 4, kind: lab, minutes: 70, title: { en: "Segmenting and transcribing a sample", ar: "تقطيع عيّنة ونسخها" }, objectives: ["Correct the line segmentation of a page", "Transcribe thirty lines to the written rules", "Set ten lines aside as a test set before any model is run"] }
   - n: 11
@@ -181,7 +183,7 @@ readings:
   - { id: r1, kind: primary, access: public-domain, cite: "al-Bukhari (d. 256/870), al-Jami' al-sahih, in the recension of Sharaf al-Din al-Yunini (d. 701/1302), printed with his sigla and marginal variants in the Sultaniyya edition, 9 parts (Bulaq, 1311 to 1313 AH).", note: { en: "The printed record of a medieval critical collation. Two pages are decoded in module 2." } }
   - { id: r2, kind: primary, access: library, cite: "Ibn al-Salah (d. 643/1245), Ma'rifat anwa' 'ilm al-hadith, known as the Muqaddima. English: An Introduction to the Science of the Hadith, trans. Eerik Dickinson (Garnet, 2006).", note: { en: "The rules of collation and correction met in MSP410, reread here as editorial method." } }
   - { id: r3, kind: primary, access: open, cite: "Open Islamicate Texts Initiative (OpenITI), OpenITI: A Machine-Readable Corpus of Islamicate Texts, versioned releases deposited on Zenodo.", note: { en: "An open corpus of digitised Arabic and Persian texts. Used as data for normalisation and collation exercises, with its own statements of text quality." } }
-  - { id: r4, kind: secondary, access: library, cite: "'Abd al-Salam Muhammad Harun, Tahqiq al-nusus wa-nashruha (Cairo, 1954).", note: { en: "The first Arabic manual of editing. Read in module 5." } }
+  - { id: r4, kind: secondary, access: library, cite: "'Abd al-Salam Muhammad Harun, Tahqiq al-nusus wa-nashruha (Cairo: Maktabat al-Khanji; Baghdad: al-Muthanna, 1954; second edition Cairo: al-Halabi, 1965).", note: { en: "Often described as the first Arabic book on the art of editing. Read in module 5." } }
   - { id: r5, kind: secondary, access: library, cite: "Salah al-Din al-Munajjid, 'Qawa'id tahqiq al-makhtutat', Majallat Ma'had al-Makhtutat al-'Arabiyya 1 (1955).", note: { en: "A short set of rules for editors, later reprinted as a booklet. Read beside Harun in module 5." } }
   - { id: r6, kind: secondary, access: library, cite: "Gotthelf Bergstrasser, Usul naqd al-nusus wa-nashr al-kutub, ed. Muhammad Hamdi al-Bakri (Cairo, 1969).", note: { en: "Lectures given in Cairo in 1931 and 1932, which brought the method of common errors into Arabic. Used in modules 4 and 5." } }
   - { id: r7, kind: secondary, access: library, cite: "Ramadan 'Abd al-Tawwab, Manahij tahqiq al-turath bayna al-qudama' wa-l-muhdathin (Cairo: Maktabat al-Khanji, 1985).", note: { en: "Compares the methods of the classical scholars with those of modern editors. Background for modules 2 and 5." } }
@@ -189,12 +191,12 @@ readings:
   - { id: r9, kind: secondary, access: library, cite: "Martin L. West, Textual Criticism and Editorial Technique Applicable to Greek and Latin Texts (Stuttgart: Teubner, 1973).", note: { en: "A practical guide that treats contaminated traditions. Read beside Maas." } }
   - { id: r10, kind: secondary, access: library, cite: "Sebastiano Timpanaro, The Genesis of Lachmann's Method, ed. and trans. Glenn W. Most (University of Chicago Press, 2005).", note: { en: "The history of the method and of its critics, including Bedier. Background for module 4." } }
   - { id: r11, kind: secondary, access: library, cite: "Jan Just Witkam, 'Establishing the Stemma: Fact or Fiction?', Manuscripts of the Middle East 3 (1988).", note: { en: "Doubts about stemmas in Arabic traditions. Read in module 4." } }
-  - { id: r12, kind: secondary, access: library, cite: "Rosemarie Quiring-Zoche, 'How al-Buhari's Sahih Was Edited in the Middle Ages: 'Ali al-Yunini and His Rumuz', Bulletin d'etudes orientales 50 (1998).", note: { en: "Reconstructs al-Yunini's collation and his sigla. The basis of module 2." } }
+  - { id: r12, kind: secondary, access: library, cite: "Rosemarie Quiring-Zoche, 'How al-Buhari's Sahih Was Edited in the Middle Ages: 'Ali al-Yunini and His Rumuz', Bulletin d'etudes orientales 50 (1998), 191-222.", note: { en: "Reconstructs al-Yunini's collation and his sigla. The basis of module 2." } }
   - { id: r13, kind: secondary, access: library, cite: "Franz Rosenthal, The Technique and Approach of Muslim Scholarship (Rome: Pontificium Institutum Biblicum, 1947).", note: { en: "On the scholars' care for accurate texts. Used in the seminar of module 2." } }
   - { id: r14, kind: secondary, access: library, cite: "Adam Gacek, 'Taxonomy of Scribal Errors and Corrections in Arabic Manuscripts', in Judith Pfeiffer and Manfred Kropp (eds), Theoretical Approaches to the Transmission and Edition of Oriental Manuscripts (Beirut and Wurzburg: Ergon, 2007).", note: { en: "The classification of errors used in module 3." } }
   - { id: r15, kind: secondary, access: library, cite: "Elena Pierazzo, Digital Scholarly Editing: Theories, Models and Methods (Ashgate, 2015).", note: { en: "A theory of the digital edition as a model of the document. Used in modules 1 and 7." } }
-  - { id: r16, kind: secondary, access: open, cite: "Matthew James Driscoll and Elena Pierazzo (eds), Digital Scholarly Editions: Theories and Practices (Open Book Publishers, 2016).", note: { en: "An open-access volume that includes Sahle's definition of the digital scholarly edition, read in module 1." } }
-  - { id: r17, kind: secondary, access: open, cite: "Maxim Romanov, Matthew Thomas Miller, Sarah Bowen Savant and Benjamin Kiessling, 'Important New Developments in Arabographic Optical Character Recognition (OCR)', al-'Usur al-Wusta 25 (2017).", note: { en: "Reports measured accuracy for printed Arabic with stated samples and method. A model of honest reporting for modules 10 and 11." } }
+  - { id: r16, kind: secondary, access: open, cite: "Matthew James Driscoll and Elena Pierazzo (eds), Digital Scholarly Editing: Theories and Practices (Open Book Publishers, 2016).", note: { en: "An open-access volume that includes Sahle's definition of the digital scholarly edition, read in module 1." } }
+  - { id: r17, kind: secondary, access: open, cite: "Benjamin Kiessling, Matthew Thomas Miller, Maxim G. Romanov and Sarah Bowen Savant, 'Important New Developments in Arabographic Optical Character Recognition (OCR)', al-'Usur al-Wusta 25 (2017), 1-13.", note: { en: "Reports measured accuracy for printed Arabic with stated samples and method. A model of honest reporting for modules 10 and 11." } }
   - { id: r18, kind: secondary, access: open, cite: "Alessandro Bausi and others (eds), Comparative Oriental Manuscript Studies: An Introduction (Hamburg: COMSt, 2015).", note: { en: "Its chapter on textual criticism and text editing gives worked cases from several traditions, Arabic among them." } }
   - { id: r19, kind: reference, access: open, cite: "TEI Consortium, TEI P5: Guidelines for Electronic Text Encoding and Interchange, chapters on the header, the representation of primary sources, the critical apparatus and manuscript description.", note: { en: "The standard followed in modules 7 and 8. Consult the current release." } }
   - { id: r20, kind: reference, access: open, cite: "The Unicode Consortium, The Unicode Standard, section on Arabic, with Unicode Standard Annex 9 (Unicode Bidirectional Algorithm) and Annex 15 (Unicode Normalization Forms).", note: { en: "The authority for module 6. Consult the current version." } }
@@ -215,7 +217,7 @@ terms:
   - { term: "variant", gloss: { en: "A reading in which one witness differs from another." } }
   - { term: "lemma", gloss: { en: "The reading in the text to which an apparatus entry refers." } }
   - { term: "critical apparatus", ar: "جهاز الفروق", gloss: { en: "The record of variant readings that accompanies an edited text." } }
-  - { term: "archetype", gloss: { en: "The lost copy from which all surviving witnesses descend." } }
+  - { term: "archetype", gloss: { en: "The copy from which all surviving witnesses descend, often lost." } }
   - { term: "stemma", ar: "شجرة النسخ", gloss: { en: "A family tree of the witnesses, drawn from shared errors." } }
   - { term: "conjunctive error", gloss: { en: "An error shared by witnesses that shows they have a common source." } }
   - { term: "contamination", gloss: { en: "The mixing of readings from more than one line of descent." } }
@@ -224,8 +226,8 @@ terms:
   - { term: "TEI", gloss: { en: "The Text Encoding Initiative and its guidelines for encoding texts in XML." } }
   - { term: "XML", gloss: { en: "A markup language in which named elements enclose parts of a text." } }
   - { term: "schema", gloss: { en: "A formal statement of which elements a document may contain." } }
-  - { term: "Unicode", gloss: { en: "The standard that gives every character of every script a number." } }
-  - { term: "code point", gloss: { en: "The number that Unicode assigns to one character." } }
+  - { term: "Unicode", gloss: { en: "The standard that encodes characters of the world's writing systems at numbered positions; some signs are not yet encoded." } }
+  - { term: "code point", gloss: { en: "A numbered position in the Unicode coding space, which may or may not hold a character." } }
   - { term: "normalisation", gloss: { en: "Replacing equivalent forms of a text by one standard form." } }
   - { term: "bidirectional algorithm", gloss: { en: "The rules by which software lays out mixed right-to-left and left-to-right text." } }
   - { term: "IIIF", gloss: { en: "The International Image Interoperability Framework for serving and describing images." } }
@@ -241,7 +243,7 @@ assessment:
   authentic:
     title: { en: "A small digital edition of a passage from two witnesses" }
     minutes: 300
-    brief: { en: "Choose a passage of twenty to thirty lines of a non-Qur'anic Arabic text that survives in two witnesses you may use: two openly published manuscripts, or one such manuscript and a printed edition in the public domain. Record the citation and rights statement of each. Transcribe both witnesses diplomatically and encode them in valid TEI with page and line breaks, unclear readings, gaps and scribal corrections, each with certainty and responsibility. Collate them, classify the variants and encode the apparatus. Link at least ten lines to their image regions. Compute the character error rate of the supplied machine transcription against ten of your lines and say what it would be fit for. Write a statement of editorial principles of 500 to 700 words: witnesses, kind of edition, conventions, normalisations, tools, measured accuracy, licence of your own work, and what you did not do. Quotations from the Qur'an are encoded by reference only. Mark every doubtful reading and make no silent correction." }
+    brief: { en: "Choose a passage of twenty to thirty lines of a non-Qur'anic Arabic text (the time does not include finding the witnesses) that survives in two witnesses you may use: two openly published manuscripts, or one such manuscript and a printed edition in the public domain. Record the citation and rights statement of each. Transcribe both witnesses diplomatically and encode them in valid TEI with page and line breaks, unclear readings, gaps and scribal corrections, each with certainty and responsibility. Collate them, classify the variants and encode the apparatus. Link at least ten lines to their image regions. Compute the character error rate of a machine transcription you produce (if you cannot run a tool, of an invented version of ten of your lines with errors you introduce, labelled as simulated) against ten of your lines and say what it would be fit for. Write a statement of editorial principles of 500 to 700 words: witnesses, kind of edition, conventions, normalisations, tools, measured accuracy, licence of your own work, and what you did not do. Quotations from the Qur'an are encoded by reference only. Mark every doubtful reading and make no silent correction." }
     rubric:
       - { criterion: "Transcription and marking of doubt", levels: ["Inaccurate, with doubts hidden or silent corrections", "Mostly accurate; doubts marked inconsistently", "Accurate, with every doubt and scribal correction encoded", "As before, with certainty and responsibility recorded for each intervention"] }
       - { criterion: "Collation and apparatus", levels: ["No collation or an incomplete one", "Variants are recorded but not classified", "A complete collation with classified variants in an encoded apparatus", "As before, with a reasoned account of the relation between the two witnesses and its limits"] }
@@ -267,10 +269,17 @@ scope_notes:
     edit the text of the Qur'an or establish any reading of it: quotations are encoded by reference and their
     wording is taken from a verified digital text. It does not grade hadith; al-Yunini's work is studied as a
     method of collation. Recognition models are explained in outline as modern technology, and the course does
-    not teach machine learning. No accuracy is claimed for any tool beyond what was measured on a stated sample,
+    not teach machine learning. The passages under Read the source
+    are summaries composed for the course, not quotations. No data files or machine output
+    are supplied: the examples printed in the lessons are invented. No accuracy is claimed for any tool beyond what was measured on a stated sample,
     and uncorrected machine output is never presented as an edition. Images are used only under the terms their
     holding institutions state.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/MSP511/review-log.json"

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds the site into dist/. Static HTML that reads without scripts, one stylesheet, one script bundle.
-//   node tools/build.mjs --target preview    everything, drafts labelled, pages marked noindex (the pack check and the Worker keep a preview out of search)
+//   node tools/build.mjs --target preview    everything, drafts labelled, open to crawlers like the release
 //   node tools/build.mjs --target release    only courses released after the AI review (docs/authoring/ai-review.md,
 //                                            decision 11; --ai-releases off leaves them out), and courses, lessons and
 //                                            labs signed by enrolled reviewers in the
@@ -238,6 +238,7 @@ for (const [pkg, files] of FONTS) for (const f of files) fs.copyFileSync(path.jo
 write("assets/icon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#0f4c41"/><path d="M9 34V20c0-8 5-13 11-15 6 2 11 7 11 15v14" fill="none" stroke="#f6f1e4" stroke-width="2.6" stroke-linejoin="round"/><path d="M14 29c2.200-1.200 4.200-1.200 6 0 1.800-1.200 3.800-1.200 6 0" fill="none" stroke="#d9a441" stroke-width="2.200" stroke-linecap="round"/><path d="M20 29v-8" stroke="#d9a441" stroke-width="1.800" stroke-linecap="round"/></svg>`);
 write("manifest.webmanifest", JSON.stringify({ name: "Open Islamic Education", short_name: "Open Islamic Education", start_url: "/", display: "standalone", background_color: "#fbf8f1", theme_color: "#0f4c41", icons: [{ src: "/assets/icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }] }));
 const AI_BOTS = ["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-Web","anthropic-ai","CCBot","Google-Extended","PerplexityBot","Perplexity-User","Bytespider","Amazonbot","Applebot-Extended","meta-externalagent","cohere-ai","Diffbot","YouBot"];
+write("7681bf51e08bebdfd27c2febf5bed934.txt", "7681bf51e08bebdfd27c2febf5bed934\n"); // IndexNow key, preview and release alike
 write("robots.txt", "# Open Islamic Education welcomes every crawler: search engines, AI training, AI search and research bots alike.\nUser-agent: *\nAllow: /\n" + AI_BOTS.map((bot) => `User-agent: ${bot}\nAllow: /\n`).join("") + `Content-Signal: ai-train=yes, search=yes, ai-input=yes\nSitemap: ${P.HOST}/sitemap.xml\nSitemap: ${P.HOST}/sitemap.txt\n`);
 const sitemapUrls = [...new Set(urls)].sort();
 write("sitemap.txt", sitemapUrls.map((u) => P.HOST + u).join("\n") + "\n");
@@ -255,7 +256,7 @@ for (const st of studios) {
   }
 }
 const manifest = { built: new Date().toISOString(), target, stamp, pages, lessons, courses: cov.courses, specified: cov.specified, lessonsPlanned: cov.lessons, lessonsWritten: cov.written, words: cov.words };
-if (target === "preview") { manifest.notice = "PREVIEW BUILD: drafts, not for release or deployment"; write("PREVIEW-NOT-FOR-RELEASE.txt", "This folder is a preview build of unreviewed drafts. It must never be deployed.\n"); }
+if (target === "preview") { manifest.notice = "PREVIEW BUILD: unreviewed drafts, labelled as such"; }
 write("release.json", JSON.stringify(manifest, null, 2));
 
 if (missing.size) console.log(`interface keys with no text: ${[...missing].join(", ")}`);

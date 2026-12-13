@@ -57,7 +57,7 @@ ENVIRONMENT = "uat"
 NEO4J_TIER = "free"
 # Short, so a change synced to UAT is seen in a browser within minutes.
 CACHE_SECONDS = "300"
-ROBOTS = "disallow"
+ROBOTS = "allow"
 
 [[env.uat.ratelimits]]
 name = "RATE_LIMITER"

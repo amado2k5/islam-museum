@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-the-character-of-the-prophet
+class: work
+kind: fatwa
+label: { ar: "أخلاق النبي", en: "The character of the Prophet", ur: "نبی کریم کے اخلاق", fr: "Le caractère du Prophète", es: "El carácter del Profeta", tr: "Peygamber'in ahlakı", id: "Akhlak Nabi" }
+summary:
+  ar: "سؤال عن شيء من أخلاق النبي الكريمة، أجاب عنه الدكتور مزمل صديقي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 24 سبتمبر 2023، وفي بياناتها الوصفية 23 سبتمبر 2023؛ وتنسبه الصفحة إلى pakistanlink.com، فالأرجح أن هذا تاريخ إعادة النشر."
+  en: "A question about the noble character of the Prophet Muhammad, answered by Dr. Muzammil H. Siddiqi and published in AboutIslam's Ask the Scholar section. The page is dated 24 September 2023 and its metadata 23 September 2023; the page credits pakistanlink.com, so this is likely a republication date."
+  ur: "حضرت محمد کے اعلیٰ اخلاق کے بارے میں سوال، جس کا جواب ڈاکٹر مزمل صدیقی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 24 ستمبر 2023 اور اس کے میٹا ڈیٹا میں 23 ستمبر 2023 ہے؛ صفحہ اسے pakistanlink.com سے منسوب کرتا ہے، اس لیے غالباً یہ دوبارہ اشاعت کی تاریخ ہے۔"
+  fr: "Une question sur le noble caractère du Prophète Muhammad, à laquelle a répondu le docteur Muzammil H. Siddiqi, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 24 septembre 2023 et ses métadonnées du 23 septembre 2023; la page renvoie à pakistanlink.com, il s'agit donc sans doute d'une date de republication."
+  es: "Una pregunta sobre el noble carácter del Profeta Muhammad, respondida por el doctor Muzammil H. Siddiqi y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 24 de septiembre de 2023 y sus metadatos del 23 de septiembre de 2023; la página remite a pakistanlink.com, por lo que probablemente es una fecha de republicación."
+  tr: "Konu: Peygamber Muhammed'in yüce ahlakı. Soruyu cevaplayan: Dr. Muzammil H. Sıddıkî. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 24 Eylül 2023, üst verilerindeki tarih ise 23 Eylül 2023; sayfa kaynak olarak pakistanlink.com adresini gösterir; dolayısıyla bu büyük olasılıkla yeniden yayım tarihidir."
+  id: "Pertanyaan tentang akhlak mulia Nabi Muhammad, dijawab oleh Dr. Muzammil H. Siddiqi dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 24 September 2023 dan metadatanya 23 September 2023; halaman itu mencantumkan pakistanlink.com sebagai sumber, sehingga ini kemungkinan tanggal terbit ulang."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/muslim-creed/the-character-of-prophet-muhammad/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: person/muhammad, sources: [source/aboutislam] }
+  - { type: about, target: concept/akhlaq, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Dr. Muzammil H. Siddiqi; page date as shown 24 September 2023; page metadata datePublished 2023-09-23 (UTC); the page credits pakistanlink.com; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-17
+status: { review: published, completeness: 1 }
