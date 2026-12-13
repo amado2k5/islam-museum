@@ -27,7 +27,8 @@ description:
     Juzayy. Three guided comparisons follow, on a narrative passage, on the verse of ablution and on a verse read
     differently by the theological schools. You study how commentators state a preference and on what grounds, add
     modern commentaries and translations to the comparison, and then build, audit and defend your own dossier. The
-    dossier reports and compares. It gives no interpretation of its own and no ruling.
+    dossier reports and compares; it gives no interpretation or ruling. It makes no one a mufassir and confers no
+    credential. Teaching examples are summaries and invented cases composed for the course.
 why:
   en: >-
     The course gathers the track: the map of schools from QSP410, the discipline of collection from QSP510 and the
@@ -45,7 +46,7 @@ outcomes:
 modules:
   - n: 1
     title: { en: "The comparative method and its boundary", ar: "المنهج المقارن وحدوده" }
-    summary: { en: "What is compared, and to what end. You begin from al-Farmawi's definition of comparative commentary and look at its models: classical works that gather the opinions on each verse, such as al-Mawardi and Ibn al-Jawzi, and modern studies that follow one question through many commentators. You read Ibn al-Jawzi's preface and a sample of his method. The workshop fixes the boundary of the dossier: it describes and compares and does not decide." }
+    summary: { en: "What is compared, and to what end. You begin from a course summary of al-Farmawi's definition of comparative commentary and look at its models: classical works that gather the opinions on each verse, such as al-Mawardi and Ibn al-Jawzi, and modern studies that follow one question through many commentators. You read Ibn al-Jawzi's preface and a sample of his method. The workshop fixes the boundary of the dossier: it describes and compares and does not decide." }
     outcomes: [QSP512.O2, QSP512.O8]
     practice_minutes: 60
     practice: { en: "Count and list the opinions Ibn al-Jawzi and al-Mawardi give on two verses and note which authorities each names; sort ten sentences into description and adjudication; draft a three-sentence statement of scope for a dossier." }
@@ -85,7 +86,7 @@ modules:
     practice_minutes: 60
     practice: { en: "Set two commentaries in parallel columns on one verse and mark shared wording; trace two reports cited in your corpus to a hadith collection and quote a published grading for each with its source." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 70, title: { en: "Lines of dependence", ar: "سلاسل الأخذ بين المفسرين" }, objectives: ["Recall four lines of dependence among major commentaries", "Explain why agreement between a source and its abridger counts once", "Mark the dependent pairs in your own corpus"] }
+      - { n: 1, kind: lesson, minutes: 70, title: { en: "Lines of dependence", ar: "سلاسل الأخذ بين المفسرين" }, objectives: ["Recall four lines of dependence among major commentaries", "Explain why agreement between a source and its abridger is not two independent witnesses", "Mark the dependent pairs in your own corpus"] }
       - { n: 2, kind: workshop, minutes: 70, title: { en: "Detecting borrowing in parallel columns", ar: "كشف النقل بالمقابلة بين النصوص" }, objectives: ["Align two commentaries on one verse in columns", "Mark wording that is shared, rearranged or added", "State in one sentence what the later author did with his source"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "The reports commentators cite", ar: "الأحاديث والآثار التي يوردها المفسرون" }, objectives: ["Trace a report cited in a commentary to a collection with a reference", "Quote the grading of a named scholar with its source", "Explain why the dossier reports gradings and issues none"] }
       - { n: 4, kind: lab, minutes: 70, title: { en: "Source comparison studio", ar: "مختبر مقارنة المصادر" }, objectives: ["Compare four commentaries on one report in the lab", "Record what each adds, omits or changes", "Describe the differences without resolving them"] }
@@ -103,22 +104,22 @@ modules:
       - { n: 4, kind: workshop, minutes: 70, title: { en: "Coding differences by kind and cause", ar: "تصنيف الاختلافات بحسب النوع والسبب" }, objectives: ["Code each difference in a sample as variation or contradiction", "Assign a cause from Ibn Juzayy's list", "Record your reason and flag doubtful codings"] }
   - n: 6
     title: { en: "Guided comparison I: a narrative passage", ar: "مقارنة موجَّهة أولى: مقطع قصصي" }
-    summary: { en: "The first full comparison, on Qur'an 2:30 to 39. You read the transmission-based commentators, then the kalam commentators with their questions about angels and prophets, then a Twelver, a Sufi and a modern commentator on the same verses. The points of interpretation are many and mostly differences of variation, with a few real disagreements. You complete a matrix for the passage and write a short attributed summary of it." }
+    summary: { en: "The first full comparison, on Qur'an 2:30 to 39. You read the transmission-based commentators, then the kalam commentators (the Ash'aris first, then the Mu'tazili) with their questions about angels and prophets, then a Sufi, a modern and a Twelver commentator on the same verses. The points of interpretation are many and mostly differences of variation, with a few real disagreements. You complete a matrix for the passage and write a short attributed summary of it." }
     outcomes: [QSP512.O3, QSP512.O4, QSP512.O5]
     practice_minutes: 60
     practice: { en: "Complete the matrix for Qur'an 2:30 to 39 across eight commentators; code every difference; write 400 words summarising the comparison with every sentence attributed." }
-    primary_source: { en: "al-Tabari, Ibn Kathir, al-Zamakhshari, al-Razi, al-Baydawi, al-Tabrisi, al-Qushayri and Ibn 'Ashur on Qur'an 2:30 to 39: read in Arabic and entered in a single matrix." }
+    primary_source: { en: "al-Tabari, Ibn Kathir, al-Razi, al-Baydawi, al-Qushayri, Ibn 'Ashur, al-Zamakhshari and al-Tabrisi on Qur'an 2:30 to 39: read in Arabic and entered in a single matrix." }
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "The transmission-based commentators", ar: "أهل التفسير بالمأثور" }, objectives: ["Read al-Tabari and Ibn Kathir on Qur'an 2:30 in Arabic", "List the opinions each reports on the key word of the verse", "Record each one's preference as his"] }
-      - { n: 2, kind: reading, minutes: 70, title: { en: "The kalam commentators", ar: "أهل التفسير الكلامي" }, objectives: ["Read al-Zamakhshari, al-Razi and al-Baydawi on the same verses", "Outline the theological questions al-Razi raises", "Identify what al-Baydawi takes from each of the other two"] }
-      - { n: 3, kind: reading, minutes: 70, title: { en: "A Twelver, a Sufi and a modern commentator", ar: "مفسر إمامي ومفسر صوفي ومفسر حديث" }, objectives: ["Read al-Tabrisi, al-Qushayri and Ibn 'Ashur on the passage", "Record what each adds that the earlier six lack", "Label each author's tradition accurately"] }
+      - { n: 2, kind: reading, minutes: 70, title: { en: "The kalam commentators", ar: "أهل التفسير الكلامي" }, objectives: ["Read al-Razi, al-Baydawi and al-Zamakhshari on the same verses", "Outline the theological questions al-Razi raises", "Identify what al-Baydawi takes from each of the other two"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "A Twelver, a Sufi and a modern commentator", ar: "مفسر إمامي ومفسر صوفي ومفسر حديث" }, objectives: ["Read al-Qushayri, Ibn 'Ashur and al-Tabrisi on the passage", "Record what each adds that the earlier five lack", "Label each author's tradition accurately"] }
       - { n: 4, kind: workshop, minutes: 70, title: { en: "The matrix for the passage", ar: "جدول المقارنة للمقطع" }, objectives: ["Define the rows from the points of interpretation found", "Fill every cell with position, holder and page", "Code each row by kind and cause of difference"] }
   - n: 7
     title: { en: "Guided comparison II: a legal verse", ar: "مقارنة موجَّهة ثانية: آية أحكام" }
     summary: { en: "The verse of ablution, Qur'an 5:6, shows several causes at once. The word for the feet is transmitted in two readings; each reading can be parsed in more than one way; reports of practice are brought in; and the commentators belong to different schools of law. You read al-Tabari, al-Jassas and al-Qurtubi, then al-Zamakhshari, al-Razi and al-Tabrisi, and build a matrix that records readings, grammar, reports and the conclusion each author states. The comparison describes their reasoning and yields no ruling." }
     outcomes: [QSP512.O3, QSP512.O4, QSP512.O6]
     practice_minutes: 60
-    practice: { en: "Complete the matrix for Qur'an 5:6 with reading, parsing, reports cited and stated conclusion for six commentators; quote a published grading for two of the reports; write 300 words explaining why the matrix is not a ruling." }
+    practice: { en: "Complete the matrix for Qur'an 5:6 with reading, parsing, reports cited and stated conclusion for six commentators; quote a named scholar's published grading for two of the reports where one is found, or record the search; write 300 words explaining why the matrix is not a ruling." }
     primary_source: { en: "al-Tabari, al-Jassas, al-Qurtubi, al-Zamakhshari, al-Razi and al-Tabrisi on Qur'an 5:6: read in Arabic, recording for each the reading discussed, the parsing, the reports and the stated conclusion." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "Two readings and their transmitters", ar: "قراءتان ورواتهما" }, objectives: ["State the two transmitted readings of the word for the feet and which of the seven readers transmit each", "Give the ways each reading is parsed", "Explain why the readings are the starting point of the discussion"] }
@@ -127,15 +128,15 @@ modules:
       - { n: 4, kind: workshop, minutes: 70, title: { en: "A matrix that is not a ruling", ar: "جدول مقارنة لا فتوى" }, objectives: ["Fill the matrix with reading, parsing, reports and stated conclusion", "Code the causes of difference", "Write the note explaining that the dossier reports reasoning and rules on nothing"] }
   - n: 8
     title: { en: "Guided comparison III: a verse the theological schools read differently", ar: "مقارنة موجَّهة ثالثة: آية اختلفت فيها المذاهب العقدية" }
-    summary: { en: "Qur'an 75:22 to 23 is read by Athari, Ash'ari and Maturidi commentators as affirming the vision of God in the hereafter, and by Mu'tazili, Twelver and Ibadi commentators in other ways. You read al-Zamakhshari and al-Tabrisi, then al-Razi and al-Baydawi, then Ibn Kathir with the reports he cites and al-Alusi's survey of the debate. The seminar practises the central discipline of the track: stating each reading in words its holders would accept, and ranking none." }
+    summary: { en: "Qur'an 75:22 to 23 is read by Athari, Ash'ari and Maturidi commentators as affirming the vision of God in the hereafter, and by Mu'tazili, Twelver and Ibadi commentators in other ways. The Sunni readings and their differences are set out first. You then read al-Zamakhshari and al-Tabrisi, whose arguments al-Razi answers, then al-Razi and al-Baydawi, then Ibn Kathir with the reports he cites and al-Alusi's survey of the debate. The seminar practises the central discipline of the track: stating each reading in words its holders would accept, and ranking none." }
     outcomes: [QSP512.O4, QSP512.O6, QSP512.O7]
     practice_minutes: 60
-    practice: { en: "Complete the matrix for Qur'an 75:22 to 23 across six commentators with the linguistic and doctrinal argument of each; quote the published grading of two reports Ibn Kathir cites; check each position against a text of its own school." }
-    primary_source: { en: "al-Zamakhshari, al-Tabrisi, al-Razi, al-Baydawi, Ibn Kathir and al-Alusi on Qur'an 75:22 to 23: read in Arabic, recording the linguistic argument, the doctrinal principle and the reports each brings." }
+    practice: { en: "Complete the matrix for Qur'an 75:22 to 23 across six commentators with the linguistic and doctrinal argument of each; record the collections and any published grading of two reports Ibn Kathir cites; check each position against a text of its own school." }
+    primary_source: { en: "al-Razi, al-Baydawi, Ibn Kathir, al-Alusi, al-Zamakhshari and al-Tabrisi on Qur'an 75:22 to 23: read in Arabic, recording the linguistic argument, the doctrinal principle and the reports each brings." }
     lessons:
       - { n: 1, kind: reading, minutes: 70, title: { en: "al-Zamakhshari and al-Tabrisi", ar: "الزمخشري والطبرسي" }, objectives: ["Read both on the two verses in Arabic", "State the argument al-Zamakhshari draws from word order", "State the senses al-Tabrisi gives and the principle behind his choice"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "al-Razi and al-Baydawi", ar: "الرازي والبيضاوي" }, objectives: ["Read both on the two verses in Arabic", "Outline al-Razi's replies to the Mu'tazili arguments", "Show how al-Baydawi compresses the debate"] }
-      - { n: 3, kind: reading, minutes: 70, title: { en: "Ibn Kathir and al-Alusi", ar: "ابن كثير والآلوسي" }, objectives: ["Read both on the two verses in Arabic", "List the reports Ibn Kathir cites and quote a published grading for each", "Summarise how al-Alusi lays out the positions of the schools"] }
+      - { n: 3, kind: reading, minutes: 70, title: { en: "Ibn Kathir and al-Alusi", ar: "ابن كثير والآلوسي" }, objectives: ["Read both on the two verses in Arabic", "List the reports Ibn Kathir cites with their collections and any published grading", "Summarise how al-Alusi lays out the positions of the schools"] }
       - { n: 4, kind: seminar, minutes: 70, title: { en: "Each reading in words its holders would accept", ar: "كل قول بعبارة يرتضيها أصحابه" }, objectives: ["Write each of four readings in three sentences its holders would accept", "Check each statement against a text of that school", "Remove every word that ranks one reading above another"] }
   - n: 9
     title: { en: "Stated preference and its grounds", ar: "الترجيح عند المفسرين وقواعده" }
@@ -153,15 +154,15 @@ modules:
     summary: { en: "A comparison that stops in the ninth century of the Hijra is incomplete. You consider what modern commentators add and what changes with their audiences, and read Ibn 'Ashur and al-Tabataba'i on one of the three passages. You then treat translations as compressed commentary: each wording of a disputed verse embeds a choice among the opinions you have tabulated, and you learn to match the choice to its source." }
     outcomes: [QSP512.O3, QSP512.O4, QSP512.O5]
     practice_minutes: 60
-    practice: { en: "Add two modern commentators to one of the three matrices; for two disputed verses, match the wording of four English translations to the opinion each follows and name a classical commentator who holds it." }
+    practice: { en: "Add modern commentators to one of the matrices that does not yet have them (Ibn 'Ashur is already in the first); for two disputed verses, match the wording of four English translations to the opinions each is consistent with and name a classical commentator who holds it." }
     lessons:
       - { n: 1, kind: lesson, minutes: 70, title: { en: "What modern commentators add", ar: "ما يضيفه المفسرون المحدَثون" }, objectives: ["Name three changes in audience and aim in modern commentary", "Explain how modern commentators cite and judge their predecessors", "Decide which modern works belong in your corpus and why"] }
       - { n: 2, kind: reading, minutes: 70, title: { en: "Ibn 'Ashur and al-Tabataba'i on one passage", ar: "ابن عاشور والطباطبائي في مقطع واحد" }, objectives: ["Read both in Arabic on one of the three passages", "Record what each takes from earlier commentators and what is new", "Label al-Tabataba'i's tradition and method accurately"] }
       - { n: 3, kind: lesson, minutes: 70, title: { en: "A translation is a compressed commentary", ar: "الترجمة تفسير مختصر" }, objectives: ["Compare four English translations of two disputed verses", "Identify the interpretive choice each wording embeds", "Explain why a translation cannot be cited as the text"] }
-      - { n: 4, kind: workshop, minutes: 70, title: { en: "Matching translations to opinions", ar: "ردّ اختيارات المترجمين إلى أقوال المفسرين" }, objectives: ["Match each translation's wording to a row of the matrix", "Name a classical holder of the opinion followed", "Note where a translator's footnote states his source"] }
+      - { n: 4, kind: workshop, minutes: 70, title: { en: "Matching translations to opinions", ar: "ردّ اختيارات المترجمين إلى أقوال المفسرين" }, objectives: ["Match each translation's wording to opinions in the matrix", "Name a classical holder of each opinion matched", "Note where a translator's footnote states his source"] }
   - n: 11
     title: { en: "Building the dossier", ar: "بناء الملف" }
-    summary: { en: "You now work on your own passage. The lessons take the parts of the dossier in turn: the matrix, the attributed prose that explains it, and the apparatus of editions, abbreviations, notes of uncertainty and a statement of how the work can be repeated. A session in the comparison lab aligns your commentators and tests that every cell can be found again from its reference." }
+    summary: { en: "You now work on your own passage. The lessons take the parts of the dossier in turn: the matrix, the attributed prose that explains it, and the apparatus of editions, abbreviations, notes of uncertainty and a statement of how the work can be repeated. A working session aligns your commentators in a table (the tafsir comparison lab is planned and not yet available) and tests that cells can be found again from their references." }
     outcomes: [QSP512.O1, QSP512.O3, QSP512.O5]
     practice_minutes: 60
     practice: { en: "Complete the matrix for your own passage across at least eight commentators; write the first 1,000 words of the prose; check every fifth cell against its page reference and record the error rate." }
@@ -169,7 +170,7 @@ modules:
       - { n: 1, kind: project, minutes: 70, title: { en: "The matrix for your passage", ar: "جدول المقارنة لمقطعك" }, objectives: ["Define the rows from a first reading of all the commentaries", "Fill each cell with position, holder, evidence and page", "Mark dependent commentaries and empty cells"] }
       - { n: 2, kind: project, minutes: 70, title: { en: "Writing attributed prose", ar: "كتابة نثر منسوب إلى أصحابه" }, objectives: ["Use verbs of attribution that match what the commentator does", "Quote Arabic sparingly with a translation of your own beside it", "Keep description and classification in separate paragraphs"] }
       - { n: 3, kind: project, minutes: 70, title: { en: "The apparatus", ar: "الحواشي والملاحق" }, objectives: ["Write the list of editions in a fixed form", "Add notes of uncertainty where a reading or an attribution is doubtful", "Write a statement of how another reader can repeat the work"] }
-      - { n: 4, kind: lab, minutes: 70, title: { en: "Comparison studio: aligning your commentators", ar: "مختبر المقارنة: مقابلة تفاسيرك" }, objectives: ["Align your commentators on the passage in the lab", "Test a sample of cells against their references", "Correct the matrix and log each correction"] }
+      - { n: 4, kind: lab, minutes: 70, title: { en: "Comparison studio: aligning your commentators", ar: "مختبر المقارنة: مقابلة تفاسيرك" }, objectives: ["Align your commentators on the passage in a table", "Test a sample of cells against their references", "Correct the matrix and log each correction"] }
   - n: 12
     title: { en: "Audit, revision and defence", ar: "التدقيق والمراجعة والمناقشة" }
     summary: { en: "The last module turns the method on your own work. You audit the dossier with a checklist for sample, attribution, fairness and boundary, apply the same checklist to a published comparative study, and revise. You then write a short defence that answers the standard objections to a comparison of this kind. The review looks back over the four courses of the track." }
@@ -200,12 +201,13 @@ readings:
   - { id: r16, kind: secondary, access: library, cite: "'Abd al-Hayy al-Farmawi, al-Bidaya fi al-tafsir al-mawdu'i: dirasa manhajiyya mawdu'iyya.", note: { en: "For its definition of comparative commentary among the four kinds." } }
   - { id: r17, kind: secondary, access: library, cite: "Husayn b. 'Ali al-Harbi, Qawa'id al-tarjih 'inda al-mufassirin: dirasa nazariyya tatbiqiyya.", note: { en: "A modern systematic study of the rules of preference. Studied in module 9 as a description of practice." } }
   - { id: r18, kind: secondary, access: library, cite: "Jane Dammen McAuliffe, Qur'anic Christians: An Analysis of Classical and Modern Exegesis (Cambridge University Press, 1991).", note: { en: "A model of comparison across ten commentators. A chapter is assessed in module 12." } }
-  - { id: r19, kind: secondary, access: library, cite: "Mahmoud M. Ayoub, The Qur'an and Its Interpreters, 2 vols (Albany: State University of New York Press, 1984 and 1992).", note: { en: "Summaries of Sunni, Shi'i and Sufi commentaries on the second and third suras. Useful for module 6." } }
-  - { id: r20, kind: secondary, access: purchase, cite: "Seyyed Hossein Nasr (editor-in-chief), The Study Quran: A New Translation and Commentary (New York: HarperOne, 2015).", note: { en: "A modern digest of many commentaries with sources named. Used in module 10 for translation choices." } }
+  - { id: r19, kind: secondary, access: library, cite: "Mahmoud M. Ayoub, The Qur'an and Its Interpreters, 2 vols (Albany: State University of New York Press, 1984 and 1992).", note: { en: "Presentations of commentators of several schools, sura by sura; the second volume (1992) treats the third sura. Check the first volume's contents for your verses of the second sura (module 6)." } }
+  - { id: r20, kind: secondary, access: purchase, cite: "Seyyed Hossein Nasr (editor-in-chief), The Study Quran: A New Translation and Commentary (New York: HarperOne, 2015).", note: { en: "A modern digest of many commentaries with sources named. Optional in module 10: it is a bought book, and any lawful translation you can consult free may be used instead." } }
   - { id: r21, kind: secondary, access: library, cite: "Feras Hamza and Sajjad Rizvi, with Farhana Mayer (eds), An Anthology of Qur'anic Commentaries, vol. 1: On the Nature of the Divine (Oxford University Press in association with the Institute of Ismaili Studies, 2008).", note: { en: "Aligned translated passages from many traditions: a published example of the form of a dossier." } }
+  - { id: r22, kind: primary, access: library, cite: "Also used: al-Baydawi, Anwar al-tanzil; al-Qushayri, Lata'if al-isharat; Ibn Mujahid, Kitab al-Sab'a, ed. Shawqi Dayf; Ibn al-Jazari, al-Nashr; and the hadith collections of al-Bukhari, Muslim and al-Tirmidhi.", note: { en: "Modules 4 to 8: the two commentaries, the readings and the tracing of reports. Any scholarly edition with numbering; record it with every page and number." } }
 terms:
   - { term: tafsir muqaran, ar: التفسير المقارن, gloss: { en: "Comparative commentary: setting commentators side by side on the same verses." } }
-  - { term: qawl, ar: القول, gloss: { en: "An opinion on the meaning of a verse, reported from an authority." } }
+  - { term: qawl, ar: القول, gloss: { en: "An opinion on the meaning of a verse, reported from an authority or stated by a commentator as his own." } }
   - { term: tahrir al-qawl, ar: تحرير القول, gloss: { en: "Establishing exactly what an author holds, apart from what he reports." } }
   - { term: "'azw", ar: العزو, gloss: { en: "Attribution of an opinion or a quotation to its holder and source." } }
   - { term: naql, ar: النقل, gloss: { en: "A quotation or borrowing from an earlier work." } }
@@ -221,10 +223,10 @@ terms:
   - { term: "'amm wa-khass", ar: العام والخاص, gloss: { en: "The general expression and the specific one." } }
   - { term: siyaq, ar: السياق, gloss: { en: "Context, often cited as a ground of preference." } }
   - { term: zahir, ar: الظاهر, gloss: { en: "The apparent sense of the wording." } }
-  - { term: athar, ar: الأثر, gloss: { en: "A report from a Companion or Successor." } }
+  - { term: athar, ar: الأثر, gloss: { en: "A report from a Companion or Successor, the narrower sense used in this course." } }
   - { term: marfu', ar: المرفوع, gloss: { en: "A report attributed to the Prophet." } }
   - { term: mawquf, ar: الموقوف, gloss: { en: "A report that stops at a Companion." } }
-  - { term: mas'ala, ar: المسألة, gloss: { en: "A numbered question within a commentator's treatment of a verse." } }
+  - { term: mas'ala, ar: المسألة, gloss: { en: "A question or issue within a commentator's treatment of a verse, sometimes numbered." } }
   - { term: madhhab, ar: المذهب, gloss: { en: "The school of law or doctrine to which a commentator belongs." } }
   - { term: jadwal al-muqarana, ar: جدول المقارنة, gloss: { en: "The comparison matrix: points of interpretation by commentators." } }
   - { term: tab'a muhaqqaqa, ar: الطبعة المحققة, gloss: { en: "A critical edition established from manuscripts by a named editor." } }
@@ -232,16 +234,16 @@ terms:
   - { term: ihtimal, ar: الاحتمال, gloss: { en: "A possible sense that a wording admits." } }
   - { term: ijmal, ar: الإجمال, gloss: { en: "Summary or unspecified wording that needs clarifying." } }
 assessment:
-  formative: { en: "Every lesson opens with a recall check and closes with practice on real commentary passages, with feedback on each answer. The three guided comparisons each produce a matrix that is checked cell by cell. In the last two modules the practice sets are stages of your own dossier. Nothing is timed and all of it can be repeated." }
+  formative: { en: "Every lesson opens with a recall check and closes with practice, with feedback on each answer, on made-up cases and short summaries composed for the course; practice on real commentary passages is the learner's own reading, checked against the pages. The three guided comparisons each produce a matrix that the learner checks cell by cell against the books. In the last two modules the practice sets are stages of your own dossier. Nothing is timed and all of it can be repeated." }
   authentic:
     title: { en: "An attributed comparative commentary dossier on one passage" }
     minutes: 540
-    brief: { en: "This is the culminating work of the Qur'an and tafsir track. Choose a passage of three to eight verses that was not one of the three guided comparisons, and at least eight commentaries from at least five currents, including one modern work and one from outside Sunni circles, accurately labelled. State the edition of each. Build a matrix with one row for each point of interpretation and one column for each commentator; every cell gives the position, whose it is, the evidence and the page. Classify each difference as variation or contradiction and by cause. Note where one commentary depends on another. Report the preferences the commentators state and their grounds, and quote published gradings for the reports they cite. Write 3,000 to 3,500 words of attributed prose, with a statement of scope, notes of uncertainty and a statement of how the work can be repeated. Cite verses by number only. Advance no interpretation and give no religious ruling of your own." }
+    brief: { en: "This is the culminating work of the Qur'an and tafsir track. Choose a passage of three to eight verses that was not one of the three guided comparisons, and at least eight commentaries from at least five currents, including one modern work and one from outside Sunni circles, accurately labelled. State the edition of each. Build a matrix with one row for each point of interpretation and one column for each commentator; every cell gives the position, whose it is, the evidence and the page. Classify each difference as variation or contradiction and by cause. Note where one commentary depends on another. Report the preferences the commentators state and their grounds, and quote published gradings for the reports they cite. Write 3,000 to 3,500 words of attributed prose, with a statement of scope, notes of uncertainty and a statement of how the work can be repeated. Cite verses by number only. Advance no interpretation and give no religious ruling of your own. Present the Sunni commentators first. Before submitting, check yourself that no verse wording, translation or gloss is typed, that every view and grading is attributed, that no ruling is given and that nothing claims a scholarly qualification. Work in stages: passage, corpus and editions (about 60 minutes); reading and matrix (about 240); coding and prose (about 180); audit and defence (about 60). These are the course's estimates; reading eight commentaries may take longer, and a larger matrix is an optional extension." }
     rubric:
       - { criterion: "Sample and editions", levels: ["Fewer than eight commentaries or one current only; editions unstated", "Eight commentaries with gaps in period or current; editions partly stated", "A balanced sample of at least five currents with every edition stated", "A balanced, justified sample, with dependence among its members shown and editions compared where they differ"] }
       - { criterion: "Accuracy of attribution", levels: ["Opinions are credited to the wrong holders or without pages", "Most cells are right; reported views are sometimes credited to the reporter", "Every cell gives position, holder and page correctly", "Every cell is correct, own views are kept apart from reported ones, and doubtful cases are flagged"] }
       - { criterion: "Classification of differences", levels: ["Differences are listed without classification", "Kind or cause is given for some", "Every difference is classified by kind and cause with a reason", "Classification is reasoned throughout and debatable codings are discussed"] }
-      - { criterion: "Fairness and the boundary", levels: ["Ranks schools, decides between readings or draws a ruling", "Mostly descriptive; some adjudicating language remains", "Each position is neutrally stated and nothing is decided", "Each position is stated as its holders would state it, and the scope and limits are explicit"] }
+      - { criterion: "Fairness and the boundary", levels: ["Ranks schools, decides between readings or draws a ruling", "Mostly descriptive; some adjudicating language remains", "Each position is neutrally stated and nothing is decided", "Each position is stated as its holders would state it, Sunni readings come first, verses are cited by number only, no scholarly qualification is claimed, and the scope and limits are explicit"] }
       - { criterion: "Reproducibility", levels: ["References are missing or cannot be followed", "References are present but inconsistent", "Every statement can be found from its reference", "Fully documented, with a log, an error check and a statement of how to repeat the work"] }
   final:
     minutes: 180
@@ -261,10 +263,15 @@ scope_notes:
     This course compares what commentators wrote. It does not produce a new authoritative interpretation, and the
     dossier advances none. It reports the preferences that commentators state and does not add one. It gives no
     independent religious ruling: the comparison of the verse of ablution describes reasoning and rules on nothing.
-    It grades no hadith; gradings are quoted from the scholars who published them. Athari, Ash'ari, Maturidi,
+    It grades no hadith; gradings are quoted from the scholars who published them. It makes no one a mufassir. Where a work is marked for library or purchase, free online transcriptions, such as those at quran-tafsir.net, can be used to locate passages; they carry no print pagination and are recorded as unchecked against print. Athari, Ash'ari, Maturidi,
     Mu'tazili, Twelver, Ibadi and Sufi readings are stated in their holders' terms and none is ranked. No verse is
     typed; verses are cited by number.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/QSP512/review-log.json"
