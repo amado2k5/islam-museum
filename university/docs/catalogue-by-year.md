@@ -801,7 +801,7 @@ This is the last course of the History and civilization track and it carries the
 
 #### DSP512: Open educational software: building, releasing and evaluating a learning resource
 
-elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 8 written · requires EDU401, RES402, DSP410, DSP510, DSP511
+elective, specialization: Education and computational humanities · 80 hours · 48 lessons, 12 written · requires EDU401, RES402, DSP410, DSP510, DSP511
 
 *Build and release a small open learning resource with sound licences, correct Arabic on the screen, tested accessibility, a build that others can repeat, and an honest evaluation that claims no benefit it has not measured.*
 
