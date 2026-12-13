@@ -47,3 +47,6 @@ The card defines Islam as submission to God through monotheism and submission to
 
 ## In the Encyclopedia of Translated Islamic Terms and Dictionaries
 The translated Encyclopedia of Islamic Terms and Dictionaries lists this entry under the title "The Two Testimonies of Faith," classifying it under "Creed, then Faith in God Almighty, then Monotheism of Divinity." Its title is translated into English as "The two testimonies of faith," into Urdu as "Both Testimonies," into French as "La double attestation [de foi] (Ach-Chahâdatân)," into Turkish as "Kelime-i Şehâdet," and into Indonesian as "Dua Kalimat Syahadat." {cite:terminologyenc 10818}
+
+## Entering Islam through the testimony
+Ibn Baz states that whoever makes the two testimonies truthfully and with certainty, knowing what they imply and acting on it, has entered Islam, and is then asked for the prayer and the other rulings {cite:binbaz-fatwa-1263}. The fatwa centre of Islamweb says that no witnesses are required {cite:islamweb-fatwa-57749}. Sahih Muslim relates that when Amr ibn al-As accepted Islam, the Prophet told him that Islam wipes out what came before it {cite:sahih-muslim 121}. See [[question/how-does-a-person-become-muslim|How does a person become a Muslim?]].

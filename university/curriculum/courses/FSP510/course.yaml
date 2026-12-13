@@ -36,7 +36,7 @@ why:
 outcomes:
   - { id: FSP510.O1, level: understand, text: { en: "Explain the legal theory of each of the four Sunni schools from its own books, in terms its jurists would accept." } }
   - { id: FSP510.O2, level: remember, text: { en: "Recall the principal works of legal theory of each school and of the two styles of writing, with authors and death dates." } }
-  - { id: FSP510.O3, level: apply, text: { en: "Read passages of classical works of legal theory in Arabic and state the position, the argument and the opponent addressed." } }
+  - { id: FSP510.O3, level: apply, text: { en: "Read passages of classical works of legal theory in Arabic, in an edition the learner obtains, and state the position, the argument and the opponent addressed; the lessons mostly give course paraphrases, labelled as such, as a guide to that reading." } }
   - { id: FSP510.O4, level: analyze, text: { en: "Analyse a documented disagreement in the law to identify the principle of method on which each side says it rests." } }
   - { id: FSP510.O5, level: analyze, text: { en: "Compare how the schools treat the solitary report, the general expression, implication, analogy and the subsidiary sources, marking real from verbal differences." } }
   - { id: FSP510.O6, level: evaluate, text: { en: "Assess a claim that a ruling follows from a principle, distinguishing derivation from later justification with the help of published scholarship." } }
@@ -48,7 +48,7 @@ modules:
     summary: { en: "The course begins by fixing what is compared and how. You distinguish a difference of ruling from a difference of method, recall the causes of disagreement from USL302, and learn the two classical styles of writing legal theory, which Ibn Khaldun describes: one that starts from principles and argues them, and one that draws principles out of the school's cases. You read Ibn Rushd's statement of his own method in Bidayat al-mujtahid, then choose the disagreement your dossier will follow through the course." }
     outcomes: [FSP510.O2, FSP510.O4]
     practice_minutes: 60
-    practice: { en: "Sort fifteen statements into differences of ruling and differences of method; place twelve works of legal theory in the style to which each belongs; pick a disagreement from the course list and write down what you already know of each school's position and what you do not." }
+    practice: { en: "Sort fifteen statements into differences of ruling and differences of method; place the eleven works of legal theory named in lesson 1.2 in the style to which each belongs; pick a disagreement from the course list and write down what you already know of each school's position and what you do not." }
     primary_source: { en: "Ibn Rushd, Bidayat al-mujtahid, the author's introduction: read in Arabic, listing the causes of disagreement he names and his stated aim for the book." }
     lessons:
       - { n: 1, kind: lesson, minutes: 75, title: { en: "A difference of ruling and a difference of method", ar: "اختلاف الحكم واختلاف المنهج" }, objectives: ["Distinguish a disagreement about a ruling from a disagreement about how rulings are reached", "Recall the causes of disagreement studied in USL302", "Explain why two schools may agree on a ruling for different reasons"] }
@@ -57,7 +57,7 @@ modules:
       - { n: 4, kind: project, minutes: 75, title: { en: "Choosing a disagreement to follow", ar: "اختيار مسألة خلافية للتتبّع" }, objectives: ["Choose one documented disagreement from the course list", "Record each school's position from Bidayat al-mujtahid as a first sketch", "List the principles of method you expect to be involved"] }
   - n: 2
     title: { en: "Hanafi legal theory in its own books", ar: "أصول الحنفية في كتبهم" }
-    summary: { en: "Hanafi theory was drawn out of the cases transmitted from the school's founders. You survey the line from al-Karkhi and al-Jassas through al-Dabusi to al-Bazdawi and al-Sarakhsi, and the positions that mark the school: the general expression is definitive in what it covers, an addition to the text counts as abrogation, the obligatory and the required are distinct grades, and juristic preference is a valid form of reasoning. You read al-Sarakhsi on one of these and a principle from al-Dabusi's book of disagreements." }
+    summary: { en: "Hanafi theory was drawn out of the cases transmitted from the school's founders. You survey the line from al-Karkhi and al-Jassas through al-Dabusi to al-Bazdawi and al-Sarakhsi, and the positions that mark the school: the general expression is definitive in what it covers, an addition that changes what a text made sufficient counts as abrogation, the obligatory and the required are distinct grades, and juristic preference is a valid form of reasoning. You read al-Sarakhsi on one of these and a principle from al-Dabusi's book of disagreements." }
     outcomes: [FSP510.O1, FSP510.O2, FSP510.O3]
     practice_minutes: 60
     practice: { en: "Summarise the passage of al-Sarakhsi in 200 words with its argument and opponent; list six characteristic Hanafi principles with a reference for each; state from al-Dabusi one principle and two cases he builds on it." }
@@ -69,7 +69,7 @@ modules:
       - { n: 4, kind: reading, minutes: 75, title: { en: "al-Dabusi's book of founding principles", ar: "تأسيس النظر للدبوسي" }, objectives: ["Describe the plan of the book, which sorts disagreements by the parties to them", "Read one principle with its cases in Arabic", "State how he links each case to the principle"] }
   - n: 3
     title: { en: "Maliki legal theory in its own books", ar: "أصول المالكية في كتبهم" }
-    summary: { en: "Maliki theorists list more sources than any other school, and the practice of the people of Madina stands at the centre. You survey the line from Ibn al-Qassar and al-Baji to al-Qarafi, study the kinds of Madinan practice as Maliki authors classify them and the letter of Malik to al-Layth b. Sa'd with al-Layth's reply, and meet the school's characteristic use of unattested interests, the blocking of means and regard for the disagreement of others. You read al-Qarafi on the school's sources." }
+    summary: { en: "al-Qarafi, a Maliki theorist, enumerates nineteen proofs that jurists have used, including some he reports without endorsing them, and the practice of the people of Madina stands at the centre of the school's theory. You survey the line from Ibn al-Qassar and al-Baji to al-Qarafi, study the kinds of Madinan practice as Maliki authors classify them and the letter of Malik to al-Layth b. Sa'd with al-Layth's reply, and meet the school's characteristic use of unattested interests, the blocking of means and regard for the disagreement of others. You read al-Qarafi on the school's sources." }
     outcomes: [FSP510.O1, FSP510.O2, FSP510.O3]
     practice_minutes: 60
     practice: { en: "List the sources of the Maliki school as al-Qarafi gives them; classify five examples of Madinan practice by the Maliki authors' own division; summarise the exchange of Malik and al-Layth with the argument of each in his own terms." }
@@ -117,7 +117,7 @@ modules:
       - { n: 4, kind: workshop, minutes: 75, title: { en: "Case: the option of the contracting session", ar: "مسألة: خيار المجلس" }, objectives: ["State each school's position with a reference to a school text", "Identify the principle of method each side cites", "Record Malik's own remark on the report as it stands in the Muwatta'"] }
   - n: 7
     title: { en: "Language I: the general, the specific and the unrestricted", ar: "دلالات الألفاظ: العام والخاص والمطلق والمقيد" }
-    summary: { en: "Much disagreement begins with how far a word reaches. The Hanafis hold that a general expression covers its members definitively, so a solitary report cannot narrow a verse that has not already been narrowed; the majority hold that its coverage is probable, so it can. From the Hanafi view follows the rule that an addition to a text is an abrogation. You read the arguments, study when an unrestricted text is read in the light of a restricted one, and follow the case of reciting the Opening in prayer." }
+    summary: { en: "Much disagreement begins with how far a word reaches. The Hanafis hold that a general expression covers its members definitively, so a solitary report cannot narrow a verse that has not already been narrowed; the majority hold that its coverage is probable, so it can. Hanafi theory also counts an addition that changes what a text made sufficient as an abrogation, a rule its theorists connect with the definitiveness of what the text establishes. You read the arguments, study when an unrestricted text is read in the light of a restricted one, and follow the case of reciting the Opening in prayer." }
     outcomes: [FSP510.O3, FSP510.O4, FSP510.O5]
     practice_minutes: 60
     practice: { en: "State the two positions on the coverage of the general expression with one argument for each; list four rulings the Hanafi theorists connect with the rule on addition to the text; for the recitation of the Opening, set out each school's position and stated principle." }
@@ -186,7 +186,7 @@ modules:
       - { n: 3, kind: lesson, minutes: 75, title: { en: "Zaydi and Ibadi legal theory: a first view", ar: "أصول الزيدية والإباضية: نظرة أولى" }, objectives: ["Name one work of legal theory from each tradition with its author", "State one principle on which each agrees with the Sunni schools and one on which it differs", "Explain why this course can give only a first view"] }
       - { n: 4, kind: review, minutes: 75, title: { en: "Synthesis and review", ar: "خلاصة ومراجعة" }, objectives: ["Recall the works and characteristic positions of each school without notes", "State for five disagreements the principle each side cites", "Explain how this comparison prepares for the study of maxims and purposes"] }
 readings:
-  - { id: r1, kind: primary, access: public-domain, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, 2 vols (Reading: Garnet, 1994 to 1996).", note: { en: "The source of the documented disagreements followed through the course." } }
+  - { id: r1, kind: primary, access: public-domain, cite: "Ibn Rushd (d. 595/1198), Bidayat al-mujtahid wa-nihayat al-muqtasid. English: The Distinguished Jurist's Primer, trans. Imran Ahsan Khan Nyazee, 2 vols (Reading: Garnet, 1994 to 1996).", note: { en: "The source of the documented disagreements followed through the course. The Arabic text is a medieval work free of copyright, and Arabic editions are widely available in public online libraries; the English translation by Nyazee is a modern copyrighted work, found in libraries or bought, and is optional." } }
   - { id: r2, kind: primary, access: library, cite: "al-Shafi'i (d. 204/820), al-Risala, ed. Ahmad Muhammad Shakir (Cairo, 1940). English: The Epistle on Legal Theory, ed. and trans. Joseph E. Lowry (New York University Press, 2013).", note: { en: "The chapter on the solitary report is read in module 4." } }
   - { id: r3, kind: primary, access: library, cite: "al-Sarakhsi (d. c. 483/1090), Usul al-Sarakhsi, ed. Abu al-Wafa' al-Afghani.", note: { en: "The main Hanafi text of the course. Read in modules 2, 6, 7 and 9." } }
   - { id: r4, kind: primary, access: public-domain, cite: "al-Bazdawi (d. 482/1089), Usul al-Bazdawi, with 'Abd al-'Aziz al-Bukhari (d. 730/1330), Kashf al-asrar.", note: { en: "The other standard Hanafi text with its great commentary. Reference for modules 2, 7 and 8." } }
@@ -215,7 +215,7 @@ terms:
   - { term: tariqat al-fuqaha', ar: طريقة الفقهاء, gloss: { en: "The style that draws principles from the school's cases; also called the Hanafi way." } }
   - { term: khabar al-wahid, ar: خبر الواحد, gloss: { en: "A report whose transmission falls short of mass transmission." } }
   - { term: mashhur, ar: المشهور, gloss: { en: "In Hanafi theory, a report that began solitary and became widespread in the next generations." } }
-  - { term: mursal, ar: المرسل, gloss: { en: "A report with a gap after the Successor." } }
+  - { term: mursal, ar: المرسل, gloss: { en: "For hadith specialists, usually a report in which a Successor quotes the Prophet without naming who stood between them; Hanafi legal theorists use the term more broadly for reports with a gap." } }
   - { term: "'umum al-balwa", ar: عموم البلوى, gloss: { en: "A matter of such general need that knowledge of it would be widespread." } }
   - { term: "'amal ahl al-Madina", ar: عمل أهل المدينة, gloss: { en: "The practice of the people of Madina, a source in Maliki theory." } }
   - { term: "'amm", ar: العام, gloss: { en: "A general expression covering all it applies to." } }
@@ -223,7 +223,7 @@ terms:
   - { term: takhsis, ar: التخصيص, gloss: { en: "Narrowing a general expression to some of its members." } }
   - { term: qat'i, ar: القطعي, gloss: { en: "Definitive in transmission or in meaning." } }
   - { term: zanni, ar: الظني, gloss: { en: "Probable in transmission or in meaning." } }
-  - { term: al-ziyada 'ala al-nass, ar: الزيادة على النص, gloss: { en: "An addition to what a text requires, which Hanafi theory counts as abrogation." } }
+  - { term: al-ziyada 'ala al-nass, ar: الزيادة على النص, gloss: { en: "An addition attached to what a text requires, such as a further condition or part, which Hanafi theory counts as abrogation because it changes what the text made sufficient; a wholly separate ruling is not counted." } }
   - { term: mutlaq, ar: المطلق, gloss: { en: "An unrestricted expression, naming a kind without any qualifying attribute." } }
   - { term: muqayyad, ar: المقيَّد, gloss: { en: "An expression restricted by an attribute or condition." } }
   - { term: "'ibarat al-nass", ar: عبارة النص, gloss: { en: "In Hanafi theory, what a text states as its purpose." } }
@@ -237,7 +237,7 @@ terms:
   - { term: "'illa", ar: العلة, gloss: { en: "The ground of a ruling on which an analogy turns." } }
   - { term: istihsan, ar: الاستحسان, gloss: { en: "Juristic preference: departing from an analogy for a stronger consideration." } }
   - { term: maslaha mursala, ar: المصلحة المرسلة, gloss: { en: "An interest that no particular text affirms or cancels." } }
-  - { term: sadd al-dhara'i', ar: سدّ الذرائع, gloss: { en: "Blocking the lawful means that lead to an unlawful end." } }
+  - { term: sadd al-dhara'i', ar: سدّ الذرائع, gloss: { en: "Blocking the means that lead to an unlawful or harmful end; a means (dhari'a) is broadly anything that leads to an end, and al-Qarafi notes that means may also be opened." } }
   - { term: istishab, ar: الاستصحاب, gloss: { en: "Presuming that a known state continues until evidence shows a change." } }
   - { term: qawl al-sahabi, ar: قول الصحابي, gloss: { en: "The legal opinion of a Companion." } }
   - { term: "'urf", ar: العرف, gloss: { en: "Custom recognised by the law on stated conditions." } }
@@ -246,11 +246,11 @@ terms:
   - { term: al-usul al-'amaliyya, ar: الأصول العملية, gloss: { en: "In Twelver theory, the procedural principles applied when a ruling remains in doubt." } }
   - { term: khilaf lafzi, ar: الخلاف اللفظي, gloss: { en: "A disagreement in wording only, with no difference in result." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on works, terms and positions and closes with practice on passages or cases, with model answers for self-correction. Every module ends with a practice set. The comparison table begun in module 5 and the dossier begun in module 1 grow through the course. Nothing is timed and everything can be repeated." }
+  formative: { en: "Every lesson opens with a short recall check on works, terms and positions and closes with practice on passages or cases, with model answers for self-correction. The 80 hours are estimates: 48 lessons of about 75 minutes each, which already include the in-lesson practice; about 60 minutes of module practice for each of the 12 modules, which is additional work beyond the lessons (the module practice set described for each module); about 300 minutes for the dossier; and about 180 minutes for the final. Module practice sets are planned and not all are yet written as separate items. The comparison table begun in module 5 and the dossier begun in module 1 grow through the course. Nothing is timed and everything can be repeated; a repeat shows the same items." }
   authentic:
     title: { en: "A comparative dossier on the methods behind one documented disagreement" }
     minutes: 300
-    brief: { en: "Take the disagreement you chose in module 1 from the course list, all of which are discussed in Bidayat al-mujtahid. For each of the four schools, state its position from one of its own law books and quote the evidence that book gives. Then identify the principle of method on which each school says its position rests, and quote that principle from one of the school's own works of legal theory. Show where a classical author such as Ibn Rushd, al-Zanjani or al-Tilimsani traces the disagreement to these principles. Map the argument of each side. Say whether the principle fully accounts for the school's position or whether its jurists add further considerations, and note what one modern study says. Write 2,000 to 2,500 words with a table. Every step must be attributed. Do not rank the schools, do not say which position is correct, and do not apply the question to any person's case." }
+    brief: { en: "Take the disagreement you chose in module 1 from the course list, all of which are discussed in Bidayat al-mujtahid. For each of the four schools, state its position from one of its own law books and quote or paraphrase the evidence that book gives. Where the book quotes the Qur'an, give the verse by its reference only and mark the omission: never copy Qur'an text or an English rendering of it into the dossier. Then identify the principle of method on which each school says its position rests, and quote that principle from one of the school's own works of legal theory. Show where a classical author such as Ibn Rushd, al-Zanjani or al-Tilimsani traces the disagreement to these principles. Map the argument of each side. Say whether the principle fully accounts for the school's position or whether its jurists add further considerations, and note what one modern study says. Write 2,000 to 2,500 words with a table. Every step must be attributed. Do not rank the schools, do not say which position is correct, and do not apply the question to any person's case." }
     rubric:
       - { criterion: "Accuracy of positions", levels: ["Positions are taken from secondary summaries or misstated", "Positions are right in outline but lack school sources", "Each school's position is stated from its own law book with a reference", "Positions are stated with their internal qualifications and the relied-upon view is identified from a named authority"] }
       - { criterion: "Link from ruling to principle", levels: ["No principle of method is identified", "Principles are named without sources", "Each principle is quoted from the school's own work of legal theory and tied to the position", "The link is tested: the dossier shows where the principle explains the position and where further considerations enter"] }
@@ -258,7 +258,7 @@ assessment:
       - { criterion: "Fairness and restraint", levels: ["Ranks the schools or declares a position correct", "Mostly neutral, with some loaded wording", "Each school is stated in its own terms and nothing is ranked", "Each side's strongest reply to the other is reported, and the limits of the dossier are stated"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of the works and characteristic positions of each school; reading of an unseen passage of legal theory in Arabic with its position, argument and opponent; and analysis of a short documented disagreement for the principle each side cites, with a judgment on whether the stated link is sufficient. It is not timed and can be retaken after review." }
+    description: { en: "A cumulative assessment in three parts: recall of the works and characteristic positions of each school; reading of an unseen passage of legal theory in Arabic with its position, argument and opponent; and analysis of a short documented disagreement for the principle each side cites, with a judgment on whether the stated link is sufficient. The 180 minutes are an estimate of working time, not a time limit. The final is planned: its unseen passage, questions and answer key are not yet written, so it is not offered as a test yet. Lesson 12.4 gives the nearest practice for it. It tests understanding of the material and gives no qualification of any kind." }
     blueprint:
       - { outcome: FSP510.O1, weight: 15, demand: understand }
       - { outcome: FSP510.O2, weight: 10, demand: remember }
@@ -274,9 +274,13 @@ scope_notes:
     This course studies how jurists reasoned; it gives no ruling for any person's case and ranks no school. It
     compares methods and reports each in terms its own jurists would accept. Where a disagreement is followed
     through a case, the positions are documented from the schools' books and none is preferred. The Zahiri,
-    Twelver, Zaydi and Ibadi theories are described from their own sources and at an introductory level only. The
-    course does not train anyone to derive rulings, and nothing in it is a fatwa.
+    Twelver, Zaydi and Ibadi theories are described from their own sources and at an introductory level only. The course does not train anyone to derive rulings, and nothing in it is a fatwa. It is free and not accredited: it gives no degree, diploma, credit, ijaza or licence, and completing it does not qualify anyone as a mufti, a judge, a jurist or a scholar. Where the lessons describe classical qualifications, such as those of the mujtahid, they describe what classical authors required, not anything a learner attains. Positions attributed to a school are described from its books; every grading of a report is attributed to the scholar who gave it, and the course grades no report itself. The Qur'an is cited by reference only. This applies to every quote, copy, divide-vowel-and-translate task in the readings and to every model answer: where a classical passage quotes a verse, give the verse reference and mark the omission, and never copy Qur'an text or an English rendering of it. Many reading blocks are course paraphrases or constructed models and are labelled as such; worked examples and models are illustrations of form, and a learner checks every locator in an edition.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/FSP510/review-log.json"

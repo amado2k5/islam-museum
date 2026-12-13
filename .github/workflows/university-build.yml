@@ -52,7 +52,7 @@ jobs:
   build:
     name: Test, build and pack (${{ inputs.target || 'preview' }})
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       TARGET: ${{ inputs.target || 'preview' }}
     steps:
