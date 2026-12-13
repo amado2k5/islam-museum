@@ -181,7 +181,7 @@ modules:
     practice_minutes: 60
     practice: { en: "Complete the annotation of twenty lines of the ode and of the speech with a handbook reference for every term; record two features that the handbooks analyse differently; retrieve from memory the divisions of the three sciences and the rhetoricians with their dates." }
     lessons:
-      - { n: 1, kind: lesson, minutes: 75, title: { en: "Outside the school of the Miftah", ar: "خارج مدرسة المفتاح: ابن الأثير وحازم" }, objectives: ["Describe Ibn al-Athir's book and its orientation to the secretary's craft", "State Hazim al-Qartajanni's account of poetry as image-evoking speech", "Explain what these two treat that the school handbooks leave out"] }
+      - { n: 1, kind: lesson, minutes: 75, title: { en: "Outside the school of the Miftah", ar: "خارج مدرسة المفتاح: ابن الأثير وحازم" }, objectives: ["Describe Ibn al-Athir's book and its orientation to the secretary's craft", "State Hazim al-Qartajanni's account of poetry as image-evoking speech", "Explain what these two treat that the school handbooks leave out or treat less centrally"] }
       - { n: 2, kind: lab, minutes: 75, title: { en: "Annotation studio: an ode of Abu Tammam", ar: "مختبر التحليل البلاغي: قصيدة لأبي تمام" }, objectives: ["Annotate the first twenty lines of the ode on Amorium", "Name each feature with a handbook's term and a reference", "Show how antithesis and paronomasia serve the argument of the opening"] }
       - { n: 3, kind: project, minutes: 75, title: { en: "Annotating a speech", ar: "تحليل خطبة تحليلًا بلاغيًا" }, objectives: ["Annotate a speech for predication, restriction, joining and length", "Relate each choice to the situation of speaker and audience", "Record one feature that two handbooks analyse differently"] }
       - { n: 4, kind: review, minutes: 75, title: { en: "Review, and literature next", ar: "المراجعة ثم الأدب" }, objectives: ["Recall the divisions of the three sciences without notes", "Recall the rhetoricians and their works with dates", "Explain how these tools serve the reading of poetry and prose in ASP511"] }
@@ -209,7 +209,7 @@ readings:
   - { id: r21, kind: secondary, access: library, cite: "Wolfhart Heinrichs, The Hand of the Northwind: Opinions on Metaphor and the Early Meaning of Isti'ara in Arabic Poetics (Wiesbaden: Steiner, 1977).", note: { en: "On what metaphor meant to the early critics. Read for module 1." } }
   - { id: r22, kind: secondary, access: library, cite: "Pierre Cachia, The Arch Rhetorician, or The Schemer's Skimmer: A Handbook of Late Arabic badi' Drawn from 'Abd al-Ghani al-Nabulusi's Nafahat al-azhar (Wiesbaden: Harrassowitz, 1998).", note: { en: "An English guide to the figures as the late tradition listed them." } }
 terms:
-  - { term: balagha, ar: البلاغة, gloss: { en: "Rhetorical excellence: speech that fits what the situation requires." } }
+  - { term: balagha, ar: البلاغة, gloss: { en: "Rhetorical excellence of speech: fitting what the situation requires (muqtada al-hal) while being eloquent (fasih); of a speaker, the ability to produce such speech." } }
   - { term: fasaha, ar: الفصاحة, gloss: { en: "Eloquence: purity and clarity of word and construction." } }
   - { term: muqtada al-hal, ar: مقتضى الحال, gloss: { en: "What the situation of speaker and listener requires." } }
   - { term: "'ilm al-ma'ani", ar: علم المعاني, gloss: { en: "The science of fitting the sentence to its situation." } }
@@ -233,7 +233,7 @@ terms:
   - { term: tashbih, ar: التشبيه, gloss: { en: "Simile: likening one thing to another." } }
   - { term: tamthil, ar: التمثيل, gloss: { en: "Analogy: a comparison whose ground is a composite or interpreted likeness." } }
   - { term: wajh al-shabah, ar: وجه الشبه, gloss: { en: "The ground of likeness in a simile." } }
-  - { term: majaz, ar: المجاز, gloss: { en: "Figurative use of a word beyond its coined sense." } }
+  - { term: majaz, ar: المجاز, gloss: { en: "Figurative speech, an umbrella term: lexical majaz is the use of a word beyond its coined sense; majaz 'aqli is figurative attribution, in which the words keep their senses and the predication is figurative." } }
   - { term: majaz 'aqli, ar: المجاز العقلي, gloss: { en: "Figurative attribution of an act to other than its real agent." } }
   - { term: majaz mursal, ar: المجاز المرسل, gloss: { en: "Figurative use by a relation other than likeness." } }
   - { term: isti'ara, ar: الاستعارة, gloss: { en: "Metaphor: figurative use based on likeness." } }
@@ -249,11 +249,11 @@ terms:
   - { term: sariqat, ar: السرقات الشعرية, gloss: { en: "Literary borrowings, graded from blamed to praised." } }
   - { term: badi'iyya, ar: البديعية, gloss: { en: "An ode in which each line displays a figure of embellishment." } }
 assessment:
-  formative: { en: "Every lesson opens with a short recall check on terms and divisions and closes with practice on examples, with model analyses for self-correction. Every module ends with a practice set. A running annotation of one poem and one speech grows from module 6 onward. Nothing is timed and everything can be repeated." }
+  formative: { en: "Every lesson opens with a short recall check on terms and divisions and closes with practice on examples, with model analyses for self-correction. Every module ends with a practice set. A running annotation of one poem and one speech grows from module 6 onward. Nothing is timed and everything can be repeated. The 80 hours are estimates (48 lessons of 75 minutes, 12 practice sets of 60 minutes, 300 minutes for the authentic task and 180 for the final) and include ordinary checking and retries; a learner who also retrieves passages from printed editions should expect to need more time, and may treat the lessons' 'Going further' items as optional." }
   authentic:
     title: { en: "An annotated rhetorical analysis of a poem and a prose passage" }
     minutes: 300
-    brief: { en: "Choose from the course list one passage of about twenty lines of classical verse and one passage of about two hundred words of classical prose, a speech or an epistle. Present each text fully vowelled. Annotate every feature the three sciences describe: in the science of meanings, the kind and emphasis of statements, the states of subject and predicate, restriction, performative forms and their secondary meanings, joining and separating, brevity and length; in the science of imagery, every simile, figurative use, metaphor and allusion, each analysed step by step; in embellishment, the figures of meaning and wording. Give the handbook's Arabic term for each with a reference to the Idah, to al-Taftazani or to al-Jurjani. For two features that the authorities analyse differently, set out each analysis with its author. Close with 500 words on how the choices you have marked serve the purpose of each text in its situation." }
+    brief: { en: "Choose from the course list one passage of about twenty lines of classical verse and one passage of about two hundred words of classical prose, a speech or an epistle. Present each text fully vowelled. Annotate every feature the three sciences describe: in the science of meanings, the kind and emphasis of statements, the states of subject and predicate, restriction, performative forms and their secondary meanings, joining and separating, brevity and length; in the science of imagery, every simile, figurative use, metaphor and allusion, each analysed step by step; in embellishment, the figures of meaning and wording. Give the handbook's Arabic term for each with a reference to the Idah, to al-Taftazani or to al-Jurjani. A reading that differs from a model analysis is acceptable when the textual evidence is given and the term is attributed to an author who uses it that way. For two features that the authorities analyse differently, set out each analysis with its author. Close with 500 words on how the choices you have marked serve the purpose of each text in its situation." }
     rubric:
       - { criterion: "Identification and naming", levels: ["Few features are found or they are misnamed", "Common features are named; subtler ones are missed", "Features of all three sciences are identified and correctly named", "The annotation is complete and distinguishes features that are easily confused"] }
       - { criterion: "Analysis of images and constructions", levels: ["Features are labelled without analysis", "Analysis is given for some features, with gaps in the steps", "Each image and construction is analysed step by step in the handbook's manner", "The analysis shows why this form was chosen over its alternatives"] }
@@ -261,7 +261,7 @@ assessment:
       - { criterion: "Relation to purpose and situation", levels: ["No account of purpose", "Purpose is stated in general terms", "The closing essay ties the marked choices to the purpose and situation", "The essay shows how features work together and what would be lost in plain speech"] }
   final:
     minutes: 180
-    description: { en: "A cumulative assessment in three parts: recall of rhetoricians, works, definitions and divisions; identification and analysis of features of the three sciences in unseen lines of verse and prose; and a short commentary on an unseen passage of al-Jurjani or the Idah, with one disputed analysis set out and attributed. It is not timed and can be retaken after review." }
+    description: { en: "A cumulative assessment in three parts: recall of rhetoricians, works, definitions and divisions; identification and analysis of features of the three sciences in unseen lines of verse and prose; and a short commentary on an unseen passage of al-Jurjani or the Idah, with one disputed analysis set out and attributed. It is not timed and can be retaken after review. This is the plan of the final: its items, keyed answers with accepted alternatives and point allocations are not yet published, so the lessons' own exercises and model answers are the self-check available now." }
     blueprint:
       - { outcome: ASP510.O1, weight: 10, demand: remember }
       - { outcome: ASP510.O2, weight: 15, demand: understand }
@@ -278,7 +278,10 @@ scope_notes:
     the track's reading and translation portfolio; it is not a certificate of proficiency, and it does not train
     the composition of ornate prose or verse. The inimitability of the Qur'an is met as the question that drove
     the rhetoricians; the doctrine itself belongs to theology, and the course does not interpret verses. The
-    rhetoricians' Qur'anic examples are cited by reference only. Authors are labelled accurately, including the
+    rhetoricians' Qur'anic examples are cited by reference only. Many assigned readings are in library editions and are
+    pointed to by book and chapter, not by page; where a lesson cannot supply an exact edition page or the Arabic of a
+    passage it says so, and its model answers are then marked as resting on the lesson's summary. A learner without a
+    library works from the passages the lessons print and from the public-domain texts (r4, r7 to r10, r12, r13). Authors are labelled accurately, including the
     Mu'tazili writers among them, and where al-Sakkaki, al-Qazwini and others disagree each view is reported as
     its author's.
 review:
