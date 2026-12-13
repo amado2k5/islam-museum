@@ -1,0 +1,1229 @@
+{
+ "course": "FSP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 358,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T21:48:39Z",
+  "chat_ended": "2026-12-12T22:04:19Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (90 findings): ChatGPT extracted the whole 358-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (37 findings, ids FSP511-R2-*): ChatGPT states it read lessons 3.3 to 4.4 line by line and the rest selectively. Model not shown in the interface. Maxim headings, texts and attributions were checked against opened pages of al-Suyuti, Ibn Nujaym, Ibn Rajab, the Majalla and al-Shatibi; where a printed page, position or commentator exception could not be confirmed, the lesson leaves it to the learner to check. A page range found only in a search listing was not kept.",
+  "review_file": "reviews/FSP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FSP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 52,
+   "medium": 72,
+   "low": 3
+  },
+  "total": 127,
+  "by_decision": {
+   "fixed": 127,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FSP511-001",
+   "severity": "high",
+   "location": "All modules, course specification and reading lessons",
+   "summary": "Readings say 'any edition' and lack traceable locators.",
+   "decision": "fixed",
+   "reason": "Partial: added verified online texts (al-Suyuti, Ibn Nujaym with al-Hamawi, Ibn Rajab, Majalla, al-Wansharisi p. 138, al-Juwayni, Muwafaqat preface) to the sources of the lessons that depend on them; many lessons still cite 'any edition' and have no printed page numbers.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-002",
+   "severity": "high",
+   "location": "All modules, lesson practice and review cards",
+   "summary": "Invented cases are decided by the learner without attribution.",
+   "decision": "fixed",
+   "reason": "Partial: the worked examples and cards with the clearest verdicts (1.4, 2.4, 4.1-4.4, 5.1-5.4, 6.3, 6.4, 9.4, 11.4, 12.2) now use recorded cases with school and author; some illustrative classification items remain.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-003",
+   "severity": "medium",
+   "location": "All modules, “Working with a study partner”",
+   "summary": "Partner exercises lack a solo route.",
+   "decision": "fixed",
+   "reason": "Replaced every 'Working with a study partner' section with 'Working on your own', self-checked against source and rubric.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-004",
+   "severity": "medium",
+   "location": "All modules, recall and classify exercises",
+   "summary": "Weak distractors and repetitive matching.",
+   "decision": "fixed",
+   "reason": "Partial: replaced the items touched by other fixes with source-based near-misses; option order is shuffled by the site; no wholesale rewrite of all items.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-005",
+   "severity": "medium",
+   "location": "All modules, terminology and Arabic reading tasks",
+   "summary": "Arabic reading tasks lack keyed Arabic samples.",
+   "decision": "fixed",
+   "reason": "Partial: added verified Arabic wordings (five great maxims, ten and thirty Majalla articles, headings from al-Suyuti, al-Wansharisi, Ibn Rajab); no full vowelled passages or glossaries for every reading.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-006",
+   "severity": "medium",
+   "location": "Specification pp. 3–21, final and authentic assessment",
+   "summary": "Promised assessment items and source pack are not supplied.",
+   "decision": "fixed",
+   "reason": "Partial: final assessment now says the item bank and alternative forms are planned; the project brief points to the documented passage in 11.4; no item bank written.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-007",
+   "severity": "medium",
+   "location": "Specification pp. 3–4, 15–21 and 12.4",
+   "summary": "No explicit non-qualification statement.",
+   "decision": "fixed",
+   "reason": "Added to course description, scope notes, lesson 1.1 and lesson 12.4.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-008",
+   "severity": "medium",
+   "location": "Specification and 6.1, 1.1, 1.4",
+   "summary": "'Every maxim has exceptions' conflicts with later discussion.",
+   "decision": "fixed",
+   "reason": "Changed to 'many maxims have recorded exceptions' in course.yaml and 1.1 and stated the universality debate with attribution.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-009",
+   "severity": "high",
+   "location": "1.1 pp. 23–28",
+   "summary": "Tanned-skin statement taught as an unqualified controller.",
+   "decision": "fixed",
+   "reason": "Removed; the controller example is now 'whatever may be sold may be pledged', described as a rule with its own exceptions.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-010",
+   "severity": "medium",
+   "location": "1.1 pp. 23–28",
+   "summary": "Pledge controller and genre boundaries oversimplified.",
+   "decision": "fixed",
+   "reason": "1.1 explains it is a pledge rule turning on saleability, that terms overlap, and that the range test is a study aid.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-011",
+   "severity": "medium",
+   "location": "1.1 pp. 24–25",
+   "summary": "All schools said to recognise the five as the greatest.",
+   "decision": "fixed",
+   "reason": "Restated as a common teaching grouping, with al-Suyuti's and Ibn Nujaym's different arrangements.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-012",
+   "severity": "medium",
+   "location": "1.2 pp. 30–35",
+   "summary": "Testimony/narration reduced to personal interest.",
+   "decision": "fixed",
+   "reason": "Now states the defining general/particular subject, intermediate cases, and that number is a consequence (al-Baqquri's abridgement, opened on Shamela).",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-013",
+   "severity": "high",
+   "location": "1.3 pp. 37–42",
+   "summary": "Fasting distinction lacks school qualification.",
+   "decision": "fixed",
+   "reason": "Labelled as the Shafi'i account, with Hanafi intention timing and Maliki make-up noted; 'forgetting to eat' corrected.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-014",
+   "severity": "medium",
+   "location": "1.3 pp. 37–42",
+   "summary": "al-Juwayni attribution and letter authenticity unnamed.",
+   "decision": "fixed",
+   "reason": "Partial: named Abu Muhammad al-Juwayni as the attributed author; letter reported as al-Suyuti gives it, with the authenticity debate flagged as not settled here (no specific critic named).",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-015",
+   "severity": "high",
+   "location": "1.4 pp. 43–49",
+   "summary": "Ibn Nujaym numbering and maxim wordings wrong.",
+   "decision": "fixed",
+   "reason": "Certainty is Ibn Nujaym's third maxim; al-Suyuti's heading and nearest-time wording now quoted from the text and distinguished from the Majalla's.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-016",
+   "severity": "high",
+   "location": "1.4 pp. 44–49",
+   "summary": "Reports mislocated and cards give unattributed rulings.",
+   "decision": "fixed",
+   "reason": "Partial: evidence now given as al-Suyuti cites it (both reports and others), cards attributed to the Shafi'i cases; hadith numbers omitted because sunnah.com refused access.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-017",
+   "severity": "low",
+   "location": "1.4 p. 46",
+   "summary": "Wrong module pointer for the doubt maxim.",
+   "decision": "fixed",
+   "reason": "Points to lesson 4.1.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-018",
+   "severity": "high",
+   "location": "2.1 pp. 51–56",
+   "summary": "Certainty number and Dabbas listener name wrong.",
+   "decision": "fixed",
+   "reason": "Third maxim; Abu Sa'id al-Harawi in Ibn Nujaym; al-Suyuti's different version (al-Harawi as reporter, a Hanafi listener) now told separately from both texts.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-019",
+   "severity": "medium",
+   "location": "2.1 pp. 51–55",
+   "summary": "Contents of the seven maxims and Karkhi readings overstated.",
+   "decision": "fixed",
+   "reason": "Partial: removed the claim that the five were among the seven; the Karkhi readings remain labelled views without named scholars.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-020",
+   "severity": "medium",
+   "location": "2.2 pp. 58–63",
+   "summary": "al-Hamawi correction never exemplified.",
+   "decision": "fixed",
+   "reason": "Partial: model answer no longer invents a correction; the learner is told to copy one actual note with page. No example supplied.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-021",
+   "severity": "medium",
+   "location": "2.3 pp. 65–70",
+   "summary": "Majalla article grouping wrong.",
+   "decision": "fixed",
+   "reason": "Regrouped as loose clusters 4-11, 12-16, 17-33, 34-35, 36-45 with harm 19-31.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-022",
+   "severity": "medium",
+   "location": "2.3 pp. 65–70",
+   "summary": "Introductory report unsourced.",
+   "decision": "fixed",
+   "reason": "Partial: Quoted in substance from the report as printed with 'Ali Haydar, via al-Burnu (Shamela), plus article 1; submission date from a second page. Commissioning-contract example left as general.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-023",
+   "severity": "high",
+   "location": "2.4 pp. 72–77, also 6.4 and 12.4",
+   "summary": "Article 22 and article 3 wording wrong.",
+   "decision": "fixed",
+   "reason": "Art. 22 now reads al-darurat tuqaddar bi-qadariha, the other formula labelled; art. 3 given with its second clause.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-024",
+   "severity": "high",
+   "location": "2.4 pp. 72–76",
+   "summary": "Finder and bay' al-wafa' examples overbroad.",
+   "decision": "fixed",
+   "reason": "Finder example removed; code's own examples used; bay' al-wafa' described with art. 118 effects.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-025",
+   "severity": "medium",
+   "location": "2.4 pp. 72–77",
+   "summary": "Cases attributed to al-Zarqa without check.",
+   "decision": "fixed",
+   "reason": "Cases are now the code's own examples or glosses (1302 text); al-Zarqa's pages are stated as not checked. Partial: commentator exceptions left for the learner.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-026",
+   "severity": "medium",
+   "location": "3.1 pp. 79–84",
+   "summary": "Five authors table contains six; death dates not composition dates.",
+   "decision": "fixed",
+   "reason": "Made six in lesson and course objective; dates labelled as death dates; priority claim softened.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-027",
+   "severity": "high",
+   "location": "3.1 p. 82",
+   "summary": "English Qur'an fragment inside al-'Izz paraphrase.",
+   "decision": "fixed",
+   "reason": "Removed; method described without the verse words.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-028",
+   "severity": "medium",
+   "location": "3.1–3.2 pp. 80–91, 5.1",
+   "summary": "Book counts vague and book five mis-described.",
+   "decision": "fixed",
+   "reason": "Forty and twenty as al-Suyuti's preface states; book five is parallels within one chapter.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-029",
+   "severity": "medium",
+   "location": "3.2 pp. 86–91",
+   "summary": "General book called agreed.",
+   "decision": "fixed",
+   "reason": "Now 'general', with a note that genre label is not consensus.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-030",
+   "severity": "medium",
+   "location": "3.2 pp. 87–90",
+   "summary": "Dispensation causes split into eight.",
+   "decision": "fixed",
+   "reason": "Seven, with difficulty and general affliction combined, checked in the entry.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-031",
+   "severity": "medium",
+   "location": "3.3 pp. 93–98",
+   "summary": "Water example and dominant view unverified.",
+   "decision": "fixed",
+   "reason": "Replaced with al-Wansharisi's maxim 2 and its first cases from p. 138; the well-known view attributed to the editor's footnote.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-032",
+   "severity": "medium",
+   "location": "3.3 pp. 93–98",
+   "summary": "Counts and Maqqari editor unverified.",
+   "decision": "fixed",
+   "reason": "Partial: 118 confirmed for al-Khattabi's edition; 274 and 1200 replaced by edition-neutral wording; unverified editor name removed.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-033",
+   "severity": "high",
+   "location": "3.4 pp. 100–105",
+   "summary": "Ibn Rajab hastening maxim not located.",
+   "decision": "fixed",
+   "reason": "Replaced with the rule attached to maxim 102 (text opened), with its 'forbidden way' condition and its cases.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-034",
+   "severity": "medium",
+   "location": "3.4 p. 102",
+   "summary": "Timeline count of 14 confused.",
+   "decision": "fixed",
+   "reason": "Fixed core of fourteen with Ibn al-Lahham as optional fifteenth.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-035",
+   "severity": "high",
+   "location": "4.1 pp. 107–112",
+   "summary": "Hudud wording and unnamed hadith assessments.",
+   "decision": "fixed",
+   "reason": "al-Suyuti's 'tasqutu' heading with variant; reports with collections and his own grading of the Ibn Mas'ud statement, attributed.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-036",
+   "severity": "high",
+   "location": "4.1 pp. 107–112",
+   "summary": "Judgment reversal and hudud outcomes applied to invented cases.",
+   "decision": "fixed",
+   "reason": "Attributed to the books and schools; worked example now uses recorded cases from al-Suyuti.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-037",
+   "severity": "medium",
+   "location": "4.2 pp. 114–119",
+   "summary": "Art. 58 wording and art. 87/88 confused.",
+   "decision": "fixed",
+   "reason": "Art. 58 without al-imam; 87 and 88 given separately.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-038",
+   "severity": "high",
+   "location": "4.2 pp. 115–119",
+   "summary": "Usurper comparison omits exceptions and Malikis.",
+   "decision": "fixed",
+   "reason": "Partial: Hanafi exceptions of Majalla art. 596 added (text checked); Maliki position flagged as not stated, with where to look.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-039",
+   "severity": "medium",
+   "location": "4.2 pp. 114–119",
+   "summary": "Yield report lacks named grading.",
+   "decision": "fixed",
+   "reason": "Partial: al-Suyuti's takhrij and his grading 'sound' attributed; hadith number not given.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-040",
+   "severity": "high",
+   "location": "4.3 pp. 121–126",
+   "summary": "Virgin's silence stated as flat rule; divorce example.",
+   "decision": "fixed",
+   "reason": "Attributed school reading with guardian distinctions, separated from explicit refusal and pressure; divorce example removed.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-041",
+   "severity": "medium",
+   "location": "4.3 pp. 121–126",
+   "summary": "Silence and accessory formulas not distinguished.",
+   "decision": "fixed",
+   "reason": "al-Suyuti's and Majalla art. 67 wordings printed; art. 54 named as a qualification, not an exception.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-042",
+   "severity": "high",
+   "location": "4.4 pp. 127–133; specification p. 7",
+   "summary": "Specification names rule 38; lesson reads rule 2.",
+   "decision": "fixed",
+   "reason": "course.yaml module 4 primary source aligned to rule 2.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-043",
+   "severity": "high",
+   "location": "4.4 pp. 128–133",
+   "summary": "Evidence and critic in the lawful/forbidden entry unverified.",
+   "decision": "fixed",
+   "reason": "Rewritten from the text: al-'Iraqi, al-Bayhaqi via al-Subki, al-Subki's view; the doubt and clear-lawful reports removed as not part of the entry.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-044",
+   "severity": "medium",
+   "location": "4.4 p. 130",
+   "summary": "Twelve maxims not real headings.",
+   "decision": "fixed",
+   "reason": "Listed by actual second-book numbers (1,2,4,5,6,10,11,18,27,30,37,38).",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-045",
+   "severity": "high",
+   "location": "5.1 pp. 135–140",
+   "summary": "Three disputed questions unlocated.",
+   "decision": "fixed",
+   "reason": "Table gives al-Suyuti's numbers; replaced with 13, 15 and 20.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-046",
+   "severity": "high",
+   "location": "5.1 pp. 136–140",
+   "summary": "Release from debt ignorance not distinguished.",
+   "decision": "fixed",
+   "reason": "Releasor's and debtor's ignorance given separately with the preferred view.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-047",
+   "severity": "high",
+   "location": "5.1 pp. 136–140",
+   "summary": "Exercise asks learner to weigh and decide.",
+   "decision": "fixed",
+   "reason": "Recast as recording the author's considerations and reporting the recorded preference.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-048",
+   "severity": "high",
+   "location": "5.2 pp. 142–147",
+   "summary": "Hanafi outcome inferred from art. 3.",
+   "decision": "fixed",
+   "reason": "Real al-Suyuti branches and Majalla arts. 118, 648, 649, 855; no extrapolation.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-049",
+   "severity": "high",
+   "location": "5.3 pp. 149–154",
+   "summary": "Maliki questions unverified; illness-marriage example vague.",
+   "decision": "fixed",
+   "reason": "Table replaced with headings 2, 14, 31, 47, 54 from the edition contents; marriage example removed. Partial: cases under each side left for the learner to read.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-050",
+   "severity": "medium",
+   "location": "5.3 pp. 150–154",
+   "summary": "Regard for disagreement overstated.",
+   "decision": "fixed",
+   "reason": "Effects may also arise from consummation and doubt; details referred to a Maliki manual.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-051",
+   "severity": "high",
+   "location": "5.4 pp. 156–161",
+   "summary": "Four-wordings lab lacks Maliki and Hanbali passages.",
+   "decision": "fixed",
+   "reason": "Lab rewritten on the lesser-of-two-evils maxim with four attested headings (Majalla 28, al-Suyuti, al-Wansharisi 42, Ibn Rajab 112).",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-052",
+   "severity": "medium",
+   "location": "6.1 pp. 163–168",
+   "summary": "Shatibi universals conflated with legal maxims.",
+   "decision": "fixed",
+   "reason": "Partial: distinction stated at the definition as well as in the existing note; no new exception example.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-053",
+   "severity": "high",
+   "location": "6.2 pp. 170–175",
+   "summary": "School positions in Qarafi's examples unverified.",
+   "decision": "fixed",
+   "reason": "Partial: removed the unverified Malik attribution on Hind; land example checked against a secondary page; al-Qarafi's own text not opened.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-054",
+   "severity": "high",
+   "location": "6.3 pp. 177–182",
+   "summary": "Ibn Nujaym caution unlocated.",
+   "decision": "fixed",
+   "reason": "Partial: al-Hamawi's quotation of al-Fawa'id al-Zayniyya cited via an Islamweb answer; al-Qarafi and al-Zarqa passages remain without page.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-055",
+   "severity": "medium",
+   "location": "6.4 pp. 183–189",
+   "summary": "No real passages to test.",
+   "decision": "fixed",
+   "reason": "Added three documented passages (Majalla 32 and 42 glosses, al-Suyuti on yield); invented A-C remain as labelled practice.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-056",
+   "severity": "medium",
+   "location": "6.4 pp. 184–189",
+   "summary": "Feedback adjudicates rather than reports gaps.",
+   "decision": "fixed",
+   "reason": "Feedback reworded to 'not demonstrated'.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-057",
+   "severity": "high",
+   "location": "7.1 pp. 191–196",
+   "summary": "Juwayni's fourth category guessed.",
+   "decision": "fixed",
+   "reason": "All five restated from the Burhan text, with the manumission-contract example for the fourth.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-058",
+   "severity": "medium",
+   "location": "7.1 pp. 191–196",
+   "summary": "Illa and hikma not distinguished.",
+   "decision": "fixed",
+   "reason": "Operative attribute, purpose and evidence separated; degrees of attestation noted (partial on the last).",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-059",
+   "severity": "high",
+   "location": "7.2 pp. 198–203; 11.1 and 11.4",
+   "summary": "Necessary/definitive/universal taught as universal test.",
+   "decision": "fixed",
+   "reason": "Tied to the exceptional hard case; 'not applicable' allowed elsewhere.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-060",
+   "severity": "high",
+   "location": "7.2 pp. 198–203",
+   "summary": "Museum-voice statements on striking and penalties.",
+   "decision": "fixed",
+   "reason": "Attributed sentence by sentence to al-Ghazali as historical argument.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-061",
+   "severity": "medium",
+   "location": "7.3 pp. 205–210",
+   "summary": "Izz and Qarafi examples without passages.",
+   "decision": "fixed",
+   "reason": "Partial: al-'Izz's harm formula quoted from the text; other passages still without chapter.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-062",
+   "severity": "high",
+   "location": "7.4 pp. 212–217; 11.2",
+   "summary": "Tufi defenders and critics unnamed.",
+   "decision": "fixed",
+   "reason": "Partial: stated as a minority reading beside prior constraints; defenders must be named before use; al-Buti named.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-063",
+   "severity": "medium",
+   "location": "8.1 pp. 219–224",
+   "summary": "Shatibi biography unsupported; binary reading.",
+   "decision": "fixed",
+   "reason": "Partial: teachers labelled as modern accounts to check; dream verified from the preface.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-064",
+   "severity": "medium",
+   "location": "8.2 pp. 226–231",
+   "summary": "Rank dependencies missing qualification.",
+   "decision": "fixed",
+   "reason": "Third proposition now says no 'absolute' breach, checked against the Muwafaqat text; fourth kept 'in some respect'; order of necessities matches the text.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-065",
+   "severity": "high",
+   "location": "8.2 pp. 226–231",
+   "summary": "Standing in prayer conflates pillar and complement.",
+   "decision": "fixed",
+   "reason": "al-Shatibi does use completing the pillars as a complement (text checked); lesson now says standing is a pillar and the dispensation is for inability.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-066",
+   "severity": "high",
+   "location": "8.3 pp. 233–238",
+   "summary": "Epistemology overstated.",
+   "decision": "fixed",
+   "reason": "Certainty claim scoped; particulars and universals kept together; no licence to override texts.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-067",
+   "severity": "high",
+   "location": "8.3 p. 236; 12.2",
+   "summary": "Verses 2:185 and 2:286 paraphrased.",
+   "decision": "fixed",
+   "reason": "References only (8.3, 12.2).",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-068",
+   "severity": "medium",
+   "location": "8.4 pp. 240–245",
+   "summary": "Ummiyya argument turned into a ruling on calculation.",
+   "decision": "fixed",
+   "reason": "Framed as his argument, not a verdict on modern calculation.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-069",
+   "severity": "high",
+   "location": "9.1 pp. 247–252 and specification p. 12",
+   "summary": "Invalidity not separated from validity and effect.",
+   "decision": "fixed",
+   "reason": "Four questions separated; course summary attributes 'void' to al-Shatibi.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-070",
+   "severity": "high",
+   "location": "9.2 pp. 254–259",
+   "summary": "Zakat gift called agreed void.",
+   "decision": "fixed",
+   "reason": "The text's undisputed class is hypocrites' and show-offs' stratagems; corrected.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-071",
+   "severity": "high",
+   "location": "9.2 pp. 254–259",
+   "summary": "16:106 paraphrased.",
+   "decision": "fixed",
+   "reason": "Reference only.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-072",
+   "severity": "medium",
+   "location": "9.3 pp. 261–266",
+   "summary": "Silence simplified.",
+   "decision": "fixed",
+   "reason": "Two kinds of silence with his examples from the text; labels marked as his classification.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-073",
+   "severity": "high",
+   "location": "9.4 pp. 268–273",
+   "summary": "Exercise asks learner to judge the act.",
+   "decision": "fixed",
+   "reason": "Order exercise and worked example recast as recorded reasoning.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-074",
+   "severity": "medium",
+   "location": "10.1 pp. 275–280",
+   "summary": "Printing history vague.",
+   "decision": "fixed",
+   "reason": "Partial: Salafiyya 1341 with its annotators confirmed; Kazan part-printing noted; Abduh report labelled unlocated.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-075",
+   "severity": "medium",
+   "location": "10.2 pp. 282–287",
+   "summary": "Ibn 'Ashur's aspiration stated as result.",
+   "decision": "fixed",
+   "reason": "Partial: framed as his proposal and aim; subcategories not expanded.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-076",
+   "severity": "high",
+   "location": "10.3 pp. 289–294",
+   "summary": "'About twelve' capacities.",
+   "decision": "fixed",
+   "reason": "Partial: now twelve states (confirmed); exact terms and order referred to the edition.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-077",
+   "severity": "medium",
+   "location": "10.3 pp. 289–294",
+   "summary": "Freedom read as modern rights.",
+   "decision": "fixed",
+   "reason": "Limits noted; Auda labelled as a lens.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-078",
+   "severity": "medium",
+   "location": "10.4 pp. 296–301 and specification p. 13",
+   "summary": "First-book priority and unnamed proposals.",
+   "decision": "fixed",
+   "reason": "Priority claim removed; proposals attributed to Auda's survey with authors to be taken from it (partial); al-Qaradawi attribution removed.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-079",
+   "severity": "medium",
+   "location": "11.1 pp. 303–308",
+   "summary": "Buti controls and date approximate.",
+   "decision": "fixed",
+   "reason": "Partial: unverified year removed; heading wording still to be checked in the edition.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-080",
+   "severity": "high",
+   "location": "11.2 pp. 310–315",
+   "summary": "Republication and camps unverified.",
+   "decision": "fixed",
+   "reason": "Partial: al-Qasimi, al-Manar, Zayd chain confirmed from the Ta'yin editor's introduction; Zayd no longer assigned a side without his words.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-081",
+   "severity": "medium",
+   "location": "11.3 pp. 317–322",
+   "summary": "Hallaq and Opwis claims tentative.",
+   "decision": "fixed",
+   "reason": "Partial: Hallaq summary labelled to be checked; Opwis span corrected; no page numbers found.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-082",
+   "severity": "high",
+   "location": "11.3–11.4 pp. 321–330; 12.3 pp. 345–351",
+   "summary": "Workshop and project depend on an instructor.",
+   "decision": "fixed",
+   "reason": "Replaced with a documented passage, self-check and solo steps.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-083",
+   "severity": "high",
+   "location": "11.4 pp. 324–330",
+   "summary": "Silence counted as meeting Buti controls.",
+   "decision": "fixed",
+   "reason": "Controls marked unclear; rule stated that silence is not evidence.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-084",
+   "severity": "high",
+   "location": "11.4 pp. 323–330",
+   "summary": "Published argument is invented.",
+   "decision": "fixed",
+   "reason": "Worked example now tests the Majalla art. 32 gloss on the Bukhara sale.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-085",
+   "severity": "medium",
+   "location": "12.1 pp. 332–337",
+   "summary": "Pairings unsourced and exclusive.",
+   "decision": "fixed",
+   "reason": "Six pairings, each marked stated by a jurist with its place; multiple purposes allowed.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-086",
+   "severity": "high",
+   "location": "12.1 p. 335–336",
+   "summary": "Verses rendered in 12.1.",
+   "decision": "fixed",
+   "reason": "References only; 22:78 confirmed as al-Suyuti's second verse.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-087",
+   "severity": "high",
+   "location": "12.2 pp. 339–344",
+   "summary": "Transaction map logic error.",
+   "decision": "fixed",
+   "reason": "Added classification premise, linked and convergent support and defeasibility.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-088",
+   "severity": "high",
+   "location": "12.2 pp. 339–344",
+   "summary": "Verses rendered in 12.2.",
+   "decision": "fixed",
+   "reason": "References only.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-089",
+   "severity": "high",
+   "location": "12.3 pp. 346–351 and specification pp. 19–20",
+   "summary": "Project instructions inconsistent with specification.",
+   "decision": "fixed",
+   "reason": "Lesson aligned: maxim outside the five, six cases, 2,000-2,500 words.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-090",
+   "severity": "medium",
+   "location": "12.4 pp. 353–358",
+   "summary": "Review lacks inventory and boundary.",
+   "decision": "fixed",
+   "reason": "Added thirty Majalla articles with verified Arabic and the non-qualification line.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-001",
+   "severity": "high",
+   "location": "3.3, pp. 93–96, reading and source box",
+   "summary": "Idah second maxim is not the drinking-water case.",
+   "decision": "fixed",
+   "reason": "Used p. 138 text and separated the editor's footnote.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp. 93, 95–98, Why questions and review cards",
+   "summary": "Question form taken to mean two answers.",
+   "decision": "fixed",
+   "reason": "Distinguished form, distinctions and stated positions.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-003",
+   "severity": "high",
+   "location": "3.4, pp. 100–105, selected maxim, c2, q6",
+   "summary": "Ibn Rajab sub-rule condition omitted.",
+   "decision": "fixed",
+   "reason": "Sub-rule of maxim 102 with condition; marriage case as one transmission.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-004",
+   "severity": "medium",
+   "location": "3.4, pp. 99, 102, timeline and source list",
+   "summary": "Ibn al-Lahham CE year.",
+   "decision": "fixed",
+   "reason": "803 AH, 1400-1401 CE.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-005",
+   "severity": "medium",
+   "location": "4.1, pp. 108–112, terminology, c2, cards",
+   "summary": "Doubt categories mistranslated.",
+   "decision": "fixed",
+   "reason": "Actor, legal object, legal basis, with an example each.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-006",
+   "severity": "medium",
+   "location": "4.2, pp. 114–119, related maxims and q2/q5",
+   "summary": "Yield and burden maxims conflated.",
+   "decision": "fixed",
+   "reason": "Two-row contrast from the Majalla's examples.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-007",
+   "severity": "medium",
+   "location": "4.3, pp. 122, 125–126, subsidiary maxims and q4",
+   "summary": "Release of principal and guarantor conflated.",
+   "decision": "fixed",
+   "reason": "Direction stated from Majalla art. 50 gloss and al-Suyuti.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-008",
+   "severity": "medium",
+   "location": "4.4, pp. 127, 130, wording and glossary",
+   "summary": "Passive verb in transliteration.",
+   "decision": "fixed",
+   "reason": "ghalaba, with Arabic heading.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-009",
+   "severity": "high",
+   "location": "4.4, pp. 128–129, cases 3 and 5",
+   "summary": "Combined contract's preferred view omitted.",
+   "decision": "fixed",
+   "reason": "Both positions with preferred validity of the lawful part.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-010",
+   "severity": "medium",
+   "location": "4.4, pp. 128–129 and q3, purity cases",
+   "summary": "Mixture and separate vessels conflated.",
+   "decision": "fixed",
+   "reason": "Separated with the entry's own positions.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-011",
+   "severity": "high",
+   "location": "5.1, pp. 135–137 and c1, vow example",
+   "summary": "Vow question said to be obligatory or permissible.",
+   "decision": "fixed",
+   "reason": "Partial: the heading does read ja'iz (text checked), so nafl was not substituted; a note explains that the cases concern non-obligatory rules.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-012",
+   "severity": "medium",
+   "location": "5.2, pp. 142–147, Why the Hanafis stated a rule",
+   "summary": "Codification causation attributed to Rabb.",
+   "decision": "fixed",
+   "reason": "Rabb removed; labelled as the course's analysis needing drafting evidence.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-013",
+   "severity": "medium",
+   "location": "5.4, pp. 156–161, c2, q2, q6",
+   "summary": "muttarid glossed as prevalent.",
+   "decision": "fixed",
+   "reason": "The custom lab was replaced; remaining lessons say 'constant or prevailing' where art. 41 is cited.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-014",
+   "severity": "medium",
+   "location": "5.4, pp. 156–161, worked example, c2 and q6",
+   "summary": "Placement treated as scope.",
+   "decision": "fixed",
+   "reason": "Rewritten lab separates wording, placement and demonstrated scope.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-015",
+   "severity": "medium",
+   "location": "6.1, pp. 163–168, reasons for exception",
+   "summary": "Exception types conflated.",
+   "decision": "fixed",
+   "reason": "Sorted into outside domain, qualification, competing rule, factual uncertainty.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-016",
+   "severity": "medium",
+   "location": "6.2, pp. 170–175, Why the distinction matters",
+   "summary": "Capacity said to be the only ground of disagreement.",
+   "decision": "fixed",
+   "reason": "Limited to the differences al-Qarafi explains that way.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-017",
+   "severity": "medium",
+   "location": "6.3, pp. 177–182, worked example and conclusion",
+   "summary": "Wall case declares conclusion without rule.",
+   "decision": "fixed",
+   "reason": "Now an explicit incomplete search template.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-018",
+   "severity": "high",
+   "location": "7.1, pp. 191–196, q6 model",
+   "summary": "'Intoxication protects the intellect'.",
+   "decision": "fixed",
+   "reason": "Corrected to the prohibition protecting it.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-019",
+   "severity": "medium",
+   "location": "7.2, pp. 198–203, three ranks",
+   "summary": "Testimony contrast and minors omitted.",
+   "decision": "fixed",
+   "reason": "Both given from Mustasfa p. 175 (opened), labelled historical.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-020",
+   "severity": "medium",
+   "location": "7.3, pp. 205–210, clash of harms and q1",
+   "summary": "Harm formula abbreviated without verb.",
+   "decision": "fixed",
+   "reason": "Full sentence from al-'Izz with 'avert'.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-021",
+   "severity": "low",
+   "location": "7.4, pp. 211–217, objections and cross-reference",
+   "summary": "Wrong cross-reference to module 10.",
+   "decision": "fixed",
+   "reason": "Lessons 11.1 and 11.2.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-022",
+   "severity": "medium",
+   "location": "7.4, pp. 211–217, course specification comparison",
+   "summary": "Specification promises Ibn Taymiyya.",
+   "decision": "fixed",
+   "reason": "course.yaml module summary now names Ibn al-Qayyim only; Arabic title unchanged (translation follow-up).",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-023",
+   "severity": "medium",
+   "location": "8.1, pp. 219–224, title and book plan",
+   "summary": "Initial title missing 'unwan.",
+   "decision": "fixed",
+   "reason": "Corrected from the preface.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-024",
+   "severity": "high",
+   "location": "8.2, pp. 226–231, worked example, q6",
+   "summary": "Ranks read as legal categories.",
+   "decision": "fixed",
+   "reason": "Added distinction; purification remains a condition.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-025",
+   "severity": "low",
+   "location": "8.3, pp. 233–238, Hallaq bibliography",
+   "summary": "Hallaq page range missing.",
+   "decision": "fixed",
+   "reason": "Partial: a page range seen only in a search listing was not kept; the citation stands without pages.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-026",
+   "severity": "medium",
+   "location": "9.2, pp. 254–259, comparison of four schools, Horii source",
+   "summary": "Horii's Maliki comparison omitted.",
+   "decision": "fixed",
+   "reason": "Partial: Maliki restriction distinguished from lawful ways out; Horii's Maliki argument not reported because the article was not read.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-027",
+   "severity": "medium",
+   "location": "9.3, pp. 261–266, fourth way and glossary",
+   "summary": "Defective transcription of muqtadi.",
+   "decision": "fixed",
+   "reason": "Corrected from the Muwafaqat text with Arabic.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-028",
+   "severity": "medium",
+   "location": "9.4, pp. 268–273, definition of tahqiq al-manat",
+   "summary": "Tahqiq al-manat limited to text or consensus.",
+   "decision": "fixed",
+   "reason": "al-Shatibi's definition by legal source used.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-029",
+   "severity": "medium",
+   "location": "10.2, pp. 282–287, five tasks of the jurist",
+   "summary": "'Nothing but the purposes' guides.",
+   "decision": "fixed",
+   "reason": "Scoped to absence of particular text or analogy; framed as his proposal.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-030",
+   "severity": "medium",
+   "location": "10.3, pp. 289–294, fitra",
+   "summary": "Fitra read as whatever is natural.",
+   "decision": "fixed",
+   "reason": "Marked as normative; frequency is not fitra.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-031",
+   "severity": "medium",
+   "location": "11.3, pp. 316–322, Kamali bibliography",
+   "summary": "Ambiguous Kamali bibliography.",
+   "decision": "fixed",
+   "reason": "Single IIIT 2008 record; ISBN not added.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-032",
+   "severity": "medium",
+   "location": "11.3, pp. 317–322, Opwis chronological scope",
+   "summary": "Opwis span wrong.",
+   "decision": "fixed",
+   "reason": "From al-Jassas to al-Shatibi (publisher description).",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-033",
+   "severity": "medium",
+   "location": "11.4, pp. 324–330, test status definitions",
+   "summary": "No 'not applicable' status.",
+   "decision": "fixed",
+   "reason": "Added in 11.4 and 12.3.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-034",
+   "severity": "medium",
+   "location": "12.2, pp. 339–344, kinds of premise",
+   "summary": "Consensus grouped with textual premises.",
+   "decision": "fixed",
+   "reason": "Separate consensus/authority tag; multiple tags allowed.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-035",
+   "severity": "high",
+   "location": "12.2, pp. 341–344, public-health worked example",
+   "summary": "Public-health model infers obligation.",
+   "decision": "fixed",
+   "reason": "Now 'may serve'; missing warrant marked.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-036",
+   "severity": "medium",
+   "location": "12.3, pp. 346–351, Checking attribution",
+   "summary": "Publication and underlying study not distinguished.",
+   "decision": "fixed",
+   "reason": "Four source fields added in 12.3.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  },
+  {
+   "id": "FSP511-R2-037",
+   "severity": "medium",
+   "location": "12.4, pp. 353–358, recall list and FSP512 transition",
+   "summary": "Cumulative list omits works.",
+   "decision": "fixed",
+   "reason": "Fourteen core works listed with optional comparison.",
+   "commit": "fead9d2fe91e979765b304d065e9b74e5d92c3b9"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-03",
+   "05-04",
+   "06-01",
+   "06-02",
+   "07-01",
+   "07-02",
+   "07-03",
+   "08-01",
+   "08-02",
+   "08-04",
+   "09-02",
+   "09-03",
+   "09-04",
+   "10-03",
+   "10-04",
+   "11-02",
+   "11-04",
+   "12-02",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
