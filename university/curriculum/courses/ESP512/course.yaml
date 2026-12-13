@@ -271,6 +271,11 @@ scope_notes:
     qualify anyone as a professional researcher. It makes no claim about Muslims at large from one case, and it
     treats no community as a problem to be explained.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-13" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-13"
+  human_review: none
+  scope: en
+  log: "reviews/ESP512/review-log.json"
