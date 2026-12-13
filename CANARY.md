@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.1 — 2026-12-13
 
 ### Changed
+- The page on what invalidates the prayer now sets out the Hanafi account from al-Marghinani's al-Hidaya, with page citations, in Arabic and English.
 - The last of the four-sites harvest pages gained machine translations made with Microsoft Word, not yet read by a person.
 - Five pages are fuller in Arabic and English: Zakat al-Fitr, the reality of death, resurrection, despair of God's mercy and the manners of one who bears the Qur'an. The Zakat al-Fitr pages, a faulty machine translation, are rewritten from the Kuwaiti Encyclopedia of Fiqh and al-Bukhari, with the difference over paying its value shown. AI-written and not read by a human; the Urdu, French, Spanish, Turkish and Indonesian page text does not yet carry the new material.
 - More harvest pages gained machine translations made with Microsoft Word from the English text, not yet read by a person.
@@ -31,6 +32,7 @@ open a new block on top with the new version and today's date.
 - Eight short pages on worship and manners are fuller in Arabic and English (suhur, the retreat in the mosque, the night prayer, ties of kinship, kindness to and harm of neighbours, preferring others, and taking account of oneself), with hadith, school differences stated side by side, and attributed notes from AboutIslam articles; the suhur page is rewritten to repair a mistranslation that rendered the pre-dawn meal as magic. A source record for Tuhfat al-Ahwadhi no longer credits its author with al-Raheeq al-Makhtum. AI drafts no human has read; the other five languages of these pages do not yet carry the new text.
 
 ### Added
+- The fatwa index gains 20 questions on worship and daily dealings answered on SeekersGuidance, from the Hanafi and Shafi'i schools. Each card names the scholar who answered and the page date, gives his position briefly in the museum's words, and links to the full answer; no answer text is copied.
 - Engineering note 109 records, as advice and not as a rule, what a December 2026 newsletter says about newer local models and where those techniques could help the museum's local translation and mining.
 - The fatwa index gains 23 more AboutIslam questions on belief, knowledge and daily life, each with who answered, the page date and a link and no answer text. 11 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains 24 more AboutIslam questions on family, dress, money and food, each with who answered, the page date and a link and no answer text. 16 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.

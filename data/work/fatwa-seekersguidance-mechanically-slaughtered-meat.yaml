@@ -1,0 +1,27 @@
+id: work/fatwa-seekersguidance-mechanically-slaughtered-meat
+class: work
+kind: fatwa
+label: { ar: "دواجن تُذبح على خطوط آلية", en: "Poultry killed on automated lines", ur: "خودکار لائنوں پر ذبح ہونے والی مرغیاں", fr: "Volailles abattues sur chaînes automatisées", es: "Aves sacrificadas en cadenas automáticas", tr: "Otomatik hatlarda kesilen kümes hayvanları", id: "Unggas yang disembelih di lini otomatis" }
+summary:
+  ar: "سؤال عن أكل لحم ما ذُبح بالآلة، ولا سيما الدجاج، أجاب عنه المفتي محمد بن آدم الكوثري في أجوبة SeekersGuidance، قسم الفقه الحنفي. يشكك تحليله المكتوب سنة 2011 في الطرائق الآلية التي وصفها، مع قبوله الآلة من حيث المبدأ إذا تحقق القطع المطلوب وأهلية الذابح وتسميته في وقتها؛ ويفرّق بين الذبح دفعة واحدة والذبح المتعاقب، ويعذر بالنسيان الحقيقي. تاريخ الصفحة 30 مايو 2011."
+  en: "A question on eating meat, chiefly chicken, slaughtered by machine, answered by Mufti Muhammad ibn Adam al-Kawthari in SeekersGuidance Answers, Hanafi fiqh category. Ibn Adam's 2011 analysis questions the automated methods described while accepting mechanization in principle if the required cuts, slaughterer eligibility and timely invocation by that person are ensured; he distinguishes simultaneous slaughter from successive killings and excuses genuine forgetfulness. The page is dated 30 May 2011."
+  ur: "مشین سے ذبح کیے گئے گوشت، خصوصاً مرغی، کے کھانے کے بارے میں سوال، جس کا جواب مفتی محمد بن آدم الکوثری نے SeekersGuidance کے سوال و جواب میں فقہِ حنفی کے تحت دیا۔ ابن آدم کا 2011 کا تجزیہ بیان کردہ خودکار طریقوں پر سوال اٹھاتا ہے، مگر اصولاً مشین کو قبول کرتا ہے اگر مطلوبہ کٹائی، ذابح کی اہلیت اور اسی کی بروقت تسمیہ یقینی ہو؛ وہ بیک وقت اور یکے بعد دیگرے ذبح میں فرق کرتے ہیں اور حقیقی بھول کو معذور سمجھتے ہیں۔ صفحے کی تاریخ 30 مئی 2011 ہے۔"
+  fr: "Une question sur la consommation de viande, surtout de poulet, abattue mécaniquement, à laquelle a répondu le mufti Muhammad ibn Adam al-Kawthari dans SeekersGuidance Answers, rubrique de fiqh hanafite. L'analyse d'Ibn Adam, de 2011, met en cause les procédés automatisés décrits tout en admettant la mécanisation en principe si les coupes requises, l'aptitude de l'abatteur et son invocation en temps voulu sont assurées ; il distingue l'abattage simultané des mises à mort successives et excuse l'oubli réel. La page est datée du 30 mai 2011."
+  es: "Una pregunta sobre el consumo de carne, sobre todo de pollo, sacrificada mecánicamente, respondida por el muftí Muhammad ibn Adam al-Kawthari en SeekersGuidance Answers, sección de fiqh hanafí. El análisis de Ibn Adam, de 2011, cuestiona los métodos automáticos descritos, aunque acepta en principio la mecanización si se aseguran los cortes exigidos, la aptitud del matarife y su invocación a tiempo; distingue el sacrificio simultáneo de las muertes sucesivas y excusa el olvido real. La página está fechada el 30 de mayo de 2011."
+  tr: "Konu: makineyle kesilen etin, özellikle tavuğun, yenmesi. SeekersGuidance Answers sitesinin Hanefî fıkhı bölümünde cevaplayan: Müftü Muhammed bin Âdem el-Kevserî. İbn Âdem'in 2011 tarihli incelemesi, anlattığı otomatik yöntemleri sorgular; gerekli kesimler, kesenin ehliyeti ve onun vaktinde besmele çekmesi sağlanırsa makineleşmeyi ilke olarak kabul eder; aynı anda kesimi art arda kesimden ayırır ve gerçek unutmayı mazur sayar. Sayfanın tarihi 30 Mayıs 2011."
+  id: "Pertanyaan tentang memakan daging, terutama ayam, yang disembelih dengan mesin, dijawab oleh Mufti Muhammad ibn Adam al-Kawthari di SeekersGuidance Answers, rubrik fikih Hanafi. Analisis Ibn Adam tahun 2011 mempersoalkan cara otomatis yang ia paparkan, namun menerima mekanisasi pada prinsipnya bila sayatan yang disyaratkan, kelayakan penyembelih, dan bacaan basmalah olehnya tepat waktu terjamin; ia membedakan penyembelihan serentak dari yang berurutan dan memaafkan lupa yang sungguh. Halaman bertanggal 30 Mei 2011."
+wings: [words]
+url: "https://seekersguidance.org/answers/hanafi-fiqh/can-we-eat-machine-slaughtered-meat/"
+languages: [en]
+sources: [source/seekersguidance-answers]
+sensitivity: contested
+relations:
+  - { type: about, target: practice/dhabihah, sources: [source/seekersguidance-answers] }
+  - { type: issued_by, target: person/muhammad-ibn-adam-al-kawthari, sources: [source/seekersguidance-answers] }
+provenance:
+  layer: own-research
+  source: "seekersguidance.org answer page, answered by Mufti Muhammad ibn Adam al-Kawthari; page date 30 May 2011; read 13 December 2026. Facts and the position in the own words of the museum; no answer text taken."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-seekersguidance-1
+status: { review: published, completeness: 1 }
