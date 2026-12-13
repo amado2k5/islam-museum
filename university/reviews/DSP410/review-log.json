@@ -1,0 +1,1393 @@
+{
+ "course": "DSP410",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 458,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T15:57:46Z",
+  "chat_ended": "2026-12-12T16:20:33Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (89 findings): ChatGPT extracted the whole 458-page PDF and read the specification and lessons 1.1 to 2.4 in detail and 3.1 to 3.3 substantially, the rest selectively. Round 2 (42 findings, ids DSP410-R2-*): a deeper pass at our request over modules 3 to 12, which ChatGPT states was still selective and certifies no lesson as read line by line. Model not shown in the interface. Reviewer-supplied studies and standards were cited only where Claude opened the source (papers, WCAG 2.2, Creative Commons, UNESCO, UDL 3.0); unverified details were left out and the text softened.",
+  "review_file": "reviews/DSP410/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/DSP410/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 25,
+   "medium": 95,
+   "low": 11
+  },
+  "total": 131,
+  "by_decision": {
+   "fixed": 131,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "DSP410-001",
+   "severity": "medium",
+   "location": "Spec / all modules; pp. 14–20",
+   "summary": "Citation edition ambiguity.",
+   "decision": "fixed",
+   "reason": "Partial. No edition could be opened here, so none is named: the citation in course.yaml (r20) and in all ten lessons that cite it now reads Dick and Carey (first published 1978), later editions with James O. Carey, described in substance with no single edition quoted, and the reading note says wording and number of steps differ between editions. No chapter or page was invented.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-002",
+   "severity": "high",
+   "location": "Spec / all modules; pp. 14–20",
+   "summary": "Source access and self-contained learning.",
+   "decision": "fixed",
+   "reason": "Partial. Lawful open links cannot be supplied for the copyrighted books. Lessons were revised so that exercises are answerable from the lesson text alone: instructions to check exact wording, counts or figures in a book are now marked optional further reading, composed material is labelled, and missing locators are stated as not given (see 2.1, 2.2, 2.3, 4.2 and 6.1). The reading list is unchanged; open items (WCAG, UDL, UNESCO) are marked open.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-003",
+   "severity": "medium",
+   "location": "Spec; pp. 18–20; 1.4, 12.4",
+   "summary": "Publication requirement for personal self-study.",
+   "decision": "fixed",
+   "reason": "The authentic-task brief (course.yaml en and the passage quoting it in 1.4) now asks the learner to prepare a reusable package with per-source rights and no personal data, publication optional; lesson 1.4's section on publishing, its exercises, summary and cards, the last rubric level and the 1.4 objective were revised. 12.4 is handled under its own findings.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-004",
+   "severity": "medium",
+   "location": "Spec; pp. 18–20; 1.4, 12.2",
+   "summary": "Open data promise outstrips the course.",
+   "decision": "fixed",
+   "reason": "The scope note now says the course makes its design materials and method available and has no learner trial data of its own; the module 1 summary now says data are shared only where lawful and safe. Lesson 1.4 says the package holds no learner data.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-005",
+   "severity": "medium",
+   "location": "1.1; pp. 22–23, 25–29",
+   "summary": "Teaching/content/design falsely exclusive.",
+   "decision": "fixed",
+   "reason": "Content/teaching/design are now introduced as working definitions for this course's case (written material used alone), with a note that many good books are designed and that teaching in a wider sense includes recordings and designed texts; the table row on inspection and the summary bullet were revised. c2 and q2 still sort by the course's working definitions, which the text now names as such.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-006",
+   "severity": "medium",
+   "location": "1.1; pp. 23–24; c3, q7",
+   "summary": "ADDIE evaluation placed exclusively at the end.",
+   "decision": "fixed",
+   "reason": "Added a paragraph that the numbered stages are an order of first emphasis and that drafts are checked throughout, and revised the c3 explanation so evaluation is listed last but smaller checks happen at every stage. Branch (2009) was not added as a citation because it was not opened here.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-007",
+   "severity": "low",
+   "location": "1.1; p. 26; q1",
+   "summary": "Missing implementation in stage matching.",
+   "decision": "fixed",
+   "reason": "Added the missing Implementation pair (a record of use) to q1.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-008",
+   "severity": "medium",
+   "location": "1.1; pp. 25–27; worked example, q5",
+   "summary": "Absence of reported evaluation is not proof of none.",
+   "decision": "fixed",
+   "reason": "Worked example step 5 now says a document audit can only report that no evidence of a trial is supplied, and step 6 no longer asserts accuracy; q5 feedback on the implementation option now says the page gives no evidence either way.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-009",
+   "severity": "high",
+   "location": "1.2; pp. 31–37; 10.1, 12.1",
+   "summary": "Autonomous path requires or directs human assistance.",
+   "decision": "fixed",
+   "reason": "The fair-design lines, the correction paragraph, worked example step 5, q5 (cloze key changed from person to check), q6 model, a common mistake and a card no longer require the learner to find a person: the design names what it cannot check, offers alternative explanations and diagnostics, marks the rest unresolved, and says the unit is complete without outside help. The programme's own About-page advice to use teachers where available is kept as quoted policy. Lessons 10.1 and 12.1 were checked under their own findings.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-010",
+   "severity": "medium",
+   "location": "1.2; pp. 31–32",
+   "summary": "Feedback and solitary-learner generalisations.",
+   "decision": "fixed",
+   "reason": "The rush-or-stall statement is now named as a design risk, not a measured tendency; the claim that wrong ideas are harder to remove than gaps was softened to say an unnoticed error can persist. The feedback row now cites Wisniewski, Zierer and Hattie (2020), verified on PubMed (medium average effect, large heterogeneity, effect depends on information content).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-011",
+   "severity": "high",
+   "location": "1.3; pp. 40–47; 1.4, 8.4, 12.3",
+   "summary": "Evidence categories conflate measurement, quality and applicability.",
+   "decision": "fixed",
+   "reason": "The evidence vocabulary is now separated as the reviewer asked: lesson 1.3 distinguishes comparative from descriptive measured results, records frameworks and traditional advice without research as a rationale rather than plausible, makes contradicted a direction rather than a grade, and adds separate judgments of directness, soundness (risk of bias, precision) and direction, with composed examples marked simulated; lesson 1.4 marks its fictional observation as simulated and descriptive; lesson 8.4 uses the three-field model (verdict, trace completeness, confidence) synced to these terms; and lesson 12.3 now adds soundness, a direction column and the mapping to the 1.3 terms. Exercises in these lessons were synchronised.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-012",
+   "severity": "medium",
+   "location": "1.3; pp. 40–47; 8.3",
+   "summary": "Effect size definition is too narrow.",
+   "decision": "fixed",
+   "reason": "Effect size is now defined generally (correlations, odds ratios, raw differences), with the standardised mean difference d named as one family, pooled SD for unequal spreads, Hedges' g as the small-sample correction, paired designs and confidence intervals; the exercise prompt, summary, card and course glossary (en) were revised. The composed examples keep equal SDs and their arithmetic (0.75, 0.6, 0.3) was rechecked.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-013",
+   "severity": "high",
+   "location": "1.4; pp. 49–52; 7.4",
+   "summary": "Translation policy inconsistent with reference-only rule.",
+   "decision": "fixed",
+   "reason": "The sacred-text sentence in 1.4 now says verses are given by reference only in everything the learner authors, that the Arabic is inserted at display from the frozen verified files, that no English rendering is typed, and that a published translation may only be named bibliographically. Lesson 7.4 was corrected under DSP410-058.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-014",
+   "severity": "medium",
+   "location": "1.4; pp. 52–55; q7",
+   "summary": "Assessment criterion not aligned to outcome.",
+   "decision": "fixed",
+   "reason": "The q7 model now names the five target terms, tests each in two new sentences (ten items) with a key of accepted wordings, sets the threshold at eight of ten items, and says meeting it shows attainment, not that the unit caused it.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-015",
+   "severity": "high",
+   "location": "2.1; pp. 58–65",
+   "summary": "Classical-source exercise lacks exact passages.",
+   "decision": "fixed",
+   "reason": "Partial. No edition could be opened, so no Arabic extract, volume or page was added (none may be invented). The module 2 primary_source and practice lines in course.yaml now say lesson 2.1 gives a marked English paraphrase after Rosenthal with no Arabic and no pages; the lesson says the same in What it does not show, the worked example and Going further make page-finding optional, and the exercises are answerable from the lesson.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-016",
+   "severity": "medium",
+   "location": "2.1; pp. 60, 63–65; 9.3",
+   "summary": "Abridgement criticism narrowed to early use.",
+   "decision": "fixed",
+   "reason": "The abridgements section now keeps his stated objections (compression, order, burden on the beginner, tied to his view of skill as habit) apart from the course's own inference that a summary after learning is a different case; the illustrative case, q5 feedback and common mistake 4 label the later-use idea as the course's hypothesis, not his statement. The severity paragraph no longer sends the learner to check wording.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-017",
+   "severity": "high",
+   "location": "2.2; pp. 68–74; 5.4",
+   "summary": "Al-Zarnuji review scheme is incompletely sourced.",
+   "decision": "fixed",
+   "reason": "Partial. The counts and any named authority for the review scheme could not be verified against the Arabic or the translation, so none was added; the lesson now says plainly that it gives only the shape, that no figure is printed because none could be checked, that the scheme is historical counsel and not a recommendation or evidence of optimal spacing, and that the exercises need nothing more. First-person reading claims were removed.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-018",
+   "severity": "medium",
+   "location": "2.2; pp. 69–73",
+   "summary": "Medical and religious claims overclassified.",
+   "decision": "fixed",
+   "reason": "Diet claims are now attributed to the author or authorities he quotes, with the link to the medicine of the period stated as general and no item assigned to a system without a passage; the conduct claims now separate religious meaning (not graded) from any observable side (not studied here, no conclusion). c3, q4-adjacent text, q7 rubric and model and a card were revised. No health or religious advice added.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-019",
+   "severity": "medium",
+   "location": "2.2; pp. 70–73; worked step 6, q6; 2.4 q5",
+   "summary": "Historical counsel marked plausible without empirical basis.",
+   "decision": "fixed",
+   "reason": "Worked example step 6 and the q6 rubric and model now separate the counsel (recorded as rationale, not plausible) from spreading review over time (plausible from spacing research) and the specific recent-weighting (a design hypothesis no source here establishes). 2.4 q5 was corrected under the same finding.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-020",
+   "severity": "high",
+   "location": "2.3; pp. 75–82",
+   "summary": "Al-Qabisi primary work not identified.",
+   "decision": "fixed",
+   "reason": "Partial. The title variant of al-Qabisi's treatise could not be verified (the pages opened give no title), so no title, edition or locator was added; the lesson now says it gives none because none could be checked, that its core/optional summary is the secondary works' account and not a documented list, and that the exercises need nothing more. Ibn Sahnun's work is already named (Adab al-mu'allimin); no edition was invented.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-021",
+   "severity": "medium",
+   "location": "2.3; pp. 77–79",
+   "summary": "Al-Ghazali duties lose important religious context.",
+   "decision": "fixed",
+   "reason": "Duty 2 now reports al-Ghazali's religious rationale (the Prophet's example, no worldly return) as his ethic and says it is not a ruling on teacher pay; duty 3 adds the reminder about the purpose of seeking knowledge, given as the usual summary; the deficit label slow student was replaced by learner with limited preparation throughout (list, design mapping, worked example, card); the lesson says the exact passage for each duty was not checked.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-022",
+   "severity": "medium",
+   "location": "2.3; pp. 75, 78–82",
+   "summary": "Survey attribution not demonstrated.",
+   "decision": "fixed",
+   "reason": "The overview no longer says Gunther treats Ibn Jama'a; it says the lesson has not checked which writers the article treats or on which pages and attributes no statement about any one writer to it, noting this is a verification gap, not a finding against the article. The DOI page could not be opened (403), so no page claims were added.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-023",
+   "severity": "low",
+   "location": "2.3; p. 80; q2",
+   "summary": "Century error in answer feedback.",
+   "decision": "fixed",
+   "reason": "q2 feedback now says the span runs to the early fifteenth century, noting Ibn Khaldun lived mostly in the fourteenth and died in 1406.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-024",
+   "severity": "high",
+   "location": "2.4; pp. 85–90; worked example, q6",
+   "summary": "Null result treated as falsification.",
+   "decision": "fixed",
+   "reason": "Step two now explains that a failure condition needs a pre-set meaningful difference and a way of judging uncertainty, allows supporting, contrary and inconclusive results, and distinguishes an operational revision trigger from statistical evidence; the composed three-pass statement, worked example step 6, the q6 model and rubric were revised, with numbers marked illustrative and a note that DSP410 recruits no one.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-025",
+   "severity": "medium",
+   "location": "2.4; pp. 87–88; worked example",
+   "summary": "Sequential versus alternating units confound retention interval.",
+   "decision": "fixed",
+   "reason": "Worked example steps 3 and 5 now counterbalance subject order, test each subject one week after its own last session, explain the time-since-study confound, and offer the alternative of describing the test as a comparison of whole schedules.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-026",
+   "severity": "medium",
+   "location": "2.4; pp. 88–89; q1",
+   "summary": "Testable-as-written key contradicts six-part method.",
+   "decision": "fixed",
+   "reason": "The q1 small-versus-large item now gives sizes, learners, equal time, delay and a meaningful difference; the review-yesterday item is now classed as needing rewriting, with its missing details named, and the explanation accepts argued borderline classifications.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-027",
+   "severity": "medium",
+   "location": "3.1; pp. 93–100",
+   "summary": "Backward design characterised as rigid and exclusively linear.",
+   "decision": "fixed",
+   "reason": "The stages are now presented as an order of logical priority, with a paragraph that the work loops and that an existing unit can be evaluated retrospectively by writing an explicit question first; the claim that a design without outcomes cannot be tested was softened; the 1998 first edition is named. The 2005 expanded edition and a chapter were not added because they were not checked here.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-028",
+   "severity": "low",
+   "location": "3.2; pp. 102–103",
+   "summary": "Mager citation omitted.",
+   "decision": "fixed",
+   "reason": "Added Mager, Preparing Instructional Objectives (Palo Alto: Fearon Publishers, 1962) to the lesson sources and cited it in the text; verified on the ERIC record ED018143 (Fearon named as the source of the document).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-029",
+   "severity": "medium",
+   "location": "3.2; pp. 106–108; worked example, q2",
+   "summary": "Recall and recognition conditions mixed.",
+   "decision": "fixed",
+   "reason": "The anatomy section drops time limits from the example conditions (the programme sets none; time estimates belong in the design); worked example step 3 now distinguishes unaided recall on a blank answer space from cued reconstruction of given names and removes the three-minute limit; q2's correct option and explanation now give the condition as without notes, with the key as feedback after answering.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-030",
+   "severity": "medium",
+   "location": "3.2; pp. 103–109; q6",
+   "summary": "Technical terms portrayed as fixed in all contexts.",
+   "decision": "fixed",
+   "reason": "The q6 model for (b) now asks for the defined meaning of a term within a stated work or discipline, with one contrasting usage and the source, instead of a fixed meaning in all contexts.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-031",
+   "severity": "medium",
+   "location": "3.3; pp. 112–118; gap rules",
+   "summary": "Inconsistent matrix gap definitions.",
+   "decision": "fixed",
+   "reason": "Step 5 and the gap section now teach a two-part row check (assessment block and activity block), state that a row can have marks and still be unassessed, and treat assessment-without-activity as a gap rather than a non-gap fourth finding; worked example step 4, q5 (cloze text revised) and the summary were aligned.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-032",
+   "severity": "medium",
+   "location": "3.3; pp. 114–117; worked example, q6",
+   "summary": "Assessment time missing from unit totals.",
+   "decision": "fixed",
+   "reason": "The Read the source notes now say the 360 minutes are all activity time and the plan gives the assessments none; worked example step 7 states the assumption that each assessment is taken inside the preceding activity's minutes and says to recalculate otherwise; the q6 rubric and model note the same for the 120-minute unit. The arithmetic (360, 50/360 = 13.9 per cent, 40/120) was rechecked.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-033",
+   "severity": "medium",
+   "location": "3.3; pp. 116–117; q6/q7",
+   "summary": "Model does not supply the requested actual matrix.",
+   "decision": "fixed",
+   "reason": "The q6 model now gives the matrix row by row with assessment and activity blocks for W1 to W3 and the B and C columns; the rubric now matches the model (W2 partial via C4, W3 none unless C3 treats editions, justified alternatives accepted) and adds the missing assessment time.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-034",
+   "severity": "medium",
+   "location": "3.4; pp. 119–121; c1",
+   "summary": "Reverse retrieval mistakenly treated as matching assessment.",
+   "decision": "fixed",
+   "reason": "The c1 gap item now reads 'Isnad means ___' (meaning produced from the term, the direction the outcome states), with a note that the reverse cloze tests a different recall direction; the opening now describes a ten-item quiz of which six items are matching, so the score of nine out of ten is consistent.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-035",
+   "severity": "medium",
+   "location": "3.4; pp. 120–123; 12.4",
+   "summary": "Assessment validity oversimplified.",
+   "decision": "fixed",
+   "reason": "Added a paragraph on validity as the strength of an inference from evidence: performance varies with fatigue, misreading, access and measurement error, several tasks support a conclusion better, construct-irrelevant demands are removed or offered untimed, and well-built choice items can test application while still not showing unaided production. The key idea, q4 explanation and summary were softened; the timed instruction in the worked example was removed.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-036",
+   "severity": "medium",
+   "location": "4.1; pp. 129–131",
+   "summary": "Working memory numbers blended into a universal range.",
+   "decision": "fixed",
+   "reason": "Miller's near-seven and Cowan's about-four (verified on the Cambridge abstract: a central limit averaging about four chunks) are now given separately with their task conditions and no longer blended into a universal four-to-seven range; the claim that nothing is understood outside working memory was replaced by working memory supporting conscious, effortful processing. c1, a common mistake and related text were aligned.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-037",
+   "severity": "medium",
+   "location": "4.1; pp. 130–131",
+   "summary": "Chess example overstates inference.",
+   "decision": "fixed",
+   "reason": "The chess paragraph now says the advantage was much reduced on random positions, that the study shows a domain pattern and did not measure general working-memory capacity, and drops the claims that experts were no better and had no larger working memory; the two-versus-dozen chunk counts and the six-element count in the worked example are labelled as illustrations, not measurements. q6 model and summary aligned.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-038",
+   "severity": "medium",
+   "location": "4.2; pp. 139–142",
+   "summary": "Cognitive-load model needs precise operational boundaries.",
+   "decision": "fixed",
+   "reason": "The load section now says that in the adopted two-kind account the sum of intrinsic and extraneous load must fit working memory and that germane resources are not a third additive demand; intrinsic load is described as depending on the learner's knowledge and as temporarily lowerable by isolating elements, removable only by not teaching the whole task. Added Sweller, van Merrienboer and Paas (2019), Educational Psychology Review 31, 261-292 (title, journal and pages verified on Semantic Scholar).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-039",
+   "severity": "medium",
+   "location": "4.2; pp. 138–143",
+   "summary": "1988 experiment objective lacks concrete design detail.",
+   "decision": "fixed",
+   "reason": "Partial. The experiment details in Sweller (1988) could not be checked, so none was added. The lesson objective in course.yaml (and its echo in the lesson) now asks the learner to summarise the argument and the kind of evidence it rests on, and the lesson says plainly that it cannot separate experiments new in the paper from earlier work reviewed or give their samples, tasks and figures, with that detail marked optional further reading.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-040",
+   "severity": "medium",
+   "location": "4.3; pp. 147–150; 6.3",
+   "summary": "Worked-example advice treated too uniformly.",
+   "decision": "fixed",
+   "reason": "The list of worked-example features is now framed as adaptable heuristics, separating the direct research on novice worked examples from implementation choices; it notes redundancy for skilled learners and learner-controlled hints; one-page layout became keep problem and solution close together, with staged reflowable presentation allowed; the fading pattern is described as one common starting point, not a fixed schedule.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-041",
+   "severity": "medium",
+   "location": "4.4; pp. 155–158",
+   "summary": "Load categories treated as directly identifiable from layout.",
+   "decision": "fixed",
+   "reason": "Added the learner-and-outcome test before classification: split attention requires sources that are mutually necessary for this learner (a later-page key is not automatically split attention), and redundancy requires one source fully intelligible alone, with independently useful alternatives (accessible descriptions) not counted as redundant; method step 4 and worked example steps 3-4 apply the test.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-042",
+   "severity": "medium",
+   "location": "5.1; pp. 164–166",
+   "summary": "Study design is insufficiently precise and second experiment incomplete.",
+   "decision": "fixed",
+   "reason": "Partial. The design description no longer asserts separate groups per condition (the within-participant, counterbalanced detail could not be checked, so the lesson says it does not state it); delays given as 5 minutes, 2 days or 1 week; experiment 2 described as repeated testing versus matched repeated study with a short and a long final test; the confidence statement now follows the abstract. Citation completed to 17(3), 249-255; abstract, volume, issue and pages verified on PubMed (doi 10.1111/j.1467-9280.2006.01693.x). Reviewer's condition labels (SSSS, SSST, STTT) not added because not verified.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-043",
+   "severity": "medium",
+   "location": "5.1; pp. 164–167; 10.3",
+   "summary": "Retrieval treated as necessarily uncued.",
+   "decision": "fixed",
+   "reason": "Lesson 5.1 now distinguishes free recall from cued recall and notes that well-built choice items can also call on retrieval, with only uncued tasks showing unaided production; the design advice separates the original no-feedback experimental choice from unit practice, recommends corrective feedback and a progression from cued practice to a later uncued check. 10.3 is handled under DSP410-072.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-044",
+   "severity": "high",
+   "location": "5.2; pp. 173–175; c1; 5.3",
+   "summary": "Spacing review misused as proof of expanding schedules.",
+   "decision": "fixed",
+   "reason": "Separated the Cepeda lag-by-retention-interval result from expanding versus equal schedules: added Karpicke and Roediger (2007), JEP:LMC 33(4), 704-719 (title verified on Semantic Scholar: expanding helps short-term, equal spacing long-term retention); c1 explanation, worked example step 5, evidence grades, Why this matters and summary now treat a widening schedule as a design choice.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-045",
+   "severity": "medium",
+   "location": "5.2; pp. 174–176",
+   "summary": "Interleaving art study not cited.",
+   "decision": "fixed",
+   "reason": "The painter study is now cited as Kornell and Bjork (2008), Psychological Science 19(6), 585-592 (verified on PubMed), described as interleaved versus massed paintings with induction to new paintings, noting that spacing and contrast are combined in that design; conditional transfer added to the limits.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-046",
+   "severity": "medium",
+   "location": "5.3; pp. 183–186; worked example",
+   "summary": "Review calendar omits combined load after resets.",
+   "decision": "fixed",
+   "reason": "Added a worked-example step that recounts the calendar after both resets, recomputed independently: total 176 (170 + 3 + 3); day 29 has 19 reviews plus 10 new; day 43 remains 20 plus 10 new and is the single busiest day; days 22, 36 and 50 have 11; day 15 has 10; days 9, 11, 37, 39 one each; the cancelled old date and the day-64 restart beyond day 56 are stated.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-047",
+   "severity": "medium",
+   "location": "5.4; pp. 191–192, q1; 2.2",
+   "summary": "South Asian memorisation practice needs local sources.",
+   "decision": "fixed",
+   "reason": "Partial. No South Asian syllabus or ethnographic source could be verified, so none was added: the lesson now says it cites no source for the sabaq, sabqi and manzil names or their frequencies, that Eickelman (Morocco) cannot support them, and treats the frequencies as an outline; al-Zarnuji is described as counsel, not observed custom, and the c1 classify category and the al-Zarnuji item were revised accordingly (the review's q1 is c1 in the file).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-048",
+   "severity": "medium",
+   "location": "6.1; pp. 201–203",
+   "summary": "Rosenshine sources mischaracterised.",
+   "decision": "fixed",
+   "reason": "The setting paragraph now says much of the underlying cognitive science is laboratory work, while the master-teacher and cognitive-support studies concern classrooms and tutored learners and the synthesis is addressed to teachers; the self-study limitation is kept; q-rubric, model, a common mistake, summary and a card aligned (three sources verified in the Rosenshine 2012 PDF).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-049",
+   "severity": "low",
+   "location": "6.2; pp. 210–212",
+   "summary": "Task conflated with outcome.",
+   "decision": "fixed",
+   "reason": "The lesson now distinguishes an outcome (the competence wanted) from Merrill's task (a whole real-world problem that exemplifies, shows and can assess the outcome without being it), cited to Merrill (2002), ETR&D 50, 43-59 (title, journal and pages verified on Semantic Scholar; principles read in the open PDF).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-050",
+   "severity": "medium",
+   "location": "6.3; pp. 220–221",
+   "summary": "Fading rule turns errors into a definite diagnosis.",
+   "decision": "fixed",
+   "reason": "The fading standard is now a provisional adaptive rule: errors may come from flawed tasks, missing prerequisites, interface barriers or ambiguous keys; the learner diagnoses the error against the key, gets an equivalent new item, a delayed check where it matters, and may keep a support; one attempt is not treated as causal evidence.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-051",
+   "severity": "medium",
+   "location": "6.4; pp. 228–230",
+   "summary": "Debate coverage stops at 2007.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the 2006 and 2007 papers are arguments, not systematic syntheses, and points to Lazonder and Harmsen (2016), Review of Educational Research 86, 681-718 (title, journal and pages verified on Semantic Scholar), distinguishing guidance within inquiry from inquiry against direct instruction. Its findings, populations and outcomes could not be verified (abstract unavailable), so none is stated and the lesson says so.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-052",
+   "severity": "medium",
+   "location": "7.1; pp. 237–241",
+   "summary": "Dual channels reduced to sensory modalities.",
+   "decision": "fixed",
+   "reason": "The dual-channel assumption now distinguishes pictorial and verbal channels of mental representation from sensory input (printed words enter visually but are processed as words), with limited capacity per channel, cited to Mayer and Moreno (2003), Educational Psychologist 38(1), 43-52 (abstract, volume, issue and pages verified via OpenAlex); the card is aligned.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-053",
+   "severity": "medium",
+   "location": "7.1; pp. 237–241; specification r18",
+   "summary": "Edition and source for segmenting principle.",
+   "decision": "fixed",
+   "reason": "Partial. The 2009 chapter and pages could not be verified, so none was added. The lesson source and course.yaml r18 note now identify the 2001 first edition, state that later editions (2009, 2021) revise and add principles and boundary conditions, and say principles are described in substance with single experiments cited to their own papers; the claim that the 2001 book names an individual differences principle was softened.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-054",
+   "severity": "high",
+   "location": "7.1; pp. 238–240; 7.2; spec module 7",
+   "summary": "Redundancy wording and out-of-scope audio implementation.",
+   "decision": "fixed",
+   "reason": "The redundancy contrast is now stated precisely (graphic plus narration against graphic plus narration plus identical text) and framed as research on narrated multimedia, not a direction to add audio or remove text in this text-first programme; transferable page practices listed (written diagrams, adjacent labels, expandable explanations, optional text equivalents). The module 7 summary in course.yaml no longer says do not read on-screen text aloud. 7.2 is aligned under DSP410-055.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-055",
+   "severity": "medium",
+   "location": "7.2; pp. 246–250",
+   "summary": "Decoration rule and alternatives too coarse.",
+   "decision": "fixed",
+   "reason": "The decoration audit now sorts each element into instructional content, orientation and context, motivation, or access before applying the removal test; decorative images (empty alternative) are distinguished from informative ones (equivalent alternative, long description for complex images); the image-of-text paragraph no longer calls such text inherently inaccessible, notes the WCAG 1.4.5 exceptions and the need for a full alternative, and asks for testing on small screens. The Sound paragraph no longer advises removing printed text (DSP410-054), and E8 is treated as structure, not timed segmenting (DSP410-R2-017).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-056",
+   "severity": "medium",
+   "location": "7.3; pp. 255–259",
+   "summary": "Bidirectional guidance overstates automatic behaviour.",
+   "decision": "fixed",
+   "reason": "The bidi section now calls brackets and separators neutral or weak characters resolved from context and paragraph direction; digits keep internal order but number runs with separators vary; concrete checks for a date range and a citation beside Arabic, a copy-and-paste test of logical order, HTML bdi and dir=auto for unknown inline content, and the difference between markup and Unicode isolates; cited to UAX #9 and W3C internationalization guidance.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-057",
+   "severity": "medium",
+   "location": "7.3; pp. 257–259",
+   "summary": "Transliteration loses distinctions needed for study.",
+   "decision": "fixed",
+   "reason": "The transliteration section now lists what the plain convention loses (hamza and ayn, emphatics, vowel length), says it is not equivalent to IJMES or ALA-LC, and adds safeguards: keep the Arabic beside ambiguous terms, store scholarly transliteration and variants in the glossary and search, and use unambiguous transliteration or script where the outcome depends on sound or root; one spelling is now one display spelling.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-058",
+   "severity": "high",
+   "location": "7.4; pp. 264–271; q1–q3, models; 1.4",
+   "summary": "Authored verse translations endorsed.",
+   "decision": "fixed",
+   "reason": "Lesson 7.4 now makes authored material reference-only, model answers included: a published translation is cited bibliographically (translator, edition, year) for the learner to consult and never reproduced; citing is distinguished from reproducing; commentary is described and attributed. The rule, order item, checklist, Page B description, q1 classify item, q2 match pair, q6 rubric and model, q7 model, Handout A repair, a common mistake and a card were updated. No verse text or rendering appears in the lesson.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-059",
+   "severity": "medium",
+   "location": "7.4; pp. 264–268",
+   "summary": "Tanzil terms and frozen edition not fully operationalised.",
+   "decision": "fixed",
+   "reason": "Added a paragraph requiring the resource manifest to record the frozen text version, script variant, reading, numbering scheme and checksum (no values typed in the lesson), and stating the Tanzil terms as verified on the project licence page: CC BY 3.0, verbatim copying, no changes, source link to tanzil.net and notice retained; the licence URL is in the frontmatter source only; the lesson notes that this is narrower than the programme's open prose licences.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-060",
+   "severity": "medium",
+   "location": "8.1; pp. 273–275",
+   "summary": "Stable learning-style types treated as undisputed except matching.",
+   "decision": "fixed",
+   "reason": "The intro now says the first claim is undisputed while stable style typologies and the validity of their instruments (claim two) and matching (claim three) are contested; the meshing paragraph separates evidence from the implementation decision (size, replication, cost); the q model rubric and model, a card and the summary were aligned.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-061",
+   "severity": "low",
+   "location": "8.2; pp. 282–285",
+   "summary": "Warning signs presented too strongly.",
+   "decision": "fixed",
+   "reason": "The eight signs are now prompts for tracing a claim, never standalone proof, and the round-numbers sign has a counterexample (71.4 percent of 140 learners honestly rounded to about 70 percent) explaining that rounding with a documented sample is legitimate and that the warning is an even ladder with no source.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-062",
+   "severity": "medium",
+   "location": "8.3; pp. 291–295",
+   "summary": "Uncertainty absent from the numerical interpretation.",
+   "decision": "fixed",
+   "reason": "The arithmetic is kept and uncertainty added: worked example step 5 gives composed standard deviations and approximate 95% confidence intervals for both effect sizes (P d = 0.8, n = 24: about -0.03 to 1.63; Q d = 0.3, n = 300: about 0.07 to 0.53, recomputed); the ranking section notes overlapping intervals; inverse-variance weighting, random-effects heterogeneity and dependence are distinguished from the sample-size stand-in; the narrow-range point now holds the raw difference constant and is called an empirical matter.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-063",
+   "severity": "medium",
+   "location": "8.4; pp. 300–302",
+   "summary": "Confidence scale rewards access rather than evidential quality.",
+   "decision": "fixed",
+   "reason": "The confidence scale no longer rewards access: trace completeness is a separate field, confidence in the verdict is judged by study quality, precision, consistency and directness and capped by an incomplete trace, a mixed or inconclusive direction is available, and a search record allows the check to be repeated by another person; the table, record form, sample record, q2 classify, q6 and q7 rubrics and models, a common mistake and the summary were updated.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-064",
+   "severity": "medium",
+   "location": "9.1; pp. 309–315; 9.4",
+   "summary": "Prerequisite graph treated as definitive model.",
+   "decision": "fixed",
+   "reason": "Lesson 9.1 now distinguishes hard prerequisites from helpful prior knowledge and co-requisites, asks for the graph's assumptions to be written down, states that a topological sort guarantees order only relative to the drawn edges and not educational correctness or effectiveness, allows a marked one-line gloss, and adds minimal definitions revisited later and co-requisite grouping as ways to mend cycles. 9.4 is handled under DSP410-068 and R2-031.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-065",
+   "severity": "medium",
+   "location": "9.2; pp. 318–321",
+   "summary": "Mastery threshold could turn self-paced course into a hard gate.",
+   "decision": "fixed",
+   "reason": "Mastery learning is now presented as Bloom's proposal with provisional thresholds; the lesson adds cut-score validity, guessing (one third by chance on a three-option item) and accessibility, makes checks advisory readiness checks with retries and new items rather than locks, notes that a score is not mastery, and marks each worked-example standard as advisory.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-066",
+   "severity": "high",
+   "location": "9.3; pp. 329–332",
+   "summary": "Four-school text ladders lack school-specific sources.",
+   "decision": "fixed",
+   "reason": "Partial. No school-specific or region-specific curriculum sources could be verified, so none was added: the four-school table is now labelled illustrative, the lesson says which parts its sources document (van Bruinessen for Indonesian Shafi'i texts) and that the other cells are commonly named sequences without pinpoint sources, Ibn Qudama's graded works are reported and not asserted, and author-created sequences, later commentaries and independent large works are distinguished (the Majmu' is a commentary on al-Muhadhdhab, not a step above the Minhaj).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-067",
+   "severity": "medium",
+   "location": "9.3; pp. 328–332",
+   "summary": "Ladders described as one invariant pattern.",
+   "decision": "fixed",
+   "reason": "The claims that the ladders differ in names and not pattern and were never meant to be climbed alone are replaced by selected historical practices that varied by period and place, usually studied with a teacher but with written commentaries also read alone; Berkey and van Bruinessen are tied to their particular settings; the summary and q model are aligned, and the self-study page is asked to supply written supports.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-068",
+   "severity": "medium",
+   "location": "9.4; pp. 338–340",
+   "summary": "Illustrative usul definitions need explicit school/context.",
+   "decision": "fixed",
+   "reason": "The composed usul draft is now labelled as simplified sentences composed for the ordering audit, not authoritative definitions of ijma' or dalil; the lesson says the technical definitions in Sunni usul works carry further qualifiers and vary by work, that a unit teaching them would attribute a named work, and that no ruling is given.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-069",
+   "severity": "medium",
+   "location": "10.1; pp. 347–350",
+   "summary": "Motivation defined as conditions rather than construct.",
+   "decision": "fixed",
+   "reason": "Lesson 10.1 now separates motivation (reasons, direction, intensity, persistence, belonging to the learner), environmental supports and observable behaviour; it says supportive design may communicate inclusion but cannot establish relatedness; belonging supports in the table and worked example are text-only (common-difficulty examples, optional self-checks, flexible paths).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-070",
+   "severity": "medium",
+   "location": "10.1; pp. 349–354",
+   "summary": "Rewards discussion needs contextual evidence.",
+   "decision": "fixed",
+   "reason": "Partial. The rewards section now says the effect depended on what the reward was given for and how it was presented, separates informational feedback from pressure, notes competing interpretations, distinguishes intrinsic motivation from self-regulated extrinsic motivation (Ryan and Deci 2000, Contemporary Educational Psychology 25(1), 54-67, abstract verified via OpenAlex) and forbids inferring motivation from scores. The specific reward contingencies of Deci, Koestner and Ryan (1999) were not verified, so they are not listed.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-071",
+   "severity": "medium",
+   "location": "10.2; pp. 356–360",
+   "summary": "Self-regulation model needs source phase labels and adaptation limits.",
+   "decision": "fixed",
+   "reason": "Partial. Lesson 10.2 already used Zimmerman's phase names (forethought, performance, self-reflection); it now describes their key components in general terms, labels the course's planning-monitoring-reflecting routine as a narrower adaptation that omits motivational beliefs and self-reactions, adds a worked adjustment after a missed sitting, and distinguishes a three-item self-check from validated measurement. The precise sub-process names of Zimmerman (2002) were not verified, so they are not listed.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-072",
+   "severity": "medium",
+   "location": "10.3; pp. 365–367",
+   "summary": "Survey and confidence claim conflated with demonstrated mechanism.",
+   "decision": "fixed",
+   "reason": "Lesson 10.3 now reports the Karpicke, Butler and Roediger (2009) survey as 177 college students with free-report and forced-choice formats (verified on PubMed), says the authors propose illusions of competence but the survey does not test the mechanism, and adds Karpicke (2009), JEP: General 138(4), 469-486 (verified on PubMed, four experiments) for experimental evidence on strategy choice; a retrieval attempt is now informative rather than a guaranteed correction, with feedback and delayed checks for calibration; cued retrieval is distinguished from uncued checks (also DSP410-043).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-073",
+   "severity": "medium",
+   "location": "10.4; pp. 374–379",
+   "summary": "Intention and motivation comparison needs textual precision.",
+   "decision": "fixed",
+   "reason": "Partial. The comparison is now labelled a modern analytic analogy offered by the course, not a translation or a spiritual judgement; al-Zarnuji's religious ends are attributed to him and distinguished from SDT's intrinsic enjoyment, being nearer to endorsed extrinsic goals (Ryan and Deci 2000, Contemporary Educational Psychology 25(1), 54-67, verified). Chapter and page anchors for the von Grunebaum and Abel translation could not be verified, so none was added; the lesson keeps its marked paraphrase and its pointer to the chapter.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-074",
+   "severity": "medium",
+   "location": "11.1; pp. 384–386",
+   "summary": "WCAG target size described imprecisely.",
+   "decision": "fixed",
+   "reason": "Lesson 11.1 now gives 2.5.8 Target Size (Minimum) as level AA with 24 by 24 CSS pixels and its spacing, equivalent, inline, user-agent and essential exceptions, distinguishes 2.5.5 (AAA, 44 by 44), and cites the dated, versioned WCAG 2.2 Recommendation with its W3C URL in the frontmatter; all verified on the W3C page. The lesson already used AA as the target and does not claim full conformance.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-075",
+   "severity": "high",
+   "location": "11.2; pp. 393–396; worked example",
+   "summary": "Interactive accessibility audit misses dragging criterion.",
+   "decision": "fixed",
+   "reason": "Lesson 11.2 now adds 2.5.7 Dragging Movements (single-pointer alternative, select then destination), 2.1.2 No Keyboard Trap, 2.4.7 and 2.4.11 for focus, 4.1.3 status announcements and screen-reader names and states, in the keyboard section and the E8 worked step; criteria verified on the W3C WCAG 2.2 page (URL in frontmatter only). No site conformance is claimed.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-076",
+   "severity": "medium",
+   "location": "11.2; pp. 393–395",
+   "summary": "WCAG language and contrast rules overgeneralised.",
+   "decision": "fixed",
+   "reason": "Lesson 11.2 now gives the 3.1.2 exceptions (proper names, technical terms, indeterminate language, absorbed words), marks meaningful Arabic, says voice switching depends on the software and must be tested, defines large text as 18 point or 14 point bold, and describes relative luminance as normalised perceived brightness rather than emitted light; verified on the W3C WCAG 2.2 page.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-077",
+   "severity": "medium",
+   "location": "11.3; pp. 401–404; spec r21",
+   "summary": "UDL version not pinned.",
+   "decision": "fixed",
+   "reason": "Lesson 11.3 now pins CAST UDL Guidelines version 3.0 (2024), with its URL in the frontmatter only, notes its added weight on bias, exclusion and learner agency, separates the framework from evidence of effectiveness, and gives text-only implementations of the expression option.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-078",
+   "severity": "high",
+   "location": "11.3; pp. 403–404; exercises and cards",
+   "summary": "NoDerivatives licence incorrectly prohibits all adaptation.",
+   "decision": "fixed",
+   "reason": "The ND row, the compatibility rule, the q match pair, the classify item and category, and the card now say ND 4.0 permits private adaptation but not sharing adaptations, with unmodified redistribution allowed on the licence terms and older versions differing; verified in the Creative Commons FAQ.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-079",
+   "severity": "high",
+   "location": "11.3; pp. 403–404; compatibility examples",
+   "summary": "ShareAlike improperly extended to mere inclusion.",
+   "decision": "fixed",
+   "reason": "The ShareAlike rule now applies to adaptations only, with collections of separate works keeping per-item licences and notices (verified in the CC FAQ); the NC/SA conflict is specified as CC BY-NC with CC BY-SA, with BY-NC-SA noted as itself a ShareAlike licence; q explain, card, order item, common mistake and summary revised.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-080",
+   "severity": "medium",
+   "location": "11.3; pp. 403–404",
+   "summary": "UNESCO OER definition conflated with stricter open definition.",
+   "decision": "fixed",
+   "reason": "The lesson now paraphrases the UNESCO 2019 definition accurately (no-cost access, reuse, repurposing, adaptation, redistribution), says it does not expressly require commercial use, and attributes the exclusion of NC to stricter open definitions and the museum's own preference, not to UNESCO; the classify item for CC BY-NC was revised.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-081",
+   "severity": "high",
+   "location": "11.4; pp. 411–414; c1/c2",
+   "summary": "Fair-representation examples lack named source attribution.",
+   "decision": "fixed",
+   "reason": "Partial. The Trinity example, c1 option and explain, and q model and rubric now scope the doctrine to most Christian churches following the Nicene Creed and note non-Trinitarian groups; the Ibadi and heresiographer items now say a real resource would name an Ibadi source and a named heresiographer with the work. No named Sunni critic, Christian respondent, Ibadi author or heresiographer edition was verified, so none was added.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-082",
+   "severity": "medium",
+   "location": "11.4; pp. 414–416",
+   "summary": "Stendahl and Smith methodological attributions need exact source.",
+   "decision": "fixed",
+   "reason": "Partial. Stendahl's rules are now reported as stated at a 1985 Stockholm press conference and circulating in later retellings, with no first-hand printed text cited; Smith (1959) is given in substance without a page, since no page was verified; the test is labelled the course's own adapted checklist; the card and further reading were adjusted.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-083",
+   "severity": "high",
+   "location": "12.1; pp. 420–425; specification; 1.1",
+   "summary": "Formative evaluation falsely excludes learning measures.",
+   "decision": "fixed",
+   "reason": "Partial. Lesson 12.1 now distinguishes usability, descriptive attainment and causal improvement, says formative trials may record performance but as usually run cannot establish causal benefit, retitles the section and summary accordingly, and treats expert review as a preparatory evaluation method, not a gate. Objective changed (course.yaml, lesson 12.1): \"Explain why none of them measures learning benefit\" became \"Explain why none of them, as usually run, can establish a causal learning benefit\". No single Dick and Carey edition was verified, so the cite still says it is described in substance; activities remain planning only.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-084",
+   "severity": "high",
+   "location": "12.1; pp. 421–422",
+   "summary": "Unverified statement about course review status.",
+   "decision": "fixed",
+   "reason": "The claim that no scholar has reviewed the lessons was replaced by what the metadata shows (marked draft), with review and release left to the programme; expert review is taught as a method, not a new mandatory gate.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-085",
+   "severity": "high",
+   "location": "12.2; pp. 430–435",
+   "summary": "Evaluation plan lacks uncertainty and missing-data treatment.",
+   "decision": "fixed",
+   "reason": "Lesson 12.2 now requires the denominator (invited, started, completed), a missing-data plan with completion and attrition always reported, thresholds as revision triggers only, and for any causal claim a baseline or comparator, a meaningful effect set in advance and a statement of uncertainty; the worked example adds a simulated nonresponse case (12 invited, 2 missing: 5 of 10 completers, 5 of 12 invited, both below the trigger). No real participants.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-086",
+   "severity": "medium",
+   "location": "12.2; pp. 432–434; 1.4",
+   "summary": "Privacy and reuse conditions under-specified.",
+   "decision": "fixed",
+   "reason": "The publish section is now a reproducibility checklist that asks for materials to be prepared, with public posting optional and not required of learners, per-source rights checks with restricted material shared by reference, synthetic numbers only in this course, and a warning that removing names does not prevent re-identification in small samples, so only privacy-safe aggregates may be shared. Objective changed (course.yaml, lesson 12.2): \"State what will be published: materials, data and method\" became \"State what will be prepared for reuse (materials and method, and data only where lawful and safe) and what will be reported\".",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-087",
+   "severity": "high",
+   "location": "12.3; pp. 439–442; 12.4 review",
+   "summary": "Evidence strength rubric omits risk of bias and precision.",
+   "decision": "fixed",
+   "reason": "Lesson 12.3 now builds soundness into the ratings (fair comparator, risk of bias, precision, independent replication), replaces the five yes/no questions with seven that are not a score (a no on soundness caps the rating), adds a direction column (for, against, inconclusive) so evidence against is not conflated with absent evidence, syncs the scale with the 1.3 terms (comparative versus descriptive measured, plausible, rationale, asserted), and says historical documentation is rated none only because it is not a measurement of effect, not because it is poor; table, c2 pairs, order item, cards, common mistake and summary revised, and the 12.4 pre-check option synced.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-088",
+   "severity": "medium",
+   "location": "12.4; pp. 450–452; specification",
+   "summary": "Capstone word budget and evidence artifacts ambiguous.",
+   "decision": "fixed",
+   "reason": "Lesson 12.4 now says the 1,800 to 2,400 word budget is for the narrative and that tables, diagrams with alternatives, complete keys, evidence rows, the source manifest and the schedule may go in uncounted appendices, and adds a self-scoring list of required elements (ten parts, segment elements, outcome conditions and criteria, evidence rows with rating, direction and limit, and plan with denominator and missing-data rule). The word and minute totals are unchanged.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-089",
+   "severity": "medium",
+   "location": "12.4; pp. 451–453; course review",
+   "summary": "Final review restates grades without resolving inconsistencies.",
+   "decision": "fixed",
+   "reason": "The review table now has separate columns for kind, direction and strength/applicability, separates research effects from frameworks and tradition, adds the Brunmair and Richter (2019) moderation of interleaving and the Clinton-Lisell and Litzinger (2024) meta-analysis on matching; a new respond task (q8) asks learners to identify an inconclusive result and to handle a sacred passage by reference only.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-001",
+   "severity": "medium",
+   "location": "Lesson(s) 3.1; p. 94; outcome/topic/activity discussion",
+   "summary": "Observable outcomes do not directly measure change.",
+   "decision": "fixed",
+   "reason": "The outcome/topic/activity paragraph now says coverage and participation can also be checked, and separates checking participation, attainment, change (needs a baseline) and cause (needs a comparison); success on an unseen task is described as current performance, not a gain due to the unit. A summary bullet was revised.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-002",
+   "severity": "medium",
+   "location": "Lesson(s) 3.1; pp. 98–99; q6 model",
+   "summary": "Assessment sample and allowed resource differ from stated outcome.",
+   "decision": "fixed",
+   "reason": "The q6 model now uses five comparable unseen pages, supplies the table of divisions the outcome allows, withholds the key until after answering, and gives a scoring rule (division plus reason, four of five, threshold stated in advance); worked example step 4 also withholds the key.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-003",
+   "severity": "medium",
+   "location": "Lesson(s) 3.2; pp. 104–105, 109; revised taxonomy",
+   "summary": "Apply does not require an unfamiliar example.",
+   "decision": "fixed",
+   "reason": "The section on the verb and the level now separates writing out a memorised answer (remember), carrying out the procedure again on a familiar kind of task (apply), and using it on an unfamiliar case (apply in the harder sense), and recommends a recomputed familiar case before a transfer case. The Anderson and Krathwohl subcategory names and numbers were not added, because the book could not be opened here; the point is stated as the course's own clarification.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-004",
+   "severity": "low",
+   "location": "Lesson(s) 3.2; pp. 107–108; q6 rubric",
+   "summary": "Rubric asks for four outcomes while rejecting the fourth.",
+   "decision": "fixed",
+   "reason": "The q6 prompt now asks for outcomes for (a) to (c) only and a reason why (d) stays an aim; the first rubric criterion was changed to match, so a correct answer is not penalised.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-005",
+   "severity": "medium",
+   "location": "Lesson(s) 3.4; p. 123; worked example step 2",
+   "summary": "Incomplete recall answer key.",
+   "decision": "fixed",
+   "reason": "Worked example step 2 now gives the central meaning and accepted variants for all four terms (isnad, matn, narrator, compiler), notes that a compiler is also the last narrator of his own collection, and adds a four-item scoring rule.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-006",
+   "severity": "medium",
+   "location": "Lesson(s) 4.1; pp. 128, 132; grammar opening and worked example",
+   "summary": "Verbal sentence presented as invariably verb–subject–object.",
+   "decision": "fixed",
+   "reason": "The opening now says the verb-doer-object order is that of the simple example shown, and a new note gives the boundaries: an intransitive example (jalasa al-talibu), an implied doer, objects that can precede the doer, and the grammatical doer versus the real-world agent; the cognitive-load exercise is unchanged. Arabic added: the composed example جلس الطالب.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-007",
+   "severity": "medium",
+   "location": "Lesson(s) 4.3; p. 150; worked example step 5",
+   "summary": "Faded example is specified but not actually supplied.",
+   "decision": "fixed",
+   "reason": "Worked example step 5 now supplies the actual completion problem (120 units, A one fifth = 24, rest 96, four shares of 24) with the check left blank and its key (24 + 4 x 24 = 120) shown only after the learner answers; it is marked as composed arithmetic with no legal meaning. Arithmetic rechecked.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-008",
+   "severity": "medium",
+   "location": "Lesson(s) 5.2; pp. 174–176; interleaving evidence and desirable difficulties; 12.4 review",
+   "summary": "Later synthesis reveals material-specific reversal.",
+   "decision": "fixed",
+   "reason": "Added Brunmair and Richter (2019), Psychological Bulletin 145(11), 1029-1052 (verified on PubMed): 59 studies, g = 0.42 overall, paintings 0.67, mathematics 0.34, words -0.39, expository texts unclear; the lesson distinguishes category discrimination from vocabulary memorisation, warns against carrying the mean over, and updates the evidence grades and summary. The module review in 12.4 is handled under DSP410-R2-042.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-009",
+   "severity": "medium",
+   "location": "Lesson(s) 5.4; pp. 192–194; comparison table and text",
+   "summary": "Manageable workload treated as demonstrated property.",
+   "decision": "fixed",
+   "reason": "Manageability is now stated as a design aim, not a demonstrated property, with a hypothetical count at five minutes a portion: six daily portions (30 minutes) plus about one twenty-eighth of older portions (2 a day at 56, 10 a day at 280, giving 80 minutes), to be set against a stated daily budget; no recitation or oral exercise added.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-010",
+   "severity": "medium",
+   "location": "Lesson(s) 5.4; pp. 194–196; study planning and worked example step 7",
+   "summary": "Review pattern comparison also changes number of review exposures.",
+   "decision": "fixed",
+   "reason": "The study design paragraph and worked example step 7 now require stating whether the question concerns the interval pattern alone (match review count, content, time per review and feedback) or the whole package (bundled features acknowledged), noting the six-versus-five review difference; the design is marked simulated, on paper only.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-011",
+   "severity": "medium",
+   "location": "Lesson(s) 6.1; p. 202; principle 7; worked example pp. 204–206",
+   "summary": "Rosenshine's 80% example turned into a prescription without context.",
+   "decision": "fixed",
+   "reason": "Principle 7 now gives Rosenshine's own context, verified in the 2012 PDF: fourth-grade mathematics, 82 percent correct in the most successful teachers' classrooms against 73 percent, and an optimal rate that appears to be about 80 percent, distinguished as a guided-practice classroom figure, not a mastery threshold; worked example step 9 labels one-in-five as an adjustable local choice and adds a critical-prerequisite case where it is not enough. Citation completed with issue and pages.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-012",
+   "severity": "low",
+   "location": "Lesson(s) 6.2; pp. 211, 213–214; activation example",
+   "summary": "Personal birth year is unnecessary for task activation.",
+   "decision": "fixed",
+   "reason": "The activation example no longer asks for the learner's birth year: it asks for a Gregorian year the learner knows well, such as that of a public event, with a note that no personal date is asked for (Learn section and worked example step 4).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-013",
+   "severity": "high",
+   "location": "Lesson(s) 6.2, 6.3, 12.4; pp. 213–214, 222–223, 454–456; calendar conversion",
+   "summary": "Approximate Gregorian number confused with actual calendar-year span.",
+   "decision": "fixed",
+   "reason": "Recomputed with the tabular (civil) Islamic calendar, epoch JD 1948439.5, Julian dates: AH 256 runs from 9 December 869 to 28 November 870; AH 505 July 1111 to June 1112; AH 750 March 1349 to March 1350; AH 808 June 1405 to June 1406; AH 600 September 1203 to August 1204. In 6.2 and 6.3 the 32/33 rule is now a coarse estimate, the span comes from a stated table, the 870-or-871 key is corrected and the floor/ceiling reading is called wrong, with a note that sighting-based dates may differ. 12.4 is handled under DSP410-R2-042.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-014",
+   "severity": "medium",
+   "location": "Lesson(s) 6.3; p. 222; worked example Tasks 2–4",
+   "summary": "Fading count and final unaided task are internally inconsistent.",
+   "decision": "fixed",
+   "reason": "Worked example tasks now state exactly what is given and what is blank: Task 2 leaves the statement; Task 3 gives only the multiplication and is relabelled as leaving the last three steps (divide, add, state), with the step card optional; Task 4 is truly unaided with no card; each key is shown after the attempt.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-015",
+   "severity": "medium",
+   "location": "Lesson(s) 6.3; p. 222; worked example step 9",
+   "summary": "Entry check repeats the terminal practice item.",
+   "decision": "fixed",
+   "reason": "The entry check now uses AH 600 with its own key (19,200; about 581.8; about 1203.8; tabular span September 1203 to August 1204), so Task 4 (AH 750) stays unseen; skip and return paths kept.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-016",
+   "severity": "low",
+   "location": "Lesson(s) 6.4; pp. 231–232; worked example step 4",
+   "summary": "Imagined endorsement asserted as fact.",
+   "decision": "fixed",
+   "reason": "Worked example step 4 now reads as the writer's paraphrase of the authors' position, to be compared with the cited passages, and separates a faithful paraphrase from confirmed endorsement.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-017",
+   "severity": "medium",
+   "location": "Lesson(s) 7.1, 7.2; pp. 237–241, 249; segmenting example",
+   "summary": "Static scrolling page treated as continuous timed presentation.",
+   "decision": "fixed",
+   "reason": "Mayer and Chandler (2001) is now described from the verified abstract (OpenAlex): two experiments with a narrated lightning animation, learner-controlled pacing improved transfer but not retention; the lesson distinguishes this from structural chunking of a static page, which the reader already paces, and recommends sections, anchors and stopping places while keeping scroll access (Learn section, worked example step 5, q model, summary). Citation completed with issue and pages; 7.2 handled under DSP410-055.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-018",
+   "severity": "medium",
+   "location": "Lesson(s) 7.3; p. 258; worked example step 3",
+   "summary": "Expertise reversal invoked for a non-reader after a single exposure.",
+   "decision": "fixed",
+   "reason": "Dropping the script after first mention is now a readability choice for an English-discussion outcome, explicitly not proven by expertise reversal (one meeting with an unread script confers no expertise); the glossary link and an option to show the script are kept, and script remains necessary content for Arabic-reading outcomes (Learn section, worked example step 3, q model and rubric).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-019",
+   "severity": "medium",
+   "location": "Lesson(s) 7.4; p. 267; Handout A checklist",
+   "summary": "Audit scenario lacks coherent source provenance.",
+   "decision": "fixed",
+   "reason": "Handout A now has one coherent provenance: the designer typed the sura (partly from memory, partly copying a group message) and screenshotted her typed version, so both errors are in the typed text the screenshot shows; the display and repair keys were corrected, and the lesson states that the handout is described, not reproduced, with no verse or rendering.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-020",
+   "severity": "medium",
+   "location": "Lesson(s) 8.1; pp. 274–275, 277; c2 and worked example",
+   "summary": "Sample crossover treated as adequate without uncertainty.",
+   "decision": "fixed",
+   "reason": "The composed crossover is now labelled as equally weighted cell means for illustration, not an inference, with chance, unequal cells, the need for an interaction estimate with uncertainty and independent replication stated; the heading no longer says the design would settle the question and the c2 explanation is aligned. Pashler citation completed with pages (verified on Semantic Scholar).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-021",
+   "severity": "medium",
+   "location": "Lesson(s) 8.1, 11.3, 12.4; pp. 275–280, 402–403, 452–453; current evidence",
+   "summary": "Learning-styles review stops at 2008.",
+   "decision": "fixed",
+   "reason": "Added Clinton-Lisell and Litzinger (2024), Frontiers in Psychology 15:1428732 (verified on PubMed): 21 studies, 101 effects, 1,712 participants, g = 0.31 (95% CI 0.05 to 0.57), crossover in 26% of outcomes, judged too small to warrant adoption; the lesson warns against treating the pooled estimate as proof or as grounds for style-based assignment, and the worked example step 4 and summary are updated. 11.3 and 12.4 are handled under their own findings.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-022",
+   "severity": "medium",
+   "location": "Lesson(s) 8.2; p. 286; worked example step 5 and rewrite",
+   "summary": "Teaching others, explaining, and retrieval practice treated as one intervention.",
+   "decision": "fixed",
+   "reason": "Worked example steps 5 to 7 now split retrieval practice (supported against rereading, cited to Roediger and Karpicke and Dunlosky), self-explanation (a distinct technique reviewed separately by Dunlosky and colleagues, not supported by practice-testing evidence) and teaching another person (no study with a comparator is cited, so unsupported here); grade and rewrite aligned; no teaching activity added.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-023",
+   "severity": "medium",
+   "location": "Lesson(s) 8.3; pp. 292, 295; worked example step 5",
+   "summary": "Sample size conflated with score dispersion.",
+   "decision": "fixed",
+   "reason": "Worked example step 5 now separates sample size (precision) from spread (read from reported standard deviations), says small N does not imply a small SD nor 300 learners a wide one, and supplies composed SDs of 10 marks to show the distinction.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-024",
+   "severity": "high",
+   "location": "Lesson(s) 8.4; p. 302; 'A note on tracing'",
+   "summary": "Actual English Qur'an paraphrase violates the reference-only boundary.",
+   "decision": "fixed",
+   "reason": "The English paraphrase of Qur'an 49:6 was deleted and not replaced; the verse is now a bare reference with a note that no rendering, paraphrase or interpretation is given; the unsourced statement about commentators was removed rather than replaced with an unverified locator; the analogy to evidence tracing is kept separate from religious interpretation.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-025",
+   "severity": "high",
+   "location": "Lesson(s) 8.4; p. 304; worked example step 5",
+   "summary": "Two intact classrooms treated as 24 independent observations.",
+   "decision": "fixed",
+   "reason": "The worked example now notes that treatment and class are confounded with one class per arm, presents d = 0.8 as a descriptive standardised difference, labels the independence-based interval (about -0.03 to 1.63, now stated with 1.96 SE) as conditional on an unjustified independence assumption and not valid for the treatment effect, and says a valid interval needs individual randomisation or several clusters with a cluster-aware analysis; the arithmetic is kept. The Cochrane URL was not opened and is not cited.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-026",
+   "severity": "medium",
+   "location": "Lesson(s) 8.4; p. 304; worked example steps 6 and 8",
+   "summary": "No replication located becomes claim of no replication.",
+   "decision": "fixed",
+   "reason": "Steps 6 and 8 now say no replication is reported in the supplied material and none was located in the stated search, explain that a bounded search cannot show none exists, and mark the study in the rewritten sentence as composed; q7 model aligned.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-027",
+   "severity": "medium",
+   "location": "Lesson(s) 9.1; pp. 310, 312–313; worked example steps 1 and 10",
+   "summary": "Transitive edge contradicts graph's own redundancy criterion.",
+   "decision": "fixed",
+   "reason": "The redundancy rule now distinguishes the transitive reduction for ordering from direct conceptual links that may be kept if marked; worked example step 1 calls B to F redundant for ordering but kept as a marked conceptual link, and step 10 gives both counts: 13 and 15 for the listed graph, 12 and 14 if B to F is removed (checked: it is the only redundant edge in the list; the teaching order is unchanged).",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-028",
+   "severity": "medium",
+   "location": "Lesson(s) 9.1, 9.2; pp. 309–313, 322; Arabic grammar examples",
+   "summary": "Nominal sentence described solely by first word; nominative treated as one ending.",
+   "decision": "fixed",
+   "reason": "The noun-first description is labelled the simple pattern of this unit, with a composed counterexample of a fronted prepositional predicate (في البيت رجل); the nominative is described as a grammatical category with four signs (damma, waw, alif, nun, verified in the Ajurrumiyya text on Arabic Wikisource), some not visible, and the split concept J1 and the c3 match pair now start from the overt damma of a singular noun. 9.2 pass 2 aligned. Arabic added: the composed example في البيت رجل.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-029",
+   "severity": "medium",
+   "location": "Lesson(s) 9.2; p. 322; worked example step 6",
+   "summary": "Time range does not actually bound corrective loops.",
+   "decision": "fixed",
+   "reason": "Worked example step 6 now gives 150 minutes as the base, 170 with one loop at pass 2 and 210 with one loop at each pass (recomputed), says each further attempt adds 20 minutes and the way-out reading is unestimated, states no maximum, and separates study minutes from calendar days.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-030",
+   "severity": "medium",
+   "location": "Lesson(s) 9.3; pp. 331–332; Read the source",
+   "summary": "Alfiyya's kalim/kalam distinction lost; Ajurrumiyya definition incomplete.",
+   "decision": "fixed",
+   "reason": "The Alfiyya translation now distinguishes kalam from al-kalim (words collectively), and a note uses the following Alfiyya line (singular kalima, qawl more general; verified on Arabic Wikisource) to separate kalam, kalim and kalima; the Ajurrumiyya paraphrase restores bi-l-wad' (by convention), verified against the text on Arabic Wikisource. No named commentary edition is cited, because none was verified. The grammar verse is not Qur'an.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-031",
+   "severity": "high",
+   "location": "Lesson(s) 9.4; pp. 341–342; worked example step 3",
+   "summary": "One additional directed cycle omitted.",
+   "decision": "fixed",
+   "reason": "Worked example step 3 now lists four simple cycles, including the ring fiqh, ruling, evidence, and names the two strongly connected components {fiqh, ruling, evidence} and {consensus, analogy, mujtahid}; step 5 notes that removing fiqh to ruling breaks both cycles of the first component; the 20 to 17 arrow arithmetic and the final order were rechecked and kept.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-032",
+   "severity": "medium",
+   "location": "Lesson(s) 10.1; p. 352; q6 model (leaderboard)",
+   "summary": "Relative ranking assumed to reveal competence.",
+   "decision": "fixed",
+   "reason": "The q6 rubric, model and card now treat leaderboard effects as possible mechanisms, not observed effects, say a ranking shows comparative standing rather than competence and that reactions vary, propose a private criterion-referenced record with no rank, and separate progress from motivation; worked example step 3 is aligned.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-033",
+   "severity": "low",
+   "location": "Lesson(s) 10.2; pp. 357, 363; scope reference",
+   "summary": "Cites scope notes for language absent from the supplied specification.",
+   "decision": "fixed",
+   "reason": "The common mistake no longer attributes the exclusion of mental-health advice to the scope notes: it is stated as this lesson's own scope choice, with the boundary kept; the parallel attribution in 10.1 was corrected the same way, and references to a pilot reader in 10.2 now point to later trials in later courses, consistent with the scope notes.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-034",
+   "severity": "medium",
+   "location": "Lesson(s) 10.4; pp. 375–376; comparison table and explanation",
+   "summary": "Controlled motivation inaccurately restricted to outer reasons.",
+   "decision": "fixed",
+   "reason": "Partial. The SDT contrast is now volitional against pressured regulation, not inner against outer, with autonomous extrinsic goals included (verified in the Ryan and Deci 2000 CEPS abstract); the table row, explanation, q match pair, classify item and summary were revised, and religious intention is stated not to be a psychological diagnosis. Internally felt pressure (introjection) was not added because it was not verified from a source.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-035",
+   "severity": "medium",
+   "location": "Lesson(s) 11.1; pp. 384–385; two criteria table",
+   "summary": "Keyboard criterion described without its path-dependent exception.",
+   "decision": "fixed",
+   "reason": "The 2.1.1 row, worked example, match pair and card now give the path-dependent exception (verified on the W3C WCAG 2.2 page) and explain that matching and reordering are endpoint-based so do not qualify; the keyboard and non-drag alternative is kept.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-036",
+   "severity": "medium",
+   "location": "Lesson(s) 11.2; p. 393; structure audit",
+   "summary": "Readable headings list not a sufficient 1.3.1 pass.",
+   "decision": "fixed",
+   "reason": "The heading check now records two findings (heading markup as one part of 1.3.1, descriptive headings under 2.4.6), inspects the accessibility tree, says a readable heading list is not a pass for the whole of 1.3.1 (tables, lists, labels) and marks uninspected relationships as not tested.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-037",
+   "severity": "medium",
+   "location": "Lesson(s) 11.3; pp. 401–403; UDL example and c2",
+   "summary": "Alternative response modes may change the construct assessed.",
+   "decision": "fixed",
+   "reason": "The UDL example and the classify item now offer equivalent text-based modes (typed in the page or in an editable local document, without answer cues), state that choosing from a list checks recognition rather than production, and require each alternative to assess the same construct; no audio or video mode is added.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-038",
+   "severity": "low",
+   "location": "Lesson(s) 11.3; p. 403; Five Rs paragraph",
+   "summary": "Wiley attribution lacks a corresponding source.",
+   "decision": "fixed",
+   "reason": "Added a source entry for David Wiley's 5R definition on opencontent.org (URL in the frontmatter only), cited it in the Five Rs paragraph, and said it is a memory aid, not UNESCO wording or licence text.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-039",
+   "severity": "high",
+   "location": "Lesson(s) 12.1; pp. 424–425; worked example step 6",
+   "summary": "Hypothetical repair recorded as completed empirical event.",
+   "decision": "fixed",
+   "reason": "Worked example step 6 now uses the simulated wording: five potential faults identified, four immediate changes and a conditional timing revision proposed, no trial or repair performed, unit untested for benefit; simulated findings are never to be published as real.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-040",
+   "severity": "medium",
+   "location": "Lesson(s) 12.2; p. 434; worked example step 4",
+   "summary": "Ten learners do not guarantee that one cannot dominate.",
+   "decision": "fixed",
+   "reason": "Step 4 now calls ten a practical illustrative pilot, not an adequate sample, and says one learner can change the decision; the numbers paragraph shows 6 of 10 failing a threshold of 7 and one more success passing, and treats the threshold as a descriptive revision trigger with wide uncertainty.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-041",
+   "severity": "low",
+   "location": "Lesson(s) 12.3; pp. 443–444; worked example steps 5–6",
+   "summary": "Evidence-row tally omits an optional replacement.",
+   "decision": "fixed",
+   "reason": "Step 5 now states the branch taken (row E removed, no replacement added) and step 6 gives both totals: two rows with none as taken, three if the judgment row had been added.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  },
+  {
+   "id": "DSP410-R2-042",
+   "severity": "medium",
+   "location": "Lesson(s) 12.4; pp. 453–454; worked example steps 2 and 6",
+   "summary": "Capstone model does not supply its claimed 12 concepts or success criteria.",
+   "decision": "fixed",
+   "reason": "Worked example step 2 now gives an actual eight-concept list with seven dependency pairs, labelled incomplete planning; step 6 gives each of the three outcomes an explicit condition and criterion against a key on unseen composed reports. No new gate or religious authority is required.",
+   "commit": "41b371a285956816cc93e09d2fa91ece7b281c06"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   {
+    "lesson": "DSP410 1.1",
+    "file": "01-01.en.md",
+    "change": "exercise items changed: c3, q1, q5"
+   },
+   {
+    "lesson": "DSP410 1.2",
+    "file": "01-02.en.md",
+    "change": "exercise items changed: q5, q6"
+   },
+   {
+    "lesson": "DSP410 1.3",
+    "file": "01-03.en.md",
+    "change": "exercise items changed: c2"
+   },
+   {
+    "lesson": "DSP410 1.4",
+    "file": "01-04.en.md",
+    "change": "exercise items changed: q2, q3, q5, q7"
+   },
+   {
+    "lesson": "DSP410 2.1",
+    "file": "02-01.en.md",
+    "change": "exercise items changed: q5"
+   },
+   {
+    "lesson": "DSP410 2.2",
+    "file": "02-02.en.md",
+    "change": "exercise items changed: c3, q6, q7"
+   },
+   {
+    "lesson": "DSP410 2.3",
+    "file": "02-03.en.md",
+    "change": "exercise items changed: q2"
+   },
+   {
+    "lesson": "DSP410 2.4",
+    "file": "02-04.en.md",
+    "change": "exercise items changed: q1, q5, q6"
+   },
+   {
+    "lesson": "DSP410 3.1",
+    "file": "03-01.en.md",
+    "change": "exercise items changed: q6"
+   },
+   {
+    "lesson": "DSP410 3.2",
+    "file": "03-02.en.md",
+    "change": "exercise items changed: q2, q6"
+   },
+   {
+    "lesson": "DSP410 3.3",
+    "file": "03-03.en.md",
+    "change": "exercise items changed: q5, q6"
+   },
+   {
+    "lesson": "DSP410 3.4",
+    "file": "03-04.en.md",
+    "change": "exercise items changed: c1, q4"
+   },
+   {
+    "lesson": "DSP410 4.1",
+    "file": "04-01.en.md",
+    "change": "exercise items changed: c1, q6"
+   },
+   {
+    "lesson": "DSP410 5.2",
+    "file": "05-02.en.md",
+    "change": "exercise items changed: c1"
+   },
+   {
+    "lesson": "DSP410 5.4",
+    "file": "05-04.en.md",
+    "change": "exercise items changed: c1"
+   },
+   {
+    "lesson": "DSP410 6.1",
+    "file": "06-01.en.md",
+    "change": "exercise items changed: q6"
+   },
+   {
+    "lesson": "DSP410 6.2",
+    "file": "06-02.en.md",
+    "change": "exercise items changed: q2"
+   },
+   {
+    "lesson": "DSP410 6.3",
+    "file": "06-03.en.md",
+    "change": "exercise items changed: q1"
+   },
+   {
+    "lesson": "DSP410 7.1",
+    "file": "07-01.en.md",
+    "change": "exercise items changed: q2, q6"
+   },
+   {
+    "lesson": "DSP410 7.3",
+    "file": "07-03.en.md",
+    "change": "exercise items changed: q6"
+   },
+   {
+    "lesson": "DSP410 7.4",
+    "file": "07-04.en.md",
+    "change": "exercise items changed: c1, q1, q2, q6, q7"
+   },
+   {
+    "lesson": "DSP410 8.1",
+    "file": "08-01.en.md",
+    "change": "exercise items changed: c2, q6"
+   },
+   {
+    "lesson": "DSP410 8.4",
+    "file": "08-04.en.md",
+    "change": "exercise items changed: q2, q6, q7"
+   },
+   {
+    "lesson": "DSP410 9.1",
+    "file": "09-01.en.md",
+    "change": "exercise items changed: c3"
+   },
+   {
+    "lesson": "DSP410 9.3",
+    "file": "09-03.en.md",
+    "change": "exercise items changed: q6"
+   },
+   {
+    "lesson": "DSP410 10.1",
+    "file": "10-01.en.md",
+    "change": "exercise items changed: c2, q6, q7"
+   },
+   {
+    "lesson": "DSP410 10.4",
+    "file": "10-04.en.md",
+    "change": "exercise items changed: c2, q2"
+   },
+   {
+    "lesson": "DSP410 11.1",
+    "file": "11-01.en.md",
+    "change": "exercise items changed: q2"
+   },
+   {
+    "lesson": "DSP410 11.3",
+    "file": "11-03.en.md",
+    "change": "exercise items changed: pre2, c2, c3, q2, q3, q4"
+   },
+   {
+    "lesson": "DSP410 11.4",
+    "file": "11-04.en.md",
+    "change": "exercise items changed: c1, c2, q6"
+   },
+   {
+    "lesson": "DSP410 12.2",
+    "file": "12-02.en.md",
+    "change": "exercise items changed: c4, q3, q7"
+   },
+   {
+    "lesson": "DSP410 12.3",
+    "file": "12-03.en.md",
+    "change": "exercise items changed: c2, c4, q4"
+   },
+   {
+    "lesson": "DSP410 12.4",
+    "file": "12-04.en.md",
+    "change": "exercise items changed: pre2, c4, q6, q7, q8; exercise count 13 to 14 (new q8)"
+   }
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
