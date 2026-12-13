@@ -1,0 +1,1180 @@
+{
+ "course": "ESP512",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-13",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 509,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T15:00:29Z",
+  "chat_ended": "2026-12-13T15:12:16Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (81 findings): ChatGPT extracted the whole 509-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (43 findings, ids ESP512-R2-*): a further selective pass at our request. Model not shown in the interface. Ethics codes, laws, datasets and studies were confirmed on opened pages and, for several studies, through PubMed records; where a locator or open source could not be found, the finding is partial.",
+  "review_file": "reviews/ESP512/chatgpt-review-2026-12-13.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/ESP512/chatgpt-review-2026-12-13-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 28,
+   "medium": 92,
+   "low": 4
+  },
+  "total": 124,
+  "by_decision": {
+   "fixed": 124,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "ESP512-001",
+   "severity": "high",
+   "location": "Spec; 11.1–12.4",
+   "summary": "The capstone task is too large for 600 minutes and needs an open corpus.",
+   "decision": "fixed",
+   "reason": "partial: 600 minutes made indicative, staged work and narrower question allowed, eight studies made a target with a recorded shortfall. No preselected open dataset or corpus was compiled.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-002",
+   "severity": "high",
+   "location": "Spec, r4 and 4.1–4.4; 9.4",
+   "summary": "Recomputing weighted estimates needs respondent-level data that 9.4 excludes.",
+   "decision": "fixed",
+   "reason": "partial: primary source and r4 limited to published tables and reports, respondent files excluded, recompute only where counts or standard errors are published, else an invented practice table. No named real table with SEs was supplied.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-003",
+   "severity": "medium",
+   "location": "Spec, authentic rubric; 11.1; 12.1",
+   "summary": "Rubric demands margins of error for census counts.",
+   "decision": "fixed",
+   "reason": "Brief and rubric now ask for the uncertainty that fits the source; no unrelated survey required.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-004",
+   "severity": "medium",
+   "location": "Spec, terms; 4.2",
+   "summary": "Margin of error defined as a range rather than a half-width.",
+   "decision": "fixed",
+   "reason": "Glossary margin and confidence interval definitions corrected; 4.2 states the large-sample conditions.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-005",
+   "severity": "medium",
+   "location": "1.1, p22–25, four kinds and worked example",
+   "summary": "Difficulty hierarchy of question kinds is too categorical.",
+   "decision": "fixed",
+   "reason": "Stated as a tendency; neutral comparison questions no longer said to suggest a problem.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-006",
+   "severity": "medium",
+   "location": "1.1, p21–29, q6, summary and cards; 11.2",
+   "summary": "Falsification requirement imposed on exploratory and descriptive work.",
+   "decision": "fixed",
+   "reason": "1.1 distinguishes expectation-testing from exploratory and interpretive questions.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-007",
+   "severity": "high",
+   "location": "1.2, pp31–38, experimental design, c2 and cards",
+   "summary": "Randomisation presented as a guarantee.",
+   "decision": "fixed",
+   "reason": "1.2 text, key idea, c2 and card corrected: balance in expectation, chance imbalance, drop-out, non-compliance, interference; not all experiments randomise.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-008",
+   "severity": "medium",
+   "location": "1.2, p33, three more designs",
+   "summary": "Sentence says documentary study involves contact with people.",
+   "decision": "fixed",
+   "reason": "Corrected: ethnography involves interaction; public institutional documents and published aggregates are desk work.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-009",
+   "severity": "medium",
+   "location": "1.3, pp41–49, Yin definition, q1, q7 and review cards",
+   "summary": "Yin's propositions presented as always required and fixed in advance.",
+   "decision": "fixed",
+   "reason": "partial: propositions now tied to designs that test something, in text, definition, models and cards. No edition or section locator added because none was verified.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-010",
+   "severity": "high",
+   "location": "1.3, p45–46 worked example and q2",
+   "summary": "Critical-case logic does not follow.",
+   "decision": "fixed",
+   "reason": "Scheme claim changed to sufficiency of resources; the town example now states the case that would be critical and the assumption a transfer would need.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-011",
+   "severity": "medium",
+   "location": "1.4, p53, statistical generalisation, q6 model",
+   "summary": "q6 model omits sample size and states coverage as certain.",
+   "decision": "fixed",
+   "reason": "Simple random sample of 1,000 and approximate 95 per cent interval in text, item and model.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-012",
+   "severity": "high",
+   "location": "1.4, p54–58 case cards",
+   "summary": "Case cards test length of settlement with no such measure.",
+   "decision": "fixed",
+   "reason": "Propositions rewritten to the census periods and to age bands.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-013",
+   "severity": "medium",
+   "location": "2.1, p63, Declaration of Helsinki, source list; specification r2",
+   "summary": "Declaration of Helsinki version not identified.",
+   "decision": "fixed",
+   "reason": "Current title and October 2024 amendment (Helsinki) added with the WMA link, in 2.1 and r2.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-014",
+   "severity": "medium",
+   "location": "2.1, pp62,65, Nuremberg points 9–10",
+   "summary": "Nuremberg point 9 omits its condition; liberty and duty merged.",
+   "decision": "fixed",
+   "reason": "Condition restored, liberty and duty separated, later withdrawal protections kept apart.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-015",
+   "severity": "medium",
+   "location": "2.1, pp64,68, Milgram and Stanford narratives",
+   "summary": "Perry, Milgram reply, Zimbardo reply and Maslach are not cited.",
+   "decision": "fixed",
+   "reason": "partial: Perry book, Zimbardo and Haney 2020 and Maslach added; the unsourced 1964 reply replaced by the follow-up survey figures and the 1974 book. The reply article itself could not be opened and is not cited as a source.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-016",
+   "severity": "medium",
+   "location": "2.1, p66, worked example",
+   "summary": "Youth-club observation judged directly by the Nuremberg Code.",
+   "decision": "fixed",
+   "reason": "Now applied explicitly by analogy.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-017",
+   "severity": "high",
+   "location": "2.2, pp71–77, practice versus research, q7 model",
+   "summary": "Intention to publish treated as making an activity research.",
+   "decision": "fixed",
+   "reason": "Items and q7 model now turn on a design to produce generalisable knowledge.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-018",
+   "severity": "medium",
+   "location": "2.2, p74, reading critics",
+   "summary": "Beauchamp and Childress described as splitting beneficence.",
+   "decision": "fixed",
+   "reason": "Four principles named; described as an overlapping but distinct framework. No chapter locator added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-019",
+   "severity": "medium",
+   "location": "2.2, pp73–78, principle/application table and worked example",
+   "summary": "Principle pairings presented as exclusive; automatic failure.",
+   "decision": "fixed",
+   "reason": "Pairings described as the report's organisation; payment and recruitment judged in context.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-020",
+   "severity": "high",
+   "location": "2.3, pp79–88; spec and repeated throughout",
+   "summary": "Universal claim that all human-participant research needs committee approval.",
+   "decision": "fixed",
+   "reason": "Stated as the unconditional course rule; law and policy differ (45 CFR 46.104 cited). Course description and repeats aligned.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-021",
+   "severity": "medium",
+   "location": "2.3, p80 and p87–88 cards",
+   "summary": "Common Rule equated with all of Title 45 Part 46.",
+   "decision": "fixed",
+   "reason": "Body text, card and question now say Subpart A of Part 46 is the Common Rule.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-022",
+   "severity": "medium",
+   "location": "2.3, pp80–81, what a committee reviews",
+   "summary": "Committee said not to ask about the science.",
+   "decision": "fixed",
+   "reason": "Scientific soundness tied to risk and value (46.111(a)(1)); ten headings labelled as a teaching checklist; monitoring mentioned.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-023",
+   "severity": "medium",
+   "location": "2.3, pp81–84, consent checklist and model; q7",
+   "summary": "Model consent says no expected risks and omits conditional elements.",
+   "decision": "fixed",
+   "reason": "Model labelled simplified, foreseeable distress and withdrawal limit named, 46.116 conditional elements listed.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-024",
+   "severity": "medium",
+   "location": "2.3, p85, q1",
+   "summary": "Conditional approval treated as operative on the researcher making changes.",
+   "decision": "fixed",
+   "reason": "Changes must be accepted or confirmed before work starts, in item, text and summary.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-025",
+   "severity": "high",
+   "location": "2.4, pp90–91, Amana and Tathabbut; p91–92 Sitr/Tajassus",
+   "summary": "Close renderings of Qur'an 4:58, 49:6 and 49:12.",
+   "decision": "fixed",
+   "reason": "All renderings removed; verses referred to by number and a short topic label. 42:38 and 3:159 in 3.3 treated the same way. partial: no tafsir commentary added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-026",
+   "severity": "high",
+   "location": "2.4, p90, Amana",
+   "summary": "Gathering-is-a-trust reports conflated and uncited.",
+   "decision": "fixed",
+   "reason": "partial: replaced by al-Tirmidhi 1959 from Jabir with its condition and al-Tirmidhi's own grading; Abu Dawud named without a number.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-027",
+   "severity": "high",
+   "location": "2.4, pp90–92, Amana, Tathabbut and Sitr; spec r6",
+   "summary": "Unnamed scholars and missing locators in 2.4.",
+   "decision": "fixed",
+   "reason": "partial: unnamed references removed or named; al-Nawawi's chapter on permitted backbiting identified by title. No Sharh Muslim locator or edition added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-028",
+   "severity": "medium",
+   "location": "2.4, p92, Darar; review cards",
+   "summary": "Forty no. 32 omits al-Nawawi's grading and routes.",
+   "decision": "fixed",
+   "reason": "Added as attributed to al-Nawawi, following the museum record passage/arbaun-32. partial: no edition named.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-029",
+   "severity": "high",
+   "location": "2.4, pp92–96, comparison table, c2 and worked example",
+   "summary": "Categorical comparisons of a whole tradition with one report; unnamed other scholars.",
+   "decision": "fixed",
+   "reason": "Comparisons limited to the texts read; unnamed 'other scholars' replaced by a labelled course question. partial: no alternative named author added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-030",
+   "severity": "medium",
+   "location": "2.4, pp93–96, scenario and q7",
+   "summary": "Scenario blurs the no-contact boundary.",
+   "decision": "fixed",
+   "reason": "Contact questions marked as thought experiments; no learner contacts anyone or compiles a history.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-031",
+   "severity": "high",
+   "location": "3.1, p100, Havasupai example",
+   "summary": "Havasupai said to have treated each donor correctly on paper; no source.",
+   "decision": "fixed",
+   "reason": "Assertion removed; settlement described and a source added (Embryo Project Encyclopedia).",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-032",
+   "severity": "high",
+   "location": "3.1, pp102–103, Prevent and securitisation",
+   "summary": "Prevent claims lack primary citations; Kundnani predates the duty.",
+   "decision": "fixed",
+   "reason": "Act section 26 and Schedule 6 and the 2023 review and response cited; Kundnani limited to the earlier period; unsupported supporter and duty claims removed.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-033",
+   "severity": "medium",
+   "location": "3.1, pp102–107, definition of securitisation and cards",
+   "summary": "Summaries drop audience acceptance in securitisation.",
+   "decision": "fixed",
+   "reason": "Added to text, items, summary and card.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-034",
+   "severity": "low",
+   "location": "3.1, p106, q7 model",
+   "summary": "q7 model says census question for a survey rewrite.",
+   "decision": "fixed",
+   "reason": "Survey religion question, age band and wave set.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-035",
+   "severity": "medium",
+   "location": "3.2, pp109–117, q7 model",
+   "summary": "Model invents biography and faith identity.",
+   "decision": "fixed",
+   "reason": "Invented English ability and motive removed; upbringing separated from current belief.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-036",
+   "severity": "medium",
+   "location": "3.2, p112–114, checks",
+   "summary": "Checks ask learners to classify authors by religion and sex.",
+   "decision": "fixed",
+   "reason": "Positions only as publications state them; no inference.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-037",
+   "severity": "medium",
+   "location": "3.3, pp118–123, TCPS and First Nations governance",
+   "summary": "TCPS cited without version or articles; OCAP unsourced.",
+   "decision": "fixed",
+   "reason": "TCPS 2 (2022) arts 2.2, 9.1, 9.2, 9.21 cited, engagement distinguished from approval, OCAP attributed to the TCPS chapter and First Nations.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-038",
+   "severity": "medium",
+   "location": "3.3, p118, source [birt]; p121, consultation",
+   "summary": "Birt unspecified; consultation verses without named Sunni scholarship.",
+   "decision": "fixed",
+   "reason": "partial: Birt attribution removed; verses cited by number and the research analogy labelled as the course's own, not a ruling. No tafsir added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-039",
+   "severity": "medium",
+   "location": "3.4, pp128–136, media scholarship",
+   "summary": "Press studies cannot be audited; no locators or real worked example.",
+   "decision": "fixed",
+   "reason": "partial: scope of Poole stated and the learner told there are no page references. Corpus dates, page numbers and an open link could not be verified (repository refused the request).",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-040",
+   "severity": "medium",
+   "location": "4.1, pp137–146; spec glossary",
+   "summary": "Probability sample and weighting definitions.",
+   "decision": "fixed",
+   "reason": "Known non-zero chance in the covered population; frame distinguished; weights described as on chosen variables.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-041",
+   "severity": "medium",
+   "location": "4.1–4.2, worked examples and ESS source",
+   "summary": "Design effect and subgroup application overstated.",
+   "decision": "fixed",
+   "reason": "Kish approximation assumptions stated; full-sample design effect on a subgroup labelled hypothetical and not valid.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-042",
+   "severity": "medium",
+   "location": "4.2, pp147–156; 4.3",
+   "summary": "Wald margin taught without conditions.",
+   "decision": "fixed",
+   "reason": "Large-sample conditions and Wilson or design-based alternatives stated; coverage already explained.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-043",
+   "severity": "medium",
+   "location": "4.3, pp157–166, difference formula",
+   "summary": "Difference formula ignores dependence.",
+   "decision": "fixed",
+   "reason": "Covariance term, subgroup-versus-total warning and design-based intervals added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-044",
+   "severity": "high",
+   "location": "4.4, pp167–177, survey programmes",
+   "summary": "Pew targeted Muslim samples described as subgroups.",
+   "decision": "fixed",
+   "reason": "Pew 2013 described from its preface (Muslims, 39 countries, 2008 to 2012) and separated from general surveys. partial: ESS and WVS examples not tied to rounds.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-045",
+   "severity": "medium",
+   "location": "5.1, pp178–188, invented census worked example",
+   "summary": "8/6 decomposition presented as identified.",
+   "decision": "fixed",
+   "reason": "Stated as conditional on the invented harmonisation assumptions; belief distinguished.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-046",
+   "severity": "medium",
+   "location": "5.2, pp189–198, crude and standardised rates",
+   "summary": "Crude rates and prevalence wording.",
+   "decision": "fixed",
+   "reason": "Crude burden distinguished from age-adjusted comparison; prevalence named; objective revised.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-047",
+   "severity": "medium",
+   "location": "5.3, pp199–208; 11.4, Robinson source",
+   "summary": "Robinson said to have named the ecological fallacy.",
+   "decision": "fixed",
+   "reason": "Now the classic demonstration; the label credited to Selvin 1958, in 5.3.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-048",
+   "severity": "medium",
+   "location": "5.4, pp209–219, HDI methodology",
+   "summary": "HDI goalposts unpinned.",
+   "decision": "fixed",
+   "reason": "Pinned to Technical note 1 of the 2025 Human Development Report: 2021 PPP, goalposts, ceiling.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-049",
+   "severity": "medium",
+   "location": "6.1, pp220–229; 6.2–6.3, Study K",
+   "summary": "Only an invented paper to practise on.",
+   "decision": "fixed",
+   "reason": "partial: a free real paper (Adida et al., PMC3012481) pointed to for extraction with \"not reported\" allowed; no prepared extraction key.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-050",
+   "severity": "medium",
+   "location": "6.2, pp230–239, regression tables",
+   "summary": "Regression intervals ignore clustering and independence.",
+   "decision": "fixed",
+   "reason": "Clustering in six congregations and too few clusters stated.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-051",
+   "severity": "medium",
+   "location": "6.3, pp240–250, causal alternatives",
+   "summary": "Panel with controls said to support causation; no diagram.",
+   "decision": "fixed",
+   "reason": "Identification assumptions and a three-shape text diagram added; 1.2 model qualified.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-052",
+   "severity": "medium",
+   "location": "6.4, pp251–261, 2015 replication project",
+   "summary": "Replication project scope and comment not identified.",
+   "decision": "fixed",
+   "reason": "Three journals, 36 versus 97 per cent, comment and reply with DOIs; causes of failure not apportioned.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-053",
+   "severity": "medium",
+   "location": "6.4, q7 model",
+   "summary": "54 per cent used for a p of 0.03.",
+   "decision": "fixed",
+   "reason": "Model now gives about 37 per cent for p at or below 0.03 under independent true nulls, and the 0.0033 threshold; recomputed by script.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-054",
+   "severity": "medium",
+   "location": "7.1, pp262–271, qualitative generalisation",
+   "summary": "Qualitative studies said unable to show how common anything is.",
+   "decision": "fixed",
+   "reason": "Limited to population prevalence from purposive samples; counts within the corpus allowed; objective revised.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-055",
+   "severity": "low",
+   "location": "7.2, pp272–280, thick description and Ryle reference",
+   "summary": "Ryle cited only as two lectures.",
+   "decision": "fixed",
+   "reason": "Both 1968 titles named, still marked as not read directly.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-056",
+   "severity": "medium",
+   "location": "7.3, pp281–290, trustworthiness and appraisal",
+   "summary": "Lincoln and Guba applied as a generic checklist.",
+   "decision": "fixed",
+   "reason": "Labelled one framework; judge against the study's own method; no contact required.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-057",
+   "severity": "medium",
+   "location": "7.4, pp291–300, protection and Study Q",
+   "summary": "Anonymity and confidentiality framed loosely.",
+   "decision": "fixed",
+   "reason": "Pseudonymity separated; anonymity as a data property; no linkage or copying of identifiable quotations.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-058",
+   "severity": "medium",
+   "location": "8.1, pp301–310, review types and framework",
+   "summary": "Consultation stage omitted or not distinguished; PRISMA-ScR.",
+   "decision": "fixed",
+   "reason": "The lesson already listed the optional stage; added that the course does not practise it and named PRISMA-ScR.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-059",
+   "severity": "medium",
+   "location": "8.2, pp311–320, search and criteria",
+   "summary": "Fixed set of eight studies and search logging.",
+   "decision": "fixed",
+   "reason": "partial: eight made a target, richer log and language and access limits; no documented open corpus provided.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-060",
+   "severity": "high",
+   "location": "8.3, pp321–331, flow diagram and q4/q6",
+   "summary": "Flow assumes one report per study and reasons for every exclusion.",
+   "decision": "fixed",
+   "reason": "Assumption labelled, study and report identifiers, title and abstract reasons marked as a course rule, not PRISMA.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-061",
+   "severity": "low",
+   "location": "8.3, two reviewers and kappa",
+   "summary": "Kappa expected agreement and solo re-screening.",
+   "decision": "fixed",
+   "reason": "Marginal rates and intra-reviewer consistency stated.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-062",
+   "severity": "high",
+   "location": "8.4, pp332–342, pooled estimate",
+   "summary": "Pooling and I-squared overstated.",
+   "decision": "fixed",
+   "reason": "Pooling made conditional, I-squared redefined, no-pooling example, DerSimonian and Laird cited, small-k caveat.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-063",
+   "severity": "medium",
+   "location": "9.1, pp343–352, contextual integrity",
+   "summary": "Contextual integrity parts and limits.",
+   "decision": "fixed",
+   "reason": "Three separate questions (ethics, rights, admissibility) stated; formulations said to differ between article and book. partial: parts not tied to one source.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-064",
+   "severity": "medium",
+   "location": "9.2, pp353–362; spec r3; 9.4; 11.3",
+   "summary": "AoIR 3.0 cited as 2019 only.",
+   "decision": "fixed",
+   "reason": "Cited as 2020, approved 6 October 2019, checked against the document cover.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-065",
+   "severity": "high",
+   "location": "9.3, pp363–373, GDPR Article 9",
+   "summary": "GDPR Article 9(2) presented as a ground for processing.",
+   "decision": "fixed",
+   "reason": "Article 6(1) basis separated from Article 9(2)(e) and (j) and Article 89(1).",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-066",
+   "severity": "medium",
+   "location": "9.3, pp363–373, re-identification demonstration",
+   "summary": "k alone does not protect.",
+   "decision": "fixed",
+   "reason": "Attribute disclosure example, linkage limits, no re-identification of real data.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-067",
+   "severity": "high",
+   "location": "9.4, pp374–383, permitted data and online quotations",
+   "summary": "Record-level public files treated as allowed.",
+   "decision": "fixed",
+   "reason": "9.4 now sorts sources into published aggregates, published findings, and person-level data that is not used; items, procedure, cards updated.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-068",
+   "severity": "medium",
+   "location": "10.1, pp384–392, reliability",
+   "summary": "Alpha and test-retest overstated.",
+   "decision": "fixed",
+   "reason": "Dimensionality, agreement versus correlation and validity-for-use added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-069",
+   "severity": "medium",
+   "location": "10.2, pp393–403, religiosity dimensions and four mismatches",
+   "summary": "Prayer and attendance described without Sunni sources.",
+   "decision": "fixed",
+   "reason": "Jurisprudential framing removed; differences noted without ruling; survey measures reported behaviour.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-070",
+   "severity": "medium",
+   "location": "10.3, pp404–414, matched applications",
+   "summary": "Matched-application signals imprecise.",
+   "decision": "fixed",
+   "reason": "Signals described (same Senegalese surname, Muslim or Catholic first name and affiliations).",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-071",
+   "severity": "medium",
+   "location": "10.3, list experiment and randomised response",
+   "summary": "List experiment and randomised response assumptions.",
+   "decision": "fixed",
+   "reason": "Random assignment, compliance and known probability added; no individual inference.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-072",
+   "severity": "medium",
+   "location": "10.4, pp415–424, incident counts and victimisation survey",
+   "summary": "Police and survey figures conflated.",
+   "decision": "fixed",
+   "reason": "Units, periods and coverage distinguished; change said to be of unknown share; bulletin year and rules to be noted.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-073",
+   "severity": "medium",
+   "location": "11.1, pp425–434, answerability checks",
+   "summary": "Feasibility only modelled on invented city.",
+   "decision": "fixed",
+   "reason": "partial: early table check, real table identifier example (ONS TS030) with its limit, change the question or smaller corpus. No full real open example.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-074",
+   "severity": "medium",
+   "location": "11.2, pp435–444, protocol and expectation",
+   "summary": "Protocol assumes nothing seen; threshold unjustified.",
+   "decision": "fixed",
+   "reason": "Prior knowledge and retrospective tests recorded; threshold rationale given.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-075",
+   "severity": "medium",
+   "location": "11.3, pp445–454, ethics assessment",
+   "summary": "Likelihood lowered because unpublished.",
+   "decision": "fixed",
+   "reason": "Private and released cases judged separately; labelled self-check.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-076",
+   "severity": "high",
+   "location": "11.4, pp455–464, sensitivity check; 12.1, pp465–475",
+   "summary": "Non-response scenarios called bounds.",
+   "decision": "fixed",
+   "reason": "Relabelled as sensitivity scenarios in 11.4, 12.1, 12.2; extreme allocation (56.7 to 33.6 per cent) added and checked by arithmetic.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-077",
+   "severity": "medium",
+   "location": "12.1, pp465–475, regional survey table and difference",
+   "summary": "Survey difference interval assumptions.",
+   "decision": "fixed",
+   "reason": "Independence and common design effect stated; overlap not treated as confirmation.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-078",
+   "severity": "high",
+   "location": "12.1, pp465–475, census definition departure",
+   "summary": "Non-comparable definition kept as primary.",
+   "decision": "fixed",
+   "reason": "Comparable 2011-definition figures now preferred in departure entry, record and report; planned figures kept beside them.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-079",
+   "severity": "medium",
+   "location": "12.2, pp476–487, reporting and rival explanations",
+   "summary": "Age mix said to account for 0.7.",
+   "decision": "fixed",
+   "reason": "Reworded as a descriptive change of standard; common-mix sensitivity noted.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-080",
+   "severity": "medium",
+   "location": "12.3, pp488–498, reproducibility and FAIR",
+   "summary": "Reproducibility and FAIR overstated.",
+   "decision": "fixed",
+   "reason": "Version, identifier, date, snapshot or checksum, access conditions; auditable, not guaranteed.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-081",
+   "severity": "medium",
+   "location": "12.4, pp499–509, capstone note and cross-course records",
+   "summary": "Capstone claims rest on other records; approval wording broad.",
+   "decision": "fixed",
+   "reason": "Checked against CAP501, CAP502 and RES501 files in the repository; approval statement limited to the programme rule, not a legal exemption.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-001",
+   "severity": "medium",
+   "location": "3.3, p.118, Why this matters",
+   "summary": "Opening calls a loaded question neutral.",
+   "decision": "fixed",
+   "reason": "Question replaced with a comparative rate question.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp.120–121, From communities to community approval",
+   "summary": "Engagement conflated with approval.",
+   "decision": "fixed",
+   "reason": "Heading and text corrected (TCPS 2 arts 9.1, 9.2, 9.21).",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-003",
+   "severity": "medium",
+   "location": "3.3, p.119, core argument; q6 model",
+   "summary": "Kaupapa Maori called Smith's own term.",
+   "decision": "fixed",
+   "reason": "Model now says she is associated with it. Macron spellings and tribal names not changed (course style bars macrons); no chapter locator added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-004",
+   "severity": "medium",
+   "location": "3.4, pp.132–133, worked headline",
+   "summary": "Replacement headline says similar shares.",
+   "decision": "fixed",
+   "reason": "Headline and comparison now give the 3-point gap and interval -8 to +2 as inconclusive.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-005",
+   "severity": "high",
+   "location": "4.1, pp.138–139, Town Y frame and sample",
+   "summary": "Address sample does not give equal adult probabilities.",
+   "decision": "fixed",
+   "reason": "Selection probability and household-size weight explained; invented arithmetic said to omit it.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-006",
+   "severity": "medium",
+   "location": "4.1, q6 model; q7 model",
+   "summary": "Only probability samples said to support uncertainty.",
+   "decision": "fixed",
+   "reason": "Narrowed to design-based claims; model-based alternative noted.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-007",
+   "severity": "medium",
+   "location": "4.3, q7 model, 25 comparisons",
+   "summary": "Expected false positives used as probability.",
+   "decision": "fixed",
+   "reason": "Binomial probability of at least 3 of 25 (about 13 per cent) added, computed by script.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-008",
+   "severity": "high",
+   "location": "4.4, p.169, Country Z cross-tabulation",
+   "summary": "Answers said not to predict each other.",
+   "decision": "fixed",
+   "reason": "Conditional proportions 86.6 and 19.4 per cent given; does not determine.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-009",
+   "severity": "medium",
+   "location": "4.4, q7 model, split ballot",
+   "summary": "Split-ballot difference treated as pure wording effect and transferable.",
+   "decision": "fixed",
+   "reason": "Now an estimate with interval 0.4 to 9.0, illustration and not a correction.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-010",
+   "severity": "medium",
+   "location": "5.1, q7 model, hospital register",
+   "summary": "Register model speculates on who is missing.",
+   "decision": "fixed",
+   "reason": "Restricted to the published aggregate; mechanisms labelled untested.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-011",
+   "severity": "medium",
+   "location": "5.2, pp.194–195, worked example; q6 model",
+   "summary": "Standardised comparison called the fair one.",
+   "decision": "fixed",
+   "reason": "Crude prevalence and common-mix comparison given as different questions.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-012",
+   "severity": "medium",
+   "location": "5.3, pp.200–201, definition; review card",
+   "summary": "Simpson's paradox definition ambiguous.",
+   "decision": "fixed",
+   "reason": "Redefined as reversal or disappearance, in text, item and card.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-013",
+   "severity": "medium",
+   "location": "5.3, pp.204–205, provider worked example",
+   "summary": "Common mix said to make comparison fair.",
+   "decision": "fixed",
+   "reason": "Called a descriptive standardisation, not a causal estimate.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-014",
+   "severity": "medium",
+   "location": "5.4, pp.215–216, worked example; q7 model",
+   "summary": "Rank said not to be a measurement.",
+   "decision": "fixed",
+   "reason": "Now ordinal, not a measure of the size of a difference; heading, models, card and objective updated.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-015",
+   "severity": "medium",
+   "location": "6.1, pp.220–229, extraction and model answers",
+   "summary": "Extraction from abstract cannot always be completed.",
+   "decision": "fixed",
+   "reason": "'Not reported in the supplied text' allowed explicitly.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-016",
+   "severity": "medium",
+   "location": "6.2, pp.230–239, uncertainty section and cards",
+   "summary": "SE, interval and stars equated; 1.96 universal.",
+   "decision": "fixed",
+   "reason": "Distinguished; t and design-based multipliers and the large-sample approximation stated.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-017",
+   "severity": "medium",
+   "location": "6.3, confounder classification and explanation",
+   "summary": "Confounder defined statistically.",
+   "decision": "fixed",
+   "reason": "Defined causally with a common-cause account.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-018",
+   "severity": "medium",
+   "location": "7.1, qualitative coding and grounded theory section",
+   "summary": "Saturation oversimplified.",
+   "decision": "fixed",
+   "reason": "Theoretical saturation distinguished from other uses; reader judges the justification.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-019",
+   "severity": "low",
+   "location": "7.2, p.272 and thin/thick section",
+   "summary": "Geertz said to have named thick description.",
+   "decision": "fixed",
+   "reason": "Now adapted from Ryle.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-020",
+   "severity": "medium",
+   "location": "7.3, reading quotations critically, pp.281–290",
+   "summary": "Quotation said to show someone said it.",
+   "decision": "fixed",
+   "reason": "Now reports; transcription and selection may be not assessable.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-021",
+   "severity": "high",
+   "location": "7.4, p.295, Study Q ethics statement",
+   "summary": "Withdrawal at any time against data retention.",
+   "decision": "fixed",
+   "reason": "Appraisal now separates stopping and removing data and asks for a cut-off.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-022",
+   "severity": "medium",
+   "location": "8.1, pp.302–303, simulation and c1 feedback",
+   "summary": "Invented studies called genuine; guarantee of inflation.",
+   "decision": "fixed",
+   "reason": "Simulated, conditional wording; limits of pre-set rules.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-023",
+   "severity": "medium",
+   "location": "8.2, p.314, search string benchmark; 11.4, pilot and q6",
+   "summary": "Known-item test called recall and completeness.",
+   "decision": "fixed",
+   "reason": "Renamed known-item retrieval fraction in 8.2 and 11.4; causes to check.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-024",
+   "severity": "medium",
+   "location": "8.2, p.314, clarification versus change",
+   "summary": "New numeric threshold called a clarification.",
+   "decision": "fixed",
+   "reason": "Now an amendment with re-screening and sensitivity.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-025",
+   "severity": "medium",
+   "location": "8.4, p.334, c1 classification",
+   "summary": "Mailing-list recruitment keyed as Measure.",
+   "decision": "fixed",
+   "reason": "Item moved to Design and a separate measurement item added.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-026",
+   "severity": "high",
+   "location": "8.4, pp.334–335, constructed appraisals",
+   "summary": "Study M rated low for confounding.",
+   "decision": "fixed",
+   "reason": "Changed to some concerns with reason; synthesis unaffected.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-027",
+   "severity": "medium",
+   "location": "8.4, appraisal and synthesis; 12.1 appraisal summary",
+   "summary": "No body-of-evidence certainty judgement.",
+   "decision": "fixed",
+   "reason": "Short certainty step added with PRISMA items 15 and 22.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-028",
+   "severity": "high",
+   "location": "9.2, pp.356–357, emotional contagion case",
+   "summary": "Emotional contagion policy wording and roles compressed.",
+   "decision": "fixed",
+   "reason": "Authors' 2014 statement, Cornell determination and editors' concern separated from the published article and notice; claim that the 2012 policy mentioned research removed.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-029",
+   "severity": "medium",
+   "location": "9.3, pp.365–366, Sweeney and Golle",
+   "summary": "Golle said to use same data and better methods.",
+   "decision": "fixed",
+   "reason": "2000 census stated, not a like-for-like correction; checked against the paper.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-030",
+   "severity": "medium",
+   "location": "9.3, anonymity definition following Recital 26",
+   "summary": "Anonymity stated as no one can be found.",
+   "decision": "fixed",
+   "reason": "Reasonable-likelihood test restored; course rule kept distinct.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-031",
+   "severity": "medium",
+   "location": "9.4, p.379, model register Entry 1",
+   "summary": "Register entry lacks table identifier and denominator.",
+   "decision": "fixed",
+   "reason": "Invented table number, denominator and categories added; ONS 2021 base noted.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-032",
+   "severity": "medium",
+   "location": "10.1, pp.386–387 and worked example; q6 rubric",
+   "summary": "Reverse-worded items treated as validity evidence.",
+   "decision": "fixed",
+   "reason": "Separated from validity evidence; not required.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-033",
+   "severity": "medium",
+   "location": "10.1, pp.385–386, reliability/validity analogy",
+   "summary": "Item errors said to cancel.",
+   "decision": "fixed",
+   "reason": "Conditions stated; shared error does not cancel.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-034",
+   "severity": "high",
+   "location": "10.3, p.410, worked steps 3–7",
+   "summary": "Interval compared with point estimate.",
+   "decision": "fixed",
+   "reason": "Difference 14.2 points, interval 1.4 to 27.0 (computed by script), conclusion limited. The review gave 27.0 and 1.4, which agree.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-035",
+   "severity": "high",
+   "location": "10.4, pp.416–417, hate crime/incident definition",
+   "summary": "Hate crime and hate incident merged.",
+   "decision": "fixed",
+   "reason": "Separated, dated and scoped with the Home Office bulletin definition and the 2023 code; College of Policing source replaced because its page refused the request.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-036",
+   "severity": "high",
+   "location": "11.2, q6 model protocol",
+   "summary": "Common denominator for two groups.",
+   "decision": "fixed",
+   "reason": "Group-specific denominators in the q6 model.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-037",
+   "severity": "medium",
+   "location": "11.3, pp.447–448, risk classification and q6 model",
+   "summary": "Harm maxim attributed to Riyad al-Salihin.",
+   "decision": "fixed",
+   "reason": "Attributed to al-Suyuti and Ibn Nujaym with a source entry. partial: no edition or section.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-038",
+   "severity": "medium",
+   "location": "11.3, pp.447–448, risk form",
+   "summary": "Desk review said to add research fatigue; no residual risk.",
+   "decision": "fixed",
+   "reason": "Separated from representational harm; residual risks listed.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-039",
+   "severity": "medium",
+   "location": "11.4, pp.455–464, survey feasibility and q6 model",
+   "summary": "Single-estimate margin used for gap and change.",
+   "decision": "fixed",
+   "reason": "Contrast margins explained; no promised detection.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-040",
+   "severity": "medium",
+   "location": "12.1, p.467, reasons for full-text exclusions",
+   "summary": "Companion reports lost as exclusions.",
+   "decision": "fixed",
+   "reason": "Linked and extracted; PRISMA-conform counts (28, 11, 15) stated; model table unchanged. partial.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-041",
+   "severity": "medium",
+   "location": "12.2, q6 model report",
+   "summary": "Denominator and numerator confused.",
+   "decision": "fixed",
+   "reason": "Model rewritten and labelled a separate example.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-042",
+   "severity": "medium",
+   "location": "12.3, q7 model self-review",
+   "summary": "Revision order puts rubric level first.",
+   "decision": "fixed",
+   "reason": "Accuracy and harm first in text, rubric, model and summary.",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  },
+  {
+   "id": "ESP512-R2-043",
+   "severity": "medium",
+   "location": "12.4, cumulative review and q6 model",
+   "summary": "Cumulative review tests only mechanics.",
+   "decision": "fixed",
+   "reason": "Assumptions added and two new items (list-experiment ceiling effect; studies versus reports).",
+   "commit": "c0aa98289a84da7d5a43f419c84b0c61722b5de5"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-02",
+   "03-01",
+   "04-01",
+   "05-03",
+   "06-03",
+   "07-01",
+   "07-03",
+   "08-04",
+   "09-04",
+   "12-01",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-13",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

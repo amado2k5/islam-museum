@@ -40,11 +40,15 @@ qualified scholar has reviewed them**, and every page says so. Read every course
 as an authority. A course that has not been through the AI review below is a draft. If you find an error, it is an error in the text.
 
 From 10 December 2026, by the founder's decision, a completed course can be **released after an AI review**: its
-English text is evaluated in full by a second AI model (ChatGPT), whose findings the AI named on the course record
-checks against the sources and fixes or rejects with a reason, and the course is then released **without any human
+English text is submitted whole to a second AI model (ChatGPT). That model did not read every lesson equally closely:
+where its reports say so, coverage of most lessons was selective, and each course's review log records it. The AI named on the course record
+checks its findings against the sources and fixes or rejects each with a reason, and the course is then released **without any human
 review**. The course page says when this happened and which AI did the revision, and the review and its log are
 public in the repository. A released course is still not reviewed by a scholar, and its translations are still
 machine drafts.
+
+On 13 December 2026, by the founder's decision, the courses that had not yet had that AI review were also released,
+**without any review**. All of them have since had the AI review, and their pages now carry the review record.
 
 Rules every lesson is held to:
 

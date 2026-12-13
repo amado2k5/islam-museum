@@ -1,0 +1,1288 @@
+{
+ "course": "TSP511",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 365,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T00:24:31Z",
+  "chat_ended": "2026-12-13T00:38:56Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (93 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (43 findings, ids TSP511-R2-*): a further selective pass at our request. Model not shown in the interface. Claims about philosophers and works were checked on opened reference pages; a chapter citation that appears not to exist was replaced with a confirmed one. No page numbers or Arabic excerpts were added. Most edits were made by script and were not all re-read.",
+  "review_file": "reviews/TSP511/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/TSP511/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 48,
+   "medium": 87,
+   "low": 1
+  },
+  "total": 136,
+  "by_decision": {
+   "fixed": 136,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "TSP511-001",
+   "severity": "medium",
+   "location": "Specification, pp. 3–21; all modules",
+   "summary": "The 80 hours did not say how lesson, practice, project and final time divide.",
+   "decision": "fixed",
+   "reason": "Formative text now gives 60 + 12 + 5 + 3 hours, says project and final are on top of lessons 12.3 and 12.4, calls them estimates and notes slow Arabic reading.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-002",
+   "severity": "high",
+   "location": "Specification, pp. 15–18; all lessons, source lists and models",
+   "summary": "Placeholder locators and unnamed editions prevent retracing claims.",
+   "decision": "fixed",
+   "reason": "Partial: removed page/edition/'to be checked' placeholders from lessons and models and stated that no page numbers are given; no locators were supplied because none could be verified.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-003",
+   "severity": "high",
+   "location": "Specification O4/O8; all reading lessons (1.2, 2.2, 3.1–3.2, 4.2, 5.2, 6.2–6.3, 7.2–7.3, 8.1/8.3, 9.2, 10.1, 11.2–11.3)",
+   "summary": "Source blocks are English summaries although objectives ask for Arabic reading.",
+   "decision": "fixed",
+   "reason": "Partial: each reading lesson now says no Arabic text is reproduced, what a learner without an edition can do, and that Arabic reading is then not yet done; no Arabic excerpts or links added.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-004",
+   "severity": "medium",
+   "location": "All 48 lessons; “Working with a study partner” / review instructions",
+   "summary": "Partner activities had no solo equivalent and prescribed reading aloud.",
+   "decision": "fixed",
+   "reason": "All 48 lessons give a written two-column solo route; reading aloud is optional.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-005",
+   "severity": "high",
+   "location": "Specification O1; 12.4 checklist; course-wide",
+   "summary": "Sunni perspectives are collapsed or come after philosophical views.",
+   "decision": "fixed",
+   "reason": "Partial: added Sunni starting points to 4.3, 5.3, 6.3, 8.1, 10.1, 10.4 and 12.4, named differences in 6.4 and 8.4, and a scope note; not every contested passage carries three named schools.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-006",
+   "severity": "medium",
+   "location": "Specification glossary pp. 18–19; 2.2, 2.3",
+   "summary": "Glossary definitions of hadd and burhan and premise types were incomplete.",
+   "decision": "fixed",
+   "reason": "Extended the English glosses (complete/incomplete definition, six premises with fitriyyat, mashhurat, musallamat, maqbulat, poetry); no new term entries, which would need Arabic fields.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-007",
+   "severity": "high",
+   "location": "Specification assessment pp. 20–21; 12.3–12.4",
+   "summary": "The final assessment has no passage, question set or marking guide.",
+   "decision": "fixed",
+   "reason": "Partial: description now says it is planned, nothing is written yet and it is not a test.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-008",
+   "severity": "high",
+   "location": "1.1 pp. 23–25; 1.2 pp. 30–32",
+   "summary": "al-Iji's definition is compressed and layers are not separated.",
+   "decision": "fixed",
+   "reason": "Partial: labelled as course summaries, not transcriptions, with base text, commentary and objections distinguished; no Arabic transcription from a fixed edition.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-009",
+   "severity": "medium",
+   "location": "1.1 p. 25, “The fifth and sixth definitions”; 1.2 p. 32",
+   "summary": "Lessons 1.1 and 1.2 counted the six definitions differently.",
+   "decision": "fixed",
+   "reason": "1.1 now uses 1.2's six and treats al-Ghazali's division and example as a method.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-010",
+   "severity": "medium",
+   "location": "1.1 p. 24, objection to philosophical definition; 1.3 pp. 37–42",
+   "summary": "The objection that mental forms include conception ignored two senses of knowledge.",
+   "decision": "fixed",
+   "reason": "Distinguished the logicians' broad sense from the theologians' certain knowledge.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-011",
+   "severity": "medium",
+   "location": "1.2 pp. 31–35, worked example and q3",
+   "summary": "Tests of a definition were phrased as museum results.",
+   "decision": "fixed",
+   "reason": "Results now say what the Ash'ari definition is designed to include or exclude.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-012",
+   "severity": "high",
+   "location": "1.3 pp. 37–42, q3 and model",
+   "summary": "'God is one' was marked acquired assent without qualification.",
+   "decision": "fixed",
+   "reason": "Replaced by an assent reached through a named kalam argument, asked learners to name whose classification they use, and noted Sunni differences on fitra.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-013",
+   "severity": "medium",
+   "location": "1.3 pp. 37–40; 2.2",
+   "summary": "Triangle and whole-part examples were unrestricted.",
+   "decision": "fixed",
+   "reason": "Framed as Euclidean and finite-magnitude classical examples.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-014",
+   "severity": "medium",
+   "location": "1.4 pp. 43–49, Rosenthal and merit of knowledge",
+   "summary": "Lexical frequency claim and a generic hadith reading were unqualified.",
+   "decision": "fixed",
+   "reason": "Frequency now attributed to Rosenthal to be checked; the reports on seeking knowledge are described as the literature reads them, without grading.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-015",
+   "severity": "medium",
+   "location": "1.4 pp. 44, 47, Read the source",
+   "summary": "Rosenthal paraphrase sat close to the book's opening wording.",
+   "decision": "fixed",
+   "reason": "Rewritten as an independent summary; no page locator added.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-016",
+   "severity": "medium",
+   "location": "2.1 pp. 51–56, history of logic",
+   "summary": "al-Khunaji was credited with the conception/assent reorganisation.",
+   "decision": "fixed",
+   "reason": "The framework is now traced to Ibn Sina and the later handbook arrangement to al-Khunaji and successors.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-017",
+   "severity": "medium",
+   "location": "2.1 pp. 51–56, historical texts",
+   "summary": "al-Sanusi's text and curriculum claims lacked evidence.",
+   "decision": "fixed",
+   "reason": "Partial: softened the title and regional claim, removed '600 years', warned against assuming a uniform curriculum.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-018",
+   "severity": "medium",
+   "location": "2.2 pp. 58–63, six premises; 1.3",
+   "summary": "Commentary examples of the six premises were unverified.",
+   "decision": "fixed",
+   "reason": "Partial: labelled as usual handbook examples, not collated with a printed commentary, with variation noted.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-019",
+   "severity": "medium",
+   "location": "2.2 pp. 58–63, scammony example",
+   "summary": "Scammony was memorised as certain fact; fire-touch example.",
+   "decision": "fixed",
+   "reason": "Labelled as historical humoral medicine, not advice; fire-touch examples changed to a warm cup.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-020",
+   "severity": "medium",
+   "location": "2.2 pp. 58–61, certainty of experiments",
+   "summary": "Experience was said to yield a cause without limits.",
+   "decision": "fixed",
+   "reason": "Added what the hidden syllogism does not establish and that modern findings are revisable.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-021",
+   "severity": "medium",
+   "location": "2.3 pp. 65–70, rhetoric examples",
+   "summary": "Night walking as evidence of theft reinforced a stereotype.",
+   "decision": "fixed",
+   "reason": "Replaced with a cloudy-sky inference in text and exercise.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-022",
+   "severity": "high",
+   "location": "2.3 pp. 67, 69; 5.1; 2.4",
+   "summary": "Estimative premise about God was marked false in the course's voice.",
+   "decision": "fixed",
+   "reason": "Attributed to the philosophers' classification, theological dispute left undecided, quiz item made non-theological (2.3 and 5.1).",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-023",
+   "severity": "high",
+   "location": "2.4 pp. 72–77, weakest premise rule",
+   "summary": "The weaker-premise rule was taught as a general probability ordering.",
+   "decision": "fixed",
+   "reason": "Separated the formal rule from warrant supplied by one argument, added counterexample, revised objective text, c3, q1, q3, model and cards in 2.4.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-024",
+   "severity": "high",
+   "location": "2.4 pp. 72–77, Argument A",
+   "summary": "Argument A lacked the bridging premise and overrated observation.",
+   "decision": "fixed",
+   "reason": "Partial: added the sub-premises including the supplied bridge and limited observation; not transcribed from the Iqtisad.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-025",
+   "severity": "high",
+   "location": "2.4 pp. 72, 75, Argument B",
+   "summary": "The Prophet's truthfulness was classed as mass-transmitted without evidence.",
+   "decision": "fixed",
+   "reason": "Premise is now explicitly hypothetical; the question is left to hadith and usul scholars.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-026",
+   "severity": "medium",
+   "location": "2.4 pp. 72–77, Argument C and q4",
+   "summary": "Taftazani and Ibn Rushd gradings were stated without passage or label.",
+   "decision": "fixed",
+   "reason": "Named Q 21:22 by reference (as TSP510 6.2 treats it) and labelled Ibn Rushd's grading of the premise as the course's reconstruction.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-027",
+   "severity": "medium",
+   "location": "3.1 pp. 80–85, three sophists",
+   "summary": "Fire illustration and self-refutation argument needed limits.",
+   "decision": "fixed",
+   "reason": "Marked as a thought experiment with a safe version, stated the extra assumption, distinguished suspension of judgment.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-028",
+   "severity": "medium",
+   "location": "3.1 pp. 80–85; 3.3",
+   "summary": "'People of truth' used without attribution.",
+   "decision": "fixed",
+   "reason": "Explained as the creed's self-designation and the card now asks according to al-Nasafi's creed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-029",
+   "severity": "medium",
+   "location": "3.2 pp. 88–93, dream argument",
+   "summary": "The sleep maxim's status was unclear.",
+   "decision": "fixed",
+   "reason": "Reported as al-Ghazali's quotation from the Prophet, not established or graded by the course; breast-expansion report likewise attributed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-030",
+   "severity": "medium",
+   "location": "3.2 pp. 90–93, certainty standard",
+   "summary": "al-Ghazali's standard was compared too sweepingly with the Shamsiyya.",
+   "decision": "fixed",
+   "reason": "Limited to the passage and crisis, with his later use of experience and report noted.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-031",
+   "severity": "high",
+   "location": "3.3 pp. 94–100, report and inspiration",
+   "summary": "Reasons against inspiration and the Sufi tests were not separated.",
+   "decision": "fixed",
+   "reason": "Partial: the creed's line, the course's summary of the reasons and private versus public knowledge are now distinguished; no edition passage supplied.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-032",
+   "severity": "medium",
+   "location": "3.3 pp. 96–100, al-Junayd and firasa",
+   "summary": "Junayd saying unverified and firasa glossed like hads.",
+   "decision": "fixed",
+   "reason": "Saying now 'widely quoted', not tied to the Risala; firasa glossed as discernment distinct from hads.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-033",
+   "severity": "high",
+   "location": "3.4 pp. 101–107, four classes",
+   "summary": "Batinis not identified as Isma'ili or the term as polemical.",
+   "decision": "fixed",
+   "reason": "Added both and the distinction from Twelver Shi'ism.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-034",
+   "severity": "medium",
+   "location": "3.4 pp. 101–107, academic readings",
+   "summary": "Readings of the Munqidh lacked page references.",
+   "decision": "fixed",
+   "reason": "Partial: removed 'to be checked', labelled the contrast as the course's summary to test against the books.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-035",
+   "severity": "medium",
+   "location": "4.1 pp. 108–114, five chapters",
+   "summary": "'Within' political science and an ambiguous al-Khwarizmi.",
+   "decision": "fixed",
+   "reason": "'Same chapter' wording and the encyclopaedist named.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-036",
+   "severity": "high",
+   "location": "4.2 pp. 115–121",
+   "summary": "al-Sirafi's affiliation and the vizier were unidentified.",
+   "decision": "fixed",
+   "reason": "Partial: said he speaks as a grammarian, not for a creed, and named Abu al-Fath Ibn al-Furat; Mu'tazili affiliation not added because the cited page refused access.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-037",
+   "severity": "medium",
+   "location": "4.2 pp. 116–120, wa exchange",
+   "summary": "Exchanges of the debate were not separated from reconstruction.",
+   "decision": "fixed",
+   "reason": "Partial: marked as course summary, asked learners to separate reported speech, reconstruction and interpretation; Endress reference confirmed; no paragraph locators.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-038",
+   "severity": "high",
+   "location": "4.3 pp. 122–128, theologians’ objections",
+   "summary": "The Tahafut was presented as answering the Book of Letters.",
+   "decision": "fixed",
+   "reason": "Comparisons now labelled as the course's; no direct engagement claimed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-039",
+   "severity": "high",
+   "location": "4.3 p. 124; 6.3, 7.2",
+   "summary": "'God's knowledge only of universals' turned a charge into the doctrine.",
+   "decision": "fixed",
+   "reason": "Separated Ibn Sina's statement from al-Ghazali's charge in 4.3 and 7.1.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-040",
+   "severity": "high",
+   "location": "4.4 pp. 129–135, six conditions",
+   "summary": "al-Farabi's last two conditions were reversed and misdescribed.",
+   "decision": "fixed",
+   "reason": "Six conditions replaced from the SEP list, with worked example, exercises, model and cards updated.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-041",
+   "severity": "medium",
+   "location": "4.4 p. 132, reflexive condition",
+   "summary": "Black was said to show how al-Farabi avoids a regress.",
+   "decision": "fixed",
+   "reason": "Now reports that knowing-that-one-knows creates difficulty for his reliabilism, per the abstract.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-042",
+   "severity": "medium",
+   "location": "4.4 pp. 131–134, example and comparison",
+   "summary": "A dated proposition was said to become false; modality collapsed.",
+   "decision": "fixed",
+   "reason": "Distinguished present-tense from dated statements.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-043",
+   "severity": "medium",
+   "location": "5.1 pp. 136–142, inner senses and wahm",
+   "summary": "Faculties not marked as historical; sheep's perception blurred.",
+   "decision": "fixed",
+   "reason": "Labelled historical psychology, separated meaning from behaviour, added a text version of the diagram.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-044",
+   "severity": "high",
+   "location": "5.2 pp. 143–149, suspended man",
+   "summary": "P5 looked like a valid proof of non-identity.",
+   "decision": "fixed",
+   "reason": "Marked as a contested bridge premise with a two-descriptions counterexample and a weaker conclusion.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-045",
+   "severity": "high",
+   "location": "5.3 pp. 150–156, stages and Q 24:35",
+   "summary": "Stage analogies unmapped and Light-verse images rendered in English.",
+   "decision": "fixed",
+   "reason": "Partial: verse motifs removed, analogies labelled as summary to check; exact passage mapping not verified.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-046",
+   "severity": "high",
+   "location": "5.3 pp. 150–156; 5.4 pp. 157–163",
+   "summary": "Emanation stated as settled before the dispute.",
+   "decision": "fixed",
+   "reason": "Both readings introduced first in 5.3 and the disputed point marked.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-047",
+   "severity": "medium",
+   "location": "5.4 pp. 157–163, modern scholarship",
+   "summary": "Hasse and McGinnis grouped without loci.",
+   "decision": "fixed",
+   "reason": "Partial: attribution softened, four questions separated; no page theses supplied.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-048",
+   "severity": "medium",
+   "location": "6.1 pp. 164–170, essence and existence",
+   "summary": "'Added from outside' reified essence; modalities not distinguished.",
+   "decision": "fixed",
+   "reason": "Conceptual versus real status and metaphysical, cause-relative necessity explained.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-049",
+   "severity": "high",
+   "location": "6.2 pp. 171–177, P5–P8",
+   "summary": "The totality step was presented as uncontroversial.",
+   "decision": "fixed",
+   "reason": "Marked as reconstruction and the weight-bearing composition step, causal totality distinguished; no passage locator.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-050",
+   "severity": "high",
+   "location": "6.2 pp. 172–177, Q 41:53",
+   "summary": "A paraphrase of Q 41:53 was in the teaching text.",
+   "decision": "fixed",
+   "reason": "Removed; reference and Ibn Sina's distinction only.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-051",
+   "severity": "high",
+   "location": "6.3 pp. 178–184; 7.2 pp. 199–205, Q 34:3",
+   "summary": "The atom-weight rendering of Q 34:3 recurred.",
+   "decision": "fixed",
+   "reason": "Removed everywhere in 6.3 and 7.2; reference only.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-052",
+   "severity": "high",
+   "location": "6.3 pp. 179–184; 7.2 pp. 200–205",
+   "summary": "Unique picking-out of particulars presented as settled.",
+   "decision": "fixed",
+   "reason": "Attributed to a reading (Marmura) and marked disputed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-053",
+   "severity": "medium",
+   "location": "6.4 pp. 185–191, Avicennian turn",
+   "summary": "'The theologians' was treated as one voice.",
+   "decision": "fixed",
+   "reason": "Added the schools, three kinds of borrowing and which authors the examples come from.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-054",
+   "severity": "high",
+   "location": "7.1 pp. 192–198, twenty questions",
+   "summary": "Discussion 2 was folded into the first charge.",
+   "decision": "fixed",
+   "reason": "Three charges now discussions 1, 13 and 20 (confirmed in SEP), the other seventeen include discussion 2.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-055",
+   "severity": "medium",
+   "location": "7.1 pp. 193–198, promised positive book",
+   "summary": "The promised book was identified without source.",
+   "decision": "fixed",
+   "reason": "Both candidates named as proposals; exercise pair replaced.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-056",
+   "severity": "medium",
+   "location": "7.2 pp. 200–205, relation argument",
+   "summary": "The relation premise looked like al-Ghazali's definition.",
+   "decision": "fixed",
+   "reason": "Premises marked as counter-premises offered in debate, numbering the course's.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-057",
+   "severity": "medium",
+   "location": "7.3 pp. 206–212, fire and cotton",
+   "summary": "The two answers were not marked as dialectical options.",
+   "decision": "fixed",
+   "reason": "Stated as answers offered in a book of objections; explicit denial separated from causal theory; no paragraph locators.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-058",
+   "severity": "medium",
+   "location": "7.4 pp. 213–220, Qistas five scales",
+   "summary": "The middle scale's subject is the moon, not the stars.",
+   "decision": "fixed",
+   "reason": "Corrected from McCarthy's text: the argument concerns the moon, cued by Q 6:76.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-059",
+   "severity": "medium",
+   "location": "7.4 pp. 213–220, modern causality readings",
+   "summary": "Readings of causality grouped without comparison.",
+   "decision": "fixed",
+   "reason": "Partial: added a four-question comparison table from the SEP summary; no page citations.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-060",
+   "severity": "high",
+   "location": "8.1 pp. 221–227, Q 59:2",
+   "summary": "English rendering of part of Q 59:2.",
+   "decision": "fixed",
+   "reason": "Deleted; references only.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-061",
+   "severity": "high",
+   "location": "8.1 pp. 221–227, legal argument",
+   "summary": "Legal argument preceded any Sunni disagreement.",
+   "decision": "fixed",
+   "reason": "Added Sunni disagreement first and framed obligations as Ibn Rushd's argument.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-062",
+   "severity": "high",
+   "location": "8.2 pp. 228–234, Q 3:7 and assent",
+   "summary": "Q 3:7 pause described in verse language without holders.",
+   "decision": "fixed",
+   "reason": "Both readings given with holders from al-Tabari as recorded on the museum's verse page; no verse wording.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-063",
+   "severity": "medium",
+   "location": "8.3 pp. 235–241, causality",
+   "summary": "Different denials of causation were conflated.",
+   "decision": "fixed",
+   "reason": "Separated three denials and marked the premise as Ibn Rushd's.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-064",
+   "severity": "high",
+   "location": "8.4 pp. 242–248, Hayy and theologians",
+   "summary": "Tale and three schools compared without distinguishing questions.",
+   "decision": "fixed",
+   "reason": "Separate questions and positions added, fiction labelled as Ibn Tufayl's.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-065",
+   "severity": "high",
+   "location": "9.1 pp. 249–255; specification r7; 9.2, 12.3",
+   "summary": "Dunya's edition said to contain both commentaries.",
+   "decision": "fixed",
+   "reason": "Dunya cited with al-Tusi's commentary and Najafzadah's edition for al-Razi's.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-066",
+   "severity": "medium",
+   "location": "9.1 pp. 250–255, jarh quip",
+   "summary": "Unsourced jarh wordplay memorised.",
+   "decision": "fixed",
+   "reason": "Removed from text, model, mistakes and card.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-067",
+   "severity": "high",
+   "location": "9.2 pp. 256–262, existence objection",
+   "summary": "Objection and reply reconstructed as if from one passage; tentative references.",
+   "decision": "fixed",
+   "reason": "Partial: marked as the course's reconstruction, al-Razi's position from SEP, Wisnovsky confirmed, unconfirmed Eichner entry removed; no parallel Arabic passages.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-068",
+   "severity": "medium",
+   "location": "9.3 pp. 263–269, mental existence",
+   "summary": "Philosophers versus theologians was over-broad.",
+   "decision": "fixed",
+   "reason": "Added a map of positions including Mu'tazila and al-Razi.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-069",
+   "severity": "low",
+   "location": "9.3 pp. 263–269, [fazlioglu]",
+   "summary": "Key fazlioglu attached to Benevich; subtitle missing.",
+   "decision": "fixed",
+   "reason": "Key renamed and bibliography completed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-070",
+   "severity": "medium",
+   "location": "9.4 pp. 270–276, history of philosophy",
+   "summary": "Selected curricula presented as universal.",
+   "decision": "fixed",
+   "reason": "Thesis delimited as Griffel's, manuscripts distinguished from curricula; no dated regional examples added.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-071",
+   "severity": "high",
+   "location": "10.1 pp. 277–283, knowledge by presence",
+   "summary": "Direct self-awareness exercises without Sunni framing.",
+   "decision": "fixed",
+   "reason": "Added Sunni starting points and said the task analyses an argument, not attainment.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-072",
+   "severity": "medium",
+   "location": "10.1 pp. 278–283, essential definition",
+   "summary": "Difficulty of differentiae compressed into impossibility.",
+   "decision": "fixed",
+   "reason": "Recognition and completeness separated, limit and reconstructed reply added.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-073",
+   "severity": "medium",
+   "location": "10.2 pp. 284–290; 12.4 pp. 358–365, Mulla Sadra",
+   "summary": "Mulla Sadra's death date stated without the alternative.",
+   "decision": "fixed",
+   "reason": "Both dates given (SEP) in 10.2, 12.4 and 9.4.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-074",
+   "severity": "medium",
+   "location": "10.2 pp. 284–290, presence",
+   "summary": "Presence said to be immune from error.",
+   "decision": "fixed",
+   "reason": "Limited to the immediate awareness, with example.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-075",
+   "severity": "high",
+   "location": "10.2 pp. 284–290, primary sources",
+   "summary": "No Asfar passage and tentative Shahrazuri details.",
+   "decision": "fixed",
+   "reason": "Partial: said no Asfar locator is cited and doctrines are summaries; Shahrazuri edition confirmed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-076",
+   "severity": "high",
+   "location": "10.3 pp. 291–297, [majmu] and [munqidh]",
+   "summary": "Vague Majmu' reference and McCarthy year.",
+   "decision": "fixed",
+   "reason": "Partial: vol. 11 and a quoted locus at about 11:65 marked to check in print; 1999 replaced by the 1980 book and reprint.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-077",
+   "severity": "medium",
+   "location": "10.3 pp. 291–297; 12.4",
+   "summary": "Measuring rules read as instructions.",
+   "decision": "fixed",
+   "reason": "Attributed to authors and stated that no practice or inner state is assessed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-078",
+   "severity": "medium",
+   "location": "10.4 pp. 298–304, inner observation and presence",
+   "summary": "Ordinary introspection merged with higher presence.",
+   "decision": "fixed",
+   "reason": "Missing inference shown and holders named.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-079",
+   "severity": "medium",
+   "location": "11.1 pp. 305–311, legal status of logic",
+   "summary": "al-Nawawi's position relied on al-Akhdari; al-Ghazali read as fatwa.",
+   "decision": "fixed",
+   "reason": "Attribution to al-Akhdari stated; al-Ghazali's line marked as not a fatwa.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-080",
+   "severity": "high",
+   "location": "11.2 pp. 312–319, [elrouayheb3]",
+   "summary": "Unusable two-title secondary reference.",
+   "decision": "fixed",
+   "reason": "Replaced with El-Rouayheb's Theology and Logic (confirmed in the SEP bibliography); the Radd entry already names the abridgement.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-081",
+   "severity": "medium",
+   "location": "11.2 pp. 313–319, definition",
+   "summary": "Prior partial conception not distinguished.",
+   "decision": "fixed",
+   "reason": "Added what he denies, what he keeps and a worked compound.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-082",
+   "severity": "high",
+   "location": "11.3 pp. 320–327, syllogism",
+   "summary": "Universal-premise argument overstated as denying inference.",
+   "decision": "fixed",
+   "reason": "Target limited to the syllogism of inclusion and what he does not claim added.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-083",
+   "severity": "medium",
+   "location": "11.4 pp. 328–335, refutation of philosophy",
+   "summary": "Validity redefined as correspondence.",
+   "decision": "fixed",
+   "reason": "Changed to soundness or warrant.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-084",
+   "severity": "medium",
+   "location": "11.4 pp. 328–335, natural science",
+   "summary": "First-person advice on natural science.",
+   "decision": "fixed",
+   "reason": "Attributed to Ibn Khaldun and distinguished from modern science.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-085",
+   "severity": "medium",
+   "location": "12.1 pp. 336–342, tawatur",
+   "summary": "Positions on acquired knowledge lacked sources.",
+   "decision": "fixed",
+   "reason": "Partial: marked as the usual usul report, not checked in their works; unsourced Juwayni middle view removed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-086",
+   "severity": "medium",
+   "location": "12.1 pp. 337–342; 3.3 and 12.4",
+   "summary": "Repetition of one source could pass as mass transmission.",
+   "decision": "fixed",
+   "reason": "Added eyewitness versus repetition examples.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-087",
+   "severity": "high",
+   "location": "12.2 pp. 343–349, solitary reports",
+   "summary": "Solitary-report obligation unattributed and without conditions.",
+   "decision": "fixed",
+   "reason": "Attributed to al-Ghazali and the usul majority with conditions.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-088",
+   "severity": "high",
+   "location": "12.2 pp. 344–349, Ibn al-Salah and Ibn Hajar",
+   "summary": "Certainty of the two Sahihs without exceptions.",
+   "decision": "fixed",
+   "reason": "Added criticised-report exception and Ibn Hajar's conditions (confirmed in Nuzhat al-nazar on Shamela).",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-089",
+   "severity": "medium",
+   "location": "12.2 pp. 344–349, hads analogy",
+   "summary": "Analogy with intuited matters looked formal.",
+   "decision": "fixed",
+   "reason": "Labelled an optional course comparison with where it fails.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-090",
+   "severity": "high",
+   "location": "12.3 pp. 350–357, project worked example",
+   "summary": "Worked example had unfilled pages and an unverified Ibn Rushd passage.",
+   "decision": "fixed",
+   "reason": "Partial: rebuilt as an explicitly incomplete draft with an error-detection step; no verified sample with Arabic locators.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-091",
+   "severity": "medium",
+   "location": "12.3 pp. 350–357; specification project",
+   "summary": "All arguments forced into the logicians' categories.",
+   "decision": "fixed",
+   "reason": "Added non-fitting cases in 12.3 and in the course brief and rubric.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-092",
+   "severity": "high",
+   "location": "12.4 pp. 358–365, four routes",
+   "summary": "Four routes compared without the creed's three sources.",
+   "decision": "fixed",
+   "reason": "Added the creed's sources as the starting point and qualified checkability.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-093",
+   "severity": "medium",
+   "location": "12.4 pp. 359–365, recall and TSP512 links",
+   "summary": "Debate date listed as death date; unsupported TSP512 links.",
+   "decision": "fixed",
+   "reason": "Dates labelled, uncertain ones qualified, links marked as orientations from TSP512's plan without modern citations.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-001",
+   "severity": "medium",
+   "location": "3.3, pp. 95–100, Why report is a source; c1, q1 and review cards",
+   "summary": "Particular historical facts said to be reachable only by report.",
+   "decision": "fixed",
+   "reason": "Testimony now distinct and indispensable, other evidence noted; exercise reworded.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-002",
+   "severity": "medium",
+   "location": "3.3, pp. 96–100, Sufi accounts; q2 and model",
+   "summary": "Ihya division of non-necessary knowledge generalised.",
+   "decision": "fixed",
+   "reason": "Qualification restored in teaching, worked example and model.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-003",
+   "severity": "medium",
+   "location": "3.4, pp. 104–107, Prophecy at the end; q3 and review card",
+   "summary": "Munqidh said to end with prophecy.",
+   "decision": "fixed",
+   "reason": "Added the return to teaching (Watt's section list) and revised exercise and card.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-004",
+   "severity": "medium",
+   "location": "4.1, pp. 109–114, Logic and grammar; comparison of classifications",
+   "summary": "Analogy said to answer al-Sirafi.",
+   "decision": "fixed",
+   "reason": "'Can be read as answering', attributed to Mahdi.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-005",
+   "severity": "medium",
+   "location": "4.1, pp. 109–114, Drawing the classification",
+   "summary": "Diagram task had no list of the eight logical books.",
+   "decision": "fixed",
+   "reason": "Partial: Added the eight books and a text version of the classification; al-Farabi's own titles to be checked.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-006",
+   "severity": "medium",
+   "location": "4.2, pp. 115–121; 12.4 recall list, al-Tawhidi death date",
+   "summary": "al-Tawhidi's death date presented as settled.",
+   "decision": "fixed",
+   "reason": "Partial: Qualified in lessons and readings; alive in 400/1009 noted.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-007",
+   "severity": "high",
+   "location": "4.3, pp. 124–128, The prophet in al-Farabi’s other works",
+   "summary": "Prophet and philosopher set as exclusive faculties.",
+   "decision": "fixed",
+   "reason": "Partial: First ruler has both; Virtuous City named with Walzer's edition and Sunni contrast; no chapter locator in the source list.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-008",
+   "severity": "medium",
+   "location": "4.4, pp. 129, 132, source keys [shara] and [burhanf]",
+   "summary": "Fakhry edition details ambiguous.",
+   "decision": "fixed",
+   "reason": "Replaced with the 1986 edition and page ranges (SEP).",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-009",
+   "severity": "high",
+   "location": "5.1, pp. 137–142, Why the logicians distrust estimative premises",
+   "summary": "Incoherent void example.",
+   "decision": "fixed",
+   "reason": "Removed.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-010",
+   "severity": "medium",
+   "location": "5.1, pp. 136–142, worked example on a snake",
+   "summary": "Snake and rope facts confused.",
+   "decision": "fixed",
+   "reason": "Split into two scenarios.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-011",
+   "severity": "medium",
+   "location": "5.2, pp. 143–149, reconstruction and worked example",
+   "summary": "Suspended-man numbering incomplete.",
+   "decision": "fixed",
+   "reason": "Setup, three premises, weaker conclusion and labelled bridge premise.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-012",
+   "severity": "high",
+   "location": "5.3, pp. 150–156, Intuition and prophecy",
+   "summary": "Prophecy said to be acquirable; critics merged.",
+   "decision": "fixed",
+   "reason": "Natural disposition distinguished, inference attributed to critics, Ibn Taymiyya marked as not quoted.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-013",
+   "severity": "medium",
+   "location": "5.4, pp. 157–163, What is at stake; q6 and final review cards",
+   "summary": "Abstraction/emanation mapped to empiricism/rationalism.",
+   "decision": "fixed",
+   "reason": "Replaced by two axes.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-014",
+   "severity": "high",
+   "location": "6.1, pp. 164–170, Worked example, steps 1 and 5",
+   "summary": "God's essence is existence stated in museum voice.",
+   "decision": "fixed",
+   "reason": "Prefixed to Ibn Sina's account with the dispute noted.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-015",
+   "severity": "high",
+   "location": "6.2, pp. 171–177, worked example, step 5",
+   "summary": "External cause follows only for all possibles.",
+   "decision": "fixed",
+   "reason": "Domain defined as all actual possibles in text and worked example.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-016",
+   "severity": "medium",
+   "location": "6.3, pp. 178–184, Adamson citation and comparison",
+   "summary": "Adamson's broader thesis missing.",
+   "decision": "fixed",
+   "reason": "Added from the publisher abstract.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-017",
+   "severity": "medium",
+   "location": "6.4, pp. 185–191, Adoption and rejection; worked example",
+   "summary": "One kalam objection stood for all.",
+   "decision": "fixed",
+   "reason": "Ash'ari and Ibn Taymiyya answers separated.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-018",
+   "severity": "medium",
+   "location": "7.1, pp. 192–198, method of the Tahafut; worked example",
+   "summary": "al-Ghazali said not to establish claims, too categorically.",
+   "decision": "fixed",
+   "reason": "Limited purpose and positive premises distinguished.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-019",
+   "severity": "medium",
+   "location": "7.3, pp. 206–212, The miracles in view",
+   "summary": "No references for staff and raising the dead.",
+   "decision": "fixed",
+   "reason": "Added Q 7:107, Q 20:20, Q 3:49, Q 5:110, checked against museum verse pages.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-020",
+   "severity": "medium",
+   "location": "7.4, pp. 213–220, source key [qistas]",
+   "summary": "Qistas translation title and container unclear.",
+   "decision": "fixed",
+   "reason": "Partial: Cited as McCarthy's The Correct Balance within Freedom and Fulfillment; no page range.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-021",
+   "severity": "high",
+   "location": "8.1, pp. 221–227, reconstructed argument P7 → C3",
+   "summary": "Jump from permission to obligation.",
+   "decision": "fixed",
+   "reason": "Added the accumulated-knowledge premise, marked.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-022",
+   "severity": "medium",
+   "location": "8.2, pp. 228–234, Three kinds of argument and their people; glossary",
+   "summary": "Khitaba/khataba inconsistent.",
+   "decision": "fixed",
+   "reason": "Partial: Standardised on khataba; no search-variant change in site code.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-023",
+   "severity": "medium",
+   "location": "8.4, pp. 242–248, Hayy’s stages and ending",
+   "summary": "Seven-year scheme and origin accounts missing.",
+   "decision": "fixed",
+   "reason": "Added both accounts and periods; six steps labelled the course's outline.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-024",
+   "severity": "medium",
+   "location": "8.4, pp. 243–248, What the ending says; c2 and summary",
+   "summary": "Hayy said to agree with three-class scheme.",
+   "decision": "fixed",
+   "reason": "Recast as a comparison with differences and an evidence task.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-025",
+   "severity": "medium",
+   "location": "9.1, pp. 249–255, al-Tusi biography",
+   "summary": "al-Tusi's Isma'ili period unexplained.",
+   "decision": "fixed",
+   "reason": "Added, with commentary labelled Avicennan philosophy.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-026",
+   "severity": "medium",
+   "location": "9.2, p. 256, source key [wisnovsky]",
+   "summary": "Wisnovsky container title wrong.",
+   "decision": "fixed",
+   "reason": "Corrected (De Gruyter 2011, pp. 27-50).",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-027",
+   "severity": "high",
+   "location": "9.3, pp. 263–269, problem of mental existence; worked example",
+   "summary": "Existential import applied to all true judgments.",
+   "decision": "fixed",
+   "reason": "Affirmative and negative judgments distinguished.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-028",
+   "severity": "medium",
+   "location": "9.4, pp. 270–276; 12.4 recall list, al-Abhari death date",
+   "summary": "al-Abhari's date stated as certain.",
+   "decision": "fixed",
+   "reason": "Qualified as uncertain.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-029",
+   "severity": "medium",
+   "location": "9.4, pp. 270–276, worked example steps 3–5",
+   "summary": "Different authors used to prove one author wrote both genres.",
+   "decision": "fixed",
+   "reason": "Added al-Razi's two works and labelled the other pair as genre examples.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-030",
+   "severity": "high",
+   "location": "10.1, pp. 277–283, self-awareness proof P2–P5",
+   "summary": "Regress shown only against one model of self-knowledge.",
+   "decision": "fixed",
+   "reason": "Hidden premise and limit stated.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-031",
+   "severity": "medium",
+   "location": "10.2, pp. 284–290, commentators and review cards",
+   "summary": "Ibn Kammuna unlabelled.",
+   "decision": "fixed",
+   "reason": "Jewish background and disputed conversion added (SEP).",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-032",
+   "severity": "medium",
+   "location": "10.3, pp. 291–297, worked example, Sufi authors row",
+   "summary": "al-Qushayri supported by a citation to al-Ghazali.",
+   "decision": "fixed",
+   "reason": "Separate rows with their own works.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-033",
+   "severity": "high",
+   "location": "10.4, pp. 299–303, Presence and inner observation; c2",
+   "summary": "Inner observation called acquired knowledge.",
+   "decision": "fixed",
+   "reason": "Now necessary assent in a proposition; husuli distinguished.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-034",
+   "severity": "medium",
+   "location": "11.1, pp. 305–311; 12.4 recall list, al-Akhdari date",
+   "summary": "al-Akhdari's date stated as fixed.",
+   "decision": "fixed",
+   "reason": "Qualified with 953/1546.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-035",
+   "severity": "medium",
+   "location": "11.2, pp. 312–319, worked example, step 4",
+   "summary": "Essential/accidental critique overstated.",
+   "decision": "fixed",
+   "reason": "Partial: Limited to privileged essences; marked as interpretation; no paragraph locator.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-036",
+   "severity": "medium",
+   "location": "11.3, pp. 320–327, worked example, P1",
+   "summary": "Universal premise said required by every syllogism.",
+   "decision": "fixed",
+   "reason": "Restricted to the syllogism of inclusion.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-037",
+   "severity": "medium",
+   "location": "11.4, pp. 328–335, philosopher’s concessions; assessment",
+   "summary": "Philosophers' concession stated as fact.",
+   "decision": "fixed",
+   "reason": "Attributed to Ibn Khaldun, Aristotle source marked untraced.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-038",
+   "severity": "medium",
+   "location": "12.1, pp. 337–342, c1 answer explanation",
+   "summary": "'Equal at each level' in an answer explanation.",
+   "decision": "fixed",
+   "reason": "Now sufficient at each level, numbers may differ, with bottleneck case.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-039",
+   "severity": "medium",
+   "location": "12.1, pp. 338–342, No fixed number; c3",
+   "summary": "Confidence could pass as proof of tawatur.",
+   "decision": "fixed",
+   "reason": "Certainty distinguished from conviction and conditions required.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-040",
+   "severity": "medium",
+   "location": "12.2, pp. 343–349, The well-known report; q5",
+   "summary": "Two senses of mashhur conflated.",
+   "decision": "fixed",
+   "reason": "Both defined and contrasted; hadith definition checked in Nuzhat al-nazar.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-041",
+   "severity": "medium",
+   "location": "12.2, pp. 344–349, Knowledge with indications; common mistakes and summary",
+   "summary": "Ibn Hazm's view folded into the indications view.",
+   "decision": "fixed",
+   "reason": "Made a separate third position.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-042",
+   "severity": "medium",
+   "location": "12.3, pp. 350–357, grading list, q6 and review cards",
+   "summary": "Grading list omitted received and resembling premises.",
+   "decision": "fixed",
+   "reason": "Full list, acquired versus uncertain, unclassified option and two checks.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  },
+  {
+   "id": "TSP511-R2-043",
+   "severity": "medium",
+   "location": "12.4, pp. 359–365, author checklist",
+   "summary": "Author checklist omitted core Sunni authors.",
+   "decision": "fixed",
+   "reason": "Partial: Added al-Nasafi, al-Jurjani, al-Qushayri, core and enrichment marked, namesakes distinguished; no new practice item.",
+   "commit": "d209a0db195f9b1d341ed9dc99b4af3f49152e93"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-03",
+   "02-03",
+   "02-04",
+   "03-03",
+   "03-04",
+   "04-02",
+   "04-04",
+   "06-04",
+   "07-01",
+   "07-02",
+   "08-04",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

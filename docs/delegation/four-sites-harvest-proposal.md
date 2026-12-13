@@ -74,3 +74,5 @@ Time and cost are not estimated yet.
 - "Yes, next 100", then "continue waves non stop": waves run one after another without a new approval each. This replaces "each wave needs a yes" in section 6.
 - Each wave is committed, pushed, raised as a pull request and merged to `main`.
 - One-answer fatwa cards are allowed for contested and sensitive subjects (the "single answer card" hold is relaxed), with `sensitivity` set. The hard block and the exclusion of private people's cases stand. SeekersGuidance answers still wait for written permission.
+- SeekersGuidance (after being told their terms forbid derivative works and that rewording alone does not satisfy them): "do not use their wording, rephrase, resummarize, rewrite", then "ask chatgpt to evaluate what you will rephrase/rewrite/resummarize". A 20-question trial is landed as facts, links and short attributed positions in the museum's own words; ChatGPT reviewed it in two rounds (13 of 20 passed round two; its replacements for the other 7 were applied after a source check). No written permission from SeekersGuidance is on record.
+

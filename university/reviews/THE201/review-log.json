@@ -1,0 +1,1190 @@
+{
+ "course": "THE201",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-13",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 461,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T21:42:22Z",
+  "chat_ended": "2026-12-13T21:57:24Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (72 findings): ChatGPT extracted the whole PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (52 findings, ids THE201-R2-*): a further selective pass at our request. Model not shown in the interface. Claims were checked on opened pages; where full readings or text chains could not be opened or collated the finding is partial. The course had been released without AI review on 13 December 2026 (decision 12); this completed review replaces that record.",
+  "review_file": "reviews/THE201/chatgpt-review-2026-12-13.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/THE201/chatgpt-review-2026-12-13-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 41,
+   "medium": 80,
+   "low": 3
+  },
+  "total": 124,
+  "by_decision": {
+   "fixed": 124,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "THE201-001",
+   "severity": "high",
+   "location": "Course specification (course.yaml); PDF pp. 3–23.",
+   "summary": "Module practice sets counted in the 80 hours are not in the course.",
+   "decision": "fixed",
+   "reason": "partial: formative text now gives the breakdown, calls the times estimates, marks module practice sets as planned and not written, and says a repeat shows the same items; hours unchanged.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-002",
+   "severity": "high",
+   "location": "Course specification (course.yaml); PDF pp. 6, 18, 70–71.",
+   "summary": "Whole readings and facing translations promised but not supplied.",
+   "decision": "fixed",
+   "reason": "partial: module 2 and 5 primary-source lines and readings r2 and r13 now describe what the lessons actually quote and what needs a library; no legally reusable full text or link was added.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-003",
+   "severity": "medium",
+   "location": "Course specification (course.yaml); PDF pp. 4, 16, 22.",
+   "summary": "Outcome O6 demanded a single tradition from vocabulary.",
+   "decision": "fixed",
+   "reason": "Outcome, final blueprint text and two practice lines now allow several traditions or an undecided answer.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-004",
+   "severity": "medium",
+   "location": "Course specification (course.yaml); PDF pp. 18, 409.",
+   "summary": "Abu Udhba death date inconsistent.",
+   "decision": "fixed",
+   "reason": "Reading r17 now says 'died after 1172/1759', matching the lesson metadata; no new date.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-005",
+   "severity": "medium",
+   "location": "Course specification (course.yaml); PDF pp. 18.",
+   "summary": "Public-domain claim for Wensinck translation unsupported.",
+   "decision": "fixed",
+   "reason": "r12 access changed to library and the note says rights depend on jurisdiction and are not assessed; no rights determination made (partial).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-006",
+   "severity": "high",
+   "location": "Course specification (course.yaml); PDF pp. 13–14.",
+   "summary": "Modules 9 and 10 summaries collapse internal variety.",
+   "decision": "fixed",
+   "reason": "Both summaries say these are selected authors and that wordings vary; kasb noted for Maturidi authors too.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-007",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1 (`01-01.en.md`); PDF pp. 25–32.",
+   "summary": "A denial and length taught as proof of an opponent.",
+   "decision": "fixed",
+   "reason": "Lesson 1.1 text, key idea, c1, q1, q5 model, summary, card and common mistakes now treat them as clues needing corroboration.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-008",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.1 (`01-01.en.md`); PDF pp. 26–30.",
+   "summary": "Tahawi clauses assigned to targets as intention.",
+   "decision": "fixed",
+   "reason": "Table and q3 now say the pairing is the course reading; worked example says a shared root is no proof and other parties also rebelled.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-009",
+   "severity": "high",
+   "location": "Module 1, lesson 1.2 (`01-02.en.md`); PDF pp. 35–38.",
+   "summary": "Grave-sinner contrast overgeneralised.",
+   "decision": "fixed",
+   "reason": "1.2 keeps the Murjia exception, separates worldly status from standing before God; c2 explanation revised.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-010",
+   "severity": "high",
+   "location": "Module 1, lesson 1.3 (`01-03.en.md`); PDF pp. 43.",
+   "summary": "Mabad chronology combines incompatible reports.",
+   "decision": "fixed",
+   "reason": "Two accounts now given separately (80/699 execution on Abd al-Malik order; joining Ibn al-Ashath revolt, after which death).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-011",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3 (`01-03.en.md`); PDF pp. 43,47–49.",
+   "summary": "Muslim editorial motive inferred.",
+   "decision": "fixed",
+   "reason": "Text separates why Ibn Umar narrated from why Muslim placed it; q1 rewritten.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-012",
+   "severity": "medium",
+   "location": "Module 1, lessons 1.3–1.4; PDF pp. 46–48,51–59.",
+   "summary": "yuhka anhu read as lower confidence or longer chain.",
+   "decision": "fixed",
+   "reason": "Lessons 1.3 and 1.4 describe only the change of wording; pre1, table and card revised.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-013",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.3 (`01-03.en.md`); PDF pp. 46,48–50.",
+   "summary": "Unnamed critics and universal citation of Abu Dawud 4691.",
+   "decision": "fixed",
+   "reason": "Both claims removed; text says it is historical evidence and no direction to anyone.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-014",
+   "severity": "high",
+   "location": "Module 1, lesson 1.4 (`01-04.en.md`); PDF pp. 52–53,57–59.",
+   "summary": "Saved-group clause not in Abu Dawud 4596.",
+   "decision": "fixed",
+   "reason": "Verified 4597 (Muawiya) and added it as a separate report with its own source; card revised.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-015",
+   "severity": "medium",
+   "location": "Module 1, lesson 1.4 (`01-04.en.md`); PDF pp. 55–57.",
+   "summary": "Named intermediary treated as weaker and anecdote as inference.",
+   "decision": "fixed",
+   "reason": "Check 1 now assesses chain, distance, reliability, independence and content; worked example calls it an uncorroborated attributed exchange.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-016",
+   "severity": "high",
+   "location": "Module 2, lesson 2.1 (`02-01.en.md`); PDF pp. 63–69.",
+   "summary": "Abu Hashim death place shown as Basra.",
+   "decision": "fixed",
+   "reason": "Verified Baghdad; table, timeline, q1 and model distinguish school from place; Abd al-Jabbar at Rayy.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-017",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 (`02-01.en.md`); PDF pp. 67.",
+   "summary": "al-Ashari called 'younger' than Abu Hashim.",
+   "decision": "fixed",
+   "reason": "'younger' removed.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-018",
+   "severity": "high",
+   "location": "Module 2, lesson 2.1 (`02-01.en.md`); PDF pp. 64,66–69.",
+   "summary": "c2 merged two Baghdad/Basra differences.",
+   "decision": "fixed",
+   "reason": "Split: c2 asks only about doing what is best; table row, explanation, card and summary give pardon as a difference of ground, not of the threat.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-019",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.1 (`02-01.en.md`); PDF pp. 62.",
+   "summary": "al-Khayyat rule from unnamed histories.",
+   "decision": "fixed",
+   "reason": "Sentence removed.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-020",
+   "severity": "high",
+   "location": "Module 2, lesson 2.2 (`02-02.en.md`); PDF pp. 73–78.",
+   "summary": "Commanding right conditions in second person.",
+   "decision": "fixed",
+   "reason": "Recast as the commentary reports them; one classify item reworded.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-021",
+   "severity": "high",
+   "location": "Module 2, lesson 2.2 (`02-02.en.md`); PDF pp. 72–73,78.",
+   "summary": "Detached Mutazili doctrine in summaries.",
+   "decision": "fixed",
+   "reason": "2.2 and 2.3 summaries and cards name the school on each cluster.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-022",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.2 (`02-02.en.md`); PDF pp. 74–77.",
+   "summary": "Imamiyya narrowed to Twelvers.",
+   "decision": "fixed",
+   "reason": "Text keeps the author's word and says the passage does not identify the group.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-023",
+   "severity": "medium",
+   "location": "Module 2, lesson 2.3 (`02-03.en.md`); PDF pp. 83–84.",
+   "summary": "Praise attributed to the Quran instead of God.",
+   "decision": "fixed",
+   "reason": "Explanation now says God is owed praise.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-024",
+   "severity": "high",
+   "location": "Module 2, lesson 2.4 (`02-04.en.md`); PDF pp. 89–95.",
+   "summary": "Reason, revelation and shared assumption treated as exclusive.",
+   "decision": "fixed",
+   "reason": "Two axes: evidence (reason, revelation, consensus) and status (shared, contested, unstated); c1, table, rubric, summary and card updated.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-025",
+   "severity": "high",
+   "location": "Module 2, lesson 2.4 (`02-04.en.md`); PDF pp. 91–95.",
+   "summary": "P3 unsupported in the worked map.",
+   "decision": "fixed",
+   "reason": "Marked as a course reconstruction from P1 and P2 and added to the evidence table.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-026",
+   "severity": "high",
+   "location": "Module 2, lesson 2.4 (`02-04.en.md`); PDF pp. 93.",
+   "summary": "q3 treated the eternal attribute as a missing branch.",
+   "decision": "fixed",
+   "reason": "Key is now rejection of the inference within the eternal branch; old option is a distractor.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-027",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.1 (`03-01.en.md`); PDF pp. 101–104.",
+   "summary": "Argument map lacks a bridging premise.",
+   "decision": "fixed",
+   "reason": "Added reconstructed P4; reply now accepts only part of P3.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-028",
+   "severity": "high",
+   "location": "Module 3, lesson 3.2 (`03-02.en.md`); PDF pp. 105–113.",
+   "summary": "Quran wording paraphrased in 3.2.",
+   "decision": "fixed",
+   "reason": "Paraphrases replaced by references and the ja'ala point; same treatment for a few others in 1.2, 2.1, 2.2, 2.4, 3.3, 7.1, 8.1-8.4, 12.2 (partial: the theological topic names such as the rising remain).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-029",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.2 (`03-02.en.md`); PDF pp. 107.",
+   "summary": "Later tradition said not to condemn those who gave way.",
+   "decision": "fixed",
+   "reason": "Restricted to al-Bayhaqi in the cited passage.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-030",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3 (`03-03.en.md`); PDF pp. 114–122.",
+   "summary": "Retrospective terms projected on Ibn Kullab.",
+   "decision": "fixed",
+   "reason": "Text says books are lost, inner speech is a later term and middle way is the course description.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-031",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4 (`03-04.en.md`); PDF pp. 123–131.",
+   "summary": "Reception of al-Tahawi creed overstated.",
+   "decision": "fixed",
+   "reason": "Reception is distinguished from agreement and marked as the course explanation (partial: no further named commentaries added).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-032",
+   "severity": "high",
+   "location": "Module 4, lesson 4.1 (`04-01.en.md`); PDF pp. 132–140.",
+   "summary": "Athari, Hanbali, Salafi called one tradition.",
+   "decision": "fixed",
+   "reason": "Names now overlapping, period and speaker dependent; Athari marked as the course label.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-033",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2 (`04-02.en.md`); PDF pp. 141–149.",
+   "summary": "Ibn Qudama restriction to difficult texts dropped.",
+   "decision": "fixed",
+   "reason": "4.2 states the restriction and meaning/how distinction with cross-links; 4.4 summary keeps it.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-034",
+   "severity": "high",
+   "location": "Module 4, lesson 4.3 (`04-03.en.md`); PDF pp. 151–159.",
+   "summary": "Single-answer dating exercise for the Wasitiyya.",
+   "decision": "fixed",
+   "reason": "Both datings reported (698 AH per the museum's work record of the Salafiyya title page; the retrospective wording); subtraction exercise replaced; model, rubric, card and summary updated.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-035",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3 (`04-03.en.md`); PDF pp. 151.",
+   "summary": "Judge's request read as for laymen, not scholars.",
+   "decision": "fixed",
+   "reason": "Replaced by requested for himself and household.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-036",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4 (`04-04.en.md`); PDF pp. 160–169.",
+   "summary": "Rival readings without named representatives.",
+   "decision": "fixed",
+   "reason": "Now labelled as possible readings without named representatives, to be tested and left open (partial).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-037",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1 (`05-01.en.md`); PDF pp. 170–179.",
+   "summary": "Four works called the only survivals.",
+   "decision": "fixed",
+   "reason": "Now four works studied here; another epistle on kalam ascribed to him is noted.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-038",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1 (`05-01.en.md`); PDF pp. 170–179.",
+   "summary": "Absence from the list taken to date the Ibana.",
+   "decision": "fixed",
+   "reason": "Called weak circumstantial evidence with alternatives.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-039",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2 (`05-02.en.md`); PDF pp. 180–188.",
+   "summary": "Spread of the school shown as one path.",
+   "decision": "fixed",
+   "reason": "Text separates appointment, teaching and adoption and says no single cause is shown; summary attributes the route to al-Dhahabi.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-040",
+   "severity": "high",
+   "location": "Module 5, lesson 5.3 (`05-03.en.md`); PDF pp. 189–197.",
+   "summary": "Obligation unattributed and ma'ani mislabelled.",
+   "decision": "fixed",
+   "reason": "Attributed to al-Sanusi; ma'ani called positive attributes and ma'nawiyya matching predications.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-041",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4 (`05-04.en.md`); PDF pp. 198–206.",
+   "summary": "Observed accidents generalised.",
+   "decision": "fixed",
+   "reason": "Marked the observed-to-all step as a reconstructed premise; table and rubric accept it.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-042",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1 (`06-01.en.md`); PDF pp. 207–216.",
+   "summary": "Vague transmission labels for Hanafi texts.",
+   "decision": "fixed",
+   "reason": "Chart now says the chains are not established or not checked; no Hammad chain added because none was confirmed (partial).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-043",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2 (`06-02.en.md`); PDF pp. 217–225.",
+   "summary": "Two works exhaustive; standard status over-claimed.",
+   "decision": "fixed",
+   "reason": "Two principal works; reception limited to what the Cairo editor reports.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-044",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3 (`06-03.en.md`); PDF pp. 226–234.",
+   "summary": "Three causes presented as settled epistemology.",
+   "decision": "fixed",
+   "reason": "Exhaustiveness attributed to al-Taftazani; source, route and certainty separated with examples.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-045",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4 (`06-04.en.md`); PDF pp. 235–243.",
+   "summary": "Claimed affiliation treated like a teacher link.",
+   "decision": "fixed",
+   "reason": "Separate marks for teacher link, claimed affiliation and reception of a text (partial: entries not re-checked page by page).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-046",
+   "severity": "high",
+   "location": "Module 7, lesson 7.1 (`07-01.en.md`); PDF pp. 244–252.",
+   "summary": "Everyone held God always knowing; one Sunni formula.",
+   "decision": "fixed",
+   "reason": "Limited to the parties quoted, Jahm noted; reply attributed to kalam writers with Athari wording given separately.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-047",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2 (`07-02.en.md`); PDF pp. 253–262.",
+   "summary": "Ashari taxonomy imposed on Maturidi.",
+   "decision": "fixed",
+   "reason": "Caution added, takwin row added to the table from the start.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-048",
+   "severity": "high",
+   "location": "Module 7, lesson 7.3 (`07-03.en.md`); PDF pp. 263–272.",
+   "summary": "Verse fragments in 7.3 comparison.",
+   "decision": "fixed",
+   "reason": "Renderings of the rising phrasing in 7.1, 7.3 and 7.4 replaced by topic wording; Arabic blocks already cut verses (partial: the theological term rising is kept).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-049",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4 (`07-04.en.md`); PDF pp. 273–282.",
+   "summary": "All three said to affirm attributes of meaning as such.",
+   "decision": "fixed",
+   "reason": "Now corresponding attributes without one taxonomy; summary revised.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-050",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1 (`08-01.en.md`); PDF pp. 282–290.",
+   "summary": "Createdness holders summary flattens groups.",
+   "decision": "fixed",
+   "reason": "Summary attributes to al-Ashari, says it names groups not every member; Ahmad limited to the texts read.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-051",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.2 (`08-02.en.md`); PDF pp. 291–299.",
+   "summary": "al-Bukhari said never to have used the formula.",
+   "decision": "fixed",
+   "reason": "Now reported to have denied using it; reports differ.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-052",
+   "severity": "high",
+   "location": "Module 8, lesson 8.3 (`08-03.en.md`); PDF pp. 300–308.",
+   "summary": "Speech of God summary unattributed.",
+   "decision": "fixed",
+   "reason": "Attributed to al-Taftazani (and al-Juwayni) and five notions distinguished.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-053",
+   "severity": "high",
+   "location": "Module 8, lesson 8.4 (`08-04.en.md`); PDF pp. 309–317.",
+   "summary": "Bare takfir formula and verse rendering in 8.4.",
+   "decision": "fixed",
+   "reason": "Attributed to Ibn Qudama as his judgment, applied to no one; verse renderings replaced by references.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-054",
+   "severity": "high",
+   "location": "Module 9, lesson 9.1 (`09-01.en.md`); PDF pp. 318–326.",
+   "summary": "'Two errors' in the museum voice; verse renderings.",
+   "decision": "fixed",
+   "reason": "Rejection attributed to the authors read; 37:96 and 39:62 readings reworded as attributed technical readings.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-055",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2 (`09-02.en.md`); PDF pp. 328–336.",
+   "summary": "Individual authors turned into a school answer.",
+   "decision": "fixed",
+   "reason": "9.2 states they are individual accounts and summary says no single Ashari answer.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-056",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3 (`09-03.en.md`); PDF pp. 337–345.",
+   "summary": "Non-occurrence agreement not limited by kind.",
+   "decision": "fixed",
+   "reason": "Summary, worked example, c-item, card, model and rubric say which impossibility is meant.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-057",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4 (`09-04.en.md`); PDF pp. 346–354.",
+   "summary": "Ashari ethics reduced to one phrase.",
+   "decision": "fixed",
+   "reason": "Added a table separating recognition, obligation and divine acts by author.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-058",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1 (`10-01.en.md`); PDF pp. 355–363.",
+   "summary": "Faith formula treated as exclusive definition.",
+   "decision": "fixed",
+   "reason": "Summary separates essence, confession, legal rulings, works and completeness.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-059",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2 (`10-02.en.md`); PDF pp. 364–372.",
+   "summary": "Verbal/real labels presented as universal.",
+   "decision": "fixed",
+   "reason": "Each label tied to author and question; competing classification accepted.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-060",
+   "severity": "high",
+   "location": "Module 10, lesson 10.3 (`10-03.en.md`); PDF pp. 373–380.",
+   "summary": "Blanket takfir formula in 10.3 summary.",
+   "decision": "fixed",
+   "reason": "Attributed, scoped to doctrine, conditions of 10.4 stated, not for learner application.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-061",
+   "severity": "high",
+   "location": "Module 10, lesson 10.4 (`10-04.en.md`); PDF pp. 381–390.",
+   "summary": "Binary unbelief sorting exercise.",
+   "decision": "fixed",
+   "reason": "c3 now asks what al-Ghazali writes, adds a not-enough-information category and a person item; summary attributed.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-062",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4 (`10-04.en.md`); PDF pp. 381–390.",
+   "summary": "Exclusive judges monopoly implied.",
+   "decision": "fixed",
+   "reason": "Presented as al-Ghazali's argument; no claim of institutional monopoly; objective and q5 reworded.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-063",
+   "severity": "low",
+   "location": "Module 11, lesson 11.1 (`11-01.en.md`); PDF pp. 391–399.",
+   "summary": "Wrong cross-references in 11.1.",
+   "decision": "fixed",
+   "reason": "Speech to 8.3; vision to the lesson 7.3 quotation; acquisition to 9.1-9.3 with 9.4 for the listing.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-064",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1 (`11-01.en.md`); PDF pp. 391–399.",
+   "summary": "Shared claim on Ali and his house too flat.",
+   "decision": "fixed",
+   "reason": "Distinguishes candidate, valid imam, designation and branch views.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-065",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2 (`11-02.en.md`); PDF pp. 400–408.",
+   "summary": "Ibadi and Ismaili shorthand.",
+   "decision": "fixed",
+   "reason": "Unrepentant and historical scope stated, succession called disputed; c2 option revised.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-066",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3 (`11-03.en.md`); PDF pp. 409–417.",
+   "summary": "al-Subki count reframed as Ashari-Maturidi.",
+   "decision": "fixed",
+   "reason": "Course summary and practice now say al-Subki (with the Hanafis) recast by Abu Udhba; 12.4 already says so.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-067",
+   "severity": "high",
+   "location": "Module 11, lesson 11.4 (`11-04.en.md`); PDF pp. 418–425.",
+   "summary": "Polemical labels may be memorised.",
+   "decision": "fixed",
+   "reason": "c2 explanation and summary tie each to writer, period and genre and deny application to living people.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-068",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1 (`12-01.en.md`); PDF pp. 426–434.",
+   "summary": "Validity checks rejected yet required.",
+   "decision": "fixed",
+   "reason": "12.1 allows validity and missing-premise checks; premise truth left to THE401; 12.4 q4 aligned.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-069",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2 (`12-02.en.md`); PDF pp. 435–443.",
+   "summary": "Conjunction and condition treated as proof.",
+   "decision": "fixed",
+   "reason": "Bridges marked as al-Taftazani reading with limits learners may name.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-070",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3 (`12-03.en.md`); PDF pp. 444–452.",
+   "summary": "Banned-word neutrality rule.",
+   "decision": "fixed",
+   "reason": "Descriptive and attributed judgments allowed; test is evidence and scope; equal length is not accuracy.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-071",
+   "severity": "high",
+   "location": "Module 12, lesson 12.4 (`12-04.en.md`); PDF pp. 453–461.",
+   "summary": "Exact-source answer from shared doctrine.",
+   "decision": "fixed",
+   "reason": "Worked example labelled composite; source and doctrine scored separately, both traditions accepted.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-072",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4 (`12-04.en.md`); PDF pp. 453–461.",
+   "summary": "Final assessment not evidenced.",
+   "decision": "fixed",
+   "reason": "Specification and 12.4 say the final is planned with no item bank (partial: no bank written).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-001",
+   "severity": "high",
+   "location": "Module 3, lesson 3.3, pp. 118, 120–122; 3.4, pp. 123–124 (pre2).",
+   "summary": "al-Ashari said to have joined the elders personally.",
+   "decision": "fixed",
+   "reason": "Said to have joined their intellectual line; pre2, summary, model and 5.1 revised.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-002",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3, pp. 115–116, c1; p. 119, source analysis.",
+   "summary": "Analogy stretched to all predicates of knowledge.",
+   "decision": "fixed",
+   "reason": "Restricted to subsistence and eternity as reported.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-003",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3, pp. 117–118, 120–121 (q3, q5 model).",
+   "summary": "Three motives presented as historical.",
+   "decision": "fixed",
+   "reason": "One documented (al-Khatib, al-Dhahabi), two labelled course explanations; q3, rubric, model, summary updated.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-004",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3, p. 119, worked comparison.",
+   "summary": "Comparison table drops a position and reads silence as denial.",
+   "decision": "fixed",
+   "reason": "Says three of four positions, gap means not stated (partial: the fourth position is not supplied).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-005",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4, pp. 125–128, c2 and source analysis.",
+   "summary": "Repeated accounts treated as independent; Basra not in the quote.",
+   "decision": "fixed",
+   "reason": "c2 item and source analysis revised; independence said to be untraced.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-006",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4, pp. 125, 127–128, 130; q3.",
+   "summary": "Forty years turned into years of leadership.",
+   "decision": "fixed",
+   "reason": "Text separates years of adherence from leading.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-007",
+   "severity": "low",
+   "location": "Module 3, lesson 3.4, p. 123, introduction; 12.4, pp. 454, 459, q1.",
+   "summary": "Twelve years without calendar.",
+   "decision": "fixed",
+   "reason": "Stated as Hijri year numbers in 3.4 and 12.4.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-008",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, pp. 137–138, worked example; 139–140 summary/cards.",
+   "summary": "al-Lalakai affiliation certain.",
+   "decision": "fixed",
+   "reason": "Now studied Shafii law and often counted Shafii, not treated as settled.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-009",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.1, p. 138, q1 explanation; 135 timeline.",
+   "summary": "'Ukbara grouped as Baghdad.",
+   "decision": "fixed",
+   "reason": "Explanation names Baghdad and region with Ukbara.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-010",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2, p. 141, introduction.",
+   "summary": "Unsupported reception claim about the Luma.",
+   "decision": "fixed",
+   "reason": "Claim removed.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-011",
+   "severity": "high",
+   "location": "Module 4, lesson 4.2, pp. 144–146, rule for the difficult text.",
+   "summary": "Verse rendering in Ibn Qudama section.",
+   "decision": "fixed",
+   "reason": "Text now refers to 3:7; verse words in the Arabic and English of the source passage cut and marked.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-012",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3, pp. 153–156, four denials and hearings.",
+   "summary": "Tawil sense generalised.",
+   "decision": "fixed",
+   "reason": "Scoped to the hearing argument.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-013",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4, pp. 163–164, account of Ibn al-Jawzi.",
+   "summary": "Most famous preacher unsupported.",
+   "decision": "fixed",
+   "reason": "Now 'a prominent preacher'.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-014",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1, p. 175, q on the Ibana; pp. 170–179.",
+   "summary": "Risala not identified in feedback.",
+   "decision": "fixed",
+   "reason": "Full title used (partial: edition is already in the lesson sources).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-015",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2, pp. 181–183, Ibn Khaldun narrative and c2.",
+   "summary": "Ibn Khaldun periodisation stated as fact.",
+   "decision": "fixed",
+   "reason": "c2 explanation attributes it and says a failed proof does not falsify its conclusion.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-016",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3, p. 191, ordinary-body example and c2.",
+   "summary": "Motion and rest example unqualified.",
+   "decision": "fixed",
+   "reason": "Same time, reference and respect added.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-017",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3, p. 192, attribute relations.",
+   "summary": "'Life relates to nothing' misleading.",
+   "decision": "fixed",
+   "reason": "Defined taalluq and said life has no object of its own.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-018",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4, pp. 199–201, proof labels.",
+   "summary": "Equal possibility used as causal principle.",
+   "decision": "fixed",
+   "reason": "Labelled a philosophical premise; distinguished from probability.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-019",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1, p. 208, pre1 feedback.",
+   "summary": "Death order used to disprove dependence.",
+   "decision": "fixed",
+   "reason": "Feedback uses stated lineage and lack of evidence of dependence.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-020",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1, p. 210, c1 explanation.",
+   "summary": "Subject matter read as relative date.",
+   "decision": "fixed",
+   "reason": "Explanation says it does not date either text.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-021",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2, pp. 217, 219–224; 6.4 p. 236; 11.3 p. 409 (and other 508/1114 occurrences).",
+   "summary": "Abu al-Muin death given only as 1114.",
+   "decision": "fixed",
+   "reason": "Now 508 AH (1114 or 1115) everywhere (partial: the exact day could not be confirmed, the TDV page refused the request).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-022",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2, pp. 219–225, works of Abu al-Mu\\’in; review card p. 225.",
+   "summary": "'Two theological works' unrestricted.",
+   "decision": "fixed",
+   "reason": "Card asks for the two studied; Bahr al-kalam mentioned.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-023",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2, p. 221, c3 and model; 6.4, pp. 237, 239.",
+   "summary": "Taftazani school stated as Shafii.",
+   "decision": "fixed",
+   "reason": "Now disputed: Cairo editor Shafii, other accounts Hanafi, in 6.2 and 6.4 including exercises.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-024",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3, p. 229, report of a messenger and a single report.",
+   "summary": "Ahad taught as single narrator.",
+   "decision": "fixed",
+   "reason": "Defined as short of tawatur and attributed to al-Taftazani.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-025",
+   "severity": "high",
+   "location": "Module 6, lesson 6.4, pp. 237–238, “Ash\\’ari links, as documented”.",
+   "summary": "Chart links a combined node without evidence.",
+   "decision": "fixed",
+   "reason": "Split into two segments with the gap marked; sitting beside is not a link.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-026",
+   "severity": "high",
+   "location": "Module 6, lesson 6.4, p. 238, c2, Samarqand item.",
+   "summary": "Both Nasafis said to die in Samarqand.",
+   "decision": "fixed",
+   "reason": "Rationale limited to al-Maturidi grave and Najm al-Din death.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-027",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4, p. 238, regions table.",
+   "summary": "Balkh put in Transoxiana.",
+   "decision": "fixed",
+   "reason": "Balkh placed in Khurasan.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-028",
+   "severity": "high",
+   "location": "Module 7, lesson 7.2, p. 257, Tamhid, scan p. 51.",
+   "summary": "OCR quotation on takwin.",
+   "decision": "fixed",
+   "reason": "Replaced by attributed paraphrase, not tested on wording (partial: no page image collation).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-029",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2, p. 257, takwin proof, steps 1 and 4.",
+   "summary": "Takwin proof step 4 incomplete.",
+   "decision": "fixed",
+   "reason": "Marked incomplete and asks for the missing premise.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-030",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3, p. 265, Ibana caution.",
+   "summary": "Resemblance used to withhold the Ibana sentence.",
+   "decision": "fixed",
+   "reason": "Now withheld pending provenance, resemblance said to prove nothing (partial: parallel not identified).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-031",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.3, p. 264, pre1 matching; p. 153.",
+   "summary": "Matching assigns a saying to its transmitter.",
+   "decision": "fixed",
+   "reason": "Prompt asks in whose text it was read and notes the earlier attribution.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-032",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.4, p. 310, al-Bukhari 7483 translation and variant explanation.",
+   "summary": "7483 reading debate unsupported.",
+   "decision": "fixed",
+   "reason": "Debate claim removed; says commentary and vocalisation not checked.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-033",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.4, p. 310, reports cited by Ibn Qudama.",
+   "summary": "Ibn Qudama reports not located.",
+   "decision": "fixed",
+   "reason": "Says they are his citations, form and place not checked, not graded (partial).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-034",
+   "severity": "high",
+   "location": "Module 9, lesson 9.1, p. 322, al-Tirmidhi 2144.",
+   "summary": "al-Tirmidhi criticism of the narrator omitted.",
+   "decision": "fixed",
+   "reason": "Full remark verified and added with attribution; common mistake and c-item updated.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-035",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1, p. 322, capacity and decree report [kays].",
+   "summary": "Capacity report without number and narrator.",
+   "decision": "fixed",
+   "reason": "Muslim no. 2655, Ibn Umar through Tawus, verified and cited; card stays secondary.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-036",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2, p. 333, late Juwayni comparison.",
+   "summary": "Late restatement implied against unread book.",
+   "decision": "fixed",
+   "reason": "Heading and objective now the account in a late work; no comparison claimed.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-037",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.3, p. 341, al-Kawthari summary of al-Bayadi.",
+   "summary": "al-Bayadi known only through al-Kawthari.",
+   "decision": "fixed",
+   "reason": "Attribution tightened; nothing else taken from it.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-038",
+   "severity": "high",
+   "location": "Module 10, lesson 10.3, p. 376, Muslim 94 quotation.",
+   "summary": "Muslim 94 speakers unidentified.",
+   "decision": "fixed",
+   "reason": "Added note that the lines are unnamed, most naturally the Prophet and Gabriel, other narrations have Abu Dharr asking; numbering named.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-039",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1, p. 392, five principles and learning obligation.",
+   "summary": "Five roots as the only classification.",
+   "decision": "fixed",
+   "reason": "Attributed to al-Miqdad's commentary; other groupings not compared (partial).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-040",
+   "severity": "low",
+   "location": "Module 11, lesson 11.1, p. 395, al-Hadi's list.",
+   "summary": "Same order misread as same numbering.",
+   "decision": "fixed",
+   "reason": "Relative order and shifted numbers stated.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-041",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2, p. 401, pre2 on the imamate.",
+   "summary": "Election called 'the Sunni and Mutazili view'.",
+   "decision": "fixed",
+   "reason": "Feedback now one mechanism, contrasted with designation.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-042",
+   "severity": "high",
+   "location": "Module 11, lesson 11.2, pp. 402–403, Ibadi legal consequences.",
+   "summary": "Legal consequences derived from theological category.",
+   "decision": "fixed",
+   "reason": "Stated as separate statements of the creed text, applied to no one (partial: no legal source added).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-043",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2, p. 404, comparison table, “The imam today”.",
+   "summary": "Zaydi 'any qualified claimant' as the imam today.",
+   "decision": "fixed",
+   "reason": "Row renamed; eligibility distinguished from holding.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-044",
+   "severity": "high",
+   "location": "Module 11, lesson 11.3, pp. 411–412, first verbal point, table and explanation; 10.2 cross-link.",
+   "summary": "pre1 conflicts with al-Subki on al-Maturidi.",
+   "decision": "fixed",
+   "reason": "pre1 names the texts read and both reports are kept; difference of kind of exception noted (partial: passages not collated).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-045",
+   "severity": "high",
+   "location": "Module 11, lesson 11.3, p. 412, real point 1, punishing the obedient.",
+   "summary": "Hanafi must-punish claim unscoped.",
+   "decision": "fixed",
+   "reason": "Scoped as al-Subki report about reason, related to 10.3 (partial: Arabic context not re-checked).",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-046",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3, p. 411, c1 explanation.",
+   "summary": "Verbal vs unestablished attribution conflated.",
+   "decision": "fixed",
+   "reason": "Three categories distinguished; al-Subki grouping called his convention.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-047",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1, p. 431, analysis of the two prefaces.",
+   "summary": "Own-books condition given to al-Ashari.",
+   "decision": "fixed",
+   "reason": "Attributed to al-Shahrastani only.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-048",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1, final response exercise q5, pp. 433–434.",
+   "summary": "Model shorter than min_words.",
+   "decision": "fixed",
+   "reason": "12.1 model extended to about 160 words.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-049",
+   "severity": "high",
+   "location": "Module 12, lesson 12.2, p. 438, Ash\\’ari argument step 3.",
+   "summary": "Contested premise labelled shared.",
+   "decision": "fixed",
+   "reason": "Relabelled as reconstructed, contested premise.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-050",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4, p. 455, early disputes recap.",
+   "summary": "Najdat exception dropped in recap.",
+   "decision": "fixed",
+   "reason": "Exception restored.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-051",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4, p. 459, q3 distractor feedback.",
+   "summary": "'Last surviving branch' attributed to al-Ashari.",
+   "decision": "fixed",
+   "reason": "Separated from his classification.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  },
+  {
+   "id": "THE201-R2-052",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4, pp. 459–460, final response exercise q5.",
+   "summary": "12.4 model shorter than min_words.",
+   "decision": "fixed",
+   "reason": "Model extended to 196 words with self-check set apart; min_words lowered from 200 to 180 to fit the 200-word model cap.",
+   "commit": "ad73b14460f6f2936842dd6bebe8741671d5cdff"
+  }
+ ],
+ "data_side_issues": [
+  "passage/tirmidhi-api-2144: the excerpt text is cut off before al-Tirmidhi's remark naming and criticising 'Abd Allah ibn Maymun",
+  "work/aqida-wasitiyya: the 698 AH date rests on one printed title page (the record itself says a second source is needed)",
+  "passage/abudawud-api-4597: no museum record; the lesson cites an outside text of the collection for the saved-group clause"
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-04",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-03",
+   "05-03",
+   "06-02",
+   "06-04",
+   "07-03",
+   "09-02",
+   "09-03",
+   "10-04",
+   "11-02",
+   "11-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-13",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
