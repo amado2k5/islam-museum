@@ -1,0 +1,330 @@
+# LOG201: the course's long texts in fr, machine-translated from the English of course.yaml with Microsoft Word for Mac, Translate Document (Microsoft Translator),
+# 2026-12-13. Not yet read by a human. Keys follow tools/translate-word.mjs specTexts().
+module.1.title: "Arguments: affirmations, motifs et conclusions"
+lesson.01-01.title: Ce qu'est un argument, et ce qu'il n'est pas
+lesson.01-02.title: Détermination de la conclusion et des prémisses
+lesson.01-03.title: Formulaire standard
+lesson.01-04.title: Arguments dans les textes que vous connaissez déjà
+module.2.title: Mappage argumental
+lesson.02-01.title: Prémisses liées et convergentes
+lesson.02-02.title: Chaînes et conclusions intermédiaires
+lesson.02-03.title: Prémisses non énoncées
+lesson.02-04.title: Objections et réponses sur la carte
+module.3.title: Validité, solidité et contre-exemple
+lesson.03-01.title: La vérité appartient aux énoncés, la validité aux inférences
+lesson.03-02.title: Forme et matière
+lesson.03-03.title: La méthode du contre-exemple
+lesson.03-04.title: Arguments visant la probabilité
+module.4.title: La logique dans le programme islamique, et l'Isaghuji
+lesson.04-01.title: De l'Organon à Ibn Sina
+lesson.04-02.title: L'adoption d'al-Ghazali et les critiques
+lesson.04-03.title: Al-Abhari, son guide et les livres enseignés après
+lesson.04-04.title: "Conception et assentiment: le plan de la science"
+module.5.title: Les mots, ce qu'ils signifient, et les cinq universels
+lesson.05-01.title: Trois façons dont un mot signifie
+lesson.05-02.title: Simple et composé, universel et particulier
+lesson.05-03.title: Les cinq universaux
+lesson.05-04.title: Arbres de genre et d'espèce
+module.6.title: Définition
+lesson.06-01.title: "Les quatre grades: définition et description"
+lesson.06-02.title: Règles et défauts de définition
+lesson.06-03.title: Formes modernes de définition, et disputes verbales
+lesson.06-04.title: Tester les définitions de vos autres cours
+module.7.title: Propositions
+lesson.07-01.title: Les parties d'une proposition
+lesson.07-02.title: "Qualité et quantité: les quatre formes"
+lesson.07-03.title: Propositions conditionnelles et disjonctives
+lesson.07-04.title: Des phrases ordinaires à la forme logique
+module.8.title: Opposition et conversion
+lesson.08-01.title: Contradiction et ses conditions
+lesson.08-02.title: Le carré de l'opposition
+lesson.08-03.title: Conversion
+lesson.08-04.title: Inférences immédiates, et question des termes vides
+module.9.title: Le syllogisme catégorique
+lesson.09-01.title: "Termes et prémisses: mineur, majeure, intermédiaire"
+lesson.09-02.title: Les quatre figures
+lesson.09-03.title: La première figure et ses quatre humeurs
+lesson.09-04.title: "Tester tout syllogisme: règles, diagrammes, contre-exemples"
+module.10.title: Raisonnement conditionnel et disjonctif
+lesson.10-01.title: Affirmer l'antécédent, nier la conséquence
+lesson.10-02.title: Deux formes invalides et leurs contre-exemples
+lesson.10-03.title: Arguments disjonctifs et dilemme
+lesson.10-04.title: Réduction à l'absurde, et les formes d'un passage théologique
+module.11.title: "La question des arguments: prémisses et preuves"
+lesson.11-01.title: Les cinq arts
+lesson.11-02.title: Les locaux spécifiques et les autres
+lesson.11-03.title: Induction et analogie
+lesson.11-04.title: "Preuves aujourd'hui: observation, témoignage, meilleure explication"
+module.12.title: Sophismes, analyse complète et révision
+lesson.12-01.title: Sophismes de forme et de langage
+lesson.12-02.title: Sophismes de présomption et de pertinence
+lesson.12-03.title: "Une analyse complète: carte, forme, test, preuves"
+lesson.12-04.title: Revue cumulative
+description: "Chaque discipline que vous étudierez à partir de présent argumente. Ce cours vous apprend à voir l'argument. Vous commencez par des passages réels: trouver la conclusion et les raisons, les écrire sous forme standard, tracer une carte montrant quelles raisons fonctionnent ensemble et lesquelles sont indépendantes, et fournir ce que l'auteur a laissé non dit. Vous apprenez ce qui rend une inférence valide, pourquoi un argument valide peut encore avoir une prémisse fausse et une fausse conclusion, et comment prouver qu'une forme d'argument est invalide en construisant un contre-exemple. Ensuite, vous étudiez la logique enseignée pendant des siècles dans les écoles musulmanes, via le court guide d'al-Abhari (m. 663/1265) appelé Isaghuji: comment les mots signifient, les cinq universels, définition, propositions, contradiction et conversion, le syllogisme dans ses figures, le raisonnement conditionnel, et les types de prémisses allant du certain au purement persuasif. Chaque sujet classique est associé à son homologue moderne. Vous terminez par les sophismes et une analyse complète d'un argument que vous cartographiez, testez et pesez."
+why: THE201 et THE401 exposent leurs arguments dans les termes enseignés ici, USL301 définit ses concepts et construit ses analogies avec ceux-ci, et ARB301 suppose le vocabulaire de la signification. Les cours de recherche (RES401 et après) dépendent de l'habitude de demander ce qui découle de quoi et de quelles preuves.
+scope_notes: "Ce cours enseigne la forme et la pesée des arguments. Il ne prend pas parti dans le débat classique sur la question d'étudier la logique et rapporte chaque position à son détenteur. Les passages théologiques et juridiques ne sont utilisés que comme exemples de forme argumentative: le cours ne décide pas si leurs prémisses sont vraies, et ne juge aucune doctrine, école ou personne. La logique modale, la théorie complète des deuxième à quatrième figures et la logique symbolique moderne en sont en dehors. Les philosophes et leurs critiques sont étudiés dans THE401, et l'analogie comme source de droit dans USL301. La seule condition préalable est SKL101. Les leçons prennent des exemples issus d'autres cours du programme (parmi lesquels THE101, HAD101, FIQ101 et ARB101) et pointent vers les plus récentes; il s'agit d'un contexte optionnel, non d'un prérequis, et un exemple est utilisé pour la forme de son argument, que la leçon expose."
+outcome.LOG201.O1: Distinguez dans un passage les prémisses, la conclusion et l'inférence qui les relie; dites si l'inférence est valide ou simplement forte; et précisez quelles preuves chaque postulat aurait besoin.
+outcome.LOG201.O2: "Définissez les termes de la logique en anglais et en arabe tels que les donne Isaghuji: signification, universel et particulier, les cinq universels, définition, proposition, contradiction, conversion et syllogisme."
+outcome.LOG201.O3: Décrivez comment la logique est entrée dans le programme islamique, qui l'a adoptée, qui s'y est opposé et sur quels fondements, et comment les disciplines ultérieures l'ont utilisée.
+outcome.LOG201.O4: Mettez un argument sous forme standard, fournissez ses prémisses non formulées, et tracez sa carte avec un soutien lié et convergent, des conclusions intermédiaires, des objections et des réponses.
+outcome.LOG201.O5: Classez un prédicat parmi les cinq universels relatifs à un sujet nommé, et construisez et testez une définition selon les règles classiques et les types modernes de définition.
+outcome.LOG201.O6: Classez une proposition par type, qualité et quantité, et dérivez sa contradiction, ses relations au carré de l'opposition et sa réciproque selon l'hypothèse traditionnelle que le sujet n'est pas vide, et précisez lesquelles de ces inférences échouent selon la lecture moderne qui écarte cette hypothèse.
+outcome.LOG201.O7: Tester la validité d'un syllogisme catégorique par une figure, par une règle ou par un diagramme, et tester un argument conditionnel ou disjonctif par sa forme.
+outcome.LOG201.O8: Montrez qu'un argument invalide est invalide en construisant un contre-exemple de la même forme avec des prémisses vraies et une fausse conclusion.
+outcome.LOG201.O9: Identifiez les sophismes courants de forme, de langage, de présomption et de pertinence dans un passage et expliquez exactement ce qui cloche dans chacun.
+outcome.LOG201.O10: "Évaluez la question d'un argument: évaluez ses prémisses selon les classes classiques de prémisses et selon les normes actuelles de preuve, et jugez dans quelle mesure la conclusion est étayée."
+module.1.summary: "Un argument est un ensemble d'énoncés dans lesquels certains sont proposés comme raisons pour en désigner un autre. La plupart de ce que vous lisez n'est pas de l'argument: il rapporte, décrit, explique ou ordonne. Vous apprenez à faire la différence, à trouver d'abord la conclusion puis les raisons, à utiliser les petits mots qui signalent chacun, et à réécrire un passage sous forme standard avec des prémisses numérotées et une conclusion. Vous pratiquez sur des passages issus des types de textes que vous avez rencontrés en première année."
+module.1.practice: Trier vingt-cinq courts passages en argument et non-argument avec une raison; souligner la conclusion et numéroter les prémisses dans quinze arguments; en réécrire dix en forme standard, en lisant chacun comme son auteur souhaiterait qu'il le lise.
+lesson.01-01.objective.0: Définir l'argument, la prémisse et la conclusion
+lesson.01-01.objective.1: Distinguer un argument d'un rapport, d'une description, d'une explication et d'une commande
+lesson.01-01.objective.2: Classez dix courts passages et justifiez chaque réponse
+lesson.01-02.objective.0: Utilisez des mots indicatifs pour localiser les conclusions et les prémisses
+lesson.01-02.objective.1: Trouvez la conclusion d'un passage sans mots indicatifs en demandant ce que l'auteur souhaite que vous acceptiez
+lesson.01-02.objective.2: Reconnaître un passage comportant plus d'un argument
+lesson.01-03.objective.0: Rédigez un argument sous forme de prémisses numérotées et une conclusion
+lesson.01-03.objective.1: Supprimer la répétition et la rhétorique sans changer ce qui est affirmé
+lesson.01-03.objective.2: Appliquez le principe de charité lorsqu'un passage peut être lu de deux façons
+lesson.01-04.objective.0: Extraire l'argument de la raison exposée par un juriste, d'une ligne de commentaires sur le credo et d'un avis de journal, chacun donné en traduction
+lesson.01-04.objective.1: Rédigez chacun sous forme standard
+lesson.01-04.objective.2: Énonce une chose que l'auteur suppose sans le dire
+module.2.summary: Le formulaire standard énumère les prémisses; une carte montre comment elles fonctionnent. Deux prémisses peuvent avoir besoin l'une de l'autre pour soutenir une conclusion, ou chacune peut la soutenir seule. Une conclusion peut devenir le prémisse d'une étape ultérieure. Un auteur peut laisser une prémisse non dite parce qu'elle semble évidente, et l'argument ne peut être jugé tant qu'il n'est pas écrit. Les objections et réponses s'attachent à des points particuliers. Vous apprenez à dessiner tout cela, à la main et dans le laboratoire de cartes argumentatives.
+module.2.practice: Cartographier douze arguments de longueur croissante; décider dans chacun si les prémisses sont liées ou convergentes en en supprimant une et en voyant ce qui reste; fournir la prémisse non formulée de dix arguments courts; joindre trois objections et leurs réponses à une application donnée.
+lesson.02-01.objective.0: Distinguer les prémisses qui soutiennent une conclusion ensemble des prémisses qui la soutiennent séparément
+lesson.02-01.objective.1: Appliquez le test de retrait pour déterminer lequel est lequel
+lesson.02-01.objective.2: Dessinez les deux structures avec les symboles standards
+lesson.02-02.objective.0: Identifier une conclusion intermédiaire dans un passage
+lesson.02-02.objective.1: Mapper un argument en trois étapes
+lesson.02-02.objective.2: Expliquez pourquoi une chaîne n'est forte que son pas le plus faible
+lesson.02-03.objective.0: Reconnaître un argument avec une prémisse manquante
+lesson.02-03.objective.1: Fournissez la prémisse la plus faible qui fait fonctionner l'argument
+lesson.02-03.objective.2: Distinguer la fourniture d'une prémisse que l'auteur défend et d'inventer une que l'auteur rejetterait
+lesson.02-04.objective.0: Attacher une objection à la prémisse ou à l'inférence qu'elle attaque
+lesson.02-04.objective.1: Cartographiez un passage écrit selon le schéma classique de si on le dit et on dit
+lesson.02-04.objective.2: Distinguer une objection à une prémisse d'une objection à une inférence
+module.3.summary: Les énoncés sont vrais ou faux; les inférences sont valides ou invalides. Un argument est valide lorsque sa conclusion ne peut être fausse si ses prémisses sont vraies, et cela dépend de sa forme, pas de son sujet. Ainsi, un argument valide peut avoir une fausse conclusion, et une conclusion invalide une conclusion vraie. La manière la plus sûre de montrer qu'une forme est invalide est de remplir la même forme avec un matériau qui donne des prémisses vraies et une fausse conclusion. Vous apprenez la méthode, ainsi que la norme différente qui s'applique aux arguments qui visent uniquement la probabilité.
+module.3.practice: Juger vingt arguments comme valides ou invalides, puis juger séparément la véracité de leurs prémisses; extraire la forme de quinze arguments avec des lettres pour les termes; construire un contre-exemple pour chacune des dix formes invalides; classer douze arguments comme déductifs ou inductifs dans leur but.
+lesson.03-01.objective.0: Définir la validité et la solidité
+lesson.03-01.objective.1: Donner un argument valide avec une fausse conclusion et un invalide avec une conclusion vraie
+lesson.03-01.objective.2: Expliquer pourquoi savoir que la conclusion est vraie ne montre pas que l'argument est bon
+lesson.03-02.objective.0: Remplacez les termes d'un argument par des lettres pour en montrer la forme
+lesson.03-02.objective.1: Reconnaître deux arguments sur des sujets différents comme ayant une seule forme
+lesson.03-02.objective.2: Expliquez la distinction classique entre la forme et la matière d'un syllogisme
+lesson.03-03.objective.0: "Énonce les trois étapes: extraire le formulaire, le conserver, remplacer les termes qui rendent les prémisses vraies et la conclusion fausse"
+lesson.03-03.objective.1: Construire un contre-exemple à un argument donné invalide
+lesson.03-03.objective.2: Expliquez pourquoi ne pas trouver de contre-exemple ne prouve pas sa validité
+lesson.03-04.objective.0: Distinguer la validité déductive de la force inductive
+lesson.03-04.objective.1: Jugez un argument inductif comme étant fort ou faible et dites ce qui le renforcerait
+lesson.03-04.objective.2: Expliquez pourquoi un contre-exemple ne réfute pas une affirmation de probabilité
+module.4.summary: "La logique enseignée dans les écoles musulmanes descend des œuvres d'Aristote et de l'introduction de Porphyry, l'Isagoge, traduite en arabe à l'époque abbasside. Al-Farabi et Ibn Sina l'ont retravaillée; al-Ghazali soutenait que les sciences religieuses en avaient besoin; d'autres, parmi lesquels Ibn al-Salah et Ibn Taymiyya, l'ont rejetée ou critiquée. Au XIIIe siècle, des guides courts l'ont intégrée au programme, et al-Abhari a conservé le titre de Porphyry pour un livre beaucoup plus large. On apprend cette histoire à chaque position attribuée, puis le plan de la science: conceptions atteintes par définition, assentiments atteints par argumentation."
+module.4.practice: placer huit logiciens et critiques sur une chronologie avec une œuvre chacun; attribuer six affirmations pour et contre l'étude de la logique à ceux qui les ont faites; esquisser les parties de l'Isaghuji dans l'ordre de son texte; trier dix actes mentaux en conception et assentiment.
+module.4.primary_source: "L'ouverture et le tableau des sujets de l'Isaghuji d'al-Abhari, dans la version anglaise rapprochée du cours (le texte arabe n'est pas reproduit): vous listez ses parties dans l'ordre et marquez lesquelles mènent à la définition et lesquelles à débattre."
+lesson.04-01.objective.0: Décrivez comment les œuvres logiques d'Aristote et de l'Isagòge de Porphyre sont parvenues à l'arabe
+lesson.04-01.objective.1: Indiquez ce que al-Farabi et Ibn Sina ont chacun contribué, en deux phrases chacun
+lesson.04-01.objective.2: Expliquez pourquoi la logique ultérieure en arabe suit davantage Ibn Sina qu'Aristote, comme la décrivent les historiens de la logique
+lesson.04-02.objective.0: Énoncer ce qu'al-Ghazali dit sur la logique à la tête d'al-Mustasfa et citer deux de ses œuvres logiques
+lesson.04-02.objective.1: Résumé de l'avis juridique d'Ibn al-Salah et des principales lignes de la critique d'Ibn Taymiyya
+lesson.04-02.objective.2: Présenter les deux parties en mots que leurs détenteurs accepteraient, sans statuer entre elles
+lesson.04-03.objective.0: Indiquez qui était al-Abhari et ce que contient l'Isaghuji
+lesson.04-03.objective.1: Citez deux commentaires à son sujet ainsi que trois autres textes du programme de logique classique avec leurs auteurs
+lesson.04-03.objective.2: Expliquez comment un introduction, un commentaire et un glossé ont été utilisés ensemble
+lesson.04-04.objective.0: Définissez tasawwur et tasdiq et donnez trois exemples de chacun
+lesson.04-04.objective.1: Expliquez que cette définition conduit à des conceptions inconnues et à des arguments à des assentiments inconnus
+lesson.04-04.objective.2: Attribuez les parties de l'Isaghuji à ces deux objectifs
+module.5.summary: "Le manuel commence par des mots, car le raisonnement se transmet dans le langage. Un mot peut signifier l'ensemble de son sens, une partie de celui-ci, ou quelque chose qui en découle. Un terme est universel si sa signification, telle que conçue, ne l'empêche pas d'être prononcé pour beaucoup, et particulier si sa conception même l'empêche. Les universels sont de cinq types: genre, espèce, différence, propriété et accident commun, et le type d'un prédicat est fixé par rapport au sujet dont il est évoqué. Avec ces cinq, vous pouvez dire quel type de réponse une question demande, et vous disposez des éléments de définition."
+module.5.practice: Classer la signification de quinze expressions; trier trente termes en universels et particuliers; attribuer vingt prédicats à l'un des cinq universels relatifs à un sujet nommé; construire un arbre de genres et d'espèces pour trois sujets.
+module.5.primary_source: "Les sections de l'Isaghuji sur la signification et sur les cinq universels, dans la version anglaise proche du cours (le texte arabe n'est pas reproduit): vous copiez chaque définition et y attachez un exemple qui ne figure pas dans le texte."
+lesson.05-01.objective.0: Définir la signification par correspondance, par inclusion et par implication
+lesson.05-01.objective.1: Classifier la signification en dix exemples
+lesson.05-01.objective.2: Expliquez pourquoi une définition ne peut pas s'appuyer uniquement sur l'implication
+lesson.05-02.objective.0: Distinguez une expression simple d'une expression composée en fonction de la signification de ses parties
+lesson.05-02.objective.1: Définir universel et particulier et classer vingt termes
+lesson.05-02.objective.2: Distinguer les universels essentiels des universels accidentels
+lesson.05-03.objective.0: Définissez genre, espèce, différence, propriété et accident courant comme al-Abhari
+lesson.05-03.objective.1: Énonce la question à laquelle chacun répond
+lesson.05-03.objective.2: Attribuer dix prédicats d'un sujet aux cinq
+lesson.05-04.objective.0: Organiser un ensemble de termes du genre le plus élevé à l'espèce la plus basse
+lesson.05-04.objective.1: Identifier la différence qui divise chaque genre
+lesson.05-04.objective.2: Expliquez que le même terme est une espèce relative à ce qui se trouve au-dessus d'elle et un genre relatif à ce qui se trouve en dessous
+module.6.summary: "Définir revient à rendre une conception connue. La base distingue quatre niveaux: la définition complète par genre proche et différence, la définition incomplète, et la description complète et incomplète qui utilisent une propriété à la place de la différence. Les règles classiques demandent qu'une définition inclue tout ce qu'elle doit inclure et exclue tout ce qu'elle ne devrait pas, qu'elle soit plus claire que ce qu'elle définit, et qu'elle ne tourne pas en cercle. Vous comparez ces définitions avec les types modernes de définitions et définitions de test tirées de vos autres cours."
+module.6.practice: Classer quinze définitions parmi les quatre catégories classiques; trouver la faute dans douze définitions défectueuses; rédiger une définition complète et une description pour cinq termes; identifier six différends comme verbaux ou réels et indiquer quelle définition réglerait les verbaux.
+module.6.primary_source: "La section de l'Isaghuji sur l'exposé des motifs, dans la version anglaise rapprochée du cours (le texte arabe n'est pas reproduit), avec trois définitions citées dans des manuels de hadith et de droit: vous notez chaque définition selon le schéma propre du manuel."
+lesson.06-01.objective.0: Indiquez de quoi est composé chacun des quatre grades
+lesson.06-01.objective.1: Classifier huit définitions données
+lesson.06-01.objective.2: Expliquez pourquoi la définition complète est la plus difficile à atteindre
+lesson.06-02.objective.0: Énoncer la règle selon laquelle une définition doit être inclusive et exclusive
+lesson.06-02.objective.1: Identifiez les définitions trop larges, trop étroites, circulaires ou plus obscures que ce qu'elles définissent
+lesson.06-02.objective.2: Corriger une définition erronée
+lesson.06-03.objective.0: Distinguer les définitions déclarées, stipulées, d'affination et opérationnelles
+lesson.06-03.objective.1: Reconnaître un différend qui repose sur deux sens d'un seul mot
+lesson.06-03.objective.2: Indiquer lorsqu'une définition est légitime et lorsqu'elle masque une revendication
+lesson.06-04.objective.0: Analyser la définition du rapport solide par genre et restrictions
+lesson.06-04.objective.1: Tester la définition d'un acte de culte donnée par un juriste pour en déterminer l'inclusion et l'exclusion
+lesson.06-04.objective.2: Expliquez ce que chaque restriction dans une définition est là pour exclure
+module.7.summary: "Une proposition est une affirmation qui peut être qualifiée de vraie ou fausse. La proposition catégorique dit une chose ou une autre: elle possède un sujet, un prédicat et un lien, une qualité affirmative ou négative, et une quantité qui est universelle ou particulière, marquée par un mot quantifiateur. Cela donne les quatre formes sur lesquelles le reste du cours est construit. La proposition conditionnelle relie deux énoncés comme si et alors, et la disjonctive les place comme alternatives, en trois forces. On apprend à transformer des phrases ordinaires en ces formes."
+module.7.practice: Marquer sujet, prédicat, qualité et quantité dans trente propositions; réécrire vingt phrases ordinaires dans l'une des quatre formes standard; identifier les antécédents et les conséquences dans dix conditionnels; classifier dix disjonctions par lesquelles elles excluent les combinaisons.
+module.7.primary_source: "La section de l'Isaghuji sur les propositions, dans la version anglaise rapprochée du cours (le texte arabe n'est pas reproduit): vous dessinez sa division des propositions sous forme d'arbre et ajoutez un exemple en anglais et un exemple arabe sur chaque feuille."
+lesson.07-01.objective.0: Distinguer une proposition d'une question, d'un ordre et d'un souhait
+lesson.07-01.objective.1: Identifier sujet, prédicat et lien en dix propositions catégorielles
+lesson.07-01.objective.2: Expliquez pourquoi l'arabe laisse souvent le lien non exprimé
+lesson.07-02.objective.0: Définissez l'affirmatif universel, le négatif universel, l'affirmatif particulier et le négatif particulier
+lesson.07-02.objective.1: Identifier le mot quantifiant de chacun en anglais et en arabe
+lesson.07-02.objective.2: Classifiez les propositions singulières et non quantifiées et expliquez comment les logiciens les traitent
+lesson.07-03.objective.0: Identifier l'antécédent et la conséquence d'une conditionnelle
+lesson.07-03.objective.1: Distinguez les trois types de disjonctions selon la question de savoir si les deux parties peuvent être vraies et si les deux peuvent être fausses
+lesson.07-03.objective.2: Donnez un exemple de chaque type
+lesson.07-04.objective.0: Traduire les phrases avec seul, aucun mais pas tout, sauf sous forme standard
+lesson.07-04.objective.1: Détecter une phrase dont la quantité est ambiguë et indiquer les deux lectures
+lesson.07-04.objective.2: Vérifiez chaque traduction en demandant ce qui rendrait la phrase fausse
+module.8.summary: D'une proposition en découlent d'autres simultanément, sans seconde prémisse. Deux propositions se contredisent lorsque l'une doit être vraie et l'autre fausse; le primer établit les conditions, y compris les unités que les deux doivent partager. Le carré d'opposition ajoute des contres, des sous-contraires et des subalternes. La conversion échange sujet et prédicat tout en conservant la vérité, et elle fonctionne différemment pour chacune des quatre formes. Le carré et les conversions sont enseignés à mesure que le manuel les utilise, en supposant que le sujet ne soit pas vide; la dernière leçon montre ce qui échoue dans la lecture moderne sans cette hypothèse. Ce sont les outils utilisés pour réfuter exactement une affirmation et pour réduire un syllogisme à un autre.
+module.8.practice: Écrire la contradiction de trente propositions, y compris les conditionnelles; compléter le carré d'opposition pour dix propositions et indiquer ce qui découle de la vérité ou de la fausseté de chaque angle; convertir vingt propositions ou dire qu'aucune révérence valide n'existe.
+module.8.primary_source: "Les sections de l'Isaghuji portant sur la contradiction et la conversion, dans la version anglaise rapprochée du cours (le texte arabe n'est pas reproduit): vous testez chaque règle qu'elle énonce sur deux exemples personnels."
+lesson.08-01.objective.0: Définissez la contradiction comme une différence de qualité et de quantité telle que l'une est vraie et l'autre fausse
+lesson.08-01.objective.1: Donnez la contradiction de chacune des quatre formes
+lesson.08-01.objective.2: Énumérez les unités que deux propositions doivent partager pour se contredire, avec un exemple d'une contradiction apparente qui ne l'est pas
+lesson.08-02.objective.0: Dessinez le carré et étiquetez ses quatre relations
+lesson.08-02.objective.1: Énoncez ce qui peut être déduit de la vérité et de la fausseté de chaque forme
+lesson.08-02.objective.2: Distinguer les contraires des contradictions dans un litige
+lesson.08-03.objective.0: Énoncer la réciproque de chaque forme qui possède une
+lesson.08-03.objective.1: Expliquez pourquoi l'affirmatif universel ne se convertit qu'en un particulier
+lesson.08-03.objective.2: Expliquez pourquoi le négatif particulier n'a pas de révérence valide, avec un contre-exemple
+lesson.08-04.objective.0: Effectuez vingt inférences immédiates dans le laboratoire de logique
+lesson.08-04.objective.1: Expliquez l'objection moderne concernant les termes qui ne signifient rien
+lesson.08-04.objective.2: Indiquez quelles relations de la place subsistent selon la lecture moderne
+module.9.summary: "Un syllogisme, selon les mots du manuel, est une formulation composée d'énoncés tels que, lorsqu'ils sont accordés, une autre affirmation en découle nécessairement. Le syllogisme catégorique comporte trois termes; le terme moyen apparaît dans les deux prémisses et disparaît dans la conclusion, et sa position donne quatre chiffres. On apprend la première figure et ses quatre modes productifs tels qu'al-Abhari les expose, puis les méthodes générales qui testent tout syllogisme dans n'importe quelle figure: les règles de distribution, et les diagrammes. Les modes invalides sont exposés par contre-exemple."
+module.9.practice: Identifier les trois termes, les deux prémisses, la figure et le mode de vingt-cinq syllogismes; tester chacun par règle et par diagramme; fournir un contre-exemple pour chaque hypothèse invalide; compléter dix syllogismes dont la conclusion ou une prémisse est absente.
+module.9.primary_source: "La section de l'Isaghuji sur le syllogisme, dans la version anglaise rapprochée du cours (le texte arabe n'est pas reproduit): vous écrivez ses quatre modes de la première figure avec ses propres exemples, puis avec les tiens."
+lesson.09-01.objective.0: Citez la définition du syllogisme d'al-Abhari en traduction et expliquez chaque proposition
+lesson.09-01.objective.1: Identifier les termes mineurs, majeurs et intermédiaires ainsi que les prémisses mineures et majeures
+lesson.09-01.objective.2: Mettre un syllogisme trouvé en prose dans l'ordre standard
+lesson.09-02.objective.0: Définissez chaque chiffre par la place du terme moyen
+lesson.09-02.objective.1: Attribuer quinze syllogismes à leur figure
+lesson.09-02.objective.2: Indiquez ce que dit al-Abhari du quatrième chiffre
+lesson.09-03.objective.0: Énoncer les deux conditions de la première figure
+lesson.09-03.objective.1: Écrivez les quatre modes productifs avec un exemple de chacun
+lesson.09-03.objective.2: Expliquez pourquoi le premier chiffre est qualifié d'évident de soi.
+lesson.09-04.objective.0: Appliquer les règles de distribution pour décider de la validité
+lesson.09-04.objective.1: Tester un syllogisme avec un diagramme à trois cercles
+lesson.09-04.objective.2: Nomme le sophisme invalide et réfute-le par contre-exemple
+module.10.summary: "Beaucoup d'arguments réels traversent le si et l'un ou l'autre. Le guide appelle cela le syllogisme exceptif: une prémisse est une conditionnelle ou une disjonction et l'autre affirme ou nie l'une de ses parties. Deux formes conditionnelles sont valides et deux sont tentantes et invalides. Les arguments disjonctifs dépendent du type de disjonction en jeu. Vous ajoutez le dilemme et la réduction à l'absurdité, puis trouvez toutes ces formes dans un court argument théologique du type que vous étudierez THE201, ici uniquement pour sa forme."
+module.10.practice: Nommer la forme de trente arguments conditionnels et disjonctifs et juger chacun valide ou invalide; donner un contre-exemple pour chaque argument invalide; reconstruire quatre arguments par réduction à l'absurde en étapes numérotées; cartographier le premier dilemme et les trois façons d'y répondre.
+lesson.10-01.objective.0: Énoncer les deux formes valides dans les termes de l'introduction et dans leurs noms modernes
+lesson.10-01.objective.1: Reconnaissez-les chacun en prose
+lesson.10-01.objective.2: Construisez une chaîne de conditionnels et tirez sa conclusion
+lesson.10-02.objective.0: Identifier l'affirmation du conséquent et le refus de l'antécédent.
+lesson.10-02.objective.1: Réfuter chacun par un contre-exemple
+lesson.10-02.objective.2: Expliquez quand la forme devient valide parce que la conditionnelle est valable dans les deux sens
+lesson.10-03.objective.0: État qui infère chacun des trois types de disjonction permet
+lesson.10-03.objective.1: Reconnaître une fausse disjonction qui omet une alternative
+lesson.10-03.objective.2: Exposez un dilemme et les trois façons d'y répondre
+lesson.10-04.objective.0: Exposez un argument par réduction à l'absurde en étapes numérotées
+lesson.10-04.objective.1: Identifier les étapes conditionnelles, disjonctives et réductives dans un court passage traduit de kalam
+lesson.10-04.objective.2: Énoncer la forme du passage sans juger de la véracité de ses prémisses
+module.11.summary: "Une forme valide ne garantit rien si les prémisses sont faibles. Le guide se termine en triant les arguments selon la force de leurs prémisses en cinq arts: démonstration, dialectique, rhétorique, poésie et sophistique. La démonstration n'utilise que certaines prémisses, dont elle en énumère six types, des premiers principes à ce qui est largement et simultanément rapporté. Vous étudiez ces classes, puis l'induction et l'analogie, le nom classique du raisonnement que les juristes appellent qiyas, puis les normes de preuve utilisées dans l'enquête contemporaine, en s'appuyant sur ce qui SKL101 On lui a appris à évaluer une réclamation."
+module.11.practice: Attribuer vingt prémisses aux classes classiques; juger dix généralisations inductives et dix analogies comme étant fortes ou faibles avec raison; pour huit affirmations indiquent quelles preuves les soutiendraient et qui porte la charge de la démontrer.
+module.11.primary_source: "La section finale de l'Isaghuji sur la démonstration et les cinq arts, dans la version anglaise rapprochée du cours (le texte arabe n'est pas reproduit): vous énumérez les six types de certains postulats avec ses exemples et placez les autres arts sur une échelle."
+lesson.11-01.objective.0: Citez les cinq arts et le type de postulat que chacun utilise
+lesson.11-01.objective.1: Distinguer la démonstration de la dialectique par le statut des locaux
+lesson.11-01.objective.2: Expliquez pourquoi la même forme valide peut servir l'une des cinq
+lesson.11-02.objective.0: Listez les six types de prémisses particulières des noms al-Abhari avec un exemple de chacun
+lesson.11-02.objective.1: Définissons le postulat largement accepté, le postulat admis et le postulat présumé
+lesson.11-02.objective.2: Attribuer douze prémisses à une classe et défendre chaque assignation
+lesson.11-03.objective.0: Distinguer l'induction complète de l'induction incomplète
+lesson.11-03.objective.1: Analyser une analogie en source, cible, fonctionnalité partagée et conclusion
+lesson.11-03.objective.2: Énonce trois questions qui testent la force d'une analogie
+lesson.11-04.objective.0: Distinguez l'observation, le témoignage et l'inférence à la meilleure explication comme sources de soutien
+lesson.11-04.objective.1: Indiquez ce qui rend le témoignage plus fort ou plus faible
+lesson.11-04.objective.2: Expliquez la charge de la preuve et appliquez-la à quatre demandes
+module.12.summary: "Un sophisme est un défaut de raisonnement, souvent un défaut qui rend un mauvais argument en bonne posture, que quelqu'un soit convaincu ou non. Certains échouent dans la forme, certains utilisent un mot utilisé dans deux sens, certains supposent ce qu'ils voulaient prouver, d'autres encore changent de sujet. On apprend à les nommer et, plus utile, à dire exactement ce qui a mal tourné. Ensuite, on regroupe tout le cours en un seul passage: cartographiez-le, mettez son noyau sous forme logique, testez la forme, construisez un contre-exemple s'il échoue, et pesez les preuves pour chaque prémisse. Une revue cumulative clôture le cours."
+module.12.practice: Recherche cumulative sur les douze modules; identifier et expliquer le sophisme dans vingt-cinq courts passages, dont certains n'en contiennent aucun; puis une analyse pratique complète d'un passage d'environ deux cents mots, vérifiée par rapport à une clé travaillée.
+lesson.12-01.objective.0: Identifier le milieu non distribué et le syllogisme avec quatre termes
+lesson.12-01.objective.1: Identifier l'équivoque, l'ambiguïté de la structure, et l'argumentation des parties au tout ou du tout aux parties
+lesson.12-01.objective.2: Expliquez dans chaque cas quelle règle ou quel changement de sens est en cause
+lesson.12-02.objective.0: Identifier la question qui suscite la question, la preuve circulaire, la fausse alternative, la généralisation hâtive et la fausse cause
+lesson.12-02.objective.1: Identifiez l'attaque contre la personne, l'adversaire mal représenté et l'appel mal placé à l'autorité ou aux chiffres
+lesson.12-02.objective.2: Distinguer un sophisme d'un argument simplement faible et d'une utilisation légitime du même schéma
+lesson.12-03.objective.0: Effectuer les cinq étapes d'une analyse complète d'un passage donné
+lesson.12-03.objective.1: Construisez un contre-exemple pour une étape invalide, ou expliquez pourquoi il n'en existe pas
+lesson.12-03.objective.2: Rédigez un verdict qui sépare la forme de l'argument de la solidité de ses prémisses
+lesson.12-04.objective.0: Rappelons les définitions de l'Isaghuji en anglais et en arabe
+lesson.12-04.objective.1: Effectuer sans notes une inférence de chaque type instruit
+lesson.12-04.objective.2: Indiquez quels cours ultérieurs utilisent quelle partie de celui-ci
+reading.r1.note: Le guide d'introduction du cours, lu section par section dans les modules 4 à 11. Les leçons présentent les propres résumés ou retours en anglais du cours, faits à partir du texte arabe couramment imprimé et non liés à une édition ou une page nommée; le texte arabe n'est pas reproduit, et la traduction de Calverley est l'anglais publié pour les comparer.
+reading.r2.note: Un court commentaire classique sur l'amorçaire. Des lignes sélectionnées sont indiquées là où l'introduction est trop courte pour être suivie seule.
+reading.r3.note: Un poème pédagogique sur la logique largement mémorisé après l'Isaghuji. Cité pour sa déclaration du différend concernant l'étude de la logique et pour ses vers mnémotechniques.
+reading.r4.note: Manuel de logique d'Al-Ghazili avec des exemples tirés du droit et de la théologie. Consulté dans les modules 4, 9 et 11.
+reading.r5.note: L'introduction dans laquelle al-Ghazali place la logique avant la théorie juridique. Sa déclaration lituelle est lue dans le module 4.
+reading.r6.note: Le manuel plus complet, étudié après les introductions du programme classique. Pour un apprenant qui souhaite passer à l'étape suivante, avec l'arabe et l'anglais sur les pages opposées.
+reading.r7.note: L'introduction tardive antique dont le guide tire son nom et ses cinq universels. Contexte pour les modules 4 et 5.
+reading.r8.note: Une traduction, avec introduction, de l'abrégation par al-Suyuti de la critique de la logique d'Ibn Taymiyya. La source pour le camp des critiques dans le module 4.
+reading.r9.note: Une histoire de la logique de la période durant laquelle les primers ont été écrits et enseignés. Lectures complémentaires pour le module 4.
+reading.r10.note: Une rétrospective plus ancienne avec un registre des logiciens. Utile pour les noms et les dates; comparez ses jugements avec des travaux ultérieurs.
+reading.r11.note: Vue d'ensemble spécialiste de la tradition, depuis les traductions jusqu'aux manuels ultérieurs. Lecture gratuite en ligne; consultez la version actuelle.
+reading.r12.note: Un manuel moderne standard. Ses chapitres sur les propositions catégorielles, les syllogismes et les sophismes offrent beaucoup plus d'exercices pour les modules 7 à 12.
+reading.r13.note: Un guide pratique très court pour formuler et juger des arguments. Lisez en même temps que les modules 1 à 3.
+reading.r14.note: Le récit classique de la manière dont les arguments du quotidien se construisent à partir de revendications, de fondements et de mandats. Pour en savoir plus sur les modules 2 et 11.
+reading.r15.note: Un traitement attentif des sophismes informels qui montre quand chaque schéma est légitime. Lectures complémentaires pour le module 12.
+reading.r16.note: Un manuel gratuit de logique symbolique moderne destiné à un apprenant qui souhaite aller au-delà du syllogisme après ce cours.
+term.argument.gloss: Un ensemble d'énoncés dans lesquels certaines sont données comme raisons pour en faire une autre.
+term.premise.gloss: Une affirmation proposée comme raison; dans un syllogisme, l'une de ses deux propositions.
+term.conclusion.gloss: L'énoncé qu'un argument est censé établir.
+term.inference.gloss: L'étape des prémisses à la conclusion.
+term.validity.gloss: La propriété d'une inférence dont la conclusion ne peut être fausse si ses prémisses sont vraies.
+term.soundness.gloss: La propriété d'un argument valide dont toutes les prémisses sont vraies.
+term.counterexample.gloss: Un argument de la même forme avec des prémisses vraies et une fausse conclusion, qui prouve que la forme est invalide.
+term.unstated premise.gloss: Un postulat sur lequel l'auteur s'appuie sans l'écrire.
+term.fallacy.gloss: Un défaut de raisonnement, souvent un défaut qui donne bonne impression à un mauvais argument, que quelqu'un soit convaincu ou non.
+term.mantiq.gloss: "Logique: l'instrument qui protège la pensée contre toute erreur de raisonnement."
+term.tasawwur.gloss: "Conception: saisir un sens sans le juger vrai ou faux."
+term.tasdiq.gloss: "Assentiment: juger si quelque chose est ou n'est pas le cas."
+term.dalala.gloss: "Signification: la façon dont un mot pointe vers un sens."
+term.kulli.gloss: "Un universel: un terme dont le sens, tel que conçu, n'empêche pas qu'il soit prononcé pour beaucoup."
+term.juz'i.gloss: "Un terme particulier: un terme dont la conception même empêche qu'on le prononce de plusieurs, et pas simplement d'un terme qui correspond à une seule chose."
+term.jins.gloss: "Genre: un dit universel sur les choses qui diffèrent selon les espèces, en réponse à ce que c'est."
+term.naw'.gloss: "Espèces: un dit universel désignant des choses qui ne diffèrent que par le nombre."
+term.fasl.gloss: "Différence: ce qui distingue une espèce au sein de son genre."
+term.khassa.gloss: "Propriété: une caractéristique accidentelle qui n'appartient qu'à une seule espèce."
+term.'arad 'amm.gloss: "Accident courant: une caractéristique accidentelle partagée par plus d'une espèce."
+term.hadd.gloss: Une définition par caractéristiques essentielles; également un terme d'un syllogisme.
+term.rasm.gloss: "Une description: une définition qui utilise une propriété à la place de la différence."
+term.qadiyya.gloss: "Une proposition: une affirmation qui peut être qualifiée de vraie ou fausse."
+term.mawdu'.gloss: Sujet d'une proposition catégorique.
+term.mahmul.gloss: Le prédicat d'une proposition catégorique.
+term.hamliyya.gloss: Une proposition catégorique, qui dit une chose ou une autre.
+term.shartiyya.gloss: Une proposition conditionnelle ou disjonctionnelle, construite à partir de deux énoncés.
+term.sur.gloss: Le mot quantifiant qui indique si une proposition est universelle ou particulière.
+term.tanaqud.gloss: "Contradiction: opposition telle qu'une proposition est vraie et l'autre fausse."
+term.'aks.gloss: "Conversion: échanger sujet et prédicat pendant que la vérité est conservée."
+term.qiyas.gloss: Syllogisme en logique; l'analogie des mêmes noms de mots en théorie juridique.
+term.al-hadd al-awsat.gloss: Le terme intermédiaire, qui apparaît dans les deux prémisses et non dans la conclusion.
+term.shakl.gloss: Une figure du syllogisme, fixée par la place du terme intermédiaire.
+term.darb.gloss: "Un mode: dans les manuels classiques, une combinaison des formes des deux prémisses au sein d'une figure; la notation moderne l'écrit comme trois lettres, pour la prémisse majeure, la prémisse mineure et la conclusion."
+term.qiyas istithna'i.gloss: "Le syllogisme exceptif: raisonnement à partir d'une conditionnelle ou d'une disjonction."
+term.qiyas al-khulf.gloss: "Réduction à l'absurde: prouver une affirmation en montrant son déni conduit à quelque chose de faux."
+term.burhan.gloss: "Démonstration: un syllogisme construit à partir de certaines prémisses."
+term.jadal.gloss: "Dialectique: argumentation à partir de prémisses largement acceptées ou concédées."
+term.istiqra'.gloss: "Induction: un jugement général tiré des cas examinés."
+term.tamthil.gloss: "Analogie: transférer un jugement d'une affaire à une affaire similaire."
+assessment.formative: "Chaque leçon commence par une courte vérification de rappel des définitions et formes antérieures, puis se termine par des exercices qui donnent un retour sur chaque réponse et montrent le raisonnement. Rien n'est chronométré et tout peut être répété; une répétition montre les mêmes éléments. Les ensembles de pratique des modules décrits avec chaque module sont prévus: le site ne les propose pas encore comme ensembles séparés, donc pour l'instant les exercices des leçons de chaque module portent leur pratique, et les clés résolues n'existent que là où une leçon en donne une. Lorsqu'un exercice demande une réponse écrite, vérifiez-la point par point par rapport aux critères et au modèle donné par l'exercice, et non par sa longueur: une formalisation équivalente, un contre-exemple valable différent ou une carte dessinée différemment remplissant les critères est également correcte. Les minimums de mots des exercices écrits sont conservés comme un argument pour donner des raisons, pas comme un test de longueur."
+assessment.authentic.title: Une application argumentative et un contre-exemple
+assessment.authentic.brief: "L'œuvre comporte deux parties. Première partie: choisissez l'un des trois passages d'environ trois cents mots (un passage traduit d'un ouvrage classique de théologie ou de droit, un texte d'opinion moderne, et un texte de vulgarisation scientifique). Un ensemble de passages fourni est prévu et n'est pas encore présent sur le site; jusqu'à ce qu'il existe, choisissez vous-même un passage d'environ cette longueur de l'un de ces trois types, et utilisez l'analyse complète présentée dans la leçon 12.3 comme modèle. Cartographiez son argument dans son intégralité: la conclusion principale, chaque prémisse énoncée, les prémisses non formulées, les conclusions intermédiaires, et au moins deux objections avec la réponse de l'auteur ou une éventuelle réponse. Mettez l'étape centrale sous forme logique et expliquez si elle est valide. Pour chaque prémisse, indiquez quel type de prémisse il s'agit et quelles preuves la soutiendraient à l'avance. Terminez par un verdict de 200 à 300 mots qui distingue la forme de l'argument de la force de son contenu. Deuxième partie: prendre quatre courts arguments invalides sur des sujets sérieux (un ensemble fourni est prévu; d'ici là, retenez-les des arguments invalides dans les exercices des modules 3, 9, 10 et 12). Pour chacun, extrayez la forme et construisez un contre-exemple avec des prémisses manifestement vraies et une conclusion manifestement fausse, puis expliquez en une phrase ce dont l'original aurait besoin pour être valide. Vous jugez ici les arguments, pas les doctrines ou les personnes."
+rubric.0.criterion: Structure de la carte
+rubric.0.level.0: La conclusion ou les prémisses sont mal identifiées
+rubric.0.level.1: La structure principale est correcte; le support lié et convergent est confus ou des prémisses cachées manquent
+rubric.0.level.2: La structure est correcte avec des prémisses cachées et des objections correctement attachées
+rubric.0.level.3: Tout au long du livre, généreux envers l'auteur, avec des étapes intermédiaires et des réponses placées exactement
+rubric.1.criterion: Test du formulaire
+rubric.1.level.0: Aucune forme logique n'est donnée ou le test est erroné
+rubric.1.level.1: Le formulaire est donné; le verdict sur la validité n'est pas étayé
+rubric.1.level.2: La formule est correcte et la validité est testée par une méthode nommée
+rubric.1.level.3: Correct, testé par deux méthodes, avec la règle précise ou la figure nommée
+rubric.2.criterion: Contre-exemples
+rubric.2.level.0: La forme est modifiée ou les prémisses ne sont pas vraies
+rubric.2.level.1: Certains contre-exemples fonctionnent; d'autres ont un postulat douteux
+rubric.2.level.2: Les quatre conservent la forme et ont des prémisses vraies et une fausse conclusion
+rubric.2.level.3: Les quatre sont exactes et évidentes, et la correction de chaque argument initial est exposée
+rubric.3.criterion: Peser les preuves et le verdict
+rubric.3.level.0: Validité et vérité sont confondues
+rubric.3.level.1: Ils sont séparés, mais les locaux ne sont pas classés
+rubric.3.level.2: Chaque prémisse est classée et la preuve nécessaire est nommée
+rubric.3.level.3: Classé selon le schéma classique et moderne, avec un verdict juste qui juge l'argument et non l'auteur
+assessment.final.description: "Le test final est planifié et le site ne l'offre pas encore. Tel que conçu, il s'agit d'une évaluation cumulative en quatre parties: définitions des termes classiques; exercices sur les propositions, l'opposition, la conversion et les syllogismes; identification des sophismes par explications; et un court passage à cartographier et tester, avec un contre-exemple à construire. Il ne sera pas chronométré et la conception permet une reprise après révision avec différents passages, mais aucune banque d'éléments n'existe encore. Cette spécification fixe ses parties et ses poids; les éléments et les clés n'en font pas partie."

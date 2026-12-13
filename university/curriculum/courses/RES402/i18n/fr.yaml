@@ -1,0 +1,333 @@
+# RES402: the course's long texts in fr, machine-translated from the English of course.yaml with Microsoft Word for Mac, Translate Document (Microsoft Translator),
+# 2026-12-13. Not yet read by a human. Keys follow tools/translate-word.mjs specTexts().
+module.1.title: De trente biographies à une table
+lesson.01-01.title: Ce que le comptage peut ou ne peut pas faire pour un historien
+lesson.01-02.title: "Lignes, colonnes, cellules: configuration de la feuille"
+lesson.01-03.title: Les vingt restants, et les ennuis qu'ils causent
+lesson.01-04.title: Votre premier registre de décision
+module.2.title: Modélisation des données historiques
+lesson.02-01.title: Variables, types et tableaux propres
+lesson.02-02.title: Vocabulaires contrôlés et listes d'autorité
+lesson.02-03.title: Dates, noms et ce qui manque ou est incertain
+lesson.02-04.title: Rédaction du code
+module.3.title: Compter et décrire
+lesson.03-01.title: Fréquences et tables croisées dynamiques
+lesson.03-02.title: Proportions et leurs dénominateurs
+lesson.03-03.title: Centre, diffusion et distribution
+lesson.03-04.title: Cartes qui ne trompent pas
+module.4.title: Qui est absent? Biais et représentativité
+lesson.04-01.title: Quatre filtres entre le passé et la table
+lesson.04-02.title: Un auteur indique qui il inclut
+lesson.04-03.title: La courbe de conversion de Bulliet et ses détracteurs
+lesson.04-04.title: Rédiger une déclaration de données
+module.5.title: Comparaison des groupes et relations de lecture
+lesson.05-01.title: Tabulation croisée
+lesson.05-02.title: Évolution au fil du temps
+lesson.05-03.title: L'association n'est pas cause
+lesson.05-04.title: Petits nombres et hasard
+module.6.title: "Texte comme données I: comment un corpus est constitué"
+lesson.06-01.title: "Du manuscrit au dossier: la chaîne derrière un texte numérique"
+lesson.06-02.title: "Le corpus OpenITI: noms, versions, métadonnées"
+lesson.06-03.title: L'arabe dans Unicode, et la normalisation
+lesson.06-04.title: Une note de provenance pour un texte
+module.7.title: "Texte comme données II: compter les mots et lire dans son contexte"
+lesson.07-01.title: Jetons, types et le mot arabe
+lesson.07-02.title: Listes de fréquences
+lesson.07-03.title: Mot-clé dans le contexte et la recherche de motifs
+lesson.07-04.title: Dispersion, et retour au texte
+module.8.title: Réutilisation du texte et comparaison des textes
+lesson.08-01.title: Livres faits à partir de livres
+lesson.08-02.title: Comment fonctionne l'alignement, en principe
+lesson.08-03.title: Comparaison manuscrite de deux passages
+lesson.08-04.title: Quelles données de réutilisation ne montrent pas
+module.9.title: Lieux et époque
+lesson.09-01.title: Gazetters et identifiants
+lesson.09-02.title: Des noms de lieux à une carte
+lesson.09-03.title: Ce qu'une nisba vous dit ou ne vous dit pas
+lesson.09-04.title: Chronologies et dates incertaines
+module.10.title: Réseaux
+lesson.10-01.title: "Nœuds et arêtes: relations en tant que table"
+lesson.10-02.title: "Graphique de recherche: dessiner et lire un petit réseau"
+lesson.10-03.title: Mesures et leur signification
+lesson.10-04.title: "Réseaux d'émetteurs: description, non nivellation"
+module.11.title: Le carnet reproductible
+lesson.11-01.title: Qu'est-ce qui rend une analyse reproductible
+lesson.11-02.title: Un carnet dans un tableau Excel
+lesson.11-03.title: "Lire un carnet de code: Python et pandas"
+lesson.11-04.title: Noms, versions, README, citation et licence
+module.12.title: Le projet du carnet et la révision cumulative
+lesson.12-01.title: Question, données et plan
+lesson.12-02.title: Analyse et résultats
+lesson.12-03.title: "Review Studio: le test de reprise"
+lesson.12-04.title: Revue cumulative
+description: "RES401 Il vous a appris à transformer les sources en preuves en lisant. Ce cours vous apprend à compter, et à dire honnêtement ce qu'un comptage peut ou ne peut pas montrer. Il est écrit pour un apprenant en sciences humaines sans programmation: tout peut être fait dans un tableau, dans le navigateur ou sur votre propre ordinateur, et une voie optionnelle montre les mêmes étapes en Python avec pandas pour ceux qui le souhaitent. Vous commencez à la main, transformant trente entrées d'un dictionnaire biographique en tableau, et vous apprenez des difficultés: qu'est-ce qu'une ligne, qu'est-ce qu'une variable, que faire avec une date de décès manquante. Vous apprenez ensuite à décrire un jeu de données avec des fréquences, des proportions et des graphiques simples, et à demander qui en est absent et pourquoi. La seconde moitié se tourne vers le texte comme données, utilisant le corpus OpenITI de textes arabes prémodernes: compter les mots, lire une concordance, comprendre ce que montre la détection de réutilisation du texte; puis les lieux, les lignes temporelles et les réseaux. Le fil conducteur de chaque module est la reproductibilité: un livre de codes, un journal des étapes, une déclaration de données sur les biais, et un carnet que quelqu'un peut relancer pour atteindre vos résultats."
+why: CAP501 Nécessite ce cours, et une étude computationnelle reproductible est l'un des formats Capstone. RES501 s'appuie sur ses déclarations de données et son premier traitement des licences. Les dossiers de HAD401 et les archives de catalogue de HER401 sont des ensembles de données du type dont on enseigne ici. Le parcours éducation et sciences humaines computationnelles se poursuit avec DSP510 sur les méthodes de corpus et de graphes, ainsi que les filières hadith, histoire, science et manuscrits listent ce cours comme base ou préparation utile.
+scope_notes: "Ce cours enseigne le comptage, la description simple, ainsi que les méthodes élémentaires de corpus, de cartes et de réseaux pour les sources historiques. Il n'enseigne pas la programmation: la voie Python est optionnelle et rien n'y est évalué. Il n'enseigne pas les statistiques inférentielles, la modélisation statistique, l'apprentissage automatique ni la construction de systèmes de reconnaissance de texte; DSP510 et MSP511 va plus loin dans les méthodes de corpus, graphiques et reconnaissance. Il ne collecte aucune donnée de personnes vivantes. Un réseau de transmetteurs ou un décompte de rapports décrit ce que les sources enregistrent; il n'attribue ni hadith ni narrateur. Les décomptes de mots du Coran ne sont pas utilisés pour tirer des conclusions interprétatives, et le Coran n'est jamais dactylographié; un apprenant qui construit un corpus à partir de textes réels doit masquer tout verset cité et ne montrer que sa sura et ses références vers vers seulement. Les exemples travaillés, audits et résumés des leçons sont composés pour le cours; les apprenants appliquent les mêmes vérifications à une étude réellement publiée, comme les tables de Bulliet (r4) ou la thèse de Romanov (r8), où ils peuvent y accéder. Les laboratoires navigateurs sont optionnels: chaque tâche peut être effectuée dans un tableau Excel ou un éditeur en brut, sans compte ni téléchargement, et l'accès clavier et lecteur d'écran aux laboratoires n'a pas encore été testé. Les licences et l'éthique de la recherche sont traitées en intégralité RES501."
+outcome.RES402.O1: Construisez un jeu de données documenté à partir de sources historiques, avec un code et une déclaration de données décrivant son biais, puis reproduisez des analyses simples à partir d'un enregistrement écrit des étapes.
+outcome.RES402.O2: "Modéliser les informations sources sous forme de tableau: définir les lignes et variables, utiliser des vocabulaires contrôlés, et enregistrer explicitement l'incertitude et les valeurs manquantes."
+outcome.RES402.O3: Calculez et rapportez les fréquences, proportions, mesures du centre et de la dispersion, ainsi que les tableaux croisés dans un tableau, et choisissez un graphique qui ne trompe pas.
+outcome.RES402.O4: Identifiez les biais de sélection, de survie et de codage dans un ensemble de données construit à partir de sources historiques, et expliquez comment chacun limite les conclusions pouvant être tirées.
+outcome.RES402.O5: Expliquez comment un corpus de texte numérique est construit (édition source, numérisation, encodage, métadonnées) et comment chaque étape influence ce qui peut être compté.
+outcome.RES402.O6: Effectuer des analyses de corpus simples du texte arabe (fréquence des mots, mot-clé dans le contexte, recherche de schémas, dispersion) avec les choix de normalisation indiqués.
+outcome.RES402.O7: Représentez les lieux, dates et relations sous forme de cartes, chronologies et réseaux, et interprétez les mesures de base de chacun sans trop affirmer.
+outcome.RES402.O8: Évaluez une affirmation quantitative ou computationnelle publiée sur l'histoire ou les textes islamiques en examinant ses données, sa méthode, ses biais et ses inférences.
+module.1.summary: "Vous commencez par vos mains. Trente entrées du dictionnaire biographique d'Ibn Khallikan, dans lequel vous avez appris à lire RES401, devenir un tableau Excel: une personne par rangée, un fait par cellule, une référence pour chaque ligne. Le problème commence immédiatement: deux dates de décès, un lieu de naissance non indiqué, un homme avec trois professions. Vous enregistrez chaque difficulté au lieu de la cacher. À la fin, vous avez votre premier jeu de données et une liste des décisions qu'il vous a imposées."
+module.1.practice: Extrais dix autres entrées d'un second dictionnaire biographique dans la même feuille et enregistre chaque cas qui ne correspond pas; explique en un paragraphe comment l'une de tes règles, décidée différemment, aurait modifié trois lignes; trie six questions de recherche en celles qui doivent être comptabilisées et celles qui ne le nécessitent pas.
+module.1.primary_source: "Trente entrées de Wafayat al-a'yan d'Ibn Khallikan, lues en arabe avec des références dans toute copie imprimée ou numérique accessible par l'apprenant (un ensemble d'entrées fourni est prévu, pas encore disponible): les leçons démontrent chaque étape sur des entrées composées, étiquetées comme telles, et l'apprenant extrait le nom, l'année de décès, les lieux, l'école de droit et les professions dans un tableau Excel et enregistre chaque décision."
+lesson.01-01.objective.0: Donnez deux questions historiques qui nécessitent un décompte et deux auxquelles le comptage ne peut pas répondre
+lesson.01-01.objective.1: Décrivez l'utilisation par Richard Bulliet des dictionnaires biographiques comme un exemple précoce d'histoire quantitative
+lesson.01-01.objective.2: Indiquer la différence entre une source et un ensemble de données créé à partir de celle-ci
+lesson.01-02.objective.0: Configurez un tableau Excel avec une ligne par personne et des colonnes nommées
+lesson.01-02.objective.1: Saisissez dix entrées avec une référence source à chaque ligne
+lesson.01-02.objective.2: Expliquez pourquoi chaque cellule devrait contenir une valeur d'un type
+lesson.01-03.objective.0: Saisissez vingt entrées supplémentaires du texte arabe
+lesson.01-03.objective.1: Enregistrez chaque cas où la source ne correspond pas à vos colonnes
+lesson.01-03.objective.2: Décidez et notez une règle pour chaque type de difficulté
+lesson.01-04.objective.0: Rédigez un journal de décision avec date, problème, règle et raison
+lesson.01-04.objective.1: Expliquez comment une règle différente aurait modifié le tableau
+lesson.01-04.objective.2: Enregistrez le fichier dans un format ouvert avec un nom clair et une date
+module.2.summary: "Un tableau est un modèle: il indique quels types de choses existent et ce qu'on peut en dire à leur sujet. On apprend à définir les variables et leurs types, à construire des vocabulaires contrôlés pour les lieux, les écoles et les professions, à garder les années Hijri et de l'Ère commune dans des colonnes séparées avec une note sur la conversion, à diviser un nom en ses parties, et à marquer ce qui manque, est incertain ou conflictuel. Vous écrivez un livre de codes. Le principe des données ordonnées vous donne un test pour chaque table que vous rencontrez."
+module.2.practice: Restructurez trois tableaux désordonnés (les tableaux composés des leçons; un ensemble fourni est prévu); construisez des listes contrôlées pour deux variables et appliquez-les à votre propre feuille; divisez vingt noms en parties; recodez chaque cellule vierge comme manquante, non applicable, incertaine ou conflictuelle, et complétez le livre de codes.
+lesson.02-01.objective.0: Classer les variables en nominal, ordinale, comptage ou date
+lesson.02-01.objective.1: Énonce les trois règles de Hadley Wickham sur des données ordonnées et teste un tableau contre celles-ci
+lesson.02-01.objective.2: Restructurez une table désordonnée de sorte que chaque variable ait sa propre colonne
+lesson.02-02.objective.0: Construisez une liste contrôlée pour une variable et appliquez-la avec validation des données
+lesson.02-02.objective.1: Expliquez pourquoi les variantes orthographiques d'un lieu doivent devenir une seule valeur
+lesson.02-02.objective.2: Lier un nom de lieu à un identifiant dans une gazette
+lesson.02-03.objective.0: Consignez les années de l'Ère hijri et de l'ère commune dans des colonnes distinctes et indiquez la conversion utilisée
+lesson.02-03.objective.1: Divisez un nom en ism, nasab, kunya, nisba et laqab
+lesson.02-03.objective.2: Distinguer les valeurs manquantes, non applicables, incertaines et contradictoires et coder chacune explicitement
+lesson.02-04.objective.0: "Écrire une entrée de code pour chaque colonne: nom, signification, type, valeurs autorisées, source"
+lesson.02-04.objective.1: Révisez la table du module 1 pour qu'elle corresponde au code
+lesson.02-04.objective.2: Enregistrer la révision dans le journal de décision
+module.3.summary: Avec un tableau clair, vous pouvez le décrire. Vous apprenez les tables de fréquence et les tables croisées dynamiques, les proportions et pourcentages avec leurs dénominateurs, la moyenne et la médiane, le moment où chacune induit en erreur, la plage et les quartiles, ainsi que l'histogramme d'un ensemble d'années de décès. Vous apprenez à choisir un graphique pour un but précis et à reconnaître les façons dont un graphique trompe. Chaque chiffre que vous rapportez porte son nombre et son dénominateur.
+module.3.practice: "Sur un ensemble de données d'entraînement (un ensemble de données fourni de deux cents lignes est prévu; jusqu'à ce qu'il soit disponible, utilisez le tableau composé des leçons ou votre propre tableau): construisez quatre tables de fréquence, calculez six proportions avec les dénominateurs indiqués, trouvez la moyenne, la médiane et les quartiles des années de décès, tracez un histogramme par quart de siècle, et corrigez trois graphiques trompeurs."
+lesson.03-01.objective.0: Construisez une table de fréquences avec un tableau croisé dynamique et une formule de comptage
+lesson.03-01.objective.1: Trier et filtrer une table sans briser ses lignes
+lesson.03-01.objective.2: Rapporter un décompte avec son total
+lesson.03-02.objective.0: Calculez les proportions et pourcentages et indiquez le dénominateur de chacun
+lesson.03-02.objective.1: Expliquez comment les valeurs manquantes modifient un pourcentage
+lesson.03-02.objective.2: Réécrire trois affirmations trompeuses en pourcentage
+lesson.03-03.objective.0: Calculer la moyenne, la médiane, le minimum, le maximum et les quartiles dans un tableau
+lesson.03-03.objective.1: Dessinez un histogramme des années de décès par quart de siècle
+lesson.03-03.objective.2: Expliquez quelle mesure du centre convient à une distribution asymétrique
+lesson.03-04.objective.0: Choisissez un graphique à barres, un histogramme ou un graphique linéaire pour une question donnée
+lesson.03-04.objective.1: Étiqueter axes, unités, source et nombre de cas
+lesson.03-04.objective.2: Identifiez quatre façons dont un graphique peut induire en erreur et corrigez un exemple
+module.4.summary: "Un dictionnaire biographique n'est pas un recensement. Il consigne les personnes que son auteur jugeait dignes d'être consignées, à partir des sources qu'il possédait, et il survit parce que les générations suivantes l'ont copié. Vous apprenez à nommer les filtres entre le passé et votre tableau (qui a été enregistré, ce qui a survécu, ce qui a été modifié et numérisé, comment vous l'avez codé) et à rédiger une déclaration de données qui les décrit. Vous étudiez la courbe de conversion de Bulliet comme un cas: une utilisation ingénieuse des noms dans les dictionnaires biographiques, et un débat sur ce que la courbe mesure."
+module.4.practice: Pour trois ensembles d'ensembles décrits, nommer les filtres en œuvre et la direction probable de chaque biais; lister les types de personnes exclues par la préface d'un second compilateur; rédiger une évaluation de 200 mots d'un nombre publié; réviser votre propre déclaration de données après avoir relu votre journal de décision.
+module.4.primary_source: "La préface d'un dictionnaire biographique, où l'auteur indique qui il inclut et pourquoi: la leçon fonctionne sur une préface composée, étiquetée comme telle, et l'apprenant lit ensuite une véritable préface (comme celle d'Ibn Khallikan) en arabe; avec les tableaux de la Conversion à l'Islam en Période médiévale de Richard Bulliet, destinés aux apprenants pouvant accéder à une copie de bibliothèque, examinés sous forme d'ensemble de données publiés et ses hypothèses énoncées listées. Le calcul travaillé de la leçon lui-même est composé et n'est pas celui de Bulliet."
+lesson.04-01.objective.0: Nomme les filtres d'enregistrement, de survie, d'édition et de codage
+lesson.04-01.objective.1: Donnez un exemple de chacun à partir de l'ensemble de données du module 1
+lesson.04-01.objective.2: Expliquez pourquoi un ensemble de données plus grand n'élimine pas un biais
+lesson.04-02.objective.0: Lisez la préface du compilateur pour connaître ses critères d'inclusion
+lesson.04-02.objective.1: Listez les types de personnes que ses critères omettent de côté
+lesson.04-02.objective.2: Énoncer ce qui peut ou ne peut pas être généralisé à partir de son livre
+lesson.04-03.objective.0: Décrivez la méthode de Bulliet pour dater la conversion à partir des noms dans les généalogies
+lesson.04-03.objective.1: Énonce deux hypothèses dont la méthode a besoin
+lesson.04-03.objective.2: Résumez les principales critiques et ce qui en survit
+lesson.04-04.objective.0: "Rédigez une déclaration de données: source, couverture, lacunes connues, choix de codage, utilisations appropriées et inadaptées"
+lesson.04-04.objective.1: Estimer la direction d'au moins un biais
+lesson.04-04.objective.2: Attachez l'instruction à votre jeu de données
+module.5.summary: "La plupart des questions historiques se comparent: les juristes d'une école à une autre, d'un siècle à l'autre, d'une ville et de son rival. On apprend le tableau croisé avec les pourcentages de lignes et de colonnes, la variation au fil du temps, le diagramme de dispersion et l'idée d'association, ainsi que la différence entre association et cause. Avec de petits nombres, le hasard compte: on apprend à se demander à quel point un résultat aurait pu être différent, en réorganisant simplement dans un tableau Excel et non par des formules que l'on ne peut pas consulter. Aucun test de signification n'est enseigné comme rituel."
+module.5.practice: "Sur le jeu de données de pratique (planifié; jusqu'à ce qu'il soit disponible, le tableau composé des leçons ou le vôtre): construisez trois tables bidirectionnelles et écrivez une phrase précise sur chacune; tracez les comptages et proportions par demi-siècle et indiquez ce que les sources peuvent faire à la courbe; proposez un facteur de confusion pour chacune des quatre associations; exécutez l'exercice de réorganisation sur une petite différence."
+lesson.05-01.objective.0: Construire une table bidirectionnelle avec un tableau pivot
+lesson.05-01.objective.1: Calculez les pourcentages de lignes et colonnes et indiquez à quelle question chaque question répond
+lesson.05-01.objective.2: Décrivez un motif dans un tableau bidirectionnel dans une phrase précise
+lesson.05-02.objective.0: Regrouper les enregistrements en périodes et en nombre et proportions de parcelles au fil du temps
+lesson.05-02.objective.1: Expliquez pourquoi un nombre croissant peut refléter les sources et non le passé
+lesson.05-02.objective.2: Comparez deux séries sur un même graphique avec des échelles honnêtes
+lesson.05-03.objective.0: Lisez un diagramme de diffusion et décrivez la direction et la force d'une association
+lesson.05-03.objective.1: Donnez trois explications d'une association autre que la cause
+lesson.05-03.objective.2: Identifier une variable de confusion dans un exemple historique
+lesson.05-04.objective.0: Expliquez pourquoi une différence entre deux petits groupes peut surgir par hasard
+lesson.05-04.objective.1: Remélangez une colonne dans un tableau Excel pour voir à quelle fréquence une différence apparaît en grande taille
+lesson.05-04.objective.2: Rapporter un résultat avec une déclaration claire de son incertitude
+module.6.summary: "Un texte numérique est le dernier maillon d'une chaîne: un auteur, des manuscrits, une édition imprimée, une numérisation par dactylographie ou par reconnaissance optique, un encodage, un enregistrement des métadonnées. Vous apprenez chaque lien via le corpus OpenITI de textes arabes et persans prémodernes: comment ses fichiers sont nommés selon l'année de décès de l'auteur, l'auteur, le titre et la version; quel est son enregistrement de métadonnées; et comment son léger balisage montre sa structure. Vous apprenez pourquoi le texte arabe doit être normalisé avant de compter et combien coûte chaque normalisation."
+module.6.practice: Décoder dix identifiants de corpus; trouver cinq œuvres dans les métadonnées du corpus et enregistrer ce que l'on sait de l'édition source de chaque fichier; normaliser un paragraphe par trois ensembles de règles différents et compter les mots distincts à chaque fois; rédiger des notes de provenance pour deux autres fichiers.
+module.6.primary_source: "Un fichier texte issu du corpus OpenITI avec son enregistrement de métadonnées, pour une œuvre lue plus tôt dans le programme, choisi par l'apprenant à partir d'une version publique (les leçons démontrées sur des imitations composées de fichiers de corpus, étiquetés comme tels et n'appartenant à aucune version réelle): l'apprenant lit l'en-tête du fichier, identifie l'édition source, inspecte le balisage structurel et rédige une note de provenance pour le fichier."
+lesson.06-01.objective.0: Lister les étapes entre l'œuvre d'un auteur et un fichier texte numérique
+lesson.06-01.objective.1: Expliquez quelles erreurs de saisie et de reconnaissance optique entraînent chacune
+lesson.06-01.objective.2: Expliquez pourquoi l'édition source d'un texte numérique doit être connue et citée
+lesson.06-02.objective.0: Lisez un identifiant de corpus et indiquez l'année de décès, l'auteur, le titre et la version qu'il nomme
+lesson.06-02.objective.1: Trouver un texte dans les métadonnées du corpus par auteur et par date
+lesson.06-02.objective.2: Indiquez ce que contient le corpus, ce qui lui manque, et comment il est autorisé et cité
+lesson.06-03.objective.0: Expliquez ce qu'est un codage de caractères et pourquoi l'UTF-8 est utilisé
+lesson.06-03.objective.1: Listez les normalisations courantes de l'arabe (suppression des marques vocaliques, formes unificatrices d'alif, de final ya' et de ta' marbuta) et ce que chacune perd
+lesson.06-03.objective.2: Normalisez un court passage selon les règles énoncées et comptez la différence
+lesson.06-04.objective.0: Ouvrez un fichier corpus dans un éditeur de texte brut et lisez son en-tête et son balisage
+lesson.06-04.objective.1: "Rédigez une note de provenance: travail, édition, numérisation, version, date d'accès"
+lesson.06-04.objective.2: Notez ce que vous n'avez pas pu établir
+module.7.summary: "Maintenant, vous comptez. Vous apprenez ce qu'est un jeton et un type, pourquoi les particules et pronoms attachés à l'arabe compliquent les deux, et comment créer une liste de fréquences, un affichage de mots-clés dans le contexte et un graphique de dispersion. Vous travaillez dans un outil de navigateur pour l'analyse de texte comme Voyant Tools, ou dans un tableau avec un mot par ligne; la route optionnelle utilise pandas. Vous apprenez des recherches de motifs simples. Tout au long du texte, le comptage vous ramène aux passages: compter est une façon de décider où lire attentivement, pas un substitut à la lecture."
+module.7.practice: Établissez des listes de fréquences pour deux chapitres avec vos règles de normalisation et de tokenisation précisées; produisez des affichages par mots-clés dans le contexte pour trois termes et classez cinquante hits d'un seul selon le sens; tracez la dispersion de deux termes; choisissez trois passages pour une lecture approfondie à partir des décomptes et justifiez chaque choix.
+lesson.07-01.objective.0: Définir token, type et lemme
+lesson.07-01.objective.1: Expliquez comment les particules attachées et les pronoms influencent le nombre de mots en arabe
+lesson.07-01.objective.2: Indiquez la règle de tokenisation que vous utilisez et appliquez-la de manière cohérente
+lesson.07-02.objective.0: Produire une liste de fréquences pour un texte dans un outil de navigateur ou dans un tableau Excel
+lesson.07-02.objective.1: Supprimez les mots de fonction par une liste indiquée et indiquez ce que cela change
+lesson.07-02.objective.2: Comparez les mots les plus fréquents de deux textes comme fréquences relatives, en nommant le dénominateur et le seuil utilisé
+lesson.07-03.objective.0: Produire un affichage de mot-clé dans le contexte pour un terme
+lesson.07-03.objective.1: Écrivez un schéma de recherche simple qui trouve un mot avec ses préfixes communs
+lesson.07-03.objective.2: Lisez cinquante résultats et classez-les selon leur sens
+lesson.07-04.objective.0: Tracer où un terme apparaît dans un texte
+lesson.07-04.objective.1: Expliquez pourquoi un mot fréquent n'est donc pas important
+lesson.07-04.objective.2: Choisissez trois passages pour une lecture approfondie à partir d'un décompte et justifiez ce choix
+module.8.summary: "Les auteurs arabes prémodernes ont construit des livres à partir de livres antérieurs, avec ou sans reconnaissance. La détection computationnelle de réutilisation de texte, telle que pratiquée par le projet KITAB sur le corpus OpenITI, permet de trouver des passages partagés entre œuvres sur l'ensemble d'un corpus. Vous apprenez ce que fait la méthode en principe, comment lire un alignement de deux passages, comment faire une petite comparaison à la main dans un tableau, et ce que les données de réutilisation ne montrent pas: transmission orale, source commune perdue, direction de l'emprunt. RES401la question de la dépendance entre sources revient avec de nouvelles preuves."
+module.8.practice: Alignez trois paires de passages parallèles à la main dans deux colonnes et comptez les mots partagés, modifiés et ajoutés; lisez deux alignements automatiques (les alignements composés des leçons, ou des alignements issus des données publiées par le projet KITAB pour ceux qui y parviennent) et marquez les correspondances et les lacunes; pour chaque paire, écrivez la relation en langage calibré avec au moins une explication alternative.
+lesson.08-01.objective.0: Décrivez citations, paraphrases, abrégations et compilations en auteur arabe avec des exemples issus de cours antérieurs
+lesson.08-01.objective.1: Expliquez ce que recherche la détection de réutilisation du texte
+lesson.08-01.objective.2: Indiquer la différence entre la réutilisation détectée et la dépendance prouvée
+lesson.08-02.objective.0: Expliquez en termes simples comment deux textes sont découpés en morceaux et comparés
+lesson.08-02.objective.1: Lisez un alignement et marquez les correspondances, insertions et omissions
+lesson.08-02.objective.2: Expliquez comment les erreurs de normalisation et de reconnaissance affectent ce qui est trouvé
+lesson.08-03.objective.0: Aligner deux passages parallèles dans deux colonnes de feuilles de calcul
+lesson.08-03.objective.1: Compter les mots partagés, modifiés et ajoutés
+lesson.08-03.objective.2: Décrivez la relation entre les passages dans un langage calibré
+lesson.08-04.objective.0: Listez trois explications d'un passage partagé autres que la copie directe
+lesson.08-04.objective.1: Expliquez pourquoi l'absence de réutilisation détectée est une preuve faible
+lesson.08-04.objective.2: Évaluer une affirmation de dépendance fondée sur des données de réutilisation
+module.9.summary: "Beaucoup de données historiques portent sur le lieu et le quand. Vous apprenez ce qu'est un gazetteer et comment des gazetteers tels qu'al-Thurayya et Pleiades fournissent des identifiants et des coordonnées stables aux lieux historiques, comment attacher des coordonnées aux lieux dans votre tableau, comment créer une carte simple et une chronologie, et comment montrer l'incertitude dans les deux. Une nisba n'est pas une adresse: vous apprenez les limites de la façon dont quelqu'un a vécu à partir d'un nom."
+module.9.practice: Recherchez quinze endroits dans votre tableau dans un gazetteer et enregistrez l'identifiant et les coordonnées; cartographiez-les avec la taille des points par décompte; tracez les personnes de votre table sur une chronologie avec des plages pour des dates incertaines; rédigez une règle prudente pour l'utilisation des nisbas et appliquez-la à vingt noms.
+lesson.09-01.objective.0: "Expliquez ce qu'offre un gazetteer: noms, noms de variantes, coordonnées, identifiants"
+lesson.09-01.objective.1: Recherchez cinq lieux historiques, identifiant et coordonnées de l'enregistrement
+lesson.09-01.objective.2: Expliquez pourquoi un nom de lieu moderne peut induire en erreur
+lesson.09-02.objective.0: Ajoutez des colonnes de latitude et de longitude à votre tableau depuis un gazetteer
+lesson.09-02.objective.1: Tracez les points sur une carte simple dans un tableau Excel ou un outil de navigateur
+lesson.09-02.objective.2: Ajustez les points par nombre et ajoutez une légende, la source et le nombre de cas
+lesson.09-03.objective.0: "Listez ce à quoi peut se référer un nisba: lieu de naissance, résidence, ascendance, tribu, métier, école"
+lesson.09-03.objective.1: Expliquez pourquoi compter les nisbas ne signifie pas compter les résidents
+lesson.09-03.objective.2: Énoncer une règle prudente pour l'utilisation des nisbas comme données de lieu
+lesson.09-04.objective.0: Intriguez des personnes ou œuvres selon une chronologie par année de décès
+lesson.09-04.objective.1: Représenter une date approximative ou contestée comme plage
+lesson.09-04.objective.2: Montrez le lieu et la période ensemble dans une seule exposition de petits panneaux
+module.10.summary: "Enseignants et élèves, transmetteurs et auditeurs, auteurs et ceux qu'ils citent: les relations créent des réseaux. On apprend à enregistrer les relations comme une table d'arêtes, à dessiner un petit réseau et à lire les mesures de base: degré, densité, composantes et le nœud qui se trouve entre les autres. On apprend pourquoi un dessin de réseau persuade plus qu'il ne le prouve, et ce qu'un réseau construit à partir de chaînes de transmission peut décrire (qui est enregistré comme étant narratif à partir de qui) et ce qu'il ne peut pas (si un rapport est solide ou non). Le graphe de connaissances de HIS301 est la même idée à grande échelle."
+module.10.practice: Transformer quarante énoncés de relation issus des entrées biographiques en tableau des arêtes; tracer le réseau et calculer le degré de chaque nœud en comptant; identifier les composants; écrire ce que l'image montre, ce que les intérêts de la source ont pu apporter, et ce que signifie une arête manquante.
+lesson.10-01.objective.0: Définir nœud, arête, dirigé et non dirigé, et poids
+lesson.10-01.objective.1: Convertir vingt déclarations enseignant-élève issues d'entrées biographiques en un tableau de bord
+lesson.10-01.objective.2: Expliquez quelle décision chaque arête enregistre
+lesson.10-02.objective.0: Chargez une table d'arêtes dans le laboratoire de graphes de recherche, ou dans un outil de réseau gratuit comme Gephi, et dessinez-la
+lesson.10-02.objective.1: Calculez le degré de chaque nœud en comptant dans un tableau Excel
+lesson.10-02.objective.2: Identifier les composants et les nœuds les mieux connectés
+lesson.10-03.objective.0: Expliquez le degré, la densité et l'intermédiaire en termes simples
+lesson.10-03.objective.1: Expliquez pourquoi un nœud central dans les données peut refléter les intérêts de la source
+lesson.10-03.objective.2: Indiquer ce que signifie un contour manquant dans un réseau construit à partir de textes
+lesson.10-04.objective.0: Décrivez ce qu'un réseau construit à partir de chaînes d'enregistrements de transmission
+lesson.10-04.objective.1: Expliquez pourquoi la position dans un réseau ne dit rien sur la fiabilité d'un narrateur ni sur la solidité d'un rapport
+lesson.10-04.objective.2: Évaluer une revendication de réseau publiée pour les données, la méthode et l'inférence
+module.11.summary: "Un résultat calculé que personne d'autre ne peut relancer est difficile à vérifier, même si des preuves historiques qui ne peuvent être répétées, comme un manuscrit unique, restent des preuves. Vous apprenez ce qu'est un carnet: récit, données et étapes réunis et dans l'ordre, afin qu'un lecteur puisse partir du fichier brut et arriver à votre tableau et à votre graphique. Vous en construisez un sous forme de feuille de calcul avec une feuille de calcul qui n'est jamais éditée, une feuille d'étapes et une feuille de sortie. Vous apprenez aussi à lire la même analyse qu'un carnet Jupyter en Python avec pandas; l'exécuter est optionnel. Vous apprenez la nommisation des fichiers, les versions, le README, comment citer un jeu de données et quelle licence vos données peuvent porter."
+module.11.practice: Convertir l'analyse du module 3 en classeur avec feuilles brutes, propre, analyses, sorties et étapes; supprimer les sorties et les reconstruire uniquement à partir de la feuille d'étapes; annoter un carnet de code fourni, cellule par cellule, en mots simples; écrire un README et une citation pour votre jeu de données.
+lesson.11-01.objective.0: Distinguer la répétition d'une analyse sur les mêmes données de la répétition d'une étude sur de nouvelles données
+lesson.11-01.objective.1: "Listez ce dont un lecteur a besoin: données brutes, codebook, étapes, logiciels et versions, sorties"
+lesson.11-01.objective.2: Expliquez pourquoi les données brutes ne sont jamais modifiées sur place
+lesson.11-02.objective.0: Créez un classeur avec des feuilles d'analyse brutes, nettes, d'analyse et de sortie ainsi qu'une feuille d'étapes
+lesson.11-02.objective.1: Écrivez chaque transformation sous forme de formule ou d'étape enregistrée, jamais comme une modification silencieuse à la main
+lesson.11-02.objective.2: Reconstruisez les sorties à partir de la feuille brute en suivant uniquement la feuille d'étapes
+lesson.11-03.objective.0: Lisez un court bloc-notes Jupyter qui charge un tableau, le filtre, compte et trace, et annotez chaque cellule en mots clairs
+lesson.11-03.objective.1: Associer chaque cellule à l'étape équivalente du tableau Excel
+lesson.11-03.objective.2: Exécutez le bloc-notes dans un environnement navigateur et modifiez un paramètre
+lesson.11-04.objective.0: Noms des fichiers afin que l'ordre et la version soient clairs
+lesson.11-04.objective.1: Rédigez un README qui explique à un inconnu comment relancer le travail
+lesson.11-04.objective.2: Citez un jeu de données et indiquez la licence des données sources ainsi que de votre propre tableau
+module.12.summary: "Vous posez une question modeste, rassemblez les données, les documentez, les analysez et rédigez ce que vous avez trouvé et ce que vous n'avez pas pu trouver. Une session de revue applique le test de reprise: commencez à partir des données brutes, suivez uniquement vos étapes écrites, et voyez si les mêmes chiffres ressortent. Une revue cumulative revient ensuite à chaque module: tables et livres de codes, description, biais, corpora, nombre de mots, réutilisation, cartes, réseaux et carnets."
+module.12.practice: "Recherche cumulative sur les douze modules: réparer une table désordonnée, calculer et rapporter des statistiques avec des dénominateurs, nommer les biais d'un jeu de données décrit, lire un affichage contextuel par mot-clé et un alignement, interpréter un petit réseau, et trouver ce qui manque dans un exemple de carnet."
+lesson.12-01.objective.0: Posez une question à laquelle le comptage peut aider à répondre et expliquez ce qui compterait comme réponse
+lesson.12-01.objective.1: Assemblez au moins soixante lignes avec des sources, ou dessinez un sous-ensemble documenté d'un jeu de données ouvert
+lesson.12-01.objective.2: Rédigez le code et une première instruction de données
+lesson.12-02.objective.0: Produire au moins deux tableaux et deux graphiques avec des comptages et des dénominateurs
+lesson.12-02.objective.1: Enregistrer chaque étape des données brutes à la sortie
+lesson.12-02.objective.2: Rédigez les conclusions dans un langage calibré et un paragraphe de limites
+lesson.12-03.objective.0: Relance votre analyse à partir des données brutes en suivant uniquement vos étapes écrites
+lesson.12-03.objective.1: Notez chaque point où les étapes étaient incomplètes et corrigez-les
+lesson.12-03.objective.2: Vérifiez le carnet par rapport à la grille d'évaluation et révisez la partie la plus faible
+lesson.12-04.objective.0: Rappelez les termes clés et les procédures de chaque module sans notes
+lesson.12-04.objective.1: Expliquez pour chaque méthode ce qu'elle peut montrer et ce qu'elle ne peut pas
+lesson.12-04.objective.2: Citez les cours ultérieurs qui s'appuient sur celui-ci et ce que chacun apporte
+reading.r1.note: La source à partir de laquelle le premier jeu de données est construit dans le module 1. Connu depuis RES401.
+reading.r2.note: Le corpus étudié dans le module 6 et utilisé dans les modules 7 et 8. Les leçons démontrent des imitations composées de fichiers de corpus avec des identifiants inventés, qui n'appartiennent à aucune véritable autorisation; lorsque vous travaillez avec un fichier réel, enregistrez et citez exactement la version que vous avez utilisée.
+reading.r3.note: Une très vaste histoire biographique, étudiée de manière computationnelle par Romanov (r8). Des extraits et un tableau de pratique dérivé sont utilisés pour des exemples résolus de changement au fil du temps dans le module 5 et de comptage dans les modules 6 et 7.
+reading.r4.note: "L'étude de cas du module 4: un décompte pionnier tiré des dictionnaires biographiques, avec des hypothèses qui ont fait l'objet de nombreux débats."
+reading.r5.note: Un décompte précoce des occupations des chercheurs tiré d'ouvrages biographiques. Un exemple pour les modules 1 et 3 de ce que ce décompte peut montrer.
+reading.r6.note: Une étude quantitative des chercheurs et des responsables tirés des dictionnaires biographiques mamelouks. Un exemple pour les modules 3 à 5.
+reading.r7.note: Un décompte des juristes par région et école issu d'une base de données spécialement conçue. Un exemple pour les modules 5 et 9.
+reading.r8.note: Un exemple complet des méthodes de ce cours appliquées au Ta'rikh al-Islam d'al-Dhahabi. Lisez l'introduction et les chapitres sur la méthode.
+reading.r9.note: Les fondateurs d'OpenITI expliquent comment le corpus est construit et pourquoi. Compagnon au module 6.
+reading.r10.note: Essais sur les méthodes numériques dans le domaine, incluant la réutilisation de textes et les données biographiques. Lectures complémentaires pour les modules 6 à 10.
+reading.r11.note: La source des trois règles de données ordonnées enseignées dans le module 2. Les exemples utilisent un langage de programmation; les principes n'en dépendent pas.
+reading.r12.note: Règles pratiques courtes pour conserver les données dans un tableur. Le guide de travail pour les modules 1, 2 et 11.
+reading.r13.note: L'origine de l'instruction de données. Le module 4 adapte ses titres aux données historiques.
+reading.r14.note: Une introduction claire à la pensée statistique sans mathématiques lourdes. Compagnon aux modules 3 et 5.
+reading.r15.note: Un court classique sur les chiffres et graphiques trompeurs. Pour en savoir plus pour le module 3.
+reading.r16.note: Une présentation des arguments en faveur de la lecture à distance, discutée dans le module 7 ainsi que des objections à ce sujet.
+reading.r17.note: Leçons étape par étape pour ceux qui choisissent la voie optionnelle du Python ou souhaitent aller plus loin avec n'importe quel outil des modules 6 à 11.
+reading.r18.note: Le projet dont la méthode et les données sont décrites dans le module 8.
+reading.r19.note: Les deux gazetters utilisés dans le module 9 servaient à donner aux lieux des identifiants et des coordonnées.
+reading.r20.note: Tout programme de feuille de calcul actuel servira de voie principale. Les autres outils sont optionnels et chaque leçon indique lequel est utilisé.
+term.dataset.gloss: Une collection structurée de documents organisés pour analyse, avec sa documentation; elle peut être construite par le chercheur ou réutilisée, et peut être tabulaire, textuelle ou graphique.
+term.variable.gloss: Une caractéristique mesurée ou codée pour chaque cas; dans les tableaux ordonnés de ce cours, répartis dans une seule colonne.
+term.codebook.gloss: Le document qui définit chaque variable, son type et ses valeurs autorisées.
+term.controlled vocabulary.gloss: Une liste fixe des valeurs autorisées pour une variable, afin qu'une chose ait un seul nom.
+term.tidy data.gloss: Une table dans laquelle chaque variable forme une colonne, chaque observation forme une ligne et chaque type d'unité d'observation constitue sa propre table (les trois règles de Wickham); chaque valeur se trouve ensuite dans sa propre cellule.
+term.missing value.gloss: Une valeur que la source ne donne pas; codée explicitement et jamais laissée comme un vide inexpliqué.
+term.pivot table.gloss: Un outil de feuille de calcul qui compte ou résume les lignes par les valeurs des colonnes choisies.
+term.frequency.gloss: Le nombre de fois où une valeur apparaît.
+term.proportion.gloss: Un comptage divisé par le total auquel il fait partie.
+term.denominator.gloss: Le total par lequel un décompte est divisé; un pourcentage ne signifie rien sans celui-ci.
+term.median.gloss: La valeur médiane d'un ensemble ordonné, moins affectée par les extrêmes que la moyenne.
+term.histogram.gloss: Un tableau indiquant combien de cas relèvent de chacun d'une série de plages égales.
+term.cross-tabulation.gloss: Une table qui compte les cas par deux variables à la fois.
+term.correlation.gloss: Le degré auquel deux quantités montent et descendent ensemble.
+term.confounding.gloss: Distorsion d'une comparaison par une cause commune des deux choses comparées, qui peut créer ou masquer une association; distincte d'une étape sur le chemin entre elles (médiation) et de la distorsion par la manière dont les cas ont été sélectionnés.
+term.selection bias.gloss: Distorsion qui résulte du fait que les cas enregistrés ne sont pas typiques de l'ensemble.
+term.survival bias.gloss: Une distorsion qui surgit du fait que seules certaines sources ou cas nous sont parvenus.
+term.data statement.gloss: Un court document décrivant d'où vient un jeu de données, ce qu'il couvre et omet, et à quoi il ne doit pas être utilisé.
+term.corpus.gloss: Une collection de textes sélectionnés pour étude; dans ce cours, sous une forme lisible par machine.
+term.metadata.gloss: "Données sur les données: pour un texte, son auteur, son titre, sa date, son édition et sa source."
+term.Unicode.gloss: La norme qui attribue des numéros (points de code) aux caractères codés et aux marques des scripts du monde; une lettre visible à l'écran peut être un point de code ou plusieurs, et UTF-8 est la méthode habituelle pour stocker les points de code sous forme d'octets.
+term.normalisation.gloss: Réduire les variantes orthographiques et les marques à un seul formulaire avant de compter.
+term.token.gloss: Un mot courant dans un texte, tel que défini par une règle énoncée.
+term.type.gloss: Une forme de mot distincte; de nombreux jetons peuvent être d'un seul type.
+term.keyword in context.gloss: Une liste de chaque occurrence d'un mot avec les mots autour; une concordance.
+term.distant reading.gloss: Étudier de nombreux textes à travers des comptes et des schémas plutôt que de les lire attentivement.
+term.text reuse.gloss: La présence du même passage, exactement ou presque, dans plus d'une œuvre.
+term.alignment.gloss: Deux passages placés côte à côte de sorte que les mots correspondent.
+term.optical character recognition.gloss: La conversion des images de pages en texte par logiciel, avec un taux d'erreur.
+term.gazetteer.gloss: Une liste de référence des lieux avec noms, coordonnées et identifiants stables.
+term.node.gloss: "Un point dans un réseau: une personne, une œuvre ou un lieu."
+term.edge.gloss: Un lien entre deux nœuds qui enregistre une relation.
+term.degree.gloss: Le nombre d'arêtes qui se rencontrent à un nœud.
+term.notebook.gloss: Un document qui regroupe le récit, les données et les étapes d'une analyse ensemble et en ordre.
+term.reproducibility.gloss: La propriété selon laquelle une autre personne peut relancer les étapes sur les mêmes données et obtenir les mêmes résultats.
+term.README.gloss: Le fichier qui indique à un inconnu ce qu'un projet contient et comment le relancer.
+term.CSV.gloss: "Valeurs séparées par virgules: un format ouvert en texte brut pour les tableaux."
+term.nisba.gloss: La partie d'un nom qui marque origine, résidence, tribu, métier ou école; ambiguë comme données de lieu.
+term.tarjama.gloss: Une entrée biographique, l'unité à partir de laquelle les données prosopographiques sont extraites.
+term.wafayat.gloss: Avis de décès; œuvres organisées par date de décès ou enregistrées.
+assessment.formative: "Chaque leçon commence par une courte vérification de rappel et se termine par une tâche sur des données réelles qui donne un retour: un tableau à corriger, un chiffre à calculer et rapporter, un biais à nommer, un affichage à lire. Chaque module se termine par un ensemble de pratique; les ensembles de données de pratique fournis sont planifiés, et tant qu'ils ne sont pas disponibles, la pratique utilise les tables composées des leçons ou la table propre à l'apprenant. Rien n'est chronométré. Une répétition d'une leçon montre les mêmes éléments. Le nombre minimal de mots sur les réponses écrites est une orientation, pas une condition d'une réponse correcte: une courte ligne exacte ou un court code de code avec sa raison peut satisfaire à un critère."
+assessment.authentic.title: Un carnet avec des résultats reproductibles
+assessment.authentic.brief: "Posez une question modeste à laquelle le comptage peut aider à répondre, sur les personnes, œuvres, lieux ou mots dans les sources que vous avez utilisées dans ce programme. Construisez un jeu de données d'au moins soixante lignes à partir de sources primaires, ou tirez un sous-ensemble documenté d'un ensemble de données ouvert comme les métadonnées OpenITI, et ajoutez au moins une variable que vous codez vous-même. Livrez un carnet, en feuille de calcul ou en carnet Jupyter, qui contient: la question; les données brutes, non modifiées, avec les sources; un code; une déclaration de données sur la couverture et les biais; les étapes allant des données brutes aux résultats, chacune enregistrée ou écrite sous forme de formule ou de code; au moins deux tableaux et deux graphiques avec des comptages et dénominateurs; un paragraphe de résultats en langage calibré; et un paragraphe de limites. Ajoutez un README. Puis effectuez le test de reprise: partez uniquement des données brutes, suivez vos propres étapes et notez si vous atteignez les mêmes chiffres. Le travail est évalué sur la base de la documentation et de l'honnêteté, et non sur la taille de la conclusion. Les deux parcours sont évalués selon la même grille d'auto-évaluation; aucun ne confère de crédit académique ni de qualification."
+rubric.0.criterion: Jeu de données et livre de codes
+rubric.0.level.0: Table désordonnée; pas de code; sources manquantes
+rubric.0.level.1: Principalement ordonné; livre de codes incomplet ou valeurs incohérentes
+rubric.0.level.2: Tableau ordonné avec sources, valeurs contrôlées et un code complet
+rubric.0.level.3: Comme auparavant, avec l'incertitude et des valeurs manquantes codées explicitement et de manière cohérente
+rubric.1.criterion: Déclaration de données et biais
+rubric.1.level.0: Aucune indication de l'origine des données
+rubric.1.level.1: Source nommée; lacunes et biais mentionnés de manière vague
+rubric.1.level.2: Couverture, lacunes et choix de codage décrits, avec au moins un biais et sa direction
+rubric.1.level.3: Une affirmation franche qui lie chaque biais à une limite à des conclusions spécifiques
+rubric.2.criterion: Analyse et présentation
+rubric.2.level.0: Chiffres sans comptage ni dénominateur; graphiques trompeurs
+rubric.2.level.1: Chiffres corrects; certains graphiques non étiquetés ou mal choisis
+rubric.2.level.2: Tables et graphiques corrects, chacun avec des comptes, dénominateurs et étiquettes
+rubric.2.level.3: Des affichages bien choisis qui répondent directement à la question et montrent l'incertitude
+rubric.3.criterion: Reproductibilité
+rubric.3.level.0: Les résultats ne peuvent pas être rattachés aux données
+rubric.3.level.1: Quelques étapes sont enregistrées; des modifications manuelles subsistent
+rubric.3.level.2: Chaque étape enregistrée ou codée; données brutes intactes; README présent
+rubric.3.level.3: Le test de reprise a été réussi et signalé, avec toute divergence expliquée
+rubric.4.criterion: Interprétation et limites
+rubric.4.level.0: Réclamations dépassant les données; cause invoquée par association
+rubric.4.level.1: Prudent par endroits; limites génériques
+rubric.4.level.2: Résultats dans un langage calibré avec des limites spécifiques
+rubric.4.level.3: Les résultats sont renvoyés aux sources pour vérification, avec des explications alternatives envisagées
+assessment.final.description: "Une évaluation cumulative en trois parties: un tableau fourni pour nettoyer, décrire et représenter, chaque chiffre étant correctement rapporté; un ensemble de données décrit et une affirmation publiée à évaluer pour les biais et les inférences; et de courtes tâches sur la provenance du corpus, un affichage des mots-clés dans le contexte, un alignement et un petit réseau. Un tableau Excel est ouvert. Il n'est pas chronométré. Il est planifié: aucune banque d'items n'existe encore, et il n'est pas proposé comme test."

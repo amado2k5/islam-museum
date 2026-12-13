@@ -1,0 +1,332 @@
+# HAD101: the course's long texts in fr, machine-translated from the English of course.yaml with Microsoft Word for Mac, Translate Document (Microsoft Translator),
+# 2026-12-13. Not yet read by a human. Keys follow tools/translate-word.mjs specTexts().
+module.1.title: Sunna et hadith
+lesson.01-01.title: "Hadith, khabar, athar: les mots"
+lesson.01-02.title: Sunna en trois disciplines
+lesson.01-03.title: L'autorité de la Sunna, comme l'affirment les savants.
+lesson.01-04.title: Les paroles de qui? Parole divine, parole prophétique, parole du compagnon
+module.2.title: Al-Nawawi et ses Quarante
+lesson.02-01.title: "Al-Nawawi: une vie dans les livres"
+lesson.02-02.title: "La préface: pourquoi quarante, et selon quelle règle"
+lesson.02-03.title: "Rapports 1 à 3: intention, hadith de Jibril, les cinq piliers"
+lesson.02-04.title: La chaîne complète derrière une chaîne abrégée
+module.3.title: La chaîne
+lesson.03-01.title: Parties d'une chaîne et mots de transmission
+lesson.03-02.title: Compagnons, Successeurs et les générations
+lesson.03-03.title: "Pourquoi la chaîne a été exigée: les premières déclarations"
+lesson.03-04.title: "Explorateur de chaînes: tracer une chaîne"
+module.4.title: Le texte
+lesson.04-01.title: Formulation et signification
+lesson.04-02.title: Des versions longues et courtes; un seul événement, plusieurs narrateurs
+lesson.04-03.title: Rapports 4 à 7
+lesson.04-04.title: Rapports 8 à 10, lus avec un commentaire
+module.5.title: De la mémoire et du carnet au livre
+lesson.05-01.title: Mémoire et écriture au Ier siècle
+lesson.05-02.title: "Les premiers livres arrangés: les Muwatta' et les musannafs"
+lesson.05-03.title: "Le musnad: arrangement par Companion"
+lesson.05-04.title: Le troisième siècle et la formation du Sahih
+module.6.title: Les six livres et leurs voisins
+lesson.06-01.title: Al-Bukhari et Muslim
+lesson.06-02.title: Les quatre Sunan
+lesson.06-03.title: Autres types de collection, et sélections ultérieures
+lesson.06-04.title: Collections d'autres traditions musulmanes
+module.7.title: Trouver et référencer un rapport
+lesson.07-01.title: Livre, chapitre, numéro
+lesson.07-02.title: Pourquoi les chiffres diffèrent
+lesson.07-03.title: Indices et concordances
+lesson.07-04.title: Localisation des rapports des Quarante
+module.8.title: "Comment cite al-Nawawi: rapports 11 à 20"
+lesson.08-01.title: La formule de clôture d'un rapport
+lesson.08-02.title: Rapports 11 à 15
+lesson.08-03.title: Rapports 16 à 20
+lesson.08-04.title: Vérification d'une attribution
+module.9.title: Déclaration d'une notation
+lesson.09-01.title: Solide, bon et faible comme les jugements portés par des spécialistes
+lesson.09-02.title: "Qui a noté: compilateurs, critiques ultérieurs, éditeurs modernes"
+lesson.09-03.title: "Pourquoi les gradations diffèrent: les Quarante en tant que cas"
+lesson.09-04.title: La phrase de notation attribuée
+module.10.title: "Lecture avec un commentaire: rapports 21 à 32"
+lesson.10-01.title: Ce que fait un commentaire de hadith
+lesson.10-02.title: Rapports 21 à 26
+lesson.10-03.title: Rapports 27 à 32
+lesson.10-04.title: Ibn Rajab sur un seul rapport, du début à la fin
+module.11.title: "Comparaison des versions: rapports 33 à 42"
+lesson.11-01.title: Rapports 33 à 37
+lesson.11-02.title: Rapports 38 à 42
+lesson.11-03.title: Un rapport réparti en deux collections
+lesson.11-04.title: Une comparaison documentée, traitée
+module.12.title: Les Quarante dans leur ensemble, comparaison et critique
+lesson.12-01.title: "Les Quarante dans leur ensemble: thèmes et statut de jeu"
+lesson.12-02.title: Vérification d'une citation en pratique
+lesson.12-03.title: Rédaction de la comparaison documentée
+lesson.12-04.title: Revue cumulative
+description: "Ce cours vous enseigne à manipuler un hadith comme le font les érudits: en voir les deux parties, savoir où il est conservé, le trouver, le citer et rapporter comment il a été jugé. Son épine dorsale est le Quarante d'al-Nawawi (m. 676/1277), quarante-deux rapports qu'il a choisis comme fondements de la religion. Vous les rencontrez tous, chacun résumé avec son Compagnon et sa source, son texte arabe dans les archives du musée. Vous commencez par les mots sunna et hadith ainsi qu'avec l'argument avancé par les érudits musulmans en faveur de l'autorité de la Sunna. Vous étudiez la chaîne puis le texte: comment une chaîne est construite et pourquoi elle a été demandée, et comment la formulation varie entre les narrateurs. Vous suivez les rapports de la mémoire et des carnets privés jusqu'aux livres organisés des IIe et IIIe siècles, apprenez comment chacune des grandes collections est organisée, et apprenez à trouver un rapport par livre, chapitre et numéro, expliquant pourquoi les éditions sont numérotées différemment. Vous apprenez comment al-Nawawi cite ses sources, comment rapporter une notation au nom de l'érudit qui l'a rédigée, et comment fonctionne un commentaire, avec Ibn Rajab comme guide. Vous terminez en comparant deux versions transmises d'un même rapport et en documentant chaque étape. Vous ne notez pas les rapports."
+why: Hadith II (HAD201) étudie la terminologie de la notation et les conditions d'un rapport solide, et part du principe que vous savez déjà ce qu'est une chaîne et une collection et que vous avez lu un ensemble de rapports. Fiqh I et le cours d'éthique citent les hadiths sur chaque page, et à partir de ce cours vous pouvez trouver et vérifier ce qu'ils citent. Les cours de hadith ultérieurs construisent le traçage des rapports sur la référence apprise ici.
+scope_notes: "Ce cours enseigne comment lire, trouver, citer et comparer des rapports, ainsi que comment rapporter une note au nom de l'étudiant qui l'a réduite. L'apprenant ne note aucun rapport, n'évalue aucun narrateur et ne préfère aucune version selon sa propre autorité; les conditions de chaque note sont HAD201 et l'étude des narrateurs est HAD202. Aucune décision n'est tirée d'un rapport, et les rapports dont la formulation est susceptible d'abus sont lus avec leur commentaire classique. Les collections d'autres traditions musulmanes sont décrites selon leurs propres termes. Les débats universitaires modernes sur les origines des hadiths sont nommés et laissés à HAD401. Les blocs sources donnent l'arabe provenant du registre du musée du texte là où il existe, avec une traduction du cours; un bloc marqué comme une paraphrase ou un résumé donne le sens dans les propres mots du cours et n'est pas une traduction. Les archives du musée sur les Quarante résument la transmission de chaque rapport à partir du commentaire d'Ibn Rajab: ils vous aident à trouver un rapport et ne constituent pas une confirmation indépendante de ce que contiennent les collections, que vous vérifiez dans la collection elle-même."
+outcome.HAD101.O1: Identifiez la chaîne et le texte d'un rapport, localisez le rapport dans les collections par référence, et attribuez toute classification à l'érudit qui l'a rédigé.
+outcome.HAD101.O2: Expliquez les termes sunna, hadith, khabar et athar ainsi que les types de rapports, et exposez comment les érudits musulmans défendent l'autorité de la sunne.
+outcome.HAD101.O3: Nomme les six livres, le Muwatta' et le Musnad, avec leurs compilateurs et leurs dates de décès, et décrivez comment chaque type de collection est organisé.
+outcome.HAD101.O4: Lisez et écrivez une référence à un hadith par collection, livre, chapitre et numéro, convertissez entre deux numérotations avec un tableau, et trouvez un rapport avec un index ou une concordance.
+outcome.HAD101.O5: Résumez chacun des quarante-deux rapports de la collection d'al-Nawawi et indiquez le Compagnon qui la raconte ainsi que la source qu'il en donne.
+outcome.HAD101.O6: Tracez la chaîne d'un rapport sous forme de diagramme et comparez deux versions transmises d'un même rapport dans leurs chaînes et leur formulation.
+outcome.HAD101.O7: Rapportez une note dans une phrase qui nomme le chercheur et l'œuvre, et expliquez pourquoi les notes d'un rapport peuvent différer, sans corriger vous-même aucun rapport.
+outcome.HAD101.O8: Distinguez dans un passage de commentaire la source du rapport, la discussion de sa chaîne et de sa notation, l'explication de ses formulations, ainsi que les leçons et décisions tirées de celui-ci.
+outcome.HAD101.O9: "Évaluez une citation de hadith rencontrée dans une source populaire: indiquez si elle peut être retracée, si elle est complète et si sa notation est attribuée, puis réparez-la."
+module.1.summary: "ISL101 introduisait les deux mots. Ici, on les étudie de près. Vous apprenez les hadiths et les termes voisins khabar et athar, les quatre choses qu'un rapport peut transmettre, et comment les spécialistes des hadiths, les théoriciens du droit et les juristes utilisent chacun le mot sunna. Vous lisez en résumé l'argument en faveur de l'autorité de la Sunna tel que les érudits musulmans le formulent, et vous apprenez à dire à qui porte les mots un rapport: ceux de Dieu, ceux du Prophète ou ceux d'un Compagnon."
+module.1.practice: "Trier vingt courts rapports selon ce qu'ils transmettent: parole, acte, approbation ou description; étiqueter dix rapports selon les mots desquels ils portent; un résumé de 150 mots de l'argument en faveur de l'autorité de la Sunna avec trois références."
+module.1.primary_source: "L'argument d'Al-Shafi'i dans le Risala sur l'obligation de suivre la Sunna, résumé dans les propres mots du cours, avec les versets qu'il cite présentés par référence: vous listez ses étapes et les preuves qu'il donne pour chacune."
+lesson.01-01.objective.0: Définissez hadith, khabar et athar et rapportez comment les érudits les distinguent
+lesson.01-01.objective.1: Classer un rapport comme transmettant un dicton, un acte, une approbation tacite ou une description
+lesson.01-01.objective.2: Donnez un exemple de chaque type avec son collection nommée
+lesson.01-02.objective.0: Expliquez ce que la sunna signifie pour un spécialiste des hadiths, pour un théoricien du droit et pour un juriste
+lesson.01-02.objective.1: Expliquez comment un acte peut être sunna dans un sens et obligatoire dans un autre
+lesson.01-02.objective.2: Identifier dans quel sens une phrase donnée utilise le mot
+lesson.01-03.objective.0: Citez par référence trois versets que les chercheurs apportent à l'autorité de la Sunne
+lesson.01-03.objective.1: Exposez l'argument d'al-Shafi'i dans la Risala en quatre étapes
+lesson.01-03.objective.2: Indiquer que la théorie des sources est étudiée dans USL301 et ce que ce cours en tire
+lesson.01-04.objective.0: Définissez le qudsi du hadith et énoncez deux différences entre celui-ci et le Coran
+lesson.01-04.objective.1: Étiquetez un rapport comme porté au Prophète ou comme s'arrêtant chez un Compagnon
+lesson.01-04.objective.2: Trouvez les quatre qudsi hadithiques parmi les quarante-deux rapports d'al-Nawawi, nos 24, 37, 38 et 42, à partir des mots qui les introduisent
+module.2.summary: "Vous rencontrez le livre qui traverse le cours et le savant qui l'a rédigé. Vous étudiez sa préface, en résumé, où il explique la coutume de recueillir quarante rapports, la règle selon laquelle il a choisi le sien, et pourquoi il a laissé les chaînes de côté. Vous lisez les trois premiers rapports, puis vous remet ce qu'il a omis: la chaîne complète du premier rapport tel qu'il est dans le Sahih d'al-Bukhari, nom par nom."
+module.2.practice: "Une fiche de résumé pour chacun des rapports 1 à 3: narrateur, source telle qu'al-Nawawi la donne, et contenu en deux phrases; la chaîne du rapport 1 tirée d'al-Bukhari; cinq questions dans la préface répondues à partir du texte."
+module.2.primary_source: "La préface d'al-Arba'un al-Nawawiyya, résumée dans les propres mots du cours; ses rapports 1 à 3, résumés, avec l'arabe de chacun dans les archives du musée; et le rapport 1 avec sa chaîne complète tirée du Sahih d'al-Bukhari comme leçon 2.4 l'expose, dans une traduction du cours: vous distinguez chaîne et texte et nommez chaque personne dans la chaîne."
+lesson.02-01.objective.0: Indiquez où et quand al-Nawawi vécut et à quelle école de droit il appartenait
+lesson.02-01.objective.1: Citez cinq de ses œuvres et la discipline de chacune
+lesson.02-01.objective.2: Expliquez pourquoi ses sélections courtes sont devenues des textes pédagogiques à travers le monde musulman
+lesson.02-02.objective.0: Rapporter ce qu'al-Nawawi dit du hadith sur la conservation de quarante rapports et sur sa classification
+lesson.02-02.objective.1: "Énonce la règle qu'il s'impose: des rapports solides, la plupart provenant des deux Sahihs, chacun fondant la religion"
+lesson.02-02.objective.2: Expliquez pourquoi il omet les chaînes et ce qu'il garde à leur place
+lesson.02-03.objective.0: Résumez chacun des trois rapports et nommez son Compagnon
+lesson.02-03.objective.1: Indiquez la source donnée par al-Nawawi pour chacun
+lesson.02-03.objective.2: Rapporter pourquoi les chercheurs ont qualifié le premier de représenter un tiers ou un quart de la religion, en désignant qui l'a dit
+lesson.02-04.objective.0: Lisez le rapport 1 avec sa chaîne complète dans le Sahih d'al-Bukhari
+lesson.02-04.objective.1: Nomme chaque transmetteur du maître d'al-Bukhari au Compagnon
+lesson.02-04.objective.2: Expliquez pourquoi ce rapport est célèbre pour nous atteindre par une seule ligne lors de ses quatre premiers liens
+module.3.summary: "Un rapport qu'un compilateur donne avec sa chaîne complète commence par une liste de noms. Tous les rapports n'en ont pas un: certains sont donnés avec la chaîne abrégée ou laissée de côté, et d'autres se terminent à un Compagnon ou à une personne ultérieure plutôt qu'au Prophète. Vous apprenez à lire la liste: les mots par lesquels chaque personne indique comment elle a reçu le rapport, la place des Compagnons et des Successeurs, et l'idée d'une génération. Vous lisez les premières affirmations expliquant pourquoi la chaîne a été exigée, qui figurent dans l'introduction au Sahih du Muslim. Dans la leçon de laboratoire, vous tracez des chaînes comme des diagrammes. La manière dont les chaînes sont jugées est le sujet de HAD201 et HAD202."
+module.3.practice: Marquer la chaîne et le texte dans quinze rapports affichés; lister les mots de transmission dans chaque chaîne; dessiner six chaînes comme diagrammes; placer chaque personne nommée comme Compagnon, Successeur ou ultérieur.
+module.3.primary_source: "Les déclarations d'Ibn Sirin et d'Abd Allah b. al-Moubarak sur la chaîne, de l'introduction au Sahih du Muslim, résumées dans les propres mots du cours: vous répétez chacune et décrivez quel changement historique décrit le premier."
+lesson.03-01.objective.0: Indiquez où la chaîne se termine et où le texte commence dans un rapport affiché
+lesson.03-01.objective.1: "Reconnaissez les mots courants de transmission: « il nous a dit », « il nous a informés », « j'ai entendu » et « de »"
+lesson.03-01.objective.2: Distinguez le compilateur, l'enseignant du compilateur et le Compagnon dans une chaîne
+lesson.03-02.objective.0: Définissez Compagnon et Successeur tels que les spécialistes des hadiths les définissent
+lesson.03-02.objective.1: Expliquez ce qu'est une génération d'émetteurs et pourquoi elle est importante pour une chaîne
+lesson.03-02.objective.2: Nomme les six Compagnons ayant le plus grand nombre de rapports, les six premiers des sept étant généralement listés comme les plus prolifiques
+lesson.03-03.objective.0: Réaffirmez la déclaration d'Ibn Sirin au moment où les gens ont commencé à demander les noms des émetteurs
+lesson.03-03.objective.1: Réaffirmer la déclaration d'Ibn al-Moubarak selon laquelle la chaîne fait partie de la religion
+lesson.03-03.objective.2: Expliquez ce qu'une chaîne permet à un érudit ultérieur de vérifier
+lesson.03-04.objective.0: Tracez la chaîne d'un rapport affiché sous forme de diagramme du compilateur vers le Prophète
+lesson.03-04.objective.1: Tracez deux chaînes d'un même rapport qui se rencontrent à un émetteur commun
+lesson.03-04.objective.2: Marquez sur un diagramme le point où deux chaînes se rejoignent
+module.4.summary: La seconde partie d'un rapport est ce qui est rapporté. On apprend que les narrateurs ont parfois transmis les mots exacts et parfois le sens, et les conditions que les spécialistes ont attribuées au second. Vous voyez comment un événement donne une version longue et une version courte, ainsi que des versions de plusieurs Compagnons. Vous lisez ensuite les rapports 4 à 10 des Quarante. L'un d'eux, le huitième, est lu avec son commentaire classique dès le début, car sa formulation est souvent citée sans celui-ci.
+module.4.practice: Fiches de résumé pour les rapports 4 à 10; aligner deux versions d'un rapport et souligner chaque différence de formulation; trier six différences en changement de mot, changement d'ordre, ajout et abrégation.
+module.4.primary_source: "Les rapports 4 à 10 d'al-Arba'un al-Nawawiyya, résumés dans les leçons avec l'arabe de chacun dans les archives du musée et une traduction de cours de celles que les leçons présentent, ainsi que le commentaire d'Ibn Rajab sur le rapport 8, résumés selon les propres mots du cours: vous résumez chaque rapport et esquissez comment le commentateur explique le huitième dans son contexte."
+lesson.04-01.objective.0: Distinguer la transmission de la formulation de la transmission du sens
+lesson.04-01.objective.1: Rapporter les conditions que les chercheurs ont fixées pour transmettre par signification
+lesson.04-01.objective.2: Expliquez ce que signifie l'expression « ou comme il l'a dit » à la fin d'un rapport
+lesson.04-02.objective.0: Comparez une version longue et une version courte d'un rapport et listez ce que le court omet.
+lesson.04-02.objective.1: Distinguer deux versions d'un seul Compagnon des versions de Compagnons différents
+lesson.04-02.objective.2: Décrivez une différence de formulation sans décider quelle version est originale
+lesson.04-03.objective.0: Résumez chacun des quatre rapports et désignez son Compagnon
+lesson.04-03.objective.1: Indiquez la source donnée par al-Nawawi pour chacun
+lesson.04-03.objective.2: Identifier le rapport que les chercheurs associent au principe d'éviter les questions douteuses
+lesson.04-04.objective.0: Résumez chacun des trois rapports et nommez son Compagnon
+lesson.04-04.objective.1: Esquisse comment Ibn Rajab explique le rapport 8 dans le cadre de l'autorité publique et des versets qu'il cite
+lesson.04-04.objective.2: Indiquer qu'aucune décision n'est tirée d'un rapport d'un étudiant et que les juristes traitent les questions juridiques
+module.5.summary: "Les collections sur l'étagère sont la fin d'un processus. Vous étudiez comment les rapports étaient tenus au premier siècle, en mémoire et dans des carnets écrits, ainsi que les rapports pour et contre l'écriture. Vous suivez ensuite les deux grandes façons d'organiser un livre qui sont parues au IIe siècle: par sujet, comme dans le Muwatta' de Malik, et par Compagnon, comme dans le Musnad. Voici un plan. La compilation et la transmission de chaque livre sont étudiées dans HAD202."
+module.5.practice: Une chronologie des premiers carnets aux six livres; trier huit œuvres anciennes en classées par sujet et en classées par Compagnon; un paragraphe sur le débat autour de l'écriture, chaque position étant attribuée.
+lesson.05-01.objective.0: Rapportez les hadiths qui découragent et les rapports qui permettent l'écriture, avec leurs collections, et une façon dont les chercheurs les ont conciliés
+lesson.05-01.objective.1: Décrivez un carnet du Ier siècle, avec le Sahifa de Hammam b. Munabbih comme exemple
+lesson.05-01.objective.2: Expliquer comment la transmission orale et écrite se sont mutuellement soutenues
+lesson.05-02.objective.0: Décrivez l'arrangement et le contenu du Muwatta' de Malik
+lesson.05-02.objective.1: Citez deux premières œuvres musannaf avec leurs compilateurs et leurs dates de décès
+lesson.05-02.objective.2: "Expliquez ce que ces livres mélangent et que les œuvres ultérieures Sahih se distinguent: rapports prophétiques, déclarations des compagnons et avis juridiques"
+lesson.05-03.objective.0: Décrivez comment un musnad est organisé, en prenant l'exemple du Musnad d'Ahmad
+lesson.05-03.objective.1: Expliquez ce qu'un musnad rend facile à trouver et ce qu'il rend difficile
+lesson.05-03.objective.2: Trouvez les rapports d'un Compagnon donné dans un musnad à partir de sa table des matières
+lesson.05-04.objective.0: Expliquez ce qui était nouveau dans une collection limitée à des rapports solides
+lesson.05-04.objective.1: Classez les compilateurs des six livres selon leurs dates de décès
+lesson.05-04.objective.2: Indiquer quelles questions concernant la compilation de ces livres sont laissées à HAD202
+module.6.summary: Vous apprenez désormais chacune des grandes collections sunnites sous forme de livre avec un plan. Les deux Sahihs sont comparés par leur agencement et leur habitude. Les quatre Sunan sont décrits selon ce pour quoi chacun est connu. Vous rencontrez les autres types de collections ainsi que les sélections ultérieures faites à partir d'elles, auxquelles appartient les Quarante. Une dernière leçon décrit les collections de hadiths d'autres traditions musulmanes en termes que leurs propres érudits accepteraient.
+module.6.practice: Associer dix recueils au compilateur, à la date de décès et au type; trouver un chapitre nommé dans la table des matières de quatre recueils; décrire en deux phrases chacun ce qui distingue les six livres les uns des autres.
+module.6.primary_source: "La lettre d'Abu Dawud au peuple de Makka décrivant son Sunan, résumée dans les propres mots du cours: vous listez ce qu'il dit avoir inclus, ce qu'il dit avoir inclus, ce qu'il dit des rapports faibles, et comment il décrit son propre objectif."
+lesson.06-01.objective.0: Décrivez l'organisation du Sahih d'al-Bukhari et le rôle de ses titres de chapitres
+lesson.06-01.objective.1: Décrivez comment un musulman rassemble les chaînes d'un seul rapport au même endroit
+lesson.06-01.objective.2: Expliquez l'expression « convenu » et le titre « les deux cheikhs »
+lesson.06-02.objective.0: Nomme les quatre Sunan avec leurs compilateurs et leurs dates de décès
+lesson.06-02.objective.1: Indiquez pour quoi chacun est connu, comme les remarques d'al-Tirmidhi sur la notation et sur la pratique des juristes
+lesson.06-02.objective.2: Résumez ce qu'Abu Dawud dit de son propre livre dans sa lettre
+lesson.06-03.objective.0: Définissez le mu'jam et le mustadrak et nommez un de chacun
+lesson.06-03.objective.1: Citez trois sélections ultérieures, parmi lesquelles Riyad al-salihin et Bulugh al-maram, et expliquez à quoi chacune a été faite
+lesson.06-03.objective.2: Expliquez pourquoi les sélections ultérieures nommées dans la leçon ramènent le lecteur à leurs sources
+lesson.06-04.objective.0: Citez les quatre livres des Chiites des Douze Ans avec leurs compilateurs
+lesson.06-04.objective.1: Expliquez comment la tradition des Douze Imam comprend un rapport d'un imam
+lesson.06-04.objective.2: Nomme la collection principale de la tradition ibadi et décrivez-la avec précision
+module.7.summary: Une citation qui ne peut être suivie ne sert à rien. Vous apprenez les trois coordonnées d'un rapport, d'un livre, d'un chapitre et d'un numéro, pourquoi ce nombre seul est le moins stable des trois, et quelles numérotations circulent pour les principales collections. Vous apprenez les outils imprimés qui trouvent un rapport à partir d'un de ses mots ou de son sujet, et comment utiliser une base de données en ligne sans lui faire confiance aveuglément. Ensuite, vous retracez les rapports des Quarante jusqu'à leurs sources.
+module.7.practice: Vingt références à résoudre; dix rapports affichés à consulter intégralement; six références à convertir entre deux numérotations avec le tableau; cinq rapports à trouver à partir d'un seul mot mémorisé avec la concordance ou, lorsqu'aucune copie n'est disponible, avec un texte numérique consultable indiquant l'édition imprimée qu'elle suit.
+lesson.07-01.objective.0: Rédigez une référence indiquant la collection, le livre, le chapitre et le numéro
+lesson.07-01.objective.1: Trouvez un rapport issu d'une telle référence dans une édition imprimée et sur le site
+lesson.07-01.objective.2: Expliquez pourquoi le nom du livre et du chapitre protège une référence contre un changement de numérotation
+lesson.07-02.objective.0: "Expliquez deux causes des différences de chiffres: si les répétitions sont comptées et comment les chapitres sont divisés"
+lesson.07-02.objective.1: Nomme la numérotation de Muhammad Fu'ad 'Abd al-Baqi et une autre numérotation pour chacun des deux Sahihs
+lesson.07-02.objective.2: Convertissez une référence entre deux numérotations à l'aide d'un tableau et indiquez quelle numérotation vous suivez
+lesson.07-03.objective.0: Décrivez comment la concordance de Wensinck trouve un rapport à partir d'un de ses mots et quels neuf livres elle couvre
+lesson.07-03.objective.1: Décrivez un index par sujet et un index par les mots d'ouverture des rapports
+lesson.07-03.objective.2: Indiquez trois vérifications à effectuer avant de vous fier à une base de données de hadiths en ligne
+lesson.07-04.objective.0: Trouvez les rapports 1 à 10 dans les collections des noms al-Nawawi et enregistrez une référence complète pour chacun
+lesson.07-04.objective.1: Notez tout rapport qui se trouve à plus d'endroits qu'il ne le mentionne
+lesson.07-04.objective.2: Notez un cas où la formulation de la source diffère légèrement de celle des Quarante
+module.8.summary: "Chaque rapport des Quarante se termine par une formule courte: qui l'a transmis et, pour les rapports hors des deux Sahihs, comment il est classé. Vous apprenez à lire ces formules, y compris les notes qu'al-Nawawi cite d'al-Tirmidhi. Vous lisez les rapports 11 à 20, et vous comparez ses attributions par rapport aux collections elles-mêmes, ce qui constitue la première étape du traçage de HAD301 enseigne en entier."
+module.8.practice: Cartes de résumé pour les rapports 11 à 20; un tableau de la formule de clôture de chacun des vingt premiers rapports, séparés par source et en notation; cinq attributions vérifiées dans la collection nommée avec la référence enregistrée.
+module.8.primary_source: "Les rapports 11 à 20 d'al-Arba'un al-Nawawiyya, résumés dans les leçons avec l'arabe de chacune dans les archives du musée et une traduction de cours de celles que les leçons présentent: vous résumez chacune, notez sa formule de clôture, et vérifiez l'attribution de trois d'entre elles dans les collections nommées."
+lesson.08-01.objective.0: Lisez les formules « transmis par al-Bukhari et Muslim » et « un bon rapport transmis par al-Tirmidhi »
+lesson.08-01.objective.1: Séparer dans une formule l'énoncé de la source de l'énoncé de notation
+lesson.08-01.objective.2: Rapportez ce que signifie l'expression d'al-Tirmidhi « bon et sain », notant que les chercheurs l'expliquent de plus d'une manière
+lesson.08-02.objective.0: Résumez chacun des cinq rapports et désignez leur Compagnon
+lesson.08-02.objective.1: Indiquez la source et toute notation que donne al-Nawawi
+lesson.08-02.objective.2: Identifier lesquels des cinq se trouvent dans les deux Sahihs et lesquels ne le font pas
+lesson.08-03.objective.0: Résumez chacun des cinq rapports et désignez leur Compagnon
+lesson.08-03.objective.1: Indiquez la source et toute notation que donne al-Nawawi
+lesson.08-03.objective.2: Expliquez pourquoi al-Nawawi donne le rapport 19 dans une seconde formulation et d'où il dit en tirer
+lesson.08-04.objective.0: Trouvez un rapport des Quarante dans la collection des noms al-Nawawi et notez son livre, son chapitre et son numéro
+lesson.08-04.objective.1: Comparez sa formulation avec celle de la collection
+lesson.08-04.objective.2: Noter si la notation qu'il cite figure dans la collection elle-même
+module.9.summary: Qualifier un rapport de solide, bon ou faible, c'est porter un jugement fondé sur une longue formation. Dans ce programme, vous ne le réussissez jamais. Vous le rapportez. Vous apprenez qui ont été les correcteurs, des compilateurs eux-mêmes aux critiques des siècles ultérieurs et aux éditeurs des éditions imprimées modernes, pourquoi deux chercheurs qualifiés peuvent évaluer un rapport différemment, et comment rédiger une phrase portant une note portant le nom de son propriétaire. Les conditions derrière chaque note sont enseignées en HAD201.
+module.9.practice: Dix notes à réécrire comme phrases attribuées avec le nom du chercheur et de l'œuvre; quatre rapports des Quarante pour lesquels les déclarations de deux chercheurs sont mises côte à côte et rapportées sans verdict; six citations de sources populaires à évaluer.
+lesson.09-01.objective.0: Expliquez qu'une note est le jugement d'un étudiant sur une chaîne et un texte particuliers
+lesson.09-01.objective.1: Distinguer une note attribuée à une chaîne d'une note donnée à un rapport dans son ensemble
+lesson.09-01.objective.2: Expliquez pourquoi ce programme rapporte les notes et ne les délivre pas
+lesson.09-02.objective.0: Donnez l'exemple d'un compilateur qui note dans son propre livre
+lesson.09-02.objective.1: Citez trois critiques ultérieurs et trois éditeurs modernes dont les notes sont souvent citées, avec des dates de décès
+lesson.09-02.objective.2: Trouvez où une édition imprimée indique la notation par l'éditeur d'un rapport
+lesson.09-03.objective.0: Donnez trois raisons pour lesquelles deux chercheurs peuvent évaluer un rapport différemment
+lesson.09-03.objective.1: Rapport d'al-Nawawi sur la classification de trois rapports sur les Quarante et ce qu'Ibn Rajab dit à propos de ces mêmes rapports
+lesson.09-03.objective.2: Présenter une telle différence sans la résoudre
+lesson.09-04.objective.0: Rédigez une phrase qui rapporte une note avec l'étudiant, le travail et le lieu
+lesson.09-04.objective.1: Reconnaître une notation non attribuée et indiquer ce qui manque
+lesson.09-04.objective.2: Réparer cinq citations provenant de sources populaires afin que la source et la notation puissent être vérifiées
+module.10.summary: "Un rapport est rarement lu seul. On apprend ce que fait un commentaire de hadith et dans quel ordre, avec le commentaire d'Ibn Rajab sur les Quarante comme modèle: il cite le rapport, pèse sa chaîne, explique ses paroles, et n'en tire ensuite que des leçons. Vous lisez les rapports 21 à 32, et vous suivez Ibn Rajab à travers un rapport du début à la fin, le court rapport sur le mal que les juristes ont transformé en une maxime."
+module.10.practice: Cartes de résumé pour les rapports 21 à 32; une page de commentaires divisée et étiquetée comme sources, chaînes et notations, formulation et leçons; un aperçu du traitement par Ibn Rajab du rapport 32 en dix points.
+module.10.primary_source: "Les rapports 21 à 32 d'al-Arba'un al-Nawawiyya, résumés dans les leçons avec l'arabe de chacune dans les archives du musée et une traduction du cours de celles que les leçons présentent, ainsi que le commentaire d'Ibn Rajab sur le rapport 32, résumé selon les propres mots du cours: vous divisez le commentaire en parties et faites un plan pour chacune."
+lesson.10-01.objective.0: Listez les parties habituelles d'un commentaire sur un rapport dans l'ordre
+lesson.10-01.objective.1: Décrivez le commentaire d'Ibn Rajab et comment il a étendu les Quarante à cinquante
+lesson.10-01.objective.2: Étiqueter les parties d'une page de commentaire affichée
+lesson.10-02.objective.0: Résumez chacun des six rapports et nommez son compagnon
+lesson.10-02.objective.1: Indiquez la source donnée par al-Nawawi pour chacun
+lesson.10-02.objective.2: Identifiez le qudsi hadith parmi eux et réaffirmez son ouverture
+lesson.10-03.objective.0: Résumez chacun des six rapports et nommez son compagnon
+lesson.10-03.objective.1: Indiquez la source et toute notation que donne al-Nawawi
+lesson.10-03.objective.2: Notez lequel des six est transmis en dehors des deux Sahihs
+lesson.10-04.objective.0: Résumez ce qu'Ibn Rajab dit des sources et des chaînes du rapport 32
+lesson.10-04.objective.1: Résumez son explication de ses deux mots-clés
+lesson.10-04.objective.2: Expliquez comment les juristes ont fait du rapport une maxime juridique, et que ces maximes sont étudiées dans USL302
+module.11.summary: "Vous terminez de lire les Quarante et vous tournez vers la compétence de l'exercice. Un rapport bien connu se trouve généralement dans plusieurs collections, à travers plus d'une chaîne, en termes légèrement différents. Vous prenez le hadith de Jibril, que vous connaissez depuis ISL101, et comparez la version d''Umar avec la version d'Abu Hurayra. Dans la leçon de laboratoire, vous travaillez une comparaison documentée complète: références, diagrammes en chaîne, textes alignés et notes rapportées."
+module.11.practice: Cartes résumées pour les rapports 33 à 42; diagrammes de chaîne pour deux versions d'un même rapport; un tableau d'alignement des deux textes avec chaque différence classifiée; une liste de ce que chaque version contient et que l'autre ne contient pas.
+module.11.primary_source: "Les rapports 33 à 42 d'al-Arba'un al-Nawawiyya, résumés dans les leçons avec l'arabe de chacune dans les archives du musée et une traduction de cours de celles-ci, les leçons présentées, ainsi que le hadith de Jibril tel qu'il est raconté dans 'Umar dans le Sahih du Muslim et d'Abu Hurayra dans le Sahih d'al-Boukhari: vous tracez les deux chaînes et alignez les deux textes."
+lesson.11-01.objective.0: Résumez chacun des cinq rapports et désignez leur Compagnon
+lesson.11-01.objective.1: Indiquez la source et toute notation que donne al-Nawawi
+lesson.11-01.objective.2: Décrivez comment les commentateurs expliquent les diplômes mentionnés dans le rapport 34 et à qui chacun s'adresse
+lesson.11-02.objective.0: Résumez chacun des cinq rapports et désignez leur Compagnon
+lesson.11-02.objective.1: Indiquez la source et toute notation que donne al-Nawawi
+lesson.11-02.objective.2: Rapportez ce qu'Ibn Rajab dit de la classification du rapport 41
+lesson.11-03.objective.0: Donnez toutes les références pour le hadith de Jibril provenant d''Umar et d'Abu Hurayra
+lesson.11-03.objective.1: "Énumérez trois différences entre les deux versions: par contenu ou ordre"
+lesson.11-03.objective.2: Expliquez comment un commentateur prend en compte deux versions d'un même événement
+lesson.11-04.objective.0: Tracez les chaînes des deux versions et marquez où elles sont indépendantes
+lesson.11-04.objective.1: Alignez les deux textes et classifiez chaque différence
+lesson.11-04.objective.2: Notez les notes que donnent les chercheurs nommés, avec leurs sources
+module.12.summary: "Avec les quarante-deux rapports lus, vous examinez la collection dans son ensemble: ses thèmes, les anciennes déclarations sur les quelques rapports sur lesquels la religion se tourne, et la place du livre dans l'enseignement. Vous appliquez le cours à une citation du type rencontré chaque jour. Ensuite, vous rédigez votre comparaison documentée et passez en revue le cours, de la définition d'un rapport à la présentation d'une note."
+module.12.practice: "Recherche cumulative à travers les douze modules: termes, collections et compilateurs, les quarante-deux rapports avec narrateur et source, ainsi que les formes de référence; une révision par liste de contrôle du brouillon de comparaison pour références, diagrammes et attribution."
+lesson.12-01.objective.0: Regrouper les quarante-deux rapports sous cinq ou six thèmes
+lesson.12-01.objective.1: Rapportez les déclarations, citées par Ibn Rajab, de chercheurs antérieurs sur les rares rapports sur lesquels la religion se tourne
+lesson.12-01.objective.2: Expliquez comment les cours de droit et d'éthique du programme s'appuient sur ces rapports
+lesson.12-02.objective.0: Retrace un hadith cité sans référence à une collection, ou établis que vous ne pouvez pas
+lesson.12-02.objective.1: Évaluez si la citation est complète et si sa notation est attribuée
+lesson.12-02.objective.2: Réécrivez la citation afin qu'un lecteur puisse la vérifier
+lesson.12-03.objective.0: Choisissez un rapport dans la liste et localisez deux versions avec références complètes
+lesson.12-03.objective.1: Dessinez les deux diagrammes de chaîne et la table d'alignement
+lesson.12-03.objective.2: Recueillez les notes des chercheurs nommés avec leurs sources
+lesson.12-04.objective.0: Rappelons les collections, leurs compilateurs et leur organisation sans notes
+lesson.12-04.objective.1: Donnez au narrateur et la source de tout rapport sur les Quarante à partir de ses mots d'ouverture
+lesson.12-04.objective.2: "Indiquer quoi HAD201 ajoutera: les conditions de chaque grade et les types de ruptures dans une chaîne"
+reading.r1.note: L'épine dorsale du cours, réunie dans les modules 2, 4, 8, 10 et 11. Les leçons résument chaque rapport avec son complaisant et sa source; le texte arabe de chacun figure dans le compte rendu du musée (passage/arbaun-01 à passage/arbaun-42); une traduction du cours est fournie pour les rapports présentés par les cours, pas pour les quarante-deux. La traduction anglaise citée est une lecture complémentaire.
+reading.r2.note: Cité par livre et par la numérotation de Muhammad Fu'ad 'Abd al-Baqi, comme le mentionnent les archives du musée. Des rapports sélectionnés sont présentés à partir des archives du musée sur le Sahih, dont le texte peut commencer en cours de chaîne; la leçon 2.4 présente la chaîne complète du rapport 1. Son organisation est étudiée dans le module 6. Pour la comparaison, une édition imprimée ou un texte numérique gratuit indiquant l'édition imprimée qu'elle suit fera l'affaire.
+reading.r3.note: Cité par livre et par la numérotation de Muhammad Fu'ad 'Abd al-Baqi. L'introduction contient les premières affirmations sur la chaîne, résumées dans le module 3. Le hadith de Jibril est comparé à partir de celui-ci dans le module 11.
+reading.r4.note: "Le commentaire classique le plus complet sur les Quarante, étendu à cinquante rapports. Son traitement des rapports 8 et 32 est résumé dans les propres formulations du cours dans les modules 4 et 10. Les archives du musée sur les Quarante résument la transmission de chaque rapport de cette œuvre et le citent page par page dans l'édition de Dar Ibn Kathir (1429/2008); ils constituent un guide du commentaire, et non un second témoin à côté. Non obligatoire: les leçons indiquent ce que leurs tâches utilisent."
+reading.r5.note: Le plus ancien livre arrangé à avoir survécu entier dans plusieurs transmissions. Décrit dans le module 5.
+reading.r6.note: La source de plusieurs rapports sur les Quarante et sur les notes citées par al-Nawawi. Étudié dans les modules 6 et 8.
+reading.r7.note: La lettre dans laquelle un compilateur décrit son propre livre, résumée dans les propres mots du cours dans le module 6.
+reading.r8.note: La grande collection organisée par Companion, utilisée dans le module 5 comme exemple de son genre.
+reading.r9.note: L'argument classique en faveur de l'autorité de la Sunna, résumé dans les propres mots du cours dans le module 1. L'ouvrage dans son ensemble appartient aux cours de théorie juridique.
+reading.r10.note: Deux sélections ultérieures, l'une pour la conduite et l'autre pour la preuve de la loi. Nommé dans le module 6; la première est lue dans ETH101.
+reading.r11.note: Le premier des quatre livres des Chiites des Douze Ans. Nommé dans le module 6 afin que les collections de cette tradition soient décrites avec précision.
+reading.r12.note: "La meilleure introduction unique en anglais aux recueils, la critique des rapports et les débats modernes. Optionnel: les chapitres 1 à 3 s'accompagnent bien des modules 1 à 6, mais aucune tâche ne nécessite le livre."
+reading.r13.note: Un aperçu des collections et de leurs compilateurs. Pour en savoir plus pour les modules 5 et 6.
+reading.r14.note: Un bref compte rendu de l'écriture ancienne, de la chaîne et des livres principaux par un spécialiste des manuscrits anciens de hadiths. Pour approfondir les modules 3 et 5.
+reading.r15.note: Un manuel qui couvre le terrain de ce cours et de HAD201 en résumé.
+reading.r16.note: Un recueil d'articles universitaires sur l'histoire ancienne des hadiths. Exigeant; les débats qu'il documente HAD401.
+reading.r17.note: "La concordance des mots de neuf recueils: les six livres, le Muwatta', le Musnad d'Ahmad et le Sunan d'al-Darimi. Décrit dans le module 7. Son titre arabe est al-Mu'jam al-mufahras li-alfaz al-hadith al-nabawi. Non requis: un texte numérique consultable nommant son édition imprimée peut le remplacer dans la pratique."
+reading.r18.note: "Un index par sujet, en anglais, de quatorze œuvres anciennes: plus que les neuf de la Concordance, puisqu'il ajoute le Musnad d'al-Tayalisi, le Musnad attribué à Zayd b. 'Ali et des ouvrages biographiques et de campagnes d'Ibn Hisham, Ibn Sa'd et al-Waqidi. Décrit dans le module 7; La version arabe d'Abd al-Baqi est Miftah kunuz al-sunna. Non obligatoire."
+reading.r19.note: Une collection des rapports trouvés dans les deux Sahihs. Utile pour vérifier la formule « convenue » dans le module 8.
+term.sunna.gloss: "La voie établie du Prophète: ses paroles, ses actes et ses approbations."
+term.hadith.gloss: Un rapport d'un dict, d'un acte, d'une approbation ou d'une description; dans une collection, il comporte généralement une chaîne et un texte, bien qu'une chaîne puisse être raccourcie, coupée ou se terminer avant le Prophète.
+term.khabar.gloss: Un rapport; utilisé par certains comme synonyme de hadith et par d'autres plus largement.
+term.athar.gloss: Une déclaration transmise, souvent d'un Compagnon ou d'un Successeur.
+term.isnad.gloss: La chaîne d'émetteurs qui mène au texte; également appelée le sanad.
+term.matn.gloss: "Le texte d'un rapport: à quoi mène la chaîne."
+term.rawi.gloss: "Un narrateur: un maillon d'une chaîne."
+term.musannif.gloss: Le compilateur d'une collection, qui se trouve à l'extrémité proche de la chaîne.
+term.sahabi.gloss: "Un Compagnon: celui qui a rencontré le Prophète en croyant et est mort comme tel."
+term.tabi'i.gloss: "Un Successeur: celui qui rencontra un Compagnon en tant que musulman, sans être lui-même un Compagnon, et mourut en tant que musulman; certains érudits exigeaient qu'il ait accompagné ou entendu parler d'un Compagnon."
+term.tabaqa.gloss: Une génération d'émetteurs proches en âges et enseignants.
+term.hadith qudsi.gloss: Un rapport dans lequel le Prophète attribue des mots à Dieu, les rapportant depuis son Seigneur; il est défini par cette attribution, et non par le fait que Dieu parle à la première personne, et que ses mots ne font pas partie du Coran.
+term.marfu'.gloss: "Raised: un rapport attribué au Prophète lui-même."
+term.mawquf.gloss: "Arrêté: un rapport attribué à un Compagnon."
+term.lafz.gloss: Le libellé exact d'un rapport.
+term.riwaya bi-l-ma'na.gloss: Transmettre le sens d'un rapport, en d'autres termes.
+term.tariq.gloss: "Un itinéraire: une chaîne par laquelle un rapport est transmis."
+term.haddathana.gloss: "« Il nous l'a dit »: un mot de transmission qui évoque l'écoute directe."
+term.'an.gloss: "« De »: un mot de transmission qui n'indique pas comment le rapport a été reçu."
+term.sahifa.gloss: Une feuille ou un carnet écrit; dans l'histoire des hadiths, en particulier les premiers carnets de rapports, tels que le Sahifa de Hammam b. Munabbih.
+term.al-kutub al-sitta.gloss: "Les six livres: les deux Sahihs et les quatre Sunan."
+term.jami'.gloss: "Une collection complète dont les livres couvrent les principaux sujets, allant au-delà du droit, jusqu'à la croyance, la conduite, le commentaire et plus encore, tels que le Sahih d'al-Bukhari et, selon la classification habituelle, celui du musulman. Les étiquettes se recoupent: le Jami' d'al-Tirmidhi est également compté parmi les Sunan."
+term.sunan.gloss: Une collection organisée par chapitres de droit.
+term.musnad.gloss: Une collection organisée par le Compagnon qui narre.
+term.muwatta'.gloss: "Le « chemin bien tracé »: titre du livre de rapports et de pratique juridique de Malik."
+term.musannaf.gloss: Une première collection par sujet qui inclut les déclarations des Compagnons.
+term.mu'jam.gloss: Une collection organisée selon les noms des enseignants du compilateur ou des Compagnons.
+term.mustadrak.gloss: Un supplément qui ajoute des rapports disant répondre aux conditions d'un compilateur antérieur.
+term.arba'un.gloss: "Un « quarante »: une courte sélection d'environ quarante rapports."
+term.kitab.gloss: "Un « livre »: une division principale d'une collection."
+term.bab.gloss: Un chapitre dans un livre d'une collection.
+term.tarjama.gloss: Un titre de chapitre, qui dans al-Boukhari, exprime souvent une opinion.
+term.al-shaykhan.gloss: "Les deux cheikhs: al-Bukhari et Muslim."
+term.muttafaq 'alayh.gloss: "Accord: transmis à la fois par al-Bukhari et Muslim."
+term.sahih.gloss: "Son: la note la plus élevée qu'un étudiant donne à un rapport."
+term.hasan.gloss: "Bon: une note en dessous du son qui est toujours accepté."
+term.da'if.gloss: "Faible: une note attribuée à un rapport qui n'est pas en deçà d'être accepté."
+term.takhrij.gloss: Indiquer où se trouve un rapport; en intégralité, en le retraçant à travers les sources.
+term.sharh.gloss: Un commentaire sur un rapport ou une collection.
+assessment.formative: "Chaque leçon commence par une brève vérification de mémoire des termes, des collections et des rapports lus jusqu'à présent, et se termine par des rapports à noter, référer ou résumer, chacun avec des retours. Rien n'est chronométré et tout peut être répété. Les ensembles de pratique des modules décrits avec chaque module sont prévus: le site ne les propose pas encore comme ensembles séparés, donc pour l'instant les exercices des leçons de chaque module portent leur pratique. Lorsque vous rédigez une réponse avant d'ouvrir un modèle, vérifiez-la par point par point par rapport aux critères de la leçon, plutôt que par sa longueur. Les lectures indiquées par bibliothèque ou achat sont des lectures complémentaires et aucune tâche ne les requiert; la comparaison documentée nécessite le texte de deux collections, qu'une édition imprimée ou un texte numérique gratuit nommant l'édition imprimée qu'elle suit fournit. Le cours est étudié seul et à votre propre rythme, et rien n'est envoyé à qui que ce soit pour correction."
+assessment.authentic.title: Comparaison documentée d'un rapport dans deux collections
+assessment.authentic.brief: "Choisissez dans la liste fournie un rapport des Quarante transmis en au moins deux collections ou par deux Compagnons. Documentez une comparaison en six parties. Premièrement: le texte de chaque version en traduction, avec l'arabe tiré du registre du site où il en a une, ou de l'édition que vous utilisez. Deux: une référence complète pour chaque collection par collection, livre, chapitre et numéro, avec la numérotation que vous suivez indiquée. Trois: un diagramme de chaque chaîne du compilateur au Prophète, avec le point de rencontre indiqué, le dernier narrateur que les deux chaînes partagent avant de se séparer, ou une note indiquant qu'ils ne partagent personne en dessous du Prophète. Quatre: un tableau qui aligne les deux textes et classe chaque différence en termes de formulation, ordre, ajout ou abrégation. Cinquièmement: les notes qu'au moins deux chercheurs nommés donnent, chacune avec sa source et étiquetée comme une notation explicite selon les propres mots du savant ou comme preuve déduite de l'inclusion d'un compilateur; Si vous recherchez et ne trouvez aucune notation explicite, dites-le et indiquez où vous avez cherché, ce qui est un résultat acceptable. Six: 600 à 800 mots qui décrivent ce que la comparaison montre et ce qu'elle ne montre pas. Vous ne notez pas le rapport ni ne préférez une seule version; vous rapportez."
+rubric.0.criterion: Localisation et référence
+rubric.0.level.0: Les versions ne sont pas trouvées ou les références ne peuvent pas être suivies
+rubric.0.level.1: On trouve des versions; les références manquent de livre, de chapitre ou de numérotation utilisée
+rubric.0.level.2: Les deux versions sont référencées dans son intégralité avec la numérotation indiquée
+rubric.0.level.3: Comme précédemment, une seconde numérotation est donnée ou une autre place du rapport est notée
+rubric.1.criterion: Chaîne et texte
+rubric.1.level.0: La chaîne et le texte ne sont pas séparés
+rubric.1.level.1: Ils sont séparés; les diagrammes comportent des lacunes ou embrouillent les personnes
+rubric.1.level.2: Les deux chaînes sont tracées correctement et leur point de rencontre, le dernier narrateur qu'ils partagent, est identifié
+rubric.1.level.3: Comme auparavant, chaque personne étant placée comme Compagnon, Successeur ou ultérieur
+rubric.2.criterion: Comparaison des formulations
+rubric.2.level.0: Les versions sont résumées sans comparaison
+rubric.2.level.1: Certaines différences sont listées sans classification
+rubric.2.level.2: Chaque différence est listée dans un tableau aligné et classée
+rubric.2.level.3: Comme auparavant, et le récit écrit précise ce que les différences affectent ou ne affectent pas
+rubric.3.criterion: Déclaration des classements
+rubric.3.level.0: L'apprenant note le rapport, ou donne une note sans source
+rubric.3.level.1: Une notation est rapportée de manière approximative, sans travail ni place
+rubric.3.level.2: Au moins deux évaluations sont rapportées par chercheur, œuvre et lieu, chacune étiquetée comme explicite ou comme déduite de l'inclusion, ou la recherche d'une notation explicite est enregistrée par un honnête « aucun trouvé »
+rubric.3.level.3: Comme auparavant, et toute différence entre eux est présentée sans verdict
+assessment.final.description: "La finale est planifiée et le site ne l'offre pas encore. Telle que conçue, il s'agit d'une évaluation cumulative en trois parties: rappel des termes, des collections et des rapports du Quarante; des tâches pratiques sur des rapports invisibles, notamment marquer la chaîne et le texte, tracer une chaîne, rédiger et résoudre des références et corriger une citation erronée; et une courte comparaison documentée de deux versions affichées d'un même rapport. Elle ne sera pas chronométrée, et la conception permet une reprise après examen avec différents rapports."
