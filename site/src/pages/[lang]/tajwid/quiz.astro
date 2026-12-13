@@ -1,0 +1,57 @@
+---
+// The tajweed quiz (docs/site/browsers.md, the Tajwid and Tilawah Browser): /{lang}/tajwid/quiz/ — eleven questions
+// over the ten rules that browser curates, each question pointing at the record that carries its answer. The
+// questions are data (edu/tajweed-quiz.yaml) and the page is the same in every language; the quiz's own title and
+// lede come from that file, the interface strings from i18n/<lang>.yaml under `tajwidquiz:`. Marking happens on the
+// device (site/src/scripts/quiz.ts): nothing is stored but the passport stamp, and nothing is sent.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../components/PageHeader.astro";
+import TajweedQuiz from "../../../components/TajweedQuiz.astro";
+import { ui, LANGS, type Lang } from "../../../lib/i18n";
+import { byId, href, labelOf, summaryOf } from "../../../lib/graph";
+import { loadTajweedQuiz, taughtBy } from "../../../lib/tajweed-quiz";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const Q = T.tajwidquiz;
+const quiz = loadTajweedQuiz();
+const loc = (o: any) => o?.[lang] ?? o?.en ?? o?.ar ?? "";
+const records = taughtBy(quiz).map((id) => {
+  const n = byId.get(id)!;
+  return { id, label: labelOf(n, lang), summary: summaryOf(n, lang) };
+});
+---
+<BaseLayout lang={lang} title={loc(quiz.title)} description={loc(quiz.lede)} path={`/${lang}/tajwid/quiz/`}>
+  <PageHeader
+    title={loc(quiz.title)}
+    lede={loc(quiz.lede)}
+    crumbs={[
+      { label: T.entity.breadcrumb, href: `/${lang}/` },
+      { label: T.tajwid.title, href: `/${lang}/tajwid/` },
+      { label: loc(quiz.title) },
+    ]}
+    crumbsLabel={T.entity.breadcrumb}
+    wing="words"
+  />
+  <div class="wrap" style="padding-block:20px">
+    <p class="ui muted" style="max-width:var(--measure);margin:0 0 14px">
+      <a href={`/${lang}/tajwid/`}>{T.tajwid.title}</a> · {Q.about}
+    </p>
+
+    <TajweedQuiz quiz={quiz} lang={lang} />
+
+    <section aria-labelledby="tq-records" style="margin-top:1.6rem">
+      <h2 id="tq-records" style="font-size:1.1rem;margin:0 0 .3rem">{Q.taught_title}</h2>
+      <p class="muted" style="max-width:var(--measure);margin:0 0 .8rem">{Q.taught_note}</p>
+      <ul role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px">
+        {records.map((r) => (
+          <li class="panel" style="padding:14px 16px">
+            <a href={href(lang, r.id)} style="font-weight:600">{r.label}</a>
+            {r.summary && <p class="ui muted" style="margin:.2rem 0 0;font-size:.85rem">{r.summary}</p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

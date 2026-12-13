@@ -10,6 +10,7 @@ import { ui, LANGS, fmt, type Lang } from "../../../../lib/i18n";
 import { byId, edgesFrom, href, labelOf, realNodes } from "../../../../lib/graph";
 import { listSurahMaps } from "../../../../lib/surah-maps";
 import { quranEdition, quranTranslation } from "../../../../lib/quran-translations";
+import { juzOf } from "../../../../lib/quran-juz";
 
 export function getStaticPaths() {
   const suras = realNodes.filter((n) => n.class === "passage" && n.data.unit === "sura").sort((a, b) => a.data.sura - b.data.sura);
@@ -64,6 +65,7 @@ const desc = fmt(R.read_lede, { n: String(ayahs.length), name });
       <span class="chip">{fmt(T.surahmap.rev_order, { n: String(sura.data.revelation_order) })}</span>
       {mapSlug && <a class="chip" href={`/${lang}/surah/${mapSlug}/`}>{R.map_link}</a>}
       <a class="chip" href={`/${lang}/words/revelation/`}>{R.revelation_link}</a>
+      <a class="chip" href={`/${lang}/words/quran/juz/${juzOf(n, 1)}/`}>{fmt(R.juz_n, { n: String(juzOf(n, 1)) })}</a>
     </div>
     {named.length > 0 && (
       <p class="quran-named ui" style="font-size:.85rem;color:var(--muted);margin:0 0 14px">
