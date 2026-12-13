@@ -1344,6 +1344,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "LIF501",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/LIF501/review-log.json",
+   "review_file": "reviews/LIF501/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 30,
+     "medium": 101,
+     "low": 8
+    },
+    "total": 139,
+    "by_decision": {
+     "fixed": 139,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
