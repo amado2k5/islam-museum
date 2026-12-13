@@ -270,6 +270,11 @@ scope_notes:
     arguments on each side. No legal ruling is drawn from any report studied, and the work is training in research,
     not a licence to transmit or to grade.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/HSP512/review-log.json"
