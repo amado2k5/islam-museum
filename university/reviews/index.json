@@ -2016,6 +2016,48 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "TSP512",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/TSP512/review-log.json",
+   "review_file": "reviews/TSP512/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 50,
+     "medium": 102,
+     "low": 8
+    },
+    "total": 160,
+    "by_decision": {
+     "fixed": 159,
+     "rejected": 1,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "ESP512",
+   "released": "2026-12-13",
+   "release_status": "released",
+   "log": "reviews/ESP512/review-log.json",
+   "review_file": "reviews/ESP512/chatgpt-review-2026-12-13.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 28,
+     "medium": 92,
+     "low": 4
+    },
+    "total": 124,
+    "by_decision": {
+     "fixed": 124,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
