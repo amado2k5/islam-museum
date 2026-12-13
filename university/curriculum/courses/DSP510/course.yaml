@@ -284,6 +284,11 @@ scope_notes:
     terms require it.
     Attribution of classical works by stylometry is treated as a hypothesis to be tested, never as a verdict.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/DSP510/review-log.json"
