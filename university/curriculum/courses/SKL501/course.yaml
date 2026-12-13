@@ -263,6 +263,11 @@ scope_notes:
     professional qualification.
     Commercial and library books on the reading list are optional: the lessons summarise them in outline, and their pages have not been checked one by one.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/SKL501/review-log.json"
