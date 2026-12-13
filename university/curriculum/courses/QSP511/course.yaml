@@ -280,6 +280,11 @@ scope_notes:
     law here. No verse is typed, translated or transliterated; verses are cited by number. Where a lesson gives a
     study outline or an invented example rather than a paraphrase checked against a text, it says so.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/QSP511/review-log.json"
