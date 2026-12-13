@@ -276,6 +276,11 @@ scope_notes:
     applied to other communities with stated caution. Debates on restitution are reported with attribution and
     the course takes no side in a particular claim. No Qur'anic text is transcribed. A rights-cleared result is a documented decision for a stated use and place, not a certification.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/MSP512/review-log.json"
