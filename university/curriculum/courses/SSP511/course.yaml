@@ -267,6 +267,11 @@ scope_notes:
     concentrating sunlight, and burning mirrors are studied on paper only. The medical tradition on the eye is
     described as history and is not medical advice.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/SSP511/review-log.json"
