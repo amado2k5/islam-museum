@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.1 — 2026-12-13
 
 ### Changed
+- Ten more concept pages and four that had lagged gained machine translations made with Microsoft Word, not yet read by a person.
 - Pages from the four-sites harvest gained Urdu, French, Spanish, Turkish and Indonesian text, machine-translated with Microsoft Word and not yet read by a person.
 - Five pages are fuller in Arabic and English (pardon, hypocrisy, intention, good opinion of God and the thousand months of the Night of Power), with verse links, hadith, differences among jurists and exegetes set side by side, and attributed notes from AboutIslam articles. The Night of Power page now gives al-Tabari's reading and al-Tirmidhi's judgement beside the Umayyad reading. AI-written and not read by a human; the Urdu, French, Spanish, Turkish and Indonesian page text does not yet carry the new material.
 - Five pages on character and worship are fuller in Arabic and English (justice, character, excellence in worship, watchfulness before God and a good ending), with verse links, hadith and attributed notes from AboutIslam articles. The character page's broken machine-translated text is replaced, and its definition, once credited to Ibn al-Qayyim without a checked source, is now al-Ghazali's, cited to the page. AI-written and not read by a human; the Urdu, French, Spanish, Turkish and Indonesian page text does not yet carry the new material.
