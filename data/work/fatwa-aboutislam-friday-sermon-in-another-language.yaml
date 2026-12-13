@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-friday-sermon-in-another-language
+class: work
+kind: fatwa
+label: { ar: "خطبة الجمعة بغير العربية", en: "The Friday sermon in a language other than Arabic", ur: "عربی کے علاوہ زبان میں خطبہ جمعہ", fr: "Le sermon du vendredi dans une autre langue que l'arabe", es: "El sermón del viernes en un idioma distinto del árabe", tr: "Cuma hutbesinin Arapça dışında bir dilde okunması", id: "Khutbah Jumat dalam bahasa selain Arab" }
+summary:
+  ar: "سؤال عن إلقاء خطبة الجمعة باللغة الإنجليزية، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 30 مارس 2018، وتذكر الصفحة أن الجواب نُشر أول مرة قبل ذلك."
+  en: "A question about delivering the Friday sermon in English, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 30 March 2018; the page says the answer was first published earlier."
+  ur: "خطبہ جمعہ انگریزی میں دینے کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 30 مارچ 2018 ہے، اور صفحے کے مطابق جواب اس سے پہلے شائع ہو چکا تھا۔"
+  fr: "Une question sur le prononcé du sermon du vendredi en anglais, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 30 mars 2018 ; la page indique que la réponse avait d'abord été publiée plus tôt."
+  es: "Una pregunta sobre pronunciar el sermón del viernes en inglés, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 30 de marzo de 2018; la página indica que la respuesta se publicó por primera vez antes."
+  tr: "Konu: Cuma hutbesinin İngilizce okunması. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 30 Mart 2018; sayfa, cevabın ilk kez daha önce yayımlandığını belirtiyor."
+  id: "Pertanyaan tentang penyampaian khutbah Jumat dalam bahasa Inggris, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 30 Maret 2018; halaman itu menyebut jawaban ini pertama kali terbit lebih awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/prayer/can-the-friday-khutbah-be-delivered-in-english/"
+languages: [en]
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/khutbat-al-jumua-bi-ghayr-al-arabiyya, sources: [source/aboutislam] }
+  - { type: about, target: practice/salat-al-jumua, sources: [source/aboutislam] }
+provenance:
+  layer: own-research
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 30 March 2018; the page says the answer was first published earlier; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-1
+status: { review: published, completeness: 1 }

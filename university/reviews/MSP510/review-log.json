@@ -1,0 +1,1380 @@
+{
+ "course": "MSP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 356,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-13T02:32:05Z",
+  "chat_ended": "2026-12-13T02:47:18Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (97 findings): ChatGPT extracted the whole 356-page PDF and read the specification and lessons 1.1 to 3.2 in detail, the rest selectively. Round 2 (46 findings, ids MSP510-R2-*): a further selective pass at our request. Model not shown in the interface. Facts were confirmed on opened pages (codicology handbook, journal and library pages, TEI and IIIF documentation, encyclopaedia pages); missing specimens, recipes, catalogue entries and page locators are stated as missing or composed, and the finding marked partial. Four further errors found while fixing were also corrected.",
+  "review_file": "reviews/MSP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/MSP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 33,
+   "medium": 103,
+   "low": 7
+  },
+  "total": 143,
+  "by_decision": {
+   "fixed": 143,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "MSP510-001",
+   "severity": "medium",
+   "location": "Course specification",
+   "summary": "80 hours leave no time for searching or library access.",
+   "decision": "fixed",
+   "reason": "Formative text now says the 80 hours include finding images and reading and that extra search time is optional.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-002",
+   "severity": "high",
+   "location": "Course specification; all modules",
+   "summary": "Paraphrases and page citations are unverified.",
+   "decision": "fixed",
+   "reason": "partial: every Read-the-source citation is relabelled as a course summary not checked against wording or page; scope note says summaries are leads and composed cases are labelled. Exact pages and editions were not added, since none could be verified for most works.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-003",
+   "severity": "high",
+   "location": "Course specification; 1.2–12.4",
+   "summary": "Labs supply no identified specimens and some readings need a library.",
+   "decision": "fixed",
+   "reason": "partial: worked cases labelled composed; scope note and lessons say what a learner without a library can use (COMSt, Briquet) and to record unchecked items. No rights-cleared specimen packet was built.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-004",
+   "severity": "medium",
+   "location": "Course specification; 1.1–12.4",
+   "summary": "Partner tasks are the only calibration.",
+   "decision": "fixed",
+   "reason": "Added a solo alternative (repeat blind after a day and compare) to every study-partner section.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-005",
+   "severity": "high",
+   "location": "Course specification; 1.1–12.4",
+   "summary": "No label for facts reported by a source.",
+   "decision": "fixed",
+   "reason": "Added the mark reported by a source and the not-imaged distinction in 1.1, 1.3, course module 1 summary, capstone brief and rubric.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-006",
+   "severity": "high",
+   "location": "Course specification; 10.1, 11.3, 12.1, 12.4",
+   "summary": "Transcription tasks and capstone lack a Qur'an reference-only rule.",
+   "decision": "fixed",
+   "reason": "Rule added in 8.2, 10.1, 11.3, 12.1 step, 12.4, capstone brief and scope notes.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-007",
+   "severity": "medium",
+   "location": "Course specification; 12.4",
+   "summary": "Description overpromises and lacks non-qualification wording.",
+   "decision": "fixed",
+   "reason": "Description reworded to a draft description with limits; scope note disclaims professional, cataloguer, expert and conservation qualification.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-008",
+   "severity": "high",
+   "location": "Course specification; 12.4",
+   "summary": "Capstone needs a library record the lesson calls optional; rubric penalises unidentified.",
+   "decision": "fixed",
+   "reason": "12.4 and brief require a record; justified unidentified results and unobservable features earn full credit.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-009",
+   "severity": "medium",
+   "location": "Course specification",
+   "summary": "midad, hibr, lisan and watermark glosses are inconsistent.",
+   "decision": "fixed",
+   "reason": "Glossary entries reworded as usage that varies; lisan aligned to the envelope (tongue) flap across 1.4, 7.1 and the glossary (COMSt p.113).",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-010",
+   "severity": "medium",
+   "location": "1.1 (first listed lesson: PDF pp. 21–27)",
+   "summary": "Making stages taught as fixed and pre-print copying overgeneralised.",
+   "decision": "fixed",
+   "reason": "1.1 now calls the order one typical workflow and speaks only of manuscript copies.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-011",
+   "severity": "low",
+   "location": "1.1 (first listed lesson: PDF pp. 21–27)",
+   "summary": "Uniqueness implies textual difference.",
+   "decision": "fixed",
+   "reason": "1.1 teaching, c3, summary and model say distinct objects that may differ in text.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-012",
+   "severity": "high",
+   "location": "1.2 (first listed lesson: PDF pp. 28–34)",
+   "summary": "Any multi-text volume called composite.",
+   "decision": "fixed",
+   "reason": "1.2 distinguishes multiple-text from composite (separately produced parts); cloze and card changed; same wording corrected in 10.1 and 11.3.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-013",
+   "severity": "medium",
+   "location": "1.2 (first listed lesson: PDF pp. 28–34)",
+   "summary": "No two real catalogue entries compared.",
+   "decision": "fixed",
+   "reason": "partial: added two composed sample entries with a field-by-field comparison and said the course supplies no vetted real pair.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-014",
+   "severity": "medium",
+   "location": "1.3 (first listed lesson: PDF pp. 35–41)",
+   "summary": "Scale and colour-target claims too strong.",
+   "decision": "fixed",
+   "reason": "1.3 adds published physical dimensions (IIIF service, confirmed), uncalibrated figures, and that one target frame does not certify all.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-015",
+   "severity": "medium",
+   "location": "1.4 (first listed lesson: PDF pp. 42–48)",
+   "summary": "lisan contradicts the specification.",
+   "decision": "fixed",
+   "reason": "1.4 now gives the fore-edge flap and the envelope (tongue) flap separately, with lisan as the tongue; exercises and cards changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-016",
+   "severity": "medium",
+   "location": "1.4 (first listed lesson: PDF pp. 42–48)",
+   "summary": "No Arabic script; lookup claims a page it does not give.",
+   "decision": "fixed",
+   "reason": "partial: Arabic script added for main terms; model no longer claims a page was recorded. No Gacek page could be verified.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-017",
+   "severity": "low",
+   "location": "2.1 (first listed lesson: PDF pp. 49–55)",
+   "summary": "Papyrus called a reed and its making stated as settled.",
+   "decision": "fixed",
+   "reason": "2.1 says sedge, often called reed, and marks the sap mechanism and sequence as reconstructed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-018",
+   "severity": "medium",
+   "location": "2.1 (first listed lesson: PDF pp. 49–55)",
+   "summary": "Earliest papyrus lacks identifier; counts unsupported.",
+   "decision": "fixed",
+   "reason": "PERF 558 (Vienna, 22 AH / 643 CE) named; counts softened; not presented as the start of Arabic writing; decline dates now from COMSt.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-019",
+   "severity": "medium",
+   "location": "2.1 (first listed lesson: PDF pp. 49–55)",
+   "summary": "Grohmann credited with founding the field.",
+   "decision": "fixed",
+   "reason": "Now an influential introduction; card reworded.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-020",
+   "severity": "medium",
+   "location": "2.2 (first listed lesson: PDF pp. 56–62)",
+   "summary": "Hair and flesh sides scored from tone alone.",
+   "decision": "fixed",
+   "reason": "2.2 adds undetermined, treats tone as indicator; c2 changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-021",
+   "severity": "medium",
+   "location": "2.2 (first listed lesson: PDF pp. 56–62)",
+   "summary": "Eight-leaf quire openings wrong.",
+   "decision": "fixed",
+   "reason": "Worked example uses openings 1v-2r to 7v-8r and the two outer faces; labelled composed. Also corrected the quire arrangement of early Qur'an parchment, which is not Gregory's rule (COMSt pp.97-99).",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-022",
+   "severity": "medium",
+   "location": "2.3 (first listed lesson: PDF pp. 63–69)",
+   "summary": "Condition clues treated as diagnostic.",
+   "decision": "fixed",
+   "reason": "2.3 separates diagnostic signs from clues; adds Cannot decide category.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-023",
+   "severity": "high",
+   "location": "2.3; 3.2 (first listed lesson: PDF pp. 63–69)",
+   "summary": "Wove paper and visible laid lines confused.",
+   "decision": "fixed",
+   "reason": "2.3 and 3.2 separate woven structure from invisible lines, age and hand or machine; q5 of 3.2 rewritten.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-024",
+   "severity": "high",
+   "location": "2.4 (first listed lesson: PDF pp. 70–76)",
+   "summary": "Radiocarbon range truncated.",
+   "decision": "fixed",
+   "reason": "2.4 gives 614-656 (68%) and 578-669 (95%) CE from Sadeghi and Bergmann p.348, as the skin date, not the writing.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-025",
+   "severity": "high",
+   "location": "2.4 (first listed lesson: PDF pp. 70–76)",
+   "summary": "Witness unidentified and Sunni frame missing.",
+   "decision": "fixed",
+   "reason": "partial: DAM 01-27.1 and the Copenhagen leaf named; readings attributed; short Sunni frame added (al-Dani, Ibn al-Jazari, standard codex). No page pins for Hilali.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-026",
+   "severity": "medium",
+   "location": "2.4 (first listed lesson: PDF pp. 70–76)",
+   "summary": "Imaging mechanisms oversimplified.",
+   "decision": "fixed",
+   "reason": "UV contrast, possible non-iron traces, carbon traces and reading judgement added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-027",
+   "severity": "medium",
+   "location": "3.1 (first listed lesson: PDF pp. 77–83)",
+   "summary": "Talas source unpaged and first mill overstated.",
+   "decision": "fixed",
+   "reason": "partial: q2 and card no longer claim a first mill; tradition separated from manufacture; no page added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-028",
+   "severity": "medium",
+   "location": "3.1 (first listed lesson: PDF pp. 77–83)",
+   "summary": "Fibre contrast and mill chronology taught as settled.",
+   "decision": "fixed",
+   "reason": "Softened to emphasis; dated attestations from COMSt; trade, use and mill kept apart; overlapping routes.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-029",
+   "severity": "medium",
+   "location": "3.2 (first listed lesson: PDF pp. 84–90)",
+   "summary": "Sizing recorded as seen.",
+   "decision": "fixed",
+   "reason": "Worked record says gloss seen, sizing and burnishing probable, no analysis.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-030",
+   "severity": "medium",
+   "location": "3.2; 3.4; 4.1 (first listed lesson: PDF pp. 84–90)",
+   "summary": "Lines and mark position treated as predictable from folding.",
+   "decision": "fixed",
+   "reason": "3.2 and 3.4 now conditional European case; record format uncertain if not reconstructable.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-031",
+   "severity": "high",
+   "location": "3.3 (first listed lesson: PDF pp. 91–97)",
+   "summary": "No real Humbert type or scope.",
+   "decision": "fixed",
+   "reason": "partial: full citation (JA 286/1, 1-54, DOI) and publisher abstract (twelve types, BnF, to 1450) plus COMSt summary of chain-line arrangements; exact type definitions not supplied.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-032",
+   "severity": "medium",
+   "location": "3.3 (first listed lesson: PDF pp. 91–97)",
+   "summary": "Twenty-line count and spacing convention ambiguous.",
+   "decision": "fixed",
+   "reason": "Defined centre to centre for twenty intervals and for chain lines.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-033",
+   "severity": "high",
+   "location": "3.4 (first listed lesson: PDF pp. 98–104)",
+   "summary": "Watermark date treated as terminus post quem; unsupported Italian origin.",
+   "decision": "fixed",
+   "reason": "Reframed as a likely period of paper use; objective reworded in course.yaml and 3.4; Italian answer removed; q4-q6 adjusted.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-034",
+   "severity": "high",
+   "location": "3.4 (first listed lesson: PDF pp. 98–104)",
+   "summary": "Briquet worked example has no real entry.",
+   "decision": "fixed",
+   "reason": "partial: labelled composed; learner told to record the real number from the public-domain volumes.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-035",
+   "severity": "low",
+   "location": "3.4 (first listed lesson: PDF pp. 98–104)",
+   "summary": "Twins described as one mould.",
+   "decision": "fixed",
+   "reason": "c2 explanation corrected.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-036",
+   "severity": "high",
+   "location": "4.1 (first listed lesson: PDF pp. 105–111)",
+   "summary": "Nine-leaf replacement arithmetic wrong.",
+   "decision": "fixed",
+   "reason": "Worked example rewritten with competing hypotheses and correct counts.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-037",
+   "severity": "medium",
+   "location": "4.1 (first listed lesson: PDF pp. 105–111)",
+   "summary": "Singleton said to make a quire odd.",
+   "decision": "fixed",
+   "reason": "Model and teaching corrected.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-038",
+   "severity": "medium",
+   "location": "4.2 (first listed lesson: PDF pp. 112–118)",
+   "summary": "Catchword chronology unverified and pages conflated.",
+   "decision": "fixed",
+   "reason": "Chronology now from COMSt p.100-101; page and quire catchwords distinguished.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-039",
+   "severity": "medium",
+   "location": "4.2 (first listed lesson: PDF pp. 112–118)",
+   "summary": "Matching catchwords graded as intact.",
+   "decision": "fixed",
+   "reason": "q5 now possible loss versus no break detected.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-040",
+   "severity": "high",
+   "location": "4.3 (first listed lesson: PDF pp. 119–125)",
+   "summary": "147-leaf example changes the data.",
+   "decision": "fixed",
+   "reason": "Uses the stated data: total 154, discrepancy of seven recorded.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-041",
+   "severity": "medium",
+   "location": "4.3 (first listed lesson: PDF pp. 119–125)",
+   "summary": "Two images per leaf and flyleaves defined by binder.",
+   "decision": "fixed",
+   "reason": "Image-to-leaf mapping taught; flyleaves defined by position and function; q2 changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-042",
+   "severity": "medium",
+   "location": "4.4 (first listed lesson: PDF pp. 126–132)",
+   "summary": "Lost leaf treated as proven.",
+   "decision": "fixed",
+   "reason": "Competing hypotheses and same recension added; textual lacuna separated from physical loss; c2 relabelled.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-043",
+   "severity": "medium",
+   "location": "5.1 (first listed lesson: PDF pp. 133–139)",
+   "summary": "Board ruling recorded as seen.",
+   "decision": "fixed",
+   "reason": "Ridges seen, mistara inferred; ruled versus written counts; record and cards updated.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-044",
+   "severity": "medium",
+   "location": "5.1 (first listed lesson: PDF pp. 133–139)",
+   "summary": "Dating of mistara unverified.",
+   "decision": "fixed",
+   "reason": "Date removed; attributed general statement from COMSt; no dating inference.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-045",
+   "severity": "medium",
+   "location": "5.2 (first listed lesson: PDF pp. 140–146)",
+   "summary": "35 mm explanation and ±2% error wrong.",
+   "decision": "fixed",
+   "reason": "Distractor explanation fixed; ±3% bound with quadrature ~2.2% explained.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-046",
+   "severity": "medium",
+   "location": "5.2 (first listed lesson: PDF pp. 140–146)",
+   "summary": "Proportion versus coverage confused.",
+   "decision": "fixed",
+   "reason": "Distinction and 45% example added; shape ratio stated as assessed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-047",
+   "severity": "medium",
+   "location": "5.3 (first listed lesson: PDF pp. 147–153)",
+   "summary": "Overlines and hands taken as proof.",
+   "decision": "fixed",
+   "reason": "Compare with base work; hands A and B undated.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-048",
+   "severity": "medium",
+   "location": "5.4 (first listed lesson: PDF pp. 154–160)",
+   "summary": "Table and rubrics assigned to makers or owners.",
+   "decision": "fixed",
+   "reason": "Chronology and function marked as hypotheses.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-049",
+   "severity": "medium",
+   "location": "5.4; 1.1; 9.1 (first listed lesson: PDF pp. 154–160)",
+   "summary": "Ibn Jama'a cited secondhand.",
+   "decision": "fixed",
+   "reason": "Cited to chapter 4, on conduct with books (opened in OpenITI text); recommendations marked historical.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-050",
+   "severity": "medium",
+   "location": "6.1 (first listed lesson: PDF pp. 161–167)",
+   "summary": "Carbon ink and degradation signs overstated.",
+   "decision": "fixed",
+   "reason": "Stable pigment qualified; bleed-through, show-through and loss distinguished.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-051",
+   "severity": "high",
+   "location": "6.2 (first listed lesson: PDF pp. 168–174)",
+   "summary": "No real recipes.",
+   "decision": "fixed",
+   "reason": "partial: says extracts are not yet supplied, names Levey and two Arabic editions, keeps illustrative forms labelled; course.yaml primary_source updated.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-052",
+   "severity": "medium",
+   "location": "6.2 (first listed lesson: PDF pp. 168–174)",
+   "summary": "Attribution doubts assigned vaguely.",
+   "decision": "fixed",
+   "reason": "Vague scholar attribution removed; stated as open questions not confirmed by the course.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-053",
+   "severity": "medium",
+   "location": "6.3 (first listed lesson: PDF pp. 175–181)",
+   "summary": "Gold and pigment identity recorded as known.",
+   "decision": "fixed",
+   "reason": "Gold-coloured layer, probably leaf; possibly metallic ink.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-054",
+   "severity": "medium",
+   "location": "6.3; 6.4 (first listed lesson: PDF pp. 175–181)",
+   "summary": "No explicit exclusion of practical work.",
+   "decision": "fixed",
+   "reason": "Safety and reading-only statements added in 6.3, 6.4 and scope note.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-055",
+   "severity": "high",
+   "location": "6.4 (first listed lesson: PDF pp. 182–188)",
+   "summary": "XRF and Raman overclaimed.",
+   "decision": "fixed",
+   "reason": "Elemental versus molecular, contamination, fluorescence and carbon limits added; c2 reworded; citation to Colini et al. 2018.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-056",
+   "severity": "medium",
+   "location": "6.4 (first listed lesson: PDF pp. 182–188)",
+   "summary": "No analysis published asserted.",
+   "decision": "fixed",
+   "reason": "Now no analysis cited or found in a named search, in teaching, worked example and items.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-057",
+   "severity": "medium",
+   "location": "7.1 (first listed lesson: PDF pp. 189–195)",
+   "summary": "Opening and flat spine overstated.",
+   "decision": "fixed",
+   "reason": "Qualified; never force a book; images or model only.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-058",
+   "severity": "medium",
+   "location": "7.2 (first listed lesson: PDF pp. 196–202)",
+   "summary": "al-Ishbili date and edition.",
+   "decision": "fixed",
+   "reason": "628 or 629 AH with Kanun and Bin Musa editions and Gacek 1990-91 (University of Michigan guide).",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-059",
+   "severity": "medium",
+   "location": "7.2 (first listed lesson: PDF pp. 196–202)",
+   "summary": "Scheper and Bosch comparison unpinned.",
+   "decision": "fixed",
+   "reason": "partial: critique of case binding confirmed from the Leiden abstract; hedged, no universal new model; no page or specimen.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-060",
+   "severity": "high",
+   "location": "7.3 (first listed lesson: PDF pp. 203–209)",
+   "summary": "Deroche types II and III reversed.",
+   "decision": "fixed",
+   "reason": "Corrected throughout 7.3 and mixed retrieval: type II flap binding, type III without flaps (COMSt p.113 and Al-Furqan).",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-061",
+   "severity": "medium",
+   "location": "7.3 (first listed lesson: PDF pp. 203–209)",
+   "summary": "Tooling versus stamping and board asserted.",
+   "decision": "fixed",
+   "reason": "Terms overlap; probable technique; no temperature or board from appearance.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-062",
+   "severity": "medium",
+   "location": "7.4 (first listed lesson: PDF pp. 210–216)",
+   "summary": "Signs grouped as one rebinding.",
+   "decision": "fixed",
+   "reason": "Events and date bounds separated; flyleaf date is not cover date.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-063",
+   "severity": "medium",
+   "location": "8.1 (first listed lesson: PDF pp. 217–223)",
+   "summary": "Regional headpiece stereotypes.",
+   "decision": "fixed",
+   "reason": "partial: labelled broad tendencies with overlap, learner builds a feature table from two dated openings; no dated examples supplied.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-064",
+   "severity": "high",
+   "location": "8.2 (first listed lesson: PDF pp. 224–230)",
+   "summary": "Patron example has no inscription or reign.",
+   "decision": "fixed",
+   "reason": "partial: labelled composed; identification step says to record reference pages and alternatives; matching gold is support only.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-065",
+   "severity": "medium",
+   "location": "8.2 (first listed lesson: PDF pp. 224–230)",
+   "summary": "Dedication treated as original.",
+   "decision": "fixed",
+   "reason": "Conditions added; commissioner, recipient and owner distinguished.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-066",
+   "severity": "high",
+   "location": "8.3 (first listed lesson: PDF pp. 231–237)",
+   "summary": "Verse counts lack primary source; two Medinan counts.",
+   "decision": "fixed",
+   "reason": "al-Dani's al-Bayan and Farrin 2019 (seven systems) added; count is not a reading or a place of copying; q4, cards, summary changed. No page from al-Dani.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-067",
+   "severity": "medium",
+   "location": "8.3 (first listed lesson: PDF pp. 231–237)",
+   "summary": "Marker example unidentified.",
+   "decision": "fixed",
+   "reason": "partial: labelled composed; says one opening shows no frequency; adds a missing mark.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-068",
+   "severity": "medium",
+   "location": "8.4 (first listed lesson: PDF pp. 238–244)",
+   "summary": "No comparanda for confidence.",
+   "decision": "fixed",
+   "reason": "partial: requires two dated comparanda and a counterexample; example labelled composed and confidence lowered.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-069",
+   "severity": "high",
+   "location": "9.1 (first listed lesson: PDF pp. 245–251)",
+   "summary": "Note order asserted without evidence.",
+   "decision": "fixed",
+   "reason": "Partial order 1<2<3 and 1<4 with unknown positions; model updated.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-070",
+   "severity": "medium",
+   "location": "9.1; 12.3 (first listed lesson: PDF pp. 245–251)",
+   "summary": "Death date used as bound for any note.",
+   "decision": "fixed",
+   "reason": "Bound only for the owner's own note; 800 AH given as 1397-98; 9.1 q4, 9.2 pre2, 12.3 adjusted.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-071",
+   "severity": "medium",
+   "location": "9.2 (first listed lesson: PDF pp. 252–258)",
+   "summary": "Waqf statement and colophon treated as transfer or ownership.",
+   "decision": "fixed",
+   "reason": "Declared endowment distinguished from corroborated transfer; colophon not ownership.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-072",
+   "severity": "high",
+   "location": "9.3 (first listed lesson: PDF pp. 259–265)",
+   "summary": "Ashrafiya arrangement wrong.",
+   "decision": "fixed",
+   "reason": "Title initial, format, fifteen subjects (Hirschler JAIS 2012); librarian Ahmad al-Ansari, 670s/1270s.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-073",
+   "severity": "high",
+   "location": "9.3 (first listed lesson: PDF pp. 259–265)",
+   "summary": "Patrons and sources of books incomplete.",
+   "decision": "fixed",
+   "reason": "partial: library endowed by al-Ashraf Ahmad b. al-Qadi al-Fadil, building by the ruler; corrects the claim that books came from the ruler. Fatimid source not confirmed, omitted.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-074",
+   "severity": "high",
+   "location": "9.3 (first listed lesson: PDF pp. 259–265)",
+   "summary": "Match exercise has no real witness.",
+   "decision": "fixed",
+   "reason": "partial: labelled invented; work identification separated from copy identification.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-075",
+   "severity": "medium",
+   "location": "9.4 (first listed lesson: PDF pp. 266–272)",
+   "summary": "Collection purchase treated as item acquisition.",
+   "decision": "fixed",
+   "reason": "Requires inventory or item accession; provisional otherwise.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-076",
+   "severity": "medium",
+   "location": "10.1 (first listed lesson: PDF pp. 273–279)",
+   "summary": "Incipit taught as fixed.",
+   "decision": "fixed",
+   "reason": "Catalogue conventions, missing amma ba'd and witness self-statement added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-077",
+   "severity": "medium",
+   "location": "10.2; specification r1 (first listed lesson: PDF pp. 280–286)",
+   "summary": "al-Nadim death date without alternatives.",
+   "decision": "fixed",
+   "reason": "Disputed, 380/990 or 385/995 reported; name al-Nadim, commonly Ibn al-Nadim.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-078",
+   "severity": "medium",
+   "location": "10.2 (first listed lesson: PDF pp. 280–286)",
+   "summary": "Author's leanings and transmission modes not discussed.",
+   "decision": "fixed",
+   "reason": "partial: reported Shi'i and Mu'tazili leanings attributed (Ibn Hajar, Stewart); chain does not certify a copy. No Ibn Khayr page example.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-079",
+   "severity": "medium",
+   "location": "10.2 (first listed lesson: PDF pp. 280–286)",
+   "summary": "Lists said to prove a work by the author.",
+   "decision": "fixed",
+   "reason": "Reframed as testimony; composed mistaken-list case; q5 categories changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-080",
+   "severity": "high",
+   "location": "10.3 (first listed lesson: PDF pp. 287–293)",
+   "summary": "Kashf lookup is placeholders.",
+   "decision": "fixed",
+   "reason": "partial: labelled composed with placeholders; learner copies a real entry. No real entry supplied.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-081",
+   "severity": "medium",
+   "location": "10.3 (first listed lesson: PDF pp. 287–293)",
+   "summary": "Edition data and supplement scope.",
+   "decision": "fixed",
+   "reason": "partial: editors were already named; supplement now includes earlier omissions.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-082",
+   "severity": "high",
+   "location": "10.4 (first listed lesson: PDF pp. 294–300)",
+   "summary": "Jabir debate lacks contrary scholarship.",
+   "decision": "fixed",
+   "reason": "Haq 1994 added as contesting parts of Kraus (confirmed); corpus versus single treatise separated. No Kraus page.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-083",
+   "severity": "medium",
+   "location": "10.4 (first listed lesson: PDF pp. 294–300)",
+   "summary": "Certain grade too strong.",
+   "decision": "fixed",
+   "reason": "Well supported, never absolute; independent witnesses; authority of religious claims separate.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-084",
+   "severity": "high",
+   "location": "11.1; specification r8 (first listed lesson: PDF pp. 301–307)",
+   "summary": "Sezgin limited to 430 AH for the whole work.",
+   "decision": "fixed",
+   "reason": "Volumes I-IX to c.430, X-XVII (2000-2015) beyond; keys, spec, objective and cards fixed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-085",
+   "severity": "medium",
+   "location": "11.1 (first listed lesson: PDF pp. 301–307)",
+   "summary": "Invented GAL numbers presented as a match.",
+   "decision": "fixed",
+   "reason": "Labelled invented syntax practice.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-086",
+   "severity": "medium",
+   "location": "11.2 (first listed lesson: PDF pp. 308–314)",
+   "summary": "Dictionary example without entries; agreement as confirmation.",
+   "decision": "fixed",
+   "reason": "partial: labelled composed with placeholders; dependence between dictionaries taught.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-087",
+   "severity": "medium",
+   "location": "11.2 (first listed lesson: PDF pp. 308–314)",
+   "summary": "Silence suggests absence.",
+   "decision": "fixed",
+   "reason": "Not recorded is not absent; q3 and cards changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-088",
+   "severity": "high",
+   "location": "11.3 (first listed lesson: PDF pp. 315–321)",
+   "summary": "Five specimens not supplied.",
+   "decision": "fixed",
+   "reason": "partial: says no vetted set is supplied; non-Qur'anic open specimens chosen by learner; justified unidentified counts fully.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-089",
+   "severity": "medium",
+   "location": "11.3 (first listed lesson: PDF pp. 315–321)",
+   "summary": "Independence by tool type.",
+   "decision": "fixed",
+   "reason": "Judged per claim; c1 gains a Trace the source category; worked example changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-090",
+   "severity": "high",
+   "location": "11.4 (first listed lesson: PDF pp. 322–328)",
+   "summary": "Foliation 86 taken as proof of error.",
+   "decision": "fixed",
+   "reason": "Count leaves, check timing and later additions; labelled composed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-091",
+   "severity": "medium",
+   "location": "11.4; 12.1 (first listed lesson: PDF pp. 322–328)",
+   "summary": "VIAF said to give one authorised form.",
+   "decision": "fixed",
+   "reason": "VIAF clusters headings; choose a scheme and record URI; c3 changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-092",
+   "severity": "medium",
+   "location": "12.1 (first listed lesson: PDF pp. 329–335)",
+   "summary": "Single CE years for AH years.",
+   "decision": "fixed",
+   "reason": "Ranges 1485-86, 1572-73 with convention stated in 12.1 and applied in 12.2, 12.3.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-093",
+   "severity": "high",
+   "location": "12.2 (first listed lesson: PDF pp. 336–342)",
+   "summary": "TEI hierarchy, chapter and identifier wrong or missing.",
+   "decision": "fixed",
+   "reason": "Hierarchy, chapter 11 of P5 4.12.0, mandatory msIdentifier, paragraphs, msPart and a minimal XML example.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-094",
+   "severity": "medium",
+   "location": "12.2 (first listed lesson: PDF pp. 336–342)",
+   "summary": "Search and calendar capabilities overstated.",
+   "decision": "fixed",
+   "reason": "partial: implementation-dependent search and calendar conventions stated; no real Fihrist record shown.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-095",
+   "severity": "high",
+   "location": "12.3 (first listed lesson: PDF pp. 343–349)",
+   "summary": "980 preferred using Humbert outside his period.",
+   "decision": "fixed",
+   "reason": "Both readings left unresolved.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-096",
+   "severity": "medium",
+   "location": "12.3 (first listed lesson: PDF pp. 343–349)",
+   "summary": "GAL placeholder and unqualified death bound.",
+   "decision": "fixed",
+   "reason": "Numbers labelled invented; death bound qualified.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-097",
+   "severity": "medium",
+   "location": "12.4 (first listed lesson: PDF pp. 350–356)",
+   "summary": "Rights statement equated with reuse; no real item.",
+   "decision": "fixed",
+   "reason": "partial: access versus reuse taught; example labelled composed; no real item supplied.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-001",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; PDF pp. 91–97; Errors of measurement; partner comparison.",
+   "summary": "Observer difference called measurement error.",
+   "decision": "fixed",
+   "reason": "Called repeatability; systematic limits and solo blind repeats added (3.3, 5.2).",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-002",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.3; PDF pp. 91–97; Grouping papers of one book.",
+   "summary": "Paper change inside quire read as replacement.",
+   "decision": "fixed",
+   "reason": "Mixed stock, treatment, per-leaf recording and competing hypotheses added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-003",
+   "severity": "medium",
+   "location": "Module 3, lesson 3.4; PDF pp. 98–104; Recording watermark; c1 explanation.",
+   "summary": "Motif, size, position said to identify mould.",
+   "decision": "fixed",
+   "reason": "Candidate match; detailed features required.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-004",
+   "severity": "low",
+   "location": "Module 4, lesson 4.1; PDF pp. 105–111; From sheet to quire; centre and conjugates.",
+   "summary": "Leaf defined only as half bifolium.",
+   "decision": "fixed",
+   "reason": "Leaf defined as single piece with two faces, possibly a singleton.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-005",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2; PDF pp. 112–118; Source [gacekcw].",
+   "summary": "Gacek proceedings place wrong.",
+   "decision": "fixed",
+   "reason": "partial: place and publisher corrected (Beirut and Wurzburg, Orient-Institut, distributed by Ergon, 2007; CiNii record opened); chapter page range not added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-006",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.2; PDF pp. 112–118; Foliation; c3, model and common mistakes.",
+   "summary": "Two foliation hands keyed as later.",
+   "decision": "fixed",
+   "reason": "Cannot tell category; score each series.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-007",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.3; PDF pp. 119–125; Regular formula; q1 and q6 model.",
+   "summary": "Bracket meaning ambiguous.",
+   "decision": "fixed",
+   "reason": "Cumulative physical leaf count, with mapping in q6 model.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-008",
+   "severity": "medium",
+   "location": "Module 4, lesson 4.4; PDF pp. 126–132; Central thread; q2 and review card.",
+   "summary": "Thread proves quire centre.",
+   "decision": "fixed",
+   "reason": "Original sewing can help; repairs can mislead; q2 and card changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-009",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.1; PDF pp. 133–139; Board, dry point and ink.",
+   "summary": "Ink, lead and plummet conflated as coloured lines.",
+   "decision": "fixed",
+   "reason": "Separated ink, metalpoint and decorative frames.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-010",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.2; PDF pp. 140–146; c3; q5 complete measurement report.",
+   "summary": "Incomplete report keyed Complete.",
+   "decision": "fixed",
+   "reason": "q5 changed; complete version added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-011",
+   "severity": "low",
+   "location": "Module 5, lesson 5.2; PDF pp. 140–146; Source [gumbert].",
+   "summary": "Gumbert pages missing.",
+   "decision": "fixed",
+   "reason": "Added 227-263 (publisher listing opened).",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-012",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.3; PDF pp. 147–153; Commentary tradition; [wisnovsky] and [ahmed].",
+   "summary": "Commentary generalisation from philosophy works.",
+   "decision": "fixed",
+   "reason": "Limited to philosophy and logic; Fath al-Bari as a hadith example; full title and pages of Wisnovsky (search record).",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-013",
+   "severity": "medium",
+   "location": "Module 5, lesson 5.4; PDF pp. 154–160; Your turn q1, q3 and q5.",
+   "summary": "Rubric, table position and use keys too narrow.",
+   "decision": "fixed",
+   "reason": "Present function of rubric, variable position, q5 observed versus inferred.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-014",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.1; PDF pp. 161–167; Two families of ink; c1 ingredient classification.",
+   "summary": "No tannin-only ink category.",
+   "decision": "fixed",
+   "reason": "Plant ink added (Colini et al. 2018); c1 changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-015",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.2; PDF pp. 168–174; Classifying recipes; gall and mixed categories.",
+   "summary": "Recipes compressed into gall.",
+   "decision": "fixed",
+   "reason": "6.2 categories include plant; components recorded separately.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-016",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.3; PDF pp. 175–181; Source [purinton]; common pigments and binders.",
+   "summary": "Purinton binder data is literature compilation.",
+   "decision": "fixed",
+   "reason": "Stated; pigment list in the source passage corrected to what the article reports.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-017",
+   "severity": "low",
+   "location": "Module 6, lesson 6.3; PDF pp. 175–181; Chemical-basis match q3.",
+   "summary": "Azurite as copper carbonate.",
+   "decision": "fixed",
+   "reason": "Basic copper carbonate with formula; malachite distinguished.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-018",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4; PDF pp. 182–188; Laboratory adds; infrared section; [rabin].",
+   "summary": "Rabin cited for ink discrimination.",
+   "decision": "fixed",
+   "reason": "Kept as non-Islamic provenance case; Colini et al. cited for NIR; full page range.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-019",
+   "severity": "medium",
+   "location": "Module 6, lesson 6.4; PDF pp. 182–188; What an image can report.",
+   "summary": "Penetration listed as visible.",
+   "decision": "fixed",
+   "reason": "Visible relief and apparent show-through only, with ambiguous example.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-020",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.1; PDF pp. 189–195; Endbands; their function.",
+   "summary": "Endbands generalised.",
+   "decision": "fixed",
+   "reason": "Primary, decorative, replaced or imitated distinguished.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-021",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.2; PDF pp. 196–202; Value and limits of the manual; contents.",
+   "summary": "al-Ishbili outline unverified.",
+   "decision": "fixed",
+   "reason": "Recast as topics to map to edition sections; unmapped items labelled reconstruction.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-022",
+   "severity": "low",
+   "location": "Module 7, lesson 7.3; PDF pp. 203–209; Cover decoration; medallion scheme q3.",
+   "summary": "Medallion symmetry imposed.",
+   "decision": "fixed",
+   "reason": "Possible scheme; asymmetry example.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-023",
+   "severity": "medium",
+   "location": "Module 7, lesson 7.4; PDF pp. 210–216; Your turn q3 and q5.",
+   "summary": "Flyleaf and strips keyed as rebinding and repair.",
+   "decision": "fixed",
+   "reason": "q3, q5 and record distinguish direct from possible evidence.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-024",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.1; PDF pp. 217–223; Headpiece terminology; frontispiece and illuminated opening.",
+   "summary": "Frontispiece vocabulary ambiguous.",
+   "decision": "fixed",
+   "reason": "Operational convention and variant usage stated.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-025",
+   "severity": "high",
+   "location": "Module 8, lesson 8.2; PDF pp. 224–230; Inscription transcription and translation task.",
+   "summary": "Dedication transcription lacks Qur'an rule.",
+   "decision": "fixed",
+   "reason": "Reference-only rule in 8.2.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-026",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.3; PDF pp. 231–237; Verse, five and ten markers; q2 and q3.",
+   "summary": "Five and ten markers and divisions universal.",
+   "decision": "fixed",
+   "reason": "Convention versus practice; missing-mark example.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-027",
+   "severity": "medium",
+   "location": "Module 8, lesson 8.4; PDF pp. 238–244; Stating confidence; q2 and q3.",
+   "summary": "Inscription gives highest confidence automatically.",
+   "decision": "fixed",
+   "reason": "What each inscription dates and feature dependence added; q3 changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-028",
+   "severity": "high",
+   "location": "Module 9, lesson 9.1; PDF pp. 245–251; Sources [liebrenz] and [gorke].",
+   "summary": "Liebrenz chapter title wrong.",
+   "decision": "fixed",
+   "reason": "Actual German title, 141-162 (author publication list), Orient-Institut Beirut 2011.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-029",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.1; PDF pp. 245–251; Seals with dates; relative position.",
+   "summary": "Seal date and placement treated as bounds.",
+   "decision": "fixed",
+   "reason": "Both qualified; model and cards updated.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-030",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2; PDF pp. 252–258; Source [aam]; Read the source.",
+   "summary": "AAM source imprecise.",
+   "decision": "fixed",
+   "reason": "Cited Collections Stewardship Standards (opened); method marked as course synthesis.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-031",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.2; PDF pp. 252–258; Chain definition; q5 and cards.",
+   "summary": "Custody conflated with ownership.",
+   "decision": "fixed",
+   "reason": "Separate tracks taught.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-032",
+   "severity": "high",
+   "location": "Module 9, lesson 9.3; PDF pp. 259–265; The catalogue; [hirschler].",
+   "summary": "Catalogue manuscript not identified.",
+   "decision": "fixed",
+   "reason": "Fatih 5433, fols 246b-270a, Ahmad al-Ansari, 670s/1270s.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-033",
+   "severity": "medium",
+   "location": "Module 9, lesson 9.4; PDF pp. 266–272; Collections formed and moved; neutral language.",
+   "summary": "Neutral language erases transaction type.",
+   "decision": "fixed",
+   "reason": "Record type and source term separately.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-034",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.1; PDF pp. 273–279; Explicit and colophon; c2 explanation and q3.",
+   "summary": "Explicit to author, colophon to scribe.",
+   "decision": "fixed",
+   "reason": "Four kinds distinguished with composed two-date case; q3 changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-035",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2; PDF pp. 280–286; Date of Fihrist; q1 and model.",
+   "summary": "377/987 as settled completion date.",
+   "decision": "fixed",
+   "reason": "Stated compilation year, later additions, range 987-88; q1 changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-036",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.2; PDF pp. 280–286; [stewart]; ten discourses; Sunni framing.",
+   "summary": "Stewart analysis missing.",
+   "decision": "fixed",
+   "reason": "Added with attribution and DOI from the journal page.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-037",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.3; PDF pp. 287–293; Searching title variants; opening-words lookup.",
+   "summary": "No Arabic-script search guidance.",
+   "decision": "fixed",
+   "reason": "Normalisation guidance and Arabic example added; partial: no dedicated new exercise.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-038",
+   "severity": "medium",
+   "location": "Module 10, lesson 10.4; PDF pp. 294–300; Pseudepigraphy; q1 explanation.",
+   "summary": "Pseudepigraphy carries motive.",
+   "decision": "fixed",
+   "reason": "Three pathways separated; q1 explanation changed.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-039",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.1; PDF pp. 301–307; English GAL translation [galen].",
+   "summary": "GAL edition margins.",
+   "decision": "fixed",
+   "reason": "partial: edition and language required and cross-referencing warned; publisher page refused, so margin system not described in detail.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-040",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.2; PDF pp. 308–314; al-A'lam and Mu'jam al-mu'allifin; q1.",
+   "summary": "al-A'lam fields promised for everyone.",
+   "decision": "fixed",
+   "reason": "Typical fields when known.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-041",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.3; PDF pp. 315–321; Search routes and matching incipits.",
+   "summary": "Opening words alone.",
+   "decision": "fixed",
+   "reason": "Explicit, extent, sections, commentary and recension checks added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-042",
+   "severity": "medium",
+   "location": "Module 11, lesson 11.4; PDF pp. 322–328; Audit classifications; reporting corrections.",
+   "summary": "No changed-since-record category.",
+   "decision": "fixed",
+   "reason": "Publication and capture dates and changed or unknown chronology added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-043",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.1; PDF pp. 329–335; Contents and names; course transliteration.",
+   "summary": "No original-script fields.",
+   "decision": "fixed",
+   "reason": "Arabic-script fields and exact convention added.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-044",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.2; PDF pp. 336–342; Main parts; record information and q3.",
+   "summary": "adminInfo generic.",
+   "decision": "fixed",
+   "reason": "recordHist/source, availability, custodialHist, header responsibility and XML example.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-045",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.3; PDF pp. 343–349; Doubt inside record; illegible versus uncertain.",
+   "summary": "No transcription notation.",
+   "decision": "fixed",
+   "reason": "Notation for illegible, lost, uncertain and supplied text.",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  },
+  {
+   "id": "MSP510-R2-046",
+   "severity": "medium",
+   "location": "Module 12, lesson 12.4; PDF pp. 350–356; Cumulative retrieval; q5.",
+   "summary": "Cumulative check too thin.",
+   "decision": "fixed",
+   "reason": "Added twelve mixed retrieval questions, one per module (exercises m1 to m12).",
+   "commit": "a9b8e27dc47314beb0e4274970122eb1cfc29ca5"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-01",
+   "01-02",
+   "01-03",
+   "01-04",
+   "02-01",
+   "02-02",
+   "02-03",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "03-04",
+   "04-01",
+   "04-02",
+   "04-03",
+   "04-04",
+   "05-01",
+   "05-02",
+   "05-04",
+   "06-01",
+   "06-02",
+   "06-03",
+   "06-04",
+   "07-01",
+   "07-02",
+   "07-03",
+   "07-04",
+   "08-02",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-02",
+   "09-03",
+   "10-01",
+   "10-02",
+   "10-03",
+   "10-04",
+   "11-01",
+   "11-02",
+   "11-03",
+   "11-04",
+   "12-02",
+   "12-03",
+   "12-04"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
