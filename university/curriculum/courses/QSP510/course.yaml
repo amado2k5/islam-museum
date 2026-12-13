@@ -274,6 +274,11 @@ scope_notes:
     when the book is available. The two labs named in this course are in preparation: until they open, use the
     printed concordance, the online Quranic Arabic Corpus and commentaries read side by side.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/QSP510/review-log.json"
