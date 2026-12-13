@@ -1911,6 +1911,27 @@
      "deferred-low": 0
     }
    }
+  },
+  {
+   "course": "SSP511",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/SSP511/review-log.json",
+   "review_file": "reviews/SSP511/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 18,
+     "medium": 98,
+     "low": 18
+    },
+    "total": 134,
+    "by_decision": {
+     "fixed": 134,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
   }
  ]
 }
