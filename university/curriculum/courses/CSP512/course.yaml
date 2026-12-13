@@ -264,6 +264,11 @@ scope_notes:
     labels Sunni, Twelver Shi'i and other traditions accurately where they appear. The study uses published and
     archival sources only: it involves no research with human participants.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/CSP512/review-log.json"
