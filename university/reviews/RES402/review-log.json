@@ -2,7 +2,7 @@
  "course": "RES402",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 268,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T11:32:23Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (96 findings): ChatGPT extracted all 268 pages; the specification, modules 1-2 and lessons 3.1-3.3 were read in detail and lesson 3.4 and modules 4-12 selectively. Round 2 (42 findings, ids RES402-R2-*): a deeper pass at our request; ChatGPT reported lessons 3.4 and 4.1 as read line by line and the other 35 lessons as still selectively reviewed. Model not shown in the interface. Every changed calculation was recomputed and changed code run on test data; reviewer-suggested facts were cited only where Claude opened a source (Crossref, OpenITI documentation).",
-  "review_file": "reviews/RES402/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/RES402/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/RES402/chatgpt-review-2026-12-10-round2.md"
+   "reviews/RES402/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1308,7 +1308,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",

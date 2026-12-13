@@ -1,0 +1,1218 @@
+{
+ "course": "FSP410",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 358,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T16:44:55Z",
+  "chat_ended": "2026-12-12T17:06:21Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (91 findings): ChatGPT extracted the whole 358-page PDF and read the specification and modules 1 to 4 in greater detail, the rest in a targeted review. Round 2 (37 findings, ids FSP410-R2-*): a deeper pass at our request over the remaining lessons, of which ChatGPT states it read 5.2, 6.4, 12.2 and 12.3 line by line and the rest selectively. Model not shown in the interface. School positions and matn wordings were checked against the texts online (Islamweb, Shamela and other text libraries) before use; hadith numbers were checked against an online concordance; unverified reviewer facts were left out and the text softened.",
+  "review_file": "reviews/FSP410/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/FSP410/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 66,
+   "medium": 58,
+   "low": 4
+  },
+  "total": 128,
+  "by_decision": {
+   "fixed": 128,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "FSP410-001",
+   "severity": "medium",
+   "location": "Course specification (pp. 3–21), time budget",
+   "summary": "48 × 75 min = 60 h;",
+   "decision": "fixed",
+   "reason": "Partial fix: course.yaml formative now shows the 80-hour arithmetic as an estimate (60 h lessons, 12 h practice, 5 h project, 3 h final), separates core from extension work and says finding an edition is not included. Route-specific reading lengths are not supplied.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-002",
+   "severity": "high",
+   "location": "Specification pp. 15–17; all modules, source access",
+   "summary": "Many core readings are marked library or any edition without a link, stable passage locator or freely accessible alternative.",
+   "decision": "fixed",
+   "reason": "Partial fix: the course description now states that learners need their own Arabic edition and that the course supplies neither the text nor links. Free editions, stable locators and start/end words for every book are not supplied; that needs a sourcing pass.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-003",
+   "severity": "high",
+   "location": "Specification pp. 19–20; all modules, formative assessment",
+   "summary": "Specification promises four parallel reading exercises with model explanations.",
+   "decision": "fixed",
+   "reason": "Partial fix: the formative description no longer claims four parallel keyed versions. It now says models are illustrative, not keys, and that no route-specific excerpts are supplied. Models across lessons are labelled as showing the form, with placeholders marked. The keyed excerpts themselves are not written.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-004",
+   "severity": "high",
+   "location": "Specification pp. 19–20; 12.1–12.4, final",
+   "summary": "Final blueprint includes an unseen reading and authentic project, but the export has no actual final assessment passages, keys or route-specific project choice list despite referring to one.",
+   "decision": "fixed",
+   "reason": "Partial fix: the final assessment is now described as planned, its passages and reference answers not yet supplied, with lesson 12.4 serving as a self-check meanwhile. The route-specific packs are not written.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-005",
+   "severity": "medium",
+   "location": "Specification p. 16; 1.4; 4.2, lexicons",
+   "summary": "r14 gives al-Muttali' for al-Ba'li while lessons use al-Mutli';",
+   "decision": "fixed",
+   "reason": "r14 aligned with lesson 1.4: al-Nawawi's Tahrir alfaz al-Tanbih for the Shafi'i route, al-Ba'li's al-Mutli' 'ala alfaz al-Muqni' (noting the al-Matla' reading), and al-Fayyumi's al-Misbah as a general aid for every route.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-006",
+   "severity": "high",
+   "location": "All modules; especially 1.4 p.46, 2.1–2.4 pp.53,60,67,74, 3.2 p.86, 3.4 pp.101–102, 4–12 repeated",
+   "summary": "Tutor, study group, classmate and partner instructions recur in 42 lessons;",
+   "decision": "fixed",
+   "reason": "All 32 'study partner' boilerplate sections were replaced with a solo self-check, as were the variants in 11-04 and 12-04 and the passage, summary and tutor dependencies (01-04, 02-x, 03-02, 03-04, 04-03, 09-04, 11-04, 12-01, 12-02, 12-03). A partner is mentioned only as optional, after the solo check.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-007",
+   "severity": "high",
+   "location": "All modules, Read the source and worked examples; e.g. 2.4 p.74, 3.4 p.103, 6.1, 6.4, 10.1–10.3",
+   "summary": "Several source blocks explicitly concede that they do not represent a real passage yet use an author's name and paraphrase:true.",
+   "decision": "fixed",
+   "reason": "Source blocks that were not real passages now say so: 'composed for this course, not a quotation' with bracketed placeholders, or 'course summary, not collated', and the doctrinal attributions are removed (02-01, 03-04, 04-04, 06-01, 06-04, 09-02, 10-01, 10-03, 11-02, 11-03 and others). Worked examples that relied on them are marked as showing the form only.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-008",
+   "severity": "high",
+   "location": "All modules, worked examples and q6 model answers",
+   "summary": "Models ask learners to check pages and claim citations with literal placeholders, e.g.",
+   "decision": "fixed",
+   "reason": "Partial fix: all 19 '(page noted)' or '(pages noted)' placeholders in models now read 'with the page(s) of my edition'; 92 bare '(page)' prose placeholders now read 'record the page'. Uncheckable counts and claims in models were turned into labelled placeholders (03-02, 07-04, 10-01 to 10-04, 11-02 to 11-04, 12-01 to 12-03). No complete authentic route model per skill is supplied.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-009",
+   "severity": "medium",
+   "location": "All modules, exercises/review cards",
+   "summary": "Many matching and classification items repeatedly use obviously irrelevant distractors (book titles versus legal terms), or omit one of four routes;",
+   "decision": "fixed",
+   "reason": "Partial fix: exercise items whose content was wrong or misleading were rewritten (see translation_structural). There was no general pass replacing weak distractors or balancing routes.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-010",
+   "severity": "medium",
+   "location": "All modules, reading procedures and log",
+   "summary": "Mandatory aloud reading and color-only correction/marking recur;",
+   "decision": "fixed",
+   "reason": "Partial fix: 01-01 now carries a note that silent reading and any labelled marking serve wherever the lessons say 'aloud' or 'another colour'. Targeted edits allow silent reading and written labels (01-04, 07-02, 12-04, 12-03). The fixed form in 12-03 and the comparison in 12-02 now require the exact vowelled Arabic, with transliteration as optional support. Many individual 'aloud' and 'colour' mentions remain, covered by the 01-01 note.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-011",
+   "severity": "high",
+   "location": "All modules, Qur'an policy; e.g. 1.4 pp.44–49; 2.1 p.51; 8.3 p.234",
+   "summary": "The course repeatedly tells learners to copy passages or translate each sentence, while the source manuals interleave Qur'anic quotations.",
+   "decision": "fixed",
+   "reason": "Qur'an wording was removed from 08-03 (the 16:14 'fresh meat' phrase and the 24:36 paraphrase), 05-02 (the 73:20 fragment) and 02-01 (the basmala). Verses are now cited as 'Q n:n' by reference only, in 08-02, 08-03, 09-03 and 12-03, and 01-04 says no verse is copied or translated anywhere. course.yaml scope_notes now carries the course-wide rule.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-012",
+   "severity": "medium",
+   "location": "Specification pp. 19–21; 12.3, boundary",
+   "summary": "The course explicitly denies authority to judge or issue fatwa, but the export does not consistently state that it confers no qualification to teach a manual or ijaza and no degree/credit/licence.",
+   "decision": "fixed",
+   "reason": "The course description and scope_notes now say the course carries no degree, credit, ijaza or licence and no qualification to teach a manual, judge or give fatwa. 12-04 repeats it.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-013",
+   "severity": "medium",
+   "location": "1.1 pp.23–28, purposes",
+   "summary": "The whole school in compact form, and generic claim that authors often state memorisation, ease and reliance, overstate what a single manual contains;",
+   "decision": "fixed",
+   "reason": "01-01 purposes paragraph now separates aims an author declares from aims that are inferred, and describes the text as a selection of the school's doctrine.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-014",
+   "severity": "medium",
+   "location": "1.1 pp.24–27, Fadel and Makdisi",
+   "summary": "Fadel's argument is reduced to a single chronology and causal story;",
+   "decision": "fixed",
+   "reason": "01-01: the Fadel summary is labelled as the course's compression (pp. 193 to 233). The Makdisi paragraph now distinguishes kinds of ijaza, says the course gives none, and notes that 'if you say' can be a literary device.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-015",
+   "severity": "high",
+   "location": "1.2 pp.30–35, Hanafi route",
+   "summary": "The text is described generically as a collection of the school's fatwa positions;",
+   "decision": "fixed",
+   "reason": "01-02: Hanafi earlier works rewritten from al-Mawsili's verified first preface (Abu Hanifa's positions chosen, commentary written at jurists' request, letters for the companions and al-Shafi'i).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-016",
+   "severity": "low",
+   "location": "1.2 pp.30–35, Maliki route dates",
+   "summary": "Khalil's death 776/1374 is taught as uncontested, although biographical sources give variant dates (e.g.",
+   "decision": "fixed",
+   "reason": "01-02: Khalil's 776 is now 'the date most often given; biographers also report other years', without the reviewer's 767, which was not verified. A note explains that a Hijri year can span two CE years (al-Dardir 1201 = 1786/87).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-017",
+   "severity": "medium",
+   "location": "1.2 p.32, why these books",
+   "summary": "Claim that each text is still memorised and taught today and each commentary is suitable for solo learners is unsupported by the named prefaces and bibliography;",
+   "decision": "fixed",
+   "reason": "01-02 'Why these four books' was softened: the claims about memorisation today and suitability for solo learners were removed or qualified.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-018",
+   "severity": "high",
+   "location": "1.3 pp.37–38, illustrative purification sentence",
+   "summary": "The exception clause says purification is valid only with absolute water unless it is altered enough to change its name, which reverses the intended exclusion, as the later explanation itself indicates.",
+   "decision": "fixed",
+   "reason": "01-03: the illustrative sentence is now labelled as composed and states a limit, not an exception; the explanation of exclusions was rewritten to match.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-019",
+   "severity": "medium",
+   "location": "1.3 pp.38–42, particles",
+   "summary": "wa-in is taught as always even if and opposite of restriction;",
+   "decision": "fixed",
+   "reason": "01-03: the wa-in row and paragraph now distinguish concessive 'even if' from 'and if', and a note on non-human plural agreement was added.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-020",
+   "severity": "high",
+   "location": "1.3 p.41, q6",
+   "summary": "Used water is said to be excluded from valid ritual purification by the relied-upon position of an unnamed school.",
+   "decision": "fixed",
+   "reason": "01-03 q6 model now attributes the used-water exclusion to the Shafi'i route (al-Shirbini) and notes that the Maliki treatment differs.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-021",
+   "severity": "medium",
+   "location": "1.4 pp.44–49, opening of texts",
+   "summary": "The Shafi'i opening is said to cite a verse by reference, and the commentary to furnish sura/verse numbers.",
+   "decision": "fixed",
+   "reason": "01-04: the Hanafi reference is 5:6. The Shafi'i Minhaj is said to open by quoting a verse (25:48), with numbering added by editors. The Qur'an paragraph forbids copying or translating verses, reference only. The worked example adds a layer check.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-022",
+   "severity": "high",
+   "location": "2.1 p.51, usual parts item 1",
+   "summary": "The English basmala is printed verbatim as a formula;",
+   "decision": "fixed",
+   "reason": "02-01: the English basmala wording was removed and the formula is described without rendering it.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-023",
+   "severity": "medium",
+   "location": "2.1 pp.53–55, source block",
+   "summary": "The attributed Zad preface paraphrase includes a particular opening praise and explicit naming formula.",
+   "decision": "fixed",
+   "reason": "02-01: the Zad preface praise wording was removed, and what remains is marked as course wording, not a quotation.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-024",
+   "severity": "high",
+   "location": "2.2 pp.58–63; 2.4; 7.1–7.2; 12.4, Hanafi signs",
+   "summary": "The Hanafi preface tells learners to check whether signs exist, omits the key despite the specification promising it, and later models substitute 'the two said' for the actual base-text notation.",
+   "decision": "fixed",
+   "reason": "02-02, 02-04 and the 07-01 to 07-03 models now give al-Mawsili's verified letter key: sin for Abu Yusuf, mim for Muhammad, sin-mim for both, zay for Zufar, fa' for al-Shafi'i, verified in the Ikhtiyar preface on Islamweb. The models no longer substitute 'the two said' for the base-text sign.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-025",
+   "severity": "high",
+   "location": "2.2 pp.58–63; 2.3 pp.65–69; 2.4 pp.75–76, Shafi'i signs",
+   "summary": "2.2 correctly lists qila as announced by Nawawi;",
+   "decision": "fixed",
+   "reason": "02-02 list now adds wa-qila, wa-fi qawl and qultu...wa-Allahu a'lam, with a note on al-nass. 02-03 and 02-04 no longer treat qila as unannounced; one 02-03 item was rewritten.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-026",
+   "severity": "medium",
+   "location": "2.2 p.61, Hanbali example",
+   "summary": "Worked example attributes to Hajjawi a promise not to give evidence;",
+   "decision": "fixed",
+   "reason": "02-02 worked example step 6 now says that omitting evidence is inferred from the genre, not stated by al-Hajjawi.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-027",
+   "severity": "medium",
+   "location": "2.4 pp.71–77, practice",
+   "summary": "Five examples of every announced term can be dozens of searches, some rare;",
+   "decision": "fixed",
+   "reason": "02-04 and the module 2 practice in course.yaml now say 'up to five places (fewer where a term is rare)'. The revision step and key test were adjusted.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-028",
+   "severity": "medium",
+   "location": "3.1 pp.79–84, Shafi'i wajh",
+   "summary": "Teaching and q1 define wajh exclusively as derived from founder's principles, whereas the source block explicitly says some are independent reasoning not drawn from those principles.",
+   "decision": "fixed",
+   "reason": "03-01: the definition of wajh is qualified to say it is usually derived from the founder's principles but not always; the q1 explanation was revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-029",
+   "severity": "medium",
+   "location": "3.1 p.82, worked example",
+   "summary": "A later jurist's 'chosen by' is automatically treated as a derived view;",
+   "decision": "fixed",
+   "reason": "03-01 worked example steps 5-6: 'chosen by' names the jurist who preferred a view, not the type of view.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-030",
+   "severity": "high",
+   "location": "3.2 p.86 vs specification pp.6,16",
+   "summary": "Specification assigns al-Kurdi's al-Fawa'id al-madaniyya for Shafi'i conventions;",
+   "decision": "fixed",
+   "reason": "Partial fix: the module 3 primary_source in course.yaml now names al-Nawawi's introduction to al-Majmu' together with a later guide such as al-Kurdi, matching 03-02. al-Saqqaf's work was not verified and is not added. No passage selection is supplied.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-031",
+   "severity": "high",
+   "location": "3.2 pp.87–90, Shafi'i order",
+   "summary": "q5 directs learners to check al-Rafi'i and al-Nawawi's agreement as an authority rule in al-Nawawi's own introduction.",
+   "decision": "fixed",
+   "reason": "03-02: the agreement of the two shaykhs is now presented as a later Shafi'i convention stated in later guides (al-Kurdi, r8), not as al-Nawawi's own rule; the q5 explanation was revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-032",
+   "severity": "high",
+   "location": "3.2 pp.87–90; 7.3, Hanafi order",
+   "summary": "The fixed founder and book genre hierarchy is learned as a universal rule, with an internally contradictory paraphrase saying without exception before immediately stating an exception.",
+   "decision": "fixed",
+   "reason": "03-02: the Hanafi order is now presumptions with exceptions; the Ibn 'Abidin passage no longer says 'without exception'; the worked example and q3 item were revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-033",
+   "severity": "high",
+   "location": "3.2 pp.87–89, Maliki guide",
+   "summary": "Claims Ibn Farhun defines mashhur in three ways including Ibn al-Qasim's position, and supports later regional practice preference, but no passage or named holders are given.",
+   "decision": "fixed",
+   "reason": "Partial fix: 03-02 says the Maliki definitions attributed to Ibn Farhun are unverified and must be checked in Kashf al-niqab. It notes ma jara bihi al-'amal as a later Maghribi development and gives his dates (d. 799/1397). No passage was located.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-034",
+   "severity": "high",
+   "location": "3.3 pp.93–98, temporal authority",
+   "summary": "The lesson says each route's commentary will cite later authorities including Ibn 'Abidin, Tuhfa and Nihaya;",
+   "decision": "fixed",
+   "reason": "Partial fix: 03-03 paragraph rewritten with dates per route (al-Mawsili before Ibn 'Abidin; al-Dardir before al-Dasuqi and al-Sawi; al-Shirbini a near-contemporary of Ibn Hajar d. 974 and al-Ramli d. 1004; al-Buhuti after the Muntaha and Iqna'). The passage is labelled as a course summary.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-035",
+   "severity": "high",
+   "location": "3.3 p.94, Maliki route",
+   "summary": "The lesson objective is to state a rule when authorities differ, but the Maliki paragraph merely says later Malikis have rules, and names Dasuqi without stating any attributed rule.",
+   "decision": "fixed",
+   "reason": "Partial fix: 03-03 Maliki paragraph replaced by an honest search task with no attributed rule, because no verified Maliki rule could be supplied. The worked example is labelled as form only.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-036",
+   "severity": "high",
+   "location": "3.4 pp.100–105, marks",
+   "summary": "Names of authorities, wa-'anhu, riwaya, wajh and qila are conflated with marks that tell how strong an opinion is;",
+   "decision": "fixed",
+   "reason": "03-04: the marks are sorted into six kinds (terms of standing, preference, reporting formulas, type of opinion, holder, unknown). c1 explanation and the qila row were revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-037",
+   "severity": "high",
+   "location": "3.4 pp.103–104, source and q5",
+   "summary": "Mughni source block explicitly is not a real passage yet says al-Shirbini cites Tuhfa and Nihaya together.",
+   "decision": "fixed",
+   "reason": "03-04: the passage is now 'composed for this course, not from Mughni' and makes no Tuhfa or Nihaya claim. The q5 correct option was changed to 'restates al-Nawawi's terms of standing'. The model was fixed.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-038",
+   "severity": "medium",
+   "location": "4.1 pp.107–112, definition",
+   "summary": "Generic definition includes a specified time, incompatible with the Maliki route's absence of a fixed limit;",
+   "decision": "fixed",
+   "reason": "04-01: hadd and rasm are separated, with proximate genus and differentia. The definition is labelled as composed. The Maliki route's lack of a fixed time limit is noted; the model was revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-039",
+   "severity": "high",
+   "location": "4.2 pp.114–119, base text vs school",
+   "summary": "The text alone is said to tell the school's position, despite module 3 warning that base texts can depart from later mu'tamad.",
+   "decision": "fixed",
+   "reason": "04-02: new paragraph saying the author's statement in the text alone is not the same as the relied-upon position (module 3).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-040",
+   "severity": "medium",
+   "location": "4.2 pp.117–118, Zad source",
+   "summary": "The paraphrase omits the traveller qualification (journey permitting shortening) and other details, while the worked example says the text does not say what traveller requires.",
+   "decision": "fixed",
+   "reason": "Partial fix: 04-02 worked example step 6 now tells the learner to check whether the text qualifies the traveller (a journey permitting shortening). The online Zad text shows only 'ولمسافر ثلاثة بلياليها' and the qualifier could not be confirmed, so it is not asserted.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-041",
+   "severity": "high",
+   "location": "4.3 pp.121–126; 4.4 p.128, complete purity",
+   "summary": "The sequential putting-on exclusion is repeatedly presented as a general rule.",
+   "decision": "fixed",
+   "reason": "04-03 and 04-04: the complete-purity row distinguishes the Shafi'i and Hanbali requirement from the Hanafi treatment (completion before the first hadath). Maliki is marked for checking; the table row is labelled.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-042",
+   "severity": "medium",
+   "location": "4.3 p.121, reports",
+   "summary": "The report of al-Mughira is paraphrased but only Muslim's time-limit chapter is listed in the source list.",
+   "decision": "fixed",
+   "reason": "04-03 sources now list al-Bukhari no. 206 (al-Mughira) and Muslim no. 276 ('Ali), both verified on hadithunlocked.com, with locators in the text.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-043",
+   "severity": "medium",
+   "location": "4.4 pp.131–132, Shafi'i disagreement",
+   "summary": "Three start-time views are attributed to Mughni without exact passage or holder.",
+   "decision": "fixed",
+   "reason": "04-04: the Mughni passage note says it was not collated. The worked example was rewritten as a Hanbali route example (mubah verified in the Zad text).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-044",
+   "severity": "medium",
+   "location": "4.4 p.132, Maliki q6",
+   "summary": "Eight conditions, five text conditions, three commentary additions, tear position and an unnamed alternative are presented as a model with no locator or exact enumeration;",
+   "decision": "fixed",
+   "reason": "04-04 Maliki q6 model rewritten without the uncheckable counts and without the claim about the tear threshold.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-045",
+   "severity": "high",
+   "location": "5.1 pp.134–140, Zad pillar list",
+   "summary": "The paraphrase claiming fourteen pillars leaves out blessing the Prophet in the final tashahhud and introduces both rising from bowing and standing straight as separately listed items.",
+   "decision": "fixed",
+   "reason": "05-01 Zad passage replaced with the verified list of 14 pillar entries (including the blessing on the Prophet; rising from bowing as one entry) and the necessary acts, verified on fiqh.islamicportal360.com. 'What it shows' was revised and the q2 cloze changed.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-046",
+   "severity": "medium",
+   "location": "5.1 p.135; 5.2; 5.3, prayer terminology",
+   "summary": "Universal sequence and classification prompts risk equating intention and every opening act across schools, and 'ab'ad made up by prostration' can imply replacement of an omitted sunna rather than recommended...",
+   "decision": "fixed",
+   "reason": "05-01 and 05-03: the ab'ad, hay'at and wajib definitions are qualified (the prostration of forgetfulness makes up for the omission, it does not replace the sunna). The table definitions and the opening-sequence prompts were revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-047",
+   "severity": "high",
+   "location": "5.2 pp.141–147, Fatiha source",
+   "summary": "The Shafi'i model states recitation by follower in every unit without exception;",
+   "decision": "fixed",
+   "reason": "05-02: the Shafi'i passage now notes the latecomer exception and other excused cases. Evidence locators were added (Bukhari 756, Muslim 394 and others, verified).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-048",
+   "severity": "high",
+   "location": "5.3 pp.148–155, omission chart",
+   "summary": "Pillar omission is summarized as returning to do it, without distinguishing timing, lost rak'a, opening takbir and completion after salam.",
+   "decision": "fixed",
+   "reason": "05-03: table rows qualified for timing, lost rak'a, opening takbir and completion after salam; the Hanafi wajib repetition is discussed. The c1 correct options were changed and the card answer revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-049",
+   "severity": "medium",
+   "location": "5.4 pp.156–162, comparison",
+   "summary": "Model says two schemes divide sunnas instead, but Maliki has obligations, sunan and fada'il with subcategories;",
+   "decision": "fixed",
+   "reason": "05-04 model's structural paragraph rewritten (the Maliki fara'id, sunan and fada'il, with class counts depending on grouping). The module 5 summary in course.yaml now describes the Shafi'i scheme as 'pillars and two grades of recommended act, with the conditions treated apart'.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-050",
+   "severity": "high",
+   "location": "6.1 pp.163–169, source argument",
+   "summary": "The objection about forgetful intercourse is attributed to Mughni as an illustrative shape, not a located real text.",
+   "decision": "fixed",
+   "reason": "06-01: the passage is marked as composed, not from Mughni. li-anna naqulu is explained as 'because we say' (first-person plural) without macrons. The worked example uses verified Bukhari 1933 and Muslim 1155.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-051",
+   "severity": "high",
+   "location": "6.2 pp.170–176, expiation",
+   "summary": "The school comparison omits important conditions: Hanafi food/medicine types and customary ingestion;",
+   "decision": "fixed",
+   "reason": "06-02 school bullets qualified: Hanafi conditions on substance and customary ingestion; Maliki violations beyond the three; Shafi'i and Hanbali differences on forgetful or compelled intercourse.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-052",
+   "severity": "medium",
+   "location": "6.2 p.174, Maliki model",
+   "summary": "The model says deliberately excludes forgetfulness in a section describing invalidators and expiation, which can suggest no makeup for forgetful eating.",
+   "decision": "fixed",
+   "reason": "06-02 Maliki model now separates expiation from making up the day, and says forgetful eating still entails making up in that school.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-053",
+   "severity": "high",
+   "location": "6.3 pp.177–183, general invalidation rules",
+   "summary": "Each school's cases are collapsed into a single arrival-of-substance formula, with acts such as vomiting, emission, intercourse and cupping not reducible to it.",
+   "decision": "fixed",
+   "reason": "06-03 rule wording rewritten so that the cases are not reduced to one 'arrival of substance' formula; a rule-domain paragraph and revised worked example steps 2, 4 and 5 were added.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-054",
+   "severity": "medium",
+   "location": "6.4 pp.184–190, argument model",
+   "summary": "The Shafi'i example gives a precise hypothetical objection, reply and usul rule without actual source;",
+   "decision": "fixed",
+   "reason": "06-04 worked example and passages are marked as composed. The worked example was rewritten with verified reports (Abu Dawud 2369, Bukhari 1938) and makes no sufficiency judgement.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-055",
+   "severity": "high",
+   "location": "7.1 pp.191–197, Hanafi option",
+   "summary": "Al-Mukhtar model says it marked 'the two said' in base text.",
+   "decision": "fixed",
+   "reason": "07-01 to 07-03: the models and the Hanafi bullet now say the base text puts the letters sin-mim after the three-day clause (verified: al-Ikhtiyar, chapter on options, Islamweb 91/176), and the commentary explains the two companions' view in prose ('and the two said'), recorded separately.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-056",
+   "severity": "medium",
+   "location": "7.1 pp.191–197, khiyar defect",
+   "summary": "The defect is described as necessarily existing before sale, omitting defects arising before delivery and route-specific knowledge/acceptance and promptness rules.",
+   "decision": "fixed",
+   "reason": "07-01: the defect option is qualified: the time reference (at the contract or before delivery) and the conditions on knowledge, acceptance and promptness differ by school. Inspection, defect, fraud and described-quality breach are separate grounds.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-057",
+   "severity": "high",
+   "location": "7.2 pp.198–204, Shafi'i ownership source; 7.4 table; 10.2 model",
+   "summary": "The three opinions are listed as owner with option, buyer, suspended;",
+   "decision": "fixed",
+   "reason": "07-02 passage replaced with a summary of al-Nawawi's Rawda verified on Islamweb 95/568: three sayings (seller, buyer, suspended), a differentiated answer by who holds the option, and the disagreement over ways of reporting. 07-03 worked example, 07-04 map rows, 10-02 model and 11-04 plan were aligned.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-058",
+   "severity": "medium",
+   "location": "7.2 pp.198–204, formulas",
+   "summary": "wa-qala is the unvowelled singular or dual in transliteration;",
+   "decision": "fixed",
+   "reason": "07-02 formulas: wa-qala explained as the dual and noted as identical to the singular when unvowelled. Dual case endings were added (wajhani, qawlani, -ayn after prepositions). qila is no longer called always weaker; it now depends on the author's convention.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-059",
+   "severity": "high",
+   "location": "7.3 pp.205–211, Hanafi q6",
+   "summary": "Model asserts Ibn 'Abidin gives three days as the school's relied-upon position without actual citation;",
+   "decision": "fixed",
+   "reason": "07-03 q6 model no longer claims what Ibn 'Abidin fixes. It says al-Mawsili shows only his own choice and tells the learner to record what Radd al-muhtar says, reporting both views if it does not settle the question.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-060",
+   "severity": "high",
+   "location": "7.4 pp.212–218, opinion map",
+   "summary": "The example map combines Hanafi and Shafi'i rows although learner's map is one school;",
+   "decision": "fixed",
+   "reason": "07-04: the map rows are labelled by route and the learner is told never to mix schools. 'Settled' is replaced by 'one view reported here' or 'preference marked here'. The fixed counts (8 to 15 issues; 11 issues and 26 opinions) were removed from the guidance and the model.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-061",
+   "severity": "medium",
+   "location": "8.1 pp.219–225, definitions",
+   "summary": "Etymology of yamin from hand-clasping is taught as fact without precise lexical entry;",
+   "decision": "fixed",
+   "reason": "08-01: the derivation of yamin from the right hand is now given as the lexicographers' explanations (two given), not established history. The vow is defined in its principal sense, with a note on vows of permissible and sinful acts; the model was revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-062",
+   "severity": "high",
+   "location": "8.2 pp.226–232, oath expiation",
+   "summary": "The common sequence initially says freeing a believing slave then parenthetically notes schools differ on faith.",
+   "decision": "fixed",
+   "reason": "08-02: the believer condition is taken out of the common description and attributed by school (Shafi'i, Maliki and Hanbali require it; Hanafi, in substance, does not; to be checked). The verse is cited by reference only.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-063",
+   "severity": "medium",
+   "location": "8.2 pp.226–232, consecutive fasts",
+   "summary": "Hanafi/Hanbali consecutive days are linked vaguely to a variant reading, with no named transmitter or distinction between canonical recitation and noncanonical reading used as legal evidence.",
+   "decision": "fixed",
+   "reason": "08-02: the variant reading is now described as non-canonical (shadhdh), not part of the Qur'an as recited, used by these schools in the way they use a report. The learner records the Companion and transmitter as the commentary names them. The reviewer did not name a transmitter, and none was asserted from memory.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-064",
+   "severity": "high",
+   "location": "8.3 p.234, meat/fish",
+   "summary": "English verse phrase 'fresh meat' is explicitly quoted from 16:14, violating reference-only policy.",
+   "decision": "fixed",
+   "reason": "08-03: the English 'fresh meat' phrase (16:14) and the 24:36 paraphrase were removed; both are cited by reference only (Q 16:14, Q 24:36), with no rendering, in the Learn section and the worked example.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-065",
+   "severity": "high",
+   "location": "8.3 pp.233–239, oath interpretation",
+   "summary": "Maliki sequence puts linguistic meaning before legal meaning with no actual Dardir citation;",
+   "decision": "fixed",
+   "reason": "08-03: the Maliki order is now 'commonly reported from Khalil', not collated in al-Dardir, with the place of the legal meaning to be copied from al-Sharh al-saghir. The head, house and carpet cases are no longer assigned to all texts collectively. A paragraph on intention in imposed or judicial oaths was added.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-066",
+   "severity": "high",
+   "location": "8.4 pp.240–246, vow of sin",
+   "summary": "The text says Hanbalis require expiation and 'others do not', flattening the Hanafi disagreement.",
+   "decision": "fixed",
+   "reason": "Partial fix: 08-04 now attributes the expiation positions by school (Hanbali yes; Maliki and Shafi'i, in substance, no). It says the Hanafi treatment involves distinctions that comparative works summarise differently, and tells the learner to read al-Ikhtiyar itself. The Kuwaiti encyclopedia 40/148 was not opened and is not cited. The 'Aisha report now carries al-Bukhari no. 6696, verified on hadithunlocked.com.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-067",
+   "severity": "high",
+   "location": "8.4 pp.240–246, general vow rules",
+   "summary": "The teaching and c2 use unqualified 'must be fulfilled' and 'must not be fulfilled' with invented first-person vows;",
+   "decision": "fixed",
+   "reason": "08-04: c2 and q1 rewritten as how the texts describe textbook third-person vows ('described as binding', 'described as not to be fulfilled'), not guidance. Inability is split into temporary and lasting cases, and time-bound versus open vows.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-068",
+   "severity": "medium",
+   "location": "9.1 pp.247–253, institutional history",
+   "summary": "Historical court models risk universalizing one arrangement across times and territories;",
+   "decision": "fixed",
+   "reason": "09-01: the setting is labelled as the juristic model, not a description of any one court. The qadi, mufti and ruler distinction is presented as the jurists' model, with roles overlapping in documented practice (citing Masud, Peters and Powers by work). No new dated examples were added.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-069",
+   "severity": "high",
+   "location": "9.2 pp.254–260, female judges",
+   "summary": "Hanafi allowance is described simply as a qualification permitting women to judge.",
+   "decision": "fixed",
+   "reason": "09-02 Hanafi bullet separates three questions (whether appointment is permitted, what jurisdiction it may cover, whether a judgment is effective) and sends the learner to al-Mawsili's own words, as historical doctrine. al-Mawsili's exact wording was not collated, so it is not quoted.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-070",
+   "severity": "medium",
+   "location": "9.2 pp.254–260, judge requirements",
+   "summary": "Generalizes ijtihad and appointment by necessity;",
+   "decision": "fixed",
+   "reason": "09-02 passage split into marked parts (list, qualification, necessity statement), with a note that the layer of each and the authority behind the necessity rule must be identified. The cite now names both the Zad and al-Rawd.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-071",
+   "severity": "high",
+   "location": "9.3 pp.261–267, witness evidence table",
+   "summary": "Generic table and 'one/two/four' women-only counts omit types of claim and alternative forms of proof (e.g.",
+   "decision": "fixed",
+   "reason": "09-03 table is labelled as orientation only, not any school's rule. Learners make route-specific rows in their text's categories; childbirth, breastfeeding and defects are distinguished. The women-alone counts are qualified as summaries, to be recorded per kind of matter.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-072",
+   "severity": "medium",
+   "location": "9.3 pp.261–267, witness and oath",
+   "summary": "Hanafi position is reduced to reading 2:282 as limiting proof, while the legal reasoning also concerns transmitted evidence and principles;",
+   "decision": "fixed",
+   "reason": "09-03 sources now list Muslim no. 1711 (oath on the defendant) and no. 1712 (judging by an oath and a witness), both verified on hadithunlocked.com. The Hanafi argument is described as having several strands, to be recorded from al-Ikhtiyar, with verses by reference only.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-073",
+   "severity": "high",
+   "location": "9.4 pp.268–274, summary task",
+   "summary": "Only a Shafi'i flawed summary is provided;",
+   "decision": "fixed",
+   "reason": "Partial fix: 09-04 adds 'contradiction of the rule' as a fault kept apart from change of standing, and reclassifies sentences 3, 5 and 6 and the model. c2 and q5 items were changed. The practice summary is now used by every route against its own text, without tutor-supplied summaries. Four separate route summaries are not supplied.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-074",
+   "severity": "high",
+   "location": "10.1–10.4 pp.275–302 vs specification pp.12–13,16, Shafi'i gloss",
+   "summary": "Specification and r7 name Qalyubi and Umayra on Mahalli's Kanz al-raghibin.",
+   "decision": "fixed",
+   "reason": "The lessons consistently use al-Shirwani on the Tuhfa, so course.yaml (module 10 summary, primary_source, r7) was aligned to al-Shirwani (d. 1301/1884). Qalyubi and 'Umayra on al-Mahalli are kept, clearly labelled as an alternative chain not used in the lessons; 10-01 says the same.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-075",
+   "severity": "high",
+   "location": "10.1 p.278, Sawi source",
+   "summary": "The gloss note on raising hands is labelled as a paraphrase of Sawi but explicitly not a real note, with a concrete Maliki preference and weaker view.",
+   "decision": "fixed",
+   "reason": "10-01 al-Sawi passage replaced by a note composed for the course with bracketed placeholders; the Maliki preference and weaker-view attribution are removed.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-076",
+   "severity": "medium",
+   "location": "10.1 pp.275–281, gloss hierarchy",
+   "summary": "Recency is offered as reason latest gloss carries settled view;",
+   "decision": "fixed",
+   "reason": "10-01: the latest layer is now a place to investigate, not a stand-in for the mu'tamad. Authority comes from work, author, period, sources and explicit preference, and a late gloss can report a personal choice or local practice. The explanation and model were revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-077",
+   "severity": "high",
+   "location": "10.2 pp.282–288; 10.4 pp.296–302, ownership",
+   "summary": "Shirwani model claims three particular notes, agreement with Nihaya and allocation of growth;",
+   "decision": "fixed",
+   "reason": "10-02 model rewritten as a placeholder procedure: it separates title from growth, separates one-party from both-party cases, and records agreement with the Nihaya only after checking it. The 7.2 map it relied on was corrected (see 057).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-078",
+   "severity": "high",
+   "location": "10.3 pp.289–295, Ibn Abidin source",
+   "summary": "The block attributing fish/custom and Tahtawi wording explicitly is not a real passage;",
+   "decision": "fixed",
+   "reason": "10-03: the Radd and Tahtawi passage is replaced by a composed shape with placeholders and no attribution. The Maliki model's abbreviation resolutions are now examples conditional on the edition's list.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-079",
+   "severity": "medium",
+   "location": "10.4 pp.296–302, three layers",
+   "summary": "Parallel Hanafi and Shafi'i chains are acknowledged, but the workshop asks for a single line and model says the Minhaj phrase uses 'the most correct' for duration without source;",
+   "decision": "fixed",
+   "reason": "10-04: the Hanafi parallel chain is aligned by issue, not word for word, with the Tanwir shown as a distinct base text. The Shafi'i line stays on the same Minhaj sentence. The model no longer asserts 'the most correct' or the gloss contents.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-080",
+   "severity": "medium",
+   "location": "11.1 pp.303–309, library map",
+   "summary": "Model says Hattab and Dasuqi stand directly above Aqrab because it draws on Khalil.",
+   "decision": "fixed",
+   "reason": "11-01 model: al-Hattab comments on Khalil and al-Dasuqi glosses al-Sharh al-kabir, neither on the Aqrab. They are drawn as related works with separate lines for direct commentary and parallel reference.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-081",
+   "severity": "high",
+   "location": "11.1 pp.303–309; course spec bibliography, Nawawi Majmu'",
+   "summary": "Majmu' is treated throughout as a single work of Nawawi.",
+   "decision": "fixed",
+   "reason": "11-01: al-Majmu' is noted as unfinished, continued by Taqi al-Din al-Subki (three volumes) and al-Muti'i, verified via the shamela.ws book card and catalogue description. The book of fasting is al-Nawawi's; learners check authorship from the book of sale onward. 11-03 and 11-04 were adjusted accordingly.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-082",
+   "severity": "medium",
+   "location": "11.2 pp.310–316, source lookup",
+   "summary": "Model gives precise claim about Kasani and Ibn Abidin discussion of first tashahhud with no actual volume/page.",
+   "decision": "fixed",
+   "reason": "Partial fix: the 11-02 model no longer makes uncheckable claims about al-Kasani and Ibn 'Abidin. It is a placeholder procedure requiring edition, volume, page and opening and closing phrases. The Mughni passage is labelled as an uncollated summary. No real retrieval example with volume and page is supplied.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-083",
+   "severity": "medium",
+   "location": "11.3 pp.317–323, fuller argument",
+   "summary": "Bidaya summary reduces reasons for disagreement to whether Habban report sets a limit;",
+   "decision": "fixed",
+   "reason": "11-03: the Bidaya passage is labelled as an example of the kind of reason he gives, with a note that he may give other reasons, to be recorded separately from the reports. The model attributing extra reports to al-Nawawi is now a placeholder procedure; the worked example is marked as form only.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-084",
+   "severity": "high",
+   "location": "11.4 pp.324–330, Hanbali trace",
+   "summary": "Model claims the Zad says option ends by use, gloss records second report from Ahmad, and Insaf states first is school, without source.",
+   "decision": "fixed",
+   "reason": "11-04 model rewritten: it states the exact option and act (the buyer's own use during his option of stipulation, separate from testing, the seller's use and disposition), reports only located statements and lists what cannot be established.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-085",
+   "severity": "medium",
+   "location": "12.1 pp.331–337, unseen reading model",
+   "summary": "Model says the commentary marks the adhan/iqama sunnah position al-asahh.",
+   "decision": "fixed",
+   "reason": "12-01 model now follows the verified Minhaj wording (sunna, with the communal-obligation view introduced by qila) and separates the commentary's term. It mentions the Rawda's further views, including one specific to Friday, and keeps the exception to single iqama wording, verified on sunna.info.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-086",
+   "severity": "medium",
+   "location": "12.1 pp.331–337, reading extent",
+   "summary": "Two pages of unseen base text plus commentary in 75 minutes with full explanation and source log;",
+   "decision": "fixed",
+   "reason": "Partial fix: 12-01 core reading is now 8 to 12 lines with commentary, with a page and two pages as optional extension, and a note on uncontrolled difficulty. The module 12 practice in course.yaml was aligned. Controlled unseen packets and self-check answers are not supplied.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-087",
+   "severity": "high",
+   "location": "12.2 pp.338–344, translation exercise",
+   "summary": "A related work translation may be compared against notes on a different base text;",
+   "decision": "fixed",
+   "reason": "12-02 now requires a translation to be compared only with the exact Arabic of the same work and edition. A comparison across works is a separate task whose differences are not translation errors. The Nyazee model is a placeholder procedure without the claimed wajib inconsistency.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-088",
+   "severity": "medium",
+   "location": "12.2 pp.338–344, translation evaluation",
+   "summary": "Treats wajib rendered obligatory as inherently loose and any bracketed explanation as acceptable if marked.",
+   "decision": "fixed",
+   "reason": "12-02: 'technical term rendered loosely' is now judged against the translator's glossary and the legal effect. A defined 'obligatory' for wajib can be defensible, and a marked bracketed addition must still be accurate.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-089",
+   "severity": "high",
+   "location": "12.3 pp.345–351 vs specification pp.19–20, project",
+   "summary": "Specification demands 15–25 lines from chapter not studied, fully vowelled Arabic, one larger work and 250 words unresolved.",
+   "decision": "fixed",
+   "reason": "12-03 and the course.yaml brief now share one scope: 15 to 25 lines from a chapter not studied, fully vowelled Arabic, the gloss and one larger work with volume and page, and 150 to 250 words on what is unresolved. 'Choose from the list' was removed because no list exists.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-090",
+   "severity": "medium",
+   "location": "12.3 pp.345–351, gift example",
+   "summary": "The quoted gift rule is authentic in substance, but the next base clause explicitly excepts what is already held by the recipient, which the example says nothing about despite teaching exhaustive restrictions.",
+   "decision": "fixed",
+   "reason": "12-03 q6 model now includes the adjacent exception 'except what is already in the hand of the recipient', verified in the Zad (fiqh.islamicportal360.com, masa'il 2194-2195). The unlocated alternative report from Ibn Qasim was removed.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-091",
+   "severity": "medium",
+   "location": "12.4 pp.352–358, review",
+   "summary": "Review repeats memorization of chains/terms but omits Hanafi symbols and provides no actual unseen reading check;",
+   "decision": "fixed",
+   "reason": "12-04 retrieval now includes the Hanafi letters, a real line from the base text to copy vowelled from the book with its standing and unresolved points, and a statement that the course confers no credential or authority.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-001",
+   "severity": "high",
+   "location": "5.2, p. 142, reports cited for prayer",
+   "summary": "The report attributed to Ali describes purity as the opening of prayer.",
+   "decision": "fixed",
+   "reason": "05-02: the 'Ali report is corrected to purification as the key, takbir as the tahrim and taslim as the tahlil (Abu Dawud 61, al-Tirmidhi 3). al-Tirmidhi's own description, soundest in the chapter, is attributed to him. Verified on hadithunlocked.com.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-002",
+   "severity": "medium",
+   "location": "5.2, pp. 141–143, sources and teaching on hadith",
+   "summary": "The sources list names al-Bukhari, but the teaching invokes reports from Muslim and Abu Dawud/al-Tirmidhi without separate source entries for those collections.",
+   "decision": "fixed",
+   "reason": "05-02 sources now list al-Bukhari 631, 756 and 757, Muslim 394 and 397, Abu Dawud 61 and al-Tirmidhi 3, all verified on hadithunlocked.com.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-003",
+   "severity": "high",
+   "location": "5.2, p. 145, Hanafi worked example on recitation",
+   "summary": "The model treats the Fatiha as wajib without identifying the worshipper’s role, the kind of prayer or the relevant rak‘as.",
+   "decision": "fixed",
+   "reason": "05-02 Hanafi worked example now states the worshipper's role, the two units concerned and that the follower does not recite.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-004",
+   "severity": "medium",
+   "location": "5.3, pp. 149–152, omission classifications and source block",
+   "summary": "The chart treats deliberate omission and forgetfulness as the exhaustive alternatives, while the Hanbali source discussion also mentions ignorance as a separate circumstance.",
+   "decision": "fixed",
+   "reason": "05-03 adds a paragraph that class alone does not predict every consequence: deliberate omission, forgetfulness, ignorance and other circumstances are treated separately.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-005",
+   "severity": "high",
+   "location": "5.2, p. 145, evidence in Hanafi worked example",
+   "summary": "The worked example uses a short English fragment of Qur’anic wording about reciting what is easy, while calling it a reference.",
+   "decision": "fixed",
+   "reason": "05-02 worked example: the Qur'anic fragment was removed and the verse is cited by reference only (Q 73:20).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-006",
+   "severity": "medium",
+   "location": "5.4, p. 156, al-Jaziri comparative source",
+   "summary": "The prayer material is presented simply as al-Jaziri’s work.",
+   "decision": "fixed",
+   "reason": "05-04 jaziri source now says volume I was composed jointly with a committee of scholars, verified on the publisher's (Fons Vitae / Dar al-Tahqiq) description.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-007",
+   "severity": "low",
+   "location": "6.1, p. 164, Arabic objection/reply formulas",
+   "summary": "The reply formula li-anna naqulu does not clearly represent the intended first-person plural construction because we say (li-annā naqūlu).",
+   "decision": "fixed",
+   "reason": "06-01: li-anna naqulu is now explained as 'because we say' with the first-person plural noted. Macrons stay out under the course's no-macron rule.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-008",
+   "severity": "medium",
+   "location": "6.3, p. 178, vomiting and cupping evidence",
+   "summary": "The lesson invokes reports found in Abu Dawud and al-Tirmidhi for vomiting and cupping, but the lesson’s hadith source list does not separately identify those collections and passages.",
+   "decision": "fixed",
+   "reason": "06-03 sources now list Abu Dawud 2380 and 2369, al-Tirmidhi 720, and al-Bukhari 1933, 1936 and 1938, all verified. The gradings are attributed: al-Tirmidhi's own 'hasan gharib' and al-Bukhari's 'not preserved' (as reported by al-Tirmidhi).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-009",
+   "severity": "high",
+   "location": "6.4, pp. 185, 188, 190, usul teaching, q2 and review",
+   "summary": "Khabar al-wahid is defined as a report from one chain.",
+   "decision": "fixed",
+   "reason": "06-04: khabar al-wahid is redefined as a report short of tawatur, possibly with several chains, with the Hanafi mashhur noted; the q2 cloze and review card were revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-010",
+   "severity": "high",
+   "location": "6.4, p. 185, generality example and c2",
+   "summary": "The generality example isolates the words about whoever forgets and asks whether they cover all acts, while the underlying report specifically describes eating or drinking.",
+   "decision": "fixed",
+   "reason": "06-04 generality example corrected to generality of persons (whoever forgets), not of acts; the c2 left-hand item was changed.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-011",
+   "severity": "medium",
+   "location": "6.4, pp. 185–186, outline field 6, c1 and discussion",
+   "summary": "The label Unsupported implies that the position itself lacks support when the selected commentary does not state its evidence.",
+   "decision": "fixed",
+   "reason": "06-04: the outline field is renamed 'No explicit support identified in this passage' throughout (c1, q3, q4, rubric, summary, cards).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-012",
+   "severity": "high",
+   "location": "6.4, p. 188, worked example on cupping, step 6",
+   "summary": "The model describes an extension to the cupper, even though the very report it cites expressly mentions both parties.",
+   "decision": "fixed",
+   "reason": "06-04 worked example rewritten: both parties are named in the cited report and no judgement of evidentiary sufficiency is made.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-013",
+   "severity": "medium",
+   "location": "6.4, pp. 186, 189, Toulmin framework and q5",
+   "summary": "The lesson equates Toulmin’s rebuttal with an objection.",
+   "decision": "fixed",
+   "reason": "06-04 Toulmin paragraph now gives a rebuttal as the circumstances under which the warrant fails, distinct from an objection; the q5 pair and explanation were changed.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-014",
+   "severity": "high",
+   "location": "7.1, pp. 192–193, khiyar al-shart definition and conditions",
+   "summary": "The general definition limits agreement to the contract itself.",
+   "decision": "fixed",
+   "reason": "07-01 bullet and worked example step 2: the stipulation may be made in the contract or during the session or option period, but not after the contract binds, verified in al-Rawd al-murbi' (khzanah.com).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-015",
+   "severity": "medium",
+   "location": "7.1, p. 192, session option, c1 and end-of-option instruction",
+   "summary": "The session option is described solely through remaining together versus physical separation.",
+   "decision": "fixed",
+   "reason": "07-01: the session option also ends when both confirm or waive it; if one waives, the other keeps his option. Verified in al-Rawd al-murbi' (khzanah.com).",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-016",
+   "severity": "high",
+   "location": "7.1, p. 193, Shafi‘i duration; 12.2, p. 342, related worked example",
+   "summary": "The Minhaj’s duration clause reports an alternative that counts the period from separation, marked qila, after the primary rule beginning at the contract (S5).",
+   "decision": "fixed",
+   "reason": "Partial fix: 07-01 tells the learner to check whether the Minhaj then reports an alternative starting point (from separation) and with which marker. 12-02's worked example no longer asserts a term. The reviewer's qila reading could not be verified (the Islamport text was unreadable), so it is not asserted.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-017",
+   "severity": "medium",
+   "location": "8.1, p. 220, c1 matching exercise",
+   "summary": "The matching answer for hinth limits breach to doing what was sworn against, omitting failure to do what was sworn to be done.",
+   "decision": "fixed",
+   "reason": "08-01 c1 hinth pair, card and model now include failing to do what one swore to do.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-018",
+   "severity": "high",
+   "location": "8.2, p. 227, types of oath and consequence of breach",
+   "summary": "The statement that expiation is required in all four schools whenever a binding oath is breached omits conditions on legally consequential breach.",
+   "decision": "fixed",
+   "reason": "08-02: the binding-oath bullet now says each school states its own conditions for a breach entailing expiation (forgetfulness, mistake, ignorance, compulsion), with the Hanbali distinction of deliberate, voluntary breach named.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-019",
+   "severity": "medium",
+   "location": "8.4, pp. 241–242, classification of vows",
+   "summary": "The taxonomy treats a conditional vow and a vow of devotion as separate, mutually exclusive kinds.",
+   "decision": "fixed",
+   "reason": "08-04: the classification separates the purpose of a vow from its form. A devotional vow may be conditional, and the urging or deterring vow is distinguished.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-020",
+   "severity": "high",
+   "location": "9.2, p. 255, qualifications of a judge, literacy",
+   "summary": "The general statement that literacy is disputed supplies no Shafi‘i standing or holders, even though this lesson requires the learner to distinguish agreed and disputed requirements.",
+   "decision": "fixed",
+   "reason": "09-02 literacy bullet: al-Shirbini gives al-asahh that writing ability is not a condition; al-Jurjani held the other view sound and al-Zarkashi called it preferred in his time. Writing is kept apart from knowledge and record-keeping. Verified in Mughni al-muhtaj, ablibrary.net pp. 375 and 377.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-021",
+   "severity": "medium",
+   "location": "9.2, p. 255, judicial qualifications list",
+   "summary": "The list does not separately identify kifaya (competence/capacity to carry out the office) among the Shafi‘i requirements.",
+   "decision": "fixed",
+   "reason": "09-02 adds competence (kifaya: the strength to enforce rulings) from the Minhaj and al-Shirbini, verified on ablibrary.net p. 375; knowledge alone does not exhaust the qualifications. The model was revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-022",
+   "severity": "high",
+   "location": "9.3, p. 262, qualifications of a witness",
+   "summary": "The shared list says a witness must be Muslim without delimiting the kind of litigation.",
+   "decision": "fixed",
+   "reason": "09-03: the witness list is labelled as ordinary qualifications. Exceptions are pointed out, including the Hanafi discussion of ahl al-dhimma testimony against one another, to be recorded with its limits from al-Ikhtiyar as historical doctrine. The exact rule was not collated.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-023",
+   "severity": "high",
+   "location": "9.4, p. 270, corrected sample summary, sentence 2",
+   "summary": "The supposedly corrected sentence states that zina is established only by four men.",
+   "decision": "fixed",
+   "reason": "09-04 rewrite limited to proof by testimony, with confession treated separately; the table row and passage in 09-03 were qualified the same way.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-024",
+   "severity": "low",
+   "location": "10.1, p. 275, Ahmed/Larkin source entry",
+   "summary": "The phrase Oriental Studies special issue is ambiguous as bibliographic information.",
+   "decision": "fixed",
+   "reason": "Partial fix: 10-01 source corrected to Oriens 41, nos. 3-4 (2013), a special issue edited by Ahmed and Larkin, adding El Shamsy's Shafi'i hashiya article (pp. 289-315, verified via relbib.de). The introduction's pp. 213-216 could not be confirmed and are not given.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-025",
+   "severity": "medium",
+   "location": "10.3, p. 290, abbreviations for cited authorities",
+   "summary": "The abbreviation exercise names al-Halabi only by a nisba.",
+   "decision": "fixed",
+   "reason": "10-03: a bare nisba such as al-Halabi is now flagged as ambiguous (Ibrahim al-Halabi of the Multaqa is one bearer). Learners record a full identification only from the edition's key or context; otherwise unresolved.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-026",
+   "severity": "medium",
+   "location": "10.3, p. 293, worked example, step 5",
+   "summary": "The example resolves the phrase “the two agreed on it” as Ibn Hajar and al-Ramli without the surrounding Arabic, a named convention or a passage.",
+   "decision": "fixed",
+   "reason": "10-03: 'the two agreed on it' is now resolved from context (the two shaykhs usually meaning al-Rafi'i and al-Nawawi; some later glosses mean Ibn Hajar and al-Ramli), else unresolved. The worked example step, c3 item and card were changed.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-027",
+   "severity": "high",
+   "location": "11.1, p. 304, Hanafi library, Fath al-qadir",
+   "summary": "The entry treats Fath al-qadir as Ibn al-Humam’s work without explaining that standard printed sets contain Qadi Zada’s continuation Nata’ij al-afkar.",
+   "decision": "fixed",
+   "reason": "11-01: Fath al-qadir is completed in standard printings by Qadi Zada's Nata'ij al-afkar fi kashf al-rumuz wa-l-asrar (volumes 8 to 10 in one common set), and learners check which part a passage is in. Verified via the shamela.ws card and a ketabonline listing.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-028",
+   "severity": "medium",
+   "location": "11.1, p. 304, Maliki library, al-Mudawwana",
+   "summary": "Calling Sahnun’s Mudawwana the founding record of Malik’s opinions omits the central role of Ibn al-Qasim’s transmissions, answers and own opinions.",
+   "decision": "fixed",
+   "reason": "11-01 and its model: al-Mudawwana is described as Sahnun's redaction of Ibn al-Qasim's transmissions from Malik, his own answers and other material, and learners identify the speaker.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-029",
+   "severity": "high",
+   "location": "11.2, pp. 310–311, choosing two larger works, source keys",
+   "summary": "Each route is assigned two works, but each citation key identifies only the first: [badai] is appended to Bada’i‘ and Radd;",
+   "decision": "fixed",
+   "reason": "11-02 adds separate source keys for Radd, Mawahib, Tuhfa, al-Juwayni's Nihayat al-matlab (distinguished from al-Ramli's Nihayat al-muhtaj) and al-Insaf, each title linked to its own key.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-030",
+   "severity": "high",
+   "location": "11.4, pp. 324–325, authorities used for the trace",
+   "summary": "The Shafi‘i route attaches [tuhfa] to both Tuhfa and al-Ramli’s Nihaya;",
+   "decision": "fixed",
+   "reason": "11-04 adds separate keys for al-Ramli's Nihaya, the Iqna', the Muntaha and al-Buhuti's commentaries. al-Mardawi is presented as earlier and not a witness to the later works. No death date is given for Ibn al-Najjar, which was not verified.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-031",
+   "severity": "medium",
+   "location": "12.1, p. 335, c3; 12.3, pp. 346–347, provisional exclusions",
+   "summary": "The unseen-reading exercise accepts an exclusion not stated by the commentary as “my reading is X.” A provisional linguistic inference can be educationally useful, but the exercise does not separate that inference...",
+   "decision": "fixed",
+   "reason": "12-01 q3 now separates a labelled, unconfirmed grammatical reading (acceptable) from an unlocated legal exclusion attributed to jurists (not acceptable). 12-03 attribution rules say the same.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-032",
+   "severity": "high",
+   "location": "12.2, p. 339, three-column translation comparison",
+   "summary": "The Arabic column can contain the learner’s own close English translation.",
+   "decision": "fixed",
+   "reason": "12-02 three columns now put the exact Arabic first, with transliteration and the learner's own gloss optional and marked, and compare the translation against the Arabic itself.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-033",
+   "severity": "medium",
+   "location": "12.2, pp. 339, 342–343, makruh example, q2 and feedback",
+   "summary": "The lesson treats translating makruh as forbidden as inherently loose.",
+   "decision": "fixed",
+   "reason": "12-02 teaches makruh tahriman versus tanzihan versus haram, judged by the translator's glossary and legal effect; the q2 cloze and q5 pair were changed.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-034",
+   "severity": "medium",
+   "location": "12.3, p. 348, checking a sample against the books",
+   "summary": "The instruction checks three randomly selected entries in detail and intensifies the review of the rest only if the sample reveals errors.",
+   "decision": "fixed",
+   "reason": "12-03 now requires every entry to be checked; the random sample is kept only as an additional quality-control exercise.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-035",
+   "severity": "medium",
+   "location": "12.3, pp. 346, 350, q6 formative exercise",
+   "summary": "The q6 prompt asks for an introduction and a full annotated sentence in about 150 words.",
+   "decision": "fixed",
+   "reason": "12-03 q6 prompt now sets a short introduction of two or three sentences and about 200 words in total; the model was revised.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-036",
+   "severity": "high",
+   "location": "12.3, p. 349, Maliki pledge worked example",
+   "summary": "The example makes saleability the general eligibility condition, then leaves the exceptions attributed to al-Dardir and al-Sawi unnamed.",
+   "decision": "fixed",
+   "reason": "12-03 Maliki pledge worked example is now marked as illustrative wording to be replaced by the located Aqrab clause. Exceptions must be named, the gharar question checked and standing recorded exactly; a traceable sentence replaces it if the clause cannot be located.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  },
+  {
+   "id": "FSP410-R2-037",
+   "severity": "low",
+   "location": "12.4, pp. 353, 357, large-work recall task",
+   "summary": "The retrieval checklist asks for four or more large works, while q6 and its model require only three.",
+   "decision": "fixed",
+   "reason": "12-04 checklist now asks for at least three large works with a fourth as extension, matching q6 and its model.",
+   "commit": "1fe8cc9627df2c8ba61d9844fb7c516861fe01ec"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "02-03",
+   "03-01",
+   "03-02",
+   "03-04",
+   "04-03",
+   "05-01",
+   "05-03",
+   "06-04",
+   "08-01",
+   "08-04",
+   "09-02",
+   "09-04",
+   "10-01",
+   "10-03",
+   "12-01",
+   "12-02",
+   "12-03"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}

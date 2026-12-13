@@ -1,0 +1,1150 @@
+{
+ "course": "CSP410",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 463,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T15:38:12Z",
+  "chat_ended": "2026-12-12T15:57:38Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (77 findings): ChatGPT extracted the whole 463-page PDF and read lessons 1.1 to 2.4 closely, the rest selectively. Round 2 (43 findings, ids CSP410-R2-*): a deeper pass at our request over modules 3 to 12, which ChatGPT states still left lessons 4.1 to 12.4 selective. Model not shown in the interface. Reviewer-suggested editions, pages and named critics were cited only where Claude opened a source (Shamela, publisher and DOI pages, library records); unverified locators were left out and the text says no locator is given.",
+  "review_file": "reviews/CSP410/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/CSP410/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 23,
+   "medium": 94,
+   "low": 3
+  },
+  "total": 120,
+  "by_decision": {
+   "fixed": 120,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "CSP410-001",
+   "severity": "high",
+   "location": "Spec (pp. 3-21); assessment",
+   "summary": "Time budget does not say whether module practice, essay, final and outside reading sit inside or outside the 80 hours.",
+   "decision": "fixed",
+   "reason": "Arithmetic checked (48x70 + 12x80 + 300 + 180 = 4,800 min = 80 h, as check-course reports). The formative text in course.yaml now gives the breakdown as estimates: lessons 56 h including the source block, 12 module practice sets of 80 min outside lesson time, essay 5 h, final 3 h; reading the full books named in lessons is optional further reading not counted. No workload added.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-002",
+   "severity": "high",
+   "location": "Spec r2; lesson 2.4",
+   "summary": "Learner told to compare the same year in al-Tabari and in Richards's translation, which begins at 491/1097, long after al-Tabari ends.",
+   "decision": "fixed",
+   "reason": "Verified from the translation's own title (Part 1: The Years 491-541/1097-1146) and the publisher page the reviewer gave; al-Tabari ends in 302/915. The r2 note in course.yaml and lesson 2.4 now say Richards cannot be used for a same-year comparison with al-Tabari, that a real comparison needs the Arabic of al-Kamil for the early centuries, and that otherwise the composed pair in the lesson is practice; module 2 primary_source rewritten to match. Partial: no early edition of al-Kamil with volume and page was added, since none was verified.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-003",
+   "severity": "medium",
+   "location": "Spec r12; lesson 11.2",
+   "summary": "One public-domain reading entry combines Leyden (1821) with Brown (1952), a library work.",
+   "decision": "fixed",
+   "reason": "Kept one reading id (translations and references depend on it) but set access to library and rewrote the note: Leyden's 1821 translation is public domain and can be read free; Brown's rights depend on edition and country. Lesson 11.2 gives the learner without a library the Leyden route plus the course paraphrase, with the recension marked as not established where it is not.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-004",
+   "severity": "high",
+   "location": "Spec; reading and lab lessons across modules",
+   "summary": "The spec promises authentic texts in Arabic or named translation, but lessons mostly give composed analogues or course paraphrases.",
+   "decision": "fixed",
+   "reason": "Partial. Fixed honestly in text rather than by adding extracts no one has verified: the course description now says many lessons practise on passages composed for the course and labelled as such, which train the method and do not replace the real works; every module's primary_source line (modules 1, 2, 4 to 11) was rewritten to describe what the lessons actually give (course paraphrase or composed passage, Arabic not shown where it is not), and lessons say what each composed reading cannot show and what a learner without a library can do. Authentic rights-cleared extracts with edition and page were not added.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-005",
+   "severity": "medium",
+   "location": "Spec assessment; lessons 12.3-12.4",
+   "summary": "Spec promises unseen passages, changing sets on repeat and an operational rubric that the course does not deliver.",
+   "decision": "fixed",
+   "reason": "The formative text now says a repeat shows the same items, there is no bank of changing passages yet, and the mixed module sets are planned; the final is described as planned and not yet offered, with 12.4 as the self-check meanwhile. Lesson 12.3 gained a written self-check against the four rubric criteria with an anchor example, stating that no one marks the essay. Deployed site behaviour was not tested.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-006",
+   "severity": "high",
+   "location": "Spec; source lists across lessons",
+   "summary": "Citation keys resolve to whole books or series, so claims cannot be traced to a passage.",
+   "decision": "fixed",
+   "reason": "Partial. The scope notes no longer claim every claim is tied to an edition: they say where a lesson cannot give edition, volume and page it says so rather than inventing one. Across modules 'find the title/page yourself' placeholders were replaced by verified citations (Bauden, Maqriziana IX; British Library Or. 16264; Inalcik 2007; Hunwick 1994; Wake 1964; Elliot's preface location) or by an honest statement that no locator is given. No page numbers were invented; most claims still cite a whole work.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-007",
+   "severity": "medium",
+   "location": "1.1 table, universal chronicle paragraph, c2 explain; 1.4 pre1",
+   "summary": "Universal history described as annalistic from creation, contradicting 2.2.",
+   "decision": "fixed",
+   "reason": "Table row, the universal chronicle paragraph and the c2 explanation now say the pre-Islamic part is told by prophets, peoples and kings and the Hijri year headings begin with the Hijra (pointing to 2.2); 1.4 pre1 feedback corrected the same way.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-008",
+   "severity": "medium",
+   "location": "1.1 'From collected reports', c1, q1, summary",
+   "summary": "Report-monograph-annal sequence presented as a documented mechanism.",
+   "decision": "fixed",
+   "reason": "Partial: the sequence is now labelled a simplified scholarly reconstruction drawn from Robinson, the 'compiler faces a problem' passage says no compiler is recorded stating it, coexisting genealogical and subject arrangements are named, and c1, q1 and the summary are framed as the model. No page locator for Robinson was added (not verified).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-009",
+   "severity": "medium",
+   "location": "1.1 common mistakes; 1.2 pre1; 2.1",
+   "summary": "Date of a report said to be answered by its chain.",
+   "decision": "fixed",
+   "reason": "1.1 now distinguishes event date, claimed transmission, earliest demonstrable attestation, composition and surviving copy, and calls the chain evidence to be tested; 1.2 pre1 feedback says the same. 2.1 already says a chain does not prove accuracy (c2), left as is.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-010",
+   "severity": "medium",
+   "location": "1.2 sources section, table, q2, card",
+   "summary": "Haddathana/akhbarana equated with oral source.",
+   "decision": "fixed",
+   "reason": "Section relabelled 'Reported transmission and oral reports': the formulas record transmission, not medium, were used when a written book was read, and an example where the medium cannot be determined is given; table row, q2 match answer and review card relabelled.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-011",
+   "severity": "low",
+   "location": "1.2 worked example step 1",
+   "summary": "Secretary role inferred beyond the composed preface.",
+   "decision": "fixed",
+   "reason": "Step 1 now records 'court historian, possibly with secretarial links' and says an office needs independent evidence such as a biographical notice.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-012",
+   "severity": "high",
+   "location": "1.3 objections paragraph, al-Sakhawi section, worked example, q4, q6 model, summary, card",
+   "summary": "Permission to name faults could read as an unqualified ruling.",
+   "decision": "fixed",
+   "reason": "Partial. Every normative sentence is now attributed to al-Sakhawi's argument as Rosenthal's translation presents it; the text adds the conditions of truth and need, states that this is a historical account of his place for history beside al-jarh wa-l-ta'dil and not a ruling of the course, and that learners are not asked to apply it; q4 explanation, model, summary and card follow. No page locator given (not verified).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-013",
+   "severity": "high",
+   "location": "1.3 Read the source; course.yaml module 1 primary_source",
+   "summary": "Promised Arabic texts with facing translation replaced by English paraphrase.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says plainly that the Arabic is not shown and no fixed passage is translated, points to Rosenthal's translation of both works for library users, and tells others to treat conclusions as about the summary; the passage cite and the module 1 primary_source line in course.yaml now describe an English course paraphrase. No Arabic passages were added (no edition and page verified).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-014",
+   "severity": "medium",
+   "location": "1.4 timeline",
+   "summary": "Timeline titled twenty historians shows ten; no Southeast Asian or Chinese authors.",
+   "decision": "fixed",
+   "reason": "Timeline retitled 'Ten selected historians from the table' with an introducing sentence; a note says neither list has a Southeast Asian or Chinese author and that module 11 treats them with their date uncertainties. Partial: no Southeast Asian or Chinese entries were added, to avoid unverified dates.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-015",
+   "severity": "medium",
+   "location": "1.4 patterns list",
+   "summary": "Claim that Persian historians continue much longer and are found in Central Asia is unsupported by the table.",
+   "decision": "fixed",
+   "reason": "Rewritten to the rows: Persian entries run from Bayhaqi at Ghazna (present-day Afghanistan) to Gulbadan (d. 1603), Arabic entries run earlier and later (al-Jabarti), the table has no Central Asian base, and languages overlapped rather than succeeded one another.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-016",
+   "severity": "medium",
+   "location": "1.4 worked example steps 6-7, q6 model",
+   "summary": "Invented notice over-interpreted on period covered and source kinds.",
+   "decision": "fixed",
+   "reason": "Step 6 now records the period covered as unknown except that it includes 523; step 7 lists a quoted document, a possible observation and second-hand reported oral informants, with earlier written books not established; q6 model corrected.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-017",
+   "severity": "high",
+   "location": "2.1 Sayf paragraph, q5, common mistakes",
+   "summary": "Transmitter criticism of Sayf unattributed and framed as concerned only with religious reports.",
+   "decision": "fixed",
+   "reason": "Named the critics: Ibn Abi Hatim in al-Jarh wa-l-ta'dil recording Abu Hatim al-Razi's 'matruk al-hadith', Yahya b. Ma'in's 'weak', and Ibn Hajar's Taqrib summary 'weak in hadith, a mainstay in history' (verified on the Shamela narrator page, which cites these works). Text now says this evaluates a transmitter, not a hadith, that reliability concerns also apply to his historical reports, and that historians corroborate; q5 options and feedback and the common-mistakes line rewritten. No volume/page given in the lesson.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-018",
+   "severity": "medium",
+   "location": "2.1 table commentary, 'How a lost book survives', summary",
+   "summary": "Overstates loss of the collectors' works and their specialisation.",
+   "decision": "fixed",
+   "reason": "Added the exceptions: Hisham al-Kalbi's Kitab al-Asnam (single manuscript; English by N. A. Faris, Princeton University Press, 1952) and his Jamharat al-nasab, both in transmitted versions, and that a name in a chain rarely identifies a book; the subject pairing is now 'a first expectation' with examples of overlap. Faris edition verified by web search of library records.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-019",
+   "severity": "medium",
+   "location": "2.1 'What it shows'",
+   "summary": "Two quotations described as one divided story, contradicting the later 'probably two books'.",
+   "decision": "fixed",
+   "reason": "'What it shows' now calls them two fragments whose relation is unknown, possibly from two books or one, and explains what a genuinely divided story would look like.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-020",
+   "severity": "medium",
+   "location": "2.1 'Two modern readings'",
+   "summary": "Hagarism presented as current scepticism with anonymous rebuttal; Noth and Donner merged.",
+   "decision": "fixed",
+   "reason": "Partial: Noth (form-critical) and Donner (in part an answer to the sceptics) are now distinguished; the anonymous rebuttal is replaced by Donner's book as a named response; Hagarism is marked a 1977 hypothesis with the debate since then said to be unsurveyed here; the classical Sunni tools of testing transmitters are described without a doctrinal verdict. No further named later responses added (not verified).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-021",
+   "severity": "medium",
+   "location": "2.2 glossary, worked example",
+   "summary": "Glossary misses words of the task; worked example gives a shortened line.",
+   "decision": "fixed",
+   "reason": "Glossary extended with the subject heading, liqa'ihi, hatta balaghu, al-jisr, shaykh, ahl al-Karkh, the lam yakhruj illa construction, wujuh al-nas, Abu Ja'far, hajja bi-l-nas, tuwuffiya, the months and common particles; the worked example now says the third line is shortened, gives the missing words and sends the learner to the full line-aligned Arabic and English in the passage.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-022",
+   "severity": "medium",
+   "location": "2.2 key idea",
+   "summary": "Paraphrase of the preface put in quotation marks.",
+   "decision": "fixed",
+   "reason": "Quotation marks removed; the key idea now paraphrases, keeps the qualification about reports that seem objectionable or unlikely, and separates stated method from practice.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-023",
+   "severity": "medium",
+   "location": "2.3 al-Ya'qubi and al-Mas'udi labels",
+   "summary": "Shi'i-leaning labels given without named scholars.",
+   "decision": "fixed",
+   "reason": "Partial: al-Ya'qubi's label is now described as a common description in modern surveys with the evidence usually given (the content of his history), with secure versus debated points separated and no named passage claimed; for al-Mas'udi the lesson names Tarif Khalidi, Islamic Historiography: The Histories of Mas'udi (SUNY Press, 1975, added to sources, verified in library catalogues) as where the question is followed, without stating his conclusion.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-024",
+   "severity": "medium",
+   "location": "2.3 Miskawayh source and Going further",
+   "summary": "Eclipse of the Abbasid Caliphate presented as if a complete Tajarib.",
+   "decision": "fixed",
+   "reason": "Source cite and Going further now say it holds the concluding portion from the reign of al-Muqtadir onward (Amedroz Arabic, Margoliouth English) plus continuations by al-Rudhrawari and Hilal al-Sabi', not the earlier parts or the preface, which need a complete Arabic edition (verified in HathiTrust/TAMU catalogue records). No specific complete edition named (none verified).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-025",
+   "severity": "medium",
+   "location": "2.4 'What the removal of chains does', q3, summary, cards",
+   "summary": "Absolute claims that Ibn al-Athir has no chains and that responsibility passes wholly to him.",
+   "decision": "fixed",
+   "reason": "Now says he generally omits full chains but may name an authority or mark variants; the ability to check is largely, not wholly, lost; responsibility is reframed as more of the burden of trust falling on him, marked as the course's reading, with both compilers responsible for selection; q3 correct option, explanation, summary and two cards updated.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-026",
+   "severity": "medium",
+   "location": "3.1 data point 2, worked example step 2, q3, q5",
+   "summary": "Nisba treated as origin; q5 calls Basra the nisba.",
+   "decision": "fixed",
+   "reason": "Data point 2 now explains geographic, tribal, occupational and inherited nisbas; the worked example records affiliation al-Basri, residence Baghdad, birthplace unknown; q3 feedback and the q5 cloze (nisba al-Basri) corrected.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-027",
+   "severity": "low",
+   "location": "3.1 worked example step 3, q7 model",
+   "summary": "Model says one teacher unnamed; N3 has two.",
+   "decision": "fixed",
+   "reason": "Step 3 and the q7 model now say two of the three teachers are unnamed and that a description is not a personal name.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-028",
+   "severity": "medium",
+   "location": "3.2 worked example steps 2, 3, 6; q7 model",
+   "summary": "Agreement treated as a safe core without testing independence; emphasis read as contradiction.",
+   "decision": "fixed",
+   "reason": "Step 2 now makes agreement stronger only if the notices are independent; step 3 separates absence, difference of emphasis and contradiction (a few months versus settled); step 6 requires a third source independent of both, not merely neutral; q7 model follows.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-029",
+   "severity": "high",
+   "location": "3.1 Read the source; 3.3 opening",
+   "summary": "3.1 promises a real Tarikh Baghdad notice in 3.3, but 3.3's notice is composed.",
+   "decision": "fixed",
+   "reason": "Partial: 3.1 no longer promises a real notice and says none is reproduced in the module; 3.3 states that, despite its title, the notice is composed and trains method only, and tells library users to apply the steps to a real notice in the named edition. No authentic notice was added (no verified volume/page). The lesson title was not changed.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-030",
+   "severity": "medium",
+   "location": "3.4 Bulliet criticism",
+   "summary": "Critics of the conversion curve and the replies are unnamed.",
+   "decision": "fixed",
+   "reason": "Partial: the objections are now presented as commonly raised and explicitly not attributed or documented as an exchange; the inference about a family line is distinguished from a measured population share; a named starting point is given (Gervers and Bikhazi, eds, Conversion and Continuity, 1990, with Michael Morony's reassessment of the timing of conversion, verified by web search). No page-level critique attributed.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-031",
+   "severity": "medium",
+   "location": "3.4 coding table, worked example, q2, summary, card",
+   "summary": "Teacher count called named teachers though unnamed ones are counted; unknown treated as zero.",
+   "decision": "fixed",
+   "reason": "Column renamed 'teachers recorded (named and unnamed)' with an option of separate columns and an 'unknown, not 0' rule, plus an explanatory paragraph; every 'named teachers' (7 places, including the q2 prompt) now reads 'recorded teachers'. Arithmetic unchanged and correct.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-032",
+   "severity": "medium",
+   "location": "4.1 framing and author list",
+   "summary": "The Ayyubid Syria label includes Ibn al-Qalanisi (d. 555/1160), who wrote before Ayyubid rule.",
+   "decision": "fixed",
+   "reason": "Added a paragraph to the Learn section: Ibn al-Qalanisi died in 555/1160, before Saladin took Damascus, so he is a pre-Ayyubid Damascene predecessor; Usama lived through several political settings; Ibn Shaddad and Abu Shama are the Ayyubid-era authors proper; the title uses 'Ayyubid Syria' for the period as a whole. The title is unchanged.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-033",
+   "severity": "medium",
+   "location": "4.2 timeline and introduction",
+   "summary": "Span from 733/1333 to after 928/1522 is about two centuries, not a century and a half.",
+   "decision": "fixed",
+   "reason": "Now says 'roughly two centuries by death dates, from 733/1333 to after 928/1522', explains that Ibn Iyas's figure is the last year he is known to have been alive, and labels the timeline marker 'last known date; died after this year'.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-034",
+   "severity": "high",
+   "location": "4.3 source [bauden] and Going further",
+   "summary": "The Bauden citation was an unusable 'series' placeholder that told learners to find the title and volume themselves.",
+   "decision": "fixed",
+   "reason": "Checked through the DOI record (University of Chicago Knowledge repository): Frederic Bauden, 'Maqriziana IX: Should al-Maqrizi Be Thrown Out with the Bath Water? The Question of His Plagiarism of al-Awhadi's Khitat and the Documentary Evidence', Mamluk Studies Review 14 (2010), pp. 159-232, open access. The source line, the Learn section and Going further now cite it. The text separates what the surviving folios demonstrate from conjecture about the lost parts of the draft. The reviewer's 'pp. 218-219 conclusions' was not checked and is not used.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-035",
+   "severity": "high",
+   "location": "4.4 source comparison",
+   "summary": "No real Ottoman comparator is named; Fleischer is about Mustafa Ali, not a witness of 1517.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says Fleischer describes the world of Ottoman court authors but that Mustafa Ali wrote later and is not a witness of 1517. It names one identifiable Ottoman witness, Idris-i Bidlisi (d. 926/1520), and his Persian Selim-shah-nama, left unfinished and completed by another hand (checked against Wikipedia and a DergiPark study). It states plainly that the lab does not quote the work and gives no edition or section. The composed pair remains, labelled as composed. The 4.4 objective in course.yaml was revised to match.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-036",
+   "severity": "medium",
+   "location": "5.1 death-date distance, c1",
+   "summary": "Treats the author's death as the upper bound for the extant text, which misleads for Ibn al-Qutiyya's pupil-transmitted history.",
+   "decision": "fixed",
+   "reason": "The death date is now the upper bound for the author's own contribution only. The text notes that some scholars suggest Ibn al-Qutiyya's surviving text was set down from his teaching by pupils, and tells learners to check the editor's introduction. The c1 cloze text and explanation, the summary line and the Ibn al-Qutiyya paragraph were changed. Partial: no edition-introduction locator is given.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-037",
+   "severity": "medium",
+   "location": "5.1 modern debate",
+   "summary": "The older trusting approach is described with no named holder, unlike Collins and Manzano Moreno.",
+   "decision": "fixed",
+   "reason": "Partial. No holder could be verified, so none is named. The approach is now described as a habit of reading in general histories and stated to be unattributed. The common-mistakes line no longer says that both readings are held by named scholars and warns against forcing the debate into a binary. The summary and the card are aligned.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-038",
+   "severity": "high",
+   "location": "5.2 reading",
+   "summary": "The reading compares an invented ruler rather than real passages of Ibn Hayyan and the Tibyan.",
+   "decision": "fixed",
+   "reason": "Partial. The source block now says the composed passages train the comparison grid and cannot show how Ibn Hayyan or 'Abd Allah treated a real ruler. It says the course supplies no real pair, and describes what a real exercise would need: one ruler or event both treat, or a comparable theme such as legitimacy and relations with neighbours, using Tibi and a published al-Muqtabis volume. The 5.2 objective and the module 5 primary_source line in course.yaml were revised to match.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-039",
+   "severity": "medium",
+   "location": "5.3 Ibn Abi Zar' and al-Baydhaq",
+   "summary": "The attribution of Rawd al-qirtas needs marking as traditional, and the al-Baydhaq edition needs precision.",
+   "decision": "fixed",
+   "reason": "Partial. The attribution was already flagged; it now says the name is traditional, not established, and that no particular study is named. The al-Baydhaq paragraph now names Levi-Provencal's Documents inedits d'histoire almohade (already in the source line). It says the memoir's page range in that volume, and page locators for the court affiliations, are not given. Nothing was invented.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-040",
+   "severity": "medium",
+   "location": "5.4 dates and nostalgia",
+   "summary": "The phrase 'the man who stood at its end' implies Ibn al-Khatib (d. 776/1375) saw the fall of Granada; 'could not be visited' conflates loss of rule with access.",
+   "decision": "fixed",
+   "reason": "Ibn al-Khatib is now a fourteenth-century Nasrid vizier who died more than a century before 897/1492 and whose writings shaped later memory. 'Could not be visited' becomes 'no longer under Muslim rule' (Learn and q-model). Nostalgia is marked as an interpretation, not a fact the book states. Also removed the unsupported claim that al-Maqqari could not have met anyone who had lived in al-Andalus.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-041",
+   "severity": "medium",
+   "location": "5.4 Gayangos comparison",
+   "summary": "The rearrangement is described but not demonstrated on a real section-to-volume mapping.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says it describes the rearrangement in substance and does not set a real Arabic section beside a Gayangos volume and page, so it demonstrates no particular omission. It sets out the test a learner with access can do with the Ihsan 'Abbas edition and Gayangos.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-042",
+   "severity": "medium",
+   "location": "6.1 army example and content criticism",
+   "summary": "'The number cannot stand' and the hadith contrast should stay attributed to Ibn Khaldun.",
+   "decision": "fixed",
+   "reason": "The conclusion is now Ibn Khaldun's, reached by his historical method, and the course makes no judgment on the scriptural narratives behind the figure. The hadith bullet now states that matn criticism had a real place in Sunni hadith scholarship. No Rosenthal page was added (not verified); the existing 'vol. 1, introduction' locator stands.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-043",
+   "severity": "medium",
+   "location": "6.2 use of Kitab al-'Ibar",
+   "summary": "The old charge and its replies need named evidence; tribal categories risk reading as objective identities.",
+   "decision": "fixed",
+   "reason": "Partial. The charge and the reply are now stated as summary positions with no named holder or page, with a pointer to Khalidi's survey; no holder was invented. Added a note that 'Berber' is Ibn Khaldun's and the medieval sources' term, that many of the peoples concerned call themselves Amazigh (Imazighen) today, and that Zanata and Sanhaja are his and his sources' genealogical classifications, not fixed modern identities.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-044",
+   "severity": "medium",
+   "location": "6.3 Ottoman translation",
+   "summary": "The lesson named Cevdet but told learners to find who translated the earlier portion.",
+   "decision": "fixed",
+   "reason": "Checked against the British Library catalogue record for Or. 16264, which the reviewer cited. Pirizade Mehmed Sahib Efendi (d. 1162/1749), seyhulislam, translated to the end of the fifth chapter; the sixth chapter was translated for the first Bulaq printing and then retranslated by Ahmed Cevdet Pasha (d. 1312/1895); Pirizade's text was printed with Cevdet's addition in 1277/1860. The 'take the details from a specialist study' placeholder was removed; the Learn and summary lines were updated. The TTK 2015 edition was not checked and is not cited.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-045",
+   "severity": "medium",
+   "location": "6.3 colonial reading",
+   "summary": "Colonial-use claims are attributed to unnamed critics and cited to de Slane's translation, which cannot show use.",
+   "decision": "fixed",
+   "reason": "Partial. Removed the [slane] citation from the claim. Added that the translation shows only what was translated, that evidence of actual use comes from what officials wrote, that possible use is an inference, and that its readers were many. The claims are still unattributed (no named study was verified) and are now explicitly marked as claims to check.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-046",
+   "severity": "medium",
+   "location": "6.4 test of possibility exercise",
+   "summary": "Composed cases cannot show how the method fares against real documentary evidence.",
+   "decision": "fixed",
+   "reason": "Partial. Added a paragraph: composed cases teach the steps but cannot validate the method; the seminar supplies no documented real case because none was checked with sources; the only real application in the module is Ibn Khaldun's own Israelites argument (6.1), reported without independent documents. It describes how a learner could test a real chronicle figure against documentary evidence in a modern study, stating assumptions and sensitivity.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-047",
+   "severity": "low",
+   "location": "7.1 Bal'ami/Zotenberg paragraph, summary, card",
+   "summary": "Zotenberg chain called three steps from al-Tabari though it has three layers and two transformations.",
+   "decision": "fixed",
+   "reason": "Paragraph, summary bullet and review card now say three textual layers (Arabic, Persian, French) and two transformations; the card question was rewritten to ask for both counts.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-048",
+   "severity": "medium",
+   "location": "7.1 Narshakhi layers and Tarikh-i Qum",
+   "summary": "Later accretions in Narshakhi omitted; Tarikh-i Qum given without author, translator or dates.",
+   "decision": "fixed",
+   "reason": "Narshakhi: the three layers are now called the named stages, with a note that a long-copied text may carry later unannounced additions. Tarikh-i Qum now names Hasan ibn Muhammad ibn Hasan al-Qummi, 378/988-989, for al-Sahib Isma'il ibn 'Abbad, Arabic lost, and the partial Persian translation of 805-806/1402-1404 by Hasan ibn 'Ali ibn Hasan ibn 'Abd al-Malik al-Qummi (older catalogue date 825/1422 noted), cited to a new reference source, Encyclopaedia Iranica 'Tarik-e Qom' (verified through search results quoting the article). The vague 'take dates from a specialist reference' line was removed.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-049",
+   "severity": "medium",
+   "location": "7.2 Hasanak episode",
+   "summary": "Accusation, robe, hearing and motives given as a composite with no page locators.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says the summary is a composite with no volume and page for each element, places the episode in Bayhaqi's account of 422/1031, and adds a paragraph separating what Bayhaqi reports, what named contemporaries alleged and what modern historians infer, the last to be attributed by name. No page numbers were added because none could be verified; the non-verdict framing on Hasanak's belief is kept.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-050",
+   "severity": "medium",
+   "location": "7.3 Juvayni's frame; Nizari passage",
+   "summary": "Juvayni's theological frame presented as one Muslim readers accepted; Nizari and Juvayni identity unattributed.",
+   "decision": "fixed",
+   "reason": "Partial: frame elements 1 and 2 now say the meaning is Juvayni's framing and that the book cannot show whether Muslim readers accepted it. The Nizaris are identified as a branch of Isma'ili Shi'ism and Juvayni's account labelled as that of a hostile Sunni outsider, not the community's own history. No named modern interpreter with a page was added, since none was verified.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-051",
+   "severity": "medium",
+   "location": "7.4 table of historians; translations paragraph; card",
+   "summary": "Mirkhwand's seven books and Khwandamir's completion asserted without qualification; no named Mirkhwand translation.",
+   "decision": "fixed",
+   "reason": "Table and card now say 'usually described as seven books, the last finished by others after his death' and 'Khwandamir is usually credited'; patronage of Mir 'Ali Shir Nava'i described as patronage rather than commission. The placeholder ('the course sends you to a published translation') was replaced by E. Rehatsek's Royal Asiatic Society translation of the early parts (1891 to 1894), added to sources and Going further, verified by catalogue and Iranica search results; a note says the passage-level authorship must be settled from the edition.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-052",
+   "severity": "medium",
+   "location": "8.1 dream narrative and source passage",
+   "summary": "Dream tradition given as generalized paraphrase without an edition; one late tradition stands for all origin narratives.",
+   "decision": "fixed",
+   "reason": "Partial: the source introduction now says the paraphrase has no edition or page, is one late tradition among the origin stories, and should be set beside the outside and documentary witnesses (e.g. the Bursa inscription of 1337); learners with access are pointed to a translation of Ashikpashazade or Neshri. No edition or chapter/page for the modern positions was added, since none was verified.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-053",
+   "severity": "medium",
+   "location": "8.2 Naima preface, vak'anuvis, source passage",
+   "summary": "Generic circle of justice rather than Naima's preface; appointment unsourced.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now distinguishes the older Near Eastern circle of justice (not from Ibn Khaldun) from the Khaldunian stages of a dynasty; states that it does not quote the preface or give a locator, pointing to Thomas's study; and calls Naima's appointment about 1704 approximate with no document cited. No translation of the preface was supplied.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-054",
+   "severity": "high",
+   "location": "8.3 three texts; Mazhar al-taqdis; composed versions",
+   "summary": "Mazhar al-taqdis central but no edition or translation; Moreh's translation does not cover it.",
+   "decision": "fixed",
+   "reason": "Partial: the lesson now says it names no edition or translation of the Mazhar al-taqdis, that Moreh translates only the first account, and that what it says of the second is reported in substance from the literature. The three composed versions are labelled a simulation whose conclusions say nothing about al-Jabarti's actual changes, and 'drafts' throughout became 'accounts', with an explicit note that they are three separate works, not drafts of one book. No edition of the Mazhar was added because none was verified.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-055",
+   "severity": "medium",
+   "location": "8.3 'Aja'ib al-athar description; philipp source",
+   "summary": "Aja'ib called a chronicle of his lifetime; Philipp/Perlmann said to include the Arabic text.",
+   "decision": "fixed",
+   "reason": "Partial. The 'Aja'ib is now described as beginning well before his birth, in the late eleventh/seventeenth century, and running into the early 1820s. The Philipp and Perlmann source now reads 'with Guido Schwald, an English translation ... with a separate guide volume', and the claim that it includes the Arabic was removed; the Arabic is pointed to separate editions such as the Bulaq printing of 1297/1880 (verified from library and review records found by search). The exact years 1688 to 1821 were not inserted.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-056",
+   "severity": "medium",
+   "location": "8.4 editor of the barber's chronicle; budayr source; summary; card",
+   "summary": "Lesson declines to name the editor, Muhammad Sa'id al-Qasimi.",
+   "decision": "fixed",
+   "reason": "Named Muhammad Sa'id al-Qasimi (d. 1318/1900), father of Jamal al-Din al-Qasimi, as the reviser, and said his version was printed in 1959 as Hawadith Dimashq al-yawmiyya (verified from the University of Chicago Ottoman historians database and other search results; the reviewer's Sajdi chapter link was not opened). The source cite, the source passage note, the summary, a review card and Going further were updated. Partial on 'two short actual variants': none supplied; the lesson points to Sajdi's comparison instead.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-057",
+   "severity": "medium",
+   "location": "9.1 Barani's advice",
+   "summary": "Barani's court advice not clearly separated from Sunni jurisprudence.",
+   "decision": "fixed",
+   "reason": "Added that the Fatawa-yi Jahandari is the political advice of one fourteenth-century courtier, that the title names a book of counsel, not a collection of jurists' rulings, that his views on hierarchy and birth are an elite political theory of his time to be described as his and never turned into a present-day ruling, and that the course gives no page of the Fatawa, reporting it from Hardy (partial on passage citation).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-058",
+   "severity": "high",
+   "location": "9.2 Read the source; course.yaml 9.2 objective 2 and module 9 primary_source",
+   "summary": "Gulbadan reading objective not met by a Babur paraphrase.",
+   "decision": "fixed",
+   "reason": "Partial: no authentic Gulbadan passage could be supplied from a verified edition and page. The lesson now says plainly that it quotes none of her book and sends the learner to Annette Beveridge's public-domain translation of 1902 to choose a short passage, note its page and apply the lesson's three points. The 9.2 objective was revised to 'Describe Gulbadan Begum's Humayun-nama and its point of view, and summarise a passage of it from the public-domain 1902 translation', and the module 9 primary_source line now describes what the lessons give.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-059",
+   "severity": "medium",
+   "location": "9.3 House of Worship; Shaykh Mubarak",
+   "summary": "Original debates among Muslim scholars conflated with later interreligious discussions; unorthodoxy labels unsourced.",
+   "decision": "fixed",
+   "reason": "Partial: the episode now separates two phases, debates among Muslim scholars from about 982/1575 and the widening to other religions from about the end of the 1570s, and asks the reader to state which phase a passage concerns; the 'unorthodox views' label for Shaykh Mubarak was replaced by a reported suspicion with no verdict. The reviewer's Vincent Smith article was not cited (not opened), and no exact page citations were added.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-060",
+   "severity": "medium",
+   "location": "9.4 Elliot's preface; team translations; source passage",
+   "summary": "Elliot's preface not pinpointed; Elliot and Dowson voices and collaborators not distinguished.",
+   "decision": "fixed",
+   "reason": "The preface is now located as 'Sir Henry Elliot's Original Preface', vol. 1, pp. xv to xxvii (verified from the Cambridge reissue's table of contents found by search), and distinguished from Dowson's own preface and notes. The passage cite and the reading instruction give the same locator. Partial: individual Indian collaborators are not named, and the lesson says it has not verified their names.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-061",
+   "severity": "medium",
+   "location": "10.1 Learn (Finding a passage in the Corpus), Read the source",
+   "summary": "The lesson asks learners to locate Corpus passages, but the Ghana extract is a paraphrase and no pages are given.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says it gives no Corpus pages because none could be checked against a copy, and names the author's section instead. It tells a learner without the Corpus that the routine works on any translated anthology and that the composed notice can be used for practice. A new paragraph sets apart al-Bakri's Ghana (before 460/1068, compiled from informants) and Ibn Battuta's Mali (1352 to 1353, visited), almost three centuries apart, and says neither confirms the other. No real-text extract was added because no page could be verified.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-062",
+   "severity": "high",
+   "location": "10.2 Learn (al-Sa'di), Read the source, Going further",
+   "summary": "Hunwick's translation ends at 1613 while the chronicle runs to the 1650s; the scholars passage has no page; the composed notice is not evidence of al-Sa'di's signals.",
+   "decision": "fixed",
+   "reason": "Partial. Learn now states that Hunwick translates the chronicle down to 1613 (as his title says), that al-Sa'di's text runs into the 1650s, and that the later chapters need Houdas's Arabic and French; it warns not to take the translation's end for the book's end. Read the source says no page could be checked and names Houdas 1898 to 1900 (out of copyright in many countries) as the route without Hunwick. The composed notice is now explicitly not evidence of how al-Sa'di signals his sources. Going further notes the 1613 limit. No exact passage or page was supplied.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-063",
+   "severity": "medium",
+   "location": "10.2 The argument of Nobili and Mathee",
+   "summary": "Unnamed scholars said to accept parts of the Nobili and Mathee thesis; the 1913 edition is treated as one manuscript.",
+   "decision": "fixed",
+   "reason": "Partial. The unsupported sentence about unnamed others accepting and questioning parts was replaced: the lesson now says it has not surveyed the reception since 2015 and reports no named responses. It adds that the 1913 printed edition was built from more than one manuscript, so the dating argument is about which manuscript carries which material, with the detail left to the article. The specific witnesses were not named because they could not be verified.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-064",
+   "severity": "medium",
+   "location": "10.3 Funj Chronicle, Kilwa Chronicle",
+   "summary": "The Funj Chronicle, the Tabaqat and the Kilwa Chronicle sit under one multi-volume reference with no edition; there is no real king-list sample.",
+   "decision": "fixed",
+   "reason": "Partial. The Funj paragraph now says the lesson gives no edition or translation because none could be checked, and points to the Arabic Literature of Africa entry as the place to start. The Kilwa paragraph says the Arabic and Portuguese versions are separate witnesses with their own dates, that the lesson does not date the Arabic or relate the two, and that any quotation needs its own locator. It says no real king list is reproduced and points to Palmer's Kano Chronicle as the nearest real one in English. No editions were invented.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-065",
+   "severity": "high",
+   "location": "10.4 The written notices on Mali, Read the source",
+   "summary": "The objective asks learners to weigh Sunjata against Ibn Khaldun and Ibn Battuta, but the lesson practises on an invented recital.",
+   "decision": "fixed",
+   "reason": "Partial. The named recorded versions were already given (Niane 1960 from Djeli Mamadou Kouyate; Johnson 1986 from Fa-Digi Sisoko). The lesson now explains that Ibn Battuta was not a witness of the founding, about a century before his visit, so he cannot independently confirm any episode of the epic. Read the source says plainly that no real passage is reproduced (the recorded versions are in copyright and no Corpus page could be checked), that the outline is a course paraphrase, and that the composed recital trains the method only.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-066",
+   "severity": "medium",
+   "location": "11.1 The Hikayat Raja-raja Pasai, The Sejarah Melayu, The debate over myth and miracle",
+   "summary": "The Alexander identification of Iskandar Zulkarnain needs to be told apart from any Islamic identification of the Qur'anic figure; some readings are unnamed.",
+   "decision": "fixed",
+   "reason": "Partial. The Alexander descent is now called a literary genealogy of this Malay court tradition (the recension Brown translated). The lesson says it is not a statement of the Islamic scholarly tradition about Dhu al-Qarnayn, who is cited by reference only (Q 18:83-98) with no rendering and no interpretation, and that the course takes no position on the identification. The unnamed 'say its critics' is now tied to Milner's different approach. The comparative reading is labelled as a method whose holders the lesson does not name.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-067",
+   "severity": "high",
+   "location": "11.2 Two translations and the question of the text; c1 match",
+   "summary": "The objective needs both recensions, but Leyden's basis is not identified and only one composite paraphrase is given.",
+   "decision": "fixed",
+   "reason": "Partial. Brown is already tied to Raffles MS 18. Leyden's textual basis is now stated as 'not established in this lesson', because no documented account could be checked. The learner is told to record what an introduction or study says, with its reference, or else 'not established'. The lesson admits it gives one course paraphrase and no parallel wording. The c1 match pair and its explanation now accept 'not established'.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-068",
+   "severity": "medium",
+   "location": "11.2 Outside witnesses (Chinese records)",
+   "summary": "The lesson infers from Chinese name transcriptions that earlier rulers were not Muslims.",
+   "decision": "fixed",
+   "reason": "The inference was removed. The lesson now says Ming records give dates and name forms, that a name rendered in Chinese is not evidence of belief or of conversion, and that the identity and order of the early rulers are disputed. It adds the reviewer's reference, Christopher H. Wake, 'Malacca's Early Kings and the Reception of Islam', Journal of Southeast Asian History 5.2 (1964), pp. 104-128, verified on the Cambridge Core abstract page. Wake's argument, from Pires and other evidence, for a shorter line of early kings and a single conversion under the first king about 1414 is reported as his position. The 2024 article was not used.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-069",
+   "severity": "medium",
+   "location": "11.3 Al-Raniri and the Bustan, Raja Ali Haji and the Tuhfat",
+   "summary": "The Tuhfat's authorship and version history and the Bustan's edition are not given; al-Raniri's affiliation needs separating from any verdict on Sufism.",
+   "decision": "fixed",
+   "reason": "Partial. The Tuhfat paragraph now names Raja Ahmad and says some accounts have him begin the work, with his son carrying it on and completing it. It says the work survives in a shorter and a longer version, the longer expanding the shorter, and points to Matheson and Andaya's introduction without giving a page; the lesson does not settle the division. The Bustan paragraph says no edition or exact passage could be checked and that the account of its plan rests on Riddell. Al-Raniri's part in the court disputes is attributed to Riddell, with no verdict on the Sufi teachings at issue.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-070",
+   "severity": "high",
+   "location": "11.4 Liu Zhi's life of the Prophet; sources; c1 match; Summary",
+   "summary": "The Chinese title of Liu Zhi's biography is not given, and [sage] is a study of a different work.",
+   "decision": "fixed",
+   "reason": "The lesson now names the work as Tianfang zhisheng shilu (天方至聖實錄) and notes the fuller catalogue title ending in nianpu, which supports the nianpu description. It adds a primary source, Isaac Mason's English translation, The Arabian Prophet (Shanghai: Commercial Press, 1921), which names the author Liu Chai-lien and whose foreword calls it a translation of a translation. The lesson says plainly that The Sage Learning of Liu Zhi is a study of the Tianfang xingli and not of the biography. Liu Zhi's dates (previously about 1670 to about 1724) were softened because sources disagree (about 1660 to 1739, c. 1662 to c. 1730); the match pair and the summary changed with them. No date or edition is given for the Chinese text.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-071",
+   "severity": "medium",
+   "location": "11.4 Liu Zhi's life of the Prophet; Confucian vocabulary; c1 explain",
+   "summary": "'Neither is more faithful' is too broad, and Confucian terms may involve interpretation; the vocabulary needs attribution.",
+   "decision": "fixed",
+   "reason": "'Neither is more faithful' was removed from the text and from the c1 explanation. The lesson now says it makes no judgement on faithfulness, which would need a passage-by-passage comparison, and asks the reader to note where Liu Zhi's choices are interpretive. The vocabulary is attributed to Wang Daiyu, Ma Zhu and Liu Zhi as Benite and Murata describe them, and the lesson gives no verdict.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-072",
+   "severity": "medium",
+   "location": "12.1 Bulaq and the printing houses; Leiden/Bulaq table",
+   "summary": "The Leiden/Bulaq table is a false binary that risks repeating colonial stereotypes.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says these are tendencies and not properties of every volume. It notes that Arab editing in Cairo, Beirut, Damascus and elsewhere was diverse, that some printings there collated several manuscripts and some European editions rested on few. It admits that it does not name the scholars behind the contrast or compare two particular introductions, and treats the table as questions to ask. The table header is now 'Tendency (with many exceptions)'; 'Cheap' became 'Affordable' and 'Hides its choices' became 'Often says little about its choices'.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-073",
+   "severity": "medium",
+   "location": "12.1 Said and the answers",
+   "summary": "The answer to Said is unattributed and claims access for 'everyone'.",
+   "decision": "fixed",
+   "reason": "Partial. 'Available to everyone' became 'within reach of far more readers than the manuscripts had reached', with the note that this reach was never universal and depended on libraries, price and language. The lesson now says it does not name the holders of the answer or give a documented collaborator, so the answer is a position to look for and not a cited finding. No names were added from memory.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-074",
+   "severity": "high",
+   "location": "12.2 sources, Four historians, table, c-match, q-model",
+   "summary": "Köprülü's 1935 book was in French, not Turkish.",
+   "decision": "fixed",
+   "reason": "Corrected the source entry, prose, table, language match pair and model answer. The book appeared first in French as Les origines de l'Empire ottoman (Paris, 1935), then in Turkish (Türk Tarih Kurumu, 1959), then in English in Gary Leiser's translation (SUNY, 1992). Verified by web search: the SUNY Press record, library catalogue records describing Leiser's book as a translation of Les origines (Paris, 1935), and a Turkish review giving the 1959 Turkish edition. The reviewer's claim that Leiser translated from the 1959 Turkish was not used, because one catalogue says he translated the French. The table now notes that much of his other work was in Turkish.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-075",
+   "severity": "medium",
+   "location": "12.2 Four historians (new paragraph)",
+   "summary": "Four different projects are collapsed into one nationalist frame.",
+   "decision": "fixed",
+   "reason": "Partial. A new paragraph tells the four apart: Zaydan's civilisational history for a wide Arabic public, Shibli's Muslim reformist biography, Kurd 'Ali's regional topography in the khitat manner, and Köprülü's academic origins study. It calls the label 'national histories' a convenience of the lesson, says that statements of intent are inferences from setting, and points to Hourani for Zaydan and to the authors' prefaces for the rest. No new author intentions were added.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-076",
+   "severity": "high",
+   "location": "12.3 The source inventory",
+   "summary": "The model inventory relies on Hunwick and Brown with no passages, and the rubric demands what a learner without the books cannot verify.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says the essay is judged by the learner on what can be verified, that an inventory row saying 'edition not checked' meets the standard, and that no book purchase is required. A new 'If you have no library' paragraph lists translations old enough to be out of copyright in many countries: the Beveridges' Akbarnama and Gulbadan, Elliot and Dowson, Leyden 1821, Mason 1921 and Houdas 1898 to 1900. It tells the learner to record the page of the copy read and to check local rights. No excerpts or pages were invented.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-077",
+   "severity": "medium",
+   "location": "12.4 table, Patterns, five questions, Read the source",
+   "summary": "The 'unseen' passage is explained at once, and the table omits Malay and Chinese works.",
+   "decision": "fixed",
+   "reason": "The heading is now 'a new passage'. Read the source tells learners to cover the notes and answer first, and to take a page of Leyden or Mason for a truly unseen check, with the planned final named as the future source of unseen passages. A supplementary table adds the Sejarah Melayu (Raffles MS 18 recension, preface 1021/1612, other recensions differ) and Liu Zhi's Tianfang zhisheng shilu (early eighteenth century, dates differ). The pattern on language now says the languages overlapped. The five questions now include the edition or recension check as a cross-cutting step. The main table stays at twenty, as the objective requires.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-001",
+   "severity": "medium",
+   "location": "3.1 plan of the Tarikh Baghdad, q2, card",
+   "summary": "Alphabetical order taught as uniform despite the Muhammad exception.",
+   "decision": "fixed",
+   "reason": "Text now says the Muhammads precede alif and that editions may have further special sections (hedged, to be checked in the table of contents); q2 retitled as a simplified outline with a 'persons named Muhammad' step; card updated.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-002",
+   "severity": "medium",
+   "location": "3.1 data point 5, worked example step 5, common mistakes, summary",
+   "summary": "Compiler's own assessments wrongly excluded from the genre.",
+   "decision": "fixed",
+   "reason": "Data point 5 now distinguishes quoted, compiler's own and unassigned evaluations, with any real judgment attributed to the named scholar; worked example, common-mistakes line and summary follow.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-003",
+   "severity": "medium",
+   "location": "3.2 local pride list, c2",
+   "summary": "Motive of local pride inferred from inclusion or omission alone.",
+   "decision": "fixed",
+   "reason": "Effects are now 'possible effects' needing a second clue, with alternative explanations (stated inclusion rule, source availability, genre); c2 prompt, the inclusion item (now with 'one of the city's own') and feedback rewritten.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-004",
+   "severity": "medium",
+   "location": "3.2 Nishapur paragraph, source list, q3 feedback",
+   "summary": "Persian abridger of the Tarikh Naysabur not named.",
+   "decision": "fixed",
+   "reason": "Named the abridgement (talkhis) by Ahmad b. Muhammad b. al-Hasan, known as al-Khalifa al-Naysaburi, ed. Bahman Karimi (Tehran: Ibn Sina Library), noting its Persian introduction and largely Arabic notices, and distinguished it from 'Abd al-Ghafir al-Farisi's continuation; verified on the Shamela book card and a library catalogue. Edition year not given (calendar of the printed date unclear).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-005",
+   "severity": "medium",
+   "location": "3.3 formulas, first review card",
+   "summary": "Residence verb said to prove non-native birth.",
+   "decision": "fixed",
+   "reason": "The formula entry and the card now give residence as the meaning and say birthplace elsewhere needs another statement in the notice.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-006",
+   "severity": "high",
+   "location": "3.3 What it shows, worked example step 3, q4, q6, common mistakes, summary",
+   "summary": "Abu Bakr of N5 assumed to be Abu Bakr b. Khalid of N3.",
+   "decision": "fixed",
+   "reason": "Ambiguity kept: identity is 'possible, not established', a shared kunya is not proof, dependence is separated from two testimonies to one claim; q4 correct option and feedback, q6 rubric and model, common mistakes and summary rewritten.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-007",
+   "severity": "medium",
+   "location": "3.3 worked example step 4, q7 model, common mistakes",
+   "summary": "Calculated age and CE conversion too precise.",
+   "decision": "fixed",
+   "reason": "Now about 73 lunar years (72 or 73 completed, no birth month); 172 AH runs 788 into 789 CE and Rajab 245 is about October 859 CE, marked as calculated (tabular calendar); model and common mistake updated.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-008",
+   "severity": "medium",
+   "location": "3.3 formula of inquiry, c1, glossary",
+   "summary": "Cues treated as proof; glossary insufficient for an independent read.",
+   "decision": "fixed",
+   "reason": "Inquiry formula now says the answer comes with fa-qala; c1 items give the full clause and a positional cue for sakana, with feedback calling formulas cues; glossary extended with names, kunya, places, fa-qala, number words, Rajab and the cemetery.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-009",
+   "severity": "medium",
+   "location": "3.4 From notice to row",
+   "summary": "Coding task supplies already coded rows.",
+   "decision": "fixed",
+   "reason": "Added 'Try the coding yourself' with two composed raw notices (multiple roles, uncertain origin and date, unnamed and missing teachers) and acceptable alternative codings in the text. Partial in the sense that it is prose practice, not a new scored exercise.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-010",
+   "severity": "medium",
+   "location": "3.4 worked example step 4",
+   "summary": "Death-decade clustering attributed to source richness without evidence.",
+   "decision": "fixed",
+   "reason": "Step 4 now states only that five rows fall in the 250s and lists selection, source coverage and mortality as possible factors that invented rows cannot decide.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-011",
+   "severity": "medium",
+   "location": "4.1 Hirschler section and Going further",
+   "summary": "Hirschler's actual two-text corpus (Abu Shama and Ibn Wasil) is omitted.",
+   "decision": "fixed",
+   "reason": "Checked on the Taylor and Francis open-access page, which names Abu Shama's Book of the Two Gardens and Ibn Wasil's Dissipater of Anxieties. The Learn section, summary and Going further now name Ibn Wasil's Mufarrij al-kurub fi akhbar Bani Ayyub and the two-text scope, and say that applying the question to other chronicles is the course's step, not Hirschler's case study.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-012",
+   "severity": "medium",
+   "location": "4.3 layers of a notice",
+   "summary": "Book, inscription and memory may not be independent witnesses.",
+   "decision": "fixed",
+   "reason": "The layers paragraph now requires separate provenance for each layer (the inscription inspected by the author, memory not of reading the book, the book not merely quoting the inscription) and says that if one earlier text lies behind all three, it counts as one witness. Worked-example step 3 is qualified ('as far as the notice tells us').",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-013",
+   "severity": "medium",
+   "location": "4.4 sketch, cloze q5, review card, summary",
+   "summary": "Agreement is weighted automatically by difference of genre and language.",
+   "decision": "fixed",
+   "reason": "Independence is now a hypothesis tested from source history: an Ottoman author could reuse a Cairene report, and Cairo chroniclers can be independent. The q5 cloze was rewritten (independent vs copied witnesses, new bank and explanation); the card question and answer and the summary line were rewritten.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-014",
+   "severity": "medium",
+   "location": "5.1 external witnesses",
+   "summary": "The Chronicle of 754 is treated as a single near-contemporary eyewitness benchmark.",
+   "decision": "fixed",
+   "reason": "Partial. It is now identified as the anonymous Latin Chronicle of 754 (also called the Mozarabic Chronicle). The text separates the date of composition from eyewitness status and says its author's sources for 711 are unknown. 'Laments the disaster' is now Collins's reading. The card is updated. No edition is named (none verified); the lesson says so.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-015",
+   "severity": "medium",
+   "location": "5.2 opening chronology",
+   "summary": "'About three centuries' conflates the emirate and the caliphate.",
+   "decision": "fixed",
+   "reason": "Now gives some 275 years of Cordoban Umayyad rule with changing territorial control: emirate from 138/756, caliphate from 316/929, fitna from 399/1009, effective authority collapsing before the formal end in 422/1031. CE years were checked against Wikipedia (Caliphate of Cordoba); the Hijri years are derived conversions.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-016",
+   "severity": "high",
+   "location": "5.3 dynastic overview, match c-item",
+   "summary": "The Almoravid intervention of 479/1086 is presented as the start of direct rule.",
+   "decision": "fixed",
+   "reason": "The Learn text now separates the 479/1086 crossing and the victory at al-Zallaqa from the deposition and annexation of the party kingdoms from 483/1090, one by one (consistent with 5.2's 483/1090 for Granada). The match pair was changed to 'Intervened in the peninsula in 479/1086 and annexed the party kingdoms from 483/1090'. The order item '479/1086 enter the peninsula' is correct and kept.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-017",
+   "severity": "medium",
+   "location": "5.3 dynastic legitimacy and al-Baydhaq",
+   "summary": "The Almohad doctrinal context is too thin for a Sunni-main-frame reading.",
+   "decision": "fixed",
+   "reason": "Partial. Added a short note: Ibn Tumart (d. 524/1130) proclaimed himself Mahdi in 515/1121; the name al-Muwahhidun comes from his strict teaching on tawhid; he attacked the Maliki jurists the Almoravids patronised, and they condemned him. The Mahdi claim is reported as the movement's own and outside mainstream Sunni positions, with no verdict. The facts were checked against Wikipedia's Ibn Tumart article (which cites Kennedy and Nakamura); no modern study with a page is named, and the lesson says so.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-018",
+   "severity": "medium",
+   "location": "6.1 seven causes table, c1, cards, summary",
+   "summary": "Causes 3 and 5 were illustrated with meanings that shift Ibn Khaldun's sense.",
+   "decision": "fixed",
+   "reason": "Partial. Cause 3 is now not grasping the significance or purpose of what was seen or heard (a garrison marching out to receive an envoy reported as a flight). Cause 5 is now being misled about real conditions by distorted or staged appearances (a staged reception reported as the province's real state). The c1 match pair, its explanation, the list sentence, the summary and the card were updated. The course still says its wording is its own and points to Rosenthal; Rosenthal's exact wording and pages could not be opened online and are not quoted or cited by page.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-019",
+   "severity": "medium",
+   "location": "6.1 test of possibility",
+   "summary": "The scope of the plausibility test needs an explicit boundary against revealed texts and hadith.",
+   "decision": "fixed",
+   "reason": "Added a boundary paragraph after the four steps: the course applies the test only to ordinary worldly historical claims, not to the Qur'an, prophetic miracles or hadith authentication, and proposes no rule for them. It notes that Ibn Khaldun himself leaves reports of religious obligation to the criticism of transmitters.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-020",
+   "severity": "high",
+   "location": "7.1 opening of Learn; module 7 summary",
+   "summary": "Claims Arabic was the only language of history in every region for three centuries.",
+   "decision": "fixed",
+   "reason": "The opening now restricts the claim to the main Muslim-authored tradition the course follows, states that Christian and other communities under Muslim rule kept writing history in Syriac, Greek, Armenian and other languages (pointing to 1.4), and calls New Persian a second major language among Muslim authors, not a replacement. The module 7 summary in course.yaml was aligned.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-021",
+   "severity": "medium",
+   "location": "7.1 Narshakhi dates in timeline, text, table, order, match, classify, respond model, summary, card",
+   "summary": "332/943 given though 332 AH runs into 944.",
+   "decision": "fixed",
+   "reason": "Every occurrence is now 332/943-944, with a sentence explaining that 332 AH runs from 943 into 944 CE; the timeline label notes the span (its numeric ce field stays 943).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-022",
+   "severity": "medium",
+   "location": "7.3 fall of Bukhara, source cite, order item, summary, card",
+   "summary": "616/1220 taught as an exact conversion; Chinggis Khan's speech not labelled as a reported literary speech.",
+   "decision": "fixed",
+   "reason": "The lesson now explains that 616 AH began in March 1219 and that the capture is placed in early 1220, and uses 616/early 1220 throughout; the speech is labelled a reported speech inside Juvayni's retrospective literary narrative, not a transcript or independently attested wording.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-023",
+   "severity": "medium",
+   "location": "7.4 Twelver Shi'ism definition",
+   "summary": "Twelve imams described as descendants of the Prophet through 'Ali, though 'Ali is the first imam.",
+   "decision": "fixed",
+   "reason": "Rewritten as the Twelver doctrine in their own terms: 'Ali (the Prophet's cousin and son-in-law) first, then al-Hasan and al-Husayn, then nine descendants of al-Husayn, the twelfth Muhammad al-Mahdi, in occultation in Twelver belief. Added the Sunni position (honouring 'Ali, al-Hasan, al-Husayn and the Prophet's family without the doctrine of a designated line of imams) and a no-verdict sentence.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-024",
+   "severity": "medium",
+   "location": "7.4 Safavid section",
+   "summary": "Forward reference promises a Module 8 Ottoman account of the Safavids that does not exist.",
+   "decision": "fixed",
+   "reason": "Removed the false cross-reference: the lesson now says the course does not study the Ottoman accounts of the Safavids (module 8 reads Ottoman historians on other subjects) and asks learners who meet them to label them as the view of a rival state at war with the Safavids.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-025",
+   "severity": "high",
+   "location": "8.1 outsiders list, match, choice feedback, cloze bank, review card",
+   "summary": "Battle of Bapheus dated 1301.",
+   "decision": "fixed",
+   "reason": "Now 701/1302, with Halil Inalcik's date of 27 July 1302 attributed and a new source, Inalcik, 'Osman Bek', Belleten 71/261 (2007), pp. 479-536 (verified on the Belleten abstract page). All 1301 occurrences replaced; the cloze distractor '1302' was replaced by '1453' to avoid a correct date standing as a distractor. Failler's chronology is not mentioned because the abstract does not name him.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-026",
+   "severity": "medium",
+   "location": "8.1 reasons for late narratives; cloze; respond rubric and model; summary",
+   "summary": "Absence of surviving narratives turned into a claim of few writers.",
+   "decision": "fixed",
+   "reason": "The reasons are now possible explanations; the lesson distinguishes lack of surviving narratives from lack of literate officials and writing, cites Inalcik on the lost work of Yakhshi Fakih (about the end of the fourteenth century) behind Ashikpashazade and Neshri (verified on the Belleten abstract), and rewrites reason 1, the cloze text, the rubric, the model and the summary to match.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-027",
+   "severity": "medium",
+   "location": "8.3 objective 3 (course.yaml); Learn; heading",
+   "summary": "Objective says a change of rulers changed the wording, beyond what chronology proves.",
+   "decision": "fixed",
+   "reason": "Objective 3 of 8.3 in course.yaml now reads 'Distinguish the order of the texts, demonstrable changes of wording and hypotheses about why the wording changed'. The lesson heading now says wording 'might' follow power, the composed versions are labelled a simulation, and a paragraph separates known sequence, demonstrable wording change and motive hypotheses (new ruler, changed opinion, audience, freedom to speak).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-028",
+   "severity": "medium",
+   "location": "8.4 nouveau literacy bullets, cloze, respond model, summary, card",
+   "summary": "Sajdi's concept stated as a region-wide literacy expansion with a uniform style.",
+   "decision": "fixed",
+   "reason": "Rewritten as Sajdi's claim about a group of newly visible non-learned writers whose writings survive, explicitly not a measured literacy rate; the mixed register and first person are now features of the barber and particular writers, not a uniform style. The cloze text and explanation, the model answer, the summary and a review card were aligned.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-029",
+   "severity": "medium",
+   "location": "9.1 timeline note, 'Afif paragraph, comparison table, choice feedback, common mistake, card",
+   "summary": "'Afif's work labelled late eighth/fourteenth century though written after 801/1398.",
+   "decision": "fixed",
+   "reason": "Now 'after 801/1398, around the turn of the ninth/fifteenth century' (noting that 801 AH is already in the ninth Hijri century) in the text, the table and the feedback; 'about forty years later' became 'some forty years or more later'.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-030",
+   "severity": "medium",
+   "location": "9.2 memoir and chronicle section",
+   "summary": "Commission alternates between Akbar and the court historian.",
+   "decision": "fixed",
+   "reason": "The comparison section now says Gulbadan wrote at Akbar's request, as material for the court historian, matching the teaching text, the exercise, the model and the card.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-031",
+   "severity": "medium",
+   "location": "9.2 Babur's language choice",
+   "summary": "Chaghatay reduced to the language of household and army.",
+   "decision": "fixed",
+   "reason": "Rewritten: Persian as the main language of administration and history; Chaghatay also a prestigious literary language in Babur's time (Mir 'Ali Shir Nava'i named), the two overlapping among the same elites; Babur's intended audience is said not to be inferable from the language alone. No new specialist source was added; the claim stays at the level of the course's existing knowledge (Nava'i already appears in 7.4).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-032",
+   "severity": "medium",
+   "location": "9.3 Bada'uni's position, choice option, common mistake",
+   "summary": "Private history equated with having no patron.",
+   "decision": "fixed",
+   "reason": "The lesson now says Bada'uni served Akbar, held a court post and drew a stipend, and that what he lacked was a commission for this book; it separates the author's patronage from the text's purpose. The choice distractor and the common-mistakes item now say 'his book was not commissioned' instead of 'he had no patron'.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-033",
+   "severity": "medium",
+   "location": "10.1 Eyewitness signals; Reading with a purpose",
+   "summary": "The lesson says only an eyewitness can show what a court or town looked like.",
+   "decision": "fixed",
+   "reason": "The lesson now calls eyewitness description particularly useful, but says named informants' careful descriptions, archaeological remains and other material records can also establish parts of a town's appearance and are the means to test an eyewitness. The eyewitness signal is now defined as a claim of observation, not a guarantee.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-034",
+   "severity": "medium",
+   "location": "10.2 The author's position",
+   "summary": "The lesson says al-Sa'di's first language was 'surely not Arabic' without evidence.",
+   "decision": "fixed",
+   "reason": "The claim was removed. The lesson now says Arabic was the learned written language across the region and that what al-Sa'di spoke as a child is not known from the sources used, so it makes no claim.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-035",
+   "severity": "medium",
+   "location": "10.3 The debate over the date",
+   "summary": "The 'hundred reigns' figure for the Kano Chronicle is unsupported.",
+   "decision": "fixed",
+   "reason": "The figure was removed and replaced by 'runs on through many centuries of reigns'. No count was inserted, because Palmer's edition could not be counted.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-036",
+   "severity": "medium",
+   "location": "10.3 The debate over the date; sources; Going further",
+   "summary": "The Kano Chronicle date debate needs its named competing datings.",
+   "decision": "fixed",
+   "reason": "The lesson now names Palmer (manuscript written in the decade 1883 to 1893 on internal evidence, probably preserving a lost earlier record) and Murray Last (a mid-seventeenth-century compilation of local traditions). It distinguishes a manuscript date from a compilation date and cites John Hunwick, 'A Historical Whodunit: The So-Called Kano Chronicle and its Place in the Historiography of Kano', History in Africa 21 (1994), pp. 127-146, with a Going further entry asking learners to attribute each dating. Verified on the Cambridge Core abstract page, which gives volume 21 (1994), not the year implied in the review. Hunwick's own conclusion is not stated, because the full text was not accessible.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-037",
+   "severity": "medium",
+   "location": "11.1 The Hikayat Raja-raja Pasai; 11.2 The account of the conversion",
+   "summary": "The dream narratives need a status clearly distinct from authenticated religious reports.",
+   "decision": "fixed",
+   "reason": "Both lessons now say the dream and ship stories are the court chronicle's literary account, not a hadith or any other religious report with a chain, and that the course neither grades them nor rules on the dream. It asks only what the story did for the court and what outside evidence can date.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-038",
+   "severity": "medium",
+   "location": "11.3 The babad of Java; q5 explain",
+   "summary": "The +78 Saka rule needs an explicit pre-reform limit.",
+   "decision": "fixed",
+   "reason": "Partial. The lesson now says adding 78 works only for the older solar Saka count before the 1633 reform, and that for later Javanese lunar years the gap drifts and the shortcut gives a wrong answer. The q5 explanation states why 1552 qualifies and calls the code a teaching construction, not a reading of a real chronogram. No contrast question was added, to keep the exercise set stable, so the explanation carries the contrast.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-039",
+   "severity": "medium",
+   "location": "11.4 Confucian vocabulary",
+   "summary": "Zhenzhu is described as filling a gap because Chinese had no word for God, and sheng is treated as equal to prophethood.",
+   "decision": "fixed",
+   "reason": "Partial. Zhenzhu is now a chosen term, not a sign that Chinese lacked words for the divine, and the lesson says Chinese offered several expressions for a supreme power. Sheng is now an analogy, not an equivalent: the lesson notes that the Islamic category of prophet or messenger involves receiving revelation, which the Confucian sage does not imply. Both are attributed to the Han Kitab authors as Murata and Benite describe them, with no verdict.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-040",
+   "severity": "medium",
+   "location": "12.1 How to find which edition a translation used; q1; q7",
+   "summary": "The lesson says a translation is always made from a printed edition.",
+   "decision": "fixed",
+   "reason": "The single chain became a source-base field. A translation may rest on an edition, a manuscript, several witnesses, or another translation, and the lesson gives Mason's Liu Zhi as an example of the last. The procedure, the q1 last item and the q7 rubric and model now ask for the source base and allow 'not established'.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-041",
+   "severity": "medium",
+   "location": "12.1 composed apparatus, What it shows, worked example step 3",
+   "summary": "The worked apparatus treats an easier reading as proof of corruption.",
+   "decision": "fixed",
+   "reason": "The composed editor's note now reads 'may be' a copyist's easier word. 'What it shows' explains that the harder-reading rule (lectio difficilior) is a conditional clue, to be weighed with manuscript relations, the author's usage, the script, grammar, context and possible error, and that the decision is provisional. Worked step 3 now treats A and B as possibly one witness and states two alternative explanations, calling the reading provisional.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-042",
+   "severity": "medium",
+   "location": "12.3 themes table",
+   "summary": "The suggested regime-change comparison does not hold its variable constant.",
+   "decision": "fixed",
+   "reason": "The theme was renamed 'How authorial position and changing political circumstances shape accounts'. Its question now requires the learner to keep a change of author (Abu l-Fazl and Bada'uni, same reign) apart from a change of regime (al-Jabarti revising his own accounts).",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  },
+  {
+   "id": "CSP410-R2-043",
+   "severity": "medium",
+   "location": "12.4 table row 16",
+   "summary": "Mustafa Ali has no named work in the table.",
+   "decision": "fixed",
+   "reason": "Row 16 now reads 'Mustafa Ali, Kunhu'l-ahbar | 1008/1600 | ... | Universal history (lesson 8.2)'. The work and its genre match lesson 8.2 of this course, which describes the Kunhu'l-ahbar as his universal history in Turkish. The Hijri year was added in front of 1600 CE to follow the Hijri-first rule.",
+   "commit": "4bc0e1ba0a6c3c783e2319f6f5b205bc73d9b544"
+  }
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "01-02",
+   "02-01",
+   "02-04",
+   "03-01",
+   "03-02",
+   "03-03",
+   "04-04",
+   "05-01",
+   "05-03",
+   "06-01",
+   "07-01",
+   "07-03",
+   "08-01",
+   "08-03",
+   "08-04",
+   "09-01",
+   "09-03",
+   "11-02",
+   "11-04",
+   "12-01",
+   "12-02"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
