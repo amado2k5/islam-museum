@@ -1409,6 +1409,132 @@
    }
   },
   {
+   "course": "ASP511",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/ASP511/review-log.json",
+   "review_file": "reviews/ASP511/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 39,
+     "medium": 87,
+     "low": 3
+    },
+    "total": 129,
+    "by_decision": {
+     "fixed": 129,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "CSP510",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/CSP510/review-log.json",
+   "review_file": "reviews/CSP510/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 42,
+     "medium": 89,
+     "low": 4
+    },
+    "total": 135,
+    "by_decision": {
+     "fixed": 135,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "CSP511",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/CSP511/review-log.json",
+   "review_file": "reviews/CSP511/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 59,
+     "medium": 94,
+     "low": 2
+    },
+    "total": 155,
+    "by_decision": {
+     "fixed": 155,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "CSP512",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/CSP512/review-log.json",
+   "review_file": "reviews/CSP512/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 30,
+     "medium": 122,
+     "low": 6
+    },
+    "total": 158,
+    "by_decision": {
+     "fixed": 156,
+     "rejected": 2,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "DSP510",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/DSP510/review-log.json",
+   "review_file": "reviews/DSP510/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 38,
+     "medium": 75,
+     "low": 3
+    },
+    "total": 116,
+    "by_decision": {
+     "fixed": 116,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
+   "course": "DSP511",
+   "released": "2026-12-12",
+   "release_status": "released",
+   "log": "reviews/DSP511/review-log.json",
+   "review_file": "reviews/DSP511/chatgpt-review-2026-12-12.md",
+   "counts": {
+    "by_severity": {
+     "critical": 0,
+     "high": 32,
+     "medium": 86,
+     "low": 7
+    },
+    "total": 125,
+    "by_decision": {
+     "fixed": 125,
+     "rejected": 0,
+     "deferred-low": 0
+    }
+   }
+  },
+  {
    "course": "DSP512",
    "released": "2026-12-12",
    "release_status": "released",

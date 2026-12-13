@@ -1,0 +1,1103 @@
+{
+ "course": "DSP510",
+ "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
+ "pdf": {
+  "built": "2026-12-12",
+  "tool": "university/tools/review-pdf.mjs",
+  "pages": 527,
+  "committed": false
+ },
+ "chatgpt": {
+  "chat_started": "2026-12-12T20:15:33Z",
+  "chat_ended": "2026-12-12T20:34:19Z",
+  "model": null,
+  "note": "Two rounds in one chat. Round 1 (75 findings): ChatGPT extracted the whole 527-page PDF and read the specification and lessons 1.1 to 3.2 most closely, the rest selectively. Round 2 (41 findings, ids DSP510-R2-*): a selective second pass at our request over lessons 3.3 to 12.4, none certified as read line by line. Model not shown in the interface. Every changed code sample was run by Claude and its printed output matches the lesson. Every new fact was confirmed on an opened page (the open-access Romanov article, OpenITI, Tanzil, Quranic Arabic Corpus, CAMeL Tools and NetworkX documentation); classical hadith definitions rest on the museum's own concept pages, so no page numbers are given.",
+  "review_file": "reviews/DSP510/chatgpt-review-2026-12-12.md",
+  "read_whole_pdf": true,
+  "extra_review_files": [
+   "reviews/DSP510/chatgpt-review-2026-12-12-round2.md"
+  ]
+ },
+ "counts": {
+  "by_severity": {
+   "critical": 0,
+   "high": 38,
+   "medium": 75,
+   "low": 3
+  },
+  "total": 116,
+  "by_decision": {
+   "fixed": 116,
+   "rejected": 0,
+   "deferred-low": 0
+  }
+ },
+ "issues": [
+  {
+   "id": "DSP510-001",
+   "severity": "high",
+   "location": "Specification, pp. 3–20",
+   "summary": "The authentic assessment and O8 require public publication, which excludes learners who cannot or will not use external accounts.",
+   "decision": "fixed",
+   "reason": "partial: O8 and the authentic brief (course.yaml en) and lesson 12.4 now allow a local release package rerun from a clean copy; the rubric level strings were left unchanged as they are not en: fields or objectives.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-002",
+   "severity": "high",
+   "location": "Specification, readings r1–r22 and lessons throughout",
+   "summary": "Main readings lack locators, stable links and pinned corpus versions, and several required readings are library-only.",
+   "decision": "fixed",
+   "reason": "partial: r1 note now gives the OpenITI licence and asks for the release version, r10 note records that Romanov's article is open access; chapter/page locators and DOIs were not added because they could not all be confirmed.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-003",
+   "severity": "high",
+   "location": "Specification, description and scope; 2.3, 5.2",
+   "summary": "The claim that every named tool is openly available conflates open source, free access and permitted use.",
+   "decision": "fixed",
+   "reason": "Description and scope_notes now distinguish open-source software, research-only tools and licensed data; 5.2 has a licence paragraph (CAMeL Tools MIT, Farasa research-only notice via farasapy, Buckwalter via LDC) and a no-install path.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-004",
+   "severity": "high",
+   "location": "Specification, module 11 and 11.2",
+   "summary": "The module 11 overview puts modern common-link theories before the classical Sunni method and lacks a classical task.",
+   "decision": "fixed",
+   "reason": "Module 11 summary now opens with the classical criteria as Ibn Hajar sets them out; the practice adds a classical task without grading; the 11.2 classical objective is moved first and expanded.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-005",
+   "severity": "medium",
+   "location": "1.1, pp. 21, 25–26",
+   "summary": "Counts in 1.1 are presented as if observed though they are constructed.",
+   "decision": "fixed",
+   "reason": "The counts are now labelled constructed.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-006",
+   "severity": "medium",
+   "location": "1.1, p. 27, q7 model",
+   "summary": "The q7 model of 1.1 does not give the actual comparison the question needs.",
+   "decision": "fixed",
+   "reason": "Model now gives 75 vs 90 and the 1.67 length ratio.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-007",
+   "severity": "high",
+   "location": "1.1, p. 24; 1.4, pp. 49–55",
+   "summary": "Validation steps require a second reader and treat a deterministic rerun as validation.",
+   "decision": "fixed",
+   "reason": "1.1 and 1.4 offer a blind self-recoding alternative and distinguish sensitivity checks from reruns.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-008",
+   "severity": "medium",
+   "location": "1.2, pp. 31–38",
+   "summary": "Bulliet's method is presented as his actual procedure and the Iran curve as a finding.",
+   "decision": "fixed",
+   "reason": "Labelled a simplified teaching version; the Iran curve is qualified as the author's projected estimate, with no page given.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-009",
+   "severity": "high",
+   "location": "1.2, p. 35, worked example step 7",
+   "summary": "Worked step 7 conflates the conversion proxy date with the first marker name.",
+   "decision": "fixed",
+   "reason": "Presumed-convert wording; 270 AH (conversion proxy) is separated from 295 AH (first marker name).",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-010",
+   "severity": "medium",
+   "location": "1.2, pp. 33–34",
+   "summary": "Criticisms of Bulliet and the Abu Hanifa citation are unattributed or unlocated.",
+   "decision": "fixed",
+   "reason": "partial: the criticism paragraph is labelled the course's summary with no named critics, and the Abu Hanifa cite is marked a course paraphrase with no volume or page.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-011",
+   "severity": "medium",
+   "location": "1.3, pp. 41–47",
+   "summary": "Replies to Da are given as if from named respondents without citations.",
+   "decision": "fixed",
+   "reason": "Labelled a course summary without named respondents; shared requirements labelled the course's synthesis.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-012",
+   "severity": "medium",
+   "location": "1.3, pp. 42, 44–46",
+   "summary": "The lesson says a non-robust result is never a finding.",
+   "decision": "fixed",
+   "reason": "Changed to 'not a robust finding', with sensitivity reported; table cell and model adjusted.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-013",
+   "severity": "medium",
+   "location": "1.4, pp. 50–55",
+   "summary": "The q6 model of 1.4 leaves the denominator and set-aside rule undefined.",
+   "decision": "fixed",
+   "reason": "Model defines the eligible denominator, the set-aside count and the own-city rule (and is now within the 200-word limit).",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-014",
+   "severity": "low",
+   "location": "2.1, pp. 58, 64",
+   "summary": "A clitic classification exercise uses categories that do not match the items.",
+   "decision": "fixed",
+   "reason": "Categories renamed 'No attached clitic' / 'Attached clitic or clitics' and all items updated.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-015",
+   "severity": "medium",
+   "location": "2.1, pp. 59–60",
+   "summary": "Glosses and the consonantal-skeleton sentence in 2.1 are inaccurate.",
+   "decision": "fixed",
+   "reason": "Gloss of the example corrected, skeleton sentence corrected, error claim softened.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-016",
+   "severity": "medium",
+   "location": "2.2, pp. 66–70",
+   "summary": "NFKC normalisation is recommended without its risks.",
+   "decision": "fixed",
+   "reason": "Caution rewritten (keep raw, checksum, log; UAX 15 named) and a separate verified unicode_step function added.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-017",
+   "severity": "medium",
+   "location": "2.2, pp. 69–70",
+   "summary": "The normalisation loss example miscounts and mixes measures.",
+   "decision": "fixed",
+   "reason": "Three measures explained and recomputed: type loss 6, collision groups 5, unordered pairs 7.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-018",
+   "severity": "medium",
+   "location": "2.3, pp. 78, 81, q3",
+   "summary": "Type-token ratio is compared across texts of different lengths without caution.",
+   "decision": "fixed",
+   "reason": "Length caution added; q3 explanation updated.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-019",
+   "severity": "medium",
+   "location": "2.3, pp. 76–79",
+   "summary": "Stemming rule B applies an alif fold inconsistently.",
+   "decision": "fixed",
+   "reason": "Rule B works on the text as written; the same fold must be applied to text, stems and lemmas.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-020",
+   "severity": "medium",
+   "location": "2.4, pp. 86–91",
+   "summary": "The regex scoring code uses search instead of full match and divides by zero.",
+   "decision": "fixed",
+   "reason": "score() uses fullmatch and a ratio() helper returning None when undefined; outputs re-run and unchanged.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-021",
+   "severity": "medium",
+   "location": "2.4, pp. 89–94",
+   "summary": "The toy chain extractor and broad pattern overstate what they find.",
+   "decision": "fixed",
+   "reason": "partial: note on article plus pronoun matches and a caveats paragraph added; no gold set supplied.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-022",
+   "severity": "medium",
+   "location": "3.1, pp. 96–97",
+   "summary": "The corpus-balance example confuses balance with representativeness.",
+   "decision": "fixed",
+   "reason": "Example now 42 dictionaries, six per century, with a balance-vs-representativeness note.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-023",
+   "severity": "medium",
+   "location": "3.2, pp. 106–113",
+   "summary": "The OpenITI URI language-code segment is misdescribed.",
+   "decision": "fixed",
+   "reason": "ara is the ISO 639-2 code plus a version digit, with a real example cited to OpenITI documentation; label exercise segment renamed.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-024",
+   "severity": "medium",
+   "location": "3.2, p. 113",
+   "summary": "A common-mistake entry about death dates in URIs is wrong.",
+   "decision": "fixed",
+   "reason": "Common mistake corrected.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-025",
+   "severity": "high",
+   "location": "3.3, pp. 116–122",
+   "summary": "The verse-file checker does not check integrity.",
+   "decision": "fixed",
+   "reason": "Replaced with a verified checker (sha256, row count, malformed, range, duplicates, order, gaps) and a structure-is-not-integrity paragraph.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-026",
+   "severity": "high",
+   "location": "3.3, pp. 117–123 and 5.3",
+   "summary": "QAC layers and coverage are overstated.",
+   "decision": "fixed",
+   "reason": "QAC layers, treebank coverage, version 0.4 and agreement-not-correctness stated from corpus.quran.com.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-027",
+   "severity": "high",
+   "location": "3.3, pp. 116, 121; 12.3 and specification",
+   "summary": "Publication of Qur'an-derived data does not respect Tanzil's terms.",
+   "decision": "fixed",
+   "reason": "3.3 publication paragraph gives the Tanzil terms; scope_notes now say the verified text is kept unchanged and only references, code, checksums and aggregate counts are published, with the notice.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-028",
+   "severity": "medium",
+   "location": "3.4, pp. 124–133",
+   "summary": "The 3.4 checkpoint forces a value where unknown is the honest answer.",
+   "decision": "fixed",
+   "reason": "partial: Checkpoint 3 says unknown is an answer; no further fixture added.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-029",
+   "severity": "medium",
+   "location": "4.1, pp. 134–143, worked example",
+   "summary": "The 4.1 worked example implies large counts remove genre and clustering effects.",
+   "decision": "fixed",
+   "reason": "Step 6 rewritten (180 and 4,500; large counts do not remove genre or clustering).",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-030",
+   "severity": "medium",
+   "location": "4.2, pp. 144–154",
+   "summary": "Concordance reading is done solo with unclear scope.",
+   "decision": "fixed",
+   "reason": "partial: solo recoding, precision-only scope and the unclear share stated.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-031",
+   "severity": "high",
+   "location": "4.3, pp. 155–165, G2 code/table",
+   "summary": "The G2 code accepts impossible tables and the critical values ignore overlap.",
+   "decision": "fixed",
+   "reason": "g2 raises ValueError on impossible counts; overlap/partition paragraph added.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-032",
+   "severity": "medium",
+   "location": "4.3, pp. 155–165",
+   "summary": "PMI is called MI and the rare-pair example is miscomputed.",
+   "decision": "fixed",
+   "reason": "PMI naming; rare-pair example recomputed (5.97 to 4.97; worked step 5.64 to 5.06); floor wording and 4.3 objective revised.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-033",
+   "severity": "high",
+   "location": "4.4, pp. 166–176",
+   "summary": "Keyness G2 is used without sign or caution about multiple testing.",
+   "decision": "fixed",
+   "reason": "Signed G2 explained, with asymptotic, multiple-testing and document cautions.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-034",
+   "severity": "medium",
+   "location": "4.4, pp. 166–176",
+   "summary": "A zero-count keyness case is handled with an arbitrary stand-in.",
+   "decision": "fixed",
+   "reason": "Expected 0.22; infinite without a stand-in; alternatives 6.45 and 8.55 shown.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-035",
+   "severity": "medium",
+   "location": "5.1, pp. 177–187, worked example and q numeric",
+   "summary": "The 5.1 segmentation column and q2 mix stems and segments.",
+   "decision": "fixed",
+   "reason": "Column holds content stems only; four segment tokens under rule B; q2 prompt clarified, key unchanged.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-036",
+   "severity": "high",
+   "location": "5.2, pp. 188–198",
+   "summary": "No real analyser is run in 5.2.",
+   "decision": "fixed",
+   "reason": "partial: a section with verified install and Analyzer commands and a no-install fallback was added; output is not printed.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-037",
+   "severity": "medium",
+   "location": "5.3, pp. 199–208",
+   "summary": "The 5.3 name-category counts are inconsistent.",
+   "decision": "fixed",
+   "reason": "TP 7, FP 13, FN 5; support 12, predicted 20, sample 100.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-038",
+   "severity": "high",
+   "location": "5.4, pp. 209–219",
+   "summary": "The 5.4 correction is applied without its assumptions.",
+   "decision": "fixed",
+   "reason": "Assumptions and R=0 caveat added; 'not shown to be fit at 5 percent', with calibration and held-out samples.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-039",
+   "severity": "medium",
+   "location": "6.1, pp. 220–231",
+   "summary": "Containment is read as quotation.",
+   "decision": "fixed",
+   "reason": "Containment is not quotation; report lines and key idea revised.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-040",
+   "severity": "medium",
+   "location": "6.2, pp. 232–243",
+   "summary": "The passim offset code double counts repeated seeds.",
+   "decision": "fixed",
+   "reason": "Code enumerates cross-text pairs via combinations (output verified), repeated-seed test and passim-differs note added.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-041",
+   "severity": "medium",
+   "location": "6.3, pp. 244–254",
+   "summary": "Alignment outcomes are overclaimed.",
+   "decision": "fixed",
+   "reason": "O6 a strong working hypothesis with provenance check; O4 a candidate; indeterminate allowed.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-042",
+   "severity": "medium",
+   "location": "6.4, pp. 255–265",
+   "summary": "65 percent is called a lower bound on coverage.",
+   "decision": "fixed",
+   "reason": "Called candidate coverage, not a lower bound.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-043",
+   "severity": "high",
+   "location": "7.1, pp. 266–276; 7.2, pp. 277–287",
+   "summary": "Function-word lists mix spellings and an article claim.",
+   "decision": "fixed",
+   "reason": "partial: worked example harmonised to the plain-alif form; the article allegation, withdrawn by round 2 (the feature is a different word), is rejected.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-044",
+   "severity": "medium",
+   "location": "7.2, pp. 277–287",
+   "summary": "Delta code divides by a zero standard deviation.",
+   "decision": "fixed",
+   "reason": "Zero-SD ValueError check and a 'classical Delta with population SD' note added.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-045",
+   "severity": "high",
+   "location": "7.3, pp. 288–298",
+   "summary": "Attribution validation risks leakage and closed-set error.",
+   "decision": "fixed",
+   "reason": "partial: leakage, leave-one-work-out, baseline and open-set paragraph added; no new fixture.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-046",
+   "severity": "medium",
+   "location": "7.4, pp. 299–309",
+   "summary": "A topic is described as a list of words.",
+   "decision": "fixed",
+   "reason": "Topic defined as a probability distribution; summary, 7.4 objective and term gloss revised.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-047",
+   "severity": "medium",
+   "location": "8.1, pp. 310–319",
+   "summary": "The name-part rule ignores compound names and variants.",
+   "decision": "fixed",
+   "reason": "Toy caveats added; called a constrained toy parser.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-048",
+   "severity": "high",
+   "location": "8.2, pp. 320–328",
+   "summary": "Romanov's study is said to centre on al-Dhahabi's Ta'rikh al-Islam and is described only vaguely.",
+   "decision": "fixed",
+   "reason": "Checked in the open-access article: it analyses Hadiyyat al-'arifin; 8.2 rewritten with page-located findings (S226, S230 to S238, S242, S245), and course.yaml module 8 summary and r5/r10 notes corrected.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-049",
+   "severity": "high",
+   "location": "8.3, pp. 329–341",
+   "summary": "Julian-calendar dates are labelled Gregorian and the 681 AH span is misdescribed.",
+   "decision": "fixed",
+   "reason": "Calendar-qualified wording and column names, Julian never in a Gregorian format, offset computed per century, 359-day span stated correctly.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-050",
+   "severity": "medium",
+   "location": "8.3, pp. 329–341, A4",
+   "summary": "The 'after 650' row is given a finite range.",
+   "decision": "fixed",
+   "reason": "Stored as a lower bound with an open upper end; code and output updated and re-run.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-051",
+   "severity": "medium",
+   "location": "8.4, pp. 342–352",
+   "summary": "Independent sources are said to count twice and a third source to settle identity.",
+   "decision": "fixed",
+   "reason": "Dependency recorded as evidence, identities may stay unresolved, merged and split analyses suggested.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-052",
+   "severity": "medium",
+   "location": "9.1, pp. 353–362",
+   "summary": "A simple DiGraph loses repeated citations and locators.",
+   "decision": "fixed",
+   "reason": "Citation events kept in a separate table with locators and the simple graph derived by a stated rule, with a duplicate/isolate test.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-053",
+   "severity": "medium",
+   "location": "9.2, pp. 363–373 and 11.1, 11.3",
+   "summary": "The handshake check is called proof that no edge was dropped.",
+   "decision": "fixed",
+   "reason": "Called a necessary check, not proof (9.2, 11.1, 11.3); comparison with the input table; simple-graph assumption and n<2 density convention (checked in NetworkX) added.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-054",
+   "severity": "medium",
+   "location": "9.3, pp. 374–384",
+   "summary": "BFS could be reused on weighted graphs.",
+   "decision": "fixed",
+   "reason": "Lab restricted to unweighted paths; Dijkstra for non-negative costs; frequency weights are not distances; reachability is not a historical route.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-055",
+   "severity": "medium",
+   "location": "9.4, pp. 385–395",
+   "summary": "The projection's popular-book effect is not made operational.",
+   "decision": "fixed",
+   "reason": "Example of a 50-reader book (1,225 edges) and three remedies added.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-056",
+   "severity": "medium",
+   "location": "10.1, pp. 396–407",
+   "summary": "Betweenness is said to need a connected graph like closeness.",
+   "decision": "fixed",
+   "reason": "Disconnection conventions separated; raw vs normalised, directed vs undirected and the tool stated.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-057",
+   "severity": "medium",
+   "location": "10.2, pp. 408–420",
+   "summary": "Modularity divisions are treated as meaningful communities.",
+   "decision": "fixed",
+   "reason": "High modularity is not validation; competing partitions, resolution and a random-graph comparison noted.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-058",
+   "severity": "high",
+   "location": "10.3, pp. 421–433",
+   "summary": "A small p-value is said to rule out chance.",
+   "decision": "fixed",
+   "reason": "Conditional language throughout; rewiring specification (seed, successful swaps, constraints, statistic, independence, test plan) added from the networkx docstring.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-059",
+   "severity": "high",
+   "location": "10.4, pp. 434–445, output and audit sheet",
+   "summary": "The Basra top() output truncates a four-way degree tie.",
+   "decision": "fixed",
+   "reason": "top() now prints all names tied at the cutoff; outputs, audit sheet and q7 prompt/model updated; re-run.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-060",
+   "severity": "medium",
+   "location": "10.4, pp. 434–445, book_graph",
+   "summary": "book_graph drops persons with entries but no eligible tie.",
+   "decision": "fixed",
+   "reason": "All persons with entries are added as nodes; an isolate test added; re-run.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-061",
+   "severity": "medium",
+   "location": "11.1, pp. 446–455",
+   "summary": "Chain edge weights count occurrences, not chains.",
+   "decision": "fixed",
+   "reason": "Per-chain edge sets, repeated-name flag and a query for attested complete chains; re-run.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-062",
+   "severity": "high",
+   "location": "11.1, pp. 446–455 and specification",
+   "summary": "The practice asks for eight real chains from the Muwatta' with no pinned source or fixture.",
+   "decision": "fixed",
+   "reason": "partial: practice now offers the constructed chains of 11.1 or up to eight chains recorded from a named edition with report and page, kept apart from constructed examples; no real bundle supplied.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-063",
+   "severity": "high",
+   "location": "11.2, p. 457, classical typology",
+   "summary": "Ibn Hajar's classes by number of routes are defined incompletely.",
+   "decision": "fixed",
+   "reason": "partial: definitions of mutawatir (four conditions), mashhur, aziz and gharib rewritten and attributed to Ibn Hajar, with ahad distinguished; checked against the museum's Nuzhat-based concept pages; no edition pages given in the lesson.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-064",
+   "severity": "high",
+   "location": "11.2, pp. 457–460",
+   "summary": "Classical criticism is reduced to whether narrators could have met.",
+   "decision": "fixed",
+   "reason": "partial: Ibn Hajar's definition of the sound report and Ibn Rajab's report of the established-meeting condition added; Ibn al-Salah is not cited.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-065",
+   "severity": "high",
+   "location": "11.2, pp. 458–459",
+   "summary": "Juynboll's common-link date is misdescribed and the claims about defenders and Cook are uncited.",
+   "decision": "fixed",
+   "reason": "Lifetime, origin and terminus distinguished; uncited claims about Cook and defenders removed.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-066",
+   "severity": "high",
+   "location": "11.2, p. 459",
+   "summary": "Motzki's 1991 paper is cited as demonstrating isnad-cum-matn analysis.",
+   "decision": "fixed",
+   "reason": "partial: the 1991 study is described as a source analysis distinct from the later combined method; no page locators added.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-067",
+   "severity": "medium",
+   "location": "11.2, pp. 459–460",
+   "summary": "Ibn Sirin's report, Ibn al-Madini's dictum and Abbott and Sezgin are given without context or works.",
+   "decision": "fixed",
+   "reason": "partial: debate over the fitna noted; the unlocated Ibn al-Madini dictum removed; Abbott and Sezgin flagged as not among the sources.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-068",
+   "severity": "high",
+   "location": "11.2, pp. 461–466, worked comparison",
+   "summary": "The worked comparison overclaims corroboration from selected pairs.",
+   "decision": "fixed",
+   "reason": "Called a constructed agreement exercise with pair rules fixed in advance, Idris's two branches handled, dependence noted; classical step lists the full criteria.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-069",
+   "severity": "medium",
+   "location": "11.3, pp. 467–477, worked example",
+   "summary": "Teacher and citation graphs are said to have opposite time orders.",
+   "decision": "fixed",
+   "reason": "Directions described as relation conventions; revisions and mutual citation noted; distinct citing works vs citation events.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-070",
+   "severity": "medium",
+   "location": "11.4, pp. 478–487",
+   "summary": "Triples are called facts and possiblySameAs is not marked a hypothesis.",
+   "decision": "fixed",
+   "reason": "Triples are claims with source and status; possiblySameAs is an analyst hypothesis, non-transitive, and owl:sameAs is avoided for open cases.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-071",
+   "severity": "high",
+   "location": "12.1, pp. 488–497",
+   "summary": "A hit-only sample is used to certify fitness to count teachers.",
+   "decision": "fixed",
+   "reason": "Precision vs recall made explicit; 5/30 and 8/30 reported as scenarios with Wilson ranges (13 to 80); fitness not certified from precision.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-072",
+   "severity": "medium",
+   "location": "12.1, pp. 488–497",
+   "summary": "Wilson assumptions and reproducibility by seed alone are not addressed; a second reader is required.",
+   "decision": "fixed",
+   "reason": "Row identifiers, table order and version saved; finite-population and cluster caveats; blind self-recoding replaces the required second reader.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-073",
+   "severity": "medium",
+   "location": "12.2, pp. 498–507",
+   "summary": "The rerun test deletes folders without a safe workspace.",
+   "decision": "fixed",
+   "reason": "Rerun done on a copy or fresh clone, only documented derived files regenerated, inputs checked against the manifest.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-074",
+   "severity": "high",
+   "location": "12.3, pp. 508–517",
+   "summary": "Counts are assumed free to release under CC0 and a stranger must run the package.",
+   "decision": "fixed",
+   "reason": "Database rights, contract terms and jurisdiction added; copying, adapting and extracting distinguished; offline clean self-rerun with an expected manifest replaces the stranger.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-075",
+   "severity": "high",
+   "location": "12.4, pp. 518–527",
+   "summary": "The final plan checks only extracted ties, has an unclear threshold and an overloaded budget.",
+   "decision": "fixed",
+   "reason": "partial: recall check from full entries, 5 of 30 as the first count at or above 15 percent, identity coded unclear, budget scoped and local release allowed; no full exemplar package supplied.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-001",
+   "severity": "high",
+   "location": "3.3, p. 121, q7 model",
+   "summary": "The 3.3 q7 model resolves disagreements it should leave open.",
+   "decision": "fixed",
+   "reason": "Model classifies disagreements and marks them unresolved.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-002",
+   "severity": "medium",
+   "location": "3.4, pp. 125–126, composition table, c1 and worked example",
+   "summary": "Composition by century is described as by author rather than by death date.",
+   "decision": "fixed",
+   "reason": "Wording 'authors whose death dates fall in' in text, option, why and worked step.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-003",
+   "severity": "medium",
+   "location": "4.1, p. 136, interpreting table",
+   "summary": "The raw ratio is not decomposed.",
+   "decision": "fixed",
+   "reason": "Raw ratio stated as length ratio times rate ratio.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-004",
+   "severity": "high",
+   "location": "4.2, pp. 146–150, c1 feedback",
+   "summary": "The c1 feedback in 4.2 misreads the adjective lines.",
+   "decision": "fixed",
+   "reason": "Option text 'undercounts the written form'; distractor feedback explains lines 6 and 9.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-005",
+   "severity": "medium",
+   "location": "4.3, pp. 156–158, observed slots and expected count",
+   "summary": "Expected counts ignore the slot difference.",
+   "decision": "fixed",
+   "reason": "47 vs 66 slot correction worked (E = 47 x f(y)/68; 1.40 times; minus 0.49 bits).",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-006",
+   "severity": "medium",
+   "location": "4.4, p. 169, output table",
+   "summary": "The keyness output table is mis-ordered.",
+   "decision": "fixed",
+   "reason": "Last two rows swapped.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-007",
+   "severity": "medium",
+   "location": "4.4, pp. 169–170, reading the keyness table",
+   "summary": "Reading the keyness table applies one floor for all purposes.",
+   "decision": "fixed",
+   "reason": "Floor checked by purpose.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-008",
+   "severity": "medium",
+   "location": "5.1, pp. 178–179, definition of lemma",
+   "summary": "The lemma convention is stated as universal.",
+   "decision": "fixed",
+   "reason": "Convention softened.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-009",
+   "severity": "high",
+   "location": "5.2, pp. 190–192, toy analyser",
+   "summary": "The toy prefix generator misses forms and the article plus suffix rule.",
+   "decision": "fixed",
+   "reason": "Generator and rule fixed; original outputs unchanged; tests added and run.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-010",
+   "severity": "medium",
+   "location": "5.2, p. 192, choosing among analyses",
+   "summary": "Likelihoods are worded as posteriors.",
+   "decision": "fixed",
+   "reason": "Likelihood wording in prose and worked step.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-011",
+   "severity": "medium",
+   "location": "5.3, pp. 202–204, combined score and intervals",
+   "summary": "F1 wording and the zero case are wrong.",
+   "decision": "fixed",
+   "reason": "F1 wording and P+R=0 convention.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-012",
+   "severity": "medium",
+   "location": "5.3, p. 203, category-specific boundaries",
+   "summary": "Gold boundaries are not identified.",
+   "decision": "fixed",
+   "reason": "60 gold boundaries identified by token and offset.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-013",
+   "severity": "low",
+   "location": "5.3, pp. 203–204, interval planning code",
+   "summary": "The interval planning code is incomplete.",
+   "decision": "fixed",
+   "reason": "import math, math.ceil (246), p=0.5 gives 385, Wilson cross-reference.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-014",
+   "severity": "medium",
+   "location": "6.1, pp. 221–223, Jaccard and cosine code",
+   "summary": "Similarity functions divide by zero.",
+   "decision": "fixed",
+   "reason": "Functions return None when undefined; tests described.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-015",
+   "severity": "medium",
+   "location": "6.2, pp. 233–235, seed-candidate explanation",
+   "summary": "The seed cap is presented as exact.",
+   "decision": "fixed",
+   "reason": "Cap described as a heuristic that only generates candidates.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-016",
+   "severity": "medium",
+   "location": "6.3, pp. 245–246, difflib explanation",
+   "summary": "difflib output is read as identity.",
+   "decision": "fixed",
+   "reason": "SequenceMatcher caveat; identity conditional.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-017",
+   "severity": "medium",
+   "location": "7.1, pp. 273–274, q6 and common mistakes",
+   "summary": "The q6 model conflates closed-set and open-set attribution.",
+   "decision": "fixed",
+   "reason": "Model rewritten (closed-set, open-set, descriptive).",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-018",
+   "severity": "medium",
+   "location": "7.3, p. 291–292, exercise c2",
+   "summary": "The c2 prompt is ambiguous about token totals.",
+   "decision": "fixed",
+   "reason": "Prompt says 1,000 tokens in all, 700 own; key unchanged.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-019",
+   "severity": "medium",
+   "location": "7.4, pp. 300–301, constructed co-occurrence example",
+   "summary": "The merchant co-occurrence means are wrong.",
+   "decision": "fixed",
+   "reason": "Means 3.0 vs 2.25 verified; correct option text amended.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-020",
+   "severity": "medium",
+   "location": "8.1, p. 312, named-entity recognition",
+   "summary": "NER is conflated with name-part tagging and identity linking.",
+   "decision": "fixed",
+   "reason": "Three tasks distinguished.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-021",
+   "severity": "high",
+   "location": "8.2, pp. 321–324, entry as unit and interpretations",
+   "summary": "One entry is equated with one person.",
+   "decision": "fixed",
+   "reason": "Unit is entries or biographical records until identity is resolved; separate person counts with uncertain merges.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-022",
+   "severity": "medium",
+   "location": "8.2, pp. 321–323, tagging dates and code",
+   "summary": "Digit folding is called necessary and missing years crash the binning.",
+   "decision": "fixed",
+   "reason": "Python's \\d and int() handling of Arabic-Indic digits explained (folding is a stated choice); missing year and region counted, not dropped; code re-run.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-023",
+   "severity": "medium",
+   "location": "8.2, pp. 322–324, region tagging",
+   "summary": "One nisba per man is presented as a feature of biography.",
+   "decision": "fixed",
+   "reason": "Called a limit of the toy; multiple nisbas stored with type, source and uncertainty.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-024",
+   "severity": "high",
+   "location": "8.3, pp. 332–333, GOLD and found/score",
+   "summary": "The gold key ignores status and qualifiers.",
+   "decision": "fixed",
+   "reason": "partial: gold records carry status and qualifier, and a qualifier-dropping extractor scores 0.50; span and calendar are named but not scored.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-025",
+   "severity": "medium",
+   "location": "8.3, pp. 332–333, scoring and extract2",
+   "summary": "Development results are reported as validation.",
+   "decision": "fixed",
+   "reason": "partial: labelled a development result with a held-out set advised and reported apart; no unseen fixture supplied.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-026",
+   "severity": "medium",
+   "location": "9.2, pp. 363–365, degree and density definitions",
+   "summary": "Degree and density formulas omit simple-graph assumptions.",
+   "decision": "fixed",
+   "reason": "Simple-graph assumption, self-loop degree, multigraph density, weight vs multiplicity and weighted degree stated.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-027",
+   "severity": "medium",
+   "location": "9.4, pp. 386–388, confirming hand figures",
+   "summary": "Agreement on a toy is taken to validate a real import.",
+   "decision": "fixed",
+   "reason": "Import audit and malformed fixture recommended.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-028",
+   "severity": "medium",
+   "location": "10.2, pp. 412–414, exhaustive partition search",
+   "summary": "It is said nobody can check the best partition on a large graph.",
+   "decision": "fixed",
+   "reason": "Exhaustive search infeasible, Louvain not guaranteed, exact methods or bounds for some graphs, repeated runs.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-029",
+   "severity": "low",
+   "location": "10.3, pp. 422–423, exact-label example and c1",
+   "summary": "The numeric c1 asks for two outputs but accepts one.",
+   "decision": "fixed",
+   "reason": "Prompt asks only for the decimal; the count stays in the steps; key unchanged.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-030",
+   "severity": "high",
+   "location": "10.4, pp. 436–438, constructed author-selection model",
+   "summary": "The men-only model also suppresses women named in men's entries.",
+   "decision": "fixed",
+   "reason": "Two assumptions separated in code and runs; extra omission labelled; outputs re-run (14 of 14 covered when women named are kept).",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-031",
+   "severity": "medium",
+   "location": "11.1, pp. 447–448, chain length definition and c1",
+   "summary": "n-1 edges conflates link occurrences with distinct edges.",
+   "decision": "fixed",
+   "reason": "n-1 link occurrences vs distinct edges; malformed repeated-ID test; c1 prompt clarified, key unchanged.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-032",
+   "severity": "medium",
+   "location": "11.2, pp. 457–458, common-link working rule",
+   "summary": "The common-link rule ranks by shortest distance in a merged graph.",
+   "decision": "fixed",
+   "reason": "Output named a topological fan-out candidate; check against chain positions and branches; nothing about soundness follows.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-033",
+   "severity": "medium",
+   "location": "11.4, p. 481, all_teachers",
+   "summary": "all_teachers can list a person as his own teacher in a cycle.",
+   "decision": "fixed",
+   "reason": "Start marked seen and excluded, cycles flagged, two-node cycle test added; re-run.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-034",
+   "severity": "medium",
+   "location": "11.4, pp. 480–481, identifiers and relation direction",
+   "summary": "Shared identifiers are said to join facts without argument.",
+   "decision": "fixed",
+   "reason": "A join is mechanical, not verification; assertion records vs canonical rows distinguished.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-035",
+   "severity": "high",
+   "location": "12.1, pp. 490–492, coding guideline",
+   "summary": "Quoted chains are coded as wrong by blanket rule.",
+   "decision": "fixed",
+   "reason": "Scope defined first; a chain in an out-of-scope layer coded 'excluded by scope'; passage note updated.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-036",
+   "severity": "high",
+   "location": "12.1, p. 492, stratified error comparison",
+   "summary": "Corrected counts are read as usage rates without denominators.",
+   "decision": "fixed",
+   "reason": "Ratio of estimated correct hits, not usage; token counts and per-million rates required; recall still missing.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-037",
+   "severity": "medium",
+   "location": "12.1, pp. 492–493, lab checkpoints",
+   "summary": "The 412-hit table is offered without rows to sample.",
+   "decision": "fixed",
+   "reason": "partial: the lesson now says the table serves only the arithmetic checkpoints and asks for a learner-built table of at least thirty rows with an answer key; no fixture supplied.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-038",
+   "severity": "high",
+   "location": "12.2, pp. 499–500, manifest code",
+   "summary": "The manifest code overwrites its baseline and ignores extra files.",
+   "decision": "fixed",
+   "reason": "One-time write that refuses to overwrite; check reports CHANGED, MISSING and EXTRA; tested in a temporary folder; SHA-256 limit stated.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-039",
+   "severity": "medium",
+   "location": "12.2, pp. 500–501, cleaning example",
+   "summary": "The cleaner drops a distinct record by name and year.",
+   "decision": "fixed",
+   "reason": "Duplicates now share a source-record id; conflicting contents raise; exclusion ledger printed; re-run.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-040",
+   "severity": "high",
+   "location": "12.3, pp. 509–511, licence guidance",
+   "summary": "The licence table omits OpenITI's CC BY-NC-SA 4.0.",
+   "decision": "fixed",
+   "reason": "CC BY-NC-SA 4.0 row and OpenITI paragraph added from openiti.org/documentation; source cite and r1 note updated.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  },
+  {
+   "id": "DSP510-R2-041",
+   "severity": "medium",
+   "location": "12.4, pp. 522–523, cumulative review code",
+   "summary": "Discrepancies are blamed on the learner's memory.",
+   "decision": "fixed",
+   "reason": "Reconcile definitions, inputs, direction, rounding and code first.",
+   "commit": "3578cea024e13c69b30e684ca21dc16608d8d6f4"
+  }
+ ],
+ "data_side_issues": [
+  "course.yaml readings r10 (Romanov, Speculum 92 S1): access is 'library' but the article states it is open access under CC BY-NC 4.0; the language-neutral access field was not changed (en note added).",
+  "course.yaml authentic rubric 'Publication and reproducibility' level strings still say 'published' only; not edited because they are not en: fields or objectives (finding 001 partial)."
+ ],
+ "translation_note": {
+  "exercise_items_changed": [
+   "02-01",
+   "03-02",
+   "03-04",
+   "04-02",
+   "07-04",
+   "11-02"
+  ],
+  "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
+ },
+ "sign_off": {
+  "date": "2026-12-12",
+  "signed_off_by": "Claude (AI)",
+  "release_status": "released",
+  "human_review": "none",
+  "statement": "Reviewed by an AI model (ChatGPT), revised by Claude (AI), released without human review by the founder's decision of 10 December 2026. No scholar or other person has reviewed or approved this course."
+ }
+}
