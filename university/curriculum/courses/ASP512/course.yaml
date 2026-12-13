@@ -270,6 +270,11 @@ scope_notes:
     needed for a comparison and a learner cannot reach it, the learner compares two drafts of their own and says so. Any tool used in drafting is disclosed, and every sentence is checked against the Arabic by the
     learner.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/ASP512/review-log.json"
