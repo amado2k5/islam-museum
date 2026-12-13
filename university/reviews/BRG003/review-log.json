@@ -2,7 +2,7 @@
  "course": "BRG003",
  "scope": "English text (course.yaml English fields and every *.en.md lesson); translations not reviewed",
  "pdf": {
-  "built": "2026-12-10",
+  "built": "2026-12-12",
   "tool": "university/tools/review-pdf.mjs",
   "pages": 107,
   "committed": false
@@ -12,10 +12,10 @@
   "chat_ended": "2026-12-12T14:08:52Z",
   "model": null,
   "note": "Two rounds in one chat. Round 1 (95 findings): ChatGPT extracted the complete 107-page PDF and reviewed the specification and all 16 lessons. Round 2 (37 findings, ids BRG003-R2-*): a deeper pass at our request; every lesson read in full text, with external verification of cited books and services still selective. Model not shown in the interface. Facts suggested by the reviewer were cited only where Claude opened a source (NIST, RFC 2606, IANA, PubMed, WCAG 2.2, the Public Suffix List, Caulfield's SIFT post, a numbered fatwa page for two scholars' judgments); unverified locators were left out.",
-  "review_file": "reviews/BRG003/chatgpt-review-2026-12-10.md",
+  "review_file": "reviews/BRG003/chatgpt-review-2026-12-12.md",
   "read_whole_pdf": true,
   "extra_review_files": [
-   "reviews/BRG003/chatgpt-review-2026-12-10-round2.md"
+   "reviews/BRG003/chatgpt-review-2026-12-12-round2.md"
   ]
  },
  "counts": {
@@ -1248,7 +1248,7 @@
   "note": "Translations were not edited and are stale; these lessons' exercise items changed and need structural updates in the translation stage."
  },
  "sign_off": {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "signed_off_by": "Claude (AI)",
   "release_status": "released",
   "human_review": "none",

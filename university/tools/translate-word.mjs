@@ -5,8 +5,10 @@
 // together, with checks. Method, measurements and the Word steps: docs/translation.md.
 //
 //   node tools/translate-word.mjs build  --lang ar [--n 1] [--chars 250000] [--only lessons|specs] [--codes HAD101,FIQ201]
-//                                        [--retry] [--stale] [--known]
-//        --stale also takes lessons whose English changed since their translation; --known, those in translation-baseline.tsv
+//                                        [--retry] [--stale] [--known] [--released]
+//        --stale also takes lessons whose English changed since their translation; --known, those in translation-baseline.tsv;
+//        --released keeps only courses released after the AI review (course.yaml review.status released), so lessons
+//        still in review, whose English will change, are not translated yet
 //        writes <work>/oie-<lang>-<nnn>-en.docx and its map <work>/oie-<lang>-<nnn>.json
 //   node tools/translate-word.mjs import --lang ar --map <work>/oie-ar-001.json --docx <the translated .docx> [--engine "..."]
 //        writes lessons/<id>.<lang>.md and courses/<CODE>/i18n/<lang>.yaml for every record that passes its checks;
@@ -132,7 +134,8 @@ function glossary(code, lang) {
 // "school" becomes «مذهب» only in the courses where a school is a madhhab (not in history, where a madrasa is a school);
 // "course" becomes «مقرر» except where «الدورة» is a cycle (menstrual, of the moon, of blood).
 const SCHOOL_AR = [[/المدارس الأربع(?!ة)/g, "المذاهب الأربعة"], [/المدارس/g, "المذاهب"], [/المدرسة/g, "المذهب"], [/مدرسته/g, "مذهبه"], [/مدرستين/g, "مذهبين"], [/مدارس/g, "مذاهب"], [/مدرسة/g, "مذهب"]];
-const COURSE_AR = [[/هذه الدورة/g, "هذا المقرر"], [/هذه الدورات/g, "هذه المقررات"], [/الدورات(?! (?:الشهرية|القمرية|الدموية))/g, "المقررات"], [/الدورة(?! (?:الشهرية|القمرية|الدموية|الكاملة للقمر))/g, "المقرر"]];
+// Word writes «وضس» (and «الوضس», «وضسا») for ablution, «وضوء»: a fixed slip of the service (12 December 2026).
+const COURSE_AR = [[/وضس/g, "وضوء"], [/هذه الدورة/g, "هذا المقرر"], [/هذه الدورات/g, "هذه المقررات"], [/الدورات(?! (?:\u2066\()?(?:الشهرية|القمرية|الدموية))/g, "المقررات"], [/الدورة(?! (?:\u2066\()?(?:الشهرية|القمرية|الدموية|الكاملة للقمر))/g, "المقرر"]];
 const postAr = (code) => [...(/^(FIQ|USL|THE|HAD|QUR|ISL|AQD)/.test(code || "") ? SCHOOL_AR : []), ...COURSE_AR];
 const post = (s, lang, code) => { if (lang !== "ar") return s; let t = s; for (const [re, v] of postAr(code)) t = t.replace(re, v); return t; };
 
@@ -157,7 +160,7 @@ const translationOf = (enFile, lang) => enFile.replace(/\.en\.md$/, `.${lang}.md
 const staleOf = (enFile, lang) => { const t = translationOf(enFile, lang); if (!fs.existsSync(t)) return false; const m = /^ {2}source_sha256: (\w+)/m.exec(read(t)); return !m || m[1] !== sha256(read(enFile)); };
 
 // ------------------------------------------------------------------ build
-function pending(lang, { only, codes, stale, known }) {
+function pending(lang, { only, codes, stale, known, released }) {
   const listed = known ? knownUnits() : new Set();
   const cur = loadCurriculum({ withLessons: true });
   const recs = [];
@@ -165,6 +168,8 @@ function pending(lang, { only, codes, stale, known }) {
   const unsettled = new Set(execFileSync("git", ["ls-files", "-m", "-o", "--exclude-standard", "--full-name", "curriculum/courses"], { cwd: UNI }).toString().split("\n").filter((f) => f.endsWith(".en.md")).map((f) => f.replace(/^university\//, "")));
   for (const c of cur.courses.values()) {
     if (!c.spec || (codes && !codes.includes(c.code))) continue;
+    // A course is released only whole, with every English lesson (tools/lib/release.mjs), so its own review status decides.
+    if (released && c.spec.review?.status !== "released") continue;
     if (only !== "lessons") {
       const f = path.join(COURSES, c.code, "i18n", `${lang}.yaml`);
       const have = fs.existsSync(f) ? parse(read(f)) || {} : {};
@@ -188,7 +193,7 @@ function build(args) {
   const failedFile = path.join(WORK, `failed-${lang}.txt`);
   const failed = new Set((fs.existsSync(failedFile) ? read(failedFile) : "").split("\n").filter(Boolean).map((l) => l.split("\t")[0]));
   const taken = new Set(fs.readdirSync(WORK).filter((f) => new RegExp(`^oie-${lang}-\\d+\\.json$`).test(f)).flatMap((f) => JSON.parse(read(path.join(WORK, f))).records.map((r) => r.key)));
-  const recs = pending(lang, { only: args.only, codes: args.codes ? String(args.codes).split(",") : null, stale: !!args.stale, known: !!args.known });
+  const recs = pending(lang, { only: args.only, codes: args.codes ? String(args.codes).split(",") : null, stale: !!args.stale, known: !!args.known, released: !!args.released });
   const paras = [], map = { name, lang, engine: ENGINE, built: new Date().toISOString(), records: [] };
   let chars = 0;
   for (const rec of recs) {
@@ -347,7 +352,13 @@ function polish(lang) {
     const files = [path.join(COURSES, code, "i18n", "ar.yaml"), ...(fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".ar.md")).map((f) => path.join(dir, f)) : [])];
     for (const f of files) {
       if (!fs.existsSync(f)) continue;
-      const s = fs.readFileSync(f, "utf8"), t = post(s, "ar", code);
+      // A lesson is corrected run by run, as the import does, so the parts that are never translated (the Arabic of
+      // a source passage, the frontmatter, ids) stay as the English has them (12 December 2026: a whole-file replace
+      // turned «المدرسة» into «المذهب» inside a quoted waqf deed).
+      const s = fs.readFileSync(f, "utf8");
+      // The walk also evens out spacing (an empty table cell), so a lesson is rewritten only when a correction applied.
+      const walk = (fx) => transform(s, (runs) => runs.map((r) => ({ ...r, t: fx(r.t) })), { lang: "ar" }).md;
+      const t = !f.endsWith(".md") ? post(s, "ar", code) : ((w) => (w === walk((x) => x) ? s : w))(walk((x) => post(x, "ar", code)));
       if (t !== s) { fs.writeFileSync(f, t); n++; }
     }
   }
