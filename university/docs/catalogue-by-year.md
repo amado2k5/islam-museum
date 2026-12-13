@@ -527,7 +527,7 @@ elective, specialization: Science and architecture · 80 hours · 48 lessons, 48
 
 *Work the problems of al-Khwarizmi, Abu Kamil, al-Samaw'al, Omar Khayyam and al-Kashi by their own methods, check every result, and keep the historical procedure apart from its modern restatement.*
 
-SCI301 let you reproduce a few famous results. This course makes you a careful worker of historical mathematics across four centuries of texts. Every module has the same discipline: first carry out the procedure as the author states it, in his terms and with his numbers; then restate it in modern notation, labelled as modern; then check the result independently. You begin with the three arithmetics in use (finger reckoning, the astronomers' base sixty and Hindu reckoning on the dust board) and with decimal fractions in al-Uqlidisi. You work al-Khwarizmi's equations and their geometric proofs in full, then the algebra of Abu Kamil with irrational quantities, the arithmetic of polynomials in al-Karaji and al-Samaw'al, and Omar Khayyam's solution of cubic equations by intersecting conics. In geometry you study the Arabic debate on Euclid's parallel postulate and the constructions and measurements of the Banu Musa and Abu l-Wafa'. You build plane trigonometry from chord to sine, follow al-Kashi's great computations, and work through amicable numbers and counting problems. The course ends with transmission to Latin and with the careful weighing of claims about who discovered what.
+SCI301 let you reproduce a few famous results. This course makes you a careful worker of historical mathematics across about six centuries of texts, from the third/ninth to the ninth/fifteenth century. Every module has the same discipline: first carry out the procedure as the author states it, in his terms and with his numbers; then restate it in modern notation, labelled as modern; then check the result independently. You begin with the three arithmetics in use (finger reckoning, the astronomers' base sixty and Hindu reckoning on the dust board) and with decimal fractions in al-Uqlidisi. You work al-Khwarizmi's equations and their geometric proofs in full, then the algebra of Abu Kamil with irrational quantities, the arithmetic of polynomials in al-Karaji and al-Samaw'al, and Omar Khayyam's solution of cubic equations by intersecting conics. In geometry you study the Arabic debate on Euclid's parallel postulate and the constructions and measurements of the Banu Musa and Abu l-Wafa'. You build plane trigonometry from chord to sine, follow al-Kashi's great computations, and work through amicable numbers and counting problems. The course ends with transmission to Latin and with the careful weighing of claims about who discovered what.
 
 #### TSP410: Classical creed texts
 
@@ -809,7 +809,7 @@ This course completes the Education and computational humanities track. DSP410 p
 
 #### ESP512: Contemporary social research: ethics, evidence and the case study
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 0 written · requires SOC301, RES401, ETH401, ESP410, ESP510, ESP511
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 4 written · requires SOC301, RES401, ETH401, ESP410, ESP510, ESP511
 
 *Learn the ethics of research on people and communities, how to read surveys, statistics and published studies critically, how to review a body of research, and complete the track with an ethical research case study built only on public data and published work.*
 
