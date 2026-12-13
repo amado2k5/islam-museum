@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.1 — 2026-12-13
 
 ### Changed
+- Remaining harvest pages gained machine translations made with Microsoft Word, not yet read by a person.
 - The page on what invalidates the prayer now sets out the Hanafi account from al-Marghinani's al-Hidaya, with page citations, in Arabic and English.
 - The last of the four-sites harvest pages gained machine translations made with Microsoft Word, not yet read by a person.
 - Five pages are fuller in Arabic and English: Zakat al-Fitr, the reality of death, resurrection, despair of God's mercy and the manners of one who bears the Qur'an. The Zakat al-Fitr pages, a faulty machine translation, are rewritten from the Kuwaiti Encyclopedia of Fiqh and al-Bukhari, with the difference over paying its value shown. AI-written and not read by a human; the Urdu, French, Spanish, Turkish and Indonesian page text does not yet carry the new material.
