@@ -95,6 +95,31 @@ The pane is a web view and is fussy. Single clicks are often ignored: a double c
 - Leading spaces, doubled spaces, a space before punctuation, em dashes and empty parentheses are cleaned; Arabic-script parentheticals are wrapped as `⁦(…)⁩`. In Arabic, "school" comes back as «مدرسة» where a madhhab is meant and "course" as «الدورة»; fixed corrections put «مذهب» and «المقرر» (`polish` applies them to files already imported).
 - Names in transliteration are translated badly, mostly into Arabic (al-Suyuti comes back «السيوتي», *Taqrib* as «تكبير»; "report" is sometimes «تقرير» rather than «حديث»). The glossary catches some; the checks cannot see the rest. It is the main reason these files need a reader before they are anything more than drafts.
 
+## Arabic with a local model (12 December 2026)
+
+Founder's instruction, 12 December 2026: the Arabic of the lessons is translated again with Gemma 4 26B (`gemma4:26b`) in Ollama on the founder's computer, the model stored on the microSD (`OLLAMA_MODELS=/Volumes/exmicroSD/ollama-models`). On HAD101 lesson 2.3, ChatGPT scored this model's Arabic 7.6/10 and Word's 3/10. Word stays the engine for the other languages.
+
+`tools/translate-local.mjs` walks each lesson with the same `transform()` as Word, so only stretches of prose reach the model, in batches of about 3,000 characters as a JSON object of numbered strings, with the course and lesson title and the course glossary (whole-word matches only). Bold, italic and cloze gaps travel as `**`, `*` and `{{ }}`. What comes back goes through `finishLesson()` in `translate-word.mjs`, the same code as the Word import: the fixed Arabic corrections, honorifics removed, Arabic parentheses isolated, the translation frontmatter (`engine: "Gemma 4 26B (gemma4:26b) through Ollama, on the founder's computer"`), `checkTranslation()` with no baseline, and the blocked-organisation scan. A stretch that does not come back right is sent again alone, twice; a lesson that still fails keeps the translation it had and is listed in `~/Documents/oie-local/failed-local-ar.txt`.
+
+    node tools/translate-local.mjs --existing --resume --hosts http://127.0.0.1:11435 --workers 2
+
+The prompt names the slips seen in the first tests: «مراتب الدين» for the dimensions of the religion, never «الدين» for law, case after prepositions («عن أبي داود», «بالشهادتين»), "report" as «حديث» never «تقرير», transliterations in Arabic script, measures kept as they are (a mudd is never a صاع), nothing shortened.
+
+**Speed** (six HAD101 lessons, M4 Max, 128 GB; the French Word run going at the same time kept its pace of about one file a minute):
+
+| Set-up | Time | Lessons an hour |
+|---|---|---|
+| One server, one request at a time | 485 s | 44 |
+| One server, `OLLAMA_NUM_PARALLEL=2`, two workers | 284 s | 76 |
+| One server, `OLLAMA_NUM_PARALLEL=3`, three workers | 332 s | 65 |
+| Two servers on two ports, one copy each (15.9 GB each) | 363 s | 60 |
+
+Two copies of the model fit without swapping, but they share one GPU and were slower than one copy answering two requests.
+
+**Quality, checked by a second pass with Claude on three lessons:** the share of stretches that stood as the model wrote them was 76% (HAD101 2.3), 81% (FIQ201 3.2) and 90% (SCI301 3.2, after the glossary fix; 63% before it, when a substring match sent `mal = المال` and the model wrote «كعب» and «مال» for square and root). What the second pass corrected: terms rendered differently from one batch to the next, Latin transliterations left in, and some errors of fact a check cannot see (a mudd given as a صاع in an exercise, "make-up" as «مساحيق التجميل», the ransom called «الكفارة»). Above the founder's 75% threshold, the other lessons are not given the second pass.
+
+**A trap.** `check` reports a lesson listed in `translation-baseline.tsv` as a known problem whatever is now wrong with it; a hand edit of such a lesson must be checked with `checkTranslation()` directly.
+
 ## Decisions
 
 - **English is the source for every language**, Turkish and Indonesian included. The museum translates Turkish and Indonesian from Arabic (`docs/language.md`) because its prose is written in Arabic first; the university's lessons are written in English, and a pivot through a machine Arabic would add a second machine step.

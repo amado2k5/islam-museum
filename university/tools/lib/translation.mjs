@@ -139,8 +139,12 @@ function clozeWalk(x, tr, inline, all = false) {
   const newBank = bank ? bank.map((b) => (isAr(b) ? b : plain(tr(mdToRuns(b), "text")).trim())) : null;
   const notes = [];
   const fix = (ans) => ans.replace(/[{}|]/g, "").replace(/[\s.,;:!?؟،]+$/, "").trim();
-  const sent = [...whole.matchAll(/\{\{([^}]+)\}\}/g)].map((m) => m[1]).filter((g) => !isAr(g));
-  let k = 0;
+  // Gaps are told apart by position, not by script: into Arabic or Urdu every translated answer is Arabic script too
+  // (12 December 2026: the filter by script threw the whole form away for every Arabic and Urdu cloze).
+  const order = parts.filter((p) => p.startsWith("{{")).map((p) => (isAr(altsOf(p)[0]) ? "keep" : "send"));
+  const found = [...whole.matchAll(/\{\{([^}]+)\}\}/g)];
+  const sent = found.length === order.length ? found.filter((_, n) => order[n] === "send") : [];
+  let k = 0, g0 = 0;
   const gapText = (ans, alts) => {
     const keepAlts = alts.slice(1).filter((a) => isArabicText(a) || ans === alts[0]);
     return `{{${[ans, ...keepAlts.filter((a) => a !== ans)].join("|")}}}`;
@@ -148,7 +152,7 @@ function clozeWalk(x, tr, inline, all = false) {
   let outText;
   if (sent.length === sendGaps.length || all) {
     outText = whole.replace(/\{\{([^}]+)\}\}/g, (m0, g) => {
-      if (isAr(g)) return m0;
+      if (all ? isAr(g) : order[g0++] === "keep") return m0;
       const alts = sendGaps[k++] || [g];
       const ans = fix(g);
       if (newBank) { const j = bank.indexOf(alts[0]); if (j >= 0) newBank[j] = ans; }
