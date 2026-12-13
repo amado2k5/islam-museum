@@ -271,6 +271,11 @@ scope_notes:
     city is extended to all. Scholarly debates are reported with each position attributed and are not settled
     here. Isma'ili, Twelver Shi'i and other rulers and authors are labelled accurately where they appear. Several readings are library or purchase items; the lessons summarise them in substance, and where a book cannot be obtained the learner treats the summary as the course's report of it, not as a checked citation. This course is not accredited: it awards no degree, credit, licence or ijaza, and completing it qualifies no one to teach, to transmit or to give legal opinions.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/CSP511/review-log.json"
