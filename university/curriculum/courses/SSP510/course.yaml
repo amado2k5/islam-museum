@@ -273,6 +273,11 @@ scope_notes:
     attributed and is not settled here.
     Of the 80 hours, the 80 minutes of practice in each module are additional to the four lessons of that module, as are the reconstruction (300 minutes) and the final assessment (180 minutes). The passages headed Read the source are summaries composed for the course, not translations or quotations, and many references name a work without a page: a learner with no library can work the computations from the lessons, but cannot check a historical attribution or table entry without the cited works. Several exercises are hybrids that use modern values in a historical form and are labelled so. The astrolabe and sundial constructions assume a northern latitude.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/SSP510/review-log.json"
