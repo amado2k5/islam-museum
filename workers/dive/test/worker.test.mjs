@@ -124,7 +124,7 @@ test("a release goes live when the pointer changes, and rolls back the same way"
   }
 });
 
-test("the ROBOTS variable decides whether robots are told to stay out", async () => {
+test("UAT and production both tell robots to stay out while DIVE is a prototype", async () => {
   const bucket = memoryBucket({ "dive/channel.json": channel(B), ...release(B, filesOf("new")) });
   const robots = await ask(bucket, "/robots.txt", {}, { ROBOTS: "disallow" });
   assert.equal(await robots.text(), "User-agent: *\nDisallow: /\n");
