@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds the site into dist/. Static HTML that reads without scripts, one stylesheet, one script bundle.
-//   node tools/build.mjs --target preview    everything, drafts labelled, open to search engines and AI crawlers (founder, 12 Dec 2026)
+//   node tools/build.mjs --target preview    everything, drafts labelled, pages marked noindex (the pack check and the Worker keep a preview out of search)
 //   node tools/build.mjs --target release    only courses released after the AI review (docs/authoring/ai-review.md,
 //                                            decision 11; --ai-releases off leaves them out), and courses, lessons and
 //                                            labs signed by enrolled reviewers in the
