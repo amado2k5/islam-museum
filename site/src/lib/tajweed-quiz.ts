@@ -4,7 +4,6 @@
 // past its options, or whose Arabic, English or Urdu text is missing. A question that cannot be read back in the
 // museum is not a question this museum asks.
 import { readFileSync } from "node:fs";
-import { parse } from "yaml";
 import { parseLocalized } from "./i18n";
 import { repoPath } from "./paths";
 import { byId } from "./graph";
