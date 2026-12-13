@@ -809,7 +809,7 @@ This course completes the Education and computational humanities track. DSP410 p
 
 #### ESP512: Contemporary social research: ethics, evidence and the case study
 
-elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 40 written · requires SOC301, RES401, ETH401, ESP410, ESP510, ESP511
+elective, specialization: Society, ethics and community · 80 hours · 48 lessons, 44 written · requires SOC301, RES401, ETH401, ESP410, ESP510, ESP511
 
 *Learn the ethics of research on people and communities, how to read surveys, statistics and published studies critically, how to review a body of research, and complete the track with an ethical research case study built only on public data and published work.*
 
