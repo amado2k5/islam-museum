@@ -13,6 +13,11 @@ open a new block on top with the new version and today's date.
 
 ---
 
+## v3.5.1 — 2026-12-13
+
+### Fixed
+- The 3D tour's shahada stop now cites the same twelve sources as the shahada record itself, including the four added when its becoming-Muslim section was written, so the tour and the record agree again.
+
 ## v3.5.0 — 2026-12-10
 
 ### Changed
@@ -23,6 +28,7 @@ open a new block on top with the new version and today's date.
 - The fatwa index gains twenty-five more AboutIslam questions on medicine, health, the body and the environment, each with who answered, the page date and a link and no answer text. 6 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains twenty-five more AboutIslam questions on work, trade and money, each with who answered, the page date and a link and no answer text. 3 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains twenty-five more AboutIslam questions on prayer, purity, fasting and pilgrimage, each with who answered, the page date and a link and no answer text. 2 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
+- Four event pages from the records' own sides and dates: معركة أوغنتانا سنة 1536م بين سلطنة جوهر والإمبراطورية البرتغالية; معركة فاشلوفاني سنة 1303م بين أتابكية صامتسيخه ودولة سلاجقة الروم; معركة ڤروموبيغادا سنة 1770م بين المانيين والدولة العثمانية; معركة وادي كلتابو سنة 1837م بين إيالة مصر والإمبراطورية الإثيوبية
 - The fatwa index gains twenty-five more AboutIslam questions on money, work and family, each with who answered, the page date and a link and no answer text. 9 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains twenty-five more AboutIslam questions on pilgrimage, sacrifice and food, each with who answered, the page date and a link and no answer text. 2 of them are on contested subjects and are marked as such; the card reports the question and gives no verdict.
 - The fatwa index gains twenty-five more AboutIslam questions on fasting, zakat and worship, each with who answered, the page date and a link and no answer text.
@@ -1089,6 +1095,7 @@ open a new block on top with the new version and today's date.
 - Objects and Artifacts Browser now follows Hadith on the homepage. Zoom into 30 objects, follow 69 guided details and return to your search across the whole collection. The object title stays available to screen readers during inspection, and the original section pages still work without JavaScript.
 
 ### Data
+- University: MSP510 (Codicology and bibliography: the book as an object and the text as a work) is released after AI review. ChatGPT reviewed the English text on 12 December 2026 in two rounds (143 findings). Claude fixed 143, rejected 0 and deferred 0 Manuscript terms, materials and catalogue facts are checked, composed examples are labelled, and 26 fixes are partial., and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/MSP510/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - University: HSP512 (Historical hadith research) is released after AI review. ChatGPT reviewed the English text on 12 December 2026 in two rounds (133 findings). Claude fixed 133, rejected 0 and deferred 0 Scholars and positions are attributed with no verdict on authenticity debates, composed outlines are labelled, and 31 fixes are partial., and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/HSP512/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - University: HSP511 (Variant transmission analysis) is released after AI review. ChatGPT reviewed the English text on 12 December 2026 in two rounds (89 findings). Claude fixed 89, rejected 0 and deferred 0 Technical terms and reports are attributed to their sources, and 13 fixes are partial., and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/HSP511/review-log.json`. Translations are not covered by this release. Not yet deployed.
 - University: HSP510 (Narrator disambiguation) is released after AI review. ChatGPT reviewed the English text on 12 December 2026 in two rounds (117 findings). Claude fixed 117, rejected 0 and deferred 0 Narrator names, dates and judgements are attributed to their sources, and 25 fixes are partial., and signed the course off. No scholar or other person has reviewed it. By decision 11 it is in the public release build. The log is in `university/reviews/HSP510/review-log.json`. Translations are not covered by this release. Not yet deployed.
