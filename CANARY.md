@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.5.0 — 2026-12-10
 
 ### Added
+- IndexNow now also announces university.islam.museum, dive.islam.museum and games.islam.museum after their production releases, each with its own distinct key; dive/games robots, sitemap and llms files are mirrored into source so deploys keep them, and production robots are Allow (UAT stays closed).
 - Proposal for harvesting AboutIslam, New Muslim Academy, NewMuslims.com and SeekersGuidance recorded with the founder's approval, with a draft permission letter to SeekersGuidance.
 - New Muslim Academy, an online academy offering free courses to new Muslims, is now listed with what its public pages say, dated.
 - The fatwa index gains nineteen questions answered in AboutIslam's Ask the Scholar section, on prayer, zakat, fasting, marriage, food, health and money, each with who answered, the page date and a link and no answer text, and the site itself is now listed.
@@ -209,7 +210,6 @@ open a new block on top with the new version and today's date.
 - Open Islamic Education podcast feed: a new public podcast feed (`/podcast/university-feed.xml`) with cover art carries the free course discussion episodes for Apple Podcasts and Spotify, each episode linking to its exact course page at university.islam.museum with the AI-generation disclosure.
 
 ### Fixed
-- Search Console warnings: historical events, periods and journeys whose records attest no date or no place no longer claim the schema.org Event type (which requires both) — they are described as a CreativeWork with temporal/spatial coverage, inventing nothing; legacy Timeline Explorer year URLs (for example /en/time-browser/-1000/) redirect to the explorer front page instead of 404; and www.islam.museum permanent-redirects to the apex instead of serving a duplicate copy.
 - University translations, fill-in-the-gap exercises in Arabic and Urdu: the importer told a translated gap from an Arabic-only one by its script, so into Arabic or Urdu every translated gap looked Arabic-only and every such exercise fell back to its weaker cut form (each gap filled from the word bank, the "underline(s) lost" notes of the Word runs). Gaps are now told apart by position, and the whole sentences come back with their gaps in place.
 - **University, MSP511 module 11, lesson 3.** A cross-reference now points to module 8, where the apparatus is encoded, instead of module 5.
 - **University: MSP511 modules 2 and 4, neutral reference to cited scholars.** A few remaining gendered pronouns for modern scholars (Rosenthal, Bedier, Witkam) and for Lachmann are replaced by their names, in line with the course's rule of naming people whose pronouns are not stated.
