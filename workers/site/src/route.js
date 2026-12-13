@@ -190,9 +190,9 @@ export function rewriteBodyHosts(text, rewrites) {
   return out;
 }
 
-// A non-production environment must never be indexed: ROBOTS="disallow" in the wrangler
-// environment makes the Worker answer /robots.txt with a blanket Disallow and add an
-// X-Robots-Tag to every response. Production leaves ROBOTS unset and serves the site's own robots.txt.
+// Crawlers are allowed on every host (founder, 13 December 2026): production and UAT set
+// ROBOTS="allow". Only an explicit ROBOTS="disallow" would make the Worker answer /robots.txt
+// with a blanket Disallow and add an X-Robots-Tag to every response; no environment sets it.
 export const ROBOTS_DISALLOW_TEXT = "User-agent: *\nDisallow: /\n";
 export const ROBOTS_NOINDEX_TAG = "noindex, nofollow";
 export const robotsDisallowed = (env) => String(env?.ROBOTS ?? "").toLowerCase() === "disallow";
