@@ -271,6 +271,11 @@ scope_notes:
     one's licence, and grades no hadith. Research findings are reported with their strength, their critics and
     their limits, and none is presented as settled when it is not. Readings marked library or onsite are optional: each lesson gives its own attributed account of what it uses, so a learner without a library can follow every lesson, though not check every claim against its source; where a lesson could not confirm a figure or a locator it says so rather than asking the learner to do it.
 review:
-  status: draft
+  status: released
   authored_by: "AI draft (Claude), 2026-12-09"
-  needs: [subject, pedagogy]
+  ai_review: { by: ChatGPT, date: "2026-12-12" }
+  revised_by: "Claude (AI)"
+  released: "2026-12-12"
+  human_review: none
+  scope: en
+  log: "reviews/DSP511/review-log.json"
