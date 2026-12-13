@@ -83,7 +83,6 @@ export const JUS: Juz[] = JUZ_STARTS.map(([sura, aya], k) => {
   const to = k + 1 < JUZ_STARTS.length ? at(JUZ_STARTS[k + 1][0], JUZ_STARTS[k + 1][1]) - 1 : AYAHS.length - 1;
   const ayahs = AYAHS.slice(from, to + 1);
   if (ayahs.length === 0) throw new Error(`quran-juz: juz' ${k + 1} is empty`);
-  const first = ayahs[0];
   const last = ayahs[ayahs.length - 1];
   return {
     n: k + 1,

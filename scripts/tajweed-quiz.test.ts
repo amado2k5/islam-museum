@@ -3,7 +3,7 @@
 // interface strings carry the same keys in the three languages the education programme ships first. A question whose
 // record is gone, or whose answer index points past its options, would render a quiz that marks a right answer wrong.
 import { describe, expect, it } from "vitest";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { parse } from "yaml";
 import { loadTajweedQuiz, taughtBy } from "../site/src/lib/tajweed-quiz.ts";
 import { byId } from "../site/src/lib/graph.ts";
