@@ -1,0 +1,27 @@
+id: work/fatwa-seekersguidance-fasting-after-missing-the-pre-dawn-meal
+class: work
+kind: fatwa
+label: { ar: "الصيام مع فوات السحور", en: "A fast begun without sahur", ur: "سحری چھوٹ جانے پر روزہ", fr: "Jeûner après avoir manqué le repas de l'aube", es: "Ayunar tras perder la comida del alba", tr: "Sahur yapılmadan tutulan oruç", id: "Berpuasa setelah terlewat sahur" }
+summary:
+  ar: "سؤال عن صحة الصوم إذا فات السحور، أجاب عنه الشيخ فراز رباني في أجوبة SeekersGuidance، قسم الفقه الحنفي. لأن السحور سنة مستحبة لا شرط للصحة، فالصوم المشروع فيه بدونه صحيح عنده، ويبقى إتمامه واجباً. تاريخ الصفحة 20 يونيو 2017."
+  en: "A question on fasting without having eaten sahur, answered by Sheikh Faraz Rabbani in SeekersGuidance Answers, Hanafi fiqh category. Because sahur is a recommended sunna and not a requirement of validity, Rabbani holds that a fast undertaken without it counts, and the duty to complete it stays in place. The page is dated 20 June 2017."
+  ur: "سحری چھوٹ جانے پر روزے کی صحت کے بارے میں سوال، جس کا جواب شیخ فراز ربانی نے SeekersGuidance کے سوال و جواب میں فقہِ حنفی کے تحت دیا۔ چونکہ سحری سنتِ مستحبہ ہے، صحت کی شرط نہیں، اس لیے ربانی کے نزدیک اس کے بغیر رکھا گیا روزہ معتبر ہے اور اسے پورا کرنا بدستور لازم ہے۔ صفحے کی تاریخ 20 جون 2017 ہے۔"
+  fr: "Une question sur la validité du jeûne quand le repas d'avant l'aube est manqué, à laquelle a répondu le cheikh Faraz Rabbani dans SeekersGuidance Answers, rubrique de fiqh hanafite. Le sahur étant une sunna recommandée et non une condition de validité, Rabbani juge qu'un jeûne entrepris sans lui compte et que l'obligation de le mener à terme demeure. La page est datée du 20 juin 2017."
+  es: "Una pregunta sobre la validez del ayuno cuando se pierde la comida previa al alba, respondida por el jeque Faraz Rabbani en SeekersGuidance Answers, sección de fiqh hanafí. Como el sahur es una sunna recomendada y no un requisito de validez, Rabbani sostiene que el ayuno emprendido sin él cuenta y que subsiste el deber de completarlo. La página está fechada el 20 de junio de 2017."
+  tr: "Konu: sahur kaçırıldığında orucun geçerliliği. SeekersGuidance Answers sitesinin Hanefî fıkhı bölümünde cevaplayan: Şeyh Faraz Rabbani. Sahur geçerlilik şartı değil müstehap bir sünnet olduğundan Rabbani, onsuz başlanan orucun sayıldığını ve tamamlama yükümlülüğünün sürdüğünü kabul eder. Sayfanın tarihi 20 Haziran 2017."
+  id: "Pertanyaan tentang sahnya puasa bila sahur terlewat, dijawab oleh Syekh Faraz Rabbani di SeekersGuidance Answers, rubrik fikih Hanafi. Karena sahur adalah sunah yang dianjurkan, bukan syarat sah, Rabbani berpendapat puasa yang dijalani tanpanya tetap terhitung dan kewajiban menyempurnakannya tetap berlaku. Halaman bertanggal 20 Juni 2017."
+wings: [words]
+url: "https://seekersguidance.org/answers/hanafi-fiqh/does-missing-the-pre-dawn-meal-invalidate-the-fast/"
+languages: [en]
+sources: [source/seekersguidance-answers]
+relations:
+  - { type: about, target: practice/suhur, sources: [source/seekersguidance-answers] }
+  - { type: about, target: practice/sawm-ramadan, sources: [source/seekersguidance-answers] }
+  - { type: issued_by, target: person/faraz-rabbani, sources: [source/seekersguidance-answers] }
+provenance:
+  layer: own-research
+  source: "seekersguidance.org answer page, answered by Sheikh Faraz Rabbani; page date 20 June 2017; read 13 December 2026. Facts and the position in the own words of the museum; no answer text taken."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-seekersguidance-1
+status: { review: published, completeness: 1 }
