@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-repentance-after-deliberate-killing
+class: work
+kind: fatwa
+label: { ar: "توبة القاتل عمدًا", en: "Repentance for deliberate killing", ur: "قتلِ عمد سے توبہ", fr: "Le repentir après un meurtre prémédité", es: "El arrepentimiento tras un homicidio intencionado", tr: "Kasten adam öldürmenin tövbesi", id: "Tobat pelaku pembunuhan sengaja" }
+summary:
+  ar: "سؤال عن مغفرة قتل المؤمن عمدًا بالتوبة، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تاريخ الصفحة 18 يوليو 2024، وفي بياناتها الوصفية 17 يوليو 2024."
+  en: "A question about whether the deliberate killing of a believer can be forgiven, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page is dated 18 July 2024 and its metadata 17 July 2024."
+  ur: "مومن کے قتلِ عمد کی معافی کے امکان کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 18 جولائی 2024 اور اس کے میٹا ڈیٹا میں 17 جولائی 2024 ہے۔"
+  fr: "Une question sur la possibilité du pardon pour le meurtre volontaire d'un croyant, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page est datée du 18 juillet 2024 et ses métadonnées du 17 juillet 2024."
+  es: "Una pregunta sobre si puede perdonarse el asesinato intencionado de un creyente, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página lleva fecha del 18 de julio de 2024 y sus metadatos del 17 de julio de 2024."
+  tr: "Konu: bir mümini kasten öldürmenin affedilip affedilmeyeceği. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfanın tarihi 18 Temmuz 2024, üst verilerindeki tarih ise 17 Temmuz 2024."
+  id: "Pertanyaan tentang apakah pembunuhan sengaja terhadap seorang mukmin dapat diampuni, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman bertanggal 18 Juli 2024 dan metadatanya 17 Juli 2024."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/muslim-creed/does-allah-forgive-murder/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/tawba, sources: [source/aboutislam] }
+  - { type: about, target: concept/qatl-al-nafs, sources: [source/aboutislam] }
+provenance:
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 18 July 2024; page metadata datePublished 2024-07-17 (UTC); read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-25
+status: { review: published, completeness: 1 }

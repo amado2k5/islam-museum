@@ -1,0 +1,26 @@
+id: work/fatwa-aboutislam-following-the-easier-ruling-of-another-school
+class: work
+kind: fatwa
+label: { ar: "تتبع الرخص والخروج عن المذهب", en: "Following the easier ruling of another school", ur: "کسی دوسرے مسلک کا آسان قول اختیار کرنا", fr: "Suivre l'avis le plus facile d'une autre école", es: "Seguir la opinión más fácil de otra escuela", tr: "Başka mezhebin kolay görüşüne uymak", id: "Mengikuti pendapat termudah dari mazhab lain" }
+summary:
+  ar: "سؤال عن متى يجوز للعامي الأخذ بقول مذهب آخر أيسر، أجاب عنه الشيخ أحمد كوتي، ونشره موقع AboutIslam في باب أسئلة العلماء. تُظهر الصفحة تاريخ 2 أكتوبر 2026، أما بياناتها الوصفية فتسجّل نشرها أول مرة في 16 أغسطس 2026، وهو أقدم تاريخ فيُعتمد هنا."
+  en: "A question about when a lay person may follow a view from another school, including an easier one, answered by Sheikh Ahmad Kutty and published in AboutIslam's Ask the Scholar section. The page shows 2 October 2026, but its metadata records first publication on 16 August 2026, taken here as the earliest date."
+  ur: "عام آدمی کے دوسرے مسلک کے قول، خصوصاً آسان قول، پر عمل کرنے کے بارے میں سوال، جس کا جواب شیخ احمد کٹی نے دیا اور AboutIslam نے علماء سے سوال کے حصے میں شائع کیا۔ صفحے پر تاریخ 2 اکتوبر 2026 ہے، مگر اس کے میٹا ڈیٹا میں پہلی اشاعت 16 اگست 2026 درج ہے، اور یہاں اسی قدیم ترین تاریخ کو لیا گیا ہے۔"
+  fr: "Une question sur les cas où un non-spécialiste peut suivre l'avis d'une autre école, même plus facile, à laquelle a répondu le cheikh Ahmad Kutty, publiée dans la rubrique « Ask the Scholar » d'AboutIslam. La page affiche le 2 octobre 2026, mais ses métadonnées indiquent une première publication le 16 août 2026, date la plus ancienne retenue ici."
+  es: "Una pregunta sobre cuándo un lego puede seguir la opinión de otra escuela, incluso más fácil, respondida por el jeque Ahmad Kutty y publicada en la sección «Ask the Scholar» de AboutIslam. La página muestra el 2 de octubre de 2026, pero sus metadatos registran una primera publicación el 16 de agosto de 2026, la fecha más antigua y la que aquí se toma."
+  tr: "Konu: avamın başka bir mezhebin, daha kolay da olsa, görüşüne ne zaman uyabileceği. Soruyu cevaplayan: Şeyh Ahmad Kutty. AboutIslam'ın «Ask the Scholar» bölümünde yayımlanmıştır. Sayfada 2 Ekim 2026 tarihi görünür; ancak üst verileri ilk yayımı 16 Ağustos 2026 olarak kaydeder ve burada bu en erken tarih esas alınır."
+  id: "Pertanyaan tentang kapan orang awam boleh mengikuti pendapat mazhab lain, termasuk yang lebih mudah, dijawab oleh Syekh Ahmad Kutty dan dimuat di rubrik «Ask the Scholar» AboutIslam. Halaman menampilkan tanggal 2 Oktober 2026, tetapi metadatanya mencatat penerbitan pertama pada 16 Agustus 2026, yang di sini diambil sebagai tanggal paling awal."
+wings: [words]
+url: "https://aboutislam.net/counseling/ask-the-scholar/fiqh/can-a-layperson-choose-the-easiest-islamic-ruling/"
+languages: [en]
+sensitivity: contested
+sources: [source/aboutislam]
+relations:
+  - { type: about, target: concept/taqlid, sources: [source/aboutislam] }
+  - { type: about, target: concept/madhhab, sources: [source/aboutislam] }
+provenance:
+  source: "aboutislam.net Ask the Scholar page, answered by Sheikh Ahmad Kutty; page date as shown 2 October 2026; page metadata datePublished 2026-08-16 (UTC), kept as the earliest defensible date; read 13 December 2026. Subject in the own words of the museum."
+  generated_by: "Claude Code (claude-sonnet-5-5)"
+  model: claude-sonnet-5-5
+  run: fatwa-aboutislam-25
+status: { review: published, completeness: 1 }

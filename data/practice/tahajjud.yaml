@@ -15,16 +15,16 @@ summary:
   es: "Tahajjud es la oración nocturna después de dormir; al-Bukhari le dedica un 'Libro de Tahajjud' en su Sahih {cite:sahih-al-bukhari}."
   fr: "Tahajjud est la prière nocturne après le sommeil; al-Bukhari lui consacre un « Livre de Tahajjud » dans son Sahih {cite:sahih-al-bukhari}."
   ur: "تہجد سونے کے بعد رات کی نماز ہے۔ البخاری نے اسے اپنی صحیح میں \"تہجد کی کتاب\" کے لیے وقف کیا ہے۔"
-  tr: "Tahajcud, uykudan sonra yapılan gece namazıdır; el-Buhari 'Tahajjud Kitabı'nı Sahih'inde (atıf: sahih-al-bukhari} ile tamamlamıştır."
+  tr: "Tahajcud, uykudan sonra yapılan gece namazıdır; el-Buhari 'Tahajjud Kitabı'nı Sahih'inde {cite:sahih-al-bukhari} ile tamamlamıştır."
   id: "Tahajjud adalah shalat malam setelah tidur; al-Bukhari menyelesaikan 'Kitab Tahajjud' dalam Sahih-nya {cite:sahih-al-bukhari}."
 wings: [living]
 themes: [worship-and-the-pillars]
 external_ids: { wikidata: "Q4120118" }
-sources: [source/sahih-al-bukhari, source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/sahih-al-bukhari, source/fiqh-mawsua-kuwaitiyya-noor-v3, source/tanzil-quran, source/sahih-muslim, source/aboutislam-qiyam-anwaar, source/terminologyenc]
 provenance:
   layer: own-research
-  source: "wikidata-import deferred Q4120118; Bukhari kitab al-tahajjud verified in OCR"
+  source: "wikidata-import deferred Q4120118; Bukhari kitab al-tahajjud verified in OCR; enriched 13 December 2026 (Claude Code, claude-sonnet-5-5, run web-aboutislam-topics-1): verses, hadith, ruling, time and number of units (Kuwaiti fiqh encyclopaedia pp. 5920-5923), one attributed AboutIslam note"
   generated_by: "Devin (SWE-2 Medium)"
   run: wd-deferred-7
-status: { review: draft, completeness: 3, generated_by: "Devin (SWE-2 Medium)" }
+status: { review: published, completeness: 3, generated_by: "Devin (SWE-2 Medium)" }
 tags: [ibadat-browser, ibadat-practices, ibadat-salah, ahkam-browser, ahkam-mustahabb]
